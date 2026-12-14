@@ -9,7 +9,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:1948ec8437574493ad66c9a7245df102242a2e05442f3d192dbc3a3fe316a7e0"
 claim_keys = ["calendario"]
-context = "Límites de Navidad, propio de la Epifanía, ferias por fecha o por día después de la fiesta y vuelta al Tiempo Ordinario. Se consultaron las fichas de los lugares indicados, sin atribuir a la edición española la paginación de la latina."
+context = "Límites del Tiempo de Navidad, octava, Sagrada Familia, Epifanía trasladada al domingo y regreso al Tiempo Ordinario."
 
 [[bindings]]
 source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.feriae-temporis-nativitatis-202-218"
@@ -18,7 +18,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:d438b32ff83eacd124d788aec63dd2e63ad26a9bf8911e5a1fecad38c1905a98"
 claim_keys = ["calendario"]
-context = "Límites de Navidad, propio de la Epifanía, ferias por fecha o por día después de la fiesta y vuelta al Tiempo Ordinario. Se consultaron las fichas de los lugares indicados, sin atribuir a la edición española la paginación de la latina."
+context = "Ferias dentro de la octava y ferias antes y después de la Epifanía, nn. 202-218."
 
 [[bindings]]
 source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-104"
@@ -27,7 +27,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:fa268e8ca427db156335e433ced264b59fe3336187698728d805af7feb231551"
 claim_keys = ["calendario"]
-context = "Límites de Navidad, propio de la Epifanía, ferias por fecha o por día después de la fiesta y vuelta al Tiempo Ordinario. Se consultaron las fichas de los lugares indicados, sin atribuir a la edición española la paginación de la latina."
+context = "Regreso al Tiempo Ordinario cuando el Bautismo del Señor cae en lunes (n. 104.1)."
 
 [[bindings]]
 source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.epiphania-domini-vigilia-et-die"
@@ -36,7 +36,119 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:bd7da8e39defd8a3bb4d06c98057e9a784f6b62954726d5893a1146e01a0b11d"
 claim_keys = ["calendario"]
-context = "Límites de Navidad, propio de la Epifanía, ferias por fecha o por día después de la fiesta y vuelta al Tiempo Ordinario. Se consultaron las fichas de los lugares indicados, sin atribuir a la edición española la paginación de la latina."
+context = "Distinción de oraciones propias entre la Misa de la vigilia y la Misa del día de la Epifanía."
+
+[[bindings]]
+source_id = "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002"
+loci = ["68", "137", "355", "357", "358"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["igmr"]
+context = "Normas sobre el Gloria y el Credo, genuflexión en Navidad, vestiduras blancas dentro de la octava, número de lecturas en fiestas y memorias."
+
+[[bindings]]
+source_id = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+loci = ["Proprium de Tempore: 1 y 13 de enero, domingo de la Sagrada Familia"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["historia-1962"]
+context = "Contraste histórico entre el calendario de 1962 y el calendario romano postconciliar."
+
+[[bindings]]
+source_id = "edition.catholic-church.missale-romanum.pustet-ratisbon-1862"
+loci = ["In Circumcisione Domini: Deus, qui salutis aeternae, p. 30"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["oraciones"]
+context = "Testimonio latino de dominio público de la colecta del 1 de enero (Deus, qui salutis aeternae)."
+
+[[bindings]]
+source_id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+loci = ["In Epiphania Domini: Deus, qui hodierna die Unigenitum tuum, p. 47"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["oraciones"]
+context = "Testimonio latino de dominio público de la colecta del día de la Epifanía (Deus, qui hodierna die Unigenitum tuum)."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.sacrosanctum-concilium.latin-aas-56-1964"
+loci = ["51", "102", "106"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["reforma"]
+context = "Mandato conciliar sobre la mesa de la Palabra, el ciclo anual del misterio de Cristo y la primacía del domingo."
+
+[[bindings]]
+source_id = "edition.paul-vi.mysterii-paschalis.latin-missale-romanum-typica-tertia-2002"
+loci = ["Motu proprio Mysterii Paschalis (1969)"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["reforma"]
+context = "Promulgación del calendario romano renovado (14 de febrero de 1969)."
+
+[[bindings]]
+source_id = "edition.paul-vi.missale-romanum-constitutio.latin-missale-romanum-typica-tertia-2002"
+loci = ["complete-text"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["reforma"]
+context = "Promulgación de la nueva ordenación del Misal Romano (3 de abril de 1969)."
+
+[[bindings]]
+source_id = "edition.papal.paul-vi.hf-p-vi-apc-19701101-laudis-canticum.2026-10-26-vatican-es"
+loci = ["Constitución apostólica Laudis canticum (1970)"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["horas"]
+context = "Promulgación de la Liturgia de las Horas renovada (edición española vaticana; consulta de contexto sin reproducción literal)."
+
+[[bindings]]
+source_id = "edition.papal.paul-vi.hf-p-vi-exh-19740202-marialis-cultus.2026-10-26-vatican-es"
+loci = ["nn. 5 y 18"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["madre-de-dios"]
+context = "Recuperación de la memoria mariana del 1 de enero e intercesión de María en Caná (edición española vaticana; consulta de contexto sin reproducción literal)."
+
+[[bindings]]
+source_id = "edition.papal.john-paul-ii.hf-jp-ii-exh-15081989-redemptoris-custos.2026-10-26-vatican-es"
+loci = ["nn. 1 y 8"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["sagrada-familia"]
+context = "Paternidad y obediencia silenciosa de san José al servicio de la Encarnación (edición española vaticana; consulta de contexto sin reproducción literal)."
+
+[[bindings]]
+source_id = "edition.papal.francesco.papa-francesco-lettera-ap-20191201-admirabile-signum.2026-10-26-vatican-es"
+loci = ["nn. 2-3 y 6"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["pesebre"]
+context = "Origen del pesebre en Greccio y contemplación del nacimiento en familia (edición española vaticana; consulta de contexto sin reproducción literal)."
+
+[[bindings]]
+source_id = "edition.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.homiletic-directory.2026-11-30-vatican-italian"
+loci = ["111"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["historia-fecha"]
+context = "Referencia sobria del Directorio homilético (n. 111) a las dos explicaciones históricas sobre el 25 de diciembre."
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.latin-typical-1997"
+loci = ["531-534", "2181-2183"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["doctrina"]
+context = "Vida oculta de la Sagrada Familia en Nazaret (nn. 531-534) y precepto dominical en caso de enfermedad o causa grave (nn. 2181-2183)."
+
+[[bindings]]
+source_id = "edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-2026-07-25"
+loci = ["canon-1246", "canon-1247", "canon-1248"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["precepto"]
+context = "Días de precepto en la Iglesia latina, cumplimiento en vísperas y excusa por imposibilidad grave."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2019.christmas-handbook-pc-christmas-time-2018-2019"
@@ -45,7 +157,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:9f51795477c69c7c300ec69407027dbb6ac652b72970e7b740e6edb7802b5164"
 claim_keys = ["coincidencias"]
-context = "Cada intervalo documentado permite comprobar una de las siete posiciones de Navidad en la semana y sus consecuencias para la Sagrada Familia, la Epifanía y el Bautismo del Señor. Se usan las fechas y los números, sin importar la división de versículos de la edición inglesa."
+context = "Comprobación del calendario estadounidense cuando Navidad cae en martes (2018-2019)."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2023.christmas-handbook-pc-christmas-time-2022-2023"
@@ -54,7 +166,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:f139058d35f9f29d65f337bf12c867884e3dccdad751b83364374a8dcb71cfd9"
 claim_keys = ["coincidencias"]
-context = "Cada intervalo documentado permite comprobar una de las siete posiciones de Navidad en la semana y sus consecuencias para la Sagrada Familia, la Epifanía y el Bautismo del Señor. Se usan las fechas y los números, sin importar la división de versículos de la edición inglesa."
+context = "Comprobación del calendario estadounidense cuando Navidad cae en domingo (2022-2023): Sagrada Familia viernes 30, Epifanía 8, Bautismo lunes 9."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2024.christmas-handbook-pc-christmas-time-2023-2024"
@@ -63,7 +175,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:d40e843c33f5950c69aa4b29627d77e822f8092ee5177e055ad272f7b6fe9d29"
 claim_keys = ["coincidencias"]
-context = "Cada intervalo documentado permite comprobar una de las siete posiciones de Navidad en la semana y sus consecuencias para la Sagrada Familia, la Epifanía y el Bautismo del Señor. Se usan las fechas y los números, sin importar la división de versículos de la edición inglesa."
+context = "Comprobación del calendario estadounidense cuando Navidad cae en lunes (2023-2024): Epifanía 7, Bautismo lunes 8."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2025.christmas-handbook-pc-christmas-time-2024-2025"
@@ -72,7 +184,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:9209901a4070efcca3ae610eead6f3ce9d275190a1dd8e7f540a17bd65b0f566"
 claim_keys = ["coincidencias"]
-context = "Cada intervalo documentado permite comprobar una de las siete posiciones de Navidad en la semana y sus consecuencias para la Sagrada Familia, la Epifanía y el Bautismo del Señor. Se usan las fechas y los números, sin importar la división de versículos de la edición inglesa."
+context = "Comprobación del calendario estadounidense cuando Navidad cae en miércoles (2024-2025)."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.christmas-handbook-pc-christmas-time-2025-2026"
@@ -81,7 +193,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:2a9449259225fbf1d61fb94b3bb915469f7c8ae53771269dc4a6f6fda4efe9a4"
 claim_keys = ["coincidencias"]
-context = "Cada intervalo documentado permite comprobar una de las siete posiciones de Navidad en la semana y sus consecuencias para la Sagrada Familia, la Epifanía y el Bautismo del Señor. Se usan las fechas y los números, sin importar la división de versículos de la edición inglesa."
+context = "Comprobación del calendario estadounidense cuando Navidad cae en jueves (2025-2026)."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.christmas-handbook-pc-christmas-time-2026-2027"
@@ -90,7 +202,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:109ae510d1de75fbf124c2d10427fbbf7c42bc5bb84aadfd4fcd5e1c60bf59e4"
 claim_keys = ["coincidencias"]
-context = "Cada intervalo documentado permite comprobar una de las siete posiciones de Navidad en la semana y sus consecuencias para la Sagrada Familia, la Epifanía y el Bautismo del Señor. Se usan las fechas y los números, sin importar la división de versículos de la edición inglesa."
+context = "Comprobación del calendario estadounidense cuando Navidad cae en viernes (2026-2027), títulos españoles y nota sobre la Diócesis de Honolulu."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2028.christmas-handbook-pc-christmas-time-2027-2028"
@@ -99,250 +211,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:b34f03be9bf584e24c31d3633d43506e48bee8c892b8ac1634afd9fdcdc2c6c3"
 claim_keys = ["coincidencias"]
-context = "Cada intervalo documentado permite comprobar una de las siete posiciones de Navidad en la semana y sus consecuencias para la Sagrada Familia, la Epifanía y el Bautismo del Señor. Se usan las fechas y los números, sin importar la división de versículos de la edición inglesa."
-
-[[bindings]]
-source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261225"
-loci = ["christmas-handbook-pc-office-of-readings-20261225"]
-role = "context"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:f675aec780e9b42435e6a90f779004f3439790ce0e5ce577e56927c69d2b5307"
-claim_keys = ["horas"]
-context = "La identificación del pasaje bíblico y del autor de la segunda lectura en el Oficio romano se apoya en las rúbricas francesas registradas. Sin citar su traducción."
-
-[[bindings]]
-source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261226"
-loci = ["christmas-handbook-pc-office-of-readings-20261226"]
-role = "context"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:06e2b7e9c149e24c74f8fcfca8822e6714b895508dfd7695ce6d96b7cc515282"
-claim_keys = ["horas"]
-context = "La identificación del pasaje bíblico y del autor de la segunda lectura en el Oficio romano se apoya en las rúbricas francesas registradas. Sin citar su traducción."
-
-[[bindings]]
-source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270101"
-loci = ["christmas-handbook-pc-office-of-readings-20270101"]
-role = "context"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:857acb8b4ae175769378a0c67e72a446ab2cad19a136185d55cc84aec0335946"
-claim_keys = ["horas"]
-context = "La identificación del pasaje bíblico y del autor de la segunda lectura en el Oficio romano se apoya en las rúbricas francesas registradas. Sin citar su traducción."
-
-[[bindings]]
-source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270103"
-loci = ["christmas-handbook-pc-office-of-readings-20270103"]
-role = "context"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:2211d6ac78003a48481a618699977617cbe2895617893eb8cb81a425b6baf06a"
-claim_keys = ["horas"]
-context = "La identificación del pasaje bíblico y del autor de la segunda lectura en el Oficio romano se apoya en las rúbricas francesas registradas. Sin citar su traducción."
-
-[[bindings]]
-source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270110"
-loci = ["christmas-handbook-pc-office-of-readings-20270110"]
-role = "context"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:7c6d4c81ddd1d1271acb1ae48b0de25f890161d6461e3244ee15fb7f91868e9b"
-claim_keys = ["horas"]
-context = "La identificación del pasaje bíblico y del autor de la segunda lectura en el Oficio romano se apoya en las rúbricas francesas registradas. Sin citar su traducción."
-
-[[bindings]]
-source_id = "passage.roman-calendar.chronography-of-354-depositio-martyrum.mommsen-1892-latin.december-25"
-loci = ["Chronographus anni CCCLIIII, XII, Feriale Ecclesiae Romanae, p. 71 line 2, first entry of the Depositio Martirum."]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:641f56cb5cf6b0a975917d956fe127309d2bf6303992c8307eb1dc39f7ea1943"
-claim_keys = ["roma"]
-context = "Testimonio del 25 de diciembre, itinerario romano de las tres Misas, plegaria mariana de la octava y oración sobre la creación del hombre entre las alternativas del sacramentario."
-
-[[bindings]]
-source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-christmas-stations"
-loci = ["Vigil, Natale Domini ad sanctam Mariam maiorem, De nocte ad sanctam Anastasiam and In natale domini ad sanctum Petrum; printed pp. 8-11, PDF pp. 66-69"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:e8e2d7fce9c774d6567fa14eeb8aa1403d177d8bad88b15be54475c099216a63"
-claim_keys = ["roma"]
-context = "Testimonio del 25 de diciembre, itinerario romano de las tres Misas, plegaria mariana de la octava y oración sobre la creación del hombre entre las alternativas del sacramentario."
-
-[[bindings]]
-source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-octave-day"
-loci = ["Mense Ianuario, In Octabas Domini ad sanctam Mariam ad martyres, printed p. 16, PDF p. 74"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:7c68cab30f623d04051c868fcc1865bbfa89730b72683a3ee28030bd4e440bd0"
-claim_keys = ["roma"]
-context = "Testimonio del 25 de diciembre, itinerario romano de las tres Misas, plegaria mariana de la octava y oración sobre la creación del hombre entre las alternativas del sacramentario."
-
-[[bindings]]
-source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-humanae-substantiae"
-loci = ["Natale Domini, Alia after the day Mass, printed p. 13, PDF p. 71"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:396d0014c27d9e251acc9e262992a1e40c980b9fb5960a711ae375da9f0099d8"
-claim_keys = ["roma"]
-context = "Testimonio del 25 de diciembre, itinerario romano de las tres Misas, plegaria mariana de la octava y oración sobre la creación del hombre entre las alternativas del sacramentario."
-
-[[bindings]]
-source_id = "passage.catholic-church.commentarius-in-annum-liturgicum-instauratum.1969-calendarium-romanum-editio-typica.christmas-handbook-pc-tempus-nativitatis"
-loci = ["Caput I, II. Manifestationis Domini celebratio, 1. Tempus Nativitatis (printed pp. 60-61)"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:2afad7622e6938dc269267ffbb2e7e317109ae552633895a32beb83d0769782b"
-claim_keys = ["reforma"]
-context = "El comentario de 1969 explica el lugar de la Sagrada Familia y de Santa María. Para el caso de coincidencia de la Epifanía con el domingo del Bautismo rige el decreto posterior de 1977."
-
-[[bindings]]
-source_id = "passage.catholic-church.commentarius-in-annum-liturgicum-instauratum.1969-calendarium-romanum-editio-typica.christmas-handbook-pc-festa-domini-et-bmv"
-loci = ["Caput II, 1. Festorum devotionis imminutio (printed pp. 66-67)"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:75b199b364d3ed638546aa9710af148895be2401b5e35525ef158fe6c14566c0"
-claim_keys = ["reforma"]
-context = "El comentario de 1969 explica el lugar de la Sagrada Familia y de Santa María. Para el caso de coincidencia de la Epifanía con el domingo del Bautismo rige el decreto posterior de 1977."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-21.3"
-loci = ["Leo the Great, Sermo XXI.3"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:2758e0e903ab62cc9f6008e955c40cd8f52d89ab782e5334e7cd3c5c83cd6d8f"
-claim_keys = ["leon"]
-context = "Dignidad bautismal, nacimiento de los miembros de Cristo, profesión de fe de los magos y el camino distinto del regreso."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-31.2"
-loci = ["Leo the Great, Sermo XXXI.2"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:29ec832e44060704eaaec561f00e28fdca60f9a4cab334d4e7196fed71a415ca"
-claim_keys = ["leon"]
-context = "Dignidad bautismal, nacimiento de los miembros de Cristo, profesión de fe de los magos y el camino distinto del regreso."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-33.4"
-loci = ["Leo the Great, Sermo XXXIII.4"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:00b4bb2e7d8c3b9a05fe3af1e0f3766213868de99fd89d4c75264ee6705f235a"
-claim_keys = ["leon"]
-context = "Dignidad bautismal, nacimiento de los miembros de Cristo, profesión de fe de los magos y el camino distinto del regreso."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-26.2"
-loci = ["Leo the Great, Sermo XXVI.2"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:c9718caec3c0bd1ee1444032827f6ee99cbfb32815f0358db18d5335c145aebd"
-claim_keys = ["leon"]
-context = "Dignidad bautismal, nacimiento de los miembros de Cristo, profesión de fe de los magos y el camino distinto del regreso."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-39.14"
-loci = ["Gregory of Nazianzus, Oration XXXIX.14"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:e652a7a9dc44fd749afae819b4bdbb11648448c57be0f2f30fbbdb6763f5f24a"
-claim_keys = ["jordan"]
-context = "Del recuerdo del nacimiento a la entrada en el Jordán. Gregorio contempla a Adán, el cielo abierto y la paloma."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-39.15"
-loci = ["Gregory of Nazianzus, Oration XXXIX.15"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:39429a9630e5e4ba8f3611b8a2ff9525d35960a516a43464b7fec46f2d59b04e"
-claim_keys = ["jordan"]
-context = "Del recuerdo del nacimiento a la entrada en el Jordán. Gregorio contempla a Adán, el cielo abierto y la paloma."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-39.16"
-loci = ["Gregory of Nazianzus, Oration XXXIX.16"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:7548b2533a371d7cb7ec763cec01b90c687a08e6e23903ffe7cd0bef3b841a3c"
-claim_keys = ["jordan"]
-context = "Del recuerdo del nacimiento a la entrada en el Jordán. Gregorio contempla a Adán, el cielo abierto y la paloma."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.christmas-handbooks-augustine-tractate-2.16"
-loci = ["Augustine, Tractate II on John, 16"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:96913c900fb80004065e3ff59197417f46b96a5aa8bd17cf6a69a7e93cc1cccb"
-claim_keys = ["padres"]
-context = "Se consultaron las transcripciones delimitadas sobre los ojos del corazón, el llanto de Raquel, la maternidad divina y los dones de los magos. Las propuestas de oración son aplicaciones domésticas."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-1-volume-10.new-york-1888.christmas-handbooks-chrysostom-matthew-homily-9.4-rachel"
-loci = ["John Chrysostom, Homily IX on Matthew, 4"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:4ac1358354f2c9d05448c8d45e14a8b3bd50ca0ad2f35831e15dbbb7e234cd4d"
-claim_keys = ["padres"]
-context = "Se consultaron las transcripciones delimitadas sobre los ojos del corazón, el llanto de Raquel, la maternidad divina y los dones de los magos. Las propuestas de oración son aplicaciones domésticas."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-14.new-york-1900.christmas-handbooks-cyril-epistle-2-to-nestorius-theotokos"
-loci = ["Cyril of Alexandria, Second Letter to Nestorius (as read at Ephesus)"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:d1b7b3acc3bc438e5a2f5ed526de2cbfbd90fcdc3abe0c791cc23d7d235f37c7"
-claim_keys = ["padres"]
-context = "Se consultaron las transcripciones delimitadas sobre los ojos del corazón, el llanto de Raquel, la maternidad divina y los dones de los magos. Las propuestas de oración son aplicaciones domésticas."
-
-[[bindings]]
-source_id = "passage.ante-nicene-fathers.volume-1.buffalo-1887.christmas-handbooks-irenaeus-adversus-haereses-3.9.2-magi"
-loci = ["Irenaeus, Against Heresies III.9.2"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:3b46edb8802fc01a5e668b5821091d8268424cbcf01bc3d6e2bdef8e638cc038"
-claim_keys = ["padres"]
-context = "Se consultaron las transcripciones delimitadas sobre los ojos del corazón, el llanto de Raquel, la maternidad divina y los dones de los magos. Las propuestas de oración son aplicaciones domésticas."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-1-night-of-reconcilement"
-loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn I"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:ea902915bc61457442b3121404fbe6e0a952124a77f5aed3ad0b1ddc94d7cc0a"
-claim_keys = ["efren"]
-context = "Banquete compartido, el Niño que recibe alimento de María y el cordero que llevan los pastores. Se presentan como imágenes de la poesía de Efrén."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-3-high-one-little-child"
-loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn III"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:0f9349ebdb6f269ddf0f281aa27881821f2a9a63291e8e5ebc2dbf4d116e4fff"
-claim_keys = ["efren"]
-context = "Banquete compartido, el Niño que recibe alimento de María y el cordero que llevan los pastores. Se presentan como imágenes de la poesía de Efrén."
-
-[[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-5-shepherds-lamb"
-loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn V"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:ce116f317ff37962ab3c3649b2f143f788784740ea8b807b553f039bf0aa61eb"
-claim_keys = ["efren"]
-context = "Banquete compartido, el Niño que recibe alimento de María y el cordero que llevan los pastores. Se presentan como imágenes de la poesía de Efrén."
-
-[[bindings]]
-source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-journal-lazaretto-2-december-1803"
-loci = ["Volume I, journal, entry 2d December [1803], in the Lazaretto at Leghorn, printed pp. 122-123"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:7ca8c6912b6a77b20a8db34b768e07a1a11324a7b536e77f29356c9fd691e326"
-claim_keys = ["seton"]
-context = "En el diario y en la carta se distinguen la intención de orar desde el lazareto y la búsqueda de orientación en Nueva York."
-
-[[bindings]]
-source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-letter-to-philip-filicchi-january-1805"
-loci = ["Volume I, letter MRS. SETON TO MR. PHILIP FILICCHI, New York, January, 1805, printed pp. 208-210"]
-role = "direct-witness"
-states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:aa04598c082ba90542534943873d0ccb6054c428b5b92a7863acf50d112cb124"
-claim_keys = ["seton"]
-context = "En el diario y en la carta se distinguen la intención de orar desde el lazareto y la búsqueda de orientación en Nueva York."
+context = "Comprobación del calendario estadounidense cuando Navidad cae en sábado (2027-2028)."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.complementary-norm-canon-1246.english-usccb-web-2026-12-09.christmas-handbook-pc-decree-1991"
@@ -351,7 +220,286 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:41a49900697f145d62edef8a016013e3900349edac3ee9ed7b08dbaec1a8c880"
 claim_keys = ["precepto"]
-context = "Alcance de la excepción del sábado y el lunes para el 1 de enero. Se consulta por separado la disposición para Hawái."
+context = "Norma complementaria de la USCCB sobre el 1 de enero en sábado o lunes y nota particular para la Diócesis de Honolulu."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261225"
+loci = ["christmas-handbook-pc-office-of-readings-20261225"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:f675aec780e9b42435e6a90f779004f3439790ce0e5ce577e56927c69d2b5307"
+claim_keys = ["horas"]
+context = "Identificación estructural del Oficio de lecturas de Navidad (Is 11 y san León Magno, Sermón 21); sin citar texto francés."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261226"
+loci = ["christmas-handbook-pc-office-of-readings-20261226"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:06e2b7e9c149e24c74f8fcfca8822e6714b895508dfd7695ce6d96b7cc515282"
+claim_keys = ["horas"]
+context = "Identificación estructural del Oficio de lecturas de san Esteban (san Fulgencio de Ruspe); sin citar texto francés."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270101"
+loci = ["christmas-handbook-pc-office-of-readings-20270101"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:857acb8b4ae175769378a0c67e72a446ab2cad19a136185d55cc84aec0335946"
+claim_keys = ["horas"]
+context = "Identificación estructural del Oficio de lecturas del 1 de enero (Heb 2, 9-17 y san Atanasio, Carta a Epicteto); sin citar texto francés."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270103"
+loci = ["christmas-handbook-pc-office-of-readings-20270103"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2211d6ac78003a48481a618699977617cbe2895617893eb8cb81a425b6baf06a"
+claim_keys = ["horas"]
+context = "Identificación estructural del Oficio de lecturas de la Epifanía (Is 60 y san León Magno); sin citar texto francés."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270110"
+loci = ["christmas-handbook-pc-office-of-readings-20270110"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7c6d4c81ddd1d1271acb1ae48b0de25f890161d6461e3244ee15fb7f91868e9b"
+claim_keys = ["horas"]
+context = "Identificación estructural del Oficio de lecturas del Bautismo del Señor (Is 42/49 y san Gregorio Nacianceno, Discurso 39); sin citar texto francés."
+
+[[bindings]]
+source_id = "passage.roman-calendar.chronography-of-354-depositio-martyrum.mommsen-1892-latin.december-25"
+loci = ["Chronographus anni CCCLIIII, XII, Feriale Ecclesiae Romanae, p. 71 line 2, first entry of the Depositio Martirum."]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:641f56cb5cf6b0a975917d956fe127309d2bf6303992c8307eb1dc39f7ea1943"
+claim_keys = ["roma"]
+context = "Primer testimonio romano fechado del 25 de diciembre como nacimiento de Cristo en Belén de Judea."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-christmas-stations"
+loci = ["Vigil, Natale Domini ad sanctam Mariam maiorem, De nocte ad sanctam Anastasiam and In natale domini ad sanctum Petrum; printed pp. 8-11, PDF pp. 66-69"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:e8e2d7fce9c774d6567fa14eeb8aa1403d177d8bad88b15be54475c099216a63"
+claim_keys = ["roma"]
+context = "Las tres Misas estacionales romanas de Navidad (Santa María la Mayor, Santa Anastasia y San Pedro)."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-octave-day"
+loci = ["Mense Ianuario, In Octabas Domini ad sanctam Mariam ad martyres, printed p. 16, PDF p. 74"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7c68cab30f623d04051c868fcc1865bbfa89730b72683a3ee28030bd4e440bd0"
+claim_keys = ["roma"]
+context = "Estación del 1 de enero en Santa María de los Mártires con la colecta Deus, qui salutis aeternae."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-humanae-substantiae"
+loci = ["Natale Domini, Alia after the day Mass, printed p. 13, PDF p. 71"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:396d0014c27d9e251acc9e262992a1e40c980b9fb5960a711ae375da9f0099d8"
+claim_keys = ["roma"]
+context = "Oración Deus, qui humanae substantiae dignitatem entre las alternativas de la Misa del día."
+
+[[bindings]]
+source_id = "passage.catholic-church.commentarius-in-annum-liturgicum-instauratum.1969-calendarium-romanum-editio-typica.christmas-handbook-pc-tempus-nativitatis"
+loci = ["Caput I, II. Manifestationis Domini celebratio, 1. Tempus Nativitatis (printed pp. 60-61)"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2afad7622e6938dc269267ffbb2e7e317109ae552633895a32beb83d0769782b"
+claim_keys = ["reforma"]
+context = "Ordenación del Tiempo de Navidad en el comentario oficial de 1969."
+
+[[bindings]]
+source_id = "passage.catholic-church.commentarius-in-annum-liturgicum-instauratum.1969-calendarium-romanum-editio-typica.christmas-handbook-pc-festa-domini-et-bmv"
+loci = ["Caput II, 1. Festorum devotionis imminutio (printed pp. 66-67)"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:75b199b364d3ed638546aa9710af148895be2401b5e35525ef158fe6c14566c0"
+claim_keys = ["reforma"]
+context = "Sagrada Familia y Santa María Madre de Dios en 1969; previsión inicial modificada en 1977 para el Bautismo en lunes."
+
+[[bindings]]
+source_id = "passage.catholic-church.martyrologium-romanum.rome-propaganda-fide-1902.advent-primer-20261119-christmas-proclamation"
+loci = ["25 December, Octavo Kalendas Januarii: the proclamation of the Nativity, printed p. 193"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2e45e69454a153898d6495edc19b3f0f732aef652729bd7e75103d7663ca491b"
+claim_keys = ["oraciones"]
+context = "Texto latino completo de la Kalenda de la Natividad en el Martirologio Romano de 1902."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-first-vespers-hymn-jesu-redemptor-omnium"
+loci = ["In Nativitate Domini / In I. Vesperis / Hymnus Jesu Redemptor omnium, printed pp. 177-178"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:0c72dabe03dcf5f20fbf8e111b7ab0f7e4cbb69221c230d8a18abcb2546e6268"
+claim_keys = ["oraciones"]
+context = "Texto latino íntegro del himno Jesu Redemptor omnium."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-lauds-hymn-a-solis-ortus-cardine"
+loci = ["In Nativitate Domini / Ad Laudes / Hymnus A solis ortus cardine, printed p. 189"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:1c7bb9742c3dac7d43a963dac8f2b93e0451242977cd88310e313e43d6196649"
+claim_keys = ["oraciones"]
+context = "Texto latino íntegro del himno A solis ortus cardine."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-responsory-4-o-magnum-mysterium"
+loci = ["In Nativitate Domini / Ad Matutinum / In II. Nocturno / Responsorium iv O magnum mysterium, printed p. 183"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:4c7265495e35efb93c66576163d3ccb643977d0c790d7478352ada55e063b654"
+claim_keys = ["oraciones"]
+context = "Responsorio latino O magnum mysterium."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-christmas-second-vespers-hodie-christus-natus-est"
+loci = ["In Nativitate Domini / In II. Vesperis / Ad Magnif. Ant. Hodie Christus natus est, and the rubric Deinde pro S. Stephano, printed p. 192"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:da3a5b7483259b983c4a9aebc5fcbc258ee0e5c089caeb681d12a4b6710d8202"
+claim_keys = ["oraciones"]
+context = "Antífona latina del Magníficat Hodie Christus natus est."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-circumcision-lauds-antiphon-1-o-admirabile-commercium"
+loci = ["In Circumcisione Domini et Octava Nativitatis / Ad Laudes et per Horas / Ant. 1 O admirabile commercium, printed p. 231, with the I Vespers direction on p. 223"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:392c29417a47720e9929f98ac171aa713081d8f89af673a7a01a08668f8a4e9e"
+claim_keys = ["oraciones"]
+context = "Antífona latina O admirabile commercium del 1 de enero."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-circumcision-lauds-antiphon-2-quando-natus-es"
+loci = ["In Circumcisione Domini / Ad Laudes / Ant. 2 Quando natus es ineffabiliter, printed p. 231"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:030e4b6aaa037d6bfbdb0e70e2d9411b1557ef27620a1a55dd74f0b3425ffe81"
+claim_keys = ["oraciones"]
+context = "Antífona latina Quando natus es del 1 de enero."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-alma-redemptoris-antiphon"
+loci = ["Ad Completorium / Antiphona Alma Redemptoris Mater with its season rubric, printed p. 130"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:443624aa66b22e3a7ff4fb6c49d849e1242ccc2fe91b4635f5931fe1d8678d31"
+claim_keys = ["oraciones"]
+context = "Antífona mariana Alma Redemptoris Mater."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-alma-redemptoris-christmastide-change"
+loci = ["Ad Completorium / Alma Redemptoris / A I. Vesp. Nativ. Domini: versicle Post partum and Oratio Deus qui salutis, printed p. 131"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:09f618bc536fe51936a674b3d8fdad521f5486bef8a2c924548631d8c77a0835"
+claim_keys = ["oraciones"]
+context = "Versículo Post partum Virgo y colecta Deus, qui salutis aeternae para el Tiempo de Navidad."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.ia-djvu-text-3a2a496d"
+loci = ["pp. 207, 249, 258-260"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:9a7f0f1c2f8fce50f4bdf1111e28f9e91d2bea0cb5581004cc2591a2e36fc5eb"
+claim_keys = ["oraciones"]
+context = "Himnos y antífonas latinas Salvete flores martyrum, Crudelis Herodes, O sola magnarum urbium, Hodie coelesti sponso y Tribus miraculis."
+
+[[bindings]]
+source_id = "passage.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.christmas-handbooks-b-te-deum-latin"
+loci = ["Special Prayers / The Te Deum laudamus, Latin, printed pp. 160-162"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:372ce64ce7a20c760a5b6e846078f8f62e50cf397b4313fe44cb79783e4fd9ae"
+claim_keys = ["oraciones"]
+context = "Texto latino íntegro del himno Te Deum laudamus."
+
+[[bindings]]
+source_id = "artifact.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.ia-djvu-text-eada18d4"
+loci = ["pp. 607-608"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:5726eed82c1500fd11d547b542af5f89e3153777b5cd26d1da8c9d6209cf5c48"
+claim_keys = ["oraciones"]
+context = "Texto latino del himno Adeste, fideles y verificación adicional de Salvete, flores martyrum."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-185.1845-migne-pl38.185.1"
+loci = ["185.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:b65d5ec10cf3f85e96f17b0f941a4291e6dbe54d2047451dfea66a322618777c"
+claim_keys = ["padres-latinos"]
+context = "Original latino del Sermón 185, 1 de san Agustín traducido directamente al español."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-191.1845-migne-pl38.191.1"
+loci = ["191.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:da97fff38c346d622ea54bf6fadfe216ba1befdefede811cfe551f6e3816890d"
+claim_keys = ["padres-latinos"]
+context = "Original latino del Sermón 191, 1 de san Agustín traducido directamente al español."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
+loci = ["2.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:92667e9e00be1a97da9c79e81de3052e683919c2ef4e5580a01375f697a2905e"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Agustín sobre el colirio de la Encarnación (Sophia Scriptura, CC BY-SA 4.0)."
+
+[[bindings]]
+source_id = "passage.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.homily-1"
+loci = ["1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:4e23382f46ed0d517ca563cf34c00cdc36dd46543eed32d9afd98bf84a180e66"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Agustín sobre el Verbo de la vida y los testigos mártires (Sophia Scriptura, CC BY-SA 4.0)."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-john-lesson-7-augustine-tract-124"
+loci = ["27. Dec. S. Joannis Apost. et Evang. / In III. Nocturno / Homilia sancti Augustini Episcopi, Tract. 124 in Joann. / Lectio vii, first sentence, printed p. 201"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:67a806df5df516d2a8c47ea421a8779d7a2c1657fea4ab904a2485878e92b039"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Agustín sobre las dos vidas de la Iglesia en la fiesta de san Juan."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.26"
+loci = ["2.26"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:a6b7ab3cd26999ac2fae275751bb96e0a7bd6f212f90deb62b92d9f38b43c80d"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Ambrosio sobre el alma de María en cada creyente."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.41"
+loci = ["2.41"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:27e178ad8b2eb440840ab6be1ff467a73064d9a45e2e4b3e8a327ca8baa5ec01"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Ambrosio sobre la pobreza de Cristo y nuestro rescate."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.42"
+loci = ["2.42"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:eed572ec377799e01d5bf4f0931b28e736d5c645da108bc175dac7de017edcdf"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Ambrosio sobre la debilidad por nosotros y el poder en sí mismo."
 
 [[bindings]]
 source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-masses-and-census"
@@ -359,8 +507,8 @@ loci = ["8.1"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:3017bba2b3d80619e2f827087e38700209c36cc8ec22046511d28153bff2c47e"
-claim_keys = ["gregorio"]
-context = "Latín de la homilía en Santa María sobre las tres Misas, el censo, Belén y el pesebre."
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Gregorio Magno sobre las tres Misas y el censo del orbe."
 
 [[bindings]]
 source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-bethlehem"
@@ -368,8 +516,8 @@ loci = ["8.1"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:633acfe9159b8614d58657b3a7a025cacaf62794b130248cae8639b44de5facf"
-claim_keys = ["gregorio"]
-context = "Latín de la homilía en Santa María sobre las tres Misas, el censo, Belén y el pesebre."
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Gregorio Magno sobre Belén como casa del pan."
 
 [[bindings]]
 source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-manger"
@@ -377,23 +525,363 @@ loci = ["8.1"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:8406eabfe5cdbd7b5a283c92fd84a1666adbffb836cd3b3d950d23fb052d78d6"
-claim_keys = ["gregorio"]
-context = "Latín de la homilía en Santa María sobre las tres Misas, el censo, Belén y el pesebre."
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Gregorio Magno sobre el grano de trigo y el pesebre."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lesson-4-leo-sermo-1"
+loci = ["In Nativitate Domini / Ad Matutinum / In II. Nocturno / Lectio iv, Sermo sancti Leonis Papae, Sermo 1. de Nativitate Domini, printed p. 183"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:545f4f6ee7af040cac63d51baeba39195852785bbaa9d12eb8d53a75da7c468e"
+claim_keys = ["leon"]
+context = "Original latino del Sermón 21, 1 de san León Magno en Maitines de Navidad."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lesson-6-leo-sermo-1"
+loci = ["In Nativitate Domini / Ad Matutinum / In II. Nocturno / Lectio vi (Leo, Sermo 1. de Nativitate Domini), printed p. 184"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7a6a751032bc77de5fec102f4542024253cb5039ae3d5ae2de914a49b0afcbe1"
+claim_keys = ["leon"]
+context = "Original latino del Sermón 21, 3 de san León Magno (Agnosce, o Christiane, dignitatem tuam)."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-january-1-lesson-4-leo-sermo-7"
+loci = ["In Circumcisione Domini / In II. Nocturno / Sermo sancti Leonis Papae, Sermone 7. de Nativitate Domini / Lectio iv, first sentence, printed p. 228"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:89d6da5aa87f83c49a86592b9fb160f54e90056178f0bffc2da4e8c3c26ca2f2"
+claim_keys = ["leon"]
+context = "Original latino del Sermón 27, 1 de san León Magno para el octavo día de Navidad."
+
+[[bindings]]
+source_id = "edition.leo-the-great.sermones.ballerini-pl54-garnier-1881"
+loci = ["21.1", "21.3", "26.2", "27.1", "31.2", "33.4"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["leon"]
+context = "Edición latina de los sermones de san León Magno para el conjunto de referencias de Navidad, Epifanía y Bautismo."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-stephen-lesson-4-fulgentius"
+loci = ["26. Decembris. S. Stephani Protomartyris / In II. Nocturno / Sermo sancti Fulgentii Episcopi, Serm. de S. Stephano / Lectio iv, first two sentences, printed p. 194"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:22248cc7f1007e22b5839057633262be364d029dfaf8bdbb89c4c3bf621ba397"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Fulgencio de Ruspe sobre la cuna del Rey ayer y el triunfo de Esteban hoy."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-1-1"
+loci = ["liber-1.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:bcd2a08187a75ea2dad3cd65b42f91a5bf1685cb89ee0619f56ed78c6bca67db"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Jerónimo sobre la genealogía de Cristo (Sophia Scriptura, CC BY-SA 4.0)."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-1-3"
+loci = ["liber-1.3"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7a27555f77ec435ba240c06c8e797e2757e01e147092a259c52ca2e6b2f6e9c5"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Jerónimo sobre los magos, Juvenco y los tres dones (Sophia Scriptura, CC BY-SA 4.0)."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-1-4"
+loci = ["liber-1.4"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:22226939761f3028d3c8f7d368594dd2f5e045aecca9cd437695bc59089fdae0"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Jerónimo sobre la huida de noche a Egipto (Sophia Scriptura, CC BY-SA 4.0)."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-1-6"
+loci = ["liber-1.6"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:f2d0c030f532dbf76a34acdc3f2741e7c460deda1873817084775a2038ec311a"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Jerónimo sobre la triple causa del bautismo de Jesús (Sophia Scriptura, CC BY-SA 4.0)."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-john-lesson-6-jerome-filioli"
+loci = ["27. Dec. S. Joannis Apost. et Evang. / In II. Nocturno / Ex libro sancti Hieronymi ... ; Ex Commentariis ejusdem in Epistolam ad Galatas / Lectio vi whole, printed pp. 200-201"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:1685282f1b596d325ea9a7ad3168a0a1937da449e836bd1c5fe2c64dbf088824"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Jerónimo sobre la ancianidad de san Juan en Éfeso."
+
+[[bindings]]
+source_id = "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-john-056"
+loci = ["first-john-056"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:60c56ee81fdf566ba76f3fdc79b83378773d6f05bd43486c93261226386c4516"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Beda sobre permanecer en la fe recibida."
+
+[[bindings]]
+source_id = "passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-john-138"
+loci = ["first-john-138"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:605ecee33f9aefd8f2a0a0f34f5d0090c3c6e27d0e42d4e07f3fdbd7c734f940"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Beda sobre el triple testimonio del Espíritu, el agua y la sangre."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-holy-name-lesson-4-bernard"
+loci = ["Dom. II. post Epiph. Ss. Nominis Jesu / In II. Nocturno / Sermo sancti Bernardi Abbatis, Sermo 15. super Cantica / Lectio iv, first four sentences, printed p. 415"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:6206265c74b427e659355a2b0de45f162d8113533e02dceda95fcd1bdc7409f1"
+claim_keys = ["padres-latinos"]
+context = "Original latino de san Bernardo sobre el Nombre de Jesús como aceite derramado."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+loci = ["III.35.7.corpus", "III.36.3.corpus", "III.36.8.corpus", "III.37.1.corpus", "III.39.1.corpus", "III.39.5.corpus"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+claim_keys = ["doctores"]
+context = "Original latino de la Suma Teológica de santo Tomás de Aquino (Corpus Thomisticum)."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-06"
+loci = ["6"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7eb625e972d78d47dde2f73ce2e7c5e7d0d31ba7cc00b930badbccd5fef9efcd"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Juan Crisóstomo sobre la estrella y la llamada a los pueblos (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-08"
+loci = ["8"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:6b7db9c6501673363b80062b4a1026eb6304c55c56cdff321e85d165cc3f89ef"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Juan Crisóstomo sobre la adoración y los dones de los magos (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-09"
+loci = ["9"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2707b98f5c1fcf1f2e5b6d1df281246129d379b7efeb7506fe1cbce15b4f43e1"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Juan Crisóstomo sobre los Inocentes y la huida a Egipto (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-12"
+loci = ["12"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:b259943a03415ad487cd76bd118c2032a2c02f4f6d5daadf67cc43f365e1b19f"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Juan Crisóstomo sobre el bautismo en el Jordán y la paloma (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-07-08"
+loci = ["2.7.1-2.7.3"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:ef83c18178fa2830c2366ae48caa286a105a5fdb4e37c088fd32b4201f2365a9"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Cirilo de Alejandría sobre el pesebre y los pañales (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-28-35"
+loci = ["2.28-2.34.2"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:bd0047cc367152d6fc9a2d96251b9030253168a45b4e6f1edbeb583ff5b35e6d"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Cirilo de Alejandría sobre Simeón y la espada anunciada a María (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-48-52"
+loci = ["2.48-2.49.2"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:e1b380fa823d40c8b8bba55b8b4b5f63d442b2169f410a41fa0835730ff0242d"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Cirilo de Alejandría sobre Jesús a los doce años en el templo (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-03-17-23"
+loci = ["3.17-3.22"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:f4eeaf16e1d57e1cd5463d7c76eecbbac0105bacce3bd2bcae25ad505b19514d"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Cirilo de Alejandría sobre el bautismo y la unción del Espíritu (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-14-15"
+loci = ["1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:4771760727ae673dbd970b140e47d7f2b235ecc412c2fb449f7cd0819a766f3e"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Cirilo de Alejandría sobre la Encarnación en Jn 1, 14 (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-02-john-01-50-02-11"
+loci = ["2"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:717641f8565881aea9f680ec97e2b79debaaa7736c606fd1173cc30968036c6b"
+claim_keys = ["padres-griegos"]
+context = "Original griego de san Cirilo de Alejandría sobre el vino nuevo de las bodas de Caná (Sophia Scriptura, CC0 1.0)."
+
+[[bindings]]
+source_id = "edition.irenaeus.adversus-haereses.bibliaclerus-es"
+loci = ["3.9.2"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["padres-griegos"]
+context = "Consulta de contexto en español sobre el sentido de los dones de los magos en san Ireneo; sin reproducción literal."
+
+[[bindings]]
+source_id = "artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.ia-ocr-vol-1-83f7e0f0"
+loci = ["Libro I, «Pimpollo»"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:3ab9f481f9f27153029b12d15f63673fac513ce089fab6c799a42e29dbe0f87e"
+claim_keys = ["espiritualidad-hispana"]
+context = "Prosa castellana original de fray Luis de León (ed. Federico de Onís, 1914, dominio público)."
+
+[[bindings]]
+source_id = "artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.ia-ocr-vol-3-54c92be7"
+loci = ["Libro III, «Jesús» (p. 151) y «Cordero» (p. 216)"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:5009a815dd113cb8355bce7f62cb2f718572da325db4cd61b9ebd4153bde7688"
+claim_keys = ["espiritualidad-hispana"]
+context = "Prosa castellana original de fray Luis de León (ed. Federico de Onís, 1914, dominio público)."
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
-loci = ["Ps.28.11", "Ps.71.2-4", "Ps.95.2-3", "Ps.97.2-3", "Ps.147.1-4", "Ps.147.8-9"]
+loci = ["Ps.2.7-8", "Ps.28.1-4", "Ps.28.9-11", "Ps.66.2-8", "Ps.71.2-4", "Ps.71.7-8", "Ps.71.10-13", "Ps.88.4-5", "Ps.88.16-17", "Ps.88.27", "Ps.88.29", "Ps.95.1-3", "Ps.95.11-13", "Ps.96.1", "Ps.96.6", "Ps.96.11-12", "Ps.97.1-6", "Ps.127.1-5", "Ps.147.1-4", "Ps.147.8-9"]
 role = "textual-control"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 claim_keys = ["casa"]
-context = "Lectura de los versículos de Torres Amat para situar la oración personal. La numeración de las lecturas de la Misa sigue en cambio las páginas en español de los obispos."
+context = "Salmos del Tiempo de Navidad tomados textualmente de Félix Torres Amat (1883-1884) como texto de estudio de dominio público."
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
-loci = ["Luke.1.46-55", "Luke.1.68-79", "Luke.2.29-32"]
+loci = ["Luke.1.46-55", "Luke.1.68-79", "Luke.2.7-14", "Luke.2.29-32"]
 role = "textual-control"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
 claim_keys = ["casa"]
-context = "Lectura de los versículos de Torres Amat para situar la oración personal. La numeración de las lecturas de la Misa sigue en cambio las páginas en español de los obispos."
+context = "Cánticos evangélicos (Benedictus, Magníficat, Nunc dimittis) y relato de la Natividad en Torres Amat (1883-1884)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["John.1.1-14"]
+role = "textual-control"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+claim_keys = ["casa"]
+context = "Prólogo del Evangelio según san Juan en Torres Amat (1883-1884) para el estudio doméstico."
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-journal-lazaretto-2-december-1803"
+loci = ["Volume I, journal, entry 2d December [1803], in the Lazaretto at Leghorn, printed pp. 122-123"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7ca8c6912b6a77b20a8db34b768e07a1a11324a7b536e77f29356c9fd691e326"
+claim_keys = ["seton"]
+context = "Original en inglés del diario de santa Isabel Ana Seton sobre la unión en la oración a distancia."
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-letter-to-philip-filicchi-january-1805"
+loci = ["Volume I, letter MRS. SETON TO MR. PHILIP FILICCHI, New York, January, 1805, printed pp. 208-210"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:aa04598c082ba90542534943873d0ccb6054c428b5b92a7863acf50d112cb124"
+claim_keys = ["seton"]
+context = "Original en inglés de la carta de santa Isabel Ana Seton sobre la estrella oculta y el sermón de Bourdaloue."
+
+[[bindings]]
+source_id = "passage.thomas-of-celano.lives-of-s-francis-of-assisi.english-howell-1908.christmas-handbooks-b-first-life-1-30-greccio"
+loci = ["First Life, Part I, ch. XXX, sections 84-87, printed pp. 82-85"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:c1348d07f977634fc3ccdedd6275e423153d5d74bfd1dda4022eaf5433edfb56"
+claim_keys = ["pesebre"]
+context = "Testimonio de contexto sobre el pesebre de Greccio (1223); expuesto en prosa sin citas literales."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-39.14"
+loci = ["Gregory of Nazianzus, Oration XXXIX.14"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:e652a7a9dc44fd749afae819b4bdbb11648448c57be0f2f30fbbdb6763f5f24a"
+claim_keys = ["jordan"]
+context = "Consulta de contexto para la exposición en prosa del Discurso 39 de san Gregorio Nacianceno; no se cita literalmente."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-39.15"
+loci = ["Gregory of Nazianzus, Oration XXXIX.15"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:39429a9630e5e4ba8f3611b8a2ff9525d35960a516a43464b7fec46f2d59b04e"
+claim_keys = ["jordan"]
+context = "Consulta de contexto para la exposición en prosa del Discurso 39 de san Gregorio Nacianceno; no se cita literalmente."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.christmas-handbooks-gregory-oration-39.16"
+loci = ["Gregory of Nazianzus, Oration XXXIX.16"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7548b2533a371d7cb7ec763cec01b90c687a08e6e23903ffe7cd0bef3b841a3c"
+claim_keys = ["jordan"]
+context = "Consulta de contexto para la exposición en prosa del Discurso 39 de san Gregorio Nacianceno; no se cita literalmente."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-1-night-of-reconcilement"
+loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn I"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:ea902915bc61457442b3121404fbe6e0a952124a77f5aed3ad0b1ddc94d7cc0a"
+claim_keys = ["efren"]
+context = "Consulta de contexto sobre la reconciliación y la mesa compartida en san Efrén; no se cita literalmente."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-3-high-one-little-child"
+loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn III"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:0f9349ebdb6f269ddf0f281aa27881821f2a9a63291e8e5ebc2dbf4d116e4fff"
+claim_keys = ["efren"]
+context = "Consulta de contexto sobre el Niño nutrido por María en san Efrén; no se cita literalmente."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-13.new-york-1898.christmas-handbooks-hymn-5-shepherds-lamb"
+loci = ["Ephraim Syrus, Hymns on the Nativity, Hymn V"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:ce116f317ff37962ab3c3649b2f143f788784740ea8b807b553f039bf0aa61eb"
+claim_keys = ["efren"]
+context = "Consulta de contexto sobre el cordero ofrecido por los pastores en san Efrén; no se cita literalmente."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-14.new-york-1900.christmas-handbooks-cyril-epistle-2-to-nestorius-theotokos"
+loci = ["Cyril of Alexandria, Second Letter to Nestorius (as read at Ephesus)"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:d1b7b3acc3bc438e5a2f5ed526de2cbfbd90fcdc3abe0c791cc23d7d235f37c7"
+claim_keys = ["madre-de-dios"]
+context = "Consulta de contexto sobre la definición de Theotókos en Éfeso; no se cita literalmente."

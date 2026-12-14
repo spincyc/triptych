@@ -2,135 +2,239 @@ schema = 2
 record_type = "bindings"
 document = "theology/es-us/sacraments-at-a-glance"
 
-[[bindings]]
-source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-23"
-loci = ["1076-1209", "1210-1666"]
-role = "official-control"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Marco doctrinal de la exposición de los siete sacramentos en inglés. El texto español emplea paráfrasis propias y la numeración común de la edición de la Santa Sede."
+# ===========================================================================
+# Síntesis de consulta: importa únicamente la matriz comparativa, el léxico,
+# las siete fichas sacramentales y el cuadro de las veinticuatro Iglesias
+# sui iuris del tratado canónico, sin prosa teológica independiente.
+# Todos los vínculos apuntan a testigos primarios verificados en latín/griego
+# y a controles oficiales en latín, español o italiano (sin mediación inglesa).
+# ===========================================================================
 
 [[bindings]]
-source_id = "passage.catholic-church.catechism.english-vatican-web-2026-07-23.1131"
-loci = ["1131"]
-role = "official-control"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Definición del signo eficaz en el cuadro comparativo."
-
-[[bindings]]
-source_id = "passage.catholic-church.catechism.english-vatican-web-2026-07-23.1240"
-loci = ["1240"]
-role = "official-control"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Primera persona del singular en el rito romano y voz pasiva en Oriente. Descripción, sin transcribir una fórmula para uso ritual."
-
-[[bindings]]
-source_id = "passage.catholic-church.catechism.english-vatican-web-2026-07-23.1300"
-loci = ["1300"]
-role = "official-control"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Unción de la frente en el rito romano y de otros lugares del cuerpo en el bizantino."
-
-[[bindings]]
-source_id = "passage.catholic-church.catechism.english-vatican-web-2026-07-23.1449"
-loci = ["1449"]
-role = "official-control"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Absolución sacramental en el rito romano."
-
-[[bindings]]
-source_id = "passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.61.facsimile"
-loci = ["61"]
+source_id = "artifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467"
+loci = ["19-20"]
 role = "direct-witness"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Preparación y baño de regeneración de quienes abrazan la fe."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en las fichas compartidas (summaries/baptism.tex). Testigo latino verificado sobre el agua y la palabra trinitaria."
+claim_keys = ["ambrose-de-mysteriis-19-20"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:09b946511444c45d03b376007be4f45cdbdac0d8f1becf18fb2f4c31fe89f358"
 
 [[bindings]]
-source_id = "passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.65.facsimile"
-loci = ["65"]
+source_id = "passage.ambrose.de-mysteriis.latin-library.42"
+loci = ["42"]
 role = "direct-witness"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Oración de la asamblea y distribución por los diáconos."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en las fichas compartidas (summaries/confirmation.tex). Testigo latino verificado sobre el sello espiritual."
+claim_keys = ["ambrose-de-mysteriis-42"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:55f3b368654ea8c21d0e7d61a44a6ffb12112d33f3073184f5d14d3889efd74a"
 
 [[bindings]]
-source_id = "passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.66.facsimile"
-loci = ["66"]
+source_id = "passage.ambrose.de-mysteriis.latin-library.52"
+loci = ["52"]
 role = "direct-witness"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Relación de la Encarnación con el alimento eucarístico."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en las fichas compartidas (summaries/eucharist.tex). Testigo latino verificado sobre la conversión eucarística."
+claim_keys = ["ambrose-de-mysteriis-52"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:7a6ec8105344a3b2ae8831393d03a159d1905f5bbc194a7c74233a31d087c54c"
 
 [[bindings]]
-source_id = "passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.67.facsimile"
-loci = ["67"]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+loci = ["6.7", "26.13", "80.3", "120.2", "121.4"]
 role = "direct-witness"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Reunión dominical y ayuda a los necesitados."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en la matriz y fichas compartidas (CC BY-SA 4.0, Sophia Scriptura). Palabra visible, Cristo ministro principal, unidad eucarística, perdón en la Iglesia y costado abierto."
+claim_keys = ["augustine-in-ioh-80-3-6-7", "augustine-in-ioh-26-13", "augustine-in-ioh-121-4", "augustine-in-ioh-120-2"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
 
 [[bindings]]
-source_id = "artifact.second-vatican-council.lumen-gentium.english-vatican-web-2026-07-23.vatican-html-579d2ef7"
-loci = ["18-29"]
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.1862-migne-pg61-reading-room.five-greek-units-73c98d40"
+loci = ["Homilia 24, 1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en summaries/eucharist.tex. Testigo griego verificado sobre la comunión eucarística."
+claim_keys = ["chrysostom-1cor-24-1"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c51546d508c09cd8d1965aa252fc9317ad5fbe54bd7549e2068bebc19aa1b7fe"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.complete-greek-text-041a0f1c"
+loci = ["20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en summaries/matrimony.tex. Testigo griego verificado sobre el hogar cristiano y el amor conyugal."
+claim_keys = ["chrysostom-eph-20-2"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:04d093fc50fa7b45c69420941ef2a742f1a492d07b317585c28ba573868457a6"
+
+[[bindings]]
+source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.firmiter-historical-latin-3b8bac5a"
+loci = ["802"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en la matriz y summaries/eucharist.tex. Transubstanciación y ministro sacerdotal exclusivo (Letrán IV)."
+claim_keys = ["lateran-iv-firmiter-802"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:384705832647cc544705ec240b3e7b4b73e85fac940bb03537f1b3c074aa0ee3"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth4084-text-98b85191"
+loci = ["III.84.1.reply-3", "III.84.2.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en la matriz y summaries/penance.tex. Penitencia interior como res et sacramentum y actos del penitente como cuasimateria."
+claim_keys = ["aquinas-st-iii-84-2", "aquinas-st-iii-84-1-ad3"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:407fa3b49dad10c293cebe8e2f2acf881760f126fadd369b7adf53bf7ccecc37"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
+loci = ["II-II.152.4.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en summaries/matrimony.tex. Excelencia de la virginidad consagrada y bondad del matrimonio."
+claim_keys = ["aquinas-st-ii-ii-152-4"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
+
+[[bindings]]
+source_id = "artifact.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.complete-letter-f624e13d"
+loci = ["42.1-2", "44.1-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en summaries/orders.tex (CC BY-SA 4.0, Open Greek and Latin / First1KGreek). Sucesión apostólica en el ministerio."
+claim_keys = ["clement-1clem-42-44"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:0647c9dbd4e7057e8f495ff26a316e6adbba7065aae4bb02294784e352d8ea9f"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-10021880-arcanum.2026-10-26-vatican-la.latin-text-c91a185f14c4"
+loci = ["Arcanum divinae sapientiae (1880)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Uso en summaries/matrimony.tex. Institución divina y carácter sagrado del matrimonio."
+claim_keys = ["leo-xiii-arcanum-sacrum"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:413fb5eb8de933565fd0c8d5206ab6489c9845c562b11622761d9071fa132835"
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.latin-typical-1997"
+loci = ["1131", "1212-1666"]
 role = "official-control"
 states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Ministerio episcopal, presbiterado y servicio del diácono."
-
-[[bindings]]
-source_id = "passage.second-vatican-council.orientalium-ecclesiarum.english-vatican-web-2026-07-24.12-14"
-loci = ["12-14"]
-role = "official-control"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Disciplina conciliar sobre la Crismación. Los plazos concretos dependen del derecho particular."
-
-[[bindings]]
-source_id = "passage.second-vatican-council.unitatis-redintegratio.english-vatican-web-2026-07-24.22"
-loci = ["22"]
-role = "official-control"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Vínculo que el Bautismo establece entre cristianos."
+context = "Edición típica latina del Catecismo de la Iglesia Católica como control doctrinal de la matriz, el léxico y las siete fichas compartidas."
 
 [[bindings]]
 source_id = "edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25"
-loci = ["canon-845", "canon-861", "canon-866", "canon-869", "canon-883", "canon-891", "canon-900", "canon-910", "canon-916", "canon-966", "canon-976", "canon-983", "canon-1003", "canon-1004", "canon-1005", "canon-1009", "canon-1012", "canon-1024", "canon-1055", "canon-1084", "canon-1108", "canon-1116", "canon-1141", "canon-1142", "canon-1153"]
+loci = ["canon-230", "canon-290", "canon-845", "canon-854", "canon-861", "canon-866", "canon-869", "canon-883", "canon-884", "canon-891", "canon-900", "canon-916", "canon-924", "canon-960", "canon-966", "canon-976", "canon-977", "canon-983", "canon-999", "canon-1003", "canon-1004", "canon-1005", "canon-1012", "canon-1013", "canon-1014", "canon-1024", "canon-1055", "canon-1084", "canon-1108", "canon-1116", "canon-1141", "canon-1142", "canon-1387"]
 role = "official-control"
 states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Disciplina de la Iglesia latina. Las normas particulares para la Confirmación y los usos orientales se distinguen del derecho común latino."
+context = "Disciplina latina vigente en la matriz, las siete fichas y el cuadro de iniciación."
 
 [[bindings]]
 source_id = "edition.catholic-church.codex-canonum-ecclesiarum-orientalium.latin-vatican-web-part2-2026-07-28"
-loci = ["canon-677", "canon-693", "canon-694", "canon-695", "canon-696", "canon-697", "canon-699", "canon-709", "canon-710", "canon-737", "canon-738", "canon-739", "canon-740", "canon-741", "canon-744", "canon-746", "canon-754", "canon-828", "canon-832", "canon-834"]
+loci = ["canon-677", "canon-694", "canon-695", "canon-696", "canon-697", "canon-699", "canon-707", "canon-710", "canon-720", "canon-722", "canon-725", "canon-733", "canon-738", "canon-739", "canon-740", "canon-741", "canon-744", "canon-754", "canon-828", "canon-832", "canon-834"]
 role = "official-control"
 states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Disciplina común oriental sobre iniciación, ministerio y matrimonio."
+context = "Disciplina común oriental sobre iniciación, materia eucarística (c. 707), Penitencia (cc. 718-736), Unción (cc. 737-742), Orden y bendición matrimonial (c. 828)."
 
 [[bindings]]
-source_id = "work.catholic-church.codex-canonum-ecclesiarum-orientalium"
+source_id = "edition.catholic-church.codex-canonum-ecclesiarum-orientalium.latin-aas-82-1990"
 loci = ["canon-27", "canon-28"]
 role = "official-control"
 states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Distinción entre Iglesia de derecho propio y rito."
+context = "Distinción entre Iglesia sui iuris y rito en el cuadro de las veinticuatro Iglesias."
 
 [[bindings]]
-source_id = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
-loci = ["canon-1013-paragraph-1"]
+source_id = "edition.council-of-trent.canones-et-decreta.latin-tauchnitz-1887"
+loci = ["sessio-5-decretum-5", "sessio-7-canon-8", "sessio-7-canon-9", "sessio-13-canon-2", "sessio-14-canon-4", "sessio-22-canon-3", "sessio-23-canon-4", "sessio-24-canon-1"]
 role = "official-control"
 states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Jerarquía de fines del matrimonio en el derecho latino de 1917. Disciplina histórica."
+context = "Doctrina dogmática de Trento sobre eficacia sacramental, carácter, transubstanciación, sacrificio, curación, Orden y Matrimonio."
 
 [[bindings]]
-source_id = "work.council-of-trent.canones-et-decreta"
-loci = ["sessio-7-canon-8", "sessio-7-canon-9", "sessio-13-canon-2", "sessio-14-canon-4", "sessio-22-canon-3"]
+source_id = "edition.second-vatican-council.lumen-gentium.latin-aas-57-1965"
+loci = ["18-29"]
 role = "official-control"
 states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Carácter, presencia sustancial, sacrificio y reconciliación."
+context = "Ministerio episcopal, presbiterado y diaconado en summaries/orders.tex."
 
 [[bindings]]
-source_id = "work.thomas-aquinas.summa-theologiae"
+source_id = "edition.second-vatican-council.orientalium-ecclesiarum.latin-aas-57-1965"
+loci = ["2-6", "12-14"]
+role = "official-control"
+states = ["cataloged"]
+context = "Dignidad de las Iglesias orientales católicas y disciplina conciliar de la Crismación en sections/14-churches-initiation.tex."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.unitatis-redintegratio.latin-aas-57-1965"
+loci = ["22"]
+role = "official-control"
+states = ["cataloged"]
+context = "Vínculo sacramental bautismal entre cristianos en summaries/baptism.tex."
+
+[[bindings]]
+source_id = "edition.papal.pius-xii.hf-p-xii-apc-19471130-sacramentum-ordinis.2026-10-26-vatican-la"
+loci = ["3-6"]
+role = "official-control"
+states = ["cataloged"]
+context = "Materia y forma esenciales del Orden sagrado (imposición de manos y plegaria consecratoria) en la matriz y summaries/orders.tex."
+
+[[bindings]]
+source_id = "edition.acta-papal-archives.aas.063.1971-acta-aas-063"
+loci = ["pp. 657-664"]
+role = "official-control"
+states = ["cataloged"]
+context = "Promulgación oficial latina en AAS 63 (1971) de Divinae consortium naturae sobre materia y forma vigentes de la Confirmación latina."
+
+[[bindings]]
+source_id = "edition.papal.paul-vi.hf-p-vi-apc-19721130-sacram-unctionem.2026-10-26-vatican-es"
+loci = ["Sacram unctionem infirmorum (1972)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Materia y forma vigentes de la Unción de los enfermos en la matriz y summaries/anointing.tex."
+
+[[bindings]]
+source_id = "edition.papal.benedict-xvi.hf-ben-xvi-apl-20091026-codex-iuris-canonici.2026-10-26-vatican-es"
+loci = ["Omnium in mentem (2009)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Distinción del diaconado respecto del obrar in persona Christi Capitis en summaries/orders.tex."
+
+[[bindings]]
+source_id = "edition.papal.francesco.papa-francesco-motu-proprio-20150815-mitis-iudex-dominus-iesus.2026-10-26-vatican-es"
+loci = ["Mitis Iudex Dominus Iesus (2015)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Reforma del proceso de declaración de nulidad matrimonial en summaries/matrimony.tex."
+
+[[bindings]]
+source_id = "edition.papal.francesco.papa-francesco-motu-proprio-20160531-de-concordia-inter-codices.2026-10-26-vatican-es"
+loci = ["De concordia inter Codices (2016)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Asistencia sacerdotal en matrimonios con parte católica oriental (CIC c. 1108 §3) en la matriz y summaries/matrimony.tex."
+
+[[bindings]]
+source_id = "edition.francis.spiritus-domini.2026-10-26-vatican-es"
+loci = ["canon-230-1-modification"]
+role = "official-control"
+states = ["cataloged"]
+context = "Ministerio laical instituido de acolitado (CIC c. 230 §1) en la matriz y summaries/eucharist.tex."
+
+[[bindings]]
+source_id = "edition.francis.pascite-gregem-dei.2026-10-26-vatican-es"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Reforma del Libro VI del CIC (consagración episcopal sin mandato pontificio, c. 1387) en la matriz y summaries/orders.tex."
+
+[[bindings]]
+source_id = "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-web-2026-07-25"
 loci = ["III.60.3.corpus", "III.63.2.corpus", "III.65.3.corpus", "III.72.5.corpus", "III.75.4.corpus", "III.84.1.reply-3", "Supplementum.30.3.reply-3", "Supplementum.42.1.reply-1"]
 role = "bibliographic"
 states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Distinciones entre signo exterior, realidad intermedia y gracia. El Suplemento es póstumo."
-
-[[bindings]]
-source_id = "work.papal.francesco.papa-francesco-motu-proprio-20160531-de-concordia-inter-codices"
-loci = ["6-11"]
-role = "official-control"
-states = ["cataloged"]
-context = "Uso en el material compartido del tratado. Asistencia sacerdotal en las nupcias orientales y matrimonios mixtos."
+context = "Estructura sacramental y distinciones escolásticas en la matriz, el léxico y las siete fichas; se distingue el Suplemento póstumo de la Tercera Parte auténtica."

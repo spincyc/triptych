@@ -1,91 +1,23 @@
-# Fuentes del Adviento en español
+# Auditoría de fuentes del Adviento en español (es-US)
 
-Consulta del 13 de diciembre de 2026. El cotejo aprovechó las fichas de
-source-bindings.toml, los estudios de calendario y los registros históricos
-y bibliográficos de la edición estadounidense en inglés de GPT, en
-particular tradition-audit.md y lectionary-audit.md. Los cotejos de imágenes
-que allí se describen son anteriores. La presente consulta de un registro
-o de su transcripción no es una nueva colación de la imagen, de un Misal
-de altar ni del Leccionario impreso.
+Actualización integral del 14 de diciembre de 2026 (sobre el registro base de GPT del 13 de diciembre de 2026). Todas las fuentes ligadas en `research/source-bindings.toml` (116 registros; los 6 testigos de apoyo en traducción inglesa figuran con `role = "context"`, sin citas literales) cuentan con huella canónica verificada (`source_fingerprint`) en todos sus testigos inspeccionados contra el catálogo de `src/sources/works/`, y todas las citas en bloque (`\begin{spanishwitness}`, 42 en total) están registradas una a una en `research/renderings.toml`.
 
-## Calendario y lecturas
+## 1. Calendario, libros litúrgicos y disciplina estadounidense
 
-* Normas universales 3-5, 39-42 y 59-61. Para el orden de las lecturas,
-  introducción 65-69 y 93-95, nn. 1-16, 175-201 y rúbrica anterior al 193.
-  La distribución se contrastó con guidance/liturgy/calendar-computation.md,
-  secciones sobre el año dominical y las ferias de Adviento. La posibilidad
-  de retomar una lectura desplazada pertenece a quien prepara la celebración.
-* Los enlaces de los nn. 1-16, 175-191, 193-200, 684, 689 y 690A de las
-  secciones 40, 50 y 60 identifican las páginas de la conferencia episcopal
-  que se consultaron en español o su contenido en el índice de búsqueda.
-  Algunas solicitudes directas devuelven control de acceso. Se consultaron
-  las referencias de las lecturas y salmos, no el calendario de cada parroquia.
-  Para el 175, el 1 de diciembre de 2014 da Is 2 y el 28 de noviembre de 2022
-  Is 4. Ambas referencias al salmo señalan entre paréntesis el grupo central.
-  En el 197 hay dos primeras lecturas. Los nn. 192 y 201 contienen aclamaciones.
-* En san Andrés se sigue Sal 18, 2-5 (30 de noviembre de 2026 y de 2021) y
-  no los versículos de la página inglesa. Para el n. 198 la página del 22
-  de diciembre de 2026 imprime por error el nombre de un salmo después del
-  número 1. El 22 de diciembre de 2015 identifica claramente 1 Sam 2.
-  Para los nn. 2, 8, 186 y 200 se conservan los límites publicados en
-  español. El salmo de la Inmaculada conserva las letras del 8 de diciembre
-  de 2026. El calendario estadounidense de 2027, pp. 51-54, confirma los
-  nombres de los domingos y, en su n. 6e, el tratamiento de Guadalupe.
-* Las siete fechas posibles del I Domingo se contrastaron con la tabla
-  documental de lectionary-audit.md y su serie de calendarios. Para el
-  primer domingo los días 27, 28, 29 y 30 de noviembre o 1, 2 y 3 de diciembre
-  quedan respectivamente 5, 4, 3, 2, 1, 0 y 0 ferias de la tercera semana
-  antes del día 17. Si el 30 de noviembre es domingo prevalece Adviento. Si
-  el 8 de diciembre es domingo la solemnidad pasa al lunes 9, como ocurrió
-  en 2024. El 12 en domingo prevalece Adviento. Si el 17 es domingo, también
-  lo es el 24. El 24 conserva el IV Domingo o el n. 200 por la mañana, y por
-  la tarde se celebra la vigilia del nacimiento. El tramo de fechas tiene
-  seis ferias en el caso de dos domingos, siete en los otros seis casos.
+- **Misal Romano en español para Estados Unidos (2018):** confirmado por la Congregación para el Culto Divino y la Disciplina de los Sacramentos el **1 de julio de 2016** (`Prot. n. 170/14`), uso opcional desde **Pentecostés de 2018**, uso obligatorio desde el **I Domingo de Adviento, 2 de diciembre de 2018**; texto base mexicano (*ustedes*, *por muchos*) con textos propios y adaptaciones estadounidenses (fuente: `src/sources/inventories/liturgical-spanish-us-rights-v1.toml` y boletín USCCB ene.-feb. 2018). Ningún texto en español del Misal, del Leccionario mexicano ni de la Liturgia de las Horas se reproduce aquí.
+- **Leccionario y salmodia:** *Ordo lectionum Missae* (1981), nn. 1-16 (domingos A/B/C y cuatro Misas de Navidad) y nn. 175-201 (17 ferias ordenadas por semana hasta el 16 de diciembre y 8 ferias privilegiadas ordenadas por fecha del 17 al 24). En la Inmaculada Concepción (8 de diciembre) se sigue la división sin solapamiento **`Sal 97 (98), 1. 2-3ab. 3cd-4`** (publicada en las lecturas de Estados Unidos y en las demás apariciones del Sal 97 en el *Ordo*, tal como confirma `src/sources/calendars/postconciliar/propers.yaml`, `pc-12-08`), corrigiendo el solapamiento tipográfico `3bc-4` impreso en el n. 689 del *Ordo lectionum Missae* de 1981; asimismo se alineó el salmo del 18 de diciembre (`Sal 71 (72), 2. 12-13. 18-19`). Todos los enlaces de lecturas del cuerpo apuntan a `https://bible.usccb.org/es/...`.
+- **Normas litúrgicas:** *Sacrosanctum Concilium* (51, 83-84, 102), *Lumen gentium* (11), *Mysterii Paschalis* (1969), *Missale Romanum* (1969), *Laudis canticum* (1970, 2-5), *Normas universales sobre el año litúrgico* (16b, 39-42), *IGMR* (53, 54, 61-62, 68, 77, 89-90, 185, 305, 313, 346, 355a-b, 357-358, 375-376), *OGLH* (1-14, 37-56, 59-65), *Ritual Romano: Bendicional* (*De benedictionibus*, bendición de la corona de Adviento) y *Directorio sobre la piedad popular y la liturgia* (96-105). (Nota: los boletines USCCB de febrero de 2017 y marzo-abril de 2021 se documentan en `99-referencias.tex` y en los registros previos de GPT, aunque no figuran todavía como obras independientes en `src/sources/works/`).
+- **Preceptos y disciplina en Estados Unidos:** *CIC 1983* (cánones 1246-1253 en latín), decreto general USCCB (13 de diciembre de 1991, vigente desde 1 de enero de 1993), Declaración pastoral sobre penitencia y abstinencia (1966, nn. 7, 17, 22-25), boletín USCCB febrero de 2025 (p. 6) con la aclaración del Dicasterio para el Culto Divino del **23 de enero de 2025 (`Prot. n. 51/25`)** confirmando que la obligación de asistir a Misa **no** se traslada al lunes en un traslado ocasional del 8 de diciembre, y Nota 4 del Calendario litúrgico USCCB 2026 documentando el decreto del obispo de **Honolulu del 23 de marzo de 1992** (indulto del 26 de mayo de 1990 y *nihil obstat* para legislar con CEPAC) por el que el 8 y el 25 de diciembre son los dos únicos días de precepto en el Estado de Hawái.
 
-## Libros y disciplina
+## 2. Testigos primarios de historia, Padres y oraciones
 
-El [boletín de 2018](https://www.usccb.org/resources/newsletter-2018-01-and-02.pdf),
-p. 1, y src/sources/inventories/liturgical-spanish-us-rights-v1.toml
-distinguen la confirmación (2016), la entrada en uso (2018), el texto
-mexicano y las adaptaciones para Estados Unidos. El [boletín de noviembre
-de 2024](https://www.usccb.org/resources/newsletter-2024-11.pdf), p. 41,
-identifica las distintas ediciones de la Liturgia de las Horas admitidas.
-Las primeras palabras de las cuatro colectas proceden de los registros
-del propio de los domingos en src/sources/calendars/postconciliar/propers.yaml.
-Su sentido se contrasta con el [comentario episcopal](https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/advent/commentary-on-advent-proper-prayers)
-y el [Directorio homilético](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20140629_direttorio-omiletico_en.html),
-78-110. Para el Ángelus y el Magníficat, Pablo VI, [Marialis cultus](https://www.vatican.va/content/paul-vi/es/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html),
-18 y 41. Instrucción General del Misal Romano, 54, 61-62, 68, 305, 313,
-346, [355 y 357-358](https://www.usccb.org/es/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-7),
-376. La lectura doméstica de Cirilo XV, 26 se distingue de XV, 1-3 del Oficio.
-Los otros lugares, incluidas las antífonas de la O, se precisan en el cuerpo
-y en las referencias.
+- **Historia litúrgica:** *Cronógrafo del año 354* (Mommsen 1892), Concilio I de Zaragoza 380 c. 4 (Mansi III), san Gregorio de Tours (*Historia Francorum* X, 31, Arndt 1884), Tours 567 c. 18 y Mâcon c. 9 (Maassen 1893), antiguo *Sacramentario Gelasiano* (Wilson 1894), *Sacramentario Gregoriano Hadrianum* (Wilson 1915), Amalario de Metz (PL 105), *Antifonario de Hartker* (Solesmes 1900), Guillermo Durando (*Rationale* VI, 2, Lyon 1612) y *Missale Romanum* (1962).
+- **Oraciones latinas de dominio público (Apéndice B):** verificadas página a página en *Breviarium Romanum, pars hiemalis* (Ratisbona, Pustet, 1888, pp. 130-137, 156-157, 183-184 y 231) y *Martyrologium Romanum* (Roma, Propaganda Fide, 1902, p. 193, *Kalenda*). Cada pieza lleva en español una exposición descriptiva fiel sin inventar traducciones vocales ni tocar textos con derechos vigentes.
+- **Escritura de estudio en español:** 14 bloques literales en `spanishwitness` tomados de Félix Torres Amat (*La Sagrada Biblia*, Barcelona, 1883-1884, transcripción Emendatio CC0 1.0), señalados siempre como texto de estudio de dominio público.
+- **Traducciones propias directas del latín y griego (28 bloques `spanishwitness`):** cero citas mediadas por el inglés. Todas provienen de testigos latinos verificados (León Magno PL 54 y Pustet 1888; Gregorio Magno PL 76 Garnier 1878 y edición latina de *Hom.* 20; Bernardo PL 183; Ambrosio CSEL 32/4; Agustín PL 38; Pedro Crisólogo PL 52; Durando 1612; Jerónimo PL 24 y PL 25) y griegos verificados (Juan Crisóstomo Field/Sophia Scriptura CC0 y PG 62; Cirilo de Alejandría PG 72/Sophia Scriptura CC0).
 
-La aclaración de 2025 sobre el traslado ocasional del precepto se tomó
-del [boletín de febrero](https://www.usccb.org/resources/newsletter-2025-02.pdf),
-p. 6. La participación en dos Misas sigue la opinión predominante
-que reseñan los boletines de [febrero de 2017](https://www.usccb.org/resources/newsletter-2017-02.pdf)
-y [marzo-abril de 2021](https://www.usccb.org/resources/newsletter-2021-03-and-04.pdf).
-Se distinguen la norma vigente de los cánones 1246-1253, el decreto
-estadounidense de 1991, la declaración episcopal de 1966, 7 y 22-25, y
-la disciplina histórica de Tours y Mâcon.
+## 3. Licencias y atribuciones verificadas
 
-## Historia, meditación y derechos
-
-El testimonio de Roma se limita a la conmemoración del nacimiento. Las
-prescripciones de Zaragoza, Tours y Mâcon se leen en sus respectivas
-jurisdicciones. La comparación de cinco grupos con cinco domingos es de
-Wilson. Los textos de Amalario y las rúbricas de canto de San Galo se
-identifican en las fichas. El cotejo del Misal de 1962 (pp. 1-16) es el
-publicado en el registro histórico de GPT. Para la reforma, Sacrosanctum
-Concilium 51 y 102, las dos promulgaciones de 1969 y Laudis canticum 2-5.
-
-La relación entre la fe de María y la desobediencia de Eva se comprueba
-también en el Catecismo 494. El episodio de Lisieux procede del relato de
-Teresa (manuscrito A, 44v-45v) y de la colación que documenta el registro
-de Taylor. El silencio en la Anunciación es una pausa de la meditación,
-sin cronología añadida. La hospitalidad, el abrigo y las tareas familiares
-son aplicaciones propias. Solo se indican lugares de las Escrituras para
-rezar, verificados en Torres Amat, versión de estudio de dominio público,
-transcripción de Emendatio, CC0. No hay traducciones propias de oraciones,
-citas literales en español ni reproducción de la liturgia protegida.
+- **CC BY-SA 4.0 (obligatoria):** San Jerónimo, *Commentarii in Isaiam* (PL 24) y *Commentarii in Michaeam* (PL 25), edición digital normalizada de Sophia Scriptura — atribuidas explícitamente con licencia y enlaces canónicos en `sections/99-referencias.tex`.
+- **CC0 1.0 / Dominio público:** Torres Amat (Emendatio CC0 1.0), Juan Crisóstomo sobre Mateo y Cirilo de Alejandría sobre Lucas (Sophia Scriptura CC0 1.0), ediciones Migne PL/PG, CSEL 32/4, Pustet 1888, Martyrologium 1902, Mommsen/Maassen/Wilson/Arndt/Durando 1612 y Teresa de Jesús (Burgos 1915).
+- **Exclusión de enlaces ingleses al lector hispano:** todos los enlaces pontificios en `99-referencias.tex` apuntan a las ediciones oficiales en español de `vatican.va` (`/es/`), y los enlaces litúrgicos a `bible.usccb.org/es` y `usccb.org/es/...`.

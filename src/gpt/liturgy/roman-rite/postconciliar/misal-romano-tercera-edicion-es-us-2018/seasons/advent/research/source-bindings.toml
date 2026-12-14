@@ -3,13 +3,49 @@ record_type = "bindings"
 document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"
 
 [[bindings]]
+source_id = "passage.second-vatican-council.sacrosanctum-concilium.latin-aas-56-1964.1-130"
+loci = ["1-130"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:18b6fb25da2b585112cb0944159f02d3f90699904e04e26efa8c47539e76e4da"
+claim_keys = ["historia", "misa-y-horas"]
+context = "Constitución Sacrosanctum Concilium (nn. 51, 83-84 y 102) sobre la lectura bíblica, la Liturgia de las Horas y el año litúrgico."
+
+[[bindings]]
+source_id = "passage.second-vatican-council.lumen-gentium.latin-aas-57-1965.11"
+loci = ["11"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:ca9462c3cec0545a57df166ba5cdb1e0975e8b868316478bc842605dc54e3c0d"
+claim_keys = ["casa"]
+context = "Constitución Lumen gentium (n. 11) sobre la familia como Iglesia doméstica."
+
+[[bindings]]
+source_id = "passage.paul-vi.mysterii-paschalis.latin-missale-romanum-typica-tertia-2002.complete-text"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:629e56b3adf07db8d9cb003eb29bb645187fb9cb70f481f64632206b3f627cff"
+claim_keys = ["historia", "calendario"]
+context = "Motu proprio Mysterii Paschalis (1969) aprobando el calendario romano renovado y las Normas universales."
+
+[[bindings]]
+source_id = "passage.paul-vi.missale-romanum-constitutio.latin-missale-romanum-typica-tertia-2002.complete-text"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7aab88267e0dffbe60665a5d1720bd56b943bdb1c998fa5dbef12d215e83e81d"
+claim_keys = ["historia"]
+context = "Constitución apostólica Missale Romanum (1969) sobre el ciclo trienal de lecturas y el Misal renovado."
+
+[[bindings]]
 source_id = "passage.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.complete-text"
 loci = ["complete-text"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:1948ec8437574493ad66c9a7245df102242a2e05442f3d192dbc3a3fe316a7e0"
-claim_keys = ["calendario"]
-context = "Las Normas y el orden de las lecturas distinguen la precedencia dominical, los días por semana y los días por fecha. Las citas en español proceden de la conferencia episcopal estadounidense."
+claim_keys = ["esperanza", "calendario"]
+context = "Normas universales sobre el año litúrgico y el calendario (nn. 16b y 39-42)."
 
 [[bindings]]
 source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.feriae-adventus-175-201"
@@ -18,7 +54,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:40217724f6b402877fa01462d38b86b7e8140c1fa02b98fadf7c7c96a6c400c8"
 claim_keys = ["calendario"]
-context = "Las Normas y el orden de las lecturas distinguen la precedencia dominical, los días por semana y los días por fecha. Las citas en español proceden de la conferencia episcopal estadounidense."
+context = "Distribución de las ferias de Adviento por semana (nn. 175-191) y por fecha del 17 al 24 de diciembre (nn. 193-200)."
 
 [[bindings]]
 source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.praenotanda-69"
@@ -27,61 +63,328 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:decb97fc41c60bdc58686b2780de9104007ef269b445e329c7350a90edab0736"
 claim_keys = ["calendario"]
-context = "Las Normas y el orden de las lecturas distinguen la precedencia dominical, los días por semana y los días por fecha. Las citas en español proceden de la conferencia episcopal estadounidense."
+context = "Ordenación de las lecturas de Adviento en los prenotandos del Ordo lectionum Missae."
 
 [[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.cyril-catechesis-15.1"
-loci = ["Cyril, Catechesis XV.1", "Cyril of Jerusalem, Catechesis XV.1"]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.53"
+loci = ["53"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:a582f68337f24ed8de61165aeab4eb9323e230ee0ee19305d0dcde5cde8c1db8"
-claim_keys = ["cirilo"]
-context = "La primera venida y el juicio en la predicación a los catecúmenos. El examen de las obras de misericordia del apartado 26 es lectura para casa."
+source_fingerprint = "sha256:7e53c076d942ad2eac21f273f1678f8be9e3e2907c5cecf396cbe7117f3a1a8e"
+claim_keys = ["misa-y-horas"]
+context = "IGMR 53: omisión del Gloria in excelsis en Adviento."
 
 [[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.cyril-catechesis-15.2"
-loci = ["Cyril of Jerusalem, Catechesis XV.2"]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.legacy-study-review-20261112-54"
+loci = ["54"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:56d6c843b990abf497a2385f2063f48e257b60716bdbb8cb71c8b5f75d85b27f"
-claim_keys = ["cirilo"]
-context = "La primera venida y el juicio en la predicación a los catecúmenos. El examen de las obras de misericordia del apartado 26 es lectura para casa."
+source_fingerprint = "sha256:6adc566e0e5c9df10bef98668007cecf1acca311988740f48e6afbc174019f9d"
+claim_keys = ["misa-y-horas"]
+context = "IGMR 54: silencio previo y oración colecta."
 
 [[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.cyril-catechesis-15.26"
-loci = ["Cyril, Catechesis XV.26", "Cyril of Jerusalem, Catechesis XV.26"]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.68"
+loci = ["68"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:76c9221f91ea8fc8971aaf6aacd29ed490bb3cdc27e1157c8581739913cae11b"
-claim_keys = ["cirilo"]
-context = "La primera venida y el juicio en la predicación a los catecúmenos. El examen de las obras de misericordia del apartado 26 es lectura para casa."
+source_fingerprint = "sha256:1008310127b4cd5b07e3d260a4d7d1844a303162d1e07c469b9d307e26eb9569"
+claim_keys = ["misa-y-horas"]
+context = "IGMR 68: profesión de fe en domingos y solemnidades."
 
 [[bindings]]
-source_id = "passage.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.bernard-missus-est-4.8-angel-awaits"
-loci = ["Bernard of Clairvaux, Homiliae super Missus est IV.8 (On the Missus est, fourth homily)"]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.legacy-study-review-20261112-77"
+loci = ["77"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:8cdcc3bb0fdf0ae953cea5ab2717df28202a3dcb9970b00c1957fa9fba4cea79"
-claim_keys = ["maria"]
-context = "El ángel y los oyentes de Bernardo esperan la respuesta de María."
+source_fingerprint = "sha256:d9382d76cc326bea78630059f83e5f6dec3d17c4e6034dc1d896397bd45dd617"
+claim_keys = ["misa-y-horas"]
+context = "IGMR 77: oración sobre las ofrendas."
 
 [[bindings]]
-source_id = "passage.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas.1909-london-washbourne.bernard-missus-est-4.8-adam-implores"
-loci = ["Bernard of Clairvaux, Homiliae super Missus est IV.8 (On the Missus est, fourth homily)"]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.modern-short-conclusions-20261112-89"
+loci = ["89"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:1201b4c40afd85098b531fa2a090d05b59e255a396fcb2b4c421fb93e774fed0"
-claim_keys = ["maria"]
-context = "En la continuación de la homilía Bernardo pone a Adán entre quienes esperan el consentimiento de María."
+source_fingerprint = "sha256:2da17e5a7a4418c5235b25a70ac713b9d7f38232962134e4e4b3f9c8ce07a01e"
+claim_keys = ["misa-y-horas"]
+context = "IGMR 89: oración después de la comunión."
 
 [[bindings]]
-source_id = "passage.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887.3.22.4.ocr"
-loci = ["3.22.4"]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.355"
+loci = ["355"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:d7006bfe33f7fd78c97721e0b05f9c235cce3f8222b51189841772276d3fb760"
-claim_keys = ["maria"]
-context = "Ubicación del contraste entre Eva y María. La lectura cristológica sigue también el Catecismo, 494. No se toma texto de la transcripción."
+source_fingerprint = "sha256:55ee892ff582093aa7a6eb4287769add41763e07d5fc316b8ed96148ce0f2906"
+claim_keys = ["misa-y-horas", "calendario"]
+context = "IGMR 355a-b: memorias libres en las ferias privilegiadas del 17 al 24 de diciembre y en las ferias anteriores."
+
+[[bindings]]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.357"
+loci = ["357"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:b070b676099e5071c61327543ff6d2dae468fb24435017f5183039bbb8853c9d"
+claim_keys = ["misa-y-horas"]
+context = "IGMR 357: número de lecturas en domingos, solemnidades y ferias."
+
+[[bindings]]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.358"
+loci = ["358"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:a481cef5c6623e09ec075b59cea0a4236601c57a1509306aef350812899596ec"
+claim_keys = ["misa-y-horas"]
+context = "IGMR 358: conservación del leccionario ferial en días de semana."
+
+[[bindings]]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.375"
+loci = ["375"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:a806a130c80817e556fc6405cc707f6534170c68b41c306d62f44b18180faa97"
+claim_keys = ["misa-y-horas", "fiestas"]
+context = "IGMR 375: Misas votivas por necesidad o bien pastoral."
+
+[[bindings]]
+source_id = "edition.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002"
+loci = ["61", "62", "90", "185", "305", "313", "346", "376"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["misa-y-horas"]
+context = "IGMR (edición típica 2002): salmo responsorial, Aleluya, bendición solemne, flores, música, color morado y rosa en Gaudete."
+
+[[bindings]]
+source_id = "edition.catholic-church.missale-romanum.vatican-typica-1962"
+loci = ["pp. 1-16"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["historia"]
+context = "Contraste histórico con la edición típica de 1962 (ciclo único anual, témporas de diciembre y vigilia del 24)."
+
+[[bindings]]
+source_id = "edition.papal.paul-vi.hf-p-vi-apc-19701101-laudis-canticum.2026-10-26-vatican-es"
+loci = ["2-5"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["historia", "misa-y-horas"]
+context = "San Pablo VI, Laudis canticum (1970, versión oficial española): renovación de la Liturgia de las Horas."
+
+[[bindings]]
+source_id = "edition.papal.paul-vi.hf-p-vi-exh-19740202-marialis-cultus.2026-10-26-vatican-es"
+loci = ["3-4", "18", "41"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["esperanza", "misa-y-horas"]
+context = "San Pablo VI, Marialis cultus (1974, versión oficial española): dimensión mariana del Adviento, Magníficat y Ángelus."
+
+[[bindings]]
+source_id = "edition.papal.john-paul-ii.hf-jp-ii-enc-25031987-redemptoris-mater.2026-10-26-vatican-es"
+loci = ["12-19"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["esperanza"]
+context = "San Juan Pablo II, Redemptoris Mater (1987, versión oficial española): peregrinación de fe de María."
+
+[[bindings]]
+source_id = "edition.papal.john-paul-ii.hf-jp-ii-exh-15081989-redemptoris-custos.2026-10-26-vatican-es"
+loci = ["1-4", "17-21"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["esperanza", "fechas"]
+context = "San Juan Pablo II, Redemptoris Custos (1989, versión oficial española): obediencia y custodia de san José."
+
+[[bindings]]
+source_id = "edition.papal.john-paul-ii.hf-jp-ii-exh-22011999-ecclesia-in-america.2026-10-26-vatican-es"
+loci = ["11"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["fiestas"]
+context = "San Juan Pablo II, Ecclesia in America (1999, versión oficial española): Nuestra Señora de Guadalupe, Patrona de América."
+
+[[bindings]]
+source_id = "edition.papal.benedict-xvi.hf-ben-xvi-enc-20071130-spe-salvi.2026-10-26-vatican-es"
+loci = ["1-2", "31", "35-44"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["esperanza"]
+context = "Benedicto XVI, Spe salvi (2007, versión oficial española): esperanza cristiana y juicio."
+
+[[bindings]]
+source_id = "edition.papal.francesco.papa-francesco-lettera-ap-20191201-admirabile-signum.2026-10-26-vatican-es"
+loci = ["5-6"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["belen"]
+context = "Francisco, Admirabile signum (2019, versión oficial española): sentido familiar y evangélico del pesebre."
+
+[[bindings]]
+source_id = "edition.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web"
+loci = ["96", "104", "105"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["misa-y-horas"]
+context = "Directorio sobre la piedad popular y la liturgia (2001): corona de Adviento, novenas navideñas y distinción respecto a la liturgia (consulta de contexto en versión inglesa; sin cita literal)."
+
+[[bindings]]
+source_id = "edition.catholic-church.de-benedictionibus.2026-11-23-catholic-culture-1989-us-transcription"
+loci = ["nos. 1509-1540"]
+role = "context"
+states = ["cataloged"]
+claim_keys = ["misa-y-horas"]
+context = "Ritual Romano: Bendicional (De benedictionibus, rito de bendición de la corona de Adviento; consulta de contexto, sin reproducción del texto)."
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.latin-typical-1997"
+loci = ["430", "491", "494", "523-524", "547-549", "1451-1460", "2181-2183"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["doctrina", "disciplina"]
+context = "Catecismo de la Iglesia Católica (edición típica latina)."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1246"
+loci = ["canon-1246"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:08921b36f6148ab32e44fe8ad926455daa77931aa72de8b0d2bce11fef423d87"
+claim_keys = ["disciplina"]
+context = "CIC 1983, canon 1246 (latín): días de precepto y facultades de las conferencias episcopales."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1247"
+loci = ["canon-1247"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:98e6c89fb51df5da4f68cb6f3301031a5565572a7a3e312d3f59b2c586521ee1"
+claim_keys = ["disciplina"]
+context = "CIC 1983, canon 1247 (latín): obligación de participar en la Misa."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-1248"
+loci = ["canon-1248"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:babad7464524b128355e1039342df7600e668c61e21f59b371170a379ecc67df"
+claim_keys = ["disciplina"]
+context = "CIC 1983, canon 1248 (latín): cumplimiento del precepto el mismo día o la tarde anterior."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1249"
+loci = ["canon-1249"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:ee4131ee9f306a315df464569b764a755057679e4b4796f5746a19ab1196c715"
+claim_keys = ["disciplina"]
+context = "CIC 1983, canon 1249 (latín): deber universal de penitencia."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1250"
+loci = ["canon-1250"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:805518e498aa33f18ea03c57019bd13fc10f8d6365be819f1b9fcb988a295ea8"
+claim_keys = ["disciplina"]
+context = "CIC 1983, canon 1250 (latín): viernes de todo el año como días penitenciales."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1251"
+loci = ["canon-1251"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:d325f9ff34d6ff32911a579a17c962e654e895031733930eb42de2252a6cf3d5"
+claim_keys = ["disciplina"]
+context = "CIC 1983, canon 1251 (latín): abstinencia de los viernes y excepción de las solemnidades."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1252"
+loci = ["canon-1252"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:cdae86b339174945f3710d548b52408e56cf9fa89516ac5a71492f3e48d8286f"
+claim_keys = ["disciplina"]
+context = "CIC 1983, canon 1252 (latín): edades de la ley de abstinencia y ayuno."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1253"
+loci = ["canon-1253"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:d08d7cd43c42a06fe48c64cff76e685fe338adcc501e6a782e9d2b56a84a118f"
+claim_keys = ["disciplina"]
+context = "CIC 1983, canon 1253 (latín): determinación de la penitencia por las conferencias episcopales."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.complementary-norm-canon-1246.english-usccb-web-2026-12-09.christmas-handbook-pc-decree-1991"
+loci = ["general decree of 13 December 1991 and declaration of 17 November 1992"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:41a49900697f145d62edef8a016013e3900349edac3ee9ed7b08dbaec1a8c880"
+claim_keys = ["disciplina"]
+context = "Decreto general de los obispos de Estados Unidos del 13 de diciembre de 1991 (vigente desde 1 de enero de 1993) sobre los días de precepto."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-7"
+loci = ["paragraph-7"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:f487cac7ea2df3606c8227339ebd1fb26f04c0a8c185c9ae1c9b89626afff9a5"
+claim_keys = ["disciplina"]
+context = "Declaración pastoral de los obispos de Estados Unidos (1966), n. 7: invitación a vivir el Adviento con sobriedad voluntaria."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-17"
+loci = ["paragraph-17"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:845b1014fdfd99b113ef10591b3f5e2be675b251a0df6188d5c8e9c7f770470e"
+claim_keys = ["disciplina"]
+context = "Declaración pastoral (1966), n. 17: vigilias y témporas ya no obligan a ayuno ni abstinencia."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-22-23"
+loci = ["paragraph-22-23"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:dc8aded0fa870528a5cf7e655ce2975a45e86c6d52923e08fd343a82b1cbabfe"
+claim_keys = ["disciplina"]
+context = "Declaración pastoral (1966), nn. 22-23: carácter penitencial permanente de los viernes."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-24-25"
+loci = ["paragraph-24-25"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:5cc4e47ae494d53a10f6c6a77e86c4ea74d3192b9de520aadbd34c6652e50a7a"
+claim_keys = ["disciplina"]
+context = "Declaración pastoral (1966), nn. 24-25: recomendación de la abstinencia de carne u otra obra penitencial los viernes."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2025-02.2025-february-official-pdf.official-pdf-f269333c"
+loci = ["p. 6"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:4a4ad3abf1f6de0288adc71258b51527c1170ee1545fe2788fa0edaa7876697c"
+claim_keys = ["disciplina", "fiestas"]
+context = "Boletín del Comité para el Culto Divino de la USCCB (febrero de 2025, p. 6): nota Prot. n. 51/25 del 23 de enero de 2025 sobre el traslado ocasional del 8 de diciembre."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.christmas-handbook-pc-collation-miscellaneous-note-4"
+loci = ["christmas-handbook-pc-collation-miscellaneous-note-4"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7e042a97866814306114f712702a449cbd4bffea92e24bdec09d2e862f73881c"
+claim_keys = ["disciplina"]
+context = "Calendario litúrgico USCCB 2026, Nota 4: decreto del obispo de Honolulu del 23 de marzo de 1992 (indulto del 26 de mayo de 1990; CEPAC) fijando el 8 y el 25 de diciembre como los dos únicos días de precepto en Hawái."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.christmas-handbook-pc-proper-calendar-usa"
+loci = ["christmas-handbook-pc-proper-calendar-usa"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:7bec3be6ca8d1c5e8ac91c9a221d66d7e8690af263a1ccb81e2a942bce91b59c"
+claim_keys = ["calendario", "fiestas"]
+context = "Calendario propio de Estados Unidos (edición 2027): solemnidad del 8 de diciembre y fiesta de Guadalupe del 12 de diciembre."
 
 [[bindings]]
 source_id = "passage.roman-calendar.chronography-of-354-depositio-martyrum.mommsen-1892-latin.december-25"
@@ -90,7 +393,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:641f56cb5cf6b0a975917d956fe127309d2bf6303992c8307eb1dc39f7ea1943"
 claim_keys = ["historia"]
-context = "La lista de aniversarios de Roma, la asistencia que se pide en Zaragoza y los ayunos de la Galia pertenecen a comunidades y épocas distintas."
+context = "Cronógrafo del año 354, Depositio Martyrum: conmemoración romana del 25 de diciembre en Belén."
 
 [[bindings]]
 source_id = "passage.mansi.sacrorum-conciliorum-collectio.florence-1759-tomus-3.tomus-3-coll-633-635"
@@ -99,7 +402,16 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:069793dccaa2fb7a5dfc8d44e35b53fc457f0e1964bd1d439b63dba3b7405296"
 claim_keys = ["historia"]
-context = "La lista de aniversarios de Roma, la asistencia que se pide en Zaragoza y los ayunos de la Galia pertenecen a comunidades y épocas distintas."
+context = "Concilio I de Zaragoza (380), canon 4: asistencia del 17 de diciembre al 6 de enero."
+
+[[bindings]]
+source_id = "artifact.gregory-of-tours.historia-francorum.1884-mgh-ss-rer-merov-1-arndt.x.31-perpetuus-fasts-checked-text-2137c1c7"
+loci = ["X, 31, pp. 444-445"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:6326f3325e1de88e4b0e5c210706c9384af66620834b9b8e13bd8e4d7378ad51"
+claim_keys = ["historia"]
+context = "San Gregorio de Tours, Historia Francorum X, 31: ayunos establecidos por san Perpetuo desde san Martín hasta Navidad."
 
 [[bindings]]
 source_id = "passage.friedrich-maassen.concilia-aevi-merovingici.1893-hannover-mgh-concilia-1.tours-567-c18"
@@ -108,7 +420,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:9fa132a98f866c4454017dd587cb3601921a2344230c1e3bd0ba7139a42b0283"
 claim_keys = ["historia"]
-context = "La lista de aniversarios de Roma, la asistencia que se pide en Zaragoza y los ayunos de la Galia pertenecen a comunidades y épocas distintas."
+context = "Concilio de Tours (567), canon 18: ayuno monástico de diciembre hasta Navidad."
 
 [[bindings]]
 source_id = "passage.friedrich-maassen.concilia-aevi-merovingici.1893-hannover-mgh-concilia-1.macon-c9"
@@ -117,7 +429,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:5b44f7303051d98fbe444443ab895003218210a9c0540801488044523db39fb0"
 claim_keys = ["historia"]
-context = "La lista de aniversarios de Roma, la asistencia que se pide en Zaragoza y los ayunos de la Galia pertenecen a comunidades y épocas distintas."
+context = "Concilio de Mâcon (c. 9): ayuno de lunes, miércoles y viernes desde san Martín hasta Navidad."
 
 [[bindings]]
 source_id = "passage.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.advent-five-missae-a3"
@@ -126,7 +438,16 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:091980ed3c68fbbb1abccba128dc3bdab93d9de8c87b37f8c0f963d79bfe5f80"
 claim_keys = ["historia"]
-context = "Se compararon las agrupaciones de oraciones, la interpretación de las semanas en Amalario y la serie de cantos en San Galo sin asignar a los manuscritos las fechas actuales."
+context = "Antiguo Sacramentario Gelasiano (ed. Wilson 1894): cinco formularios de Adviento."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.advent-sundays-a3"
+loci = ["Mense Decembrio, Orationes de Aduentu Domini; printed pp. 113-116; source PDF pages 171-174"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:a3f85dd3a13af74b00126f8bcfe2a5e484f094225491532387e297af33219590"
+claim_keys = ["historia"]
+context = "Sacramentario Gregoriano Hadrianum (ed. Wilson 1915): cuatro domingos de Adviento, colectas Excita y Die Dominica vacat."
 
 [[bindings]]
 source_id = "passage.amalarius-of-metz.liber-officialis.latin-migne-pl-105.iii.40-five-weeks"
@@ -135,7 +456,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:475de50c75319e43ba1ea82c89aa16e75e6b635028cf0f49758f842b7d5cd8c3"
 claim_keys = ["historia"]
-context = "Se compararon las agrupaciones de oraciones, la interpretación de las semanas en Amalario y la serie de cantos en San Galo sin asignar a los manuscritos las fechas actuales."
+context = "Amalario de Metz, Liber officialis III, 40: cinco semanas y los cinco sentidos."
 
 [[bindings]]
 source_id = "passage.amalarius-of-metz.liber-officialis.latin-migne-pl-105.iii.40-four-weeks"
@@ -144,7 +465,7 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:0ebe8c940549babdf8c63fee5b7047a5cb82dba657491e311e9b3f2056d1cab6"
 claim_keys = ["historia"]
-context = "Se compararon las agrupaciones de oraciones, la interpretación de las semanas en Amalario y la serie de cantos en San Galo sin asignar a los manuscritos las fechas actuales."
+context = "Amalario de Metz, Liber officialis III, 40: cuatro semanas y los cuatro elementos."
 
 [[bindings]]
 source_id = "passage.abbey-of-saint-gall.hartker-antiphonary.1900-solesmes-facsimile.advent-o-antiphons"
@@ -153,103 +474,561 @@ role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:8ff175ef3a84ae1680168e8ee81623a02681b6a9a25e135e696a8f89535ae76e"
 claim_keys = ["historia"]
-context = "Se compararon las agrupaciones de oraciones, la interpretación de las semanas en Amalario y la serie de cantos en San Galo sin asignar a los manuscritos las fechas actuales."
+context = "Antifonario de Hartker (San Galo, códice 390, ca. 1000): doce antífonas de la O."
 
 [[bindings]]
-source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-adventu-5.1"
-loci = ["Bernard of Clairvaux, Sermones in adventu Domini V.1 (Fifth Sermon for Advent)"]
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.2-gloria"
+loci = ["VI.2"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:81a882e73b8fdc6c5d83b2c991aa5888225cd356ae0f870461d4c18272a437e5"
-claim_keys = ["bernardo"]
-context = "Venida interior de Cristo y asimilación del pan. La elección de un abrigo es aplicación doméstica."
+source_fingerprint = "sha256:e5cf17e0ea116bf99fc8b2f5165f04ed8cc8ce01158ddf5186dd9c40be408de7"
+claim_keys = ["historia"]
+context = "Guillermo Durando, Rationale VI, 2: silencio del Gloria in excelsis en Adviento."
 
 [[bindings]]
-source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-adventu-5.2"
-loci = ["Bernard of Clairvaux, Sermones in adventu Domini V.2 (Fifth Sermon for Advent)"]
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.2-alleluia"
+loci = ["VI.2"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:9a96496bb91b2bd65f571481529b1a4966d5c49ad6f6b01e114873a30ad3df98"
-claim_keys = ["bernardo"]
-context = "Venida interior de Cristo y asimilación del pan. La elección de un abrigo es aplicación doméstica."
+source_fingerprint = "sha256:5bca80680b06a7e561d0a46a87f4188384f479be2cfa0dbc72f94ef6bb8d592c"
+claim_keys = ["historia"]
+context = "Guillermo Durando, Rationale VI, 2: permanencia del Aleluya; ayuno en parte de júbilo y en parte de duelo."
 
 [[bindings]]
-source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-adventu-5.3"
-loci = ["Bernard of Clairvaux, Sermones in adventu Domini V.3 (Fifth Sermon for Advent)"]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-creator-alme-siderum"
+loci = ["Sabbato ante Dominicam I. Adventus / Ad Vesperas / Hymnus Creator alme siderum, printed p. 132"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:4aab383ab75dfca4b8563bd57ca4a509185b8241bbbba728e03a4d119b8be1ee"
-claim_keys = ["bernardo"]
-context = "Venida interior de Cristo y asimilación del pan. La elección de un abrigo es aplicación doméstica."
+source_fingerprint = "sha256:0a40f85770063cf5a96512c57f9a05052a2f2439addd62b8252e24d33d1fa8b6"
+claim_keys = ["oraciones"]
+context = "Himno Creator alme siderum verificado en Pustet 1888."
 
 [[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-21.1"
-loci = ["Leo the Great, Sermo XXI.1"]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-advent-1-lauds-hymn-en-clara-vox"
+loci = ["Dominica I. Adventus / Ad Laudes et per Horas / Hymnus En clara vox redarguit, printed pp. 136-137"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:203d5e2d0e0e722029a3c4f83d50df6bfeb39cdb4fbbd3bd6ade8557471d8bfa"
+source_fingerprint = "sha256:f00c904294dae62020d3382c3a9ef7741e654a15415ba8be2ffc0ec5f87ed43e"
+claim_keys = ["oraciones"]
+context = "Himno En clara vox redarguit verificado en Pustet 1888."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-advent-1-matins-hymn-verbum-supernum"
+loci = ["Dominica I. Adventus / Ad Matutinum / Hymnus Verbum supernum prodiens, printed p. 133"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:89e84e3b5eb9d8aba4eafbcd6a4001b4a28247b69bf64117d4dc953747bd3799"
+claim_keys = ["oraciones"]
+context = "Himno Verbum supernum prodiens verificado en Pustet 1888."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-saturday-vespers-rorate-versicle"
+loci = ["Sabbato ante Dominicam I. Adventus / Ad Vesperas / versicle Rorate coeli, printed p. 132"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:026b05f57f44901852fdfa03f1f6ac13cf92f33b0352739cc56a889ec3028ea9"
+claim_keys = ["oraciones"]
+context = "Versículo Rorate coeli desuper verificado en Pustet 1888."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-o-antiphons-checked-fc84e6d8"
+loci = ["pp. 156-157"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2d246465605620219e4ff2858ed3ec0bb4635bfc361cd4fe4e9e5eed543bf88c"
+claim_keys = ["oraciones", "fechas"]
+context = "Las siete grandes antífonas de la O (17-23 de diciembre) verificadas en Pustet 1888."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-alma-redemptoris-checked-c6549c28"
+loci = ["pp. 130-131"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:174e2de0593b83133ec226db5487daf47c3b9e382f39178c55299181cae2140a"
+claim_keys = ["oraciones"]
+context = "Antífona Alma Redemptoris Mater, versículo de Adviento y oración Gratiam tuam verificadas en Pustet 1888."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-o-admirabile-commercium-checked-08f14bd6"
+loci = ["p. 231"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:dff2bad96a841e2ccdbe7f0ab9f8559b733fc49dcf301ab624314ae14b5e53da"
+claim_keys = ["oraciones", "belen"]
+context = "Antífona O admirabile commercium verificada en Pustet 1888."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-checked-6b9fc0b3"
+loci = ["pp. 183-184"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:04de590bbc607a19f945d89d66c4bcb59f37f014cb47c152ea3ff1400f66ef56"
 claim_keys = ["belen"]
-context = "León predica a todos la alegría de la Navidad, la asunción de nuestra humanidad y la vida de los bautizados."
+context = "San León Magno, Sermo 21 (Lect. IV-VI, pp. 183-184) en Pustet 1888: traducción directa del latín."
 
 [[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-21.3"
-loci = ["Leo the Great, Sermo XXI.3"]
+source_id = "passage.catholic-church.martyrologium-romanum.rome-propaganda-fide-1902.advent-primer-20261119-christmas-proclamation"
+loci = ["25 December, Octavo Kalendas Januarii: the proclamation of the Nativity, printed p. 193"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:2758e0e903ab62cc9f6008e955c40cd8f52d89ab782e5334e7cd3c5c83cd6d8f"
-claim_keys = ["belen"]
-context = "León predica a todos la alegría de la Navidad, la asunción de nuestra humanidad y la vida de los bautizados."
+source_fingerprint = "sha256:2e45e69454a153898d6495edc19b3f0f732aef652729bd7e75103d7663ca491b"
+claim_keys = ["oraciones", "belen"]
+context = "Proclamación de la Natividad (Kalenda, Octavo Kalendas Januarii) verificada en Martyrologium Romanum (Roma, 1902, p. 193)."
 
 [[bindings]]
-source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.leo-sermo-21.2"
-loci = ["Leo the Great, Sermo XXI.2"]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-12.4-tria-ad-religiosas-actiones"
+loci = ["column-171"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:f14dd1d6eaa888877e342785641146443084f591d0e557c19519d545f2968016"
-claim_keys = ["belen"]
-context = "León predica a todos la alegría de la Navidad, la asunción de nuestra humanidad y la vida de los bautizados."
+source_fingerprint = "sha256:7d3089600cf198fbfcce9ee26694308c548707bf2a0e28155904a539edac147b"
+claim_keys = ["historia"]
+context = "San León Magno, Sermo 12, 4 (PL 54, col. 171): oración, ayuno y limosna en el décimo mes."
 
 [[bindings]]
-source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-bethlehem"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-13-fiat-refectio-pauperis"
+loci = ["column-172"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2e0ab10160fe4cf7ac8b35f3f30549bead27249d65da3612b25f3613aef40391"
+claim_keys = ["misa-y-horas"]
+context = "San León Magno, Sermo 13 (PL 54, col. 172): que la abstinencia del que ayuna alimente al pobre."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-19.1-cavete-ne-graventur"
+loci = ["column-185"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:bf06c22e14dcb3ca741700917945dbb57268c63ab202a2d3aaa5167e199200ce"
+claim_keys = ["domingos"]
+context = "San León Magno, Sermo 19, 1 (PL 54, col. 185): vigilancia sobre Lc 21, 34."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.1-opening-checked-text-d5bae2e1"
+loci = ["1.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2200a8f7f375e979e9b078dac0dd0acd0daf9c1174dabe21bfce8a46b745f8dc"
+claim_keys = ["esperanza"]
+context = "San Gregorio Magno, Homilía 1, 1 (PL 76): preparación del corazón ante el mundo que pasa."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.5-world-grown-old-checked-text-7989f99e"
+loci = ["1.5"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:bdb1e8a0ce204232e802af75c91acaaf14f6a0b39d9d677cc101ab635ef8ba0c"
+claim_keys = ["esperanza"]
+context = "San Gregorio Magno, Homilía 1, 5 (PL 76): el mundo envejecido que no puede sostenerse para siempre."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-bethlehem-checked-text-3f9b22a4"
 loci = ["8.1"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:633acfe9159b8614d58657b3a7a025cacaf62794b130248cae8639b44de5facf"
+source_fingerprint = "sha256:7c1df577bd538c2962971ce23d75526a9512ca0be7ba9f65fff054f14f643aff"
 claim_keys = ["belen"]
-context = "La casa del pan y el pesebre de la homilía de Gregorio se comentan al término del Adviento."
+context = "San Gregorio Magno, Homilía 8, 1 (PL 76): Belén, casa del pan."
 
 [[bindings]]
-source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-manger"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-manger-checked-text-2849e39d"
 loci = ["8.1"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
-source_fingerprint = "sha256:8406eabfe5cdbd7b5a283c92fd84a1666adbffb836cd3b3d950d23fb052d78d6"
+source_fingerprint = "sha256:6373d8d7811f5d202ef21727c7ff98c160bb076f026f4a24e9420943237d2bee"
 claim_keys = ["belen"]
-context = "La casa del pan y el pesebre de la homilía de Gregorio se comentan al término del Adviento."
+context = "San Gregorio Magno, Homilía 8, 1 (PL 76): el pesebre y el heno convertido en trigo."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-11-30-latin-monumenta.gregory-homily20-section7-dc3033b0"
+loci = ["20.7"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:58b43eddd74418de4cc037130a827d52ada6af57c5607d299e7331c8ff92c5cf"
+claim_keys = ["domingos"]
+context = "San Gregorio Magno, Homilía 20, 7: toda carne verá la salvación de Dios y el llamado a la penitencia."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-3.4-triplicem-adventum"
+loci = ["column-45"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:a344780cc04f360cb67bd973e09e0102f521967246035752f46bdf78ca344c47"
+claim_keys = ["esperanza"]
+context = "San Bernardo de Claraval, Sermón 3 en el Adviento, 4 (PL 183, col. 45): las tres venidas."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.1"
+loci = ["column-50"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:06ae8df3ff48172b7674b9d8a2f624d98750ddc724503db627ecb52f5daa5da5"
+claim_keys = ["esperanza"]
+context = "San Bernardo de Claraval, Sermón 5 en el Adviento, 1 (PL 183, col. 50): la venida intermedia."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.2-sic-serva"
+loci = ["column-51"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2486fc0d08a7a1a578328bd19900dd064354739ff3c82189273e362a6e6f1531"
+claim_keys = ["esperanza"]
+context = "San Bernardo de Claraval, Sermón 5 en el Adviento, 2 (PL 183, col. 51): guardar la palabra como pan comido."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.3-opening"
+loci = ["column-51"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:576ae87ff8de68116a1c779abea428111a6d45b575e2464228aede859a0204a6"
+claim_keys = ["esperanza"]
+context = "San Bernardo de Claraval, Sermón 5 en el Adviento, 3 (PL 183, col. 51): la palabra guardada nos guarda."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-missus-est-4.8-exspectat-angelus"
+loci = ["column-83"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:c5365eadd557143e9fe46b819abffb2f45d4442300d00e72075274ce96bdafe9"
+claim_keys = ["esperanza"]
+context = "San Bernardo de Claraval, Homilía IV super Missus est, 8 (PL 183, col. 83): la espera del ángel y de la humanidad."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-missus-est-4.8-surge-curre-aperi"
+loci = ["column-84"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2c4b5e35d9f03798288785fa399937443a17042e0b214b76ad68ca3bd0b2a76d"
+claim_keys = ["esperanza"]
+context = "San Bernardo de Claraval, Homilía IV super Missus est, 8 (PL 183, col. 84): Responde una palabra y acoge a la Palabra."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.19-checked-text-fa4b8d74"
+loci = ["2.19"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:d8c0f64ae64e00d2d64d3453b10524ef890ad869669602b938764c9aab8bc7ef"
+claim_keys = ["esperanza"]
+context = "San Ambrosio, Exposición de Lucas II, 19 (CSEL 32/4): la gracia del Espíritu Santo no conoce demoras tardías."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.26-checked-text-c65747b6"
+loci = ["2.26"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:9964a0eb610e5f664483db884572468d6b424dc4a36705322572059e28e6fdba"
+claim_keys = ["esperanza"]
+context = "San Ambrosio, Exposición de Lucas II, 26 (CSEL 32/4): esté en cada uno el alma de María."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.41-checked-text-7cbf8e7c"
+loci = ["2.41"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:84013fbf439ec0aeaeee1e35bf81b7c0cf8d68af332c73480ce64a863cf931f3"
+claim_keys = ["belen"]
+context = "San Ambrosio, Exposición de Lucas II, 41 (CSEL 32/4): envuelto en pañales y recostado en el pesebre por nosotros."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ruth-iii-30-35-792b4b70"
+loci = ["3.30"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:cea3e8296af96b937b8f31357cfd858ccf056a946da8d051e9943ecd84768c3a"
+claim_keys = ["belen"]
+context = "San Ambrosio, Exposición de Lucas III, 30 (CSEL 32/4): Rut extranjera en la genealogía del Señor."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.1-3-checked-text-2b65a751"
+loci = ["171.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:db45e58ac268725b5f6fe0d76eaee718a5e08f6b6aeb107bfba52a1c85eed839"
+claim_keys = ["domingos"]
+context = "San Agustín, Sermo 171, 1 (PL 38): alegría en el Señor frente a la alegría del mundo."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.185.1-checked-text-c5c00bfd"
+loci = ["185.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:9c816e0bafe7f8f1e0cc9982c54e2543640dad06ce9deaa6f5dd0172125b76f1"
+claim_keys = ["belen"]
+context = "San Agustín, Sermo 185, 1 (PL 38): la Verdad brotó de la tierra; por ti Dios se hizo hombre."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-191.1845-migne-pl38.191.1-checked-text-29aef2f4"
+loci = ["191.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:87a3edf098389cedfec45a92431106c8eff8eb3f29d00ae57682bc40e6609725"
+claim_keys = ["belen"]
+context = "San Agustín, Sermo 191, 1 (PL 38): paradojas de la Encarnación."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-288.1845-migne-pl38.288.2-checked-text-378be8bf"
+loci = ["288.2"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:0641087d9ba90d058aeaf195b6e8ac56714d3ad6504cfd01ff5b178d5beaa5c4"
+claim_keys = ["domingos"]
+context = "San Agustín, Sermo 288, 2 (PL 38): Juan es la voz, Cristo es la Palabra."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-288.1845-migne-pl38.288.5-checked-text-92bd9209"
+loci = ["288.5"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:d4854ae5def15d9b6bb078712719d08367d072f6133d38ceb80d4ac301abcdf5"
+claim_keys = ["entre-semana"]
+context = "San Agustín, Sermo 288, 5 (PL 38): la voz disminuye mientras crece la Palabra."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.4-checked-text-f1aa526b"
+loci = ["293.4"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:bff71cdcd0ccc4893d795d621074323c97e1db0c6c655bc946a096dc126e3b35"
+claim_keys = ["entre-semana"]
+context = "San Agustín, Sermo 293, 4 (PL 38): Juan como lámpara ante la pregunta de Mt 21, 23-27."
+
+[[bindings]]
+source_id = "edition.augustine.epistulae.goldbacher-csel-44-1904"
+loci = ["Ep. 130"]
+role = "direct-witness"
+states = ["cataloged"]
+claim_keys = ["esperanza"]
+context = "San Agustín, Carta 130 a Proba (CSEL 44): el deseo que ensancha el corazón orante."
+
+[[bindings]]
+source_id = "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.sermo-50-checked-text-bce4087b"
+loci = ["50"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:9b3aaf016e445981046cf65cc0ae8503c8c3ee79160fed912e7a529c2434dacb"
+claim_keys = ["entre-semana"]
+context = "San Pedro Crisólogo, Sermo 50 (PL 52): Cristo médico que asume nuestras debilidades."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-04"
+loci = ["4"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:9eb03bd9e42ba0dd051c2efe7695a902f905d2d46049bae81aad5d234ed18e80"
+claim_keys = ["fechas"]
+context = "San Juan Crisóstomo, Homilía 4 sobre san Mateo (griego, Sophia Scriptura CC0 1.0): la genealogía y el cautiverio."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-10"
+loci = ["10"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:b93918d410ecd872f424ca53325e6b59009e3a735ba4ebd1f398b135e77f2990"
+claim_keys = ["domingos"]
+context = "San Juan Crisóstomo, Homilía 10 sobre san Mateo (griego, Sophia Scriptura CC0 1.0): bautismo y predicación de Juan."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-36"
+loci = ["36"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:8bbae54c9bd84c946f7685af8964534d3fbcd38e3fcbe3a07e8bd3e5be551de0"
+claim_keys = ["domingos"]
+context = "San Juan Crisóstomo, Homilía 36 sobre san Mateo (griego, Sophia Scriptura CC0 1.0): la pregunta de Juan desde la cárcel."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-50"
+loci = ["50"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:3c3a6a427769937070362efef41d83d25ec9889b8b96328aa697833187c9978a"
+claim_keys = ["esperanza"]
+context = "San Juan Crisóstomo, Homilía 50 sobre san Mateo (griego, Sophia Scriptura CC0 1.0): pedagogía de la espera en la tormenta."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-77"
+loci = ["77"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:04ce3fb66a32a16f7c24be60affb6a97c731957ecacbf66fc38f93161bc295cc"
+claim_keys = ["domingos"]
+context = "San Juan Crisóstomo, Homilía 77 sobre san Mateo (griego, Sophia Scriptura CC0 1.0): parábola de la higuera y verano espiritual."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.14"
+loci = ["14"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:609a37242f0ea046e19f13d5cf74bb2528fd167dda55bccc14e3d845cae85d80"
+claim_keys = ["domingos"]
+context = "San Juan Crisóstomo, Homilía 14 sobre Filipenses (griego, PG 62): la alegría en el Señor nacida de la compunción."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-01-42-53"
+loci = ["1.42-1.53"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:f96c50f4158183e97799024002e9fbbb199bdcaf70aa787eb444591f9227be2b"
+claim_keys = ["fechas"]
+context = "San Cirilo de Alejandría, Comentario a Lucas 1, 42-53 (griego PG 72, Sophia Scriptura CC0 1.0): el Magníficat."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-01-72-79"
+loci = ["1.72-1.79.2"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:619a087b48a885bd9949e50796a4d0d491ea3cf1f332e6a266d385b2a83d202e"
+claim_keys = ["misa-y-horas"]
+context = "San Cirilo de Alejandría, Comentario a Lucas 1, 72-79 (griego PG 72, Sophia Scriptura CC0 1.0): el Benedictus."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-01-05"
+loci = ["2.1-2.5"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:2425ddd24944441c8007868714b971e87ad186e6fbc9e26f6b2878e5ce0bf5a3"
+claim_keys = ["belen"]
+context = "San Cirilo de Alejandría, Comentario a Lucas 2, 1-5 (griego PG 72, Sophia Scriptura CC0 1.0): Theotokos y unión sin confusión."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-07-08"
+loci = ["2.7.1-2.7.3"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:ef83c18178fa2830c2366ae48caa286a105a5fdb4e37c088fd32b4201f2365a9"
+claim_keys = ["belen"]
+context = "San Cirilo de Alejandría, Comentario a Lucas 2, 7 (griego PG 72, Sophia Scriptura CC0 1.0): Primogénito e Hijo único de la Virgen."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.4-11-1"
+loci = ["4.11.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:bf9e7c6e594904a38df3712b30ebce834ffa78a49e5a3fa2263c8f3484c07451"
+claim_keys = ["domingos"]
+context = "San Jerónimo, Comentarios a Isaías IV (PL 24, Sophia Scriptura CC BY-SA 4.0): la vara de Jesé y la flor."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.10-35-1"
+loci = ["10.35.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:1012789bf825b255f7f5e640d17ba8538e54b1e267c8f58cf9783bdaa7d136fd"
+claim_keys = ["entre-semana"]
+context = "San Jerónimo, Comentarios a Isaías X (PL 24, Sophia Scriptura CC BY-SA 4.0): el desierto florecido."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-1"
+loci = ["11.40.1"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:9126c14534b58762fa299224bd35abc0a0687c07f9732688436d669efcda2ddc"
+claim_keys = ["domingos"]
+context = "San Jerónimo, Comentarios a Isaías XI (PL 24, Sophia Scriptura CC BY-SA 4.0): hablar al corazón de Jerusalén."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.13-45-8"
+loci = ["13.45.8"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:eacf5bd14ba23d4477f5e715d6625a358e9676557e920d94318233cb240399a4"
+claim_keys = ["domingos"]
+context = "San Jerónimo, Comentarios a Isaías XIII (PL 24, Sophia Scriptura CC BY-SA 4.0): Rorate coeli."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-michaeam.2026-sophia-scriptura-pl25-latin.2-5-2"
+loci = ["2.5.2"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:38c4e37f932609d19f6c498d41eb0817095f2c2be6ff6836e7ca4d02e860e109"
+claim_keys = ["domingos"]
+context = "San Jerónimo, Comentarios a Miqueas II (PL 25, Sophia Scriptura CC BY-SA 4.0): Belén casa del pan y eternidad del Hijo."
+
+[[bindings]]
+source_id = "artifact.irenaeus.adversus-haereses.bibliaclerus-es.libro-iii"
+loci = ["3.22.4"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:a9741905507fa430eb6b6489b837b2d5c5a7bb021883eb7949912455c069d9f6"
+claim_keys = ["esperanza"]
+context = "San Ireneo de Lyon, Contra las herejías III, 22, 4 (edición española; contraste Eva-María sin reproducción literal)."
+
+[[bindings]]
+source_id = "artifact.teresa-of-avila.libro-de-la-vida.silverio-burgos-1915.ia-ocr-cbaa5aba"
+loci = ["cap. 11"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:9ad35b580d07b813849063adcfbd61e8e6f5a0b584c9e26a1c31c469b641b013"
+claim_keys = ["esperanza"]
+context = "Santa Teresa de Jesús, Libro de la vida, cap. 11 (ed. Burgos 1915, español original): constancia en regar el huerto."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.cyril-catechesis-15.1"
+loci = ["Cyril of Jerusalem, Catechesis XV.1"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:a582f68337f24ed8de61165aeab4eb9323e230ee0ee19305d0dcde5cde8c1db8"
+claim_keys = ["esperanza"]
+context = "San Cirilo de Jerusalén, Catequesis XV, 1 (consulta de contexto en traducción inglesa para paráfrasis, sin cita traducida del inglés)."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.cyril-catechesis-15.2"
+loci = ["Cyril of Jerusalem, Catechesis XV.2"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:56d6c843b990abf497a2385f2063f48e257b60716bdbb8cb71c8b5f75d85b27f"
+claim_keys = ["esperanza"]
+context = "San Cirilo de Jerusalén, Catequesis XV, 2 (consulta de contexto en traducción inglesa para paráfrasis)."
+
+[[bindings]]
+source_id = "passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.cyril-catechesis-15.26"
+loci = ["Cyril of Jerusalem, Catechesis XV.26"]
+role = "context"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:76c9221f91ea8fc8971aaf6aacd29ed490bb3cdc27e1157c8581739913cae11b"
+claim_keys = ["esperanza"]
+context = "San Cirilo de Jerusalén, Catequesis XV, 26 (consulta de contexto en traducción inglesa para paráfrasis)."
 
 [[bindings]]
 source_id = "passage.therese-of-lisieux.histoire-dune-ame.taylor-fifteenth-thousand.chapter-v-christmas-1886"
 loci = ["Chapter V, opening through the catch of fish, printed pp. 71–72 (physical PDF pp. 99–100)"]
-role = "direct-witness"
+role = "context"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:852f5ea03b92c8da296193d0adb3ea755fa4d374fdfd8ad6123285800a03710c"
-claim_keys = ["lisieux"]
-context = "El relato de la gracia de Navidad se resume a partir del pasaje y su cotejo anterior. No se cita el diálogo de la edición de Taylor."
+claim_keys = ["esperanza"]
+context = "Santa Teresa del Niño Jesús, Historia de un alma, Navidad de 1886 (consulta de contexto para paráfrasis narrativa, sin cita del inglés)."
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
-loci = ["Ps.24.4-5", "Ps.84.8", "Ps.97.2-3"]
-role = "textual-control"
+loci = ["Ps.24.1-10", "Ps.71.2", "Ps.79.2-20", "Ps.84.8-14", "Ps.97.1-4", "Ps.121.1-9", "Ps.125.1-6", "Ps.145.7-10"]
+role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
-claim_keys = ["casa"]
-context = "Lectura de los versículos de Torres Amat para situar la oración personal. La numeración de las lecturas de la Misa sigue en cambio las páginas en español de los obispos."
+claim_keys = ["oraciones"]
+context = "Félix Torres Amat (1883-1884, Emendatio CC0): salmos de estudio de Adviento."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = ["Is.12.2-6", "Is.45.8"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+claim_keys = ["oraciones"]
+context = "Félix Torres Amat (1883-1884, Emendatio CC0): cántico de Isaías 12 y clamor de Isaías 45, 8."
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
-loci = ["Luke.1.46-55", "Luke.1.68-79"]
-role = "textual-control"
+loci = ["Luke.1.46-55", "Luke.1.68-79", "Luke.2.29-32"]
+role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
-claim_keys = ["casa"]
-context = "Lectura de los versículos de Torres Amat para situar la oración personal. La numeración de las lecturas de la Misa sigue en cambio las páginas en español de los obispos."
+claim_keys = ["oraciones"]
+context = "Félix Torres Amat (1883-1884, Emendatio CC0): Magníficat, Benedictus y Nunc dimittis."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Rev.22.17-21"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"
+claim_keys = ["comenzar"]
+context = "Félix Torres Amat (1883-1884, Emendatio CC0): invocación final del Apocalipsis."

@@ -11,12 +11,35 @@ context = "Fecha, color, ciclo, lecturas y título en español."
 source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
 
 [[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2026-12-20.lectionary-11"
+loci = ["Lecturas del día, 20 de diciembre de 2026, Leccionario n.º 11"]
+role = "lead"
+states = ["cataloged"]
+context = "Ficha remota catalogada de la página en español de la USCCB (n.º 11, salterio mexicano por permisos de publicación); sin captura local archivada."
+
+[[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
-loci = ["Missale Romanum 2002, PDF pp. 96–97, Ordo Missae 33–34, Benedictiones sollemnes I.1"]
+loci = ["Missale Romanum 2002, PDF pp. 96–97, Ordo Missae 33–34, Benedictiones sollemnes I.1, IGMR nn. 48, 51, 53, 67–68, 74, 87, 346, 365d"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Referencias de antífonas y oraciones latinas. El Misal español de altar queda pendiente de cotejo."
+context = "Antífonas, oraciones latinas, Prefacio II de Adviento, bendición solemne e IGMR (incluyendo n.º 365d). El Misal español de altar queda pendiente de cotejo."
 source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+loci = ["Notitiae 44, nn. 503–504 (2008), pp. 367–387, esp. pp. 371–372"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Retoques de la reimpresión enmendada de 2008 del Missale Romanum: concentrados en el Ordo Missae, sin modificar las oraciones propias del IV Domingo de Adviento ni el Prefacio II."
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+
+[[bindings]]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+loci = ["Ordo Lectionum Missae, editio typica altera (1981), nn. 11 y 173–174"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Asignación oficial de perícopas del IV Domingo de Adviento, ciclo B (n.º 11)."
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
 
 [[bindings]]
 source_id = "artifact.catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c"
@@ -28,26 +51,42 @@ source_fingerprint = "sha256:a40877c891a50ec355b3a4df23a72a02d5976669b5ea4914966
 
 [[bindings]]
 source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
-loci = ["2.14", "2.15", "2.16", "2.17", "2.25", "2.26"]
+loci = ["2.8", "2.9", "2.14", "2.15", "2.16", "2.17", "2.18", "2.24", "2.25", "2.26"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "El modo de concebir y el deseo de María."
+context = "Pudor y prudencia de María ante el saludo, comparación con Zacarías, obediencia y deseo en Lc 1, 38, y fecundidad de la fe en el encuentro con Isabel (Lc 1, 42-45)."
 source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
 
 [[bindings]]
 source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
-loci = ["17.8-9"]
+loci = ["17.8", "17.9", "17.10"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "El hijo, Salomón y la promesa de duración en el salmo."
+context = "La promesa a David más allá de Salomón, la corrección a los miembros conservando la misericordia a la Cabeza y el diferimiento del Ungido en el salmo 88 (89). Licencia CC BY-SA 4.0."
 source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+loci = ["88.1,3-6,29", "88.2-3,6-7,10"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Juramento de Dios, verdad y misericordia para Israel y los gentiles, los días de la tierra frente a los días del cielo, la vara paterna y el Resucitado que vence a la muerte."
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+
+[[bindings]]
+source_id = "segment.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.checked-reading"
+loci = ["Homilia I, 1; II, 3, 16; III, 4, 8; IV, 1-3, 6, 8, 11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Rorate y los nombres de Nazaret, Eva y María, José y María de la casa de David, bendición de Isabel, el trono eterno sobre Sion, la espera del mundo y el fiat como deseo y oración."
+source_fingerprint = "sha256:b646b71b9987eeb32f2cf43318bbb84821b90abbdc0ccd48a7bdb39fc39bcfd9"
 
 [[bindings]]
 source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
 loci = ["III.30.1.corpus", "III.30.1.reply-1", "III.30.4.corpus", "III.31.2.corpus", "III.31.2.reply-1"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Consentimiento y misión del ángel. La realeza del Hijo de David."
+context = "Consentimiento de la Virgen en lugar de la naturaleza humana, orden del diálogo angélico y linaje davídico de Jesús según la carne."
 source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
 
 [[bindings]]
@@ -55,7 +94,7 @@ source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum
 loci = ["16.l2"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "El misterio de la Encarnación y la incorporación de los pueblos."
+context = "El misterio de la Encarnación y la incorporación de los pueblos mediante los escritos proféticos (consulta indirecta sobre texto restringido)."
 source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
 
 [[bindings]]
@@ -63,15 +102,31 @@ source_id = "artifact.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-b
 loci = ["Commentarii in Isaiam III, Is 7, 10-16"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "El rechazo de Ajaz y la nueva dirección a la casa de David."
+context = "El rechazo soberbio de Ajaz, el giro del oráculo hacia la casa de David, el sentido de alma y la refutación cronológica respecto de Ezequías. Licencia CC BY-SA 4.0."
 source_fingerprint = "sha256:d6d76f8cdb0f189c2d7b1636a373e65c474a5c67c7de17a47f1521bef58bed1f"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.complete-normalized-71d37424"
+loci = ["27"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Exégesis griega de la doxología final de Romanos: obediencia de la fe frente a la curiosidad arrogante y sabiduría del Padre manifestada por Jesucristo. Dedicación CC0 1.0."
+source_fingerprint = "sha256:ccf48aafab5a87b7d96fdcdd43f9b97809aa4afa03938c25903f3b98600cad6f"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+loci = ["Commentarius in Lucam, sobre Lc 1, 32 y 1, 42"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Exégesis griega sobre la igual gloria del Hijo del Altísimo (Lc 1, 32) y los pueblos adoptados como herencia y recompensa del fruto del seno virginal (Lc 1, 42). Dedicación CC0 1.0."
+source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-10-2-samuel-733e5d3f"
 loci = ["2Kings.7.1-29"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."
 source_fingerprint = "sha256:c06187f3b4bc9396fe6d564fc1180cddfcf83e4698d7888a9910c947a5f6097b"
 
 [[bindings]]
@@ -79,7 +134,7 @@ source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y
 loci = ["Ps.18.2-7", "Ps.88.2-5", "Ps.88.21-50", "Ps.144.18-21"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 
 [[bindings]]
@@ -87,7 +142,7 @@ source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y
 loci = ["Is.7.10-14", "Is.45.5-10"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
 
 [[bindings]]
@@ -95,7 +150,7 @@ source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y
 loci = ["Luke.1.17-55"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
 
 [[bindings]]
@@ -103,5 +158,5 @@ source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y
 loci = ["Rom.1.1-7", "Rom.16.24-27"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+context = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."
 source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"

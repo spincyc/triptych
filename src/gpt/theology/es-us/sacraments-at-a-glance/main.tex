@@ -1,19 +1,26 @@
 \input{common/preamble}
+\input{common/language-es-us}
+\usepackage{pdflscape}
+\usepackage{ragged2e}
 \input{theology/es-us/sacraments/summary-preamble}
-\setlength{\emergencystretch}{2em}
-\setcounter{secnumdepth}{0}
-
-\newcommand{\tituloGlosario}[1]{\section{#1}}
+\setlength{\emergencystretch}{1.5em}
 
 \hypersetup{
   pdftitle={Los siete sacramentos en síntesis},
-  pdfsubject={Cuadro comparativo, glosario, fichas de consulta y orden de la iniciación cristiana}
+  pdfsubject={Cuadro comparativo, léxico metafísico y sacramental, siete fichas de consulta y orden de la iniciación cristiana}
 }
 
+\newcommand{\sacramentMatrixTitle}{Los siete sacramentos en síntesis}
+
 \begin{document}
+
+% Esta edición de consulta hereda la procedencia de su fuente canónica;
+% la declaración es intencionalmente no imprimible.
 \input{theology/es-us/sacraments-at-a-glance/generation-metadata}
+
 \input{theology/es-us/sacraments/fragments/full-matrix}
 \input{theology/es-us/sacraments/fragments/lexicon}
+
 \input{theology/es-us/sacraments/summaries/baptism}
 \input{theology/es-us/sacraments/summaries/confirmation}
 \input{theology/es-us/sacraments/summaries/eucharist}
@@ -21,5 +28,10 @@
 \input{theology/es-us/sacraments/summaries/anointing}
 \input{theology/es-us/sacraments/summaries/orders}
 \input{theology/es-us/sacraments/summaries/matrimony}
+
+% El bloque apaisado final cierra con salto de página; el colofón universal se
+% inserta en esa misma página para evitar una hoja final dedicada solo a derechos.
+\newcommand{\churchesInitiationEndHook}{\TriptychRightsNotice}
 \input{theology/es-us/sacraments/sections/14-churches-initiation}
+
 \end{document}

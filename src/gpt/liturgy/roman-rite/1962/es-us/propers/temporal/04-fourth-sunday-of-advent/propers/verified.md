@@ -26,7 +26,7 @@ Prope est Dominus omnibus invocantibus eum: omnibus qui invocant eum in veritate
 
 ## 92. Aleluya · Veni, Domine
 
-Alleluia, alleluia. V. Veni, Domine, et noli tardare: relaxa facinora plebis tuae Israël. Alleluia.
+Alleluia, alleluia. V. Veni, Domine, et noli tardare: relaxa facinora plebis tuae Israel. Alleluia.
 
 ## 93. Evangelio · Lc 3, 1-6
 

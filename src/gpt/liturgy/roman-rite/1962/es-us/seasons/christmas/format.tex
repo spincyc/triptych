@@ -1,6 +1,14 @@
 \TriptychSetLanguage{es-US}
 \renewcommand{\contentsname}{Índice}
 \usepackage{xurl}
-\setlength{\emergencystretch}{2em}
+\setlength{\emergencystretch}{2.5em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
 \setcounter{tocdepth}{2}
 \AddToHook{cmd/tableofcontents/before}{\linespread{0.95}\footnotesize}
+\makeatletter
+\@ifundefined{latinproper}{%
+  \newenvironment{latinproper}{\begin{quote}\itshape}{\end{quote}}%
+}{}
+\makeatother

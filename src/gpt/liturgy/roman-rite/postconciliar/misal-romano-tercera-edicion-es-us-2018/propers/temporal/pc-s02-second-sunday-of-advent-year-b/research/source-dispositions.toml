@@ -6,39 +6,83 @@ numbering = "vulgate"
 [[sources]]
 id = "calendario"
 binding_index = 1
-binding_sha256 = "9cc16b2ccb5e0cfe8754ed284cf27f13851e57f378a102a515e5ed598fe0aacc"
+binding_sha256 = "371be93ff84d27ff0976665906c648646857b65bbde83681efdae79349b82cb2"
 source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
 source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
 locus = "Calendario de 2027, pp. 5, 11, 54"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Año B, fecha de la celebración y título castellano."
+reason = "Año B, fecha de la celebración (6 de diciembre de 2026) y título castellano."
 
 [[sources]]
 id = "lecturas"
 binding_index = 2
-binding_sha256 = "e47510b8e762ff7a9dade2d18f47245117f02d2d88d93bfe2b64f265ce66925b"
+binding_sha256 = "ec460259a19b54a147a26bf7d97e6629bc6e6d669f09fb5dad13e90ddef3ab34"
 source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2026-12-06.lectionary-5"
 source_fingerprint = "sha256:eb7d9abd3b87e12b9c53450790b56029ba726c789529b2dd91233ec95fba17f1"
 locus = "Lecturas de hoy, n.º 5"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Página del día en español. Lecturas, salmo y respuesta, aclamación y Evangelio. Primera descarga con la huella registrada, acceso posterior denegado."
+reason = "Página del día en español. Lecturas, salmo responsorial y respuesta (salterio mexicano en la página web por permisos editoriales), aclamación y Evangelio."
 
 [[sources]]
-id = "misal-latino"
+id = "misal-latino-2002"
 binding_index = 3
-binding_sha256 = "6aecf2c9c002bcd6f195ad7e2e292f00b06b85c772b09bb8173de8321563f6ef"
-source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gla-3e228020"
-source_fingerprint = "sha256:5d178b859f413c7297ee7e7399b438af3297d96d2254575f689da5543e125568"
-locus = "Missale Romanum, 2002, Dominica II Adventus"
+binding_sha256 = "a7e7036f8969ab910110d4883214ff230bbc035c8b6917c79634d4b746c55139"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Missale Romanum 2002, Dominica II Adventus, Ordo Missae 33, Benedictiones sollemnes I.1 e IGMR"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Antífonas, oraciones e indicaciones de la edición latina. No se trasladan formulaciones al Misal en español."
+reason = "Edición típica tercera latina de 2002: antífonas, íncipits latinos de oraciones, prefacio I de Adviento, bendición solemne e Instrucción General del Misal Romano (IGMR, incl. n. 365d). No se traducen oraciones para uso litúrgico."
+
+[[sources]]
+id = "notitiae-2008"
+binding_index = 4
+binding_sha256 = "dcde5d65e6b4424545269fd06661f96884f9a1a9729edbac2a1bf071cae681a0"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 44 (2008), pp. 367-387"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Relación de enmiendas de la reimpresión típica de 2008 del Missale Romanum: cambios en el Ordo Missae frente a la estabilidad del formulario del II Domingo de Adviento."
+
+[[sources]]
+id = "olm-1981"
+binding_index = 5
+binding_sha256 = "037450b5a33897fb27aed0e5f15aa4df0109aceff2d9a529b6c7fc93e869f0bb"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "Ordo Lectionum Missae 1981, Praenotanda n. 93 y Dominica II Adventus Año B, n. 5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Asignación oficial del ciclo B (Is 40, 1-5. 9-11; Sal 84; 2 Pe 3, 8-14; Lc 3, 4. 6; Mc 1, 1-8) y norma de salmos comunes de tiempo litúrgico."
+
+[[sources]]
+id = "nualc-1969"
+binding_index = 6
+binding_sha256 = "56e6725f3aa03e67075e8c94a8c93c361c1d2cd0ab4f2999bc020942f3918ec4"
+source_id = "artifact.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.calendarium-romanum-editio-typica-1969.ia-pdf-745b2e78"
+source_fingerprint = "sha256:f4adae4732a09813c7c6cdb8f6512389bea70062f4bd0a70e9a7b40565e0009c"
+locus = "Normae Universales de Anno Liturgico et de Calendario, Tabla I.2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Precedencia de los domingos de Adviento (I.2): desplaza la memoria libre de san Nicolás (6 de diciembre)."
+
+[[sources]]
+id = "graduale-romanum-1979"
+binding_index = 7
+binding_sha256 = "4d801992686f9ccb6f45cb7a1de4cfe2657fe5c5ee580a2375feb419cb33d720"
+source_id = "artifact.catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c"
+source_fingerprint = "sha256:a40877c891a50ec355b3a4df23a72a02d5976669b5ea4914966fd6e8531c342c"
+locus = "Graduale Romanum (Solesmes 1979), Dominica II Adventus, pp. 18-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo de canto gregoriano y correspondencia con el Ordo Cantus Missae para las antífonas del II Domingo de Adviento."
 
 [[sources]]
 id = "torres-amat-01"
-binding_index = 4
+binding_index = 8
 binding_sha256 = "a1afa51af91736b6237d91a027edfa4b6f404687ef7dd82a1cc404eb61e5a92e"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-01-genesis-52830a88"
 source_fingerprint = "sha256:708818f1b72c2182e1044126b26d04ffed6e645d0b6065a1c419941b48b6c763"
@@ -49,7 +93,7 @@ reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los
 
 [[sources]]
 id = "torres-amat-02"
-binding_index = 5
+binding_index = 9
 binding_sha256 = "fc5162e128c2dc70cc912c7d851a8009ccfd68814f0faf045a1d6eb2c635caa6"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-02-exodo-b5997fb6"
 source_fingerprint = "sha256:5e343679d7f30d30e4cc37eaaea4abef26f3056149b7f413b550a25fa327f3e7"
@@ -60,7 +104,7 @@ reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los
 
 [[sources]]
 id = "torres-amat-44"
-binding_index = 6
+binding_index = 10
 binding_sha256 = "8ddec2d25e2984131c7ad3deebed65162c22b210f186342533d022716b2a19bb"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-44-malaquias-a09acbe5"
 source_fingerprint = "sha256:98c9afd3adeb27608089b8a95c5bee240f2a63db3218a39e2e64506bd6f2bb52"
@@ -71,7 +115,7 @@ reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los
 
 [[sources]]
 id = "torres-amat-21"
-binding_index = 7
+binding_index = 11
 binding_sha256 = "ea5b290bb3110e21554727f337e8c125afa6913fd01ffb90480bc6b6fbde2778"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
@@ -82,7 +126,7 @@ reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los
 
 [[sources]]
 id = "torres-amat-27"
-binding_index = 8
+binding_index = 12
 binding_sha256 = "54d5601510fde21e7dc31271e20681e3c0a3c72179042a0ea22932e4c055a28f"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
@@ -93,7 +137,7 @@ reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los
 
 [[sources]]
 id = "torres-amat-30"
-binding_index = 9
+binding_index = 13
 binding_sha256 = "24dff0f71d5eed41211d0c28fec059ef87df6073c1ea32219e64143eaa30431f"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-30-baruc-e5db5f75"
 source_fingerprint = "sha256:8b4e55a4a0dd9dfa2871d2bea8fb7ec767ed87067c0abbc65e64e3e8d3606aaf"
@@ -104,7 +148,7 @@ reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los
 
 [[sources]]
 id = "torres-amat-68"
-binding_index = 10
+binding_index = 14
 binding_sha256 = "5b968de7b1f59950ecdca870080e90bebc9b414a79fa9a50c23c334f8e8ffb92"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-68-2-pedro-360c9eb2"
 source_fingerprint = "sha256:b62017c28643f681bf0ad62e36acde4308924e299f4fd8d75b9b767e44c60d7e"
@@ -115,7 +159,7 @@ reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los
 
 [[sources]]
 id = "torres-amat-49"
-binding_index = 11
+binding_index = 15
 binding_sha256 = "5c5f9ad5ffaee28bd10638dab20e49d5058046e43f5459865345264b485cc6cc"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
@@ -126,7 +170,7 @@ reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los
 
 [[sources]]
 id = "torres-amat-48"
-binding_index = 12
+binding_index = 16
 binding_sha256 = "18a5e4d0f6e3b79d7e67c64befe06541aeb641d0339858108f349e3e6a423391"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
 source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
@@ -136,92 +180,183 @@ disposition = "not-commentary"
 reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio."
 
 [[sources]]
-id = "agustin-salmo"
-binding_index = 13
-binding_sha256 = "97b032f4b80da941be8fa3b0b7e79462871faa6a21d895b4aeda24611d53225c"
+id = "agustin-salmo-84"
+binding_index = 17
+binding_sha256 = "87950999848df57d159b6f697791277bfb925f492ba5c54e432386a75eb5dbf8"
 source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
 source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
 locus = "Enarratio in Psalmum 84, §§5-16"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Conversión, misericordia, nacimiento de Cristo, confesión y fruto del justo. Texto latino de la exposición. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+reason = "Conversión, misericordia, justicia y paz como dos amigas, doble sentido de la verdad que brota de la tierra (Encarnación y confesión del pecador) y relación con la predicación de Juan en §16. Texto latino de dominio público. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
 missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
 scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 3, last_chapter = 84, last_verse = 14 }]
 
 [[sources]]
-id = "beda-marcos"
-binding_index = 14
-binding_sha256 = "cfa4a13522167387b4c6439c691bf822a6e7142af1dde82150df091cec05aff6"
-source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
-locus = "In Marci evangelium, Mc 1, 1-11 y 13, 31"
+id = "agustin-sermo-185"
+binding_index = 18
+binding_sha256 = "c2b4e0a6a0abfa1c779becfb3bffc9f45b14b2cdbfb53878a0cfc25ce6237df5"
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.185.1-checked-text-c5c00bfd"
+source_fingerprint = "sha256:9c816e0bafe7f8f1e0cc9982c54e2543640dad06ce9deaa6f5dd0172125b76f1"
+locus = "Sermo 185, 1"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Oficio del mensajero y bautismos. El comentario a Mc 13, 31 remite a 2 Pe 3 y trata de la renovación. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+reason = "La Verdad nacida de la tierra en el seno de María para nuestra salvación. Texto latino verificado de dominio público. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 12, last_chapter = 84, last_verse = 12 }]
+
+[[sources]]
+id = "agustin-dcd-20-18"
+binding_index = 19
+binding_sha256 = "9e156ae7e6582f7303141cf9fa287961751a6f5091fb7f7f352f60bc9f777bb8"
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+locus = "De civitate Dei, XX, 18"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Exégesis de 2 Pe 3, 3-13: el diluvio, la conflagración final y la preservación de los santos en los cielos nuevos y la tierra nueva. Codificación TEI (CSEL 40/2), licencia CC BY-SA 4.0. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 3, last_chapter = 3, last_verse = 13 }]
+
+[[sources]]
+id = "jeronimo-isaias-x"
+binding_index = 20
+binding_sha256 = "fc3a900052d4e8a019e8cdd7627e1ba7f44071f96dfce45e3decb885f14c41a7"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-10-wikitext-9f32b032"
+source_fingerprint = "sha256:2a5ddca48f845de2607388fcb9e18246fb2e761ebea336fc0ced9c86a17789de"
+locus = "Commentarii in Isaiam, X, sobre Is 30, 27-33"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La venida del nombre del Señor, la alegría de los santos y el juicio sobre Asiria y todo poder enemigo. Texto latino en Wikisource/Migne, licencia CC BY-SA 4.0. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 27, last_chapter = 30, last_verse = 33 }]
+
+[[sources]]
+id = "jeronimo-isaias-ix-xi"
+binding_index = 21
+binding_sha256 = "d66263923463aa28b89d4733dbd2a54665013ebeb78184c46501094e376ba151"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+locus = "Commentarii in Isaiam, IX y XI, sobre Is 30, 19 y 40, 1-11"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El llanto de Sión mudado en gozo en la Iglesia, el consuelo de Jerusalén y el pastor que recoge en su brazo a los corderos tiernos renacidos en el bautismo. Texto latino de PL 24 vía Sophia Scriptura (CC BY-SA 4.0); se citan solo cláusulas verificadas sin lecturas dañadas. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+scripture_extents = [{ token = "Is", first_chapter = 30, first_verse = 19, last_chapter = 30, last_verse = 19 }, { token = "Is", first_chapter = 40, first_verse = 1, last_chapter = 40, last_verse = 11 }]
+
+[[sources]]
+id = "jeronimo-malaquias-3-1"
+binding_index = 22
+binding_sha256 = "740c1a8806ec207ff1facde2f1a903e629507f6cc63a8952bea6553380b95c3f"
+source_id = "artifact.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.complete-normalized-11d8501a"
+source_fingerprint = "sha256:61c7c81d6129c9fb4e6082a90782676ebe8ab81774fe1e8f5b3fa6d15cb05ad1"
+locus = "Commentarii in Malachiam, sobre Mal 3, 1 y Mc 1, 2-3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Concordancia entre Mal 3, 1 e Is 40, 3 citados al comienzo de Marcos, el envío del mensajero por el Padre o el Hijo y la preparación del camino en el corazón de los creyentes. Texto latino de PL 25 vía Sophia Scriptura, licencia CC BY-SA 4.0. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+scripture_extents = [{ token = "Mal", first_chapter = 3, first_verse = 1, last_chapter = 3, last_verse = 1 }, { token = "Mark", first_chapter = 1, first_verse = 2, last_chapter = 1, last_verse = 3 }]
+
+[[sources]]
+id = "cirilo-alejandria-isaias-40"
+binding_index = 23
+binding_sha256 = "48d9bc8cb803185de74401bbd0931383e8955f3a1a2cc4ea51fe0c2bf1d9332f"
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+locus = "Commentarius in Isaiam, III, 4, sobre Is 40, 1-11"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Testigo griego oriental: hablar al corazón de Jerusalén por obra del Espíritu Santo frente a la letra exterior de la ley, y el Pastor que recoge tanto a los recién nacidos de las naciones como a Israel. Texto griego de PG 70 vía Sophia Scriptura, licencia CC0 1.0. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+scripture_extents = [{ token = "Is", first_chapter = 40, first_verse = 1, last_chapter = 40, last_verse = 11 }]
+
+[[sources]]
+id = "gregorio-homilia-20-7"
+binding_index = 24
+binding_sha256 = "48c60112f2e6b584032ae126d97fada8fa0ea397bf9a46cbbfd7bcabb12ecc39"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-11-30-latin-monumenta.gregory-homily20-section7-dc3033b0"
+source_fingerprint = "sha256:58b43eddd74418de4cc037130a827d52ada6af57c5607d299e7331c8ff92c5cf"
+locus = "Homiliae in Evangelia, I, 20, 7, sobre Lc 3, 6"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Alcance escatológico de la aclamación de Lucas: toda carne verá la salvación de Dios en el día del juicio final, llamando ahora a la penitencia. Texto latino de dominio público. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+scripture_extents = [{ token = "Luke", first_chapter = 3, first_verse = 6, last_chapter = 3, last_verse = 6 }]
+
+[[sources]]
+id = "beda-marcos"
+binding_index = 25
+binding_sha256 = "c43dd3de35042da4de86eb8b4652cc2be5a0acf0e54a32cdec8ba48129731b2b"
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
+locus = "In Marci Evangelium expositio, I y IV, sobre Mc 1, 1-11 y 13, 31"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Unidad del Antiguo y Nuevo Testamento al comienzo de Marcos, concordia de Isaías y Malaquías bajo un solo Espíritu, oficio del mensajero, voz y Palabra, dos bautismos y renovación del cielo y la tierra según 2 Pe 3. Texto latino de dominio público. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
 missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
 scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 11 }, { token = "Mark", first_chapter = 13, first_verse = 31, last_chapter = 13, last_verse = 31 }]
 
 [[sources]]
-id = "ireneo-marcos"
-binding_index = 15
-binding_sha256 = "40a471e827d26fe2964c3d76a5cd38a8a59406a86338d40656b337ca51e759d4"
-source_id = "artifact.irenaeus.adversus-haereses.bibliaclerus-es.libro-iii"
-source_fingerprint = "sha256:a9741905507fa430eb6b6489b837b2d5c5a7bb021883eb7949912455c069d9f6"
-locus = "Contra los herejes III, 10, 6, comienzo y final de Marcos"
-relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "Texto castellano en Biblia Clerus. El único Padre de Jesucristo y las palabras de los profetas. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
-missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
-scripture_extents = [{ token = "Mark", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 3 }, { token = "Mark", first_chapter = 16, first_verse = 19, last_chapter = 16, last_verse = 19 }]
-
-[[sources]]
-id = "tomas-isaias"
-binding_index = 16
-binding_sha256 = "592e2251d6be1b8bbb02394de333dd87f96e861b022c705ba07e7466a7e0ef0a"
-source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
-source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
-locus = "Super Isaiam 40, sobre Is 40, 3-5. 9-11"
-relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "Las dificultades del camino y el pastor que alimenta, reúne y lleva. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
-missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
-scripture_extents = [{ token = "Is", first_chapter = 40, first_verse = 3, last_chapter = 40, last_verse = 5 }, { token = "Is", first_chapter = 40, first_verse = 9, last_chapter = 40, last_verse = 11 }]
-
-[[sources]]
-id = "beda-pedro"
-binding_index = 17
-binding_sha256 = "20a3b41e617ff3e96ccf2004920fe9fc65f80c59427560c10d77d4ab079fa595"
+id = "beda-pedro-3-14"
+binding_index = 26
+binding_sha256 = "63ae434bf7dd389c032277c3f562e1300b8b87d9bb8da322d990c6c66dc6482b"
 source_id = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.second-peter-3-14-0e5d1760"
 source_fingerprint = "sha256:bdac635bf119c11524dcc4d6e23bd9a3cfff63517827216e7a6fa41b42ac59a0"
-locus = "In II Petri, capítulo 3, v. 14"
+locus = "In II Petri, cap. 3, v. 14"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Alcance de la responsabilidad personal por la paz. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+reason = "Vigilancia, paz con todos en cuanto depende de uno y juicio de Dios frente a los juicios falibles de los hombres. Texto latino de dominio público. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
 missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
 scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 14, last_chapter = 3, last_verse = 14 }]
 
 [[sources]]
-id = "beda-paciencia"
-binding_index = 18
-binding_sha256 = "107f47eaa8037906b0a3f2f156ee9409cf324b2198f91318bc4b50dcca2d9610"
+id = "beda-pedro-3-3-15"
+binding_index = 27
+binding_sha256 = "fa4b0eaf125256cc9faca625f689b17d8b58c4d2fb93d75ddd15e777eb7cdafc"
 source_id = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.second-peter-selected-latin-b7dbf0a5"
 source_fingerprint = "sha256:32df121f4d55cb9826690438ac895ef6dbb68d7f3d3c5ccacdd1b584a0a9cc18"
-locus = "In II Petri, capítulo 3, vv. 3 y 15"
+locus = "In II Petri, cap. 3, vv. 3 y 15"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "La paciencia del Señor en favor de quienes se salvarán. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+reason = "Los burladores de la esperanza cristiana y la paciencia del Señor ordenada a que se salven muchos. Texto latino de dominio público. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
 missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
 scripture_extents = [{ token = "2Pet", first_chapter = 3, first_verse = 3, last_chapter = 3, last_verse = 3 }, { token = "2Pet", first_chapter = 3, first_verse = 15, last_chapter = 3, last_verse = 15 }]
 
 [[sources]]
-id = "jeronimo-isaias"
-binding_index = 19
-binding_sha256 = "4ea6cfe717247d56666d82c6e0e280a4eb8a71960cf7d334fa65891502bd2229"
-source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
-source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
-locus = "In Isaiam, sobre Is 40, 9-11"
+id = "tomas-isaias-40"
+binding_index = 28
+binding_sha256 = "05dfefaa5186c6359b010b4c28686505f1a9bea5575a7ffd00bcbe3e592635ff"
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+locus = "Expositio super Isaiam ad litteram, cap. 40, sobre Is 40, 1-11"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Consulta parcial del lema del brazo del pastor. Errores de transcripción. No se funda en él la explicación. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+reason = "El doble castigo corporal y espiritual, los cuatro obstáculos del camino (pusilanimidad, soberbia, malicia y crueldad) y la triple venida del Señor fuerte, justo y piadoso Pastor que alimenta, reúne y carga. Texto latino de dominio público. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
 missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
-scripture_extents = [{ token = "Is", first_chapter = 40, first_verse = 9, last_chapter = 40, last_verse = 11 }]
+scripture_extents = [{ token = "Is", first_chapter = 40, first_verse = 1, last_chapter = 40, last_verse = 11 }]
+
+[[sources]]
+id = "casiodoro-salmo-84"
+binding_index = 29
+binding_sha256 = "161b945f53ad131bfbd326f23cc3d6de3b51cdf42538231da3786cbbbcfe8134"
+source_id = "artifact.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-b6b528d3"
+source_fingerprint = "sha256:ecb7dfb16cc0ca5e77258b4742e2d47210999772f931912d1c7172ac6432b283"
+locus = "Expositio Psalmorum, sobre Sal 84"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Escucha interior del Espíritu Santo que anuncia la paz en Cristo, unión de los dos Testamentos en la misericordia y la verdad y fruto de la penitencia. Texto latino de dominio público (escritor eclesiástico de apoyo). No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 2, last_chapter = 84, last_verse = 14 }]
+
+[[sources]]
+id = "lapide-baruc-4-5"
+binding_index = 30
+binding_sha256 = "46315e377845ba36ade1d9824f606af6e635ec1bf3363498bf6ea8dfc8ce8f57"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-prophetiam-baruch.lapide-org-latin.complete-reading-text-1313cf22"
+source_fingerprint = "sha256:d797fc105d4676f1c7c0829dec0de2a1f8a6044db1e258c82cb01b2dc511f88e"
+locus = "Commentarius in prophetiam Baruch, sobre Bar 4, 36-37 y 5, 1-9"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Retorno literal de Babilonia y sentido alegórico y anagógico de Jerusalén que contempla a sus hijos reunidos por Cristo hacia la patria celestial. Texto latino de farant/lapide, licencia CC0 1.0 (escritor eclesiástico de apoyo). No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
+missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+scripture_extents = [{ token = "Bar", first_chapter = 4, first_verse = 36, last_chapter = 5, last_verse = 9 }]

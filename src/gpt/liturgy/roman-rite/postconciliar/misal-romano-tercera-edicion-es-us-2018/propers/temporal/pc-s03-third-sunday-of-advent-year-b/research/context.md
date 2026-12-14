@@ -1,18 +1,20 @@
 # III Domingo de Adviento, 2026
 
-La [ficha](../instance/manifest.md) ordena los elementos de `PC-S03-B` y da las fechas de vigencia. El [calendario estadounidense de 2027](https://www.usccb.org/resources/2027cal.pdf), diciembre de 2026 y p. 54, y las [lecturas de la fecha](https://bible.usccb.org/es/bible/lecturas/121326.cfm) confirman la Misa estudiada. El calendario usa el número romano en su apéndice español. No se ha identificado un calendario particular ni se atribuye a una parroquia ninguna elección.
+La [ficha](../instance/manifest.md) ordena los elementos de `PC-S03-B` y da las fechas de vigencia. El [calendario estadounidense de 2027](https://www.usccb.org/resources/2027cal.pdf), diciembre de 2026 (pp. 5, 12 y 54), el *Ordo lectionum Missae* (1981, nn. 7–8, 93, 173–174) y las [lecturas de la fecha](https://bible.usccb.org/es/bible/lecturas/121326.cfm) confirman la Misa estudiada. Conforme a las *Normas universales sobre el año litúrgico y sobre el calendario* (NUALC / GNLYC, n. 59, I.2), los domingos de Adviento prevalecen sobre las memorias obligatorias: el 13 de diciembre de 2026 queda impedida la memoria obligatoria de santa Lucía, virgen y mártir. El color litúrgico es morado o, donde es costumbre, rosado (*Gaudete*, IGMR/OGMR n. 346f). No se ha identificado un calendario particular ni se atribuye a una parroquia ninguna elección.
 
-| Opción | Estado | Alcance |
-| --- | --- | --- |
-| `entrance`, `communion` | conditional | Antífonas del Misal o canto permitido en su lugar. |
-| `sprinkling` | ritual substitution | Una aspersión, si se celebra, sustituye el acto penitencial. Se desconoce el canto local. |
-| `psalm`, `acclamation` | appointed alternative | Respuesta y verso del Leccionario o la opción cantada correspondiente. |
-| `preparation-chant-choice` | permitted | El canto que acompaña los dones queda abierto. |
-| `preface` | conditional | Prefacio I de Adviento al seguir la serie de temporada, por la fecha. Una plegaria que conserve su propio prefacio se considera en conjunto. |
-| `advent-blessing` | permitted | Bendición solemne de Adviento o conclusión ordinaria. |
-| Gloria | omitted | Domingo de Adviento. Se profesa el credo. |
-| Secuencia, ciclo ferial | not applicable | No corresponden a esta Misa. |
+| ID de variante | Autoridad y condición | Estado | Elementos afectados | Alcance y resolución |
+| --- | --- | --- | --- | --- |
+| `entrance-chant-choice` | IGMR/OGMR n. 48 | permitted | `entrance` | Antífona del Misal (*Gaudete in Domino*, Flp 4, 4-5), canto del *Graduale Romanum* / *Ordo Cantus Missae* u otro canto aprobado. Si no hay canto, se recita la antífona del Misal. |
+| `sprinkling` | IGMR/OGMR n. 51 | ritual substitution | Acto penitencial | La bendición y aspersión del agua bendita en recuerdo del Bautismo puede sustituir el acto penitencial ordinario. Se desconoce la elección parroquial. |
+| `psalm-sung-choice` | IGMR/OGMR n. 61; OLM nn. 173–174 | conditional | `psalm` | Cántico de María con respuesta de Is 61, 10b; caben los salmos comunes de Adviento (Sal 24 [25] o Sal 84 [85]) o el gradual propio del año B (*Fuit homo*). La USCCB publica el salterio mexicano por permisos de impresión; una parroquia puede emplear otra redacción aprobada. |
+| `acclamation-chant-choice` | IGMR/OGMR n. 62a | permitted | `acclamation` | Aleluya con el versículo de Is 61, 1 del Leccionario o el *Alleluia Excita* (Sal 79 [80], 3) del *Graduale Romanum*. |
+| `preparation-chant-choice` | IGMR/OGMR n. 74 | permitted | Presentación de dones | El Misal no señala antífona de ofertorio; puede cantarse el ofertorio *Benedixisti* del *Graduale Romanum* (Sal 84 [85], 2-3) u otro canto aprobado. |
+| `preface-eucharistic-prayer-choice` | IGMR/OGMR n. 365d; *Ordo Missae* | required | `preface`, Plegaria Eucarística | Prefacio I de Adviento obligatorio hasta el 16 de diciembre con las Plegarias Eucarísticas I, II o III. La Plegaria Eucarística IV queda excluida en los domingos de Adviento por tener estos prefacio propio del tiempo. |
+| `communion-chant-choice` | IGMR/OGMR n. 87 | permitted | `communion` | Antífona del Misal (*Dicite, pusillanimes*, cf. Is 35, 4), canto del *Graduale Romanum* u otro canto litúrgico aprobado. |
+| `concluding-blessing-choice` | Misal Romano, Bendiciones solemnes de Adviento | permitted | `advent-blessing` | Bendición solemne de Adviento (facultativa), oración sobre el pueblo o bendición ordinaria. |
 
-En el Gradual romano, pp. 21–24, la entrada amplía Filipenses y añade Sal 84 (85). El envío especial del año B en p. 22 remite a p. 569, donde el gradual *Fuit homo* reúne el testimonio de Juan y la preparación de un pueblo. La aclamación de p. 23 pide auxilio con Sal 79 (80), y el ofertorio recuerda el perdón con Sal 84 (85). La comunión remite a Is 35.
+Además, en los domingos de Adviento se omite el *Gloria* (IGMR/OGMR n. 53) y se profesa el *Credo* (IGMR/OGMR n. 68: Símbolo niceno-constantinopolitano o, en su lugar, el Símbolo de los Apóstoles). No corresponden secuencia ni ciclo ferial.
 
-La fuente de las opciones de canto es el *Graduale Romanum*, Solesmes, 1979. El Misal latino, edición típica tercera de 2002, da las oraciones del domingo y las rúbricas de los prefacios 33–34. Los detalles de las opciones territoriales pendientes de un cotejo del ejemplar de altar estadounidense quedan abiertos.
+En el *Graduale Romanum* (Solesmes, 1979, pp. 21–24), la entrada *Gaudete* amplía Flp 4, 4-6 y añade Sal 84 (85), 2. El envío especial del año B en p. 22 remite a p. 569, donde el gradual *Fuit homo* reúne el testimonio de Juan (Jn 1, 6-7) y la preparación de un pueblo (Lc 1, 17). El aleluya *Excita* de p. 23 pide auxilio con Sal 79 (80), 3, y el ofertorio *Benedixisti* recuerda el perdón con Sal 84 (85), 2-3. La comunión *Dicite* remite a Is 35, 4 con versículos del mismo capítulo.
+
+El *Missale Romanum*, tercera edición típica de 2002 (cuya *reimpressio emendata* de 2008, *Notitiae* 44 [2008], pp. 367–387, introdujo ajustes en el *Ordo Missae*, pp. 371–372, sin modificar las oraciones propias del III Domingo de Adviento), aporta las oraciones del domingo, el Prefacio I de Adviento y la bendición solemne. Los detalles verbales del libro de altar español confirmado el 1 de julio de 2016 (*Prot. n. 170/14*) y obligatorio desde el 2 de diciembre de 2018 quedan abiertos hasta su cotejo directo.

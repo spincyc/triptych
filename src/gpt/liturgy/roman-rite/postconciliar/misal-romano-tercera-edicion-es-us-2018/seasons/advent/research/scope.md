@@ -1,24 +1,18 @@
 # Adviento en las diócesis de Estados Unidos
 
-Edición de estudio en español del rito romano, 13 de diciembre de 2026.
-Las fechas son recurrentes. Se presupone la parroquia que usa el Misal para
-Estados Unidos y el Leccionario mexicano. El tomo I de la Liturgia de las
-Horas de México sirve de orientación para el Oficio. No se atribuye a todas
-las parroquias un único salterio.
+Manual litúrgico y guía de oración de estudio en español (`es-US`) del rito romano posconciliar, revisado el 14 de diciembre de 2026.
 
-| Parte | Pasaje y uso |
+El manual acompaña la celebración del Adviento en parroquias hispanas de Estados Unidos conforme al *Misal Romano*, tercera edición para las diócesis de Estados Unidos (confirmado por la Congregación para el Culto Divino el 1 de julio de 2016, *Prot. n. 170/14*; uso opcional desde Pentecostés de 2018 y obligatorio desde el I Domingo de Adviento, 2 de diciembre de 2018), el *Leccionario* de México adoptado para Estados Unidos y la *Liturgia de las Horas* en español. Las fechas del calendario son perennes y cubren las siete configuraciones posibles entre el 27 de noviembre y el 3 de diciembre.
+
+| Parte | Contenido y alcance |
 | --- | --- |
-| Comenzar | Mateo 8 y la súplica por un enfermo, con un camino breve para quien llega tarde. |
-| Historia | Zaragoza, canon 4, frente a las primeras fechas romanas. La coincidencia del 24 de diciembre muestra en qué difieren los dos misales. |
-| Esperanza | Cirilo XV y Bernardo V explican la espera del juicio y la venida interior. María, Eva y Teresa de Lisieux muestran respuestas humanas a la gracia. |
-| Misa y Horas | El silencio de la colecta y los dos cánticos de Lucas en el Oficio. Preparación para la confesión y oración en familia. |
-| Domingos | Tres ciclos por domingo y una lectura espiritual, una oración y una obra de misericordia para cada semana. |
-| Días | Mateo 8 a Lucas 1. Diecisiete días ordenados por semana, ocho por fecha y tres celebraciones que pueden interrumpir la serie. |
-| Belén | La familia de Rut y la genealogía de Mateo, el pan y el pesebre de Gregorio y la vida de los bautizados en León Magno. |
-| Libros y referencias | Límites, derechos, disciplina y ediciones consultadas. |
-
-La distinta distribución de las témporas, la vigilia, las lecturas de los
-domingos y el Oficio impide remitir a una sola serie diaria para los libros
-de 1962 y los posconciliares. Se sigue la estructura de capítulos de la
-edición inglesa de GPT. Los ejercicios, la prosa en español y la
-selección de pasajes para rezar en casa son propios de esta edición.
+| Comenzar (`05-comenzar`) | Mt 8 (el centurión), Ap 22, 17 y 20-21 (Torres Amat), declaración de numeración de los salmos, libros seguidos y ruta rápida a la lectura y oración de hoy. |
+| Historia (`10-historia`) | *Cronógrafo del año 354*, Zaragoza 380 c. 4, san León Magno (*Sermón 12, 4*), san Perpetuo en Gregorio de Tours (*Hist. Franc.* X, 31), Tours 567, Mâcon, Gelasiano, *Hadrianum*, Amalario, Hartker, Guillermo Durando (*Rationale* VI, 2), contraste con 1570/1962, reforma del Vaticano II (*SC*, *Mysterii Paschalis*, *Missale Romanum*, *Laudis canticum*) y edición estadounidense de 2018. |
+| Esperanza (`20-esperanza`) | Las dos etapas del Adviento (*Normas universales* 39-42), las tres venidas de Cristo, san Gregorio Magno, Benedicto XVI (*Spe salvi*), san Cirilo de Jerusalén, san Juan Crisóstomo (*Mt* 50), san Bernardo (*Adviento* 3 y 5; *Missus est* IV, 8), san Ireneo, san Ambrosio (*Lucas* II, 19 y 26), san Pablo VI (*Marialis cultus*), san Juan Pablo II (*Redemptoris Mater*, *Redemptoris Custos*), santa Teresa de Jesús (*Vida* 11) y santa Teresa del Niño Jesús (Navidad de 1886). |
+| Misa y Horas (`30-misa-y-horas`) | Signos y oraciones propias de la Misa (IGMR 53, 54, 61-62, 68, 77, 89-90, 185, 305, 313, 346, 355a-b, 357-358, 375-376; Prefacios I y II; Bendición solemne), Liturgia de las Horas (OGLH, *Benedictus* con san Cirilo de Alejandría, *Magníficat*, siete antífonas de la O y *ERO CRAS*), Iglesia doméstica (*LG* 11, reconciliación CCC 1451-1460, sobriedad y limosna con san León *Sermón 13*), Corona de Adviento, Las Posadas (16-24 dic.) y el Ángelus. |
+| Domingos (`40-domingos`) | Exposición completa de los cuatro domingos en los ciclos A, B y C (nn. 1-12), sus oraciones propias, traducciones directas del latín y griego (Crisóstomo, León, Jerónimo, Gregorio, Agustín) y plan semanal en casa. |
+| Entre semana (`50-entre-semana`) | San Andrés (30 nov.), Inmaculada Concepción (8 dic., corregido Sal 97 [98], 1. 2-3ab. 3cd-4; aclaración *Prot. n. 51/25*), Guadalupe (12 dic., *Ecclesia in America* 11), 17 ferias por semana (nn. 175-191) y 8 ferias privilegiadas del 17 al 24 (nn. 193-200) con las siete antífonas de la O, lecturas espirituales variadas y remisiones diarias al Apéndice B. |
+| Belén (`60-belen`) | Umbral del 24 por la tarde, la *Kalenda*, las cuatro Misas de la Natividad (nn. 13-16), Rut en san Ambrosio (*Lucas* III, 30), Belén «casa del pan» y pesebre en san Gregorio (*Hom.* 8, 1), pañales y lienzo pascual en san Ambrosio (*Lucas* II, 41), *Theotokos* y Primogénito en san Cirilo de Alejandría (*Lucas* 2, 1-7), paradojas en san Agustín (*Serm.* 185 y 191), dignidad cristiana en san León (*Sermón 21*), *O admirabile commercium* y el pesebre en *Admirabile signum*. |
+| Apéndice A (`90-libros`) | Alcance editorial, tabla perenne de las 7 configuraciones de Adviento, memorias libres del 17 al 24 (IGMR 355a), preceptos en EE. UU. (incl. 23 enero 2025 *Prot. n. 51/25*, diócesis de Honolulu 23 marzo 1992 y 24 dic. en domingo), disciplina penitencial y límites de derechos. |
+| Apéndice B (`92-oraciones-recibidas`) | Tesoro de oraciones en latín de dominio público (Pustet 1888 y Martirologio 1902: himnos, *Rorate coeli*, siete antífonas de la O, *Alma Redemptoris Mater* + *Gratiam tuam*, *Kalenda*, *O admirabile commercium*) con exposición fiel en español, más cánticos y salmos de Adviento según Torres Amat (1883-1884) como texto de estudio. |
+| Apéndice C (`99-referencias`) | Referencias completas de fuentes primarias, magisteriales y disciplinares (100% citadas en el cuerpo), con atribuciones obligatorias CC BY-SA 4.0 y CC0. |

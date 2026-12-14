@@ -7,15 +7,16 @@ type = 'theology-reference-v1'
 
 [document.main]
 pdftitle = 'Los siete sacramentos'
-pdfsubject = 'Teología sacramental en la Escritura, los Padres y santo Tomás de Aquino'
+pdfsubject = 'Teología sacramental patrística, tomista, bíblica y canónica'
 title = 'Los siete sacramentos'
 subtitle = 'Palabras visibles del Verbo hecho carne'
-kind-line = 'Tratado de teología sacramental a la luz de la Escritura, los Padres de la Iglesia y santo Tomás de Aquino'
-note = 'Con un cuadro comparativo, un glosario, una guía de la iniciación en las veinticuatro Iglesias católicas y siete fichas de consulta.'
+kind-line = 'Síntesis patrística y tomista de signo, causalidad, gracia, comunión y gloria'
+note = 'Obra de estudio; no sustituye un catecismo oficial, un dictamen canónico ni un libro litúrgico. El alcance, los términos y las precisiones constan en los apéndices finales.'
 tocdepth = '2'
-emergencystretch = '2em'
-contents-style = '\small'
+emergencystretch = '1.5em'
+contents-style = '\footnotesize'
 headings = 'standard'
+closing = 'none'
 body = [
   'sections/10-initiation-introduction',
   'sections/11-baptism',
@@ -35,11 +36,24 @@ appendix = [
   { source = 'sections/91-scope-terms-qualifications', roles = ['scope-appendix'] },
   'fragments/full-matrix',
   { source = 'sections/14-churches-initiation', roles = ['exposition'] },
+  '\renewcommand{\sacramentSummaryTitlePrefix}{Apéndice~D: }',
   'summaries/baptism',
+  '\renewcommand{\sacramentSummaryTitlePrefix}{Apéndice~E: }',
   'summaries/confirmation',
+  '\renewcommand{\sacramentSummaryTitlePrefix}{Apéndice~F: }',
   'summaries/eucharist',
+  '\renewcommand{\sacramentSummaryTitlePrefix}{Apéndice~G: }',
   'summaries/penance',
+  '\renewcommand{\sacramentSummaryTitlePrefix}{Apéndice~H: }',
   'summaries/anointing',
+  '\renewcommand{\sacramentSummaryTitlePrefix}{Apéndice~I: }',
   'summaries/orders',
+  '\renewcommand{\sacramentSummaryTitlePrefix}{Apéndice~J: }',
+  '\renewcommand{\sacramentSummaryEnd}{\par\endgroup}',
   'summaries/matrimony',
+  '''
+\begingroup
+\scriptsize''',
+  'generation-metadata',
+  '\endgroup',
 ]

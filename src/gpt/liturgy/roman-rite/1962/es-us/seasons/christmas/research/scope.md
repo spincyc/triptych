@@ -1,18 +1,21 @@
 # Navidad. Lo que oyeron los pastores
 
-Guía GPT en español de los Estados Unidos solicitada para el rito romano de 1962. Se adapta el estudio inglés del mismo proveedor en `1962/seasons/christmas`, con sus trece secciones. El calendario es el general de los libros latinos de 1962. La norma estadounidense vigente se distingue de ese calendario. No se determina el propio de ninguna iglesia ni se anticipa un Ordo de un año concreto.
+Manual estacional en español de los Estados Unidos para el tiempo estricto de la Natividad del Señor (\textit{tempus Nativitatis}) según los libros litúrgicos universales del rito romano de 1962 (*Missale Romanum* de 1962 y *Breviarium Romanum* ordenado por el *Codex Rubricarum* de 1960). Conserva el título, la arquitectura de trece secciones y la voz pastoral cálida del proveedor GPT, ampliado y verificado directamente sobre testigos primarios latinos, griegos y españoles.
 
-La tarde del 24 y los doce días hasta Nona del 5 de enero tienen entrada propia. El domingo dentro de la octava, el Santísimo Nombre y Santa María en sábado sustituyen a la fecha correspondiente. Se ofrecen dos alternativas semanales, cada una con Biblia, lectura espiritual, oración recibida y una obra. Las rúbricas 71–72 distinguen la octava, el tiempo de la Natividad y el ciclo que incluye la Epifanía hasta el 13.
+La tarde del 24 de diciembre (primeras Vísperas de Navidad) y los doce días comprendidos hasta la hora de Nona del 5 de enero inclusive reciben tratamiento completo y perenne, independiente de un *Ordo* de un año concreto. El domingo dentro de la octava, la fiesta del Santísimo Nombre de Jesús y Santa María en sábado se articulan mediante la tabla de las siete posibilidades anuales (comprobada para las Navidades de 2000 a 2399). La disciplina canónica vigente (CIC 1983 cc. 1246–1248, norma complementaria de la USCCB de 1991/1992 y decreto particular del obispo de Honolulu del 23 de marzo de 1992) se distingue claramente de la disciplina de 1917 vigente en 1962.
 
-| Sección | Pasaje y uso |
+| Sección | Contenido y alcance |
 | --- | --- |
-| 05 | Lucas 2,7.12. Identificar la señal y comenzar en la fecha de hoy. |
-| 10 | Juan 1,14. La vista curada por la carne y la persona del Hijo. |
-| 15 | El calendario romano, las tres Misas y el cambio de orden de las oraciones de la aurora. |
-| 20 | Greccio y Lisieux. Elegir una hora de oración, recordar a los difuntos y acudir a la confesión. |
-| 30 | Las tres Misas, el censo, las dos Vísperas y las tres lecturas que interpreta santo Tomás. Primera semana de oración. |
-| 35 | La intercesión de Esteban, la vejez de Juan y los niños de Belén. Los días quinto a séptimo. |
-| 40 | Lucas 2,33–40. Profecía de Simeón y Ana y las dos posibilidades de Maitines. |
-| 45 | Lucas 2,21. Circuncisión y nombre, segunda semana de oración. |
-| 50 | Hechos 4,8–12 y el aceite de san Bernardo. Ferias, sábado de Santa María y primeras Vísperas de Epifanía. |
-| 90–99 | Curso doméstico, oraciones, tabla de las siete posibilidades, disciplina y fuentes. |
+| `05-to-the-reader.tex` | Orientación inicial para el lector en `ustedes`, señal del pesebre (Lc 2, 7. 12) y tres modos de entrar al manual. |
+| `10-a-child-in-swaddling-clothes.tex` | Teología de la Encarnación, unión hipostática, *Theotokos* (Éfeso 431), *admirabile commercium* y dignidad bautismal con 9 citas directas (`spanishwitness`) de Cirilo, León Magno, Tomás de Aquino, Agustín y Ambrosio. |
+| `15-christmas-at-rome.tex` | Historia litúrgica: *Depositio Martyrum* (354), Oriente y Occidente (25 dic. / 6 ene.), Éfeso y Santa María la Mayor, *Kalenda*, tres Misas (*Veronense*, *Hadrianum*, Gregorio Magno, santa Anastasia, san Telesforo), Misal de 1570 y reformas de 1913, 1955 y 1960. |
+| `20-keeping-the-feast.tex` | Iglesia doméstica, Greccio (*Admirabile signum*), regla breve y amplia de oración, situaciones concretas del hogar, confesión y Eucaristía, la escalera de Lisieux (1886) y el precepto vigente en Estados Unidos y Hawái. |
+| `30-night-dawn-and-day.tex` | Vigilia, primeras Vísperas, Maitines y las tres Misas de Navidad (Medianoche, Aurora y Día) más segundas Vísperas, con 8 citas directas (`spanishwitness`) de fray Luis de León, León Magno, Gregorio Magno, Juan Crisóstomo, Cirilo y Tomás de Aquino; guía de primera semana en casa. |
+| `35-witnesses-to-the-child.tex` | Los *Comites Christi* (san Esteban, san Juan y los Santos Inocentes) y los días V a VII dentro de la octava (santo Tomás de Canterbury, 30 de diciembre, san Silvestre y *Te Deum*), con 4 citas directas (`spanishwitness`) de Fulgencio, Jerónimo, Agustín y el Breviario de 1888, más Pedro Crisólogo y Prudencio. |
+| `40-simeon-and-anna.tex` | El domingo dentro de la octava (Sab 18, 14–15; Gál 4, 1–7; Lc 2, 33–40), precedencia según RG 69 y Maitines según RGBR 176/220 b, con 2 citas directas de Ambrosio y Cirilo. |
+| `45-the-eighth-day.tex` | El 1 de enero (*In octava Nativitatis Domini*): circuncisión, nombre de Jesús, maternidad virginal de María y estación en Santa María en Trastévere, con 4 citas directas de León Magno, Ambrosio, Cirilo y Tomás de Aquino; guía de segunda semana en casa. |
+| `50-until-the-star.tex` | Fiesta del Santísimo Nombre de Jesús, Santa María en sábado, ferias del 2 al 5 de enero, conmemoración de san Telesforo y umbral de la Epifanía, con 3 citas directas de Juan Crisóstomo, Bernardo de Claraval y fray Luis de León. |
+| `90-the-daily-course.tex` | Curso diario perenne de 16 entradas (24 dic. a 5 ene.) unificado en `ustedes`, con referencias bíblicas en numeración latina/hebrea y enlaces directos a capítulos y oraciones. |
+| `92-prayers.tex` | Tesoro completo de oraciones recibidas: 11 colectas y prefacio latinos de dominio público, 12 textos corales/hímnicos latinos (*Kalenda*, *Jesu Redemptor*, *A solis ortus*, *Adeste fideles*, *O magnum mysterium*, *Hodie Christus*, *Salvete flores*, *O admirabile*, *Quando natus*, *Jesu dulcis memoria*, *Alma Redemptoris* navideño y *Te Deum*) con guías doctrinales en español, y 9 salmos/cánticos bíblicos verbatim de Torres Amat (1883–1884) dentro de `spanishwitness`. |
+| `95-about.tex` | Apéndice de alcance, tabla de las siete posibilidades anuales, reglas de conmemoración (RG 67–70, 106–112; RGBR 175–176, 220), disciplina de 1917 frente a 1983 / USCCB / Honolulu (vigente al 14 de diciembre de 2026) y criterios de textos y derechos. |
+| `99-references.tex` | Veinte referencias verificadas sin traducciones inglesas intermedias ni URLs vaticanas en inglés, con atribuciones explícitas CC BY-SA 4.0 (Sophia Scriptura) y CC0 1.0 (Emendatio y Sophia Scriptura). |

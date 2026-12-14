@@ -7,10 +7,10 @@ type = "liturgy-reference-v1"
 
 [document.main]
 pdftitle = "Adviento. A la espera del Señor"
-pdfsubject = "Guía de oración para las cuatro semanas de Adviento en las diócesis de Estados Unidos."
-pdfkeywords = "Adviento, profetas, liturgia, lecturas, oración, Navidad"
+pdfsubject = "Manual litúrgico y guía de oración para las cuatro semanas de Adviento en las diócesis de Estados Unidos."
+pdfkeywords = "Adviento, profetas, liturgia, lecturas, oración, Navidad, Misal Romano"
 title-style = "series-detail"
-series-line = "Triptych · Guías del año litúrgico"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
 title = "Adviento"
 subtitle = "A la espera del Señor"
 title-detail = "Misal Romano y Leccionario en español para la Misa en Estados Unidos"
@@ -25,5 +25,6 @@ body = [
 ]
 apparatus = [
   { source = "sections/90-libros", roles = ["scope-appendix"] },
+  "sections/92-oraciones-recibidas",
   { source = "sections/99-referencias", roles = ["references"] },
 ]

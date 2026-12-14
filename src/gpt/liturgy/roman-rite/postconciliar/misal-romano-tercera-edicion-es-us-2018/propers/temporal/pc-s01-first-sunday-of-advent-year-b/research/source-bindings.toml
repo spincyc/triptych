@@ -7,7 +7,7 @@ source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-ca
 loci = ["Calendario de 2027, pp. 5, 11, 54"]
 role = "official-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Año B, fecha de la celebración y título castellano."
+context = "Año B, fecha de la celebración (29 de noviembre de 2026) y título castellano."
 source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
 
 [[bindings]]
@@ -15,23 +15,71 @@ source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-
 loci = ["Lecturas de hoy, n.º 2"]
 role = "official-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Página del día en español. Lecturas, salmo y respuesta, aclamación y Evangelio. Primera descarga con la huella registrada, acceso posterior denegado."
+context = "Página del día en español. Límites de las lecturas, salmo responsorial y advertencia sobre el salterio cantado en Estados Unidos. Primera descarga con la huella registrada; no se reproduce el texto reservado."
 source_fingerprint = "sha256:818025b329be3e2992ceb4752a7769d144bf34266198773a4a88d03d2ad45b89"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = ["Dominica I Adventus, PDF pp. 82–83", "Ordo Missae 33 y Praefatio I de Adventu, PDF p. 311", "Benedictiones sollemnes I.1"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Edición típica latina de 2002 en formato digital completo: propio del I Domingo de Adviento, Prefacio I de Adviento y Bendición solemne de Adviento. No se trasladan ni traducen las oraciones vocales al Misal en español."
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-id1-521c7ca2"
 loci = ["Missale Romanum, 2002, Dominica I Adventus"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Antífonas, oraciones e indicaciones de la edición latina. No se trasladan formulaciones al Misal en español."
+context = "Página web de Biblia Clerus para las antífonas y oraciones propias de Dominica I Adventus (no contiene el Prefacio I ni la Bendición solemne, verificados en el PDF completo de 2002)."
 source_fingerprint = "sha256:d36ec91b177a4f67053b739674b53d2f5fd69a665b17c32602cde20c699cf8ab"
+
+[[bindings]]
+source_id = "segment.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.missale-romanum-artifact-pages-8-61"
+loci = ["48", "51", "53", "61", "68", "74", "87", "346(d)", "365(d)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Normativa general del Misal Romano: cantos, acto penitencial o aspersión dominical, omisión del Gloria, Credo, color morado y exclusión de la Plegaria Eucarística IV cuando hay prefacio propio (n. 365d)."
+source_fingerprint = "sha256:97e82c05f3059744a33e30f846b35db135c33e8b43869530032f37caeaa102d4"
+
+[[bindings]]
+source_id = "segment.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.missale-romanum-artifact-pages-64-71"
+loci = ["NUALC, tabla de días litúrgicos I.2"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Precedencia de los domingos de Adviento (I.2) sobre memorias y fiestas."
+source_fingerprint = "sha256:95dbc928ebbbc9fb3e43a72b83ba6bfa68c9cd01a4a1b348647c912c19a1e248"
+
+[[bindings]]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+loci = ["Praenotanda 93", "n.º 2 (ciclo B)", "nn. 173–174 (salmos estacionales de Adviento)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Orden de las lecturas de la Misa (2.ª edición típica latina, 1981): asignación del n.º 2 y salmos comunes de Adviento."
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+loci = ["Notitiae 44 (2008), nn. 503–504, pp. 367–387, esp. pp. 371–372"]
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control de vigencia de la reimpressio emendata (2008): lista acotada de variaciones en el Ordo Missae, sin alteración de las oraciones propias del I Domingo de Adviento."
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+
+[[bindings]]
+source_id = "artifact.catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c"
+loci = ["Dominica I Adventus"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Testigo del repertorio gregoriano del Graduale Romanum (1979) y Ordo Cantus Missae distinto de las antífonas leídas del Misal."
+source_fingerprint = "sha256:a40877c891a50ec355b3a4df23a72a02d5976669b5ea4914966fd6e8531c342c"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
 loci = ["Ps.24.1-11", "Ps.79.1-20", "Ps.84.1-14"]
 role = "translation-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio."
+context = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio (CC0 1.0)."
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 
 [[bindings]]
@@ -39,7 +87,7 @@ source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y
 loci = ["Is.63.11-19", "Is.64.1-12"]
 role = "translation-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio."
+context = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio (CC0 1.0)."
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
 
 [[bindings]]
@@ -47,55 +95,135 @@ source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y
 loci = ["1Cor.1.1-14", "1Cor.11.17-23", "1Cor.12.4-12", "1Cor.12.20-25"]
 role = "translation-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio."
+context = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio (CC0 1.0)."
 source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
-loci = ["Mark.13.1-6", "Mark.13.27-37", "Mark.14.33-42", "Mark.16.1-8"]
+loci = ["Mark.13.1-6", "Mark.13.27-37", "Mark.14.33-42", "Mark.14.72", "Mark.16.1-8"]
 role = "translation-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio."
+context = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio (CC0 1.0)."
 source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
 
 [[bindings]]
-source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
-loci = ["84.5-16"]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+loci = ["In Isaiam XVII, sobre Is 63, 15-19 y 64, 1-8 (PL 24, cols. 755–766)"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Conversión, misericordia, nacimiento de Cristo, confesión y fruto del justo. Texto latino de la exposición."
+context = "Texto latino íntegro (Corpus Corporum / Wikisource en latín, CC BY-SA 4.0): voces mezcladas como en Corinto, médico que esconde el hierro, ordo praeposterus y argumento del barro y los hijos."
+source_fingerprint = "sha256:daa991da1257434b65fb295d53f190ed8dffc3d4a2e6930d3149a1ed7937c973"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+loci = ["5.5.22", "5.6.1", "5.6.2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto griego PG 70 en Sophia Scriptura (CC0 1.0): endurecimiento por permisión divina y súplica al Creador por las obras de sus manos."
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+loci = ["79.1-4,12,14"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino Migne PL 36 (dominio público): nube de la carne en la cruz (§4), perfeccionamiento de la viña sobre el Hijo del hombre (§12) y amor gratuito a Dios (§14)."
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+loci = ["84.1,5-16"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino Migne PL 37 (dominio público): conversión precedida por la llamada (§8), Cristo salvación (§9), rechazo de los bandos humanos (§10), confesión y fruto del justo (§§14–15)."
 source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
 
 [[bindings]]
-source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-loci = ["Mc.13.31-37"]
+source_id = "artifact.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-b6b528d3"
+loci = ["84.8"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Presencia de Cristo, misión del portero y vigilancia de todos."
-source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
+context = "Texto latino Migne PL 70 (dominio público): Cristo misericordia del Padre, mostrado y dado en propiedad a los creyentes."
+source_fingerprint = "sha256:ecb7dfb16cc0ca5e77258b4742e2d47210999772f931912d1c7172ac6432b283"
 
 [[bindings]]
-source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-html-8a0b1d09"
-loci = ["In Isaiam XVII, sobre Is 63, 17 y 64, 5-8"]
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.1862-migne-pg61-reading-room.five-greek-units-73c98d40"
+loci = ["Argumentum y Homilía I sobre 1 Cor 1, 1-3, §§1–2 (PG 61)"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Queja, referencia a Corinto, misericordia y argumento del barro y los hijos en el texto latino."
-source_fingerprint = "sha256:65cf1c82c82610731e08c437306c402d1e6f8089d203e365528c16dd4f0f5c35"
+context = "Texto griego limpio de dominio público (Migne Reading Room PG 61, cotejado con la copia de la Universidad del Egeo): el nombre Iglesia de Dios como unidad y concordia, Señor común a todos los lugares y humildad frente a los partidos."
+source_fingerprint = "sha256:c51546d508c09cd8d1965aa252fc9317ad5fbe54bd7549e2068bebc19aa1b7fe"
 
 [[bindings]]
 source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
-loci = ["Homilía II sobre 1 Cor 1, 4-9, línea 4 de la transcripción griega digital"]
+loci = ["Homilía II sobre 1 Cor 1, 4-9, §§1–2 (PG 61, Sophia Scriptura)"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Lectura parcial de los párrafos sobre la alabanza de la gracia y el juicio. La transcripción de PG 61 presenta errores. Uso indirecto."
+context = "Texto griego PG 61 en Sophia Scriptura (CC0 1.0): pedagogía de la acción de gracias inicial y apokalypsis de Cristo ya presente. La transcripción conserva erratas de OCR; uso indirecto sin citar pasajes dudosos."
 source_fingerprint = "sha256:ce13ef0b24860ac00efad18dc47b8f0abfc60598c56b90087bc6cf9b290e2e41"
+
+[[bindings]]
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+loci = ["IV.Mc.13.31-37", "IV.Mc.14.72"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino Migne PL 92 (dominio público): carne elevada al cielo en la Ascensión, don del Espíritu, oficio del portero, puerta del corazón, fórmula gregoriana de vigilancia y lectura de las horas de la noche en la caída y arrepentimiento de Pedro."
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+loci = ["13.3", "13.5-6"]
+role = "analogue"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino (Wikisource en latín, CC BY-SA 3.0): definición de la vigilancia recogida por Beda (§3), las tres vigilias de Lc 12, 38 como edades de la vida (§5) y el ocultamiento de la última hora para velar sin cesar (§6)."
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.complete-reading-text-b6d0ccbc"
+loci = ["In Lucam 12, 38"]
+role = "analogue"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino (farant/lapide, CC0 1.0): división romana de las cuatro vigilias de la noche en contraste con las tres vigilias lucanas y síntesis de san Gregorio."
+source_fingerprint = "sha256:6d97da6e4e0670b8ec2369eeec437dcca3cf4cb1cfce28e23b3cd0df49c29c59"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.complete-reading-text-1183bd8a"
+loci = ["In I ad Corinthios 1, 8-9"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino (farant/lapide, CC0 1.0): fidelidad de Dios que sostiene sin eliminar la libertad humana, en consonancia con Trento (ses. VI, capp. 11 y 13)."
+source_fingerprint = "sha256:5a9040597c4e0acde80e4879d128e46580f0c894de71a1a070ca4d668f68594f"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n1"
+loci = ["24.n1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Pasaje verificado de la reportatio de Reginaldo de Piperno: elevación del alma por contemplación y amor, y distinción de la vergüenza."
+source_fingerprint = "sha256:c85ca1d3d5844f0fa2f7e96ee196e4c5bea6654ffd462d12065f3f78f1fe62b9"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n2"
+loci = ["24.n2"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Pasaje verificado de la reportatio: quienes aguardan a Dios con longanimidad no quedarán confundidos."
+source_fingerprint = "sha256:d314682203f251460f4dd7933ce81aaf8b4c92fd39ababc77c44bf18d4974945"
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n3"
+loci = ["24.n3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Pasaje verificado de la reportatio: distinción entre confusión punitiva y vergüenza saludable orientada a la penitencia."
+source_fingerprint = "sha256:abe86c700fecc3fd115d4e9437026dc5615908b779d6c1447b60681a4a2ea647"
 
 [[bindings]]
 source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
 loci = ["Super Isaiam 64, vv. 6-8 y observaciones finales"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Motivos que manchan la obra justa y razón para rogar al Padre."
+context = "Motivos que manchan la obra justa y razón para rogar al Padre (paráfrasis, sin reproducir el HTML)."
 source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
 
 [[bindings]]
@@ -103,5 +231,5 @@ source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomistic
 loci = ["1.l1"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Acción de gracias y distribución de dones entre varias personas."
+context = "Acción de gracias y distribución de dones entre varias personas (paráfrasis, sin reproducir el HTML)."
 source_fingerprint = "sha256:b19414609ff57fc7c9dd943ed4bc54893a47bc6fe1fb131964a23ce1e0c6a47a"

@@ -1,70 +1,34 @@
-# Fuentes de la adaptación al español de Estados Unidos
+# Auditoría de fuentes de Los siete sacramentos (edición es-US)
 
-El [alcance](scope.md) identifica la edición de partida. Las [referencias](../sections/90-references.tex)
-dan los títulos y pasajes para el lector. Los [vínculos del tratado](source-bindings.toml)
-y los [de la síntesis](../../sacraments-at-a-glance/research/source-bindings.toml)
-registran las identidades disponibles en la biblioteca en estado `cataloged`.
-Las ediciones inglesas allí indicadas identifican la base documental del
-original. Sus actas de cotejo, fechas y dictámenes no se trasladan a la
-adaptación. Las consultas en línea del 13 de diciembre de 2026 que se
-indican abajo se limitaron a pasajes concretos. No se adquirieron ediciones
-ni se certificó la vigencia de todos los textos de derecho particular.
+Esta auditoría documenta el respaldo documental del tratado canónico (`theology/es-us/sacraments`) y de su síntesis de consulta (`theology/es-us/sacraments-at-a-glance`) tras la ampliación y verificación integral de diciembre de 2026.
 
-## Atribución y niveles de autoridad
+## Resumen de verificación
 
-| Parte del tratado | Fuentes y límites |
-| --- | --- |
-| Signo y gracia | Catecismo 1076–1209 y 1131. Trento VII, cánones 8 y 9. *Sacrosanctum Concilium* 5–7, 10, 26–27, 59–61. *Gestis verbisque* 12–14 sobre el signo recibido. La definición inicial es una síntesis. |
-| Iniciación | Catecismo 1210–1419. *Unitatis redintegratio* 3 y 22 sobre la comunión de los bautizados. *Orientalium Ecclesiarum* 12–14 para la Crismación. Trento XIII, XXI y XXII para la presencia, la Comunión y el sacrificio. Las orientaciones de 2001, apartado 3, explican la anáfora de Addai y Mari. |
-| Curación | Trento XIV, Catecismo 1420–1532, *Sacrosanctum Concilium* 73 y constitución sobre la Unción de 1972. Las distinciones tomistas entre actos del penitente y arrepentimiento interior o entre unción exterior e interior tienen el alcance de una explicación teológica. |
-| Orden | *Lumen gentium* 10–11, 18–29. Constitución de 1947 sobre el Orden, 3–6. *Ordinatio sacerdotalis* 4 se refiere al sacerdocio. El canon 1024 del código latino rige la recepción de la ordenación. |
-| Matrimonio | Génesis 1–3, Mateo 19, Efesios 5. Trento XXIV, Catecismo 1601–1666 y 2379. Código latino de 1917, canon 1013, y *Casti connubii* 17–24 para el lenguaje histórico de los fines. Código de 1983, canon 1055, sobre el bien de los cónyuges y la generación y educación de los hijos. |
-| Síntesis y glosario | Aristóteles, *Física* II, 3 y *Metafísica* VII y IX. San Agustín, *Sobre la doctrina cristiana* II, 1, 1. Hugo de San Víctor I, 9 y Pedro Lombardo IV, distinción 1. Santo Tomás, *Suma teológica* III, cuestiones 60–65. El *Suplemento* póstumo procede principalmente del comentario a las *Sentencias*. |
+- **Citas textuales verificadas (`research/renderings.toml`):** 39 bloques `spanishwitness`, distribuidos en:
+  - **23 citas bíblicas literales** (`scripture-study-text`) tomadas directamente de 17 artefactos TSV de dominio público de Félix Torres Amat (*La Sagrada Biblia*, Barcelona: Montaner y Simón, 1883–1884) rastreados en `src/sources/works/felix-torres-amat/sagrada-biblia/`.
+  - **16 traducciones propias directas** (`own-rendering`) efectuadas directamente desde 12 artefactos o pasajes primarios en latín (`la`) y griego (`grc`) sin intermediación inglesa: san Ambrosio (*De mysteriis* 19–20, 42, 52), san Agustín (*In Iohannis Evangelium Tractatus* 6, 7; 26, 13; 80, 3; 120, 2; 121, 4), san Juan Crisóstomo (*Hom. 1 Cor.* 24, 1 y *Hom. Ef.* 20, 2 en griego de PG 61–62), san Clemente de Roma (*1 Clem* 42, 1–2; 44, 1–2 en griego), Cuarto Concilio de Letrán (*Firmiter credimus*, DS 802 en latín), santo Tomás de Aquino (*Suma teológica* III, q. 84, a. 1, ad 3; q. 84, a. 2; II–II, q. 152, a. 4 en latín leonino), Concilio de Trento (sesión XXIV, reforma del matrimonio, cap. 10 en latín Tauchnitz 1887) y León XIII (*Arcanum divinae sapientiae* en latín de dominio público).
+- **Vínculos de fuentes (`research/source-bindings.toml`):**
+  - **Tratado canónico:** 72 vínculos no ingleses registrados: **29 testigos primarios verificados con huella criptográfica exacta** (`states = ["cataloged", "acquired", "inspected", "verified"]`, `verified_on = "2026-12-14"`) y **43 controles oficiales y bibliográficos catalogados** en latín, español, griego o italiano.
+  - **Síntesis de consulta:** 28 vínculos no ingleses registrados: **11 testigos primarios verificados con huella criptográfica exacta** y **17 controles oficiales y bibliográficos** que respaldan las piezas compartidas.
+- **Eliminación de mediación inglesa:** se retiraron por completo de los vínculos, del texto y de `90-references.tex` las dependencias anteriores de traducciones inglesas (ANF de Marcus Dods para san Justino, *Summa* de New Advent, versiones inglesas de *Casti connubii*, del *Catecismo* y del Vaticano II), así como la nota parroquial local (Lawrence, MA) ajena al derecho común maronita.
 
-El [índice de la edición de partida](../../../sacraments/research/source-audit.md)
-documenta la identificación del testimonio de san Justino, *Primera apología*
-61 y 65–67, traducción de Marcus Dods, tomo 1, Buffalo, 1887, páginas
-impresas 183 y 185–186. La descripción distingue el baño bautismal, la
-distribución de la Comunión, el alimento eucarístico y la reunión dominical.
-Las *Catequesis mistagógicas* II, 4, III, 4 y IV, 1–6 mantienen la atribución
-tradicional a san Cirilo con la salvedad sobre Juan de Jerusalén. El resto de
-las referencias a los Padres, la comparación de los ritos y el Misal romano
-de 1962, Misa por los esposos, páginas [75]–[77], se apoyan en el trabajo
-bibliográfico de partida. Aquí se conserva la distinción entre testimonio
-histórico, comentario de un pasaje y aplicación catequética.
+## Atribuciones obligatorias de artefactos digitales con licencia libre
 
-## Consultas puntuales para la adaptación
+Ningún artefacto con estado `restricted` es citado literalmente ni vinculado como `translation-control`. Dos corpus digitales libres bajo licencia **CC BY-SA 4.0** respaldan traducciones propias directas del latín y del griego, con atribución completa en `sections/90-references.tex`:
 
-- [Catecismo en español](https://www.vatican.va/archive/catechism_sp/index_sp.html),
-  números 1240–1242, 1300, 1376, 1449–1453, 1514–1516, 1554 y 1623.
-  Se contrastaron los gestos y el vocabulario del Bautismo y la Confirmación,
-  la transubstanciación, la absolución y la contrición, la oportunidad de la
-  Unción, los grados del Orden y la celebración oriental del Matrimonio.
-- [Código de Derecho Canónico](https://www.vatican.va/archive/cod-iuris-canonici/cic_index_sp.html),
-  cánones 844, 866, 869, 883, 916, 921–922, 927, 976, 983, 1004–1007,
-  1024, 1084, 1108–1123, 1141–1155. Se atendió en particular a la
-  admisión a los sacramentos, la contrición perfecta y el propósito de
-  confesarse, el viático, las facultades, la capacidad matrimonial y la
-  diferencia entre disolución y separación. Véanse también las reformas
-  [de 2009](https://www.vatican.va/content/benedict-xvi/es/apost_letters/documents/hf_ben-xvi_apl_20091026_codex-iuris-canonici.html)
-  y [de 2016](https://www.vatican.va/content/francesco/es/motu_proprio/documents/papa-francesco-motu-proprio_20160531_de-concordia-inter-codices.html).
-- [Código oriental, texto latino](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html),
-  cánones 671, 677 § 2, 697, 699, 738, 740–741, 832 y 834. Importan en
-  particular el orden de los ministros en caso de necesidad, la enfermedad
-  grave, la voluntad que se presume al perder el conocimiento y las
-  condiciones del matrimonio ante testigos.
-- Entre los documentos enlazados en las referencias se consultaron también
-  la nota de 2024 sobre la validez, las orientaciones de 2001, la constitución
-  de 1947 y la carta de 1994. Para el óleo vegetal se consultó la constitución
-  de 1972 y para los fines del matrimonio la encíclica de 1930 en inglés.
-  Para las dos realidades intermedias en la curación se compararon la
-  [tercera parte, cuestión 84, artículo 1, respuesta 3](https://www.newadvent.org/summa/4084.htm)
-  y el [Suplemento, cuestión 30, artículo 3, respuesta 3](https://www.newadvent.org/summa/5030.htm).
-- [Norma estadounidense del canon 891](https://www.usccb.org/beliefs-and-teachings/what-we-believe/canon-law/complementary-norms/canon-891-age-for-confirmation),
-  según la publicación de la conferencia episcopal localizable en su sitio,
-  y [sacramentos en la eparquía caldea de Santo Tomás](https://chaldeanchurch.org/sacraments/).
-  La primera deja la determinación de la edad al obispo diocesano dentro del
-  intervalo señalado. La segunda atestigua la separación local de la primera
-  Comunión del Bautismo y la Crismación. Los ejemplos maronita y siro-malabar,
-  la instrucción de 1996, 50–51, y la enumeración de Iglesias conservan los
-  límites documentales de la edición de partida.
+1. **San Agustín, *In Iohannis Evangelium Tractatus* (PL 35, latín):** artefacto `artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e` (Sophia Scriptura, <https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/read/>; licencia CC BY-SA 4.0, <https://creativecommons.org/licenses/by-sa/4.0/>).
+2. **San Clemente de Roma, *Primera carta a los corintios* (griego, Kirsopp Lake 1912):** artefacto `artifact.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.complete-letter-f624e13d` (Open Greek and Latin / First1KGreek, <https://github.com/OpenGreekAndLatin/First1KGreek>; licencia CC BY-SA 4.0, <https://creativecommons.org/licenses/by-sa/4.0/>).
+
+## Controles oficiales y precisión canónica
+
+| Ámbito | Testigos y controles principales | Verificaciones clave |
+| --- | --- | --- |
+| Signo, causalidad y cambio ontológico | CEC (ed. típica latina 1997) nn. 1128–1131; Trento VII; *Gestis verbisque* (2024); ST III, qq. 60–65 | Distinción sistemática entre cambio formal accidental sobrenatural, carácter indeleble, vínculo relacional real y transubstanciación sustancial única. |
+| Iniciación cristiana | Torres Amat; san Ambrosio (*De mysteriis*); san Agustín (*In Ioh.*); san Juan Crisóstomo (*1 Cor.* 24, 1); Letrán IV (DS 802); Florencia (*Laetentur caeli* y *Exsultate Deo*); Trento V, VI, VII, XIII, XXI, XXII; Orientaciones CDF/PCPCU sobre Addai y Mari (2001); CIC cc. 849–958; CCEO cc. 675–717; *Spiritus Domini* (2021) | Pan ázimo en ritos latino, maronita y armenio y fermentado en la mayoría de los orientales (CCEO c. 707 §1); validez de Addai y Mari por presencia eucológica y diseminada de la institución; atribución explícita de san Cirilo de Jerusalén; 24 Iglesias *sui iuris* en 5 columnas apaisadas. |
+| Curación | Torres Amat; san Agustín (*In Ioh.* 121, 4); ST III, q. 84, a. 1, ad 3 y a. 2 (latín leonino verificado); *SCG* IV, 73; *Suplemento* qq. 29–33; san Inocencio I (*Ep.* 25, 8); Trento XIV; *Sacram unctionem* (1972); *Reconciliatio et paenitentia* (1984); CDF (2005); CIC cc. 959–1007; CCEO cc. 718–742 | Exactitud latina de ST III, q. 84, a. 1, ad 3 (*paenitentia interior* como *res et sacramentum*) junto con *pax cum Ecclesia*; disciplina completa oriental en Penitencia (CCEO cc. 718–736) y Unción (cc. 737–742); sigilo inviolable y absolución del cómplice (CIC cc. 977, 983–984); bendición del óleo en necesidad (CIC c. 999 n. 1; CCEO c. 741). |
+| Comunión y misión | Torres Amat; 1 Clem 42 y 44 (griego verificado); san Juan Crisóstomo (*Ef.* 20, 2, griego verificado); san Agustín (*In Ioh.* 120, 2); ST II–II, q. 152, a. 4 (latín verificado); Trento XXIII y XXIV (cap. 10 verificado); *Arcanum* (latín verificado); *Casti connubii*; *Sacramentum Ordinis* (1947); *Humanae vitae*; *Familiaris consortio*; *Ordinatio sacerdotalis*; *Omnium in mentem* (2009); *Pontificia Praecepta* (2014); *Mitis Iudex* / *Mitis et Misericors* (2015); *De concordia inter Codices* (2016); *Pascite gregem Dei* (2021); CIC cc. 290–293, 1008–1165, 1387; CCEO cc. 743–866 | Exclusión clara de la entrega de cáliz y patena como materia esencial (*Sacramentum Ordinis*); mandato pontificio, tres obispos para licitud, uno para validez y excomunión *latae sententiae* (CIC cc. 1013–1014, 1387); ministerio sacerdotal oriental en el Matrimonio (CEC 1623; CCEO c. 828; CIC c. 1108 §3); impotencia vs. esterilidad (CIC c. 1084). |
+
+## Límites conocidos
+
+- Las 43 fuentes vinculadas en estado `cataloged` (ediciones típicas latinas del CEC, CIC, CCEO, concilios y documentos pontificios recientes) se utilizan como controles doctrinales y canónicos sin reproducir su texto protegido ni declarar cotejo línea por línea más allá de las 29 fuentes con verificación directa y huella registrada.
+- El derecho particular oriental y los directorios diocesanos varían por eparquía y sínodo; el cuadro de las veinticuatro Iglesias documenta el derecho común y prácticas eparquiales notorias sin pretender sustituir las normas particulares vigentes de cada jurisdicción.

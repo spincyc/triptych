@@ -1,58 +1,25 @@
-# Alcance de Los siete sacramentos
+# Alcance de Los siete sacramentos (edición en español para Estados Unidos)
 
-La edición para Estados Unidos se dirige a lectores católicos de lengua
-española que desean estudiar los sacramentos o preparar una catequesis. Se
-adapta del [tratado en inglés](../../../sacraments/main.tex) de GPT. El
-[alcance de esa edición](../../../sacraments/research/scope.md) y su
-[índice de fuentes](../../../sacraments/research/source-audit.md) explican
-la investigación de partida. La versión de referencia del original
-corresponde a `6de93137995af523cb683f1b3b4580fa86888abb`.
+La edición en español para Estados Unidos (*es-US*) ofrece una síntesis católica de referencia sobre los siete sacramentos de la Nueva Ley dirigida a lectores católicos, catequistas, seminaristas y estudiantes de teología de lengua española. Conserva la voz teológica independiente y la organización de la edición de GPT en inglés ([`theology/sacraments`](../../../sacraments/main.tex)), redactada enteramente en prosa española natural y apoyada directamente en testigos primarios en español, latín y griego sin mediación de traducciones inglesas.
 
-## Lectura y consulta
+## Estructura editorial y piezas compartidas
 
-Cada capítulo parte de un episodio bíblico y sigue la relación entre los
-gestos de la Iglesia y la gracia de Cristo. La iniciación, la curación y el
-servicio de la comunión dan el orden de lectura. El análisis escolástico
-distingue el signo exterior, la realidad intermedia que es también signo,
-la gracia, los fines y las disposiciones del sujeto. El vocabulario técnico
-se desarrolla con ejemplos. La visión de conjunto recoge las diferencias
-entre las siete aplicaciones de esas categorías.
+1. **Tratado canónico (`theology/es-us/sacraments`):** once capítulos organizados según las tres tríadas clásicas —Iniciación (caps. 1–4), Curación (caps. 5–7) y Servicio de la comunión y la misión (caps. 8–10)— más una síntesis de conjunto (cap. 11), seguidos de las `Referencias` y los apéndices finales:
+   - Apéndice A: Alcance, corpus, jerarquía de fuentes, estatuto póstumo del *Suplemento* y límites globales (`sections/91-scope-terms-qualifications.tex`).
+   - Apéndice B: Matriz comparativa apaisada de nueve columnas (`fragments/full-matrix.tex`) y léxico metafísico y sacramental apaisado con clave de abreviaturas (`fragments/lexicon.tex`).
+   - Apéndice C: Tabla apaisada de cinco columnas de las veinticuatro Iglesias católicas *sui iuris* y el orden de la iniciación cristiana (`sections/14-churches-initiation.tex`).
+   - Apéndices D–J: Siete fichas sacramentales uniformes de una sola página (`summaries/*.tex`) construidas con la arquitectura compartida de cuatro cuadros (`summary-preamble.tex`).
+2. **Síntesis de consulta (`theology/es-us/sacraments-at-a-glance`):** volumen independiente de diez páginas estrictas que importa únicamente la matriz comparativa, el léxico, las siete fichas de una página y la tabla de las veinticuatro Iglesias del tratado canónico, sin prosa teológica independiente. Toda corrección doctrinal o editorial de esas diez piezas compartidas se efectúa en `theology/es-us/sacraments`.
 
-El [cuadro](../fragments/full-matrix.tex), el [glosario](../fragments/lexicon.tex),
-las [siete fichas](../summaries/) y la [tabla de las Iglesias](../sections/14-churches-initiation.tex)
-son comunes al tratado y a [Los siete sacramentos en síntesis](../../sacraments-at-a-glance/main.tex).
-El segundo volumen reúne esos mismos textos para consulta independiente.
-Toda corrección doctrinal o editorial de esos diez apartados se hace aquí.
+## Ejes doctrinales y metodológicos
 
-## Autoridad y límites
+- **Jerarquía de autoridad:** la Sagrada Escritura leída en la Tradición viva, los concilios ecuménicos (Letrán IV, Florencia, Trento y Vaticano II), el Magisterio pontificio y el *Catecismo de la Iglesia Católica* gobiernan la exposición. Las explicaciones patrísticas, las síntesis escolásticas de santo Tomás de Aquino (distinguiendo siempre la *Tercera Parte* auténtica del *Suplemento* póstumo) y el aparato filosófico aristotélico-tomista sirven como instrumentos racionales subordinados a la fe revelada.
+- **Categorías sistemáticas:** cada sacramento examina explícitamente su fundamento bíblico, institución, estructura triple (*sacramentum tantum*, *res et sacramentum*, *res tantum*), materia, forma, ministro, sujeto, disposiciones, **clase de cambio ontológico** (formal accidental sobrenatural, carácter indeleble, vínculo relacional real o transubstanciación sustancial única en la Eucaristía), **jerarquía cuádruple de fines** (primario propio, secundarios intrínsecos, contingentes y fin último en la gloria) y comunión eclesial.
+- **Marco canónico y litúrgico:** abarca el *Código de Derecho Canónico* de 1983, el *Código de Cánones de las Iglesias Orientales* de 1990 y las reformas hasta 2024 (*Omnium in mentem* 2009, *Pontificia Praecepta* 2014, *Mitis Iudex Dominus Iesus* y *Mitis et Misericors Iesus* 2015, *De concordia inter Codices* 2016, *Spiritus Domini* 2021, *Pascite gregem Dei* 2021 y *Gestis verbisque* 2024), respetando tanto el rito romano vigente como el de 1962 y la igual dignidad de las veintitrés Iglesias católicas orientales.
 
-- La Escritura y la Tradición, la enseñanza de los concilios y los papas y
-  la síntesis del Catecismo fundamentan la exposición doctrinal. El uso de
-  un pasaje por un Padre se distingue de una ilustración bíblica del autor.
-- Las cuatro causas y la distinción entre sustancia y accidente proceden de
-  la filosofía. La aplicación de materia y forma al consentimiento, la
-  realidad intermedia en los sacramentos de curación y la ordenación de los
-  fines se presentan en la tradición tomista. En la Eucaristía se sigue la
-  doctrina de Trento sobre la conversión de toda la sustancia.
-- El derecho común se expone con el horizonte de la edición de partida,
-  11 de julio de 2026, incluidas las reformas de 2009 y 2016. Se distingue
-  el rito romano de 1962 del rito romano reformado y de los usos orientales.
-  La norma estadounidense de la Confirmación se refiere a la Iglesia latina.
-  Para los niños orientales se describe el orden heredado y se documentan
-  ejemplos de práctica particular. El cuadro agrupa veinticuatro Iglesias de
-  derecho propio en seis tradiciones. El párrafo que lo precede explica la
-  iniciación de adultos sin bautizar, común a todas las filas.
-- La exposición es catequética. Las decisiones sobre admisión, nulidad,
-  facultades o aplicación del derecho particular competen a las autoridades
-  eclesiásticas. No consta aprobación eclesiástica ni dictamen especializado.
+## Régimen de textos y límites
 
-## Uso de textos
-
-El español es una adaptación en prosa propia. Los capítulos identifican
-pasajes bíblicos, escritos de los Padres, ritos y documentos por libro,
-capítulo, versículo, número, canon o edición. Las palabras de las fórmulas
-se describen en estilo indirecto. Se omiten las transcripciones rituales,
-incluidas las traducciones históricas inglesas del original. Para la
-celebración se acude al libro aprobado correspondiente. Los textos ajenos
-conservan sus propios derechos. Véanse el [inventario de fuentes](source-audit.md)
-y las [referencias publicadas](../sections/90-references.tex).
+- **Sagrada Escritura:** las citas bíblicas literales en bloque proceden del texto histórico de estudio de Félix Torres Amat (*La Sagrada Biblia*, Barcelona: Montaner y Simón, 1883–1884; dominio público), siempre rotulado como texto de estudio y distinguido del *Leccionario* litúrgico vigente en Estados Unidos.
+- **Testigos patrísticos, conciliares y escolásticos:** las citas textuales en bloque proceden de traducciones propias directas del latín o del griego registradas en [`research/renderings.toml`](renderings.toml), verificadas contra los artefactos rastreados del proyecto sin intermediación inglesa y respetando las licencias CC BY-SA 4.0 aplicables.
+- **Textos litúrgicos modernos:** no se reproducen textos vernáculos protegidos por derechos de autor del *Misal Romano* o del *Leccionario* para Estados Unidos; las fórmulas litúrgicas esenciales se presentan en su texto típico latino o mediante descripción doctrinal fiel.
+- **Límite de uso:** obra de estudio teológico; no posee aprobación eclesiástica ni sustituye un catecismo oficial, un dictamen canónico ni los libros litúrgicos aprobados.

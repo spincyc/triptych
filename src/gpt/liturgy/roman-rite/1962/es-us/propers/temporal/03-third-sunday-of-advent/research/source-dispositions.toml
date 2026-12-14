@@ -6,179 +6,341 @@ numbering = "vulgate"
 [[sources]]
 id = "misal-vaticano"
 binding_index = 1
-binding_sha256 = "91128610f7a6b24afb3b21c89b1c422bddf8674fa0104a8747e7983b8909d398"
+binding_sha256 = "ce5e3e95055717ecc3b68a15806a5ee7b2958b06e3a02b2b7a7a8c4a306ee00c"
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
-locus = "Rubricae generales, 11, 15, 20, 109, 111, 128, 131, Calendarium, LIII, 1-2, 8, 21-30, 1082, p. 439"
+locus = "Rubricae generales, 11, 15, 20, 109, 111, 128, 131; Calendarium, LIII; nn. 1-2, 8, 21-30, 1082; p. 439"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "El facsímil de 1962 fija el domingo, su rango y sus textos latinos, incluidas las rúbricas del temporal y el prefacio de la Santísima Trinidad. Se usa como testimonio del texto."
+reason = "Testimonio litúrgico oficial de 1962 que fija el propio latino, las rúbricas y el calendario."
 
 [[sources]]
 id = "misal-pustet"
 binding_index = 2
-binding_sha256 = "ba8391562e508d1e31fec280b752b96c91d36ca27e0c5cc69979468ebf3957f9"
+binding_sha256 = "5d2ca96a3a26c5e69ab45955f9724e4438a49cf922e5c37bbbb436371f93231a"
 source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
 source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
 locus = "pp. 5-6, pp. 251-252"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Cotejo del testigo de 1862 en las imágenes del impreso, incluidas las variantes indicadas en propers/verified.md. Se usa como testimonio del texto."
+reason = "Testigo histórico impreso de 1862 para el cotejo textual del propio latino."
 
 [[sources]]
 id = "pustet-ocr"
 binding_index = 3
-binding_sha256 = "9dfbcb752f2f1077caa1006a562ef9ab96188ccb5f9fcc16d113c61e95c1b828"
+binding_sha256 = "d472c53bd0a7c33acb3e5e293f6f98c3cb0e484a8d6b827ebb14c92055f16a8a"
 source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
 source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
 locus = "13680-13833, 40815-40884"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "El texto reconocido por máquina sirve para localizar las imágenes. Se conserva el extracto en propers/retrieved.txt. Se usa como testimonio del texto."
+reason = "Capa OCR empleada solo para localizar páginas en el impreso de 1862."
 
 [[sources]]
 id = "torres-amat-57"
 binding_index = 4
-binding_sha256 = "871a9a94947a39aae2461d02a2c580461da56d16536c9852bdb710190d085209"
+binding_sha256 = "7e64015a39e8ea60a1c830b8d674ab7ca457784af0430269ef4636ed77fbf319"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-57-filipenses-0c281109"
 source_fingerprint = "sha256:46f7992880c3819910e97b2aa300fbecdafb4d2deb3fb140413984e88bb67eb5"
-locus = "Phil.4.2-3, Phil.4.4-7"
+locus = "Phil.4.2-3, Phil.4.4-6, Phil.4.4-7"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Pasaje castellano para estudio de la epístola y contexto de la exhortación a la concordia. Se usa como testimonio del texto."
+reason = "Texto bíblico castellano histórico de dominio público para el estudio del introito y la epístola."
 
 [[sources]]
 id = "torres-amat-50"
 binding_index = 5
-binding_sha256 = "72b0873ee159704f05a98053d0e5a0e820e0cc69f89df921c011393a3df59ed3"
+binding_sha256 = "adc95930983f15ca5fc4c9eb2e283fed50880329eb905d9818e2bfc81a5eb93e"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
 source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
 locus = "John.1.1-3, John.1.19-28, John.1.29-30, John.3.26-30"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Pasaje castellano del Evangelio, el Verbo eterno, el día siguiente y la alegría del amigo. Se usa como testimonio del texto."
+reason = "Texto bíblico castellano histórico de dominio público para el estudio del Evangelio y sus ecos joánicos."
 
 [[sources]]
 id = "torres-amat-49"
 binding_index = 6
-binding_sha256 = "96818685a9c1416abc6bfc6dd49c38541c9b04ac36fea69224dfa4826384ed99"
+binding_sha256 = "5d0bc9e47f42334135a56195daff808cc32c70162bb844d7cd9d0208763cd34b"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
 locus = "Luke.1.17, Luke.10.30-37"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "El espíritu de Elías y la misericordia del samaritano. Se usa como testimonio del texto."
+reason = "Texto bíblico castellano histórico de referencia para Lc 1, 17 y Lc 10, 30-37."
 
 [[sources]]
 id = "torres-amat-21"
 binding_index = 7
-binding_sha256 = "cf9e9967bdf9557fa0bc7c2d805890e1fc0370f68fd143b183a41e8e83feaaa0"
+binding_sha256 = "01cf58421e65b7b4b9313f1ec0be748436625f84e87a67a0b4e4b2849918fc16"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 locus = "Ps.79.2-6, Ps.84.2-3"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "José y el pastor en el gradual y el aleluya. Libertad y perdón en el introito y el ofertorio. Se usa como testimonio del texto."
+reason = "Texto bíblico castellano histórico de dominio público para el versículo del introito, gradual, aleluya y ofertorio."
 
 [[sources]]
 id = "torres-amat-27"
 binding_index = 8
-binding_sha256 = "e4be5d00f2119cffc1b95c868e2d4a3cc6939032929dd7fe7409326f5c43865e"
+binding_sha256 = "917e0dca7d81dbdaef862db57cb6a34cb92f2928196405401563ea7bf84e8765"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
 locus = "Is.35.3-4, Is.40.1-5"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Voz del desierto y consuelo de los débiles en el canto de comunión. Se usa como testimonio del texto."
+reason = "Texto bíblico castellano histórico de dominio público para la comunión e Isaías 40."
+
+[[sources]]
+id = "crisostomo-filipenses-14"
+binding_index = 9
+binding_sha256 = "9cfdd505f5437ebab6dd417f49e7f26f0d02f58941fc5c2864fa363c3339573e"
+source_id = "artifact.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.complete-greek-homilies-35d0918c"
+source_fingerprint = "sha256:9456839f4246ba299803bdf230b633790213d5df6d8c9844195d568c3dabe664"
+locus = "Hom. 14.1-2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición griega directa de Flp 4, 4-7, verificada en el testigo PG 62 y admitida en la Catena."
+passage_ids = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.14"]
+
+[[sources]]
+id = "crisostomo-juan-16"
+binding_index = 10
+binding_sha256 = "c345cd19374fc16e13680c5c5b844cff59a9cbd85dfee96e9bdefc9495719395"
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-normalized-f4947432"
+source_fingerprint = "sha256:1507868dba127b794a6514f0003f8bade5b565092aa495ed08a9a0c04d18fbcc"
+locus = "Hom. 16.1-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición griega directa de Jn 1, 19-27, verificada en el testigo PG 59 y admitida en la Catena."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-16"]
+
+[[sources]]
+id = "cirilo-juan-1"
+binding_index = 11
+binding_sha256 = "3d0c467123ceab5ed62302f208c70f5c3ee7c428a8a44d65955430cadee9400c"
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.complete-normalized-793d5bb5"
+source_fingerprint = "sha256:ed47893fcd541d408ec40e673768035afa2fc4d89d9c3e5fa2545f83fece336a"
+locus = "Lib. 1 (Jn 1, 19-28)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición griega directa de Jn 1, 19-28, verificada en el testigo PG 73-74 y admitida en la Catena."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-19-28"]
+
+[[sources]]
+id = "cirilo-isaias-35"
+binding_index = 12
+binding_sha256 = "8ca8caebf34df27b11e52cfa0287ceeb5de0cc639693a38ce5fd5c226475de8f"
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+locus = "3.3.26 (Is 35, 1-4)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición griega directa de Is 35, 1-4, verificada en el testigo PG 70 y admitida en la Catena."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.3-3-26"]
 
 [[sources]]
 id = "agustin-171-1-3"
-binding_index = 9
-binding_sha256 = "7afd347af79e82c4b361ebab3dd86338d873527b9917c6c07d276924ad2a2ab5"
+binding_index = 13
+binding_sha256 = "84983900e18f90c4302ce627b723c8ccce84b14272d7fbdf872f7b62011ec19d"
 source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.1-3-checked-text-2b65a751"
 source_fingerprint = "sha256:db45e58ac268725b5f6fe0d76eaee718a5e08f6b6aeb107bfba52a1c85eed839"
 locus = "171.1-3"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "El samaritano y la doble distancia que nos separaba del inmortal y del justo. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
-missing_criteria = ["Verificar los límites de agustin-171-1-3 en esta edición y su correspondencia con el pasaje indicado para la Catena."]
-scripture_extents = [
-  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 5 },
-  { token = "Luke", first_chapter = 10, first_verse = 30, last_chapter = 10, last_verse = 37 },
+disposition = "admitted"
+reason = "Exposición latina directa de Flp 4, 4-5 y el buen samaritano, verificada en PL 38 y admitida en la Catena."
+passage_ids = [
+  "passage.augustine.sermo-171.1845-migne-pl38.171.1",
+  "passage.augustine.sermo-171.1845-migne-pl38.171.2",
+  "passage.augustine.sermo-171.1845-migne-pl38.171.3",
 ]
 
 [[sources]]
 id = "agustin-171-4-5"
-binding_index = 10
-binding_sha256 = "14b30a5ffc961da3c60dedeea7ebcfdef253ef4c026cbe2dff9123a0f951fa48"
+binding_index = 14
+binding_sha256 = "02fd9e6c9388e18e1f9d884333407dbd84fb12e73ad63f08fbf55c4c5e4523af"
 source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.4-5-checked-text-86e480ef"
 source_fingerprint = "sha256:a6922e4d4f7d33178b19bcef0645e95c45725ae7b26e2056d51e11c726c6c4a6"
 locus = "171.4-5"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "El falso gozo por quedar impune, el precio de ganar hermanos y la eternidad. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
-missing_criteria = ["Verificar los límites de agustin-171-4-5 en esta edición y su correspondencia con el pasaje indicado para la Catena."]
-scripture_extents = [
-  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 5 },
+disposition = "admitted"
+reason = "Continuación directa sobre el gozo en el Señor y la redención que gana hermanos, verificada en PL 38 y admitida en la Catena."
+passage_ids = [
+  "passage.augustine.sermo-171.1845-migne-pl38.171.4",
+  "passage.augustine.sermo-171.1845-migne-pl38.171.5",
 ]
 
 [[sources]]
 id = "agustin-293-3"
-binding_index = 11
-binding_sha256 = "8957dd3d014be1ea7c0c6b42e5336b5c055b83cb74e303b72f3fb512713faea5"
+binding_index = 15
+binding_sha256 = "c44c83dac3714d47b419889849c44bbc74db7fa0d21fda1ebfce70562def70e8"
 source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.3-5-checked-text-9b701c94"
 source_fingerprint = "sha256:15288f03780cb3983b750a87db8faade425c90f15f90cbc5ab47a75c46dd6653"
-locus = "293.3"
+locus = "293.3, 293.5"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "La voz protege la lámpara del viento del orgullo y confiesa que no es el Cristo. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
-missing_criteria = ["Verificar los límites de agustin-293-3 en esta edición y su correspondencia con el pasaje indicado para la Catena."]
-scripture_extents = [
-  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 23 },
-]
+disposition = "admitted"
+reason = "Exposición latina directa de la voz y la lámpara en Jn 1, 19-23, verificada en PL 38 y admitida en la Catena."
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.3"]
 
 [[sources]]
 id = "agustin-293-4"
-binding_index = 12
-binding_sha256 = "23a52303a49acfa2382c1c7991a7c8e2b8526615ebecbb3f37c250f50c6a147f"
+binding_index = 16
+binding_sha256 = "66dcc3814a1f0febefaaa4f53562d45473bc2c2e3e067785ed6b2dd47594908f"
 source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.4-checked-text-f1aa526b"
 source_fingerprint = "sha256:bff71cdcd0ccc4893d795d621074323c97e1db0c6c655bc946a096dc126e3b35"
 locus = "293.4"
 relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición latina sobre la autoridad de Juan y la lámpara que prepara ojos enfermos, admitida en la Catena."
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.4"]
+
+[[sources]]
+id = "agustin-tract-jn-4"
+binding_index = 17
+binding_sha256 = "1bdd2c94f29bc6951d5f92ea029495b561ed56bd2cd3e1108b059f12d7363046"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+locus = "Tract. 4.1-10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición latina directa de Jn 1, 19-33, verificada en el testigo PL 35 y admitida en la Catena."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-004"]
+
+[[sources]]
+id = "agustin-enarr-ps-79"
+binding_index = 18
+binding_sha256 = "4b09be9b587e1fc4899b302db840d0dcd6dc641a9341b045693208ef69d0050e"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+locus = "Enarr. in Ps. 79.1-6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición latina directa del Sal 79 (80), 1-6, verificada en PL 37 y admitida en la Catena."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.1",
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.2",
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3",
+  "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.4",
+]
+
+[[sources]]
+id = "agustin-enarr-ps-84"
+binding_index = 19
+binding_sha256 = "2c43fe4aacb4e5c65b7722c5cf5b710ac517a699cf55fcf1f85d4a54839164a3"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarr. in Ps. 84.4-8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición latina directa del Sal 84 (85), 2-7, verificada en PL 37 y admitida en la Catena."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-4",
+  "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-5",
+  "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-6",
+]
+
+[[sources]]
+id = "agustin-civ-dei-10-6"
+binding_index = 20
+binding_sha256 = "edb14505d2c8a20e4efc3000381f06366e588e57c3368522c558b61bc7f649e1"
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-1-tei"
+source_fingerprint = "sha256:a2bb5ceb6cd8bd6948a84c369f38dae8a20e8e1b4d3a784ef29b542a74dea615"
+locus = "Lib. 10, cap. 6"
+relationship = "doctrinal-illumination"
 disposition = "deferred"
-reason = "La fuerza del testimonio de Juan y la debilidad de los ojos que precisan una lámpara. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
-missing_criteria = ["Verificar los límites de agustin-293-4 en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+reason = "Iluminación doctrinal directa sobre el sacrificio eucarístico de la Iglesia en Rm 12, 1-5 y la secreta; el pasaje 10.5-6 no posee todavía enlace publicado en la Catena."
+missing_criteria = ["El pasaje 10.5-6 de De civitate Dei todavía carece de fragmento admitido en la Catena para Rm 12, 1-5."]
 scripture_extents = [
-  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 23 },
+  { token = "Rom", first_chapter = 12, first_verse = 1, last_chapter = 12, last_verse = 5 },
 ]
 
 [[sources]]
 id = "gregorio-voz"
-binding_index = 13
-binding_sha256 = "9be17804cb0c5b15767d237bc81898f4129ffcdfd62cad6eac2b29bf6bb071a5"
+binding_index = 21
+binding_sha256 = "87ccfcfccde4398b2db4738a2376ae487192fb1329fb511c2bc41930c6fe0f80"
 source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
 source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
 locus = "7.1-4, 20.4-5"
 relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición latina directa de Jn 1, 19-28 en la Homilía VII, admitida en la Catena; la Homilía XX, 4-5 amplía el testimonio de Juan sobre el amigo del esposo (Jn 3, 29-30)."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.7.1-4-john-1"]
+
+[[sources]]
+id = "jeronimo-isaias-35"
+binding_index = 22
+binding_sha256 = "2a018514680a86eb79559913c4dcdff8a5836b92a6b80fd8e835608e9ef05167"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10-text-aa20028a"
+source_fingerprint = "sha256:5bf8224582baee83c73ce6c06a3a0ea65ce494f925f73939e87d3ac03480d292"
+locus = "Lib. 10 (Is 35, 3-4)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición latina directa de Is 35, 3-4, incluyendo la lectura común de salvabit nos (LXX), admitida en la Catena."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10"]
+
+[[sources]]
+id = "tomas-filipenses-dessain"
+binding_index = 23
+binding_sha256 = "fde40c6f8ae0b39419acef4660ce20a46e7e53bb949de45968aff3e97624dd9c"
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.philippians-4-4-7-checked-text-54f04689"
+source_fingerprint = "sha256:5e83337f4a17570bb1a87884a77a184d17f2772f5ffd2354a0a7c6cf3067f0bf"
+locus = "Cap. 4, lect. 1 (Flp 4, 4-7)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición latina directa de Flp 4, 4-7 según el texto verificado de Dessain (1857), admitida en la Catena."
+passage_ids = ["passage.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7"]
+
+[[sources]]
+id = "tomas-isaias-35"
+binding_index = 24
+binding_sha256 = "c4cc611e5088b372698159f5e91bb6cb17dd4085f5a055c7c6fc4b4ab86039e5"
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.isaiah-35-3-6-checked-text-907ab07f"
+source_fingerprint = "sha256:8d4db59105380ad7060be07bf3f5ce46691ab66398ea31092789a25ce40e0158"
+locus = "Cap. 35 (Is 35, 3-6)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Exposición latina directa de Is 35, 3-6 según la edición de Parma (1863), admitida en la Catena."
+passage_ids = ["passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-35-3-6"]
+
+[[sources]]
+id = "tomas-juan-1-26"
+binding_index = 25
+binding_sha256 = "0ce229d15970bff96dc4df2008ed1cda2bfe30b01b02ce9cc8ad28869f5320db"
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.john-1-26-checked-text-35c44190"
+source_fingerprint = "sha256:9640898bcc52dfc98ed1bac5f794939a3d061dce73acd71c7f2afafa091c764c"
+locus = "Cap. 1 (Jn 1, 26)"
+relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "La voz, el Verbo, el lugar de Juan, el agua y la correa. El amigo que escucha en su interior pertenece a otra homilía. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
-missing_criteria = ["Verificar los límites de gregorio-voz en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+reason = "Exposición latina verificada sobre los cuatro sentidos de Medius autem vestrum stetit; el pasaje verificado todavía no figura enlazado en la Catena."
+missing_criteria = ["El pasaje verificado john-1-26 de la edición veneciana de 1745 aún no cuenta con borde publicado en la Catena."]
 scripture_extents = [
-  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
-  { token = "John", first_chapter = 3, first_verse = 29, last_chapter = 3, last_verse = 30 },
+  { token = "John", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 26 },
 ]
 
 [[sources]]
-id = "tomas-filipenses"
-binding_index = 14
-binding_sha256 = "cff72adf258e992b2b5398aa9e68a6c031396db2f1de1667b81b25544f495be4"
-source_id = "artifact.thomas-aquinas.super-philippenses.latin-corpusthomisticum-web-2026-10-06.aquinas-phil-html-f84aea54"
-source_fingerprint = "sha256:2924a9787014828e6a08052a1ea5e60aa24235d16250b3cdbc05535fee917606"
-locus = "4.l1"
-relationship = "direct-exegesis"
+id = "sicardo-mitrale-5-3"
+binding_index = 26
+binding_sha256 = "26aeb8a26108dc3a57ab5a73621e416389dacba963724abd40e0cf2395ff86c6"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Lib. 5, cap. 3 (PL 213, cols. 207-209)"
+relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "Repetición del gozo, cuatro maneras de presencia y solicitud por lo necesario. Texto latino, núm. 87843. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
-missing_criteria = ["Verificar los límites de tomas-filipenses en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+reason = "Testigo medieval sobre la estación en San Pedro, los cantos compartidos y el ayuno del miércoles de Témporas; solo se dispone de capa OCR de orientación y no se cita literalmente."
+missing_criteria = ["Falta colación visual sobre imágenes de PL 213 cols. 207-209 y registro de pasaje verificado."]
 scripture_extents = [
-  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 },
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
+  { token = "Ps", first_chapter = 79, first_verse = 2, last_chapter = 79, last_verse = 3 },
 ]
+
+[[sources]]
+id = "ruperto-divinis-officiis-3-5-6"
+binding_index = 27
+binding_sha256 = "3ee53c94021fe137b9ff2f3b6c8c26e2c361e86d237383f35dac9738596a22f4"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+locus = "Lib. 3, cap. 5-6 (PL 170, cols. 62-64)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Testigo medieval sobre el sentido del ayuno de las Témporas de Adviento que abre esta semana; solo se dispone de capa OCR de orientación y no se cita literalmente."
+missing_criteria = ["scripture-extent", "Falta colación visual sobre imágenes de PL 170 cols. 62-64 y registro de pasaje verificado."]

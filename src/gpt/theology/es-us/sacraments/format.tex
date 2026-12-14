@@ -1,4 +1,30 @@
+% Preámbulo local del tratado: paquetes y macros propios de esta obra.
+% El tipo documental declarado en publication.toml [document] genera main.tex.
+
+\usepackage{pdflscape}
+\usepackage{ragged2e}
 \input{theology/es-us/sacraments/summary-preamble}
-\renewcommand{\contentsname}{Índice}
-\setcounter{secnumdepth}{2}
-\newcommand{\tituloGlosario}[1]{\subsection{#1}}
+\renewcommand{\sectionguard}{\Needspace*{7\baselineskip}}
+
+\newcommand{\sacramentMatrixTitle}{Apéndice~B: Los siete sacramentos}
+\newcommand{\sacramentMatrixPageHook}{%
+  \refstepcounter{section}%
+  \addcontentsline{toc}{section}{\protect\numberline{\thesection}Cuadro comparativo de los siete sacramentos}%
+}
+
+\newcommand{\churchesInitiationTitle}{Apéndice~C: Las veinticuatro Iglesias católicas y el orden de la iniciación}
+\newcommand{\churchesInitiationPageHook}{%
+  \refstepcounter{section}%
+  \addcontentsline{toc}{section}{\protect\numberline{\thesection}Las veinticuatro Iglesias católicas y el orden de la iniciación}%
+}
+
+\newcommand{\sacramentLexiconPageHook}{%
+  \phantomsection
+  \addcontentsline{toc}{subsection}{Léxico metafísico y sacramental}%
+}
+
+\renewcommand{\sacramentSummaryPageHook}[1]{%
+  \refstepcounter{section}%
+  \addcontentsline{toc}{section}{\protect\numberline{\thesection}#1 en síntesis}%
+}
+\renewcommand{\sacramentSummaryTitlePrefix}{}

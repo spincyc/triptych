@@ -1,6 +1,6 @@
 # Dominica tertia Adventus · I classis
 
-Cotejo del 13 de diciembre de 2026. Se consultaron las imágenes de ambos misales a 200 ppp y detalles ampliados a 400 ppp. La base mecanográfica es la transcripción latina de `src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/propers/verified.md`. No se usa la versión inglesa. T fija las lecturas, los límites y las rúbricas. P acredita la tradición impresa anterior. El latín prescinde de los acentos de intensidad, desarrolla ligaduras, regulariza i/j y conserva las fórmulas de respuesta. El inicio de la misa, nn. 1–2 y 8 de T (pp. [1]–2, hojas 82–83), rige la doxología, repetición de la antífona y conclusiones completas. El diálogo del prefacio sigue al último amén de la secreta sin duplicar esa frase.
+Cotejo del 13 de diciembre de 2026. Se consultaron las imágenes de ambos misales a 200 ppp y detalles ampliados a 400 ppp. La base mecanográfica es la transcripción latina de `src/gpt/liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent/propers/verified.md`. No se usa la versión inglesa. T fija las lecturas, los límites y las rúbricas. P acredita la tradición impresa anterior. El latín prescinde de los acentos de intensidad, suprime la diéresis en *Israel*, desarrolla ligaduras, regulariza i/j y conserva las fórmulas de respuesta. El inicio de la misa, nn. 1–2 y 8 de T (pp. [1]–2, hojas 82–83), rige la doxología, repetición de la antífona y conclusiones completas. El diálogo del prefacio sigue al último amén de la secreta sin duplicar esa frase.
 
 * T. [Missale Romanum, edición típica vaticana de 1962](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=85), pp. 4–5, nn. 21–30, hojas 85–86. Prefacio, p. 293, n. 1082, hoja 374. SHA-256 `648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a`.
 * P. [Missale Romanum, Ratisbona, Pustet, 1862](https://archive.org/download/bub_gb_E7sPAAAAIAAJ/bub_gb_E7sPAAAAIAAJ.pdf#page=91), pp. 5–6, hojas 91–92. Prefacio, pp. 251–252, hojas 337–338. SHA-256 `363d6fc3f556bf596f3b56d4efcb7be849b7e9904304ba886b7977c39e8f7474`.
@@ -22,7 +22,7 @@ Lectio Epistolae beati Pauli Apostoli ad Philippenses. Fratres: Gaudete in Domin
 
 ## 24. Gradual · Sal 79 (80), 2-3. 2
 
-Qui sedes, Domine, super Cherubim, excita potentiam tuam, et veni. V. Qui regis Israël, intende: qui deducis, velut ovem, Ioseph.
+Qui sedes, Domine, super Cherubim, excita potentiam tuam, et veni. V. Qui regis Israel, intende: qui deducis, velut ovem, Ioseph.
 
 ## 25. Aleluya · Eco del Sal 79 (80), 3
 

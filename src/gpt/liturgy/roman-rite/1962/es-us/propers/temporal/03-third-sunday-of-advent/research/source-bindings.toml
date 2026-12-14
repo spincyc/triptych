@@ -5,17 +5,19 @@ document = "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-ad
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
 role = "official-control"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["Rubricae generales, 11, 15, 20, 109, 111, 128, 131", "Calendarium, LIII", "1-2, 8", "21-30", "1082", "p. 439"]
-context = "El facsímil de 1962 fija el domingo, su rango y sus textos latinos, incluidas las rúbricas del temporal y el prefacio de la Santísima Trinidad."
+context = "El facsímil de 1962 fija el domingo, su rango de primera clase, los ornamentos rosados, la estación en San Pedro, el umbral de las Témporas, la omisión de santa Lucía y los textos latinos íntegros."
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
 role = "textual-control"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["pp. 5-6", "pp. 251-252"]
-context = "Cotejo del testigo de 1862 en las imágenes del impreso, incluidas las variantes indicadas en propers/verified.md."
+context = "Cotejo visual del testigo de 1862 sobre las imágenes del impreso, incluidas las variantes enim en la epístola y pusillanimis en la comunión."
 source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
 
 [[bindings]]
@@ -23,93 +25,219 @@ source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missa
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 loci = ["13680-13833", "40815-40884"]
-context = "El texto reconocido por máquina sirve para localizar las imágenes. Se conserva el extracto en propers/retrieved.txt."
+context = "Capa OCR empleada únicamente para localizar las páginas del impreso de 1862; el extracto se conserva en propers/retrieved.txt."
 source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-57-filipenses-0c281109"
 role = "translation-control"
-states = ["cataloged", "acquired", "inspected"]
-loci = ["Phil.4.2-3", "Phil.4.4-7"]
-context = "Pasaje castellano para estudio de la epístola y contexto de la exhortación a la concordia."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Phil.4.2-3", "Phil.4.4-6", "Phil.4.4-7"]
+context = "Texto castellano histórico de dominio público (Emendatio, CC0 1.0) para el estudio del introito, la epístola y el contexto de Flp 4, 2-3."
 source_fingerprint = "sha256:46f7992880c3819910e97b2aa300fbecdafb4d2deb3fb140413984e88bb67eb5"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
 role = "translation-control"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["John.1.1-3", "John.1.19-28", "John.1.29-30", "John.3.26-30"]
-context = "Pasaje castellano del Evangelio, el Verbo eterno, el día siguiente y la alegría del amigo."
+context = "Texto castellano histórico de dominio público para el estudio del Evangelio, el Verbo eterno, el día siguiente y la alegría del amigo del esposo."
 source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
 role = "textual-control"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["Luke.1.17", "Luke.10.30-37"]
-context = "El espíritu de Elías y la misericordia del samaritano."
+context = "Testigo castellano para el espíritu y poder de Elías y la parábola del buen samaritano."
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
-role = "textual-control"
-states = ["cataloged", "acquired", "inspected"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["Ps.79.2-6", "Ps.84.2-3"]
-context = "José y el pastor en el gradual y el aleluya. Libertad y perdón en el introito y el ofertorio."
+context = "Texto castellano histórico para el estudio del versículo del introito, el gradual, el eco del aleluya y el ofertorio."
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
-role = "textual-control"
-states = ["cataloged", "acquired", "inspected"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["Is.35.3-4", "Is.40.1-5"]
-context = "Voz del desierto y consuelo de los débiles en el canto de comunión."
+context = "Texto castellano histórico para el estudio de la comunión (Is 35, 4) y de la voz del desierto (Is 40, 3)."
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.complete-greek-homilies-35d0918c"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Hom. 14.1-2"]
+context = "Texto griego original (PG 62): la alegría que nace del llanto penitente, la repetición de Gaudete, la mansedumbre hacia los adversarios, la acción de gracias en la aflicción y la paz reconciliadora de Dios."
+source_fingerprint = "sha256:9456839f4246ba299803bdf230b633790213d5df6d8c9844195d568c3dabe664"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-normalized-f4947432"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["16"]
+context = "Texto griego original (PG 59, Sophia Scriptura, CC0 1.0): la envidia de los enviados de Jerusalén y la fidelidad del siervo que rechaza la gloria del Señor ofrecida por la multitud."
+source_fingerprint = "sha256:1507868dba127b794a6514f0003f8bade5b565092aa495ed08a9a0c04d18fbcc"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.complete-normalized-793d5bb5"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["1"]
+context = "Texto griego original (PG 73-74, Sophia Scriptura, CC0 1.0): el Señor ya dentro de las puertas, el bautismo pedagógico de agua hacia la conversión y la humildad de Juan como reprensión de la soberbia farisea."
+source_fingerprint = "sha256:ed47893fcd541d408ec40e673768035afa2fc4d89d9c3e5fa2545f83fece336a"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["3.3.26"]
+context = "Texto griego original (PG 70, Sophia Scriptura, CC0 1.0): el desierto regado por el Jordán y el encargo a los ministros del Evangelio de confortar a los pusilánimes."
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
 
 [[bindings]]
 source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.1-3-checked-text-2b65a751"
 role = "reception"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["171.1-3"]
-context = "El samaritano y la doble distancia que nos separaba del inmortal y del justo."
+context = "Texto latino verificado (PL 38): el gozo en el Señor, el buen samaritano, los dos presos unidos por una cadena y la mortalidad asumida sin culpa."
 source_fingerprint = "sha256:db45e58ac268725b5f6fe0d76eaee718a5e08f6b6aeb107bfba52a1c85eed839"
 
 [[bindings]]
 source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.4-5-checked-text-86e480ef"
 role = "reception"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["171.4-5"]
-context = "El falso gozo por quedar impune, el precio de ganar hermanos y la eternidad."
+context = "Texto latino verificado (PL 38): la falsa alegría de la iniquidad impune, el precio de la sangre que gana hermanos y la esperanza de la eternidad."
 source_fingerprint = "sha256:a6922e4d4f7d33178b19bcef0645e95c45725ae7b26e2056d51e11c726c6c4a6"
 
 [[bindings]]
 source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.3-5-checked-text-9b701c94"
 role = "reception"
-states = ["cataloged", "acquired", "inspected"]
-loci = ["293.3"]
-context = "La voz protege la lámpara del viento del orgullo y confiesa que no es el Cristo."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["293.3", "293.5"]
+context = "Texto latino verificado (PL 38): la voz que se distingue del Verbo, protege la lámpara del viento de la soberbia y confiesa la humildad del Altísimo."
 source_fingerprint = "sha256:15288f03780cb3983b750a87db8faade425c90f15f90cbc5ab47a75c46dd6653"
 
 [[bindings]]
 source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.4-checked-text-f1aa526b"
 role = "reception"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["293.4"]
-context = "La fuerza del testimonio de Juan y la debilidad de los ojos que precisan una lámpara."
+context = "Texto latino verificado (PL 38): la autoridad del testimonio de Juan y la lámpara que prepara ojos enfermos para la claridad del día."
 source_fingerprint = "sha256:bff71cdcd0ccc4893d795d621074323c97e1db0c6c655bc946a096dc126e3b35"
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["4.1", "4.2", "4.5", "4.6", "4.7", "4.10"]
+context = "Texto latino (PL 35, Sophia Scriptura, CC BY-SA 4.0): Cristo humilde y oculto en su primera venida, los dos heraldos y el contraste entre el heraldo que aparta (Exite) y Juan que convoca (Venite)."
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["79.1-6"]
+context = "Texto latino (PL 37): José vendido y exaltado como figura del rebaño, los querubines como plenitud de la caridad y el clamor Excita potentiam tuam al Crucificado."
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["84.4-8"]
+context = "Texto latino (PL 37): la cautividad interior del pecado, el perdón que libera a Jacob, el pretérito profético y el gozo seguro en el Dios que no perece."
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-1-tei"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["10.6"]
+context = "Texto latino (CSEL 40.1, TEI de la Universidad de Leipzig, CC BY-SA 4.0): el sacrificio cristiano en el sacramento del altar, donde la Iglesia misma es ofrecida en la ofrenda que presenta."
+source_fingerprint = "sha256:a2bb5ceb6cd8bd6948a84c369f38dae8a20e8e1b4d3a784ef29b542a74dea615"
 
 [[bindings]]
 source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
 role = "reception"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["7.1-4", "20.4-5"]
-context = "La voz, el Verbo, el lugar de Juan, el agua y la correa. El amigo que escucha en su interior pertenece a otra homilía."
+context = "Texto latino (Wikisource en latín, CC BY-SA 3.0): miembro de Cristo por no usurpar su nombre, la voz y el Verbo, el cerrojo de la avaricia, el agua y los dos sentidos de la correa del calzado; y el amigo del esposo que oye la voz interior en la homilía XX."
 source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
 
 [[bindings]]
-source_id = "artifact.thomas-aquinas.super-philippenses.latin-corpusthomisticum-web-2026-10-06.aquinas-phil-html-f84aea54"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10-text-aa20028a"
 role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Lib. 10 (Is 35, 3-4)"]
+context = "Texto latino (Wikisource en latín / Migne PL 24, CC BY-SA 4.0): el mandato de confortar a los pusilánimes y la variación entre salvabit vos y salvabit nos (LXX), que une a los apóstoles con los creyentes."
+source_fingerprint = "sha256:5bf8224582baee83c73ce6c06a3a0ea65ce494f925f73939e87d3ac03480d292"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.philippians-4-4-7-checked-text-54f04689"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Cap. 4, lect. 1 (Flp 4, 4-7)"]
+context = "Texto latino verificado (Dessain, 1857, pp. 397-399): cuatro condiciones del gozo, cinco modos de la cercanía del Señor, solicitud frente a ansiedad, cuatro partes de la oración eclesial y paz como tranquilidad del orden."
+source_fingerprint = "sha256:5e83337f4a17570bb1a87884a77a184d17f2772f5ffd2354a0a7c6cf3067f0bf"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.isaiah-35-3-6-checked-text-907ab07f"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Cap. 35 (Is 35, 3-6)"]
+context = "Texto latino verificado (Parma, 1863, p. 519): el oficio de confortar las manos débiles para obrar y las rodillas temblorosas para resistir ante la venida del Señor."
+source_fingerprint = "sha256:8d4db59105380ad7060be07bf3f5ce46691ab66398ea31092789a25ce40e0158"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.john-1-26-checked-text-35c44190"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Cap. 1 (Jn 1, 26)"]
+context = "Texto latino verificado (Venecia, 1745, p. 440): cuatro sentidos en los que Cristo está en medio de sus oyentes sin ser reconocido."
+source_fingerprint = "sha256:9640898bcc52dfc98ed1bac5f794939a3d061dce73acd71c7f2afafa091c764c"
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+role = "context"
 states = ["cataloged", "acquired", "inspected"]
-loci = ["4.l1"]
-context = "Repetición del gozo, cuatro maneras de presencia y solicitud por lo necesario. Texto latino, núm. 87843."
-source_fingerprint = "sha256:2924a9787014828e6a08052a1ea5e60aa24235d16250b3cdbc05535fee917606"
+loci = ["Lib. 5, cap. 3 (PL 213, cols. 207-209)"]
+context = "Capa OCR de orientación para la explicación medieval de la estación en San Pedro, los cantos compartidos y el ayuno del miércoles de Témporas (no citado literalmente; su epístola medieval difería)."
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Lib. 3, cap. 5-6 (PL 170, cols. 62-64)"]
+context = "Capa OCR de orientación sobre el ayuno de las Témporas de Adviento en la tercera semana, que une mortificación corporal y gozo abundante en los testimonios de la redención (sin cita literal)."
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"

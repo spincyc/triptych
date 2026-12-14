@@ -6,154 +6,350 @@ numbering = "vulgate"
 [[sources]]
 id = "calendario"
 binding_index = 1
-binding_sha256 = "9cc16b2ccb5e0cfe8754ed284cf27f13851e57f378a102a515e5ed598fe0aacc"
+binding_sha256 = "8eb1d398e8d2371c11959cd84f9ce26398a4bcf117fe06b8b83a51ece2da9f0d"
 source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
 source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
 locus = "Calendario de 2027, pp. 5, 11, 54"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Año B, fecha de la celebración y título castellano."
+reason = "Año B, fecha de la celebración (29 de noviembre de 2026) y título castellano."
 
 [[sources]]
 id = "lecturas"
 binding_index = 2
-binding_sha256 = "c4b92c6939e57ed8aea0d1aa70b5186a06c3d4c2cb70163167bb2919388d2408"
+binding_sha256 = "9ea3941d9d8de3c99c647f14e97a0367eca7ff040fe4bb3ac0e5991a68e72930"
 source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2026-11-29.lectionary-2"
 source_fingerprint = "sha256:818025b329be3e2992ceb4752a7769d144bf34266198773a4a88d03d2ad45b89"
 locus = "Lecturas de hoy, n.º 2"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Página del día en español. Lecturas, salmo y respuesta, aclamación y Evangelio. Primera descarga con la huella registrada, acceso posterior denegado."
+reason = "Página del día en español. Límites de las lecturas, salmo responsorial y advertencia sobre el salterio cantado en Estados Unidos. Primera descarga con la huella registrada; no se reproduce el texto reservado."
 
 [[sources]]
-id = "misal-latino"
+id = "misal-latino-pdf"
 binding_index = 3
-binding_sha256 = "01f2eb76bd439df035bfb1c0a4dda01ebd10fb4ea73204c06be14a052029c906"
+binding_sha256 = "174171dc6a3c9b514485584572560e6c8db26bccdef37827655177d5736a575f"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Dominica I Adventus, PDF pp. 82–83; Ordo Missae 33 y Praefatio I de Adventu, PDF p. 311; Benedictiones sollemnes I.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Edición típica latina de 2002 en formato digital completo: propio del I Domingo de Adviento, Prefacio I de Adviento y Bendición solemne de Adviento. No se trasladan ni traducen las oraciones vocales al Misal en español."
+
+[[sources]]
+id = "misal-latino-web"
+binding_index = 4
+binding_sha256 = "02cb73592efd7f6e8e6e56816af425e5fca9502e440c428aec1212b49e862beb"
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-id1-521c7ca2"
 source_fingerprint = "sha256:d36ec91b177a4f67053b739674b53d2f5fd69a665b17c32602cde20c699cf8ab"
 locus = "Missale Romanum, 2002, Dominica I Adventus"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Antífonas, oraciones e indicaciones de la edición latina. No se trasladan formulaciones al Misal en español."
+reason = "Página web de Biblia Clerus para las antífonas y oraciones propias de Dominica I Adventus (no contiene el Prefacio I ni la Bendición solemne, verificados en el PDF completo de 2002)."
+
+[[sources]]
+id = "igmr-latino"
+binding_index = 5
+binding_sha256 = "9d2a8e4f9456de47e8848982eba7af359c239e9d2a4d13b6e131fc79445a61dc"
+source_id = "segment.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.missale-romanum-artifact-pages-8-61"
+source_fingerprint = "sha256:97e82c05f3059744a33e30f846b35db135c33e8b43869530032f37caeaa102d4"
+locus = "IGMR / OGMR nn. 48, 51, 53, 61, 68, 74, 87, 346d, 365d"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Normativa general del Misal Romano: cantos, acto penitencial o aspersión dominical, omisión del Gloria, Credo, color morado y exclusión de la Plegaria Eucarística IV cuando hay prefacio propio (n. 365d)."
+
+[[sources]]
+id = "nualc-latino"
+binding_index = 6
+binding_sha256 = "9a90b3c8929ff150017c5276e5c2a9419ed492b685ed853d6f58fdf597736525"
+source_id = "segment.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.missale-romanum-artifact-pages-64-71"
+source_fingerprint = "sha256:95dbc928ebbbc9fb3e43a72b83ba6bfa68c9cd01a4a1b348647c912c19a1e248"
+locus = "NUALC, tabla de días litúrgicos I.2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Precedencia de los domingos de Adviento (I.2) sobre memorias y fiestas."
+
+[[sources]]
+id = "olm-1981"
+binding_index = 7
+binding_sha256 = "c483b5f7194cd6a1543f21ba079109918d3be9eb01f34753d71cefb709a65bff"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "OLM 1981, Praenotanda 93, n.º 2 y nn. 173–174"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Orden de las lecturas de la Misa (2.ª edición típica latina, 1981): asignación del n.º 2 y salmos comunes de Adviento."
+
+[[sources]]
+id = "notitiae-2008"
+binding_index = 8
+binding_sha256 = "dee30fbd67d567dcc51462f6da6fd26e20c1d6c12f794ac4aab6e7c7fa33b0e8"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 44 (2008), nn. 503–504, pp. 367–387, esp. pp. 371–372"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control de vigencia de la reimpressio emendata (2008): lista acotada de variaciones en el Ordo Missae, sin alteración de las oraciones propias del I Domingo de Adviento."
+
+[[sources]]
+id = "graduale-1979"
+binding_index = 9
+binding_sha256 = "7c0d0d909b5ddfbbe681bb342e808d23c1ee75773ef2ecf61f53fe387760b5d5"
+source_id = "artifact.catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c"
+source_fingerprint = "sha256:a40877c891a50ec355b3a4df23a72a02d5976669b5ea4914966fd6e8531c342c"
+locus = "Graduale Romanum (1979), Dominica I Adventus"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo del repertorio gregoriano del Graduale Romanum (1979) y Ordo Cantus Missae distinto de las antífonas leídas del Misal."
 
 [[sources]]
 id = "torres-amat-21"
-binding_index = 4
-binding_sha256 = "8548d3c276d27d72d0fcb47db67555c03214acbcb7a4076b084d1d4e1bb21927"
+binding_index = 10
+binding_sha256 = "a60a78aac7ba7f1e3c6de006bbdc113e6ac46024ad61f9c58d8586df6118d4d8"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
-locus = "Sal 24, 1-11 y salmos 79 y 84"
+locus = "Sal 24, 1-11; Sal 79, 1-20; Sal 84, 1-14"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio."
+reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio (CC0 1.0)."
 
 [[sources]]
 id = "torres-amat-27"
-binding_index = 5
-binding_sha256 = "99bf114c0ef944b4f70912fc015362f73e7022c02bb2b6e9e384ad9ded7c02d0"
+binding_index = 11
+binding_sha256 = "eea6067a464a43341302e758615b4004b20ec5f717c246b3cec95bd1f74266b9"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
-locus = "Is 63, 11-19 y 64, 1-12"
+locus = "Is 63, 11-19; Is 64, 1-12"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio."
+reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio (CC0 1.0)."
 
 [[sources]]
 id = "torres-amat-53"
-binding_index = 6
-binding_sha256 = "0db0bf35a76c062f9f081454684f2789bb1fd6bd5b144b0c814cf6a727d1f61b"
+binding_index = 12
+binding_sha256 = "063b753cf6bad50ecb2d9c2eb93be328bcf939acd50376a6dcf46694e686b0d5"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
 source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
-locus = "1 Cor 1, 1-14 y 11, 17-23 y 12, 4-12. 20-25"
+locus = "1 Cor 1, 1-14; 11, 17-23; 12, 4-12. 20-25"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio."
+reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio (CC0 1.0)."
 
 [[sources]]
 id = "torres-amat-48"
-binding_index = 7
-binding_sha256 = "d67e890d580e2afd054a9bdeb64ef6ef3b79f5f4a3ce0bd2d22a7ba9a7ffe6c3"
+binding_index = 13
+binding_sha256 = "fc74b90577d3856bb66ba7f3ddf0050ba98aa733e8037427c7cdc1dbe47626b0"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
 source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
-locus = "Mc 13, 1-6. 27-37 y 14, 33-42 y 16, 1-8"
+locus = "Mc 13, 1-6. 27-37; 14, 33-42. 72; 16, 1-8"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio."
-
-[[sources]]
-id = "agustin-salmo"
-binding_index = 8
-binding_sha256 = "97b032f4b80da941be8fa3b0b7e79462871faa6a21d895b4aeda24611d53225c"
-source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
-source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
-locus = "Enarratio in Psalmum 84, §§5-16"
-relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "Conversión, misericordia, nacimiento de Cristo, confesión y fruto del justo. Texto latino de la exposición. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
-missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
-scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 3, last_chapter = 84, last_verse = 14 }]
-
-[[sources]]
-id = "beda-marcos"
-binding_index = 9
-binding_sha256 = "32b881cf26eff2dcae76c59175caab4e2da90a870f69a59f4d9449044c9377b3"
-source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
-locus = "In Marci evangelium, Mc 13, 31-37"
-relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "Presencia de Cristo, misión del portero y vigilancia de todos. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
-missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
-scripture_extents = [{ token = "Mark", first_chapter = 13, first_verse = 31, last_chapter = 13, last_verse = 37 }]
+reason = "Texto de estudio de Torres Amat, Barcelona 1883–84. Se conservan los usos ortográficos de la transcripción de Emendatio (CC0 1.0)."
 
 [[sources]]
 id = "jeronimo-isaias"
-binding_index = 10
-binding_sha256 = "b74d57390c04f849c22481370050205d28636dbb1f444fe94fb33f30338b834a"
-source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-html-8a0b1d09"
-source_fingerprint = "sha256:65cf1c82c82610731e08c437306c402d1e6f8089d203e365528c16dd4f0f5c35"
-locus = "In Isaiam XVII, sobre Is 63, 17 y 64, 5-8"
+binding_index = 14
+binding_sha256 = "48f836b22a20fc389287f72796e7abbe8a44f43d85db254950ae3cfa10319fae"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-17-wikitext-e75c7efe"
+source_fingerprint = "sha256:daa991da1257434b65fb295d53f190ed8dffc3d4a2e6930d3149a1ed7937c973"
+locus = "In Isaiam XVII, sobre Is 63, 15-19 y 64, 1-8 (PL 24)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Queja, referencia a Corinto, misericordia y argumento del barro y los hijos en el texto latino. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
-missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
-scripture_extents = [{ token = "Is", first_chapter = 63, first_verse = 17, last_chapter = 63, last_verse = 19 }, { token = "Is", first_chapter = 64, first_verse = 5, last_chapter = 64, last_verse = 8 }]
+reason = "Texto latino íntegro (Corpus Corporum / Wikisource en latín, CC BY-SA 4.0): voces mezcladas como en Corinto, médico que esconde el hierro, ordo praeposterus y argumento del barro y los hijos. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Is", first_chapter = 63, first_verse = 15, last_chapter = 63, last_verse = 19 }, { token = "Is", first_chapter = 64, first_verse = 1, last_chapter = 64, last_verse = 8 }]
 
 [[sources]]
-id = "crisostomo-corinto"
-binding_index = 11
-binding_sha256 = "2d74a498161e59c6c7f0adaf30581403c76be36ad9880a800faadb77a129ebb4"
-source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
-source_fingerprint = "sha256:ce13ef0b24860ac00efad18dc47b8f0abfc60598c56b90087bc6cf9b290e2e41"
-locus = "Homilía II sobre 1 Cor 1, 4-9, línea 4 de la transcripción griega digital"
+id = "cirilo-alejandria-isaias"
+binding_index = 15
+binding_sha256 = "e34b925190b6b776c35ea239ece740a065ca985f615e257af6a17704eab5f1ac"
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+locus = "Commentarius in Isaiam, libro V, sobre Is 63, 16-64, 8 (PG 70)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Lectura parcial de los párrafos sobre la alabanza de la gracia y el juicio. La transcripción de PG 61 presenta errores. Uso indirecto. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
-missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+reason = "Texto griego PG 70 en Sophia Scriptura (CC0 1.0): endurecimiento por permisión divina y súplica al Creador por las obras de sus manos. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Is", first_chapter = 63, first_verse = 16, last_chapter = 64, last_verse = 8 }]
+
+[[sources]]
+id = "agustin-salmo-79"
+binding_index = 16
+binding_sha256 = "e843adf47fbb703a957ecc984ad1401faa1c7c80337a791971a9817a6a9ff1c8"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+locus = "Enarratio in Psalmum 79, §§1-4, 12 y 14 (PL 36)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Texto latino Migne PL 36 (dominio público): nube de la carne en la cruz (§4), perfeccionamiento de la viña sobre el Hijo del hombre (§12) y amor gratuito a Dios (§14). No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Ps", first_chapter = 79, first_verse = 1, last_chapter = 79, last_verse = 20 }]
+
+[[sources]]
+id = "agustin-salmo-84"
+binding_index = 17
+binding_sha256 = "28db217c428c88bc5d6f482ccd2ca1d735c61113b0927f533f277bfa72b77fa4"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarratio in Psalmum 84, §§1 y 5-16 (PL 37)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Texto latino Migne PL 37 (dominio público): conversión precedida por la llamada (§8), Cristo salvación (§9), rechazo de los bandos humanos (§10), confesión y fruto del justo (§§14–15). No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 3, last_chapter = 84, last_verse = 14 }]
+
+[[sources]]
+id = "casiodoro-salmo-84"
+binding_index = 18
+binding_sha256 = "328a82f5aa96469231dbc1a8d787a09f4d7fb08ff84f115c583360d73883b78a"
+source_id = "artifact.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-b6b528d3"
+source_fingerprint = "sha256:ecb7dfb16cc0ca5e77258b4742e2d47210999772f931912d1c7172ac6432b283"
+locus = "Expositio Psalmorum, Sal 84, sobre el v. 8 (PL 70)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Texto latino Migne PL 70 (dominio público): Cristo misericordia del Padre, mostrado y dado en propiedad a los creyentes. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 8, last_chapter = 84, last_verse = 8 }]
+
+[[sources]]
+id = "crisostomo-corinto-hom1"
+binding_index = 19
+binding_sha256 = "b2bbea8e99074bc66c5b9cc93663c6619018e18bc8286c9031def4ca316dc751"
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.1862-migne-pg61-reading-room.five-greek-units-73c98d40"
+source_fingerprint = "sha256:c51546d508c09cd8d1965aa252fc9317ad5fbe54bd7549e2068bebc19aa1b7fe"
+locus = "In Epistulam I ad Corinthios, Argumentum y Homilía I, §§1-2 (PG 61)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Texto griego limpio de dominio público (Migne Reading Room PG 61, cotejado con la copia de la Universidad del Egeo): el nombre Iglesia de Dios como unidad y concordia, Señor común a todos los lugares y humildad frente a los partidos. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "1Cor", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 3 }]
+
+[[sources]]
+id = "crisostomo-corinto-hom2"
+binding_index = 20
+binding_sha256 = "26c2440d759451071967107286361aec6a11c0e67b803eee09d4947c3436010d"
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
+source_fingerprint = "sha256:ce13ef0b24860ac00efad18dc47b8f0abfc60598c56b90087bc6cf9b290e2e41"
+locus = "In Epistulam I ad Corinthios, Homilía II, §§1-2 sobre 1 Cor 1, 4-9 (PG 61)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Texto griego PG 61 en Sophia Scriptura (CC0 1.0): pedagogía de la acción de gracias inicial y apokalypsis de Cristo ya presente. La transcripción conserva erratas de OCR; uso indirecto sin citar pasajes dudosos. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
 scripture_extents = [{ token = "1Cor", first_chapter = 1, first_verse = 4, last_chapter = 1, last_verse = 9 }]
 
 [[sources]]
-id = "tomas-isaias"
-binding_index = 12
-binding_sha256 = "dd1ba03c8cebe85c2a9049470dcc6c42318e916f0d789cc3225d541aa5544309"
-source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
-source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
-locus = "Super Isaiam 64, vv. 6-8 y observaciones finales"
+id = "beda-marcos"
+binding_index = 21
+binding_sha256 = "7ca62ec4e475433e3c0833f5f2c4c181dbd9fbb819e81a7e836a624a7b18da51"
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
+locus = "In Marci Evangelium Expositio, libro IV, sobre Mc 13, 31-37 y Mc 14, 72 (PL 92)"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Motivos que manchan la obra justa y razón para rogar al Padre. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
-missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+reason = "Texto latino Migne PL 92 (dominio público): carne elevada al cielo en la Ascensión, don del Espíritu, oficio del portero, puerta del corazón, fórmula gregoriana de vigilancia y lectura de las horas de la noche en la caída y arrepentimiento de Pedro. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Mark", first_chapter = 13, first_verse = 31, last_chapter = 13, last_verse = 37 }, { token = "Mark", first_chapter = 14, first_verse = 72, last_chapter = 14, last_verse = 72 }]
+
+[[sources]]
+id = "gregorio-homilia-13"
+binding_index = 22
+binding_sha256 = "18b98ec0647b30fd51efd5798bcbf94a7eec44d7b2bdb6a1057ecae4a555b6f5"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homiliae in Evangelia, XIII, §§3 y 5-6 sobre Lc 12, 35-40"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Texto latino (Wikisource en latín, CC BY-SA 3.0): definición de la vigilancia recogida por Beda (§3), las tres vigilias de Lc 12, 38 como edades de la vida (§5) y el ocultamiento de la última hora para velar sin cesar (§6). No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Luke", first_chapter = 12, first_verse = 35, last_chapter = 12, last_verse = 40 }]
+
+[[sources]]
+id = "lapide-lucas-12"
+binding_index = 23
+binding_sha256 = "1bff40236ed1c5051c2b6ed0d4c177c275055b945d8baf1f95b0136127996698"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.complete-reading-text-b6d0ccbc"
+source_fingerprint = "sha256:6d97da6e4e0670b8ec2369eeec437dcca3cf4cb1cfce28e23b3cd0df49c29c59"
+locus = "Commentarius in Evangelium secundum Lucam, sobre Lc 12, 38"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Texto latino (farant/lapide, CC0 1.0): división romana de las cuatro vigilias de la noche en contraste con las tres vigilias lucanas y síntesis de san Gregorio. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Luke", first_chapter = 12, first_verse = 38, last_chapter = 12, last_verse = 38 }]
+
+[[sources]]
+id = "lapide-corinto-1"
+binding_index = 24
+binding_sha256 = "5daf14d97b8d6a419715cdd7bf109b306dc573d9f150b918124943cdfe240096"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.complete-reading-text-1183bd8a"
+source_fingerprint = "sha256:5a9040597c4e0acde80e4879d128e46580f0c894de71a1a070ca4d668f68594f"
+locus = "Commentarius in Primam Epistolam ad Corinthios, sobre 1 Cor 1, 8-9"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Texto latino (farant/lapide, CC0 1.0): fidelidad de Dios que sostiene sin eliminar la libertad humana, en consonancia con Trento (ses. VI, capp. 11 y 13). No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "1Cor", first_chapter = 1, first_verse = 8, last_chapter = 1, last_verse = 9 }]
+
+[[sources]]
+id = "tomas-salmo-24-n1"
+binding_index = 25
+binding_sha256 = "161be0d6b0bafa84161627bed1c9f629bdd9f8aad0bec77181501e5a8dbbce93"
+source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n1"
+source_fingerprint = "sha256:c85ca1d3d5844f0fa2f7e96ee196e4c5bea6654ffd462d12065f3f78f1fe62b9"
+locus = "Super Psalmos 24, n. 1"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Pasaje verificado de la reportatio de Reginaldo de Piperno: elevación del alma por contemplación y amor, y distinción de la vergüenza. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Ps", first_chapter = 24, first_verse = 1, last_chapter = 24, last_verse = 2 }]
+
+[[sources]]
+id = "tomas-salmo-24-n2"
+binding_index = 26
+binding_sha256 = "e5a8c204a845e9dcfc59f089bf3debec6c2b096381a3d3cd2774df10e5282bc7"
+source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n2"
+source_fingerprint = "sha256:d314682203f251460f4dd7933ce81aaf8b4c92fd39ababc77c44bf18d4974945"
+locus = "Super Psalmos 24, n. 2"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Pasaje verificado de la reportatio: quienes aguardan a Dios con longanimidad no quedarán confundidos. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Ps", first_chapter = 24, first_verse = 3, last_chapter = 24, last_verse = 3 }]
+
+[[sources]]
+id = "tomas-salmo-24-n3"
+binding_index = 27
+binding_sha256 = "26946708550a3c34826e11712543872dd5eba6166c1e3b0725add42b3ef3c89c"
+source_id = "passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n3"
+source_fingerprint = "sha256:abe86c700fecc3fd115d4e9437026dc5615908b779d6c1447b60681a4a2ea647"
+locus = "Super Psalmos 24, n. 3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Pasaje verificado de la reportatio: distinción entre confusión punitiva y vergüenza saludable orientada a la penitencia. No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
+scripture_extents = [{ token = "Ps", first_chapter = 24, first_verse = 3, last_chapter = 24, last_verse = 4 }]
+
+[[sources]]
+id = "tomas-isaias"
+binding_index = 28
+binding_sha256 = "c561c69fc876ca583a72d6160644007011e5c07d388294ad6215852bc1c3cf45"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
+source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
+locus = "Expositio super Isaiam ad litteram, cap. 64, vv. 6-8"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Motivos que manchan la obra justa y razón para rogar al Padre (paráfrasis, sin reproducir el HTML). No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
 scripture_extents = [{ token = "Is", first_chapter = 64, first_verse = 6, last_chapter = 64, last_verse = 8 }]
 
 [[sources]]
 id = "tomas-corinto"
-binding_index = 13
-binding_sha256 = "4225fac3ccc861483abbcc300a8f4899b7957a9eea9ea8bbd287ee661ebbccb3"
+binding_index = 29
+binding_sha256 = "bbb5c78f82cbc534261dfece2c84027c333f6841f143b6159597eb2617836a40"
 source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomisticum-web-2026-07-26.c1c-html-8be5b71c"
 source_fingerprint = "sha256:b19414609ff57fc7c9dd943ed4bc54893a47bc6fe1fb131964a23ce1e0c6a47a"
-locus = "Super I ad Corinthios 1, lectio 1, sobre 1 Cor 1, 3-7"
+locus = "Super I ad Corinthios, cap. 1, lección 1, sobre 1 Cor 1, 3-7"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Acción de gracias y distribución de dones entre varias personas. No se ha cotejado el fragmento con la página impresa ni fijado su extensión para la Catena."
-missing_criteria = ["Cotejo del pasaje con la edición impresa y delimitación de la unidad exegética."]
+reason = "Acción de gracias y distribución de dones entre varias personas (paráfrasis, sin reproducir el HTML). No se ha fijado aún su admisión como unidad de la Catena."
+missing_criteria = ["Cotejo con edición impresa y delimitación formal de la unidad exegética para la Catena."]
 scripture_extents = [{ token = "1Cor", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 7 }]

@@ -15,19 +15,51 @@ disposition = "not-commentary"
 reason = "Fecha, color, ciclo, lecturas y título en español."
 
 [[sources]]
-id = "misal"
+id = "leccionario-usccb-11"
 binding_index = 2
-binding_sha256 = "fc663251129e0f8f1430e8f37fbc97b5eca53509f49392b92c3afd80e4816a4a"
+binding_sha256 = "9a7880e71794c2ce4f477678cf562ac503638b77c3c210d0a7284934be5b6550"
+source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2026-12-20.lectionary-11"
+locus = "Lecturas del día, 20 de diciembre de 2026, Leccionario n.º 11"
+relationship = "lead"
+disposition = "lead"
+reason = "Ficha remota catalogada de la página en español de la USCCB (salterio mexicano por permisos editoriales); no existe copia local archivada ni reproducción de texto protegido."
+
+[[sources]]
+id = "misal"
+binding_index = 3
+binding_sha256 = "2c305ef223dec5a69f387da530315d8bec702d823afc044a002b2e25dbfce576"
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
 source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
-locus = "Missale Romanum 2002, PDF pp. 96–97, Ordo Missae 33–34, Benedictiones sollemnes I.1"
+locus = "Missale Romanum 2002, PDF pp. 96–97, Ordo Missae 33–34, Benedictiones sollemnes I.1, IGMR nn. 48, 51, 53, 67–68, 74, 87, 346, 365d"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Referencias de antífonas y oraciones latinas. El Misal español de altar queda pendiente de cotejo."
+reason = "Antífonas, oraciones latinas, Prefacio II de Adviento, bendición solemne e IGMR (incluyendo n.º 365d). El Misal español de altar queda pendiente de cotejo."
+
+[[sources]]
+id = "notitiae-2008"
+binding_index = 4
+binding_sha256 = "a65618009f930b58104499ad7a8b12ac3e0130a9d62afadbbd30f46b0d9b8533"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 44, nn. 503–504 (2008), pp. 367–387, esp. pp. 371–372"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de la reimpresión enmendada de 2008 del Missale Romanum: confirma que las oraciones del IV Domingo de Adviento y el Prefacio II no cambiaron."
+
+[[sources]]
+id = "olm-1981"
+binding_index = 5
+binding_sha256 = "60325d4eb802c4dad4d8ea27a8c19c90f8b7f803188e477e9bd8a01f50461f4d"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "Ordo Lectionum Missae, editio typica altera (1981), nn. 11 y 173–174"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de la asignación de lecturas para el IV Domingo de Adviento, ciclo B (n.º 11)."
 
 [[sources]]
 id = "gradual"
-binding_index = 3
+binding_index = 6
 binding_sha256 = "d99e7752a887d339286c811e8dcf9875746196a01c9828524fb175ff2088c2dd"
 source_id = "artifact.catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c"
 source_fingerprint = "sha256:a40877c891a50ec355b3a4df23a72a02d5976669b5ea4914966fd6e8531c342c"
@@ -38,120 +70,172 @@ reason = "Cantos opcionales, lugares y cortes observados en las imágenes de las
 
 [[sources]]
 id = "ambrosio"
-binding_index = 4
-binding_sha256 = "f4c89cf19bbbee24d9c17623a176d26b5a590e704726042d429a1e2c2d9b068e"
+binding_index = 7
+binding_sha256 = "3ea416fd11238e6e843dfb2f93737009aad0f7c796f0a781ed4466a778b9843b"
 source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
 source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
-locus = "Expositio Evangelii secundum Lucam, II, 14–17, 25–26"
+locus = "Expositio Evangelii secundum Lucam, II, 8–9, 14–18, 24–26"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "El modo de concebir y el deseo de María. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+reason = "Pudor y prudencia de María, comparación con Zacarías, obediencia y deseo en Lc 1, 38 y fruto de la fe en Lc 1, 42-45. Falta delimitar y cotejar el pasaje latino autónomo antes de publicarlo como fragmento en la cadena."
 missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
-scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 34, last_chapter = 1, last_verse = 38 }, { token = "Luke", first_chapter = 1, first_verse = 43, last_chapter = 1, last_verse = 45 }]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 38 }, { token = "Luke", first_chapter = 1, first_verse = 42, last_chapter = 1, last_verse = 45 }]
 
 [[sources]]
 id = "agustin-david"
-binding_index = 5
-binding_sha256 = "d73e2efc5bfe07b595758c6388dd6c9b28922ebfe9c84399b286588f4229734b"
+binding_index = 8
+binding_sha256 = "564fb000455c11888045fd094631f5d34dc15499f9ad9e1dc153825c75b296aa"
 source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
 source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
-locus = "De civitate Dei, XVII, 8–9, ed. Hoffmann, CSEL 40/2"
+locus = "De civitate Dei, XVII, 8–10, ed. Hoffmann, CSEL 40/2"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "El hijo, Salomón y la promesa de duración en el salmo. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+reason = "La promesa a David más allá de Salomón, la corrección a los miembros conservando la misericordia a la Cabeza y el diferimiento del Ungido en el salmo 88 (89). Falta delimitar y cotejar el pasaje latino autónomo."
 missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
-scripture_extents = [{ token = "2Kings", first_chapter = 7, first_verse = 12, last_chapter = 7, last_verse = 16 }, { token = "Ps", first_chapter = 88, first_verse = 27, last_chapter = 88, last_verse = 30 }]
+scripture_extents = [{ token = "2Kings", first_chapter = 7, first_verse = 12, last_chapter = 7, last_verse = 16 }, { token = "Ps", first_chapter = 88, first_verse = 27, last_chapter = 88, last_verse = 46 }]
+
+[[sources]]
+id = "agustin-ps88"
+binding_index = 9
+binding_sha256 = "ee4bb4f623a609acf06ee4e8d4de0ac94e209050256854133abc900af837a5d3"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarratio in Psalmum 88, Sermo I, 1, 3–6, 29; Sermo II, 2–3, 6–7, 10"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Los días de la tierra frente a los días del cielo, la vara paterna, el diferimiento del Ungido y el Resucitado que vence a la muerte. Falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "Ps", first_chapter = 88, first_verse = 2, last_chapter = 88, last_verse = 50 }]
+
+[[sources]]
+id = "bernardo-missus-est"
+binding_index = 10
+binding_sha256 = "c42342315fd3c7ecb7a15f45aa187fe70782668b3fb2b7b934ea5ddfbad2f29e"
+source_id = "segment.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.checked-reading"
+source_fingerprint = "sha256:b646b71b9987eeb32f2cf43318bbb84821b90abbdc0ccd48a7bdb39fc39bcfd9"
+locus = "Homiliae super Missus est, I, 1; II, 3, 16; III, 4, 8; IV, 1–3, 6, 8, 11"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Rorate, Eva y María, linaje davídico, el trono eterno sobre Sion, la espera del mundo y el fiat como deseo y oración. Falta seleccionar y extraer las unidades discretas para la cadena."
+missing_criteria = ["Extracción de unidades discretas de las homilías latinas para la cadena de pasajes."]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 38 }, { token = "Luke", first_chapter = 1, first_verse = 42, last_chapter = 1, last_verse = 42 }]
 
 [[sources]]
 id = "tomas-suma"
-binding_index = 6
-binding_sha256 = "de5e8b6f8fd609e4da65b58d7cc425728e89ca485c9686b9eb6f7f95fce2761d"
+binding_index = 11
+binding_sha256 = "c38dcdf763a7d2f3eb6ff688b51bb900efb673fb658aa8a4b5100bd00c937aa5"
 source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
 source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
-locus = "Summa theologiae III, q. 30, a. 1 y a. 4, q. 31, a. 2"
+locus = "Summa theologiae III, q. 30, a. 1 y a. 4; q. 31, a. 2"
 relationship = "doctrinal-illumination"
 disposition = "deferred"
-reason = "Consentimiento y misión del ángel. La realeza del Hijo de David. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+reason = "Consentimiento de la Virgen, orden del anuncio y linaje davídico de Jesús. Falta delimitar y cotejar el pasaje latino autónomo."
 missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
 scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 38 }, { token = "Matt", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 1 }]
 
 [[sources]]
 id = "tomas-romanos"
-binding_index = 7
-binding_sha256 = "9ac66bbda00da2f16a30d93348b0221f46c26a271196657da9e09fcec0e6db22"
+binding_index = 12
+binding_sha256 = "0b895a99cf68a797b3e0810c5f3852ea30f8764531b6a670752f529095819cea"
 source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
 source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
 locus = "Super Romanos XVI, lect. 2"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "El misterio de la Encarnación y la incorporación de los pueblos. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+reason = "El misterio de la Encarnación y la incorporación de los pueblos (consulta indirecta sobre HTML restringido sin permiso de redistribución)."
+missing_criteria = ["Edición latina redistribuible y cotejo del pasaje completo antes de publicarlo como fragmento."]
 scripture_extents = [{ token = "Rom", first_chapter = 16, first_verse = 25, last_chapter = 16, last_verse = 27 }]
 
 [[sources]]
 id = "jeronimo-signo"
-binding_index = 8
-binding_sha256 = "1cbb8e58379ee5ddb081e9170a5320dd3bbd8d22ea7beff1b85f07553f0801d0"
+binding_index = 13
+binding_sha256 = "c637fd7ea4e1709522f77fa7141833040928bb361a94801f5508f5d5be22ffcc"
 source_id = "artifact.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-book-3.isaiah-7-10-16-latin-20a269c0"
 source_fingerprint = "sha256:d6d76f8cdb0f189c2d7b1636a373e65c474a5c67c7de17a47f1521bef58bed1f"
-locus = "Commentarii in Isaiam III, Is 7, 10-16"
+locus = "Commentarii in Isaiam III, Is 7, 10–16"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "El rechazo de Ajaz y la nueva dirección a la casa de David. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+reason = "El rechazo soberbio de Ajaz, el giro del oráculo hacia la casa de David, el sentido de alma y la cronología de Ezequías. Falta delimitar y cotejar el pasaje latino autónomo."
 missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
 scripture_extents = [{ token = "Is", first_chapter = 7, first_verse = 10, last_chapter = 7, last_verse = 16 }]
 
 [[sources]]
+id = "crisostomo-romanos"
+binding_index = 14
+binding_sha256 = "097a2088956364d455048f3a5061cedfc1bc22853f61c49426618d88f15f1cce"
+source_id = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.complete-normalized-71d37424"
+source_fingerprint = "sha256:ccf48aafab5a87b7d96fdcdd43f9b97809aa4afa03938c25903f3b98600cad6f"
+locus = "Homilia XXVII in Epistulam ad Romanos (sobre la doxología después de 14, 23)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Exégesis griega de la doxología final de Romanos (obediencia de la fe frente a la curiosidad y sabiduría de Dios por Jesucristo). El texto OCR de PG 60 contiene artefactos puntuales y requiere cotejo con imágenes antes de incorporarse como fragmento."
+missing_criteria = ["Cotejo del pasaje griego contra las imágenes de PG 60 antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "Rom", first_chapter = 16, first_verse = 25, last_chapter = 16, last_verse = 27 }]
+
+[[sources]]
+id = "cirilo-lucas"
+binding_index = 15
+binding_sha256 = "17fe7f78f3ee3432334566db6156661449f63494624ff468a8bbe4df4478bf8d"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
+locus = "Commentarius in Lucam, sobre Lc 1, 32 y 1, 42"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Exégesis griega de los fragmentos de catena sobre la igual gloria del Hijo del Altísimo y los pueblos adoptados como recompensa del fruto virginal. Requiere cotejo del fragmento griego antes de incorporarse a la cadena."
+missing_criteria = ["Cotejo del pasaje griego contra las imágenes de PG 72 antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 32, last_chapter = 1, last_verse = 32 }, { token = "Luke", first_chapter = 1, first_verse = 42, last_chapter = 1, last_verse = 42 }]
+
+[[sources]]
 id = "torres-amat-10"
-binding_index = 9
-binding_sha256 = "baae52f9596d303b67ec8b7195e4f3dba76b46f01bafa15f8b7b852ae24a9c33"
+binding_index = 16
+binding_sha256 = "e389d3ad40af1cff843ab1f437576ff3662b136c0d95bbe06fbab3b38e13c2a8"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-10-2-samuel-733e5d3f"
 source_fingerprint = "sha256:c06187f3b4bc9396fe6d564fc1180cddfcf83e4698d7888a9910c947a5f6097b"
 locus = "2 Sam 7"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."
 
 [[sources]]
 id = "torres-amat-21"
-binding_index = 10
-binding_sha256 = "c65c03395a05fcbec5e4c770fdf07d55e7be413339ac27fa0787a1f625cbce9e"
+binding_index = 17
+binding_sha256 = "2f1cf87b6e328ea5244b39681bcbfe75d15218490cf7965383a44ee2cb4be38d"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 locus = "Sal 18 (19), 2-7. Sal 88 (89), 2-5. 21-50. Sal 144 (145), 18-21"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."
 
 [[sources]]
 id = "torres-amat-27"
-binding_index = 11
-binding_sha256 = "e9c6e63aed571d4ce1b1db048b08384c98e1a3253d4126e3a4354360ae2cb781"
+binding_index = 18
+binding_sha256 = "7dffacded03c7e6340e04d6df741b9955c41ced6b4db6aabcf48a1c14c65dbc3"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
 locus = "Is 45, 5-10 y 7, 10-14"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."
 
 [[sources]]
 id = "torres-amat-49"
-binding_index = 12
-binding_sha256 = "08fca55717532be44dc4640c4bc7b19da544fd1b7f86d3aa6c4d812935807665"
+binding_index = 19
+binding_sha256 = "254e989ed0db9383e9420aeef19feb687cbdf0cfd5bfbfe9da89213fc7653be3"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
 locus = "Lc 1, 17-55"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."
 
 [[sources]]
 id = "torres-amat-52"
-binding_index = 13
-binding_sha256 = "8522f5bba0135d35a171064896ab07f2e04614adc29a67b73d7bac354868b789"
+binding_index = 20
+binding_sha256 = "51f0fd4ec4adf4c6b9259f26f1dd728631813dab0d6e3acd9d336abeba3f1c71"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
 source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
 locus = "Rom 1, 1-7 y 16, 24-27"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio (CC0 1.0) de la edición de Barcelona, 1883–1884."

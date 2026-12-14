@@ -1,22 +1,27 @@
 # III Domingo de Adviento
 
-Titular del formulario `PC-S03` para los ciclos A, B y C. Cotejo de los
-lugares latinos en *Missale Romanum*, edición típica tercera (2002),
-*Tempus Adventus*, Dominica III Adventus, pp. 92–93 del PDF
-[identificado en el registro](../../../../../registry/README.md). La numeración
-de los salmos sigue el libro latino. Queda pendiente el cotejo verbal
-con el Misal estadounidense en español.
+Titular del formulario común `PC-S03` para los ciclos A, B y C.
+
+- **Fecha de cotejo:** 13 de diciembre de 2026.
+- **Procedencia y testigo latino:** *Missale Romanum*, edición típica tercera (2002), *Tempus Adventus*, Dominica III Adventus, pp. 92–93 del PDF (`latin_missal2002.pdf`, SHA-256 `0b458944824d2ee92854b9664f83e553af0342e0b15a9dc14b00e846405523d7`), *Ordo Missae* (Prefacios I y II de Adviento) y *Benedictiones sollemnes* (Adviento), según el [registro de la edición](../../../../../registry/README.md).
+- **Auditoría 2002 / 2008:** La lista de correcciones de la *reimpressio emendata* de 2008 (*Notitiae* 44 [2008], pp. 367–387) no introduce cambios en las oraciones propias ni en las antífonas del III Domingo de Adviento.
+- **Estado de derechos:** No se reproduce la traducción española del *Misal Romano*, tercera edición para los Estados Unidos (© 2014 USCCB–CEM); solo se consignan localizadores e inicios latinos breves. Queda pendiente el cotejo verbal con un ejemplar impreso del Misal de altar en español.
 
 | Lugar | Identificación |
 | --- | --- |
-| Antífona de entrada | Gaudete in Domino (Flp 4, 4-5) |
-| Colecta | Deus, qui conspicis |
-| Oración sobre las ofrendas | Devotionis nostrae |
-| Prefacio de Adviento | I hasta el 16 de diciembre y II desde el día 17. El 13 de diciembre de 2026 corresponde el I. |
-| Antífona de la comunión | Dicite, pusillanimes (cf. Is 35, 4) |
-| Oración después de la comunión | Tuam, Domine, clementiam imploramus |
+| Antífona de entrada | *Gaudete in Domino* (Flp 4, 4-5) |
+| Colecta | *Deus, qui conspicis* |
+| Oración sobre las ofrendas | *Devotionis nostrae* |
+| Prefacio de Adviento | Prefacio I de Adviento hasta el 16 de diciembre; Prefacio II si el domingo cae el 17 de diciembre (excluye la Plegaria Eucarística IV según OGMR n. 365d) |
+| Antífona de la comunión | *Dicite, pusillanimes* (cf. Is 35, 4) |
+| Oración después de la comunión | *Tuam, Domine, clementiam imploramus* |
 
-Se omite el Gloria y se dice el Credo. Puede usarse la bendición solemne
-de Adviento. Las opciones de canto y de bendición dependen de la celebración
-concreta. La [ficha del ciclo B](../../../../pc-s03-third-sunday-of-advent-year-b/instance/manifest.md)
-distingue las lecturas del domingo de estos elementos comunes.
+## Opciones rubricales comunes
+
+- **Color litúrgico:** Morado o, donde es costumbre, rosado (*Gaudete*; OGMR n. 346f).
+- **Acto penitencial:** Puede sustituirse por el rito de bendición y aspersión del agua bendita en recuerdo del Bautismo (OGMR n. 51).
+- **Himno y profesión de fe:** Se omite el *Gloria* (OGMR n. 53) y se dice el *Credo* (Símbolo niceno-constantinopolitano o, en su lugar, el Símbolo de los Apóstoles).
+- **Capa de canto:** Las antífonas del *Misal Romano* conviven con el repertorio del *Graduale Romanum* / *Ordo Cantus Missae* y con los cantos litúrgicos aprobados para la entrada, el ofertorio y la comunión (OGMR nn. 48, 74 y 87).
+- **Bendición final:** Puede emplearse la bendición solemne de Adviento o la oración sobre el pueblo correspondiente.
+
+Las lecturas propias de cada ciclo (A, B y C) y la resolución de fecha concreta se documentan en cada hoja anual y en el [registro de celebraciones](../../../../../registry/README.md).

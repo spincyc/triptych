@@ -1,0 +1,39 @@
+# Revisión independiente en frío y acta de corrección
+
+Este documento registra la revisión independiente en frío efectuada sobre la pareja española de GPT (`theology/es-us/sacraments` y `theology/es-us/sacraments-at-a-glance`) y las correcciones aplicadas en la rama `feature/triptych/spanish` conforme a los criterios de `guidance/editorial.md`, `guidance/theology/sacramental-reference.md` y `guidance/web-editions.md`.
+
+## Diagnóstico inicial (revisión en frío)
+
+La edición preliminar española presentaba los siguientes defectos bloqueantes:
+
+1. **Insuficiencia de extensión, profundidad y aparato:** el tratado había quedado reducido a un compendio de 31 páginas (frente al perfil de referencia de 55–62 páginas) con un Apéndice A de nueve líneas y omisión sistemática de la clasificación de los cambios ontológicos (accidental formal, carácter, relacional, transubstanciación sustancial) y de la jerarquía cuádruple de fines (primario, secundarios intrínsecos, contingente y último).
+2. **Pérdida de la arquitectura compartida y errores de publicación web:** la matriz comparativa había sido reducida a formato vertical de cuatro columnas; la tabla de las veinticuatro Iglesias *sui iuris* había perdido columnas y reproducía una nota parroquial local (Lawrence, MA) incompatible con la disciplina general maronita; las siete fichas sacramentales eran irregulares y carecían de los cuatro cuadros uniformes; y las declaraciones `web-edition.toml` clasificaban erróneamente ambos volúmenes como `eligible` pese a sus cuadros apaisados anchos.
+3. **Ausencia total de citas primarias verificadas y mediación inglesa:** el tratado tenía cero bloques `spanishwitness`, ningún `research/renderings.toml` y 34 vínculos meramente `cataloged` que remitían a traducciones inglesas (ANF de Marcus Dods, *Summa* de New Advent, *Casti connubii* en inglés).
+4. **Lagunas y errores doctrinales y canónicos concretos:** omisión del pan ázimo maronita y armenio (CCEO c. 707 §1); exposición imprecisa de la Anáfora de Addai y Mari (2001); ambigüedad sobre cáliz y patena en la ficha del Orden (*Sacramentum Ordinis*, 1947); omisión del ministerio sacerdotal oriental en el Matrimonio (CEC 1623; CCEO c. 828); imprecisión sobre ST III, q. 84, a. 1, ad 3; omisión del mandato pontificio y excomunión *latae sententiae* (CIC cc. 1013, 1387) y de las reformas canónicas 2014–2021 (*Pontificia Praecepta*, *Mitis Iudex*, *Spiritus Domini*, *Pascite gregem Dei*); ausencia de los cánones orientales de la Penitencia (CCEO cc. 718–736); y anonimización de san Cirilo de Jerusalén como «el predicador».
+
+## Remediación aplicada en los cuatro ejes editoriales
+
+1. **Veracidad doctrinal, canónica y documental:**
+   - Se ampliaron los once capítulos del cuerpo (`sections/10`–`40`) a un tratado completo de referencia preservando la voz teológica y la organización propias de GPT en prosa natural *es-US* (*ustedes*, sin *vosotros* fuera de citas literales históricas).
+   - Se incorporaron **39 citas primarias verificadas** en bloques `spanishwitness` respaldados por [`research/renderings.toml`](renderings.toml) y por **29 testigos primarios verificados con huella criptográfica** en [`research/source-bindings.toml`](source-bindings.toml) (23 citas literales de Torres Amat 1883–1884 rotuladas como texto de estudio y 16 traducciones propias directas del latín y del griego), con eliminación completa de toda mediación inglesa y atribución íntegra de las licencias CC BY-SA 4.0.
+   - Se corrigió cada defecto doctrinal y canónico inventariado (cambio ontológico, fines cuádruples, pan ázimo oriental, Addai y Mari según presencia eucológica diseminada, *Sacramentum Ordinis*, Matrimonio oriental, ST III q. 84 a. 1 ad 3, consagración episcopal con mandato y excomunión, reformas 2014–2021, CCEO cc. 718–736, san Inocencio I, Letrán IV, Florencia, *Catecismo Romano* y san Cirilo de Jerusalén por nombre propio) y se conservaron todos los títulos oficiales latinos en `sections/90-references.tex` sin entradas sin citar.
+2. **Prosa, tono e idioma (*es-US*):**
+   - Prosa católica sobria, directa y natural en español de Estados Unidos (*ustedes*), sin jerga burocrática ni de inteligencia artificial, sin apologética defensiva ni máximas sentenciosas artificiales, y sin reproducir textos litúrgicos vernáculos protegidos por derechos de autor.
+3. **Arquitectura compartida, maquetación y edición web:**
+   - Se restauraron la matriz comparativa apaisada de 9 columnas (`fragments/full-matrix.tex`), el léxico apaisado con clave de abreviaturas (`fragments/lexicon.tex`), la tabla apaisada de 5 columnas para las 24 Iglesias *sui iuris* (`sections/14-churches-initiation.tex`), el Apéndice A completo (`sections/91-scope-terms-qualifications.tex`) y las siete fichas sacramentales uniformes de una sola página (`summaries/*.tex` + `summary-preamble.tex`).
+   - Se ajustó `sacraments-at-a-glance/main.tex` a exactamente 10 páginas estrictas con cero páginas de desborde y cero prosa independiente, y se corrigió `web-edition.toml` a `conditional` (`wide-matrix`, `["landscape"]`, `contents = true`) en el tratado y `ineligible` (`wide-matrix`, `["landscape"]`) en la síntesis de consulta, dejando los campos `inspected*` abiertos para la inspección posterior al cierre.
+4. **Trazabilidad y verificación final:**
+   - Se preservó la contribución original `GPT-6` en `generation-metadata.tex` y se añadió la contribución de revisión, ampliación, verificación de fuentes y edición española.
+   - Se ejecutaron y comprobaron en verde todas las puertas de verificación del repositorio: `tools/tpt document-types refresh`, `tools/document-schema check` (fuente y `--phase content`), `tools/check-generation-metadata`, `tools/check-web-edition`, `tools/check-content-preflight`, exportación `tools/web-edition` e inspección página por página de la compilación `pdflatex` en doble pasada de ambos volúmenes.
+
+## Segunda pasada de verificación independiente en frío (V1)
+
+Una verificación independiente posterior confirmó el cumplimiento estructural, documental y tipográfico (62 páginas en el tratado y 10 páginas estrictas en la síntesis de consulta, 39 citas primarias verificadas y 0 vínculos en inglés) y señaló siete ajustes quirúrgicos (`R1`–`R7`) y tres retoques menores, todos corregidos de inmediato:
+
+- **R1:** corrección del canon de bendición del óleo de los enfermos en caso de necesidad (`CIC c. 999 n. 2`) en `summaries/anointing.tex`.
+- **R2:** clave compacta de abreviaturas en la primera página de `fragments/full-matrix.tex` y expansión/clave de `UR`, `SCG`, `LG`, `GS` y `PCPCU` en `fragments/lexicon.tex` y `summaries/*.tex`.
+- **R3:** eliminación de `horizonte teológico` / `Horizonte canónico` y de `deliberadamente` en `sections/32-matrimony.tex` y `research/scope.md`.
+- **R4:** concordancia gramatical en `sections/11-baptism.tex`, sujeto personal con `incurre en` en `sections/21-penance.tex` y `sections/31-orders.tex` (incluyendo ambas partes bajo CIC c. 1379 §3), unificación de `destina` en lugar de `deputa`/`diputa` y sustitución del término editorial `testigo(s)` por `testimonio(s)`/`Ejemplo` en `21-penance.tex`, `22-anointing.tex` y `14-churches-initiation.tex`.
+- **R5:** corrección de `\emph{1 Clem.}` en `summaries/orders.tex`, atribución `(PCPCU / CDF, 2001)` en `summaries/eucharist.tex` y precisión del ámbito de CIC c. 1108 §3 (parte oriental, católica o no católica) en `summaries/matrimony.tex`.
+- **R6:** supresión del enlace inglés de `usccb.org` y de la entrada no citada de CNEWA en `sections/90-references.tex`, e incorporación de `Job 42`, `2 Cor 5` y `Heb 4--5`.
+- **R7 y retoques menores:** restitución exacta carácter por carácter de los diez pasajes de Torres Amat que variaban puntuación o mayúsculas iniciales de versículo respecto de los archivos TSV, armonización de la cita de san Inocencio I (`cap. 8, n. 11`) y ajustes estilísticos (`de modo inseparable`, `coconsagrantes`).

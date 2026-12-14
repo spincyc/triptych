@@ -2,240 +2,605 @@ schema = 2
 record_type = "bindings"
 document = "theology/es-us/sacraments"
 
-[[bindings]]
-source_id = "edition.catholic-church.catechism.english-vatican-web-2026-07-23"
-loci = ["1076-1209", "1210-1666"]
-role = "official-control"
-states = ["cataloged"]
-context = "Marco doctrinal de la exposición de los siete sacramentos en inglés. El texto español emplea paráfrasis propias y la numeración común de la edición de la Santa Sede."
+# ===========================================================================
+# 1. Testigos primarios verificados directamente en los artefactos rastreados
+#    del proyecto (Sagrada Escritura de estudio en español de dominio público
+#    y testigos primarios en latín y griego sin mediación inglesa).
+# ===========================================================================
 
 [[bindings]]
-source_id = "passage.catholic-church.catechism.english-vatican-web-2026-07-23.1131"
-loci = ["1131"]
-role = "official-control"
-states = ["cataloged"]
-context = "Definición del signo eficaz en el cuadro comparativo."
-
-[[bindings]]
-source_id = "passage.catholic-church.catechism.english-vatican-web-2026-07-23.1240"
-loci = ["1240"]
-role = "official-control"
-states = ["cataloged"]
-context = "Primera persona del singular en el rito romano y voz pasiva en Oriente. Descripción, sin transcribir una fórmula para uso ritual."
-
-[[bindings]]
-source_id = "passage.catholic-church.catechism.english-vatican-web-2026-07-23.1300"
-loci = ["1300"]
-role = "official-control"
-states = ["cataloged"]
-context = "Unción de la frente en el rito romano y de otros lugares del cuerpo en el bizantino."
-
-[[bindings]]
-source_id = "passage.catholic-church.catechism.english-vatican-web-2026-07-23.1449"
-loci = ["1449"]
-role = "official-control"
-states = ["cataloged"]
-context = "Absolución sacramental en el rito romano."
-
-[[bindings]]
-source_id = "passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.61.facsimile"
-loci = ["61"]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Sal.50.12-14"]
 role = "direct-witness"
-states = ["cataloged"]
-context = "Preparación y baño de regeneración de quienes abrazan la fe."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) en sections/20-healing-introduction.tex, distinguida explícitamente del Leccionario litúrgico vigente."
+claim_keys = ["torres-amat-sal-50-12-14"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 
 [[bindings]]
-source_id = "passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.65.facsimile"
-loci = ["65"]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-44-malaquias-a09acbe5"
+loci = ["Mal.1.11"]
 role = "direct-witness"
-states = ["cataloged"]
-context = "Oración de la asamblea y distribución por los diáconos."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre la oblación pura universal en sections/13-eucharist.tex."
+claim_keys = ["torres-amat-mal-1-11"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:98c9afd3adeb27608089b8a95c5bee240f2a63db3218a39e2e64506bd6f2bb52"
 
 [[bindings]]
-source_id = "passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.66.facsimile"
-loci = ["66"]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Mt.16.19", "Mt.19.5-6", "Mt.28.19-20"]
 role = "direct-witness"
-states = ["cataloged"]
-context = "Relación de la Encarnación con el alimento eucarístico."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) para el mandato bautismal, las llaves de Pedro y la indisolubilidad matrimonial."
+claim_keys = ["torres-amat-mt-28-19-20", "torres-amat-mt-16-19", "torres-amat-mt-19-5-6"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
 
 [[bindings]]
-source_id = "passage.justin-martyr.first-apology.dods-reith-coxe-anf1-1887.67.facsimile"
-loci = ["67"]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
+loci = ["Mc.6.12-13"]
 role = "direct-witness"
-states = ["cataloged"]
-context = "Reunión dominical y ayuda a los necesitados."
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre el envío de los Doce a ungir enfermos en sections/22-anointing.tex."
+claim_keys = ["torres-amat-mc-6-12-13"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
 
 [[bindings]]
-source_id = "artifact.second-vatican-council.lumen-gentium.english-vatican-web-2026-07-23.vatican-html-579d2ef7"
-loci = ["18-29"]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["Jn.3.5", "Jn.6.54-57", "Jn.20.21-23"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) para el renacimiento del agua y del Espíritu, el discurso del Pan de vida y el poder apostólico de perdonar pecados."
+claim_keys = ["torres-amat-jn-3-5", "torres-amat-jn-6-54-57", "torres-amat-jn-20-21-23"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Hch.8.14-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre la imposición apostólica de las manos en Samaria en sections/12-confirmation.tex."
+claim_keys = ["torres-amat-hch-8-14-17"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+loci = ["Rm.6.3-4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre la sepultura y resurrección bautismal con Cristo en sections/11-baptism.tex."
+claim_keys = ["torres-amat-rm-6-3-4"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.10.16-17", "1Cor.11.23-26"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) para el relato de la institución eucarística y la unidad del Cuerpo Místico."
+claim_keys = ["torres-amat-1cor-10-16-17", "torres-amat-1cor-11-23-26"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-54-2-corintios-86d847a2"
+loci = ["2Cor.1.21-22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre la unción, el sello y las arras del Espíritu en sections/12-confirmation.tex."
+claim_keys = ["torres-amat-2cor-1-21-22"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:9181b25933425e3049b94bd5397726ed272127a52612bcb201fec4849639c695"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-55-galatas-9efc7ee8"
+loci = ["Gal.4.4-6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre la filiación adoptiva en la plenitud de los tiempos en sections/10-initiation-introduction.tex."
+claim_keys = ["torres-amat-gal-4-4-6"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:27a97077ce42593d9680d9d1edaddd13fc10a504897525429c01e8133cf88363"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-56-efesios-4442f9e2"
+loci = ["Ef.5.25-27", "Ef.5.31-32"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre el amor esponsal de Cristo a la Iglesia y el gran misterio del matrimonio."
+claim_keys = ["torres-amat-ef-5-25-27", "torres-amat-ef-5-31-32"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:e535817aa0da47898ff00412d809a6a73c0fd831c252fdf1190b56ea439ac9fe"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-62-2-timoteo-f460ede3"
+loci = ["2Tim.1.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre el don transmitido por la imposición de las manos en sections/31-orders.tex."
+claim_keys = ["torres-amat-2tim-1-6"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b1d9b2aebd2f337ed743c62661ee4d3f7244f9e5558a0f748833228279d8bb0d"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.7.24-27"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre el sacerdocio eterno y único de Cristo en sections/31-orders.tex."
+claim_keys = ["torres-amat-heb-7-24-27"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-66-santiago-375be859"
+loci = ["Sant.5.14-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre la unción presbiteral de los enfermos en sections/22-anointing.tex."
+claim_keys = ["torres-amat-sant-5-14-15"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:10fcdf4bef42430b490723d6d7946048df2cdc6e766582069f8d7f3c3dd7d66b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-67-1-pedro-3d1458bc"
+loci = ["1Pe.3.21"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre la tipología del diluvio y la salvación bautismal en sections/11-baptism.tex."
+claim_keys = ["torres-amat-1pe-3-21"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:0241b83278712194fed181ea95a09681c49b78f60cf6e44187c878fe1e7cdb4a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-68-2-pedro-360c9eb2"
+loci = ["2Pe.1.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre la participación por gracia en la naturaleza divina en sections/11-baptism.tex."
+claim_keys = ["torres-amat-2pe-1-4"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b62017c28643f681bf0ad62e36acde4308924e299f4fd8d75b9b767e44c60d7e"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Ap.22.1-4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Transcripción literal del texto bíblico histórico de estudio (dominio público) sobre el río de agua viva y la visión beatífica en sections/40-synthesis.tex."
+claim_keys = ["torres-amat-ap-22-1-4"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"
+
+[[bindings]]
+source_id = "artifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467"
+loci = ["19-20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de dominio público verificado directamente para la traducción propia en sections/11-baptism.tex sobre la eficacia del baño bautismal por la palabra de la cruz y la invocación trinitaria."
+claim_keys = ["ambrose-de-mysteriis-19-20"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:09b946511444c45d03b376007be4f45cdbdac0d8f1becf18fb2f4c31fe89f358"
+
+[[bindings]]
+source_id = "passage.ambrose.de-mysteriis.latin-library.42"
+loci = ["42"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Pasaje latino verificado directamente para la traducción propia en sections/12-confirmation.tex sobre el sello espiritual (signaculum spiritale) y los siete dones del Espíritu."
+claim_keys = ["ambrose-de-mysteriis-42"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:55f3b368654ea8c21d0e7d61a44a6ffb12112d33f3073184f5d14d3889efd74a"
+
+[[bindings]]
+source_id = "passage.ambrose.de-mysteriis.latin-library.52"
+loci = ["52"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Pasaje latino verificado directamente para la traducción propia en sections/13-eucharist.tex sobre la fuerza creadora de la palabra de Cristo en la conversión eucarística."
+claim_keys = ["ambrose-de-mysteriis-52"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:7a6ec8105344a3b2ae8831393d03a159d1905f5bbc194a7c74233a31d087c54c"
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+loci = ["6.7", "26.13", "80.3", "120.2", "121.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino normalizado de PL 35 (Sophia Scriptura, CC BY-SA 4.0 con atribución completa en Referencias) verificado directamente para las cuatro traducciones propias del latín sobre palabra visible, Cristo bautizante, unidad eucarística, perdón en la Iglesia y costado abierto."
+claim_keys = ["augustine-in-ioh-80-3-6-7", "augustine-in-ioh-26-13", "augustine-in-ioh-121-4", "augustine-in-ioh-120-2"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.1862-migne-pg61-reading-room.five-greek-units-73c98d40"
+loci = ["Homilia 24, 1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo griego de dominio público (PG 61) verificado directamente para la traducción propia del griego en sections/13-eucharist.tex sobre la comunión eucarística en el cáliz de bendición."
+claim_keys = ["chrysostom-1cor-24-1"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c51546d508c09cd8d1965aa252fc9317ad5fbe54bd7549e2068bebc19aa1b7fe"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.complete-greek-text-041a0f1c"
+loci = ["20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo griego de dominio público (PG 62, Homilía 20, 2) verificado directamente para la traducción propia del griego en sections/32-matrimony.tex sobre el amor sacrificial del esposo a semejanza de Cristo."
+claim_keys = ["chrysostom-eph-20-2"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:04d093fc50fa7b45c69420941ef2a742f1a492d07b317585c28ba573868457a6"
+
+[[bindings]]
+source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.firmiter-historical-latin-3b8bac5a"
+loci = ["802"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino histórico de dominio público de la constitución Firmiter credimus (Letrán IV, 1215, DS 802) verificado directamente para la traducción propia del latín sobre la transubstanciación y la potestad sacerdotal en sections/13-eucharist.tex."
+claim_keys = ["lateran-iv-firmiter-802"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:384705832647cc544705ec240b3e7b4b73e85fac940bb03537f1b3c074aa0ee3"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth4084-text-98b85191"
+loci = ["III.84.1.reply-3", "III.84.2.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de dominio público (edición leonina vía Corpus Thomisticum) verificado directamente para corregir la precisión sobre la penitencia interior como res et sacramentum y los actos del penitente como cuasimateria en sections/21-penance.tex."
+claim_keys = ["aquinas-st-iii-84-2", "aquinas-st-iii-84-1-ad3"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:407fa3b49dad10c293cebe8e2f2acf881760f126fadd369b7adf53bf7ccecc37"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
+loci = ["II-II.152.4.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de dominio público (edición leonina vía Corpus Thomisticum) verificado directamente para la traducción propia en sections/32-matrimony.tex sobre la excelencia de la virginidad consagrada sin desprecio del matrimonio."
+claim_keys = ["aquinas-st-ii-ii-152-4"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
+
+[[bindings]]
+source_id = "artifact.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.complete-letter-f624e13d"
+loci = ["42.1-2", "44.1-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo griego (Kirsopp Lake 1912, Open Greek and Latin / First1KGreek, CC BY-SA 4.0 con atribución completa en Referencias) verificado directamente para la traducción propia del griego sobre la sucesión apostólica en sections/31-orders.tex."
+claim_keys = ["clement-1clem-42-44"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:0647c9dbd4e7057e8f495ff26a316e6adbba7065aae4bb02294784e352d8ea9f"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-10021880-arcanum.2026-10-26-vatican-la.latin-text-c91a185f14c4"
+loci = ["Arcanum divinae sapientiae (1880)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de dominio público verificado directamente para la traducción propia en sections/32-matrimony.tex sobre la institución divina y el carácter sagrado del matrimonio desde el principio."
+claim_keys = ["leo-xiii-arcanum-sacrum"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:413fb5eb8de933565fd0c8d5206ab6489c9845c562b11622761d9071fa132835"
+
+[[bindings]]
+source_id = "artifact.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-24-ref-matr-10-a3-checked-text-8fddf286"
+loci = ["sessio-24-reformatio-matrimonii-10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de dominio público (edición Tauchnitz 1887) verificado directamente para la traducción propia en sections/32-matrimony.tex sobre los tiempos cerrados para las solemnidades nupciales."
+claim_keys = ["trent-s24-ref-matr-10"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b35e2d8d7d1276df35986cc15f00648110a2e484818f39f68919b3b325f7c98e"
+
+# ===========================================================================
+# 2. Controles oficiales no ingleses (ediciones típicas latinas y versiones
+#    oficiales de la Santa Sede en español o italiano) y fuentes patrísticas
+#    y escolásticas catalogadas sin reproducir texto protegido.
+# ===========================================================================
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.latin-typical-1997"
+loci = ["1128-1131", "1212-1672", "2379"]
 role = "official-control"
 states = ["cataloged"]
-context = "Ministerio episcopal, presbiterado y servicio del diácono."
-
-[[bindings]]
-source_id = "passage.second-vatican-council.orientalium-ecclesiarum.english-vatican-web-2026-07-24.12-14"
-loci = ["12-14"]
-role = "official-control"
-states = ["cataloged"]
-context = "Disciplina conciliar sobre la Crismación. Los plazos concretos dependen del derecho particular."
-
-[[bindings]]
-source_id = "passage.second-vatican-council.unitatis-redintegratio.english-vatican-web-2026-07-24.22"
-loci = ["22"]
-role = "official-control"
-states = ["cataloged"]
-context = "Vínculo que el Bautismo establece entre cristianos."
+context = "Edición típica latina del Catecismo de la Iglesia Católica como control doctrinal y de numeración; el tratado sintetiza y cita por número sin reproducir texto protegido."
 
 [[bindings]]
 source_id = "edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25"
-loci = ["canon-844", "canon-845", "canon-861", "canon-866", "canon-869", "canon-883", "canon-891", "canon-900", "canon-910", "canon-916", "canon-921", "canon-922", "canon-927", "canon-966", "canon-976", "canon-983", "canon-988", "canon-1003", "canon-1004", "canon-1005", "canon-1009", "canon-1012", "canon-1024", "canon-1055", "canon-1084", "canon-1108", "canon-1116", "canon-1141", "canon-1142", "canon-1153"]
+loci = ["canon-230", "canon-290", "canon-378", "canon-844", "canon-845", "canon-849", "canon-854", "canon-861", "canon-866", "canon-868", "canon-869", "canon-883", "canon-884", "canon-891", "canon-900", "canon-916", "canon-924", "canon-960", "canon-961", "canon-966", "canon-976", "canon-977", "canon-983", "canon-984", "canon-999", "canon-1003", "canon-1004", "canon-1005", "canon-1009", "canon-1012", "canon-1013", "canon-1014", "canon-1024", "canon-1031", "canon-1055", "canon-1056", "canon-1084", "canon-1086", "canon-1108", "canon-1116", "canon-1141", "canon-1142", "canon-1379", "canon-1384", "canon-1386", "canon-1387"]
 role = "official-control"
 states = ["cataloged"]
-context = "Disciplina de la Iglesia latina. Las normas particulares para la Confirmación y los usos orientales se distinguen del derecho común latino."
+context = "Derecho canónico común latino vigente sobre iniciación, Eucaristía, Penitencia, Unción, Orden sagrado, Matrimonio y delitos contra los sacramentos."
 
 [[bindings]]
 source_id = "edition.catholic-church.codex-canonum-ecclesiarum-orientalium.latin-vatican-web-part2-2026-07-28"
-loci = ["canon-671", "canon-677", "canon-693", "canon-694", "canon-695", "canon-696", "canon-697", "canon-699", "canon-709", "canon-710", "canon-737", "canon-738", "canon-739", "canon-740", "canon-741", "canon-744", "canon-746", "canon-754", "canon-828", "canon-832", "canon-834"]
+loci = ["canon-671", "canon-677", "canon-694", "canon-695", "canon-696", "canon-697", "canon-699", "canon-707", "canon-710", "canon-720", "canon-722", "canon-725", "canon-733", "canon-738", "canon-739", "canon-740", "canon-741", "canon-744", "canon-754", "canon-828", "canon-832", "canon-834"]
 role = "official-control"
 states = ["cataloged"]
-context = "Disciplina común oriental sobre iniciación, ministerio y matrimonio."
+context = "Derecho canónico común de las Iglesias católicas orientales sobre los sacramentos, la iniciación unitaria, la materia eucarística (c. 707), la Penitencia (cc. 718-736), la Unción (cc. 737-742), el Orden (cc. 743-775) y la bendición sacerdotal matrimonial (c. 828)."
 
 [[bindings]]
-source_id = "work.catholic-church.codex-canonum-ecclesiarum-orientalium"
-loci = ["canon-27", "canon-28"]
+source_id = "edition.catholic-church.codex-canonum-ecclesiarum-orientalium.latin-aas-82-1990"
+loci = ["canon-27", "canon-28", "canon-1459"]
 role = "official-control"
 states = ["cataloged"]
-context = "Distinción entre Iglesia de derecho propio y rito."
+context = "Edición latina en Acta Apostolicae Sedis sobre Iglesias sui iuris, ritos y consagración episcopal ilícita."
 
 [[bindings]]
 source_id = "edition.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918"
 loci = ["canon-1013-paragraph-1"]
 role = "official-control"
 states = ["cataloged"]
-context = "Jerarquía de fines del matrimonio en el derecho latino de 1917. Disciplina histórica."
-
-[[bindings]]
-source_id = "work.council-of-trent.canones-et-decreta"
-loci = ["sessio-7-canon-8", "sessio-7-canon-9", "sessio-13-canon-2", "sessio-14-canon-4", "sessio-22-canon-3"]
-role = "official-control"
-states = ["cataloged"]
-context = "Carácter, presencia sustancial, sacrificio y reconciliación."
-
-[[bindings]]
-source_id = "work.thomas-aquinas.summa-theologiae"
-loci = ["III.60.3.corpus", "III.63.2.corpus", "III.65.3.corpus", "III.72.5.corpus", "III.75.4.corpus", "III.84.1.reply-3", "Supplementum.30.3.reply-3", "Supplementum.42.1.reply-1"]
-role = "bibliographic"
-states = ["cataloged"]
-context = "Distinciones entre signo exterior, realidad intermedia y gracia. El Suplemento es póstumo."
-
-[[bindings]]
-source_id = "work.papal.francesco.papa-francesco-motu-proprio-20160531-de-concordia-inter-codices"
-loci = ["6-11"]
-role = "official-control"
-states = ["cataloged"]
-context = "Asistencia sacerdotal en las nupcias orientales y matrimonios mixtos."
+context = "Disciplina latina clásica de 1917 sobre la jerarquía de los fines del matrimonio."
 
 [[bindings]]
 source_id = "edition.catholic-church.missale-romanum.vatican-typica-1962"
-loci = ["Pro sponsis no. 11, pp. [75]-[77]"]
-role = "textual-control"
-states = ["cataloged"]
-context = "Oraciones por los esposos en la Misa nupcial de 1962."
-
-[[bindings]]
-source_id = "passage.second-vatican-council.lumen-gentium.english-vatican-web-2026-07-23.10-11"
-loci = ["10-11"]
+loci = ["Canon Romanus", "Missae votivae, Pro sponsis no. 11, pp. [75]-[77]"]
 role = "official-control"
 states = ["cataloged"]
-context = "Sacerdocio común de los fieles y sacerdocio ministerial."
+context = "Testigo latino del rito romano clásico de 1962 para las fórmulas de consagración eucarística y el formulario nupcial."
 
 [[bindings]]
-source_id = "passage.second-vatican-council.unitatis-redintegratio.english-vatican-web-2026-07-24.3"
-loci = ["3"]
+source_id = "edition.catholic-church.rituale-romanum.latin-typical-1952"
+loci = ["title-2.chapter-1", "title-3.chapter-1", "title-5.chapter-1"]
 role = "official-control"
 states = ["cataloged"]
-context = "Comunión real e imperfecta de los bautizados que creen en Cristo."
+context = "Testigo latino ritual histórico para las fórmulas sacramentales del Bautismo, la Penitencia y la Unción de los enfermos en el rito romano tradicional."
 
 [[bindings]]
-source_id = "passage.second-vatican-council.sacrosanctum-concilium.english-vatican-web-2026-07-23.5-7"
-loci = ["5-7"]
+source_id = "edition.council-of-trent.canones-et-decreta.latin-tauchnitz-1887"
+loci = ["sessio-5-decretum-5", "sessio-6-decretum-7", "sessio-7-canon-8", "sessio-7-canon-9", "sessio-13-canon-2", "sessio-14-canon-4", "sessio-21-decretum-3", "sessio-22-canon-3", "sessio-23-canon-4", "sessio-24-canon-1"]
 role = "official-control"
 states = ["cataloged"]
-context = "Acción de Cristo en la liturgia."
+context = "Edición latina de los decretos y cánones dogmáticos de Trento sobre pecado original, justificación y cada uno de los siete sacramentos."
 
 [[bindings]]
-source_id = "passage.second-vatican-council.sacrosanctum-concilium.english-vatican-web-2026-07-23.10"
-loci = ["10"]
+source_id = "work.council-of-trent.catechismus-romanus"
+loci = ["II.2.15", "II.5.13", "II.5.15"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Catecismo Romano ad parochos (1566) sobre los efectos del Bautismo y las partes de la Penitencia."
+
+[[bindings]]
+source_id = "edition.council-of-florence.laetentur-caeli.latin-denzinger"
+loci = ["complete-text"]
 role = "official-control"
 states = ["cataloged"]
-context = "Culminación eucarística."
+context = "Definición florentina (DS 1303) sobre la validez del pan de trigo ázimo y fermentado según el rito de cada Iglesia."
 
 [[bindings]]
-source_id = "passage.second-vatican-council.sacrosanctum-concilium.english-vatican-web-2026-07-23.26-27"
-loci = ["26-27"]
+source_id = "edition.fourth-lateran-council.firmiter-credimus.latin-denzinger"
+loci = ["complete-text"]
 role = "official-control"
 states = ["cataloged"]
-context = "Celebración eclesial."
+context = "Referencia magisterial de Letrán IV (DS 802) en paralelo al texto latino verificado en el artefacto de Denzinger."
 
 [[bindings]]
-source_id = "passage.second-vatican-council.sacrosanctum-concilium.english-vatican-web-2026-07-23.59-61"
-loci = ["59-61"]
+source_id = "edition.second-vatican-council.sacrosanctum-concilium.latin-aas-56-1964"
+loci = ["5-7", "10", "26-27", "47", "59-61", "73"]
 role = "official-control"
 states = ["cataloged"]
-context = "Sacramentos y sacramentales."
+context = "Constitución sobre la sagrada liturgia (edición latina AAS) sobre el misterio pascual en los sacramentos y la denominación de la Unción de los enfermos."
 
 [[bindings]]
-source_id = "work.papal.pius-xi.hf-p-xi-enc-19301231-casti-connubii"
+source_id = "edition.second-vatican-council.lumen-gentium.latin-aas-57-1965"
+loci = ["10-11", "18-29"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución dogmática sobre la Iglesia (edición latina AAS) sobre sacerdocio común y ministerial, colegialidad episcopal, presbiterado y diaconado."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.unitatis-redintegratio.latin-aas-57-1965"
+loci = ["3", "22"]
+role = "official-control"
+states = ["cataloged"]
+context = "Decreto sobre el ecumenismo (edición latina AAS) sobre el vínculo sacramental del Bautismo entre todos los cristianos."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.orientalium-ecclesiarum.latin-aas-57-1965"
+loci = ["2-6", "12-14"]
+role = "official-control"
+states = ["cataloged"]
+context = "Decreto sobre las Iglesias orientales católicas (edición latina AAS) sobre igual dignidad de los ritos y disciplina de la Crismación."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.presbyterorum-ordinis.latin-aas-58-1966"
+loci = ["2-6"]
+role = "official-control"
+states = ["cataloged"]
+context = "Decreto sobre el ministerio y la vida de los presbíteros (edición latina AAS)."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.gaudium-et-spes.latin-aas-58-1966"
+loci = ["47-52"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución pastoral sobre la Iglesia en el mundo actual (edición latina AAS) sobre la dignidad y los fines del matrimonio y la familia."
+
+[[bindings]]
+source_id = "edition.papal.pius-xi.hf-p-xi-enc-19301231-casti-connubii.2026-10-26-vatican-es"
 loci = ["17-24"]
 role = "official-control"
 states = ["cataloged"]
-context = "Hijos y ayuda mutua entre esposos."
+context = "Encíclica de Pío XI (edición española oficial en vatican.va) sobre los bienes agustinianos y fines del matrimonio; citada sin reproducir texto protegido."
 
 [[bindings]]
-source_id = "work.papal.pius-xii.hf-p-xii-apc-19471130-sacramentum-ordinis"
+source_id = "edition.papal.pius-xii.hf-p-xii-apc-19471130-sacramentum-ordinis.2026-10-26-vatican-la"
 loci = ["3-6"]
 role = "official-control"
 states = ["cataloged"]
-context = "Imposición de manos y oración de ordenación."
+context = "Constitución apostólica de Pío XII (edición latina en vatican.va) que determina que la única materia esencial del Orden es la imposición de las manos y la forma es la plegaria consecratoria."
 
 [[bindings]]
-source_id = "work.papal.paul-vi.hf-p-vi-apc-19721130-sacram-unctionem"
-loci = ["Ritus essentialis"]
+source_id = "edition.papal.paul-vi.hf-p-vi-enc-25071968-humanae-vitae.2026-10-26-vatican-es"
+loci = ["8-14"]
 role = "official-control"
 states = ["cataloged"]
-context = "Materia, forma y rito de la Unción."
+context = "Encíclica de san Pablo VI (edición española oficial en vatican.va) sobre la inseparabilidad de los significados unitivo y procreador del acto conyugal."
 
 [[bindings]]
-source_id = "work.clement-of-rome.first-epistle-to-the-corinthians"
-loci = ["42-44"]
+source_id = "edition.acta-papal-archives.aas.063.1971-acta-aas-063"
+loci = ["pp. 657-664"]
+role = "official-control"
+states = ["cataloged"]
+context = "Promulgación oficial latina en Acta Apostolicae Sedis 63 (1971) de la constitución apostólica Divinae consortium naturae de san Pablo VI sobre la materia y la forma vigentes de la Confirmación romana."
+
+[[bindings]]
+source_id = "edition.papal.paul-vi.hf-p-vi-apc-19721130-sacram-unctionem.2026-10-26-vatican-es"
+loci = ["Sacram unctionem infirmorum (1972)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución apostólica de san Pablo VI (edición española oficial en vatican.va) sobre la materia, el aceite vegetal y la fórmula vigente de la Unción de los enfermos."
+
+[[bindings]]
+source_id = "edition.papal.john-paul-ii.hf-jp-ii-exh-19811122-familiaris-consortio.2026-10-26-vatican-es"
+loci = ["11-17", "49-64"]
+role = "official-control"
+states = ["cataloged"]
+context = "Exhortación apostólica de san Juan Pablo II (edición española oficial en vatican.va) sobre la iglesia doméstica y la misión de la familia cristiana."
+
+[[bindings]]
+source_id = "edition.papal.john-paul-ii.hf-jp-ii-exh-02121984-reconciliatio-et-paenitentia.2026-10-26-vatican-es"
+loci = ["28-31"]
+role = "official-control"
+states = ["cataloged"]
+context = "Exhortación apostólica de san Juan Pablo II (edición española oficial en vatican.va) sobre la confesión individual y la teología de la reconciliación."
+
+[[bindings]]
+source_id = "edition.john-paul-ii.ecclesia-de-eucharistia.2026-10-26-vatican-es"
+loci = ["11-13"]
+role = "official-control"
+states = ["cataloged"]
+context = "Encíclica de san Juan Pablo II (edición española oficial en vatican.va) sobre el sacrificio eucarístico y la presencia real."
+
+[[bindings]]
+source_id = "edition.papal.benedict-xvi.hf-ben-xvi-apl-20091026-codex-iuris-canonici.2026-10-26-vatican-es"
+loci = ["Omnium in mentem (2009)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Motu proprio de Benedicto XVI (edición española oficial en vatican.va) que reforma CIC cc. 1008, 1009 §3 y 1086 sobre la diaconía y el matrimonio."
+
+[[bindings]]
+source_id = "edition.holy-see.pontificia-praecepta-de-clero-uxorato-orientali.italian-aas-106-2014"
+loci = ["nota-introduttiva", "disposizioni"]
+role = "official-control"
+states = ["cataloged"]
+context = "Decreto de la Congregación para las Iglesias Orientales (AAS 106, 2014) sobre el clero oriental casado fuera del territorio tradicional, incluidos Estados Unidos, Canadá y Australia."
+
+[[bindings]]
+source_id = "edition.papal.francesco.papa-francesco-motu-proprio-20150815-mitis-iudex-dominus-iesus.2026-10-26-vatican-es"
+loci = ["Mitis Iudex Dominus Iesus (2015)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Motu proprio del papa Francisco (edición española oficial en vatican.va) sobre la reforma del proceso canónico latino para las causas de declaración de nulidad del matrimonio."
+
+[[bindings]]
+source_id = "edition.papal.francesco.papa-francesco-motu-proprio-20150815-mitis-et-misericors-iesus.2026-10-26-vatican-la"
+loci = ["Mitis et Misericors Iesus (2015)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Motu proprio paralelo del papa Francisco (edición latina en vatican.va) para las causas de nulidad matrimonial en las Iglesias católicas orientales."
+
+[[bindings]]
+source_id = "edition.papal.francesco.papa-francesco-motu-proprio-20160531-de-concordia-inter-codices.2026-10-26-vatican-es"
+loci = ["De concordia inter Codices (2016)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Motu proprio del papa Francisco (edición española oficial en vatican.va) que armoniza el CIC y el CCEO, incluyendo la asistencia exclusivamente sacerdotal en CIC c. 1108 §3."
+
+[[bindings]]
+source_id = "edition.francis.spiritus-domini.2026-10-26-vatican-es"
+loci = ["canon-230-1-modification"]
+role = "official-control"
+states = ["cataloged"]
+context = "Motu proprio del papa Francisco (edición española oficial en vatican.va) que modifica CIC c. 230 §1 sobre los ministerios laicales instituidos de lectorado y acolitado."
+
+[[bindings]]
+source_id = "edition.francis.pascite-gregem-dei.2026-10-26-vatican-es"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución apostólica del papa Francisco (edición española oficial en vatican.va) que promulga el Libro VI revisado del CIC sobre sanciones penales (incluidos cc. 1379, 1384, 1386-1387)."
+
+[[bindings]]
+source_id = "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-web-2026-07-25"
+loci = ["I.1.8.reply-2", "I.4.3.corpus", "I.43.3.corpus", "I-II.110.2.corpus", "II-II.85.1.corpus", "III.23.1.corpus", "III.60.3.corpus", "III.63.2.corpus", "III.65.3.corpus", "III.66.1.corpus", "III.72.5.corpus", "III.75.4.corpus", "III.84.1.reply-3", "Supplementum.30.3.reply-3", "Supplementum.42.1.reply-1"]
 role = "bibliographic"
 states = ["cataloged"]
-context = "Continuidad del ministerio."
+context = "Texto latino general de la Suma teológica en Corpus Thomisticum (complementario a los artefactos verificados sth4084 y sth3146); el tratado distingue siempre la obra auténtica de santo Tomás del Suplemento póstumo."
 
 [[bindings]]
-source_id = "work.cyril-of-jerusalem.catechetical-lectures"
-loci = ["Mystagogical-2.4", "Mystagogical-3.4", "Mystagogical-4.1-6"]
-role = "bibliographic"
-states = ["cataloged"]
-context = "Interpretación del baño, el crisma y la Comunión. Atribución tradicional discutida."
-
-[[bindings]]
-source_id = "work.ambrose.de-mysteriis"
-loci = ["3-4", "9"]
-role = "bibliographic"
-states = ["cataloged"]
-context = "Naamán y la palabra de Dios."
-
-[[bindings]]
-source_id = "work.augustine.de-doctrina-christiana"
-loci = ["II.1.1"]
-role = "bibliographic"
-states = ["cataloged"]
-context = "Definición del signo por lo que permite conocer."
-
-[[bindings]]
-source_id = "work.thomas-aquinas.summa-contra-gentiles"
+source_id = "edition.thomas-aquinas.summa-contra-gentiles.latin-corpusthomisticum-web-2026-12-03"
 loci = ["IV.73"]
 role = "bibliographic"
 states = ["cataloged"]
-context = "Debilidad y gracia de la Unción."
+context = "Tratamiento auténtico de santo Tomás sobre el sacramento de la Unción de los enfermos en la Suma contra los gentiles."
+
+[[bindings]]
+source_id = "work.justin-martyr.first-apology"
+loci = ["61", "65", "66", "67"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Obra original griega de san Justino mártir sobre el baño bautismal de regeneración y la liturgia eucarística dominical (citada sin mediación inglesa)."
+
+[[bindings]]
+source_id = "work.ignatius-of-antioch.letter-to-the-smyrnaeans"
+loci = ["7", "8"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Testigo griego de san Ignacio de Antioquía sobre la carne real de Cristo en la Eucaristía y la unidad con el obispo."
+
+[[bindings]]
+source_id = "work.ignatius-of-antioch.letter-to-the-trallians"
+loci = ["2-3"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Testigo griego de san Ignacio de Antioquía sobre el ministerio triple de obispo, presbiterio y diáconos."
+
+[[bindings]]
+source_id = "edition.irenaeus.adversus-haereses.bibliaclerus-es"
+loci = ["2.22.4", "3.17.1-3", "4.18.4-5", "5.2.2-3"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Testigo patrístico de san Ireneo de Lyon sobre el bautismo de niños, la oblación pura eucarística y la promesa de resurrección corporal."
+
+[[bindings]]
+source_id = "work.cyril-of-jerusalem.catechetical-lectures"
+loci = ["Mystagogical-2.4", "Mystagogical-3.1-4", "Mystagogical-4.1-6"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Catequesis mistagógicas atribuidas a san Cirilo de Jerusalén (con debate crítico sobre Juan II de Jerusalén) sobre Bautismo, Crismación y Eucaristía."
+
+[[bindings]]
+source_id = "edition.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin"
+loci = ["2.4"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Homilía sobre el Levítico de Orígenes (testigo latino en PG 12) sobre la remisión de los pecados y la recepción temprana de Sant 5, 14-15."
+
+[[bindings]]
+source_id = "work.john-chrysostom.de-sacerdotio"
+loci = ["III.4-6"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Tratado griego de san Juan Crisóstomo sobre la dignidad y responsabilidad del ministerio sacerdotal en la Eucaristía, la Penitencia y la Unción."
+
+[[bindings]]
+source_id = "work.hugh-of-saint-victor.de-sacramentis-christianae-fidei"
+loci = ["I.9"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Definición clásica de la escolástica temprana sobre el sacramento como signo que contiene y confiere la gracia."
+
+[[bindings]]
+source_id = "work.peter-lombard.sententiae"
+loci = ["4.1.1.1"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Consolidación sistemática del número septenario de los sacramentos de la Nueva Ley."

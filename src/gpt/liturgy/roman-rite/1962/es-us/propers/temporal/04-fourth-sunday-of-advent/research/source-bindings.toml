@@ -5,17 +5,19 @@ document = "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-a
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
 role = "official-control"
-states = ["cataloged", "acquired", "inspected"]
-loci = ["Rubricae generales, 11, 15, 20, 109, 111, 128, 131", "Calendarium, LIII", "1-2, 8", "88-97", "1082"]
-context = "El facsímil de 1962 fija el domingo, su rango y sus textos latinos, incluidas las rúbricas del temporal y el prefacio de la Santísima Trinidad."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-13"
+loci = ["Rubricae generales, 11a, 15, 20-21, 91, 109, 111a, 128a", "Calendarium, LIII", "pp. [1]-2, nn. 1-2, 8", "pp. [14]-15, nn. 88-97", "p. 293, n. 1082"]
+context = "El facsímil de la edición típica vaticana de 1962 fija el domingo, su rango de primera clase, la estación en los Santos Doce Apóstoles, las rúbricas y el texto latino de los once elementos."
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
 role = "textual-control"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-13"
 loci = ["pp. 13-14", "pp. 251-252"]
-context = "Cotejo del testigo de 1862 en las imágenes del impreso, incluidas las variantes indicadas en propers/verified.md."
+context = "Cotejo visual del testigo latino de dominio público de 1862 para todos los elementos propios y el Prefacio de la Santísima Trinidad."
 source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
 
 [[bindings]]
@@ -23,77 +25,282 @@ source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missa
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 loci = ["14603-14749", "40815-40884"]
-context = "El texto reconocido por máquina sirve para localizar las imágenes. Se conserva el extracto en propers/retrieved.txt."
+context = "Texto OCR auxiliar para localizar las páginas del impreso de 1862; extracto bruto conservado en propers/retrieved.txt."
 source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
 role = "translation-control"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["1Cor.3.5-9", "1Cor.4.1-5", "1Cor.11.28-31"]
-context = "Pasaje de estudio de la epístola y contexto del ministerio y del examen de conciencia."
+context = "Texto bíblico español de estudio (Torres Amat, Emendatio CC0) para la Epístola y su contexto sobre el ministerio y el examen de conciencia."
 source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
 role = "translation-control"
-states = ["cataloged", "acquired", "inspected"]
-loci = ["Luke.1.26-45", "Luke.1.56", "Luke.3.1-6", "Luke.3.7"]
-context = "Pasaje de estudio del Evangelio, saludos del ofertorio, duración de la visita y continuación tras el v. 6."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Luke.1.26-45", "Luke.1.56", "Luke.2.30-32", "Luke.3.1-7"]
+context = "Texto bíblico español de estudio (Torres Amat, Emendatio CC0) para el Evangelio, los saludos del Ofertorio, el cántico de Simeón y la continuación de Lc 3, 7."
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
 role = "textual-control"
-states = ["cataloged", "acquired", "inspected"]
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["Matt.1.23"]
-context = "Sentido del nombre de Emmanuel en el canto de comunión."
+context = "Interpretación evangélica del nombre Emmanuel en relación con la antífona de Comunión."
 source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
-role = "textual-control"
-states = ["cataloged", "acquired", "inspected"]
-loci = ["Ps.18.2", "Ps.18.13", "Ps.144.18", "Ps.144.21"]
-context = "Gloria revelada y culpas ocultas. La alabanza de todos los mortales."
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Ps.18.2", "Ps.18.13", "Ps.144.18-21"]
+context = "Texto bíblico español de estudio (Torres Amat, Emendatio CC0) para el versículo del Introito, el Gradual y el contexto de Sal 18 (19), 13."
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
-role = "textual-control"
-states = ["cataloged", "acquired", "inspected"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
 loci = ["Is.7.10-14", "Is.11.1", "Is.40.1-5", "Is.45.1-12"]
-context = "La casa de David, la raíz de Jesé, la preparación del camino y la llamada de Ciro."
+context = "Texto bíblico español de estudio (Torres Amat, Emendatio CC0) para el Introito, la Comunión, la profecía de Is 40, 3-5 y la raíz de Jesé."
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
 
 [[bindings]]
-source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-03-04-06"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["3.4-3.6"]
+context = "Texto griego original (PG 72, col. 511; Sophia Scriptura, CC0 1.0). San Cirilo expone Lc 3, 4-6: toda carne designa a todo el género humano reunido por el Hijo enviado del Padre junto con el resto de Israel."
+source_fingerprint = "sha256:1a8e40fa3ac3cd800b75c7ded85f5068de4c6304e96e823b1823b8f5800c894d"
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-105-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["105-1"]
+context = "Catena griega crítica del Codex Zacynthius (CC BY 4.0): extracto de san Juan Crisóstomo (Homilía X sobre Mateo) sobre la amplitud de toda carne más allá de judíos y prosélitos."
+source_fingerprint = "sha256:acfee3c1fa6c6b8d77b59646526c63d3c4ce6bbee368f23cb7a21964da3489a4"
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-105-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["105-2"]
+context = "Catena griega crítica del Codex Zacynthius (CC BY 4.0): san Juan Crisóstomo sobre la fuerza del Evangelio difundida hasta los confines del orbe, mudando la dureza en mansedumbre."
+source_fingerprint = "sha256:1f5181a9f4c6b1a0d7ccd9837e37329abf25841641f6ec5afada38e711cc5bd8"
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-105-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["105-3"]
+context = "Catena griega crítica del Codex Zacynthius (CC BY 4.0): testigo independiente del Fragmento II, 13 de san Cirilo de Alejandría sobre Lc 3, 6 (salvación de las naciones con el resto de Israel)."
+source_fingerprint = "sha256:153074126f621eab7330921bae49235191d4d71c8443407305ff33bc23660dab"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-4-21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["1.4.21"]
+context = "Texto griego original (PG 70; Sophia Scriptura, CC0 1.0). San Cirilo expone Is 7, 13-16: ante la negativa de Acaz, Dios da libremente la señal de la Virgen y el Emmanuel a la casa de David."
+source_fingerprint = "sha256:6a88104d470409b42f84a5547a4957dcf19871f0d64944259fe3da4fdfd3e7f3"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.3-4-20"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["3.4.20"]
+context = "Texto griego original (PG 70; Sophia Scriptura, CC0 1.0). San Cirilo expone Is 40, 4-5: el Verbo encarnado vence el pecado en la carne y allana el camino de la piedad."
+source_fingerprint = "sha256:a9ff9f40ad636ffc714194072678438d5eaa02e25b08ded9654270af2fa39408"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.4-2-18"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["4.2.18"]
+context = "Texto griego original (PG 70; Sophia Scriptura, CC0 1.0). San Cirilo expone Is 45, 8: el júbilo celestial, las nubes espirituales que riegan los corazones y Cristo nacido de mujer según la carne."
+source_fingerprint = "sha256:f204d02ccf57efc864abae210e9845c46e03fe9e6784414dd0a56acc63c5f50c"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.homily-10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["10"]
+context = "Texto griego original (PG 61; Sophia Scriptura, CC0 1.0). San Juan Crisóstomo sobre 1 Cor 4, 1-2: el administrador fiel no se apropia de los bienes del Señor (ejemplos de Pedro y Pablo)."
+source_fingerprint = "sha256:a6d8e2a008d08217272768284d308fb8fc21c3e49e97ab9a563a68222e5934d9"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.homily-11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["11"]
+context = "Texto griego original (PG 61; Sophia Scriptura, CC0 1.0). San Juan Crisóstomo sobre 1 Cor 4, 3-5: límites de la conciencia propia, pecados inadvertidos y distinción entre corregir faltas manifiestas y juzgar corazones."
+source_fingerprint = "sha256:3dd7b0eb74bfa50b4acda412d524e8190b1b44aa792dfca6c111926891295e18"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.144-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["144.5"]
+context = "Texto griego original (PG 55; Sophia Scriptura, CC0 1.0). San Juan Crisóstomo sobre Sal 144 (145), 18-21: la cercanía vigilante de Dios y la convocatoria del orbe entero a bendecir su nombre."
+source_fingerprint = "sha256:3b6717113de1849f1e07b69abd1fff02fd9ccaa899bae0658c393a12f0d8d6b4"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.148-1"
 role = "reception"
-states = ["cataloged", "acquired", "inspected"]
-loci = ["2.8", "2.9", "2.16", "2.17", "2.18", "2.19", "2.20", "2.21", "2.22", "2.23", "2.24", "2.67", "2.68", "2.73"]
-context = "Plenitud de gracia, fe de María, visita, fruto y resurrección. La palabra que precede a la voz en el corazón de Juan."
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["148.1"]
+context = "Texto griego original (PG 55; Sophia Scriptura, CC0 1.0). San Juan Crisóstomo cita Sal 18 (19), 2 para explicar cómo la creación misma proclama la sabiduría del Creador."
+source_fingerprint = "sha256:de68cc45812c650eca8afd6a56068dfe0eeb0599b126857b9ef46a07e5a32dfc"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.commentarius-in-isaiam.2026-sophia-scriptura-pg56-greek.7-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["7.6"]
+context = "Texto griego original (PG 56; Sophia Scriptura, CC0 1.0). San Juan Crisóstomo sobre Is 7, 14: Emmanuel como nombre nacido del acontecimiento mismo, cuando el Señor desciende a habitar con los hombres."
+source_fingerprint = "sha256:c60dee5e2cf3e799a22eb49bb375644f1b834b1b00d37963a2a9dd4e96f5622e"
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-1-28-29"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["2.8", "2.9"]
+context = "Texto latino verificado (PL 15, Corpus Corporum / Wikisource). San Ambrosio explica la singularidad del saludo angélico reservado solo a María, colmada del Autor de la gracia."
+source_fingerprint = "sha256:8961b778b25d8de44717e907a493b5a8861327ce29183667488c14a7b136c32e"
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-17"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["2.17"]
+context = "Texto latino verificado (PL 15). San Ambrosio contrapone la fe pronta de María a la duda de Zacarías y relaciona su pregunta con la profecía de Is 7, 14."
+source_fingerprint = "sha256:82798494e2b5fded94949b633e7ab73848dc34a8f139ccbbd0325e93f16df204"
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-24"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["2.24"]
+context = "Texto latino verificado (PL 15). San Ambrosio enlaza el fruto bendito (Lc 1, 42) con la raíz de Jesé (Is 11, 1): raíz Israel, vara María, flor Cristo, hasta la resurrección del cuerpo."
+source_fingerprint = "sha256:40751a7e9d8b385a43dc23ab0defbf340e4ec8ab95561bac651e7ad338f491f5"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["2.22", "2.23", "2.67", "2.68", "2.73"]
+context = "Texto latino completo del libro II (PL 15, dominio público): la humildad de María y el salto de Juan en el seno (II, 22-23), y la acción interior de la Palabra antes de la voz en el desierto (II, 67-68, 73)."
 source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
 
 [[bindings]]
-source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_id = "passage.ambrose.hexameron.latin-migne-pl-14.1"
 role = "reception"
-states = ["cataloged", "acquired", "inspected"]
-loci = ["20.1-7"]
-context = "Rey y sacerdote, bautismo y penitencia, valle y soberbia, mansedumbre y juicio."
-source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["1"]
+context = "Texto latino verificado (PL 14, dominio público). San Ambrosio une Sal 18 (19), 2 y Rm 1, 20: los cielos visibles manifiestan la grandeza del Creador invisible."
+source_fingerprint = "sha256:4107d84d40ad6fee479fbb1740fe229a4e1387b9c677e06f4d83f03e4d5ab58c"
+
+[[bindings]]
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.20.1-15-luke-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["20.1-15"]
+context = "Texto latino de Wikisource (licencia CC BY-SA 3.0), predicado el Sábado de Témporas en San Juan Bautista sobre Lc 3, 1-11: rey y sacerdote, humildad del valle, mansedumbre, Juicio Final en Lc 3, 6-7 y esperanza en el perdón."
+source_fingerprint = "sha256:187402534b5614297fe419162b98befe7e51e28d32c67e02124bf68648347439"
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.1865-vallarsi-migne-pl24.isaiah-45-8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Book XIII, Isaiah 45:8"]
+context = "Texto latino verificado (Vallarsi / Migne PL 24, cols. 459-460, dominio público). San Jerónimo presenta la doble interpretación de Is 45, 8: Ciro y la venida del Señor."
+source_fingerprint = "sha256:d871eadab88b4f1a635bd9a790a320cca4113f8bb1b566c90efc0d6ab22debd0"
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.11-40-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["11.40.3"]
+context = "Texto latino (PL 24, cols. 415a-b; Sophia Scriptura, CC BY-SA 4.0). San Jerónimo compara hebreo y Setenta en Is 40, 3-5, identifica el desierto con los gentiles y prolonga el clamor de Juan en los maestros de la Iglesia."
+source_fingerprint = "sha256:c49d46c5d2f6a702edfea55d5d364a8bcf197626bb75b339f05e342b1626c180"
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-book-3.isaiah-7-14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Book III, Isaiah 7:14"]
+context = "Texto latino (PL 24; Wikisource en latín rev. 229788, CC BY-SA 4.0). San Jerónimo sobre Is 7, 14: la novedad admirable de la señal virginal, el término hebreo 'almah y Lc 1, 35."
+source_fingerprint = "sha256:bedb2b8e72a1fb7f26dec4649bcaf4d9da794ec22dd229b0acf9c5adc414f557"
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-144"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["144.1-23"]
+context = "Texto latino (CSEL 22; Sophia Scriptura, CC BY-SA 4.0). San Hilario sobre Sal 144, 18 y 21: invocar al Dios verdadero en fiel verdad y el carácter optativo del ruego «bendiga toda carne»."
+source_fingerprint = "sha256:dc992fa33a8756ddca67f3f6ac495cb3756cb1a1eb776c0a81ab78992ae3079e"
 
 [[bindings]]
 source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomisticum-web-2026-07-26.c1c-html-8be5b71c"
-role = "reception"
+role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 loci = ["4.l1"]
-context = "Diferencia entre el examen personal, el juicio de lo manifiesto y la sentencia definitiva del Señor. Texto latino, núm. 86244."
+context = "Santo Tomás de Aquino (Corpus Thomisticum, texto latino núm. 86244, uso en paráfrasis sin redistribución): examen personal, Sal 18 (19), 13, hechos manifiestos e intenciones reservadas a Dios."
 source_fingerprint = "sha256:b19414609ff57fc7c9dd943ed4bc54893a47bc6fe1fb131964a23ce1e0c6a47a"
 
 [[bindings]]
 source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
-role = "reception"
+role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
-loci = ["40", "45"]
-context = "La aspereza de los caminos, la manifestación de la gloria y la tierra que da su fruto. Distinción de la acción de la gracia y la cooperación de María."
+loci = ["cap. 40 [85000]", "cap. 45 [85005]"]
+context = "Santo Tomás de Aquino (Corpus Thomisticum, texto latino, uso en paráfrasis sin redistribución): Is 40, 3-5 (gracia, gloria visible del Hijo y juicio) e Is 45, 8 (Ciro y sentido místico mariano)."
 source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
+
+[[bindings]]
+source_id = "artifact.bernold-of-constance.micrologus-de-ecclesiasticis-observationibus.latin-migne-pl-151.ia-djvu-ocr-f7de4b32"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["Cap. XXIX, PL 151, cols. 1002-1003"]
+context = "Testimonio histórico-litúrgico latino (PL 151, dominio público) sobre las Dominicae vacantes tras las Témporas, el préstamo de cantos del miércoles y las homilías de san Gregorio en los sábados de ordenaciones (incluyendo Anno quinto decimo)."
+source_fingerprint = "sha256:d18f2adf9a8a4257e4b9826ccbdb1d910b32559fefc9cadede2219c903d8a9bf"
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-o-antiphons-checked-fc84e6d8"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+loci = ["p. 156 (20 Dec., O Clavis David; 23 Dec., O Emmanuel)"]
+context = "Texto latino cotejado del Breviarium Romanum (Pustet, Ratisbona, 1888, dominio público) para la Gran Antífona «O» del 20 de diciembre (O Clavis David) y la culminación en O Emmanuel."
+source_fingerprint = "sha256:2d246465605620219e4ff2858ed3ec0bb4635bfc361cd4fe4e9e5eed543bf88c"

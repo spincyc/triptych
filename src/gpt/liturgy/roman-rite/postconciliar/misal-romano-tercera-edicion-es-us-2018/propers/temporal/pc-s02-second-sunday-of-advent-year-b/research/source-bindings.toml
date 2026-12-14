@@ -7,7 +7,7 @@ source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-ca
 loci = ["Calendario de 2027, pp. 5, 11, 54"]
 role = "official-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Año B, fecha de la celebración y título castellano."
+context = "Año B, fecha de la celebración (6 de diciembre de 2026) y título castellano."
 source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
 
 [[bindings]]
@@ -15,16 +15,48 @@ source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-
 loci = ["Lecturas de hoy, n.º 5"]
 role = "official-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Página del día en español. Lecturas, salmo y respuesta, aclamación y Evangelio. Primera descarga con la huella registrada, acceso posterior denegado."
+context = "Página del día en español. Lecturas, salmo responsorial y respuesta (salterio mexicano en la página web por permisos editoriales), aclamación y Evangelio."
 source_fingerprint = "sha256:eb7d9abd3b87e12b9c53450790b56029ba726c789529b2dd91233ec95fba17f1"
 
 [[bindings]]
-source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gla-3e228020"
-loci = ["Missale Romanum, 2002, Dominica II Adventus"]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = ["Dominica II Adventus (PDF pp. 87-88)", "Ordo Missae, 33 (Prefacio I de Adviento)", "Benedictiones sollemnes, I.1", "Institutio Generalis Missalis Romani, nn. 51, 53, 61, 68, 365d"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Edición típica tercera latina de 2002: antífonas, íncipits latinos de oraciones, prefacio I de Adviento, bendición solemne e Instrucción General del Misal Romano (IGMR, incl. n. 365d). No se traducen oraciones para uso litúrgico."
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+
+[[bindings]]
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+loci = ["Notitiae 44 (2008), pp. 367-387, esp. pp. 369 y 371-372"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Relación de enmiendas de la reimpresión típica de 2008 del Missale Romanum: cambios en el Ordo Missae frente a la estabilidad del formulario del II Domingo de Adviento."
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+
+[[bindings]]
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+loci = ["OLM 1981, Praenotanda, n. 93", "Dominica II Adventus, Año B, n. 5 (pp. 6 y 97)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Asignación oficial del ciclo B (Is 40, 1-5. 9-11; Sal 84; 2 Pe 3, 8-14; Lc 3, 4. 6; Mc 1, 1-8) y norma de salmos comunes de tiempo litúrgico."
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+
+[[bindings]]
+source_id = "artifact.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.calendarium-romanum-editio-typica-1969.ia-pdf-745b2e78"
+loci = ["Normae Universales de Anno Liturgico et de Calendario, Tabla de los días litúrgicos, I.2"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Precedencia de los domingos de Adviento (I.2): desplaza la memoria libre de san Nicolás (6 de diciembre)."
+source_fingerprint = "sha256:f4adae4732a09813c7c6cdb8f6512389bea70062f4bd0a70e9a7b40565e0009c"
+
+[[bindings]]
+source_id = "artifact.catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c"
+loci = ["Graduale Romanum (Solesmes, 1979), Dominica II Adventus, pp. 18-21"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Antífonas, oraciones e indicaciones de la edición latina. No se trasladan formulaciones al Misal en español."
-source_fingerprint = "sha256:5d178b859f413c7297ee7e7399b438af3297d96d2254575f689da5543e125568"
+context = "Testigo de canto gregoriano y correspondencia con el Ordo Cantus Missae para las antífonas del II Domingo de Adviento."
+source_fingerprint = "sha256:a40877c891a50ec355b3a4df23a72a02d5976669b5ea4914966fd6e8531c342c"
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-01-genesis-52830a88"
@@ -100,56 +132,112 @@ source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e
 
 [[bindings]]
 source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
-loci = ["84.5-16"]
+loci = ["84.1,3,5-6,8-16"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Conversión, misericordia, nacimiento de Cristo, confesión y fruto del justo. Texto latino de la exposición."
+context = "Conversión, misericordia, justicia y paz como dos amigas, doble sentido de la verdad que brota de la tierra (Encarnación y confesión del pecador) y relación con la predicación de Juan en §16. Texto latino de dominio público."
 source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
 
 [[bindings]]
-source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
-loci = ["Mc.1.1-11", "Mc.13.31"]
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.185.1-checked-text-c5c00bfd"
+loci = ["185.1"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Oficio del mensajero y bautismos. El comentario a Mc 13, 31 remite a 2 Pe 3 y trata de la renovación."
+context = "La Verdad nacida de la tierra en el seno de María para nuestra salvación. Texto latino verificado de dominio público."
+source_fingerprint = "sha256:9c816e0bafe7f8f1e0cc9982c54e2543640dad06ce9deaa6f5dd0172125b76f1"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+loci = ["20.18"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Exégesis de 2 Pe 3, 3-13: el diluvio, la conflagración final y la preservación de los santos en los cielos nuevos y la tierra nueva. Codificación TEI (CSEL 40/2), licencia CC BY-SA 4.0."
+source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.book-10-wikitext-9f32b032"
+loci = ["Commentarii in Isaiam, X, sobre Is 30, 27-33 (PL 24)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "La venida del nombre del Señor, la alegría de los santos y el juicio sobre Asiria y todo poder enemigo. Texto latino en Wikisource/Migne, licencia CC BY-SA 4.0."
+source_fingerprint = "sha256:2a5ddca48f845de2607388fcb9e18246fb2e761ebea336fc0ced9c86a17789de"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+loci = ["Commentarii in Isaiam, IX, sobre Is 30, 19; XI, sobre Is 40, 1-11 (PL 24)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "El llanto de Sión mudado en gozo en la Iglesia, el consuelo de Jerusalén y el pastor que recoge en su brazo a los corderos tiernos renacidos en el bautismo. Texto latino de PL 24 vía Sophia Scriptura (CC BY-SA 4.0); se citan solo cláusulas verificadas sin lecturas dañadas."
+source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.complete-normalized-11d8501a"
+loci = ["3.1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Concordancia entre Mal 3, 1 e Is 40, 3 citados al comienzo de Marcos, el envío del mensajero por el Padre o el Hijo y la preparación del camino en el corazón de los creyentes. Texto latino de PL 25 vía Sophia Scriptura, licencia CC BY-SA 4.0."
+source_fingerprint = "sha256:61c7c81d6129c9fb4e6082a90782676ebe8ab81774fe1e8f5b3fa6d15cb05ad1"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+loci = ["3.4.18", "3.4.21", "3.4.22"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Testigo griego oriental: hablar al corazón de Jerusalén por obra del Espíritu Santo frente a la letra exterior de la ley, y el Pastor que recoge tanto a los recién nacidos de las naciones como a Israel. Texto griego de PG 70 vía Sophia Scriptura, licencia CC0 1.0."
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-11-30-latin-monumenta.gregory-homily20-section7-dc3033b0"
+loci = ["20.7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Alcance escatológico de la aclamación de Lucas: toda carne verá la salvación de Dios en el día del juicio final, llamando ahora a la penitencia. Texto latino de dominio público."
+source_fingerprint = "sha256:58b43eddd74418de4cc037130a827d52ada6af57c5607d299e7331c8ff92c5cf"
+
+[[bindings]]
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+loci = ["I.Mc.1.1-11", "IV.Mc.13.31"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Unidad del Antiguo y Nuevo Testamento al comienzo de Marcos, concordia de Isaías y Malaquías bajo un solo Espíritu, oficio del mensajero, voz y Palabra, dos bautismos y renovación del cielo y la tierra según 2 Pe 3. Texto latino de dominio público."
 source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
 
 [[bindings]]
-source_id = "artifact.irenaeus.adversus-haereses.bibliaclerus-es.libro-iii"
-loci = ["3.10.6"]
-role = "reception"
-states = ["cataloged", "acquired", "inspected"]
-context = "Texto castellano en Biblia Clerus. El único Padre de Jesucristo y las palabras de los profetas."
-source_fingerprint = "sha256:a9741905507fa430eb6b6489b837b2d5c5a7bb021883eb7949912455c069d9f6"
-
-[[bindings]]
-source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
-loci = ["Super Isaiam 40, sobre Is 40, 3-5. 9-11"]
-role = "reception"
-states = ["cataloged", "acquired", "inspected"]
-context = "Las dificultades del camino y el pastor que alimenta, reúne y lleva."
-source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
-
-[[bindings]]
 source_id = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.second-peter-3-14-0e5d1760"
-loci = ["In II Petri, capítulo 3, v. 14"]
+loci = ["In II Petri, cap. 3, v. 14 (PL 93)"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Alcance de la responsabilidad personal por la paz."
+context = "Vigilancia, paz con todos en cuanto depende de uno y juicio de Dios frente a los juicios falibles de los hombres. Texto latino de dominio público."
 source_fingerprint = "sha256:bdac635bf119c11524dcc4d6e23bd9a3cfff63517827216e7a6fa41b42ac59a0"
 
 [[bindings]]
 source_id = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.second-peter-selected-latin-b7dbf0a5"
-loci = ["In II Petri, capítulo 3, vv. 3 y 15"]
+loci = ["In II Petri, cap. 3, vv. 3 y 15 (PL 93)"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "La paciencia del Señor en favor de quienes se salvarán."
+context = "Los burladores de la esperanza cristiana y la paciencia del Señor ordenada a que se salven muchos. Texto latino de dominio público."
 source_fingerprint = "sha256:32df121f4d55cb9826690438ac895ef6dbb68d7f3d3c5ccacdd1b584a0a9cc18"
 
 [[bindings]]
-source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
-loci = ["In Isaiam, sobre Is 40, 9-11"]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+loci = ["Expositio super Isaiam ad litteram, cap. 40, sobre Is 40, 1-11 (Parma 1863, vol. 14, pp. 526-528)"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Consulta parcial del lema del brazo del pastor. Errores de transcripción. No se funda en él la explicación."
-source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+context = "El doble castigo corporal y espiritual, los cuatro obstáculos del camino (pusilanimidad, soberbia, malicia y crueldad) y la triple venida del Señor fuerte, justo y piadoso Pastor que alimenta, reúne y carga. Texto latino de dominio público."
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+
+[[bindings]]
+source_id = "artifact.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-b6b528d3"
+loci = ["84.2-14"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Escucha interior del Espíritu Santo que anuncia la paz en Cristo, unión de los dos Testamentos en la misericordia y la verdad y fruto de la penitencia. Texto latino de dominio público (escritor eclesiástico de apoyo)."
+source_fingerprint = "sha256:ecb7dfb16cc0ca5e77258b4742e2d47210999772f931912d1c7172ac6432b283"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-prophetiam-baruch.lapide-org-latin.complete-reading-text-1313cf22"
+loci = ["Commentarius in prophetiam Baruch, sobre Bar 4, 36-37 y 5, 1-9"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Retorno literal de Babilonia y sentido alegórico y anagógico de Jerusalén que contempla a sus hijos reunidos por Cristo hacia la patria celestial. Texto latino de farant/lapide, licencia CC0 1.0 (escritor eclesiástico de apoyo)."
+source_fingerprint = "sha256:d797fc105d4676f1c7c0829dec0de2a1f8a6044db1e258c82cb01b2dc511f88e"

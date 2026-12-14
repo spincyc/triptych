@@ -13,15 +13,15 @@ source = "research/chronology-inputs.toml"
 [document]
 type = "proper-study-v1"
 title = 'IV Domingo de Adviento'
-source-line = 'Misal Romano, tercera edición --- Estados Unidos, año B'
+source-line = 'Misal Romano, tercera edición (Estados Unidos, 2018) · Leccionario, n.º 11 · Año B'
 running-head = 'IV Domingo de Adviento, año B'
 
 [document.main]
 pdftitle = 'IV Domingo de Adviento, año B. El rey que oyó la promesa y la Virgen que la recibió'
 pdfsubject = 'Estudio completo de la Misa del 20 de diciembre de 2026 en Estados Unidos'
 subtitle = 'El rey que oyó la promesa y la Virgen que la recibió'
-occasion-line = 'Estudio completo --- 20 de diciembre de 2026'
-front = 'none'
+occasion-line = 'Estudio completo · 20 de diciembre de 2026'
+front = 'toc'
 body = [
   { component = 'opening' },
   { component = 'study-map' },
@@ -37,7 +37,7 @@ apparatus = [{ component = 'apparatus' }]
 pdftitle = 'IV Domingo de Adviento, año B. ¿Qué casa le dará el Señor a David?'
 pdfsubject = 'Síntesis de la Misa del 20 de diciembre de 2026 en Estados Unidos'
 subtitle = '¿Qué casa le dará el Señor a David?'
-occasion-line = 'Síntesis --- 20 de diciembre de 2026'
+occasion-line = 'Síntesis · 20 de diciembre de 2026'
 opening = [
   { component = 'concise-inventory' },
   { component = 'concise-overview' },
@@ -52,6 +52,6 @@ body = [
 pdftitle = 'IV Domingo de Adviento, año B. Cuando cambian los planes'
 pdfsubject = 'Homilía de la Misa del 20 de diciembre de 2026 en Estados Unidos'
 subtitle = 'Cuando cambian los planes'
-occasion-line = 'Homilía --- 20 de diciembre de 2026'
+occasion-line = 'Homilía · 20 de diciembre de 2026'
 homily = [{ component = 'spoken' }]
 apparatus = [{ component = 'homily-notes' }]

@@ -45,8 +45,8 @@ source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547
 locus = "Expositio Evangelii secundum Lucam, II, 25–27"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "La imagen divina en las obras del creyente. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+reason = "La imagen divina en las obras del creyente (II, 27); II, 26 se admite mediante el testigo crítico CSEL 32/4 (#29), mientras II, 25 y II, 27 esperan pasaje autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo de II, 25 y II, 27 antes de publicarlo como fragmento."]
 scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 46, last_chapter = 1, last_verse = 47 }]
 
 [[sources]]
@@ -58,8 +58,8 @@ source_fingerprint = "sha256:65c4044caa35bdc7d6843743c4c068e2a3994a0e2406b047579
 locus = "In Iohannis Evangelium, II, 5–8"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "El monte al amanecer y los ojos débiles. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+reason = "Cotejo paralelo de augustinus.it; el Tratado II se admite en la cadena mediante el testigo PL 35 (#28)."
+missing_criteria = ["Extracción de pasaje autónomo si se desea admitir por separado la copia de augustinus.it."]
 scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 6, last_chapter = 1, last_verse = 9 }]
 
 [[sources]]
@@ -71,8 +71,8 @@ source_fingerprint = "sha256:045dac282aae40329902d2753006a3adbaef78bb8b9ef559820
 locus = "In Iohannis Evangelium, IV, 5–9"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Elías y Juan, el testimonio presente y la correa. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+reason = "Cotejo paralelo de augustinus.it; el Tratado IV se admite en la cadena mediante el testigo PL 35 (#28)."
+missing_criteria = ["Extracción de pasaje autónomo si se desea admitir por separado la copia de augustinus.it."]
 scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 27 }]
 
 [[sources]]
@@ -84,48 +84,45 @@ source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b30146
 locus = "Super Ioannem, I, lect. 12"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Explicaciones de la negativa sobre el profeta. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+reason = "Explicaciones de la negativa sobre el profeta (Corpus Thomisticum). Para incorporar un extracto a la cadena falta delimitar un testigo de dominio público."
+missing_criteria = ["Testigo latino de dominio público y registro autónomo del pasaje en la cadena."]
 scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 21, last_chapter = 1, last_verse = 21 }]
 
 [[sources]]
 id = "jeronimo-envio"
 binding_index = 8
-binding_sha256 = "2f25f795d0ec67ad72d7fa0c49081025caab87bce77b346967e76f4ed90fa604"
+binding_sha256 = "f12d2a615fc4f4096547e0d24f01322b255fffef1444f32eddc00b6699297d0b"
 source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-1-3-text-454cc1fd"
 source_fingerprint = "sha256:b87f162088878f641762b4bc9dc19f8d3f71c67ea8a8d76791f8184e2158417e"
 locus = "Commentarii in Isaiam XVII, Is 61, 1-3"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "La unción de Cristo y su predicación en Nazaret. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
-scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 1, last_chapter = 61, last_verse = 3 }]
+disposition = "admitted"
+reason = "Pasaje latino verificado de san Jerónimo sobre la unción de Cristo y su predicación en Nazaret, con enlace canónico en la cadena."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-1-3"]
 
 [[sources]]
 id = "jeronimo-vestido"
 binding_index = 9
-binding_sha256 = "1e8124002e16b4d3cf286cd8beadf510dc6687bccd3a58e7d99193bbf9a7cd44"
+binding_sha256 = "740bba665d69a3d7781d9824a4a7004188d12f61f8cb1f30fdca847a8d161b78"
 source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-10-11-text-a72426ea"
 source_fingerprint = "sha256:8974075f5b6d11a47d3283b5b86b1321a15aba8b399c9a01309378678aa30fb7"
 locus = "Commentarii in Isaiam XVII, Is 61, 10-11"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "Diferencia de número, voz eclesial y vestido bautismal. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
-scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 11 }]
+disposition = "admitted"
+reason = "Pasaje latino verificado de san Jerónimo sobre el cambio de voz y el vestido bautismal, con enlace canónico en la cadena."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-10-11"]
 
 [[sources]]
 id = "jeronimo-animo"
 binding_index = 10
-binding_sha256 = "64f6c3b08340a3e9a47c993538621300abc2ff8105aab663e030d13e4160122a"
+binding_sha256 = "37801ce9d77846cc8c8d1bd284f45afe5fa0ed2383efcd739f3316ddfc9e663c"
 source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10-text-aa20028a"
 source_fingerprint = "sha256:5bf8224582baee83c73ce6c06a3a0ea65ce494f925f73939e87d3ac03480d292"
 locus = "Commentarii in Isaiam X, Is 35, 3-4"
 relationship = "direct-exegesis"
-disposition = "deferred"
-reason = "El ánimo de quienes van a recibir a Cristo. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
-scripture_extents = [{ token = "Is", first_chapter = 35, first_verse = 3, last_chapter = 35, last_verse = 4 }]
+disposition = "admitted"
+reason = "Pasaje latino verificado de san Jerónimo sobre el ánimo a quienes van a recibir a Cristo, con enlace canónico en la cadena."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10"]
 
 [[sources]]
 id = "tomas-isaias"
@@ -136,8 +133,8 @@ source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87
 locus = "Super Isaiam, cap. 61, Gaudens gaudebo"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "El don de Dios bajo las imágenes de la protección, el adorno y el fruto. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+reason = "El don de Dios bajo las imágenes de la protección, el adorno y el fruto (Corpus Thomisticum). Falta testigo de dominio público para admitirlo como fragmento."
+missing_criteria = ["Testigo latino de dominio público y registro autónomo del pasaje en la cadena."]
 scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 11 }]
 
 [[sources]]
@@ -149,61 +146,223 @@ source_fingerprint = "sha256:7f738f242b6568cae5dd14d428fda1937788bfe718c50f14616
 locus = "Super I Thessalonicenses, V, lect. 2"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "La oración en el deseo, el discernimiento y la gracia. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
-missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+reason = "La oración en el deseo, el discernimiento y la gracia (Corpus Thomisticum). Falta testigo de dominio público para admitirlo como fragmento."
+missing_criteria = ["Testigo latino de dominio público y registro autónomo del pasaje en la cadena."]
 scripture_extents = [{ token = "1Thess", first_chapter = 5, first_verse = 16, last_chapter = 5, last_verse = 24 }]
 
 [[sources]]
 id = "torres-amat-27"
 binding_index = 13
-binding_sha256 = "e8d339da672be18b4b7b2057dd68fdad77f6c7ec61c6e09eae2ad223eaf4dba2"
+binding_sha256 = "c9468519dc3543f9e2c98f7956ae6b9c8984ef760a8cfdfe23f687e28f4e663e"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
 locus = "Is 35, 1-5 y 61"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto verificado carácter por carácter contra la transcripción de Emendatio (Barcelona, 1883–1884)."
 
 [[sources]]
 id = "torres-amat-49"
 binding_index = 14
-binding_sha256 = "db3103709fc359a58f45f5d2c671ced233b8c8dd3ecc7a132ee17a753555f446"
+binding_sha256 = "80990d71020eaddf49c4b17beb27f578e752381d0bad58d0e30998a6b122ae29"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
 locus = "Lc 1, 17. 39-55. 76 y 4, 16-22"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto verificado carácter por carácter contra la transcripción de Emendatio (Barcelona, 1883–1884)."
 
 [[sources]]
 id = "torres-amat-50"
 binding_index = 15
-binding_sha256 = "e7668e3001ec36fe6c1f9bda8138e035b89bb7caa54666104df5084dc757588d"
+binding_sha256 = "4fe913ea44e5364487de646d68125d95e70c0693409a7c5d9281ec206bbf009d"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
 source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
 locus = "Jn 1, 1-36"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto verificado carácter por carácter contra la transcripción de Emendatio (Barcelona, 1883–1884)."
 
 [[sources]]
 id = "torres-amat-57"
 binding_index = 16
-binding_sha256 = "a49868fb347bb25c1b79ac44c30d46110923aa4b1172d9b8faa920ae88b2b911"
+binding_sha256 = "f62ab0e2325c75c0a54a48ffccfa6be3ad697b821ebc8271353353cc5b2cd728"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-57-filipenses-0c281109"
 source_fingerprint = "sha256:46f7992880c3819910e97b2aa300fbecdafb4d2deb3fb140413984e88bb67eb5"
 locus = "Flp 4, 1-7"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto verificado carácter por carácter contra la transcripción de Emendatio (Barcelona, 1883–1884)."
 
 [[sources]]
 id = "torres-amat-59"
 binding_index = 17
-binding_sha256 = "f7cc9527ee4db3273e97f96d6211fca6223478ea9b5a957108dec68654855db4"
+binding_sha256 = "9c23d95ab2296e13093a3d3da8faa6de13cf8af215d604d343418178ff5442c2"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-59-1-tesalonicenses-a4cec035"
 source_fingerprint = "sha256:e24f50b894ae3b217e1622abf94665689cb03441a1ec54feb07d466d2329fe94"
 locus = "1 Tes 5, 14-28"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+reason = "Texto bíblico de estudio y contexto verificado carácter por carácter contra la transcripción de Emendatio (Barcelona, 1883–1884)."
+
+[[sources]]
+id = "usccb-lecturas-del-dia"
+binding_index = 18
+binding_sha256 = "e173cea809bcf72a094b71d37d6cc69a695e712fdf1a177f8a5ee7424daa9883"
+source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2026-12-13.lectionary-8"
+locus = "Lecturas del día, 13 de diciembre de 2026, n.º 8"
+relationship = "lead"
+disposition = "lead"
+reason = "Artefacto remoto catalogado sin copia local archivada (HTTP 403 en captura automatizada); se conserva como pista bibliográfica sin atribuirle adquisición local."
+
+[[sources]]
+id = "igmr"
+binding_index = 19
+binding_sha256 = "1f19d16dcc2ecc60e168ab3f77e02eec047c6c2cca3c6ad3dea26647f32b20d4"
+source_id = "segment.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.missale-romanum-artifact-pages-8-61"
+source_fingerprint = "sha256:97e82c05f3059744a33e30f846b35db135c33e8b43869530032f37caeaa102d4"
+locus = "IGMR/OGMR nn. 48, 51, 53, 61, 68, 74, 87, 346f y 365d"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Normativa litúrgica oficial del Misal Romano sobre color rosado, cantos, Credo, aspersión y exclusión de la Plegaria Eucarística IV en domingos de Adviento."
+
+[[sources]]
+id = "nualc"
+binding_index = 20
+binding_sha256 = "556557005a00033a8687e15a370fab474e27a48a83d87a600a398c56bdd94ccd"
+source_id = "artifact.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.calendarium-romanum-editio-typica-1969.ia-pdf-745b2e78"
+source_fingerprint = "sha256:f4adae4732a09813c7c6cdb8f6512389bea70062f4bd0a70e9a7b40565e0009c"
+locus = "NUALC n. 59, Tabla de los días litúrgicos I.2; nn. 40-41"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de precedencia de los domingos de Adviento sobre la memoria obligatoria de santa Lucía."
+
+[[sources]]
+id = "olm"
+binding_index = 21
+binding_sha256 = "b3dd3eec839044b2f0722cf426e0bd34694b20ea5b64deb0f363bfe76ecbc247"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "OLM nn. 7-8, 93 y 173-174"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de la estructura de perícopas y del cántico responsorial del III Domingo de Adviento del ciclo B."
+
+[[sources]]
+id = "notitiae-2008"
+binding_index = 22
+binding_sha256 = "ac58bf843046fb841431e7b6d21ffcc9ea13c0885e8f731269648698f98c0d6e"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 44 (2008), pp. 367-387"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de las variaciones de la reimpressio emendata de 2008 del Missale Romanum."
+
+[[sources]]
+id = "crisostomo-juan"
+binding_index = 23
+binding_sha256 = "e50ecf699ad0e291d208390b7f2f251a9e678d3ace1b1d2471ce068d36603fa4"
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-greek-json-b8af78ab"
+source_fingerprint = "sha256:9ceb9d90f32691cfad382447323103d03dd30d7bb0050c2f82c9a30ad2c09184"
+locus = "Homiliae in Ioannem VI, 1 y XVI, 1-3 (PG 59)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Testigo griego verificado de san Juan Crisóstomo sobre el testimonio de Juan Bautista, con pasajes admitidos en la cadena."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-06", "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-16"]
+
+[[sources]]
+id = "crisostomo-filipenses"
+binding_index = 24
+binding_sha256 = "1c9d9574c0c17dfa4270bb5b30169b35a7fbc7962685f3ba008e7d59ef493916"
+source_id = "artifact.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.complete-greek-homilies-35d0918c"
+source_fingerprint = "sha256:9456839f4246ba299803bdf230b633790213d5df6d8c9844195d568c3dabe664"
+locus = "Homilia XIV in Epistulam ad Philippenses, 1-2 (PG 62)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Testigo griego verificado de san Juan Crisóstomo sobre Flp 4, 4-5, admitido en la cadena."
+passage_ids = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.14"]
+
+[[sources]]
+id = "crisostomo-tesalonicenses"
+binding_index = 25
+binding_sha256 = "5e86f93f81cfb78418c301b3afea0074062116fe37ca8b63a344ab0f03833f36"
+source_id = "artifact.john-chrysostom.homilies-on-first-thessalonians.1860-migne-pg62.eleven-homilies-2c29c23e"
+source_fingerprint = "sha256:8de95b5115d9490237da9c8386abbe053d6b1793c5752e8d44411c4b14dff35c"
+locus = "Homiliae X-XI in Epistulam I ad Thessalonicenses (PG 62)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Testigo griego verificado de san Juan Crisóstomo sobre 1 Tes 5, 16-24, con pasajes admitidos en la cadena."
+passage_ids = ["passage.john-chrysostom.homilies-on-first-thessalonians.1860-migne-pg62.homily-10", "passage.john-chrysostom.homilies-on-first-thessalonians.1860-migne-pg62.homily-11"]
+
+[[sources]]
+id = "beda-magnificat"
+binding_index = 26
+binding_sha256 = "170c3de520bd69757e9c1b9d1af3114068400f2ba1981bf3fed1a390229e606e"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-46-55-checked-d34a8a86"
+source_fingerprint = "sha256:7fb78d6a01f7140a89e4121b4a7cb4be09362019be1eae5bf1e182a544e2cd41"
+locus = "In Lucae Evangelium Expositio, lib. I (Lc 1, 46-55)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Testigo latino verificado de san Beda sobre el Magníficat, con pasajes admitidos en la cadena."
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-46", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-48", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-49", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-50", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-1-54"]
+
+[[sources]]
+id = "beda-nazaret"
+binding_index = 27
+binding_sha256 = "8728a246223ac3a3a3837f29ba38c485a1e4fd2ac4cfa6440121c560963e47d8"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-16-21-checked-4642bdaa"
+source_fingerprint = "sha256:239f6b90163bca885208b8fe8e004b0922b986ca89e05c63ed91cea5a01600a0"
+locus = "In Lucae Evangelium Expositio, lib. II (Lc 4, 16-21)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Testigo latino verificado de san Beda sobre la lectura de Is 61, 1-2a por Jesús en Nazaret, con pasajes admitidos en la cadena."
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-18", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-19", "passage.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-4-21"]
+
+[[sources]]
+id = "agustin-pl35"
+binding_index = 28
+binding_sha256 = "4f279c784d206a11afd2731824bbe1d2995d2b30c7c78b73be84721252c3aec7"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-latin-json-d40a0446"
+source_fingerprint = "sha256:c9a2f7c9231d78b9d2bd7ea72f5cad365cd2acfb2c3fc2c3ce75c33d59404311"
+locus = "In Iohannis Evangelium Tractatus, II, 5-8 y IV, 5-9 (PL 35)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Testigo latino verificado de Migne PL 35 empleado para las traducciones propias de san Agustín, con tratados II y IV admitidos en la cadena."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002", "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-004"]
+
+[[sources]]
+id = "ambrosio-csel"
+binding_index = 29
+binding_sha256 = "890ab430b632d8b76c06f27a3c56bd160bfd642e695705cddbc3a651637ef24a"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.26-checked-text-c65747b6"
+source_fingerprint = "sha256:9964a0eb610e5f664483db884572468d6b424dc4a36705322572059e28e6fdba"
+locus = "Expositio Evangelii secundum Lucam, II, 26 (CSEL 32/4)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Testigo latino crítico verificado de san Ambrosio sobre Lc 1, 45-47, admitido en la cadena."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.26"]
+
+[[sources]]
+id = "tomas-filipenses"
+binding_index = 30
+binding_sha256 = "fd8abf6d67029b0b3385c371da6ed31aecf775c41b94cd083787ec8641bef52f"
+source_id = "passage.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7"
+source_fingerprint = "sha256:016bb8808033a6fe214b0ac25153c3edfada9b22c0d6e2b370ac07751c8ebd95"
+locus = "Super Philippenses, cap. 4, lect. 1 (Flp 4, 4-7)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Pasaje latino verificado de santo Tomás de Aquino sobre Flp 4, 4-5, admitido en la cadena."
+passage_ids = ["passage.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7"]
+
+[[sources]]
+id = "tomas-isaias-35"
+binding_index = 31
+binding_sha256 = "c152bcf009f63c38edc8d3622084ee3f8224bdb99aacacb118c22a0d96966add"
+source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-35-3-6"
+source_fingerprint = "sha256:2d9a16a77129da11c61566b732ecd37dc3404cc39d0cea23f6f65f55915148e0"
+locus = "Expositio super Isaiam ad litteram, cap. 35 (Is 35, 3-6)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Pasaje latino verificado de santo Tomás de Aquino sobre Is 35, 3-4, admitido en la cadena."
+passage_ids = ["passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-35-3-6"]

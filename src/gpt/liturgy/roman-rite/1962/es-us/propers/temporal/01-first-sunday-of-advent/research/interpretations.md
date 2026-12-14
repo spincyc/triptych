@@ -1,41 +1,70 @@
-# Primer domingo de Adviento
+# Primer Domingo de Adviento
 
 ## the-judge
 
-¿Por qué anuncia redención el mismo acontecimiento que produce terror?
-Gregorio Magno (Homilía I, 3–4) distingue lo que termina de aquel a
-quien se desea ver. Juan Crisóstomo (Homilía XXIV sobre Romanos, 1)
-ve que los creyentes pueden ir perdiendo el fervor mientras la meta
-se acerca. El juicio, que parece hacer imposible la esperanza, obliga a
-preguntarse a quién se ama hoy. Ambrosio, al comentar la higuera de Lucas,
-desarrolla la alternativa de fruto y hojas. El salmo de entrada, el
-gradual y el ofertorio distinguen la vergüenza ante los hombres de la
-verdad ante el Señor. La colecta y la secreta piden respectivamente la
-liberación y la purificación que el pecador necesita. Se espera al Hijo
-adorado en el prefacio. El Aleluya pide misericordia y la poscomunión la
-sitúa ya en el templo. La comunión anuncia un fruto todavía futuro.
+¿Por qué anuncia redención el mismo acontecimiento que provoca espanto?
+San Gregorio Magno (*Homilía I*, 1–6) distingue entre el mundo que pasa
+y la persona a quien el discípulo desea ver, invitando a levantar la
+mente hacia la patria celestial y a confiar en la palabra de Cristo más
+que en la firmeza visible del cielo y la tierra. San Juan Crisóstomo
+(*Homilía XXIV sobre Romanos*, 1–2) advierte que el paso del tiempo
+puede enfriar el fervor inicial y exige despertar antes del alba para
+revestirse de las armas de la luz y del Señor mismo, abandonando los
+excesos, la discordia y la envidia. San Cirilo de Alejandría
+(*Comentario sobre Lucas*, PG 72) contrasta la primera venida en
+humildad con la segunda teofanía en gloria divina, llama resurrección e
+incorruptibilidad a la redención anunciada y enlaza la autoridad del
+Juez con su unidad inseparable con el Padre, confesada en el prefacio de
+la Santísima Trinidad. San Beda (*Exposición sobre Lucas* VI) aclara el
+«Amén» sin traducir que despierta a los dormidos, los dos sentidos de
+«esta generación» y la renovación del cielo y la tierra que pasan solo
+en su figura exterior. San Ambrosio (*Exposición sobre Lucas* X, 36–45)
+contrapone el fruto de la fe al follaje estéril de las hojas, y san
+Agustín (*Enarratio in Ps.* 79, 3) ilumina el eco bíblico de la colecta:
+quien pareció débil en la cruz despierta ahora su poder para salvar.
 
-El sentido literal compara el verano y el Reino. El alegórico reconoce
-al Juez en el Redentor. El moral mide la vigilia por el amor. El anagógico
-espera ver al Señor cuando pase lo que ahora parece más duradero.
+El sentido literal compara la proximidad del verano en los árboles con
+la cercanía del Reino y distingue el anuncio sobre Jerusalén de la
+conmoción final. El alegórico reconoce al Juez soberano en el Redentor
+que viene en la nube con la misma majestad del Padre. El moral mide la
+vigilia por la caridad que salda la deuda con el prójimo y renuncia a
+toda envidia. El anagógico orienta el corazón del viajero cansado hacia
+la patria incorruptible cuya palabra no pasa.
 
 ## the-promised-son
 
-¿Cómo puede el apóstol recordar una espera anterior al nacimiento del Hijo?
-Tomás de Aquino (Super Rom. 13, lección 3) distingue la intención de Pablo
-de la voz que la Iglesia presta a sus antepasados en Adviento. Agustín
-(Enarratio in Ps. 84, 9 y 13–15) identifica la salvación con Cristo y
-distingue en el v. 12 su nacimiento y la confesión del pecador. El salmo
-del Aleluya y de la comunión permite leer el ofrecimiento de la propia
-carne por el Hijo y el fruto del perdón. El Sal 24 da voz en el introito
-y el ofertorio a quien espera y en el gradual a quien aprende. La colecta
-invoca al Hijo, la secreta reconoce la fuente de los dones y el prefacio
-su igualdad con el Padre. La poscomunión vuelve a la celebración próxima
-mientras el Evangelio espera la consumación futura que Ambrosio compara
-con la cosecha.
+¿Cómo puede el apóstol expresar una espera anterior al nacimiento del
+Hijo, y qué fruto puede producir nuestra tierra para recibirlo? Santo
+Tomás de Aquino (*Super Romanos* 13, lect. 3) distingue entre la
+cercanía meramente cronológica y la cercanía de la caridad que crece,
+y explica que en Adviento la Iglesia presta a los antiguos fieles la voz
+de Pablo para evocar la aproximación de la encarnación; en *Super
+Psalmos* 24, nn. 1–3 (*reportatio* de Reginaldo de Piperno), muestra
+además cómo la elevación del alma, la longanimidad de quienes aguardan
+y la vergüenza saludable abren el camino hacia Dios. San Agustín
+(*Enarratio in Ps.* 84, 8–9 y 13–15; *Sermo 185*, 1) identifica la
+salvación pedida en el Aleluya con Cristo mismo, dado como hombre para
+dársenos un día como Dios, y lee el brote de la verdad en la tierra en
+doble plano: primero, la carne mortal recibida de la Virgen María para
+poder ofrecer el sacrificio de la cruz —en perfecta consonancia con la
+estación romana de Santa María la Mayor y con la nube ligera de san
+Ambrosio (X, 42)—, y después la confesión humilde del publicano (Lc 18,
+9-14), a la que responde la benignidad del Señor para que nuestra tierra
+produzca fruto bueno. Casiodoro (*Expositio in Psalterium*, Sal 84,
+12–13) prolonga esa exégesis viendo en la benignidad la lluvia de
+lágrimas que fecunda nuestra carne, y las *Expositiones in Psalmos*
+transmitidas bajo el nombre de san Atanasio (PG 27, Sal 24 y 84) unen la
+encarnación nacida de la Madre de Dios siempre Virgen con el fruto de la
+tierra espiritual. Ruperto de Deutz (*De divinis officiis* III, 1–2),
+Guillermo Durando (*Rationale* VI, 2) y Sicardo de Cremona (*Mitrale* V,
+1) articulan el rito de Adviento —silencio del *Gloria*, permanencia del
+*Aleluya* y doble venida en humildad y majestad— como una vigilia a la
+vez penitencial y llena de esperanza.
 
-Literalmente se espera la fecundidad de la tierra. En Cristo se reconoce
-el don del Hijo. La confesión inicia el cambio de conducta. La esperanza
-mira a la resurrección. El primer argumento pregunta qué desea el corazón
-al venir el Juez. Este pregunta qué recibió ya de aquel a quien espera.
-Las dos relaciones con el conjunto de la misa son síntesis del estudio.
+En sentido literal, el pueblo perdonado pide la salvación y aguarda la
+fecundidad que brota de la bondad de Dios. En el alegórico, el Hijo
+eterno asume carne mortal de María para inmolarse y nutrirnos en el
+altar. En el moral, el pecador dice la verdad confesando su culpa y
+recibe de Dios la dulzura para obrar el bien. En el anagógico, la carne
+asumida por el Hijo funda la cosecha de la resurrección que anuncia san
+Ambrosio. Ambas interpretaciones convergen en la síntesis del estudio.
