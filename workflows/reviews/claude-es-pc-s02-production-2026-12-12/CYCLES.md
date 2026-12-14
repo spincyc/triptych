@@ -269,3 +269,33 @@ in the results.
 - Key the inline Latin renderings (STU-039). Clear STU-040 to STU-042,
   SYN-010, and the homily's points of oral clarity (HOM-001, HOM-003,
   HOM-004).
+
+## Addendum: native print compile after acceptance
+
+`tools/native-print-compile prepare --only publication:claude/<output>` and
+`compile --jobs 1` were run one output at a time for the study, the concise
+study and the homily.
+
+1. **First attempt: all three failed for a host reason.** The host TeX has no
+   generated `pdftex.map`, so pdfTeX reported «cannot open font map file» and
+   then «auto expansion is only possible with scalable fonts». A control
+   publication from another provider failed the same way, so this was a gap
+   in the host, not in the leaf.
+2. **Second attempt.** It ran after commit `c72ed054ea` (cherry-pick of
+   `6bf8d15f9f`, which sets an italic title inside small caps as slanted small
+   caps by rule in `src/common/preamble.tex`). It used a private
+   `TEXMFVAR`/`TEXMFCONFIG` tree that has the generated map; the system TeX
+   was left alone. The three editions' revision stamps stayed
+   2026-12-13T21:34:25Z after the cherry-pick, as the closure rule expects for
+   a preamble change.
+   - The concise study compiled: 12 pages, passing.
+   - The homily compiled: 4 pages, passing.
+   - The expansive study failed at `sections/05-textos.tex:87` with «Missing
+     number, treated as zero».
+3. **Why the study failed.** The shared `spanishwitness` environment
+   (`src/common/propers-format.tex`, line 84) ends its opening with
+   `\nopagebreak`, which takes an optional argument. The Torres Amat block for
+   Is 40, 9-11 begins with `[\dots]`, so TeX reads it as
+   `\nopagebreak[\dots]`. A minimal document reproduces the failure, and the
+   same environment ending in `\nopagebreak\relax` compiles. The defect is in
+   the shared template, so it is reported here and not repaired in the leaf.
