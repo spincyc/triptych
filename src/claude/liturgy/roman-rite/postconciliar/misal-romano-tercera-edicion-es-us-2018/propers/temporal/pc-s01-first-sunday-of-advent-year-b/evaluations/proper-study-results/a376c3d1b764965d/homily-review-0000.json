@@ -1,0 +1,330 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-homilia.tex lines 15-17 (the second and third sentences of the speech)",
+      "problem": "The opening states two things about the first reading that are false. It says the reading \u00abes el final de esa larga s\u00faplica del libro de Isa\u00edas\u00bb and that \u00abel lamento por el santuario viene poco antes del pasaje que hemos escuchado\u00bb. The supplication runs from Is 63, 7 to 64, 11 and goes on four verses past the reading's last verse, 64, 7: the plea that God not be angry, Zion deserted and the burned house where the fathers praised him, and the closing question (Torres Amat 64:9-12). The lament for the trampled sanctuary is 63, 18 (Torres Amat 63:18 \u00abhan pisoteado tu Santuario\u00bb). It falls inside the reading's span, between 63, 17 and 63, 19b, in the segment the Leccionario leaves out (research/context.md, row 3: the reading \u00abomits 63, 18-19a\u00bb; propers/verified.md, row 3). So the lament does not come before the passage. The reviewed study states this correctly (sections/10-cada-texto.tex lines 50-57: \u00abIsa\u00edas 63, 7--64, 11 es una sola s\u00faplica comunitaria\u2026 lamenta que el santuario haya sido pisoteado (63, 18) y termina preguntando si Dios callar\u00e1 para siempre (64, 11)\u00bb, and lines 70-71: \u00abDespu\u00e9s de omitir el lamento por el santuario pisoteado, el Leccionario pasa al grito\u00bb). In its first sixty words the homily gives a false fact about the reading's setting and contradicts the study it was written from.",
+      "repair_target": "homily",
+      "required_result": "Say where the reading stands, correctly, in one or two plain sentences that a listener can follow. For example: \u00abLa primera lectura est\u00e1 tomada de esa larga s\u00faplica del libro de Isa\u00edas. Entre los versos que hemos escuchado, la lectura salta uno: aquel en que el pueblo se lamenta de que los enemigos han pisoteado el santuario, justo antes del grito.\u00bb Or: \u00abLa primera lectura toma tres trozos de esa larga s\u00faplica. El lamento por el santuario pisoteado queda en un verso que la lectura omite, justo antes del grito que hemos escuchado.\u00bb Do not call the reading the end of the supplication, and do not place the sanctuary lament before the passage.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-homilia.tex lines 17-20 (first quotation), 63-64 (Mc 13, 37), 87 (Is 64, 8)",
+      "problem": "Two oral-register problems with the Torres Amat quotations. (a) The first quotation is introduced by one 31-word sentence: a relative clause whose subject is the translation, interrupted by a qualification, and only then the verb: \u00abDesde esa desolaci\u00f3n el pueblo lanza un grito que la antigua traducci\u00f3n de la Biblia de F\u00e9lix Torres Amat, con palabras algo distintas de las que se han proclamado, dice as\u00ed:\u00bb. By \u00abdice as\u00ed\u00bb a listener has lost what is being said, and by whom. (b) The translator's name is spoken again at 63-64 and at 87. At 63-64 the speech quotes \u00ablo que \u00e1 vosotros os digo, \u00e1 todos lo digo: Velad\u00bb. A U.S. Hispanic assembly heard this verse in the ustedes form a few minutes earlier, and its vosotros and Peninsular imperative sound foreign to them. The point the homily needs from the verse, \u00aba todos\u00bb, can be given in the preacher's own words. The profile allows the quotation. The defect is the ear, not the rule.",
+      "required_result": "At 17-20 split the sentence so that the grito comes first and the translation second. For example: \u00abDesde esa desolaci\u00f3n el pueblo lanza un grito. Una antigua traducci\u00f3n espa\u00f1ola de la Biblia, la de Torres Amat, con palabras algo distintas de las que hemos o\u00eddo, lo dice as\u00ed: \u00ab\u00a1Oh si rasgaras los cielos, y descendieras!\u00bb.\u00bb At 63-64 give the verse's point in the preacher's words instead of quoting it. For example: \u00abEl discurso termina con una frase que nos alcanza tambi\u00e9n a nosotros: lo que Jes\u00fas dice a sus disc\u00edpulos, lo dice a todos; a todos les manda velar.\u00bb At 87 a shorter label is enough, for example \u00abLa lectura termina as\u00ed, en esa misma traducci\u00f3n:\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily/10-homilia.tex line 125",
+      "problem": "\u00abLes propongo, pues, una sola cosa.\u00bb announces the response with a signpost formula. It belongs to the same family as the stock calls the profile retired (\u00abThis week, choose one place\u2026\u00bb, \u00abtake one thing out of this church\u00bb). The response that follows grows from the argument and is said once, in ordinary words, so it needs no announcement. The signpost is the only stock device in the speech.",
+      "required_result": "Begin the paragraph with the response itself and delete the signpost. For example: \u00abEl pueblo de Isa\u00edas confesaba que nadie invocaba el nombre de Dios, y aun as\u00ed se atrevi\u00f3 a llamarlo Padre. As\u00ed que no esperen ustedes a sentirse dignos para hablarle. P\u00eddanle en estas semanas de Adviento\u2026\u00bb Alternatively, open with \u00abNo esperen ustedes a sentirse dignos para hablarle\u00bb and let the sentence about Isaiah's people give the reason.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homily/10-homilia.tex lines 112-114 (Collect) and line 34 (Preface)",
+      "problem": "Two places where the Spanish loses theological precision. (a) The Collect's *regnum mereantur possidere caeleste* becomes \u00abel reino de los cielos sea suyo\u00bb, which drops the prayer's own verb of merit. The next sentence, \u00abNo pide solamente el reino; pide tambi\u00e9n el querer ir hacia \u00e9l\u00bb, makes the prayer ask for the kingdom as well. In fact it asks only for the will, and the kingdom is what that will is to merit. The homily has just said that no one can rest his hope on his own merits, so leaving out *mereantur* bends the prayer toward the argument. The Catholic answer the homily already has is that the merit is itself fruit of the will God gives (its own inference from Aquinas, lines 114-115). (b) \u00abcuando el Hijo tom\u00f3 nuestra carne y se hizo humilde\u00bb, for the Preface's *in humilitate carnis assumptae*, suggests that the Son acquired a virtue. The Preface speaks of the lowliness of the flesh he assumed, and the received Spanish for this is the language of Flp 2, 7-8 (\u00abse anonad\u00f3\u00bb, \u00abse humill\u00f3\u00bb).",
+      "required_result": "Describe both prayers precisely, in the homily's own words and not in the Misal's Spanish. For example: (a) \u00abLe pide a Dios que d\u00e9 a sus fieles una voluntad: la de correr con obras justas hacia Cristo, que viene, para que, reunidos a su derecha, merezcan el reino de los cielos. No pide directamente el reino: pide el querer ir hacia \u00e9l, y aun lo que merezcamos ser\u00e1 fruto de esa voluntad que Dios da.\u00bb (b) \u00abla primera, cuando el Hijo se humill\u00f3 hasta tomar nuestra carne; la segunda, cuando vuelva con gloria.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homily/10-homilia.tex lines 90-94 and 98-103",
+      "problem": "Two places where a listener cannot be sure who is meant. (a) Jerome's first-person quotation, \u00abSi consideramos nuestros m\u00e9ritos\u2026 hay que desesperar\u00bb, is followed by a paraphrase in unmarked third-person plural: \u00abPero si miran la clemencia de Dios, se atreven a suplicarle. Y aunque sean barro\u2026 se atreven a pedir porque saben que son hijos\u00bb. The sentence before has the singular \u00abun pueblo\u00bb as its subject. In U.S. Spanish an unmarked \u00abmiran / se atreven / saben\u00bb is heard as \u00abustedes\u00bb, so the listener may take Jerome's argument as words addressed to the assembly, and the person changes in mid-argument. (b) \u00abSan Pablo apoya del mismo modo la esperanza de los cristianos de Corinto en Dios y no en ellos\u00bb: \u00abellos\u00bb has no clear referent. It is followed by a 57-word sentence (lines 99-103) that strings four clauses together with semicolons.",
+      "required_result": "Name the subject, or keep Jerome's person. For example: (a) \u00abPero si el pueblo mira la clemencia de Dios, se atreve a suplicarle. Y aunque sea barro, y la vasija no pueda reclamarle al alfarero por qu\u00e9 la hizo as\u00ed, se atreve a pedir porque sabe que es hijo: Dios mismo llam\u00f3 a Israel su hijo primog\u00e9nito.\u00bb (b) \u00abSan Pablo apoya del mismo modo la esperanza de los cristianos de Corinto en Dios, no en ellos mismos.\u00bb Break the 57-word sentence after \u00abempieza dando gracias a Dios\u00bb into two or three sentences.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-006",
+      "location": "sections/homily/10-homilia.tex line 54 (with 76-78) and line 35 (with 23 and 134)",
+      "problem": "Two restatements. (a) \u00abAquella noche los disc\u00edpulos no velaron.\u00bb closes the Passion paragraph by repeating what its four sentences have just shown, and gives no reason. The point comes back at lines 76-78 (\u00abY los disc\u00edpulos, que oyeron el mandato de labios del Se\u00f1or, se durmieron la noche en que lo entregaron\u00bb), which is where it does its work. (b) Line 35, \u00abEl Se\u00f1or que baj\u00f3 una vez ha de volver\u00bb, gives the closing identification (line 134: \u00abEl Se\u00f1or que baj\u00f3 una vez\u2026 es el due\u00f1o que se fue y que ha de volver\u00bb) only a dozen lines into the speech. As a result \u00abbaj\u00f3 una vez\u00bb is heard three times (lines 23, 35, 134), and the conclusion sounds like a refrain instead of the point the argument has reached.",
+      "required_result": "Stop the Passion paragraph one sentence earlier, at \u00abY al amanecer llevan a Jes\u00fas ante Pilato.\u00bb At line 35 make only the transition and keep the identification for the close. For example: \u00abEl Prefacio de esta misa da gracias por las dos venidas de Cristo\u2026; de la segunda habla el Evangelio de hoy.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-007",
+      "location": "sections/homily/10-homilia.tex lines 33-35 (Preface) and 89-94 (Jerome's \u00abse atreven\u00bb); subtitle \u00abHijos que se atreven a pedir\u00bb",
+      "problem": "A connection that the reviewed study makes, and that the homily needs, is left out. The homily's subtitle and its central step are children who dare to ask (Jerome's *audemus preces fundere*, lines 89-94). The Preface the assembly is about to hear ends with the faithful who, watching, dare to await the promises (*vigilantes nunc audemus exspectare*). The homily cites the Preface only for the two comings. The governing interpretation of the reviewed study sets the two verbs side by side (sections/40-barro-y-alfarero.tex lines 187-192). It is the one place where the Mass's own words join the homily's two halves, watching and daring.",
+      "required_result": "Optionally add one sentence where the homily reaches daring, describing the Latin in the homily's own words. For example, after line 94: \u00abLa Iglesia usa ese mismo verbo en el Prefacio de hoy: dice, en lat\u00edn, que los que velan se atreven a esperar lo que Dios ha prometido.\u00bb Keep it to that one sentence, and do not reproduce the Misal's Spanish.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-008",
+      "location": "sections/homily/90-nota.tex lines 21-23",
+      "problem": "The note is a reader-facing surface. \u00abcontadas como palabras separadas por espacios una vez quitados los comentarios y las \u00f3rdenes de composici\u00f3n\u00bb describes the mechanics of the source file (its comments and typesetting commands), which no reader of the page or the web edition ever sees. The word count and the pace are what the note owes the reader.",
+      "required_result": "State the count and the estimate without the method. For example: \u00abEl cuerpo hablado tiene 1363 palabras: unos diez minutos y medio a 130 palabras por minuto, y algo m\u00e1s de once minutos y medio a 120.\u00bb",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homilia.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-nota.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Cyril of Alexandria",
+            "Athanasius of Alexandria",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "rend-the-heavens"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "rend-the-heavens",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Bede"
+          ],
+          "component_keys": [
+            "watch-at-the-door"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "watch-at-the-door",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "clay-and-faithful-potter"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "clay-and-faithful-potter",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/homily.tex": "bdbd0399533a8f877ebbe82072e42408503ed2cd86403059e93d4ebf23942d81",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/propers/verified.md": "e3eeb9ad8b67fa9bc241cbe87ed4a281b2030a432007e80aec9a85bcc5c555ca",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/interpretations.md": "90700726943b7a12ac7e220ed1ee291d140dc5e4f6aff74d227ecc5c933a1004",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/scope.md": "cc6e012ab8cab7e0ce0dc1850cab10cee60086becb36f8f44a5afe92a489fb5c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/homily/10-homilia.tex": "7bb74a7f428774feacdd93b0f1d4329ada471298cdb8550a2a1a45ff43ee5dbf",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/homily/90-nota.tex": "c56b37164236ad37b1c9924e21c9cb50677546314f3afd57f7ad7dfac9b17f2e",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "d353add6da26015a96f58d7ca97def49b75fab461c61fc50cf70f7421e94d6b1",
+      "src/common/propers-format.tex": "d2eb5c8b577ba56f5f22e5054792e39497bd5efa6e9e60bbff8c9ba47f15d1fc",
+      "src/common/propers-homily.tex": "bd8098dbbd899d7942bad73ffbe7f7dba30d63d59df363a81745a8f68125499b",
+      "src/common/propers-language-es-us.tex": "d5bc86915a9131ff5b7b220732e5b7ad071dd8c77a1043503774cae9248c3195"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "a376c3d1b764965d",
+            "5418aa425577cd5e87cca0daa2b3dcdeca0bb67e",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed the Claude es-US homily for I Domingo de Adviento, A\u00f1o B (homily.tex; sections/homily/10-homilia.tex, 1,363 spoken words, recounted, which matches the note; about 10.5-11.4 minutes at 120-130 words a minute, an estimate and not a timing; sections/homily/90-nota.tex). I heard it once through as a listener, then checked it against the reviewed Spanish study and its records. Verdict: CHANGES_REQUIRED, with one blocking finding owned by the homily. The opening says the first reading is the end of Isaiah's supplication and that the sanctuary lament comes before it. Both are false: 63, 18 is the verse omitted inside the reading, and the supplication runs to 64, 11. The reviewed study states this correctly. There are seven advisories: oral register of the Torres Amat quotations, a signpost before the response, the Collect's dropped *mereantur* and \u00abse hizo humilde\u00bb, ambiguous third-person plurals, two restatements, the Preface's *audemus* left unused, and build mechanics in the note. Otherwise the homily passes. It makes one clear exegetical argument that would not survive a change of readings: the cry and Jerome's \u00abdescendiste\u00bb; the Gospel's four watches traced through Mark's Passion; the failed watchers; Jerome's daring sons; Paul's faithful God; the Collect's gift of will; then the Eucharist. The response comes from the text and is said once. There are no anecdotes, clerical identity or composed prayer. The voice is ustedes throughout, vosotros appears only inside the Torres Amat quotations, and I found no English leakage or false friends. Evidence checked at its source: the USCCB Spanish readings page for 29/11/2026 (re-fetched; its bytes differ from the registered state, which looks like page chrome, and its readings confirm \u00abDescendiste\u00bb and the descriptions); Torres Amat Is 63:15-64:12 and Mk 13:32-37; Jerome, In Isaiam XVII Latin (pp. 759-760, 764, 765) and In Matthaeum IV on 24:36; Bede on Mk 13:33-37; Gregory, Hom. 9, 1 and 13, 3; Chrysostom, Hom. 2 in 1 Cor (PG 61, Greek); Aquinas, Super Isaiam c. 64 and Super I Cor c. 1 l. 1 (re-fetched, hashes equal to the registered 5300798b and 8be5b71c). Every quotation in the homily matches renderings.toml and the study's wording. Limits: (1) The BAC Spanish of Augustine's Ep. 199 could not be re-read. The site refused automated retrieval, and the host declined a retry, so that quotation was checked only against renderings.toml and the study. (2) The Misal's Spanish orations are not held, so the descriptions of the Collect, Preface and Postcommunion were judged against the Latin only. (3) No print was built. Review-input drift: the leaf files match the REVIEW_INPUTS seal, but src/common/propers-format.tex, propers-homily.tex and propers-language-es-us.tex do not. Commit 2f0d24fedd (the Homil\u00eda running head), which landed after the packet, changed all three. The sealed propers-homily printed an English \u00abHomily\u00bb running head on this Spanish homily, and that commit fixes it. Disclosure: a repository grep for \u00abaudemus exspectare\u00bb printed one line each from this leaf's research/production-review.md and evaluations/blocking-findings-v1.toml, which I treated as closed production records, and two Latin-only lines from the English counterpart's sections/ (closed). None of it was used. HOM-007 rests only on the Spanish study."
+}

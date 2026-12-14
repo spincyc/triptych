@@ -1,0 +1,6 @@
+{
+  "encoded": false,
+  "stage": "install-publication",
+  "text": "Install-publication 0 re-dispatch. The first install worker stopped on a tool defect, not on a judgment of the leaf: tools/source-inventory refresh refused the es-US propers owner record (owners[5] does not match explicit ownership rules). Its BLOCKED result was held unsubmitted and is archived in the driver's record scratch as install-publication-0.blocked-tool-defect.json. The coordinator cherry-picked the fix as 4d7579c98a (from 206cb16f5e; tools/source-inventory and its test only) and confirmed all five review seals byte-identical before and after. The same packet (3065f8a4) is re-dispatched to a fresh worker, which verifies the uncommitted install writes already in the tree, completes the installation in order (inventory refresh, classify and check; browser-products record then check, one at a time; release-bindings refresh --only on this installation's paths; the remaining checks), and adds production-record entries for author-study 6 and derive-synthesis 3. No content conclusion.",
+  "timestamp": "2026-12-13T18:49:34Z"
+}

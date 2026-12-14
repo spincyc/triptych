@@ -1,0 +1,251 @@
+{
+  "admitted_passage_ids": [
+    "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.24",
+    "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.79",
+    "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.84",
+    "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.1",
+    "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.2",
+    "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.3",
+    "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.4",
+    "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-15",
+    "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-16",
+    "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.84-9",
+    "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-32",
+    "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-13-33-37",
+    "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.1",
+    "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.3",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-22",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-23",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-24",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-1",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-2",
+    "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.13.1-6-luke-12",
+    "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-63-15",
+    "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-1",
+    "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-11",
+    "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-4-12",
+    "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-77",
+    "passage.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.homily-02"
+  ],
+  "admitted_passage_ids_new_this_iteration": [
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-22",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-23",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-5-24",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-1",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-6-2",
+    "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.24",
+    "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.79",
+    "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.84",
+    "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.1",
+    "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.1.3"
+  ],
+  "advisory_findings": "RES-004, RES-005 and RES-006 were already cleared by research iteration 1, and this stage confirmed each. scope.md 3.1/7 gives Lapide's true reason. Jerome's pages are pp. 758-760, checked against the wikitext page markers. The Jerome Matthew artifact is bound (binding 73) and now has a disposition row that admits liber-4-11 and liber-4-12 through it.",
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "checks": {
+    "binding-digests": "ran; every row uses the current digest",
+    "check --phase research --mode source --require-source-dispositions": "pass (it failed before this stage on the stale binding 20 pin)",
+    "make check-sources": "pass (source-family-migration valid: families=0, review_units=180, pending=180)",
+    "source-dispositions --mode source": "pass",
+    "tools/source-library validate": "pass (artifact=14888 corpus=5 edition=15695 passage=106421 segment=13755 work=11520 bindings=11717)",
+    "tools/tpt source-reader structure --strict": "pass; 114431 files written to .scratch/browser-data-work/structure/sources",
+    "tools/tpt source-reader structure --strict --check": "pass (current)"
+  },
+  "deferred_or_rejected": [
+    {
+      "disposition": "deferred",
+      "id": "jerome-in-isaiam-xvii-wikitext-is-63-17-64-8",
+      "missing_criteria": [
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "aquinas-super-isaiam-c-63-64",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-79-12-14-latin-part-8",
+      "missing_criteria": [
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "gregory-hom-evang-9-1-matt-25-14",
+      "missing_criteria": [
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-ep-199-1-3-mark-13-35-37",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "aquinas-super-i-cor-c1-l1",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-24-bac-spanish",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-79-bac-spanish",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-84-bac-spanish",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-ep-199-bac-spanish",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "augustine-en-ps-24-latin-wikisource-part-3",
+      "missing_criteria": [
+        "passage-record"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "cyril-catechesis-15-1-greek",
+      "missing_criteria": [
+        "scripture-extent",
+        "canonical-fragment-edge",
+        "work-locus-grammar",
+        "passage-record",
+        "page-image-collation"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "bellarmine-explanatio-1611-ps-79-4",
+      "missing_criteria": [
+        "page-image-collation",
+        "passage-record",
+        "natural-excerpt-boundary"
+      ]
+    },
+    {
+      "disposition": "rejected",
+      "id": "cyril-catechesis-15-1-3-aciprensa-spanish",
+      "missing_criteria": [
+        "edition-translator-credit",
+        "publishable-controller",
+        "scripture-extent"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "aquinas-super-psalmos-24-n1",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "canonical-fragment-edge"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "aquinas-super-psalmos-24-n2",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "canonical-fragment-edge"
+      ]
+    },
+    {
+      "disposition": "deferred",
+      "id": "aquinas-super-psalmos-24-n3",
+      "missing_criteria": [
+        "publishable-controller",
+        "tracked-text-controller",
+        "canonical-fragment-edge"
+      ]
+    }
+  ],
+  "disposition": "PASS",
+  "disposition_counts": {
+    "admitted": 27,
+    "bindings": 76,
+    "deferred": 16,
+    "distinct_admitted_passages": 26,
+    "lead": 1,
+    "not-commentary": 33,
+    "rejected": 1,
+    "rows": 78
+  },
+  "inventory_diff": {
+    "claude-classification-review-v1.toml": "no change this iteration",
+    "claude-publications-v1.toml": "audited_on 2026-12-12 -> 2026-12-13; source_surface_file_count 3798 -> 3799; snapshot resealed. Refreshed sha256 for six leaf files: propers/verified.md, research/interpretations.md, renderings.toml, scope.md, source-bindings.toml, source-dispositions.toml. New file row for the leaf's evaluations/blocking-findings-v1.toml (kind rendered-content; hashed by the tool, not opened). No other rows changed. The es-US owner roots ended as they started (registry and temporal/shared).",
+    "other inventories": "no change (GPT and Gemini publications files compared byte-for-byte with pre-refresh copies)",
+    "source-family-migration-v1.toml": "no change this iteration"
+  },
+  "iteration": 1,
+  "new_bindings": [
+    "76: passage.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.psalm-24-n3 (role context, inspected, not used)"
+  ],
+  "notes": [
+    "Bernard 1.1/1.3 are admitted as analogue rows. Their canonical edges are Luke 1:26-27 and Luke 1:26 (+ John 1:46, Ps 131:11, Is 40:8), the verses Bernard expounds. Ps 84:13 is applied there, not expounded, and no edge is claimed on Ps 84.",
+    "The Athanasian Expositiones edges record the PG 27 attribution as disputed and the text as partly a catena. The Catena validator accepts them, and the rows keep that caution in their reasons.",
+    "propers/verified.md, owned by the context stage, still calls the readings page unregistered, as iteration 0 noted. It is registered as ...lecturas-diarias.2026-12-12-page-for-2026-11-29.leccionario-2-0d1391ba. Not edited.",
+    "Scratch: notes/ holds the fingerprints, binding digests and logs of every check; bin/add_rows.py wrote the rows; inv-before/ holds the pre-refresh inventory copies.",
+    "Independence: no closed material was opened. Not opened: research-review-0.json, the leaf's evaluations/blocking-findings-v1.toml (only hashed by the inventory refresh), any gpt or gemini leaf, workflows/reviews/*pc-s01*, 1962 records, s02 material and the counterpart leaf. No git writes. No seed, advance or intervene. Nothing under build/tpt-runs/ touched. PYTHONDONTWRITEBYTECODE=1 on every command, and no __pycache__ appeared. Heavy checks ran one at a time."
+  ],
+  "other_record_changes": [
+    "source-dispositions.toml row 20 (jerome-in-isaiam-xvii-wikitext-is-63-17-64-8): binding_sha256 refreshed after rereading the changed binding 20 in the tracked wikitext. The lemma on 64:1-3 opens at the p. 758 marker; 'promissa compleres' follows the p. 759 marker; 'Pulchreque juxta Hebraicum ... Descendisti, Verbum' follows the p. 760 marker; 'Convertere ... sive converte nos' (pp. 757-758) cites no psalm; 'Ostende faciem tuam' follows the p. 764 marker. The reason now states these pages. Its fingerprint is unchanged.",
+    "source-dispositions.toml row 49: missing criterion 'canonical-scripture-edge', a term no other leaf uses, replaced by the repository's existing 'canonical-fragment-edge'. The same term is used on the new Super Psalmos rows.",
+    "scope.md 3.2: the Super Psalmos row now gives each paragraph's verses (n. 1 on Ps 24:1-3a, n. 2 on 3b, n. 3 on 4a, read and not used). Section 6: the iteration-0 navigation-page sentence moved to its own paragraph, and the iteration-1 paragraph extended with this stage's checks and dispositions."
+  ],
+  "registered_source_ids": [],
+  "stage": "source-registration",
+  "summary": "Reconciled research iteration 1. No new delivery needed registering: every newly read witness was already in the library, and each tracked payload and the Corpus Thomisticum receipt re-hashed to its record. Bound Aquinas Super Psalmos 24.n3 (read by research, not used) as binding 76. Wrote rows for bindings 61-76: Cyril of Alexandria 5.5.22-5.6.2, the Athanasian Expositiones on Pss 24/79/84, Bernard Missus est 1.1/1.3 (analogue) and the Jerome PL 26 artifact are admitted through existing canonical edges; Super Psalmos 24 nn. 1-3 are deferred; the PL 183 OCR and Gregory of Nyssa searches are not-commentary. Reread the changed binding 20 against the wikitext and refreshed its pin. Updated scope.md 3.2 and 6. All checks pass after a scoped inventory refresh.",
+  "tool_defect": "tools/source-inventory refresh hit the same defect that iteration 0 reported. It refuses ('claude-publications-v1.toml: owners[5] does not match explicit ownership rules') the es-US edition-proper owner written as the subset of roots that exist, which is the form refresh itself writes. Under allow_source_drift it accepts only the full four-root rule or, for the en-US owner alone, a legacy form. Data-only workaround, no edit to tools/: the owner roots were set to the four-root rule form, the stale snapshot was resealed to the value the tool reported (sha256:dd3410b5...), and refresh was run with --review claude-classification-review-v1.toml (without it, refresh defaults to the GPT review and refuses). Refresh then wrote the owner back to the two existing roots. Every later refresh of this inventory will hit the same defect until the legacy exception covers all edition-proper owners or refresh stops writing the subset.",
+  "verification": {
+    "fingerprints": "Every source_fingerprint of bindings 20 and 60-76 equals the current library fingerprint.",
+    "receipt_hashes": "research-1 dl/aquinas-cps21.html: 271,127 bytes, SHA-256 5e8fdbbe..., equal to the restricted artifact record.",
+    "renderings": "All 51 renderings source_id and original_source_id values resolve in the source library, as do all 76 binding source_ids.",
+    "tracked_payloads": "Re-hashed and matched: c3efafb6 (Cyril PG 70), 48704193 (Athanasius PG 27), 263b5738 (Gregory of Nyssa PG 44), 44995734 (PL 183 OCR), f7f676ce (Missus est checked reading), aed86f23 (Jerome PL 26)."
+  }
+}

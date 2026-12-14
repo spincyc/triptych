@@ -1,0 +1,70 @@
+{
+  "admitted_passage_ids_confirmed_this_iteration": [
+    "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-63-18",
+    "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-4",
+    "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-6",
+    "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-7",
+    "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-64-8"
+  ],
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/source-dispositions.toml",
+  "checks": {
+    "check --phase research --mode source --require-source-dispositions --language es-US --date 2026-11-29 --research-handoff workflows/handoffs/spanish-advent-2026-12-12/pc-s01.md": "pass",
+    "make check-sources": "pass (source-family-migration valid: families=0 review_units=180 pending=180)",
+    "source-dispositions --mode source": "pass",
+    "source-inventory check claude-publications-v1.toml": "pass after refresh (publications=86 source_surface_files=3799 owners=7)",
+    "tools/source-library validate": "pass (artifact=14888 corpus=5 edition=15695 passage=106421 segment=13755 work=11520 bindings=11722)",
+    "tools/tpt source-reader structure --strict": "pass; 114431 files in .scratch/browser-data-work/structure/sources",
+    "tools/tpt source-reader structure --strict --check": "pass (current)"
+  },
+  "deferred_or_rejected": "Unchanged from iteration 1: the same 16 deferred rows and 1 rejected row (cyril-catechesis-15-1-3-aciprensa-spanish), with the same missing_criteria. The deferred rows: jerome-in-isaiam-xvii-wikitext-is-63-17-64-8 [passage-record, natural-excerpt-boundary], aquinas-super-isaiam-c-63-64, augustine-en-ps-79-12-14-latin-part-8, gregory-hom-evang-9-1-matt-25-14, augustine-ep-199-1-3-mark-13-35-37, aquinas-super-i-cor-c1-l1, augustine-en-ps-24/79/84-bac-spanish, augustine-ep-199-bac-spanish, augustine-en-ps-24-latin-wikisource-part-3, cyril-catechesis-15-1-greek, bellarmine-explanatio-1611-ps-79-4, and aquinas-super-psalmos-24-n1/n2/n3.",
+  "disposition": "PASS",
+  "disposition_counts": {
+    "admitted": 32,
+    "bindings": 81,
+    "deferred": 16,
+    "distinct_admitted_passages": 31,
+    "lead": 1,
+    "not-commentary": 33,
+    "rejected": 1,
+    "rows": 83
+  },
+  "inventory_diff": {
+    "claude-publications-v1.toml": "Snapshot resealed (356dd83a... to 05e88e9d...). sha256 refreshed for seven leaf files that had changed since iteration 1: research/chronology-annotations.tex, chronology.toml, renderings.toml, scope.md, source-bindings.toml and source-dispositions.toml, plus evaluations/blocking-findings-v1.toml, which the tool hashed and this stage did not open. audited_on stays 2026-12-13, counts are unchanged, and the es-US owner roots ended as they started (registry, temporal/shared). No other row changed.",
+    "unchanged": "claude-classification-review-v1.toml, source-family-migration-v1.toml, publications-v1.toml, gemini-publications-v1.toml, classification-review-v1.toml and gemini-classification-review-v1.toml are byte-identical to the pre-refresh copies."
+  },
+  "iteration": 2,
+  "new_bindings": [],
+  "notes": [
+    "Advisory RES-009: research iteration 2 had already cleared it in scope.md sections 7 and 10. This stage confirmed the Dropped entry and the section 10 item are present.",
+    "Scratch: work/source-registration-2/ contains backup/ (pre-edit scope.md and source-dispositions.toml), inv-before/ (pre-refresh inventories), bin/ (check_lines.py, fp_all.py) and notes/ (fingerprints, binding digests, logs of every check).",
+    "Independence: no closed material was opened. The research-review results and the leaf's evaluations/blocking-findings-v1.toml were not read; the inventory refresh hashed the latter. No counterpart prose, gpt or gemini leaf, 1962 record, s02 material or workflows/reviews record was opened. No git writes. No seed, advance or intervene. Nothing under build/tpt-runs/ was touched, and tools/ was not edited. Heavy checks ran one at a time, with free memory checked before each."
+  ],
+  "observations_for_next_reader": [
+    "Shared canonical edges split Vulgate Is 64:5 at verse level. Jerome 17-64-4's lemma covers 64:4-5a, but its edge is 64:4-5. 17-64-6's lemma covers 64:5b-6, but its edge is 64:6, so the 'Ordo praeposterus' comment on 64:5b sits under a 64:6 edge. The edges carry no half-verse field, and the records are shared corpus data with English twins, so they were left unchanged. The leaf records disclose the boundary in the row and in scope.md 6.",
+    "A scripts/__pycache__ (_tooling and _workflow .pyc, gitignored) appeared while scripts/_proper_study.py source-dispositions ran, although PYTHONDONTWRITEBYTECODE=1 was exported. A subprocess may not inherit the variable. The directory was removed, and no __pycache__ remains outside .scratch.",
+    "propers/verified.md (context-owned) still describes the readings page as unregistered, as iterations 0 and 1 noted. Not edited."
+  ],
+  "other_record_changes": [
+    "research/source-dispositions.toml: header comment records this stage's confirmation. Row 20 reason: 'which hold the sentences rendered' became 'all but 17-64-4, which is read as support and not quoted, hold the sentences rendered'. Row jerome-in-isaiam-sophia-17-64-4 locus: 'on Vulgate Is 64:4-5' became 'on Vulgate Is 64:4-5a; its lemma ends at recordabuntur tui'. No binding changed, so no binding_sha256 moved.",
+    "research/scope.md 3.1: the Jerome row now lists 17.64.1 among the units holding rendered sentences (it holds 'promissa compleres' and 'Pulchreque juxta Hebraicum... Descendisti'). Section 6: new paragraph recording this stage's checks and the recorded half-verse boundary at Vulgate 64:5."
+  ],
+  "registered_source_ids": [],
+  "row_judgements": {
+    "jerome-in-isaiam-sophia-17-63-18 (binding 77)": "admitted, direct-exegesis. Confirmed: the passage holds 'Non quo Deus erroris causa sit et duritiae... causa erroris duritiaeque videatur' and 'Convertere, ait, Domine, sive converte nos', which cites no psalm. Edge Is 63:17-19. PL 641c-643c agrees with the rendering locus.",
+    "jerome-in-isaiam-sophia-17-64-4 (binding 78)": "admitted, direct-exegesis. The binding role is reception: read and not quoted, as with the Cyril 5-5-24 row. The lemma ends at 'recordabuntur tui' (Vulgate 64:5a), so the locus was corrected to 64:4-5a. Edge Is 64:4-5.",
+    "jerome-in-isaiam-sophia-17-64-6 (binding 79)": "admitted, direct-exegesis. Confirmed: 'Ordo praeposterus... propterea erravimus' and 'Sive, juxta Hebraicum... tua tantum salvabimur misericordia'. The lemma opens at Vulgate 64:5b, checked against the tracked Clementine Is 64:5. The row already discloses that the edge is 64:6.",
+    "jerome-in-isaiam-sophia-17-64-7 (binding 80)": "admitted, direct-exegesis. Confirmed: 'atque dicemus, Ostende faciem tuam, et salvi erimus'. Edge Is 64:7. PL 647c-649b.",
+    "jerome-in-isaiam-sophia-17-64-8 (binding 81)": "admitted, direct-exegesis. Confirmed: 'Si nostra consideremus merita, desperandum est... audemus preces fundere... audemus dicere'. The PL OCR joins 'essenos'. Edge Is 64:8-12. PL 649b-651d.",
+    "jerome-in-isaiam-xvii-wikitext-is-63-17-64-8 (binding 20)": "remains deferred [passage-record, natural-excerpt-boundary]. Only the reason text changed. The binding is untouched and the pin still holds."
+  },
+  "stage": "source-registration",
+  "summary": "Reconciled research iteration 2. There was no new delivery to register. The five rows research wrote for bindings 77-81 (Jerome, In Isaiam, Sophia Scriptura PL 24 units 17-63-18, 17-64-4, 17-64-6, 17-64-7 and 17-64-8) were checked independently and are confirmed as admitted. The PL 24 Latin re-hashed to 431d312b. Each passage's text and transcription equal its physical line (532, 534-537), and each holds the sentences its binding names. All 80 fingerprinted bindings and all 83 disposition pins match the current library. The canonical edges exist. Three wording corrections were made: the Wikisource row 20 reason no longer says 17-64-4 holds rendered sentences; the 17-64-4 locus is now Is 64:4-5a; scope.md 3.1 now lists 17.64.1 among the units that hold rendered sentences. A confirmation paragraph was added to scope.md 6. All checks pass after a scoped refresh of the Claude inventory.",
+  "tool_defect": "Same as iterations 0 and 1. tools/source-inventory refresh refuses the es-US edition-proper owner written in the two-root form that refresh itself writes, with 'src/sources/inventories/claude-publications-v1.toml: owners[5] does not match explicit ownership rules'. Workaround in data only, with no edit to tools/: the owner roots were set to the rule's four-root form (registry, shared, temporal/shared, general-calendar/shared), and the snapshot was resealed to the value the tool reported (sha256:33d7642e...). Refresh was then run with --review src/sources/inventories/claude-classification-review-v1.toml. It succeeded and wrote the owner back to the two existing roots.",
+  "verification": {
+    "binding_digests": "binding-digests ran. All 83 rows' binding_sha256, source_id and source_fingerprint equal the current binding and its digest. Every binding has at least one row, and there are no duplicate ids.",
+    "edges": "src/sources/commentary/fragment-loci/Is.yaml has Vulgate edges for 17-63-18 (Is 63:17-19), 17-64-1 (64:1-3), 17-64-4 (64:4-5), 17-64-6 (64:6), 17-64-7 (64:7) and 17-64-8 (64:8-12).",
+    "fingerprints": "Library source_fingerprint was computed for all 81 binding source_ids: 80 match their pins, and binding 32 is a catalog-only lead with no pin.",
+    "passages": "For each of 17-63-18, 17-64-1, 17-64-4, 17-64-6, 17-64-7 and 17-64-8, both text and transcription_segments equal the artifact's physical line exactly. Each record is verified (verified_on 2026-12-08), and the quoted sentences were found in the lines.",
+    "payload": "Re-hashed the PL 24 Latin artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b (1,737,253 bytes; SHA-256 431d312bddcc...). Matches the artifact record and every passage's artifact_sha256. Storage tracked, rights licensed (PD Migne; CC BY-SA 4.0 digitization)."
+  }
+}

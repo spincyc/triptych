@@ -1,0 +1,312 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-010",
+      "location": "sections/homily/90-nota.tex L24-26 (\u00abEl texto final se reley\u00f3 entero por escrito, en silencio y no en voz alta, para comprobar el sentido, la longitud de las frases y la facilidad de dicci\u00f3n\u00bb), against research/production-review.md, Derive-homily iteration 2, \u00abSpoken word count and pace\u00bb, and Derive-homily iteration 1",
+      "problem": "The note tells the reader that the present text was re-read in full, silently. The only record of a full silent read-through is iteration 0's, and that text has since been revised twice: at iteration 1 the opening on Isaiah's three pieces, the Collect and Preface sentences, the Paul paragraph and two cuts; at iteration 2 the Torres Amat introduction, the Jerome psalm sentence, the Preface sentence, the merit clause and the Gregory introduction. The iteration-1 record records no reading. The iteration-2 record says \u00abThe changed sentences were re-read in place, silently \u2026 nothing was read aloud\u00bb. So the note claims a check of the whole present text that no record supports, against the contract's \u00abOnly claim verification actually performed\u00bb. Truthful review facts in this note are a stated homily-review criterion. \u00abse reley\u00f3 \u2026 por escrito\u00bb is also unidiomatic Spanish: it reads as 're-read in writing'.",
+      "repair_target": "homily",
+      "required_result": "Make the note and research/production-review.md state the same check, one actually performed on the present text. Either (a) re-read the whole present text silently, record that in production-review.md for this iteration, and keep a sentence such as \u00abEl texto se reley\u00f3 entero, en silencio, para comprobar el sentido, la longitud de las frases y la facilidad de dicci\u00f3n; no se ley\u00f3 en voz alta.\u00bb; or (b) state what was done, for example \u00abEl texto se reley\u00f3 entero, en silencio, en su primera redacci\u00f3n, y las frases corregidas despu\u00e9s se releyeron en su lugar; nada se ley\u00f3 en voz alta.\u00bb In either case drop \u00abpor escrito\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-011",
+      "location": "sections/homily/90-nota.tex L28 (run-in heading \u00abRelaci\u00f3n con las interpretaciones revisadas.\u00bb)",
+      "problem": "\u00abrevisadas\u00bb brings the production's own vocabulary onto a reader-facing surface. It echoes the profile's \u00abconnection to reviewed interpretations\u00bb. A Spanish reader takes it as 'revised interpretations', which tells them nothing. The paragraph beneath it names the study's interpretations plainly. The instance is isolated.",
+      "required_result": "Name the relation the way a book does, for example \u00ab\\textbf{Relaci\u00f3n con las interpretaciones del estudio completo.}\u00bb or \u00ab\\textbf{Relaci\u00f3n con el estudio completo.}\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-012",
+      "location": "sections/homily/10-homilia.tex L112 (\u00abAl comienzo de esta misa, la Iglesia pidi\u00f3 algo que ahora se entiende mejor.\u00bb)",
+      "problem": "\u00abalgo que ahora se entiende mejor\u00bb claims an effect for the speech instead of letting the next sentences show it. It is a signpost of asserted significance ('Show significance; do not assert it'). The two sentences that follow already make the link to Aquinas clear. The instance is isolated.",
+      "required_result": "Cut the clause or fold the sentence into the next, for example \u00abAl comienzo de esta misa, la Iglesia le pidi\u00f3 algo a Dios. La oraci\u00f3n colecta empieza en lat\u00edn con la palabra \u00abDa\u00bb\u2026\u00bb, or \u00abLa oraci\u00f3n colecta, al comienzo de esta misa, empieza en lat\u00edn con la palabra \u00abDa\u00bb, que en espa\u00f1ol es la misma palabra: da.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-013",
+      "location": "sections/homily/10-homilia.tex L81-85 (\u00abY pone en boca del pueblo una petici\u00f3n del salmo\u2026\u00bb); sections/homily/90-nota.tex L52-53 (\u00abla petici\u00f3n del salmo puesta en boca del pueblo cuando Dios esconde su rostro\u00bb)",
+      "problem": "On Is 64, 7 (Vulgate), Jerome writes \u00abNos autem, quia avertit Dominus faciem suam a nobis, scientes illud quod scriptum est: Omnis qui invocaverit nomen Domini, salvus erit, invocemus nomen ejus \u2026 atque dicemus, Ostende faciem tuam, et salvi erimus\u00bb (Vallarsi p. 764, checked in book-17 wikitext SHA-256 e75c7efe\u2026). He sets \u00abnos\u00bb against the verse's \u00abnullus inventus est qui invocaret nomen tuum\u00bb. So the petition goes into the mouth of 'us', the readers who call on the name: interpretations.md has \u00abhe has the penitent answer\u00bb. It is not a paraphrase of Isaiah's people. The speech narrows Jerome's move. Its next sentence (\u00abNosotros, despu\u00e9s de esa misma lectura\u2026\u00bb) then makes, in the preacher's voice, the application to 'nosotros' that Jerome made himself. The study's sentence at sections/40-barro-y-alfarero.tex L103 uses the same phrase, but that file is outside this review's scope and was not judged here. The instance is isolated and misleads little.",
+      "required_result": "Credit Jerome with the 'we' he wrote, for example: \u00abSan Jer\u00f3nimo comenta la frase en que el pueblo dice que Dios le ha escondido el rostro. Y nos ense\u00f1a a nosotros a invocar el nombre del Se\u00f1or y a decirle con el salmo que hoy hemos cantado, tal como \u00e9l lo le\u00eda en lat\u00edn: \u00abMuestra tu rostro, y seremos salvos\u00bb.\u00bb In the note: \u00abla petici\u00f3n del salmo que Jer\u00f3nimo pone en boca de quienes invocan el nombre del Se\u00f1or cuando \u00e9l esconde su rostro\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "observations": [
+    {
+      "location": "src/sources/works/united-states-conference-of-catholic-bishops/lecturas-diarias/editions/2026-12-12-page-for-2026-11-29/artifacts/leccionario-2-0d1391ba/artifact.toml",
+      "note": "Refetched on 13 December 2026, the readings page returned 54,942 bytes, SHA-256 de3b4b4794ef97834a0652b51c4dba91e67b0170e9018e1af8339b91c951e1c5. The registered state is 54,929 bytes, 0d1391ba\u2026. Its citations and reading text support every description in the homily. Because the registered bytes are not retained, the 13-byte difference could not be diffed; it is most likely page furniture."
+    },
+    {
+      "location": "sections/homily/10-homilia.tex L27-30 and research/renderings.toml key aquino-is-64-1-5",
+      "note": "Of Aquinas's three senses of \u00abdescendisti\u00bb, the speech uses two: the Exodus, \u00abmejor\u00bb by the letter, and the Virgin's womb. It omits the first, \u00abad judicandum nos: praeteritum pro futuro\u00bb, which would have let a witness, not only the preacher's voice, carry the step from Isaiah's descent to the Gospel's coming. This is a choice of material, not a defect."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homilia.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-nota.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Cyril of Alexandria",
+            "Athanasius of Alexandria",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Cyril of Jerusalem",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "rend-the-heavens"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "rend-the-heavens",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Bede"
+          ],
+          "component_keys": [
+            "watch-at-the-door"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "watch-at-the-door",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "clay-and-faithful-potter"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "clay-and-faithful-potter",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/homily.tex": "bdbd0399533a8f877ebbe82072e42408503ed2cd86403059e93d4ebf23942d81",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/propers/verified.md": "e3eeb9ad8b67fa9bc241cbe87ed4a281b2030a432007e80aec9a85bcc5c555ca",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/interpretations.md": "90700726943b7a12ac7e220ed1ee291d140dc5e4f6aff74d227ecc5c933a1004",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/research/scope.md": "cc6e012ab8cab7e0ce0dc1850cab10cee60086becb36f8f44a5afe92a489fb5c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/homily/10-homilia.tex": "acc7b935971f31b16c70b82a710902cd597651f2c04183436f1cb05961569932",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/sections/homily/90-nota.tex": "7a66fb7519109b72213dc6f31be430c5cf78e95a6efea837af85ae715910fbe8",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "d353add6da26015a96f58d7ca97def49b75fab461c61fc50cf70f7421e94d6b1",
+      "src/common/propers-format.tex": "3612177937156d8414d9492712183cdb64349cb57b2fd47db1e81d132d028de7",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "dcf7f15707f6ccd4972a378fb8e49ae684981ef596d19f8160f3c660b7c9c4d6"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "a376c3d1b764965d",
+            "5418aa425577cd5e87cca0daa2b3dcdeca0bb67e",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "I reviewed the Spanish homily for the First Sunday of Advent, Year B (sections/homily/10-homilia.tex and 90-nota.tex, homily.tex, research/production-review.md and generation-metadata.tex), listening to it as a U.S. Hispanic parish would hear it once and then checking every quotation and attribution at its source. The spoken body holds: it makes one argument that only this Sunday's texts support. The command to watch is given to people who fail: Isaiah's confession, and the disciples asleep through the very hours the parable names. Their hope rests on God's faithfulness, according to Jerome on Is 64, 8 (Vulgate) and to Chrysostom and Aquinas on 1 Cor 1, 9, and the Collect's \u00abDa \u2026 voluntatem\u00bb asks God for the will to obey. The Spanish is natural and uses ustedes, with no English leakage, false friends or vosotros. Psalms carry both numberings, and the homily ends on its own conclusion. What I checked: Jerome, In Isaiam XVII, in the registered book-17 wikitext (SHA-256 e75c7efe\u2026) at pp. 759-760, 764 and 765; Jerome on Mt 24, 36 (aed86f23\u2026); Bede on Mc 13, 34-37 (b8197766\u2026), where the sentence on the Church left corporally is Bede's own wording; Gregory, Hom. 13, 3 (dc25dd69\u2026); Chrysostom on 1 Cor, Hom. 2 (b0125f64\u2026). I refetched the BAC Spanish of Augustine's Letter 199 and got bytes identical to the registered SHA-256 02b0c100\u2026, which match the quotation exactly. I checked Torres Amat Is 64, 1 and 64, 8 against the tracked verse text. I read the USCCB Spanish readings page for 29 November 2026 and found that only \u00abdescendiste\u00bb is quoted from it and that the descriptions are not close paraphrase. The quotations are identical to the study's own renderings. The spoken word count of 1,391 is correct. The homily content preflight passes. One blocking defect: the note says the final text was re-read in full. The production record says only the changed sentences were re-read for this text, so that is a verification event no record supports. There are three advisories. Limits: no timed or spoken delivery was judged, and no print proof was made. I did not consult the Spanish Misal, and no closed material was opened."
+}

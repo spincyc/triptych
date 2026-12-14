@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-STUDY-REVIEW",
+      "note": "Nothing in the study needed repair. The only changed sealed inputs are the shared templates from 2f0d24fedd, which add a homily running-head macro that the study never uses. I verified the unchanged study against those templates: every study-preflight check and the web probe pass. The stale seal clears when the study review that follows reseals and independently reviews these current bytes.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 6,
+  "stage": "author-study",
+  "summary": "I made no changes to the study. The stale seal comes from coordinator commit 2f0d24fedd, which edits two shared templates. In src/common/propers-format.tex it adds the macro \\tptlabelhomily (default 'Homily') and rewords a comment. In src/common/propers-language-es-us.tex it sets that macro to 'Homil\u00eda'. A third file, propers-homily.tex, is homily-only and the study's main.tex does not load it. The study loads the two changed templates but neither the study entrypoint nor any study section uses \\tptlabelhomily or \\runninghead, so the study's output, content and anchors are the same as before. I re-ran every study-preflight check one at a time and all passed: document-types refresh --check (current), the content check with --require-presentation/format/authority/orientation/orientation-v4, all 17 check-content-preflight checks (including spanish-verb-forms, english-leakage, citation-format, quotation-sources and provenance-matches-run), and the web-edition probe into build/tpt-runs/a376c3d1b764965d/artifacts/author-study-6/web-probe. Because no authored bytes changed, generation-metadata.tex and research/production-review.md are unchanged, as the host note directs. The study's current bytes, under the current templates, are ready for the new independent study review."
+}
