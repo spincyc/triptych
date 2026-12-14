@@ -3,7 +3,7 @@
 This normalization index, added on 2026-11-02, connects the existing
 [source bindings](source-bindings.toml), [research scope](scope.md),
 [reader references](../sections/90-references.tex), and dated staleness reviews.
-It records no new acquisition, source inspection, quotation check, doctrinal or
+The original index records no new acquisition, source inspection, quotation check, doctrinal or
 canonical judgment, rights clearance, or production review. Exact registered
 identities, fingerprints, states, verification dates, and claim keys remain
 authoritative in the bindings; the scope retains the inherited claim-level
@@ -67,5 +67,108 @@ binding boundary. The [2026-07-29 review](staleness-review-2026-07-29.md)
 records no material change after the enumerated CCC, Missal, and conciliar
 additions; its CCC 1667–1673 corroboration does not itself promote a new
 binding or revise a shared fragment. The scope retains all dated source-family
-and production-review entries. This index changes none of their dates,
+and production-review entries. The original index changed none of their dates,
 statuses, publication wording, generation metadata, or shared-consumer content.
+
+## Initiation, 13 December 2026
+
+The new narrative is a synthesis. Its concrete examples and its distinctions
+come from the following passages, consulted online on 13 December 2026.
+The links identify the texts used for paraphrase. This reading adds no
+archived artifact, whole-work inspection, or verification state to the
+bindings above. The official and historical formulas retain their existing
+sources and rights. No new text for recitation or third-party translation
+has been introduced.
+
+- The Jerusalem *Mystagogical Catecheses*, in E. H. Gifford's English as
+  revised by Kevin Knight, describe [immersion and rising, grave and mother,
+  and Christ's wounds](https://www.newadvent.org/fathers/310120.htm)
+  (II.4–7), [the Jordan and the anointing of the senses](https://www.newadvent.org/fathers/310121.htm)
+  (III.1–4), [Cana, taste and faith](https://www.newadvent.org/fathers/310122.htm)
+  (IV.1–2, 6, 9), and [the hands and the King](https://www.newadvent.org/fathers/310123.htm)
+  (V.21). The descent is like night and the ascent like day. The comparison
+  fixes no time of day. The last passage instructs the communicant. The
+  traditional attribution to Cyril and the alternative attribution to John
+  remain distinguished in the references.
+- [Ambrose, *On the Mysteries*](https://www.newadvent.org/fathers/3405.htm)
+  3.16–17 explains Naaman's cleansing. The seal, seven gifts, and approach
+  to the altar follow in 7.41–42 and 8.43. [Augustine on the minister](https://www.newadvent.org/fathers/1701006.htm)
+  (6.7), [word and water](https://www.newadvent.org/fathers/1701080.htm)
+  (80.3), and [the second Adam](https://www.newadvent.org/fathers/1701120.htm)
+  (120.2) are paraphrased. The earlier compressed sayings about Peter and
+  Judas and about the word added to the element were not exact quotations
+  of this English edition.
+- [*Didache* 7](https://www.newadvent.org/fathers/0714.htm) distinguishes
+  types of water and permits pouring. [Tertullian, *On Baptism*](https://www.newadvent.org/fathers/0321.htm)
+  7–8 explains the bath, oil, and hand, while 18 contains the advice on
+  delay. The [letter of Cyprian to Jubaianus](https://www.newadvent.org/fathers/050672.htm)
+  is numbered 72 in that English presentation, 73 in the treatise and
+  summary. Section 9 invokes Samaria in the disputed question of baptisms
+  outside the Church. It also describes Cyprian's own practice.
+- Irenaeus, *Against Heresies* [III.17.1–3](https://www.newadvent.org/fathers/0103317.htm)
+  compares the Spirit's gift to rain, [IV.17.5](https://www.newadvent.org/fathers/0103417.htm)
+  reads Malachi in relation to the Church's offering, and
+  [IV.18.4–5](https://www.newadvent.org/fathers/0103418.htm) relates the
+  Creator's gifts and the hope of bodily resurrection. The [Justin](https://www.newadvent.org/fathers/0126.htm)
+  account keeps the kiss in chapter 65's baptismal setting and distinguishes
+  the Sunday account in 67. The earlier chapter-specific facsimile controls
+  remain unchanged.
+- The baptismal application of [Romans 6:3–13](https://www.vatican.va/archive/ENG0839/__PYU.HTM)
+  and the connection between the hungry person and the one Body in
+  [1 Corinthians 11:17–34](https://bible.usccb.org/bible/1corinthians/11)
+  and 10:16–17 are exposition. [Acts 8:14–17](https://bible.usccb.org/bible/acts/8)
+  describes prayer and the apostles' hands. The Church's identification
+  of the beginning of Confirmation comes from [CCC 1288](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/i_confirmation_in_the_economy_of_salvation.html).
+  [Galatians 4:4–7](https://bible.usccb.org/bible/galatians/4) and
+  [1 Corinthians 13:8–12](https://bible.usccb.org/bible/1corinthians/13),
+  [15:22–28](https://bible.usccb.org/bible/1corinthians/15) distinguish
+  present adoption from final vision and resurrection.
+- In the English Dominican *Summa* (1920 revision), III,
+  [60.3](https://www.newadvent.org/summa/4060.htm) and
+  [62.5](https://www.newadvent.org/summa/4062.htm) explain sacramental
+  time and the hand as a united instrument. [63.2, 6](https://www.newadvent.org/summa/4063.htm)
+  and [65.1, 3](https://www.newadvent.org/summa/4065.htm) distinguish
+  deputation, the analogy of growth, and the Eucharist's primacy.
+  [69.8, reply 4](https://www.newadvent.org/summa/4069.htm) qualifies
+  bodily healing. [72.1, 2, 5–9](https://www.newadvent.org/summa/4072.htm)
+  explains Confirmation, especially public profession in article 5,
+  reply 2. The application of [I, 43.6](https://www.newadvent.org/summa/1043.htm)
+  to Confirmation is theological synthesis.
+  [III, 73.1, reply 3, and 73.6](https://www.newadvent.org/summa/4073.htm)
+  distinguish the sacrament complete at consecration from its fruit.
+  [75.2–6](https://www.newadvent.org/summa/4075.htm),
+  [76.1–3](https://www.newadvent.org/summa/4076.htm), and
+  [79.2](https://www.newadvent.org/summa/4079.htm) distinguish conversion,
+  presence under each species, and the future perfection of unity.
+- The Holy See's English [Catechism, chapter on initiation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one.html),
+  nos. 1212, 1233, 1240, 1265–1266, 1288, 1300, 1302–1305,
+  1308, 1333, 1376–1377 and 1396–1397, and [1524–1525 on Viaticum](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum%2C_the_last_sacrament_of_the_christian.html)
+  support the comparison of the signs, their effects, and their order.
+  The 2001 [Guidelines, section 3](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html)
+  concern the particular Anaphora of Addai and Mari.
+- The two codes promulgated by St. John Paul II distinguish ordinary
+  ministers of Baptism ([CIC 861](https://press.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html),
+  [CCEO 677](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html)).
+  [CIC 889–891](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html)
+  distinguishes capacity and the Latin discipline of age. CCEO 695 and
+  697 connect initiation with each Eastern Church's own law. These spot
+  checks do not update the survey of particular practice.
+
+### Reader comparison
+
+Compared the converted Markdown with the TeX and the reader converted
+from the publication at `a450480501`. The current assembly preserves the
+print appendix prefix and section numbers. The reader omits the blank
+prefixes that previously preceded the matrix, initiation table, and seven
+summaries. The scope identifies the table by name in place of an unresolved
+reference. All nine titles, the three initiation chapters and their tables,
+the references, revision, and rights notice are present.
+
+The earlier reader put 23 terms and definitions in a single table cell.
+The shared lexicon used a two-argument `\term` where the reader shim
+defines a one-argument command. Expanding the rows in the shared TeX
+preserves each term and definition and leaves the final rule directly
+after the last row. The converted reader now has 23 two-cell entries,
+from “Act / potency” to “Mystery / sacrament”. The companion imports
+the same table. The review also corrected the matrix and two summaries. The initiation
+table and the remaining five summary files are unchanged.

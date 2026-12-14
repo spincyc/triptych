@@ -6,14 +6,20 @@
 \input{theology/sacraments/summary-preamble}
 \renewcommand{\sectionguard}{\Needspace*{7\baselineskip}}
 
-\newcommand{\sacramentMatrixTitle}{Appendix \thesection: The Seven Sacraments}
+\def\TriptychPrintEdition{}
+\ifdefined\TriptychPrintEdition
+\newcommand{\sacramentAppendixPrefix}{Appendix \thesection:\space}
+\else
+\newcommand{\sacramentAppendixPrefix}{}
+\fi
+\newcommand{\sacramentMatrixTitle}{\sacramentAppendixPrefix The Seven Sacraments}
 \newcommand{\sacramentMatrixPageHook}{%
   \refstepcounter{section}%
   \label{app:seven-sacrament-matrix}%
   \addcontentsline{toc}{section}{\protect\numberline{\thesection}The Seven-Sacrament Comparative Matrix}%
 }
 
-\newcommand{\churchesInitiationTitle}{Appendix \thesection: The Twenty-Four Catholic Churches and the Order of Initiation}
+\newcommand{\churchesInitiationTitle}{\sacramentAppendixPrefix The Twenty-Four Catholic Churches and the Order of Initiation}
 \newcommand{\churchesInitiationPageHook}{%
   \refstepcounter{section}%
   \label{app:initiation-table}%

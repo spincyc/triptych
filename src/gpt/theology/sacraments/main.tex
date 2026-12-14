@@ -60,7 +60,7 @@
   \refstepcounter{section}%
   \addcontentsline{toc}{section}{\protect\numberline{\thesection}#1 at a Glance}%
 }
-\renewcommand{\sacramentSummaryTitlePrefix}{Appendix \thesection:\space}
+\renewcommand{\sacramentSummaryTitlePrefix}{\sacramentAppendixPrefix}
 \input{theology/sacraments/summaries/baptism}
 \input{theology/sacraments/summaries/confirmation}
 \input{theology/sacraments/summaries/eucharist}
@@ -69,7 +69,7 @@
 \input{theology/sacraments/summaries/orders}
 \renewcommand{\sacramentSummaryEnd}{\par\endgroup}
 \input{theology/sacraments/summaries/matrimony}
-\clearpage
+\par\vfill
 \begin{minipage}{\linewidth}
 \smallskip
 \scriptsize

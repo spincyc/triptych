@@ -214,3 +214,21 @@ Baptism treatment, shared summary, references, initiation appendix, and
 terminal metadata checked at full size. The reviewed builds were installed at
 their mirrored `doc/` paths and verified byte-identical. No prior exact-byte
 release clearance attaches to these changed bytes.
+
+## The sacraments of initiation, 13 December 2026
+
+The revision covers the introduction and the chapters on Baptism,
+Confirmation, and the Eucharist in the English GPT treatise. It begins with
+the font, anointing, and table in Jerusalem. The historical sequence
+illustrates how these sacraments are related. It prescribes no single
+calendar or manner of reception for the Catholic Churches. The account
+distinguishes the character of Baptism and of Confirmation, the Eucharist
+as the sacramental end of initiation, and the ultimate end of life with God.
+
+The [source audit](source-audit.md#initiation-13-december-2026) identifies
+the passages checked for this revision. The general discipline date above
+remains in force. The shared lexicon retains its definitions in separate rows. The matrix
+and the Baptism and Eucharist summaries incorporate the corrections
+listed in the [independent review](cold-review.md). The initiation table
+and the five other summaries retain their existing text. Past print
+inspections concern the earlier editions alone.

@@ -41,7 +41,7 @@ appendix = [
   \refstepcounter{section}%
   \addcontentsline{toc}{section}{\protect\numberline{\thesection}#1 at a Glance}%
 }
-\renewcommand{\sacramentSummaryTitlePrefix}{Appendix \thesection:\space}''',
+\renewcommand{\sacramentSummaryTitlePrefix}{\sacramentAppendixPrefix}''',
   'summaries/baptism',
   'summaries/confirmation',
   'summaries/eucharist',
@@ -51,7 +51,7 @@ appendix = [
   '\renewcommand{\sacramentSummaryEnd}{\par\endgroup}',
   'summaries/matrimony',
   '''
-\clearpage
+\par\vfill
 \begin{minipage}{\linewidth}
 \smallskip
 \scriptsize''',
