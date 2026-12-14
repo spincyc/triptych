@@ -1,0 +1,444 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-003",
+      "location": "sections/sintesis/10-comentario.tex:385-392 and 400 (comparisontable, row Anag\u00f3gico), against sections/20-la-voz.tex:306-314 and sections/40-la-paciencia.tex:218-220, 225-228",
+      "problem": "This advisory from iteration 0 still stands, unchanged. Derive-synthesis iteration 1 left it as it was (research/production-review.md:834-838), and the study was not re-entered. For the first interpretation, the concise study gives the anagogical sense as \u00abVer la gloria del Se\u00f1or (Jer\u00f3nimo); la morada del Padre y del Hijo (Jn 14, 23)\u00bb. The accepted study gives Elijah as precursor of the judge (Gregory, Homiliae in Evangelia 7, 1) with the blessing's eternal life, and it puts Jn 14, 23 under Moral. For the third interpretation, the concise study moves \u00abToda carne ver\u00e1 a Cristo en el juicio (Gregorio)\u00bb from the study's Aleg\u00f3rico to Anag\u00f3gico. The concise study follows study-review advisory STU-036, but a reader of both documents meets different four-sense distillations of the same interpretations. No new source claim is involved: every element is argued in the study, and in Gregory 7, 2 Jn 14, 23 describes the present way to the heart, not the end.",
+      "required_result": "The two documents give the same four-sense distillation. Preferred route: when the study is next re-entered, it adopts STU-036's wording for the first interpretation's anagogical sense. It also settles, in both documents, whether Gregory's \u00abtoda carne lo ver\u00e1 en el juicio\u00bb is allegorical or anagogical. If the study is not re-entered, the concise table and 10-comentario.tex:385-392 follow the study's rows.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-010",
+      "location": "sections/sintesis/90-aparato.tex:89 (Referencias, Gregorio Magno entry)",
+      "problem": "The references list Gregory's Homiliae in Evangelia as \u00ab7, 1-3 y 20, 2-4, 7 y 10\u00bb. The concise study cites 20, 2 (10-comentario.tex:75), 20, 3 (:181), 20, 7 (:251) and 20, 10 (:344), but nothing from 20, 4. That section (John as himself a valley filled with grace, the sandal strap, the friend of the bridegroom) is checked in the registered Wikisource passage 20.1-15-luke-3, and the concise study uses none of it. The references-used preflight passes because the range \u00ab20, 2-4\u00bb is satisfied by 20, 2 and 20, 3. The list therefore names one locus the concise study does not draw on.",
+      "required_result": "The entry reads \u00abHomiliae in Evangelia 7, 1-3 y 20, 2-3, 7 y 10\u00bb, or the concise study cites 20, 4 at a sentence that uses it.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "build/tpt-runs/afcf740e1cc0fab3/packets/synthesis-review-0001.txt; REVIEW_INPUTS",
+      "note": "The packet SHA-256 is 3968254e\u202689ea, as dispatched, and all 21 REVIEW_INPUTS file hashes were recomputed and match, at the start and again before writing this result."
+    },
+    {
+      "location": "sections/sintesis/04-temas.tex; sections/sintesis/10-comentario.tex",
+      "note": "Cold recovery from the concise prose alone gives three distinct answers. (1) John is the voice before the Word: the way is prepared in the heart by hearing, confession and conversion, and forgiveness and the levelling belong to the one who comes (Gregory, Ambrose, Cyril; Jerome's Jordan fulfilment). (2) The comfort is God's own coming: its cause is forgiveness after a penalty borne (Jerome's \u00abdoble\u00bb, Cyril's father), those who have the Spirit console, the salvation asked for is Christ (Augustine), and the people is the Church of the nations (Honorius, Jerome). (3) The delay is patience: God holds back his hand for conversion (Jerome on Is 30, 18; Bede on the number of the elect), all flesh sees in the judgment (Gregory), and watching is keeping clean and at peace (Bede). Interleaving is genuine across six questions, each with all three answers and their authors."
+    },
+    {
+      "location": "generated/scriptural-date-location-page.tex; research/chronology-table.tex, research/chronology-annotations.tex",
+      "note": "Page-2 lookup on the actual table. Primera lectura \u00abIs. 40:1--5, 9--11\u00bb leads to 'Jerusalem hears consolation. A herald announces the Lord to Judah' with two datings: traditional attribution to Isaiah's ministry in Judah and Jerusalem, B.C. 740--701, and a prophecy-given row on the exiles from Babylon, c. 538 B.C. Evangelio \u00abMark 1:1--8\u00bb leads to 'John preaches repentance at the Jordan', A.D. 27--29, with composition proposals spanning A.D. 38--70. Segunda lectura \u00ab2 Pet. 3:8--14\u00bb gives A.D. 63--65. The lookup is usable. Rows are in English as the page footnote says; that belongs to the shared projection."
+    },
+    {
+      "location": "sections/sintesis/90-aparato.tex:42-44; sections/sintesis/10-comentario.tex:214-218",
+      "note": "Iteration-0 blocking findings verified repaired. SYN-001: a grep of all concise components for reforma, anterior, otra colecta, otras lecturas, Excita and primer domingo finds no mention of the Mass before the reform, and Honorius (PL 172 OCR, IV.100) and Rupert (PL 170 OCR, III.3) were each re-read and are used only for the two antiphons. SYN-002: Gregory 20, 3 reads \u00abOmnis vallis implebitur\u00bb and Jerome's lemma on Is 40, 4 reads exaltabitur, as the concise now says. Advisories SYN-004 to SYN-009 are also cleared in the text."
+    },
+    {
+      "location": "sections/sintesis/01-inventario.tex:4, 10, 13; sections/sintesis/10-comentario.tex:164, 201-203, 282",
+      "note": "The oration descriptions were compared with the US Spanish Misal texts printed on the USCCB page 'Comentario sobre las oraciones propias de Adviento del Misal Romano' (usccb.org/es). The collect description shares \u00abocupaci\u00f3n terrena\u00bb and \u00abal encuentro del Hijo\u00bb, and the Prayer after Communion description shares \u00abSaciados\u00bb and \u00abalimento\u00bb. Each is the literal rendering of the Latin (opera terreni actus, in occursum, Repleti cibo). The syntax and the other words differ (\u00abdetengan\u00bb not \u00absirva de obst\u00e1culo\u00bb, \u00abpesar con sabidur\u00eda lo terreno y adherirse a lo celestial\u00bb not \u00abvalorar sabiamente las cosas de la tierra y poner nuestro coraz\u00f3n en las del cielo\u00bb). The offerings description follows indulgentiae and suffragia meritorum, not the Misal's \u00abbenevolencia\u00bb and \u00abmerecimientos\u00bb. No description reconstructs the Misal text, so no close paraphrase."
+    },
+    {
+      "location": "sections/sintesis/10-comentario.tex:152-158, 330-333, 360-368, 385-389, 244-247; sections/sintesis/90-aparato.tex:38",
+      "note": "The Bede loci that the iteration-0 review could not locate were found in the registered PL 93 OCR (36b5deeb\u2026, OCR lines about 5440-5720), and each matches. On 2 Pe 3, 8: \u00abpraeterita, et futura, et praesentia aequaliter constant\u00bb, against those who stretch the day of judgment. On 3, 9: \u00abut electorum prius summa \u2026 adimpleatur\u00bb, with the martyrs of the Apocalypse. On 3, 13: \u00abpro modo sui certaminis reddetur corona justitiae, quod in hac vita nequaquam fieri potest\u00bb. On 3, 14: \u00abVigilat namque qui se a sordibus vitiorum immunem custodit \u2026\u00bb and \u00abperfecte mundus est, qui divino judicio mundus est\u00bb. On 3, 15: \u00ablonganimiter exspectat, ut plures salventur\u00bb. Bede on Mc 1, 4 repeats Gregory 20, 2's \u00abbaptisma quod peccata solveret, quia dare non poterat, praedicabat\u00bb word for word, and on Mc 1, 8 gives the daily baptism in the Spirit, both as stated."
+    },
+    {
+      "location": "sections/sintesis/10-comentario.tex:20-35, 81-99, 120-131, 204-209, 276-281, 348-351",
+      "note": "Further source checks match the concise study. Ambrose II, 67, 68, 73, 76 and 79 were mapped by transcription segment in the CSEL passage records, and each locus holds its claim. Cyril PG 70 III, 4, 19 (the father's \u00abdoble\u00bb, the lamp), III, 4, 20 (the road made smooth because he abolished sin in the flesh) and III, 4, 22 (lambs the Gentiles, ewes with young the believers from Israel) were checked in the Greek. Aquinas, Parma OCR c. 40: culpae dimissio against poenarum finitio, and duplicia as poena corporis et animae. Augustine Enarr. 84, 13: the truth sprung from the earth born of the Virgin to offer the sacrifice of the cross. Morin p. 321 reads \u00abIbi paenitentia tribuitur, ibi venia: hic victoria\u00bb, and Morin p. 325 has \u00abquasi praevium quoddam est baptismi Salvatoris\u00bb with the apparatus \u00abpraelium FL\u00bb, \u00abet FL\u00bb. Both page images were re-fetched by IIIF into scratch and match their registered SHA-256."
+    },
+    {
+      "location": "sections/sintesis/04-temas.tex:80-82; sections/sintesis/10-comentario.tex:370-371",
+      "note": "Both places attribute properantes to the Nova Vulgata only. The clementine Vulgate also reads \u00abproperantes in adventum\u00bb, which Torres Amat, the study text the reader holds, renders \u00abcorriendo \u00e1 esperar la venida\u00bb. The study says so at 40-la-paciencia.tex:185-186. Nothing false is stated, but a reader comparing with Torres Amat is not told why the verb differs."
+    },
+    {
+      "location": "sections/10-cada-texto.tex:156-159 (expansive study, outside REVIEW_SCOPE) against sections/sintesis/04-temas.tex:87-89",
+      "note": "The two documents now differ on a point of fact. The study still says that \u00abvidebit omnis caro salutare Dei, toda carne ver\u00e1 la salvaci\u00f3n de Dios\u00bb are words the first reading's Latin lacks, but the Nova Vulgata of Is 40, 5 has videbit omnis caro, and only salutare Dei is absent. The concise study, after the SYN-005 repair, states this precisely. The study's sentence is the study owner's to settle at a re-entry; production-review.md:871-874 already flags it."
+    },
+    {
+      "location": "sections/sintesis/01-inventario.tex, 04-temas.tex, 10-comentario.tex, 90-aparato.tex (moved passages)",
+      "note": "Native Spanish check of the moved passages found clean register. Vosotros and vuestro appear only inside Torres Amat quotations (Mc 1, 8; Is 40, 9). Own renderings use ustedes. No English leakage, English quotation marks or listed false friend was found, and no gerund chains. Citation style is Spanish (Is 40, 1-5. 9-11; Sal 84 (85)). The preflights spanish-verb-forms, english-leakage, citation-format, house-voice, quotation-sources, restricted-not-reproduced, references-used, structural-meta-labels and section-references all pass on the synthesis edition."
+    },
+    {
+      "location": "research/production-review.md:674-878; generation-metadata.tex",
+      "note": "No machine path, invented review event or unsupported verification claim was found. The preflight results this record reports were reproduced at this review, including provenance-matches-run against the packet header (proper-study v22, digest 26fd63bb\u2026, run afcf740e1cc0fab3, seed 00bcf8e7\u2026). The record states that no print build was made at iteration 1 and gives about 6,817 own words; this review did not recount them. The author's case for leaving SYN-003 was read and not adopted as a verdict, and the finding stays advisory."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/sintesis/01-inventario.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/sintesis/02-panorama.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/sintesis/04-temas.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/sintesis/10-comentario.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/sintesis/90-aparato.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "voice-before-the-word"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "voice-before-the-word",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Gregory the Great",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "comfort-my-people"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comfort-my-people",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Jerome",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Jerome",
+            "Gregory the Great",
+            "Ambrose of Milan",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "patience-and-the-day"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "patience-and-the-day",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/format.tex": "f8dfa0a712256f058fe2f77db8e2f23198a6704a138313ef8594b978845267c9",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generated/scriptural-date-location-page.tex": "486dbc79e65abca3e9dd59337bb50139812ddf3dbc096675e65332081879ee87",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/propers/verified.md": "a62111f3e75e0a1abf3efb5bfdcca0ad9170fcf7f0576ae0305f32cecbae4019",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-annotations.tex": "bbe1d0deaea2cc284bf36644e3ecb538919e19feb121411197c52c77ebea8f53",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology-table.tex": "3db4cc21e0c3909c6422417f892d69a30cfba331eebb04e54343bff7c69dd3a9",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/chronology.toml": "5f221e5babf800f1a92cb782be57f97e75a24a1dcf058792a51dc8e3d882cdf6",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/context.md": "6d1f83bd5e93f36a79f9a8baf2c2f9390ad6e4df0498572cad28abad9681f980",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/interpretations.md": "87193e9ae772958270d35242362c708c8b1ef484f61c6bfbc57f561b041dbb47",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/renderings.toml": "df84c878dbae6919f14eba090caf3de38095b04d571df143680e601204c5ac59",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/scope.md": "34c4c0b8c8d6018b23895756de7f32df916c267a935d441fb72d901f4be7e45a",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/source-bindings.toml": "e7488e5622ed2eecb07aa28332371b5976755d7a51608933ca338e197676ed03",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis/01-inventario.tex": "7863d841c2e77e41b9cead40f62e40de3b84962347924e22a241238854773335",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis/02-panorama.tex": "fb10a5d3f90810f006749b45a2557c825c990ce57472da8f6240c9ad3bf7f223",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis/04-temas.tex": "4dcebd9aaed96080658133be149756bf24826d169230fccc54206cfabb0354a5",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis/10-comentario.tex": "be80e42d9012934badcb59efad3f7fe497aa2f6ba3694aa7cb30c6c8a816e70e",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/sintesis/90-aparato.tex": "fdb30973478fe4812c6e74d56411d58c95c22dde0e131effd6d94562c2600798",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex": "da6b07de39435614e56f7978d46a27522df40b8c4428e69b0634a96e159078cc",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "d353add6da26015a96f58d7ca97def49b75fab461c61fc50cf70f7421e94d6b1",
+      "src/common/propers-format.tex": "3612177937156d8414d9492712183cdb64349cb57b2fd47db1e81d132d028de7",
+      "src/common/propers-language-es-us.tex": "dcf7f15707f6ccd4972a378fb8e49ae684981ef596d19f8160f3c660b7c9c4d6"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "afcf740e1cc0fab3",
+            "00bcf8e75357b0fa9a716e6dfd6f66493736f9d2",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Artifact: the es-US concise study (synthesis.tex with sections/sintesis/01-inventario, 02-panorama, the generated date-and-location page, 04-temas, 10-comentario, 90-aparato and generation-metadata.tex) of pc-s02-second-sunday-of-advent-year-b, Claude, run afcf740e1cc0fab3, iteration 1. The review covers source and HTML only, so it makes no pagination claim. Checked evidence: the packet SHA-256 and all 21 REVIEW_INPUTS file hashes match. The whole concise study was read cold. Then every REVIEW_SCOPE file that moved was read, with the derive-synthesis sections of research/production-review.md (lines 674-878) and a path grep over the whole file. The concise study was compared with the accepted study (sections 00-50) and research/interpretations.md. Each Torres Amat phrase was checked against the registered TSV. The Fathers' claims and the 11 keyed renderings were checked against the registered passages and artifacts: Gregory Hom. 7.1-3 and 20.2-4, 7, 10; Jerome In Is. on 30:18-19 and 40:1-5, 9; Ambrose II.67, 68, 73, 76, 79; Augustine Enarr. 84.3, 9, 13, 16; Cyril PG 70 III.4.19, 20, 22; Bede on Mc 1:4, 8 and on 2 Pe 3:8, 9, 13, 14, 15 in the PL 93 OCR; Aquinas in the Parma OCR; Honorius IV.100; Rupert III.3. Morin pp. 321 and 325 were re-fetched by IIIF into scratch and matched to their registered SHA-256. The orations were compared with the USCCB's Spanish texts. Ten content-preflight checks were run one at a time on the synthesis edition, including provenance-matches-run; all exited 0 and the git status was unchanged. Both blocking findings from iteration 0 are repaired. SYN-001: no sentence of the concise study mentions the Mass before the reform, and the apparatus now cites Honorius and Rupert only for the two antiphons. SYN-002: Gregory keeps implebitur on Luke 3:5 and Jerome keeps exaltabitur on Is 40:4, both verified at the sources. Advisories SYN-004 to SYN-009 are repaired. SYN-003 still stands and is re-filed as advisory, unchanged. One new advisory, SYN-010, concerns a locus in the references list. Meaningful limits: no print build, so no page count. Morin pp. 319 and 324 were not re-fetched. Jerome on Is 30:27 and De civitate Dei XX.18 were not re-read this round. Only the orations were compared with the US Misal Spanish (antiphons, Preface and blessing were not), and the Leccionario Spanish was not checked. 02-panorama.tex is outside REVIEW_SCOPE and was not re-reviewed. Verdict: PASS. The concise study is a finished document whose three answers can be recovered from its own prose. Its authors meet within each question, and it adds no source-dependent claim beyond the study."
+}

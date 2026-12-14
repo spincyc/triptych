@@ -1,0 +1,199 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+  "commands": [
+    {
+      "command": "tools/document-schema check --provider claude --document liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b --phase content --run-gates",
+      "ended": "2026-12-13T21:13:13Z",
+      "exit_code": 0,
+      "output": [
+        "1 documents, 3 outputs: 0 content schema errors.",
+        "Owning validators and source/render review remain separate; use --run-gates to run existing validators."
+      ],
+      "started": "2026-12-13T21:09:59Z"
+    },
+    {
+      "command": "tools/document-schema identities --provider claude --document liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "ended": "2026-12-13T21:14:14Z",
+      "exit_code": 0,
+      "output_sha256": "c2991e6357640a6b501de1e3132917c8bebd03cca3786af71f41cd286b7150d8",
+      "started": "2026-12-13T21:13:27Z"
+    },
+    {
+      "command": "tools/document-schema check --provider claude --document liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b --phase content --run-gates --json",
+      "ended": "2026-12-13T21:17:26Z",
+      "exit_code": 0,
+      "note": "same check rerun afterwards, sequentially, only to capture per-gate status and output (the text form prints a fixed footer)",
+      "started": "2026-12-13T21:14:36Z"
+    },
+    {
+      "command": "tools/tpt document-types refresh --check --leaf claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "exit_code": 0,
+      "note": "read-only live-assembly check; git status identical before and after",
+      "output": [
+        "claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b: current"
+      ]
+    },
+    {
+      "command": "tools/tpt document-types render --leaf claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b --edition {main,synthesis,homily}",
+      "exit_code": 0,
+      "note": "each render byte-identical to the on-disk entrypoint"
+    }
+  ],
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": "No defect found; no owner to report. Repository state: commit 92a5ef5463 plus this run's uncommitted work; nothing in the repository was created, edited or deleted by this stage (git status identical before and after the read-only assembly checks). The two heavy checks ran one at a time with >=42 GiB available; the harness moved the first check to its own background wait after 180 s, but no second heavy process was started until it exited. No closed material was read: the identity listing and seal comparisons touched only path names and hashes, and none named the counterpart, a 1962 leaf, another provider, workflows/reviews/ or pc-s01. Command logs are in the stage scratch directory.",
+  "print_export": "not requested; no tools/print-document, tools/tpt pdf-review or TeX build was run, and nothing was written under build/tpt-runs/.",
+  "source_identities": {
+    "content_inputs": 35,
+    "content_sha256": "b0f1bd3bb51deb6963f83b9d8e03ed6240e276db27497f40ccb9999378f35d6e",
+    "evidence_inputs": 1601,
+    "evidence_sha256": "4e04d93bde101fd4a88ae6508f949a5c72d1fb049178b309121178f5bd54ac87",
+    "id": "claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "limitations": [
+      "Source identity does not establish semantic or rendered review acceptance.",
+      "Evidence identity covers audit/binding metadata and controlling source-record ancestry, not external witness payload verification."
+    ],
+    "outputs": {
+      "canonical": {
+        "inputs": 2090,
+        "sha256": "62865395b9cbebf84480fe4afcbec9e2e3b7190832fea4e9500d4fcb1fda84c7"
+      },
+      "homily": {
+        "inputs": 2090,
+        "sha256": "d9d8377b134e73a6a07a082ddd2b0b39b7b27f532f9bd15586a8d2398bd7b2ed"
+      },
+      "synthesis": {
+        "inputs": 2090,
+        "sha256": "8018ab97df1cff04482372006e52add9c52e1fabdccba9831f5d09f30ffe3d4b"
+      }
+    },
+    "render_inputs": 1840,
+    "render_sha256": "9413472524c6efcb30e15aac839906af89099e2677f216f4f73d3840d5bd3558"
+  },
+  "stage": "build-artifacts",
+  "summary": "Validated the three declared outputs (bare study, -synthesis, -homily) of the one publication.toml owner: `tools/document-schema check --phase content --run-gates` exited 0 with 0 content schema errors and all three owning gates (generation, proper-components, proper-content with its 18 preflights) passing; `tools/document-schema identities` exited 0 and its content, evidence, render and per-output identities are recorded. Entrypoints match live assembly, every accepting review seal (research-review 2, study-review 1, synthesis-review 1, homily-review 0) matches the current bytes, and no source, schema or evidence defect was found; no print export was requested and none was built.",
+  "validation": {
+    "chronology": "chronology-record-current: 7 scriptural elements, 16 corpus assertions, current; chronology-annotations-current: complete live projection; chronology-claims-supported: study and synthesis 15 generated orientation rows each, homily 0 chronology claims; refresh --check reports the generated Scriptural Date and Location pages current.",
+    "components_and_contracts": "proper-components.toml schema 2; format_contract propers-format-v1, authority_contract authority-standing-v1, presentation_contract interpretive-pagination-v1, chronology_presentation orientation-v4, appointed_text_completeness rights-limited; 12 element keys; presentation roles inventory/overview/chronology/themes/commentary = concise-inventory/concise-overview/concise-date-location/concise-themes/concise-commentary; 3 lanes (voice-before-the-word, comfort-my-people, patience-and-the-day) each with four senses and all 12 elements; component order in publication.toml regions agrees with the generated entrypoints. proper-components gate: 'Proper component manifests valid: 1.'",
+    "dependencies": "identity input graph: content 35, evidence 1601, render 1840, each output 2090 paths; none under the en-US counterpart, any 1962 tree, another provider, workflows/reviews/ or the pc-s01 leaf; all src/claude inputs are within this es-US edition-locale.",
+    "entrypoints": {
+      "homily.tex": {
+        "inputs_in_order": [
+          "format",
+          "sections/homilia/10-homilia",
+          "sections/homilia/90-nota",
+          "generation-metadata"
+        ],
+        "matches_live_assembly": true,
+        "note": "only the homily imports common/propers-homily",
+        "sha256": "ce581c05e5d7203acfe87b3354b571232e75ed44fd355d4408930fc2e31d728c"
+      },
+      "main.tex": {
+        "inputs_in_order": [
+          "format",
+          "sections/00-apertura",
+          "sections/05-textos",
+          "sections/10-cada-texto",
+          "sections/20-la-voz",
+          "sections/30-el-consuelo",
+          "sections/40-la-paciencia",
+          "sections/50-comparacion",
+          "generated/scriptural-date-location",
+          "sections/85-resolucion-liturgica",
+          "sections/90-alcance-y-referencias",
+          "generation-metadata"
+        ],
+        "matches_live_assembly": true,
+        "sha256": "5eaf2c85a7d9c618762b85e112437e4431bc55f2705ef24063d542e3e232e30e"
+      },
+      "synthesis.tex": {
+        "inputs_in_order": [
+          "format",
+          "sections/sintesis/01-inventario",
+          "sections/sintesis/02-panorama",
+          "generated/scriptural-date-location-page",
+          "sections/sintesis/04-temas",
+          "sections/sintesis/10-comentario",
+          "sections/sintesis/90-aparato",
+          "generation-metadata"
+        ],
+        "matches_live_assembly": true,
+        "sha256": "da6b07de39435614e56f7978d46a27522df40b8c4428e69b0634a96e159078cc"
+      }
+    },
+    "metadata": "generation gate: 'Generation metadata valid: 1 canonical record(s), 0 inherited record(s)'; \\AIGenerationProvenance names proper-study v22, workflow digest 26fd63bb\u20267349a74, run afcf740e1cc0fab3, seed commit 00bcf8e753, matching the packet header.",
+    "owning_gates": [
+      {
+        "command": "tools/check-generation-metadata --provider claude --document liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+        "exit_code": 0,
+        "id": "generation",
+        "output": [
+          "Generation metadata valid: 1 canonical record(s), 0 inherited record(s)."
+        ],
+        "status": "pass"
+      },
+      {
+        "command": "tools/check-proper-components --root <repo> --provider claude --document liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b --phase content",
+        "exit_code": 0,
+        "id": "proper-components",
+        "output": [
+          "Proper component manifests valid: 1."
+        ],
+        "status": "pass"
+      },
+      {
+        "command": "tools/check-content-preflight --provider claude --document liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+        "exit_code": 0,
+        "id": "proper-content",
+        "output": [
+          "bindings-valid: 102 bindings, every id registered and every reviewed state fingerprinted as the library computes it",
+          "chronology-annotations-current: research/chronology-annotations.tex carries the complete live projection for 7 scriptural elements and 16 projected candidates",
+          "chronology-claims-supported: research: 15 generated orientation rows with exact passage reach and complete candidates; synthesis: 15 generated orientation rows with exact passage reach and complete candidates; homily: 0 chronology claims and no date cell, every claim asserted by the corpus (not yet bound by version: the document type assembles current chronology)",
+          "chronology-record-current: 7 scriptural elements, 16 corpus assertions carried, current with the corpus",
+          "citation-format: 19 reader-facing files, every Scripture citation in Spanish form and every psalm with both numberings",
+          "english-leakage: 19 reader-facing files, no English Mass-part name, run of 3 English function words or English heading in the study's own Spanish",
+          "house-voice: 23 reader-facing files, no sentence taking the guide, its apparatus or the repository as its subject; es-US: the work-as-subject rule read in Spanish, the phrase rules not applicable for es-US: they name English forms, and the register they guard is judged by the reviewer",
+          "identifiers-resolve: the leaf prints no source identifier",
+          "proposal-fields: not in scope: schema 2 uses whole-proper interpretive lanes, not the legacy exploratory-proposal template",
+          "quotation-sources: 56 Spanish block quotations, every one naming one of 45 recorded renderings, none printed from or rendered from an English witness",
+          "references-used: 51 entries, every one used in the body (es-US: read under Referencias, with Spanish common words and Spanish citation loci)",
+          "relation-coverage: 3 interpretive lanes, each declaring all four senses and whole-proper component coverage",
+          "restricted-not-reproduced: 102 bound sources, 16 of them restricted, none reproduced",
+          "section-references: 23 reader-facing files, no section referred to by number",
+          "spanish-verb-forms: 19 reader-facing files, no vosotros form in the study's own Spanish or its 27 own renderings; published and scriptural witnesses not read",
+          "structural-meta-labels: 122 headings, box titles, run-in labels, and table headings inspected, with no forbidden structural meta-label (the leaf adopts schema 2; es-US: the Spanish forms read too)",
+          "unquoted-not-quoted: 0 sources declared unquoted, none attributed a quotation"
+        ],
+        "status": "pass"
+      }
+    ],
+    "review_closure": {
+      "engine_transitions": "research-review 2 PASS, study-review 1 PASS, synthesis-review 1 PASS, homily-review 0 PASS -> build-artifacts; engine result copies match recorded result hashes; no escalations, no unrepaired findings.",
+      "scope_baselines_vs_current_leaf": "homily-review baseline (40 leaf files): 0 changed. Since study-review and synthesis-review only the shared records generation-metadata.tex, proper-components.toml, publication.toml and research/production-review.md changed (the later derive stages' declarations), and those are in the homily-review baseline unchanged. Only evaluations/blocking-findings-v1.toml lies outside the baselines (engine standing-findings record).",
+      "sealed_review_inputs_vs_current_bytes": {
+        "homily-review-0": "15 files, 0 changed",
+        "research-review-2": "1975 files + 19 chronology computation inputs, 0 changed",
+        "study-review-1": "26 files, 0 changed",
+        "synthesis-review-1": "21 files, 0 changed"
+      }
+    },
+    "schema_check": {
+      "documents": 1,
+      "errors": 0,
+      "kind": [
+        "proper-postconciliar"
+      ],
+      "outputs": 3,
+      "phase": "content",
+      "report_ok": true,
+      "requirements": [
+        "Exact edition/territory/cycle/form/branches and single reusable formulary owner; no cross-family imports.",
+        "Official correlation, semi-continuous reading and editorial synthesis remain distinct."
+      ],
+      "status": "ok",
+      "warnings": [
+        "Declared semantic roles and machine source checks do not establish source fidelity or specialist/visual acceptance."
+      ]
+    }
+  }
+}

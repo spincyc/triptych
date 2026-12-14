@@ -1,0 +1,238 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+  "catalog": {
+    "cell": "Claude",
+    "marker": "<!-- triptych-publication-id: claude:liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b -->",
+    "path": "es/library/novus-ordo-liturgy.md",
+    "row": "Segundo Domingo de Adviento",
+    "unchanged": "Primer Domingo de Adviento row, ChatGPT and Gemini cells, every other row, library/novus-ordo-liturgy.md"
+  },
+  "classification": {
+    "basis": "audit of the leaf's 102 source bindings and their work records (work_type) and of research/scope.md; no magisterial text is quoted",
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "source_categories": [
+      "finding-aid",
+      "historical-primary",
+      "institutional-current",
+      "liturgical",
+      "patristic",
+      "repository-internal",
+      "scholastic",
+      "scripture",
+      "secondary"
+    ]
+  },
+  "commands": [
+    {
+      "command": "python3 .scratch/lanes/runs/seal-compare.py afcf740e1cc0fab3 claude liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "exit_code": 0,
+      "output": [
+        "research-review: matches",
+        "study-review: matches",
+        "synthesis-review: matches",
+        "homily-review: matches",
+        "web-review: matches"
+      ],
+      "when": "before any write"
+    },
+    {
+      "command": "tools/document-schema check --provider claude --document liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b --phase content",
+      "exit_code": 0,
+      "output": [
+        "1 documents, 3 outputs: 0 content schema errors."
+      ]
+    },
+    {
+      "command": "tools/tpt document-types refresh --check --leaf claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "exit_code": 0,
+      "output": [
+        "claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b: current"
+      ]
+    },
+    {
+      "command": "tools/web-edition --provider claude --output <stage scratch>/fresh-web liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "exit_code": 0,
+      "output": [
+        "sha256 6598c8d5863483bb4bedc8b8a41bd000af00fc34e97178bee3c3a3c0921552f0, identical to build/web/… and research/web-artifact.json; no uncommitted-sources stamp"
+      ]
+    },
+    {
+      "command": "tools/tpt release-bindings add-publication --provider claude --id liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b{,-synthesis,-homily} --catalog es/library/novus-ordo-liturgy.md --status alpha",
+      "exit_code": 0,
+      "output": [
+        "added claude:liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b at status alpha",
+        "added claude:liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis at status alpha",
+        "added claude:liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily at status alpha"
+      ]
+    },
+    {
+      "command": "tools/tpt source-inventory check src/sources/inventories/claude-publications-v1.toml --review src/sources/inventories/claude-classification-review-v1.toml",
+      "exit_code": 1,
+      "note": "read-only pre-check; expected drift: this publication missing, its files unlisted, three es-US registry files stale"
+    },
+    {
+      "command": "tools/tpt source-inventory refresh src/sources/inventories/claude-publications-v1.toml --review src/sources/inventories/claude-classification-review-v1.toml --audited-on 2026-12-13",
+      "exit_code": 0
+    },
+    {
+      "command": "tools/tpt source-inventory bootstrap-classification-review src/sources/inventories/claude-classification-review-v1.toml --audited-on 2026-12-13 --provider claude",
+      "exit_code": 1,
+      "note": "first attempt refused the seed after the new row's categories were set: classification_snapshot stale; the snapshot the tool computed was written and audited_on set to 2026-12-13"
+    },
+    {
+      "command": "tools/tpt source-inventory bootstrap-classification-review src/sources/inventories/claude-classification-review-v1.toml --audited-on 2026-12-13 --provider claude",
+      "exit_code": 0,
+      "note": "re-render byte-identical"
+    },
+    {
+      "command": "tools/tpt source-inventory classify src/sources/inventories/claude-publications-v1.toml --review src/sources/inventories/claude-classification-review-v1.toml",
+      "exit_code": 0
+    },
+    {
+      "command": "tools/tpt source-inventory check src/sources/inventories/claude-publications-v1.toml --review src/sources/inventories/claude-classification-review-v1.toml",
+      "exit_code": 0,
+      "output": [
+        "source-inventory valid: publications=86 source_surface_files=3824 owners=7"
+      ]
+    },
+    {
+      "command": "tools/tpt web-edition check --leaf claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "exit_code": 0,
+      "output": [
+        "Web editions convert: 3 reader output(s), 0 figure(s)."
+      ]
+    },
+    {
+      "command": "tools/tpt browser-products key",
+      "exit_code": 1,
+      "output": [
+        "browser product inputs changed (act-history, catena, documents, ordinary, paragraphs, propers, readings, sources, web-editions)"
+      ]
+    },
+    {
+      "command": "tools/tpt browser-products record",
+      "ended": "2026-12-13T23:33:53Z",
+      "exit_code": 0,
+      "output": [
+        "browser-products: 13 products, 223341 files; ok"
+      ],
+      "started": "2026-12-13T22:41:47Z"
+    },
+    {
+      "command": "tools/tpt browser-products check",
+      "ended": "2026-12-13T23:36:13Z",
+      "exit_code": 0,
+      "output": [
+        "browser-products: 13 products, 223341 files; ok"
+      ],
+      "started": "2026-12-13T23:34:06Z"
+    },
+    {
+      "command": "tools/tpt release-bindings status",
+      "exit_code": 1,
+      "output": [
+        "stale: 209 stale binding(s) (29 stale, 181 unrecorded; mostly the coordinator cherry-picks' site sources)"
+      ]
+    },
+    {
+      "command": "make -j1 refresh-release-bindings ADOPT=1 ONLY=\"<36 paths: release/browser-products.json; release/publications/claude/…/misal-romano-tercera-edicion-es-us-2018; es/library/novus-ordo-liturgy.md; src/claude/…/misal-romano-tercera-edicion-es-us-2018; the 32 unrecorded source-record files this production committed in 346c136b53 and 4f015c69d3>\"",
+      "exit_code": 0,
+      "output": [
+        "release bindings exact: 82 change(s)"
+      ]
+    },
+    {
+      "command": "make -j1 refresh-release-bindings ADOPT=1",
+      "exit_code": 0,
+      "note": "coordinator-authorized full adoption",
+      "output": [
+        "release bindings exact: 131 change(s)"
+      ]
+    },
+    {
+      "command": "make check-release-bindings",
+      "exit_code": 0,
+      "output": [
+        "browser-products: 13 products, 223341 files; ok",
+        "exact: 0 stale binding(s)"
+      ]
+    },
+    {
+      "command": "python3 <elided-home-path> afcf740e1cc0fab3 claude liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+      "exit_code": 0,
+      "output": [
+        "research-review: matches",
+        "study-review: matches",
+        "synthesis-review: matches",
+        "homily-review: matches",
+        "web-review: matches"
+      ]
+    }
+  ],
+  "defects": [],
+  "disposition": "PASS",
+  "files_changed": [
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/web-edition.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md",
+    "release/publications/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b.json",
+    "release/publications/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis.json",
+    "release/publications/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily.json",
+    "es/library/novus-ordo-liturgy.md",
+    "src/sources/inventories/claude-publications-v1.toml",
+    "src/sources/inventories/claude-classification-review-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md"
+  ],
+  "inspection_record": {
+    "inspected": "2026-12-13",
+    "inspected_by": "Anthropic Claude (claude-opus-5-5): proper-study v22 run afcf740e1cc0fab3 independent web-review iteration 0",
+    "scope": "canonical study reader only; synthesis and homily readers remain converter-verified"
+  },
+  "iteration": 0,
+  "notes": [
+    "Besides research/web-artifact.json, the working tree also held an uncommitted evaluations/blocking-findings-v1.toml before this stage began. It is the engine's record of web review 0, with advisory WEB-001. This stage did not touch it.",
+    "production-review.md was written before browser-products record, because it is an input of the browser products. It records the validation and the stage's writes through web-edition check, and points to this result for the record, check, binding refreshes and seal check.",
+    "This stage checked the catalog, release-record and marker logic of the publication gate offline: one row, one marker, cell providers valid. The terminal publication gates themselves were not run.",
+    "No closed material was seen. The release-record directory listing names the English counterpart's file names; none of those files was opened."
+  ],
+  "print_export": "none requested; no PDF built or installed",
+  "release_records": [
+    "release/publications/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b.json",
+    "release/publications/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis.json",
+    "release/publications/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily.json"
+  ],
+  "seal_check": {
+    "exit_code": 0,
+    "output": [
+      "research-review: matches",
+      "study-review: matches",
+      "synthesis-review: matches",
+      "homily-review: matches",
+      "web-review: matches"
+    ]
+  },
+  "source_paths": {
+    "entrypoints": [
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/main.tex",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/synthesis.tex",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/homily.tex"
+    ],
+    "leaf": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
+    "production_audit": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/production-review.md",
+    "publication": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/publication.toml",
+    "web_edition_record": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/web-edition.toml"
+  },
+  "stage": "install-publication",
+  "summary": "Validated and published the reviewed es-US source and web family of the Claude II Domingo de Adviento, ciclo B. All five accepted review seals matched before and after the writes. The content-phase schema check and the live-assembly check passed. A fresh tools/web-edition conversion reproduced the reviewed study conversion (SHA-256 6598c8d5…52f0). Wrote: the web-review 0 inspection in web-edition.toml; three alpha release records (study, -synthesis, -homily) under perpetual-public-repository-2026, made with release-bindings add-publication, each deriving catalog es/library/novus-ordo-liturgy.md; the Claude cell of the «Segundo Domingo de Adviento» row as Año B: Estudio completo · Síntesis · Homilía, replacing «Previsto · [en inglés]», plus one claude: publication marker. Then, one at a time: refreshed, classified and checked the Claude source inventory; ran web-edition check --leaf (3 outputs); ran browser-products record and then check (13 products, 223,341 files, ok); ran the scoped release-binding refresh (82 changes), the coordinator-authorized full make -j1 refresh-release-bindings ADOPT=1 (131 changes) and make check-release-bindings (0 stale). The final seal check exited 0. No PDF was built and no closed material was seen.",
+  "web_paths": {
+    "conversion_receipt": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/research/web-artifact.json",
+    "readers": [
+      "web/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b.html",
+      "web/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis.html",
+      "web/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily.html"
+    ],
+    "reviewed_conversion": "build/web/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b.md",
+    "reviewed_conversion_sha256": "6598c8d5863483bb4bedc8b8a41bd000af00fc34e97178bee3c3a3c0921552f0"
+  }
+}
