@@ -7,3 +7,6 @@ basis = "answer-key-separation"
 blocking_constructs = ["solutions-enabled", "rule-line"]
 rationale = "Learners parse the fox story and complete all four worksheet variants before checking their work. Preserve the writing spaces and keep the models and keys collapsed until opened."
 reviewed = "2026-12-13"
+inspected = "2026-12-13"
+inspected_by = "OpenAI GPT-6, Codex, December study revisions"
+inspection = "Local Chromium preview with the site renderer and reader styles at 390 and 1280 pixels. Checked the fox story and the exercises. All fifty writing spaces survived. All twelve answer sections began closed and opened on request. Matched 148 passages of ten or more words against the TeX after normalization. All 73 fragment links resolve. No page overflow. Markdown SHA-256 57ff19622e9707f1a525f65ac6fba1359211fd3f5b4675ba9dabf38ab16a7086."
