@@ -332,6 +332,32 @@ class ProperFormatTests(unittest.TestCase):
             text=True, check=True).stdout
         self.assertNotIn("LMRoman10-Italic", fonts)
 
+    @unittest.skipUnless(shutil.which("pdflatex") and shutil.which("pdftotext"),
+                         "requires TeX and Poppler")
+    def test_a_spanish_witness_may_open_with_an_elision_mark(self):
+        # The environment's opening ended in \nopagebreak, which takes an
+        # optional numeric argument: a Torres Amat quotation that opened with
+        # [\dots] was read as \nopagebreak[\dots] and the study stopped with
+        # "Missing number, treated as zero".
+        build = self.root / "build"
+        build.mkdir()
+        source = build / "elision.tex"
+        common = (self.root / "src/common").as_posix()
+        source.write_text(
+            "\\input{" + common + "/preamble}\n\\input{" + common + "/propers-format}\n"
+            "\\begin{document}\n"
+            "\\begin{spanishwitness}{Is 40, 9-11 \\textperiodcentered\\ Torres Amat}{ta-is-40-9-11}\n"
+            "[\\dots] Subete sobre un alto monte.\n"
+            "\\end{spanishwitness}\n\\end{document}\n")
+        (build / "elision.revision.tex").write_text(PROBE_REVISION, encoding="utf-8")
+        result = subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error",
+                                 source.name], cwd=build, capture_output=True, text=True,
+                                env=self.tex_env())
+        self.assertEqual(result.returncode, 0, result.stdout[-2500:])
+        text = subprocess.run(["pdftotext", "elision.pdf", "-"], cwd=build,
+                              capture_output=True, text=True, check=True).stdout
+        self.assertIn("[. . . ] Subete sobre un alto monte.", text)
+
     @unittest.skipUnless(shutil.which("pdflatex"), "requires TeX")
     def test_every_heading_gets_its_own_link_anchor(self):
         # common/preamble loads hyperref before propers-format loads titlesec,

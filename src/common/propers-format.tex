@@ -80,8 +80,10 @@
 % A quotation in a Spanish publication: its printed witness label, then the
 % key of its entry in the leaf's research/renderings.toml, which names the
 % published translation or the study's own labelled rendering it sets. The
-% key is for the quotation-sources check and is never printed.
-\newenvironment{spanishwitness}[2]{\begin{quote}\textsc{#1}\par\nopagebreak}{\end{quote}}
+% key is for the quotation-sources check and is never printed. The empty
+% group ends \nopagebreak's search for its optional argument, so a quotation
+% that opens with an elision mark, [\dots], is set rather than read as one.
+\newenvironment{spanishwitness}[2]{\begin{quote}\textsc{#1}\par\nopagebreak{}}{\end{quote}}
 \newcommand{\properlocus}[1]{\par{\small\noindent #1\par}}
 \newcommand{\notread}[1]{[\textit{#1}]}
 
