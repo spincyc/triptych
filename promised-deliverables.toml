@@ -166,17 +166,23 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "narratives"
   criterion = "Rewrite Bread from Heaven and Champion from their evidence, and revise the close of Saint Paul and the founding narrative of the Institute of Christ the King."
-  status = "open"
+  status = "pass"
+  evidence = ["src/gpt/articles/scripture/john-6-bread-from-heaven/research/cold-review.md", "src/gpt/theology/mariology/champion/research/cold-review.md", "src/gpt/biographies/saint-paul/research/cold-review.md", "src/gpt/history/traditional-priestly-institutes/03-icksp/research/cold-review.md"]
+  check = "path_exists"
 
   [[deliverables.requirements]]
   id = "formation"
   criterion = "Rework the Rosary meditations, sacramental initiation and the entrance in each of the two independent Mass expositions."
-  status = "open"
+  status = "pass"
+  evidence = ["src/gpt/theology/mariology/rosary/research/cold-review.md", "src/gpt/theology/sacraments/research/cold-review.md", "src/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass/research/cold-review.md", "src/gpt/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass/research/cold-review.md"]
+  check = "path_exists"
 
   [[deliverables.requirements]]
   id = "latin"
   criterion = "Correct the first two Latin packets and their answer models and independently test the exercises."
-  status = "open"
+  status = "pass"
+  evidence = ["src/gpt/curriculums/ecclesiastical-latin/research/answer-key-audit.md", "src/gpt/curriculums/ecclesiastical-latin/shared/exercises/volume1/all.tex"]
+  check = "path_exists"
 
   [[deliverables.requirements]]
   id = "pentecost"

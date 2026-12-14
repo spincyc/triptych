@@ -176,9 +176,32 @@ Rosary meditations, the close of *Saint Paul*, sacramental initiation, the
 Institute of Christ the King's founding narrative and the opening rites of
 both Mass expositions. The two additions are the first two Ecclesiastical
 Latin packets and the 1962 Fourth Sunday after Pentecost, including the
-concise study and homily. The work begins from `a450480501`. Source revisions,
-independent reading and local checks are in progress. No publication or
-deployment is part of this request.
+concise study and homily. The work begins from `a450480501` and is local.
+
+The revisions to *Bread from Heaven* and all twenty Rosary meditations are in
+`fc2ef02021`, the sacramental initiation chapters and shared tables in
+`3e8c70260e`, *Champion* in `a8affb8fc3`, and the two histories in
+`aaccc7a09c`. The U.S. and 1962 Mass expositions are in `ede44aa8fb`
+and `afcc68ee14`. Each of these eight works has an independent comparison
+and a response to the full reading in its own `research/cold-review.md`.
+The readers preferred the revised selections. Their findings led to further
+corrections, including the chronology of Paul's appeal and the ministers'
+parts in each form of the Mass. The readings do not establish a general
+comparison between models.
+
+The two Latin packets and their shared exercises and memory materials are
+in `8bc9241bc0`. See the December entry in the course's
+`research/answer-key-audit.md` for the independent attempts at all 96
+worksheet items and the repeat of 50 items with fresh answers. All 37
+course publications compiled locally. The course structure check and six
+rights tests passed. The ten readers' inspection records in `e68a2d0741`
+cover local browser layouts at 390 and 1280 pixels. They include the
+results of comparing the conversions with the source and opening the
+twenty-four Latin answer sections.
+
+The Fourth Sunday research and source registration are underway. The three
+Sunday readers, shared checks and index remain open. No deployment or
+print release is part of this request.
 
 ## GPT Advent propers and Christmas editorial review, 12 December 2026
 
