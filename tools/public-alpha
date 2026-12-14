@@ -6263,8 +6263,12 @@ def catalogue_document_link(label: str, target: str, rewritten: str, tag: str | 
     return f"[{label}]({rewritten})"
 
 
-def collapse_catalogue_cell(cell: str) -> str:
+def collapse_catalogue_cell(cell: str, tag: str | None = None) -> str:
     """Remove a dropped duplicate link together with one adjacent separator."""
+    if CATALOGUE_DUPLICATE in cell and tag and tag != default_language_tag():
+        planned = re.escape(site_strings(tag)["planned"])
+        cell = re.sub(r"(?<![\w-])" + planned + r"\s*·\s*" + CATALOGUE_DUPLICATE,
+                      CATALOGUE_DUPLICATE, cell)
     cell = re.sub(r"\s*·\s*" + CATALOGUE_DUPLICATE, "", cell)
     cell = re.sub(CATALOGUE_DUPLICATE + r"\s*·\s*", "", cell)
     return cell.replace(CATALOGUE_DUPLICATE, "")
@@ -6330,7 +6334,7 @@ def rewrite_links(
             parts = []
             for cell in cells:
                 seen.clear()
-                parts.append(collapse_catalogue_cell(MARKDOWN_LINK_RE.sub(replace, cell)))
+                parts.append(collapse_catalogue_cell(MARKDOWN_LINK_RE.sub(replace, cell), tag))
             rewritten_line = "|".join(parts)
         else:
             rewritten_line = MARKDOWN_LINK_RE.sub(replace, line)

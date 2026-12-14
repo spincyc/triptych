@@ -1,0 +1,187 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+path = "sections/00-umbral.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "study-map"
+path = "sections/01-misa.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "texts"
+path = "sections/10-pasajes.tex"
+kind = "appointed-text"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/source-bindings.toml"]
+
+[[components]]
+key = "treatment"
+path = "sections/20-comentario.tex"
+kind = "proper-treatment"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/scope.md", "research/source-bindings.toml"]
+
+[[components]]
+key = "road-of-the-lord"
+path = "sections/30-el-pastor.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "time-to-repent"
+path = "sections/40-la-paciencia.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "comparison"
+path = "sections/50-comparacion.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "chronology"
+path = "generated/scriptural-date-location.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "apparatus"
+path = "sections/90-notas.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = []
+depends_on = []
+references = ["research/scope.md"]
+
+[[components]]
+key = "concise-inventory"
+path = "sections/sintesis-01-misa.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+path = "sections/sintesis-02-sentidos.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-chronology"
+path = "generated/scriptural-date-location-page.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "concise-themes"
+path = "sections/sintesis-04-temas.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-commentary"
+path = "sections/sintesis-05-comentario.tex"
+kind = "integrated-commentary"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "concise-apparatus"
+path = "sections/sintesis-90-notas.tex"
+kind = "terminal-apparatus"
+modes = ["synthesis"]
+element_keys = []
+depends_on = []
+references = []
+
+[[components]]
+key = "spoken"
+path = "sections/homilia-10-texto.tex"
+kind = "homily"
+modes = ["homily"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "homily-notes"
+path = "sections/homilia-90-notas.tex"
+kind = "terminal-apparatus"
+modes = ["homily"]
+element_keys = []
+depends_on = []
+references = []
+
+[[lanes]]
+key = "road-of-the-lord"
+title = "El Señor viene por los que faltan"
+authors = ["Irenaeus of Lyons", "Thomas Aquinas", "Bede", "Augustine of Hippo"]
+carrying_authors = ["Irenaeus of Lyons", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["road-of-the-lord"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+
+[[lanes]]
+key = "time-to-repent"
+title = "La verdad que brota de la tierra"
+authors = ["Augustine of Hippo", "Bede", "Thomas Aquinas"]
+carrying_authors = ["Augustine of Hippo", "Bede"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["time-to-repent"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "second-reading", "acclamation", "gospel", "offerings", "preface", "communion", "after-communion", "advent-blessing"]
+senses = ["literal", "allegorical", "moral", "anagogical"]

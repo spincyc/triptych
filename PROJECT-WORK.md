@@ -5,7 +5,139 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-12.
+Last reconciled: 2026-12-13.
+
+## GPT studies in U.S. Spanish and site review, 13 December 2026
+
+<!-- promised-deliverable: gpt-es-advent-library-2026-12-13 -->
+
+**Local alpha editions and independent site review.** The 30 U.S.
+Spanish editions cover Advent Sundays I–IV for 1962 and Year B, the
+seven sacraments and their quick reference, and Advent and Christmas
+handbooks for both forms. The 1962 Advent handbook is the book formerly
+called the primer. Its first section introduces Advent to newcomers.
+The work is on `feature/triptych/spanish` and leaves the other providers'
+publication status unchanged. No branch was pushed or deployed.
+
+At `e2d2f466b6`, a cold review of the 19 language pairs found matching
+page hierarchies and table layouts. The baseline had no Spanish publications
+to test. On the first such entries the publisher missed links beginning
+with `../../web/` and `../../print/`, so ownership and filtering both
+failed. The corrected recognizer, full treatment identities and prefixed
+shelf checks cover these cases. The reader and document catalog builds
+now both track the language table among their inputs.
+
+Separate findings for the existing site remain open. The saved-position
+helper in `src/web/browser/shared/catalogue-navigation.js` recognizes
+English referrers only. On a direct visit from a Spanish shelf it loses
+the stored scroll position. In `tools/public-alpha`, the description for
+link previews falls back to English on the Spanish Catholic exorcism,
+curriculum, formation and Mariology shelves. The relative language link
+on the 404 page can resolve under a missing nested directory. The browser
+apps and native print controls retain their existing language scope.
+
+The sacramental pair is in e53e5d0d34 under `src/gpt/theology/es-us/`.
+The two readers share the same seven summaries, glossary, matrix and
+initiation table. The cold reading tested emergency Baptism, Communion,
+Anointing and marriage. Corrections distinguish validity from ordinary
+Eastern practice, the Armenian usage and exceptions concerning reception.
+Both documents passed the content schema, reader conversion and scoped
+print build. The US Letter review copies ran to 31 and 10 pages. They
+are generated on demand. The four dated postconciliar reading records
+and the common formularies are in 3645d0dde8. No permission to republish
+the Spanish Missal or Lectionary text has been inferred.
+
+The four handbooks live in the Spanish `seasons` directories. Each
+volume includes an independent reading and its dispositions under
+`research/cold-review.md`. The 1962 Advent book opens with the primer.
+Checks included weekday and Sunday navigation, the Christmas octave,
+the transferred Immaculate Conception, Epiphany and the Baptism of
+the Lord. The U.S. postconciliar pair is in 505a64010a.
+
+All eight Sunday owners have three Spanish treatments. The studies use
+the Latin texts and Spanish biblical witnesses for 1962, and identified
+liturgical assignments, commentary and separately identified biblical
+witnesses for U.S. Year B. The shared chronology still supplies its
+evidence rows in English, with Spanish introductions. Each Sunday has
+its own `research/production-review.md`. Independent readers tried a
+date and passage lookup in the concise text, assessed the homily as
+spoken prose and read the full exposition and references. The source
+owners record the changes made after those readings.
+
+These are local alpha candidates. No formal proper-study workflow
+acceptance, specialist clearance or finished print edition is claimed.
+All 30 selections built with `tools/print-document` on US Letter, 328
+pages in total. The four handbooks ran to 29 and 15 pages for 1962,
+and 14 each for the U.S. postconciliar calendar. The two latter books
+had pointed their references bookmarks to the previous subsection.
+The separate appendices in 489cfa7441 passed the PDF anchor check
+with 33 and 45 distinct destinations. The printed tables of contents
+and continued homily headings use Spanish. Each PDF has its revision
+notice and terms of reuse. No PDFs are tracked.
+
+For Sundays I–IV the full 1962 studies ran to 16, 17, 14 and 15
+pages. Year B ran to 17, 18, 18 and 20 pages. Each concise study
+ran to seven and each homily to three. Seven full studies and all
+eight concise studies fall short of the finished-print profile
+(20–50 and about 10–12 pages). A print release would require
+substantive development and another review.
+
+The three shelves under `es/library/` link to 30 GPT outputs, one
+canonical shelf per output. Each Spanish `web-edition.toml` records
+the inspection at 390 and 1280 CSS pixels and the Markdown hash.
+The 30 readers resolved all 1,384 internal fragment links at both
+widths. The two revised handbooks were checked again in 268c37b640.
+The `Generar PDF` action on every Spanish reader also produced a PDF
+in Chromium using the local site's WebAssembly compiler. All 30 page
+counts and extracted texts matched the command-line print builds after
+whitespace normalization. The popover after the Spanish action uses
+English for progress, cancellation and saving.
+
+The local site at 5b83d23e44 passed the source gates. The deployment
+checks covered 341 documents, 487 declared outputs and 13 source
+families. `make check-sources` and the independent corpus replay passed.
+The browser products reproduced all 30 reviewed texts in two clean
+builds. The release inventory contains 32,210 site inputs after 517
+additions and 22 updated hashes. The standing authorization is unchanged.
+The Pages artifact had 6,962 files and measured 615.32 MB uncompressed.
+The compressed archive (448.38 MB) and largest native TeX download
+(11.34 MB) exceeded warning thresholds but stayed below the respective
+500 MB and 20 MB limits.
+
+Local GitHub Pages artifact verification passed. The two sides of
+`pages-site` ran separately. `make check-deployment-sources` passed.
+After the rights and product checks, the first assembly stopped because
+the local print work directory was outside the repository. Restoring
+the default work directory let `tools/tpt public-alpha build
+--prepared-products --figure-runner host` assemble the site. Both
+`tools/tpt public-alpha verify --deployment-target github-pages` and
+the independent Pages artifact budget check passed. These results
+cover the local build. The hosted workflow and production deployment
+were outside this review.
+
+Chromium checked 49 English and Spanish page pairs at both widths.
+The 19 pairs of general pages matched in navigation, heading levels,
+table structure and page classes. The 30 pairs of publications passed
+the language, navigation, fragment and page-width checks. Twenty-nine
+English counterparts are web readers. The English sacramental quick
+reference opens its print page. The switches on all 485 publications
+and their print pages reached existing destinations. Each of the 425
+English editions without a Spanish counterpart had a planned marker
+and linked to a Spanish page. Switching languages twice returned to the
+original handbook, 1962 study, Year B study and sacramental treatise.
+
+Reopening the 1962 study with a saved vertical position of 800 pixels
+restored 800 from the English shelf and zero from the Spanish shelf.
+The four English link descriptions and the relative switch in `404.html`
+were also present in the assembled site. These findings are separate
+from the catalogue fixes required to publish Spanish entries.
+
+In the 204-test publishing and proper identity run, five tests gave
+nine errors including subtests. The same cases reproduced against
+the publisher and fixtures at e2d2f466b6, with identical hashes for
+the propers data. Eight lookups expect plain JSON files shipped as
+gzip. A temporary test root omits the pre-1955 Palm Sunday source.
+All three real calendars passed the split-payload validator.
 
 ## Claude U.S. Spanish First and Second Sundays of Advent, Year B, and the site language switch
 

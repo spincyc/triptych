@@ -497,6 +497,22 @@ their own branches. It authorizes no other provider's identity. Another
 provider's Spanish edition needs its own exact authorization line and its own
 es-US registry, as Claude's does.
 
+On 13 December 2026 the maintainer requested GPT Spanish studies for the
+four Sundays of Advent in each form. The 1962 studies keep the Latin
+appointments. Their Spanish study text follows the same conventions for
+language, witnesses, prayer and counterpart architecture as the U.S.
+postconciliar studies. See the [language paths](../repository.md#language-paths).
+These authorizations cover preparation on the feature branch.
+
+- Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent`.
+- Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent`.
+- Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent`.
+- Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent`.
+- Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b`.
+- Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b`.
+- Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b`.
+- Authorized 2026-12-13: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

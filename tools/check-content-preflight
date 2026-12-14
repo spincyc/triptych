@@ -1406,10 +1406,10 @@ DECLARES_UNQUOTED = re.compile(
     r"|protected text is not reproduced)", re.I)
 # The same declarations as an es-US leaf's Referencias write them.
 SPANISH_DECLARES_UNQUOTED = re.compile(
-    r"(no se cita\b|no se citan\b|no citad[oa]s?\b|nunca se cita"
-    r"|solo se resume|sólo se resume|se resume sin citar|resumid[oa]s? sin citar"
-    r"|no se reproduce|no se reproducen|no se usó|no se usaron|no se utiliza"
-    r"|no se utilizó|texto protegido no se reproduce)", re.I)
+    r"(no se cita\b|no se citan\b|no citad[oa]s?\b|nunca se cita|sin cita textual"
+    r"|solo se resumen?\b|sólo se resumen?\b|se resume sin citar|resumid[oa]s? sin citar"
+    r"|no se reproduce|no se reproducen|no se transcriben?\b|no se usó|no se usaron"
+    r"|no se utiliza|no se utilizó|texto protegido no se reproduce)", re.I)
 
 TITLED = re.compile(r"\\(?:work|emph|textit|sourceurl)\{")
 
@@ -1452,7 +1452,7 @@ SPANISH_ATTRIBUTED = ("spanishwitness",)
 # them; it was not reading them.
 WRAPPER = re.compile(
     r"\\newenvironment\{([A-Za-z]+)\}(?:\[\d+\])?"
-    r"\{[^\n]*?\\begin\{(?:" + "|".join(BASE_ATTRIBUTED) + r")\}")
+    r"\{[^\n]*?\\begin\{(?:" + "|".join(BASE_ATTRIBUTED + SPANISH_ATTRIBUTED) + r")\}")
 
 
 def attributed_blocks(leaf: Path,
@@ -1496,17 +1496,16 @@ def check_unquoted_not_quoted(leaf: Path, root: Path,
     references, _ = split_leaf(
         leaf, edition, SPANISH_REFERENCES if spanish else REFERENCES)
     if not references:
-        return ([f"the leaf prints no "
-                 f"{es.REFERENCES_HEADING if spanish else 'References'} "
-                 f"section"], "")
-    declares = SPANISH_DECLARES_UNQUOTED if spanish else DECLARES_UNQUOTED
+        heading = es.REFERENCES_HEADING if spanish else "References"
+        return ([f"the leaf prints no {heading} section"], "")
     weak_words = es.COMMON | es.GENERIC if spanish else frozenset()
     declared = []
     for item in reference_items(references):
         # The fragments are hard-wrapped, so the declaration routinely spans
         # two lines and a line-shaped search would never see it whole.
         flat = " ".join(prose(item).split())
-        if not declares.search(flat):
+        if not (DECLARES_UNQUOTED.search(flat)
+                or (spanish and SPANISH_DECLARES_UNQUOTED.search(flat))):
             continue
         author = attributed_author(item)
         if author and author not in weak_words:

@@ -1,0 +1,184 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"
+numbering = "vulgate"
+
+[[sources]]
+id = "misal-vaticano"
+binding_index = 1
+binding_sha256 = "91128610f7a6b24afb3b21c89b1c422bddf8674fa0104a8747e7983b8909d398"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Rubricae generales, 11, 15, 20, 109, 111, 128, 131, Calendarium, LIII, 1-2, 8, 21-30, 1082, p. 439"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El facsímil de 1962 fija el domingo, su rango y sus textos latinos, incluidas las rúbricas del temporal y el prefacio de la Santísima Trinidad. Se usa como testimonio del texto."
+
+[[sources]]
+id = "misal-pustet"
+binding_index = 2
+binding_sha256 = "ba8391562e508d1e31fec280b752b96c91d36ca27e0c5cc69979468ebf3957f9"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 5-6, pp. 251-252"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del testigo de 1862 en las imágenes del impreso, incluidas las variantes indicadas en propers/verified.md. Se usa como testimonio del texto."
+
+[[sources]]
+id = "pustet-ocr"
+binding_index = 3
+binding_sha256 = "9dfbcb752f2f1077caa1006a562ef9ab96188ccb5f9fcc16d113c61e95c1b828"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "13680-13833, 40815-40884"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El texto reconocido por máquina sirve para localizar las imágenes. Se conserva el extracto en propers/retrieved.txt. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-57"
+binding_index = 4
+binding_sha256 = "871a9a94947a39aae2461d02a2c580461da56d16536c9852bdb710190d085209"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-57-filipenses-0c281109"
+source_fingerprint = "sha256:46f7992880c3819910e97b2aa300fbecdafb4d2deb3fb140413984e88bb67eb5"
+locus = "Phil.4.2-3, Phil.4.4-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pasaje castellano para estudio de la epístola y contexto de la exhortación a la concordia. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-50"
+binding_index = 5
+binding_sha256 = "72b0873ee159704f05a98053d0e5a0e820e0cc69f89df921c011393a3df59ed3"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+locus = "John.1.1-3, John.1.19-28, John.1.29-30, John.3.26-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pasaje castellano del Evangelio, el Verbo eterno, el día siguiente y la alegría del amigo. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-49"
+binding_index = 6
+binding_sha256 = "96818685a9c1416abc6bfc6dd49c38541c9b04ac36fea69224dfa4826384ed99"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Luke.1.17, Luke.10.30-37"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El espíritu de Elías y la misericordia del samaritano. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-21"
+binding_index = 7
+binding_sha256 = "cf9e9967bdf9557fa0bc7c2d805890e1fc0370f68fd143b183a41e8e83feaaa0"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.79.2-6, Ps.84.2-3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "José y el pastor en el gradual y el aleluya. Libertad y perdón en el introito y el ofertorio. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-27"
+binding_index = 8
+binding_sha256 = "e4be5d00f2119cffc1b95c868e2d4a3cc6939032929dd7fe7409326f5c43865e"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Is.35.3-4, Is.40.1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Voz del desierto y consuelo de los débiles en el canto de comunión. Se usa como testimonio del texto."
+
+[[sources]]
+id = "agustin-171-1-3"
+binding_index = 9
+binding_sha256 = "7afd347af79e82c4b361ebab3dd86338d873527b9917c6c07d276924ad2a2ab5"
+source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.1-3-checked-text-2b65a751"
+source_fingerprint = "sha256:db45e58ac268725b5f6fe0d76eaee718a5e08f6b6aeb107bfba52a1c85eed839"
+locus = "171.1-3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El samaritano y la doble distancia que nos separaba del inmortal y del justo. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de agustin-171-1-3 en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 5 },
+  { token = "Luke", first_chapter = 10, first_verse = 30, last_chapter = 10, last_verse = 37 },
+]
+
+[[sources]]
+id = "agustin-171-4-5"
+binding_index = 10
+binding_sha256 = "14b30a5ffc961da3c60dedeea7ebcfdef253ef4c026cbe2dff9123a0f951fa48"
+source_id = "artifact.augustine.sermo-171.1845-migne-pl38.171.4-5-checked-text-86e480ef"
+source_fingerprint = "sha256:a6922e4d4f7d33178b19bcef0645e95c45725ae7b26e2056d51e11c726c6c4a6"
+locus = "171.4-5"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El falso gozo por quedar impune, el precio de ganar hermanos y la eternidad. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de agustin-171-4-5 en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 5 },
+]
+
+[[sources]]
+id = "agustin-293-3"
+binding_index = 11
+binding_sha256 = "8957dd3d014be1ea7c0c6b42e5336b5c055b83cb74e303b72f3fb512713faea5"
+source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.3-5-checked-text-9b701c94"
+source_fingerprint = "sha256:15288f03780cb3983b750a87db8faade425c90f15f90cbc5ab47a75c46dd6653"
+locus = "293.3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La voz protege la lámpara del viento del orgullo y confiesa que no es el Cristo. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de agustin-293-3 en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 23 },
+]
+
+[[sources]]
+id = "agustin-293-4"
+binding_index = 12
+binding_sha256 = "23a52303a49acfa2382c1c7991a7c8e2b8526615ebecbb3f37c250f50c6a147f"
+source_id = "artifact.augustine.sermo-293.1845-migne-pl38.293.4-checked-text-f1aa526b"
+source_fingerprint = "sha256:bff71cdcd0ccc4893d795d621074323c97e1db0c6c655bc946a096dc126e3b35"
+locus = "293.4"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La fuerza del testimonio de Juan y la debilidad de los ojos que precisan una lámpara. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de agustin-293-4 en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 23 },
+]
+
+[[sources]]
+id = "gregorio-voz"
+binding_index = 13
+binding_sha256 = "9be17804cb0c5b15767d237bc81898f4129ffcdfd62cad6eac2b29bf6bb071a5"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "7.1-4, 20.4-5"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La voz, el Verbo, el lugar de Juan, el agua y la correa. El amigo que escucha en su interior pertenece a otra homilía. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de gregorio-voz en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 28 },
+  { token = "John", first_chapter = 3, first_verse = 29, last_chapter = 3, last_verse = 30 },
+]
+
+[[sources]]
+id = "tomas-filipenses"
+binding_index = 14
+binding_sha256 = "cff72adf258e992b2b5398aa9e68a6c031396db2f1de1667b81b25544f495be4"
+source_id = "artifact.thomas-aquinas.super-philippenses.latin-corpusthomisticum-web-2026-10-06.aquinas-phil-html-f84aea54"
+source_fingerprint = "sha256:2924a9787014828e6a08052a1ea5e60aa24235d16250b3cdbc05535fee917606"
+locus = "4.l1"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Repetición del gozo, cuatro maneras de presencia y solicitud por lo necesario. Texto latino, núm. 87843. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de tomas-filipenses en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "Phil", first_chapter = 4, first_verse = 4, last_chapter = 4, last_verse = 7 },
+]

@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = "II Domingo de Adviento"
+source-line = "Misal Romano, tercera edición para Estados Unidos. Año B"
+running-head = "II Domingo de Adviento, año B"
+
+[document.main]
+pdftitle = "II Domingo de Adviento, año B. El brazo que recoge a los corderos"
+pdfsubject = "Estudio de los propios para la Misa del 6 de diciembre de 2026"
+subtitle = "El brazo que recoge a los corderos"
+occasion-line = "6 de diciembre de 2026"
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'road-of-the-lord' },
+  { component = 'time-to-repent' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = "II Domingo de Adviento, año B. ¿Quién abre el camino?"
+pdfsubject = "Síntesis de los propios para la Misa del 6 de diciembre de 2026"
+subtitle = "¿Quién abre el camino?"
+occasion-line = "Síntesis · 6 de diciembre de 2026"
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = "II Domingo de Adviento, año B. La paciencia de Dios con nosotros"
+pdfsubject = "Homilía para la Misa del 6 de diciembre de 2026"
+subtitle = "La paciencia de Dios con nosotros"
+occasion-line = "Homilía · 6 de diciembre de 2026"
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

@@ -43,7 +43,6 @@ PUBLICATION_PATH_RE = re.compile(
 COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 PUBLICATION_ID_MARKER_RE = re.compile(r"<!--\s*triptych-publication-id:\s*(?:([a-z0-9-]+):)?(\S+?)\s*-->")
 BLOCKS = {"td", "th", "li", "p", "dd", "dt"}
-SPLIT_SUFFIXES = ("-synthesis", "-homily")
 
 
 class _Structure(HTMLParser):
@@ -114,8 +113,6 @@ def _publication(source: str, href: str) -> tuple[str, str] | None:
         return None
     provider = match.group(1) or match.group(3)
     leaf = match.group(2) or match.group(4)
-    for suffix in SPLIT_SUFFIXES:
-        leaf = leaf.removesuffix(suffix)
     return provider, leaf
 
 
@@ -179,7 +176,7 @@ def catalog_errors(root: Path, publications: dict | None, languages_root: Path |
         if not isinstance(catalog, str):
             continue
         page = _site_chrome.catalog_page(leaf, catalog, record)
-        if page == catalog:
+        if not _site_chrome.path_language(page, record).prefix:
             continue
         path = root / page
         if not path.is_file():

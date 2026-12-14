@@ -179,9 +179,11 @@ RECIPES = (
             ["src/web/browser/catena/catena-model.js"], excludes=_REVIEW_RECORDS, delivery="browser-data"),
     # Assembly resolves both provider-owned inputs and fallbacks under src/;
     # its postconciliar projection also reads the fixed registry authority.
+    # The catalog and conversion both resolve publication languages from
+    # the release table, outside either producer's source trees.
     _recipe("documents", "structure/documents", ["tools/document-library", "structure"],
             ["src", "web", "workflows/fragments", "workflows/pipelines", "workflows/schema", "release/publications"],
-            ["guidance/liturgy/postconciliar-propers-registry.md"],
+            ["guidance/liturgy/postconciliar-propers-registry.md", "release/site-languages.toml"],
             excludes=[*_REVIEW_RECORDS, *_DOCUMENTS_UNUSED_WEB], delivery="browser-data"),
     _recipe("ordinary", "structure/ordinary", ["tools/mass-ordinary", "structure", "--root", "{root}/src/sources"], _SOURCE,
             excludes=_REVIEW_RECORDS, delivery="browser-data"),
@@ -200,7 +202,7 @@ RECIPES = (
     # Release records decide each reader's publication status, so they are
     # inputs too (the cold audit found the read).
     _recipe("web-editions", "web-editions", ["tools/web-edition", "products"], ["src", "release/publications"],
-            ["guidance/liturgy/postconciliar-propers-registry.md"],
+            ["guidance/liturgy/postconciliar-propers-registry.md", "release/site-languages.toml"],
             excludes=[*_REVIEW_RECORDS, "src/web"],
             delivery="site-build"),
 )

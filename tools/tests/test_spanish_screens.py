@@ -215,13 +215,21 @@ class SpanishVerbForms(SpanishLeaf, unittest.TestCase):
 
     def test_a_witness_hosea_and_latin_are_not_the_study_s_words(self):
         self.replace("Pablo da gracias",
+                     r"\begin{latinproper}Laudem Domini loquetur os meum.\end{latinproper}"
                      "Oseas lo anuncia (Os 6, 1). Pablo da gracias")
         self.assertEqual(self.check("spanish-verb-forms")[0], [])
+        self.replace("Pablo da gracias", "Pablo os da gracias")
+        self.refused("spanish-verb-forms", "'os'")
 
     def test_nouns_in_is_are_not_verbs(self):
         self.replace("Pablo da gracias",
-                     "El país espera, como París. Pablo da gracias")
+                     "El país espera, como París. En la fiesta de san "
+                     "Francisco de Asís, dieciséis de los veintiséis esperan. Pablo da gracias")
         self.assertEqual(self.check("spanish-verb-forms")[0], [])
+
+    def test_asis_as_a_verb_is_still_plural(self):
+        self.replace("Pablo da gracias", "Si os asís a la cruz, Pablo da gracias")
+        self.refused("spanish-verb-forms", "'asís'")
 
 
 class EnglishLeakage(SpanishLeaf, unittest.TestCase):
@@ -327,6 +335,12 @@ class AdaptedEnglishScreens(SpanishLeaf, unittest.TestCase):
     def test_a_spanish_leaf_without_referencias_is_refused(self):
         self.replace("\\section*{Referencias}", "\\section*{Bibliografía}")
         self.refused("references-used", "no Referencias section")
+        self.refused("unquoted-not-quoted", "no Referencias section")
+
+    def test_a_spanish_witness_must_agree_with_referencias(self):
+        self.assertEqual(self.check("unquoted-not-quoted")[0], [])
+        self.replace("XVII, PL~24.", "XVII, PL~24. No se cita textualmente.")
+        self.refused("unquoted-not-quoted", "jeronimo")
 
     def test_an_unused_spanish_entry_is_refused(self):
         self.replace("\\end{itemize}",

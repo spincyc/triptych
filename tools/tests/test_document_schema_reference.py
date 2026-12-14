@@ -48,8 +48,7 @@ class ReferenceFixture(unittest.TestCase):
         record["structure"] = [{"role": "prayer-inventory", "data": f"src/gpt/{owner}/research/prayer-inventory.md"}]
         return record
 
-    def sacraments(self, companion=False):
-        owner = "theology/sacraments"
+    def sacraments(self, companion=False, owner="theology/sacraments"):
         leaf = owner + ("-at-a-glance" if companion else "")
         imports = []
         roles = []
@@ -146,6 +145,17 @@ class ReferenceFixture(unittest.TestCase):
         self.assertEqual([], check(self.root, record))
         table = self.path(record, "sections/14-churches-initiation.tex")
         table.write_text(table.read_text().replace("Catholic Church 23", "Catholic Church 22"))
+        self.assertTrue(any("24 distinct Church rows" in e for e in check(self.root, record)))
+
+    def test_spanish_sacraments_identifies_churches_by_the_named_column(self):
+        record = self.sacraments(owner="theology/es-us/sacraments")
+        table = self.path(record, "sections/14-churches-initiation.tex")
+        table.write_text(
+            r"\begin{longtable}{lll} Tradición & \textbf{Iglesia católica} & Orden\\"
+            + "".join(rf"Latina & Nombre {n} & B-C-E\\" for n in range(24))
+            + r"\end{longtable}")
+        self.assertEqual([], check(self.root, record))
+        table.write_text(table.read_text().replace("Nombre 23", "Nombre 22"))
         self.assertTrue(any("24 distinct Church rows" in e for e in check(self.root, record)))
 
     def test_sacramental_companion_rejects_independent_prose(self):

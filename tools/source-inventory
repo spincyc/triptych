@@ -470,12 +470,12 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
             ],
             "derived-companion",
         )
-    if document == "theology/sacraments-at-a-glance":
+    if document.startswith("theology/") and document.endswith("/sacraments-at-a-glance"):
         return (
             "inherited",
             [
                 {
-                    "id": "theology/sacraments",
+                    "id": document.removesuffix("-at-a-glance"),
                     "relationship": "derived-source-owner",
                 }
             ],

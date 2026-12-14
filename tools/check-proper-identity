@@ -13,6 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 import _calendars  # noqa: E402
+import _site_languages  # noqa: E402
 from _tooling import Example, with_examples  # noqa: E402
 
 # Captured transcripts, never composed; see scripts/_tooling.py.
@@ -128,7 +129,7 @@ def parse_identity(document: str) -> Identity:
     """Split a canonical leaf id into its class and identity prefix."""
     if not document:
         raise ValueError("no document id given")
-    head, _, tail = document.rpartition("/")
+    head, _, tail = _site_languages.collection_identity(document).rpartition("/")
     klass_head, _, klass = head.rpartition("/")
     if klass_head != COLLECTION or klass not in CLASSES:
         raise ValueError(

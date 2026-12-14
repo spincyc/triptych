@@ -222,11 +222,7 @@ POSTCONCILIAR_ALTAR_SERVER_GUIDES_METADATA_VERIFICATIONS := $(addprefix \
 ROMAN_1962_FULL_TEXT_DOCUMENTS := $(filter \
 	liturgy/roman-rite/1962/propers/%-full-text,$(DOCUMENTS))
 SACRAMENT_ROOT := $(SOURCE_ROOT)/theology/sacraments
-SACRAMENT_SHARED := \
-	$(SACRAMENT_ROOT)/summary-preamble.tex \
-	$(wildcard $(SACRAMENT_ROOT)/fragments/*.tex) \
-	$(wildcard $(SACRAMENT_ROOT)/summaries/*.tex)
-SACRAMENT_INITIATION_TABLE := $(SACRAMENT_ROOT)/sections/14-churches-initiation.tex
+SACRAMENT_COMPANIONS := $(filter theology/sacraments-at-a-glance theology/%/sacraments-at-a-glance,$(DOCUMENTS))
 NOVENA_ROOT := $(SOURCE_ROOT)/devotions/novenas
 NOVENA_SHARED := $(wildcard $(NOVENA_ROOT)/shared/*.tex)
 NOVENA_BUILD_PDFS := $(filter $(BUILD_ROOT)/devotions/novenas/%,$(BUILD_PDFS))
@@ -1813,11 +1809,26 @@ $(BUILD_ROOT)/$(1).pdf: $(shell find $(SOURCE_ROOT)/$(patsubst %-full-text,%,$(1
 endef
 $(foreach document,$(ROMAN_1962_FULL_TEXT_DOCUMENTS),\
 	$(eval $(call REGISTER_ROMAN_1962_FULL_TEXT_SOURCES,$(document))))
-$(BUILD_ROOT)/theology/sacraments-at-a-glance.pdf: $(SACRAMENT_SHARED) $(SACRAMENT_INITIATION_TABLE)
+# Each companion imports the summaries, tables and glossary in its own language.
+define REGISTER_SACRAMENT_COMPANION
+$(BUILD_ROOT)/$(1).pdf: $(2)/summary-preamble.tex $(2)/sections/14-churches-initiation.tex \
+	$(wildcard $(2)/fragments/*.tex) $(wildcard $(2)/summaries/*.tex)
+endef
+$(foreach document,$(SACRAMENT_COMPANIONS),\
+	$(eval $(call REGISTER_SACRAMENT_COMPANION,$(document),$(SOURCE_ROOT)/$(patsubst %-at-a-glance,%,$(document)))))
 $(BUILD_ROOT)/liturgy/roman-rite/1962/propers/ritual/m01-nuptial-mass.pdf: \
 	$(SACRAMENT_ROOT)/summary-preamble.tex \
 	$(SACRAMENT_ROOT)/summaries/matrimony.tex
 $(POSTCONCILIAR_US_BUILD_PDFS): $(POSTCONCILIAR_US_FORMAT) $(POSTCONCILIAR_US_REGISTRY)
+POSTCONCILIAR_ES_US := liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers
+POSTCONCILIAR_ES_US_TEMPORAL := $(POSTCONCILIAR_ES_US)/temporal
+define REGISTER_ES_US_FORMULARY
+$(filter $(BUILD_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/$(1)-year-%,$(BUILD_PDFS)): \
+	$(wildcard $(SOURCE_ROOT)/$(POSTCONCILIAR_ES_US)/registry/*.md) \
+	$(SOURCE_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/shared/formularies/$(1)/propers/verified.md
+endef
+$(foreach stem,$(notdir $(wildcard $(SOURCE_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/shared/formularies/*)),\
+	$(eval $(call REGISTER_ES_US_FORMULARY,$(stem))))
 $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b.pdf \
 $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b-synthesis.pdf \
 $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b-homily.pdf: \

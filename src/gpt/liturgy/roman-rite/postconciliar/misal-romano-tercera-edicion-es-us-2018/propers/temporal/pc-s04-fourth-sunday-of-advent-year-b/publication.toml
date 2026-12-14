@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'IV Domingo de Adviento'
+source-line = 'Misal Romano, tercera edición --- Estados Unidos, año B'
+running-head = 'IV Domingo de Adviento, año B'
+
+[document.main]
+pdftitle = 'IV Domingo de Adviento, año B. El rey que oyó la promesa y la Virgen que la recibió'
+pdfsubject = 'Estudio completo de la Misa del 20 de diciembre de 2026 en Estados Unidos'
+subtitle = 'El rey que oyó la promesa y la Virgen que la recibió'
+occasion-line = 'Estudio completo --- 20 de diciembre de 2026'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'davids-house' },
+  { component = 'marys-answer' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'IV Domingo de Adviento, año B. ¿Qué casa le dará el Señor a David?'
+pdfsubject = 'Síntesis de la Misa del 20 de diciembre de 2026 en Estados Unidos'
+subtitle = '¿Qué casa le dará el Señor a David?'
+occasion-line = 'Síntesis --- 20 de diciembre de 2026'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'IV Domingo de Adviento, año B. Cuando cambian los planes'
+pdfsubject = 'Homilía de la Misa del 20 de diciembre de 2026 en Estados Unidos'
+subtitle = 'Cuando cambian los planes'
+occasion-line = 'Homilía --- 20 de diciembre de 2026'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

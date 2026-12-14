@@ -1,0 +1,148 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+numbering = "vulgate"
+
+[[sources]]
+id = "vaticano-1962"
+binding_index = 1
+binding_sha256 = "25e5e50b5b94fb11ff58cfc5488860e156551bedd5d3e9bbda7f8438fec9e7b4"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Rubricae generales 109 y 111 a, p. XVIII. Proprium de tempore pp. [1]–3, nn. 1–10. Proprium sanctorum nn. 1809–1811. Praefatio de SS. Trinitate, p. 293, n. 1082."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo visual de las rúbricas y del formulario con el prefacio. El calendario general determina la misa y las conmemoraciones."
+
+[[sources]]
+id = "pustet-1862"
+binding_index = 2
+binding_sha256 = "28d3454a3423c0fc4479c2dccf209dc94fd2a06473de0e4ec2c654e215285c72"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 1–3 y 251–252"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del testimonio latino anterior y sus conclusiones. Las rúbricas de 1862 se excluyen."
+
+[[sources]]
+id = "pustet-ocr"
+binding_index = 3
+binding_sha256 = "b6146ccfe3b84d6a08309aba3acfd0f57b168ccb81b538f7e859d51b41779175"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Líneas 13185–13515 y 40815–40884"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Localización y límites del extracto mecánico con los errores del reconocimiento óptico."
+
+[[sources]]
+id = "torres-amat-21"
+binding_index = 4
+binding_sha256 = "1ce6cc189d2f6d5e5688a9aba06b88810de984d17640c9ea41f0613226be5196"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.24.1-22, Ps.84.1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto español de estudio y contexto bíblico. No rige la extensión litúrgica."
+
+[[sources]]
+id = "torres-amat-52"
+binding_index = 5
+binding_sha256 = "98525aae1e66a0de7bb69022cd62814b6a4cbb8e5a7de9bf52eb187582cafb13"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+locus = "Rom.13.1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto español de estudio y contexto bíblico. No rige la extensión litúrgica."
+
+[[sources]]
+id = "torres-amat-49"
+binding_index = 6
+binding_sha256 = "a84c2f660d2c9157c23e1d0f714050e99c7525b1d3b8b1d601d6b60355c591a5"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Luke.18.9-14, Luke.21.1-38"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto español de estudio y contexto bíblico. No rige la extensión litúrgica."
+
+[[sources]]
+id = "gregorio"
+binding_index = 7
+binding_sha256 = "e418e86fc291181488584c182e5ac489e0e5fc05bbb4ec9291ff43d17d8d8e7f"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homilia I, 3–4"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Falta delimitar y cotejar un extracto continuo con la edición impresa para la cadena de comentarios."
+missing_criteria = ["printed-passage-collation"]
+scripture_extents = [{ token = "Luke", first_chapter = 21, first_verse = 25, last_chapter = 21, last_verse = 33 }]
+
+[[sources]]
+id = "agustin-salmo-84"
+binding_index = 8
+binding_sha256 = "1ce91cc9ca7be0bd24849cfa14ec42d5268ff9455352d72c9d2f35d5c292ef49"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarratio in Psalmum 84, 8–9, 13–15"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Falta delimitar y cotejar un extracto continuo con la edición impresa para la cadena de comentarios."
+missing_criteria = ["printed-passage-collation"]
+scripture_extents = [{ token = "Ps", first_chapter = 84, first_verse = 7, last_chapter = 84, last_verse = 8 }, { token = "Ps", first_chapter = 84, first_verse = 12, last_chapter = 84, last_verse = 13 }]
+
+[[sources]]
+id = "tomas"
+binding_index = 9
+binding_sha256 = "4b6224684a6fda85af554a4df15d5aadaef15e1063a1b8f15f0c9ad812888803"
+source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
+source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
+locus = "Super Rom. 13, lect. 3, [86224]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Falta delimitar y cotejar un extracto continuo con la edición impresa para la cadena de comentarios."
+missing_criteria = ["printed-passage-collation"]
+scripture_extents = [{ token = "Rom", first_chapter = 13, first_verse = 11, last_chapter = 13, last_verse = 14 }]
+
+[[sources]]
+id = "crisostomo"
+binding_index = 10
+binding_sha256 = "6ab5605fa8c59a95e2cb69794e17a5d726a6f110ce0b3f5b603f535dc5db541b"
+source_id = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.complete-normalized-71d37424"
+source_fingerprint = "sha256:ccf48aafab5a87b7d96fdcdd43f9b97809aa4afa03938c25903f3b98600cad6f"
+locus = "In epistulam ad Romanos, hom. XXIV, 1, texto griego, línea 123"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Falta delimitar y cotejar un extracto continuo con la edición impresa para la cadena de comentarios."
+missing_criteria = ["printed-passage-collation"]
+scripture_extents = [{ token = "Rom", first_chapter = 13, first_verse = 11, last_chapter = 13, last_verse = 12 }]
+
+[[sources]]
+id = "ambrosio"
+binding_index = 11
+binding_sha256 = "e8397d70ba0f58ae9bbff798e240f8692e173e4668e762dfa21efb9b2f076373"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-07-25.luke-21-checked-8b4463fd"
+source_fingerprint = "sha256:67887a6cb557ef5d3515608886b6bcdeb47e7de0b3adaf821e782887cf932dde"
+locus = "Expositio in Lucam X, lema de la higuera, Lc 21, 29-30"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Falta delimitar y cotejar un extracto continuo con la edición impresa para la cadena de comentarios."
+missing_criteria = ["printed-passage-collation"]
+scripture_extents = [{ token = "Luke", first_chapter = 21, first_verse = 29, last_chapter = 21, last_verse = 30 }]
+
+[[sources]]
+id = "ambrosio-csel"
+binding_index = 12
+binding_sha256 = "f5d339ca2c2ce5b1106650ba119d22d1849a7b809ac0aeb19fe138334338a12d"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-normalized-de3e03d6"
+source_fingerprint = "sha256:44093bdcd8fc616a73951302bfd44ab35f5f6669a8dfaab521be205a0e754884"
+locus = "Expositio in Lucam X, líneas 931–932, CSEL 32/4"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Falta delimitar y cotejar un extracto continuo con la edición impresa para la cadena de comentarios."
+missing_criteria = ["printed-passage-collation"]
+scripture_extents = [{ token = "Luke", first_chapter = 21, first_verse = 29, last_chapter = 21, last_verse = 30 }]

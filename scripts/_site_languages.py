@@ -38,6 +38,7 @@ class SiteLanguages(NamedTuple):
     # edition-locale id -> counterpart edition-locale id (declared one way,
     # read both ways)
     counterparts: dict[str, str]
+    unqualified_collections: dict[str, tuple[str, ...]]
 
 
 @lru_cache(maxsize=None)
@@ -59,6 +60,7 @@ def load(root: Path = ROOT) -> SiteLanguages:
         raise ValueError(f"{RECORD}: duplicate language tag")
     locale_language: dict[str, str] = {}
     counterparts: dict[str, str] = {}
+    collections: dict[str, tuple[str, ...]] = {}
     for row in data.get("edition_locales", []):
         locale, tag = row["id"], row["language"]
         if tag not in tags:
@@ -68,6 +70,14 @@ def load(root: Path = ROOT) -> SiteLanguages:
         locale_language[locale] = tag
         if "counterpart" in row:
             counterparts[locale] = row["counterpart"]
+        if "unqualified_collections" in row:
+            paths = row["unqualified_collections"]
+            if (locale in counterparts or tag == defaults[0].tag or not paths
+                    or not isinstance(paths, list)
+                    or any(not isinstance(path, str) or any(
+                        part in ("", ".", "..") for part in path.split("/")) for path in paths)):
+                raise ValueError(f"{RECORD}: invalid unqualified collections for {locale}")
+            collections[locale] = tuple(paths)
     for locale, other in counterparts.items():
         if other not in locale_language:
             raise ValueError(f"{RECORD}: counterpart {other} of {locale} is not listed")
@@ -75,7 +85,7 @@ def load(root: Path = ROOT) -> SiteLanguages:
             raise ValueError(f"{RECORD}: counterpart {other} of {locale} is in the same language")
         if other in counterparts:
             raise ValueError(f"{RECORD}: counterpart pairs are declared once, on one side")
-    return SiteLanguages(tuple(languages), locale_language, counterparts)
+    return SiteLanguages(tuple(languages), locale_language, counterparts, collections)
 
 
 def languages(root: Path = ROOT) -> tuple[Language, ...]:
@@ -95,8 +105,10 @@ def language(tag: str, root: Path = ROOT) -> Language:
 
 def edition_locale(identity: str, root: Path = ROOT) -> str | None:
     """The listed edition-locale segment of a publication identity, if any."""
-    listed = load(root).locale_language
-    found = [part for part in identity.strip("/").split("/") if part in listed]
+    data = load(root)
+    found = [part for part in identity.strip("/").split("/") if part in data.locale_language
+             and (part not in data.unqualified_collections or any(
+                 identity.startswith(f"{base}/{part}/") for base in data.unqualified_collections[part]))]
     if len(found) > 1:
         raise ValueError(f"{identity}: more than one edition-locale segment")
     return found[0] if found else None
@@ -110,6 +122,14 @@ def publication_language(identity: str, root: Path = ROOT) -> str:
     return load(root).locale_language[locale]
 
 
+def collection_identity(identity: str, root: Path = ROOT) -> str:
+    """Drop a language-only marker for checks against a shared registry."""
+    locale = edition_locale(identity, root)
+    if locale is not None and locale in load(root).unqualified_collections:
+        return identity.replace(f"/{locale}/", "/", 1)
+    return identity
+
+
 def counterpart(identity: str, tag: str, root: Path = ROOT) -> str | None:
     """The identity of this publication's counterpart in language `tag`.
 
@@ -121,9 +141,15 @@ def counterpart(identity: str, tag: str, root: Path = ROOT) -> str | None:
     if publication_language(identity, root) == tag:
         return identity
     locale = edition_locale(identity, root)
-    if locale is None:
-        return None
     data = load(root)
+    if locale in data.unqualified_collections and tag == default_language(root).tag:
+        return collection_identity(identity, root)
+    if locale is None:
+        for marker, collections in data.unqualified_collections.items():
+            for base in collections:
+                if tag == data.locale_language[marker] and identity.startswith(base + "/"):
+                    return f"{base}/{marker}/" + identity.removeprefix(base + "/")
+        return None
     paired = data.counterparts.get(locale) or next(
         (other for other, mine in data.counterparts.items() if mine == locale), None)
     if paired is None or data.locale_language[paired] != tag:

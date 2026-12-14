@@ -209,7 +209,8 @@ run reads less of it; `bibles` declares only `src/sources/bibles`, and
 project records, review records no producer reads, and code outside every
 closure belong to no key. A rights or
 publication record is an input only of a family that reads it: `documents`
-reads `release/publications/`, `act-history` hashes the liturgical-text
+and `web-editions` read `release/publications/` and the publication language
+table `release/site-languages.toml`, `act-history` hashes the liturgical-text
 publication policy, and `propers` and `sources` read the reviewed authority
 records their recipes name. Publication does not rest on these keys: current
 rights/withheld-text filters, publishable-edition and hold/withdrawal

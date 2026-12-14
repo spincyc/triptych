@@ -39,6 +39,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from _browser_products import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
+import _site_chrome  # noqa: E402
 
 from _corpus import (  # noqa: E402
     FULL,
@@ -363,7 +364,7 @@ def catalog_page_href(catalog: str | None, kind: str | None, leaf: str) -> str |
     if not (catalog and catalog.endswith(".md")):
         return None
     base = catalog[: -len(".md")] + ".html"
-    if catalog not in LITURGY_RITE_CATALOGS:
+    if _site_chrome.unprefixed(catalog) not in LITURGY_RITE_CATALOGS:
         return base
     if kind in {"seasonal-handbook-1962", "seasonal-handbook-postconciliar"}:
         return base + "#seasonal-handbooks"

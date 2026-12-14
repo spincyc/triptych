@@ -345,6 +345,10 @@ def format_sources(data: dict, leaf: Path, provider_root: Path,
                 raise ValueError("homily terminal apparatus must follow the spoken columns")
 
     if "research" in modes:
+        import _site_languages
+
+        expected_senses = SENSE_LABELS.get(
+            _site_languages.publication_language(data["document"]), SENSE_LABELS["en-US"])
         for lane in data["lanes"]:
             source = "\n".join(tex_source(leaf / records[key]["path"])
                                for key in lane["component_keys"])
@@ -354,11 +358,10 @@ def format_sources(data: dict, leaf: Path, provider_root: Path,
             senses = re.findall(r"\\begin\{fourSenses\}(.*?)\\end\{fourSenses\}", source, re.S)
             if len(senses) != 1:
                 raise ValueError(f"lane {lane['key']} requires one shared fourSenses block")
-            labels = re.findall(r"\\item\[([^\].]+)\.\]", senses[0])
-            expected = sense_labels(leaf)
-            if labels != expected:
+            labels = re.findall(r"\\item\[([^\]]+)\.\]", senses[0])
+            if labels != expected_senses:
                 raise ValueError(f"lane {lane['key']} requires four ordered sense labels: "
-                                 + ", ".join(expected))
+                                 + ", ".join(expected_senses))
 
 
 # The four senses' labels in each publication language, in their fixed order.

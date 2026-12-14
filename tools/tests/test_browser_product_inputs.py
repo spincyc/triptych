@@ -190,6 +190,11 @@ class RepositoryClosureTests(unittest.TestCase):
                     self.assertNotIn(name, {"AGENTS.md", "PROJECT-WORK.md", "Makefile", "tmt.json",
                                             ".gitignore", ".gitattributes", "LICENSE", "THIRD_PARTY.md"})
 
+    def test_reader_language_table_is_a_declared_input(self):
+        for recipe in self.recipes:
+            if recipe["id"] in {"documents", "web-editions"}:
+                self.assertIn("release/site-languages.toml", recipe["input_files"])
+
     def test_a_tool_name_registry_does_not_join_every_closure(self):
         # `_tooling` names every tool as data; the calendar must not inherit them.
         self.assertIn("scripts/_tooling.py", self.code["calendar"])

@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-14"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:e068b57a776614a8db25139d6efda546515329ca656799bffa495d5d0db3ff1c"
+inventory_snapshot = "sha256:252ec1f65cf04744ee81bf51dd9221db616b5b324b3b0d27378c3cff3c8a8cbc"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:200527fae69cab518bd4417d0592654a380fdf97fc3c8bf52d3984fd7781e7ce"
-canonical_catalog_snapshot = "sha256:f0d889a5de7288f22dcddbd777103315558f487dc88a824591519f0e85406ff9"
+classification_snapshot = "sha256:1ba4fd92e44c4f17ac7697c93b8b2201a31bdda8c355e5153328af74d754d3cc"
+canonical_catalog_snapshot = "sha256:6a13f04c3d9d8d2d86f113069aae82b8aa159c1ea088e938ba3855911ba20462"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:d884fbe2f478fc91fa97a17961b6d4375c006e0e122996f1336d9c7f44758aac"
+snapshot = "sha256:204852ddf0fcdbea486268d79bf91d8f8f2b10bb55c8732c6773702bf15acf8a"
 families = []
 
 [[review_units]]
@@ -402,6 +402,36 @@ surface_snapshot = "sha256:e58056e8f2c1daf555503d3a9c4974208a2862af57efaa6741620
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
+surface_snapshot = "sha256:7894b7ebaf14262787ab4b7431d60170fe2346d7bfb18f1ff11cf4165c0f2949"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent"
+surface_snapshot = "sha256:818b07c7dccc5de5ddf971d8683f5e7531a519ada257ceb0c005861ef53010a0"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent"
+surface_snapshot = "sha256:bdee8b0cc954882c3c918bc1c1670ea6246ce4c33fe69e2945bf4ba94d7121aa"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"
+surface_snapshot = "sha256:4e18f916e154fe58f453bca30bd8893c0b21fba900a67f085b6dffa9397c30b8"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/seasons/advent"
+surface_snapshot = "sha256:123c27da187ae2e1ef70b1529fe93416b5dc3ad85dc6d413ed0904ffe522c2a9"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/seasons/christmas"
+surface_snapshot = "sha256:23b23afee9883b9ef554cc0a588cc2109b3c258699bcccdf077dd011dae7879d"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass"
 surface_snapshot = "sha256:40cb2fe55c2704938a41e21d124237d606ee09ccd831e73a2481a47b5ee433b1"
 review_state = "pending"
@@ -652,6 +682,36 @@ surface_snapshot = "sha256:6872d914e7ee18d30161b84ee2bf52659252eab8181e9067370f4
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
+surface_snapshot = "sha256:8ec7c70a551604778e54309ec2a19e082981d2c02951e1edfc0250f810ef9cb3"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+surface_snapshot = "sha256:0a77f7bbc3abaacb0c8a9a694acd7f1fd9bebdbd6dd09944d24307cb5bff3164"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+surface_snapshot = "sha256:6efff17805048d897d59ccb0d6bbbf234a333731e756c52b90f6fcdb26bdf4a5"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+surface_snapshot = "sha256:e111a263ae2737a08d5ffe60e69718be04cbb3f7abb723dde4f5b3dd6e9a3e8b"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"
+surface_snapshot = "sha256:15cc9f7e9df5b53b3c7b58d3de5fa8759dd993e960eb955ce80cb3f6010fb588"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"
+surface_snapshot = "sha256:15e8eb641a07ac6a05e20b7439e6e02d98dd84be5e4bb4fe6817ba54b5bd7d70"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc"
 surface_snapshot = "sha256:7e2c626afaad170686249e8e79cd91e8d6057aba6e815ac61a65327acc554da1"
 review_state = "pending"
@@ -822,6 +882,11 @@ surface_snapshot = "sha256:4f5ea8d4fc2612599373d83192efca0c92f2ae9c9154699ae5ca9
 review_state = "pending"
 
 [[review_units]]
+owner_id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+surface_snapshot = "sha256:e1839581fe41041bab7b0bedd38f977a9489d5762ea462dd5de0ec99627b03fc"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
 surface_snapshot = "sha256:4b6dc919cb4fc253c36bfb2606b7f1001aa65033625d096de8e5f9e30fe2fbd9"
 review_state = "pending"
@@ -839,6 +904,16 @@ review_state = "pending"
 [[review_units]]
 owner_id = "theology/angelology"
 surface_snapshot = "sha256:c04e080f0916d95bae6e55dbed6b34a5ea7b831d0dda64a1e91e3de1b45199c8"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/sacraments"
+surface_snapshot = "sha256:759dac670b5526b5ba00b03753ca76e206ea3a63ecfa5fd35765644d82122317"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/sacraments-at-a-glance"
+surface_snapshot = "sha256:d79b96e4414f5d7e9fcf7c1722a33f9ab43e9abd502d0e7b89b4288128e0d0f9"
 review_state = "pending"
 
 [[review_units]]

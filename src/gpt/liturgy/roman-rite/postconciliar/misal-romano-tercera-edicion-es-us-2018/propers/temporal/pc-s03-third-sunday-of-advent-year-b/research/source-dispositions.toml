@@ -1,0 +1,209 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+numbering = "vulgate"
+
+[[sources]]
+id = "calendario"
+binding_index = 1
+binding_sha256 = "a3e70a8a17b59d5480a05f25b462a24be1432ccb7d2b84a8a03d488719cba53b"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "Calendario de 2027, pp. 5, 12 y 54"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fecha, color, ciclo, lecturas y título en español."
+
+[[sources]]
+id = "misal"
+binding_index = 2
+binding_sha256 = "faf4e79da0bee984ecf62bb44f0de2a770f305b0fdf6dc8386ad445152607471"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Missale Romanum 2002, PDF pp. 92–93, Ordo Missae 33–34, Benedictiones sollemnes I.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Referencias de antífonas y oraciones latinas. El Misal español de altar queda pendiente de cotejo."
+
+[[sources]]
+id = "gradual"
+binding_index = 3
+binding_sha256 = "c6d06619fc5fd292f8571f380e31bc5c55b394ee4f5390a8cb2781d452ffacff"
+source_id = "artifact.catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c"
+source_fingerprint = "sha256:a40877c891a50ec355b3a4df23a72a02d5976669b5ea4914966fd6e8531c342c"
+locus = "Graduale Romanum, Solesmes, 1979, pp. 21–24, 569"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cantos opcionales, lugares y cortes observados en las imágenes de las páginas."
+
+[[sources]]
+id = "ambrosio"
+binding_index = 4
+binding_sha256 = "9e38710f7cb078e0fd0badd1ff573ef27c3ea45f76add85dd0fad5dc0e5db5df"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio Evangelii secundum Lucam, II, 25–27"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La imagen divina en las obras del creyente. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 46, last_chapter = 1, last_verse = 47 }]
+
+[[sources]]
+id = "agustin-ii"
+binding_index = 5
+binding_sha256 = "e0be7f7bb35f47cf983d1403ae540715fec06fc8aa3c9c16ff2b3e798faefea6"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-12-02-augustinus-latin.tractate-2-fdc75540"
+source_fingerprint = "sha256:65c4044caa35bdc7d6843743c4c068e2a3994a0e2406b04757904ad6e2ec6c25"
+locus = "In Iohannis Evangelium, II, 5–8"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El monte al amanecer y los ojos débiles. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 6, last_chapter = 1, last_verse = 9 }]
+
+[[sources]]
+id = "agustin-iv"
+binding_index = 6
+binding_sha256 = "c9f0375e6f981b25b190b476c4a9b492bffa373d57381cf8e53d1b6dd1b730ec"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-12-02-augustinus-latin.tractate-4-d94655c2"
+source_fingerprint = "sha256:045dac282aae40329902d2753006a3adbaef78bb8b9ef55982047e8297303a10"
+locus = "In Iohannis Evangelium, IV, 5–9"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Elías y Juan, el testimonio presente y la correa. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 27 }]
+
+[[sources]]
+id = "tomas-juan"
+binding_index = 7
+binding_sha256 = "2e3ba84781b0cf59f57ecfa58672d7af694e76e37146607e6e016488c8cc19b3"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b3014660faaa076387e"
+locus = "Super Ioannem, I, lect. 12"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Explicaciones de la negativa sobre el profeta. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 21, last_chapter = 1, last_verse = 21 }]
+
+[[sources]]
+id = "jeronimo-envio"
+binding_index = 8
+binding_sha256 = "2f25f795d0ec67ad72d7fa0c49081025caab87bce77b346967e76f4ed90fa604"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-1-3-text-454cc1fd"
+source_fingerprint = "sha256:b87f162088878f641762b4bc9dc19f8d3f71c67ea8a8d76791f8184e2158417e"
+locus = "Commentarii in Isaiam XVII, Is 61, 1-3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La unción de Cristo y su predicación en Nazaret. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 1, last_chapter = 61, last_verse = 3 }]
+
+[[sources]]
+id = "jeronimo-vestido"
+binding_index = 9
+binding_sha256 = "1e8124002e16b4d3cf286cd8beadf510dc6687bccd3a58e7d99193bbf9a7cd44"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-10-11-text-a72426ea"
+source_fingerprint = "sha256:8974075f5b6d11a47d3283b5b86b1321a15aba8b399c9a01309378678aa30fb7"
+locus = "Commentarii in Isaiam XVII, Is 61, 10-11"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Diferencia de número, voz eclesial y vestido bautismal. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 11 }]
+
+[[sources]]
+id = "jeronimo-animo"
+binding_index = 10
+binding_sha256 = "64f6c3b08340a3e9a47c993538621300abc2ff8105aab663e030d13e4160122a"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-35-3-10-text-aa20028a"
+source_fingerprint = "sha256:5bf8224582baee83c73ce6c06a3a0ea65ce494f925f73939e87d3ac03480d292"
+locus = "Commentarii in Isaiam X, Is 35, 3-4"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El ánimo de quienes van a recibir a Cristo. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "Is", first_chapter = 35, first_verse = 3, last_chapter = 35, last_verse = 4 }]
+
+[[sources]]
+id = "tomas-isaias"
+binding_index = 11
+binding_sha256 = "652c3e02780f224536776e33a141aef6ae12e822c818e4d2a2ac5cd659205cea"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
+source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
+locus = "Super Isaiam, cap. 61, Gaudens gaudebo"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El don de Dios bajo las imágenes de la protección, el adorno y el fruto. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 11 }]
+
+[[sources]]
+id = "tomas-carta"
+binding_index = 12
+binding_sha256 = "e67a26e90702bd49f649ffe7bfd9a974391815880c3d18879f366cc8ce4bf201"
+source_id = "artifact.thomas-aquinas.super-primum-ad-thessalonicenses.latin-corpusthomisticum-2026-10-13.aquinas-thess-fe77f056"
+source_fingerprint = "sha256:7f738f242b6568cae5dd14d428fda1937788bfe718c50f14616e1bff13639722"
+locus = "Super I Thessalonicenses, V, lect. 2"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La oración en el deseo, el discernimiento y la gracia. Para incorporar un extracto a la cadena falta delimitar y cotejar el pasaje latino autónomo."
+missing_criteria = ["Cotejo del pasaje latino completo y sus límites antes de publicarlo como fragmento."]
+scripture_extents = [{ token = "1Thess", first_chapter = 5, first_verse = 16, last_chapter = 5, last_verse = 24 }]
+
+[[sources]]
+id = "torres-amat-27"
+binding_index = 13
+binding_sha256 = "e8d339da672be18b4b7b2057dd68fdad77f6c7ec61c6e09eae2ad223eaf4dba2"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Is 35, 1-5 y 61"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+
+[[sources]]
+id = "torres-amat-49"
+binding_index = 14
+binding_sha256 = "db3103709fc359a58f45f5d2c671ced233b8c8dd3ecc7a132ee17a753555f446"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Lc 1, 17. 39-55. 76 y 4, 16-22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+
+[[sources]]
+id = "torres-amat-50"
+binding_index = 15
+binding_sha256 = "e7668e3001ec36fe6c1f9bda8138e035b89bb7caa54666104df5084dc757588d"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+locus = "Jn 1, 1-36"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+
+[[sources]]
+id = "torres-amat-57"
+binding_index = 16
+binding_sha256 = "a49868fb347bb25c1b79ac44c30d46110923aa4b1172d9b8faa920ae88b2b911"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-57-filipenses-0c281109"
+source_fingerprint = "sha256:46f7992880c3819910e97b2aa300fbecdafb4d2deb3fb140413984e88bb67eb5"
+locus = "Flp 4, 1-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."
+
+[[sources]]
+id = "torres-amat-59"
+binding_index = 17
+binding_sha256 = "f7cc9527ee4db3273e97f96d6211fca6223478ea9b5a957108dec68654855db4"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-59-1-tesalonicenses-a4cec035"
+source_fingerprint = "sha256:e24f50b894ae3b217e1622abf94665689cb03441a1ec54feb07d466d2329fe94"
+locus = "1 Tes 5, 14-28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio y contexto. Transcripción de Emendatio de la edición de Barcelona, 1883–1884."

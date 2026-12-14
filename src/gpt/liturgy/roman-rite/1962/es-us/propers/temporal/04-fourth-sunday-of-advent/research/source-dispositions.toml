@@ -1,0 +1,154 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"
+numbering = "vulgate"
+
+[[sources]]
+id = "misal-vaticano"
+binding_index = 1
+binding_sha256 = "25c1ae1eb989665cffe1a53550c14278c7ba88da0dc78e8817d4aa22929fbcd0"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Rubricae generales, 11, 15, 20, 109, 111, 128, 131, Calendarium, LIII, 1-2, 8, 88-97, 1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El facsímil de 1962 fija el domingo, su rango y sus textos latinos, incluidas las rúbricas del temporal y el prefacio de la Santísima Trinidad. Se usa como testimonio del texto."
+
+[[sources]]
+id = "misal-pustet"
+binding_index = 2
+binding_sha256 = "9d657382ac742d2ab54deaf5dd9623a8e2910034e81f41605a90e899785bc663"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 13-14, pp. 251-252"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del testigo de 1862 en las imágenes del impreso, incluidas las variantes indicadas en propers/verified.md. Se usa como testimonio del texto."
+
+[[sources]]
+id = "pustet-ocr"
+binding_index = 3
+binding_sha256 = "851403107aef7afd406a348e519f12ca47259ca03187bae2e490cecfefeeea1b"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "14603-14749, 40815-40884"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El texto reconocido por máquina sirve para localizar las imágenes. Se conserva el extracto en propers/retrieved.txt. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-53"
+binding_index = 4
+binding_sha256 = "c300de75101466e62ef3157ea4f87fbe24d85ac14285aedc75d40051582e41f1"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+locus = "1Cor.3.5-9, 1Cor.4.1-5, 1Cor.11.28-31"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pasaje de estudio de la epístola y contexto del ministerio y del examen de conciencia. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-49"
+binding_index = 5
+binding_sha256 = "ad38500fa304f2f52f5c364d9aa40d06b52f845395a41057ec2cc366e166cd98"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Luke.1.26-45, Luke.1.56, Luke.3.1-6, Luke.3.7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pasaje de estudio del Evangelio, saludos del ofertorio, duración de la visita y continuación tras el v. 6. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-47"
+binding_index = 6
+binding_sha256 = "457d7816581f60f45eb202eb30cacf3f6e26cc44888e67ee97498e8e627c3850"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+locus = "Matt.1.23"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sentido del nombre de Emmanuel en el canto de comunión. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-21"
+binding_index = 7
+binding_sha256 = "94cb52747ed3e657b46a40e1c831dc85c88ab7faadc7401b55a6386f4a46f6f5"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.18.2, Ps.18.13, Ps.144.18, Ps.144.21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Gloria revelada y culpas ocultas. La alabanza de todos los mortales. Se usa como testimonio del texto."
+
+[[sources]]
+id = "torres-amat-27"
+binding_index = 8
+binding_sha256 = "3ab90014a68fc5bc6d660f2f57c29cbfa36be3d96a7b56a6cd3bcaedc8220cf7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Is.7.10-14, Is.11.1, Is.40.1-5, Is.45.1-12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La casa de David, la raíz de Jesé, la preparación del camino y la llamada de Ciro. Se usa como testimonio del texto."
+
+[[sources]]
+id = "ambrosio-lucas"
+binding_index = 9
+binding_sha256 = "43b99ff92edcb8434a2fce9c425cae84689a37aa29eaf9c582d168b1559faf2c"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "2.8, 2.9, 2.16, 2.17, 2.18, 2.19, 2.20, 2.21, 2.22, 2.23, 2.24, 2.67, 2.68, 2.73"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Plenitud de gracia, fe de María, visita, fruto y resurrección. La palabra que precede a la voz en el corazón de Juan. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de ambrosio-lucas en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "Luke", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 42 },
+  { token = "Luke", first_chapter = 3, first_verse = 2, last_chapter = 3, last_verse = 4 },
+]
+
+[[sources]]
+id = "gregorio-camino"
+binding_index = 10
+binding_sha256 = "a01fa8ff1a2c5390161cfb6d4d040c2f57eb85e45981bc6bafa9235a9bfd02bf"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "20.1-7"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Rey y sacerdote, bautismo y penitencia, valle y soberbia, mansedumbre y juicio. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de gregorio-camino en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "Luke", first_chapter = 3, first_verse = 1, last_chapter = 3, last_verse = 7 },
+]
+
+[[sources]]
+id = "tomas-corintios"
+binding_index = 11
+binding_sha256 = "c9fec96293a37da766055d18d63d1e9177b3a5d4afcfccf4d415a2e86021ff2c"
+source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomisticum-web-2026-07-26.c1c-html-8be5b71c"
+source_fingerprint = "sha256:b19414609ff57fc7c9dd943ed4bc54893a47bc6fe1fb131964a23ce1e0c6a47a"
+locus = "4.l1"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Diferencia entre el examen personal, el juicio de lo manifiesto y la sentencia definitiva del Señor. Texto latino, núm. 86244. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de tomas-corintios en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "1Cor", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 5 },
+]
+
+[[sources]]
+id = "tomas-isaias"
+binding_index = 12
+binding_sha256 = "55122c8d01617cbcc8f80a59c892c0b8aaf6f19d99343fefc2656062b785153c"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
+source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
+locus = "40, 45"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La aspereza de los caminos, la manifestación de la gloria y la tierra que da su fruto. Distinción de la acción de la gracia y la cooperación de María. La lectura directa del pasaje sirve al estudio. La admisión de cada fragmento en la Catena requiere una verificación separada de sus límites y de los versículos explicados."
+missing_criteria = ["Verificar los límites de tomas-isaias en esta edición y su correspondencia con el pasaje indicado para la Catena."]
+scripture_extents = [
+  { token = "Is", first_chapter = 40, first_verse = 3, last_chapter = 40, last_verse = 5 },
+  { token = "Is", first_chapter = 45, first_verse = 8, last_chapter = 45, last_verse = 8 },
+]
