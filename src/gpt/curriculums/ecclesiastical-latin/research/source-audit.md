@@ -181,3 +181,39 @@ deployment, or publication. The separate 23 July 2026 instruction
 release-clears only the exact installed PDF bytes and reserves its distinct
 integration and publication authority to the primary session after the
 recorded gates; it supplies no missing rights analysis or review.
+
+## Foundations grammar checks
+
+On 13 December 2026 the first four lessons were checked against the
+[editions recorded for this review](edition-manifest.md#foundations-witnesses-checked-on-13-december-2026).
+
+- Bennett §§10–19 and 20–25 distinguish inflection, gender, noun types,
+  stems and endings. Section 17.3 matters for the learner's shortcut.
+  The **working stem** here is what remains when the course ending is
+  removed from a genitive singular. It is a way to form the paradigm,
+  with no claim about a historical stem vowel. Only the third of the
+  first three declensions uses *-is* for this step.
+- Bennett §§28–29, 32, 34–41 cover third-declension stems, neuters and
+  variation. Compare the mixed pattern in §40.1e for *civitas* with
+  the ablative variation for *navis* in §41.4. The packet records
+  alternative forms when several answers are defensible in its spelling.
+- Bennett §25.3–4 and Allen–Greenough §49 anchor the exceptional second
+  declension forms. Bennett's classical limit on singular address for
+  *deus* cannot settle the use at Mass. The Gloria on Missal PDF p. 300
+  supplies the actual address *Domine Deus*. The Sanctus on PDF p. 365
+  supplies plural *cæli* with *pleni*.
+- Bennett §§63, 84, 89, 93–100, 112 and 121 supply adjective, pronoun
+  and verb comparisons. The course lists the supine *visum* as the
+  fourth principal part of *video*. Bennett's *visus* supplies the same
+  base. The unmarked vowel lengths in the packets make the conjugation
+  information in a verb entry important.
+- For the clause and case work compare Bennett §§141–143, 163–175,
+  182, 187, 198, 203, 222, 228, 234, 250 and 254–255. The reader gives
+  *domum* as a destination and supplies the meaning of *sub vesperum*
+  before asking for the retelling. No general treatment of the fourth
+  declension or the syntax of time is assumed.
+
+The two ordinary readers retain their original Latin and class P. The
+[page checks](passage-inventory.md#foundations-page-checks) cover the
+received excerpts separately. No later worksheet or parallel biblical
+witness inherits a page check merely by sharing a phrase.

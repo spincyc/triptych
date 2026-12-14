@@ -116,3 +116,91 @@ belong in `production-manifest.md`. At this audit's completion, the redesigned
 PDFs were installed but remained unreleased on explicit hold. The separate 23
 July 2026 exact-byte exception now release-clears only their immutable
 installed hashes; it supplies no missing Latin, rights, or independent review.
+
+## Foundations review of 13 December 2026
+
+The check covered all 16 worksheets I.1–16, each with five exercises
+and one passage, both class P readers, six integrated practices and the
+M01 and M02 memory sets. The same prompts and answers feed the learner
+and solutions renderings. No worksheet, passage or memory identifier moved.
+
+- **M01.** Distinguish a grammatical subject from an agent. In John 1:1,
+  the prepositional phrase is already complete and *erat* has no direct
+  object. In the reading exercise with *legit*, *verbum* can be an object.
+  The reorderings keep the noun cases, while the exchange of participants
+  changes them. The dictionary task supplies the verb bases. The remaining
+  practice models give the six case uses, changed agreement, and alternatives
+  where the clause permits them.
+- **M02.** In the five noun paradigms the table order includes the
+  vocative. With the supplied nouns, *regi* has one reading, *viae* four
+  and *animalia* three. The models show how to narrow each set. The
+  connected exercise follows each noun and verb through the change of
+  number. The garden reader now checks the noun groups, seven parses,
+  compositions, map labels and both appearances of the replacement
+  character.
+- **Worksheets.** The second-declension key gives alternatives for
+  *deus*. The stem of *altare* ends in *r*, but the nominative ends in
+  *-e*. In I.16 the adjective needs correction and the dative pronoun can
+  stand. The prompt no longer requires a second error. The restrictions on
+  English renderings recorded in the passage inventory remain in force.
+- **Shared returns.** EL-MW prints the same two composition and
+  reconstruction sets and the same grammar facts. G001–003, G006, G008
+  and G011–012 now give examples or more specific tests. The M01 model
+  describes the size and color of a single bird. M02 keeps the object
+  and the singular verb when the subject changes. The lexeme schedule,
+  including all delayed returns, is unchanged.
+
+### Independent attempt before seeing the keys
+
+A second model reader worked from the teaching and learner materials,
+writing answers before opening the models. The attempt included both
+ordinary readers, the memory and transfer work, and 48 worksheet items
+per packet. It exposed assumptions the author could supply from memory
+but a first reader could reasonably miss.
+
+- **M01.** I.1 now schedules the worksheets after both teaching units.
+  I.1.6 identifies the subject explicitly as nominative singular neuter.
+  W.I.6 supplies the gender and full entry behind *hominibus*. The fox
+  reader checks agreement wherever the predicate adjective stands.
+  W.I.6 uses separate glosses so the reader can compare the analysis with
+  the restricted exercise key without expecting an English text there.
+- **M02.** The entry for *principium* supplies the gender that *-o* leaves
+  open. The note on *Christus* identifies its declension. The integrated
+  task now admits *puer*, requests three clauses and distinguishes giver,
+  gift and recipient. G012 includes the possible vocative *via*. I.11
+  asks for the acclamation, since *per* is also invariable. W.I.9
+  explains the force of the repetition. I.13 specifies the received opening
+  formula to distinguish it from a phrase of direction. I.15 allows the
+  alternative accusative plural taught in the lesson. The scene with the
+  boys explains how the following dative plural supports the subject
+  reading of *pueri*. Recovery practice can use a newly built phrase
+  when the reader lacks the form.
+
+This was a check of immediate solvability. It supplies no evidence of
+retention at a later sitting or of performance by first-time human learners.
+
+During the first reader's search for the source of an M01 problem, four
+lines from M02 appeared before that packet was attempted. A fresh reader
+therefore saved solutions to all 48 M02 exercises and M01 I.1.6 and I.5.6
+before opening either key. All fifty responses agreed in substance.
+The reader also tested M02 recall, reading, composition and transfer.
+The final wording identifies the singular command *dona*, supplies
+*mundus, mundi m.* and *tu*, and explains the dependencies of *omnia*,
+*sæculorum*, *mundi* and *Dei* in I.11, I.12 and I.16. No change to a
+received passage or to the availability of a translation was needed.
+
+### Reader and production checks
+
+The first independent reading covered the two complete packets, including
+the writing-space labels and the terminal sources. The reader found the
+map retelling and the comparison of Genesis and John helpful, and found
+no defensive qualifications about Catholic practice. The main remaining
+editorial concern is the course-wide source and rights vocabulary in the
+shared closing pages. A revision of those pages would affect the whole
+curriculum. These two packets keep the existing dispositions for translations.
+
+All 37 curriculum outputs were typeset for the structure check. The six
+liturgical rights tests ran against the sources and this complete temporary
+PDF tree. The exact location checks passed, including the 12 matches in
+M01, two in M02 and two in the memory workbook. These checks concern the
+locations and explanations of matches. They grant no additional reuse rights.

@@ -112,3 +112,27 @@ automated parser, generated dictionary entry, or donor PDF controls the text.
 OCR extracted from the named scans was used transiently for search and
 cross-checking and is not a tracked source. A searchable match is not recorded
 as visual collation unless the corresponding page image was inspected.
+
+## Foundations witnesses checked on 13 December 2026
+
+- The CMAA Missal PDF matched the SHA-256 recorded above. See the
+  [passage inventory](passage-inventory.md#foundations-page-checks)
+  for the exact page images and boundaries. Genesis 1:1 was read on
+  [Hetzenauer scan 0001](https://www.sacredbible.org/hetzenauer1914/scans/0001.jpg),
+  606,419 bytes, SHA-256
+  `bd8d643174885a696ba209f919a32c13686d546e7095a4359ae9e726b1a38730`.
+- Charles E. Bennett, [*New Latin Grammar*, revision of 1918](https://www.gutenberg.org/files/15665/15665-h/15665-h.htm),
+  Gutenberg 15665 HTML, SHA-256
+  `3b97fa9d0aeeafdcc1f049ee9e55997e6debf5a8a23d01aa2118c060a810a74f`.
+  The [source audit](source-audit.md#foundations-grammar-checks) identifies
+  the paragraphs used for this review.
+- Meagan Ayer, ed., *Allen and Greenough’s New Latin Grammar for Schools
+  and Colleges* (Dickinson College Commentaries, 2014),
+  [§49](https://dcc.dickinson.edu/grammar/latin/2nd-declension-case-forms),
+  especially c and g, HTML SHA-256
+  `7cfec7f7c3156dff09e3537d65cff00d11a43efecad5a2bd17578c739e3e2230`.
+  The linked [paradigm of deus](https://dcc.dickinson.edu/sites/default/files/deus_decl_0.jpg)
+  has SHA-256
+  `9115299614b2b28f69421a049c841b8091b6b0aa05490f2e25222c909051acdb`.
+  These grammar references supply comparisons only. No modern page image,
+  chart or editorial prose is included in the publications.

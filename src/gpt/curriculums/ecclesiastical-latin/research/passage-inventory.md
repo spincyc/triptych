@@ -89,6 +89,43 @@ are ordinary project-created number-and-time examples, likewise confined to
 their recorded locations. The machine-readable allowlist supplies the typed
 basis and review record without storing protected wording.
 
+The 13 December 2026 check retired obsolete source locations 010 and
+012 and their former print locations 043 and 044. Location 002 follows I.14.1. The retained W.I.56
+source location 011 moved with the preceding lessons. Print locations
+031–042, 045 and 046 follow the same existing worksheet occurrences in
+the two revised packets. EL-MW retained 028 and 029 on PDF p. 12. These
+changes leave the reviewed digests, authority scopes and original review
+date intact. They confer no additional permission. The inherited literal
+English line at W.I.6 has been replaced with word glosses. The separate
+I.5.1, I.13.1 and W.I.13 rendering dispositions still apply.
+
+## Foundations page checks
+
+The following checks were made on 13 December 2026 against the page
+images in the [edition manifest](edition-manifest.md). Page numbers
+refer to the facsimile PDF unless the scan is specified. Liturgical
+excerpts follow the Missal. The parallel biblical references retain their
+own status. Accents, ligatures, capitalization, line breaks, punctuation
+and speaker labels are normalized. The opening and closing limits below
+matter when a classroom example uses only part of the text.
+
+| Occurrences | Page and extent | State |
+|---|---|---|
+| W.I.1, I.1.1, I.3.1 and the I.1 teaching fragment | 408–409, no. 1139, Last Gospel, first clause of Jn 1:1 and opening clause of 1:14 | V-M |
+| W.I.2, I.2.1 | 298, no. 1021, greeting alone and with its reply | V-M |
+| W.I.3, W.I.10, I.10.1 | 404, nos. 1132–1133, dismissal response | V-M |
+| I.4.1 | 404 and 365, dismissal response and a separate acclamation placed together for study | P |
+| W.I.4, I.6.1 | 297, no. 1015, doxology through *Sancto* | V-M |
+| W.I.5, W.I.11, I.7.1 | 399, no. 1120, final Agnus invocation. W.I.5 stops at *mundi*. W.I.11 isolates the two-word object phrase also found on p. 300. I.7.1 joins the petition with a comma. | V-M |
+| I.12.1 | 399, same invocation. The exercise removes *qui* and places the object phrase before its verb. | A |
+| W.I.6, W.I.13, I.5.1, I.13.1 | 300, Gloria, from *pax* through *voluntatis* after *Et in terra*. The same page supplies the separate address *Domine Deus* in I.3. | V-M |
+| W.I.7 | 401, no. 1126, opening through *dignus* | V-M |
+| W.I.8, I.9.1 | Hetzenauer scan 0001, Gn 1:1. The course omits the comma before *et*. | V-V |
+| W.I.9, I.11.1 | 365, no. 1073, preface dialogue, conclusion alone and with the separate response. The Sanctus on that page supplies the I.3 clause through *terra*. | V-M |
+| W.I.12, I.16.1 | 297, no. 1014, opening antiphon alone and with its reply joined by a comma. The verse within the psalm at no. 1015 begins with an additional *Et*. | V-M |
+| W.I.14, I.8.1, I.15.1 | 401, no. 1127, Communion formula through *meam* in the first two instances and through *æternam* in the last | V-M |
+| W.I.15, I.14.1 | 297, no. 1013, sign of the cross through *Sancti*, without the response | V-M |
+
 ## Verified connected-reader register
 
 | Stable source ID | Received object | Edition locator | State |
@@ -148,9 +185,9 @@ boundary; adapted or unresolved rows keep their own state.
 
 | Worked ID(s) | Governing source decision | State |
 |---|---|---|
-| W.I.1 → I.1.1; W.I.2 → I.2.1; W.I.3 → I.10.1; W.I.4 → I.6.1; W.I.5 → I.7.1; W.I.6 → I.5.1; W.I.7 → I.28.1 | Same received phrase or a contiguous shorter excerpt; see the mapped worksheet row | L |
-| W.I.8 → I.9.1; W.I.9 → I.11.1; W.I.10 → I.10.1; W.I.12 → I.16.1; W.I.13 → I.5.1; W.I.14 → I.8.1; W.I.15 → I.14.1 | Same source decision | L |
-| W.I.11 | *Peccata mundi*, a two-word fragment recurring in the Gloria and Agnus Dei | L |
+| W.I.1–7 | See [Foundations page checks](#foundations-page-checks) for the extent of each excerpt | V-M |
+| W.I.8 | Gen. 1:1 as in I.9.1 | V-V |
+| W.I.9–15 | See [Foundations page checks](#foundations-page-checks) for the extent of each excerpt | V-M |
 | W.I.16 → I.19.1; W.I.17 → I.17.1; W.I.18 → I.18.1; W.I.19 → I.20.1; W.I.20 → I.22.1; W.I.21 → I.23.1; W.I.22 → I.21.1 | Same source decision | L |
 | W.I.23 | *Omnipotens sempiterne Deus*; common vocative fragment, but no one controlling occurrence is identified | U |
 | W.I.24 → I.15.1; W.I.25 → I.25.1; W.I.26 → I.28.1; W.I.27 → I.23.1; W.I.28 → I.26.1; W.I.29 → I.27.1; W.I.30 → I.29.1 | Same source decision | L |
@@ -224,23 +261,15 @@ a familiar prayer or verse.
 
 | Stable ID(s) | Exact source or composition decision | State |
 |---|---|---|
-| I.1.1; I.46.1 | Clementine Vulgate, Io. 1:1; also 1962 Missal, Last Gospel; first clause and full verse respectively | L |
-| I.3.1 | Io. 1:14a; also 1962 Missal, Last Gospel | L |
-| I.46.2 | Io. 1:2–3a; also 1962 Missal, Last Gospel | L |
-| I.2.1; I.41.1 | 1962 Missal, Ordo Missæ, recurring *Dominus vobiscum / Et cum spiritu tuo* dialogue | L |
+| I.1.1, I.2.1, I.3.1, I.5.1–I.8.1, I.10.1, I.11.1, I.13.1–I.16.1 | [Foundations page checks](#foundations-page-checks) give the Missal page, divisions between speakers and limits of each excerpt | V-M |
+| I.4.1 | Separate responses combined for study | P |
+| I.9.1 | Clementine Vulgate, Gen. 1:1, Hetzenauer scan 0001 | V-V |
+| I.12.1 | Rearrangement of the Agnus clause with the relative omitted | A |
+| I.46.1 | Clementine Vulgate, Io. 1:1, full verse, also 1962 Missal, Last Gospel | L |
+| I.46.2 | Io. 1:2–3a, also 1962 Missal, Last Gospel | L |
+| I.41.1 | 1962 Missal, Ordo Missæ, recurring *Dominus vobiscum / Et cum spiritu tuo* dialogue | L |
 | I.19.1 | Same dialogue, response only | L |
-| I.4.1 | Two independent Missal responses, *Deo gratias* and *Amen*, placed together by the course; not one continuous received text | P |
-| I.5.1; I.13.1 | 1962 Missal, Gloria, *pax hominibus bonæ voluntatis*; biblical parallel Lc. 2:14 | L |
-| I.6.1 | 1962 Missal, Prayers at the Foot, Psalm 42 doxology | L |
-| I.7.1; I.46.4 | 1962 Missal, Agnus Dei, final invocation | L |
-| I.8.1 | 1962 Missal, celebrant's Communion formula, through *animam meam*; boundary truncation before *in vitam æternam* | L |
-| I.15.1 | Same formula through *in vitam æternam* | L |
-| I.9.1 | Clementine Vulgate, Gen. 1:1 | L |
-| I.10.1 | 1962 Missal, recurring response after lessons and at dismissal | L |
-| I.11.1 | 1962 Missal, recurring conclusion and response, *Per omnia sæcula sæculorum. Amen* | L |
-| I.12.1 | Based on the Gloria/Agnus phrase *qui tollis peccata mundi*; reverses word order and removes the relative | A |
-| I.14.1 | 1962 Missal, opening sign-of-the-cross formula | L |
-| I.16.1 | Ps. 42:4; also 1962 Missal, Prayers at the Foot | L |
+| I.46.4 | 1962 Missal, Agnus Dei, final invocation | L |
 | I.47.1; I.47.2 | Ps. 42:3; also 1962 Missal, Prayers at the Foot; consecutive halves | L |
 | I.17.1 | Clementine Vulgate, Lc. 23:46 | L |
 | I.18.1 | Clementine Vulgate, Ps. 117:24 | L |

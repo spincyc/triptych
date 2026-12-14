@@ -22,8 +22,8 @@ Pronunciation is outside this course. Begin with the course guide.
 | Packet | PDF | Stable lessons and focus |
 | --- | --- | --- |
 | **EL-M01 · Form, Case, and Agreement** | [PDF](../pdf/gpt/curriculums/ecclesiastical-latin/01-foundations/01-form-case-and-agreement.pdf) | EL-I.1–I.2; the first ordinary sentences, form and function, cases, agreement, and government. |
-| **EL-M02 · The Noun Systems** | [PDF](../pdf/gpt/curriculums/ecclesiastical-latin/01-foundations/02-noun-systems.pdf) | EL-I.3–I.4; first through fifth declensions and dependable noun recognition. |
-| **EL-M03 · Nouns and Adjectives** | [PDF](../pdf/gpt/curriculums/ecclesiastical-latin/01-foundations/03-nouns-and-adjectives.pdf) | EL-I.5–I.6; adjective systems, substantive use, and cross-declension agreement. |
+| **EL-M02 · The Noun Systems** | [PDF](../pdf/gpt/curriculums/ecclesiastical-latin/01-foundations/02-noun-systems.pdf) | EL-I.3–I.4 cover the first three declensions and how to recognize noun forms. |
+| **EL-M03 · Nouns and Adjectives** | [PDF](../pdf/gpt/curriculums/ecclesiastical-latin/01-foundations/03-nouns-and-adjectives.pdf) | EL-I.5–I.6 cover the fourth and fifth declensions, adjective systems, substantive use, and cross-declension agreement. |
 | **EL-M04 · Being and Present Action** | [PDF](../pdf/gpt/curriculums/ecclesiastical-latin/01-foundations/04-being-and-present-action.pdf) | EL-I.7–I.8; *sum*, *possum*, and the present active system in connected prose. |
 | **EL-M05 · Perfect, Passive, and Deponent Verbs** | [PDF](../pdf/gpt/curriculums/ecclesiastical-latin/01-foundations/05-perfect-passive-and-deponents.pdf) | EL-I.9–I.10; completed action, passive systems, and deponent meaning. |
 | **EL-M06 · Pronouns, Prepositions, and Connected Reading** | [PDF](../pdf/gpt/curriculums/ecclesiastical-latin/01-foundations/06-pronouns-prepositions-and-reading.pdf) | EL-I.11–I.12; reference, prepositional government, and a repeatable connected-reading method. |

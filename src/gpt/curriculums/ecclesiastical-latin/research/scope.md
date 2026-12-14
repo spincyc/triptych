@@ -232,3 +232,19 @@ independent review. Installation did not itself release-clear the redesigned
 set or resolve any recorded source, rights, or review limit. The separate 23
 July 2026 exact-byte exception now release-clears only the 37 immutable
 installed PDF hashes; it completes none of those outstanding matters.
+
+## Foundations review of 13 December 2026
+
+This review covers EL-M01 and EL-M02, the common grammar facts and
+composition models they print in EL-MW, and their source and answer records.
+The starting assumption is English literacy. The learner first needs to see
+why a change of order can leave the subject intact while a change of ending
+can transfer the action to another subject. The second packet asks the learner
+to use a noun entry to build forms, then decide which of those forms a story
+actually requires. Neither packet presupposes the verb courses that follow.
+
+The review keeps the two project stories, received Latin, worksheet IDs and
+scheduled memory returns. The previously dated edition and production
+records describe earlier copies. Their exact-byte exceptions cannot be
+transferred to a revision. The publication records continue to govern the
+three leaves separately.
