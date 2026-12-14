@@ -368,6 +368,68 @@ contexts:
       questions Jesus in verse 33; their dialogue continues through verse 37.
       The arrest across the Cedron and the subsequent trial belong to the
       Jerusalem Passion narrative, not a claim about the place of writing.
+  - scope: [{book: Ps, chapter: 9, first: 5, last: 5}, {book: Ps, chapter: 9, first: 10, last: 10}]
+    whole_passage: true
+    label: The Lord judges justly and shelters the poor
+    sources: [bible:douay-rheims:Ps.9.5, bible:douay-rheims:Ps.9.8, bible:douay-rheims:Ps.9.9, bible:douay-rheims:Ps.9.10]
+    basis: >-
+      The singer addresses the judge who upheld his cause. The Lord who
+      judges the world from his throne is a refuge for the poor in distress.
+  - scope: {book: Ps, chapter: 12, first: 4, last: 5}
+    whole_passage: true
+    label: The psalmist asks God to give light to his eyes lest he die
+    sources: [bible:douay-rheims:Ps.12.4, bible:douay-rheims:Ps.12.5]
+    basis: >-
+      The singer fears the sleep of death and the triumph his enemy would
+      claim over him.
+  - scope: {book: Ps, chapter: 26, first: 1, last: 3}
+    whole_passage: true
+    label: The psalmist trusts the Lord even if an army camps against him
+    sources: [bible:douay-rheims:Ps.26.1, bible:douay-rheims:Ps.26.2, bible:douay-rheims:Ps.26.3]
+    basis: >-
+      The singer calls the Lord his light and protector. He recalls the
+      fall of his enemies and imagines an army encamped against him.
+  - scope: {book: Ps, chapter: 78, first: 9, last: 10}
+    whole_passage: true
+    label: The people ask pardon after invaders defile the temple in Jerusalem
+    sources: [bible:douay-rheims:Ps.78.1, bible:douay-rheims:Ps.78.2, bible:douay-rheims:Ps.78.3, bible:douay-rheims:Ps.78.9, bible:douay-rheims:Ps.78.10]
+    basis: >-
+      The lament opens with the profanation of the sanctuary and the blood
+      shed around Jerusalem. The people plead for forgiveness and fear
+      that the nations will mock their God.
+  - scope: {book: Luke, chapter: 5, first: 1, last: 11}
+    whole_passage: true
+    label: Jesus calls Simon after the great catch on the lake of Genesareth
+    sources:
+      - bible:douay-rheims:Luke.5.1
+      - bible:douay-rheims:Luke.5.3
+      - bible:douay-rheims:Luke.5.4
+      - bible:douay-rheims:Luke.5.5
+      - bible:douay-rheims:Luke.5.6
+      - bible:douay-rheims:Luke.5.7
+      - bible:douay-rheims:Luke.5.8
+      - bible:douay-rheims:Luke.5.10
+      - bible:douay-rheims:Luke.5.11
+    basis: >-
+      Jesus teaches from Simon’s boat and tells him to put out into deep
+      water. The catch fills both boats. Jesus tells Simon he will catch
+      men, and the fishermen leave everything to follow him.
+  - scope: {book: Rom, chapter: 8, first: 18, last: 23}
+    whole_passage: true
+    label: Paul tells the faithful in Rome that we await the redemption of our bodies
+    sources:
+      - bible:douay-rheims:Rom.1.1
+      - bible:douay-rheims:Rom.1.7
+      - bible:douay-rheims:Rom.8.18
+      - bible:douay-rheims:Rom.8.19
+      - bible:douay-rheims:Rom.8.20
+      - bible:douay-rheims:Rom.8.21
+      - bible:douay-rheims:Rom.8.22
+      - bible:douay-rheims:Rom.8.23
+    basis: >-
+      Paul addresses Christians in Rome. Creation groans in hope of freedom
+      from corruption. Paul includes himself among those who have received
+      the firstfruits of the Spirit and still await bodily redemption.
 
 # Places qualify the named date relation; they never supply a date.
 settings:
@@ -1039,13 +1101,14 @@ calendar_estimates:
         endpoint: {year: 1055, era: bc}
         statement: no later than David's accession
       label: "By David's accession, c. 1055 B.C."
-    qualification: "Corbett's chronology; Saul's accession unresolved"
+    qualification: "usual chronology in Corbett, Saul’s accession unresolved"
     inputs: [israel.monarchy.saul-reign, israel.monarchy.david-traditional-era]
     sources:
       - passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology
       - artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text
     basis: >-
-      Corbett places Saul's death before David's accession and reports the
-      latter at 1055 B.C. This calendar boundary locates Saul's reign without
-      treating the problematic two-year reading as its complete duration or
-      inventing a starting year.
+      Corbett’s opening paragraph gives the usual chronology for David’s
+      reign and reports other estimates thirty to fifty years later.
+      His narrative places Saul’s death before David’s accession at Hebron.
+      Only the usual chronology supplies this limit on Saul’s reign.
+      The problematic two-year reading gives no secure starting year.

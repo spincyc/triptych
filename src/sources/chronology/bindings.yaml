@@ -335,6 +335,49 @@ bindings:
     sources:
       - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-118-attribution-and-occasions
 
+  # Fourth Sunday after Pentecost, 1962. The four titles were checked
+  # against the Douay-Rheims on 2026-12-13. Only the appointed verses
+  # receive David's regnal reference here. The writing dates remain open.
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 9, first: 5, last: 5}
+      - {book: Ps, chapter: 9, first: 10, last: 10}
+    note: >-
+      The Douay title calls this "A psalm for David." The hidden things
+      of the Son give no date for the occasion. The Alleluia draws on
+      two separate verses.
+    sources:
+      - bible:douay-rheims:Ps.9.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 12, first: 4, last: 5}]
+    note: >-
+      The Douay title reads "a psalm for David." It identifies no
+      occasion for the plea for light in the Offertory.
+    sources:
+      - bible:douay-rheims:Ps.12.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 17, first: 3, last: 3}]
+    note: >-
+      The Douay title names "David, the servant of the Lord" as the
+      speaker. His reign identifies him. The deliverance from Saul in
+      the title and the persecution during Saul's reign retain their
+      separate settings for this Communion verse.
+    sources:
+      - bible:douay-rheims:Ps.17.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 26, first: 1, last: 3}]
+    note: >-
+      The Douay title reads "The psalm of David before he was anointed."
+      It leaves the anointing unspecified. The regnal years identify the
+      speaker traditionally associated with the Introit verses and leave
+      their occasion undated.
+    sources:
+      - bible:douay-rheims:Ps.26.1
+
   # === bind-passion ====================================================
   # --- The Passion, harmonised ------------------------------------------------
   # One binding per event, carrying one scope per Gospel, so that the harmony is
