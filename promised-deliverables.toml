@@ -1,6 +1,33 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-study-integration-2026-12-14"
+owner = "PROJECT-WORK.md"
+promise = "Rebase the seven GPT study revisions and two additions onto main, reconcile the Spanish release and push the verified result to origin/main."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "rebase"
+  criterion = "Preserve all thirteen reader sources, the accepted Fourth Sunday review and the Spanish publications, and resolve the homily heading conflict."
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/gpt-1962-44-fourth-after-pentecost-2026-12-13/CYCLES.md", "tools/tests/test_workflow_proper_study_language.py"]
+  check = "path_exists"
+
+  [[deliverables.requirements]]
+  id = "verification"
+  criterion = "Regenerate the shared records and verify the combined site and print inputs before publication."
+  status = "open"
+  evidence = ["src/sources/inventories/publications-v1.toml", "release/browser-products.json", "release/public-alpha.json", "src/index/readers.json", "PROJECT-WORK.md"]
+  check = "path_exists"
+
+  [[deliverables.requirements]]
+  id = "push"
+  criterion = "Confirm the reconciled commit reached origin/main by fast-forward and record the automatic Pages result."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+  check = "path_exists"
+
+[[deliverables]]
 id = "gpt-es-advent-library-2026-12-13"
 owner = "PROJECT-WORK.md"
 promise = "Prepare GPT U.S. Spanish Advent studies, seasonal handbooks and sacramental references and independently review language support and deployment on the feature branch."

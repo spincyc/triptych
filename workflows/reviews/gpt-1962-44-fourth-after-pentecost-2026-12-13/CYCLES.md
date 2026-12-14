@@ -41,7 +41,7 @@ independent review passed the evidence, including twenty chronology rows.
 
 During registration, the source reader put some passages with identical
 locators in a different order on successive builds. Reading the saved
-library reversed the order of the records. The fix in `2ee570f3dc`
+library reversed the order of the records. The fix in `ec98c68072`
 preserves the manifest order. The regression failed on the old loader and
 passed on the repair. The cached and uncached projections agreed across
 all 860 files.
@@ -84,7 +84,7 @@ appeared in Latin and English in the full study.
 
 ## First reader inspections
 
-The three source editions entered `38b6431cf1` together. The source check
+The three source editions entered `c717fc2092` together. The source check
 matched all four independent reviews against the inputs in the checkout.
 That first conversion of the full study had SHA-256
 `c5c8ddc5b69ecfad4a6f7aa2e02b3947e4ed5734b707599744a33b7ffaee5477`.
@@ -154,7 +154,7 @@ the contribution record was grouped by reasoning effort.
 
 ## Revised readers
 
-The revised sources in `39a265b807` produced the following conversions.
+The revised sources in `6e8cebec9b` produced the following conversions.
 
 | Reader | Markdown SHA-256 |
 | --- | --- |

@@ -5,7 +5,42 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-13.
+Last reconciled: 2026-12-14.
+
+## GPT study revisions on main, 14 December 2026
+
+<!-- promised-deliverable: gpt-study-integration-2026-12-14 -->
+
+The follow-up request authorizes rebasing the 13 December revisions,
+reconciling them with the Spanish release and pushing to `origin/main`.
+The work below from `a450480501` now follows `d77d936ebc`. All thirteen
+reader sources survived the replay unchanged. The original Fourth Sunday
+production record still identifies the seed used for that review. Its
+scope commit now appears in this history as `0c006a83d7`.
+
+The [Pages run on the base](https://github.com/spincyc/triptych/actions/runs/49286537920)
+failed in all eight print partitions. The shared format and the homily
+template both defined the same heading. The fix in `dbdc9772e4` keeps the
+shared heading and the Spanish override. All 45 format and language
+tests passed. The Spanish shelves in `caccb9d046` now describe the revised
+Latin lessons and the period covered by the Institute history.
+
+The local print check covered all 66 homilies and the twelve other
+revised editions. All 78 compiled. Text extraction confirmed “Homily”
+in 56 English editions and “Homilía” in ten Spanish editions. The
+combined inventory in `1adc509a06` covers 184 GPT publications and
+5,174 source files. The source library validated 12,484 bindings.
+
+Both independent browser builds agreed on 3,081 files. The thirteen
+readers match their inspected Markdown and all 36 Spanish readers match
+the base. The 100 source library and reader tests passed. The release
+check found zero stale bindings after refreshing the 269 study inputs,
+two catalogue pages and two shared print files.
+
+The GitHub transfer preserved each source tree and commit message.
+GitHub supplied new commit IDs and dates. Regenerate the index and
+verify the site against that history before advancing `main`. Check
+the automatic Pages publication separately.
 
 ## GPT studies in U.S. Spanish and site review, 13 December 2026
 
@@ -176,13 +211,13 @@ Rosary meditations, the close of *Saint Paul*, sacramental initiation, the
 Institute of Christ the King's founding narrative and the opening rites of
 both Mass expositions. The two additions are the first two Ecclesiastical
 Latin packets and the 1962 Fourth Sunday after Pentecost, including the
-concise study and homily. The work begins from `a450480501` and is local.
+concise study and homily. This local work began at `a450480501`.
 
 The revisions to *Bread from Heaven* and all twenty Rosary meditations are in
-`fc2ef02021`, the sacramental initiation chapters and shared tables in
-`3e8c70260e`, *Champion* in `a8affb8fc3`, and the two histories in
-`aaccc7a09c`. The U.S. and 1962 Mass expositions are in `ede44aa8fb`
-and `afcc68ee14`. Each of these eight works has an independent comparison
+`1b4635e6a0`, the sacramental initiation chapters and shared tables in
+`29d60baa8b`, *Champion* in `b3f40434de`, and the two histories in
+`6e58dcf71b`. The U.S. and 1962 Mass expositions are in `ea3f4ff0df`
+and `32ca17ab3d`. Each of these eight works has an independent comparison
 and a response to the full reading in its own `research/cold-review.md`.
 The readers preferred the revised selections. Their findings led to further
 corrections, including the chronology of Paul's appeal and the ministers'
@@ -190,11 +225,11 @@ parts in each form of the Mass. The readings do not establish a general
 comparison between models.
 
 The two Latin packets and their shared exercises and memory materials are
-in `8bc9241bc0`. See the December entry in the course's
+in `87e0b51190`. See the December entry in the course's
 `research/answer-key-audit.md` for the independent attempts at all 96
 worksheet items and the repeat of 50 items with fresh answers. All 37
 course publications compiled locally. The course structure check and six
-rights tests passed. The ten readers' inspection records in `e68a2d0741`
+rights tests passed. The ten readers' inspection records in `f29368625d`
 cover local browser layouts at 390 and 1280 pixels. They include the
 results of comparing the conversions with the source and opening the
 twenty-four Latin answer sections.
@@ -204,8 +239,8 @@ The Fourth Sunday after Pentecost research covers eleven appointments,
 the research after corrections to the accounts of the passages and the
 attribution of four psalms. The reference era of David is distinct from
 the occasion or composition of a psalm. The reusable witnesses and
-chronology changes are in `f791bdf617`. Replaying the sources uncovered
-reversed record order on cache hits. The repair in `2ee570f3dc` passed
+chronology changes are in `188340a6fb`. Replaying the sources uncovered
+reversed record order on cache hits. The repair in `ec98c68072` passed
 68 library tests, 32 reader tests and a strict replay of all 860 files.
 The chronology changes passed 45 tests.
 
@@ -216,7 +251,7 @@ in each of these older guides. None of the five had that manifest at
 `a450480501`. Their individual sources remain unchanged.
 
 The full Fourth Sunday study, *Simon and the Two Boats* and *Why Simon
-Was Afraid* are in `38b6431cf1`. The second editorial pass in `39a265b807`
+Was Afraid* are in `c717fc2092`. The second editorial pass in `6e8cebec9b`
 restored both petitions of the Secret to the two opening tables. A
 timeout during verification led to another independent reading of the
 same research and fresh reviews of all three texts. The concise guide
@@ -225,18 +260,18 @@ repeated Introit. The full study already cites it. The site reader's
 wide tables require horizontal scrolling on a phone.
 
 The [Fourth Sunday review](workflows/reviews/gpt-1962-44-fourth-after-pentecost-2026-12-13/CYCLES.md)
-and the three catalogue links are in `2baf5e9e4e`. Run
+and the three catalogue links are in `6609008858`. Run
 `590b76bf552c95d9` ended in `ACCEPTED`. A second archive export
 reproduced all 56 packets and 56 results byte for byte. Two independent
 browser builds agreed on 3,044 files. The source checks passed and the
 release check found no stale bindings. Of the existing readers, 163
 changed only in their revision dates and the corresponding checksums.
 
-The corpus index in `5e47d76d94` passed its check across 196,332 files.
+Before the rebase, the index passed its check across 196,332 files.
 All thirteen readers matched their inspected Markdown and the hashes
 in the index. The local browser checks covered 2,823 passages of ten
-or more words after normalization and 1,057 internal links. No push,
-deployment or print release took place.
+or more words after normalization and 1,057 internal links. This first review
+ended locally on 13 December.
 
 ## GPT Advent propers and Christmas editorial review, 12 December 2026
 
