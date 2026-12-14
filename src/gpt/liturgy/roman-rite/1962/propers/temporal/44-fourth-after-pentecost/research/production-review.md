@@ -222,3 +222,175 @@ after the contribution record was updated.
 These identities cover source files and dependencies. This check did
 not reverify external witness bytes. Independent web review is pending.
 No print export was requested or assessed.
+
+## Web review and local release records, 13 December 2026
+
+In run `590b76bf552c95d9` the independent reviewer passed the expansive
+study’s web edition at iteration 0. The current inputs matched those of
+all five accepted reviews, including the research and web reviews.
+Fresh conversions reproduced the reviewed study and both companion
+readers byte for byte. The [inspection record](../web-edition.toml)
+gives the three Markdown hashes and the checks at each width.
+The coordinator examined the concise study and homily separately.
+
+At 390 pixels the study’s opening table required horizontal scrolling.
+When the explanation was fully visible, the name of the prayer or chant
+was off screen. The reviewer could reach all the text and recorded the
+difficulty as advisory WEB-001.
+
+The Traditional Latin Mass catalog lists the three readers together
+under number 44. The original study retains its alpha record and the
+concise study and homily each have their own under the same standing
+authorization. These are local source and web records. No print edition
+was exported or reviewed and no deployment was made.
+
+## Expansive study, second revision, 13 December 2026
+
+After the renewed research review at iteration 3, the opening table
+now gives both petitions of the Secret (HOM-003). The Vatican Missal,
+p. 383, no. 1479, has *placáre* with *Oblatiónibus nostris … suscéptis*.
+Lasance and Walsh, p. 655, print “Receiving our oblations, be appeased.”
+Both page images confirm that the priest asks for mercy as God receives
+the gifts. He then asks God to turn even our rebellious wills to himself.
+The appointed texts and the scope of the undated Sunday remain unchanged.
+The five sections of exposition still contain 7,225 words by the original
+count, which excludes the table.
+
+In the first interpretation, Schuster III, p. 98, distinguishes a
+habit’s first impulse from what grace enables a person to will.
+In the second, Chrysostom’s Homily 14 on Romans 8:23 follows Paul’s
+words about adoption to the redemption of the body. These passages
+explain why resistance can give way to willing service and why even
+those who willingly serve still groan.
+
+The generated files, component declarations, metadata, provenance
+and reader eligibility passed their checks. The study preflight
+verified 34 bindings, ten references and twenty chronology rows.
+The content schema check with owning validators passed for the three
+declared outputs.
+
+The author-study-0002 web probe retained all eleven anchors and both
+accounts of the four senses. Only the Secret row and the revision
+timestamp differed from the earlier reviewed Markdown. The probe’s
+SHA-256 with uncommitted sources was
+`c196c7fcf3d886f05fe60c9fa6ac35ba68d700bfc4b3e4c650b770ef098bfee9`.
+The earlier inspection covers the earlier reader alone. Independent
+review of the revision and its web edition remains outstanding.
+No print proof was requested or made.
+
+## Concise study, first revision, 13 December 2026
+
+The revised expansive study passed independent review at iteration 2.
+The concise table now includes both petitions of the Secret (HOM-003).
+The Vatican Missal, p. 383, no. 1479, and Lasance and Walsh, p. 655,
+agree that the priest asks God to be appeased as he receives the gifts.
+He then asks God to draw even our rebellious wills to himself.
+
+The moral overview asks whether we resisted temptation or gave in
+(SYN-001). Bellarmine on Psalm 12 (13), nos. 4–5, explains why either
+can bring relief. The opening discussion of Psalm 26 (27) distinguishes
+those who mock the convert from those who hope to help by dissuading
+him (SYN-002). Augustine describes both in *Expositions on the Psalms*
+XXVII, §§2–3. The two motives explain the pressure of so many voices
+urging him to turn back.
+
+The six discussions retain both interpretations. At Luke 5:4–7
+Cyril sees the catch as a pledge that the apostles’ preaching will
+bear fruit. Augustine sees in the tear a danger of schism among those
+they gather (*Tractates on John* 122.7). The distinction is clear
+without the titles of the interpretations.
+
+TeXcount gives 3,646 words by the original method. Excluding the
+three page markers as well as headings and notes leaves 3,634 words
+of exposition, 807 in the introduction and 2,827 in the commentary.
+
+The concise edition passed the component and content checks, including
+34 bindings, nine references and 20 chronology rows. The entrypoints
+are current. The generation record, provenance, web declaration and
+content schema with owning validators passed for the shared publication.
+The selected concise reader retains all eleven appointments, the four
+senses and the three revised passages. Its Markdown SHA-256 with
+uncommitted sources was
+`e8531e23a80c2a27efb04d35c257e029001396898f7b2d279ba7863a1e4f6a66`.
+The previous inspection applies only to the earlier reader. Independent
+review of this revision remains outstanding. No print proof was requested
+or made.
+
+## Homily after the revised studies, 13 December 2026
+
+The concise study passed independent review at iteration 1. Its revised
+table and the expansive table agree with the homily on the Secret.
+The priest asks God to be appeased as he receives our gifts and to turn
+our resisting wills to himself (1962 Vatican Missal, p. 383, no. 1479,
+and Lasance and Walsh, p. 655). The speech and terminal note stand as
+written.
+
+In a silent reading for an adult parish assembly, the decisive sentence
+was “He has just done what the Lord asked him to do.” Simon’s fear comes
+between his obedience and his decision to follow (Luke 5:4–11). Cyril
+praises that fear at Luke 5:8, p. 74. A listener who dreads making amends
+can likewise have decided to do what is right. Schuster distinguishes
+inclination and choice on p. 98 of *The Sacramentary* III. These are
+the grounds for the first interpretation’s application here.
+
+The homily for the First Sunday of Advent also asks the hearer to
+correct a false impression. There the speaker omitted his own part
+in a quarrel. Here he has put the blame on an innocent man.
+Bellarmine on Psalm 12 (13), no. 4, explains the relief that can
+come of yielding to temptation.
+The relief of remaining silent would leave the innocent man under
+accusation. Augustine on Psalm 78 (79):9, *Expositions* LXXIX §12,
+explains why the person asking for help still has to act justly.
+The conclusion follows the second interpretation on Romans 8:11,
+14–23 and Chrysostom’s Homily 14 on verse 23. Even those who have
+received the Spirit still await the redemption of the body.
+
+TeXcount and a whitespace count agree on 1,139 spoken words. At
+105 words a minute the estimate is 10 minutes 51 seconds. There was
+no audible rehearsal or timed human delivery.
+
+The generated entrypoints are current. A fresh conversion of the homily
+preserved all 1,139 words in order after normalizing apostrophes and
+whitespace. The source note and References follow the speech. The
+Markdown SHA-256 matches the earlier inspection of this companion,
+`8ad1b722c091879a1e8ac7498b3daf6e2e5d98fbaa55ea27e12decfe2a2dff8c`.
+
+The homily passed the component and content checks, including 34
+bindings and eight references. The generation record, provenance and
+web declaration passed their checks. The content schema check with
+owning validators passed for all three outputs. No print proof was
+requested or made.
+
+## Source validation after the second editorial pass, 13 December 2026
+
+The accepted research (iteration 3), expansive study (2), concise study
+(1) and homily (2) each matched their recorded result hash and current
+review inputs. The research comparison included the evidence dependencies
+and chronology computation. The concise reviewer recommended citing
+General Rubrics no. 427 for the repeated Introit antiphon (SYN-003).
+The [advisory](../evaluations/blocking-findings-v1.toml) remains open.
+
+The first metadata check rejected the alternating effort groups. Grouping
+the contribution records by model and effort preserved every declaration.
+The shared provenance matches the run. The content check with owning
+validators then passed for one publication and three outputs with zero
+errors. The generated entrypoints passed the assembly check. They import
+eight, six and two components respectively in the declared order, followed
+by the shared generation record. Both studies use the same 20-row
+chronology table. The publication has 34 source bindings.
+
+`tools/document-schema identities` returned these SHA-256 values after
+the metadata correction.
+
+| Scope | SHA-256 |
+| --- | --- |
+| Content | `f30cae87acc7293c29ad201a822ba773c46febb02f18d46aedbc066947131616` |
+| Evidence metadata | `a0eddb4b049af64998b3520aba5a1146e8ea2e53463e6e7bd7c08ed56a111e6c` |
+| Render inputs | `5b144c81e148ecf28ea29e9921bc28259f8557e0d82e9500b61b9914ca135202` |
+| Study | `cb32dd510577e2531869d381c97e454cc4ab87f3ba4241cb1948ff8d7bfed205` |
+| Concise study | `bbbea51fd6f940ceeca33e9404d8c292d5ffd7aa9a79f8a1b5860d85e1948ce0` |
+| Homily | `2c72cf2ac6cfc4893bc536f37af841cb337e646e3fdaaf0b0bbbcbe98a630e59` |
+
+This check covered source and evidence metadata. It did not repeat
+the inspection of external witnesses. Web review of the revised study
+is pending. No print export was requested or assessed.
