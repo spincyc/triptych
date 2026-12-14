@@ -299,3 +299,20 @@ study and the homily.
    `\nopagebreak[\dots]`. A minimal document reproduces the failure, and the
    same environment ending in `\nopagebreak\relax` compiles. The defect is in
    the shared template, so it is reported here and not repaired in the leaf.
+4. **After the witness fix.** The coordinator's commit `d321ca619c`
+   (cherry-pick of `ce01c740ab`) ends the `spanishwitness` opening with
+   `\nopagebreak{}`. The study was then prepared alone and compiled again with
+   `--jobs 1`, using the same private TeX tree and runtime
+   (`wasmtex-2026-47ff73bab1a2e548`). It passed:
+   - 32 letter pages in two passes, 527,956 bytes, PDF SHA-256
+     `32c7f05578538a10f859698a81d0be7ba0eae519098d10606a5c8ab4e126a61e`;
+   - all 17 fonts embedded, with no font warnings, LaTeX warnings, overfull or
+     underfull boxes in the log.
+
+   The fix does not change the site conversion. A fresh `tools/tpt
+   web-edition` run of the study into scratch is byte-identical to the
+   installed conversion (SHA-256
+   `6598c8d5863483bb4bedc8b8a41bd000af00fc34e97178bee3c3a3c0921552f0`, as
+   `research/web-artifact.json` records), and its Is 40, 9-11 block still
+   opens «[…] Súbete». The three editions still read 2026-12-13T21:34:25Z
+   with `uncommitted: false`.
