@@ -29,7 +29,7 @@ The publication follows natural ritual and textual joints. A received Latin inci
 
 The research record holds a reproducible dossier for every published movement: received boundary, option status, minister and assembly action, biblical mode, historical witness or limit, patristic or theological illumination, and relation to the whole. Those controls do not become identical visible fields repeated in the publication.
 
-After title and contents, the publication begins with its governing thesis and a usable map of the received action, then follows the movements and whole-order synthesis. The terminal **Scope, Edition, and Qualifications** appendix owns the complete Order boundary, terminology, exact editions, language and territory, `O00` and editorial numbering status, historical range, option corpus, evidence classes, method, currentness, rights, exclusions, and review limits. Global development history follows it, then sources and generation metadata. A branch, territorial rubric, textual difference, or historical uncertainty that changes one movement remains beside that movement.
+After title and contents, the publication begins with the Deacon’s Gospel book and a map of the Mass, then follows the movements and whole-order synthesis. The terminal **Scope, Edition, and Qualifications** appendix owns the complete Order boundary, terminology, exact editions, language and territory, editorial numbering status, historical range, option corpus, evidence classes, method, currentness, rights, exclusions, and review limits. Global development history follows it, then sources and generation metadata. A branch, territorial rubric, textual difference, or historical uncertainty that changes one movement remains beside that movement.
 
 ## Source hierarchy
 
@@ -95,3 +95,7 @@ The exact Buffalo 1887 witnesses to Marcus Dods’s translation for *First Apolo
 
 The new Catechism 1322--1323 records add no edition-specific evidence and
 change no consequential claim. Both candidates support no material change.
+
+## Entrance and opening revision on 13 December 2026
+
+The revised opening, outline and entrance follow the ministers' actions and the sounds heard in church. Later passages take up the books and vessels introduced at the entrance. The additional checks and their limits are recorded in the source audit and unit source matrix. The earlier production reviews and distribution clearances apply only to the artifacts they identify.
