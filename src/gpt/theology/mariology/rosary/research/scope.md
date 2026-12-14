@@ -11,6 +11,14 @@ This record supports `src/gpt/theology/mariology/rosary/main.tex`.
 - **Thesis:** the Rosary is Marian in contemplative mode and radically Christological in content. The Church remembers the one saving economy in communion with Mary's believing memory so as to be conformed by the Spirit to the Son and led through him to the Father.
 - **As-of date for online verification:** 2026-07-12. Indulgence discipline, the DDF's current discernment norms, and current doctrinal safeguards for Marian titles were checked in the Apostolic Penitentiary's fourth *Enchiridion Indulgentiarum*, the DDF's 2024 *Norms*, and its 2025 *Mater Populi Fidelis*; mutable claims are date-qualified.
 
+## Meditation revision of 2026-12-13
+
+The two initial readings began with Mary’s question to Gabriel and Christ’s prayer in the garden. In a synthetic read-aloud trial, omitting the reference boxes and parenthetical citations, each carried an intelligible answer to the question raised by the scene. God gives Mary the grace to say yes freely. The Spirit brings about the conception. Christ loves the human life he gives for us. With the same human will that shrinks from death he freely consents to lay down his life. Irenaeus on untying the knot and John Damascene on hunger and the love of life made it possible to retain the distinctions in speech.
+
+On that evidence the revision extended to all twenty meditations. All twenty reference boxes retain their three fields. The Presentation’s doctrinal summary was clarified after the independent reading. The account of the received prayers is unchanged. The meditations quote Scripture in the course of exposition. They add no prescribed prayers. The readings and a separate internal comparison are editorial checks only. No human listener test or ecclesiastical review is claimed.
+
+The Rosary indulgence was rechecked on 2026-12-13 against concession 17 §1 and norms 18 and 20 of the fourth *Enchiridion*. The July dates above still govern the other mutable claims. The print history below refers to earlier text. No earlier build check or clearance extends to the revision.
+
 ## Included and excluded scope
 
 Included are the form and theological anatomy of a decade; the origins of its prayers; medieval and modern development; the received St. Dominic tradition and its historical qualification; Pius V's stabilization; modern papal teaching; the relation of Fatima to the existing devotion; group-level and mystery-level biblical, doctrinal, patristic, typological, spiritual, and moral analysis; the Rosary's relation to liturgy, lectio divina, family prayer, private revelation, and Christian freedom.
@@ -25,7 +33,7 @@ Excluded are a complete general mariology; an exhaustive catalogue of every Rosa
 - **Patristic reception:** exact works and loci illuminate individual mysteries. They are not represented as evidence that the Fathers prayed the later Rosary form.
 - **Historical synthesis:** the document uses the official sources' restrained claims; checked late-medieval and sixteenth-century witnesses; Barile's 2003 synthesis; and modern manuscript, art-historical, and institutional scholarship for Dominic of Prussia, Alain, and Cologne. Historical conclusions are not raised to doctrinal rank.
 - **Private revelation and ecclesial judgment:** reported apparitions can commend living the Gospel but cannot supplement the deposit or bind theological faith. Each judgment is stated according to its exact act; under the 2024 DDF norms a *nihil obstat* permits positive pastoral reception without certifying supernatural origin. Fatima fosters rather than originates the Rosary.
-- **Project synthesis:** the fourfold whole-cycle map, repeated eight-axis mystery analysis, and several transitions between mysteries are editorial theological syntheses grounded in cited sources.
+- **Project synthesis:** the map of the four groups, the readings that connect each mystery with Christian life, and the transitions between mysteries are editorial theological syntheses grounded in cited sources.
 
 ## Material qualifications
 
@@ -42,13 +50,13 @@ Excluded are a complete general mariology; an exhaustive catalogue of every Rosa
 11. Passion analysis distinguishes sinful human agency, Christ's free self-offering, and the Father's saving will. It rejects glorification of pain and any use of “carry the cross” to prevent protection, treatment, reporting, or justice.
 12. Private revelation is interpreted through CCC 66–67, the DDF's 2024 *Norms*, and the CDF Fatima commentary. Legacy judgments retain their own scope; a current *nihil obstat* is not a declaration of supernatural origin. No judgment is equated with public Revelation, universal obligation, or a guarantee that every popular retelling is exact.
 13. Devotional details not established by Scripture, authoritative doctrine, or controlled historical evidence are not used as governing evidence.
-14. The indulgence paragraph follows the fourth *Enchiridion Indulgentiarum*, general norms 18 and 20 and concession 17 §1, as checked on the as-of date. It directs future editors to recheck rather than perpetuate a mutable claim.
+14. The indulgence paragraph follows the fourth *Enchiridion Indulgentiarum*, general norms 18 and 20 and concession 17 §1, as rechecked on 2026-12-13. It distinguishes public from private recitation and includes joining a live papal recitation by television or radio.
 
 ## Copyright and quotation review
 
 The document chiefly paraphrases Scripture, magisterial sources, and historical scholarship. Its few compact quotations are claim-driven and located. It does not reproduce complete prayers beyond naming their ordinary components, nor does it reproduce a modern translation or historical article in bulk. The linked patristic English texts are used as working translations, not claimed as critical editions. Justin's *First Apology* 65--67 were additionally checked in the exact ANF volume 1 facsimile of Marcus Dods’s translation (Buffalo, 1887) and paired raw OCR; Coxe's editorial matter remains distinct, and New Advent is a later revised web presentation rather than that artifact.
 
-## Review state
+## Earlier review state (July 2026)
 
 - Completed: governing-source identification; official-source locus checks; twenty-mystery doctrinal, scriptural, patristic, historical, bibliographic, and eight-axis audits; authority classification; historical-legend boundary; explicit doctrinal safeguards; exact verification of twenty mystery analyses with five in each group; exact Buffalo 1887 ANF facsimile and OCR checks of Justin's *First Apology* 65--67; source/research records; a settled two-pass 28-page TeX build; clean fatal/error, undefined-reference, overflow, underflow, and warning scan; structured-to-rendered metadata, font, text, and page-geometry checks; and visual inspection of every page. The complete translated Justin constituent is available for later bounded work-wide examination, but this study did not search or inspect it whole. Independent internal AI-agent audits tested the theology, history, patristic loci, bibliography, and per-mystery method.
 - Final clean-build review completed 2026-07-18 for a now-superseded 28-page PDF, SHA-256 `9df6a6db0a34a87724f194b421485f42617b3c491eb774bd9c3ac416fed1d783`; it passed the settled-build, warning-free-log, structured-to-rendered metadata, embedded-font, extraction, page-geometry, PDF-structure, every-page visual, and installed/build identity checks.

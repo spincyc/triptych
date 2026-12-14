@@ -46,8 +46,9 @@ prayer transcription. Historical wording, official text, and third-party
 translations retain the exclusions in [THIRD_PARTY.md](../../../../../../THIRD_PARTY.md).
 No rights clearance for an unselected complete prayer or translation is inferred.
 
-The inherited mutable-discipline horizon remains 2026-07-12 as stated in the
-scope; the later exact Justin checks concern Eucharistic reception. The
-existing research and production review entries remain the sole account of
-completed checks. This index neither refreshes those events nor changes their
-status.
+The initial discipline check dates to 2026-07-12. The July Justin checks
+concern Eucharistic reception. The [source audit](source-audit.md) records
+the 2026-12-13 supplement on the Rosary indulgence, including participation
+in the Pope’s live recitation and the rule for announcing mysteries in
+public. The earlier date still applies to the discernment of apparitions.
+No prayer text was changed.

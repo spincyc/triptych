@@ -1,0 +1,20 @@
+# The Holy Rosary — independent reading, 13 December 2026
+
+An independent reader (gpt-6.3-astra, effort=xhigh, OpenAI Codex CLI 0.177.4, server revision unexposed) read both complete texts as A and B without knowing the authors’ model identities or seeing the authoring conversation. The reading covered all eleven sections through the appendix and references. There were no separate endnotes or image descriptions. The reader chose A, the revised meditations, before seeing the working files.
+
+The reader could retell how Mary asks about the manner of conception, believes the promise and consents freely by grace. The chalice at supper and the prayer in the garden made it possible to explain why the Son who naturally loves his human life freely gives it. The old meditations’ abstract vocabulary and repeated sequence of distinctions made the events harder to remember. The reader favored the revisions for prayer and teaching, with reservations about the opening and the surrounding historical and explanatory prose.
+
+## Findings and responses
+
+Locations below identify passages in the draft under review, relative to the sections directory.
+
+- **Jargon and production language.** The Presentation summary at 40-joyful.tex:45 now identifies opposition to Jesus and Mary’s sorrow at the Cross. All twenty boxes retain their loci and proposed fruits. The opening at 00-identity-thesis.tex:11 now distinguishes the Mass from praying the fifth Sorrowful Mystery in concrete terms.
+- **Defensive framing.** The reader found the new account of the two wills easier to follow than a series of replies to possible errors. In the surrounding material, 10-prayer-form.tex:15–21, 20-history.tex:23–25, 80-revelation-tradition.tex:19–29 and the conclusion still repeat cautions about the beads and the Dominican tradition. A wider edit of that prose remains outside this meditation revision.
+- **Catholic voice and fidelity.** At 80-revelation-tradition.tex:37 the Church comes from the new Adam’s side (Augustine, *Tractates on John* 120.2). At 90-practice.tex:42–46 the dated account of the indulgence now includes joining the Pope by television or radio as he prays and distinguishes public announcement from private recitation. At 40-joyful.tex:63 Cyril’s question distinguishes the gift of grace to angels and men from Christ’s human growth in wisdom (Sermon V, pp. 29–30). The opening now distinguishes Luke 2:19 from 2:51. At 30-whole-cycle.tex:7 the three movements in MC 45 are distinct from the public ministry proposed in RVM 19–21. At 50-luminous.tex:35 Cyril credits Christ with freeing captives. At 60-sorrowful.tex:51 the mocker sees punishment where the believer sees the sign with which Christ will mark kings (Augustine, *Tractates on John* 117.3).
+- **Teaching, cadence and missed opportunities.** At 40-joyful.tex:9 Gabriel is named after the promise about Jesus. At line 25 a maxim gives way to Ambrose on the length of Mary’s stay (II.19, 21–23). At 50-luminous.tex:33 the healing of the paralytic shows the Son of Man’s authority to forgive (Mark 2:10–11). The reader also suggested simpler labels and summaries at 70-glorious.tex:7,61, earlier glosses for Latin terms, and a broader revision of historical and reference prose. Further stylistic changes to the inherited apparatus were left for a separate pass.
+
+## Scope of verification
+
+The reader checked eleven scriptural quotations against the registered Challoner verse text, examined the principal doctrinal and patristic sources and confirmed the first corrections to the Joyful Mysteries, typology table and indulgence paragraph. The later edits to the paralytic and Augustine were checked by the author against the sources. This was a text review. It did not repeat the complete historical, rights or print review and confers no ecclesiastical approval.
+
+The initial spoken comparison is recorded in [the scope record](scope.md). The converted Markdown retained twenty mystery headings, four group headings, all sixty fields of the boxes and all ninety-four paragraphs of meditation in order. The account of the prayers in 10-prayer-form.tex remained byte-identical.
