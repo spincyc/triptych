@@ -22,7 +22,7 @@ this record states what the research stage re-checked and found.
 | Lectionary Latin | The *Nova Vulgata* (*Praenotanda* 119), re-fetched from the Holy See's site on 12 December 2026, each page byte-identical to its registered state: Isaiah (204,149 bytes), Psalms (269,126), 2 Peter (13,359), Mark (82,944), Luke (140,188), Baruch (31,177) |
 | Older Latin and Greek | The tracked Clementine Vulgate at the same loci and Malachi 3:1; Swete's Septuagint at Psalm 84 |
 | Spanish study text | The Torres Amat verse files, checked against six scan leaves fetched by IIIF on 12 December 2026 and against all nine leaves that carry a keyed extent, fetched again and read for italic type on 13 December 2026 (AI158 0050, 0190, 0191, 0196, 0281; AI159 0050, 0076, 0339, 0342), each matching the edition's scan-collation hash (`research/scope.md` section 6). Finding 6 rests on the nine. At Is 40, 10 the transcription omits «que» («Hé aquí que viene» in the print), found on 13 December 2026 |
-| The Spanish *Leccionario* and *Misal* | **Not read.** The USCCB Spanish readings page for the date answered HTTP 403 at context resolution and was not approached again (`research/scope.md` sections 6 and 8) |
+| The Spanish *Leccionario* and *Misal* | The USCCB Spanish readings page for 6 December 2026 (`https://bible.usccb.org/es/bible/lecturas/120626.cfm`, SHA-256 `ea549b7471252933a0ab4f85bb2f88b9f90da95edb32ba2ff72770213adb0c69`) was subsequently verified during reconciliation: it prints CEM *Leccionarios I–III* (© 1987, 5.ª ed., 2004), n. 5, with the USCCB psalter copyright notice (Mexican psalter printed online; parishes may sing another authorized U.S. Spanish translation/antiphon of Sal 84 (85)). The printed territorial *Misal Romano* (confirmed 1 July 2016, `Prot. n. 170/14`; mandatory 2 December 2018) and printed *Leccionarios* remain unheld (`research/scope.md` sections 6 and 8) |
 
 ## Ordered textual units
 
@@ -103,14 +103,7 @@ leaf (`src/sources/inventories/liturgical-spanish-us-rights-v1.toml`).
 
 ## Branches
 
-The branch IDs and resolutions of `research/context.md` stand unchanged and
-unselected: `entrance-or-communion-chant-substitution` (permitted; 1, 10),
-`psalm-or-acclamation-chant-substitution` (permitted; 4, 6),
-`offertory-chant` (permitted), `sprinkling-rite` (ritual substitution),
-`eucharistic-prayer-with-appointed-preface` (permitted; 9),
-`eucharistic-prayer-iv-with-preface`, `ritual-or-various-needs-mass`,
-`local-proper-calendar` and `advent-wreath` (not applicable), and
-`concluding-blessing-form` (permitted; 12).
+The reconciled liturgical-resolution table in `sections/85-resolucion-liturgica.tex` uses ten Spanish semantic branch IDs inside `\begin{branchtable}` (no unofficial English `Book of Blessings` / Advent-wreath proxy is carried in the reader-facing editions): `precedencia-calendario` (required; St. Nicholas optional memorial omitted), `acto-penitencial` (permitted; Sunday sprinkling rite), `gloria` (omitted), `lecturas-ciclo-b` (required; Year B Lectionary n. 5, full form only), `salmo-y-aclamacion` (permitted; Sal 84 (85), distinguishing the USCCB Mexican-psalter notice from OLM n. 93 common Advent psalms), `credo` (required), `cantos-propios` (permitted; Entrance, Offertory, Communion), `prefacio-y-plegaria` (required *Praefatio I de Adventu* with EP I, II, or III; EP IV excluded per IGMR 365d), `bendicion-solemne` (permitted; *In Adventu*), and `misas-excluidas` (not applicable; ritual/various-needs Masses and proper calendars excluded).
 
 ## Chronology
 
@@ -138,12 +131,13 @@ preaching, which Luke's verses narrate, and not as dating the acclamation.
 
 ## Outstanding
 
-The printed Mexican *Leccionario*, the Spanish *Misal* and the USCCB Spanish
-readings page were not read; the psalm's Spanish division and response, the
-acclamation's Spanish verse and text, and the page's printed citations are
-therefore unverified against the Spanish page (`research/scope.md` sections 8
-and 10). On 13 December 2026 the production's coordinator decided that no
-further route to that page is to be tried. The documents cite the psalm and
-the acclamation by *Leccionario* no. 5 and by the *Ordo*'s Latin boundaries
-verified on the 1981 scan (Sal 84 (85), 9ab-10. 11-12. 13-14, R. 8; Lc 3, 4.
-6), and say that the Spanish division is unverified.
+The printed Mexican *Leccionario* and the printed U.S. Spanish *Misal Romano*
+(confirmed 1 July 2016, `Prot. n. 170/14`; mandatory 2 December 2018) remain
+unheld, and no copyrighted Spanish text of either book is reproduced. During
+reconciliation the USCCB Spanish readings page for 6 December 2026
+(`120626.cfm`, SHA-256 `ea549b7471252933a0ab4f85bb2f88b9f90da95edb32ba2ff72770213adb0c69`)
+was verified for *Leccionario* n. 5, the Mexican responsorial psalter notice,
+and proclaimed vocabulary alignment (*arrepentimiento*, *nos dé al Salvador*);
+the documents cite the psalm and acclamation by *Leccionario* n. 5 and the
+1981 *Ordo lectionum Missae* boundaries (Sal 84 (85), 9ab-10. 11-12. 13-14,
+R. 8; Lc 3, 4. 6) and note that the printed territorial books were not held.

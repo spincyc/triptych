@@ -27,8 +27,8 @@ A reader-facing Spanish name is the title of the day in the calendar's *Títulos
 
 ## Records
 
-- [Formula dispositions](formula-dispositions.md) records which stable-registry targets this edition has evaluated; at establishment none, and `PC-S01-B` since 2026-12-12.
-- [2026 occurrences](occurrences-2026.md) records dated national-calendar results for the targets that have publication leaves; at establishment none, and `PC-S01-B` (29 November 2026) since 2026-12-12.
+- [Formula dispositions](formula-dispositions.md) records which stable-registry targets this edition has evaluated; at establishment none, and `PC-S01-B` and `PC-S02-B` since 2026-12-12.
+- [2026 occurrences](occurrences-2026.md) records dated national-calendar results for the targets that have publication leaves; at establishment none, and `PC-S01-B` (29 November 2026) and `PC-S02-B` (6 December 2026) since 2026-12-12.
 
 A target absent from these records is **unassessed**, which is not the same as `not-present-in-edition`. No collection-completeness claim follows from the leaves that exist. These records do not replace a leaf manifest, a leaf composition audit, a shared formulary audit, or a research scope.
 
