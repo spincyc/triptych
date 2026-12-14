@@ -215,8 +215,28 @@ passed. A separate content check requested a `proper-components.toml`
 in each of these older guides. None of the five had that manifest at
 `a450480501`. Their individual sources remain unchanged.
 
-The three Sunday readers, shared checks and index remain open. No
-deployment or print release is part of this request.
+The full Fourth Sunday study, *Simon and the Two Boats* and *Why Simon
+Was Afraid* are in `38b6431cf1`. The second editorial pass in `39a265b807`
+restored both petitions of the Secret to the two opening tables. A
+timeout during verification led to another independent reading of the
+same research and fresh reviews of all three texts. The concise guide
+still has one suggestion to add a citation to rubric 427 for the
+repeated Introit. The full study already cites it. The site reader's
+wide tables require horizontal scrolling on a phone.
+
+The [Fourth Sunday review](workflows/reviews/gpt-1962-44-fourth-after-pentecost-2026-12-13/CYCLES.md)
+and the three catalogue links are in `2baf5e9e4e`. Run
+`590b76bf552c95d9` ended in `ACCEPTED`. A second archive export
+reproduced all 56 packets and 56 results byte for byte. Two independent
+browser builds agreed on 3,044 files. The source checks passed and the
+release check found no stale bindings. Of the existing readers, 163
+changed only in their revision dates and the corresponding checksums.
+
+The corpus index in `5e47d76d94` passed its check across 196,332 files.
+All thirteen readers matched their inspected Markdown and the hashes
+in the index. The local browser checks covered 2,823 passages of ten
+or more words after normalization and 1,057 internal links. No push,
+deployment or print release took place.
 
 ## GPT Advent propers and Christmas editorial review, 12 December 2026
 
