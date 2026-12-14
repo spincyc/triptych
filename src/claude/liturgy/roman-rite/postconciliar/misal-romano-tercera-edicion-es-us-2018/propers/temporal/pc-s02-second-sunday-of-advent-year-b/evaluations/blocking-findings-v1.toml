@@ -49,12 +49,12 @@ provider = "claude"
 run_id = "afcf740e1cc0fab3"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 16
+advisory_count = 17
 observation_count = 23
 
 [[stages]]
@@ -104,6 +104,18 @@ standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 11
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "afcf740e1cc0fab3"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
@@ -232,6 +244,14 @@ severity = "advisory"
 location = "sections/sintesis/90-aparato.tex:89 (Referencias, Gregorio Magno entry)"
 problem = "The references list Gregory's Homiliae in Evangelia as «7, 1-3 y 20, 2-4, 7 y 10». The concise study cites 20, 2 (10-comentario.tex:75), 20, 3 (:181), 20, 7 (:251) and 20, 10 (:344), but nothing from 20, 4. That section (John as himself a valley filled with grace, the sandal strap, the friend of the bridegroom) is checked in the registered Wikisource passage 20.1-15-luke-3, and the concise study uses none of it. The references-used preflight passes because the range «20, 2-4» is satisfied by 20, 2 and 20, 3. The list therefore names one locus the concise study does not draw on."
 required_result = "The entry reads «Homiliae in Evangelia 7, 1-3 y 20, 2-3, 7 y 10», or the concise study cites 20, 4 at a sentence that uses it."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/90-alcance-y-referencias.tex 57-60 («Los autores citados»); web edition line 763"
+problem = "The scope appendix leaves Morin's variant readings for the reader to construe. It prints «Morin imprime *quasi praevium quoddam est*; en su aparato, F y L leen *praelium* por *praevium* y *et* por *est*, y con esa lectura la frase no llama precursor a nada», with no Spanish for *praelium* ('combate') and no account of what reading *et* ('y') for *est* ('es') does to the clause. The sigla F and L are also unexplained. The study body glosses the phrase once («como una especie de precursor», 20-la-voz.tex 195), but the appendix sentence is not intelligible without Latin. The registered CSEL/Morin readings are not in question. This is the only instance in the canonical study, so it is advisory. The homily note's identical sentence is standing advisory HOM-006."
+required_result = "Render each Latin word the sentence depends on where it stands, and name the sigla as manuscripts. For example: «En la página 325 de esa edición, línea 18, Morin imprime *quasi praevium quoddam est*, «es como una especie de precursor»; en su aparato, los manuscritos F y L leen *praelium*, «combate», en lugar de *praevium*, y *et*, «y», en lugar de *est*, «es», y con esa lectura la frase no llama precursor a nada.» Or shorter: «…los manuscritos F y L leen *praelium*, «combate», donde Morin imprime *praevium*, «precursor», y *et*, «y», por *est*, «es»…»."
 
 [[observations]]
 stage = "homily-review"

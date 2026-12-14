@@ -1001,3 +1001,72 @@ Run one at a time from the repository root, after confirming free memory.
 - Gregory's sentence on the vices that close the heart and Jerome's gloss on
   «hablar al corazón» are paraphrased from the study's report of them. The
   Gn 34 example is omitted.
+
+## Install-publication, run afcf740e1cc0fab3, iteration 0
+
+### Reviews this installation rests on
+
+The engine's recorded results for this run, as its state lists them:
+
+- research review: CHANGES_REQUIRED at iterations 0 and 1, PASS at
+  iteration 2;
+- study review: CHANGES_REQUIRED at iteration 0, PASS at iteration 1;
+- synthesis review: CHANGES_REQUIRED at iteration 0, PASS at iteration 1;
+- homily review: PASS at iteration 0;
+- artifact gates: PASS at iteration 0;
+- web review: PASS at iteration 0, with one advisory (WEB-001) and no
+  blocking finding, on the canonical study's conversion with SHA-256
+  `6598c8d5863483bb4bedc8b8a41bd000af00fc34e97178bee3c3a3c0921552f0`
+  (`research/web-artifact.json`).
+
+The synthesis and homily readers were not reviewed as conversions of their
+own and remain converter-verified. No PDF was built, exported or installed.
+
+### Validation before publishing
+
+Run one at a time from the repository root, after confirming free memory.
+
+- The accepted review seals of the five reviews (research, study, synthesis,
+  homily, web) were recomputed from the current tree in source mode: each
+  matches. No source or evidence closure has changed since review.
+- `tools/document-schema check`, content phase, for this leaf: one document,
+  three outputs, no content schema error.
+- `tools/tpt document-types refresh --check --leaf …`: current.
+- `tools/web-edition` reconverted the canonical study from current sources
+  with every fidelity audit (exit 0). The fresh conversion has the reviewed
+  SHA-256 above, byte for byte, and carries no uncommitted-sources stamp.
+
+### What this stage wrote
+
+- `web-edition.toml`: the web review recorded as the study reader's
+  inspection (`inspected`, `inspected_by`, `inspection`). These three fields
+  are excluded from the leaf's identities, so recording them leaves the
+  review seals as they were.
+- Three alpha release records, under the standing
+  `perpetual-public-repository-2026` authorization, made with
+  `tools/tpt release-bindings add-publication`: the study, `-synthesis` and
+  `-homily`. Each derives its catalog, `es/library/novus-ordo-liturgy.md`.
+- The Spanish catalog: the Claude cell of the «Segundo Domingo de
+  Adviento» row now reads `Año B: [Estudio completo](…) · [Síntesis](…) ·
+  [Homilía](…)`, linking the three readers relative to `es/library/`. Its
+  «Previsto · [en inglés]» link was removed, as the language-parity rule
+  requires. One `claude:`-prefixed publication marker was added above the
+  Sunday table; ChatGPT is the manifest's primary provider. No other cell
+  or row, and nothing in the English catalog, was changed.
+- The Claude source inventory, refreshed with `tools/tpt source-inventory
+  refresh --audited-on 2026-12-13`. This leaf's classification was set from
+  an audit of its source bindings and records: finding-aid,
+  historical-primary, institutional-current, liturgical, patristic,
+  repository-internal, scholastic, scripture and secondary. It has no
+  magisterial category because no magisterial text is quoted.
+  `classify` and `check` then passed (86 publications, 3,824 source-surface
+  files, 7 owners).
+- `tools/tpt web-edition check --leaf …`: three reader outputs converted
+  with every fidelity audit, no figures (exit 0).
+
+The browser-product record and check, the scoped and the full
+release-binding refreshes, and the final seal comparison follow at this
+stage. Their exact commands and outcomes are in the stage's result in the
+run directory. They are not written here because this file is an input of
+the browser products, so editing it after recording would make the
+products stale.
