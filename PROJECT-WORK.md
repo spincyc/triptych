@@ -7,6 +7,19 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-14.
 
+## Spanish (es-US) reconciliation, Gemini library, and GPT/Claude scholarly upgrade, 14 December 2026
+
+**Local alpha reconciliation and independent verification on `feature/triptych/spanish` (ready for fast-forward push onto `origin/main` `c572f42c01`).** Rebased onto `origin/main` (`c572f42c01`), reconciled the Spanish (`es-US`) site infrastructure, tooling, source metadata, and editorial guidance, added 12 native Gemini Spanish leaves (24 publications) under unified `es-us/` paths, independently cold-reviewed, upgraded, cold-verified, and remediated all 14 GPT Spanish leaves (30 publications) plus the GPT postconciliar registry and shared formulary owners, and independently cold-reviewed, remediated, and cold-verified both merged Claude Spanish leaves (`pc-s01` and `pc-s02`, 6 publications) for a total of 60 U.S. Spanish alpha publications across 28 leaves.
+
+- **Infrastructure, UI parity, tooling, and guidance (`f9aba5dee6`, `5d88e88f75`):** Unified on `es-us/` collection infixes (`liturgy/roman-rite/1962/es-us/...`, `theology/es-us/...`) alongside `misal-romano-tercera-edicion-es-us-2018`. Closed all three site issues left open in the 13 December entry (`catalogue-navigation.js` `es/` & `es/library/` referrers; localized `social_description()` stripping `.planned-tag` notes; synchronous head `<base>` guard in `404.html`), added `og:locale`, reciprocal `hreflang`, cross-language print-only PDF badges, duplicate-`Previsto` collapse, localized Spanish print landings, `src/common/language-es-us.tex`, symmetric `sc`/`it` small-caps font rules in `preamble.tex`, `\nopagebreak{}` parity across `spanishwitness` and `englishwitness`, and strengthened Spanish editorial guidance and all 11 `workflows/fragments/proper-study/*-es.md` fragments. Also fixed `tools/proper-study-run-archive` schema-9 `record.md` redaction output and `FILESYSTEM_PATH` regex bypasses, `_proper_components.sense_labels()` 1962 `es-us` normalization and cross-locale include guard, `_spanish_screens.py` *vosotros* (preterite/irregular/enclitic/outer-guillemet `own-rendering`), English-book, 1962 Mass-part, and restricted `spanishwitness` screens, `THIRD_PARTY.md` credits for newly tracked third-party source payloads, and `source-library` metadata.
+- **Gemini U.S. Spanish library (`908bfe30b9`, `f54a19eaec`):** Added 12 independently cold-reviewed and voice-polished Gemini leaves (24 alpha publications: Postconciliar Advent I–III Year B, 1962 Advent I–III, both Advent and Christmas handbooks, and the Seven Sacraments treatise + At-a-Glance companion), wired across `es/library/{faith,novus-ordo-liturgy,traditional-latin-mass}.md` with 24 alpha release records under `release/publications/gemini/`.
+- **GPT U.S. Spanish upgrade and cold verification (`caaf906f03`):** Independent six-lane cold review of `origin/main` found all 14 GPT Spanish leaves below publication depth, print-page, quotation, or rights standards. All 14 leaves were rebuilt while preserving GPT's independent voice and titles, then audited by 8 fresh read-only cold verifiers (`V1–V8`) and surgically remediated:
+  - *Sacraments* (`62 pp.`, `39` direct/Torres Amat `spanishwitness` quotations, `72` verified non-English bindings, 5-column 24-Church *sui iuris* table, corrected Addai & Mari, Maronite/Armenian bread, *Sacramentum Ordinis*, Eastern Matrimony/Penance, *ST* III q. 84 a. 1 ad 3, and 2014–2021 reforms) and *Sacraments at a Glance* (`10 pp.`, reclassified `ineligible` for web matching English and Gemini, linked to PDF on `es/library/faith.md`).
+  - *Seasonal Handbooks* (1962 Advent `40 pp.`, 1962 Christmas `40 pp.`, Postconciliar Advent `40 pp.`, Postconciliar Christmas `48 pp.`): `39–53` primary `spanishwitness` quotations each, complete received Latin prayer/hymn/canticle appendices without invented Spanish vocal prayers, verified primary Spanish/Latin/Greek witnesses (zero English URLs/proxies), and corrected 1960 *Missa Rorate*/Last Gospel, IGMR/OLM, Honolulu, and 1 July 2016 (`Prot. n. 170/14`) confirmation citations.
+  - *1962 Advent I–IV Propers* (`25 pp.` studies, `10–11 pp.` syntheses passing `interpretive-pagination-v1`, `1,453–1,573`-word homilies in uniform *ustedes*) and *Postconciliar Advent I–IV Year B Propers* (`25–31 pp.` studies, `10–11 pp.` syntheses, `1,452–1,584`-word homilies): full verbatim Torres Amat chant/reading blocks, restored Greek and Latin Fathers with direct original-language quotations, corrected OGMR n. 365d, Origen censure guards, Mexican responsorial psalter caveats, branch tables, unstarred TOC sections, clean running heads, zero LaTeX warnings/overflows, and complete CC BY-SA 3.0/4.0, CC BY 4.0, and CC0 1.0 attributions.
+- **Claude U.S. Spanish Advent I–II Year B cold review and remediation (`7aa3d266f4`):** Independent cold reviews (`C1`, `C2`) and fresh cold verifications (`V9`, `V10`) remediated both merged Claude leaves (`pc-s01`: `31 pp.` study, `10 pp.` fresh synthesis down from 13 pp., `4 pp.` / `1,488`-word pastoral *ustedes* homily; `pc-s02`: `34 pp.` study, `12 pp.` synthesis, `3 pp.` / `1,519`-word pastoral *ustedes* homily): added full CC BY-SA 4.0/3.0, CC BY 4.0, and CC0 1.0 attributions (including Leipzig TEI `CSEL40_2.xml` and First1KGreek Swete Septuagint), fixed IGMR nn. 364/365b EP II/Advent Preface rubric, added 5-column `\begin{branchtable}` tables and exact 1 July 2016 (`Prot. n. 170/14`) / 2 December 2018 / CEM *Leccionario* / USCCB psalter disclosures, added the 553 Constantinople II censure of Theodoret of Cyrus, eliminated unkeyed inline *vosotros* leaks and English proxy citations, rewrote both lecture-style homilies into warm U.S. Hispanic Catholic parish preaching in *ustedes*, added concise `\runninghead{...}` guards and `\phantomsection` anchors, and repaired `pc-s02`'s schema-9 `record.md` redaction summary.
+- **Catalogs, web audits, inventories, and verification:** Audited and stamped all 58 web-eligible Spanish outputs (23 Gemini + 29 GPT + 6 Claude across 26 leaves; zero raw TeX, zero empty table headers, 100% resolved fragment links); refreshed and validated all three provider inventories (GPT `184`, Gemini `84`, Claude `87`) and the source-family migration ledger, browser products, release bindings, corpus index, standalone native TeX print compilation across all 60 Spanish editions, and local GitHub Pages site build and verification.
+
 ## GPT study revisions on main, 14 December 2026
 
 <!-- promised-deliverable: gpt-study-integration-2026-12-14 -->
@@ -200,7 +213,7 @@ All three real calendars passed the split-payload validator.
 <!-- promised-deliverable: claude-es-pc-s02-advent-year-b-2026-12-06 -->
 <!-- promised-deliverable: site-languages-es-us-switch-2026-12-12 -->
 
-**In progress: structure on `main`; studies running on their branches.** On 2026-12-12 the
+**Merged on `origin/main` (`d77d936ebc`) and further cold-reviewed on `feature/triptych/spanish`; Pages deploy awaits push and run confirmation.** On 2026-12-12 the
 maintainer asked for Spanish-language editions of the Novus Ordo proper-study
 documents for the First and Second Sundays of Advent, and for a site-wide
 language switch in the upper-right corner with Planned tags for Spanish
@@ -218,9 +231,45 @@ approval gate. Later that day the maintainer authorized publishing the structure
 that other providers can start their Spanish editions. The structure covers
 the language table, the es-US edition-locale with Claude's registry and the
 rights record, Torres Amat, `proper-study` v22, and the site language switch
-with its Spanish chrome pages. The two Claude leaves are not yet authorized for
-`main`. Their runs are driven on local branches `feature/spanish-s01` and
-`feature/spanish-s02` and merged back into `feature/spanish`.
+with its Spanish chrome pages. Both Claude leaves subsequently completed
+native production and merged into `origin/main` (`d77d936ebc`), after the
+shared `preamble.tex` Latin Modern italic small-caps rule fixed native print
+compilation; on `feature/triptych/spanish` both leaves received a follow-up
+independent cold review and remediation covering CC BY-SA/CC0 attributions,
+rubrical precision, pastoral homily rewrites, and companion web-edition
+audits.
+
+**pc-s01: accepted (run `a376c3d1b764965d`), merged on `origin/main`, and remediated on `feature/triptych/spanish`.** Run
+`a376c3d1b764965d` (proper-study v22) reached ACCEPTED on 2026-12-14 with
+66 packets, 66 results and 29 interventions and no escalations. The
+[cycles record](workflows/reviews/claude-es-pc-s01-production-2026-12-12/CYCLES.md)
+gives the eleven cycles, the host interventions and what is left for other
+owners; the engine record is archived in the leaf. The
+[Spanish catalog](es/library/novus-ordo-liturgy.md) links the study,
+concise study and homily readers; all three editions compile cleanly via
+native print (`src/common/preamble.tex` small-caps rule in place) and the
+release records, inventories and browser products are current.
+
+**Second Sunday (`pc-s02`): accepted (run `afcf740e1cc0fab3`), merged on `origin/main`, and remediated on `feature/triptych/spanish`.** Run
+`afcf740e1cc0fab3` (`proper-study` v22, seeded at `00bcf8e753`) reached
+ACCEPTED on 2026-12-14 with no escalations and no standing findings.
+- The expansive study, concise study and homily passed their fresh cold
+  reviews: research at the third round, the study and the concise study at
+  the second, and the homily and web reader at the first.
+- The publication gates passed, and all three editions compile cleanly via
+  native print.
+- The Claude cell of the Second Sunday row in the
+  [Spanish Novus Ordo catalog](es/library/novus-ordo-liturgy.md) links the
+  three readers.
+- The engine record is archived in the leaf (with its schema-9 `record.md`
+  redaction summary corrected on `feature/triptych/spanish`).
+- The [cycles record](workflows/reviews/claude-es-pc-s02-production-2026-12-12/CYCLES.md)
+  also covers the earlier run `d021b7e0f3afa090`, which stopped at study
+  review 4 when the review did not terminate, and the abandoned run
+  `74a8ad11a2301f55`.
+
+Pages deployment and live-route confirmation remain open until the push and
+Pages workflow succeed.
 
 ## GPT study revisions, 13 December 2026
 
@@ -382,38 +431,6 @@ builds agreed across 223,334 files. The web editions
 gained the two Christmas handbooks and their shared index was updated.
 All existing reader editions, including the three Fourth Sunday of Advent
 readers, retained their recorded hashes.
-
-**pc-s01: accepted on `feature/spanish-s01`, not yet merged.** Run
-`a376c3d1b764965d` (proper-study v22) reached ACCEPTED on 2026-12-14 with
-66 packets, 66 results and 29 interventions and no escalations. The
-[cycles record](workflows/reviews/claude-es-pc-s01-production-2026-12-12/CYCLES.md)
-gives the eleven cycles, the host interventions and what is left for other
-owners; the engine record is archived in the leaf. The
-[Spanish catalog](es/library/novus-ordo-liturgy.md) links the study,
-concise study and homily readers, and the release records, inventories and
-browser products are current. Native print: the concise study and homily
-compile; the study fails on a Latin Modern italic small-caps shape in the
-shared `spanishwitness` label style, a shared-template fix the coordinator
-is making. Merge into `feature/spanish`, `main` and Pages remain open.
-
-**Second Sunday: accepted on `feature/spanish-s02`, not yet merged.** Run
-`afcf740e1cc0fab3` (`proper-study` v22, seeded at `00bcf8e753`) reached
-ACCEPTED on 2026-12-14 with no escalations and no standing findings.
-- The expansive study, concise study and homily passed their fresh cold
-  reviews: research at the third round, the study and the concise study at
-  the second, and the homily and web reader at the first.
-- The publication gates passed.
-- The Claude cell of the Second Sunday row in the
-  [Spanish Novus Ordo catalog](es/library/novus-ordo-liturgy.md) links the
-  three readers.
-- The engine record is archived in the leaf.
-- The [cycles record](workflows/reviews/claude-es-pc-s02-production-2026-12-12/CYCLES.md)
-  also covers the earlier run `d021b7e0f3afa090`, which stopped at study
-  review 4 when the review did not terminate, and the abandoned run
-  `74a8ad11a2301f55`.
-
-Publication to `main` and the Pages deploy remain open until the maintainer
-authorizes them.
 
 ## GPT Fourth Sunday of Advent in the 1962 Missal
 

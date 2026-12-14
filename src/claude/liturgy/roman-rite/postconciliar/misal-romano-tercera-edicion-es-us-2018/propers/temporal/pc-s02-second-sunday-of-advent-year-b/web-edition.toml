@@ -4,7 +4,17 @@ document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-
 
 eligibility = "eligible"
 blocking_constructs = []
-reviewed = "2026-12-13"
-inspected = "2026-12-13"
-inspected_by = "Anthropic Claude (claude-opus-5-5): proper-study v22 run afcf740e1cc0fab3 independent web-review iteration 0"
-inspection = "Iteration 0 of the web review, a fresh cold reviewer, passed the Spanish (es-US) study reader's conversion of current canonical sources with one advisory (WEB-001, kept in evaluations/blocking-findings-v1.toml) and no blocking finding. It reconverted the sources with tools/web-edition and every fidelity audit, reproducing the reviewed bytes; compared the reader word by word against the study's sections and generated date appendix; checked every spanishwitness quotation, element-key anchor, four-senses list, table and internal link; read the prose for native Spanish register; and rendered the reader with the site's pinned renderer, reader shell with es-US strings and stylesheets in headless Chromium at 1280 px, at 500-600 px and at 390 px. The site's full page wrapper, header language switch, breadcrumbs, previous/next, Generar PDF action and scripted behaviours were not inspected. The engine sealed as its review inputs the study's current source identities and the conversion it judged (conversion SHA-256 6598c8d5863483bb4bedc8b8a41bd000af00fc34e97178bee3c3a3c0921552f0, as in research/web-artifact.json). At installation the conversion was reconverted from current sources with tools/web-edition and every converter fidelity audit, reproducing the reviewed bytes, and the sealed review inputs still matched. The synthesis and homily readers and all PDFs were outside this inspection."
+reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19970 rendered words. Markdown SHA-256 5d3a9d86c7a4b7c775732ccc89067c6fb22b65c326011f051e23377e1275655b."
+
+[companions.synthesis]
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 8272 rendered words. Markdown SHA-256 b137e7bf83ea3b628c194ae12eb7f7b2c10ef3b3293a7bbd07ce6bc21db285f7."
+
+[companions.homily]
+inspected = "2026-12-14"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish reconciliation & verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2291 rendered words. Markdown SHA-256 c04b1578a4dddd07b37a6c1307bf766548a1eba086ed628b04b4c299ca380869."

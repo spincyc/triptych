@@ -177,8 +177,8 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "site-languages-switch-and-parity"
   criterion = "Every public page carries the language switch; each mirrored English page has its es/ counterpart with the same structure; untranslated content is tagged Planned; the parity check and the public-site build pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = ["PROJECT-WORK.md", "release/site-languages.toml"]
 
   [[deliverables.requirements]]
   id = "site-languages-main-and-pages"
