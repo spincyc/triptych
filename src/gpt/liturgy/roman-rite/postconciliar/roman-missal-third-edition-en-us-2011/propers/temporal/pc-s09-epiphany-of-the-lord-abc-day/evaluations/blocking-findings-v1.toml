@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "93070e5621f7d0aa"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 5
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "93070e5621f7d0aa"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -144,3 +156,11 @@ severity = "advisory"
 location = "sections/synthesis-90-apparatus.tex:22"
 problem = "“Without singing the Missal antiphons at Entrance and Communion are recited” is awkward to read aloud and compresses away the priest’s latitude at the Entrance. The full study’s appendix preserves the possibility of adapting that antiphon as an introductory explanation under General Instruction 48."
 required_result = "Clarify the condition and keep the exception local, for example “When there is no singing, the Missal antiphons are recited at the Entrance and Communion. If the priest says the Entrance antiphon himself, he may adapt it to introduce the Mass.”"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "pc-s09-epiphany-of-the-lord-abc-day.md lines 1–11, before What the Magi ask in Jerusalem"
+problem = "The web heading and italic description repeat the celebration and the words ‘The Magi and the king who delivers the poor’ immediately before the source title block presents them again. Both forms identify the same study correctly."
+required_result = "Present the title and subtitle once in the reader, retaining the source title block’s Missal edition, United States territory, Day Mass, date and Year B, a single accessible H1 and the complete metadata in the source."

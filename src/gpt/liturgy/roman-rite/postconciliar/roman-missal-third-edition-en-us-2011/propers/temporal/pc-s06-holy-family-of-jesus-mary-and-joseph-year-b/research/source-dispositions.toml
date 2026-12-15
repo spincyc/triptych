@@ -1,0 +1,945 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+numbering = "vulgate"
+
+[[sources]]
+id = "us-calendar"
+binding_index = 1
+binding_sha256 = "83336f455d12611b7175713549d69a8acbbe94e7d2d2eded05240157ff8c6fbd"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "2027 national calendar, pp. 5, 13, 27 December 2026"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The calendar establishes the date, grade, color and reading options for the U.S. celebration."
+
+[[sources]]
+id = "ordo-lectionum"
+binding_index = 2
+binding_sha256 = "edef0b6946d76ef01363bc825bc223d0cca0c9e6b76ecb5e666e05ee6f175e60"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "Ordo lectionum Missae, second typical edition, pp. 13–14, no. 17, p. 97, nos. 173–174"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The tables assign the lections and seasonal alternatives. They supply boundaries and numbering."
+
+[[sources]]
+id = "lectionary-introduction"
+binding_index = 3
+binding_sha256 = "f7380e6f26de26b1877b6e6c563a540c22cc03dffa12f5b3a37ddf9ff628e63f"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.english-liturgy-office-web-2026-07-25.liturgy-office-pdf-d286cb13"
+source_fingerprint = "sha256:97dd78f86f5f8c638e2932a98fdccb9ca91bc6579333d69e8457efa945323ef8"
+locus = "General Introduction to the Lectionary, nos. 66, 80–81, 89–90, 95"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The instructions govern the cycle, choice of readings and placement of chants. They describe the grouping of texts for the feast."
+
+[[sources]]
+id = "missal-us"
+binding_index = 4
+binding_sha256 = "ddb1c6147d86169e6528e2cce7e1839977ff12eee58ceb8a991e6543f4284984"
+source_id = "artifact.catholic-church.missale-romanum.2011-english-us-unidentified-digital-printing.third-party-pdf-1cf11339"
+source_fingerprint = "sha256:1fce17d66bc7279e1958104188ea6616e3d626645800f998f910611d4c70343e"
+locus = "Title and rights pages, Universal Norms 6a, 35a and c, 59–60 and December calendar, General Instruction 48, 51, 61–63, 74, 87, 90, 365, Holy Family, pp. 176–177, Order of Mass nos. 35–37, 86–87, Solemn Blessings I.2, Appendix II, nos. 1–6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Mass formulary and associated rubrics control text and ritual choices."
+
+[[sources]]
+id = "supplement-list"
+binding_index = 5
+binding_sha256 = "c067e3f92dbd32761612ed2a8b4f71d7a5cd05cca9a0796ac4271225758c6569"
+source_id = "artifact.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2016-09.2016-september-official-pdf.supplement-51db5df7"
+source_fingerprint = "sha256:84207ab01ad76f2309e1a637e782621295929eb39ae25c0c5df7888b5bc616a0"
+locus = "September 2016, pp. 29–31"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The list of changes supplies a currentness check for no. 17."
+
+[[sources]]
+id = "notitiae-octave"
+binding_index = 6
+binding_sha256 = "870aaadba2f59050dd26c62b0bb00482f73dd56d6a2d862f9ca92ef9d813d1c4"
+source_id = "artifact.holy-see.notitiae.1969-volume-5-number-47.notitiae47-1a9dcd05"
+source_fingerprint = "sha256:04b20dfeb8227e20c3f5cf6dc3e5b06f9f85eb64ad8e5a835cff8b0e400e1149"
+locus = "Notitiae 5 (1969) p. 323, question 1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The answer concerns the choice of Eucharistic Prayer and preface."
+
+[[sources]]
+id = "missal-latin"
+binding_index = 7
+binding_sha256 = "0456cfbdd11afd819d42e2e8923b7dd4f7bdc4608823443fe7b5f5bc777f0057"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Holy Family, PDF pp. 107–108"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Latin incipits, scriptural references and rubrics provide textual controls."
+
+[[sources]]
+id = "antiphonary"
+binding_index = 8
+binding_sha256 = "578577aa0b031b33822373efaa79948f67c5fb81c27aaa94b4cd9903b010245d"
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+locus = "Antiphonary, p. 13, Holy Family"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Antiphons and suggested psalms establish the texts available for singing."
+
+[[sources]]
+id = "graduale-romanum"
+binding_index = 9
+binding_sha256 = "c792d679efa37f98e1486b9a9fd0936e22167dcfd71f1740aeebe4d9049a1bec"
+source_id = "artifact.catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c"
+source_fingerprint = "sha256:a40877c891a50ec355b3a4df23a72a02d5976669b5ea4914966fd6e8531c342c"
+locus = "Praenotanda, nos. 5 and 7, p. 10, and nos. 22–23, p. 12. Holy Family, pp. 51–52, with chants on pp. 310, 358, 430 (PDF 428) and 322"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The rubrics place the gradual from Psalm 26:4 after the first reading and the Alleluia from Psalm 32:1 after the second. The asterisk marks the Communion psalm as optional."
+
+[[sources]]
+id = "graduale-simplex"
+binding_index = 10
+binding_sha256 = "7794d82133f4931a391708bae699667eb577daff357eaf822412672e56f14442"
+source_id = "artifact.catholic-church.graduale-simplex.2007-vatican-reprint.gs-5d424f69"
+source_fingerprint = "sha256:d028cff54ca87349003679640f2f8a22f9377581e1e3434cee55bd740916f864"
+locus = "Praenotanda, VII, nos. 19–20, pp. XI–XII. Holy Family, pp. 70–75, especially pp. 71–73"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "No. 20(1) places the responsorial Psalm 83 after the first reading. Both settings from Psalm 26 belong after the second reading, either the Alleluia with its two verses or the alleluiatic psalm."
+
+[[sources]]
+id = "us-conclusion"
+binding_index = 11
+binding_sha256 = "5d92cb163d51edc0aefc67b0730bbe2d8214ee46bcab9a5abb18d4b0681644f3"
+source_id = "artifact.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2021-02.2021-february-official-pdf.official-pdf-e06d7b65"
+source_fingerprint = "sha256:3692c09222387d1a03874abc1e9e3bb201e127b40bfceff460156905615cfe27"
+locus = "February 2021, pp. 7–8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The correction applies to the conclusion of the prayer."
+
+[[sources]]
+id = "notitiae-christmas"
+binding_index = 12
+binding_sha256 = "6c7dde793065b1be4f1e75c0db3218932944f623c5bc522e16fc16346a35b5c8"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 503–504 (2008), p. 370"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The list of amendments supplies a check on the Christmas entries."
+
+[[sources]]
+id = "emissal"
+binding_index = 13
+binding_sha256 = "1a922312b51bf89a4e50de633c8a4097fb62bd1028c85f82333aae43ba96ce70"
+source_id = "artifact.catholic-church.missale-romanum.australian-liturgy-us-emissal-2021.publisher-html-4ea52314"
+source_fingerprint = "sha256:525d9d4e618355c85b1372a3ccf93825c9db9cc85b5fed66a50ade2fef7b9079"
+locus = "CHF, heading to end of entry"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This parallel liturgical witness checks the English texts and rubrics."
+
+[[sources]]
+id = "common-psalms"
+binding_index = 14
+binding_sha256 = "088f34ebe7e5ec0217c70143edef6a5098d61465e6864a278d3d85768ab48b60"
+source_id = "artifact.felix-just.common-psalms-and-gospel-acclamations.2026-12-14-web.catholic-resources-html-e3c0f25a"
+source_fingerprint = "sha256:db5a4b31d2bf231797c7c41c9f252dec297d03a9b70751bc7a8a00ae9955f489"
+locus = "Common Psalms and Gospel Acclamations, nos. 173 and 174.3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The sung choices provide a comparison for the Christmas options and their labels."
+
+[[sources]]
+id = "strieder-collect"
+binding_index = 15
+binding_sha256 = "521d1eb84e9b7afe5c53b0496894ad705429be1e847979a404f0d02856d2acde"
+source_id = "artifact.federation-of-diocesan-liturgical-commissions.mystagogical-reflections.2012-2013-collects.collect-mystogogy-christmas"
+source_fingerprint = "sha256:d437765f28f637931d21dbeb98ee43aa86eb4268f77de74daab733d2fa124968"
+locus = "Christmas booklet, p. 3, Holy Family Collect, Reflection and Prayer"
+relationship = "liturgical-commentary"
+disposition = "rejected"
+reason = "Strieder considers the Collect and its prayer for imitation and charity. The prayer is the object of the reflection. No particular biblical text can be assigned to this commentary from its subject alone."
+missing_criteria = ["scripture-extent"]
+scripture_extents = []
+
+[[sources]]
+id = "usccb-daily"
+binding_index = 16
+binding_sha256 = "ad5442047debd657be4b188d78103e46eff9dbf0f99e3fa82561a349138dd112"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-14-page-for-2026-12-27.lectionary-17-02d10071"
+source_fingerprint = "sha256:561a7b1d0285ce9595f31caa916e983abda2ae30ebb14dbf33a17ce6399b0ab7"
+locus = "Lectionary 17, 27 December 2026, both sets through the second Gospel ending"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The national proclamation text establishes the readings and the difference between the Psalm 105 heading and the verses displayed."
+
+[[sources]]
+id = "nab-psalm"
+binding_index = 17
+binding_sha256 = "21540d4aa9126b3a4c413f6e1e6b6de84545904d000ed41745b917a74545deee"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-14-usccb-web.psalms-105-e18cde5a"
+source_fingerprint = "sha256:bf7d0c413196e8d795f8b07ee98f71adcce09a3df0f9583f22b523ed5615df93"
+locus = "Psalm 105, vv. 1–9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chapter supplies verse boundaries for the strophe containing verses 6 and 7."
+
+[[sources]]
+id = "nab-hebrews"
+binding_index = 18
+binding_sha256 = "1f776a0716fac24853fd7485dd1288bafa2b769a103551d0a2c273d0ba275bcf"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-14-usccb-web.hebrews-11-868530d4"
+source_fingerprint = "sha256:f1b412c8767cb8a6a8e59fcf360cd9c6094466e72b3d0d905d08ceaf43597af9"
+locus = "Hebrews 11, vv. 8–19"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chapter supplies the national wording with Abraham as grammatical subject in 11:11."
+
+[[sources]]
+id = "challoner-gen"
+binding_index = 19
+binding_sha256 = "93b9ace9646aaac32b883cf231976920e99c6f2cf3b57166f563697e2e45cf58"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+locus = "Gen.12.1-20, Gen.15.1-21, Gen.17.1-27, Gen.18.1-33, Gen.21.1-34, Gen.22.1-24"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-ex"
+binding_index = 20
+binding_sha256 = "e0a5e8cbdeb64a53926e2a89fd0ec5e56e88f373f8d9428ed662325cc320c96f"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-02-exodus-56072879"
+source_fingerprint = "sha256:2cf6c449848a14ea55e8a13f58e765a62bd457d60ed057db356b06fbf9d35227"
+locus = "Ex.13.1-22, Ex.16.1-36"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-lev"
+binding_index = 21
+binding_sha256 = "5feced45389d1d0196f31abc1b460be68a286c410ed972f0264d714f7661b2c1"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-03-leviticus-f67329d6"
+source_fingerprint = "sha256:dcafc2f88f10c828f9924a9189af9d13d4df2b3fa0979ac6bcded58f49292a42"
+locus = "Lev.12.1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-ps"
+binding_index = 22
+binding_sha256 = "6eca70e80f9f7b94e0d38d3b40563a1b60d3ad09d280e5143196b07092d6f41e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.3.1-9, Ps.26.1-14, Ps.30.1-25, Ps.32.1-22, Ps.39.1-18, Ps.50.1-21, Ps.67.1-36, Ps.77.1-72, Ps.83.1-13, Ps.97.1-9, Ps.104.1-45, Ps.127.1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-ecclus"
+binding_index = 23
+binding_sha256 = "958cc189257de3c340d34b0451a56b248dd6dcec2df64a29ca6ba6819a04769a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-26-ecclesiasticus-c9d262f0"
+source_fingerprint = "sha256:3452d146cbe0f6865d02307cba892923e69b6ebdb18489b2dffee07628210ffb"
+locus = "Ecclus.3.1-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-bar"
+binding_index = 24
+binding_sha256 = "2e009b980ce05a2bfa76b5ddfcd8be99cd23d8bedc6724c3e277d02e3da96b94"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-30-baruch-a4b30a6f"
+source_fingerprint = "sha256:2a323e59a8601e5f1b4b53c3f3eaff859d4a4da95208242932541c7518e5b223"
+locus = "Bar.3.1-38, Bar.4.1-37"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-ezech"
+binding_index = 25
+binding_sha256 = "7815e3dc67fd39ee92ba405521c212c7c8482ace99711b9f0495f6fa17ccdfd9"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-31-ezechiel-ebd50fae"
+source_fingerprint = "sha256:bf636e7dc7d87b38d2c2a63c40d54e608eab2141e569a934008f295e2059fed2"
+locus = "Ezech.36.1-38"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-matt"
+binding_index = 26
+binding_sha256 = "5608a21135e176cfeb354fa3b42f86f3741ddd2009f5f2918770a071f5528bfc"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matt.1.1-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-luke"
+binding_index = 27
+binding_sha256 = "8007cd532427cdb3d492dee858ec5baf289438510dc7acfd56b1fd5c02183675"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke.1.1-80, Luke.2.1-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-col"
+binding_index = 28
+binding_sha256 = "7b02701d93732f557cff730626c775c17c73d5d4a46885afb220b320db461d8b"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-58-colossians-d17592ce"
+source_fingerprint = "sha256:5cf6c513d39ffc83a9faab86e624dd181f93dfa845f96437b40365ff711ed0ca"
+locus = "Col.3.1-25, Col.4.1-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-heb"
+binding_index = 29
+binding_sha256 = "15121fa81a358d29fade3efa5600a0f6a4aea0120be1464893b1a9442e5a04b1"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+locus = "Heb.1.1-14, Heb.11.1-40"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "challoner-1pet"
+binding_index = 30
+binding_sha256 = "e300cfe87546f2b6ede5fd6d2204d00d82264b88f3237cccd72337f3d4790f39"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-67-1-peter-a30ff490"
+source_fingerprint = "sha256:2b6e35c6f13f72ccdbfa3235d5351e9369fbae3410b31aa3a338149fa6a8bc6a"
+locus = "1Pet.1.1-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical chapter text supplies study English, context and verse numbering. No editorial annotation is used as commentary."
+
+[[sources]]
+id = "ambrose-html"
+binding_index = 31
+binding_sha256 = "7a2d61b266eda3aae45b817a8581767e844992a663effa1892460a956a9d59d3"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-wikisource-web-2026-09-05.book-2-html-5e1ec0cf"
+source_fingerprint = "sha256:7daf111995415d8417a8f1e40c085b97f0d96960a3beeb5aca27e2816590615d"
+locus = "2.53, 2.54, 2.55, 2.56, 2.57, 2.58, 2.59, 2.60, 2.61, 2.62, 2.63, 2.64"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Ambrose passes from Anna to Jesus at twelve. He also interprets the sword through Hebrews and compares the exchange in the Temple with Cana. The rendered Latin has its own spelling and column markers. The admitted passages use the separate raw Migne transcription."
+missing_criteria = ["collate the Latin wording section by section against the raw transcription and verify any distinct HTML readings before excerpting"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 2, first_verse = 15, last_chapter = 2, last_verse = 19 },
+  { token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 23 },
+  { token = "Luke", first_chapter = 2, first_verse = 25, last_chapter = 2, last_verse = 25 },
+  { token = "Luke", first_chapter = 2, first_verse = 28, last_chapter = 2, last_verse = 29 },
+  { token = "Luke", first_chapter = 2, first_verse = 34, last_chapter = 2, last_verse = 38 },
+  { token = "Luke", first_chapter = 2, first_verse = 42, last_chapter = 2, last_verse = 46 },
+  { token = "Luke", first_chapter = 2, first_verse = 49, last_chapter = 2, last_verse = 49 },
+  { token = "Heb", first_chapter = 4, first_verse = 12, last_chapter = 4, last_verse = 13 },
+  { token = "John", first_chapter = 2, first_verse = 3, last_chapter = 2, last_verse = 3 },
+]
+
+[[sources]]
+id = "cyril-nativity"
+binding_index = 32
+binding_sha256 = "594e510c059f221c915126a015c090e136bd11eec80d79a3f494b63cb06ab69b"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd"
+source_fingerprint = "sha256:12e5a795cc3be47aea942addf50858e5ec7e60c5cf57a0d7b513a34dedef95da"
+locus = "Sermon II on Luke 2:8–18, with note 15"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The discussion of the manger inside the sermon belongs under the shepherds’ lemma. The preceding exposition of 2:7 lies outside its heading. The Syriac witness and the extracts discussed in note 15 require separate treatment."
+missing_criteria = ["check the Syriac sermon boundary and any additional excerpts against the Payne Smith printing"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 2, first_verse = 8, last_chapter = 2, last_verse = 18 },
+]
+
+[[sources]]
+id = "cyril-circumcision"
+binding_index = 32
+binding_sha256 = "594e510c059f221c915126a015c090e136bd11eec80d79a3f494b63cb06ab69b"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd"
+source_fingerprint = "sha256:12e5a795cc3be47aea942addf50858e5ec7e60c5cf57a0d7b513a34dedef95da"
+locus = "Sermon III, opening on Luke 2:21"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The first argument about obedience and naming belongs to the eighth day. It precedes the disputed continuation."
+passage_ids = [
+  "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-3-luke-2-21",
+]
+
+[[sources]]
+id = "cyril-presentation"
+binding_index = 32
+binding_sha256 = "594e510c059f221c915126a015c090e136bd11eec80d79a3f494b63cb06ab69b"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd"
+source_fingerprint = "sha256:12e5a795cc3be47aea942addf50858e5ec7e60c5cf57a0d7b513a34dedef95da"
+locus = "Sermon III, pp. 21–23, purification and offering, notes 23–26"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Payne Smith supplies the paragraph on the fortieth day from Mai’s MS E. He resumes Aubert at note 25 before the explanation of the birds on p. 23. Note 26 reports a further summary. The combined passage needs separate attribution at the join."
+missing_criteria = ["collate the transition between Mai’s MS E and Aubert in the Payne Smith printing and verify which text can be attributed to Cyril on each side"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 2, first_verse = 22, last_chapter = 2, last_verse = 24 },
+]
+
+[[sources]]
+id = "cyril-simeon-growth"
+binding_index = 32
+binding_sha256 = "594e510c059f221c915126a015c090e136bd11eec80d79a3f494b63cb06ab69b"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd"
+source_fingerprint = "sha256:12e5a795cc3be47aea942addf50858e5ec7e60c5cf57a0d7b513a34dedef95da"
+locus = "Sermon IV, pp. 24–28, notes 27–31, and the opening of V, pp. 29–30, through the distinction between bodily and intellectual growth"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The running text of IV follows the Greek Trinity College MS B. Q. 7. Note 29 identifies a Syriac parallel on the fall and rising of many. On the sword, the Greek manuscript and Aubert support the account of Mary’s grief and ignorance of the Resurrection. V opens with material from Mai and Cramer."
+passage_ids = [
+  "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-4",
+  "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-5-opening",
+]
+
+[[sources]]
+id = "payne-smith-sword"
+binding_index = 32
+binding_sha256 = "594e510c059f221c915126a015c090e136bd11eec80d79a3f494b63cb06ab69b"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd"
+source_fingerprint = "sha256:12e5a795cc3be47aea942addf50858e5ec7e60c5cf57a0d7b513a34dedef95da"
+locus = "Note 31 to Sermon IV, variant from Mai"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Mai gives trial or the Passion as the meaning of the sword and reports omitting a clause from his codex B about Mary’s uncertainty. The editor’s report does not settle the authorship of the adaptation."
+missing_criteria = ["identify the author and textual source of the adaptation in Mai"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 2, first_verse = 35, last_chapter = 2, last_verse = 35 },
+]
+
+[[sources]]
+id = "cyril-temple"
+binding_index = 32
+binding_sha256 = "594e510c059f221c915126a015c090e136bd11eec80d79a3f494b63cb06ab69b"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd"
+source_fingerprint = "sha256:12e5a795cc3be47aea942addf50858e5ec7e60c5cf57a0d7b513a34dedef95da"
+locus = "Sermon V, lemmata on Luke 2:42, 48 and 49, notes 34–35"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The paragraphs on the boy in the Temple follow the opening on growth. Note 34 reports competing attributions at the transition to the anti-Valentinian application."
+missing_criteria = ["separate the Temple exposition from the disputed catena material and check its source"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 2, first_verse = 42, last_chapter = 2, last_verse = 49 },
+  { token = "Luke", first_chapter = 2, first_verse = 52, last_chapter = 2, last_verse = 52 },
+]
+
+[[sources]]
+id = "city-abraham"
+binding_index = 33
+binding_sha256 = "1109993ccfed6c6869e681af42d4aeafb66bf7d984950975660af57a549dbf3f"
+source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf"
+source_fingerprint = "sha256:6bd16ca34656e4a17b7967a6b8ce070ebb4fdffa9b8c855088ab3e08e30bf996"
+locus = "XVI.23, 26, 31 and the opening of 32"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The chapters address the heir, covenant, birth of Isaac and the trial of Abraham. The last excerpt includes the reasoning from Hebrews about the recovery of Isaac."
+passage_ids = [
+  "passage.augustine.de-civitate-dei.dods-1871.16.23",
+  "passage.augustine.de-civitate-dei.dods-1871.16.26",
+  "passage.augustine.de-civitate-dei.dods-1871.16.31",
+  "passage.augustine.de-civitate-dei.dods-1871.16.32",
+]
+
+[[sources]]
+id = "city-baruch"
+binding_index = 33
+binding_sha256 = "1109993ccfed6c6869e681af42d4aeafb66bf7d984950975660af57a549dbf3f"
+source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf"
+source_fingerprint = "sha256:6bd16ca34656e4a17b7967a6b8ce070ebb4fdffa9b8c855088ab3e08e30bf996"
+locus = "XVIII.33, testimony between the suffering of Christ and the righteous shoot"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The testimony about appearing on earth is read of Christ. Augustine reports both Jeremiah and Baruch as attributions."
+passage_ids = [
+  "passage.augustine.de-civitate-dei.dods-1871.18.33-baruch",
+]
+
+[[sources]]
+id = "augustine-psalms"
+binding_index = 34
+binding_sha256 = "55a1551249715ea79e9c3cdb54433ab66cf0313841b881c913c1ddc9032eef06"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "26.1,4,8,13, 30.16, 32.1, 39.2,13-14, 50.12, 67.6, 77.15,36-38, 83.7, 97.1-3, 104.1-6, 127.1-5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The expositions address the psalm lemmata in the matrix. The first thirty and the Oxford condensation have separate English credits. Sections 2 and 6 of Vulgate Psalm 104 use the corrected derivative checked against pp. 520–521."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.26.8",
+  "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.26.13",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-30.16",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-32.1",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-39.2",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-39.13",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-39.14",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-67.6",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-77.15",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-77.36",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-77.37",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-77.38",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.1",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.2",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.3",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.4",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.5",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.6",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.1",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.2",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.3",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.4",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.5",
+  "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.26.1-4",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-50.12",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.83.7",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-97-coxe-1",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-97-coxe-2",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-97-coxe-3",
+]
+
+[[sources]]
+id = "bellarmine-psalms"
+binding_index = 35
+binding_sha256 = "a8cc8f9c35abfcba1eb3695dd15570441be8bb8ad2ea09e77f4cb529d2760159"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 26, v. 4, Psalm 30, trust and lots, Psalm 32, v. 1, Psalm 39, offerings and coming, Psalm 50, hyssop, Psalm 67, one household, Psalm 77, bread of angels, Psalm 83, birds and altars, Psalm 97, v. 3, Psalm 104, vv. 7–12, Psalm 127, vv. 1–6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The English explanations treat the scriptural lemmata, including the longer context of the sung verses. The corrected derivatives for Psalms 83, 97 and 127 follow the Duffy printing at the places recorded in their manifests."
+passage_ids = [
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-30-explanation-14-15",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-32-explanation-1",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-39-explanation-6",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-39-explanation-7-8",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-67-explanation-6",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-77-explanation-18-29",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-83-explanation-3",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-7-8",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-9-12",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-1",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-2",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-3",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-127-explanation-4-6",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-26-explanation-4",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-50-explanation-7",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-3",
+]
+
+[[sources]]
+id = "chrysostom-genealogy"
+binding_index = 36
+binding_sha256 = "776a690f67b42a45687ef27c237c32e71f727709df2606591dde07a9934119cc"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9"
+source_fingerprint = "sha256:0209917237dc0599614ab5b3a70d1563de63045007c4a8d4eb7776dd6ec37992"
+locus = "Matthew, homily IV.4, lines 2564–2596, on Matthew 1:16–18"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Chrysostom explains why Matthew identifies Joseph as Mary’s husband, counts the generations and then describes the manner of Jesus’ birth. The comparison of the verbs in verses 2–15 with verse 16 belongs to the study."
+missing_criteria = ["compare the CCEL text of IV.4 and its note calls with the printed Prevost and Riddle section before transcription"]
+scripture_extents = [
+  { token = "Matt", first_chapter = 1, first_verse = 16, last_chapter = 1, last_verse = 18 },
+]
+
+[[sources]]
+id = "chrysostom-colossians"
+binding_index = 37
+binding_sha256 = "447b4bf61cdfbef2a49d372bc193a07c1f1a776cd68b6ce0d4ef1b42a6638795"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+source_fingerprint = "sha256:374d296602c0a52e4c252ad0e7704b9c9952d06f6b66b891bb391c8509c390db"
+locus = "Colossians VIII, IX and X"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Homilies VIII–X expound the virtues, mutual teaching and duties of the household. The epistle text and exposition extend beyond the short form."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.homily-08",
+  "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.homily-09",
+  "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.homily-10",
+]
+
+[[sources]]
+id = "chrysostom-spiritual-fathers"
+binding_index = 37
+binding_sha256 = "447b4bf61cdfbef2a49d372bc193a07c1f1a776cd68b6ce0d4ef1b42a6638795"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+source_fingerprint = "sha256:374d296602c0a52e4c252ad0e7704b9c9952d06f6b66b891bb391c8509c390db"
+locus = "2 Timothy II, application of Ecclesiasticus iii.10–12"
+relationship = "analogue"
+disposition = "admitted"
+reason = "In the exhortation on ministers Chrysostom applies the duty to bear with a parent to spiritual fathers. The existing edge belongs to the homily on 2 Timothy. Lines 42266–42270 quote clauses corresponding to Ecclesiasticus 3:12 and 15."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-second-timothy.tweed-schaff-npnf1-13-ccel.homily-02",
+]
+
+[[sources]]
+id = "chrysostom-hebrews"
+binding_index = 38
+binding_sha256 = "eed016aa643bab14b703b963b373df3a61a4c7fbe15c42749537d06809ca177f"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
+source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+locus = "Hebrews I.1, XXIII.5, XXV.1–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The homilies compare the prophets and the Son and consider Sarah’s faith. In XXV.3 Abraham receives Isaac back through the death of the ram in his place. In the fulfillment the Son himself dies."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-1",
+  "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-23",
+  "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-25",
+]
+
+[[sources]]
+id = "cyril-baptism"
+binding_index = 39
+binding_sha256 = "9d8381b7931871ce786303716a78288347a08ce38ac0794422baba6bc5f8ba46"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-7.ccel-web-2026-10-06.ccel-text-56d84cfa"
+source_fingerprint = "sha256:1f357ee73bda8276cc25eb0133278376e91529929c0187de2d364f9c3b192261"
+locus = "Cyril of Jerusalem, Catechetical Lecture III.16"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The catechesis places the cleansing promise within a series of prophecies for the baptized. The sentence at lines 6572–6573 cannot stand for the whole catechesis."
+missing_criteria = ["verify the boundaries, speaker and translation credits of Lecture III in the composite NPNF volume"]
+scripture_extents = [
+  { token = "Ezech", first_chapter = 36, first_verse = 25, last_chapter = 36, last_verse = 25 },
+]
+
+[[sources]]
+id = "jerome-inheritance"
+binding_index = 40
+binding_sha256 = "760d2c32a0c6d0cd0dbf0c85444f96c36e49ccb431e5d7284a47d2c3a176566b"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f"
+source_fingerprint = "sha256:828b2d8775557a43536398e053ccd61da3892e0c996e73fe8e302bdc5a00cd1f"
+locus = "Jerome, Against Jovinianus I.39, around note 4553"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The application of the incorruptible inheritance to virginity belongs to an ascetic controversy. Its scope depends on the argument surrounding the citation."
+missing_criteria = ["verify the natural extent of the argument in I.39 and distinguish the translator’s note 4553 from Jerome’s wording"]
+scripture_extents = [
+  { token = "1Pet", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 5 },
+]
+
+[[sources]]
+id = "sophia-colossians"
+binding_index = 41
+binding_sha256 = "9ccfefd21f30c597e9aa8831c39e999243ce8bbef19fcfe2e1065de63e399fac"
+source_id = "artifact.john-chrysostom.homilies-on-colossians.sophia-scriptura-claude-opus-5-5.reading-e6b54f88"
+source_fingerprint = "sha256:158a7b16c3e25e89296158d02e2a2a8b98106fde02ce2e5c3c6bae6ca0528120"
+locus = "8, 9, 10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "This machine translation located arguments in the three homilies. The NPNF comparison controls the account of Chrysostom’s reasoning."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-colossians.sophia-scriptura-claude-opus-5-5.homily-08",
+  "passage.john-chrysostom.homilies-on-colossians.sophia-scriptura-claude-opus-5-5.homily-09",
+  "passage.john-chrysostom.homilies-on-colossians.sophia-scriptura-claude-opus-5-5.homily-10",
+]
+
+[[sources]]
+id = "sophia-hebrews"
+binding_index = 42
+binding_sha256 = "d29e23319ea8c9912aa9a645f77299289742ef564ebaca4e86160485ba75f538"
+source_id = "artifact.john-chrysostom.homilies-on-hebrews.sophia-scriptura-claude.complete-published-english-7304c1d9"
+source_fingerprint = "sha256:dc98c6bd8ec193f4dcdba2d9a14c1d8ca3ecbe68c492ef9ac8badf4776ceb263"
+locus = "Homilies I, XXIII and XXV"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "This machine translation located the comparisons involving the Son, Sarah and Isaac. Historical English in NPNF I.14 controls their use."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-hebrews.sophia-scriptura-claude.homily-1",
+  "passage.john-chrysostom.homilies-on-hebrews.sophia-scriptura-claude.homily-23",
+  "passage.john-chrysostom.homilies-on-hebrews.sophia-scriptura-claude.homily-25",
+]
+
+[[sources]]
+id = "bede-inheritance"
+binding_index = 43
+binding_sha256 = "96dea598b69348436dcfe02b5cf425e3bba160285080a0c07672703b5f77a64f"
+source_id = "artifact.bede.super-epistolas-catholicas-expositio.hcf-chatgpt-pl93.complete-normalized-64a6cd96"
+source_fingerprint = "sha256:bc89de714a04b821bffe7fd31321d6298c33e24ce11db1e316cb47e098a9b24d"
+locus = "1 Peter 1:3–5, normalized lines 237–244"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The machine rendering suggests a contrast with bodily decay. No Latin wording has been confirmed at these lines."
+missing_criteria = ["collate lines 237–244 against the Latin in PL 93 and check the division of the lemmata"]
+scripture_extents = [
+  { token = "1Pet", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 5 },
+]
+
+[[sources]]
+id = "aquinas-colossians"
+binding_index = 44
+binding_sha256 = "a7e703b906689a0b39d6a7d2fb2de46df144014816a35e971ffa84e4dcd461fc"
+source_id = "artifact.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-thompson-english.complete-reading-42a5ccfa"
+source_fingerprint = "sha256:53dec5a90ca01087133b69f3683b25fe1d42a24d9c45c58d1d4156a224bccca2"
+locus = "Chapter III, lectures on 3:12–17 and 3:18–4:1, normalized lines 14–15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The two lectures explain peace in the body and the treatment of children. The registered text records Thompson’s English with translation method unresolved."
+passage_ids = [
+  "passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-thompson-english.3.3",
+  "passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-thompson-english.3.4",
+]
+
+[[sources]]
+id = "aquinas-hebrews-speech"
+binding_index = 45
+binding_sha256 = "ff5b026c232366bf9ba873faeb5df5f2d807a164d9c0e67275d684faba04d058"
+source_id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-html-fe64bbf3"
+source_fingerprint = "sha256:b1bd5a42f87636c8c6d2097672a51b4db07b9c458a452cd83143eb61b57f4dc8"
+locus = "Chapter 1, lecture 1 [87928]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The restricted Corpus Thomisticum edition identifies this as the text prepared by Remigio Nanni. Reuse requires collation with a Latin printing of that text and a rights check."
+missing_criteria = ["check the lecture against a reusable Latin printing and document permission or public-domain status for the selected text"]
+scripture_extents = [
+  { token = "Heb", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 2 },
+]
+
+[[sources]]
+id = "aquinas-hebrews-faith"
+binding_index = 46
+binding_sha256 = "5e61af22787d7fced87e8c47de9da6aa9406fa22ada760d46c4ce9fa8c936027"
+source_id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che11-html-66e8bbc4"
+source_fingerprint = "sha256:6dbb3726e364676f6665ed18b924d573f3e376931030be1a8bbcff247a625008"
+locus = "Chapter 11, lectures 3–4 [87968–87969]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The restricted Corpus Thomisticum edition identifies these lectures as the Reportatio vulgata. Reuse requires collation with a Latin printing of that text and a rights check."
+missing_criteria = ["check both lectures against a reusable Latin printing and document permission or public-domain status for the selected text"]
+scripture_extents = [
+  { token = "Heb", first_chapter = 11, first_verse = 8, last_chapter = 11, last_verse = 12 },
+  { token = "Heb", first_chapter = 11, first_verse = 13, last_chapter = 11, last_verse = 19 },
+]
+
+[[sources]]
+id = "summa-growth"
+binding_index = 47
+binding_sha256 = "f19ae9ccec805042a2fb88cbf7789ab2212696087bb47674948299770aa4c6fa"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "III.12.2, sed contra, answer and reply 1"
+relationship = "analogue"
+disposition = "deferred"
+reason = "The distinction concerning acquired knowledge uses the later verse about advancement."
+missing_criteria = ["verify a self-contained article excerpt in the Dominican translation and distinguish proof texts from the author’s conclusion"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 2, first_verse = 52, last_chapter = 2, last_verse = 52 },
+]
+
+[[sources]]
+id = "summa-wisdom"
+binding_index = 47
+binding_sha256 = "f19ae9ccec805042a2fb88cbf7789ab2212696087bb47674948299770aa4c6fa"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "III.27.5, reply 3"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Mary’s pondering illustrates contemplative wisdom in an answer on grace."
+missing_criteria = ["verify a self-contained article excerpt in the Dominican translation and distinguish proof texts from the author’s conclusion"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 2, first_verse = 19, last_chapter = 2, last_verse = 19 },
+]
+
+[[sources]]
+id = "summa-joseph"
+binding_index = 47
+binding_sha256 = "f19ae9ccec805042a2fb88cbf7789ab2212696087bb47674948299770aa4c6fa"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "III.28.1, objection 1 and replies 1–2"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The replies distinguish public estimation, marriage and descent. The objection states the difficulty."
+missing_criteria = ["verify a self-contained article excerpt in the Dominican translation and distinguish proof texts from the author’s conclusion"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 2, first_verse = 33, last_chapter = 2, last_verse = 33 },
+  { token = "Luke", first_chapter = 2, first_verse = 48, last_chapter = 2, last_verse = 48 },
+  { token = "Luke", first_chapter = 3, first_verse = 23, last_chapter = 3, last_verse = 23 },
+  { token = "Matt", first_chapter = 1, first_verse = 16, last_chapter = 1, last_verse = 18 },
+]
+
+[[sources]]
+id = "summa-purification"
+binding_index = 47
+binding_sha256 = "f19ae9ccec805042a2fb88cbf7789ab2212696087bb47674948299770aa4c6fa"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "III.37.3, answer and reply 4, and III.37.4, answer"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Aquinas distinguishes the firstborn precept from the offering after the birth of either sex. Reply 4 draws on Bede to explain Christ’s choice of the offering of the poor. Article 4 considers Mary’s voluntary observance of the Law."
+missing_criteria = ["verify a self-contained article excerpt in the Dominican translation and distinguish proof texts from the author’s conclusion"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 2, first_verse = 22, last_chapter = 2, last_verse = 24 },
+  { token = "Ex", first_chapter = 13, first_verse = 2, last_chapter = 13, last_verse = 2 },
+  { token = "Lev", first_chapter = 12, first_verse = 6, last_chapter = 12, last_verse = 8 },
+]
+
+[[sources]]
+id = "summa-incarnation"
+binding_index = 47
+binding_sha256 = "f19ae9ccec805042a2fb88cbf7789ab2212696087bb47674948299770aa4c6fa"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "III.40.1, sed contra and answer"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The citation bears on the fittingness of Christ’s life among others."
+missing_criteria = ["verify a self-contained article excerpt in the Dominican translation and distinguish proof texts from the author’s conclusion"]
+scripture_extents = [
+  { token = "Bar", first_chapter = 3, first_verse = 38, last_chapter = 3, last_verse = 38 },
+]
+
+[[sources]]
+id = "summa-cleansing"
+binding_index = 47
+binding_sha256 = "f19ae9ccec805042a2fb88cbf7789ab2212696087bb47674948299770aa4c6fa"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "III.69.1, sed contra and answer"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The baptismal article appeals to the promise of cleansing in support of remission of sins."
+missing_criteria = ["verify a self-contained article excerpt in the Dominican translation and distinguish proof texts from the author’s conclusion"]
+scripture_extents = [
+  { token = "Ezech", first_chapter = 36, first_verse = 25, last_chapter = 36, last_verse = 25 },
+]
+
+[[sources]]
+id = "summa-parents"
+binding_index = 48
+binding_sha256 = "ce9bab979be35932f6290698ad1625e08f1b6e24e6d44c7ab1251ec4a483e550"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+locus = "II-II.101.2, answer and reply 1"
+relationship = "analogue"
+disposition = "deferred"
+reason = "The argument for supporting parents in need appeals to the Gospel rebuke of the Pharisees."
+missing_criteria = ["verify a self-contained article excerpt in the Dominican translation and distinguish proof texts from the author’s conclusion"]
+scripture_extents = [
+  { token = "Matt", first_chapter = 15, first_verse = 3, last_chapter = 15, last_verse = 6 },
+]
+
+[[sources]]
+id = "summa-tongues"
+binding_index = 48
+binding_sha256 = "ce9bab979be35932f6290698ad1625e08f1b6e24e6d44c7ab1251ec4a483e550"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+locus = "II-II.176.2, objection 1"
+relationship = "doctrinal-illumination"
+disposition = "rejected"
+reason = "The appeal to prophetic speech occurs within an objection. It cannot support attribution of the objection’s conclusion to Thomas."
+missing_criteria = ["authorial endorsement of the argument as stated"]
+scripture_extents = [
+  { token = "Heb", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 1 },
+]
+
+[[sources]]
+id = "john-paul-elderly"
+binding_index = 49
+binding_sha256 = "a192e4e5c7a4596edcd2025affac71ff175b658328541dfe964926934c2b4351"
+source_id = "artifact.john-paul-ii.address-health-pastoral-care-1998-10-31.2026-12-14-english-vatican.official-html-40d89632"
+source_fingerprint = "sha256:509d52ecf466ab1938ab3abb21c45f3f274a7892e76dc25c001536aaf1edb782"
+locus = "31 October 1998, sections 5–7 and 9"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Section 7 cites Sirach 3:12–15 on supporting parents. The address applies this teaching to care for the elderly. The citation uses a different numbering from the Vulgate."
+missing_criteria = ["establish reuse rights for the Vatican text and preserve the ellipsis before the clause from Vulgate verse 17"]
+scripture_extents = [
+  { token = "Ecclus", first_chapter = 3, first_verse = 14, last_chapter = 3, last_verse = 15 },
+  { token = "Ecclus", first_chapter = 3, first_verse = 17, last_chapter = 3, last_verse = 17 },
+]
+
+[[sources]]
+id = "ambrose-luke"
+binding_index = 50
+binding_sha256 = "8dcb6b8d9fd13efacf5eedec1bfe4e923a778f48bf0a05001e167bafead47981"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "2.53, 2.54, 2.55, 2.56, 2.57, 2.58, 2.59, 2.60, 2.61, 2.62, 2.63, 2.64"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "These continuous numbered sections run from the shepherds through the disclosure of the Father in the Temple. The numbered Latin bodies in the raw Migne transcription control the passages."
+passage_ids = [
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-53",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-54",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-55",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-56",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-57",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-58",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-59",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-60",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-61",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-62",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-63",
+  "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-64",
+]
+
+[[sources]]
+id = "npnf-print"
+binding_index = 51
+binding_sha256 = "3933d96b3e2967e883bf45ab4c1317c1ff91caec8b3be1df98b9d5ba2421e61c"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-8.new-york-1888.ia-facsimile-pdf-ed10ab29"
+source_fingerprint = "sha256:9a18bd2a5ab2c7fb10c479292d48144f0e36b480bee41fd768daf3aad20a4c21"
+locus = "NPNF I.8, pp. 65, 520–521, Headings XXXI, XXXIII, XL, LXVIII, LXXVIII, CV and CXXVIII"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 1888 printing checks the English readings used for the CCEL excerpts. Only textual comparison is claimed for this scan."
+
+[[sources]]
+id = "duffy-print"
+binding_index = 52
+binding_sha256 = "53e98fb0ad3be9f25ea0163ec5a5099300a28b15fcae1c37c6f7ff0a797e58df"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.osullivan-duffy-1866.commons-ia-facsimile-78b290d4"
+source_fingerprint = "sha256:6221c39e003611f5ca8e53a39ee29224a806934ad8bbe85d5bf3d122911a1ac6"
+locus = "Duffy 1866, pp. 120–121, 237, 254, 307, 410–411, Explanations of Psalms 30, 32, 67 and 104"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Duffy printing supplies corrections to the O’Sullivan transcription. The interpretation is registered under the digital witness and its corrected derivatives."
+
+[[sources]]
+id = "edinburgh-print"
+binding_index = 53
+binding_sha256 = "257ce522ae56ce27259293f4d0739f992417e69b7df6a4e53246e139a312d7d6"
+source_id = "artifact.augustine.de-civitate-dei.dods-1871.toronto-volume-2-76f425d2"
+source_fingerprint = "sha256:a64118d4ffaaf22d4aacbf4428a8823112c17cd6bac46c90493a878835ba2444"
+locus = "16.23, 16.26, 16.31-32, 18.33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The scan’s text layer serves as a check on chapter and excerpt boundaries in volume II. The Gutenberg reading text controls the excerpts."
+
+[[sources]]
+id = "edinburgh-preface"
+binding_index = 54
+binding_sha256 = "9992d2005873b428b54667989f16942d5bf37d44047d40aae388c03e571bffe5"
+source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45304-body-lf"
+source_fingerprint = "sha256:3b6e07da2d1ed3cedf883f7671a37d82f99427badc4daa23239366798e78d34b"
+locus = "Vol. I, title and translator notice, lines 45–64, and introduction, lines 239–243"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The front matter supplies the chronology of composition and identifies the English translators."

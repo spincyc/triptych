@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "2ca6b1a2a55ba7c8"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "2ca6b1a2a55ba7c8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -136,3 +148,19 @@ severity = "advisory"
 location = "sections/synthesis-05-commentary.tex:54, note on Psalm 28 (29), and sections/synthesis-90-apparatus.tex:10"
 problem = "The chant references correctly use Vulgate verse 11 for strength and peace. A reader following that citation in the named Challoner study Bible will find Psalm 28 ends at verse 10. The appendix explains the psalm numbers but omits this difference in verse division, which the full study explains at the short Alleluia and Roman Communion psalm."
 required_result = "Keep the correct chant references and add once in the footnote or numbering note, “In Challoner the promises of strength and peace come at the end of Psalm 28:10.”"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/10-texts.tex lines 309 and 319–320, canonical Markdown lines 281 and 287"
+problem = "In the Simple Gradual Communion, Challoner’s Psalm 44:9 ends mid-clause at “out of which”. Verse 17 starts immediately in the same paragraph. The note correctly explains the missing continuation in verse 10, but a reader following the quotation aloud can run the two unrelated clauses together."
+required_result = "End the quotation block after verse 9 and start a fresh block for verses 17–18, preserving the verse numbers, Challoner’s exact wording and the explanation of the omitted continuation."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "sections/40-adoption.tex line 33, canonical Markdown line 485"
+problem = "The isolated fragment “A birth from God, a victory through faith and then blood” adds emphasis without explaining why the mention of blood raises the question about the Passion."
+required_result = "Give the sequence a subject and the insistence on blood its force, for example “After speaking of birth from God and victory through faith, John insists that Jesus came by blood as well as water.” Keep Bede’s explanation of the pierced side and Thomas’s account of Baptism distinct."

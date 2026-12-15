@@ -5,7 +5,7 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-14.
+Last reconciled: 2026-12-15.
 
 ## Four Sundays from Advent to January, GPT English studies
 
@@ -24,7 +24,7 @@ The two catalogues are [1962](library/traditional-latin-mass.md) and
 | 3 January 2027 | 09 Most Holy Name of Jesus | PC-S09-ABC-DAY Epiphany, Mass during the Day |
 | 10 January 2027 | 11 Holy Family | PC-S10-B Baptism of the Lord |
 
-**In progress, 14 December 2026.** Independent checks of the Fourth
+**In progress, 15 December 2026.** Independent checks of the Fourth
 Sunday of Advent in [1962](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/)
 and [Year B](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/) confirmed the appointments,
 source schemas, six catalogue links and six release records. Converting
@@ -225,6 +225,36 @@ The Holy Name web study from `b7fdab62c3` passed independent review.
 It retains eleven bilingual texts, 62 notes and 134 internal links.
 The three local readers passed the narrow and wide layout checks.
 All four January studies now await catalogue and release work.
+
+The 1962 Sunday within the Octave passed the combined source checks
+and reached a clean checkpoint at `c023fa3804`. Its conversion retains
+78 notes and all nineteen chronology rows. The three readers passed
+the local layout checks. The U.S. Holy Family comparison includes the
+distinct chant options and identifies the printed-volume question at
+Psalm 105. Independent review, its homily and publication work remain.
+
+The first comparison review reopened the U.S. Holy Family study over
+Psalm 26:8. In the Simple Gradual's longer chant a plural call to seek
+God's face receives a singular answer in the future. Challoner also
+gives a past search. The corrected study and the comparison both
+passed further independent review. The homily follows Abraham's hope
+for Isaac through the Presentation to the prayer after Communion.
+Its review recommends saying that Jesus took on our human nature
+when reading the passage on his coming to Jerusalem aloud.
+
+The 1962 Sunday within the Octave passed web review. The example of
+childhood at the opening applies Paul's comparison in Galatians 4.
+All fifteen pairs of Latin and English texts came through the conversion.
+All six new guides have passed separate research, study, comparison
+and homily reviews. The U.S. Holy Family still needs combined source
+validation and its web inspection before final installation checks.
+
+The U.S. Holy Family assembly and all four reviews matched the
+sources at the combined checks. All six sets of three sources have
+passed this step. The inventory at this checkpoint describes 190 GPT
+publications and 5,395 files. It adds 221 files and updates three
+existing registry records. The web inspection for the U.S. Holy
+Family and the combined catalogue, reader and release work remain.
 
 ## The Catholic Canon of Scripture, 15 December 2026
 

@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "318848c0b12851b6"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "318848c0b12851b6"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "study-review"
 id = "STU-007"
@@ -128,3 +140,11 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex:22"
 problem = "The isolated sentence 'That matters when we come to pray for peace in our homes' announces importance without explaining the connection. The surrounding sentences already show why parental sorrow can coexist with a son's goodness."
 required_result = "State the connection directly, for instance, 'When we ask for peace in our homes, we can still tell one another what hurt us.' Alternatively, move directly from Mary's words to the contrast with Proverbs, leaving the application to lines 56–58."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/40-bond-of-peace.tex:61, canonical Markdown line 429, on Augustine, Expositions on the Psalms LXXXIV §8"
+problem = "“He begins with the doctor” gives a slightly inaccurate order. Augustine names the advocate first and the physician second in the cited Oxford translation (NPNF I.8, CCEL text lines 41200–41205). His point about work made unnecessary in heaven comes through correctly."
+required_result = "Avoid assigning the first place to one example. “Augustine asks what a doctor would have to cure if no one were sick.” This can replace the first two sentences."

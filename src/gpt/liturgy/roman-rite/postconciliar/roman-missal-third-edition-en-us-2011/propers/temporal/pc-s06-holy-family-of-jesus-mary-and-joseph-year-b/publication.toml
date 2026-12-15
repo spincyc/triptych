@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'The Holy Family of Jesus, Mary and Joseph'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'The Holy Family, Year B'
+
+[document.main]
+pdftitle = 'The Holy Family of Jesus, Mary and Joseph, Year B'
+pdfsubject = 'A study of the United States Mass for 27 December 2026'
+subtitle = 'The promised son and the blessing of a household'
+occasion-line = 'Sunday within the Octave of Christmas --- 27 December 2026'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'promised-son' },
+  { component = 'peace-at-home' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'The Holy Family of Jesus, Mary and Joseph, Year B, concise study'
+pdfsubject = 'The promised son and the blessing of a household at the U.S. Mass on 27 December 2026'
+subtitle = 'Who shares the blessing of a family?'
+occasion-line = 'Concise study --- 27 December 2026'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Homily for the Holy Family of Jesus, Mary and Joseph, Year B'
+pdfsubject = 'Abraham’s hope for Isaac and the child in Simeon’s arms on 27 December 2026'
+subtitle = 'The child in Simeon’s arms'
+occasion-line = 'Homily --- 27 December 2026 --- Genesis, Hebrews and the longer Gospel'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

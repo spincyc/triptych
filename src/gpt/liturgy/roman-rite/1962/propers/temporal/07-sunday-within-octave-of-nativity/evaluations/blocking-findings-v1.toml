@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "4e969da12b589875"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "4e969da12b589875"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "synthesis-review"
 id = "SYN-001"
@@ -120,3 +132,11 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex:64, also sections/30-heir.tex:49"
 problem = "Matthew does repeat the angel’s words, and Jerome does identify Joseph as foster father. Saying that Jerome remarks on the care with which Matthew repeats them leaves out the verbal choice he actually explains in Commentary on Matthew I on 2:21 (PL 26, 28b). He compares “the child and his mother” with the family terms Matthew could have used."
 required_result = "Distinguish the visible repetition in Matthew 2:20–21 from Jerome’s explanation. For example, “Matthew repeats the angel’s words when Joseph takes the child and his mother. St Jerome points out that Matthew could have called them Joseph’s son and wife. He sees Joseph acting here as foster father.”"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/00-opening.tex:3, rendered Markdown line 17"
+problem = "“St Paul asks the Galatians to remember what it was like to be that boy” turns the comparison into a request for a personal recollection. In Galatians 4:1–3 Paul includes himself in the comparison with “So we also” and says nothing about his readers having grown up as heirs under guardians. The later exposition makes the analogy clear."
+required_result = "Keep the boy’s predicament and make Paul’s comparison explicit in the opening. For example, “St Paul tells the Galatians that he and they once lived like that boy.”"
