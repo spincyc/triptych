@@ -4,7 +4,7 @@ schema_version = 1
 id = "gemini-catholic-canon-2026-12-15"
 owner = "PROJECT-WORK.md"
 promise = "Independently author, blind cold-review, remediate, and integrate the Gemini Faith article on the Catholic canon of Scripture, combining a clean synopsis with deep primary-source treatment from a firm, straightforward Catholic point of view."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "gemini-canon-synopsis-and-provenance"
@@ -44,7 +44,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "gemini-canon-audit-review-and-gates"
   criterion = "Complete independent Gemini research records, source bindings, blind-reader cold review and remediation, English and Spanish Faith catalog entries, release record, Gemini source inventories, browser products, corpus index, web conversion check, and native print compilation."
-  status = "pending"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "PROJECT-WORK.md",

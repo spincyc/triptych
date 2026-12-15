@@ -26,9 +26,33 @@ Augustine), longstanding liturgical and popular reception, conciliar definitions
 from Rome/Hippo/Carthage through Florence, Trent, Vatican I, and Vatican II, and
 the sixteenth-century truncation.
 
-Status: `in_progress` on local branch `feature/apocrypha` (rebased onto
-`006d0520f7`; source/catalog/inventory gates verified; browser products, release
-bindings, and corpus index next).
+Status: `complete` (rebased onto `006d0520f7` and verified through all source,
+native-print, browser-product, release-binding, corpus-index, and public-alpha
+gates).
+
+- **Authoring, review, and source gates (`6503546053`):** Completed ten body
+  sections, complete seventy-three-book inventory appendix, Scope and References
+  appendices, `research/scope.md`, `research/source-audit.md`, and 243 validated
+  schema-2 source bindings. Three independent blind reviews (Part 1, Part 2, and
+  an independent fact, rights, and print audit) were recorded and remediated in
+  `research/cold-review.md`. Verified `tools/source-library validate` (0
+  errors), `tools/document-schema check --phase content --run-gates`,
+  `tools/check-generation-metadata`, `tools/check-content-preflight` (54/54
+  references used, 10 restricted sources / 0 reproduced, 0 house-voice defects),
+  `tools/check-web-edition`, 65/65 site-language parity tests on
+  `library/faith.md` and `es/library/faith.md`, `tools/native-print-compile`
+  against the pinned `wasmtex` runtime (2 passes, 0 failures, PASS), and full
+  `make check-sources` after refreshing `gemini-publications-v1.toml` and
+  `gemini-classification-review-v1.toml` on top of `006d0520f7`.
+- **Browser products, release bindings, and corpus index (`6b486ebfe8` and
+  closing index commit):** Recorded reproducible two-build parity across all 13
+  browser products (`3,150` files) in `release/browser-products.json`, refreshed
+  `release/public-alpha.json` and `release/rights/public-alpha-2026-07-15.md`
+  with 0 stale bindings across all 180 updated and newly adopted records, passed
+  `tools/corpus-index refresh --readers` and `tools/corpus-index check --readers`
+  (`199,640` files, `162,601` records), passed `tools/public-alpha check`, and
+  passed `tools/check-promised-deliverables --require-complete
+  gemini-catholic-canon-2026-12-15`.
 
 ## Main integration of the four Sunday pairs, 15 December 2026
 

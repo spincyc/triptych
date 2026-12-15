@@ -1,5 +1,5 @@
 {
- "generation_commit": "fd24fe54fbe2f0664353f93c1a9a4aa552352036",
+ "generation_commit": "6b486ebfe82a9c185b1e10a7769ddda26aa56518",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -7548,6 +7548,53 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "That Great and Terrible Commerce"
+  },
+  "gemini/articles/faith/the-catholic-canon-of-scripture": {
+   "canonical": "articles/faith/the-catholic-canon-of-scripture",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/faith/the-catholic-canon-of-scripture"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/faith/the-catholic-canon-of-scripture",
+    "eligibility": "eligible",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/generation-metadata.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture",
+    "src/common"
+   ],
+   "document": "articles/faith/the-catholic-canon-of-scripture",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/faith/the-catholic-canon-of-scripture/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/faith/the-catholic-canon-of-scripture",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Catholic Canon of Scripture"
   },
   "gemini/articles/faith/the-due-return": {
    "canonical": "articles/faith/the-due-return",
