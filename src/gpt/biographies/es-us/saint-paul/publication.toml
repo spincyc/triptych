@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'biography-v1'
+
+[document.main]
+pdftitle = 'San Pablo'
+pdfsubject = 'Biografía histórica y hagiográfica de san Pablo, apóstol y mártir'
+title = 'San Pablo'
+subtitle = 'El apóstol de los gentiles'
+kind-line = 'Biografía histórica y hagiográfica'
+series-line = 'Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos'
+closing = 'plain'
+body = [
+  'sections/00-cuenta',
+  'sections/01-israel',
+  'sections/02-damasco',
+  'sections/03-bernabe',
+  'sections/04-macedonia',
+  'sections/05-efeso',
+  'sections/06-heridas',
+  'sections/07-roma',
+  'sections/08-saludos',
+  'sections/09-prision',
+  'sections/10-martirio',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/91-cronologia', roles = ['timeline'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

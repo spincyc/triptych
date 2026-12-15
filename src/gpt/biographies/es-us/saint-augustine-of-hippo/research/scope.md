@@ -1,0 +1,26 @@
+# San Agustín de Hipona. El maestro que aprendió a escuchar
+
+Biografía histórica y hagiográfica de Agustín, obispo de Hipona, Padre y Doctor de la Iglesia. La biblioteca lo sitúa entre los Padres. Texto de nueva redacción en español para católicos de los Estados Unidos. El lector conoce la misa y la oración por los difuntos. La vida introduce las formas de educación, culto, gobierno y vida comunitaria de la época.
+
+## Pregunta y argumento
+
+¿Qué le ocurrió a un hombre pagado por enseñar a otros a hablar para que terminara pidiéndoles que se acordaran de sus padres en el altar? La escena inicial y la final se apoyan en *Confesiones* IX, 13, 37. El argumento que las une es una interpretación de esta biografía. Al atribuir a la gracia la posibilidad de responder a lo que oía, Agustín fue aprendiendo a reconocer en las necesidades de quienes tenía delante una llamada del Señor. Su carta al ordenarse, la conversación con su hijo, dos relecturas tardías de sus propias obras y los salmos a la cabecera de la cama pesan más en el argumento que las máximas aisladas. Se examina el límite de su juicio sobre los demás, en particular cuando atribuye a la coacción la capacidad de preparar al disidente para escuchar.
+
+## Límites
+
+- De Tagaste, 13 de noviembre de 354, a Hipona, 28 de agosto de 430. Se sigue el itinerario por el África romana y por Italia. Se reservan la traslación y la recepción para después del entierro. La tabla conserva el cómputo romano de los días. Las correspondencias con localidades modernas permiten situarse. No se han identificado solares, casas o tumbas.
+- Se consideran la familia, escuela, profesión, amistades, maniqueísmo, bautismo, primera vida en común, clero y episcopado. El relato hace sitio a las personas que rara vez hablan en los testimonios, en especial a la madre de Adeodato, los cristianos disidentes y quienes fueron vendidos. Se evitan diálogos compuestos, nombres suplidos y motivos atribuidos a los ausentes. Las palabras de una tercera persona pueden habernos llegado a través de dos narradores anteriores a Agustín.
+- Se estudian los sacramentos en la controversia donatista, la libertad religiosa, los dos amores, el juicio sobre Israel, la esclavitud, la inocencia de las víctimas de la violencia, el pecado original, la voluntad y la gracia, el problema del castigo y los límites de una comparación trinitaria. La elección responde al curso de una vida. Quedan fuera un sistema completo de predestinación y una historia de las escuelas de teología. En materia de coacción y de trato del pueblo judío se distingue explícitamente la enseñanza católica del siglo XX.
+- Los ritos se sitúan en las iglesias tardoantiguas de África e Italia. Para el culto actual se toma la memoria en el calendario romano general. No se emite un juicio sobre otras jurisdicciones, órdenes, iglesias orientales, rangos locales o ceremonias concretas. Recepción y noticias variables hasta el 14 de diciembre de 2026.
+
+## Corpus y criterio de lectura
+
+A designa testimonio del propio Agustín, incluidas actas en que interviene. Se distingue oración autobiográfica, discusión literaria, defensa de la fe, predicación, correspondencia y revisión. N designa a Posidio, discípulo y biógrafo cercano, y al cronista Próspero, próximo en el tiempo. Parte de lo que conserva Posidio depende del relato de su maestro. E designa una tradición recibida, como las noticias de Beda y Pablo el Diácono de un traslado anterior. L sirve para relatos devotos y representaciones posteriores. M señala la enseñanza o recepción eclesial en su objeto preciso. K distingue una reconstrucción moderna o un estudio especializado. S designa el razonamiento propio del libro. Una fecha conocida por reconstrucción puede acompañar un recuerdo directo.
+
+Se trabajó en la colección española de Augustinus.it, con controles específicos en latín y fuentes de la Santa Sede en español y latín. Se consultaron asimismo documentos en italiano y un estudio en francés. Solo las piezas identificadas en el registro de vínculos remiten a objetos concretos de la biblioteca del proyecto. El inventario de fuentes deja constancia de qué versiones se leyeron y qué límites conservan. Se mantiene la distinción entre la fecha de un suceso y la fecha en que se lo recuerda. Véanse por separado los desacuerdos cronológicos y el inventario de tradiciones.
+
+## Derechos y revisión
+
+Exposición original. Los escritos antiguos son de dominio público. Las ediciones, traducciones, catálogos e imágenes modernos conservan su condición propia. Se emplean paráfrasis y expresiones mínimas explicadas y atribuidas. No se reproduce un himno ni una fórmula litúrgica, ni se adapta una oración para uso devocional. Las menciones de textos bíblicos identifican los pasajes comentados. No hay imágenes.
+
+Se cotejaron los lugares consignados, se examinó la cronología y se corrigió el texto después de la lectura independiente de todo el escrito por otro agente de Codex el 14 de diciembre de 2026. Véase la constancia aparte. No consta examen especializado de un historiador, patrólogo, teólogo, arqueólogo o corrector humano, ni censura canónica o aprobación eclesiástica. La procedencia exacta de los restos, la prioridad de versiones de la Regla y los orígenes de varias leyendas permanecen abiertos.

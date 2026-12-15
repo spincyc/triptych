@@ -1,0 +1,131 @@
+# Fuentes de la vida de Agustín
+
+Cotejo cerrado el 14 de diciembre de 2026. Clases A, N, E, L, M, K y S según el registro de alcance. Se identifican los lugares leídos y las principales discordancias. La relación de bytes al final fija versiones de consulta, no el alcance de lo leído. Las fechas de las obras antiguas orientan acerca de la distancia al episodio. Las de los actos contemporáneos son las que llevan los documentos.
+
+## La casa, la escuela, la carrera y la conversión
+
+Se consultó el texto español de las *Confesiones* en Augustinus.it, traducción de Ángel Custodio Vega Rodríguez revisada por José Rodríguez Díez. Es una oración y un examen retrospectivo de A, hacia 400. El orden de las escenas y el juicio sobre los deseos proceden de un obispo que ya conoce el desenlace. Las preguntas al lector y las aplicaciones son S.
+
+| Tema | Lugar y control | Decisión |
+|---|---|---|
+| Alabanza y deseo | I, 1, 1 en español y latín | El plural incluye al que lee. |
+| Niño, habla, corrección y lengua | I, 6–14. Señal y sal en 11, 17–18 | Se distingue lo observado en otro niño, lo oído y el recuerdo. Griego difícil en la escuela no equivale a desconocimiento absoluto. |
+| Estudios interrumpidos, consejo y peras | II, 3–10. Posidio I sobre la extracción familiar | El esfuerzo económico concuerda con una condición municipal. Las razones del robo son las que el narrador explora. |
+| Cartago, teatro, condiscípulos, Cicerón y maniqueísmo | III, 1–6 y 11–12, IV, 1–2 | El *Hortensio* se conoce aquí por el recuerdo de un lector. El joven enseñó siendo aún oyente de los maniqueos. Se distinguen la interpretación del sueño, la respuesta de Mónica y las palabras del obispo que cuenta el hijo. |
+| Amigo, compañera, hijo y primeras obras | IV, 2 y 4–8, 13–15, VI, 13–15, IX, 6, 14. *Revisiones* II, 6 | Se conserva el anonimato. Se distingue el duelo de las objeciones del anciano a su manera de describirlo. La primera relación y la compañera de la espera corresponden a dos momentos. |
+| Fausto, Roma, Símaco, cátedra, elogio y lectura | V, 3–14 y VI, 1–6 | El relato de los eclipses juzga afirmaciones de Manes. La acogida de Ambrosio y el silencio al leer se atribuyen al visitante. El cambio de costumbre de Mónica se sitúa en Milán. |
+| Alipio y las decisiones de Milán | VI, 7–9 y 11–15 | Prueba el proyecto de vida compartida y la separación. No se dice quién la decidió. |
+| Verdad, mal, carne y camino | VII, 1 y 9–21 | La lectura la narra un cristiano desde el prólogo de Juan. Se deja abierta la lista exacta de autores y títulos de los platónicos. |
+| Victorino, Antonio, Tréveris, higuera y Pablo | VIII, 1–12, en especial 7, 17 y 12, 28–30. Latín de VIII, 12 | Relatos recibidos por Simpliciano y Ponticiano antes del recuerdo propio. Rom 13, 13–14 y 14, 1 se parafrasean a partir de su lectura allí. Se deja indeterminado el origen de la voz. |
+| Fin de las clases, Casiciaco, bautismo y canto | IX, 2–7. Posidio I sobre Milán | El episodio de la basílica es anterior. El relato del canto tras el bautismo no contiene la escena atribuida al *Te Deum*. |
+| Mónica y Patricio | I, 11, II, 3 y IX, 8–13, en particular 10, 26, 11, 27–28, 12, 31 y 13, 37 | Se deshace la compresión de «padres cristianos» de Posidio I. La madre habló de su propio recuerdo. El hijo pide después recordar a los dos. |
+| El obispo al confesarse | X, 3–5, 29, 40 y 33–38. Para la organización de los trece libros, *Revisiones* II, 6 | La oración por la continencia y la inquietud ante el canto y la alabanza se atribuyen a quien escribe. No se propone una exégesis independiente de XI–XIII. |
+
+*La vida feliz*, 386, versión de Victorino Capánaga, I, 6, y §§ 10 y 34–35. Diálogo A para un cumpleaños el 13 de noviembre, los reunidos, el baño como lugar de conversación, lo deseado y la aportación de Mónica. Se cotejó con *Revisiones* I, 1–4, sobre los libros del retiro. *El maestro*, hacia 389, versión de Manuel Martínez, comienzo y final, I y XIV, con *Revisiones* I, 12 y *Confesiones* IX, 6, 14. El padre acredita las capacidades del hijo. El género dialogado no conserva una grabación de sus intercambios.
+
+## Ministerio, controversias y últimos escritos
+
+**Posidio de Calama**, *Vida*, versión de Victorino Capánaga. N, discípulo que escribe tras la muerte de 430. El prólogo explica la finalidad de edificación. I–VIII para familia, Milán, regreso, monasterio, lágrimas, Valerio, Fortunato, Megalio y consagración. XIII para la conferencia. XVIII–XXVII para administración, pleitos, bienes, mesa, regla doméstica y hermana. XXVIII–XXXI para la revisión de las obras, guerra, refugio, enfermedad, oración, curación, carta incorporada y muerte. El pasaje de la carta a Honorato en XXX depende del obispo, igual que algunas noticias de juventud. En XXIX se distingue la conversación de la mesa de lo que el biógrafo atestigua acerca del enfermo.
+
+**Cartas**. A con particularidades de género. Numeración del encabezado y no del archivo en el sitio. Versión de Lope Cilleruelo en las siete primeras, con revisión de Pío de Luis indicada en las tres últimas de ese grupo. La 10* de la serie Divjak está traducida por Pío de Luis.
+
+| Número y archivo | Fecha, lugar y destinatario | Inferencia y límite |
+|---|---|---|
+| 21, 021 | Comienzos de 391, §§ 1–6, a Valerio | Símil de los remos, tiempo para estudiar hasta Pascua. Solicitud del ordenado, sin atribuirle una respuesta del obispo. |
+| 93, 094 | 407–408, 5, 16–17, a Vicente | Declara haber cambiado de juicio al oír ejemplos de sus colegas. La satisfacción de los que volvieron se conoce por el defensor de la medida. |
+| 133, 134 | Finales de 411, § 1, a Marcelino | Intervención en favor de reos concretos frente a penas extremas. Compatible con defender coacción. |
+| 185, 189 | 417, §§ 5–7, 13 y 19–29, a Bonifacio. *Revisiones* II, 48 | Justificación del uso de la ley y de la lectura de Lc 14, 23 en el § 24. Se distingue esta posición de la enseñanza contemporánea. |
+| 211, 217 | Después de 411 en la datación de la página, §§ 1–4, mujeres de la comunidad | Discordia, corazón común y hermana. La versión consultada de esta carta se detiene en el cuarto párrafo. |
+| 213, 220 | 26 de septiembre de 426, actas §§ 1–7 | Aclamaciones, designación de Heraclio, Nicea y horas de estudio. La reserva disciplinaria se atribuye al propio Agustín. |
+| 228, 236 | Después de abril de 429, §§ 2–5 y 8–14, a Honorato | La atención sacramental, la huida y el sorteo se ponderan con Jn 10, 11 y Mt 10, 23. |
+| 10*, 290 | 422–423, §§ 2–8, a Alipio, rúbrica adicional 280 | Se distinguen noticias referidas, ventas, capturas y la acción sin el obispo del § 7. |
+
+- A, *Sermón* 355, §§ 1–6, de los últimos años, y *Homilías sobre la primera carta de san Juan* VII, 8, de fecha discutida, versiones de Pío de Luis. Se cotejó también el latín del pasaje de Juan. El primero ilumina la ordenación, el huerto, la casa de clérigos y el testamento de Jenaro. El segundo enseña qué acciones puede inspirar la caridad. La *Regla* I, 2–7 en la versión para varones, sin traductor identificado en la página, explica los peligros opuestos de ricos y pobres. Se mantiene separada de la carta a las mujeres.
+- A y actas, *Actas del debate con Fortunato*, 392, rúbricas y §§ 4–5, 36–37, versión de Pío de Luis. Respuesta al problema del alma cautiva. La organización del debate se sigue también en Posidio VI. No se deduce de este solo encuentro el final del maniqueísmo.
+- A, *Tratado sobre el bautismo* I, prólogo y comienzo, especialmente I, 2, hacia 400. *Resumen del debate con los donatistas*, 411, prefacio, primera jornada y juicio de la tercera, ambos en versión de Santos Santamarta. Distinguen bautismo, comunión y nueva administración. La disputa sobre Ceciliano y Félix de Aptonga es anterior. El resumen y Posidio XIII proceden del lado católico.
+- A, *La ciudad de Dios*, desde 413, versión de Santos Santamarta del Río y Miguel Fuertes Lanero. I, prefacio, 12, 16–19 y 28 para Marcelino, entierro, voluntad, Lucrecia y una explicación que suscita reparos. XIV, 28 en español y latín para los dos amores. XVIII, 46 y XIX, 15–17 para dispersión, esclavitud y paz. En los dos lugares vinculados se leyó el latín de Hoffmann, *CSEL* 40, 2, 1900, transcripción TEI de OpenGreekAndLatin. El pasaje acerca de la servidumbre no es una reivindicación abolicionista. El examen de Israel y de la coacción incorpora M, *Nostra aetate* 4 y *Dignitatis humanae* 2, 1965, en español y en sus originales latinos de la Santa Sede.
+- A, *Consecuencias y perdón de los pecados y el bautismo de los párvulos* I, 9–16, de comienzos de la disputa, versión de Capánaga. El uso sacramental ayuda a identificar su argumento desde Adán. *Actas del proceso contra Pelagio*, §§ 1–8 y 65, versión de Gregorio Erce Osaba, comentario posterior a la absolución en Dióspolis de 415. Se distinguen explicaciones y repudios del acusado del juicio de quien presenta las actas. Las decisiones africanas y romanas se sitúan con la tabla de Benítez, entradas de 416–418, sin reconstruir la secuencia jurídica de cada rescripto.
+- A, *Réplica a Juliano* III, 2–8, 13–16, 21 y 28, años veinte del siglo V, versión de Luis Arias Álvarez. Naturaleza, deseo, institución matrimonial y afectación del recién nacido. Las objeciones llegan en un escrito adverso. *La gracia y el libre albedrío* XVI–XVII, §§ 32–33, versión de Gerardo Enrique de la Vega, y *El don de la perseverancia* I, 1, versión de Toribio de Castro, de los años finales. Se distinguen el ejemplo de Pedro, el comienzo del querer y la duración hasta la muerte.
+- A, *La Trinidad* XV, 22–23 y 27–28, versión española sin firma en el libro consultado. Diferencia de personas y oración final. *Revisiones*, hacia 426–427, versión de Teodoro C. Madrid, prólogo, I, 1–4 y 12, II, 1, 6, 15, 43, 48 y 66–67. El prólogo y el orden de los dos libros orientan la lectura. II, 1 compara dos lecturas de Rom 7. II, 6 critica el ingenio de un pasaje sobre el amigo. II, 15 registra copias prematuras. II, 43 y 48 precisan las ocasiones de los escritos. II, 66–67 explica la consulta de Hadrumeto y la cuestión de la corrección.
+
+## Muerte y recepción
+
+N, Próspero de Aquitania, *Epitoma chronicon*, siglo V, edición de Theodor Mommsen, *MGH Auctores antiquissimi* 9, p. 473, nn. 1302–1304. Lectura de la página digitalizada. La fila de los cónsules Teodosio XIII y Valentiniano III lleva 430 en la edición crítica. La tabla de Wikisource coloca 434 en la columna de años para esos cónsules. Coinciden en el día, asedio y respuesta a Juliano. La fecha adoptada sigue la edición crítica.
+
+E, Beda el Venerable, *Chronica*, primera mitad del siglo VIII, edición de Mommsen, *MGH Auctores antiquissimi* 13, p. 321, n. 593. Lectura de la página digitalizada, incluido el aparato donde una variante añade la procedencia de Hipona. Pablo el Diácono, *Historia Langobardorum* VI, 48, fin del siglo VIII, transcripción latina en The Latin Library. Coinciden en la noticia de una traslación anterior a la intervención regia y en la redacción relativa a Liutprando. La dependencia textual impide multiplicar los testigos. La recepción posterior se sigue en la guía de Antonella Campagna, Luisa Erba y Maria Cristina Regali, *Sant’Agostino a Pavia 723–2023*, introducción y sección del hallazgo en p. 18. Se cotejó además la [presentación de la urna por la basílica](https://www.basilicasanpietroincieldoro.com/restauri/esposizione.html), secciones *Nuova Esposizione* y *Le Reliquie*. Sobre lo que no establecen estos documentos, véase la auditoría de tradiciones.
+
+M, Benedicto XVI, homilía del 22 de abril de 2007 en Pavía, pasajes de las tres conversiones y servicio pastoral. Audiencias del 9 y 16 de enero de 2008 sobre la conversión y los últimos años. Oficina de Prensa de la Santa Sede, escudo de León XIV, 14 de mayo de 2025, explicación del segundo campo. La forma singular que se da allí a la frase de *Confesiones* IX, 2, 3 se entiende como recepción del motivo. El relato remite al sentido de la imagen. Calendario romano, 28 de agosto, registro pc-08-28 de los propios posconciliares y número 633 de la ordenación de 1981. La recepción litúrgica se mantiene separada de la crónica.
+
+## Familias de fuentes y búsquedas con límites
+
+- K, Jesús Miguel Benítez Sánchez, tabla moderna que combina a Brown, Papini y Guilloux. Se revisaron las entradas de 354–430 como orientación. Se da prioridad a los sucesos fechados y a los testigos antiguos. Las discrepancias de fechas, incluida la de la muerte de Adeodato, se anotan en la cronología. Los tres libros de base no se presentan como tres cotejos independientes.
+- El [registro de la Biblioteca Palatina](https://iiif.biblissima.fr/collections/manifest/1fc9c698a9220a09629f5ae74ddb4dcf35d4135c), Pal. lat. 211, primera mitad del siglo IX, registra en 117r–120v el *Praeceptum* con reserva de atribución y en 121r–129v los sermones 355–356. Consulta de catálogo, sin colación paleográfica. La [historia institucional de los agustinos de España](https://blog.agustinos.es/orden-san-agustin/historia-agustinos/) se usó para 1244 y 1256, sin estudiar las bulas originales.
+- K, Luciano Marco Gastoni, [*Le reliquie di S. Agostino in Sardegna*](https://iris.uniss.it/retrieve/4ee0654c-68f0-4b64-8f0f-84293947d3d5/Mastino_A_AttiCongresso_1989_Africa%5BV2%5D.pdf), pp. 583–584 y notas iniciales, para el problema del culto, la propuesta de sepultura en la basílica y las fuentes del traslado. Conduce al texto de Beda. La adscripción a una basílica concreta exige más de lo que cuenta Posidio. La [investigación arqueológica de Paris Nanterre, 2024](https://bdr.parisnanterre.fr/theses/internet/2024/2024PA100131/2024PA100131.pdf), p. 196, nota 224, discute la identificación de las estructuras con la basílica de la Paz. Para Casiciaco se contrastaron las propuestas de [Cassago](https://www.cassiciaco.it/navigazione/cassiciaco/vexata/vexata_quaestio.html) y [Casciago](https://comune.casciago.va.it/turismo/). No se concede a una semejanza toponímica la identificación del predio.
+- L, asociación histórico-cultural de Cassago, *La leggenda del Te Deum*. Reproduce pasajes de Hincmaro y Landulfo y refiere la tradición de la *Leyenda dorada*. No se ha cotejado la tradición manuscrita del tratado de Hincmaro ni se ha determinado la autoría del himno. Para la concha se leyó la p. 131 de Henri-Irénée Marrou, [*Saint Augustin et la légende de l’ange*](https://doi.org/10.3406/bsnaf.1957.5292), 1957, sin afirmar una primera versión medieval. La [ficha de la Secretaría de Cultura de México](https://sitiosymonumentos.cultura.gob.mx/ii-monumentos-muebles-de-propiedad-federal/san-agustin-con-el-nino-en-la-playa/), MX-SC-DGSMPC-BM-15-000545-000, cédula 52, permitió comprobar el título, el siglo y el autor Pedro Calderón. La página no estuvo disponible en un intento posterior de descarga. No se conserva imagen.
+- Las obras antiguas se leen en ediciones y traducciones concretas. Los derechos de edición y de traducción moderna no se extienden al relato original del proyecto. Se citan para comentario las fórmulas breves del jardín y de la homilía VII, 8, con el español de Vega y Pío de Luis y el latín respectivo. Se resume el resto, incluso las oraciones recordadas y las fuentes oficiales. No se extrae el himno, la pintura, el escudo, una fórmula litúrgica ni una traducción bíblica para reutilización.
+
+## Versiones externas cotejadas
+
+Huellas SHA-256 de los archivos de consulta obtenidos el 14 de diciembre de 2026. Las páginas que se pudieron examinar solo en el visor están identificadas arriba. Los vínculos con artefactos del catálogo se conservan aparte en el registro estructurado.
+
+| Dirección | SHA-256 |
+|---|---|
+| [Chronicon_Prosperi_Aquitanici](https://la.wikisource.org/wiki/Chronicon_Prosperi_Aquitanici) | `f49d6a43cc4aed2eb6426c6958899eae415181e9894a3ee37410842f994fec6e` |
+| [140525c.html](https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2025/05/14/140525c.html) | `4bbe8d9621b51a3b5b40e47b992cfe5e15eec353f0cbd11d5a9d93060054b6de` |
+| [cdd_14_libro.htm](https://www.augustinus.it/latino/cdd/cdd_14_libro.htm) | `66909d66afcc0a2aca8f26d34f02604cb2b54dd2e718208e9780fc1b3408d686` |
+| [omelia_07_testo.htm](https://www.augustinus.it/latino/commento_lsg/omelia_07_testo.htm) | `f09310d8f3e2d66b4034377961abf21f093ff5f5c5b7b7acd8acee35b3249de9` |
+| [conf_01_libro.htm](https://www.augustinus.it/latino/confessioni/conf_01_libro.htm) | `0b96edb1aeaca160690d85339daff2ab37884fab0dbb3c43abf7ff48bfcbb5e5` |
+| [conf_08_libro.htm](https://www.augustinus.it/latino/confessioni/conf_08_libro.htm) | `6291bbf0647c0e62c289436b463c56f2f3764c3806ff6aadf2c3219d64013b6d` |
+| [atti_pelagio-atti_pelagio_libro.htm](https://www.augustinus.it/spagnolo/atti_pelagio/atti_pelagio_libro.htm) | `e85ec63915b42329cc23a27ad6e98dfdb8803d547b2910aa1922da327bcdec90` |
+| [castigo_perdono-castigo_perdono_1_libro.htm](https://www.augustinus.it/spagnolo/castigo_perdono/castigo_perdono_1_libro.htm) | `6719b59f2906e894a34fa26ab9ab2a301ee337cc08383c441e48274a38ac8fbb` |
+| [cdd-cdd_01_libro.htm](https://www.augustinus.it/spagnolo/cdd/cdd_01_libro.htm) | `5122543048f188d46c8bf812a58bee6c59306a883d5a2cb7b5d5660627ec09b4` |
+| [cdd-cdd_14_libro.htm](https://www.augustinus.it/spagnolo/cdd/cdd_14_libro.htm) | `15ad3dd437979739cd0047d7ad1a3d38c481115cbfb957e15a66552175a96cc6` |
+| [cdd-cdd_18_libro.htm](https://www.augustinus.it/spagnolo/cdd/cdd_18_libro.htm) | `0eec02c6ae76dcfc82a3f4c24ad7b68687da101a1480195926166cdc6a5f5762` |
+| [cdd-cdd_19_libro.htm](https://www.augustinus.it/spagnolo/cdd/cdd_19_libro.htm) | `2ab21a9aebd93b3450220504cf04e5db31980a0c8c5d4774afcaea690c1d00f7` |
+| [commento_lsg-omelia_07_testo.htm](https://www.augustinus.it/spagnolo/commento_lsg/omelia_07_testo.htm) | `3919056224fe81e887c80e29fee6af2810adb1cefd63ec81f75ae43c4299e0e0` |
+| [confessioni-conf_01_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_01_libro.htm) | `83ed5fac50d99b27731229859d4b98d199dab424a71d403928cbaf768230d890` |
+| [confessioni-conf_02_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_02_libro.htm) | `8dcf1d593061a70bbb05adc6e482107122e988f34ee72850c34f756249d0dc76` |
+| [confessioni-conf_03_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_03_libro.htm) | `6b48267e0f4353985663f9af298d088cf2f47a61a0e877f8e13dd58f8cc13ac1` |
+| [confessioni-conf_04_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_04_libro.htm) | `bffe5c60bb39abc0c309d4a25b343547ab18781b78b9495b42881e41acc74012` |
+| [confessioni-conf_05_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_05_libro.htm) | `d74c58845001c82a83878172a05fb4b4a040051858351edf931b0ef40024aabb` |
+| [confessioni-conf_06_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_06_libro.htm) | `baf35e042dabe7c1005dad1b3b57d17e9b01ea6607a3d30bac3ecc35a8593029` |
+| [confessioni-conf_07_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_07_libro.htm) | `8781ab6570e95487ab5ce4072f17b316018af5463b5608117f0b2a05bf8581a8` |
+| [confessioni-conf_08_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_08_libro.htm) | `c73459d51d2f05d3aebe09e4e0d09987625ef9cf0e2190d68744fb505f936cd6` |
+| [confessioni-conf_09_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_09_libro.htm) | `efd6821616e8044b08011b43a8b625836724aebb03276042999f9f8202c6580c` |
+| [confessioni-conf_10_libro.htm](https://www.augustinus.it/spagnolo/confessioni/conf_10_libro.htm) | `42da9c59f7afc3fcc5458e49b97e5e28f1bba03b997b47c2e6ad70b900601a12` |
+| [contro_fortunato-contro_fortunato_libro.htm](https://www.augustinus.it/spagnolo/contro_fortunato/contro_fortunato_libro.htm) | `de5df1bc8c6405f32c6a9bfe0e0edc33ee3036d76169ef751afab32508d3822b` |
+| [contro_giuliano-contro_giuliano_3_libro.htm](https://www.augustinus.it/spagnolo/contro_giuliano/contro_giuliano_3_libro.htm) | `f81466d8a7c6f0ca904e724d6d47c8ed470a8d75fff959e85644abff6caddc4a` |
+| [discorsi-discorso_518_testo.htm](https://www.augustinus.it/spagnolo/discorsi/discorso_518_testo.htm) | `a5dcbcf59acdce18d773e4b15b342309d0df1264792becce571287f14fc9b45e` |
+| [dono_perseveranza-dono_perseveranza_libro.htm](https://www.augustinus.it/spagnolo/dono_perseveranza/dono_perseveranza_libro.htm) | `549378a0d2870d605a49ccf61b7dc033a0638ae7e0fa3d21d2e54551f2532377` |
+| [felicita-felicita.htm](https://www.augustinus.it/spagnolo/felicita/felicita.htm) | `662500c88c6a240511d1247ac1c4c135cc9ab88133a431337eef208286c9aff7` |
+| [grazia_libero_arbitrio-grazia_libero_arbitrio_libro.htm](https://www.augustinus.it/spagnolo/grazia_libero_arbitrio/grazia_libero_arbitrio_libro.htm) | `e8103beaa85d25fb3d7ca37d3601dec8637accea2951c21ab053ff94aeab1949` |
+| [lettere-lettera_021_testo.htm](https://www.augustinus.it/spagnolo/lettere/lettera_021_testo.htm) | `2748537b00d07a5e3724bb14b7a6f3f1755093c599f32b44ac0fcf47f880a244` |
+| [lettere-lettera_094_testo.htm](https://www.augustinus.it/spagnolo/lettere/lettera_094_testo.htm) | `306d8888eb2232f3cff382597d51f91bf14532e4c9012a9dbeec8cda25e0f540` |
+| [lettere-lettera_134_testo.htm](https://www.augustinus.it/spagnolo/lettere/lettera_134_testo.htm) | `067541c0adf0962b8184769d4c84853a63dc3134e5766a1ba65719824ba2dd91` |
+| [lettere-lettera_189_testo.htm](https://www.augustinus.it/spagnolo/lettere/lettera_189_testo.htm) | `90498aa15e78b552fe8188493678e96f524f8cea6f27f8cf18cfc76ce30b37ed` |
+| [lettere-lettera_217_testo.htm](https://www.augustinus.it/spagnolo/lettere/lettera_217_testo.htm) | `642fbfe33ec9531d981469fcaeefdf8cc599932d4772b984516eb9c8066221de` |
+| [lettere-lettera_220_testo.htm](https://www.augustinus.it/spagnolo/lettere/lettera_220_testo.htm) | `0a7bf7412040464b8d1ce48b46d45fc917ad5ef2b546c0477454a4eb8660445a` |
+| [lettere-lettera_236_testo.htm](https://www.augustinus.it/spagnolo/lettere/lettera_236_testo.htm) | `243f6c19953b34326e8ed3e4b93ce27b1b2480226817dec26d3630f24cf9efec` |
+| [lettere-lettera_290_testo.htm](https://www.augustinus.it/spagnolo/lettere/lettera_290_testo.htm) | `73f3ef7b7ae183297e52cf40b974329add1389ca4879a4b91b128815ff720297` |
+| [maestro-maestro_libro.htm](https://www.augustinus.it/spagnolo/maestro/maestro_libro.htm) | `6454212d9b814a34bdc2cd529ce2a28b2ab6c52a635ff54eea4ce5f1e2e2e44c` |
+| [regola-regola_libro.htm](https://www.augustinus.it/spagnolo/regola/regola_libro.htm) | `4f681c4d1c9b060f08bb72ddcb94915dc99e224b97bb9e422c78e765f7b7101f` |
+| [ritrattazioni-ritrattazioni_0_libro.htm](https://www.augustinus.it/spagnolo/ritrattazioni/ritrattazioni_0_libro.htm) | `496bc7c4300782095e9b046e142abb4478f24258147b1a959e1ff08e9670b1bd` |
+| [ritrattazioni-ritrattazioni_1_libro.htm](https://www.augustinus.it/spagnolo/ritrattazioni/ritrattazioni_1_libro.htm) | `c373c9e19c137ec02015f58ad900e7bfabe7baf3b7d01ff41b1ca3fb649ba31f` |
+| [ritrattazioni-ritrattazioni_2_libro.htm](https://www.augustinus.it/spagnolo/ritrattazioni/ritrattazioni_2_libro.htm) | `338ba552de59f8e90ffd86883707ad46134925e693ec7d2c997e979624eac31d` |
+| [sommario_conferenza-sommario_conferenza_libro.htm](https://www.augustinus.it/spagnolo/sommario_conferenza/sommario_conferenza_libro.htm) | `5dc890f26facf7f65f09a5b259a5873d7362d95b6c1c3617439698d672a3975f` |
+| [sul_battesimo-sul_battesimo_1_libro.htm](https://www.augustinus.it/spagnolo/sul_battesimo/sul_battesimo_1_libro.htm) | `2061ee23358e888c3138aae372761dd173e48f50b2390a0e54a4caaddac85884` |
+| [trinita-trinita_15_libro.htm](https://www.augustinus.it/spagnolo/trinita/trinita_15_libro.htm) | `64128bf717fd3058597f709178800e41f4659fa7130849c5c45f8fe63f7ca449` |
+| [vita-cronologia.htm](https://www.augustinus.it/spagnolo/vita/cronologia.htm) | `2bd47c1248ad487dc51a002b273428556c5ee1f8b419d553c34fa5ba4f29c7ae` |
+| [vita-possidio.htm](https://www.augustinus.it/spagnolo/vita/possidio.htm) | `d915291b0e2c441105c17ab95c426fc09616bb626810174ba1fc2887d94d22e5` |
+| [19_tedeum.html](https://www.cassiciaco.it/navigazione/iconografia/tematiche/leggende/19_tedeum.html) | `28d3c599c496289cf302f381a2fd62be641b017e7d60eaafa75c9c155c65536c` |
+| [mgh_auct_ant_13_00328.jpg](https://www.dmgh.de/mgh_auct_ant_13/img/150/mgh_auct_ant_13_00328.jpg) | `7d275bcd8f37914869cec7810ba8fb337ded8737d348b07f17163840ae61c737` |
+| [mgh_auct_ant_9_00484.jpg](https://www.dmgh.de/mgh_auct_ant_9/img/150/mgh_auct_ant_9_00484.jpg) | `13bed3aee0d2d900ff44aba97ce216cc7559a28831a1d708c05847576c7cf33a` |
+| [estratto-della-guida-della-mostra-BU.pdf](https://www.santagostinopavia.eu/wp-content/uploads/2024/04/estratto-della-guida-della-mostra-BU.pdf) | `44e514c3808106efd96a0824eaa431659224cec041aaf8cad7964de749795811` |
+| [hist6.shtml](https://www.thelatinlibrary.com/pauldeacon/hist6.shtml) | `a54d0f44adb6f994ee7f60a476d1630d0de8452ff1d71fdad500f3d6591b1467` |
+| [vat-ii_decl_19651028_nostra-aetate_lt.html](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_lt.html) | `1c8cae6653f213d2585f0839b48260431dfa6a6f62024a4b4cc90988b177b6b4` |
+| [vat-ii_decl_19651028_nostra-aetate_sp.html](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html) | `50c2114d3f39e98efb4ac8149caca7537a3ad459ecea2094c2bb74466eaa3ca5` |
+| [vat-ii_decl_19651207_dignitatis-humanae_lt.html](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_lt.html) | `1e87183e8fa26cd5c7e5d40aff48fe640f6e9a9db53dc346bfc89375bff26611` |
+| [vat-ii_decl_19651207_dignitatis-humanae_sp.html](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_sp.html) | `862ee28a80af2d91ed9560d5534eb8f14bab1b2be6ef3281d7a1988784c5ffd9` |
+| [hf_ben-xvi_aud_20080109.html](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080109.html) | `c6cac729fd114f4e4a1860cedf00a780d4596820746cc0226293725b45ac8e16` |
+| [hf_ben-xvi_aud_20080116.html](https://www.vatican.va/content/benedict-xvi/es/audiences/2008/documents/hf_ben-xvi_aud_20080116.html) | `8447f38e3d77133793ce254924271a4c0a0f068b4c439a4b8094709a20a25852` |
+| [hf_ben-xvi_hom_20070422_pavia.html](https://www.vatican.va/content/benedict-xvi/es/homilies/2007/documents/hf_ben-xvi_hom_20070422_pavia.html) | `ec505317a3ce1e31f01c0114438f1a2fca17a3b49d73d4c6576ebbac717bab70` |

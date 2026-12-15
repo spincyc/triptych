@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'biography-v1'
+
+[document.main]
+pdftitle = 'San Pedro'
+pdfsubject = 'Biografía histórica y hagiográfica de san Pedro, apóstol y mártir'
+title = 'San Pedro'
+subtitle = 'El pescador a quien Cristo confió su rebaño'
+kind-line = 'Biografía histórica y hagiográfica'
+series-line = 'Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos'
+closing = 'plain'
+body = [
+  'sections/00-primera-red',
+  'sections/01-casa',
+  'sections/02-camino',
+  'sections/03-noche',
+  'sections/04-jerusalen',
+  'sections/05-cesarea',
+  'sections/06-hermanos',
+  'sections/07-cartas',
+  'sections/08-roma',
+  'sections/09-memoria',
+  'sections/10-legado',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/91-cronologia', roles = ['timeline'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]
