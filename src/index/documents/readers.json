@@ -1,5 +1,5 @@
 {
- "generation_commit": "5983739cf59b28bc9b7ff1f666771dd58414f322",
+ "generation_commit": "dc2073465792deadbe3c829e1a12f792bfd26a79",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -11727,6 +11727,402 @@
    "source_format": "latex",
    "title": "Natural and Positive, Divine and Human Law"
   },
+  "gpt/articles/es-us/faith/catholic-doctrinal-authority": {
+   "canonical": "articles/es-us/faith/catholic-doctrinal-authority",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/catholic-doctrinal-authority"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/catholic-doctrinal-authority",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 12 heading elements, 0 tables and 2 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/catholic-doctrinal-authority/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/catholic-doctrinal-authority/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/catholic-doctrinal-authority",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/catholic-doctrinal-authority",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/catholic-doctrinal-authority/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/catholic-doctrinal-authority",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cómo enseña la Iglesia católica"
+  },
+  "gpt/articles/es-us/faith/four-last-things-01-death": {
+   "canonical": "articles/es-us/faith/four-last-things-01-death",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/four-last-things-01-death"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-01-death",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 25 heading elements, 0 tables and 13 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/four-last-things-01-death/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/four-last-things-01-death/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/four-last-things-01-death",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-01-death",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/four-last-things-01-death/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/four-last-things-01-death",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos. La hora que no se puede delegar"
+  },
+  "gpt/articles/es-us/faith/four-last-things-02-judgment": {
+   "canonical": "articles/es-us/faith/four-last-things-02-judgment",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/four-last-things-02-judgment"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-02-judgment",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 17 heading elements, 0 tables and 13 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/four-last-things-02-judgment/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/four-last-things-02-judgment/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/four-last-things-02-judgment",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-02-judgment",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/four-last-things-02-judgment/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/four-last-things-02-judgment",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos. La verdad de una vida"
+  },
+  "gpt/articles/es-us/faith/four-last-things-03-hell": {
+   "canonical": "articles/es-us/faith/four-last-things-03-hell",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/four-last-things-03-hell"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-03-hell",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 19 heading elements, 0 tables and 6 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/four-last-things-03-hell/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/four-last-things-03-hell/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/four-last-things-03-hell",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-03-hell",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/four-last-things-03-hell/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/four-last-things-03-hell",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos. El infierno: el castigo eterno y la llamada a la conversión"
+  },
+  "gpt/articles/es-us/faith/four-last-things-04-heaven": {
+   "canonical": "articles/es-us/faith/four-last-things-04-heaven",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/four-last-things-04-heaven"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-04-heaven",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 19 heading elements, 0 tables and 16 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/four-last-things-04-heaven/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/four-last-things-04-heaven/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/four-last-things-04-heaven",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-04-heaven",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/four-last-things-04-heaven/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/four-last-things-04-heaven",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos. El fin para el que fuimos creados"
+  },
+  "gpt/articles/es-us/faith/last-supper-calvary-and-the-mass": {
+   "canonical": "articles/es-us/faith/last-supper-calvary-and-the-mass",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/last-supper-calvary-and-the-mass"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/last-supper-calvary-and-the-mass",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 11 heading elements, 0 tables and 2 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/last-supper-calvary-and-the-mass/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/last-supper-calvary-and-the-mass/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/last-supper-calvary-and-the-mass",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/last-supper-calvary-and-the-mass",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/last-supper-calvary-and-the-mass/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/last-supper-calvary-and-the-mass",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Cena, la Cruz y la Misa"
+  },
+  "gpt/articles/es-us/faith/that-great-and-terrible-commerce": {
+   "canonical": "articles/es-us/faith/that-great-and-terrible-commerce",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/that-great-and-terrible-commerce"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/that-great-and-terrible-commerce",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 13 heading elements, 0 tables and 4 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/that-great-and-terrible-commerce/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/that-great-and-terrible-commerce/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/that-great-and-terrible-commerce",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/that-great-and-terrible-commerce",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/that-great-and-terrible-commerce/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/that-great-and-terrible-commerce",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Ese grande y terrible comercio"
+  },
+  "gpt/articles/es-us/scripture/john-6-bread-from-heaven": {
+   "canonical": "articles/es-us/scripture/john-6-bread-from-heaven",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/scripture/john-6-bread-from-heaven"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/scripture/john-6-bread-from-heaven",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 26 heading elements, 1 tables and 9 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/scripture/john-6-bread-from-heaven/generation-metadata.tex",
+    "src/gpt/articles/es-us/scripture/john-6-bread-from-heaven/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/scripture/john-6-bread-from-heaven",
+    "src/common"
+   ],
+   "document": "articles/es-us/scripture/john-6-bread-from-heaven",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/scripture/john-6-bread-from-heaven/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/scripture/john-6-bread-from-heaven",
+   "kind": "article-scripture",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El pan del cielo"
+  },
   "gpt/articles/faith/against-the-instrumentalists": {
    "canonical": "articles/faith/against-the-instrumentalists",
    "command": [
@@ -12620,6 +13016,204 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Linen Cloths at the Empty Tomb"
+  },
+  "gpt/biographies/es-us/saint-augustine-of-hippo": {
+   "canonical": "biographies/es-us/saint-augustine-of-hippo",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-augustine-of-hippo"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/saint-augustine-of-hippo",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 54 heading elements, 1 tables and 0 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-augustine-of-hippo/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-augustine-of-hippo/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-augustine-of-hippo",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-augustine-of-hippo",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-augustine-of-hippo/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-augustine-of-hippo",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Agustín de Hipona"
+  },
+  "gpt/biographies/es-us/saint-paul": {
+   "canonical": "biographies/es-us/saint-paul",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-paul"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "biographies/es-us/saint-paul",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 65 heading elements, 2 tables and 11 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-paul/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-paul/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-paul",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-paul",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-paul/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-paul",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Pablo"
+  },
+  "gpt/biographies/es-us/saint-peter": {
+   "canonical": "biographies/es-us/saint-peter",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-peter"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "biographies/es-us/saint-peter",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 60 heading elements, 2 tables and 10 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-peter/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-peter/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-peter",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-peter",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-peter/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-peter",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Pedro"
+  },
+  "gpt/biographies/es-us/saint-thomas-aquinas": {
+   "canonical": "biographies/es-us/saint-thomas-aquinas",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-thomas-aquinas"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/saint-thomas-aquinas",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 63 heading elements, 2 tables and 0 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-thomas-aquinas/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-thomas-aquinas/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-thomas-aquinas",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-thomas-aquinas",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-thomas-aquinas/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-thomas-aquinas",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Santo Tomás de Aquino"
   },
   "gpt/biographies/origen": {
    "canonical": "biographies/origen",
@@ -14835,6 +15429,222 @@
    "source_format": "latex",
    "title": "Ecclesiastical Latin — EL-REVIEW-IV: Advanced Reading and Composition Cumulative Review"
   },
+  "gpt/devotions/es-us/novenas/00-ascension-to-pentecost": {
+   "canonical": "devotions/es-us/novenas/00-ascension-to-pentecost",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/devotions/es-us/novenas/00-ascension-to-pentecost"
+   ],
+   "declaration": {
+    "basis": "bilingual-columns",
+    "blocking_constructs": [
+     "paired-minipage"
+    ],
+    "contents": true,
+    "document": "devotions/es-us/novenas/00-ascension-to-pentecost",
+    "eligibility": "conditional",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 34 heading elements, 1 tables and 34 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "rationale": "Las oraciones impresas en dos columnas paralelas requieren que en pantalla se conserven juntos los textos recibidos en latín y en español.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost/generation-metadata.tex",
+    "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost",
+    "src/common"
+   ],
+   "document": "devotions/es-us/novenas/00-ascension-to-pentecost",
+   "edition": "main",
+   "entrypoint": "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/devotions/es-us/novenas/00-ascension-to-pentecost",
+   "kind": "novena",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La primera novena. De la Ascensión a Pentecostés"
+  },
+  "gpt/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer": {
+   "canonical": "devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer"
+   ],
+   "declaration": {
+    "basis": "bilingual-columns",
+    "blocking_constructs": [
+     "paired-minipage"
+    ],
+    "contents": true,
+    "document": "devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer",
+    "eligibility": "conditional",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 16 heading elements, 0 tables and 15 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "rationale": "Las oraciones impresas en dos columnas paralelas requieren que en pantalla se conserven juntos los textos recibidos en latín y en español.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer/generation-metadata.tex",
+    "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer",
+    "src/common"
+   ],
+   "document": "devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer",
+   "edition": "main",
+   "entrypoint": "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer",
+   "kind": "novena-companion",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La primera novena. Devocionario diario"
+  },
+  "gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel": {
+   "canonical": "devotions/es-us/novenas/10-our-lady-of-mount-carmel",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel"
+   ],
+   "declaration": {
+    "basis": "bilingual-columns",
+    "blocking_constructs": [
+     "paired-minipage"
+    ],
+    "contents": true,
+    "document": "devotions/es-us/novenas/10-our-lady-of-mount-carmel",
+    "eligibility": "conditional",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 45 heading elements, 0 tables and 32 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "rationale": "Los salmos y oraciones aparecen en columnas paralelas. La lectura digital conserva la correspondencia del texto latino con el castellano.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel/generation-metadata.tex",
+    "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel",
+    "src/common"
+   ],
+   "document": "devotions/es-us/novenas/10-our-lady-of-mount-carmel",
+   "edition": "main",
+   "entrypoint": "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel",
+   "kind": "novena",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Novena a la Virgen del Carmen. Nueve días con María y el profeta Elías"
+  },
+  "gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer": {
+   "canonical": "devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer"
+   ],
+   "declaration": {
+    "basis": "bilingual-columns",
+    "blocking_constructs": [
+     "paired-minipage"
+    ],
+    "contents": true,
+    "document": "devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer",
+    "eligibility": "conditional",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 14 heading elements, 0 tables and 15 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "rationale": "Los salmos y oraciones aparecen en columnas paralelas. La lectura digital conserva la correspondencia del texto latino con el castellano.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer/generation-metadata.tex",
+    "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer",
+    "src/common"
+   ],
+   "document": "devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer",
+   "edition": "main",
+   "entrypoint": "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer",
+   "kind": "novena-companion",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Novena a la Virgen del Carmen. Devocionario diario"
+  },
   "gpt/devotions/novenas/00-ascension-to-pentecost": {
    "canonical": "devotions/novenas/00-ascension-to-pentecost",
    "command": [
@@ -15421,6 +16231,55 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Institute of Christ the King Sovereign Priest: African Origins, Canonial Identity, and Global Expansion"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass": {
+   "canonical": "liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 75 heading elements, 0 tables and 0 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass",
+   "kind": "mass-ordinary",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El Ordinario y el orden de la misa"
   },
   "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent": {
    "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
@@ -16165,6 +17024,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Cuarto Domingo de Adviento · Dominica IV Adventus · El camino y el corazón"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass": {
+   "canonical": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 96 heading elements, 6 tables and 0 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+   "kind": "assembly-reference",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cómo preparar los textos de la misa con el Misal Romano de 1962"
   },
   "gpt/liturgy/roman-rite/1962/es-us/seasons/advent": {
    "canonical": "liturgy/roman-rite/1962/es-us/seasons/advent",
@@ -19971,6 +20880,56 @@
    "source_format": "latex",
    "title": "The Order of Mass: A Mystagogy of the Postconciliar Roman Rite"
   },
+  "gpt/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass": {
+   "canonical": "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 86 heading elements, 0 tables and 6 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass",
+   "kind": "mass-ordinary",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El Ordinario de la Misa. Con Cristo en la celebración de la Iglesia"
+  },
   "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
    "command": [
@@ -23391,6 +24350,353 @@
    "source_format": "latex",
    "title": "Angels and the Gift of Being: A Thomistic Study of Nature, Grace, and Ministry"
   },
+  "gpt/theology/es-us/angelology": {
+   "canonical": "theology/es-us/angelology",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/angelology"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/angelology",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 148 heading elements, 32 tables and 43 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/angelology/generation-metadata.tex",
+    "src/gpt/theology/es-us/angelology/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/angelology",
+    "src/common"
+   ],
+   "document": "theology/es-us/angelology",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/angelology/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/angelology",
+   "kind": "angelology",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los ángeles y el don del ser"
+  },
+  "gpt/theology/es-us/mariology/angelus": {
+   "canonical": "theology/es-us/mariology/angelus",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/angelus"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/es-us/mariology/angelus",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 23 heading elements, 0 tables and 4 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/angelus/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/angelus/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/angelus",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/angelus",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/angelus/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/angelus",
+   "kind": "marian-prayer",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El Ángelus. La Encarnación a lo largo del día"
+  },
+  "gpt/theology/es-us/mariology/doctrinal-authority": {
+   "canonical": "theology/es-us/mariology/doctrinal-authority",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/doctrinal-authority"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/es-us/mariology/doctrinal-authority",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 32 heading elements, 1 tables and 3 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/doctrinal-authority/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/doctrinal-authority/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/doctrinal-authority",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/doctrinal-authority",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/doctrinal-authority/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/doctrinal-authority",
+   "kind": "marian-authority",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Dogma, doctrina y devoción en la mariología"
+  },
+  "gpt/theology/es-us/mariology/guadalupe": {
+   "canonical": "theology/es-us/mariology/guadalupe",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/guadalupe"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/es-us/mariology/guadalupe",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 59 heading elements, 0 tables and 5 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/guadalupe/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/guadalupe/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/guadalupe",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/guadalupe",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/guadalupe/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/guadalupe",
+   "kind": "marian-apparition",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Santa María de Guadalupe. La casa que pidió en el Tepeyac"
+  },
+  "gpt/theology/es-us/mariology/marian-dogmas": {
+   "canonical": "theology/es-us/mariology/marian-dogmas",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/marian-dogmas"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/marian-dogmas",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 67 heading elements, 0 tables and 20 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/marian-dogmas/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/marian-dogmas/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/marian-dogmas",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/marian-dogmas",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/marian-dogmas/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/marian-dogmas",
+   "kind": "marian-dogma",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los dogmas marianos. Madre de Dios, siempre Virgen, Inmaculada y Asunta"
+  },
+  "gpt/theology/es-us/mariology/regina-coeli": {
+   "canonical": "theology/es-us/mariology/regina-coeli",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/regina-coeli"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/regina-coeli",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 24 heading elements, 0 tables and 5 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/regina-coeli/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/regina-coeli/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/regina-coeli",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/regina-coeli",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/regina-coeli/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/regina-coeli",
+   "kind": "marian-prayer",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El Regina Coeli. La alegría de la Pascua con la Madre del Señor"
+  },
+  "gpt/theology/es-us/mariology/rosary": {
+   "canonical": "theology/es-us/mariology/rosary",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/rosary"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/rosary",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 48 heading elements, 0 tables and 20 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/rosary/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/rosary/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/rosary",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/rosary",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/rosary/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/rosary",
+   "kind": "marian-rosary",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El Santo Rosario. El Evangelio contemplado con María"
+  },
   "gpt/theology/es-us/sacraments": {
    "canonical": "theology/es-us/sacraments",
    "command": [
@@ -23444,6 +24750,59 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Los siete sacramentos"
+  },
+  "gpt/theology/es-us/virtues": {
+   "canonical": "theology/es-us/virtues",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/virtues"
+   ],
+   "declaration": {
+    "basis": "wide-matrix",
+    "blocking_constructs": [
+     "landscape"
+    ],
+    "document": "theology/es-us/virtues",
+    "eligibility": "conditional",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 114 heading elements, 3 tables and 9 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width.",
+    "rationale": "Los dos cuadros finales se imprimen en páginas apaisadas. El lector digital debe permitir el desplazamiento horizontal y conservar juntos los cinco encabezados.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/virtues/generation-metadata.tex",
+    "src/gpt/theology/es-us/virtues/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/virtues",
+    "src/common"
+   ],
+   "document": "theology/es-us/virtues",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/virtues/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/virtues",
+   "kind": "virtues",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Las virtudes"
   },
   "gpt/theology/heresies/heresies-in-catholic-history": {
    "canonical": "theology/heresies/heresies-in-catholic-history",
