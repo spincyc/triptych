@@ -17,9 +17,19 @@ both Ordinaries, assembling the 1962 Mass, the virtues, angelology, the two
 novenas with their daily companions and Church teaching authority. The other
 eleven cover the four last things, John 6 and Bethlehem, the wondrous
 exchange, the Last Supper and Calvary, and the lives of Peter, Paul,
-Augustine and Thomas Aquinas. The Spanish articles, biographies and
-devotions need bilingual catalog and edition support. Research, writing,
-independent reading and verification are in progress on the feature branch.
+Augustine and Thomas Aquinas. Bilingual catalog and edition support is in
+`6da29a0b36` and `1d0952a813`. The Spanish sources added in `2c7822e096`
+include two historical prayer books, the Vatican texts and the territorial
+chapters of the General Instruction.
+
+The Ascension and Carmel guides and their daily companions are in
+`664783e0fd`. Each pair shares fourteen bilingual prayer texts, checked
+in the local readers and the print proofs. The Mass studies in
+`c5a6202b99` include 35 worked cases and the 1962 changes to rubrics
+358 and 359. The postconciliar Ordinary identifies where the 2002 Latin
+text, official amendments and U.S. witnesses supply evidence in the
+absence of complete 2008 Latin and 2018 U.S. Spanish altar books.
+The remaining studies, linked catalogs and repository checks are in progress.
 
 ## GPT Marian studies for U.S. Spanish readers, 14 December 2026
 
@@ -28,11 +38,17 @@ independent reading and verification are in progress on the feature branch.
 Work began on `feature/triptych/spanish` at `b0ab40e2f9`. The first batch
 covers the Rosary, Guadalupe, the Angelus, the Regina Coeli, the four Marian
 dogmas, and the distinction between dogma, doctrine and devotion. Each study
-belongs under `src/gpt/theology/es-us/mariology/`. The English research
-supplies leads. Each Spanish work needs its own sources and independent
-reading. The three prayer studies must identify the wording readers can
-recite. The new editions belong on the Spanish Mary page. Source, reader
-and print checks are pending. This work is local to the feature branch.
+in `src/gpt/theology/es-us/mariology/` has its own sources and independent
+editorial reading. The three prayer studies record their wording, variants
+and reproduction basis in `research/prayer-text-audit.md`. The six works
+and their links on `es/library/mariology.md` are in `664783e0fd`.
+
+All six local print builds and reader conversions passed. The four
+dogma summaries occupy PDF pages 25–28 (printed pages 22–25). Chromium
+checked each reader body at 390 and 1440 CSS pixels. The PDF raster review
+tool could not establish available memory, so these are print proofs.
+The shared source and site checks are pending. No publication or push
+has occurred on this branch.
 
 ## Spanish (es-US) reconciliation, Gemini library, and GPT/Claude scholarly upgrade, 14 December 2026
 

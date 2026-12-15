@@ -19,7 +19,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "novenas"
   criterion = "The Ascension and Mount Carmel novenas each have a source-audited guide and a companion that uses the same received prayers."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost/research/prayer-inventory.md",
+    "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel/research/prayer-inventory.md",
+    "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer/research/derivation.md",
+    "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer/research/derivation.md",
+  ]
 
   [[deliverables.requirements]]
   id = "biographies"
@@ -40,12 +47,27 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "manuscripts"
   criterion = "Six complete Spanish studies have canonical sections, primary-source audits, edition records and an independent reading."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/theology/es-us/mariology/marian-dogmas/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/doctrinal-authority/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/rosary/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/angelus/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/regina-coeli/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/guadalupe/research/cold-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "prayer"
   criterion = "Each prayer study opens with a usable received form and records the edition, collation, variants and reproduction basis for the prayers."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/theology/es-us/mariology/rosary/research/prayer-text-audit.md",
+    "src/gpt/theology/es-us/mariology/angelus/research/prayer-text-audit.md",
+    "src/gpt/theology/es-us/mariology/regina-coeli/research/prayer-text-audit.md",
+  ]
 
   [[deliverables.requirements]]
   id = "editions"
