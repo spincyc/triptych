@@ -7,6 +7,18 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-15.
 
+## Main integration of the four Sunday pairs, 15 December 2026
+
+<!-- promised-deliverable: gpt-sunday-propers-main-2026-12-15 -->
+
+The follow-up request covers rebasing the four English Sunday pairs,
+reconciling them with the Spanish releases and pushing the result to
+`origin/main`. The initial main tip is `9316042a30`. The six new
+productions have [independent reviews](workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md).
+Preserve their sources and original evidence, check both catalogues in
+each language, regenerate the shared inventories and index, then verify
+the release and the deployment.
+
 ## Four Sundays from Advent to January, GPT English studies
 
 <!-- promised-deliverable: gpt-sunday-propers-2026-12-20 -->
