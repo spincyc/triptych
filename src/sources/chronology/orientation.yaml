@@ -43,15 +43,25 @@ contexts:
     label: David praises God’s power before the assembly
     sources: [bible:douay-rheims:1Par.29.9, bible:douay-rheims:1Par.29.10, bible:douay-rheims:1Par.29.12, bible:douay-rheims:1Par.29.13]
     basis: David blesses the Lord before the people who have freely offered their gifts. He acknowledges that all power and riches belong to God.
+  - scope: {book: Ps, chapter: 8, first: 2, last: 2}
+    whole_passage: true
+    label: The singer marvels at the Lord’s name throughout the earth
+    sources: [bible:douay-rheims:Ps.8.1, bible:douay-rheims:Ps.8.2, bible:clementine-vulgate:Ps.8.2]
+    basis: The singer marvels at the Lord’s name in all the earth and at his majesty above the heavens. The title gives no occasion.
   - scope: {book: Ps, chapter: 18, first: 1, last: 1}
     label: The heading names David
     sources: [bible:douay-rheims:Ps.18.1]
     basis: The heading occupies the first numbered verse. The praise of the heavens begins in the next verse.
-  - scope: [{book: Ps, chapter: 28, first: 1, last: 5}, {book: Ps, chapter: 28, first: 10, last: 10}]
+  - scope: [{book: Ps, chapter: 28, first: 2, last: 2}, {book: Ps, chapter: 28, first: 11, last: 11}]
     whole_passage: true
-    label: The worshippers give glory to the Lord who reigns over the waters
-    sources: [bible:douay-rheims:Ps.28.2, bible:douay-rheims:Ps.28.3, bible:douay-rheims:Ps.28.4, bible:clementine-vulgate:Ps.28.10]
-    basis: The invitation to worship leads to the sound of the Lord’s voice over the waters. Verse 10 speaks of the flood and his enduring kingship.
+    label: The singer calls for worship of the Lord who gives his people strength and peace
+    sources: [bible:douay-rheims:Ps.28.2, bible:clementine-vulgate:Ps.28.11]
+    basis: The call to give glory to the Lord and adore him leads to the assurance that he will give his people strength and bless them with peace.
+  - scope: [{book: Ps, chapter: 28, first: 1, last: 5}, {book: Ps, chapter: 28, first: 10, last: 11}]
+    whole_passage: true
+    label: The Lord reigns for ever and blesses his people with peace
+    sources: [bible:clementine-vulgate:Ps.28.10, bible:clementine-vulgate:Ps.28.11, bible:douay-rheims:Ps.28.10]
+    basis: The psalm closes with the Lord’s everlasting kingship and his blessing of peace. Challoner joins both verses in verse 10.
   - scope: [{book: Ps, chapter: 39, first: 2, last: 2}, {book: Ps, chapter: 39, first: 7, last: 9}, {book: Ps, chapter: 39, first: 17, last: 17}]
     whole_passage: true
     label: The singer comes to do God’s will
@@ -66,6 +76,16 @@ contexts:
     label: The singer praises the king whom God anointed for his love of justice
     sources: [bible:douay-rheims:Ps.44.2, bible:douay-rheims:Ps.44.5, bible:douay-rheims:Ps.44.7, bible:douay-rheims:Ps.44.8, bible:douay-rheims:Ps.44.17, bible:douay-rheims:Ps.44.18]
     basis: The song addresses the king, describes his upright rule and links his anointing with the oil of gladness to his love of justice. It closes with his descendants and enduring praise.
+  - scope: {book: Ps, chapter: 71, first: 10, last: 11}
+    whole_passage: true
+    label: Kings bring gifts and all nations serve the king
+    sources: [bible:douay-rheims:Ps.71.10, bible:douay-rheims:Ps.71.11]
+    basis: Kings present gifts and bow before the king. All nations serve him.
+  - scope: [{book: Ps, chapter: 71, first: 2, last: 2}, {book: Ps, chapter: 71, first: 10, last: 11}]
+    whole_passage: true
+    label: The singer prays for a just king to whom other kings pay homage
+    sources: [bible:douay-rheims:Ps.71.2, bible:douay-rheims:Ps.71.10, bible:douay-rheims:Ps.71.11]
+    basis: The singer asks God to give the king his judgment and the king’s son his justice. Kings bring gifts and pay homage.
   - scope: [{book: Ps, chapter: 71, first: 2, last: 4}, {book: Ps, chapter: 71, first: 10, last: 13}, {book: Ps, chapter: 71, first: 17, last: 17}]
     whole_passage: true
     label: Kings bring gifts to the ruler who rescues the poor
@@ -243,6 +263,11 @@ contexts:
     label: The heavens proclaim God’s glory
     sources: [bible:douay-rheims:Ps.18.1, bible:douay-rheims:Ps.18.2, bible:douay-rheims:Ps.18.5, bible:douay-rheims:Ps.18.6, bible:douay-rheims:Ps.18.7]
     basis: The heavens speak of the Creator and the sun runs its course. The heading names David and gives no particular occasion.
+  - scope: {book: Ps, chapter: 144, first: 21, last: 21}
+    whole_passage: true
+    label: The singer praises the Lord and calls all flesh to bless his holy name
+    sources: [bible:douay-rheims:Ps.144.21, bible:clementine-vulgate:Ps.144.21]
+    basis: The psalm closes with a promise of praise and a call for all flesh to bless the Lord’s holy name for ever.
   - scope: {book: Ps, chapter: 144, first: 18, last: 21}
     whole_passage: true
     label: The Lord is near those who call on him in truth
@@ -1145,11 +1170,12 @@ calendar_estimates:
       - artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04
     basis: >-
       Drum places the Korahite psalms between the days of Isaias and the return
-      from exile. Souvay places Isaias's ministry from 740 B.C.; the corpus's
-      return sources give 538 and 536 B.C. The outer calendar frame uses the
-      beginning of that ministry and the later proposed return, as an explicitly
-      approximate editorial orientation. It does not choose between the return
-      dates or assert that an individual psalm was written at either endpoint.
+      from exile. Souvay places the beginning of Isaias's ministry in
+      740 B.C. Reid dates the edict permitting the return to 538 B.C.
+      Howlett dates the return of the first group to 536 B.C. Both call
+      their year the first of Cyrus. This estimate uses the beginning
+      of the ministry and the later of the two dates for orientation.
+      The dating of Cyrus's first year and of each psalm remains open.
   - subject: composition.jeremias-letter-to-the-exiles
     relation: composition
     profile: catholic-traditional-v1

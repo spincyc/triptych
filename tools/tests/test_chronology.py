@@ -1104,7 +1104,7 @@ bindings:
             {str(span) for item in bindings for span in item.scope},
             {f"Ps.{chapter}" for chapter in attributed}
             | {"Ps.2.8", "Ps.28.10-11", "Ps.71.1", "Ps.71.8", "Ps.71.11"}
-            | {"Ps.18.2-7"}
+            | {"Ps.8.2", "Ps.18.2-7"}
             # Fourth Sunday after Pentecost, 1962.
             | {"Ps.9.5", "Ps.9.10", "Ps.12.4-5", "Ps.17.3", "Ps.26.1-3"}
             # Sunday within the Octave, Epiphany and the Baptism of the Lord.
@@ -1136,6 +1136,7 @@ bindings:
         # Other appointments now reach several neighbours of the F01
         # verses. Their own witnesses identify David without dating an event.
         for locus, source in (
+            ("Ps.8.2", "bible:douay-rheims:Ps.8.1"),
             ("Ps.28.9", "bible:douay-rheims:Ps.28.1"),
             ("Ps.71.2", "artifact.robert-bellarmine.commentary-on-the-book-of-psalms."
                         "osullivan-duffy-1866.commons-ia-facsimile-78b290d4"),
@@ -1148,7 +1149,7 @@ bindings:
             self.assertEqual(len(matching), 1, locus)
             self.assertIn(source, matching[0].binding_sources, locus)
             self.assertEqual(matching[0].claim.disposition, "disputed", locus)
-        for locus in ("Ps.2.7", "Ps.2.9", "Ps.28.6", "Ps.71.5", "Ps.71.6",
+        for locus in ("Ps.2.7", "Ps.2.9", "Ps.8.1", "Ps.8.3", "Ps.28.6", "Ps.71.5", "Ps.71.6",
                       "Ps.71.14", "Ps.71.19", "Ps.92.3"):
             self.assertFalse([item for item in _chronology.chronology(locus).assertions
                               if item.relation == "traditional-attribution" and item.subject == subject], locus)

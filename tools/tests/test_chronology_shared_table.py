@@ -261,6 +261,39 @@ class SharedTableTests(unittest.TestCase):
                 captions = [(row.context_label, row.context_sources) for row in rows if row.context_label]
                 self.assertEqual(captions, [(expected.label, expected.sources)])
 
+    def test_psalm_144_caption_follows_the_appointed_verses(self):
+        ordinary = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
+                    "propers/temporal/pc-s51-twenty-fifth-sunday-in-ordinary-time-year-a")
+        for document, verses, label in (
+            (BASE + "09-most-holy-name-of-jesus", (21,),
+             "The singer praises the Lord and calls all flesh to bless his holy name"),
+            (BASE + "04-fourth-sunday-of-advent", (18, 21),
+             "The Lord is near those who call on him in truth"),
+            (ordinary, (2, 3, 8, 9, 17, 18), ""),
+        ):
+            with self.subTest(document=document):
+                found = chronology.dossier(document, provider="gpt")
+                rows = chronology.orientation_rows(found, chronology.ORIENTATION_V4)
+                settings = [(r.passages[0].loci, r.context_label) for r in rows
+                            if r.group.relation == "historical-setting"
+                            and r.passages[0].loci[0].startswith("Ps.144.")]
+                self.assertEqual(settings, [(tuple(f"Ps.144.{v}" for v in verses), label)])
+
+    def test_whole_passage_captions_require_strict_nesting(self):
+        def load(*ranges):
+            rows = [dict(scope=dict(book="Ps", chapter=144, first=first, last=last),
+                         whole_passage=True, label="Test", basis="Test", sources=["test"])
+                    for first, last in ranges]
+            with mock.patch.object(corpus, "_document", return_value={"contexts": rows}):
+                return corpus._load_orientation_contexts(corpus.CORPUS_ROOT, corpus._canon_books())
+
+        broad, narrow = (18, 21), (21, 21)
+        self.assertEqual(load(broad, narrow), load(narrow, broad))
+        self.assertEqual(load(broad, narrow)[0].scope[0].first, 21)
+        for other in (broad, (17, 18)):
+            with self.subTest(other=other), self.assertRaisesRegex(corpus.ChronologyError, "overlapping"):
+                load(broad, other)
+
     def test_scoped_contexts_cover_undated_psalms_and_dated_writings(self):
         found = chronology.dossier(BASE + "02-second-sunday-of-advent", provider="gpt")
         rows = chronology.orientation_rows(found, chronology.ORIENTATION_V3)

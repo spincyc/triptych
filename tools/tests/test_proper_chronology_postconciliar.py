@@ -152,6 +152,34 @@ class PostconciliarChronologyTests(unittest.TestCase):
         self.assertTrue(any("identified-basis" in note for note in found.appointment_notes))
         self.assertEqual(sum(bool(element.loci) for element in found.elements), 8)
 
+    def test_separate_opening_petitions_preserve_the_printed_psalm(self):
+        for ref, system, verses in (
+            ("Psalm 72:1-2,7-8,10-11,12-13", "hebrew", (2, 7, 8, 10, 11, 12, 13)),
+            ("Psalm 71:1,10-11", "vulgate", (2, 10, 11)),
+            ("Psalm 71:1-3,7-8,10-12,17ab,17cd,18", "vulgate", (2, 3, 7, 8, 10, 11, 12, 17, 18)),
+        ):
+            with self.subTest(ref=ref):
+                self.rows[3] = ("responsorial-psalm", self.local_owner, [(ref, system, "appointed")])
+                row = f'ref = "{ref}"'
+                self.write(self.input, self.input_text().replace(row, row + ', division = "separate-petitions"'))
+                found = self.dossier()
+                psalm = found.element("responsorial-psalm")
+                self.assertEqual(psalm.refs, (ref,))
+                self.assertEqual(psalm.citations[0].system, system)
+                self.assertEqual(psalm.loci, tuple(f"Ps.71.{v}" for v in verses))
+                self.assertTrue(any("inscription is excluded" in note for note in found.appointment_notes))
+        self.write(self.input, self.input_text())
+        self.assertIn("Ps.71.1", self.dossier().element("responsorial-psalm").loci)
+
+    def test_psalm_division_requires_the_collated_opening(self):
+        for ref, division in (("Psalm 71:1", "unknown"), ("Psalm 71:11", "separate-petitions"),
+                              ("Psalm 28:1", "separate-petitions")):
+            with self.subTest(ref=ref), self.assertRaisesRegex(ValueError, "unsupported psalm division"):
+                self.rows[3] = ("responsorial-psalm", self.local_owner, [(ref, "vulgate", "appointed")])
+                row = f'ref = "{ref}"'
+                self.write(self.input, self.input_text().replace(row, row + f', division = "{division}"'))
+                self.dossier()
+
     def test_corpus_relations_candidates_and_missing_event_survive(self):
         found = self.dossier()
         annotation = chronology.annotations(found)

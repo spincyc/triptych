@@ -85,6 +85,31 @@ step the same thirty minutes as the checks it repeats. The review still
 requires the entire comparison at dispatch, submission and final audit.
 The nineteen gate, seal and routing tests passed.
 
+First research reviews found repairs in the two December 27 and two
+January 3 guides. Both January 10 reviews passed on the earlier inputs.
+The changed evidence requires a new check of all six. Among the
+corrections are the third-person conclusion of the Sunday Collect in
+Lasance p. 819 and the distinction between an explanation of an individual
+verse and a proposed reading of the whole Mass.
+
+The [chronology](guidance/scripture-chronology.md) now distinguishes
+Psalm 144:21 by itself from the Advent pair of 18 and 21. The Holy Name
+Introit retains the Davidic title of Psalm 8 and an unresolved occasion.
+The Epiphany chants retain the printed verse divisions, including the
+blessing at Vulgate Psalm 28:11. The two petitions in Hebrew Psalm 72:1–2
+share one chronology query at 71:2 in the Clementine and Challoner
+division. The inscription is separate. The Korahite estimate distinguishes
+the decree permitting the return from the return of the first group.
+
+All 94 targeted tests passed. Eleven conversions checked the impact on
+older studies. The shared tables also reach GPT Trinity Sunday, both
+Ninth Sundays after Pentecost and both Christ the King guides. Four of
+the six `proper-chronology` examples already diverged before this change.
+The saved Claude Ninth Sunday record was stale even at `5a2d669309`.
+The command example now checks the current GPT Fourth Sunday of Advent
+record and the separate Ninth Sunday summary still exercises Psalm 8.
+The older Claude snapshot remains as saved.
+
 ## The Catholic Canon of Scripture, 15 December 2026
 
 <!-- promised-deliverable: gpt-catholic-canon-2026-12-15 -->

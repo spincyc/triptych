@@ -284,7 +284,7 @@ def load(document: str, root: Path, provider: str, loci_of) -> Appointments:
             raise ValueError(f"{key}: scriptural and non-scriptural dispositions conflict")
         refs, loci = [], []
         for citation in citations:
-            _fields(citation, {"ref", "citation", "system", "kind"}, key)
+            _fields(citation, {"ref", "citation", "system", "kind", "division"}, key)
             ref, text = citation.get("ref"), citation.get("citation")
             kind, system = citation.get("kind"), citation.get("system")
             if kind not in {"appointed", "adaptation", "identified-basis", "response"}:
@@ -313,11 +313,24 @@ def load(document: str, root: Path, provider: str, loci_of) -> Appointments:
                              "ranges": [{"begin": endpoint, "end": endpoint}]}
                     for locus in loci_of(point, key):
                         _canonical_locus(system, locus, key)
-            loci.extend(_canonical_locus(system, locus, key) for locus in loci_of(passage, key))
+            queries = [_canonical_locus(system, locus, key) for locus in loci_of(passage, key)]
             partial = any(endpoint.get("part") for span in passage["ranges"] for endpoint in span.values())
-            notes.append(f"{key}: {ref}; {kind}; {system} numbering; " +
-                         ("whole-verse query envelope, not subverse chronology or appointed wording."
-                          if partial else "canonical verse queries, not appointed wording."))
+            boundary = ("whole-verse query envelope, not subverse chronology or appointed wording."
+                        if partial else "canonical verse queries, not appointed wording.")
+            if "division" in citation:
+                # The U.S. Epiphany psalm and Graduale Romanum count the
+                # petitions separately. The Clementine and Challoner witnesses
+                # put the inscription in 71:1 and both petitions in 71:2.
+                # Only an explicit collation can select this division.
+                if (citation["division"] != "separate-petitions" or kind != "appointed"
+                        or "Ps.71.1" not in queries
+                        or any(not locus.startswith("Ps.71.") for locus in queries)):
+                    raise ValueError(f"{key}: unsupported psalm division for this citation")
+                queries = ["Ps.71.2" if locus == "Ps.71.1" else locus for locus in queries]
+                boundary = ("separate opening petitions in the witness. Both fall within the "
+                            "whole-verse query envelope Ps.71.2. The inscription is excluded.")
+            loci.extend(queries)
+            notes.append(f"{key}: {ref}; {kind}; {system} numbering; {boundary}")
             refs.append(ref)
         output.append((key, name, tuple(refs), tuple(dict.fromkeys(loci))))
     fingerprints = tuple(sorted((path.relative_to(root).as_posix(),

@@ -2046,14 +2046,16 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
         for previous, previous_whole in scopes:
             if verses.isdisjoint(previous):
                 continue
-            # A shorter appointment may have its own caption inside a broader
-            # one. Two ordinary captions or two competing overrides are ambiguous.
+            # Strictly nested whole-passage captions have a unique narrowest
+            # match. Equal or crossing scopes remain ambiguous.
+            if whole_passage and previous_whole and (verses < previous or previous < verses):
+                continue
             short, broad = (verses, previous) if whole_passage else (previous, verses)
             if whole_passage == previous_whole or not short < broad:
                 raise ChronologyError(f"{where}: overlapping orientation descriptions")
         scopes.append((verses, whole_passage))
-        contexts.append(context)
-    return tuple(sorted(contexts, key=lambda context: not context.whole_passage))
+        contexts.append((not whole_passage, len(verses), context))
+    return tuple(item[2] for item in sorted(contexts, key=lambda item: item[:2]))
 
 
 def _load_orientation_subject_labels(root: Path, subjects: set[str]) -> dict[str, str]:

@@ -89,12 +89,12 @@ EXAMPLES = {
                 "introit        dated                2 claims",
                 "collect        -                    0 claims",
                 "epistle        composition-only     2 claims",
-                "gradual        composition-only     1 claim",
+                "gradual        composition-only     2 claims",
                 "alleluia       dated                2 claims",
                 "gospel         dated                3 claims",
                 "offertory      composition-only     1 claim",
                 "secret         -                    0 claims",
-                "communion      composition-only     2 claims",
+                "communion      composition-only     3 claims",
                 "postcommunion  -                    0 claims",
             ),
             "what the full audit record holds, without printing it; the "
@@ -103,9 +103,9 @@ EXAMPLES = {
         Example(
             "tools/proper-chronology record --document "
             "liturgy/roman-rite/1962/propers/temporal/"
-            "49-ninth-after-pentecost --provider claude --check",
+            "04-fourth-sunday-of-advent --provider gpt --check",
             (
-                "src/claude/liturgy/roman-rite/1962/propers/temporal/49-ninth-after-pentecost/research/chronology.toml: current with the chronology corpus",
+                "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/research/chronology.toml: current with the chronology corpus",
             ),
             "a leaf's record is generated with its Scriptural Date and "
             "Location page; a missing or drifted record exits 1, which is the "
@@ -118,15 +118,15 @@ EXAMPLES = {
             "liturgy/roman-rite/1962/propers/temporal/"
             "55-fifteenth-after-pentecost --format text",
             (
-                "row-e9287546777c878f",
+                "row-e3354f50c20b9eae",
                 "  Offertory: Ps. 39:2–4 (Vg.; Heb. 40)",
-                "  Traditional attribution: David's reign; Hebron, then Jerusalem",
-                "  Disputed: B.C. 1055–1015",
-                "row-aeae1f955d1cb22b",
+                "  Traditional attribution: David's reign in the usual chronology; Hebron, then Jerusalem",
+                "  c. 1055–1015 B.C. (usual chronology; Corbett also reports dates 30–50 years later)",
+                "row-a20f93fbcedc6129",
                 "  Offertory: Ps. 39:2–4 (Vg.; Heb. 40)",
                 "  Historical setting",
                 "  Occasion date unresolved",
-                "... 56 more lines",
+                "... 60 more lines",
             ),
             "the leaf's orientation rows: each passage once, with every dated "
             "alternative, its relation and uncertainty, and the Gospel's "
@@ -146,7 +146,7 @@ EXAMPLES = {
                 "\\newcommand{\\chronologyannotationreach}[3]{}",
                 "\\newcommand{\\chronologyannotationgroup}[3]{#3}",
                 "\\newcommand{\\chronologyannotation}[1]{%",
-                "... 97 more lines",
+                "... 101 more lines",
             ),
             "the generated definitions retain each raw source label in a "
             "non-displaying macro argument, carry its evidence profile, and "

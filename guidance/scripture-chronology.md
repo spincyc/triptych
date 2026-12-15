@@ -1511,6 +1511,11 @@ ordinary description. It applies when its scope covers all the verses the
 element takes from that book, or from that single psalm in the Psalter.
 Thus Isaiah's refrain of rejoicing can carry its own caption, while the
 longer reading from Isaiah retains the description of its full appointment.
+Two whole-passage descriptions may also nest strictly. The narrowest one
+covering the appointment takes precedence, regardless of file order.
+For instance, the Holy Name Alleluia takes Psalm 144:21 alone. The Fourth
+Sunday of Advent takes both 18 and 21. Equal or crossing scopes remain
+ambiguous and the loader rejects them.
 A description appears with the undated occasion or narrated event. Where
 the group has only a textual date, its opening row can carry the description.
 For example, Romans 15 identifies the people in Rome whom Paul asks to
@@ -1753,6 +1758,15 @@ orientation table; existing dossiers retain their original interface.
   element has `citations = []` and a substantive `non_scriptural_reason`.
   Separate element keys retain separately appointed alternatives. An identified
   scriptural basis does not become verbatim appointed wording.
+- An appointed citation that numbers the opening petitions of Vulgate
+  Psalm 71 (Hebrew 72) separately may declare `division = "separate-petitions"`
+  when the collation establishes this usage. The U.S. Epiphany strophes
+  have both petitions. The Roman Gradual's Entrance has the first.
+  Both the Clementine and Challoner put the title at 71:1 and the two
+  petitions together at 71:2. The reader keeps the printed citation and
+  numbering. The chronology queries 71:2 once for either or both petitions
+  and records that it excluded the inscription. This applies only to
+  citations confined to that psalm and including its first verse.
 - Citation encoding belongs to `tools/citations`; the adapter calls that parser
   rather than inventing another. Each citation declares `vulgate`, or `hebrew`
   for a closed Psalm range converted through the canonical chronology

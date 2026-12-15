@@ -378,6 +378,18 @@ bindings:
     sources:
       - bible:douay-rheims:Ps.26.1
 
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 8, first: 2, last: 2}]
+    note: >-
+      The Douay title says "a psalm for David" and the Clementine
+      "Psalmus David." Neither heading identifies a historical occasion.
+      David's reign gives the traditional author's era. The title
+      gives no date for the composition of the psalm.
+    sources:
+      - bible:douay-rheims:Ps.8.1
+      - bible:clementine-vulgate:Ps.8.1
+
   # Christmas Sundays, reviewed 2026-12-14. These appointments supplement
   # the Christ the King verses of Psalms 28 and 71 without changing them.
   - relation: traditional-attribution

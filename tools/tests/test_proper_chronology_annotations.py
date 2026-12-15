@@ -580,7 +580,10 @@ class AnnotationProjectionTests(unittest.TestCase):
     def test_audit_claims_and_element_wide_publication_intersection_are_distinct(self) -> None:
         trinity = chronology.dossier(TRINITY).element("introit")
         self.assertIsNotNone(trinity)
-        self.assertEqual(len(trinity.claims), 2)
+        self.assertEqual(len(trinity.claims), 3)
+        david, = (claim for claim in trinity.claims if claim.relation == "traditional-attribution")
+        self.assertEqual(david.subject, "israel.monarchy.david-traditional-era")
+        self.assertEqual([reach.locus for reach in david.reaches], ["Ps.8.2"])
         self.assertEqual(trinity.publication_claims, ())
         self.assertEqual(trinity.status, "composition-only")
         self.assertEqual(trinity.publication_status, chronology.NONUNIFORM)
