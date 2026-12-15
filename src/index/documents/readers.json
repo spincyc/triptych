@@ -1,5 +1,5 @@
 {
- "generation_commit": "5983739cf59b28bc9b7ff1f666771dd58414f322",
+ "generation_commit": "9fcbacb1a50512e150ac202319f5414abd6d7a62",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -7079,6 +7079,356 @@
    "source_format": "latex",
    "title": "Natural and Positive, Divine and Human Law"
   },
+  "gemini/articles/es-us/canon-law/natural-positive-divine-human-law": {
+   "canonical": "articles/es-us/canon-law/natural-positive-divine-human-law",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/canon-law/natural-positive-divine-human-law"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/canon-law/natural-positive-divine-human-law",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 23 fragment links resolved. Zero raw TeX macros, zero empty table headers. 18599 rendered words. Markdown SHA-256 9cc280a43eaeab51d7025ef22dfb74f1615de491593f7086f21eab712ad0a9c6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/generation-metadata.tex",
+    "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law",
+    "src/common"
+   ],
+   "document": "articles/es-us/canon-law/natural-positive-divine-human-law",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/canon-law/natural-positive-divine-human-law",
+   "kind": "article-canon-law",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Ley natural y positiva, divina y humana"
+  },
+  "gemini/articles/es-us/faith/four-last-things-01-death": {
+   "canonical": "articles/es-us/faith/four-last-things-01-death",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/four-last-things-01-death"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-01-death",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 53 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23632 rendered words. Markdown SHA-256 56efa31d8ea3907405c5b9f9663f19a7a7402c85584cba1a2ea3811dc27a5231.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/four-last-things-01-death/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/four-last-things-01-death/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/four-last-things-01-death",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-01-death",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/four-last-things-01-death/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/four-last-things-01-death",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos, I: En tus manos"
+  },
+  "gemini/articles/es-us/faith/four-last-things-02-judgment": {
+   "canonical": "articles/es-us/faith/four-last-things-02-judgment",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/four-last-things-02-judgment"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-02-judgment",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 107 fragment links resolved. Zero raw TeX macros, zero empty table headers. 18230 rendered words. Markdown SHA-256 ec3ef9c706cbbdf3b0ff7f9b17111f0792da1075052f8e110f33bb5481ecc614.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/four-last-things-02-judgment/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/four-last-things-02-judgment/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/four-last-things-02-judgment",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-02-judgment",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/four-last-things-02-judgment/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/four-last-things-02-judgment",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos, II: Se abrieron los libros"
+  },
+  "gemini/articles/es-us/faith/four-last-things-03-hell": {
+   "canonical": "articles/es-us/faith/four-last-things-03-hell",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/four-last-things-03-hell"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-03-hell",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 127 fragment links resolved. Zero raw TeX macros, zero empty table headers. 17980 rendered words. Markdown SHA-256 ae80ed4439924aa8128bd863eb60644af025b47eb741f0b80d32f95816dc3481.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/four-last-things-03-hell/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/four-last-things-03-hell/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/four-last-things-03-hell",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-03-hell",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/four-last-things-03-hell/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/four-last-things-03-hell",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos, III: Apártense de mí"
+  },
+  "gemini/articles/es-us/faith/four-last-things-04-heaven": {
+   "canonical": "articles/es-us/faith/four-last-things-04-heaven",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/four-last-things-04-heaven"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-04-heaven",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 151 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22452 rendered words. Markdown SHA-256 c99bd80b157a2452e1eac0d428dccbbe0e3cf53b40c8148f32797c2c8efb4321.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/four-last-things-04-heaven/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/four-last-things-04-heaven/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/four-last-things-04-heaven",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-04-heaven",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/four-last-things-04-heaven/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/four-last-things-04-heaven",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos, IV: Vengan, benditos"
+  },
+  "gemini/articles/es-us/faith/that-great-and-terrible-commerce": {
+   "canonical": "articles/es-us/faith/that-great-and-terrible-commerce",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/that-great-and-terrible-commerce"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/that-great-and-terrible-commerce",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 102 fragment links resolved. Zero raw TeX macros, zero empty table headers. 18068 rendered words. Markdown SHA-256 f308917e797395f60aed22146fb1b36beeb4b7e148ec951a714f6eb216a2cc4f.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/that-great-and-terrible-commerce",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/that-great-and-terrible-commerce",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Ese grande y terrible comercio"
+  },
+  "gemini/articles/es-us/scripture/john-6-bread-from-heaven": {
+   "canonical": "articles/es-us/scripture/john-6-bread-from-heaven",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/scripture/john-6-bread-from-heaven"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/scripture/john-6-bread-from-heaven",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 20 fragment links resolved. Zero raw TeX macros, zero empty table headers. 17716 rendered words. Markdown SHA-256 ef103fd24d45d33028652d9eae2bc7ddb134c2c540dcfd028536d3d3a891d558.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/generation-metadata.tex",
+    "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven",
+    "src/common"
+   ],
+   "document": "articles/es-us/scripture/john-6-bread-from-heaven",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/scripture/john-6-bread-from-heaven",
+   "kind": "article-scripture",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El pan del cielo: Juan 6, Belén y el pesebre"
+  },
   "gemini/articles/faith/against-the-instrumentalists": {
    "canonical": "articles/faith/against-the-instrumentalists",
    "command": [
@@ -8207,6 +8557,56 @@
    "source_format": "latex",
    "title": "Catholic Exorcism: History, Discipline, and Pastoral Practice"
   },
+  "gemini/history/es-us/catholic-exorcism/01-history-and-current-practice": {
+   "canonical": "history/es-us/catholic-exorcism/01-history-and-current-practice",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/history/es-us/catholic-exorcism/01-history-and-current-practice"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/es-us/catholic-exorcism/01-history-and-current-practice",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 16177 rendered words. Markdown SHA-256 18339927620b5856e47da775510ee0004bac99e355eb071766c9172171d433bd.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/generation-metadata.tex",
+    "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice",
+    "src/common"
+   ],
+   "document": "history/es-us/catholic-exorcism/01-history-and-current-practice",
+   "edition": "main",
+   "entrypoint": "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/history/es-us/catholic-exorcism/01-history-and-current-practice",
+   "kind": "history-account",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El exorcismo católico: historia, disciplina y práctica pastoral"
+  },
   "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent": {
    "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
    "command": [
@@ -8765,6 +9165,242 @@
    "source_format": "latex",
    "title": "Tercer Domingo de Adviento: estudio conciso del Misal Romano de 1962"
   },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2341 rendered words. Markdown SHA-256 0c46d87aaf4be957c361f00fe6bd4c585d3db174ccca7fde05662e2677433b53."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6529 rendered words. Markdown SHA-256 c4afed8b86b9fa7342b92f6e335721138c5611160cf6d18a44dd1583b122aad6."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20584 rendered words. Markdown SHA-256 ee631f9e8038a96e2bbd6d2448ee45bbfb903479433868d42ec47e0c885bfa5d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cuarto Domingo de Adviento: estudio del Misal Romano de 1962"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2341 rendered words. Markdown SHA-256 0c46d87aaf4be957c361f00fe6bd4c585d3db174ccca7fde05662e2677433b53."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6529 rendered words. Markdown SHA-256 c4afed8b86b9fa7342b92f6e335721138c5611160cf6d18a44dd1583b122aad6."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20584 rendered words. Markdown SHA-256 ee631f9e8038a96e2bbd6d2448ee45bbfb903479433868d42ec47e0c885bfa5d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cuarto Domingo de Adviento: homilía (Misal Romano de 1962)"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2341 rendered words. Markdown SHA-256 0c46d87aaf4be957c361f00fe6bd4c585d3db174ccca7fde05662e2677433b53."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6529 rendered words. Markdown SHA-256 c4afed8b86b9fa7342b92f6e335721138c5611160cf6d18a44dd1583b122aad6."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20584 rendered words. Markdown SHA-256 ee631f9e8038a96e2bbd6d2448ee45bbfb903479433868d42ec47e0c885bfa5d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cuarto Domingo de Adviento: estudio conciso del Misal Romano de 1962"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass": {
+   "canonical": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 10 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22338 rendered words. Markdown SHA-256 a29b4a1fe3a0249b1410cf33c392b6faa04a558002257ce451e216138f801db9.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+   "kind": "assembly-reference",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cómo se compone la Misa: El Misal Romano de 1962 y el Código de Rúbricas de 1960"
+  },
   "gemini/liturgy/roman-rite/1962/es-us/seasons/advent": {
    "canonical": "liturgy/roman-rite/1962/es-us/seasons/advent",
    "command": [
@@ -9315,6 +9951,195 @@
    "source_format": "latex",
    "title": "Third Sunday of Advent: 1962 Roman Missal Concise Study"
   },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 3192 rendered words. Markdown SHA-256 dec82b49e6f2c7dffc429f21225c54b7f8e086a2160143e42a1e169be9bd04e8."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6252 rendered words. Markdown SHA-256 dd393f6e098c3a802d7ab1ea67b1ae0392628a894703e4948867a2d5772494b3."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 18 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22988 rendered words. Markdown SHA-256 544e496d6a77ce256a49993f6b886dd65bc1a1dbf9f47f1ee9d76670ccc0ce27.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent: 1962 Roman Missal Study"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 3192 rendered words. Markdown SHA-256 dec82b49e6f2c7dffc429f21225c54b7f8e086a2160143e42a1e169be9bd04e8."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6252 rendered words. Markdown SHA-256 dd393f6e098c3a802d7ab1ea67b1ae0392628a894703e4948867a2d5772494b3."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 18 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22988 rendered words. Markdown SHA-256 544e496d6a77ce256a49993f6b886dd65bc1a1dbf9f47f1ee9d76670ccc0ce27.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent: Homily (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 3192 rendered words. Markdown SHA-256 dec82b49e6f2c7dffc429f21225c54b7f8e086a2160143e42a1e169be9bd04e8."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6252 rendered words. Markdown SHA-256 dd393f6e098c3a802d7ab1ea67b1ae0392628a894703e4948867a2d5772494b3."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 18 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22988 rendered words. Markdown SHA-256 544e496d6a77ce256a49993f6b886dd65bc1a1dbf9f47f1ee9d76670ccc0ce27.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent: 1962 Roman Missal Concise Study"
+  },
   "gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
    "command": [
@@ -9606,6 +10431,56 @@
    "source_format": "latex",
    "title": "Keeping Christmas: A Companion to the 1962 Roman Rite"
   },
+  "gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice": {
+   "canonical": "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 8 fragment links resolved. Zero raw TeX macros, zero empty table headers. 16160 rendered words. Markdown SHA-256 98ab908cb3e527bc038735000080e30a4b09edaaa13683bc03ced79acd97b828.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+   "kind": "mass-comparison",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Dos misales, un solo sacrificio: comparación de los Misales Romanos de 1962 y posconciliar"
+  },
   "gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice": {
    "canonical": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
    "command": [
@@ -9841,6 +10716,192 @@
    "source_format": "latex",
    "title": "The Illustrated Dictionary of the Postconciliar Roman Sanctuary: Sacristan Visual Dictionary"
   },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2349 rendered words. Markdown SHA-256 c254f9e2559e5422d73a69ae56b036b32e2a77fa72994fc046a9a828bf2afe05."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6275 rendered words. Markdown SHA-256 8dca8d1bae6411eadf30a998825f7cc657d736e3a124acd444397280e77496e1."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 21733 rendered words. Markdown SHA-256 16ec92f71f811c3c25136a72df22c624a709999a6bf756348547e93a8e78696f.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "I Domingo de Adviento, Año A: Estudio completo"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2349 rendered words. Markdown SHA-256 c254f9e2559e5422d73a69ae56b036b32e2a77fa72994fc046a9a828bf2afe05."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6275 rendered words. Markdown SHA-256 8dca8d1bae6411eadf30a998825f7cc657d736e3a124acd444397280e77496e1."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 21733 rendered words. Markdown SHA-256 16ec92f71f811c3c25136a72df22c624a709999a6bf756348547e93a8e78696f.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "I Domingo de Adviento, Año A: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2349 rendered words. Markdown SHA-256 c254f9e2559e5422d73a69ae56b036b32e2a77fa72994fc046a9a828bf2afe05."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6275 rendered words. Markdown SHA-256 8dca8d1bae6411eadf30a998825f7cc657d736e3a124acd444397280e77496e1."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 21733 rendered words. Markdown SHA-256 16ec92f71f811c3c25136a72df22c624a709999a6bf756348547e93a8e78696f.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-a-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "I Domingo de Adviento, Año A: Estudio conciso"
+  },
   "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b",
    "command": [
@@ -10026,6 +11087,378 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "I Domingo de Adviento, Año B: Estudio conciso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2366 rendered words. Markdown SHA-256 ab6c6208f0a7a219a478723c8c25a7ce56cd94c90022d45b6b9fdff7b1314176."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6692 rendered words. Markdown SHA-256 45709ed48b643c0e2fb09d446ef257f890ce3f71fa715082f95eab893f3a7a8f."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20544 rendered words. Markdown SHA-256 7f3e70001d3a189c0f8dce7af475fc4a2b9e87f5da99ecc3c1a9e7d186d89184.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "I Domingo de Adviento, Año C: Estudio completo"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2366 rendered words. Markdown SHA-256 ab6c6208f0a7a219a478723c8c25a7ce56cd94c90022d45b6b9fdff7b1314176."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6692 rendered words. Markdown SHA-256 45709ed48b643c0e2fb09d446ef257f890ce3f71fa715082f95eab893f3a7a8f."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20544 rendered words. Markdown SHA-256 7f3e70001d3a189c0f8dce7af475fc4a2b9e87f5da99ecc3c1a9e7d186d89184.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "I Domingo de Adviento, Año C: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2366 rendered words. Markdown SHA-256 ab6c6208f0a7a219a478723c8c25a7ce56cd94c90022d45b6b9fdff7b1314176."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6692 rendered words. Markdown SHA-256 45709ed48b643c0e2fb09d446ef257f890ce3f71fa715082f95eab893f3a7a8f."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20544 rendered words. Markdown SHA-256 7f3e70001d3a189c0f8dce7af475fc4a2b9e87f5da99ecc3c1a9e7d186d89184.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "I Domingo de Adviento, Año C: Estudio conciso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2259 rendered words. Markdown SHA-256 0bba684aae42735bd66c761fa4b6525f22a5c1ab52ecfaca35aab282ac5a3611."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5626 rendered words. Markdown SHA-256 16e47e9ed93985d209a68e1a15252e2f447d3bcc0965b0e59c2b7d4f88c2fe3e."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19856 rendered words. Markdown SHA-256 c8ba709b041e50ac91c6b37f7e78d7cdb03d346d6da2904a6d5bdfc3350ecf2f.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "II Domingo de Adviento, Año A: Estudio extenso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2259 rendered words. Markdown SHA-256 0bba684aae42735bd66c761fa4b6525f22a5c1ab52ecfaca35aab282ac5a3611."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5626 rendered words. Markdown SHA-256 16e47e9ed93985d209a68e1a15252e2f447d3bcc0965b0e59c2b7d4f88c2fe3e."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19856 rendered words. Markdown SHA-256 c8ba709b041e50ac91c6b37f7e78d7cdb03d346d6da2904a6d5bdfc3350ecf2f.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "II Domingo de Adviento, Año A: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2259 rendered words. Markdown SHA-256 0bba684aae42735bd66c761fa4b6525f22a5c1ab52ecfaca35aab282ac5a3611."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5626 rendered words. Markdown SHA-256 16e47e9ed93985d209a68e1a15252e2f447d3bcc0965b0e59c2b7d4f88c2fe3e."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19856 rendered words. Markdown SHA-256 c8ba709b041e50ac91c6b37f7e78d7cdb03d346d6da2904a6d5bdfc3350ecf2f.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-a-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "II Domingo de Adviento, Año A: Estudio conciso"
   },
   "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b",
@@ -10213,6 +11646,378 @@
    "source_format": "latex",
    "title": "II Domingo de Adviento, Año B: Estudio conciso"
   },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2220 rendered words. Markdown SHA-256 f1a5cad004bc9cbc76cecd18a603cddaac49ad568ed78ebf56a3299098ba7174."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6067 rendered words. Markdown SHA-256 f1eaac08690fabfac46e9f3178b5bb6bccaae1cbcb2a6586dfa81c30f46b8528."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23021 rendered words. Markdown SHA-256 44e224b68ac6cb8509096d60f8c11892c660e73da7606c8d2231d39a13c45b84.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "II Domingo de Adviento, Año C: Estudio extenso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2220 rendered words. Markdown SHA-256 f1a5cad004bc9cbc76cecd18a603cddaac49ad568ed78ebf56a3299098ba7174."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6067 rendered words. Markdown SHA-256 f1eaac08690fabfac46e9f3178b5bb6bccaae1cbcb2a6586dfa81c30f46b8528."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23021 rendered words. Markdown SHA-256 44e224b68ac6cb8509096d60f8c11892c660e73da7606c8d2231d39a13c45b84.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "II Domingo de Adviento, Año C: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2220 rendered words. Markdown SHA-256 f1a5cad004bc9cbc76cecd18a603cddaac49ad568ed78ebf56a3299098ba7174."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6067 rendered words. Markdown SHA-256 f1eaac08690fabfac46e9f3178b5bb6bccaae1cbcb2a6586dfa81c30f46b8528."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23021 rendered words. Markdown SHA-256 44e224b68ac6cb8509096d60f8c11892c660e73da7606c8d2231d39a13c45b84.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-c-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "II Domingo de Adviento, Año C: Estudio conciso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2313 rendered words. Markdown SHA-256 3acb671d5ac233cb62cb6cdd0e14e5224857404068861f98075b9daa495bdc4f."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6186 rendered words. Markdown SHA-256 24f342f5aa2ed8b0f1a734292a8f8ff68ebfb6f0286a8593b2eac3e8185ca2e1."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19617 rendered words. Markdown SHA-256 dc3e9f2ffa66b526a65d09020788461067830fe21d5cbe0e2d9220cbda7768c4.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo de Adviento, Año A: Estudio amplio"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2313 rendered words. Markdown SHA-256 3acb671d5ac233cb62cb6cdd0e14e5224857404068861f98075b9daa495bdc4f."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6186 rendered words. Markdown SHA-256 24f342f5aa2ed8b0f1a734292a8f8ff68ebfb6f0286a8593b2eac3e8185ca2e1."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19617 rendered words. Markdown SHA-256 dc3e9f2ffa66b526a65d09020788461067830fe21d5cbe0e2d9220cbda7768c4.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo de Adviento, Año A: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2313 rendered words. Markdown SHA-256 3acb671d5ac233cb62cb6cdd0e14e5224857404068861f98075b9daa495bdc4f."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6186 rendered words. Markdown SHA-256 24f342f5aa2ed8b0f1a734292a8f8ff68ebfb6f0286a8593b2eac3e8185ca2e1."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19617 rendered words. Markdown SHA-256 dc3e9f2ffa66b526a65d09020788461067830fe21d5cbe0e2d9220cbda7768c4.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-a-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo de Adviento, Año A: Estudio conciso"
+  },
   "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b",
    "command": [
@@ -10398,6 +12203,750 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "III Domingo de Adviento, Año B: Estudio conciso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2181 rendered words. Markdown SHA-256 b98846fe23d82eeaa21904d8ac416f748c0ca4bab49b259cba35619bc5f399f6."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6301 rendered words. Markdown SHA-256 59c9953fd018c00d5abfb7b75d3cc3efb35df7b77f84ea0a796c5b30273c806b."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20390 rendered words. Markdown SHA-256 4f33cc2bd67f8055e1edcef17f494e740832db90832c21f8341b5a3f570ec755.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo de Adviento, Año C: Estudio amplio"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2181 rendered words. Markdown SHA-256 b98846fe23d82eeaa21904d8ac416f748c0ca4bab49b259cba35619bc5f399f6."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6301 rendered words. Markdown SHA-256 59c9953fd018c00d5abfb7b75d3cc3efb35df7b77f84ea0a796c5b30273c806b."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20390 rendered words. Markdown SHA-256 4f33cc2bd67f8055e1edcef17f494e740832db90832c21f8341b5a3f570ec755.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo de Adviento, Año C: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2181 rendered words. Markdown SHA-256 b98846fe23d82eeaa21904d8ac416f748c0ca4bab49b259cba35619bc5f399f6."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6301 rendered words. Markdown SHA-256 59c9953fd018c00d5abfb7b75d3cc3efb35df7b77f84ea0a796c5b30273c806b."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20390 rendered words. Markdown SHA-256 4f33cc2bd67f8055e1edcef17f494e740832db90832c21f8341b5a3f570ec755.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo de Adviento, Año C: Estudio conciso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2244 rendered words. Markdown SHA-256 e0cb5925ace56bc7ecce2cdfa6127a9a37eb6e691c067c8039de0a37459dc904."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6102 rendered words. Markdown SHA-256 57458df9f0ab55a497f17d43dcb04a53dc743735d36902da78c468782ef2da42."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19548 rendered words. Markdown SHA-256 5f0527b2c5af57ada324d3d88b0f81de0b6ebb552b5ae2944a5f1011659a52c0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, Año A: Estudio amplio"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2244 rendered words. Markdown SHA-256 e0cb5925ace56bc7ecce2cdfa6127a9a37eb6e691c067c8039de0a37459dc904."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6102 rendered words. Markdown SHA-256 57458df9f0ab55a497f17d43dcb04a53dc743735d36902da78c468782ef2da42."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19548 rendered words. Markdown SHA-256 5f0527b2c5af57ada324d3d88b0f81de0b6ebb552b5ae2944a5f1011659a52c0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, Año A: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2244 rendered words. Markdown SHA-256 e0cb5925ace56bc7ecce2cdfa6127a9a37eb6e691c067c8039de0a37459dc904."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6102 rendered words. Markdown SHA-256 57458df9f0ab55a497f17d43dcb04a53dc743735d36902da78c468782ef2da42."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19548 rendered words. Markdown SHA-256 5f0527b2c5af57ada324d3d88b0f81de0b6ebb552b5ae2944a5f1011659a52c0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, Año A: Estudio conciso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2328 rendered words. Markdown SHA-256 62debcc17180bf1e1cb57c3d5f5c46b31cfb73e677bd730912635358bbab92bc."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6702 rendered words. Markdown SHA-256 1825bf7167a4627cd75b79fbca9b622e97f6f1b5259219366ee4b5723490db35."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19823 rendered words. Markdown SHA-256 5e87821dfba5636a835b5b919cac17e3e2f0c67a25c8fa94bffb6731a4456a0b.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, Año B: Estudio amplio"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2328 rendered words. Markdown SHA-256 62debcc17180bf1e1cb57c3d5f5c46b31cfb73e677bd730912635358bbab92bc."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6702 rendered words. Markdown SHA-256 1825bf7167a4627cd75b79fbca9b622e97f6f1b5259219366ee4b5723490db35."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19823 rendered words. Markdown SHA-256 5e87821dfba5636a835b5b919cac17e3e2f0c67a25c8fa94bffb6731a4456a0b.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, Año B: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2328 rendered words. Markdown SHA-256 62debcc17180bf1e1cb57c3d5f5c46b31cfb73e677bd730912635358bbab92bc."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6702 rendered words. Markdown SHA-256 1825bf7167a4627cd75b79fbca9b622e97f6f1b5259219366ee4b5723490db35."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19823 rendered words. Markdown SHA-256 5e87821dfba5636a835b5b919cac17e3e2f0c67a25c8fa94bffb6731a4456a0b.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, Año B: Estudio conciso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2321 rendered words. Markdown SHA-256 9dc15533e3a4d9776e8d04d8f23b07aef59367c5b79c0be8e1c4f9a38486fc61."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 7155 rendered words. Markdown SHA-256 2b8b58d61ea91540457100b77b56f85f4f677ac2149c33ab3b4a4ca5365248fc."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23029 rendered words. Markdown SHA-256 d6ce1363e0e34b6d1859cf89d8eebe63641d244714c741ca164dbb97c174765b.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, Año C: Estudio amplio"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2321 rendered words. Markdown SHA-256 9dc15533e3a4d9776e8d04d8f23b07aef59367c5b79c0be8e1c4f9a38486fc61."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 7155 rendered words. Markdown SHA-256 2b8b58d61ea91540457100b77b56f85f4f677ac2149c33ab3b4a4ca5365248fc."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23029 rendered words. Markdown SHA-256 d6ce1363e0e34b6d1859cf89d8eebe63641d244714c741ca164dbb97c174765b.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, Año C: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2321 rendered words. Markdown SHA-256 9dc15533e3a4d9776e8d04d8f23b07aef59367c5b79c0be8e1c4f9a38486fc61."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 7155 rendered words. Markdown SHA-256 2b8b58d61ea91540457100b77b56f85f4f677ac2149c33ab3b4a4ca5365248fc."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23029 rendered words. Markdown SHA-256 d6ce1363e0e34b6d1859cf89d8eebe63641d244714c741ca164dbb97c174765b.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo de Adviento, Año C: Estudio conciso"
   },
   "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent",
@@ -11099,6 +13648,192 @@
    "source_format": "latex",
    "title": "Third Sunday of Advent, Year B: Concise Study"
   },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2833 rendered words. Markdown SHA-256 e4228314fa2872eaafb2b7bf3df2982eca7b1dafdd37b7a061b6985e40b9177c."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6852 rendered words. Markdown SHA-256 87109240663c7be6953f534feb1c9364ef906e4c4ab458ef39de738728615c9e."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19320 rendered words. Markdown SHA-256 b7946d9fa840dae20acc91480d289b4565bd28ab098951e777f59a98e33a2f4e.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent, Year B: Expansive Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2833 rendered words. Markdown SHA-256 e4228314fa2872eaafb2b7bf3df2982eca7b1dafdd37b7a061b6985e40b9177c."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6852 rendered words. Markdown SHA-256 87109240663c7be6953f534feb1c9364ef906e4c4ab458ef39de738728615c9e."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19320 rendered words. Markdown SHA-256 b7946d9fa840dae20acc91480d289b4565bd28ab098951e777f59a98e33a2f4e.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent, Year B: Homily"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2833 rendered words. Markdown SHA-256 e4228314fa2872eaafb2b7bf3df2982eca7b1dafdd37b7a061b6985e40b9177c."
+     },
+     "synthesis": {
+      "inspected": "2026-12-14",
+      "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6852 rendered words. Markdown SHA-256 87109240663c7be6953f534feb1c9364ef906e4c4ab458ef39de738728615c9e."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Advent verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19320 rendered words. Markdown SHA-256 b7946d9fa840dae20acc91480d289b4565bd28ab098951e777f59a98e33a2f4e.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday of Advent, Year B: Concise Study"
+  },
   "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/advent",
    "command": [
@@ -11240,6 +13975,306 @@
    "source_format": "latex",
    "title": "The City of Unseen Spirits: Catholic Angelology in Scripture, the Fathers, the Celestial Hierarchy, and St. Thomas Aquinas"
   },
+  "gemini/theology/es-us/angelology": {
+   "canonical": "theology/es-us/angelology",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/angelology"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/angelology",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 40 fragment links resolved. Zero raw TeX macros, zero empty table headers. 47319 rendered words. Markdown SHA-256 362068c880304068bb7ff9ee75defa640ed13179871cd8521c0155abe0563d72.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/angelology/generation-metadata.tex",
+    "src/gemini/theology/es-us/angelology/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/angelology",
+    "src/common"
+   ],
+   "document": "theology/es-us/angelology",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/angelology/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/angelology",
+   "kind": "angelology",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La ciudad de los espíritus invisibles: Angelología católica en la Sagrada Escritura, los Padres, la Jerarquía celeste y santo Tomás de Aquino"
+  },
+  "gemini/theology/es-us/heresies/heresies-in-catholic-history": {
+   "canonical": "theology/es-us/heresies/heresies-in-catholic-history",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/heresies/heresies-in-catholic-history"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/heresies/heresies-in-catholic-history",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 94 fragment links resolved. Zero raw TeX macros, zero empty table headers. 42614 rendered words. Markdown SHA-256 3ad071a40f782eecbc950fd5b95f9914ffade8c4d2a66b050cd831d978ad4821.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/generation-metadata.tex",
+    "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/heresies/heresies-in-catholic-history",
+    "src/common"
+   ],
+   "document": "theology/es-us/heresies/heresies-in-catholic-history",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/heresies/heresies-in-catholic-history",
+   "kind": "heresies",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Las herejías en la historia católica: un estudio documental exhaustivo"
+  },
+  "gemini/theology/es-us/mariology/ark-of-the-covenant": {
+   "canonical": "theology/es-us/mariology/ark-of-the-covenant",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/mariology/ark-of-the-covenant"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/ark-of-the-covenant",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers. 27552 rendered words. Markdown SHA-256 63e013d56905ccdbc196dc954090622886a13e28f3406b270eb6ba146ff2f3c1.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/mariology/ark-of-the-covenant/generation-metadata.tex",
+    "src/gemini/theology/es-us/mariology/ark-of-the-covenant/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/mariology/ark-of-the-covenant",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/ark-of-the-covenant",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/mariology/ark-of-the-covenant/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/mariology/ark-of-the-covenant",
+   "kind": "marian-monograph",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La morada del Dios vivo: el Arca de la Alianza y la Madre del Señor"
+  },
+  "gemini/theology/es-us/mariology/guadalupe": {
+   "canonical": "theology/es-us/mariology/guadalupe",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/mariology/guadalupe"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/guadalupe",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 9 fragment links resolved. Zero raw TeX macros, zero empty table headers. 16153 rendered words. Markdown SHA-256 509ded0d4611a8ec2c00494aec0df083a8f2f80f8081c202a17e7428ad08eafa.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/mariology/guadalupe/generation-metadata.tex",
+    "src/gemini/theology/es-us/mariology/guadalupe/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/mariology/guadalupe",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/guadalupe",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/mariology/guadalupe/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/mariology/guadalupe",
+   "kind": "marian-apparition",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Guadalupe: tradición, imagen y recepción eclesial"
+  },
+  "gemini/theology/es-us/mariology/immaculate-conception": {
+   "canonical": "theology/es-us/mariology/immaculate-conception",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/mariology/immaculate-conception"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/immaculate-conception",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 10 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20423 rendered words. Markdown SHA-256 2e52acf707a84034e73ef4771104b6f50f03b90d4dc2be578dc44eb3a8f079a7.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/mariology/immaculate-conception/generation-metadata.tex",
+    "src/gemini/theology/es-us/mariology/immaculate-conception/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/mariology/immaculate-conception",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/immaculate-conception",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/mariology/immaculate-conception/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/mariology/immaculate-conception",
+   "kind": "marian-monograph",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Inmaculada Concepción de la Bienaventurada Virgen María: Dogma, historia, liturgia y devoción"
+  },
+  "gemini/theology/es-us/mariology/rosary": {
+   "canonical": "theology/es-us/mariology/rosary",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/mariology/rosary"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/rosary",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 17569 rendered words. Markdown SHA-256 b743d854c8569df68990f3f68fa4c0d5b7c68232bbb9eca23e5b501484b7559b.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/mariology/rosary/generation-metadata.tex",
+    "src/gemini/theology/es-us/mariology/rosary/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/mariology/rosary",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/rosary",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/mariology/rosary/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/mariology/rosary",
+   "kind": "marian-rosary",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El Santo Rosario: el Evangelio contemplado con María"
+  },
   "gemini/theology/es-us/sacraments": {
    "canonical": "theology/es-us/sacraments",
    "command": [
@@ -11293,6 +14328,60 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Los siete sacramentos"
+  },
+  "gemini/theology/es-us/virtues": {
+   "canonical": "theology/es-us/virtues",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/virtues"
+   ],
+   "declaration": {
+    "basis": "wide-matrix",
+    "blocking_constructs": [
+     "landscape"
+    ],
+    "contents": true,
+    "document": "theology/es-us/virtues",
+    "eligibility": "conditional",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 30 fragment links resolved. Zero raw TeX macros, zero empty table headers. 33632 rendered words. Markdown SHA-256 6e614948040e5e1c6ccf50a2398134243f534f0ae6da67eb1690fe76d066c929.",
+    "rationale": "El apéndice B dispone el cuadro sinóptico de las cincuenta y una entradas taxonómicas de las virtudes en una tabla apaisada de cinco columnas; el lector web lo presenta como tabla ancha desplazable.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/virtues/generation-metadata.tex",
+    "src/gemini/theology/es-us/virtues/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/virtues",
+    "src/common"
+   ],
+   "document": "theology/es-us/virtues",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/virtues/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/virtues",
+   "kind": "virtues",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Las virtudes: obra de referencia aristotélica, agustiniana y tomista"
   },
   "gemini/theology/heresies/heresies-in-catholic-history": {
    "canonical": "theology/heresies/heresies-in-catholic-history",
