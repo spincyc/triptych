@@ -758,6 +758,22 @@ English prayer forms and Edward Caswall's 1849 hymn translations as public
 domain. Users remain responsible for confirming the status applicable to
 their jurisdiction and intended use.
 
+### Historical Spanish prayers
+
+The Spanish Marian studies and novenas draw on *El alma con Dios*, edición
+aumentada con la Semana Santa (Tornai, Desclée, Lefebvre y Cía., catalogued
+as 1902). Its undated title page names no translator. The imprimatur is
+dated 25 March 1902. Both novenas also draw on *Devociones y
+prácticas piadosas* (Madrid, Imprenta de Higinio Reneses, May 1857), issued
+under the direction of a society of ecclesiastics.
+
+The publication terms of these historical prayer texts have expired in the
+United States, including any term restored under 17 USC § 104A. Triptych
+claims no license over the underlying prayers and distributes neither the
+modern scans nor their OCR. The source records identify the copies and
+receiving publications. Their prayer inventories identify the exact pages,
+readings and limits of use. Historical permissions apply to their editions.
+
 ### Early Lefebvre historical prayer wording
 
 The separately manifested, image-collated prayer-wording derivatives from
