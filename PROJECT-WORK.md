@@ -20,10 +20,19 @@ possible quotation at Mark 10:19 from explicit citation. The independent
 reading and revisions are recorded in `research/cold-review.md`.
 The source audit maps the references to the argument.
 
-The article is complete locally. Content, schema, source inventory,
-web conversion and reader index checks passed. Two independent builds
-produced the same article and catalog entries. The release inventory
-includes the Faith edition. No push or deployment was made.
+The article reached `main` at `a4c2751f49`. Content, schema, source
+inventory, web conversion and reader index checks passed. Two independent
+builds produced the same article and catalog entries. The source checks
+and site build in [Pages run 49559894123](https://github.com/spincyc/triptych/actions/runs/49559894123)
+both stopped because the Spanish Faith catalog lacked the new row.
+
+The Spanish catalog now lists the article under Doctrina y autoridad.
+It marks the translation as planned and links to the English reader.
+The mirror test reproduced the failure before the repair. All 65 site
+language tests, the Pages source checks and the public-alpha manifest
+validation passed afterward. Each rendered catalog links to the English
+reader exactly once. The only site source whose digest changed was
+`es/library/faith.md`. The full corpus index check passed.
 
 ## Integration of 27 GPT Spanish editions, 14 December 2026
 

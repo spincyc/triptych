@@ -45,6 +45,15 @@ state = "complete"
     "library/faith.md",
   ]
 
+  [[deliverables.requirements]]
+  id = "spanish-catalog"
+  criterion = "Keep the Spanish Faith catalog aligned with its English counterpart and identify the canon study as available in English."
+  status = "pass"
+  check = "contains"
+  path = "es/library/faith.md"
+  needle = "Previsto · [en inglés](../../web/gpt/articles/faith/the-catholic-canon-of-scripture.html)"
+  evidence = ["es/library/faith.md", "library/faith.md", "tools/tests/test_site_languages.py"]
+
 [[deliverables]]
 id = "gpt-es-studies-main-2026-12-14"
 owner = "PROJECT-WORK.md"
