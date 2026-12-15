@@ -1,0 +1,26 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'El Regina Coeli. La alegría de la Pascua con la Madre del Señor'
+pdfsubject = 'El Regina Coeli en español y en latín, su raíz evangélica, la historia del canto y la oración de la Iglesia en el tiempo pascual'
+title = 'El Regina Coeli'
+subtitle = 'La alegría de la Pascua con la Madre del Señor'
+kind-line = 'La oración en español y en latín, su historia y su lugar en la vida cristiana'
+note = '«Alégrate, Reina del cielo, aleluya.»'
+tocdepth = '2'
+emergencystretch = '2em'
+body = [
+  { source = 'sections/00-prayer', roles = ['prayer'] },
+  'sections/10-scripture-doctrine',
+  'sections/20-history-reception',
+  'sections/30-practice-discipline',
+]
+appendix = [
+  { source = 'sections/90-scope-status-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

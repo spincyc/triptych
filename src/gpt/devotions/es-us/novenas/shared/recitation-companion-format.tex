@@ -1,0 +1,29 @@
+% Fixed publication furniture for mechanically derived novena prayer books.
+
+\newcommand{\recitationcompaniontitle}[4]{%
+  \hypersetup{pageanchor=false}%
+  \begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \vspace*{0.16\textheight}
+  {\Huge\bfseries #1\par}
+  \vspace{0.45em}
+  {\Large\itshape #2\par}
+  \vspace{0.8em}
+  {\large Devocionario diario\par}
+  \vfill
+  {\small Oraciones de \textit{#3}. En la guía encontrarán las fechas, las citas bíblicas y las meditaciones de cada día. #4\par}
+  \end{titlepage}
+  \hypersetup{pageanchor=true}%
+}
+
+\newcommand{\recitationcompanionnotice}[1]{%
+  \begin{studybox}{Cómo usar este devocionario}
+  En \textit{#1} encontrarán la cita bíblica para cada día, la meditación, el examen y una obra concreta. Después del silencio, recen las oraciones en el orden indicado. Las oraciones que se repiten figuran completas una sola vez.
+  \end{studybox}
+}
+
+\newcommand{\recitationday}[2]{%
+  \Needspace{22\baselineskip}%
+  \section{Día #1. #2}%
+}

@@ -1,0 +1,29 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'El Ángelus. La Encarnación a lo largo del día'
+pdfsubject = 'El rezo del Ángelus, su raíz evangélica, su historia y su lugar en la vida de la Iglesia'
+title = 'El Ángelus'
+subtitle = 'La Encarnación a lo largo del día'
+kind-line = 'La oración y su historia'
+note = '«Y el Verbo se hizo carne y habitó entre nosotros.»\par\textit{El alma con Dios}, p.~21'
+emergencystretch = '2em'
+body = [
+  { source = 'sections/00-oracion', roles = ['prayer'] },
+  'sections/10-evangelio',
+  'sections/20-historia',
+  'sections/30-practica',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  '''
+\begingroup
+\setlist[itemize]{leftmargin=1.25em,itemsep=0pt,parsep=0pt,topsep=0.2em}''',
+  { source = 'sections/99-referencias', roles = ['references'] },
+  '\endgroup',
+]

@@ -1,0 +1,37 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "definitions-inventory"
+source = "research/definitions-inventory.md"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Los dogmas marianos. Madre de Dios, siempre Virgen, Inmaculada y Asunta'
+pdfsubject = 'Los cuatro dogmas marianos en la Sagrada Escritura, los Padres, la liturgia, la teología de santo Tomás de Aquino y el magisterio de la Iglesia'
+title = 'Los dogmas marianos'
+subtitle = 'Madre de Dios, siempre Virgen, Inmaculada y Asunta'
+kind-line = 'La fe de la Iglesia en la Madre del Señor'
+note = 'Con cuatro síntesis para la catequesis'
+tocdepth = '2'
+contents-style = '\footnotesize'
+emergencystretch = '2em'
+body = [
+  'sections/01-encuentro',
+  'sections/10-promesa',
+  'sections/20-divine-motherhood',
+  'sections/30-perpetual-virginity',
+  'sections/40-immaculate-conception',
+  'sections/50-assumption',
+  'sections/60-iglesia',
+  'sections/70-intercesion',
+  'sections/80-culto',
+  { source = 'sections/90-synopses', roles = ['synopsis'] },
+]
+appendix = [
+  { source = 'sections/95-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'El Santo Rosario. El Evangelio contemplado con María'
+pdfsubject = 'Oración, historia y teología del Rosario con meditaciones sobre los veinte misterios'
+title = 'El Santo Rosario'
+subtitle = 'El Evangelio contemplado con María'
+kind-line = 'Historia, oración y meditación de los veinte misterios'
+note = ''
+tocdepth = '2'
+emergencystretch = '2em'
+contents-style = '\footnotesize'
+body = [
+  { source = 'sections/00-oracion', roles = ['prayer'] },
+  'sections/10-contemplacion',
+  'sections/20-historia',
+  'sections/30-ciclo',
+  'sections/40-gozosos',
+  'sections/50-luminosos',
+  'sections/60-dolorosos',
+  'sections/70-gloriosos',
+  'sections/80-practica',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

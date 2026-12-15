@@ -1,0 +1,22 @@
+# Cotejo de la forma de oración
+
+Cotejo del 14 de diciembre de 2026. Se leyó la imagen de cada página de las oraciones, incluidas las junturas entre páginas, en la edición española aumentada con la Semana Santa de *El alma con Dios*, Tornai (Bélgica), Sociedad de San Juan Evang., Desclée, Lefebvre y Cía., [1902]. Fecha de catálogo. La portada carece de fecha y el permiso de impresión lleva la del 25 de marzo de 1902. No se atribuye la versión castellana a un traductor individual. El permiso solo se refiere al libro histórico.
+
+* [Ficha en Internet Archive](https://archive.org/details/el-alma-con-dios-devocionario-santa-misa-penitencia-comunion-via-crucis) y [otro acceso al mismo ejemplar](https://amadoresdecristo.org/LIBROS/AlmaConDios.pdf). El PDF de 328 páginas tiene 7 069 556 bytes y SHA-256 41b1fda0e2c5f48a9ffced489d16ce565a08684094e06405b96fff5639e162f8. Identificador y huella bibliográfica en source-bindings.toml. No se incorpora a la publicación ningún facsímil, imagen ni texto de OCR.
+* Se preservan las voces españolas tal como están impresas, incluidas las grafías antiguas, los acentos, los signos de puntuación y el orden de las cláusulas. Se juntaron palabras partidas por fin de línea y se separaron espacios tipográficos estrechos. Las iniciales ornamentales se reproducen como letras corrientes. Las rúbricas, los títulos y las divisiones de la guía son editoriales. V. y R. transcriben las marcas tipográficas de versículo y respuesta. Ninguna palabra se expandió a partir de otra fuente.
+* Dominio público estadounidense del texto del impreso histórico por caducidad del plazo, incluso contando el máximo de 95 años desde la publicación para obras restauradas bajo 17 USC [§104A(a)(1)(B)](https://www.copyright.gov/title17/92chap1.html) y [§§304–305](https://www.copyright.gov/title17/92chap3.html). Ninguna licencia nueva se aplica a las palabras recibidas.
+
+| Unidad | Página impresa y PDF | Confrontación y delimitación |
+|---|---|---|
+| Señal de la cruz | [1], PDF 5 | Inicio de Oración de la Mañana, mayúsculas y «ASÍ SEA». Fragmento devotions/es-us/novenas/shared/senal-de-la-cruz. |
+| Credo | 6–7, PDF 10–11 | Completo, con «Criador», «fué», «debajo del poder» y «al tercero día». Se verificó el salto de Poncio a Pilatos. En 00-oracion.tex. |
+| Padrenuestro | 5, PDF 9 | Se verificaron también a mayor escala los signos después de «cielos», «nombre» y «reino». Se conserva «el tu nombre», «venga á nos», «dánosle» y «deudas». Fragmento devotions/es-us/novenas/shared/padre-nuestro. |
+| Avemaría | 6, PDF 10 | Los dos párrafos hasta el Amén y la palabra Jesús en su lugar. Fragmento theology/es-us/mariology/shared/ave-maria. Se usa íntegro al comenzar y en las cinco decenas. |
+| Gloria | 102, PDF 106 | Final del salmo 42 del Ordinario de la Santa Misa, versículo y respuesta. La variante de la p. 122 no se combina con esta. Fragmento devotions/es-us/novenas/shared/gloria. |
+| Salve y su versículo y respuesta | 7–8, PDF 11–12 | Se verificó la continuidad de «Dios te salve» entre hojas. «Ruega por nos» y la respuesta completa sobre las promesas de nuestro Señor Jesucristo proceden de la p. 8, sin suplirlas con las del Ángelus. En 00-oracion.tex. |
+
+## Orden y autoridad
+
+El devocionario suministra las palabras, no una rúbrica completa del Rosario. Los pasos 1–8 de la guía castellana del Rosary Center dan el comienzo y las decenas. De los pasos 9–10 se retienen la Salve y la señal de la cruz, con el versículo y la respuesta propios del devocionario. La lectura bíblica, la pausa y la intención por el Papa siguen *Rosarium Virginis Mariae*, 29–37. La indicación del padrenuestro y del avemaría para esa intención se basa en la norma 20 §5, sin añadir otra fórmula. No se incorpora como obligatoria ninguna jaculatoria u oración final adicional. Los misterios y días, con sus variantes, siguen la carta de 2002, 19–23 y 38, y el Directorio, 197–202.
+
+Las indicaciones no prescriben hora, lugar, postura ni calendario obligatorio para la devoción. El preámbulo de las otras concesiones 4–6, la concesión 17 §1 y las normas 4, 17, 18, 20 y 22–26 se comprobaron en latín. La disciplina relativa al uso de una versión en lengua vernácula se explica por separado. No se presenta el permiso histórico como prueba de la aprobación requerida para la indulgencia, ni se afirma que el uso de estas fórmulas dé derecho a obtenerla. La explicación de la indulgencia es una síntesis de estudio. No se transcribe oficialmente una concesión, ni se afirma licencia de la autoridad local en el sentido de la norma 11.

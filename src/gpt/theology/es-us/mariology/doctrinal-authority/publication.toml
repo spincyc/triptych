@@ -1,0 +1,30 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Dogma, doctrina y devoción en la mariología'
+pdfsubject = 'La fe de la Iglesia acerca de María, el asentimiento, los títulos marianos y la revelación privada'
+title = 'Dogma, doctrina y devoción en la mariología'
+subtitle = 'Qué creemos al llamar a María Madre de Dios y qué le pedimos al confiar en su oración'
+emergencystretch = '3em'
+headings = 'standard'
+penalties = 'none'
+body = [
+  'sections/10-kinds-of-claim',
+  'sections/20-authority-map',
+  'sections/30-four-dogmas',
+  'sections/40-patristic-substance',
+  'sections/50-authoritative-doctrine',
+  'sections/60-typology-liturgy-titles',
+  'sections/70-devotion-private-revelation',
+  'sections/80-objections',
+  'sections/90-practical-test',
+]
+appendix = [
+  { source = 'sections/95-scope-status-qualifications', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

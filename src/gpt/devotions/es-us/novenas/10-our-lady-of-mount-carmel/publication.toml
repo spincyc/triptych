@@ -1,0 +1,43 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "common-prayers"
+source = "prayers/ave-maria.tex"
+
+[[structure]]
+role = "common-prayers"
+source = "prayers/sub-tuum.tex"
+
+[document]
+type = "novena-v1"
+pdftitle = 'Novena a la Virgen del Carmen. Nueve días con María y el profeta Elías'
+pdfsubject = 'La oración en el Carmelo, los salmos y el sentido del escapulario'
+title = 'Novena a la Virgen del Carmen'
+subtitle = 'Nueve días con María y el profeta Elías'
+description = 'Lecturas, meditaciones y oraciones para preparar el 16 de julio'
+note = 'Para rezar en casa o en comunidad. Los salmos y las oraciones se ofrecen en español y en latín.'
+
+[document.main]
+body = [
+  { source = 'sections/50-common-order', roles = ['common-order'] },
+  { source = 'days/01-monte', roles = ['daily-meditation'] },
+  { source = 'days/02-pan', roles = ['daily-meditation'] },
+  { source = 'days/03-silencio', roles = ['daily-meditation'] },
+  { source = 'days/04-magnificat', roles = ['daily-meditation'] },
+  { source = 'days/05-casa', roles = ['daily-meditation'] },
+  { source = 'days/06-vestido', roles = ['daily-meditation'] },
+  { source = 'days/07-lluvia', roles = ['daily-meditation'] },
+  { source = 'days/08-mesa', roles = ['daily-meditation'] },
+  { source = 'days/09-alabanza', roles = ['daily-meditation'] },
+  { source = 'sections/90-antifona', roles = ['prayer'] },
+  { source = 'sections/10-carmelo', roles = ['exposition'] },
+  { source = 'sections/20-regla', roles = ['exposition'] },
+  { source = 'sections/30-maria', roles = ['exposition'] },
+  { source = 'sections/40-escapulario', roles = ['exposition'] },
+]
+appendices = [
+  { source = 'sections/00-identity-calendar', roles = ['exposition', 'scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

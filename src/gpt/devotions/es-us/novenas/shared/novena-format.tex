@@ -1,0 +1,70 @@
+\usepackage{ragged2e}
+\usepackage{titlesec}
+
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+
+\titleformat{\section}
+  {\Large\bfseries}{\thesection}{0.55em}{}
+\titleformat{\subsection}
+  {\large\bfseries}{\thesubsection}{0.55em}{}
+
+\newcommand{\novenaidentity}[1]{%
+  \begin{studybox}{Cómo rezar la novena}
+  #1
+  \end{studybox}}
+
+% Prayer cards need rules stout enough to survive ordinary screen rastering as
+% well as print.  The universal source card's hairline can alias away at common
+% review resolutions even though the vector rule remains present in the PDF.
+\newtcolorbox{novenasourcecard}[1]{
+  enhanced,
+  colback=white,
+  colframe=black,
+  colbacktitle=white,
+  coltitle=black,
+  boxrule=0.55pt,
+  sharp corners,
+  left=5pt,
+  right=5pt,
+  top=4pt,
+  bottom=4pt,
+  toptitle=3pt,
+  bottomtitle=3pt,
+  titlerule=0.55pt,
+  before skip=4pt,
+  after skip=4pt,
+  title={#1},
+  fonttitle=\small\bfseries
+}
+
+\newcommand{\dayaxis}[3]{%
+  \begin{studyframe}
+  \textbf{Sagrada Escritura.} #1\par
+  \textbf{Gracia que pedimos.} #2\par
+  \textbf{Obra del día.} #3
+  \end{studyframe}}
+
+\newcommand{\bilingualprayer}[4]{%
+  \Needspace{10\baselineskip}%
+  \begin{novenasourcecard}{#1}
+  {\footnotesize\textbf{Texto.} \textit{#2}\par}\smallskip
+  \begin{minipage}[t]{0.48\linewidth}
+  \textbf{Latín}\par\smallskip
+  \itshape #3
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\linewidth}
+  \textbf{Español}\par\smallskip
+  #4
+  \end{minipage}
+  \end{novenasourcecard}}
+
+\newcommand{\novenaexamination}[1]{%
+  \begin{studybox}{Examen y respuesta}
+  #1
+  \end{studybox}}
+
+\newcommand{\prayerinstruction}[1]{\textbf{Oración.} #1}

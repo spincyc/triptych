@@ -1,0 +1,41 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "daily-prayers"
+data = "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/day-*.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/veni-creator.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gpt/devotions/es-us/novenas/00-ascension-to-pentecost/prayers/veni-sancte.tex"
+
+[document]
+type = "novena-v1"
+pdftitle = 'La primera novena. Devocionario diario'
+pdfsubject = 'Oraciones en latín y español para los nueve días de preparación a Pentecostés'
+title = 'La primera novena'
+subtitle = 'De la Ascensión a Pentecostés'
+guide-title = 'La primera novena. De la Ascensión a Pentecostés'
+note = 'Para la oración en casa.'
+title-page = "companion"
+
+[document.main]
+preamble = [
+  '\input{devotions/es-us/novenas/shared/recitation-companion-format}',
+]
+body = [
+  'sections/00-the-vocal-order',
+  'sections/10-opening-prayers',
+  'sections/20-the-daily-psalms',
+  'sections/30-the-daily-hymn',
+  'sections/40-day-9-the-pentecost-sequence',
+  'sections/50-closing-prayers',
+]
+appendices = [
+  'sections/60-scope-and-status',
+]

@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "theology-reference-v1"
+
+[document.main]
+pdftitle = "Santa María de Guadalupe. La casa que pidió en el Tepeyac"
+pdfsubject = "San Juan Diego, la narración en náhuatl, la imagen y la devoción de la Iglesia en América"
+title = "Santa María de Guadalupe"
+subtitle = "La casa que pidió en el Tepeyac"
+kind-line = 'San Juan Diego, el \emph{Nican mopohua} y la imagen venerada en México'
+note = "Estudio histórico y teológico para las familias y comunidades católicas de Estados Unidos"
+emergencystretch = "2.5em"
+tocdepth = "1"
+body = [
+  "sections/01-encargo",
+  "sections/02-enfermo",
+  "sections/03-flores",
+  "sections/04-nahuatl",
+  "sections/05-ermita",
+  "sections/06-libros",
+  "sections/07-testigos",
+  "sections/08-imagen",
+  "sections/09-conservacion",
+  "sections/10-iglesia",
+  "sections/11-revelacion",
+  "sections/12-casa"
+]
+appendix = [
+  { source = "sections/90-alcance", roles = ["scope-appendix"] },
+  { source = "sections/95-fechas", roles = ["timeline"] },
+  { source = "sections/99-referencias", roles = ["references"] }
+]

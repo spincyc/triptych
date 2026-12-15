@@ -1,0 +1,39 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "daily-prayers"
+data = "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel/prayers/day-*.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel/prayers/ave-maria.tex"
+
+[[structure]]
+role = "common-prayers"
+data = "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel/prayers/sub-tuum.tex"
+
+[document]
+type = "novena-v1"
+pdftitle = 'Novena a la Virgen del Carmen. Devocionario diario'
+pdfsubject = 'Los nueve salmos y las oraciones en latín y en español'
+title = 'Novena a la Virgen del Carmen'
+subtitle = "Los salmos de cada día y las oraciones comunes"
+guide-title = 'Novena a la Virgen del Carmen. Nueve días con María y el profeta Elías'
+note = 'Para rezar en casa o en comunidad.'
+title-page = "companion"
+
+[document.main]
+preamble = [
+  '\input{devotions/es-us/novenas/shared/recitation-companion-format}',
+]
+body = [
+  'sections/00-the-vocal-order',
+  'sections/10-opening',
+  'sections/20-the-daily-psalms',
+  'sections/30-closing',
+]
+appendices = [
+  'sections/50-scope-and-status',
+]

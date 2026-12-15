@@ -1,0 +1,44 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "common-prayers"
+source = "prayers/veni-creator.tex"
+
+[[structure]]
+role = "common-prayers"
+source = "prayers/veni-sancte.tex"
+
+[document]
+type = "novena-v1"
+pdftitle = 'La primera novena. De la Ascensión a Pentecostés'
+pdfsubject = 'Nueve días de oración con María y los apóstoles, con salmos e himnos en latín y español'
+title = 'La primera novena'
+subtitle = 'De la Ascensión a Pentecostés'
+description = 'Con María y los apóstoles en espera del Espíritu Santo'
+note = 'Guía para rezar en casa. El calendario y las precisiones sobre su uso figuran al final.'
+closing = "scriptsize"
+
+[document.main]
+body = [
+  { source = 'sections/40-common-order', roles = ['common-order'] },
+  { source = 'days/01-ascension-promise', roles = ['daily-meditation'] },
+  { source = 'days/02-one-accord', roles = ['daily-meditation'] },
+  { source = 'days/03-mary-church', roles = ['daily-meditation'] },
+  { source = 'days/04-repentance-remission', roles = ['daily-meditation'] },
+  { source = 'days/05-unity-many-tongues', roles = ['daily-meditation'] },
+  { source = 'days/06-sevenfold-gift', roles = ['daily-meditation'] },
+  { source = 'days/07-fruit-holiness', roles = ['daily-meditation'] },
+  { source = 'days/08-charisms-mission', roles = ['daily-meditation'] },
+  { source = 'days/09-fire-new-creation', roles = ['daily-meditation'] },
+  { source = 'sections/90-hymns', roles = ['exposition'] },
+  { source = 'sections/10-scriptural-archetype', roles = ['exposition'] },
+  { source = 'sections/20-history-reception', roles = ['exposition'] },
+  { source = 'sections/30-theology-waiting', roles = ['exposition'] },
+]
+appendices = [
+  { source = 'sections/95-annual-use', roles = ['exposition'] },
+  { source = 'sections/00-identity-calendar', roles = ['exposition', 'scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]
