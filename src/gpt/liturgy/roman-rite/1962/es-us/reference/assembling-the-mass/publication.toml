@@ -1,0 +1,31 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = 'Cómo preparar los textos de la misa con el Misal Romano de 1962'
+pdfsubject = 'El calendario, el Ordinario, los propios y las rúbricas de la misa en la edición típica de 1962'
+title = 'Cómo preparar los textos de la misa'
+subtitle = 'El calendario, el Ordinario y los propios'
+title-detail = 'Guía de estudio del Misal Romano de 1962'
+title-notice = 'Esta guía explica la edición de 1962. Carece de carácter oficial y no establece la autorización vigente para celebrarla.'
+body = [
+  'sections/10-method',
+  'sections/20-classes',
+  'sections/30-precedence',
+  'sections/40-occurrence',
+  'sections/50-mass-kinds',
+  'sections/60-assembly',
+  'sections/70-devotional-votives',
+  'sections/80-requiem-ritual',
+  'sections/90-cases-calendar',
+  'sections/91-cases-assembly',
+  'sections/95-checklist',
+]
+apparatus = [
+  { source = 'sections/96-scope', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

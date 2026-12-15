@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = 'El Ordinario y el orden de la misa'
+pdfsubject = 'Los ritos del Misal Romano de 1962, desde la entrada hasta el último Evangelio, y las preces leoninas después de la misa rezada'
+closing = "footnotesize"
+title = 'El Ordinario y el orden de la misa'
+subtitle = 'Los ritos del Misal Romano de 1962'
+title-detail = 'La misa rezada, la cantada y la solemne'
+title-notice = 'Con un apéndice sobre las preces leoninas después de la misa'
+body = [
+  'sections/00-voces',
+  'sections/10-entrada',
+  'sections/20-lecturas',
+  'sections/30-ofertorio',
+  'sections/40-prefacio',
+  'sections/50-canon',
+  'sections/60-comunion',
+  'sections/70-final',
+  'sections/75-unidad',
+]
+apparatus = [
+  { source = 'sections/80-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/85-historia', roles = ['exposition'] },
+  { source = 'sections/90-preces', roles = ['exposition'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

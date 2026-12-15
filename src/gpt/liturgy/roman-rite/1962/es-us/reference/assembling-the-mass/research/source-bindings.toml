@@ -1,0 +1,33 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.vatican-ocr-pdf-c734079d"
+loci = ["Expedit sane, pp. 558-559", "Rubricarum instructum, pp. 593-595", "Codex rubricarum, pp. 596-621, 643-685", "Tabellae, pp. 703-705"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Promulgación y control latino de las rúbricas generales, el calendario y las rúbricas de la misa. La carta de san Juan XXIII confirma el patronazgo principal de san Juan Bosco en la diócesis de Rivadavia."
+claim_keys = ["calendario", "ocurrencia", "patrono-rivadavia", "reglas-misa"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:81a7d012c7b0dca864e8070cd06bc7377e30c50e4cfd6097ce32d667c7eefa7d"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+loci = ["Rubricae generales 1-137, 269-516", "Calendarium Romanum", "Ritus servandus, Ordo Missae, Canon Missae", "Proprium de tempore, pp. 34, 366, 403, 417, 422", "Proprium sanctorum, pp. 437-438, 461-462, 495-496, 713", "Commune sanctorum, pp. [28], [39]", "Missae votivae ad diversa, pp. [72], [75]-[77]", "Missae defunctorum", "Index alphabeticus, Festa Domini"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Facsímil de la edición típica vaticana de 1962. Se cotejan las remisiones, los propios que completan el Ordinario, los domingos que se retoman, las rúbricas particulares de las ordenaciones y los tres lugares de la bendición nupcial."
+claim_keys = ["edicion", "ordinario", "propios", "ordenes", "esposos"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+
+[[bindings]]
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-54-1962.vatican-ocr-pdf-fb64f5f9"
+loci = ["Declarationes I, 2 January 1962, pp. 51-52, nn. 358-359"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "La declaración de 1962 modifica los casos y fechas de solemnidad externa. El texto de la página XXVI del Misal coincide con las dos rúbricas actualizadas."
+claim_keys = ["solemnidad-externa"]
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:3f096671d462bec9ad9fb28cf517d23df40331b1891d4e5712f41c33f209b955"

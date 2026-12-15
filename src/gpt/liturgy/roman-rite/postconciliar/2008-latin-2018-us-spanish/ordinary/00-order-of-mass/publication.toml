@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = 'El Ordinario de la Misa. Con Cristo en la celebración de la Iglesia'
+pdfsubject = 'La Misa con el pueblo en el rito romano después del Concilio Vaticano II, según el Misal latino de 2008 y la edición en español para Estados Unidos de 2018'
+closing = "footnotesize-rights"
+title = 'El Ordinario de la Misa'
+subtitle = 'Con Cristo en la celebración de la Iglesia'
+title-detail = 'El Misal latino de 2008 y la edición en español para Estados Unidos de 2018'
+title-notice = 'La Misa con el pueblo, desde la entrada hasta la salida de los ministros'
+body = [
+  { source = 'sections/00-convocacion', roles = ['exposition'] },
+  'sections/10-ritos-iniciales',
+  'sections/20-palabra',
+  'sections/30-ofrendas',
+  'sections/40-plegaria',
+  'sections/50-cuatro-plegarias',
+  'sections/60-otras-plegarias',
+  'sections/70-comunion',
+  'sections/80-conclusion',
+  'sections/85-una-misa',
+]
+apparatus = [
+  { source = 'sections/90-alcance', roles = ['exposition', 'scope-appendix'] },
+  { source = 'sections/95-historia', roles = ['exposition'] },
+  { source = 'sections/99-referencias', roles = ['exposition', 'references'] },
+]

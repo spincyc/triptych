@@ -1,0 +1,10 @@
+# Lectura independiente del 14 de diciembre de 2026
+
+Un segundo agente GPT-6 de Codex leyó como fiel de una parroquia de Estados Unidos la portada, las trece secciones completas en orden, las citas con sus pies, las referencias y el cierre. No había imágenes ni notas adicionales. No había visto las conversaciones de autoría ni el expediente de investigación. Después de leer comprobó varios puntos en el Misal latino, el Éxodo y la IGMR. Esta lectura editorial no acredita aprobación eclesiástica ni dictamen profesional.
+
+## Observaciones y decisiones
+
+1. **Vocabulario interno.** No encontró instrucciones internas. En las plegarias para niños se eliminó una frase sobre la organización del capítulo. El marco histórico de 2002 y la retirada del apéndice en 2008 quedan antes de la primera descripción. Se conserva el alcance explícito de los testigos consultados.
+2. **Cautelas.** Se mantuvieron la pregunta sobre la universalidad de la redención y la atención a quien permanece en su banco durante la Comunión. El lector consideró ambas adecuadas a la fe y a la situación pastoral.
+3. **Voz católica.** En el relato de la institución se identifican los términos que cambiaron en español y se vuelve al hombre del comienzo al hablar de la entrega personal de Cristo por él. Se precisó el motivo de gratitud de los hermanos que vuelven a conversar. Se conservaron los dos silencios del Canon y el desenlace de Emaús.
+4. **Precisión y pedagogía.** Se volvió al *Ordo Missae* 84, 88, 101, 109 y 118. En el Canon la señal de la cruz sobre los dones precede al recuerdo de los vivos. En las otras tres plegarias principales sigue a la extensión de las manos. Se corrigió la sucesión entre la sed y el hambre de Israel según Ex 15,22–16,18 y se precisó la incensación del altar exento según IGMR 277. Se localizó mejor la primera oración del ejemplo, se hizo visible al diácono con el cáliz y se distinguieron las dos acepciones de colecta. Se corrigieron el momento de una llamada telefónica familiar y la concordancia de «personas» al hablar del padrenuestro.
