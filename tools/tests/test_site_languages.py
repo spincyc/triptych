@@ -717,6 +717,20 @@ class PublisherTest(unittest.TestCase):
             (("Biblioteca", "es/index.html"), ("El rito romano de 1962", "es/library/traditional-latin-mass.html")),
         )
 
+    def test_localized_readers_keep_their_specific_shelf_and_color(self):
+        for leaf, shelf, color in (
+            ("theology/es-us/mariology/rosary", "mariology", "rose"),
+            ("articles/es-us/scripture/john-6-bread-from-heaven", "scripture", "gold"),
+            ("articles/es-us/faith/catholic-doctrinal-authority", "faith", "white"),
+        ):
+            for surface in ("web", "print"):
+                with self.subTest(leaf=leaf, surface=surface):
+                    source = f"{surface}/gpt/{leaf}.md"
+                    output = f"{surface}/gpt/{leaf}.html"
+                    self.assertEqual(self.tool.liturgical_section(source), color)
+                    trail = self.tool.breadcrumb_trail(source, output)
+                    self.assertEqual(trail[-1][1], f"es/library/{shelf}.html")
+
     def test_depth_two_links_in_spanish_catalogs_are_discovered_and_filtered(self):
         line = (f"| **Primer Domingo** | Previsto · [en inglés](../../web/claude/{EN_LEAF}.html) | "
                 f"[Estudio](../../web/claude/{ES_LEAF}.html) · "
