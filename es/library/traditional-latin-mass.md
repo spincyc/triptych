@@ -135,9 +135,8 @@ Pentecostés. La guía de invierno está prevista. [Misal de 1962, RGMR 298](htt
 | 63 | **Vigésimo Tercer Domingo después de Pentecostés** | Previsto | Previsto | Previsto |
 | 68 | **Vigésimo Cuarto y Último Domingo después de Pentecostés** † | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/68-twenty-fourth-and-last-after-pentecost.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/68-twenty-fourth-after-pentecost.html) | Previsto |
 
-*Para los cuatro últimos domingos del año:*
-[Los novísimos](faith.md#the-four-last-things) §<br>
-ChatGPT: [La muerte](../../web/gpt/articles/es-us/faith/four-last-things-01-death.html) · [El juicio](../../web/gpt/articles/es-us/faith/four-last-things-02-judgment.html) · [El infierno](../../web/gpt/articles/es-us/faith/four-last-things-03-hell.html) · [El cielo](../../web/gpt/articles/es-us/faith/four-last-things-04-heaven.html)<br>
+*Para los cuatro últimos domingos del año* §<br>
+ChatGPT: [Los novísimos](faith.md#the-four-last-things) · La muerte, el juicio, el infierno y el cielo.<br>
 Claude: Previsto · [La muerte](../../web/claude/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/claude/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/claude/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/claude/articles/faith/four-last-things-04-heaven.html)<br>
 Gemini: Previsto · [La muerte](../../web/gemini/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/gemini/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/gemini/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/gemini/articles/faith/four-last-things-04-heaven.html)
 
