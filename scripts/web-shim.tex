@@ -97,11 +97,26 @@
 % order; an empty one is an empty paragraph, which pandoc writes as nothing,
 % exactly as the print test omits it.  Type size is print furniture.
 \newcommand{\propertitle}[4]{{\bfseries #1\par}{#2\par}{#3\par}{#4\par}}
+\newcommand{\tptwebdailybook}{Daily Prayer Book}
+\newcommand{\tptwebcondensed}{Condensed recitation companion to}
+\newcommand{\tptwebguidecontent}{The full guide governs the calendar, Scripture, meditation, doctrinal limits, translation status, and review state.}
+\newcommand{\tptwebnovenaidentity}{Identity and use}
+\newcommand{\tptwebnovenaexamination}{Examination and response}
+\newcommand{\tptwebcompanionnotice}{Use with the full guide}
+\newcommand{\tptwebcompanionstart}{This booklet contains only the vocal order and complete prayer texts. Read it after the day's Scripture, silence, meditation, examination, and concrete act in}
+\newcommand{\tptwebcompanionend}{, or use both publications together. No prayer is abridged; recurring prayers are printed once and named in the order below.}
+\newcommand{\tptwebbioclaim}{Claim:}
+\newcommand{\tptwebbiowitness}{Witness:}
+\newcommand{\tptwebbiolimit}{Limit:}
+\newcommand{\tptwebbiodate}{Date}
+\newcommand{\tptwebbioplace}{Place}
+\newcommand{\tptwebbioevent}{Event and evidence}
+\newcommand{\tptwebbiostatus}{Status}
+\newcommand{\tptwebbiocode}{Code}
+\newcommand{\tptwebbiomeaning}{Meaning}
 \newcommand{\recitationcompaniontitle}[4]{%
-  \textbf{#1}\par\textit{#2}\par Daily Prayer Book\par
-  Condensed recitation companion to \textit{#3}. The full guide governs the
-  calendar, Scripture, meditation, doctrinal limits, translation status, and
-  review state. #4\par}
+  \textbf{#1}\par\textit{#2}\par \tptwebdailybook\par
+  \tptwebcondensed{} \textit{#3}. \tptwebguidecontent{} #4\par}
 
 % ------------------------------------------------------------------------ boxes
 % tcolorbox blocks become block quotes.  studybox/studyframe/sourcecard mark
@@ -142,17 +157,14 @@
 \newcommand{\studythesis}[1]{#1\par}
 \newcommand{\dogmathesis}[1]{#1\par}
 \newcommand{\rosarythesis}[1]{#1\par}
-\newcommand{\novenaidentity}[1]{\begin{studybox}{Identity and use}#1\end{studybox}}
-\newcommand{\novenaexamination}[1]{\begin{studybox}{Examination and response}#1\end{studybox}}
+\newcommand{\novenaidentity}[1]{\begin{studybox}{\tptwebnovenaidentity}#1\end{studybox}}
+\newcommand{\novenaexamination}[1]{\begin{studybox}{\tptwebnovenaexamination}#1\end{studybox}}
 \newcommand{\claimcheck}[2]{\begin{studybox}{Claim check: #1}#2\end{studybox}}
 \newcommand{\recitationcompanionnotice}[1]{%
-  \begin{studybox}{Use with the full guide}
-  This booklet contains only the vocal order and complete prayer texts. Read it
-  after the day's Scripture, silence, meditation, examination, and concrete act
-  in \textit{#1}, or use both publications together. No prayer is abridged;
-  recurring prayers are printed once and named in the order below.
+  \begin{studybox}{\tptwebcompanionnotice}
+  \tptwebcompanionstart{} \textit{#1}\tptwebcompanionend
   \end{studybox}}
-\newcommand{\evidenceaxis}[3]{\begin{studyframe}\textbf{Claim:} #1\par\textbf{Witness:} #2\par\textbf{Limit:} #3\end{studyframe}}
+\newcommand{\evidenceaxis}[3]{\begin{studyframe}\textbf{\tptwebbioclaim} #1\par\textbf{\tptwebbiowitness} #2\par\textbf{\tptwebbiolimit} #3\end{studyframe}}
 \newcommand{\evidenceframe}[3]{\begin{studyframe}\textbf{Witness:} #1\par\textbf{What it establishes:} #2\par\textbf{Limit:} #3\end{studyframe}}
 \newcommand{\witnessrecord}[3]{\begin{studyframe}\textbf{Witness:} #1\par\textbf{What it establishes:} #2\par\textbf{Limit:} #3\end{studyframe}}
 \newcommand{\statusframe}[3]{\begin{studyframe}\textbf{Act or record:} #1\par\textbf{Historical result:} #2\par\textbf{Boundary:} #3\end{studyframe}}
@@ -305,13 +317,13 @@
 
 \newenvironment{biotimeline}
 {\begin{longtable}{p{0.13\linewidth}p{0.20\linewidth}p{0.40\linewidth}p{0.19\linewidth}}
-\textbf{Date} & \textbf{Place} & \textbf{Event and evidence} & \textbf{Status}\\
+\textbf{\tptwebbiodate} & \textbf{\tptwebbioplace} & \textbf{\tptwebbioevent} & \textbf{\tptwebbiostatus}\\
 \midrule\endhead}{\end{longtable}}
 \newcommand{\biotimelinerow}[4]{#1 & #2 & #3 & #4\\}
 
 \newenvironment{evidencelegend}
 {\begin{longtable}{p{0.10\linewidth}p{0.82\linewidth}}
-\textbf{Code} & \textbf{Meaning}\\
+\textbf{\tptwebbiocode} & \textbf{\tptwebbiomeaning}\\
 \midrule\endhead}{\end{longtable}}
 \newcommand{\evidencelegendrow}[2]{#1 & #2\\}
 

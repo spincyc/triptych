@@ -96,21 +96,26 @@ def quotation_texts(rendered: str) -> list[str]:
 
 
 def list_items(rendered: str) -> list[tuple[int, str]]:
-    """Each list item's nesting depth and own words, in opening order."""
+    """List items in the publication, excluding navigation and the language menu."""
 
     class Items(HTMLParser):
         def __init__(self) -> None:
             super().__init__()
             self.items: list[list] = []
+            self.in_main = False
             self.open: list[int] = []
 
         def handle_starttag(self, tag: str, attributes: list) -> None:
-            if tag == "li":
+            if tag == "main":
+                self.in_main = True
+            elif self.in_main and tag == "li":
                 self.open.append(len(self.items))
                 self.items.append([len(self.open), ""])
 
         def handle_endtag(self, tag: str) -> None:
-            if tag == "li":
+            if tag == "main":
+                self.in_main = False
+            elif self.in_main and tag == "li":
                 self.open.pop()
 
         def handle_data(self, data: str) -> None:

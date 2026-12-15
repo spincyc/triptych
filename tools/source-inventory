@@ -205,6 +205,10 @@ POSTCONCILIAR_SANCTUARY_DICTIONARY_OWNER = (
 )
 COMMON_TYPESETTING_OWNER = "owner.typesetting.common"
 FOUR_LAST_THINGS_OWNER = "owner.articles.faith.four-last-things"
+ES_FOUR_LAST_THINGS_OWNER = "owner.articles.es-us.faith.four-last-things"
+ES_BIOGRAPHY_OWNER = "owner.biographies.es-us.shared"
+ES_NOVENA_OWNER = "owner.devotions.es-us.novenas.shared"
+ES_MARIAN_OWNER = "owner.theology.es-us.mariology.shared"
 FOUR_LAST_THINGS_DOCUMENTS = {
     f"articles/faith/four-last-things-{part}"
     for part in ("01-death", "02-judgment", "03-hell", "04-heaven")
@@ -213,6 +217,30 @@ FOUR_LAST_THINGS_DOCUMENTS = {
 # Roots are relative to one provider tree (src/<provider>/) and are
 # materialized per provider by _nonpublication_owners.
 PROVIDER_NONPUBLICATION_OWNERS = (
+    {
+        "id": ES_FOUR_LAST_THINGS_OWNER,
+        "roots": ["articles/es-us/faith/four-last-things-shared"],
+        "kind": "shared-render-owner",
+        "providers": {"gpt"},
+    },
+    {
+        "id": ES_BIOGRAPHY_OWNER,
+        "roots": ["biographies/es-us/shared"],
+        "kind": "shared-render-owner",
+        "providers": {"gpt"},
+    },
+    {
+        "id": ES_NOVENA_OWNER,
+        "roots": ["devotions/es-us/novenas/shared"],
+        "kind": "shared-prayer-owner",
+        "providers": {"gpt"},
+    },
+    {
+        "id": ES_MARIAN_OWNER,
+        "roots": ["theology/es-us/mariology/shared"],
+        "kind": "shared-prayer-owner",
+        "providers": {"gpt"},
+    },
     {
         "id": FOUR_LAST_THINGS_OWNER,
         "roots": ["articles/faith/four-last-things-shared"],
@@ -453,22 +481,27 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
             ],
             "curriculum-packet",
         )
+    spanish = _site_languages.publication_language(document) == "es-US"
+    novena_owner = ES_NOVENA_OWNER if spanish else NOVENA_OWNER
     novena_companions = {
         "devotions/novenas/00-ascension-to-pentecost-daily-prayer":
             "devotions/novenas/00-ascension-to-pentecost",
         "devotions/novenas/10-our-lady-of-mount-carmel-daily-prayer":
             "devotions/novenas/10-our-lady-of-mount-carmel",
     }
-    if document in novena_companions:
+    if base in novena_companions:
+        shared = [{"id": novena_owner, "relationship": "render-import"}]
+        if document == "devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer":
+            shared.append({"id": ES_MARIAN_OWNER, "relationship": "render-import"})
         return (
             "mixed",
             [
                 {"id": document, "relationship": "local-routing"},
                 {
-                    "id": novena_companions[document],
+                    "id": document.removesuffix("-daily-prayer"),
                     "relationship": "derived-source-owner",
                 },
-                {"id": NOVENA_OWNER, "relationship": "render-import"},
+                *shared,
             ],
             "derived-companion",
         )
@@ -502,15 +535,20 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
                 "proper-instance",
             )
     edges = [local]
-    if document in FOUR_LAST_THINGS_DOCUMENTS:
-        edges.append({"id": FOUR_LAST_THINGS_OWNER, "relationship": "render-import"})
+    if base in FOUR_LAST_THINGS_DOCUMENTS:
+        owner = ES_FOUR_LAST_THINGS_OWNER if spanish else FOUR_LAST_THINGS_OWNER
+        edges.append({"id": owner, "relationship": "render-import"})
     if document.startswith("biographies/"):
-        edges.append({"id": BIOGRAPHY_OWNER, "relationship": "render-import"})
+        owner = ES_BIOGRAPHY_OWNER if spanish else BIOGRAPHY_OWNER
+        edges.append({"id": owner, "relationship": "render-import"})
+    if base in novena_companions.values() or document == "theology/es-us/mariology/rosary":
+        edges.append({"id": novena_owner, "relationship": "render-import"})
     if document in {
-        "devotions/novenas/00-ascension-to-pentecost",
-        "devotions/novenas/10-our-lady-of-mount-carmel",
+        "theology/es-us/mariology/angelus",
+        "theology/es-us/mariology/rosary",
+        "devotions/es-us/novenas/10-our-lady-of-mount-carmel",
     }:
-        edges.append({"id": NOVENA_OWNER, "relationship": "render-import"})
+        edges.append({"id": ES_MARIAN_OWNER, "relationship": "render-import"})
     history_render_owners = {
         "history/biblical-translations/": BIBLICAL_HISTORY_OWNER,
         "history/catholic-parish-histories/": PARISH_HISTORY_OWNER,

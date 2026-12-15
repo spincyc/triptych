@@ -648,11 +648,15 @@ and no other guidance restates them:
   (`misal-romano-tercera-edicion-es-us-2018` is `es-US`) or, for collections
   whose English paths carry no edition-locale, from its declared
   `unqualified_collections` language infix in `release/site-languages.toml`
-  — placing `es-us/` immediately below `liturgy/roman-rite/1962/` or
-  `theology/` (`liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent`,
+  — placing `es-us/` immediately below the registered collection root
+  (`articles/es-us/faith/`, `biographies/es-us/`, `devotions/es-us/novenas/`,
+  `liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent`,
   `liturgy/roman-rite/1962/es-us/seasons/advent`, `theology/es-us/sacraments`,
   `theology/es-us/sacraments-at-a-glance`), while keeping the remaining path
-  and any companion suffix unchanged. An identity carrying neither a listed
+  and any companion suffix unchanged. The postconciliar Ordinary pairs the
+  2008 Latin edition with the relevant U.S. book in each language under
+  `2008-latin-2011-us-english` and `2008-latin-2018-us-spanish`.
+  An identity carrying neither a listed
   `edition-locale` nor a declared `unqualified_collections` infix is in the
   default language (`en-US`); double-marked paths and stray leading site-chrome
   prefixes (`es/...`) on publication identities are refused

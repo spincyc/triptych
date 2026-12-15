@@ -56,7 +56,8 @@ Template language (line oriented; everything else is copied verbatim):
                         (``release/site-languages.toml`` decides from the
                         identity), so ``%@ if language``
                         keeps a language's lines out of every default-language
-                        entrypoint
+                        entrypoint. The path fragment language-prefix adds
+                        a trailing slash to nonempty tags for shared inputs.
 
 A region entry that looks like a leaf-relative path (no backslash, braces or
 whitespace) becomes ``\\input{<document>/<entry>}``; any other string is raw TeX
@@ -102,7 +103,7 @@ END = re.compile(r"%@\s*end\s*\Z")
 PATH_ENTRY = re.compile(r"[A-Za-z0-9_][A-Za-z0-9_./-]*\Z")
 OUTPUT_ROLES = ("canonical", "synthesis", "homily")
 # A reference every template may make without declaring it.
-BUILTIN_FIELDS = ("document", "provider", "language")
+BUILTIN_FIELDS = ("document", "provider", "language", "language-prefix")
 RESERVED_TEMPLATE_NAMES = frozenset({"main.tex", "synthesis.tex", "homily.tex"})
 
 
@@ -635,10 +636,11 @@ def _field(decl: Declaration, edition: Edition, name: str) -> str:
         return decl.document
     if name == "provider":
         return decl.provider
-    if name == "language":
+    if name in ("language", "language-prefix"):
         # The leaf is src/<provider>/<document> beneath its checkout.
         root = decl.leaf.parents[len(Path(decl.document).parts) + 1]
-        return publication_language_field(root, decl.document)
+        tag = publication_language_field(root, decl.document)
+        return tag + "/" if tag and name == "language-prefix" else tag
     if name in edition.options:
         # The chosen value, already one of the type's own fragment names, so a
         # template may build a path from it (``shared/@{form}-ceremony``).

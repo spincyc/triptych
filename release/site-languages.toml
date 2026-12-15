@@ -50,12 +50,23 @@ language = "es-US"
 # that one edition is translated from the other.
 counterpart = "roman-missal-third-edition-en-us-2011"
 
+# The Ordinary compares the 2008 Latin text with a territorial edition.
+# Preserve the older English collection's path for the return trip.
+[[edition_locales]]
+id = "2008-latin-2011-us-english"
+language = "en-US"
+
+[[edition_locales]]
+id = "2008-latin-2018-us-spanish"
+language = "es-US"
+counterpart = "2008-latin-2011-us-english"
+
 # These collections have one underlying edition in both languages. English
 # has no locale segment, so insert this one just below the collection root.
 [[edition_locales]]
 id = "es-us"
 language = "es-US"
-unqualified_collections = ["liturgy/roman-rite/1962", "theology"]
+unqualified_collections = ["liturgy/roman-rite/1962", "theology", "articles", "biographies", "devotions"]
 
 # ---------------------------------------------------------------------------
 # The site's chrome strings, one table per language. Every key of the default

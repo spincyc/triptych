@@ -20,6 +20,7 @@ role = "canonical"
 template = "main.template.tex"
 entrypoint = "main.tex"
 fields = ["pdftitle", "pdfsubject", "title", "subtitle", "kind-line"]
+optional_fields = { series-line = "Triptych: AI Driven Studies in Catholic Faith, Worship, and Law" }
 regions = ["body", "appendix"]
 optional_regions = ["preamble"]
 options = { penalties = "none", closing = "rights" }

@@ -19,6 +19,22 @@ TOOL = ROOT / "tools/source-inventory"
 
 
 class SourceInventoryTests(unittest.TestCase):
+    def test_spanish_shared_sources_do_not_cross_language_boundaries(self) -> None:
+        shape = runpy.run_path(str(TOOL))["_document_shape"]
+        novena = "devotions/es-us/novenas/00-ascension-to-pentecost"
+        for leaf, expected in (
+            (novena, ["owner.devotions.es-us.novenas.shared"]),
+            (novena + "-daily-prayer", [novena, "owner.devotions.es-us.novenas.shared"]),
+            ("theology/es-us/mariology/angelus", ["owner.theology.es-us.mariology.shared"]),
+            ("theology/es-us/mariology/rosary", ["owner.devotions.es-us.novenas.shared",
+                                                "owner.theology.es-us.mariology.shared"]),
+            ("biographies/es-us/saint-peter", ["owner.biographies.es-us.shared"]),
+            ("articles/es-us/faith/four-last-things-01-death",
+             ["owner.articles.es-us.faith.four-last-things"]),
+        ):
+            with self.subTest(leaf=leaf):
+                self.assertEqual([e["id"] for e in shape(leaf, "gpt")[1]], [leaf, *expected])
+
     def test_magnificat_artwork_research_has_a_provider_local_owner(self) -> None:
         tool = runpy.run_path(str(TOOL))
         dossier = "src/gemini/theology/mariology/magnificat-icon"

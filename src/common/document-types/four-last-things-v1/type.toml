@@ -22,7 +22,7 @@ role = "canonical"
 template = "main.template.tex"
 entrypoint = "main.tex"
 fields = ["pdftitle", "pdfsubject", "title", "subtitle"]
-optional_fields = { numeral = "", epigraph = "", epigraph-source = "", notes-parskip = "0.3em" }
+optional_fields = { notes-title = "Notes", numeral = "", epigraph = "", epigraph-source = "", notes-parskip = "0.3em" }
 regions = ["body", "appendices"]
 optional_regions = ["preamble"]
 options = { front = "epigraph", notes = "endnotes", closing = "unindented" }

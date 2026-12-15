@@ -23,7 +23,7 @@ role = "canonical"
 template = "main.template.tex"
 entrypoint = "main.tex"
 fields = ["pdftitle", "pdfsubject", "title"]
-optional_fields = { kicker = "", subkicker = "", subtitle = "", series = "", description = "", note = "", tocdepth = "1", emergencystretch = "2em", notes-font = '\small', notes-parskip = "0.3em" }
+optional_fields = { notes-title = "Notes", kicker = "", subkicker = "", subtitle = "", series = "", description = "", note = "", tocdepth = "1", emergencystretch = "2em", notes-font = '\small', notes-parskip = "0.3em" }
 regions = ["body"]
 optional_regions = ["preamble", "appendices"]
 options = { headings = "sections", contents = "small", widows = "strict", title-page = "kicker", notes = "none", closing = "scriptsize" }

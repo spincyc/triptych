@@ -1906,7 +1906,30 @@ $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-
 $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily.pdf: \
 	$(POSTCONCILIAR_US_ROOT)/general-calendar/shared/formularies/pc-g03-immaculate-conception-of-the-blessed-virgin-mary/propers/verified.md
 $(NOVENA_BUILD_PDFS): $(NOVENA_SHARED)
-$(BIOGRAPHY_BUILD_PDFS): $(BIOGRAPHY_SHARED)
+ES_BIOGRAPHY_PDFS := $(filter $(BUILD_ROOT)/biographies/es-us/%,$(BIOGRAPHY_BUILD_PDFS))
+$(filter-out $(ES_BIOGRAPHY_PDFS),$(BIOGRAPHY_BUILD_PDFS)): $(BIOGRAPHY_SHARED)
+$(ES_BIOGRAPHY_PDFS): $(wildcard $(BIOGRAPHY_ROOT)/es-us/shared/*.tex)
+
+# The Spanish Rosary and novenas read the same historical vocal texts.
+ifeq ($(PROVIDER),gpt)
+ES_FOUR_LAST_THINGS := $(subst articles/faith/,articles/es-us/faith/,$(FOUR_LAST_THINGS_DOCUMENTS))
+$(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(ES_FOUR_LAST_THINGS))): \
+	$(SOURCE_ROOT)/articles/es-us/faith/four-last-things-shared/format.tex
+ES_NOVENA_ROOT := $(SOURCE_ROOT)/devotions/es-us/novenas
+ES_NOVENA_PDFS := $(filter $(BUILD_ROOT)/devotions/es-us/novenas/%,$(BUILD_PDFS))
+$(ES_NOVENA_PDFS): $(wildcard $(ES_NOVENA_ROOT)/shared/*.tex)
+ES_AVE_MARIA := $(SOURCE_ROOT)/theology/es-us/mariology/shared/ave-maria.tex
+$(BUILD_ROOT)/theology/es-us/mariology/angelus.pdf: $(ES_AVE_MARIA)
+$(BUILD_ROOT)/theology/es-us/mariology/rosary.pdf: $(ES_AVE_MARIA) \
+	$(addprefix $(ES_NOVENA_ROOT)/shared/,senal-de-la-cruz.tex padre-nuestro.tex gloria.tex)
+$(filter %/10-our-lady-of-mount-carmel.pdf %/10-our-lady-of-mount-carmel-daily-prayer.pdf,$(ES_NOVENA_PDFS)): $(ES_AVE_MARIA)
+$(BUILD_ROOT)/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer.pdf: \
+	$(wildcard $(ES_NOVENA_ROOT)/00-ascension-to-pentecost/prayers/*.tex) \
+	$(ES_NOVENA_ROOT)/00-ascension-to-pentecost/generation-metadata.tex
+$(BUILD_ROOT)/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer.pdf: \
+	$(wildcard $(ES_NOVENA_ROOT)/10-our-lady-of-mount-carmel/prayers/*.tex) \
+	$(ES_NOVENA_ROOT)/10-our-lady-of-mount-carmel/generation-metadata.tex
+endif
 $(HISTORICAL_TRANSLATION_BUILD_PDFS): $(HISTORICAL_TRANSLATION_SHARED)
 # A history outside that collection imports its account format across leaves,
 # so REGISTER_DOCUMENT_SOURCES --- which sees only one leaf --- never named it.

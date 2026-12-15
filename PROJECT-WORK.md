@@ -7,6 +7,33 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-14.
 
+## GPT Spanish reference, formation and history editions, 14 December 2026
+
+<!-- promised-deliverable: gpt-es-studies-waves-2026-12-14 -->
+
+The second and third waves include the six Marian books below and a further
+21 editions. The other ten works in theology, liturgy and formation cover
+both Ordinaries, assembling the 1962 Mass, the virtues, angelology, the two
+novenas with their daily companions and Church teaching authority. The other
+eleven cover the four last things, John 6 and Bethlehem, the wondrous
+exchange, the Last Supper and Calvary, and the lives of Peter, Paul,
+Augustine and Thomas Aquinas. The Spanish articles, biographies and
+devotions need bilingual catalog and edition support. Research, writing,
+independent reading and verification are in progress on the feature branch.
+
+## GPT Marian studies for U.S. Spanish readers, 14 December 2026
+
+<!-- promised-deliverable: gpt-es-marian-library-2026-12-14 -->
+
+Work began on `feature/triptych/spanish` at `b0ab40e2f9`. The first batch
+covers the Rosary, Guadalupe, the Angelus, the Regina Coeli, the four Marian
+dogmas, and the distinction between dogma, doctrine and devotion. Each study
+belongs under `src/gpt/theology/es-us/mariology/`. The English research
+supplies leads. Each Spanish work needs its own sources and independent
+reading. The three prayer studies must identify the wording readers can
+recite. The new editions belong on the Spanish Mary page. Source, reader
+and print checks are pending. This work is local to the feature branch.
+
 ## Spanish (es-US) reconciliation, Gemini library, and GPT/Claude scholarly upgrade, 14 December 2026
 
 **Local alpha reconciliation and independent verification on `feature/triptych/spanish` (ready for fast-forward push onto `origin/main` `c572f42c01`).** Rebased onto `origin/main` (`c572f42c01`), reconciled the Spanish (`es-US`) site infrastructure, tooling, source metadata, and editorial guidance, added 12 native Gemini Spanish leaves (24 publications) under unified `es-us/` paths, independently cold-reviewed, upgraded, cold-verified, and remediated all 14 GPT Spanish leaves (30 publications) plus the GPT postconciliar registry and shared formulary owners, and independently cold-reviewed, remediated, and cold-verified both merged Claude Spanish leaves (`pc-s01` and `pc-s02`, 6 publications) for a total of 60 U.S. Spanish alpha publications across 28 leaves.

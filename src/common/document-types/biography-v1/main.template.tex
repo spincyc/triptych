@@ -2,7 +2,10 @@
 %% The collection's shared format is resolved per provider: each provider's
 %% src/<provider>/biographies/shared/biography-format.tex.
 \input{common/preamble}
-\input{biographies/shared/biography-format}
+%@ if language
+\input{common/language-@{language}}
+%@ end
+\input{biographies/@{language-prefix}shared/biography-format}
 %@ option penalties
 %@ input? format
 %@ region preamble
@@ -24,7 +27,7 @@
   \vspace{1.6em}
   {\large @{kind-line}\par}
   \vfill
-  {\small Triptych: AI Driven Studies in Catholic Faith, Worship, and Law\par}
+  {\small @{series-line}\par}
 \end{titlepage}
 
 \pagenumbering{roman}

@@ -85,6 +85,10 @@ class RecordTest(unittest.TestCase):
             ("liturgy/roman-rite/1962", "propers/ritual/m01-nuptial-mass"),
             ("liturgy/roman-rite/1962", "seasons/christmas"),
             ("theology", "sacraments-at-a-glance"),
+            ("articles", "faith/catholic-doctrinal-authority"),
+            ("articles", "scripture/john-6-bread-from-heaven"),
+            ("devotions", "novenas/00-ascension-to-pentecost-daily-prayer"),
+            ("biographies", "saint-peter"),
         ):
             english, spanish = f"{base}/{work}", f"{base}/es-us/{work}"
             self.assertEqual(languages.edition_locale(spanish), "es-us")
@@ -99,10 +103,16 @@ class RecordTest(unittest.TestCase):
         self.assertEqual(chrome.catalog_page(ES_1962_LEAF, "library/traditional-latin-mass.md"),
                          "es/library/traditional-latin-mass.md")
         self.assertEqual(languages.publication_language("articles/faith/es-us/example"), "en-US")
-        self.assertIsNone(languages.counterpart("articles/faith/example", "es-US"))
+        self.assertIsNone(languages.counterpart("history/example", "es-US"))
         self.assertEqual(languages.collection_identity(ES_LEAF), ES_LEAF)
         with self.assertRaises(KeyError):
             languages.counterpart(EN_THEOLOGY_LEAF, "xx-XX")
+
+    def test_ordinary_keeps_the_bilingual_edition_path_in_both_directions(self):
+        english = "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass"
+        spanish = english.replace("2011-us-english", "2018-us-spanish")
+        self.assertEqual(languages.counterpart(english, "es-US"), spanish)
+        self.assertEqual(languages.counterpart(spanish, "en-US"), english)
 
     def test_double_marked_and_stray_site_prefix_identities_are_refused(self):
         for bad in (
@@ -130,9 +140,19 @@ class RecordTest(unittest.TestCase):
             ("theology/es-us/sacraments", "sacraments"),
             ("theology/es-us/sacraments-at-a-glance", "sacraments-summary"),
             ("theology/es-us/virtues", "virtues"),
+            ("theology/es-us/mariology/rosary", "marian-rosary"),
+            ("articles/es-us/faith/four-last-things-01-death", "article-faith"),
+            ("articles/es-us/scripture/john-6-bread-from-heaven", "article-scripture"),
+            ("biographies/es-us/saint-peter", "biography"),
+            ("devotions/es-us/novenas/10-our-lady-of-mount-carmel", "novena"),
+            ("devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer", "novena-companion"),
         ):
             with self.subTest(leaf=leaf):
                 self.assertEqual(schema.classify(ROOT, ROOT / "src/gpt" / leaf), expected_kind)
+        self.assertEqual(
+            schema._owner(ROOT, "gpt", "devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer"),
+            ROOT / "src/gpt/devotions/es-us/novenas/10-our-lady-of-mount-carmel",
+        )
         self.assertEqual(
             schema._owner(ROOT, "gpt", "theology/es-us/sacraments-at-a-glance"),
             ROOT / "src/gpt/theology/es-us/sacraments",
@@ -255,17 +275,12 @@ class RecordValidationTest(unittest.TestCase):
 
     def test_overlapping_and_duplicate_unqualified_collections_are_refused(self):
         root = self.record(lambda text: text.replace(
-            'unqualified_collections = ["liturgy/roman-rite/1962", "theology"]',
-            'unqualified_collections = ["theology", "theology/sacraments"]',
-        ))
+            'unqualified_collections = [', 'unqualified_collections = ["theology/sacraments", ', 1))
         with self.assertRaisesRegex(ValueError, "overlapping unqualified collection"):
             languages.load(root)
-        root2 = self.record(lambda text: text.replace(
-            'unqualified_collections = ["liturgy/roman-rite/1962", "theology"]',
-            'unqualified_collections = ["liturgy/roman-rite/1962", "theology"]\n\n'
-            '[[edition_locales]]\nid = "es-us-dup"\nlanguage = "es-US"\n'
-            'unqualified_collections = ["theology"]',
-        ))
+        root2 = self.record(lambda text: text +
+            '\n[[edition_locales]]\nid = "es-us-dup"\nlanguage = "es-US"\n'
+            'unqualified_collections = ["theology"]\n')
         with self.assertRaisesRegex(ValueError, "overlapping unqualified collection"):
             languages.load(root2)
         root3 = self.record(lambda text: text.replace(

@@ -30,15 +30,16 @@ class ReferenceFixture(unittest.TestCase):
                 "entrypoint": "main.tex", "structure": [
                     {"role": role, "source": source} for role, source in roles]}
 
-    def novena(self, companion=False):
-        owner = "devotions/novenas/00-example"
+    def novena(self, companion=False, spanish=False):
+        owner = "devotions/es-us/novenas/00-example" if spanish else "devotions/novenas/00-example"
+        label = "Día" if spanish else "Day"
         leaf = owner + ("-daily-prayer" if companion else "")
         imports = []
         for number in range(1, 10):
             prayer = f"prayers/day-{number:02d}-collect.tex"
             self.put(owner, prayer, f"\\bilingualprayer{{Day {number}}}{{Witness}}{{Latin {number}}}{{English {number}}}\n")
             day = f"days/{number:02d}-example.tex"
-            self.put(owner, day, f"\\section{{Day {number}: title}}\nA meditation.\n\\input{{{owner}/{prayer}}}\n")
+            self.put(owner, day, f"\\section{{{label} {number}: title}}\nA meditation.\n\\input{{{owner}/{prayer}}}\n")
             imports.append((f"\\recitationday{{{number}}}{{Title}}\n\\input{{{owner}/{prayer}}}\n") if companion else f"\\input{{{owner}/{day}}}\n")
         self.put(leaf, "main.tex", "\\begin{document}\n" + "".join(imports) + "\\end{document}\n")
         inventory = "| Prayer | Latin | English | Use |\n|---|---|---|---|\n"
@@ -105,6 +106,14 @@ class ReferenceFixture(unittest.TestCase):
         main.write_text(main.read_text().replace("days/09-example.tex", "days/08-example.tex"))
         errors = check(self.root, record)
         self.assertTrue(any("nine day imports" in e and "duplicate=[8]" in e for e in errors), errors)
+
+    def test_spanish_novena_numbered_headings_and_companion(self):
+        record = self.novena(spanish=True)
+        self.assertEqual([], check(self.root, record))
+        self.assertEqual([], check(self.root, self.novena(True, True)))
+        day = self.root / record["source_dir"] / "days/03-example.tex"
+        day.write_text(day.read_text().replace("Día 3", "Day 3"))
+        self.assertTrue(any("no numbered day" in e for e in check(self.root, record)))
 
     def test_novena_missing_inventory_day_is_not_hidden_by_prose(self):
         record = self.novena()
@@ -252,6 +261,21 @@ class ReferenceFixture(unittest.TestCase):
         record = self.record("marian-dogma", leaf)
         self.assertEqual([], check(self.root, record))
         self.put(leaf, "sections/95-synopses.tex", "\\subsection{Divine motherhood}\nOnly one synopsis.")
+        self.assertTrue(any("four dogma synopses" in e for e in check(self.root, record)))
+
+    def test_spanish_marian_synopses_preserve_the_four_distinct_dogmas(self):
+        leaf = "theology/es-us/mariology/marian-dogmas"
+        names = ("divine-motherhood", "perpetual-virginity", "immaculate-conception", "assumption")
+        for n in names:
+            self.put(leaf, f"sections/10-{n}.tex", "Estudio de la definición.")
+        self.put(leaf, "main.tex", "".join(f"\\input{{sections/10-{n}}}\n" for n in names)
+                 + "\\input{sections/95-synopses}\n")
+        headings = ("Maternidad divina", "Virginidad perpetua", "Inmaculada Concepción", "Asunción")
+        synopsis = "".join(f"\\subsection{{{h}}}\nTestimonio.\n" for h in headings)
+        self.put(leaf, "sections/95-synopses.tex", synopsis)
+        record = self.record("marian-dogma", leaf)
+        self.assertEqual([], check(self.root, record))
+        self.put(leaf, "sections/95-synopses.tex", synopsis.replace("Asunción", "Maternidad divina"))
         self.assertTrue(any("four dogma synopses" in e for e in check(self.root, record)))
 
     def test_apparition_legacy_status_is_not_forced_into_modern_taxonomy(self):

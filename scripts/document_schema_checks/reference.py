@@ -278,6 +278,12 @@ def _inventory_links(root: Path, record: dict, rows: list[dict], view: SourceVie
                     errors.append(f"inventory body label does not resolve: {match.group()}")
 
 
+def _spanish(root: Path, record: dict) -> bool:
+    from _site_languages import publication_language
+    table_root = root if (root / "release/site-languages.toml").is_file() else Path(__file__).resolve().parents[2]
+    return publication_language(record["leaf"], table_root) == "es-US"
+
+
 def _novena(root: Path, record: dict, view: SourceView, errors: list[str]) -> None:
     from _document_schema import _owner
     owner = _owner(root, record["provider"], record["leaf"]).resolve()
@@ -297,10 +303,11 @@ def _novena(root: Path, record: dict, view: SourceView, errors: list[str]) -> No
         errors.append("daily proper prayers repeat the same canonical vocal text")
     if record["kind"] == "novena":
         days = [p for p in view.occurrences if p.parent == owner / "days"]
+        day_label = "Día" if _spanish(root, record) else "Day"
         day_numbers = []
         for day in days:
             headings = commands(view.texts[day], "section")
-            match = re.match(r"Day\s+([1-9])\b", headings[0][1][0]) if headings else None
+            match = re.match(rf"{day_label}\s+([1-9])\b", headings[0][1][0]) if headings else None
             if match:
                 number = int(match.group(1))
                 day_numbers.append(number)
@@ -316,7 +323,7 @@ def _novena(root: Path, record: dict, view: SourceView, errors: list[str]) -> No
         rows = record_rows(root, record, "prayer-inventory", ("prayer",))
         inventory_days = []
         for row in rows:
-            match = re.match(r"Day\s+([1-9])\b", row.get("prayer", ""), re.I)
+            match = re.match(rf"(?:Day|{day_label})\s+([1-9])\b", row.get("prayer", ""), re.I)
             if match:
                 inventory_days.append(int(match.group(1)))
                 if any(not v.strip() for v in row.values()):
@@ -334,7 +341,6 @@ def _novena(root: Path, record: dict, view: SourceView, errors: list[str]) -> No
 
 def _sacraments(root: Path, record: dict, view: SourceView, errors: list[str]) -> None:
     from _document_schema import _owner
-    from _site_languages import publication_language
     owner = _owner(root, record["provider"], record["leaf"]).resolve()
     summaries = [owner / "summaries" / (name + ".tex") for name in SACRAMENTS]
     _once(errors, summaries, view, "seven sacramental summaries")
@@ -352,8 +358,7 @@ def _sacraments(root: Path, record: dict, view: SourceView, errors: list[str]) -
         _once(errors, treatments, view, "seven sacramental treatments")
     initiation = role_paths(root, record, "initiation-table")
     _once(errors, initiation, view, "initiation table")
-    table_root = root if (root / "release/site-languages.toml").is_file() else Path(__file__).resolve().parents[2]
-    spanish = publication_language(record["leaf"], table_root) == "es-US"
+    spanish = _spanish(root, record)
     for source in initiation:
         rows = table_rows(source.read_text(encoding="utf-8"))
         if spanish:
@@ -521,11 +526,13 @@ def _dogmas(root: Path, record: dict, view: SourceView, errors: list[str]) -> No
     headings = [a[0] for _, a in commands(text, "subsection")]
     if not headings:
         headings = [a[1] for _, a in commands(text, "begin", 2) if a[0] == "dogmasynopsis"]
+    labels = (("maternidad divina", "virginidad perpetua", "inmaculada concepción", "asunción")
+              if _spanish(root, record) else tuple(d.replace("-", " ") for d in DOGMAS))
     values = []
     for heading in headings:
         normalized = _normal(_plain(heading))
-        for index, dogma in enumerate(DOGMAS):
-            if dogma.replace("-", " ") in normalized:
+        for index, label in enumerate(labels):
+            if label in normalized:
                 values.append(index)
     _exact_numbers(errors, values, set(range(4)), "four dogma synopses")
 
