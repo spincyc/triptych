@@ -7,6 +7,7 @@ import importlib.util
 import io
 import json
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -16,6 +17,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _proper_study as study
+import _workflow
 from _workflow import WorkflowEngine, WorkflowError
 from tools.tests.test_proper_components_v2 import fixture as component_fixture, save as save_components
 from tools.tests.test_workflow_proper_study_artifact_routing import legacy_workflow
@@ -485,6 +487,20 @@ class ReviewSealExecutionTests(unittest.TestCase):
         del body["findings"][-1]["out_of_scope_reason"]
         with self.assertRaisesRegex(WorkflowError, "without saying why now"):
             self.engine._check_review_scope(dispatched, stage, body, ["study.txt"])
+
+    def test_research_seal_uses_gate_budget_and_still_refuses_timeouts(self):
+        state = self.engine.load_state(self.run_id)
+        workflow = self.engine.load_bound_workflow(state)
+        for name, budget in (("research-review", _workflow.GATE_TIMEOUT_SECONDS),
+                             ("study-review", 600)):
+            stage = self.stages[name]
+            command = stage["review_input_command"]
+            with self.subTest(stage=name), patch.object(
+                    _workflow, "_run_gate_command",
+                    side_effect=subprocess.TimeoutExpired(command, budget)) as run:
+                with self.assertRaisesRegex(WorkflowError, "cannot seal review inputs"):
+                    self.engine._review_inputs(workflow, stage, state)
+                run.assert_called_once_with(command, self.root, timeout=budget)
 
     def test_worker_cannot_choose_its_own_seal(self):
         self.drive_to("research-review")

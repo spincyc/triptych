@@ -77,6 +77,14 @@ open. The U.S. Holy Family study must preserve the difference between the
 published heading of Psalm 105 and the verses printed on the readings
 page until the printed national Lectionary can be checked.
 
+The strict source projection and `make check-sources` passed after the
+two indexes were refreshed. The first six attempts to prepare a research
+review exceeded the ten-minute limit on computing its evidence. None
+produced a verdict. The [engine](scripts/_workflow.py) now gives this
+step the same thirty minutes as the checks it repeats. The review still
+requires the entire comparison at dispatch, submission and final audit.
+The nineteen gate, seal and routing tests passed.
+
 ## The Catholic Canon of Scripture, 15 December 2026
 
 <!-- promised-deliverable: gpt-catholic-canon-2026-12-15 -->

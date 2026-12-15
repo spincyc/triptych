@@ -2360,9 +2360,11 @@ class WorkflowEngine:
         """Compute declared review evidence; only the engine may seal it."""
         command = _substitute_args(stage["review_input_command"],
                                    _gate_substitutions(workflow, state), quote=True)
+        # The proper-study research seal repeats the gate's library and
+        # Catena checks. Give it the same budget on dispatch and recheck.
+        timeout = GATE_TIMEOUT_SECONDS if stage["id"] == "research-review" else 600
         try:
-            proc = subprocess.run(command, shell=True, capture_output=True,
-                                  text=True, cwd=self.repo_root, timeout=600)
+            proc = _run_gate_command(command, self.repo_root, timeout=timeout)
             if proc.returncode:
                 raise ValueError(self._portable_output(proc.stderr or proc.stdout))
             value = json.loads(proc.stdout)
