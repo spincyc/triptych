@@ -7,17 +7,38 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-14.
 
+## Integration of 27 GPT Spanish editions, 14 December 2026
+
+<!-- promised-deliverable: gpt-es-studies-main-2026-12-14 -->
+
+The follow-up request covers rebasing the two Spanish waves, reconciling
+the library and pushing to `origin/main`. The base was `b0ab40e2f9`.
+The replay through `dc20734657` preserved the exact manuscripts, source
+records, catalog pages, tools and release declarations of all 27 editions.
+The release inventory and index in `ff570961b6` and `845616da9f` reflect
+the new history. All 506 reader records match the reviewed set. For the
+27 new web editions and their catalog, restoring just the earlier revision
+times and derived checksums reproduced the earlier files exactly.
+
+The deployment source checks passed for 382 documents and 546 outputs.
+The local site linked all 27 pairs in both directions and provided a
+single listing for each Spanish reader across seven catalogs. The 27
+browser-generated PDFs matched the revised index timestamps and the
+539-page extent. Font embedding and text boundaries passed. Independent
+Pages verification passed on `845616da9f`. The compressed site measured
+453.69 MB and its largest file 11.34 MB. Both exceeded warning thresholds
+and stayed within the respective 500 MB and 20 MB limits.
+
+The verified integration awaits the fast-forward to `origin/main`.
+
 ## GPT Spanish reference, formation and history editions, 14 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-waves-2026-12-14 -->
 
-The second and third waves include the six Marian books below and a further
-21 editions. The other ten works in theology, liturgy and formation cover
-both Ordinaries, assembling the 1962 Mass, the virtues, angelology, the two
-novenas with their daily companions and Church teaching authority. The other
-eleven cover the four last things, John 6 and Bethlehem, the wondrous
-exchange, the Last Supper and Calvary, and the lives of Peter, Paul,
-Augustine and Thomas Aquinas. Bilingual catalog and edition support is in
+The second and third waves add 27 U.S. Spanish editions to the GPT
+library. These include the six Marian books below, three Mass studies,
+two theology references, four novena books, eight essays and four
+biographies. Bilingual catalog and edition support is in
 `6da29a0b36` and `1d0952a813`. The Spanish sources added in `2c7822e096`
 include two historical prayer books, the Vatican texts and the territorial
 chapters of the General Instruction.
@@ -29,7 +50,48 @@ in the local readers and the print proofs. The Mass studies in
 358 and 359. The postconciliar Ordinary identifies where the 2002 Latin
 text, official amendments and U.S. witnesses supply evidence in the
 absence of complete 2008 Latin and 2018 U.S. Spanish altar books.
-The remaining studies, linked catalogs and repository checks are in progress.
+
+The virtues, angelology and eight essays are in `9530548656`. The essays
+cover the four last things, the Church's teaching authority, the Last
+Supper and Calvary, John 6 and Bethlehem, and the wondrous exchange. The
+table in the John 6 study aligns the Greek verse numbers with those of
+the Clementine Vulgate and Torres Amat. The biographies in `b7b07464d2`
+follow Peter, Paul, Augustine and Thomas Aquinas. Each has a chronology
+and an account of the evidence for its traditions.
+
+The inventory in `b9a05c3dcf` adds 27 publications, 631 files and four
+shared owners. The source graph, inventory and migration ledger passed.
+The separate project to screen source families remains open. Each new
+edition passed a second editorial reading by a Codex agent, the scoped
+content checks and a reader conversion. Chromium checked the reader
+bodies at 390 and 1440 CSS pixels. Independent builds agreed on 13
+browser products containing 3,130 files. All 27 committed reader bodies
+matched their previews after accounting for the revision line.
+
+The GPT Spanish catalog grew from 30 to 57 alpha publications. The
+new editions have 430 bindings to 204 distinct source records. The
+release inventory includes 17 existing records newly required by these
+citations. The Faith catalog lists each of the four last
+things once. The Sunday reading list links to the collection there.
+The reader index retained all 479 earlier records unchanged.
+
+The local site before integration passed the source and deployment checks
+and independent GitHub Pages verification. Chromium checked both sides
+of the 27 new language pairs at 390 and 1440 CSS pixels, including
+links back to the seven Spanish catalogs. A separate check confirmed
+reciprocal navigation for all 87 Spanish editions across the three
+providers. The Pages budget passed with two warnings. The compressed
+archive measured 453.70 MB against a 500 MB limit and the largest file
+measured 11.34 MB against a 20 MB limit.
+
+Chromium generated all 27 PDFs twice from separate site builds. Each
+pair matched byte for byte. The 539 pages matched the local proofs in
+page count and extracted text apart from the revision line, which
+matched the committed index. All fonts were embedded and the extracted
+words fit the page boundaries, including the rotated tables. Formal
+visual PDF review remains unavailable because the sandbox cannot
+establish the memory limit. No human specialist or ecclesiastical
+approval is implied. The integration record above tracks publication.
 
 ## GPT Marian studies for U.S. Spanish readers, 14 December 2026
 
@@ -47,8 +109,8 @@ All six local print builds and reader conversions passed. The four
 dogma summaries occupy PDF pages 25–28 (printed pages 22–25). Chromium
 checked each reader body at 390 and 1440 CSS pixels. The PDF raster review
 tool could not establish available memory, so these are print proofs.
-The shared source and site checks are pending. No publication or push
-has occurred on this branch.
+The shared checks are recorded with the other Spanish editions above.
+The integration record above tracks the move to the public branch.
 
 ## Spanish (es-US) reconciliation, Gemini library, and GPT/Claude scholarly upgrade, 14 December 2026
 

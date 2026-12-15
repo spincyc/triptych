@@ -1,20 +1,59 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-es-studies-main-2026-12-14"
+owner = "PROJECT-WORK.md"
+promise = "Rebase the 27 Spanish GPT editions onto main, reconcile the library and push the verified result to origin/main."
+state = "candidate"
+
+  [[deliverables.requirements]]
+  id = "reconcile"
+  criterion = "Preserve all 27 editions, refresh the derived records for the new history and verify the source and site checks."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["src/index/documents/readers.json", "release/browser-products.json", "release/public-alpha.json", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "main"
+  criterion = "Confirm the verified integration reached origin/main and record the outcome of the automatic Pages workflow."
+  status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "gpt-es-studies-waves-2026-12-14"
 owner = "PROJECT-WORK.md"
 promise = "Prepare the rest of the second and third GPT U.S. Spanish waves including the two Christmas articles, alongside the six separately recorded Marian studies."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "liturgy-and-theology"
   criterion = "Publishable Spanish sources cover both Ordinaries, assembly of the 1962 Mass, the virtues and angelology."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass/research/cold-review.md",
+    "src/gpt/theology/es-us/virtues/research/cold-review.md",
+    "src/gpt/theology/es-us/angelology/research/cold-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "articles"
   criterion = "Provide eight articles on the four last things, doctrinal authority, Calvary and the Mass, the wondrous exchange, and John 6 and Bethlehem."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/es-us/faith/four-last-things-01-death/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/four-last-things-02-judgment/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/four-last-things-03-hell/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/four-last-things-04-heaven/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/that-great-and-terrible-commerce/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/catholic-doctrinal-authority/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/last-supper-calvary-and-the-mass/research/cold-review.md",
+    "src/gpt/articles/es-us/scripture/john-6-bread-from-heaven/research/cold-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "novenas"
@@ -31,18 +70,40 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "biographies"
   criterion = "Prepare the lives of Peter, Paul, Augustine of Hippo and Thomas Aquinas with chronology and source records."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/biographies/es-us/saint-peter/research/chronology.md",
+    "src/gpt/biographies/es-us/saint-paul/research/chronology.md",
+    "src/gpt/biographies/es-us/saint-augustine-of-hippo/research/chronology.md",
+    "src/gpt/biographies/es-us/saint-thomas-aquinas/research/chronology.md",
+    "src/gpt/biographies/es-us/saint-peter/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-paul/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-augustine-of-hippo/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-thomas-aquinas/research/cold-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "readers"
   criterion = "Review the works independently, link Spanish readers to their owning catalogs and counterparts and check the sources, web and selected print editions."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "es/library/traditional-latin-mass.md",
+    "es/library/novus-ordo-liturgy.md",
+    "es/library/biographies.md",
+    "es/library/prayer.md",
+    "es/library/faith.md",
+    "es/library/scripture.md",
+    "src/sources/inventories/publications-v1.toml",
+    "PROJECT-WORK.md",
+  ]
 
 [[deliverables]]
 id = "gpt-es-marian-library-2026-12-14"
 owner = "PROJECT-WORK.md"
 promise = "Write six GPT studies in U.S. Spanish on the Rosary, Guadalupe, the Angelus, Regina Coeli, Marian dogmas, and doctrine and devotion."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "manuscripts"
@@ -72,7 +133,18 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "editions"
   criterion = "All six editions are listed on the Spanish Mary page. Verify the source records, rendered readers and selected print builds including the four dogma synopses."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "es/library/mariology.md",
+    "src/gpt/theology/es-us/mariology/marian-dogmas/web-edition.toml",
+    "src/gpt/theology/es-us/mariology/doctrinal-authority/web-edition.toml",
+    "src/gpt/theology/es-us/mariology/rosary/web-edition.toml",
+    "src/gpt/theology/es-us/mariology/angelus/web-edition.toml",
+    "src/gpt/theology/es-us/mariology/regina-coeli/web-edition.toml",
+    "src/gpt/theology/es-us/mariology/guadalupe/web-edition.toml",
+    "PROJECT-WORK.md",
+  ]
 
 [[deliverables]]
 id = "gpt-study-integration-2026-12-14"
