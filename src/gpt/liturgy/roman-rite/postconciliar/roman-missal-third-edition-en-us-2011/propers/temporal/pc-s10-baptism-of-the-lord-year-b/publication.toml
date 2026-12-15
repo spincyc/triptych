@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'The Baptism of the Lord'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'The Baptism of the Lord, Year B'
+
+[document.main]
+pdftitle = 'The Baptism of the Lord, Year B. The Son at the Jordan and the children of God'
+pdfsubject = 'Study of the United States Mass for 10 January 2027'
+subtitle = 'The Son at the Jordan and the children of God'
+occasion-line = '10 January 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'witness' },
+  { component = 'adoption' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'The Baptism of the Lord, Year B. Concise study'
+pdfsubject = 'The Father’s testimony and our adoption in the U.S. Mass for 10 January 2027'
+subtitle = 'Whom the Father calls his Son'
+occasion-line = 'Concise study --- 10 January 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'The Baptism of the Lord, Year B. The joy of another child of God'
+pdfsubject = 'A parish homily on Mark 1 and the First Letter of John'
+subtitle = 'The joy of another child of God'
+occasion-line = 'Homily --- 10 January 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

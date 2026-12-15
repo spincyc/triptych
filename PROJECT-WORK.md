@@ -174,6 +174,31 @@ occupied two pages, so commentary began on page 6. Neither comparison
 meets the print opening positions. No print edition or pagination
 approval is claimed.
 
+Both December corrections passed the local registration checks, the
+working projection and the combined library audit. The full
+`make check-sources` replay passed after a fresh inventory of the
+revisions. The U.S. Holy Family preflight passed with 2,042 input
+files matching the review packet. The Holy Name comparison now reports
+what the rulers asked in Acts 4, leaving Chrysostom to explain why.
+It passed the third assessment.
+
+The [1962 Holy Family](src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/)
+source checkpoint is `7a1d4665e3`. The web study passed independent
+comparison with the sources. All 57 notes, 124 internal references and
+16 external links checked out. The reviewer notes that Augustine gives
+the example of the advocate before the physician. The three local readers
+passed layout and link checks at 390 and 1280 pixels. Installation and
+the final checks on the full set remain open.
+
+The third review of the U.S. Holy Family evidence passed, including
+the ordering of the chants. The study still needs to reflect the change.
+The Sunday within the Octave comparison and Holy Name homily passed
+their independent reviews. The six U.S. January editions passed source
+validation and the combined checks against their accepted research
+and text reviews. The [2027 register](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2027.md)
+identifies both national appointments. Each edition now depends on the
+corresponding shared formulary when built for print.
+
 ## The Catholic Canon of Scripture, 15 December 2026
 
 <!-- promised-deliverable: gpt-catholic-canon-2026-12-15 -->

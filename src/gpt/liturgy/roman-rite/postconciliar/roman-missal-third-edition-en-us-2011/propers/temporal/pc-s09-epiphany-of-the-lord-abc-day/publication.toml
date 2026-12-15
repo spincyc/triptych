@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'The Epiphany of the Lord'
+source-line = 'Roman Missal, Third Edition --- United States, Mass during the Day'
+running-head = 'Epiphany, Mass during the Day'
+
+[document.main]
+pdftitle = 'The Epiphany of the Lord, Mass during the Day'
+pdfsubject = 'The Magi and the king who delivers the poor in the United States Mass for 3 January 2027'
+subtitle = 'The Magi and the king who delivers the poor'
+occasion-line = '3 January 2027 --- Year B'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'finding-the-child' },
+  { component = 'kings-in-need' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'The Epiphany of the Lord, Mass during the Day, concise study'
+pdfsubject = 'The worship of the Magi and the prayer for the poor at the U.S. Mass on 3 January 2027'
+subtitle = 'Why the Magi bow before the child'
+occasion-line = 'Concise study --- 3 January 2027 --- Year B'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Homily for the Epiphany of the Lord, Mass during the Day'
+pdfsubject = 'The question of the Magi in Jerusalem and our prayer for light after Communion on 3 January 2027'
+subtitle = 'The question the Magi asked in Jerusalem'
+occasion-line = 'Homily --- 3 January 2027 --- Year B'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

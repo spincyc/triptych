@@ -1,0 +1,30 @@
+# The Epiphany of the Lord in the U.S. Roman Missal
+
+## Edition and extent checked on 14 December 2026
+
+The [U.S. Roman Missal](https://archive.org/download/Roman-Missal-Third-Edition/Roman%20Missal.pdf#page=183), third edition, identifies the English edition and territory on PDF pp. 1–2. The USCCB decree on PDF p. 7 gives 27 November 2011 as its effective date. The registered PDF `third-party-pdf-1cf11339` is an unidentified digital printing. Its printed folios throughout the proper are two greater than the PDF page numbers. The heading on p. 185 places this solemnity on the Sunday between 2 and 8 January in the U.S. The Vigil on p. 187 belongs to the preceding evening, on either side of Evening Prayer I. Its antiphons and orations are distinct. This record collates **At the Mass during the Day**, pp. 188–189, for all three Sunday cycles. The Vigil has had only a boundary check.
+
+The [Latin reproduction](https://media.musicasacra.com/books/latin_missal2002.pdf#page=112), `secondary-digital-pdf-0b458944`, gives the two headings on PDF pp. 112–113 and the Day Mass on pp. 113–114, ending before the Christmas weekdays. It reproduces the 2002 third typical edition. The [official 2008 changes](https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2000/notitiae-44-%282008%29/Notitiae-503-504-2008.pdf#page=52), *Notitiae* 44, nos. 503–504, p. 370, list no change to this Day proper under Christmas Time. Direct collation of the complete 2008 emended reprint and authentication against a publisher-identified U.S. altar copy remain open.
+
+## Day Mass
+
+Page numbers below refer to the printed U.S. edition. The Latin incipits identify the corresponding texts for study.
+
+| Place | Appointment and evidence |
+| --- | --- |
+| Entrance | P. 188, *Ecce advenit*, cf. Malachi 3:1 and 1 Chronicles 29:12. A single antiphon draws on both passages. The Gloria follows the opening rites. |
+| Collect | P. 188, *Deus, qui hodierna die*. The petition moves from knowledge by faith to the sight of divine glory. This copy retains the superseded long conclusion. The [U.S. decree](https://www.usccb.org/resources/newsletter-2021-02.pdf#page=4), *Divine Worship Newsletter*, February 2021, pp. 7–8, removes the numeral before God from 17 February 2021. |
+| After the Gospel | P. 188 permits the announcement of moveable feasts where customary and appropriate. [Appendix I](https://archive.org/download/Roman-Missal-Third-Edition/Roman%20Missal.pdf#page=1446), pp. 1448–1449, names the deacon or cantor and the ambo after the sung Gospel. The score includes a choice of address, the six annual dates and a concluding acclamation. It prints only June for the Body and Blood of Christ. Check each annual calendar before using the month. The Creed is prescribed. |
+| Universal Prayer | Appendix V, example 4 for Christmas Time, pp. 1465–1466, supplies an introduction, four intentions with responses and a conclusion. The third intention offers an Epiphany variant. The example does not fix a parish's intercessions. |
+| Prayer over the Offerings | P. 189, *Ecclesiae tuae*. The prayer distinguishes the three gifts of the Magi from Christ himself, whom the Church offers and receives. |
+| Preface | P. 189 directs [Order of Mass no. 38](https://archive.org/download/Roman-Missal-Third-Edition/Roman%20Missal.pdf#page=542), pp. 544–545, *De Christo lumine gentium*. The mortal appearance of Christ and the renewal of humanity belong to its thanksgiving. The choice of Nativity Prefaces applies to days **after** the solemnity. Latin PDF p. 315. |
+| Roman Canon | P. 189 and p. 544 direct the proper *Communicantes* if Eucharistic Prayer I is used. In no. 86, pp. 636–637, the Epiphany form marks the visible appearance of the eternal Son in our flesh, then rejoins the commemoration at the cross following the mention of Mary. Latin PDF p. 349. |
+| Communion | P. 189, *Vidimus stellam*, cf. Matthew 2:2. The mention of gifts anticipates v. 11. The printed reference remains v. 2. |
+| Prayer after Communion | P. 189, *Caelesti lumine*. The prayer asks for insight and reverence toward the mystery received. |
+| Conclusion | P. 189 permits Solemn Blessings I.4, p. 676, *Deus, qui vos de tenebris*. The invitation on p. 674 introduces three petitions with responses and the final blessing. The third petition recalls the Magi's joy. Latin PDF p. 372. |
+
+The [ICEL Antiphonary](https://www.liturgyoffice.org.uk/Missal/Music/Antiphonary.pdf#page=24), printed pp. 15–16, confirms both Day antiphons and citations. Its accompaniment notes require care. At the Entrance it lists Vulgate Psalm 71 (Hebrew 72):1–11, while the [Roman Gradual](https://archive.ccwatershed.org/media/pdfs/14/03/03/10-57-11_0.pdf#page=56), pp. 56–57, prints 1, 10 and 11. At Communion the Antiphonary lists Psalm 71:1–3, 7–8, 10–12, 17–18, in agreement with the Roman Gradual p. 59, or Psalm 96 (97), citing the [Simple Gradual](https://media.churchmusicassociation.org/books/graduale_simplex.pdf#page=93), p. 81. That book's Epiphany Communion actually begins on p. 80 with Psalm **95** (96) and continues on p. 81. Use each chant book's own text for its own option.
+
+The Missal verso identifies ICEL rights in translation and chants, USCCB rights in adaptations and LEV rights in the Latin edition. This is a rights-limited locator and collation record. No permission to distribute those texts in a repository or print export follows from access to the witnesses.
+
+The [U.S. eMissal, version 3](https://rmhealey.com/docs/RMU/#CEpD), Day Mass under CEpD through the blessing link, independently presents the current Collect ending and the same antiphon references, order of prayers and conditional directions. Its Prayer over the Offerings spells *favour* where the PDF has *favor*. This digital aid supports the comparison without displacing the altar edition. For the Universal Prayer the example’s Epiphany variant in intention 3 concerns suffering in mind and body. Intention 4 asks for welcome to Christ in the poor by those who receive him. Neither petition is mandated for this day.

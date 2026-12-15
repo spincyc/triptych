@@ -1,0 +1,138 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b"
+provider = "gpt"
+run_id = "2ca6b1a2a55ba7c8"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "2ca6b1a2a55ba7c8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "2ca6b1a2a55ba7c8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "2ca6b1a2a55ba7c8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "2ca6b1a2a55ba7c8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:31,33 and sections/homily-90-notes.tex:13"
+problem = "A listener hearing “the rest of what Augustine says” could miss that the two halves about suffering and rejoicing come from Paul. Augustine does use both in Tractate X.3, where Browne’s text marks the quotation and note 2495 identifies 1 Corinthians 12:26–27."
+required_result = "Make the borrowing audible with a short introduction such as “Augustine recalls what Saint Paul told the Corinthians.” In the next paragraph “I wonder how many of us find the second half harder” would keep the emphasis on sharing another’s joy. The Augustine reference can identify the verses he quotes."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-SIMPLEX-DICTION"
+severity = "advisory"
+location = "sections/20-treatment.tex:45 and sections/30-witness.tex:69"
+problem = "Two descriptions of the Simple Gradual slip into Challoner’s wording. At Psalm 71:12 the poor man cries out in the chant, whereas Challoner specifies a stronger adversary. At Psalm 44:18 the singer promises to remember the king and the peoples will praise him, whereas Challoner has people remembering. The study identifies its translation and explicitly distinguishes the second variant in sections/10-texts.tex:309, so the underlying interpretations remain clear."
+required_result = "Keep the chant’s details where the prose describes what is sung. For Psalm 71, “The king rescues the poor man who cries out and the one who has no helper.” For Psalm 44, “The singer promises to remember the king’s name through every generation, and the nations will praise him for ever.” See Graduale simplex, p. 78, verse 7, and p. 129, verses 9–10."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/synthesis-04-themes.tex:10, Bellarmine on Psalm 18"
+problem = "The point about a sky intelligible across languages is sound, but “Bellarmine remarks that two men” makes the pair sound like his own illustration. In O’Sullivan’s 1866 edition, pp. 42–43, explanations 1–2 describe the heavens declaring God’s glory to all nations. Explanation 3 gives his reason, that every nation can recognize the Maker’s greatness in their beauty."
+required_result = "Give Bellarmine’s reason in his own terms and include explanation 3 in the note. For example, “St. Robert Bellarmine explains why people of every language can understand the heavens. All can see the greatness of their Maker in the beauty of the sky.”"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/synthesis-05-commentary.tex:54, note on Psalm 28 (29), and sections/synthesis-90-apparatus.tex:10"
+problem = "The chant references correctly use Vulgate verse 11 for strength and peace. A reader following that citation in the named Challoner study Bible will find Psalm 28 ends at verse 10. The appendix explains the psalm numbers but omits this difference in verse division, which the full study explains at the short Alleluia and Roman Communion psalm."
+required_result = "Keep the correct chant references and add once in the footnote or numbering note, “In Challoner the promises of strength and peace come at the end of Psalm 28:10.”"
