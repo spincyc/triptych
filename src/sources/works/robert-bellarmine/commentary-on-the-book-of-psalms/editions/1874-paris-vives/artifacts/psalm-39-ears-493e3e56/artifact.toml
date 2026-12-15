@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-39-ears-493e3e56"
+edition_id = "edition.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Latin commentary as printed in Paris in 1874, public domain by date of publication. Only the underlying text is reproduced."
+rights_jurisdiction = "United States"
+source_url = "https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T22-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf"
+provenance = "Checked against the full Vivès tome I scan, Psalmus XXXIX, printed pp. 259–260, PDF pp. 262–263. Bounded transcription of Bellarmine’s discussion of the ears on p. 260, left column, from Idem autem est to the end of the third observation before Notandum quarto."
+retrieved = "2026-12-15"
+sha256 = "493e3e5630e3f43fa6c12b507bcc913b0241ccb588b3f0e03035d8ce7172ac38"
+byte_size = 1570
+path = "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/artifacts/psalm-39-ears-493e3e56/text.txt"
+derived_from = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+transformation = "Transcribed from the page image, joining words divided at line breaks, normalizing spacing and small capitals, retaining historical spelling and omitting marginal rubrics and typographical emphasis. Three lines divide the comparison, the application to Christ and the rejected interpretation. The PDF text layer confuses the columns."
+encoding = "utf-8"
+indexable = true

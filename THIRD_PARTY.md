@@ -471,6 +471,40 @@ domain in the United States by publication date, and Augustine's Latin is
 ancient. The text is an uncollated web transcription (not a facsimile) and is
 excluded from Triptych's CC BY 4.0 grant.
 
+The same historical translation supplies the plain text of
+[Book XVI](https://es.wikisource.org/wiki/La_ciudad_de_Dios/XVI)
+(`libro-xvi.txt`, 148,712 bytes, `book-16-text-216bea2e`) and
+[Book XVIII](https://es.wikisource.org/wiki/La_ciudad_de_Dios/XVIII)
+(`libro-xviii.txt`, 198,536 bytes, `book-18-text-d805dad0`).
+The Spanish Wikisource markup remains at the source. These public-domain
+transcriptions have not been collated with a printed copy.
+
+**Saint Thomas Aquinas, *Summa theologiae*, III, qq. 2–15 and 40–45.**
+The files `sth4002-text-189880a5/source.txt` and
+`sth4040-text-22082723/source.txt` contain the historical Latin with
+Triptych locators. The medieval text and the Leonine printing of 1903 are
+in the public domain in the United States. Modern markup, navigation,
+electronic numbering and reference labels remain with Corpus Thomisticum.
+The [first delivery](https://www.corpusthomisticum.org/sth4002.html)
+and the [second delivery](https://www.corpusthomisticum.org/sth4040.html)
+remain online. Triptych's CC BY 4.0 grant excludes the underlying texts.
+
+**Saint Augustine of Hippo, *Expositions on the Book of Psalms*, Oxford,
+1857.** The checked English text of Psalm 148, §4, comes from
+[volume VI, pp. 419–420](https://archive.org/download/expositionsonboo06auguuoft/expositionsonboo06auguuoft.pdf).
+The nineteenth-century translation is in the public domain in the United
+States and remains outside Triptych's CC BY 4.0 grant. The scan stays
+with Internet Archive.
+
+**Saint Robert Bellarmine, *Explanatio in Psalmos*, Paris, Vivès, 1874.**
+The Latin extracts from [volume I](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T22-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
+(pp. 110, 130, 204, 260, 416–417 and 419) and [volume II](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T23-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
+(pp. 235–236 and 470) reproduce the historical commentary, checked
+against the page images. Augustin Crampon supplied the accompanying
+translation from the Hebrew and its notes. The nineteenth-century imprint
+is public domain in the United States. The scans remain with the host.
+The commentary retains its own status outside Triptych's CC BY 4.0 grant.
+
 **Saint Augustine of Hippo, *Enarrationes in Psalmos*, Part 3 (Psalms XXI–XXX,
 Latin Wikisource raw wikitext — CC BY-SA 4.0 carve-out).** Triptych retains the
 unmodified raw Latin wikitext `enarrationes-part-3.wiki` (127,039 bytes,
@@ -485,6 +519,14 @@ offered under Triptych's CC BY 4.0 license; reusers must preserve attribution,
 the license link, and ShareAlike terms where required.
 [Latin Wikisource page](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3)
 · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3?action=history)
+
+The unaltered Latin excerpts from parts 3 and 5 in the passage records
+also retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+They credit Corpus Corporum, University of Zurich, and the contributors
+to Latin Wikisource. See the histories for
+[part 3](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3?action=history)
+and [part 5](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/5?action=history).
+The same attribution and ShareAlike obligations apply to these excerpts.
 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Liturgical and Scriptural Texts
