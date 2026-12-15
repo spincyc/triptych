@@ -4,19 +4,19 @@ schema_version = 1
 id = "gpt-sunday-propers-main-2026-12-15"
 owner = "PROJECT-WORK.md"
 promise = "Rebase and reconcile the four Sunday pairs with current main, then push to origin/main and verify publication."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "reconcile"
   criterion = "Preserve the reviewed sources and Spanish editions, reconcile the shared records and verify the reader and site builds."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md", "release/browser-products.json", "release/public-alpha.json", "src/index/documents/readers.json", "PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "main"
   criterion = "Confirm a fast-forward of origin/main, the automatic Pages result and the live Sunday readers."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md"]
 

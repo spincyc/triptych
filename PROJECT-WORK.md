@@ -43,6 +43,31 @@ The release inventory added 392 inputs and updated 19. All 34,436 file
 hashes and the rights record digest matched. The authorization scope
 stayed the same.
 
+**Published and verified, 15 December 2026.** The reader index
+generated from `fd24fe54fb` preserved all 507 prior reader records.
+The corpus now has 243 works, 389 documents and 565 outputs. The
+release check found no stale bindings. The local Pages build used
+the host TeX tools to compile the 21 figures. The deployment source
+checks, corpus index replay and independent site verification passed.
+
+A fresh fetch confirmed the fast-forward of `origin/main` from
+`092aea433a` to [`967c089705`](https://github.com/spincyc/triptych/commit/967c0897051ea348b7073dfec2b83641756f667a).
+The [Pages deployment](https://github.com/spincyc/triptych/actions/runs/49608034008)
+and [repository hygiene checks](https://github.com/spincyc/triptych/actions/runs/49608034190)
+passed. GitHub verified all 926 compiled editions across eight print
+jobs against the site. Print layout approval remains separate.
+The compressed site measured 455.04 MB and the largest file 11.34 MB.
+Both exceeded warning thresholds and stayed within the 500 MB and
+20 MB limits.
+
+The [live manifest](https://mystago.gy/PUBLICATION-MANIFEST.json)
+identified `967c089705` and matched the verified publication list,
+browser products and print inventory. It retains all 545 publications
+from the preceding release and adds 18. All 37 live pages checked
+matched the local HTML byte for byte. These were the 24 English Sunday
+readers, six Spanish Advent readers, the article on the canon and the
+six English and Spanish catalogue pages for the two Missals and Faith.
+
 ## Four Sundays from Advent to January, GPT English studies
 
 <!-- promised-deliverable: gpt-sunday-propers-2026-12-20 -->
