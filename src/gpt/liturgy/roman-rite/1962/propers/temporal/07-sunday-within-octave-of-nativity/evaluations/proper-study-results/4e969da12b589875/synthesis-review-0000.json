@@ -1,0 +1,346 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/01-inventory.tex:2 and sections/concise/90-apparatus.tex:3",
+      "problem": "A reader needs to know what a conventual Mass is to choose the three prayers of St John at a sung Mass. The opening rule is accurate, but the explanation of the term comes only in the appendix.",
+      "required_result": "Move the brief definition to the first use. For example, \u201cAt Low Mass the priest adds the three prayers of St John the Evangelist. He also adds them at the conventual Mass, the Mass of a chapter or religious community, even when it is sung. Other sung Masses omit them.\u201d The appendix can then use the term alone.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex:64, also sections/30-heir.tex:49",
+      "problem": "Matthew does repeat the angel\u2019s words, and Jerome does identify Joseph as foster father. Saying that Jerome remarks on the care with which Matthew repeats them leaves out the verbal choice he actually explains in Commentary on Matthew I on 2:21 (PL 26, 28b). He compares \u201cthe child and his mother\u201d with the family terms Matthew could have used.",
+      "required_result": "Distinguish the visible repetition in Matthew 2:20\u201321 from Jerome\u2019s explanation. For example, \u201cMatthew repeats the angel\u2019s words when Joseph takes the child and his mother. St Jerome points out that Matthew could have called them Joseph\u2019s son and wife. He sees Joseph acting here as foster father.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "commemoration-collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "commemoration-secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion",
+        "commemoration-postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Jerome",
+            "Cornelius a Lapide",
+            "Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "heir"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "heir",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "John of Varzy",
+            "Cornelius a Lapide",
+            "Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "8749f879b74b38cbd35177c54c7c2589eeec3635dde8b26e71ff155c4bb4dd06",
+      "src/common/propers-format.tex": "a49c0f162c94f0941dbc88cef944cc5ea65ec92b7a2a376a9c04bd57d8dd0735",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/generated/scriptural-date-location-page.tex": "5920d42663ea80ed87eabfdee467119d4cc3365480d35dfb109d6b605db9281d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/chronology-annotations.tex": "cbc1a96e67efbd6b3b49763fa096a7887c1f4dcd250dda46167d9adace7b00cd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/chronology-table.tex": "8dc68ecf0b228b0a16dfabde517ebd0321a7ec9f7e4db3be61ed44760af005d3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/chronology.toml": "7c561ce024e3566d8e236726b8566fe3aa8482e7e618883699aca812bd8f4b13",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/interpretations.md": "4251f432de0f487c53775bd683c6ac0dde3143b00d9ccbea95b8d0edbd7b9006",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/scope.md": "681d748f32b89d4ad41c6d2e71d7ab9ae6c1359e0a3a00e8fccab59bb31a447e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/source-bindings.toml": "1a6fa27c965bb64c744e471cb60979d2af06e0569251fde4f696329c0601fdad",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/concise/01-inventory.tex": "52cb5eedf84dc7af46eec77dfbbc98676bd2e69bbe436aea1b48937855c65785",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/concise/02-overview.tex": "a1dc424acd65c04dc1224e604f8d1c74e78f972d16d6c46b27365879ac721023",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/concise/04-themes.tex": "b950d89c8b82e5557eed7bb7b8ac1d79a3b6a460b5105c00d4cb9a0268c91d6a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/concise/10-commentary.tex": "c316823a3f27047383a0e601c9d91c4ccc2dbf1b60a5f6cb5e9e0f2e63f5377d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/concise/90-apparatus.tex": "48bfd6e0f5f51b475564d4e71e9850c4b32b963fbad0949bac8d5cd18d9d3b32",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/synthesis.tex": "407d09e7d293febe1dfdaae7a2b13584f625a90f3165269f539030a1d4d0041f"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "4e969da12b589875",
+            "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "The Child in Joseph\u2019s Care passes source review (no print or web rendering) after comparison with the expansive study, the 1962 Missal\u2019s two branches, Challoner, Lasance and Walsh, and the cited commentators. The cold read distinguished Joseph\u2019s free obedience from the eternal King\u2019s dependence on him at 10-commentary.tex line 64, and the generated table located Luke 2:33\u201338 at the Presentation in Jerusalem forty days after Christ\u2019s birth, separate from the undated return to Nazareth."
+}

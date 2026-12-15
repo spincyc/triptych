@@ -1,0 +1,194 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:13, \u201cHe had the strength to take another man by the hand and raise him to his feet.\u201d",
+      "problem": "Line 9 clearly credits the risen Jesus with the cure. Here \u201chad the strength\u201d briefly blurs the distinction Peter draws in Acts 3:7, 12 and 16 between taking the man\u2019s hand and giving him the power to walk. Peter expressly denies that his own strength made the man walk.",
+      "required_result": "Keep the physical gesture and the equal need for salvation without describing Peter\u2019s strength. The two sentences could read \u201cPeter took that man by the hand and helped him up. He needs Jesus to save him just as much as the man he helped.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "obedience"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "obedience",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "worship"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "worship",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "8749f879b74b38cbd35177c54c7c2589eeec3635dde8b26e71ff155c4bb4dd06",
+      "src/common/propers-format.tex": "a49c0f162c94f0941dbc88cef944cc5ea65ec92b7a2a376a9c04bd57d8dd0735",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/homily.tex": "a243e6d31612d2be6c2f54f13b1c008838db03ecf6fc7c9335e1eb969d7f22de",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/interpretations.md": "41206085ded5f5cede79b33f6e01ae64561a4f15afc53174abf60926293de7b1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/scope.md": "815e04a64d85058428b9f09d8e76faf184e19abcf0cddd35ba383afb6a6d8383",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/source-bindings.toml": "fc384c11e7c030b8414cda5285a2310e5c652bf913e2138684cc045e4b6edfa3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/homily/10-body.tex": "0de9777b8df24cef7a47250be2211c799be510ad39b4ba9ebb4c28ea9e16dffc",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/homily/90-apparatus.tex": "7188438e0abadfb0c3af49e760807b37b2a5c9e4188318e2d40fa569337218ca"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "53e4a6366f5810a4",
+            "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS for \u201cWhen Peter Says We\u201d after a continuous reading (1,121 words, an estimated 10 min 41 s to 11 min 13 s at 100\u2013105 words per minute, no timed delivery or print review) and comparison with both studies, recent 1962 homilies, the Missal (pp. 34\u201336), Challoner\u2019s Scripture, Cyril on Luke III and LXIV, and Augustine on Psalm LXXXVI \u00a77. Peter\u2019s \u201cwe\u201d includes even his judges (line 13), so the Secret\u2019s blessing that sustains both enemies gives the hearer a reason to ask for both to be saved and hope to rejoice together in heaven (lines 31\u201337)."
+}

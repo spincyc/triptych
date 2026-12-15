@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: 53e4a6366f5810a4
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-03","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -39,3 +39,29 @@ Isaiah 60:1–6 and Ephesians 3:2–3a, 5–6 (U.S. Lectionary, vol. I, no. 20),
 In the one-hearing revision, the town comes before the house, and the warning before the explanation of Herod's purpose. The imagined objection is Chrysostom's. The Advent homilies for this series invite a visit, restitution, thanksgiving for a teacher of prayer and a hearing for a daughter's question. Here the visitor brings news of a sick neighbor to someone who knows when the parish prays. The invitation to sit with her and pray together depends on the exchange in Jerusalem. The last sentence includes both worshippers and the sick man in the hope of seeing Christ.
 
 The homily component, run provenance and edition-specific content checks passed, including all 73 source bindings and five references. The homily web conversion preserved every spoken paragraph, allowing for typographic apostrophes. Its uncommitted Markdown SHA-256 was `f5e9a767e3312f5f89549362ecd526b5c034f2dd001106f7c0102920669592ac`. The generator wrote only the homily entrypoint. The reviewed study components, entrypoints, chronology projections and component manifest were unchanged. No print export was made.
+
+## Independent reviews, 14 December 2026
+
+The GPT reviewers for `proper-study` v22, run `93070e5621f7d0aa`, returned the research and the expansive study once each. Both passed at iteration 1. The concise study, homily and canonical web conversion passed at iteration 0.
+
+The research revision restored the U.S. and Roman Gradual psalm numbers and distinguished the short Alleluia from the longer chant in the Simple Gradual (RES-001 and RES-002). Both include the blessing in Vulgate Psalm 28:11. Only the longer chant includes verse 10. The revision also narrowed the Entrance and Offertory descriptions to the verses sung and distinguished Duffy’s printed “honourable” from the digital “honorable” (RES-003 and RES-004). The reviewer checked 97 source dispositions and 77 admitted passages. The second study review confirmed the corrections to the account of the Magi’s joy, the blessing, the Roman Canon and the chanting of Psalm 71.
+
+Before consulting the full study, the concise reviewer distinguished the travelers’ need to find the house from the kings’ need for rescue. The entry for Matthew 2:1–12 distinguishes the undated journey from Jerusalem to Bethlehem from proposed dates for writing the Gospel. The homily reviewer traced the invitation to pray together to the news the Magi brought by asking for directions.
+
+The web reviewer compared the Markdown and the site’s HTML with nine study components, including three tables, 26 appointed anchors, two sets of four senses and 71 linked notes. The review covered neither browser layout nor either companion reader.
+
+### Remaining suggestions
+
+- RES-BLESSING-001. In the second interpretation’s research notes on the solemn blessing, distinguish the petition to strengthen those already following Christ in faith, hope and charity. The expansive study describes growth in these virtues.
+- STU-004. Present the two parallel clauses about God’s people and God’s poor together in the discussion of Augustine and Job.
+- SYN-001 and SYN-002. Attribute the question about worship at the house directly to Chrysostom. Clarify the treatment of antiphons when there is no singing and retain the priest’s option to adapt the Entrance antiphon under GIRM 48.
+- HOM-001. Name the child in Chrysostom’s imagined objection so that a listener knows whose protection the Magi might have expected.
+- WEB-001. Avoid repeating the study title and subtitle in the reader while retaining one main heading and the edition, territory, form, date and cycle.
+
+## Source and web records, 15 December 2026
+
+The source checks at the artifact stage passed for `main.tex`, `synthesis.tex` and `homily.tex`. The content and evidence SHA-256 values in the independent web review were `b916c15d96745876dfbfd813c4070e80cd944e17e35292c7df8e9cb2494230d3` and `5b0e7318b66c7b44cf02ca3a719ec0ce4d7debf4e5fcd21ea4a00f46bbcf072a`. The evidence check covers the records and their dependencies. It does not repeat the collation of the books.
+
+The reviewed study Markdown matches the SHA-256 in [the web receipt](web-artifact.json), `af5e4961a5b53576600cac10663dd7d4fef4b6e7b764580654f7bac1acbb13be`. All three readers passed the conversion checks. Only the study has an independent web inspection in [the declaration](../web-edition.toml).
+
+The three local alpha records use the standing authorization `perpetual-public-repository-2026`. The U.S. Epiphany row in [the catalogue](../../../../../../../../../../library/novus-ordo-liturgy.md) links the study, synthesis and homily for the Mass during the Day. The dated occurrence falls in Year B. The readings are common to all three cycles. No deployment or print approval is claimed. The draft pagination problem in the concise study remains open for print.

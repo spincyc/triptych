@@ -41,3 +41,29 @@ I checked the 1962 Vatican Missal, pp. 22–23, nos. 142–143, 146, 148 and 150
 The four Advent invitations concern correcting a partial account, letting a dying man speak, accompanying someone to confession and praying for Israel. The Holy Name homily asks for prayer for someone who has done us wrong. The Holy Family homily proposes taking a father to visit a friend. Here an adult who has been impatient while teaching prayer lets the child hear a real need of his own.
 
 The homily and its note passed the component and content checks. All five references are used, all 79 bindings validated, and no restricted text was reproduced. Generation metadata, run provenance, web eligibility and generated entrypoints were current. The content schema check with its owning validators reported zero errors for the three outputs. The author's conversion of the homily to Markdown (SHA-256 `d85887804e232f13d15d87df5d5a8aefef849aa63da657111ebd19aa04e6914e`) preserved the spoken body through its last sentence before the terminal note, allowing for typographic apostrophes. Independent homily and web reviews remain pending. No print proof was produced.
+
+## Independent reviews and release records, 15 December 2026
+
+Run `4e969da12b589875` used version 22 of `proper-study` for the 1962 Mass of 27 December 2026. The first research review returned four questions for correction. Iteration 1 passed after correction of the English Collect, separation of Bellarmine's account of the pen from the free response of the heirs, comparison of Guéranger's and Schuster's Masses, and documentation of the estimate for the Korahite collection. The revision also restored the punctuation of the Gospel title and distinguished Anna's stated age from the tradition about Simeon. Research passed again at iteration 2 after the correction to St John's Secret requested by the study reviewer.
+
+The independent study review passed at iteration 1. The reviewer compared all fifteen Latin and English pairs with the collation, checked the revisions to St John's Secret, Wisdom 18:16, the Collect and the account of commemorations and followed both interpretations through their four senses. The concise study passed at iteration 0. Its reviewer distinguished Joseph's obedience from the King's dependence on him at Matthew 2:20–21 and found the Presentation in Jerusalem at Luke 2:33–38 in the chronology, separate from the undated return to Nazareth. The homily passed at iteration 0. Its reviewer traced the appeal to pray for patience in the child's hearing to the Spirit's work in an adult already used to prayer. The delivery time remains an estimate.
+
+The canonical study passed independent web review at iteration 0. The reviewer used the site's HTML renderer and checked the text against the TeX, the Missal and the study records. The fifteen pairs, both tables, both sets of four senses, links and 78 notes survived conversion. The inspection excluded browser layout. The synthesis and homily have independent source reviews only. No print edition was exported or inspected.
+
+Three suggestions remain open in the reviewed prose.
+
+- SYN-001. Define the conventual Mass at its first mention in the concise inventory. The definition currently appears in the appendix.
+- SYN-002. In the concise commentary and the study of the heir, distinguish Matthew's repetition of the angel's words from Jerome's observation on the family terms Matthew could have used in Matthew 2:21.
+- WEB-001. In the opening of the expansive study, describe Paul's comparison of himself and the Galatians to a young heir without suggesting he asks them to recall a personal experience.
+
+The content schema and its validators passed for all three entrypoints. The 1,981 files and 25 computation inputs in the final research review matched their recorded hashes. Fresh comparisons reproduced the accepted study, synthesis, homily and web review inputs. The source check covered the evidence records and their dependencies. It did not repeat the examination of external witness images.
+
+| Checked item | SHA-256 |
+| --- | --- |
+| Content | `6cd2d057cda69f39a620461848e0b43401b0974274a0bcb55d1a485ff03b8637` |
+| Evidence metadata | `b89749ab8a7f396168fec7f203b9413b7c9d93577ce4209b812e9b183e1d1aeb` |
+| Canonical Markdown, identical to the fresh conversion | `5d7f653b023e9e6eb30c91a201bcb69d3954370ae7005e0a7de6e8d644ed291c` |
+
+The three local release records use the standing authorization `perpetual-public-repository-2026`. Row 07 in the Traditional Latin Mass catalog links the study, synthesis and homily in that order under ChatGPT, with one canonical publication marker.
+
+All three readers passed the converter’s fidelity checks. Only the canonical study has a recorded web inspection. These checks cover this local publication and do not establish site deployment.

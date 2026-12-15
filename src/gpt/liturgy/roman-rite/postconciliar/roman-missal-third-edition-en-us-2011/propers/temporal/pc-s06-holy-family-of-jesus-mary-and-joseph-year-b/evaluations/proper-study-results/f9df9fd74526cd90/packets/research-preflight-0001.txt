@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: f9df9fd74526cd90
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-27","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"research/interpretations.md:13,27,57 and research/scope.md:27","problem":"Calling Aquinas\u2019s account a figurative recovery leaves his explanation of the figure in Hebrews 11:19 almost invisible. In Super Hebraeos 11, lect. 4 [87969], he links the suffering ram to Christ\u2019s humanity and Isaac spared to the divinity. Chrysostom XXV.2 emphasizes receiving Isaac back through the substitute and the actual suffering of the Son.","required_result":"Briefly distinguish those explanations if retaining Aquinas on the figure. This would show what his reading adds to Augustine\u2019s account of Isaac carrying the wood and the ram actually slain.","severity":"advisory"},{"id":"RES-006","location":"research/interpretations.md:33 and research/scope.md:20","problem":"The phrase \u2018Bellarmine too admits a spiritual reading\u2019 understates the weight he gives it. On Psalm 127:4\u20136, O\u2019Sullivan, Duffy p. 411, he says that the Holy Ghost intends the spiritual sense more fully and locates lasting peace in the heavenly Jerusalem.","required_result":"Retain the contrast in starting points and spell out Bellarmine\u2019s own priority for the enduring blessing when comparing him with Augustine.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,330 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/10-commentary.tex:22 and sections/concise/04-themes.tex:18",
+      "problem": "Compression adds details to two reports. In Phil 2:26 Paul says Epaphroditus was distressed because the Philippians had heard he was sick. Paul himself tells them how near death he came in verse 27. The concise sentence makes that degree of danger part of what they had heard. The expansive study keeps the two facts distinct in sections/20-commentary.tex:5. Likewise Acts 4:3\u20135 and sections/00-opening.tex:3 place the hearing on the following day, while the concise account specifies morning.",
+      "repair_target": "synthesis",
+      "required_result": "Keep the detail about the danger separate from the news that reached Philippi. For example, \u201cEpaphroditus nearly died while helping Paul. He was distressed that his friends in Philippi had heard he was ill.\u201d For the hearing, \u201cThe Lesson begins the next day, when the rulers question Peter and John.\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex:62\u201364",
+      "problem": "\u201cThose who fear him\u201d replaces Bellarmine\u2019s \u201cthe wicked\u201d as the group compelled to acknowledge the justice of Christ\u2019s sentence. On Psalm 85:9, O\u2019Sullivan p. 261, fear moves the wicked to glorify the Lord against their will. Fear itself does not identify the unwilling. In the very next verse after the Communion the psalmist asks for a heart that rejoices to fear God\u2019s name (Ps 85:11). The distinction matters to the question of who can come gladly. The expansive study retains it at sections/40-worship.tex:19.",
+      "repair_target": "synthesis",
+      "required_result": "Identify the unwilling as Bellarmine does and retain fear as their motive. For example, \u201cThe just will gladly glorify Christ out of love. The wicked, moved by fear, will have to admit that his judgment is just.\u201d Preserve the comparison with Thomas\u2019s use of Psalm 85:9 for willing worship.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/concise/10-commentary.tex:40, 60, 76",
+      "problem": "Several paragraphs interrupt the explanation with a question answered immediately by the next sentence. The most conspicuous example asks what the man is calling for just after saying that he wants an inheritance, then repeats that he wants the inheritance. The questions about Abraham\u2019s name and how the psalmist proves his point likewise delay the evidence. This recurs within the developed commentary, where the substantial questions in the headings already guide the comparison.",
+      "repair_target": "synthesis",
+      "required_result": "Let the evidence advance the argument directly. At 40, \u201cAbraham\u2019s new name told him what God had promised. He would be the father of many nations.\u201d At 60, \u201cBellarmine finds the proof in what the psalmist predicts about those who worship other gods. They will leave their idols and come to worship the God of Israel.\u201d At 76, \u201cFor Augustine, the man is really calling for the inheritance. He wants God\u2019s help only until he gets it.\u201d Keep the distinct problem of the two enemies and the refusal that spares both.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-004",
+      "location": "sections/concise/04-themes.tex:27",
+      "problem": "\u201cAt the Alleluia Bellarmine hears\u201d can make him sound like a commentator on the celebration. The cited page (456) concerns the first and last verses of Psalm 144. The link to this Alleluia is the study\u2019s application.",
+      "required_result": "Attach the attribution to the psalm. For example, \u201cAt the Alleluia we sing from the end of Psalm 144. Bellarmine hears the singer renew the promise of daily praise he made at the beginning.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-005",
+      "location": "sections/concise/10-commentary.tex:68",
+      "problem": "\u201cAnother part of the same psalm invites us to ask whether we want their company\u201d credits the psalm with the writer\u2019s application. The question arises when Augustine\u2019s two petitioners are heard alongside the promise to all nations.",
+      "required_result": "Put the inference in the reader\u2019s voice, for example, \u201cWould I be glad to meet my enemy there?\u201d Or let the example at 78\u201380 raise the question without this transition.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "obedience"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "obedience",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "worship"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "worship",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "8749f879b74b38cbd35177c54c7c2589eeec3635dde8b26e71ff155c4bb4dd06",
+      "src/common/propers-format.tex": "a49c0f162c94f0941dbc88cef944cc5ea65ec92b7a2a376a9c04bd57d8dd0735",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/generated/scriptural-date-location-page.tex": "fc710d1df20e563c25da774c67f4921a828b88fc5284c52d9f5125bc9e8cbedb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/chronology-annotations.tex": "f21729ccb1e6376551efd17fef1c22853d2f7e65d09f3c450aa7a778ecec506f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/chronology-table.tex": "d83b9a1fce7332c1404c771d098b5b19670c39e2e5b045cb62fc55e83209cb77",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/chronology.toml": "e918599f3bb89d7e75de20af7f7619fd6e8f116415193918805f76eb7da14016",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/interpretations.md": "41206085ded5f5cede79b33f6e01ae64561a4f15afc53174abf60926293de7b1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/scope.md": "815e04a64d85058428b9f09d8e76faf184e19abcf0cddd35ba383afb6a6d8383",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/source-bindings.toml": "fc384c11e7c030b8414cda5285a2310e5c652bf913e2138684cc045e4b6edfa3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/01-inventory.tex": "d2f913bb9f67017dbae6722e889522cec9dfab6b992d95f51c2e0cd65ed07cc0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/02-overview.tex": "cee8852c3bde94aca8b3e2241339f2d917b2db210dd7d0b5b3e924c1a5619dbe",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/04-themes.tex": "a65b345ec6602db7e45fee8bd67f08a447c586b5aa43f62966b31169b6a211e6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/10-commentary.tex": "a29053e0c13cebd44f9590c32b833614d70ab6814600691240b5726c205a580c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/90-apparatus.tex": "7b37ae3e697021df2dac8b40e50d57e702fbbb2ee7400d825aadb44cce6cd184",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/synthesis.tex": "f3338b15e0ed81d9cdcffd95954b38b53d36245f5234bd8c4b1f28263616f24f"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "53e4a6366f5810a4",
+            "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "The Most Holy Name of Jesus, Who Will Rejoice at His Coming? needs concise revisions, although the independent reading recovered both the risen Son\u2019s manifestation of the glory he already possessed (commentary 30\u201334) and the difference between compulsory homage and joyful worship (56\u201364), with all eleven appointments and the four senses in order. I compared the expansive study, the 1962 Missal, Challoner, Lasance and Walsh, Cyril, Chrysostom, Thomas, Augustine, Bellarmine and Schuster at the cited passages and successfully located Acts 4:8\u201312 in the generated table, where Peter explains the healing to the Jerusalem council and the date about AD 64 belongs to the composition of Acts, without assessing print pagination."
+}

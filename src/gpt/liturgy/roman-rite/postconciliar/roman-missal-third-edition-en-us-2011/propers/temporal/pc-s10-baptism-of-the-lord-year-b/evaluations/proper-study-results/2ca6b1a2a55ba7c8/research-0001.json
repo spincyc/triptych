@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "The chronology record and orientation-v4 annotations and table now match the shared evidence. Fresh independent review follows registration.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Changed research/scope.md, interpretations.md, source-bindings.toml, review-dependencies.toml, chronology.toml, chronology-annotations.tex and chronology-table.tex. Repeated 33 uncapped searches and the formulary comparison in .scratch/sundays/p10/r2/{discover,formulary}.txt. Both chronology checks passed and rendered.txt shows the 59 rows. All 52 binding checks passed. Registration must update the icel-publication disposition at research/source-dispositions.toml lines 150\u2013155 with binding 14\u2019s new digest and corrected locus. No new downloads. Source receipts and actual file locations are in .scratch/sundays/p10/research/receipts.tsv, .scratch/sundays/p10/reg1/extra.tsv and .scratch/sundays/books/receipts.tsv. Relevant bytes include p10/research/{icel.pdf,cis01b.html}, p10/context/011027.cfm, books/{simplex.pdf,gradual.pdf,cal.pdf,olm.pdf}, attributions/osullivan-1866.pdf and p09/reg1/npnf108.pdf under .scratch/sundays. The two Simple Gradual selections were checked at pp. 78\u201379 with the direction on p. 81. Korahite dating remains an estimate for the collection. The Missal comparisons do not authenticate the altar books and direct collation of the national printed Lectionary options remains open. No parish selections were inferred.",
+  "stage": "research",
+  "summary": "Regenerated and checked the Baptism of the Lord Year B chronology with the full Psalm 18 attribution, distinct Psalm 28 chant captions and the blessing and light common to both Psalm 117 cuts. Distinguished Jerome and Aquinas on Isaiah 12 and corrected the ICEL policy reference to printed p. 25 (PDF p. 26)."
+}

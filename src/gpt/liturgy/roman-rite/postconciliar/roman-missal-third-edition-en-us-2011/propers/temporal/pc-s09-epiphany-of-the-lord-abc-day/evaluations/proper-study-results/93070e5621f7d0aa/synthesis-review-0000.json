@@ -1,0 +1,403 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/synthesis-05-commentary.tex:62\u201364",
+      "problem": "\u201cA further question awaits them at the door\u201d leaves the reader guessing whether \u201cthem\u201d means the two commentators or the travelers. The question about the travelers\u2019 worship is Chrysostom\u2019s in Homily VIII.",
+      "required_result": "Put the question in the preacher\u2019s voice, for example \u201cChrysostom asks why the Magi fell down in worship once they had found the house.\u201d The next paragraph can then go directly to the lack of any outward sign of royalty.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/synthesis-90-apparatus.tex:22",
+      "problem": "\u201cWithout singing the Missal antiphons at Entrance and Communion are recited\u201d is awkward to read aloud and compresses away the priest\u2019s latitude at the Entrance. The full study\u2019s appendix preserves the possibility of adapting that antiphon as an introductory explanation under General Instruction 48.",
+      "required_result": "Clarify the condition and keep the exception local, for example \u201cWhen there is no singing, the Missal antiphons are recited at the Entrance and Communion. If the priest says the Entrance antiphon himself, he may adapt it to introduce the Mass.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance-psalm",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel",
+        "moveable-feasts",
+        "epiphany-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communicantes",
+        "communion",
+        "gradual-communion-psalm",
+        "simple-communion-psalm",
+        "after-communion",
+        "epiphany-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "finding-the-child"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "finding-the-child",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the Magi still needed the star"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "John Paul II"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "kings-in-need"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "kings-in-need",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why kings bow to the rescuer of the poor"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "8749f879b74b38cbd35177c54c7c2589eeec3635dde8b26e71ff155c4bb4dd06",
+      "src/common/propers-format.tex": "a49c0f162c94f0941dbc88cef944cc5ea65ec92b7a2a376a9c04bd57d8dd0735",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/generated/scriptural-date-location-page.tex": "cb6795b568bdea768d67b58a7ac00eeded5669e9e8cfd350c63784a6889204cd",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/chronology-annotations.tex": "fe649be79c15bb9ba2f53e716c2f3b999da5471c7a2e95aae3f31a513b6e5ca5",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/chronology-table.tex": "89d0fea4c16a603cf4ab76c3526397e2ba3281dc12f2e99d6159ba411714a2ca",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/interpretations.md": "51e11db5b787c9c936bbfec2695258a9f9df170637ff68d2d495dab1a5222a03",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/sections/synthesis-01-inventory.tex": "a8ef62acbc41a1ad439b5551a5dc39aad7e0299818f6965c65f3f62e033332e1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/sections/synthesis-02-overview.tex": "6ebf9b57236b2509f741d1ba08a63e11dc050b58981e4f3147035d51122415da",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/sections/synthesis-04-themes.tex": "c5b85c3a60b52e018651b88d664ff2d7313093b4c771a48a54ff048405e53abd",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/sections/synthesis-05-commentary.tex": "a3a9637a6ef9965d630f2ab284921c15ab99fef14857a2247f5764f230165c08",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/sections/synthesis-90-apparatus.tex": "acbea92238598ff732212f3df7f3b9269ae128a96881512c81c456c6ce2f92ab",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/synthesis.tex": "82df47c92d992ed73cc9eddd19fa13a7fc21af3175c6af803c069b121d0464e6"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "93070e5621f7d0aa",
+            "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "I could distinguish the Magi\u2019s need for guidance after learning the town from the kings\u2019 own need for rescue (commentary lines 38\u201342, 58\u201366 and 86) before opening the full study, and the Matthew 2:1\u201312 table entry clearly places the undated journey from Jerusalem to Bethlehem apart from writing proposals spanning about AD 40\u201368. The 3 January 2027 U.S. Epiphany Day concise study passes comparison with the full study, dated USCCB readings and calendar, Challoner, the Missal reproduction, both Graduals, Chrysostom on Matthew VI\u2013VIII and Ephesians VI, Aquinas III.36 and his commentaries, Jerome on Isaiah 60, Augustine on Psalm LXXII, Bellarmine on Psalm 71, John Paul II and the Homiletic Directory, within the stated limits on the bound Lectionary and altar book and without a print or rendered web review."
+}

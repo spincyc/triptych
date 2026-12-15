@@ -1,0 +1,421 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-COLL-001",
+      "location": "propers/verified.md:11,101 and sections/10-appointed-text.tex:126, St John\u2019s Secret, no. 176",
+      "problem": "The collation reports a difference between Pustet\u2019s solemnitate and the Vatican edition\u2019s supposed sollemnitate. The 1962 Vatican facsimile, p. 26, right column, no. 176 (PDF 107), clearly prints solemnit\u00e1te with one l. Pustet 1862, p. 23, left column (PDF 109), likewise prints solemni- followed by tate. The second l entered both the verified Latin and the study despite the stated policy of following Vatican spelling.",
+      "repair_target": "research",
+      "required_result": "Correct the comparison to show agreement and transcribe the clause as \u2018quae in eius tibi solemnitate deferimus\u2019 in the verified text. Carry that correction into the study\u2019s Latin for no. 176.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-WIS-001",
+      "location": "sections/20-commentary.tex:7, Wisdom 18:16",
+      "problem": "The sentence \u2018The sword in his hand is the command he has come to execute\u2019 presents an interpretation as part of the biblical description. Challoner has \u2018With a sharp sword carrying thy unfeigned commandment\u2019 and the Clementine text reads \u2018gladius acutus insimulatum imperium tuum portans\u2019. The identification goes beyond what those two cited forms explicitly say.",
+      "required_result": "Keep the description close to the cited wording, for example \u2018With a sharp sword he carries God\u2019s command.\u2019 Alternatively, mark the identification of the sword with the command as an interpretation.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-COLLECT-001",
+      "location": "sections/20-commentary.tex:17, Collect, no. 142",
+      "problem": "\u2018Here the petition has already done so\u2019 takes up \u2018mentions the Son by name\u2019. The petition says \u2018Thy beloved Son\u2019 without saying \u2018Jesus Christ\u2019. General Rubrics 115c turns on mention of the Son near the end of the prayer. A reader could miss why this particular conclusion follows.",
+      "required_result": "Explain that the petition already speaks of the Son near its end, for example \u2018The usual conclusion names our Lord Jesus Christ. Here the petition itself has just spoken of \u201cThy beloved Son,\u201d so the priest continues \u201cWho with Thee liveth and reigneth.\u201d\u2019",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-SCOPE-001",
+      "location": "sections/90-apparatus.tex:9, scope of Gu\u00e9ranger and Schuster",
+      "problem": "\u2018With different commemorations\u2019 can suggest both Sunday chapters give directions on this point. Gu\u00e9ranger specifies the octaves and St Thomas of Canterbury in Christmas I, pp. 376 and 380\u2013381. Schuster\u2019s Sunday chapter in The Sacramentary I, pp. 388\u2013390, passes over commemorations, as research/scope.md:31,41 accurately records.",
+      "required_result": "Distinguish the sources in the qualification, for example \u2018Gu\u00e9ranger directs other commemorations. Schuster\u2019s account of the Sunday passes over the commemorations.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "heir",
+          "kind": "interpretive-lane",
+          "path": "sections/30-heir.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "king",
+          "kind": "interpretive-lane",
+          "path": "sections/40-king.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "commemoration-collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "commemoration-secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion",
+        "commemoration-postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "Jerome",
+            "Cornelius a Lapide",
+            "Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "heir"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "heir",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "John of Varzy",
+            "Cornelius a Lapide",
+            "Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "8749f879b74b38cbd35177c54c7c2589eeec3635dde8b26e71ff155c4bb4dd06",
+      "src/common/propers-format.tex": "a49c0f162c94f0941dbc88cef944cc5ea65ec92b7a2a376a9c04bd57d8dd0735",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/generated/scriptural-date-location.tex": "a4436c5eba645ea8ec6fccc125a492baccbd2a97bb95eb5bab7061cf5c5956ff",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/main.tex": "9118b62df372924055a81cdc657c1700b168a31b813fa04a41712f383bdc6c6c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/propers/verified.md": "879f8600fa52a4e6a2485ae3a9d3aac399a3fa1811b92e90d45e64bbaaadf5d0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/chronology-annotations.tex": "cbc1a96e67efbd6b3b49763fa096a7887c1f4dcd250dda46167d9adace7b00cd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/chronology-table.tex": "8dc68ecf0b228b0a16dfabde517ebd0321a7ec9f7e4db3be61ed44760af005d3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/chronology.toml": "7c561ce024e3566d8e236726b8566fe3aa8482e7e618883699aca812bd8f4b13",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/interpretations.md": "4251f432de0f487c53775bd683c6ac0dde3143b00d9ccbea95b8d0edbd7b9006",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/scope.md": "681d748f32b89d4ad41c6d2e71d7ab9ae6c1359e0a3a00e8fccab59bb31a447e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/source-bindings.toml": "1a6fa27c965bb64c744e471cb60979d2af06e0569251fde4f696329c0601fdad",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/00-opening.tex": "c4be7ee45de4b4108363d9b81deff372c2d656f35a0a91e71408baef844470dc",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/10-appointed-text.tex": "3a14885af40e69292e5743546321289689dad75d195aaa230f4555ecd4703ab5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/20-commentary.tex": "d56998e14c7e11dad504b6792437f512e45cee1c7acc1c74cf8abe3e066dc703",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/30-heir.tex": "511cd439a09b1910440a271315f6346e7f0f29690582d0946e40e0989d34c587",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/40-king.tex": "4289f86b59f959c7adf696aa2a4b614d32f45d85387416de4647d595b83ce883",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/50-comparison.tex": "97629ec0561a9fc81e207427490f5a52b050d642b24c7004b4b31bf3ab80a19b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/sections/90-apparatus.tex": "58edf428ead7baeb9af9b995068512e4a6aacade8e17c6fc259baa9e5b8f9fd5"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "4e969da12b589875",
+            "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The Heir and the King, the expansive study for 27 December 2026, needs a correction to St John\u2019s Secret after a source review of all 15 elements against the printed missals, rubrics, Scripture and cited commentaries, excluding print and web presentation. The two readings sustain distinct arguments, explaining how the Spirit moves us to cry by kindling desire (Aquinas, Super Galatas IV, lecture 3) and how Christ could both disclose wisdom and acquire knowledge by experience (Cyril, Sermon V, pp. 29\u201330, and Aquinas, Summa III, q. 12, a. 2)."
+}

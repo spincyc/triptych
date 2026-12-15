@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: 53e4a6366f5810a4
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-03","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/90-apparatus.tex:7\u20139","problem":"The appendix identifies the editions, languages, rights and ecclesiastical status, but gives readers no direction to the fuller records of how the proper texts were checked or how far the search for commentaries extended. The 1962 profile\u2019s Scope and Qualifications section calls for these pointers.","required_result":"Point readers briefly to the collation of the Mass texts (propers/verified.md) and the account of sources examined and search limits (research/scope.md), using descriptive titles in the prose.","severity":"advisory"},{"id":"STU-004","location":"sections/90-apparatus.tex:18, Cyril of Alexandria","problem":"The credit \u201cspelling modernized by Roger Pearse\u201d is more specific than the evidence for these two sermons. The colophons to Sermons I\u2013XI and LVII\u2013LXV credit Pearse\u2019s 2006 transcription. In his online introduction of 4 April 2008 he describes modernizing the text of the later sermons when he resumed the work.","required_result":"Credit the documented work on these sermons as \u201ctranslated by R. Payne Smith, transcribed by Roger Pearse\u201d and retain the page and note locators.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

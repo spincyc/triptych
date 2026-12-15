@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/propers/verified.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-COLL-001",
+      "note": "Vatican 1962 p. 26 right, no. 176 (PDF 107) prints solemnit\u00e1te. Pustet 1862 p. 23 left (PDF 109) breaks the word after solemni-. Lines 11 and 101 now agree with both. The study worker must carry \u2018quae in eius tibi solemnitate deferimus\u2019 into sections/10-appointed-text.tex:126.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Only propers/verified.md changed. No new witnesses, changed bindings or changed source dispositions. Rechecked the complete petition and cue on both pages, including Pustet at 200 and 400 dpi. Both file sizes and SHA-256 digests match the registered artifacts. Shared originals and receipts are .scratch/sundays/books/{1962.pdf,pustet.pdf,receipts.tsv}. The two applicable receipt rows are in .scratch/sundays/t07/r3/receipts.tsv. Earlier receipts and downloads remain in .scratch/sundays/t07/{context,research,reg1,r2} with the registration audit under .scratch/sundays/t07/reg2. All 79 bindings passed the scoped check. All 23 external paths exist. Both chronology record and orientation-v4 annotations passed --check. The study\u2019s Latin and the three prose advisories remain with the study worker.",
+  "stage": "research",
+  "summary": "Compared the facsimiles of St John\u2019s Secret and corrected the collation and Latin in propers/verified.md. Both missals spell solemnitate with one l."
+}

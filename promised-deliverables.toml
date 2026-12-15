@@ -9,7 +9,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "fourth-advent"
   criterion = "Verify both existing 20 December studies and their concise and homily companions against the current source and reader contracts."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml",
@@ -19,9 +19,10 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t07"
   criterion = "Produce and independently review the study, comparison and homily for 2026-12-27 in 07-sunday-within-octave-of-nativity under the proper-study workflow."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/evaluations/proper-study-results/4e969da12b589875/record.md",
     "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/production-review.md",
     "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/web-edition.toml",
   ]
@@ -29,9 +30,10 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "p06"
   criterion = "Produce and independently review the study, comparison and homily for 2026-12-27 in pc-s06-holy-family-of-jesus-mary-and-joseph-year-b under the proper-study workflow."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/f9df9fd74526cd90/record.md",
     "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/production-review.md",
     "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/web-edition.toml",
   ]
@@ -39,9 +41,10 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t09"
   criterion = "Produce and independently review the study, comparison and homily for 2027-01-03 in 09-most-holy-name-of-jesus under the proper-study workflow."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/evaluations/proper-study-results/53e4a6366f5810a4/record.md",
     "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/production-review.md",
     "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/web-edition.toml",
   ]
@@ -49,9 +52,10 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "p09"
   criterion = "Produce and independently review the study, comparison and homily for 2027-01-03 in pc-s09-epiphany-of-the-lord-abc-day under the proper-study workflow."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/evaluations/proper-study-results/93070e5621f7d0aa/record.md",
     "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/production-review.md",
     "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/web-edition.toml",
   ]
@@ -59,9 +63,10 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t11"
   criterion = "Produce and independently review the study, comparison and homily for 2027-01-10 in 11-holy-family under the proper-study workflow."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/evaluations/proper-study-results/318848c0b12851b6/record.md",
     "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/production-review.md",
     "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/web-edition.toml",
   ]
@@ -69,9 +74,10 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "p10"
   criterion = "Produce and independently review the study, comparison and homily for 2027-01-10 in pc-s10-baptism-of-the-lord-year-b under the proper-study workflow."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/evaluations/proper-study-results/2ca6b1a2a55ba7c8/record.md",
     "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/production-review.md",
     "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/web-edition.toml",
   ]
@@ -82,6 +88,7 @@ state = "in_progress"
   status = "open"
   check = "path_exists"
   evidence = [
+    "workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md",
     "library/traditional-latin-mass.md",
     "library/novus-ordo-liturgy.md",
     "src/index/readers.json",

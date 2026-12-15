@@ -1,0 +1,273 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex:31,33 and sections/homily-90-notes.tex:13",
+      "problem": "A listener hearing \u201cthe rest of what Augustine says\u201d could miss that the two halves about suffering and rejoicing come from Paul. Augustine does use both in Tractate X.3, where Browne\u2019s text marks the quotation and note 2495 identifies 1 Corinthians 12:26\u201327.",
+      "required_result": "Make the borrowing audible with a short introduction such as \u201cAugustine recalls what Saint Paul told the Corinthians.\u201d In the next paragraph \u201cI wonder how many of us find the second half harder\u201d would keep the emphasis on sharing another\u2019s joy. The Augustine reference can identify the verses he quotes.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect-adoption",
+        "collect-transformation",
+        "first-reading",
+        "first-reading-b",
+        "psalm",
+        "psalm-b",
+        "gradual-blessing",
+        "gradual-anointing",
+        "simple-response",
+        "second-reading",
+        "second-reading-b",
+        "acclamation",
+        "acclamation-b",
+        "gradual-alleluia",
+        "gradual-david",
+        "simple-alleluia",
+        "simple-alleluiatic",
+        "gospel",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communion",
+        "gradual-communion",
+        "gradual-communion-psalm",
+        "simple-communion",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "witness"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How the dove points to the Son"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Jerome",
+            "Karen Kane"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "adoption"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "adoption",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The Son opens heaven to his brothers and sisters"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "8749f879b74b38cbd35177c54c7c2589eeec3635dde8b26e71ff155c4bb4dd06",
+      "src/common/propers-format.tex": "a49c0f162c94f0941dbc88cef944cc5ea65ec92b7a2a376a9c04bd57d8dd0735",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/homily.tex": "53a71b3dba010418a2c0bc49f2f386071b4eca19221ccb8e5ea21f03078309a6",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/interpretations.md": "9517299c6f403e19a911bb9b950f62c38a1e92286b46291d639fd0d814087cab",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/sections/homily-10-spoken.tex": "a81bd4f99c661c25924892cdb8f9e182f47210ec367d66d2cf0155b0227c0aa6",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/sections/homily-90-notes.tex": "92b8ecb2437061719ca1a5276a12b0b207ea766ad87cb5778981bc0e4d44f030"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "2ca6b1a2a55ba7c8",
+            "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The joy of another child of God passes as parish speech on adoption, checked against the full study, U.S. Lectionary 21 for 10 January 2027 (Mark 1 and the 1 John 5 option), Challoner\u2019s surrounding verses, the U.S. Missal comparison copy (pp. 203, 206), Bede (PL 92, cols. 137\u2013139 and PL 93, col. 114), Aquinas (III, q. 39, aa. 5 and 8, both ad 3) and Augustine (X.2\u20133). Line 21 explains how Baptism makes the fruit of the Passion yours, and John\u2019s shift from the Son to God\u2019s children in lines 27\u201331 earns the invitation to praise your sister when others overlook you, distinct from recent Advent and Epiphany invitations (1,188 words, estimated 10 minutes 48 seconds at 110 words per minute, no timed delivery or print review)."
+}

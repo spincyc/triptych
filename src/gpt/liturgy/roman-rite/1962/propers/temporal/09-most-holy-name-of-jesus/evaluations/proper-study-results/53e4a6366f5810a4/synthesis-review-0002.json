@@ -1,0 +1,291 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "obedience"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "obedience",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "worship"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "worship",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "8749f879b74b38cbd35177c54c7c2589eeec3635dde8b26e71ff155c4bb4dd06",
+      "src/common/propers-format.tex": "a49c0f162c94f0941dbc88cef944cc5ea65ec92b7a2a376a9c04bd57d8dd0735",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/generated/scriptural-date-location-page.tex": "fc710d1df20e563c25da774c67f4921a828b88fc5284c52d9f5125bc9e8cbedb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/chronology-annotations.tex": "f21729ccb1e6376551efd17fef1c22853d2f7e65d09f3c450aa7a778ecec506f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/chronology-table.tex": "d83b9a1fce7332c1404c771d098b5b19670c39e2e5b045cb62fc55e83209cb77",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/chronology.toml": "e918599f3bb89d7e75de20af7f7619fd6e8f116415193918805f76eb7da14016",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/interpretations.md": "41206085ded5f5cede79b33f6e01ae64561a4f15afc53174abf60926293de7b1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/scope.md": "815e04a64d85058428b9f09d8e76faf184e19abcf0cddd35ba383afb6a6d8383",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/source-bindings.toml": "fc384c11e7c030b8414cda5285a2310e5c652bf913e2138684cc045e4b6edfa3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/01-inventory.tex": "d2f913bb9f67017dbae6722e889522cec9dfab6b992d95f51c2e0cd65ed07cc0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/02-overview.tex": "cee8852c3bde94aca8b3e2241339f2d917b2db210dd7d0b5b3e924c1a5619dbe",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/04-themes.tex": "7ac4e250cf5e917651b794e36822837506da24750183090c91df5fde4a545bb0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/10-commentary.tex": "4c5103f8c20b8a7ae1df7aae4c747766d7adc492e6636346d8020201cf036b74",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/sections/concise/90-apparatus.tex": "7b37ae3e697021df2dac8b40e50d57e702fbbb2ee7400d825aadb44cce6cd184",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/synthesis.tex": "f3338b15e0ed81d9cdcffd95954b38b53d36245f5234bd8c4b1f28263616f24f"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "53e4a6366f5810a4",
+            "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "The Holy Name synthesis passes comparison with the expansive study, 1962 Missal, Scripture and six commentators, including both expositions in Chrysostom\u2019s Homily X on Acts (commentary line 8) and the distinct arguments about Christ\u2019s exaltation and willing worship (lines 32 and 64). The rendered Acts 4:8\u201312 row places Peter before the council in Jerusalem and dates the book\u2019s composition to about AD 64, while the recorded print overflow remains outside this source and HTML review."
+}

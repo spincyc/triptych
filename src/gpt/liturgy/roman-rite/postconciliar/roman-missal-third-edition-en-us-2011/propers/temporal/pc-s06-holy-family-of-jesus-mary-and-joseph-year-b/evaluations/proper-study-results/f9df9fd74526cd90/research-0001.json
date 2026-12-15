@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Mapped Ambrose II.53\u201364 in scope.md and binding 31. The following registration stage owns the deferred extents in ambrose-html. See notes for the exact replacement.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Corrected binding 32 and both research records using Sermons III\u2013V and the renumbered notes. Distinguished the running text of IV from Mai\u2019s variant and identified the Greek manuscript and Aubert\u2019s support.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Separated the comparison of Matthew 1:16 with vv. 2\u201315 from Chrysostom\u2019s argument on vv. 16\u201318 in both records and binding 36. The Simple Gradual sings v. 16 alone.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Contrasted the male firstborn in Sermon III, p. 23 after note 25, with the general childbirth offering in Aquinas III.37.3. Explained how the birds prefigure Christ and his offering of us. Added reply 4 to binding 47.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Changed research/scope.md, research/interpretations.md and research/source-bindings.toml. Source registration owns research/source-dispositions.toml. For binding 31 replace ambrose-html extents with Luke 2:15\u201319, 21\u201323, 25, 28\u201329, 34\u201338, 42\u201346 and 49 plus Heb 4:12\u201313 and John 2:3. Section-by-section map in scope.md under Checks on the registered passages. The HTML section bodies remain distinct from the admitted raw transcription. The candidate extents are clear. For binding 32 keep the mixed Greek and Syriac transmission, return to Aubert at note 25 and Mai variant at note 31 distinct. For binding 36 the IV.4 locus covers Matthew 1:16\u201318. For 38 extend chrysostom-hebrews locus to XXV.1\u20133. In NPNF I.14 section 3 begins on line 46037 and the ram appears at 46058\u201380, correcting the advisory\u2019s section number. For 47 add III.37.3 reply 4 to summa-purification. Reconcile and refresh all 15 dependent binding_sha256 entries for 31, 32, 36, 38 and 47 from .scratch/sundays/p06/r2/digests. Source fingerprints unchanged. Added the comparison of Bellarmine at Duffy p. 411 with Augustine. Rechecked 34 uncapped discoveries, 40 formulary loci, 54 bindings, 61 declared dependencies, chronology record and orientation-v4 annotations. Receipts and exact file locations in .scratch/sundays/p06/r2/receipts.tsv, .scratch/sundays/p06/research/receipts.tsv and .scratch/sundays/books/{receipts,daily-readings,nabre}.tsv. Prior local witnesses reused, including p06/research/che11.html and attributions/osullivan-1866.pdf under .scratch/sundays. Fresh daily reading and Psalm 105 normalized digests matched. A fresh full NABRE Hebrews 11 extraction was unavailable, so its previous reader receipt remains the control. No new artifacts. Rights limits and the absence of direct collation with the physical U.S. Lectionary remain.",
+  "stage": "research",
+  "summary": "Revised the Holy Family research matrix, interpretations and five source bindings against the cited witnesses. Corrected Ambrose\u2019s passage map, distinguished the Greek and Syriac evidence in Payne Smith, separated the genealogy comparison from Chrysostom, and compared the accounts of the birds, Isaac\u2019s recovery and the lasting blessing of Jerusalem."
+}

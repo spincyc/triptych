@@ -1,0 +1,247 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex:25\u201329, especially line 27",
+      "problem": "After the warning about Herod, a listener can briefly take \u201cthis king in Jerusalem\u201d and \u201chis protection\u201d to refer to Herod. The next sentence resolves the reference, but the force of Chrysostom\u2019s imagined objection depends on expecting protection from the child.",
+      "required_result": "Name the child at the start of the imagined objection. For example, \u201cIn Jerusalem they had spoken quite openly about the newborn king. They had every reason to count on his protection.\u201d Keep the distinction between the objection Chrysostom imagines and the Magi\u2019s actual obedience.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance-psalm",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel",
+        "moveable-feasts",
+        "epiphany-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communicantes",
+        "communion",
+        "gradual-communion-psalm",
+        "simple-communion-psalm",
+        "after-communion",
+        "epiphany-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "finding-the-child"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "finding-the-child",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the Magi still needed the star"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "John Paul II"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "kings-in-need"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "moveable-feasts",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "kings-in-need",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why kings bow to the rescuer of the poor"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "8749f879b74b38cbd35177c54c7c2589eeec3635dde8b26e71ff155c4bb4dd06",
+      "src/common/propers-format.tex": "a49c0f162c94f0941dbc88cef944cc5ea65ec92b7a2a376a9c04bd57d8dd0735",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/homily.tex": "083f599dde27a42a306fbb94084e8eeb17d4b29a4f686a1f2164c3dbdb6297f1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/interpretations.md": "51e11db5b787c9c936bbfec2695258a9f9df170637ff68d2d495dab1a5222a03",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/sections/homily-10-spoken.tex": "8be42a7b77cd75a967a2a0c7460d81ff82e74630e3c7c9ac622d185155b0ce39",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/sections/homily-90-notes.tex": "3d8620bbee665bb2cd7e6b4422d33b6bfb335f206fe32c64ad72d7972b0d3a33"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "93070e5621f7d0aa",
+            "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The U.S. Epiphany Day homily for 3 January 2027 passes with one advisory and earns its invitation to pray together by showing how a request can bring news (lines 3 and 37\u201339). I verified the argument through Communion against the study, U.S. Lectionary 20, Matthew 2:13, Ephesians 2:11\u201319, Chrysostom VII\u2013VIII in the Field Greek transcription, Aquinas III.36.8 ad 3, the U.S. Missal reproduction (pp. 188\u2013189, 544\u2013545, 1465) and Homiletic Directory 126\u2013130, and confirmed the estimate of 11 minutes 9 seconds for 1,227 words at 110 words per minute without a timed delivery or print inspection."
+}

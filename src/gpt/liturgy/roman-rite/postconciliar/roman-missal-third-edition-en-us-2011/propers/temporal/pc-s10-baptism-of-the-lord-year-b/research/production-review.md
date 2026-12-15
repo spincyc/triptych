@@ -45,3 +45,24 @@ A silent reading for one hearing clarified who saw the descent and distinguished
 Refreshing the document type generated only the homily entrypoint. The two studies' entrypoints, generated pages and prose retained their previous hashes. The homily and family component checks, generation metadata, run provenance, five used references and web declaration passed. The homily Markdown from the selected entrypoint had SHA-256 `7e170511c7adf92b317c0821ef0a2bb399f56efa6750cba25d32ccd0a9475c46`. Its spoken paragraphs matched the source after apostrophe normalization. This was a direct author conversion, separate from the catalog and independent reviews.
 
 The homily content preflight passed with 57 registered bindings, 21 restricted sources without reproduced text and 59 projected candidates for 25 scriptural elements.
+
+## Independent reviews, 14 December 2026
+
+In `proper-study` v22 run `2ca6b1a2a55ba7c8`, the research inputs changed during the first review. After the chronology and its sources were updated, the second review passed at iteration 1. The revised records distinguish Jerome’s explanation of Isaiah 12 from Aquinas’s threefold distinction and give the ICEL policy locator as printed page 25, PDF page 26. The reviewer checked 74 source dispositions, 43 admitted passages and 59 chronology rows.
+
+The study passed at iteration 1 after the four corrections recorded above. The reviewer followed Augustine on how John learned who retains the power to baptize and Aquinas on how Baptism applies the fruit of the Passion to each person. The concise study and homily passed at iteration 0. The concise reviewer traced the two interpretations through the dove and the gift of divine life, and distinguished the undated baptism in the Jordan from the proposed dates of Mark’s writing. The homily reviewer followed the movement from the Son to God’s children in 1 John 5 and the invitation to share in a sister’s joy.
+
+The source and generated-document checks passed. The independent web reviewer compared the canonical conversion and site-rendered HTML with the TeX at iteration 0. Both interpretations and their four senses, 30 appointed-text anchors, 71 notes, 59 chronology rows, 12 branches and the internal links survived. The reviewer used the saved U.S. Lectionary page for no. 21 when a connection check interrupted live access. No browser inspection was performed.
+
+No blocking findings remain. The [review record](../evaluations/blocking-findings-v1.toml) retains six suggestions for a future revision.
+
+- In the study, distinguish the Simple Gradual readings of Psalms 71:12 and 44:18 from Challoner’s wording.
+- In the concise study, distinguish the illustration of two men from Bellarmine’s own argument on Psalm 18 and cite his third explanation. Point out that the promises in the chant at Psalm 28:11 occur at the end of Challoner’s verse 10.
+- In the homily, identify Paul as the source Augustine quotes on sharing suffering and joy (1 Corinthians 12:26–27).
+- In the study, separate Psalm 44:9 from verses 17–18 in the Communion quotation. Explain why John’s insistence on blood as well as water raises the question of the Passion.
+
+## Local release records, 15 December 2026
+
+The accepted review packets and their recorded file hashes matched the current inputs. The canonical Markdown matched the [web receipt](web-artifact.json) with SHA-256 `8031c404d024de2841bc83415f87a3fbcd0ea726c105cb76d83bf1059ae2fe55`. The [web declaration](../web-edition.toml) records the independent inspection of the study alone. All three readers passed conversion checks. The concise and homily readers have converter verification only.
+
+Each output has its own local alpha decision under the standing authorization. The Year B entry in the postconciliar Sunday calendar links all three readers in order under a single publication marker. The limits on the Missal and Lectionary evidence described above remain. No print edition was exported or inspected, and no deployment is claimed.

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: 4e969da12b589875
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-27","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-WIS-001","location":"sections/20-commentary.tex:7, Wisdom 18:16","problem":"The sentence \u2018The sword in his hand is the command he has come to execute\u2019 presents an interpretation as part of the biblical description. Challoner has \u2018With a sharp sword carrying thy unfeigned commandment\u2019 and the Clementine text reads \u2018gladius acutus insimulatum imperium tuum portans\u2019. The identification goes beyond what those two cited forms explicitly say.","required_result":"Keep the description close to the cited wording, for example \u2018With a sharp sword he carries God\u2019s command.\u2019 Alternatively, mark the identification of the sword with the command as an interpretation.","severity":"advisory"},{"id":"STU-COLLECT-001","location":"sections/20-commentary.tex:17, Collect, no. 142","problem":"\u2018Here the petition has already done so\u2019 takes up \u2018mentions the Son by name\u2019. The petition says \u2018Thy beloved Son\u2019 without saying \u2018Jesus Christ\u2019. General Rubrics 115c turns on mention of the Son near the end of the prayer. A reader could miss why this particular conclusion follows.","required_result":"Explain that the petition already speaks of the Son near its end, for example \u2018The usual conclusion names our Lord Jesus Christ. Here the petition itself has just spoken of \u201cThy beloved Son,\u201d so the priest continues \u201cWho with Thee liveth and reigneth.\u201d\u2019","severity":"advisory"},{"id":"STU-SCOPE-001","location":"sections/90-apparatus.tex:9, scope of Gu\u00e9ranger and Schuster","problem":"\u2018With different commemorations\u2019 can suggest both Sunday chapters give directions on this point. Gu\u00e9ranger specifies the octaves and St Thomas of Canterbury in Christmas I, pp. 376 and 380\u2013381. Schuster\u2019s Sunday chapter in The Sacramentary I, pp. 388\u2013390, passes over commemorations, as research/scope.md:31,41 accurately records.","required_result":"Distinguish the sources in the qualification, for example \u2018Gu\u00e9ranger directs other commemorations. Schuster\u2019s account of the Sunday passes over the commemorations.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

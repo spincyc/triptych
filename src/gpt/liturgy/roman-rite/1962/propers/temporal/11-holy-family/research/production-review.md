@@ -37,3 +37,28 @@ The homily follows the interpretation of the Son's obedience in both studies. I 
 A day spent away from church caring for a parent can itself be a day in the Lord's house, as the singer of the Gradual asks. This change in how the listener counts the time depends on the Son leaving the Temple and obeying at Nazareth. The invitation to drive a father to see a friend applies that inference. The four preceding Advent invitations concern repairing a partial account of a quarrel, letting a dying person speak, going with a friend to confession and praying for the Jewish people. The single invitation here draws on the grown son's calculation in Ambrose. The ending follows the Postcommunion from sacramental nourishment to the hope of Christ receiving us at death.
 
 The entrypoint refresh wrote only homily.tex. All three editions passed the content schema check. Component scope and content, assembly, run provenance, generation metadata and web eligibility passed. Homily preflight verified 55 bindings and initially flagged the missing Bible attribution in the note. After I identified the translation there, the repeated reference check confirmed use of all four entries. The other affected prose and rights checks passed. The author conversion preserved all 19 spoken paragraphs, allowing for typographic apostrophes. Its Markdown SHA-256 was `f8bcff9243c6499b79c9f0553f22493025bfc8c8d52c87510bb71a4ff2d17130`. No independent homily review, web inspection or print export is claimed.
+
+## Independent reviews on 14 December 2026
+
+In GPT proper-study run `318848c0b12851b6`, the first research review returned for revision when its inputs changed. The revised account of Psalm 26:10 reports what the singer says and leaves the date of the event open (RES-PS-001). Research review 1 passed after the new registration and preflight. It covered 55 bindings, 68 dispositions, the nine passages in the reception survey and 19 chronology rows. The survey remains limited to the editions and searches in [the research scope](scope.md).
+
+Study review 0 returned the accounts of Lapide and Bellarmine and the link to Ambrose for correction. Review 1 passed the revised account of all eleven appointments and both interpretations. The reviewer checked Ambrose on the Son’s obedience in Luke II.65–66 and distinguished Chrysostom’s image of peace as umpire from Thomas’s explanation of joy in his third lecture on Colossians 3.
+
+The concise study and the homily both passed review 0. The concise reviewer could distinguish the two interpretations at Luke 2:51 and locate the Presentation, the finding of Jesus and the return to Nazareth in the chronology without assigning a date to his growth in v. 52. The homily reviewer traced the invitation to drive a father to see a friend back to Jesus’ obedience at Nazareth and the Gradual’s petition to dwell in God’s house. The delivery time remains an estimate.
+
+The independent web reviewer compared the canonical Markdown and the HTML produced by the site renderer with the TeX and consulted the cited sources. Both tables, eleven appointments, both interpretations and their four senses, 57 notes, links and the colophon passed review 0. This inspection covered neither browser layout nor the companion conversions.
+
+Four suggestions remain open in the reviewed text.
+
+- STU-007. In the first interpretation, line 47, distinguish the wealth a father has built up for his heirs in Ambrose II.66 from what he has spent.
+- SYN-CIT-001. In the concise themes and references, cite Mass rubric 427 for repeating the antiphon and Breviary rubric 237c alongside Mass rubric 431a for the feast’s Gloria.
+- SYN-PRO-001. In the concise commentary, line 22, explain directly how speaking of hurt can accord with asking for peace at home, or omit the introductory sentence.
+- WEB-001. In the second interpretation, line 61, avoid saying Augustine begins with the doctor. In the cited English text of his exposition of Psalm LXXXIV, §8, he mentions the advocate first.
+
+## Local publication checks on 15 December 2026
+
+I checked the recorded result hashes and the inputs of the accepted reviews. All 1,868 research files, 17 chronology computation inputs and eight source admission inputs matched the recorded hashes. The three source entrypoints and the source identities recorded at web review matched the current assembly. These checks cover source files and evidence records. The earlier research and registration records identify the witness files actually inspected.
+
+The three local alpha decisions under `release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/` name the standing authorization `perpetual-public-repository-2026`. The catalogue entry for no. 11 in `library/traditional-latin-mass.md` has a single publication marker and three ChatGPT links in the order Full Study Guide, Synthesis, Homily. The source outputs are `11-holy-family`, `11-holy-family-synthesis` and `11-holy-family-homily`.
+
+Content schema validation with the owning checks passed for all three outputs. A fresh conversion of the study was byte-for-byte identical to the reviewed Markdown and the [web receipt](web-artifact.json), SHA-256 `9d853faf25f9b7224d1475278ed8147962cdb823d7f77700a0c8590792bbe819`. All three readers passed the converter’s fidelity checks. Only the study has an independent web inspection. The concise and homily readers are converter-verified. These checks cover local sources and readers. No PDF was exported, no printed edition was inspected and no deployment is recorded here.

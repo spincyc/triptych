@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: 2ca6b1a2a55ba7c8
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-10","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-001","location":"research/interpretations.md:47, compared with research/scope.md:51","problem":"The joint attribution on Isaiah 12 can suggest that Jerome and Aquinas each give the threefold distinction. Jerome\u2019s In Isaiam IV, lines 116\u2013117, connects the fountains with Gospel teaching and the Spirit. The explicit threefold division belongs to Aquinas, Super Isaiam 12 \u00a784972.","required_result":"Keep the distinction made in the scope record when drafting. Jerome hears Gospel teaching in the fountains and recalls the Spirit\u2019s gift of living water. Aquinas distinguishes teaching, grace and baptismal cleansing.","severity":"advisory"},{"id":"RES-002","location":"research/scope.md:9, research/source-bindings.toml:111 and research/source-dispositions.toml:155","problem":"The ICEL Publication Policies reference gives the correct PDF position as an unqualified page number. The Global Computer Networks section is on printed page 25, PDF page 26. The discussion of the provision\u2019s limits is accurate.","required_result":"Identify the section as \u201cUse of ICEL Materials on Global Computer Networks,\u201d printed p. 25 (PDF p. 26), wherever that locator is repeated for readers.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: 93070e5621f7d0aa
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-03","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/40-kings-in-need.tex:35,55","problem":"\u201cWe have to go to the Lectionary psalm itself\u201d can suggest that the Roman Gradual never joins the kings\u2019 homage to the poor man\u2019s rescue. Its responsory after Isaiah does omit that link (pp. 57\u201358), but the Communion verses include Psalm 71:10\u201312 (p. 59), as line 55 and sections/10-treatment.tex:87 correctly explain.","required_result":"Limit the claim to what is heard immediately after Isaiah and retain the conditional nature of the later chant. For example, \u201cAt this point the Roman Gradual gives us Sheba\u2019s gold and praise. The appointed psalm tells us why the kings bow. We may hear those verses later at Communion.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

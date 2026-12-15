@@ -49,7 +49,7 @@ provider = "gpt"
 run_id = "f9df9fd74526cd90"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
@@ -96,6 +96,18 @@ observation_count = 0
 [[stages]]
 stage = "synthesis-review"
 iteration = 1
+disposition = "PASS"
+run_id = "f9df9fd74526cd90"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 run_id = "f9df9fd74526cd90"
 workflow = "proper-study"

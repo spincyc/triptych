@@ -77,6 +77,9 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 <!-- triptych-publication-id: gemini:liturgy/roman-rite/1962/propers/temporal/03-third-sunday-of-advent -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/11-holy-family -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/41-second-after-pentecost -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/43-third-after-pentecost -->
@@ -134,11 +137,11 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 | 04 | **Fourth Sunday of Advent** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily.html) | [Full Study Guide](../web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.html) · [Synthesis](../web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent-homily.html) | Planned |
 | 05 | **Vigil of the Nativity of the Lord (Dec 24)** | Planned | Planned | Planned |
 | 06 | **Nativity of the Lord (Dec 25)** | Planned | Planned | Planned |
-| 07 | **Sunday within the Octave of the Nativity** | Planned | Planned | Planned |
+| 07 | **Sunday within the Octave of the Nativity** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-homily.html) | Planned | Planned |
 | 08 | **Octave of the Nativity (Jan 1)** | Planned | Planned | Planned |
-| 09 | **Most Holy Name of Jesus** | Planned | Planned | Planned |
+| 09 | **Most Holy Name of Jesus** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-homily.html) | Planned | Planned |
 | 10 | **Epiphany of the Lord** | Planned | Planned | Planned |
-| 11 | **Holy Family (First Sunday after the Epiphany)** | Planned | Planned | Planned |
+| 11 | **Holy Family (First Sunday after the Epiphany)** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-homily.html) | Planned | Planned |
 | 12 | **Baptism of the Lord (Jan 13)** | Planned | Planned | Planned |
 | 13 | **Second Sunday after the Epiphany** † | Planned | Planned | Planned |
 | 14 | **Third Sunday after the Epiphany** † | Planned | Planned | Planned |

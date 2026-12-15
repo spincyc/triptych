@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Compared Lasance pp. 160\u2013161 and 819 with T p. 22 and RG 115c. Restored the third-person conclusion through the response.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "The thanksgiving reported by Augustine XLV \u00a7\u00a78\u20139 supplies the study\u2019s analogy to the sons\u2019 prayer in Aquinas 87767. Bellarmine 44.1 denies discretion over this prophecy.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Checked the English title pages, Schuster\u2019s Sunday, dawn, midnight and John loci and Gu\u00e9ranger\u2019s complete Sunday unit beyond the partial transcription. Registration details follow.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Bound Souvay and Reid, extended Howlett, added receipts and distinguished the ministry, edict and return from the unresolved individual occasion.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Revised propers/verified.md, research/scope.md, interpretations.md, source-bindings.toml and review-dependencies.toml. Both advisory findings are cleared. The scoped binding check found 79 bindings and zero problems. Both chronology --write and --check reported current after the shared orientation update. Uncapped discovery and formulary results are under .scratch/sundays/t07/r2/{discover,formulary,john}.json. The fresh Duffy scan is .scratch/sundays/t07/r2/duffy.pdf with receipts.tsv alongside it (26446400 bytes, registered hash 4f65ad5f). Earlier receipts and bytes are in .scratch/sundays/t07/research/receipts.tsv and the surrounding directory, .scratch/sundays/t07/context, .scratch/sundays/t07/reg1 and .scratch/sundays/books/receipts.tsv with 1962.pdf, lasance.pdf and schuster.pdf. The earlier t07/evidence.tsv predates bindings 77\u201379. The two new article-text payloads are tracked under their existing IDs. Source-registration owns source-dispositions.toml. Recompute digests for changed bindings 40, 41 and 55, and add dispositions for 77\u201379. For 40 include Schuster title PDF 9 and headings pp. 361, 368, 381, 388. For 41 remove the unresolved authorship and translator claims. The Duffy title at PDF 9 confirms Prosper Gu\u00e9ranger translated by Dom Laurence Shepherd. Lines 328\u2013343 reach the Sunday antiphon and meditation only. Both commentary work records list English among original languages despite named translators, conflicting with Catena rule 11. This is a distinct obstacle to reusable admission. Binding 79 covers the original Duffy facsimile, title and pp. 374\u2013381 through the Sunday Mass boundary. Distinguish the rubric and prayer evidence from commentary on Wisdom 18:14\u201315 and Psalm 92:1 at p. 375, Galatians 4:1\u20137 at p. 377, Luke 2:33\u201340 and Psalm 92:1\u20132 at p. 379 and Matthew 2:20 at p. 380. Psalm 44 in the Gradual is printed without separate commentary. Beyond the antiphon the checked transcription does not supply the text. For the non-commentary chronology controls use 55 Howlett lines 179 and 185, 77 Souvay lines 9\u201311 and 78 Reid line 45. No shared files or driver state changed.",
+  "stage": "research",
+  "summary": "Corrected the Collect and Gospel title against Lasance, separated the accounts of the pen and filial prayer, and confined the Gospel\u2019s age statement to Anna. Compared both commentators\u2019 Masses from the printed pages and traced the Korahite estimate to the four checked articles."
+}

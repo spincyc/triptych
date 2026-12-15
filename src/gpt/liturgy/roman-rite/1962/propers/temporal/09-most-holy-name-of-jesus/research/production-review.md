@@ -82,3 +82,39 @@ In the silent reading I distinguished Peter's earlier address to the crowd from 
 The generated entrypoint is current. The content schema passed for all three outputs, as did the component checks, generation metadata, run provenance and web declaration. The homily preflight passed with 54 source bindings and four used references. The study and concise entrypoints, generated chronology and study components retained their prior hashes.
 
 The web check encountered a missing homily entrypoint during discovery of other publications. Direct selection of this homily in the same converter produced Markdown with SHA-256 `3cd4c7d024e5c340847b3888c1b282c0d93dad1802d267a3dfed4d89e0b0c30f`. The 19 spoken paragraphs occur once in order, with typographic apostrophes. No independent review, installation or print export was performed in this authoring stage.
+
+## Independent reviews and local release records, 15 December 2026
+
+GPT run `53e4a6366f5810a4` used `proper-study` version 22. The following reviews passed for the 1962 Mass of the Holy Name. Iterations start at zero.
+
+| Review | Passing iteration | Evidence checked by the reviewer |
+| --- | --- | --- |
+| Research | 1 | The revision corrected the Psalm 8 attribution, the Psalm 144 chant description, the petition for joy in the Postcommunion and two readings of Augustine. The reviewer compared nine chronology groups and both interpretations with their sources. |
+| Expansive study | 1 | The corrected comparison distinguishes willing homage in Thomas from homage out of love or fear in Bellarmine on Psalm 85:9. The opening map now gives the petition of the Postcommunion. |
+| Concise study | 2 | The reviewer checked both explanations of Acts 4:7 in Chrysostom, Homily X. The Acts 4:8–12 row places the council in Jerusalem and gives about A.D. 64 for the book's composition. |
+| Homily | 0 | The reviewer read the whole speech and checked how Peter includes his judges in “we” and how the Secret leads to the invitation to pray for both enemies. |
+| Canonical web edition | 0 | On 14 December the reviewer compared TeX, Markdown and site-rendered HTML with the witnesses. All eleven bilingual texts, both interpretations with four senses each, nine chronology groups and 62 notes were present. All 134 internal links resolved and ten external URLs responded. |
+
+Source registration reconciled 54 bindings and 62 dispositions. It checked 53 available payloads by size and digest and identified another 13 remote or restricted sources by metadata alone. The printed status of the variants in the secondary Benziger OCR remains unresolved. The 1962 Vatican typical edition governs the readings.
+
+### Three remaining advisories
+
+- RES-LUKE-021. “Public fulfillment” in `research/interpretations.md` could suggest an audience for the naming. Luke 2:21 leaves the audience unspecified.
+- STU-004. The bibliographies credit Roger Pearse's transcription of Payne Smith's translation of Cyril, Sermons III and LXIV. At the next research review, check the broader modernization claim in `scope.md` and `source-bindings.toml` against Pearse's introduction and preserve the limit at Sermon III, note 23.
+- HOM-001. The homily credits Jesus with the cure. In the paragraph beginning “At first Peter speaks,” the reviewer suggested describing Peter taking the man's hand without referring to Peter's strength, in light of Acts 3:7, 12 and 16.
+
+### Source and web checks
+
+The content schema and its validators passed for all three declared outputs. The five reviews still match their respective inputs. The source identities from the web review agree with the build record.
+
+| Input or output | SHA-256 |
+| --- | --- |
+| Content | `f3a55a1b0d4240b792370375e100eb599095573fdb75b8feb61b447f88405ebc` |
+| Evidence metadata | `1addc17565d8d330c921c1a19f18ad36907d53c1e4257c51b176f1c8d32bbc11` |
+| `main.tex` edition | `94493d066343f0a42c0544fcb3ac8a7bde20c289c4b41b56a8aa128cae03a195` |
+| `synthesis.tex` edition | `9833d93c2084f1737ee23a651ad343e27048292f6c8f27806a279561e23a87b9` |
+| `homily.tex` edition | `6df37dc491ffecbbc051267dcf6296c27bf96ffaa927f5e551d2ed8d9139cd5d` |
+
+A fresh conversion reproduced the reviewed canonical Markdown byte for byte. Its SHA-256 is `dd3b45ea5f96fe3fe0f158df74f933699ab4bb42d2b0df6d97bdb9a7fb64951a`, as recorded in `web-artifact.json` and `web-edition.toml`. All three readers passed the converter's fidelity checks. The web review covered only the expansive study and excluded browser layout.
+
+The three GPT release records select alpha under `perpetual-public-repository-2026`. The catalogue entry for the 1962 Holy Name, row 09, lists the study, synthesis and homily in that order. Browser product verification, release bindings and the terminal publication gates are separate checks. No deployment or print approval took place during installation. The earlier concise chronology spill remains open for print review.

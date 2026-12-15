@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Psalm 8:2 now has the title\u2019s attribution to David with Corbett\u2019s alternative, an unresolved occasion, a description of 8:2a and a separate Psalter boundary.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "The Psalm 144:21 caption covers the promise of praise and the call to all flesh.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Both interpretations ask for joy by grace and distinguish its ground, the hope of sharing glory and the limit on certainty of election.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Augustine asks the question about the psalmist\u2019s exclamation. God hears both enemies and spares both in his example.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Inspect the 15 downloads at the paths in .scratch/sundays/t09/research/receipts.tsv (including the shared books, local Ordo and Schuster), and the newly checked, already registered Catholic Encyclopedia IV in .scratch/sundays/t09/r2/receipts.tsv. The exact file is .scratch/sundays/t09/r2/CE4.pdf. Images ce-722.png and ce-726.png in that directory show pp. 642 and 644. The printed dates and byline are in different columns and on different pages. All 16 size and digest checks passed. The 53 existing bindings passed the local fingerprint check. No new binding or fragment admission is claimed. See .scratch/sundays/t09/r2/discover and formulary for the uncapped search results. The next stage owns source-dispositions.toml and preflight. The occasion and individual composition dates of the three Davidic Psalms remain unresolved. The printed status of the secondary Benziger OCR variants remains unconfirmed. The local v5 seal preview includes all declared source dependencies. The CLI examples changed during that preview. Both chronology checks passed again on the new version. Use the fresh workflow seal for review.",
+  "stage": "research",
+  "summary": "Revised scope.md, interpretations.md and review-dependencies.toml to distinguish the joy requested after Communion from its grounds, clarify Augustine\u2019s two arguments and document the nine passage groups. Regenerated and checked chronology.toml, chronology-annotations.tex and chronology-table.tex for the qualified Davidic attribution and the two chants."
+}

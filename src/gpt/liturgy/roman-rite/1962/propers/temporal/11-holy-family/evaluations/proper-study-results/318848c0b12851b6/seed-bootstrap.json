@@ -1,0 +1,21 @@
+{
+  "bootstrap_version": 1,
+  "instructions": "EXECUTION POLICY: PROGRAM GATE\n\nThis stage is run by tpt. Do not start any subagent for it.\n\n1. This stage is a program gate. No AI worker runs it.\n2. Run: tools/tpt proper-study liturgy/roman-rite/1962/propers/temporal/11-holy-family advance 318848c0b12851b6 --run-gate\n3. Follow the next packet tpt emits.\n4. Stop only at ACCEPTED or BLOCKED.",
+  "iteration": 0,
+  "normalized_args": {
+    "audience": "adult parish assembly",
+    "date": "2027-01-10",
+    "language": "en-US",
+    "proper": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "provider": "gpt",
+    "research_handoff": "none"
+  },
+  "packet_hash": "97bde1f12df70e88f665c28c5aecd78e3c36e67c3d739df61db69e376301200e",
+  "packet_path": "build/tpt-runs/318848c0b12851b6/packets/scope-gate-0000.txt",
+  "repo_commit": "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+  "run_id": "318848c0b12851b6",
+  "stage": "scope-gate",
+  "workflow_digest": "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+  "workflow_id": "proper-study",
+  "workflow_version": 22
+}

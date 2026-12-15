@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: 4e969da12b589875
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-27","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"propers/verified.md:71,77","problem":"The Gospel title is said to follow Lasance \u2018as printed\u2019. Page 162 (PDF 163) has a comma after \u2018Gospel\u2019 that the collation omits.","required_result":"Restore the comma in \u2018Continuation of the holy Gospel, according to St. Luke.\u2019 or identify the punctuation normalization.","severity":"advisory"},{"id":"RES-006","location":"research/interpretations.md:21","problem":"\u2018Literally ... two elderly witnesses\u2019 gives Simeon's age the same textual footing as Anna's. Luke 2:25\u201338 describes Anna's years and gives no age for Simeon. Both are treated as elders in the reception, including Ambrose II.58, line 112, and a Lapide, Luke, line 719.","required_result":"Name Simeon and Anna in the literal account. If the age of both matters, identify the traditional reading separately.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

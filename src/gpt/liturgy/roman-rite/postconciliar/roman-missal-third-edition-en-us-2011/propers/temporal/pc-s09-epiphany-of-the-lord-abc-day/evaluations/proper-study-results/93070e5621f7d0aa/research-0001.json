@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Checked USCCB no. 20, Ordo p. 15, Roman Gradual pp. 56\u201359 and both Bible divisions. The strophes and response display Hebrew Psalm 72. The Entrance and Communion preserve the Roman Gradual's numbering including 17ab and 17cd. Each use of an opening petition reaches Ps.71.2 without the inscription. Each claim reaches verse 17 once.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Checked Simple Gradual pp. 78\u201379 and both Bible texts. The short Alleluia reaches only Ps.28.2 and Ps.28.11 and its setting concerns worship, strength and peace. The longer chant starts at 1a, omits the rams and reaches both 10 and 11.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "The research files changed are instance/manifest.md, propers/verified.md and research/{context.md,interpretations.md,scope.md,source-bindings.toml,review-dependencies.toml,chronology-inputs.toml,chronology.toml,chronology-annotations.tex,chronology-table.tex}. Both chronology currency checks passed. The 42 table rows match the annotations and cover 19 passage groups. RES-003 is resolved. The 18 uncapped searches, formulary comparison and 73 binding checks are complete. See .scratch/sundays/p09/r2/receipts.tsv and usccb-reader.sha256 for rechecked evidence, .scratch/sundays/p09/research/receipts.tsv and .scratch/sundays/books/{receipts,daily-readings,nabre}.tsv for earlier receipts, .scratch/sundays/attributions/osullivan-1866.pdf and .scratch/sundays/p09/reg1/npnf108.pdf for the scans. No new external artifact. The dated page matches the normalized digest and is restricted. A bound U.S. Lectionary remains uninspected. Registration must reconcile the extended Clementine binding 53 and correct both Duffy reasons for RES-004. Review .scratch/sundays/p09/r2/registration.patch, checked for applicability and left unapplied as source-dispositions.toml belongs to registration. Duffy p. 217 (PDF 227) reads \u2018shall be honourable\u2019. The corrected derivative rightly keeps the American spelling. Leave its text intact.",
+  "stage": "research",
+  "summary": "I restored the U.S. and Roman Gradual psalm references in their own divisions and separated the two Simple Gradual endings. I checked the rebuilt chronology, including the Entrance and Offertory descriptions, and reconciled the collation, inventory, interpretation, Scripture evidence and dependencies."
+}

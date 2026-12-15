@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: 93070e5621f7d0aa
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-03","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"research/chronology-annotations.tex:186\u2013189,222\u2013225 and research/interpretations.md:56,84","problem":"The Roman Gradual Entrance verses and Offertory receive the same setting about the ruler rescuing the poor as the fuller psalm. The rescue comes in verse 12, beyond both these selections. The interpretation correctly treats it as contextual when the responsorial psalm is replaced. A reader consulting only these rows could take it for part of either chant.","required_result":"Keep the shorter settings within their verses or identify the rescue explicitly as wider psalm context. For example, the Entrance petitions God for the king\u2019s justice and depicts the homage of kings. At the Offertory, kings present gifts and the nations serve him.","severity":"advisory"},{"id":"RES-004","location":"research/source-dispositions.toml:554,1156, Duffy 1866 p. 217 (PDF 227)","problem":"Both dispositions quote the facsimile as reading \u201cshall be honorable\u201d. The print reads \u201cshall be honourable\u201d. The derivative validly keeps the digital edition\u2019s American spelling while correcting the erroneous verb.","required_result":"Quote the print spelling in both reasons or isolate the verified change from \u201che\u201d to \u201cbe\u201d and state that the derivative keeps the digital spelling. Leave the corrected reading in the derivative intact.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

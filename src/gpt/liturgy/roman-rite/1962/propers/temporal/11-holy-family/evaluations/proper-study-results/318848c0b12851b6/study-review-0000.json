@@ -1,0 +1,385 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-commentary.tex:69, Offertory",
+      "problem": "The opening three sentences attribute to Lapide two obligations that brought this family to Jerusalem, including the mother's purification. On Luke 2:22 he distinguishes three prescriptions, the period of purification, the mother's offering and the presentation of the firstborn. Crucially, he says Mary was exempt from the law of purification (\u2018lege purificationis nec obligabatur\u2019) and freely observed it in humility (\u2018Voluit tamen B. Virgo humilitatis studio\u2019). The present account reverses his explanation of Mary's conduct.",
+      "repair_target": "study",
+      "required_result": "Distinguish the general provisions of the law from Mary's own reason for observing the rite. For example, \u2018Lapide distinguishes the days of purification and the mother's offering from the presentation of the firstborn. He says that Mary was exempt from the law of purification and chose in humility to observe it.\u2019 Preserve the explanation of Israel's firstborn and make clear which act the chant recounts.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-commentary.tex:13, Introit",
+      "problem": "Bellarmine is made to ask about a man on his way to worship in Jerusalem. In O'Sullivan's Psalm 83, explanation of vv. 1\u20132, the pilgrim is a soul longing for its heavenly home. Jerusalem enters as the decisive premise that the study omits. It had only one tabernacle. That is why Bellarmine rules out the earthly sanctuary as the referent of the plural and recalls the many mansions of the Father's house. The comparison to Ps 83:6\u20138 in the note cannot establish the question as his.",
+      "repair_target": "study",
+      "required_result": "Give Bellarmine's actual reason for inferring heaven from the plural. For example, \u2018Bellarmine counts only one tabernacle in Jerusalem. Why, then, does the singer long for so many? In the plural he hears the many mansions of the Father's house.\u2019 Keep any separate suggestion of an earthly pilgrimage in the study's own voice.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/90-apparatus.tex:16, Ambrose of Milan",
+      "problem": "The link to the principal witness for the first interpretation returns HTTP 404. The case-sensitive title uses \u2018Evangelii\u2019 with a capital E. The correct Book II page returned HTTP 200 and contains the cited paragraphs.",
+      "repair_target": "study",
+      "required_result": "Use https://la.wikisource.org/wiki/Expositio_Evangelii_secundum_Lucam_(Ambrosius)/2 and retain the pinpoint references to II.55\u201357 and 63\u201366.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/00-opening.tex:3, sections/20-commentary.tex:55,61, sections/30-fathers-business.tex:19,35",
+      "problem": "The opening, Gospel commentary and first interpretation repeat the age of twelve, which is the narrated-event date in the Gospel and Communion rows of research/chronology-annotations.tex:93,99. These mentions come directly from Luke 2:42 and agree with the appendix. They add no independent dating claim. Several serve only to identify the same visit again.",
+      "required_result": "Use the events themselves to orient the reader where the exact age does no exegetical work. For example, \u2018When Luke next shows us the family in the Temple, Mary and Joseph have come back to look for Jesus.\u2019 At 20-commentary.tex:61, \u2018After the Passover visit Luke says that Jesus advanced in wisdom.\u2019 Preserve the appointed Gospel and Ambrose's point about wisdom beyond the boy's years.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/20-commentary.tex:29, Epistle",
+      "problem": "After the reference to the person against whom the Colossians have a complaint, \u2018He asks for the forgiveness they have already received\u2019 can sound as though the offender asks to be forgiven. It obscures Paul's command and who must act in Col 3:13.",
+      "required_result": "Name Paul and give the direction of his command plainly, for example, \u2018When one Christian has a complaint against another, Paul asks him to forgive as the Lord has forgiven him.\u2019",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/30-fathers-business.tex:19",
+      "problem": "\u2018He expects them to know where to find him for that very reason\u2019 assigns Jesus a specific appeal to the earlier Presentation. Luke 2:49 speaks of what belongs to his Father. The link to the law his parents observed at the Presentation is the study's own reading of the two passages together.",
+      "required_result": "State that connection in the study's voice, for example, \u2018When Jesus asks why they sought him, we can remember the day his parents presented him to the Lord.\u2019 Retain the distinction in the following paragraphs between belonging to the Father and knowing how Jesus would serve him.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "fathers-business",
+          "kind": "interpretive-lane",
+          "path": "sections/30-fathers-business.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "bond-of-peace",
+          "kind": "interpretive-lane",
+          "path": "sections/40-bond-of-peace.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "fathers-business"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "fathers-business",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "bond-of-peace"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "bond-of-peace",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "8749f879b74b38cbd35177c54c7c2589eeec3635dde8b26e71ff155c4bb4dd06",
+      "src/common/propers-format.tex": "a49c0f162c94f0941dbc88cef944cc5ea65ec92b7a2a376a9c04bd57d8dd0735",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/generated/scriptural-date-location.tex": "89b4e3976d66be8f25418e593af580b4adc0f8786deda3497ffcfb149705d4c6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/main.tex": "7ccbb5d86514fe92ac79dc48d8ebdb2befe85161e927acadb2a10e465e106180",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/propers/verified.md": "9649a26f9aacd220812ea69e1fbf318f500925be0789e34e92da655afb325ce3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/chronology-annotations.tex": "c0c0ef334cf300e7d33ba09acd97c9f875f575e178e0caf23567010fbcc0d105",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/chronology-table.tex": "ac182be01a35eaf34d4371e13d881569e7761789dbf7b68635a2cf32a9615105",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/chronology.toml": "48cc05e9b3cd7d277fafa6c1494cf693935be22d05dd74815434d48b5f01f7f4",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md": "b42ac2f78d3d75c714db454f9e86b3d4d59a89e74251d63aca347c44c53de604",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md": "38711727018903299059b1028464b63e951edceb5d24fef2d782f6c29276d4bd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/source-bindings.toml": "f88bf6b53a35f5ed976b4e95e0a766f5974af63d1eb0bb94e1a4fcf51c983862",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/00-opening.tex": "ff2a0dac7074186933636f8ca503361e651353b4bd02336570a946c4da932301",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/10-appointed-text.tex": "cb095563fa5f4eeac171d694dde429c206a8cfb21c71f89e1e2fe671967d6645",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/20-commentary.tex": "f6d6dd5a383bcc4ef4aa7b116b1b2bad89794b8c5145718857b44f1cf662f5ff",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/30-fathers-business.tex": "9ee89f377fe8e7e4249d3fa706818a0a23b8fb6d51de211bd8b1608be594ffef",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/40-bond-of-peace.tex": "b9fb1904738da95d53bacf92ff955792a359dcb0fc8bff2b53eaaaee78dadf2d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/50-comparison.tex": "41ac887886343b115e8ab12a26d36be9762c54574f70c9464b2ef304b4a1b4a2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/90-apparatus.tex": "bab7cf07fb09502475abe1d7164041550a957298af2a4dd5e6acb3cde9387e88"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74",
+            "318848c0b12851b6",
+            "3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "CHANGES_REQUIRED for the Holy Family expansive study of 10 January 2027 after checking all eleven appointments against the 1962 and Mame Missals, Lasance and Walsh, the Clementine and Challoner texts, and both readings against their cited witnesses, excluding print, web layout and fresh dating of Scripture. Both readings explain their central difficulties well, showing why obedience to Mary tests the claim that obedience proves lesser power (30-fathers-business.tex:35\u201341, Ambrose II.65\u201366) and why peace judges the wrestlers in Chrysostom VIII on Col 3:15 while ordered concord yields joy in Aquinas [87858] (40-bond-of-peace.tex:17\u201333)."
+}

@@ -24,237 +24,94 @@ The two catalogues are [1962](library/traditional-latin-mass.md) and
 | 3 January 2027 | 09 Most Holy Name of Jesus | PC-S09-ABC-DAY Epiphany, Mass during the Day |
 | 10 January 2027 | 11 Holy Family | PC-S10-B Baptism of the Lord |
 
-**In progress, 15 December 2026.** Independent checks of the Fourth
-Sunday of Advent in [1962](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/)
-and [Year B](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/) confirmed the appointments,
-source schemas, six catalogue links and six release records. Converting
-the six editions individually before the citation correction reproduced
-the inspected text. Only the generated revision lines changed in the
-studies and comparisons. The full reader check awaits declarations for
-the six new publications.
+**Six new productions accepted locally, 15 December 2026.** The
+[review history](workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md)
+links each study to its production review and full engine record.
+Separate checks confirmed the existing Advent guides. Each of the
+eight Masses has a full study, a short comparison and a parish homily.
+The six new sets received independent reviews of the research and of
+all three texts. Only the full studies received independent web
+inspection. The tracked reader index still needs to be refreshed and
+checked. No print edition, push or deployment was requested.
 
-The six new productions passed their scope and context steps under
-`proper-study` version 22, seeded at `3a022c7c90`. Each calendar has its
-own study of the Mass. The [U.S. dispositions](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md)
-distinguish the common and Year B alternatives and the Epiphany Day form.
-The French provincial Ordos corroborate the 1962 appointments. Their
-local customs do not govern the general calendar. For the Holy Family,
-the 1962 Missal, pp. 39–40, nos. 261 and 270, confirms the opening
-*Exsultat* and the agreement of the Secret with Lasance p. 181 on
-*deprecántes*. The earlier finding aid and comparison note are corrected.
+### Evidence and scope
 
-The chronology tables now identify Abraham as the father aged a hundred
-at Isaac's birth and explain the conflicting year for the manna in the Haydock
-edition. The Davidic attributions added for 22 verses of Vulgate Psalms
-28, 71 and 92 date neither their composition nor an event. The seven
-attribution tests and both strict coverage checks passed. The new
-attributions do not overlap the 90 existing guide records.
-
-The reader citation for the U.S. bishops' online biblical notes now spells
-out the conference's name under `orientation-v4`. This also changes the
-live notes of the 1962 Fourth Sunday of Advent. In the chronology page
-tests the only remaining failures are the same ten Spanish introductions
-flagged for “corpus” before the citation change. That sentence is present
-at `c572f42c01`. The U.S. Advent guide in English retains its v3 presentation.
-
-After the citation change, a local Chromium check at 390 and 1280 pixels
-found no page overflow in the six Advent readers. All 349 body references
-and 115 contents links resolved. The two expanded citations in the
-1962 study accounted for all changes to the body of the text.
+The six new productions began at `3a022c7c90` under `proper-study`
+version 22. The [U.S. dispositions](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md)
+distinguish the common and Year B alternatives and the Epiphany Day
+form. The [2027 register](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2027.md)
+identifies both January appointments. The French provincial Ordos
+corroborate the 1962 appointments. Their local customs do not govern
+the general calendar.
 
 The [Catena](docs/catena-collection.md) and [Scripture index](docs/septuagint-index.md)
-now include 156 additional verified passages. The references follow the
-commentators' own biblical subjects, including those that differ from the
-appointed verses. The [canonical extents](src/sources/commentary/fragment-loci/)
-and [source records](src/sources/works/) retain those distinctions. The full
-library passed validation with 106,598 passages. Corrections to Augustine
-and Bellarmine are separately identified and traceable to the witnesses.
+include 156 additional verified passages. Corrections to Augustine and
+Bellarmine remain traceable to the witnesses. The six studies reconcile
+372 bindings with 463 decisions covering 255 distinct admitted passages.
+The full library passed validation with 106,598 passages and 12,856
+bindings. The first attempts to compute the research evidence exceeded
+ten minutes. At `5a2d669309` the [engine](scripts/_workflow.py) began
+allowing the same thirty minutes as the checks it repeats. All nineteen
+gate, review and routing tests passed.
 
-The six source checks reconciled 360 local bindings to 441 decisions,
-including 255 distinct admitted passages. Independent research and text
-reviews, final source and reader validation and catalogue entries remain
-open. The U.S. Holy Family study must preserve the difference between the
-published heading of Psalm 105 and the verses printed on the readings
-page until the printed national Lectionary can be checked.
+The six runs reached `ACCEPTED` with all five publication checks passing
+for each guide. A second export reproduced all 191 packets and their
+results byte for byte.
 
-The strict source projection and `make check-sources` passed after the
-two indexes were refreshed. The first six attempts to prepare a research
-review exceeded the ten-minute limit on computing its evidence. None
-produced a verdict. The [engine](scripts/_workflow.py) now gives this
-step the same thirty minutes as the checks it repeats. The review still
-requires the entire comparison at dispatch, submission and final audit.
-The nineteen gate, seal and routing tests passed.
+The 18 new release records and six catalogue rows leave the existing
+Advent records intact. The 13 checked browser products contain 3,099
+files. All 24 reader texts match the local conversions. Chromium checked
+each at 390 and 1280 pixels. The 1,677 body references, 550 contents links
+and 24 date selectors worked. The combined catalogue contains 215 works,
+349 documents and 513 issues.
 
-First research reviews found repairs in the two December 27 and two
-January 3 guides. Both January 10 reviews passed on the earlier inputs.
-The changed evidence requires a new check of all six. Among the
-corrections are the third-person conclusion of the Sunday Collect in
-Lasance p. 819 and the distinction between an explanation of an individual
-verse and a proposed reading of the whole Mass.
+After archiving the runs, `make check-sources` passed with 190 GPT
+publications and 5,592 files in the inventory. Repeating the browser
+build and verification reproduced the same descriptor and reader texts.
 
-The [chronology](guidance/scripture-chronology.md) now distinguishes
-Psalm 144:21 by itself from the Advent pair of 18 and 21. The Holy Name
-Introit retains the Davidic title of Psalm 8 and an unresolved occasion.
+### Shared chronology and earlier editions
+
+The [chronology](guidance/scripture-chronology.md) identifies Abraham as
+the father aged a hundred at Isaac's birth and explains the conflicting
+year for the manna in Haydock. Luke and Maas agree on the age of twelve
+at the Finding in the Temple. The table gives priority to Luke.
+The Davidic titles for 54 appointed verses of Vulgate Psalms 18, 26, 28,
+30, 67, 71, 92 and 95 establish no composition date. The occasion given
+in the heading of Psalm 95 remains distinct.
+
+The Holy Name Alleluia takes Psalm 144:21 alone. The Advent pair includes
+verse 18. The selections now receive separate descriptions. The two
+petitions in Hebrew Psalm 72:1–2 share one chronology query at 71:2 in
+the Clementine and Challoner division. The inscription is separate.
 The Epiphany chants retain the printed verse divisions, including the
-blessing at Vulgate Psalm 28:11. The two petitions in Hebrew Psalm 72:1–2
-share one chronology query at 71:2 in the Clementine and Challoner
-division. The inscription is separate. The Korahite estimate distinguishes
-the decree permitting the return from the return of the first group.
+blessing at Vulgate Psalm 28:11. The Korahite estimate distinguishes the
+decree permitting the return from the return of the first group.
 
-All 94 targeted tests passed. Eleven conversions checked the impact on
-older studies. The shared tables also reach GPT Trinity Sunday, both
-Ninth Sundays after Pentecost and both Christ the King guides. Four of
-the six `proper-chronology` examples already diverged before this change.
-The saved Claude Ninth Sunday record was stale even at `5a2d669309`.
-The command example now checks the current GPT Fourth Sunday of Advent
-record and the separate Ninth Sunday summary still exercises Psalm 8.
-The older Claude snapshot remains as saved.
+The 106 targeted tests and 20 command examples passed. All 22 conversions
+of earlier editions sharing the verses succeeded. The shared changes
+also reach GPT Trinity Sunday, both Ninth Sundays after Pentecost and
+both Christ the King guides. The expanded name of the U.S. bishops'
+conference in `orientation-v4` accounts for the two changed citations
+in the 1962 Fourth Sunday of Advent. The U.S. Advent guide retains v3.
 
-Further checks of the Douay and Clementine headings extend the Davidic
-attribution to 32 appointed verses of Psalms 18, 26, 30, 67 and 95.
-The Psalm 95 heading also places the building of the house after the
-captivity. Its setting remains separate. The Holy Family Gradual asks to
-dwell in the Lord's house for life. Both cuts of Psalm 117 in the Baptism
-study retain the blessing and the light. On the Finding in the Temple the
-reader appendix now shows that Luke and Maas agree on the age of twelve.
-Their citations and the priority of Luke's testimony remain explicit.
+### Qualifications
 
-The 106 targeted tests and 20 command examples passed, including the
-updated count for the Ninth Sunday Offertory. All 22 conversions of
-earlier editions sharing these verses succeeded. The second registration
-round now accounts for 372 bindings and 463 decisions in the six new
-studies. The library passed validation with 12,856 bindings in all.
-
-All six revised research reviews passed for drafting. The second
-registration round passed the individual checks, the strict source
-projection of 861 files and `make check-sources`. The 255 distinct
-admitted passages remain unchanged. In the studies, distinguish the
-angel's instruction from any conjecture about who witnessed the naming
-of Jesus. For the U.S. Holy Family, distinguish the two transmissions
-of Aquinas on Hebrews, the verses Cyril discusses together and
-Chrysostom's question about Paul. At Epiphany the solemn blessing asks
-for perseverance in faith, hope and charity.
-
-All six expansive drafts passed their first source preflight. The first
-study reviews requested revisions in each. At 1962 no. 176, the Vatican
-Missal p. 26 and Pustet p. 23 both print *solemnitate*. The corrected
-collation returns through research review. The Holy Name Postcommunion
-asks that we rejoice at our own names written in heaven. In the Holy
-Family reading of Psalm 83, Bellarmine argues from the single tabernacle
-in Jerusalem. The U.S. studies distinguish the chant options from the
-readings, the opening petitions of the Epiphany blessing from their
-application and the witnesses to the voice at Christ's Baptism.
-
-Second independent study reviews passed the two January Sundays in both
-forms. The guides credit Roger Pearse's transcription of Cyril's early
-sermons and distinguish the transmission of Aquinas on Hebrews 1 from
-Hebrews 11. In the research record the Holy Name scope and binding still
-say “modernized”. Follow the more precise credit in the study and
-production review. The third U.S. Holy Family registration credits
-Remigio Nanni at binding 45. The revised evidence distinguishes the
-Simple Gradual's chant after the first reading from the choices after
-the second in no. 20. The printed national Lectionary has yet to
-resolve the U.S. Holy Family Psalm 105 discrepancy.
-
-The second study review of the Sunday within the Octave passed after
-the new research assessment. All fifteen bilingual texts were checked.
-Independent reviews have passed the comparisons and homilies for 1962
-Holy Family, Epiphany and Baptism. At Epiphany the king on whose help
-the Magi might count is the newborn child. In the Baptism homily
-Augustine quotes Paul's words on suffering and rejoicing with another
-member of the body. The reviews note where a listener might miss these
-references. All three 1962 Holy Family sources passed content validation.
-The remaining December revisions and companion reviews, conversion,
-catalogues and reader checks remain open.
-
-These are source and reader editions. In a Holy Name draft typesetting
-check the twenty chronology rows and psalm key fit page 2, but the last
-three explanatory lines flowed onto page 3. At Epiphany the 43 rows
-occupied two pages, so commentary began on page 6. Neither comparison
-meets the print opening positions. No print edition or pagination
-approval is claimed.
-
-Both December corrections passed the local registration checks, the
-working projection and the combined library audit. The full
-`make check-sources` replay passed after a fresh inventory of the
-revisions. The U.S. Holy Family preflight passed with 2,042 input
-files matching the review packet. The Holy Name comparison now reports
-what the rulers asked in Acts 4, leaving Chrysostom to explain why.
-It passed the third assessment.
-
-The [1962 Holy Family](src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/)
-source checkpoint is `7a1d4665e3`. The web study passed independent
-comparison with the sources. All 57 notes, 124 internal references and
-16 external links checked out. The reviewer notes that Augustine gives
-the example of the advocate before the physician. The three local readers
-passed layout and link checks at 390 and 1280 pixels. Installation and
-the final checks on the full set remain open.
-
-The third review of the U.S. Holy Family evidence passed, including
-the ordering of the chants. The study still needs to reflect the change.
-The Sunday within the Octave comparison and Holy Name homily passed
-their independent reviews. The six U.S. January editions passed source
-validation and the combined checks against their accepted research
-and text reviews. The [2027 register](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2027.md)
-identifies both national appointments. Each edition now depends on the
-corresponding shared formulary when built for print.
-
-Both web studies from `fa21964230` passed independent review. The six
-U.S. January readers passed layout checks at both widths, including 448
-body references and 168 contents links. At Epiphany the opening repeats
-the title. In the Baptism Communion, take care to distinguish the end of
-Psalm 44:9 from the start of verse 17. The dated page for the Baptism
-matched the saved witness when the reviewer's live request encountered
-a connection check.
-
-The 1962 Holy Name homily *When Peter Says We* passed independent
-review. Peter offers the man his hand. He attributes the power to heal
-to Christ. All three Holy Name sources passed content and assembly checks,
-and the review inputs matched. The December 27 homily in the 1962
-calendar and the amended U.S. study have reached independent review.
-
-The two December 27 reviews passed. In the 1962 homily Anna's service
-in the Temple illustrates the freedom of God's children. In the longer
-chant of the U.S. study distinguish the resolve to seek God's face
-in the Simple Gradual, p. 73, from the past tense in Challoner's
-Psalm 26:8. The 1962 source validation matched the fifteen Latin and
-fifteen English passages against the collation, with a separate check
-on all three documents.
-
-The Holy Name web study from `b7fdab62c3` passed independent review.
-It retains eleven bilingual texts, 62 notes and 134 internal links.
-The three local readers passed the narrow and wide layout checks.
-All four January studies now await catalogue and release work.
-
-The 1962 Sunday within the Octave passed the combined source checks
-and reached a clean checkpoint at `c023fa3804`. Its conversion retains
-78 notes and all nineteen chronology rows. The three readers passed
-the local layout checks. The U.S. Holy Family comparison includes the
-distinct chant options and identifies the printed-volume question at
-Psalm 105. Independent review, its homily and publication work remain.
-
-The first comparison review reopened the U.S. Holy Family study over
-Psalm 26:8. In the Simple Gradual's longer chant a plural call to seek
-God's face receives a singular answer in the future. Challoner also
-gives a past search. The corrected study and the comparison both
-passed further independent review. The homily follows Abraham's hope
-for Isaac through the Presentation to the prayer after Communion.
-Its review recommends saying that Jesus took on our human nature
-when reading the passage on his coming to Jerusalem aloud.
-
-The 1962 Sunday within the Octave passed web review. The example of
-childhood at the opening applies Paul's comparison in Galatians 4.
-All fifteen pairs of Latin and English texts came through the conversion.
-All six new guides have passed separate research, study, comparison
-and homily reviews. The U.S. Holy Family still needs combined source
-validation and its web inspection before final installation checks.
-
-The U.S. Holy Family assembly and all four reviews matched the
-sources at the combined checks. All six sets of three sources have
-passed this step. The inventory at this checkpoint describes 190 GPT
-publications and 5,395 files. It adds 221 files and updates three
-existing registry records. The web inspection for the U.S. Holy
-Family and the combined catalogue, reader and release work remain.
+- The U.S. Holy Family study preserves the difference between the heading
+  of Psalm 105 and the verses in the third stanza on the readings page.
+  The printed national Lectionary still needs to be checked.
+  For clarity when reading the homily aloud, the reviewer recommends
+  “he had taken on our human nature” for the reference to the Incarnation.
+- The Holy Name scope and binding say “modernized” where the colophons
+  support a credit for transcription. Follow the study and production
+  review for Roger Pearse's contribution to Cyril's early sermons.
+- Draft typesetting put three lines of the Holy Name comparison on page 3.
+  At Epiphany the 43 chronology rows took two pages and the commentary
+  began on page 6. Both comparisons need layout work before print approval.
+- Ten chronology page assertions still flag “corpus” in Spanish
+  introductions present at `c572f42c01`. The saved Claude Ninth Sunday
+  record was stale before the chronology work. It remains as saved.
+  The command example checks the current GPT Fourth Sunday of Advent
+  record. A separate Ninth Sunday summary still exercises Psalm 8.
 
 ## The Catholic Canon of Scripture, 15 December 2026
 

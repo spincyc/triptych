@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: 53e4a6366f5810a4
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-03","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-004","location":"sections/concise/04-themes.tex:27","problem":"\u201cAt the Alleluia Bellarmine hears\u201d can make him sound like a commentator on the celebration. The cited page (456) concerns the first and last verses of Psalm 144. The link to this Alleluia is the study\u2019s application.","required_result":"Attach the attribution to the psalm. For example, \u201cAt the Alleluia we sing from the end of Psalm 144. Bellarmine hears the singer renew the promise of daily praise he made at the beginning.\u201d","severity":"advisory"},{"id":"SYN-005","location":"sections/concise/10-commentary.tex:68","problem":"\u201cAnother part of the same psalm invites us to ask whether we want their company\u201d credits the psalm with the writer\u2019s application. The question arises when Augustine\u2019s two petitioners are heard alongside the promise to all nations.","required_result":"Put the inference in the reader\u2019s voice, for example, \u201cWould I be glad to meet my enemy there?\u201d Or let the example at 78\u201380 raise the question without this transition.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

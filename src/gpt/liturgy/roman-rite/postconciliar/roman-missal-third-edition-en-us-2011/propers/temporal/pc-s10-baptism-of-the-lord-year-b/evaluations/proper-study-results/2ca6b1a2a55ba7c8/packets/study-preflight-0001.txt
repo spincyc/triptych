@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: 26fd63bbfbd4cb9d8f7edf329c000acd8b22a3e6ba13dcfaada20fc5b7349a74
+RUN_ID: 2ca6b1a2a55ba7c8
+COMMIT: 3a022c7c902f36c6c2fc9e39e1db6d8cfd3c9c10
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-10","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/30-witness.tex:45\u201349,76","problem":"The sequence at Caesarea is accurate, but \u2018Peter had to hear what God had done for Cornelius\u2019 can suggest he still needed the information to be persuaded. The messengers had told him about the angel in Joppa (Acts 10:22). Chrysostom, Homilies on Acts XXIII.1 on 10:29, says Peter already knew why they had sent for him and wanted to hear them profess it themselves.","required_result":"Explain why Peter asks a question he can already answer. In the moral sense, \u2018Before Peter preaches, he lets Cornelius speak for himself\u2019 would preserve the application to listening while making its basis clearer.","severity":"advisory"},{"id":"STU-006","location":"sections/50-comparison.tex:3","problem":"The comparison opens in Mark and immediately introduces Chrysostom\u2019s puzzled bystander without identifying Matthew. This compresses away the distinction the study taught in sections/30-witness.tex:5\u201311. It is Matthew\u2019s \u2018This is\u2019 that leaves the bystander wondering which man the Father means.","required_result":"Name each evangelist at the point of comparison. For example, \u2018In Matthew, the dove shows Chrysostom\u2019s bystander whom the Father means. Bede, reading Mark, thinks of the many who will go into the water after Jesus.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
