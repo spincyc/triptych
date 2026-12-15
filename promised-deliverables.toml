@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-catholic-canon-2026-12-15"
 owner = "PROJECT-WORK.md"
 promise = "Give a concise synopsis and a sustained Catholic argument for one biblical canon, including its disputed books and portions."
-state = "complete"
+state = "in_progress"
 
   [[deliverables.requirements]]
   id = "books"
@@ -53,6 +53,11 @@ state = "complete"
   path = "es/library/faith.md"
   needle = "Previsto · [en inglés](../../web/gpt/articles/faith/the-catholic-canon-of-scripture.html)"
   evidence = ["es/library/faith.md", "library/faith.md", "tools/tests/test_site_languages.py"]
+
+  [[deliverables.requirements]]
+  id = "greek-source-records"
+  criterion = "Include the Greek 2 Maccabees verse table and its TEI source record in the release inventory and verify the assembled Pages artifact."
+  status = "open"
 
 [[deliverables]]
 id = "gpt-es-studies-main-2026-12-14"

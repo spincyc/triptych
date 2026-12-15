@@ -34,6 +34,16 @@ validation passed afterward. Each rendered catalog links to the English
 reader exactly once. The only site source whose digest changed was
 `es/library/faith.md`. The full corpus index check passed.
 
+The catalog repair reached `main` at `661c47f867`.
+[Pages run 49573560954](https://github.com/spincyc/triptych/actions/runs/49573560954)
+passed the source checks and all eight print partitions. Verification
+of the assembled site found two records missing from the release inventory.
+The study uses Swete's Greek text of 2 Maccabees 6:19 and 6:28. The
+verse table and the TEI edition from which it derives each have an
+artifact record. The scoped release refresh added exactly these two
+records, preserving all 34,042 prior source hashes. Independent
+verification of the assembled site remains to be run.
+
 ## Integration of 27 GPT Spanish editions, 14 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-main-2026-12-14 -->
