@@ -5,7 +5,29 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-15.
+Last reconciled: 2026-12-14.
+
+## Four Sundays from Advent to January, GPT English studies
+
+<!-- promised-deliverable: gpt-sunday-propers-2026-12-20 -->
+
+The request covers the next four Sundays from 14 December 2026 in each
+Missal. Each new guide has an individual production and independent
+reviews under the [three-document profile](guidance/liturgy/propers-three-documents.md).
+The two catalogues are [1962](library/traditional-latin-mass.md) and
+[U.S. postconciliar](library/novus-ordo-liturgy.md).
+
+| Sunday | 1962 Missal | U.S. Roman Missal |
+| --- | --- | --- |
+| 20 December 2026 | 04 Fourth Sunday of Advent | PC-S04-B Fourth Sunday of Advent |
+| 27 December 2026 | 07 Sunday within the Octave of the Nativity | PC-S06-B Holy Family |
+| 3 January 2027 | 09 Most Holy Name of Jesus | PC-S09-ABC-DAY Epiphany, Mass during the Day |
+| 10 January 2027 | 11 Holy Family | PC-S10-B Baptism of the Lord |
+
+The two Fourth Sunday guides already have studies, concise comparisons
+and homilies. Their current sources and readers await verification.
+The remaining six guides are new. Their evidence, studies, independent
+reviews and local catalogue entries are outstanding.
 
 ## The Catholic Canon of Scripture, 15 December 2026
 

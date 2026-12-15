@@ -551,6 +551,18 @@ Spanish sacramental treatise and at-a-glance companion
 - Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent`.
 - Authorized 2026-12-13: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent`.
 
+The 14 December 2026 request covers four Sundays in both Missals. The
+Fourth Sunday of Advent already has both GPT studies. The next three
+Sundays open these English targets, including the U.S. Epiphany Mass
+during the Day. Each target has its own study, comparison and homily.
+
+- Authorized 2026-12-14: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity`.
+- Authorized 2026-12-14: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b`.
+- Authorized 2026-12-14: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus`.
+- Authorized 2026-12-14: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day`.
+- Authorized 2026-12-14: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/11-holy-family`.
+- Authorized 2026-12-14: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
