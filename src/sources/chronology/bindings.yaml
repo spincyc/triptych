@@ -449,6 +449,16 @@ bindings:
       - bible:clementine-vulgate:Ps.18.1
   - relation: traditional-attribution
     event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 19}]
+    note: >-
+      The Douay title "A psalm for David" and the Clementine "Psalmus David"
+      name David. Neither specifies the occasion of the prayer for the king
+      or dates its composition.
+    sources:
+      - bible:douay-rheims:Ps.19.1
+      - bible:clementine-vulgate:Ps.19.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
     scope:
       - {book: Ps, chapter: 26, first: 4, last: 5}
       - {book: Ps, chapter: 26, first: 7, last: 9}
