@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-14"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:ccc544e2533474fd1d8b5c8fd9ea338fe0c3445984ef694d111e1c822eec4fa4"
+inventory_snapshot = "sha256:56208948ccba3a8c68399097cfbf72660559fa0a88aaff7ffa08f04a9899a7ff"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:07fbac1eda99b84c839059cbb7de626f81ae86c86eecdfe50fa0353e06a43111"
-canonical_catalog_snapshot = "sha256:d1b2143deced2babb6d4735659098cc0b1ca6843a35fe7ae95a205f8a33168ff"
+classification_snapshot = "sha256:d2e9253988c9103a4e36ad47de29bbbb5a7395d4762e2766b46f53ccdaeb10a3"
+canonical_catalog_snapshot = "sha256:d6e953b1a4d1c6228ad2e772290cab1b03956edf423bde02e4ee4044e8dd1ae6"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:d4061bebc12482c0cab7054052d57f9eb071bf5595228a7a5d095bdc4a9c50e8"
+snapshot = "sha256:e411bc010f591f1d532b320417315be2838e13dd158c4c498c4e0eb199fba128"
 families = []
 
 [[review_units]]
@@ -19,6 +19,46 @@ review_state = "pending"
 [[review_units]]
 owner_id = "articles/canon-law/natural-positive-divine-human-law"
 surface_snapshot = "sha256:bb75d584a21d5f06b5fc36f0c0188934516fd14a86b49e4ceb95330f2f1159eb"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/catholic-doctrinal-authority"
+surface_snapshot = "sha256:cbd7b2ac152d5d9c7f9c273ae0802cf9df03abd6cf5ede8e6180e47186dbac08"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/four-last-things-01-death"
+surface_snapshot = "sha256:2f0154a92db0400aa1773ecd7821b00b357af424381f77a607e237a2c5667c60"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/four-last-things-02-judgment"
+surface_snapshot = "sha256:096b2e7c6b24b044df5c7dc15bda414f76f52de77c60d5c1f258d93434ca026e"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/four-last-things-03-hell"
+surface_snapshot = "sha256:13ee079001651517fb4153946f0350bd2def9083e3ab37e3a80101eeee65965b"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/four-last-things-04-heaven"
+surface_snapshot = "sha256:3939ae6df8c2e312fcdc2f2ffd4f82d4fa369f3ca8602bb2fc64bcc219238b0a"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/last-supper-calvary-and-the-mass"
+surface_snapshot = "sha256:ed8d2d5b43f9091cab38f441fc0f2265644eec82019174c3a7787b4be4eba213"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/that-great-and-terrible-commerce"
+surface_snapshot = "sha256:68f571382eb1825af4fac0117b3e44fa8895d7b80ac5050a23136d236f5e5cf0"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/scripture/john-6-bread-from-heaven"
+surface_snapshot = "sha256:c53f44f673c33f77272b50758a6101738a41ac5154855d2650680012aede65ec"
 review_state = "pending"
 
 [[review_units]]
@@ -114,6 +154,26 @@ review_state = "pending"
 [[review_units]]
 owner_id = "articles/scripture/the-linen-cloths-at-the-empty-tomb"
 surface_snapshot = "sha256:374b862a0bd08868d2637b0b8f6cf2442f7d1b764158d5d312aa0c4546332dc4"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/saint-augustine-of-hippo"
+surface_snapshot = "sha256:d1767369d7cb43b86cda221cc724c0fcc930e785a700e21b4c5fe45be124000b"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/saint-paul"
+surface_snapshot = "sha256:1b1b5c65b87b87c63332a8df841896db1e613c2913108cfe90565bb8c9d92938"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/saint-peter"
+surface_snapshot = "sha256:55bac10e0bb622c03808771d43cf0f66f869710102a2af1d0ce378e1af87fe1d"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/saint-thomas-aquinas"
+surface_snapshot = "sha256:a6a4ffe87d9fc7013cbdcb36381b2a4f228c06498ccf69815008d6614d4c6aaf"
 review_state = "pending"
 
 [[review_units]]
@@ -342,6 +402,26 @@ surface_snapshot = "sha256:e40ff472f840ea2cf27c406b8cda8f9adbb963b287907c92ba4de
 review_state = "pending"
 
 [[review_units]]
+owner_id = "devotions/es-us/novenas/00-ascension-to-pentecost"
+surface_snapshot = "sha256:934ec43f55609ab32be21a636e35d16f8fd1f683d46aa2a053b46f5c99cc8e49"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer"
+surface_snapshot = "sha256:227be2e00be756e8963f6ca807f7055d42464106ce7cd832f61f8b40e8635480"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "devotions/es-us/novenas/10-our-lady-of-mount-carmel"
+surface_snapshot = "sha256:867fe2b9eedbf503ab0f90825f369acf88728de6dfecd8df9564043eeaa32fa4"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer"
+surface_snapshot = "sha256:4846f06572b84d2edeecd12a367ed1a9bedd3371b1a725ef29a35510d7917843"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "devotions/novenas/00-ascension-to-pentecost"
 surface_snapshot = "sha256:f7f715bd6b6e4ba25ea4d571c39eff4d1c015b9fb8b3ee2222ea77d937596611"
 review_state = "pending"
@@ -402,6 +482,11 @@ surface_snapshot = "sha256:38b7fddc885253b478429704ae0439d3c8d3fbbf37bd5b639ae78
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass"
+surface_snapshot = "sha256:2ba7955ab58209c420bb0782bb23d03452e90fca7f814d01183bbc3c8c1967eb"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
 surface_snapshot = "sha256:5d6ea24c624ab18c77145b2baa9f9dca4c1a144b676ccdc100e3b4937252ffe1"
 review_state = "pending"
@@ -419,6 +504,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent"
 surface_snapshot = "sha256:ee171e9c5f11991d35439fee19282648aa2cf35b0e31fc6f14389f4f7fcf2b0d"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"
+surface_snapshot = "sha256:e5a0a513367090b40884097e7e67bdbf3f6c68a37eee69f199a7db3bc58fb583"
 review_state = "pending"
 
 [[review_units]]
@@ -682,6 +772,11 @@ surface_snapshot = "sha256:cc73712a8cd9f82a538c9b4d12cb9c3ba3e7197c9e904e2a7b4d3
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass"
+surface_snapshot = "sha256:8931c2ac2bf541ba0df2eed5c7e4ec30f133e7a0dcd479ea4e5ba03afb351511"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-b"
 surface_snapshot = "sha256:68d272853381ad606c57cde50c5d7ddc9bf1b8fbb1db203907c855f12628dad0"
 review_state = "pending"
@@ -837,8 +932,18 @@ surface_snapshot = "sha256:f09593c9d27e378bec24a5c5929b8910496c9f6e59960fc4ecd05
 review_state = "pending"
 
 [[review_units]]
+owner_id = "owner.articles.es-us.faith.four-last-things"
+surface_snapshot = "sha256:fff0247359566792b1cad97812ac14e7a95c1f86c1869835e8b921aaeb6fa775"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "owner.articles.faith.four-last-things"
 surface_snapshot = "sha256:155dd1d3053958b0a23da517170b31cd779391c18e6eaa45104fc36a4bc83461"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "owner.biographies.es-us.shared"
+surface_snapshot = "sha256:ac0675a77b4cf1cdd5e6ecb1fee120054c7c7b7d2dc9f99855331b769f9fffca"
 review_state = "pending"
 
 [[review_units]]
@@ -849,6 +954,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "owner.curriculums.ecclesiastical-latin"
 surface_snapshot = "sha256:4378f454d1b5858dcd5a0e70b928d94220daafcdee9f97c1202e7722112418de"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "owner.devotions.es-us.novenas.shared"
+surface_snapshot = "sha256:1ec7ff398bd8734878cda8fa10faf9429a43503f5c34d66245a4fffd15d68184"
 review_state = "pending"
 
 [[review_units]]
@@ -892,6 +1002,11 @@ surface_snapshot = "sha256:4b6dc919cb4fc253c36bfb2606b7f1001aa65033625d096de8e5f
 review_state = "pending"
 
 [[review_units]]
+owner_id = "owner.theology.es-us.mariology.shared"
+surface_snapshot = "sha256:369f6ca28d0a8767b104d2112a79eb58c0e5bb760b472668520e5354a72a823d"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "owner.theology.mariology.shared"
 surface_snapshot = "sha256:e08e4ed137fc8d38065437c7914d053f3ac83e1e8090f56e14a39510abfab61f"
 review_state = "pending"
@@ -907,6 +1022,41 @@ surface_snapshot = "sha256:c04e080f0916d95bae6e55dbed6b34a5ea7b831d0dda64a1e91e3
 review_state = "pending"
 
 [[review_units]]
+owner_id = "theology/es-us/angelology"
+surface_snapshot = "sha256:39144b0c9f505a7e007e1f6b8bfa5319499eec607e9da98e9b0af62e5bef710f"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/angelus"
+surface_snapshot = "sha256:bca6dba19b1db253d59aa47be3f86fa2acda66723c694211313e2c48151b4405"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/doctrinal-authority"
+surface_snapshot = "sha256:b5e644f1954d65c10fa6abd7ccf64aff057de1c5dc7002a9a57b654d05d05911"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/guadalupe"
+surface_snapshot = "sha256:b8000d56e0854375306c77c259609fa41b4c950873a4aca9296c878bf52a6c1a"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/marian-dogmas"
+surface_snapshot = "sha256:9b6fcfa689b5cf3443ef5a8360d1f20ca0820a2bfd927e6e0f38e071b752d3a8"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/regina-coeli"
+surface_snapshot = "sha256:40ff6c5df25d9447a7e055b84b90ef907b60dfdf79190fdf3337c66eae5b565e"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/rosary"
+surface_snapshot = "sha256:ea333cdebd8f33c0d102b746ee1d5006cb5836e25734d12f91a4ab385ed7d5dd"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "theology/es-us/sacraments"
 surface_snapshot = "sha256:19fa844e4c485d512ee374949868e84ae210aa2e8fb06d14f88b9e78aabd95ef"
 review_state = "pending"
@@ -914,6 +1064,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "theology/es-us/sacraments-at-a-glance"
 surface_snapshot = "sha256:a4a0bcdeb333b50b2d54dce0d6ec697cd52ae22bee90a67c7528b80730ded996"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/virtues"
+surface_snapshot = "sha256:17667aaaff456ba38623f4f3fa0bfb2d77cb43a7121195161708c044e8c1c384"
 review_state = "pending"
 
 [[review_units]]
