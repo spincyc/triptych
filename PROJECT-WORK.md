@@ -17,9 +17,13 @@ synopsis, then argues for one canon on the authority of Christ's Church.
 It covers seven whole books, the longer Esther and Daniel, Jesus' words,
 apostolic use, reception and definition. The article distinguishes the
 possible quotation at Mark 10:19 from explicit citation. The independent
-reading and revisions are recorded in `research/cold-review.md`. The
-document content and web conversion passed. The shared inventories and
-reader index still require verification against the committed article.
+reading and revisions are recorded in `research/cold-review.md`.
+The source audit maps the references to the argument.
+
+The article is complete locally. Content, schema, source inventory,
+web conversion and reader index checks passed. Two independent builds
+produced the same article and catalog entries. The release inventory
+includes the Faith edition. No push or deployment was made.
 
 ## Integration of 27 GPT Spanish editions, 14 December 2026
 

@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-catholic-canon-2026-12-15"
 owner = "PROJECT-WORK.md"
 promise = "Give a concise synopsis and a sustained Catholic argument for one biblical canon, including its disputed books and portions."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "books"
@@ -36,7 +36,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "reader"
   criterion = "Record sources and independent reader review, make the Faith edition discoverable and check the canonical source and web conversion."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/research/source-audit.md",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/research/cold-review.md",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/web-edition.toml",
+    "library/faith.md",
+  ]
 
 [[deliverables]]
 id = "gpt-es-studies-main-2026-12-14"
