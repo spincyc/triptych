@@ -10,41 +10,85 @@ state = "in_progress"
   id = "fourth-advent"
   criterion = "Verify both existing 20 December studies and their concise and homily companions against the current source and reader contracts."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/web-edition.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "t07"
   criterion = "Produce and independently review the study, comparison and homily for 2026-12-27 in 07-sunday-within-octave-of-nativity under the proper-study workflow."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "p06"
   criterion = "Produce and independently review the study, comparison and homily for 2026-12-27 in pc-s06-holy-family-of-jesus-mary-and-joseph-year-b under the proper-study workflow."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "t09"
   criterion = "Produce and independently review the study, comparison and homily for 2027-01-03 in 09-most-holy-name-of-jesus under the proper-study workflow."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "p09"
   criterion = "Produce and independently review the study, comparison and homily for 2027-01-03 in pc-s09-epiphany-of-the-lord-abc-day under the proper-study workflow."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "t11"
   criterion = "Produce and independently review the study, comparison and homily for 2027-01-10 in 11-holy-family under the proper-study workflow."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "p10"
   criterion = "Produce and independently review the study, comparison and homily for 2027-01-10 in pc-s10-baptism-of-the-lord-year-b under the proper-study workflow."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/web-edition.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "local-readers"
   criterion = "Verify the local catalogues, release records, source library, reader conversions and tracked index for the four Sunday pairs."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    "library/traditional-latin-mass.md",
+    "library/novus-ordo-liturgy.md",
+    "src/index/readers.json",
+    "release/public-alpha.json",
+    "release/browser-products.json",
+    "PROJECT-WORK.md",
+  ]
 
 [[deliverables]]
 id = "gpt-catholic-canon-2026-12-15"

@@ -24,10 +24,28 @@ The two catalogues are [1962](library/traditional-latin-mass.md) and
 | 3 January 2027 | 09 Most Holy Name of Jesus | PC-S09-ABC-DAY Epiphany, Mass during the Day |
 | 10 January 2027 | 11 Holy Family | PC-S10-B Baptism of the Lord |
 
-The two Fourth Sunday guides already have studies, concise comparisons
-and homilies. Their current sources and readers await verification.
-The remaining six guides are new. Their evidence, studies, independent
-reviews and local catalogue entries are outstanding.
+**In progress, 14 December 2026.** Independent checks of the Fourth
+Sunday of Advent in [1962](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/)
+and [Year B](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/) confirmed the appointments,
+source schemas, six catalogue links and six release records. Converting
+the six editions individually reproduced the inspected text. Only the
+generated revision lines changed in the studies and comparisons. The
+full reader check awaits declarations for the six new publications.
+
+The six new productions passed their scope and context steps under
+`proper-study` version 22, seeded at `3a022c7c90`. Each calendar has its
+own study of the Mass. The [U.S. dispositions](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md)
+distinguish the common and Year B alternatives and the Epiphany Day form.
+The French provincial Ordos corroborate the 1962 appointments. Their
+local customs do not govern the general calendar. For the Holy Family,
+the 1962 Missal, pp. 39–40, nos. 261 and 270, confirms the opening
+*Exsultat* and the agreement of the Secret with Lasance p. 181 on
+*deprecántes*. The earlier finding aid and comparison note are corrected.
+
+The new studies still require completed research, independent reviews,
+source and reader validation and local catalogue entries. The U.S. Holy
+Family study must preserve the difference between the published heading
+of Psalm 105 and the verses actually printed on the readings page.
 
 ## The Catholic Canon of Scripture, 15 December 2026
 
