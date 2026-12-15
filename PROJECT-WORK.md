@@ -125,6 +125,55 @@ earlier editions sharing these verses succeeded. The second registration
 round now accounts for 372 bindings and 463 decisions in the six new
 studies. The library passed validation with 12,856 bindings in all.
 
+All six revised research reviews passed for drafting. The second
+registration round passed the individual checks, the strict source
+projection of 861 files and `make check-sources`. The 255 distinct
+admitted passages remain unchanged. In the studies, distinguish the
+angel's instruction from any conjecture about who witnessed the naming
+of Jesus. For the U.S. Holy Family, distinguish the two transmissions
+of Aquinas on Hebrews, the verses Cyril discusses together and
+Chrysostom's question about Paul. At Epiphany the solemn blessing asks
+for perseverance in faith, hope and charity.
+
+All six expansive drafts passed their first source preflight. The first
+study reviews requested revisions in each. At 1962 no. 176, the Vatican
+Missal p. 26 and Pustet p. 23 both print *solemnitate*. The corrected
+collation returns through research review. The Holy Name Postcommunion
+asks that we rejoice at our own names written in heaven. In the Holy
+Family reading of Psalm 83, Bellarmine argues from the single tabernacle
+in Jerusalem. The U.S. studies distinguish the chant options from the
+readings, the opening petitions of the Epiphany blessing from their
+application and the witnesses to the voice at Christ's Baptism.
+
+Second independent study reviews passed the two January Sundays in both
+forms. The guides credit Roger Pearse's transcription of Cyril's early
+sermons and distinguish the transmission of Aquinas on Hebrews 1 from
+Hebrews 11. In the research record the Holy Name scope and binding still
+say “modernized”. Follow the more precise credit in the study and
+production review. The third U.S. Holy Family registration credits
+Remigio Nanni at binding 45. The revised evidence distinguishes the
+Simple Gradual's chant after the first reading from the choices after
+the second in no. 20. The printed national Lectionary has yet to
+resolve the U.S. Holy Family Psalm 105 discrepancy.
+
+The second study review of the Sunday within the Octave passed after
+the new research assessment. All fifteen bilingual texts were checked.
+Independent reviews have passed the comparisons and homilies for 1962
+Holy Family, Epiphany and Baptism. At Epiphany the king on whose help
+the Magi might count is the newborn child. In the Baptism homily
+Augustine quotes Paul's words on suffering and rejoicing with another
+member of the body. The reviews note where a listener might miss these
+references. All three 1962 Holy Family sources passed content validation.
+The remaining December revisions and companion reviews, conversion,
+catalogues and reader checks remain open.
+
+These are source and reader editions. In a Holy Name draft typesetting
+check the twenty chronology rows and psalm key fit page 2, but the last
+three explanatory lines flowed onto page 3. At Epiphany the 43 rows
+occupied two pages, so commentary began on page 6. Neither comparison
+meets the print opening positions. No print edition or pagination
+approval is claimed.
+
 ## The Catholic Canon of Scripture, 15 December 2026
 
 <!-- promised-deliverable: gpt-catholic-canon-2026-12-15 -->

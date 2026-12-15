@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "The Holy Family of Jesus, Mary and Joseph"
+running-head = "The Holy Family"
+
+[document.main]
+pdftitle = "The Holy Family of Jesus, Mary and Joseph in the 1962 Roman Missal"
+pdfsubject = "The Mass of the First Sunday after the Epiphany, 10 January 2027"
+subtitle = "The Son Who Went Home to Nazareth"
+source-line = "1962 Roman Missal · First Sunday after the Epiphany"
+occasion-line = "10 January 2027 · Second-class feast"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "fathers-business" },
+  { component = "bond-of-peace" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "The Holy Family of Jesus, Mary and Joseph — Going Home Together"
+pdfsubject = "A concise study of the First Sunday after the Epiphany in the 1962 Roman Missal, 10 January 2027"
+subtitle = "Going Home Together"
+source-line = "1962 Roman Missal · First Sunday after the Epiphany"
+occasion-line = "10 January 2027 · Second-class feast · Concise study"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "The Holy Family of Jesus, Mary and Joseph — All the Days of My Life"
+pdfsubject = "A homily for the First Sunday after the Epiphany in the 1962 Roman Missal, 10 January 2027"
+subtitle = "All the Days of My Life"
+source-line = "1962 Roman Missal · First Sunday after the Epiphany"
+occasion-line = "10 January 2027 · Homily"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
