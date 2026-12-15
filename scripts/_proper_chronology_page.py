@@ -707,7 +707,13 @@ def _row_note(row: wiring.OrientationRow, *, primary: str, names: dict[str, str]
         candidates.append(_candidate(claim, mixed=len(statuses) > 1, primary=primary,
                                      names=names, root=root, reader=reader))
     title = wiring.tex_escape(group.claims[0].title)
-    note = f"{heading} ({word if len(statuses) == 1 else 'answers differ'}). {title}: " + "; ".join(candidates) + "."
+    if len(statuses) > 1:
+        # Luke and Maas give the same age at the Finding. Keep the rank
+        # and citation of each witness even when their answers agree.
+        answers = {(claim.precision, claim.date.casefold(), claim.label.casefold())
+                   for claim in group.claims}
+        word = "sources agree" if reader and len(answers) == 1 else "answers differ"
+    note = f"{heading} ({word}). {title}: " + "; ".join(candidates) + "."
     if row.calendar_estimate:
         sources = _sources_tex(row.calendar_estimate.sources, root, reader)
         note += (" Calendar orientation: " + wiring._date_tex(wiring.orientation_calendar_date(row))

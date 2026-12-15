@@ -110,6 +110,21 @@ The command example now checks the current GPT Fourth Sunday of Advent
 record and the separate Ninth Sunday summary still exercises Psalm 8.
 The older Claude snapshot remains as saved.
 
+Further checks of the Douay and Clementine headings extend the Davidic
+attribution to 32 appointed verses of Psalms 18, 26, 30, 67 and 95.
+The Psalm 95 heading also places the building of the house after the
+captivity. Its setting remains separate. The Holy Family Gradual asks to
+dwell in the Lord's house for life. Both cuts of Psalm 117 in the Baptism
+study retain the blessing and the light. On the Finding in the Temple the
+reader appendix now shows that Luke and Maas agree on the age of twelve.
+Their citations and the priority of Luke's testimony remain explicit.
+
+The 106 targeted tests and 20 command examples passed, including the
+updated count for the Ninth Sunday Offertory. All 22 conversions of
+earlier editions sharing these verses succeeded. The second registration
+round now accounts for 372 bindings and 463 decisions in the six new
+studies. The library passed validation with 12,856 bindings in all.
+
 ## The Catholic Canon of Scripture, 15 December 2026
 
 <!-- promised-deliverable: gpt-catholic-canon-2026-12-15 -->

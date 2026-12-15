@@ -52,6 +52,11 @@ contexts:
     label: The heading names David
     sources: [bible:douay-rheims:Ps.18.1]
     basis: The heading occupies the first numbered verse. The praise of the heavens begins in the next verse.
+  - scope: {book: Ps, chapter: 26, first: 4, last: 4}
+    whole_passage: true
+    label: The singer asks to dwell in the Lord’s house all his life
+    sources: [bible:douay-rheims:Ps.26.4]
+    basis: The verse names the one thing the singer asks of the Lord and describes his longing to visit the temple.
   - scope: [{book: Ps, chapter: 28, first: 2, last: 2}, {book: Ps, chapter: 28, first: 11, last: 11}]
     whole_passage: true
     label: The singer calls for worship of the Lord who gives his people strength and peace
@@ -124,9 +129,9 @@ contexts:
     sources: [bible:douay-rheims:Ps.105.45, bible:douay-rheims:Ps.105.46, bible:douay-rheims:Ps.105.47, bible:douay-rheims:Ps.105.48]
     basis: After recalling the covenant and the captives, the people pray to be gathered so that they may thank God for his holy name.
   - scope: {book: Ps, chapter: 117, first: 26, last: 27}
-    label: A blessing from the Lord’s house greets the one who comes in his name
+    label: The people bless the one who comes in the Lord’s name and rejoice in his light
     sources: [bible:douay-rheims:Ps.117.26, bible:douay-rheims:Ps.117.27]
-    basis: The blessing names the Lord’s house. The next verse celebrates the light God has given.
+    basis: The first half of each verse gives the blessing and the light. The second half of verse 26 identifies the Lord’s house.
   - scope: {book: Ps, chapter: 127, first: 1, last: 6}
     label: The Lord blesses the household of the man who walks in his ways
     sources: [bible:douay-rheims:Ps.127.1, bible:douay-rheims:Ps.127.2, bible:douay-rheims:Ps.127.3, bible:douay-rheims:Ps.127.4, bible:douay-rheims:Ps.127.5, bible:douay-rheims:Ps.127.6]

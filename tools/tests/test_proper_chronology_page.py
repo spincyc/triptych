@@ -180,6 +180,20 @@ class CompactOrientationTests(unittest.TestCase):
     def display(self, *claims):
         return wiring._orientation_candidate_display(self.group(*claims), lambda claim: claim.display_label)
 
+    def test_agreement_in_age_preserves_the_rank_of_each_witness(self):
+        age = "when he was twelve years old"
+        first = self.claim(age, "relative", disposition="preferred", sources=())
+        second = self.claim(age.capitalize(), "relative", disposition="alternate", sources=())
+        row = wiring.OrientationRow("finding", (), self.group(first, second))
+        note = page._row_note(row, primary=first.profile, names={}, root=ROOT, reader=True)
+        self.assertIn("sources agree", note)
+        self.assertIn("preferred:", note)
+        self.assertIn("alternative:", note)
+        other = self.claim("after three days", "relative", disposition="alternate", sources=())
+        row = row._replace(group=self.group(first, other))
+        self.assertIn("answers differ", page._row_note(
+            row, primary=first.profile, names={}, root=ROOT, reader=True))
+
     def test_disconnected_estimates_have_a_labelled_proposal_extent(self):
         value = self.display(
             self.claim("38 A.D. to 45 A.D.", label="about A.D. 38-45"),

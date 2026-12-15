@@ -1105,6 +1105,9 @@ bindings:
             {f"Ps.{chapter}" for chapter in attributed}
             | {"Ps.2.8", "Ps.28.10-11", "Ps.71.1", "Ps.71.8", "Ps.71.11"}
             | {"Ps.8.2", "Ps.18.2-7"}
+            | {"Ps.18.1", "Ps.18.8-15", "Ps.26.4-5", "Ps.26.7-9", "Ps.26.13",
+               "Ps.30.15-16", "Ps.67.2", "Ps.67.6-7", "Ps.67.36",
+               "Ps.95.1-4", "Ps.95.6-10", "Ps.95.12-13"}
             # Fourth Sunday after Pentecost, 1962.
             | {"Ps.9.5", "Ps.9.10", "Ps.12.4-5", "Ps.17.3", "Ps.26.1-3"}
             # Sunday within the Octave, Epiphany and the Baptism of the Lord.
@@ -1137,6 +1140,8 @@ bindings:
         # verses. Their own witnesses identify David without dating an event.
         for locus, source in (
             ("Ps.8.2", "bible:douay-rheims:Ps.8.1"),
+            ("Ps.18.15", "bible:douay-rheims:Ps.18.1"),
+            ("Ps.26.4", "bible:douay-rheims:Ps.26.1"),
             ("Ps.28.9", "bible:douay-rheims:Ps.28.1"),
             ("Ps.71.2", "artifact.robert-bellarmine.commentary-on-the-book-of-psalms."
                         "osullivan-duffy-1866.commons-ia-facsimile-78b290d4"),
@@ -1150,6 +1155,8 @@ bindings:
             self.assertIn(source, matching[0].binding_sources, locus)
             self.assertEqual(matching[0].claim.disposition, "disputed", locus)
         for locus in ("Ps.2.7", "Ps.2.9", "Ps.8.1", "Ps.8.3", "Ps.28.6", "Ps.71.5", "Ps.71.6",
+                      "Ps.26.6", "Ps.26.10", "Ps.26.14", "Ps.30.14", "Ps.30.17",
+                      "Ps.67.3", "Ps.67.5", "Ps.67.8", "Ps.67.35", "Ps.95.5", "Ps.95.11",
                       "Ps.71.14", "Ps.71.19", "Ps.92.3"):
             self.assertFalse([item for item in _chronology.chronology(locus).assertions
                               if item.relation == "traditional-attribution" and item.subject == subject], locus)
@@ -1179,12 +1186,18 @@ bindings:
         # The title's author is distinct from an occasion; the older event
         # evidence on these psalms must survive the new personal era.
         for locus, relation, event in (
+            ("Ps.30.15", "historical-setting", "israel.monarchy.david-in-the-desert-of-maon"),
+            ("Ps.30.16", "historical-setting", "israel.monarchy.david-flight-from-absalom"),
             ("Ps.33.1", "superscription-setting", "israel.monarchy.david-at-geth"),
+            ("Ps.67.36", "prophetic-referent", "life-of-christ.nativity"),
             ("Ps.70.1", "historical-setting", "israel.monarchy.david-flight-from-absalom"),
             ("Ps.70.1", "superscription-setting", "israel.exile.first-captivity"),
+            ("Ps.95.1", "superscription-setting", "israel.restoration.temple-raised-by-zorobabel"),
             ("Ps.97.1", "prophetic-referent", "life-of-christ.nativity"),
         ):
             answer = _chronology.chronology(locus)
+            self.assertIn(("traditional-attribution", subject),
+                          {(item.relation, item.subject) for item in answer.assertions})
             self.assertIn((relation, event),
                           {(item.relation, item.subject) for item in answer.assertions})
 
