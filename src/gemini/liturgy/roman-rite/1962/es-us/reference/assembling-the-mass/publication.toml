@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Cómo se compone la Misa: El Misal Romano de 1962 y el Código de Rúbricas de 1960"
+pdfsubject = "Obra práctica de referencia litúrgica para componer la Misa según la edición típica de 1962 del Missale Romanum bajo el Codex rubricarum de 1960: las cinco decisiones ordenadas (día litúrgico, precedencia, impedimentos y conmemoraciones, categoría de Misa admitida y composición parte por parte), la Tabla de precedencia completa de veintiocho filas, reglas de admisión de Misas festivas, votivas, solemnidades externas, rituales y de réquiem, diez casos resueltos de años civiles (2026-2030), lista de verificación para la sacristía, alcance y ediciones, y referencias."
+pdfkeywords = "Misal Romano de 1962, Codex rubricarum, Rubricae generales, Tabla de precedencia, conmemoraciones, Misas votivas, Misas de réquiem, solemnidad externa, domingos reasumidos, rito romano, composición de la Misa"
+title-style = "series-detail"
+series-line = "Referencia litúrgica de Triptych"
+title = "Cómo se compone la Misa"
+subtitle = "Según el Misal Romano de 1962"
+title-detail = '''\textit{Missale Romanum}, \textit{editio typica} de 1962\\[0.35em]
+bajo el \textit{Codex rubricarum} del 25 y 26 de julio de 1960'''
+title-notice = '''Esta referencia de estudio explica cómo componer los textos de la Misa según el
+Misal Romano de 1962; no es un libro litúrgico oficial ni constituye un dictamen
+canónico sobre la autorización vigente para celebrar con dicha edición. Véase el
+Apéndice~A, \textit{Alcance, ediciones y precisiones}.'''
+body = [
+  "sections/01-las-cinco-decisiones",
+  "sections/02-identificar-el-dia",
+  "sections/03-precedencia",
+  "sections/04-impedimentos-y-conmemoraciones",
+  "sections/05-categorias-de-misa",
+  "sections/06-mapa-de-composicion",
+  "sections/07-casos-resueltos",
+  "sections/08-lista-de-verificacion",
+]
+apparatus = [
+  { source = "sections/90-alcance-y-precisiones", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]

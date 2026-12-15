@@ -1,0 +1,37 @@
+% Preámbulo local para src/gemini/theology/es-us/virtues/
+% El esqueleto común, la tipografía y el colofón de derechos residen en
+% common/preamble.tex, common/language-es-us.tex y theology-reference-v1.
+
+\def\TriptychPrintEdition{}
+
+\usepackage{ragged2e}
+\usepackage{titlesec}
+\usepackage{pdflscape}
+
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{\thesubsubsection}{0.5em}{}
+
+\newcommand{\ST}[1]{\emph{ST}~#1}
+\newcommand{\NE}[1]{\emph{EN}~#1}
+\newcommand{\gk}[1]{\textit{#1}}
+
+\newcommand{\virtuedossier}[6]{%
+\Needspace{10\baselineskip}%
+\begin{studyframe}
+\textbf{Clase y procedencia:} #1\par
+\textbf{Objeto formal:} #2\par
+\textbf{Acto característico:} #3\par
+\textbf{Oposición por defecto:} #4\par
+\textbf{Oposición por exceso:} #5\par
+\textbf{Límite:} #6
+\end{studyframe}}
+
+\newcommand{\statedossier}[4]{%
+\Needspace{8\baselineskip}%
+\begin{studyframe}
+\textbf{Clasificación:} #1\par
+\textbf{Fuentes primarias:} #2\par
+\textbf{Distinción formal:} #3\par
+\textbf{Límite:} #4
+\end{studyframe}}

@@ -6,4 +6,4 @@ Estos estudios distinguen las proposiciones condenadas de la culpabilidad person
 
 | Publicación | ChatGPT | Claude | Gemini | Enfoque |
 | --- | --- | --- | --- | --- |
-| **Las herejías en la historia católica: un estudio documental exhaustivo** | Previsto · [en inglés](../../web/gpt/theology/heresies/heresies-in-catholic-history.html) | — | Previsto · [en inglés](../../web/gemini/theology/heresies/heresies-in-catholic-history.html) | Proposiciones condenadas, respuestas eclesiales, recepción, cronologías fechadas de las respuestas y un censo por categorías. |
+| **Las herejías en la historia católica: un estudio documental exhaustivo** | Previsto · [en inglés](../../web/gpt/theology/heresies/heresies-in-catholic-history.html) | — | [Leer](../../web/gemini/theology/es-us/heresies/heresies-in-catholic-history.html) | Proposiciones condenadas, respuestas eclesiales, recepción, cronologías fechadas de las respuestas y un censo por categorías. |

@@ -1,0 +1,34 @@
+render_inputs = ["src/gemini/theology/mariology/rosary/artwork/*.png"]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "artwork-audit"
+source = "research/artwork-audit.md"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'El Santo Rosario: el Evangelio contemplado con María'
+pdfsubject = '''Forma completa recibida del Santo Rosario en latín con orientación pastoral en español, guía de la corona de cinco decenas, exposición bíblica, patrística y tomista de los veinte Misterios Gozosos, Luminosos, Dolorosos y Gloriosos, formación histórica y disciplina vigente de las indulgencias'''
+title = 'El Santo Rosario'
+subtitle = 'El Evangelio contemplado con María: oración, historia, misterios y disciplina viva'
+kind-line = 'Exposición bíblica, patrística y devocional\\La forma completa, los veinte misterios y la disciplina de la Iglesia'
+note = 'Referencia de estudio y oración; no es un libro litúrgico oficial, un catecismo ni un dictamen canónico. El alcance, las fuentes y las delimitaciones figuran en el apéndice final.'
+emergencystretch = '2.5em'
+body = [
+  'sections/01-forma-completa-y-corona',
+  'sections/02-origenes-oraciones-y-contemplacion',
+  'sections/03-misterios-gozosos',
+  'sections/04-misterios-luminosos',
+  'sections/05-misterios-dolorosos',
+  'sections/06-misterios-gloriosos',
+  'sections/07-practica-y-disciplina',
+]
+appendix = [
+  { source = 'sections/90-alcance-y-delimitaciones', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

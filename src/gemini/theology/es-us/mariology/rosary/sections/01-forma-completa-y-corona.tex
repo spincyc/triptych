@@ -1,0 +1,191 @@
+\section{La forma completa del Santo Rosario}
+\label{sec:forma-completa}
+
+Rezar el Santo Rosario es tomar el Evangelio entre las manos y recorrer la vida de Jesucristo al lado de su Madre. Sobre el paso sereno de unas pocas oraciones antiguas, el corazón descansa en los misterios que nos salvaron: la Encarnación, la vida pública, la Pasión y la gloria pascual. Las palabras vocales proceden casi enteramente de la Sagrada Escritura y del tesoro común de la Iglesia, de modo que los labios avancen en paz mientras la mente contempla al Hijo de Dios.
+
+\subsection{El orden del rezo}
+\label{subsec:orden-rezo}
+
+En la práctica cotidiana ordinaria, un Rosario consta de cinco decenas ---una de las cuatro series de misterios--- recorridas en una corona de cincuenta y nueve cuentas según este orden:
+
+\begin{enumerate}
+  \item \textbf{Apertura en el Crucifijo:} Hacer la Señal de la Cruz y profesar el Símbolo de los Apóstoles. Una antigua costumbre dominica y monástica inicia el rezo, en lugar del Credo, con los versículos del Oficio Divino ---\latin{Domine, labia mea aperies} («Señor, ábreme los labios») y \latin{Deus, in adjutorium meum intende} («Dios mío, ven en mi auxilio»), seguidos del \latin{Gloria Patri} («Gloria al Padre»)--- antes de entrar directamente en la primera decena.
+  \item \textbf{Cuentas introductorias del colgante:} En la primera cuenta grande se reza un Padre nuestro (ofrecido habitualmente por las intenciones del Romano Pontífice). En las tres cuentas pequeñas se rezan tres Avemarías (ofrecidas por costumbre para pedir el aumento de la fe, la esperanza y la caridad). Al concluir las tres cuentas se reza un Gloria.
+  \item \textbf{Cinco decenas alrededor del aro:} Para cada uno de los cinco misterios de la serie elegida:
+    \begin{itemize}
+      \item anunciar el misterio y hacer una breve pausa para situar la escena evangélica en la mente (cuando las circunstancias lo permiten, conviene leer un versículo breve de la Sagrada Escritura antes de la decena);
+      \item en la cuenta grande que precede a la decena, rezar un Padre nuestro (en la primera decena corresponde a la segunda cuenta grande del colgante, justo debajo de la medalla central);
+      \item en las diez cuentas pequeñas, rezar diez Avemarías contemplando el misterio anunciado;
+      \item al terminar la decena, rezar un Gloria;
+      \item de modo opcional, añadir la jaculatoria de Fátima (véase la nota explicativa más abajo).
+    \end{itemize}
+  \item \textbf{Cierre en la medalla central:} Rezar la Salve (\latin{Salve Regina}), seguida del versículo y la respuesta (\latin{Ora pro nobis}) y la colecta del Santísimo Rosario (\latin{Deus, cujus Unigenitus}). Concluir con la Señal de la Cruz.
+\end{enumerate}
+
+\ifdefined\TriptychPrintEdition
+\Needspace{34\baselineskip}
+\begin{center}
+\begin{tikzpicture}
+  \node[anchor=south west, inner sep=0] (img) at (0,0) {%
+    \includegraphics[width=0.94\linewidth]{theology/mariology/rosary/artwork/rosary-chaplet-graphite.png}%
+  };
+  \begin{scope}[x={(img.south east)}, y={(img.north west)}]
+    % Rótulos del colgante inicial (equilibrados en los canales blancos laterales)
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, anchor=east, align=right] (p1) at (0.41, 0.13) {\textbf{1. Crucifijo}\\Señal de la Cruz y Credo};
+    \draw[draw=black!65, line width=0.4pt] (p1.east) -- (0.455, 0.17);
+    \fill[black!75] (0.455, 0.17) circle (1.1pt);
+
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, anchor=west, align=left] (p2) at (0.59, 0.13) {\textbf{2. Primera cuenta grande}\\Padre nuestro (intenciones del Papa)};
+    \draw[draw=black!65, line width=0.4pt] (p2.west) -- (0.518, 0.365);
+    \fill[black!75] (0.518, 0.365) circle (1.1pt);
+
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, anchor=east, align=right] (p3) at (0.41, 0.24) {\textbf{3. Tres cuentas pequeñas}\\Tres Avemarías (Fe, Esperanza, Caridad)};
+    \draw[draw=black!65, line width=0.4pt] (p3.east) -- (0.482, 0.485);
+    \fill[black!75] (0.482, 0.485) circle (1.1pt);
+
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, anchor=west, align=left] (p4) at (0.59, 0.24) {\textbf{4. Segunda cuenta grande}\\Gloria; Misterio I y Padre nuestro};
+    \draw[draw=black!65, line width=0.4pt] (p4.west) -- (0.518, 0.605);
+    \fill[black!75] (0.518, 0.605) circle (1.1pt);
+
+    % Rótulo de cierre sobre la medalla central
+    \node[font=\fontsize{6.4}{7.3}\selectfont, fill=white, inner sep=1.2pt, align=center] (cm) at (0.50, 0.798) {\textbf{Cierre (Medalla central)}\\\textit{Salve Regina}, Versículo y Colecta};
+    \draw[draw=black!65, line width=0.4pt] (cm.south) -- (0.50, 0.758);
+    \fill[black!75] (0.50, 0.758) circle (1.1pt);
+
+    % Cinco decenas alrededor del aro
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, align=center] (d1) at (0.29, 0.53) {\textbf{Decena I}\\10 Avemarías\\Gloria};
+    \draw[draw=black!65, line width=0.4pt] (d1.east) -- (0.405, 0.505);
+    \fill[black!75] (0.405, 0.505) circle (1.1pt);
+
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, align=center] (d2) at (0.28, 0.68) {\textbf{Decena II}\\10 Avemarías\\Gloria};
+    \draw[draw=black!65, line width=0.4pt] (d2.west) -- (0.155, 0.65);
+    \fill[black!75] (0.155, 0.65) circle (1.1pt);
+
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, align=center] (d3) at (0.50, 0.945) {\textbf{Decena III} (10 Avemarías y Gloria)};
+    \draw[draw=black!65, line width=0.4pt] (d3.south) -- (0.50, 0.885);
+    \fill[black!75] (0.50, 0.885) circle (1.1pt);
+
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, align=center] (d4) at (0.72, 0.68) {\textbf{Decena IV}\\10 Avemarías\\Gloria};
+    \draw[draw=black!65, line width=0.4pt] (d4.east) -- (0.845, 0.65);
+    \fill[black!75] (0.845, 0.65) circle (1.1pt);
+
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, align=center] (d5) at (0.71, 0.52) {\textbf{Decena V}\\10 Avemarías\\Gloria};
+    \draw[draw=black!65, line width=0.4pt] (d5.west) -- (0.595, 0.505);
+    \fill[black!75] (0.595, 0.505) circle (1.1pt);
+
+    % Rótulo de cuentas separadoras
+    \node[font=\scriptsize, fill=white, inner sep=1.5pt, align=right] (sp) at (0.145, 0.905) {\textbf{Cuentas separadoras}\\Anunciar el misterio\\y Padre nuestro};
+    \draw[draw=black!65, line width=0.4pt] (sp.south east) -- (0.274, 0.848);
+    \fill[black!75] (0.274, 0.848) circle (1.1pt);
+  \end{scope}
+\end{tikzpicture}
+\end{center}\nopagebreak[4]
+\else
+\begin{studybox}{Lámina I: La corona de cinco decenas y su secuencia de oración}
+Dispuesta simétricamente desde el Crucifijo hacia la medalla central mariana y el aro de cinco decenas, la corona ordinaria del Santo Rosario cuenta con cincuenta y nueve cuentas:
+\begin{itemize}
+  \item \textbf{Crucifijo (centro inferior):} Señal de la Cruz y Símbolo de los Apóstoles.
+  \item \textbf{Colgante inicial (cinco cuentas que suben hasta la medalla central):} primera cuenta grande (Padre nuestro por las intenciones del Papa), tres cuentas pequeñas (tres Avemarías por la fe, la esperanza y la caridad) y segunda cuenta grande (Gloria, anuncio del primer misterio y Padre nuestro).
+  \item \textbf{Cinco decenas alrededor del aro cerrado (cincuenta cuentas pequeñas y cuatro cuentas grandes separadoras):} avanzando desde la medalla central, cada decena reúne diez cuentas pequeñas (diez Avemarías contemplando el misterio, cerradas con el Gloria y, si se desea, la jaculatoria de Fátima). Cuatro cuentas grandes separadas por eslabones más largos anuncian los misterios II a V junto con el Padre nuestro.
+  \item \textbf{Medalla central (cierre):} al concluir la quinta decena se rezan la \textit{Salve Regina}, el versículo y la respuesta, la colecta del Santísimo Rosario y la Señal de la Cruz.
+\end{itemize}
+\end{studybox}
+\fi
+\begin{platecaption}
+\textbf{Lámina I. Estructura y secuencia de rezo de la corona de cinco decenas.} El Crucifijo, las cinco cuentas del colgante inicial (una grande, tres pequeñas y una grande), la medalla central y el aro cerrado de cinco decenas divididas por cuatro cuentas grandes para el Padre nuestro.
+\end{platecaption}
+
+\subsection{Las oraciones vocales recibidas en latín y su orientación en español}
+\label{subsec:oraciones-recibidas}
+
+Las siete oraciones siguientes ofrecen los textos latinos recibidos de la Iglesia según los libros litúrgicos romanos y devocionarios históricos de dominio público (detallados en el apéndice y en las Referencias), acompañados de una guía concisa en español sobre su sentido bíblico y teológico. En el rezo cotidiano en español en Estados Unidos, ustedes pueden emplear las fórmulas oficiales aprobadas por la Conferencia de Obispos Católicos de los Estados Unidos (USCCB) o bien el texto latino universal que aquí se imprime. Para el Padre nuestro y la primera parte del Avemaría se añaden además, como texto bíblico de estudio aparte, los pasajes evangélicos de Félix Torres Amat (1884).
+
+\begin{massbox}{1. Señal de la Cruz (\latin{Signum Crucis})}
+\latin{In nomine Patris, et Filii, et Spiritus Sancti. Amen.}
+
+\medskip
+\noindent\textbf{Sentido de la oración:} Invoca el nombre del Padre, del Hijo y del Espíritu Santo (Mt~28, 19) mientras la mano traza la cruz sobre el propio cuerpo, poniendo todo el rezo bajo el sello del Bautismo y de la redención obrada en el Calvario.
+\end{massbox}
+
+\begin{massbox}{2. Símbolo de los Apóstoles (\latin{Symbolum Apostolorum})}
+\latin{Credo in Deum, Patrem omnipotentem, Creatorem coeli et terrae. Et in Jesum Christum, Filium ejus unicum, Dominum nostrum: qui conceptus est de Spiritu sancto, natus ex Maria Virgine, passus sub Pontio Pilato, crucifixus, mortuus, et sepultus: descendit ad inferos: tertia die resurrexit a mortuis: ascendit ad coelos, sedet ad dexteram Dei Patris omnipotentis: inde venturus est judicare vivos et mortuos. Credo in Spiritum sanctum, sanctam Ecclesiam catholicam, sanctorum communionem, remissionem peccatorum, carnis resurrectionem, vitam aeternam. Amen.}
+
+\medskip
+\noindent\textbf{Sentido de la oración:} Antes de pedir nada, el creyente profesa los doce artículos de la fe bautismal romana: Dios Padre Creador, Jesucristo concebido del Espíritu Santo y nacido de la Virgen María, muerto, resucitado, glorificado y Juez de vivos y muertos, y el Espíritu Santo que vivifica a la Iglesia católica en la comunión de los santos hasta la resurrección de la carne y la vida eterna.
+\end{massbox}
+
+\begin{massbox}{3. Padre nuestro (\latin{Pater noster})}
+\latin{Pater noster, qui es in coelis: sanctificetur nomen tuum: adveniat regnum tuum: fiat voluntas tua, sicut in coelo et in terra. Panem nostrum quotidianum da nobis hodie: et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris: et ne nos inducas in tentationem: sed libera nos a malo. Amen.}
+
+\medskip
+\noindent\textbf{Sentido de la oración:} Oración enseñada por el Señor mismo (Mt~6, 9--13; Lc~11, 2--4), que abre cada decena orientando el alma hacia la gloria del Padre ---su nombre, su Reino y su voluntad--- antes de pedir el pan cotidiano, el perdón recíproco, la fortaleza en la prueba y la liberación del mal.
+\end{massbox}
+
+\begin{spanishwitness}{Mt 6, 9--13 (trad.\ Félix Torres Amat, 1884; texto bíblico de estudio)}{ta-mt-6-9-13}
+Ved pues cómo habeis de orar: Padre nuestro, que estás en los cielos: santificado sea el tu nombre. Venga el tu reino. Hágase tu voluntad, como en el cielo, así tambien en la tierra. El pan nuestro de cada dia dánosle hoy. Y perdónanos nuestras deudas, así como nosotros perdonamos á nuestros deudores. Y no nos dejes caer en la tentacion. Mas líbranos de mal. Amen.
+\end{spanishwitness}
+
+\begin{massbox}{4. Avemaría (\latin{Ave Maria})}
+\latin{Ave Maria, gratia plena, Dominus tecum: benedicta tu in mulieribus, et benedictus fructus ventris tui Jesus. Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostrae. Amen.}
+
+\medskip
+\noindent\textbf{Sentido de la oración:} Une el saludo del arcángel Gabriel en Nazaret (Lc~1, 28) y la alabanza de santa Isabel en la montaña de Judá (Lc~1, 42), centrados en el nombre santísimo de Jesús, con la súplica eclesial que confiesa a María Madre de Dios y pide su intercesión por nosotros pecadores ahora y en la hora de nuestra muerte.
+\end{massbox}
+
+\begin{spanishwitness}{Lc 1, 28. 42 (trad.\ Félix Torres Amat, 1884; texto bíblico de estudio)}{ta-lc-1-28-42}
+Y habiendo entrado el Ángel á donde ella estaba, le dijo: Dios te salve ¡oh llena de gracia! el Señor es contigo: bendita tú eres entre todas las mujeres. […] Y exclamando en alta voz, dijo á María: Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre.
+\end{spanishwitness}
+
+\begin{massbox}{5. Gloria (\latin{Gloria Patri})}
+\latin{Gloria Patri, et Filio, et Spiritui sancto. Sicut erat in principio, et nunc, et semper: et in saecula saeculorum. Amen.}
+
+\medskip
+\noindent\textbf{Sentido de la oración:} Doxología menor tomada del Oficio Divino; al final de cada decena devuelve toda alabanza al Padre, al Hijo y al Espíritu Santo por los siglos de los siglos, recordando que todo misterio de la vida de Cristo desemboca en la gloria de la Santísima Trinidad.
+\end{massbox}
+
+\begin{massbox}{6. Salve (\latin{Salve Regina})}
+\latin{Salve, Regina, mater misericordiae; vita, dulcedo, et spes nostra, salve. Ad te clamamus, exules filii Hevae; ad te suspiramus, gementes et flentes in hac lacrymarum valle. Eia ergo, Advocata nostra, illos tuos misericordes oculos ad nos converte; et Jesum, benedictum fructum ventris tui, nobis post hoc exilium ostende, O clemens, O pia, O dulcis Virgo Maria.}
+
+\medskip
+\noindent\textbf{Sentido de la oración:} Antífona mariana clásica de Completas que saluda a María como Reina y Madre de misericordia desde el destierro de los hijos de Eva en este valle de lágrimas, y le suplica como abogada nuestra que vuelva hacia nosotros sus ojos misericordiosos y, después de este destierro, nos muestre a Jesús, fruto bendito de su vientre.
+\end{massbox}
+
+\begin{massbox}{7. Versículo, respuesta y colecta final del Rosario (\latin{Oratio post Rosarium})}
+\textbf{V.} \latin{Ora pro nobis, sancta Dei Genitrix.}\\
+\textbf{R.} \latin{Ut digni efficiamur promissionibus Christi.}
+
+\smallskip
+\noindent\latin{Oremus.} \latin{Deus, cujus Unigenitus per vitam, mortem et resurrectionem suam nobis salutis aeternae praemia comparavit: concede, quaesumus; ut, haec mysteria sacratissimo beatae Mariae Virginis Rosario recolentes, et imitemur quod continent, et quod promittunt, assequamur. Per eundem Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti Deus, per omnia saecula saeculorum.} \textbf{R.} \latin{Amen.}
+
+\medskip
+\noindent\textbf{Sentido de la oración:} Tras pedir a la santa Madre de Dios que ruegue por nosotros para que seamos dignos de alcanzar las promesas de Cristo, la colecta de la fiesta del Santísimo Rosario (7 de octubre) se dirige a Dios Padre confesando que su Hijo unigénito nos adquirió los premios de la salvación eterna por su vida, muerte y resurrección, y suplica que, meditando estos misterios en el Rosario, imitemos lo que contienen y alcancemos lo que prometen. En el rezo privado fuera de la Misa suele emplearse también la conclusión breve (\latin{Per eundem Christum Dominum nostrum}).
+\end{massbox}
+
+\begin{studybox}{Condición de la jaculatoria opcional de Fátima}
+Después del \latin{Gloria Patri} de cada decena, muchos fieles añaden una breve súplica dirigida a Jesús pidiendo el perdón de nuestros pecados, la liberación del fuego del infierno y la salvación de todas las almas, especialmente las más necesitadas de su misericordia. Esta invocación entró en la piedad católica a partir de la aparición relatada el 13 de julio de 1917 en Fátima (Portugal), puesta por escrito en portugués por sor Lucía en sus \emph{Memorias} tercera y cuarta (1941), después de que el obispo de Leiria, José Alves Correia da Silva, declarara dignas de fe las visiones y autorizara el culto de Nuestra Señora de Fátima el 13 de octubre de 1930 (\emph{Carta Pastoral} \emph{A Divina Providência}). Pertenece a la revelación privada aprobada, nunca a la Revelación pública; la Santa Sede no ha promulgado un único texto típico latino oficial para ella, y su redacción vernácula varía levemente entre devocionarios aprobados. Sigue siendo por completo opcional (como señaló san Juan Pablo~II en \emph{Rosarium Virginis Mariae}~35): omitirla deja íntegros tanto el Rosario como su indulgencia.
+\end{studybox}
+
+\subsection{Quince decenas, veinte misterios y el rezo diario de cinco decenas}
+\label{subsec:ciclos-ritmo}
+
+En su configuración histórica, el Rosario completo constituye un Salterio mariano de ciento cincuenta Avemarías, correspondiente a los ciento cincuenta Salmos de David y dividido en tres series de cinco misterios: Gozosos, Dolorosos y Gloriosos. Como rezar las quince decenas en una sola sentada supera las posibilidades ordinarias de la mayoría de los hogares, la Iglesia acostumbró a los fieles a rezar cada día una tercera parte ---cinco decenas, una corona---, recorriendo el ciclo entero a lo largo de la semana.
+
+El 16 de octubre de 2002, en la carta apostólica \emph{Rosarium Virginis Mariae} (19--21 y 38), el papa san Juan Pablo~II propuso libremente una cuarta serie de cinco misterios tomados de la vida pública de Cristo entre el Bautismo en el Jordán y la Última Cena: los Misterios Luminosos o Misterios de Luz. El Pontífice presentó esta ampliación de veinte misterios expresamente como un enriquecimiento pastoral ofrecido a la libertad de los fieles, sin corregir ninguna carencia del Salterio histórico de quince decenas ni imponer una obligación preceptiva. Quienes rezan el ritmo semanal tradicional de quince decenas y quienes contemplan los veinte misterios rezan por igual el auténtico Rosario de la Iglesia.
+
+\begin{threestable}{Día de la semana}{Ritmo histórico de quince decenas}{Ritmo de veinte misterios (propuesta de 2002)}
+Lunes & Misterios Gozosos & Misterios Gozosos \\
+\addlinespace[0.2em]
+Martes & Misterios Dolorosos & Misterios Dolorosos \\
+\addlinespace[0.2em]
+Miércoles & Misterios Gloriosos & Misterios Gloriosos \\
+\addlinespace[0.2em]
+Jueves & Misterios Gozosos & Misterios Luminosos \\
+\addlinespace[0.2em]
+Viernes & Misterios Dolorosos & Misterios Dolorosos \\
+\addlinespace[0.2em]
+Sábado & Misterios Gloriosos & Misterios Gozosos \\
+\addlinespace[0.2em]
+Domingo & Gozosos (de Adviento a la Cuaresma); Dolorosos (Cuaresma); Gloriosos (de Pascua a Adviento) & Misterios Gloriosos (con adaptación estacional libre según \textit{Rosarium Virginis Mariae} 38) \\
+\end{threestable}
+
+Ninguno de los dos cuadros semanales constituye un precepto canónico obligatorio. Una persona o una familia puede armonizar las cinco decenas con una fiesta litúrgica que caiga entre semana ---rezando los Misterios Gozosos en Navidad o en la Anunciación, los Dolorosos en Semana Santa o los Gloriosos en la Ascensión--- con entera libertad.

@@ -1,0 +1,13 @@
+schema = 1
+record_type = "web-edition"
+document = "theology/es-us/virtues"
+
+eligibility = "conditional"
+basis = "wide-matrix"
+blocking_constructs = ["landscape"]
+rationale = "El apéndice B dispone el cuadro sinóptico de las cincuenta y una entradas taxonómicas de las virtudes en una tabla apaisada de cinco columnas; el lector web lo presenta como tabla ancha desplazable."
+contents = true
+reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "Gemini, Antigravity Wave 2 Phase 1B verification"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 30 fragment links resolved. Zero raw TeX macros, zero empty table headers. 33632 rendered words. Markdown SHA-256 6e614948040e5e1c6ccf50a2398134243f534f0ae6da67eb1690fe76d066c929."

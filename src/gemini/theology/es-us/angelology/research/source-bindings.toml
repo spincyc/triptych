@@ -1,0 +1,745 @@
+schema = 2
+record_type = "bindings"
+document = "theology/es-us/angelology"
+
+[[bindings]]
+source_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+loci = ["Gn.3.24", "Ex.23.20-23", "Dt.32.8-9", "Tob.12.12-20", "Sal.90.11-12", "Sal.103.4", "Is.6.1-7", "Is.14.12-14", "Dn.7.9-10", "Mt.18.10", "Lc.1.26-38", "Ef.1.20-22", "Col.1.16", "Heb.1.4-14", "Heb.12.22", "Ap.8.3-4", "Ap.19.10"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Texto bíblico español de estudio en dominio público (Torres Amat, Barcelona, 1883-1884) que respalda todas las citas literales bíblicas; los libros inspeccionados y el par de cotejo de facsímiles se vinculan por separado."
+
+[[bindings]]
+source_id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
+loci = ["Ex.23.20", "Sal.90.11-12", "Sal.103.4", "Dn.7.9-10", "Jds.1.6-9"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Control latino de la Vulgata Clementina para numeración del Salterio y terminología angélica latina."
+
+[[bindings]]
+source_id = "edition.pseudo-dionysius-the-areopagite.de-caelesti-hierarchia.1857-migne-pg3"
+loci = ["1", "3.1", "3.2", "6.2", "7.1", "13.3", "15"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Edición griega de Migne PG 3 (1857) de La jerarquía celeste, inspeccionada directamente a través del artefacto completo de PG 3 vinculado abajo."
+
+[[bindings]]
+source_id = "edition.teresa-of-avila.libro-de-la-vida.silverio-burgos-1915"
+loci = ["Vida.29"]
+role = "context"
+states = ["cataloged"]
+context = "Edición crítica española del P. Silverio de Santa Teresa (Burgos, 1915; artefacto remoto en archivo): expuesta doctrinalmente en prosa en la Sección 13 sin cita literal fabricada."
+
+[[bindings]]
+source_id = "edition.irenaeus.adversus-haereses.bibliaclerus-es"
+loci = ["2.2.4", "3.11.8"]
+role = "context"
+states = ["cataloged"]
+context = "Edición catalogada en español de Contra las herejías (artefacto restringido): expuesta doctrinalmente en prosa en la Sección 3."
+
+[[bindings]]
+source_id = "edition.cyril-of-jerusalem.catechetical-lectures.2026-12-12-aciprensa-spanish-web"
+loci = ["Mystagogical-5.6"]
+role = "context"
+states = ["cataloged"]
+context = "Edición catalogada en español de las Catequesis de san Cirilo (artefacto restringido); la cita textual en la Sección 3 se traduce directamente del griego de PG 33 verificado en disco."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+loci = ["Is.63.15-16"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registro de cotejo de facsímiles de Torres Amat (1883-1884) verificado en disco para garantizar la integridad de las lecturas bíblicas."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registro de correcciones de imprenta de Torres Amat verificado en disco (Sal 79, 15; Is 40, 10; Mc 13, 4; ninguno superpuesto a las citas de este tratado)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-01-genesis-52830a88"
+loci = ["Gn.3.24", "Gn.18.1-3", "Gn.19.1-2", "Gn.22.11-12", "Gn.28.12", "Gn.32.1-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para el querubín del Edén, Mambré, Sodoma, Moria y la escala de Jacob."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:708818f1b72c2182e1044126b26d04ffed6e645d0b6065a1c419941b48b6c763"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-02-exodo-b5997fb6"
+loci = ["Ex.3.2-6", "Ex.23.20-23", "Ex.25.18-20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para la zarza ardiente, el ángel guía de Israel y los querubines del Arca."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:5e343679d7f30d30e4cc37eaaea4abef26f3056149b7f413b550a25fa327f3e7"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-04-numeros-9e0c0f29"
+loci = ["Nm.22.22-32"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para el Ángel del Señor ante Balaam."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:e3112344d20abb94daa5b99db9f146968832e002ffff333ca931f4203d0a1d2d"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-05-deuteronomio-a85ba49b"
+loci = ["Dt.32.8-9", "Dt.32.43"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Dt 32, 8-9 citado en bloque en la Sección 2."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:4a3df13af7429a47d53e799ce7d09de05f43e1854909400a843c84f5f77b2218"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-06-josue-d84933d3"
+loci = ["Jos.5.13-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para el caudillo del ejército del Señor ante Josué."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:2aa33c58f5732a0cce1b6b98cef223fc13ab6bf5c867c2d399e21a95c78eaa5f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-10-2-samuel-733e5d3f"
+loci = ["2Sam.24.16-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para el ángel junto a la era de Arauná."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c06187f3b4bc9396fe6d564fc1180cddfcf83e4698d7888a9910c947a5f6097b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-11-1-reyes-35655957"
+loci = ["1Re.22.19-22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para la visión de Miqueas de la milicia celeste."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:9679e04903eb3fc664dbd79ce072d9195d587df163da81abd09ed4dc8c99adac"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-12-2-reyes-1e6915eb"
+loci = ["2Re.6.17", "2Re.19.35"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para los carros de fuego en Dotán y el ángel ante Senaquerib."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:2664df2a7600830a688dfc68d400081d0bee186f6e635941cb95544706175212"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-17-tobias-32fd58bc"
+loci = ["Tob.12.12", "Tob.12.15", "Tob.12.19-20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Tob 12, 12. 15 citado en bloque y Tob 12, 19-20."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:80f505f18d569f2ec9be3f2d3bcc1d81be0496fe387051fa9576781e953927ab"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-20-job-7ad65b34"
+loci = ["Job.1.6-7", "Job.38.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para los hijos de Dios y la asamblea celeste."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:a361a5d2f3f68f54f02863ebd2ba9a48843c2fcb2e2cdd00f2a6a6cead41dbcb"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Sal.8.5-6", "Sal.33.8", "Sal.90.11-12", "Sal.96.7", "Sal.102.20-21", "Sal.103.4", "Sal.148.1-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Sal 103 (104), 4 y Sal 90 (91), 11-12 citados en bloque."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = ["Is.6.1-7", "Is.14.12-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para los serafines (Is 6, 1-3) y el lucero caído (Is 14, 12-14)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-31-ezequiel-d1f8ea0a"
+loci = ["Ez.1.5-12", "Ez.10.1-20", "Ez.28.12-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para los querubines y el lamento de Ezequiel 28."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:fda8b4c71ab96c95ac107d8f0850c651345360f9fac589f1d8e47d39e81af950"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-32-daniel-002a31f1"
+loci = ["Dn.7.9-10", "Dn.8.16", "Dn.9.21-22", "Dn.10.13-21", "Dn.12.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Dn 7, 9-10 citado en bloque, Gabriel y Miguel."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:0a4cb641931eef91a9d2e3b7d626d230f93bb1e41c4ac2097e4cc014b4079388"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-43-zacarias-3366f110"
+loci = ["Zac.1.12", "Zac.3.1-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para la intercesión angélica y la reprensión a Satanás."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:78b1576b06d04c56ccc8dcab487060d1fe8aae86e4c0353fa4799a6f7785a7a9"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Mt.1.20", "Mt.4.6-11", "Mt.13.39-49", "Mt.18.10", "Mt.22.30", "Mt.24.31-36", "Mt.25.31-41", "Mt.26.53", "Mt.28.2-5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Mt 18, 10 citado en bloque y los pasajes angélicos de Mateo."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Lc.1.11-38", "Lc.2.9-14", "Lc.10.18", "Lc.15.7-10", "Lc.16.22", "Lc.20.36", "Lc.22.43"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Lc 1, 26. 28 citado en bloque y la infancia y Pasión de Jesús."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["Jn.1.51", "Jn.8.44", "Jn.12.31", "Jn.20.12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para la escala sobre el Hijo del hombre y la mentira del diablo."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Hch.5.19", "Hch.7.53", "Hch.12.7-15", "Hch.23.8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para la liberación de Pedro y la confesión frente a los saduceos."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+loci = ["Rom.8.38-39"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para los ángeles y principados en Rom 8, 38-39."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.4.9", "1Cor.6.3", "1Cor.11.10", "1Cor.13.1", "1Cor.15.24"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para el lenguaje de los ángeles y la escatología de 1 Cor 15, 24."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-55-galatas-9efc7ee8"
+loci = ["Gal.1.8", "Gal.3.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para el anatema de Gal 1, 8 y la promulgación de la Ley."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:27a97077ce42593d9680d9d1edaddd13fc10a504897525429c01e8133cf88363"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-56-efesios-4442f9e2"
+loci = ["Ef.1.20-22", "Ef.3.10", "Ef.6.12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Ef 1, 20-22 citado en bloque, Ef 3, 10 y Ef 6, 12."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:e535817aa0da47898ff00412d809a6a73c0fd831c252fdf1190b56ea439ac9fe"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-58-colosenses-c6b18194"
+loci = ["Col.1.16", "Col.2.18"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Col 1, 16 citado en bloque y la advertencia contra el culto supersticioso."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:15bdd7b988acb85803a2e838a0848d5e53be8c3ff5f600247565fa906ae52e51"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-59-1-tesalonicenses-a4cec035"
+loci = ["1Tes.4.15-16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para la voz del arcángel en la parusía."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:e24f50b894ae3b217e1622abf94665689cb03441a1ec54feb07d466d2329fe94"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-61-1-timoteo-89760517"
+loci = ["1Tim.5.21"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para el conjuro ante los ángeles elegidos."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c7580df7da20eead9e66cd7650ee23f15716b9373c0838cf1df16d14b74f36bf"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.1.4-14", "Heb.2.2-16", "Heb.12.22", "Heb.13.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Heb 1, 4-6; 1, 14 y 12, 22 citados en bloque."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-67-1-pedro-3d1458bc"
+loci = ["1Pe.1.12", "1Pe.3.22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para la sumisión de ángeles, potestades y virtudes a Cristo."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:0241b83278712194fed181ea95a09681c49b78f60cf6e44187c878fe1e7cdb4a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-68-2-pedro-360c9eb2"
+loci = ["2Pe.2.4", "2Pe.2.11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para el juicio de los ángeles caídos."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b62017c28643f681bf0ad62e36acde4308924e299f4fd8d75b9b767e44c60d7e"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-72-judas-41fad5a3"
+loci = ["Jds.1.6", "Jds.1.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para los ángeles caídos y la contienda de san Miguel."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c1901e5f820c3495a2253fc41f7d60538f23b3d21a463d7f1737536041611748"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Ap.1.1-20", "Ap.4.8", "Ap.5.11-12", "Ap.7.1-11", "Ap.8.2-4", "Ap.12.4-9", "Ap.19.10", "Ap.22.8-9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Ap 8, 3-4 y Ap 19, 10 citados en bloque."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.cambridge-vol-1-1901.deut-32-43-checked-bf7e5d7c"
+loci = ["Dt.32.43"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto griego cotejado de Dt 32, 43 (Swete, Cambridge, 1901) traducido directamente al español en la Sección 2."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:34a9bcd64f8bebcd0ce8c183c7fd8ec96262c5ca2503ea1be6b53bee437e8fb9"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.cambridge-vol-2-1896.ps-103-4-checked-46fb00cf"
+loci = ["Sal.103.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control griego verificado de Sal 103 (104), 4 en los Setenta (Swete, Cambridge, 1896)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c4ee1687c0a1b0e47d6aeb46f2696a6f3e03e79052ff35e4699fc1d5984e9e84"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.cambridge-vol-2-1896.ps-96-7-checked-611c53e0"
+loci = ["Sal.96.7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control griego verificado de Sal 96 (97), 7 en los Setenta (Swete, Cambridge, 1896)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:dff9d194eac10f0a069c39772d4bea16fc38dbcb4f06593a22cc9fa9810cadf2"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.cambridge-vol-2-1896.ps-8-6-checked-6f2ea540"
+loci = ["Sal.8.6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control griego verificado de Sal 8, 6 en los Setenta (Swete, Cambridge, 1896)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:72e03143f892ce7c3cfb62d1f612aea3d4c9487a1e8b076cd48dac527f8265e4"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-github-digitisation-2026-09-05.lxx-swete-psalmi-d9a8fe86"
+loci = ["Sal.8", "Sal.90", "Sal.96", "Sal.102", "Sal.103", "Sal.148"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control griego del Salterio en los Setenta (Swete / First1KGreek, CC BY-SA 4.0)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:a397778b31439304f932a294673fda1dada3ce33d62705f4c3004297f6ce9881"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-72-jude-d9bb65d4"
+loci = ["Jds.1.6", "Jds.1.9"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de la Vulgata Clementina para Judas 6 y 9."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:d1bd49e560b2057c4e140d20a3df22401086d7be1303469ea9e7df9ae790c724"
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-jud-ae708604"
+loci = ["Jds.1.6", "Jds.1.9"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control griego del Nuevo Testamento (Robinson-Pierpont 2018) para la Epístola de san Judas."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:0a604e22c29a4bd03a0a5ba68f9aa0b09869648dceb414f8c44a7e6d6272cd1a"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.1889-latin-corpus-thomisticum-2026-09-29.sth1050-historical-latin-3e44340c"
+loci = ["I.50.1.corpus", "I.50.4.corpus", "I.51.2.reply-1", "I.54.1.corpus", "I.55.2.corpus", "I.61.3.corpus", "I.62.8.reply-3", "I.63.1.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino leonino completo de ST I, qq. 50-64 (Corpus Thomisticum); respalda 8 citas propias del latín y el censo verificado de 72 artículos."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:5324e89a60d12638ad35a93bfd7e82f871be1a6150ae162c7078b1c00e7e8260"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+loci = ["III.30.2.corpus", "III.30.3.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de ST III, qq. 27-39 (Corpus Thomisticum); respalda la cita propia de III, q. 30, a. 2 sobre la Anunciación por Gabriel."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.de-ente-et-essentia.1933-latin-corpus-thomisticum-2026-09-29.oee-historical-latin-aa6b1de0"
+loci = ["4", "5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de De ente et essentia (Corpus Thomisticum) para la composición real de esencia y ser en las sustancias separadas."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:abc4c485ce30b7b7ffa6d89b54f682f54383016890362e88c3e95aee6ce11ac6"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.de-veritate.1972-latin-corpus-thomisticum-2026-09-29.qdv08-historical-latin-9a86b5fb"
+loci = ["De.ver.qq8-9"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de De veritate qq. 8-9 (Corpus Thomisticum) para la ciencia, iluminación y habla de los ángeles."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:705c84dc603f1554542b314a45ba58473350abc94dc319d9e90a5c40e59b85a4"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.de-malo.1953-latin-corpus-thomisticum-2026-09-29.qdm16-historical-latin-ea70895b"
+loci = ["16.2.reply-1", "16.4.corpus", "16.7.corpus", "16.11.reply-9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino completo de De malo q. 16 (Corpus Thomisticum); respalda las citas propias de q. 16, a. 2, ad 1 y a. 11, ad 9 y el análisis del vigía en la torre."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:cf32c96b1a56d9f72518fe4691c0aa0507a6386f1e6b44e406fea666177b9e13"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-ocr-2b7b11dc"
+loci = ["Super.Eph.1.21", "Super.Eph.3.10", "Super.Eph.6.12"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino de Super Ephesios (Dessain 1857) para la exégesis tomista de los órdenes celestes."
+source_fingerprint = "sha256:fc0fe651fc1f34b1d124831a6538442a81cd47acb7ec6161c19a7bfb4269aadf"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.colossians-complete-reading-30b9b9b2"
+loci = ["Super.Col.1.16", "Super.Col.2.18"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de Super Colossenses (Marietti 1929 / Institute for Colossians Studies, CC BY 4.0) para la primacía creadora de Cristo sobre los tronos y dominaciones."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:7c2308a34547bdca01270ece85c6fc3f01886aaf50d4e02dfdfec409282ef63c"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-3.1857-paris.ia-complete-ocr-c3f4056d"
+loci = ["CH.I-XV", "DN.IV.23", "DN.VII.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Patrologia Graeca vol. 3 (Migne, París, 1857): texto griego de La jerarquía celeste (cols. 119-340) y Los nombres divinos IV, 23; respalda 3 citas en traducción propia del griego."
+source_fingerprint = "sha256:74a4a3bc38b1aa69c15acc6e4cf87e3ffa953741c7cf99e566159072f8a346ac"
+
+[[bindings]]
+source_id = "artifact.clement-of-rome.first-epistle-to-the-corinthians.lake-1912-1st1k-grc1.complete-letter-f624e13d"
+loci = ["1Clem.34.5-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto griego de la Primera carta a los corintios (Lake / First1KGreek, CC BY-SA 4.0); respalda la cita propia de 34, 5-7."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:0647c9dbd4e7057e8f495ff26a316e6adbba7065aae4bb02294784e352d8ea9f"
+
+[[bindings]]
+source_id = "artifact.origen.commentarium-in-matthaeum.2026-sophia-scriptura-pg13-greek.complete-normalized-a38bd2f0"
+loci = ["In.Matt.XIII.26-28"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto griego de Orígenes sobre Mateo (PG 13 / Sophia Scriptura, CC0 1.0) consultado para la Sección 3."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:9d61795f426514008aaec1310f663af3d1e704168284c28ae34cef7ea9b3c3b8"
+
+[[bindings]]
+source_id = "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.complete-greek-json-165ed5d1"
+loci = ["Mystagogical-5.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto griego de las Catequesis de san Cirilo de Jerusalén (PG 33 / Sophia Scriptura, CC0 1.0); respalda la cita propia de Cat. mist. V, 6."
+source_fingerprint = "sha256:4691c529723d72c49af2a8f8ad603f22b88925600b7a5506b29253748a392a48"
+
+[[bindings]]
+source_id = "artifact.basil-of-caesarea.homiliae-in-hexaemeron.migne-pg-29-1857.numbered-text-f50f7b21"
+loci = ["1.5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto griego del Hexaemeron de san Basilio (PG 29) consultado para la creación del orden invisible."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:7eadd4d0d948dc6a79df74299f7204903caf1f1f47568861b4e157ccb1542947"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-29.1860-paris.full-text-layer-2898b217"
+loci = ["Adv.Eunom.III.1"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Patrologia Graeca vol. 29 (París, 1860) consultado para san Basilio, Contra Eunomio III, 1 sobre el ángel pedagogo."
+source_fingerprint = "sha256:c01a641a0e2ea2179ad2a3e00f02bc7f5df561c4e866320498d07a77ffd231e6"
+
+[[bindings]]
+source_id = "artifact.gregory-of-nyssa.de-hominis-opificio.2026-migne-reading-room-pg44-greek.complete-reading-3e0fb02e"
+loci = ["De.hom.opif.17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto griego de san Gregorio de Nisa (PG 44) consultado para la creación completa de la multitud angélica."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:399aa1b65c79136a26bc46de060e531ebb1979c6d973ae5ea5e45c0f9b03d182"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+loci = ["59.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto griego de san Juan Crisóstomo sobre Mateo (ed. Field / Sophia Scriptura, CC0 1.0)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:8bc780a9df75aebe4cd482b68ee65481949d9a3b9948a6854eca7139e0a340f0"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-ephesians.1860-migne-pg62.complete-greek-text-041a0f1c"
+loci = ["3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto griego de san Juan Crisóstomo sobre Efesios (PG 62)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:04d093fc50fa7b45c69420941ef2a742f1a492d07b317585c28ba573868457a6"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.colossians-reading-abed21b3"
+loci = ["In.Col.3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto griego de san Juan Crisóstomo sobre Colosenses (PG 62)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b8434bff095879cfaad2688d196be9e2e58669d8ff0e6c2431bfd9ad08d15e31"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+loci = ["124.1-6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de san Hilario de Poitiers (CSEL 22 / Sophia Scriptura, CC BY-SA 4.0) sobre el Salmo 124 (125)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+
+[[bindings]]
+source_id = "artifact.ambrose.hexameron.latin-migne-pl-14.hexameron-latin-text-638e695e"
+loci = ["1.5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino del Hexameron de san Ambrosio (PL 14)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:e5dbf3c61d9f1cf98bf62924148c1ffa7b4f75d3ef5fc757edb48935e60d5f68"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+loci = ["2"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de san Ambrosio, Exposición del Evangelio de Lucas, libro II."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+
+[[bindings]]
+source_id = "artifact.jerome.commentaria-in-danielem.migne-pl-25-wikisource-1845.latin-text-3fe4ba4f"
+loci = ["In.Dan.10.13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de san Jerónimo sobre Daniel (PL 25); respalda la cita propia de In Dan. 10, 13."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:af19be1ff491a3bb7234fc7ccf67fe4c99b601c29a77e7ec902c416a4b20e482"
+
+[[bindings]]
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-normalized-aed86f23"
+loci = ["liber-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de san Jerónimo sobre Mateo (PL 26 / Sophia Scriptura, CC BY-SA 4.0); respalda la cita propia de In Matt. 18, 10."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ad72e3e396d7c287fd7d939fb708103d6ae2c7c13e68819ea6778aa3d231bd4d"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-1-tei"
+loci = ["8.16", "9.19", "11.9", "11.29", "12.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de La ciudad de Dios libros I-XIII (CSEL 40/1, CC BY-SA 4.0); respalda 4 citas propias del latín (IX, 19; XI, 9; XI, 29; XII, 9)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:a2bb5ceb6cd8bd6948a84c369f38dae8a20e8e1b4d3a784ef29b542a74dea615"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+loci = ["14.3", "15.23", "19.13", "21.10"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de La ciudad de Dios libros XIV-XXII (CSEL 40/2, CC BY-SA 4.0) para el pecado espiritual, Gn 6 y el orden demoníaco."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.2026-12-12-diaz-de-beyral-spanish-wikisource.book-20-text-a30cf0a2"
+loci = ["20.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Traducción clásica española de José Cayetano Díaz de Beyral (libro XX); respalda la cita publicada de XX, 19 en la Sección 10."
+source_fingerprint = "sha256:028280455210317f7ea37b778b1c868bf780d7036f5ea294e8cb65f8dd35c107"
+
+[[bindings]]
+source_id = "artifact.augustine.de-genesi-ad-litteram.migne-pl-34.degenesi-latin-text-ec363ece"
+loci = ["2.8", "4.22", "5.18", "12.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino del Comentario literal al Génesis (PL 34); respalda la cita propia de V, 18, 36 sobre el conocimiento matutino y vespertino."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:347652235b2c125f6ade2fec74892c678d0af01ae04f16d58965af426ee30b4b"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-djvu-text-581056f8"
+loci = ["column-190", "column-396"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Patrologia Latina vol. 54 (París, 1881) para los sermones cristológicos de san León Magno."
+source_fingerprint = "sha256:22f02093b0e788f8008e57ac5d67d01ae970b188f719b76ee1f7688ff45b50b8"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+loci = ["34.7-12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino completo de las Homilías sobre los Evangelios de san Gregorio Magno (Wikisource CC BY-SA 3.0, cotejado con PL 76); respalda las citas propias de 34, 7 y 34, 8."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.ia-djvu-text-13c0bbad"
+loci = ["34"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Patrologia Latina vol. 76 (París, 1878) como control impreso en dominio público de la Homilía 34 de san Gregorio Magno."
+source_fingerprint = "sha256:d6e97546a3f4c28ab085c1a9ee0b1610fa5f9ad5380e1139335c24538542c9c2"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-missus-est-4.8-exspectat-angelus-checked-text-feb7b133"
+loci = ["column-83"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino verificado de san Bernardo, Super Missus est IV, 8 (PL 183); respalda la cita propia en la Sección 11."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ed491293a8220bbfd81b823ce0f11f6507fced38f88b9e81ed31994199b985a3"
+
+[[bindings]]
+source_id = "artifact.bonaventure.breviloquium.2026-09-29-latin-web-transcription.ii-6-historical-latin-c9094bac"
+loci = ["Breviloquium.II.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino histórico de san Buenaventura, Breviloquio II, 6; respalda la cita propia en la Sección 12."
+source_fingerprint = "sha256:64e831c484fa144a7b6ba363cb382d36add7ca395e8c7a9d61071796a75f1ae1"
+
+[[bindings]]
+source_id = "artifact.bonaventure.commentaria-in-sententias.1885-quaracchi-volume-2.ia-complete-ocr-da25d3f5"
+loci = ["In.II.Sent.dd2-11"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Edición latina de Quaracchi (vol. 2, 1885) para el hilemorfismo universal y la creación en naturaleza pura en san Buenaventura."
+source_fingerprint = "sha256:a225a4c9ee5695b09fd4c8557d71f120c5ed3c2ff67d1a3e569599152c83ddbc"
+
+[[bindings]]
+source_id = "artifact.francis-de-sales.introduction-a-la-vie-devote.perisse-freres-french-gutenberg.gutenberg-53540-text-c2d4183f"
+loci = ["Vie.devote.II.16", "Vie.devote.IV.6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original francés (ed. Périsse Frères, 1832) de san Francisco de Sales, expuesto en prosa en la Sección 13."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ee493f29c7284f8a952cf21e1a66a18caee81af7ef5c95b66364099de3e010cc"
+
+[[bindings]]
+source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.firmiter-historical-latin-3b8bac5a"
+loci = ["800-801"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino histórico de Firmiter credimus (Concilio Lateranense IV, 1215); respalda la cita propia en la Sección 1."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:384705832647cc544705ec240b3e7b4b73e85fac940bb03537f1b3c074aa0ee3"
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-05.1860-turin-latin.ocr-88dad1019102"
+loci = ["Florence.Laetentur.Cantate"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Bullarium Romanum vol. 5 (Turín, 1860) para los decretos latinos del Concilio de Florencia."
+source_fingerprint = "sha256:2eb12c76ac4d115ee9dfa4a399af57ed27d15e41daab076494ab19245a257d4e"
+
+[[bindings]]
+source_id = "artifact.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.historical-latin-text-1577b504"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino de la constitución dogmática Dei Filius (1870, DS 3002); respalda la cita propia en la Sección 12."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:cadfa054445c5ceb7764e430f82ff9e357466ad837f0e874307239e34f4651e4"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-missae-checked-latin-67cc0088"
+loci = ["Canon.Missae.Supplices"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Texto latino verificado del Canon de la Misa (Misal Romano de 1570); respalda la cita propia de Supplices te rogamus en la Sección 13."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ce242e5e527febcedcb64e551d2beb742f36f34640019d9f02b0e633e2ebd8e1"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+loci = ["Missale.1889.Prefacios.Fiestas"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Misal Romano latino de León XIII (Tournai: Desclée, 1889) consultado para los prefacios y fiestas angélicas."
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.026.historical-text-15a33cfd"
+loci = ["ASS.26.p183"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Acta Sanctae Sedis vol. 26 (1893-1894, p. 183): texto latino verificado de la antífona indulgenciada Sancte Michael Archangele citada literalmente en la Sección 13."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:79178131a9fe74c32e9bd0b5e997617de0cbeb22198faa2f1f3607ff57f604b6"

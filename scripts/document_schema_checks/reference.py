@@ -460,7 +460,7 @@ def _angelology(root: Path, record: dict, view: SourceView, errors: list[str]) -
     else:
         actual = []
         text = view.texts[census[0]]
-        boundaries = list(re.finditer(r"\\(?:subsection|paragraph)\{(Question\s+(\d+)|(?P<part>I|III) q\.~?(?P<question>\d+)[^{}]*)\}", text))
+        boundaries = list(re.finditer(r"\\(?:subsection|paragraph)\{((?:Question|Cuesti[oó]n)\s+(\d+)|(?P<part>I|III),?\s*q\.~?(?P<question>\d+)[^{}]*)\}", text))
         for index, match in enumerate(boundaries):
             part = match.group("part") or "I"
             question = int(match.group(2) or match.group("question"))
@@ -491,15 +491,19 @@ def _virtues(root: Path, record: dict, view: SourceView, errors: list[str]) -> N
                 errors.append(f"virtue {row['stable key']}: missing {field}")
     census = [p for p in view.occurrences if "synoptic-table" in p.stem]
     if counted and len(census) == 1:
-        text = view.texts[census[0]].split(r"\subsection{Qualified", 1)[0]
+        text = re.split(
+            r"\\subsection\{(?:Qualified|(?:Estados|H[aá]bitos|Disposiciones|Virtudes)\s+calificad|Calificad)",
+            view.texts[census[0]],
+            maxsplit=1,
+        )[0]
         projected = [r for r in table_rows(text) if len(r) == 5 and not any(r"\textbf" in c for c in r) and r"\begin" not in r[0]]
         if len(projected) != len(counted):
             errors.append(f"virtue census row count disagrees with counted inventory ({len(projected)} vs {len(counted)})")
         for canonical, row in zip(counted, projected):
-            # The inventory explicitly permits alternative names with "or";
-            # source-language parentheticals are not additional English rows.
+            # The inventory explicitly permits alternative names with "or" / "o" / "u";
+            # source-language parentheticals are not additional language rows.
             preferred = _normal(_plain(canonical["preferred term and source term"].split("(", 1)[0]))
-            names = preferred.split(" or ")
+            names = re.split(r"\s+(?:or|o|u)\s+", preferred)
             if _normal(_plain(row[2])) not in names + [preferred]:
                 errors.append(f"virtue census label/order disagrees with stable key {canonical['stable key']}: {row[2]}")
     elif counted:

@@ -1,0 +1,17 @@
+% Preámbulo local para el estudio mariológico en español (es-US) de Gemini
+% sobre Nuestra Señora de Guadalupe. El tipo documental theology-reference-v1
+% declarado en publication.toml administra el esqueleto principal.
+
+\usepackage{graphicx}
+
+% Encuadre tipográfico sobrio para los pies de lámina.
+\newenvironment{platecaption}{%
+  \par\vspace{0.35em}\begingroup\footnotesize\setlength{\parskip}{0.3em}%
+}{%
+  \par\endgroup\vspace{0.6em}%
+}
+
+% Activa las láminas monocromas en grafito en la edición impresa en PDF.
+% La conversión web toma automáticamente la rama \else (guidance/web-editions.md),
+% entregando equivalentes textuales completos para cada lámina.
+\def\TriptychPrintEdition{}

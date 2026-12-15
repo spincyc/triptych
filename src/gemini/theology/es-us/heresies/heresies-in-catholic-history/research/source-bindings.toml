@@ -1,0 +1,768 @@
+schema = 2
+record_type = "bindings"
+document = "theology/es-us/heresies/heresies-in-catholic-history"
+
+# --- Sagrada Escritura: Torres Amat (1883-1884) y Vulgata Clementina ---
+
+[[bindings]]
+source_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+loci = ["Ex.20.4", "Sal.18.2", "Sal.109.1", "Mt.16.18-19", "Mt.28.19", "Lc.14.23", "Lc.22.42", "Jn.12.6", "Hch.5.29", "Hch.6.5", "Hch.8.9-24", "Hch.15.1-29", "Rom.1.20", "1Cor.11.19", "Gal.1.6-9", "1Tim.2.4", "1Tim.6.20", "2Tim.2.17-18", "Tit.3.10-11", "2Pe.2.1", "1Jn.2.18-22", "1Jn.4.1-3", "2Jn.1.7", "Ap.2.6", "Ap.2.14-15"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Texto bíblico español de estudio en dominio público (Félix Torres Amat, Barcelona, 1883-1884) que rige todas las citas literales de la Sagrada Escritura."
+
+[[bindings]]
+source_id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
+loci = ["Ex.20.4", "Ps.18.2", "Ps.109.1", "Mt.16.18-19", "Mt.28.19", "Lk.14.23", "Lk.22.42", "Jn.12.6", "Acts.5.29", "Acts.6.5", "Acts.8.9-24", "Acts.15.1-29", "Rom.1.20", "1Cor.11.19", "Gal.1.6-9", "1Tim.2.4", "1Tim.6.20", "2Tim.2.17-18", "Tit.3.10-11", "2Pet.2.1", "1Jn.2.18-22", "1Jn.4.1-3", "2Jn.1.7", "Apoc.2.6", "Apoc.2.14-15"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Control latino de la Vulgata Clementina cotejado con Torres Amat para la terminología bíblica latina y la doble numeración de los salmos."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+loci = ["Gal.1.6-9", "1Cor.11.19", "Tit.3.10-11"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Tabla de colación facsímil actualizada el 14 de diciembre de 2026 para la edición Torres Amat de 1883-1884."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registro de tres variantes de colación sobre facsímil (Sal 79, 15; Is 40, 10; Mc 13, 4); verificado sin afectación a los versículos citados en este estudio."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-02-exodo-b5997fb6"
+loci = ["Ex.20.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para el precepto mosaico sobre las imágenes invocado en la controversia iconoclasta."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:5e343679d7f30d30e4cc37eaaea4abef26f3056149b7f413b550a25fa327f3e7"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
+loci = ["Ex.20.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Ex 20, 4 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Sal.18.2", "Sal.109.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Sal 18 (19), 2 y Sal 109 (110), 1 (numeración de la Vulgata)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.18.2", "Ps.109.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Sal 18 (19), 2 y Sal 109 (110), 1 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Mt.16.18-19", "Mt.28.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para la promesa petrina (Mt 16, 18-19) y el mandato bautismal trinitario (Mt 28, 19)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = ["Mt.16.18-19", "Mt.28.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Mt 16, 18-19 y Mt 28, 19 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Lc.14.23", "Lc.22.42"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Lc 14, 23 (controversia donatista) y Lc 22, 42 (oración en Getsemaní contra el monotelismo)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Lk.14.23", "Lk.22.42"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Lc 14, 23 (compelle intrare) y Lc 22, 42 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["Jn.12.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para la bolsa común en la controversia de la pobreza franciscana."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+loci = ["Jn.12.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Jn 12, 6 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Hch.5.29", "Hch.6.5", "Hch.8.18-20", "Hch.15.28-29"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Hch 5, 29 (valdenses), Hch 6, 5 (Nicolás), Hch 8, 18-20 (Simón Mago) y Hch 15 (Concilio de Jerusalén)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+loci = ["Acts.5.29", "Acts.6.5", "Acts.8.18-20", "Acts.15.28-29"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Hch 5, 29; 6, 5; 8, 18-20; 15, 28-29 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+loci = ["Rom.1.20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Rom 1, 20 (cognoscibilidad natural de Dios citada en Dei Filius)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+loci = ["Rom.1.20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Rom 1, 20 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.11.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para 1 Cor 11, 19 (oportet et haereses esse)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+loci = ["1Cor.11.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de 1 Cor 11, 19 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-55-galatas-9efc7ee8"
+loci = ["Gal.1.6-9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Gál 1, 6-9 (anatema apostólico)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:27a97077ce42593d9680d9d1edaddd13fc10a504897525429c01e8133cf88363"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-55-galatians-000c0a2a"
+loci = ["Gal.1.6-9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Gál 1, 6-9 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:d677aa095affc31965ecdb46671bfe93f29d1fad8e9648ac1346f560d0ccaae5"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-61-1-timoteo-89760517"
+loci = ["1Tim.2.4", "1Tim.6.20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para 1 Tim 2, 4 (voluntad salvífica universal) y 1 Tim 6, 20 (custodiar el depósito)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c7580df7da20eead9e66cd7650ee23f15716b9373c0838cf1df16d14b74f36bf"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-61-1-timothy-29f12dfa"
+loci = ["1Tim.2.4", "1Tim.6.20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de 1 Tim 2, 4 y 6, 20 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c2c3e3ebae8df57b422225638c610e2cace440b8a39a71cf03309e98d2f729c9"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-62-2-timoteo-f460ede3"
+loci = ["2Tim.2.17-18"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para 2 Tim 2, 17-18 (Himeneo y Fileto)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b1d9b2aebd2f337ed743c62661ee4d3f7244f9e5558a0f748833228279d8bb0d"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-62-2-timothy-92bec3c7"
+loci = ["2Tim.2.17-18"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de 2 Tim 2, 17-18 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:895704226787e5084a7672131554a40429582137bc1644481cdb01fa71651134"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-63-tito-f049bef5"
+loci = ["Tit.3.10-11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Tit 3, 10-11 (regla pastoral frente al hereje)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:8d28ff4508d8cf0b3c6d0829deb5bf312911c136cf17ca29199e05c5b744a77f"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-63-titus-83aa7065"
+loci = ["Tit.3.10-11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Tit 3, 10-11 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:4434d1e24e43571b069936a7fced03afa045cd8a94182a5e992d0268cfcb2ac7"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-68-2-pedro-360c9eb2"
+loci = ["2Pe.2.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para 2 Pe 2, 1 (sectas de perdición)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b62017c28643f681bf0ad62e36acde4308924e299f4fd8d75b9b767e44c60d7e"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-68-2-peter-3b3ce893"
+loci = ["2Pet.2.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de 2 Pe 2, 1 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:7604dfcce2e705790be3f65747a0855e88f785f02341702968fd3dbbc0ddce38"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-69-1-juan-682dcae7"
+loci = ["1Jn.2.18-22", "1Jn.4.1-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para 1 Jn 2, 18-22 y 4, 1-3 (confesión de Cristo venido en carne verdadera)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:da87e3f481fe3cfd1d9c3fe32deb65db1541744051f94bf3dd0d3be39c0862ef"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-69-1-john-a1189392"
+loci = ["1Jn.2.18-22", "1Jn.4.1-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de 1 Jn 2, 18-22 y 4, 1-3 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:9132aab427fb7bb416e9eb9d4153bb5287f2c7b8d204d974db4bbdcc4b28600a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-70-2-juan-f0716628"
+loci = ["2Jn.1.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para 2 Jn 7 (impostores que niegan la venida en carne)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:1520b32ebf4402b4aa7a29f48a08b8aef3a320e980c18bc382201f24ff2d2ed1"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-70-2-john-60aed670"
+loci = ["2Jn.1.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de 2 Jn 7 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:e4a4d8d7b34da69025f5befbdcd658150a99171538be8af7fa8ac05616283f5a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Ap.2.6", "Ap.2.14-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inspeccionado en disco para Ap 2, 6 y 2, 14-15 (obras y doctrina de los nicolaítas)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+loci = ["Apoc.2.6", "Apoc.2.14-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Control latino de Ap 2, 6 y 2, 14-15 (Vulgata Clementina)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"
+
+# --- Padres de la Iglesia en griego y latín originales ---
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
+loci = ["Hom. 27 in 1 Cor (PG 61, sobre 1 Cor 11, 19)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original griego de san Juan Crisóstomo (PG 61; transcripción CC0 1.0 de Sophia Scriptura) sobre 1 Cor 11, 19 y la libertad de albedrío."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ce13ef0b24860ac00efad18dc47b8f0abfc60598c56b90087bc6cf9b290e2e41"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.in-epistulam-ad-galatas-commentarius.1862-migne-pg61-reading-room.complete-reading-text-c3425dff"
+loci = ["In Galatas commentarius, cap. 1 (PG 61, sobre Gál 1, 8)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original griego de san Juan Crisóstomo (PG 61, dominio público) sobre el anatema apostólico de Gál 1, 8."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:9114b96192e239c61fcf3ec5f3eac8019983c9266ce48bd7d2822b3b9233f592"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-titus.1860-pg62-migne-reading-room.complete-greek-homilies-3d29f0d8"
+loci = ["Hom. 6 in Titum (PG 62, sobre Tit 3, 10-11)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original griego de san Juan Crisóstomo (PG 62, dominio público) sobre el hereje autocondenado tras dos amonestaciones."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b580f71121913ae131549beb0f007e8614ba4a4c59c3d0d25fb7d115ea87172e"
+
+[[bindings]]
+source_id = "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.complete-greek-json-165ed5d1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original griego de san Cirilo de Jerusalén (PG 33; datos CC0 1.0 de Sophia Scriptura) en las Catequesis bautismales IV, 2; VI, 12. 16. 20; y XVI, 24."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:4691c529723d72c49af2a8f8ad603f22b88925600b7a5506b29253748a392a48"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-1-tei"
+loci = ["11.9", "11.22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de san Agustín (CSEL 40/1, ed. Hoffmann; TEI CC BY-SA 4.0 de la Universidad de Leipzig) contra el dualismo maniqueo."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:a2bb5ceb6cd8bd6948a84c369f38dae8a20e8e1b4d3a784ef29b542a74dea615"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+loci = ["18.51"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de san Agustín (CSEL 40/2, ed. Hoffmann; TEI CC BY-SA 4.0 de la Universidad de Leipzig) sobre cómo las herejías ejercitan a la Iglesia."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+
+[[bindings]]
+source_id = "artifact.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.complete-126-sections-949b2e83"
+loci = ["Tract. VII, 2 in 1 Ioannem (PL 35)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de san Agustín (PL 35; texto electrónico CC BY-SA 4.0 de Open Greek and Latin / Sophia Scriptura) en Tract. VII, 2 sobre 1 Jn 4, 4 (recordando 1 Jn 4, 2-3 contra el docetismo)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ab5e1fffb13c979e46920c39228580a1e630b81fb48a33f05e7b27e70df7d8ef"
+
+[[bindings]]
+source_id = "artifact.augustine.de-genesi-contra-manichaeos.2026-sophia-scriptura-pl34-latin.complete-normalized-6e13c1b9"
+loci = ["1.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de san Agustín (PL 34; texto digital CC BY-SA 4.0 de Sophia Scriptura) sobre la refutación pastoral clara del maniqueísmo."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:e9fb583d8802152f62865ac83e5a5fdcaa962bf6213a94fccb4fc4a31fe65e6a"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-djvu-text-581056f8"
+loci = ["column-767", "column-768"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino del Tomo a Flaviano de san León Magno (Migne PL 54, París: Garnier, 1881; dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:22f02093b0e788f8008e57ac5d67d01ae970b188f719b76ee1f7688ff45b50b8"
+
+# --- Concilios, escolástica y Magisterio en latín original ---
+
+[[bindings]]
+source_id = "segment.fourth-lateran-council.firmiter-credimus.2026-09-29-latin-patristica.complete-constitution"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de la Constitución 1 del Concilio IV de Letrán (1215) contra el dualismo cátaro."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:92daebd55a99f65bc1817a2f2e4c4cf3016457cc7bb36218ca2a69bcc78901f5"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3001-text-6b983435"
+loci = ["II-II.11.1.corpus", "II-II.11.2.reply-3", "II-II.12.1.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de santo Tomás de Aquino (Corpus Thomisticum, dominio público) sobre la naturaleza de la herejía y la apostasía."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:9a9a90783e88266399f227f4add10bb45a9cf122f0919d11c984d597362fe562"
+
+[[bindings]]
+source_id = "edition.council-of-trent.canones-et-decreta.latin-tauchnitz-1887"
+loci = ["sessio-6-canon-32", "sessio-13-decretum-1-5", "sessio-13-canon-1-11", "sessio-22-canon-1-2"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición latina Tauchnitz (Leipzig, 1887) catalogada como referencia conciliar (almacenamiento remoto sin bytes locales en el archivo); los decretos y cánones de Trento se exponen en prosa española original."
+
+[[bindings]]
+source_id = "artifact.papal-collections.pius-ix-quanta-cura-syllabus.2026-10-26-vatican-latin.latin-text-04f9a32a9434"
+loci = ["Quanta Cura (8 dic. 1864)", "Syllabus Errorum, props. I-LXXX"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino oficial de Quanta Cura y el Syllabus de errores (1864, dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:97db916f61668b462d44d99d38e687c4913ed2c238098515641d0f1688f64f19"
+
+[[bindings]]
+source_id = "segment.papal-collections.pius-ix-syllabus-errorum.2026-10-26-vatican-latin-segment.complete-latin-text"
+loci = ["Syllabus Errorum (10 secciones, 80 proposiciones)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Segmento latino completo del Syllabus de errores (1864)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:5d692303d67de8b85879c95b3714eb09aa5e010b11b2ab3f137d4bf6f0b289b8"
+
+[[bindings]]
+source_id = "artifact.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.historical-latin-text-1577b504"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de la Constitución dogmática Dei Filius del Concilio Vaticano I (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:cadfa054445c5ceb7764e430f82ff9e357466ad837f0e874307239e34f4651e4"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.006.historical-text-6f710d76"
+loci = ["Pastor Aeternus, caps. 3-4 (ASS 6, pp. 40-47, 18 jul. 1870)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de Pastor Aeternus en Acta Sanctae Sedis vol. 6 (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:9ec2fbd1ed503f75139727bb23009ba9f0555a4b77549722e9d2611f64163430"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.020.historical-text-c3d47678"
+loci = ["Post obitum (Santo Oficio, 14 dic. 1887, ASS 20, pp. 397-410)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino del decreto Post obitum en Acta Sanctae Sedis vol. 20 (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:2230f5adf01cdc66011231f047a768b2b6cafb20ef4d5f707693da032e0b2249"
+
+[[bindings]]
+source_id = "artifact.leo-xiii.humanum-genus.2026-10-26-vatican-la.latin-text-e6c84f77693e"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de la encíclica Humanum Genus de León XIII sobre la incompatibilidad masónica (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:b74fef683d5a3126fc8a31fe10420c3bc3015a0413a7e9a11b8878bad0db91ab"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.litterae-apostolicae-apostolicae-curae-13-septembris-1896.2026-10-26-vatican-la.latin-text-f4402a5d479b"
+loci = ["Apostolicae curae (13 sep. 1896)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de la carta apostólica Apostolicae curae de León XIII sobre las ordenaciones anglicanas (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:ea1621be8b8d44c09caa00905222b7883b5820f30953f3f2b9e2eca57a113684"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.031.historical-text-f531d746"
+loci = ["Testem Benevolentiae (22 ene. 1899, ASS 31, pp. 470-479)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de Testem Benevolentiae en Acta Sanctae Sedis vol. 31 (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:19bd8b78f1da2995ee8dda10a4b0f058d5764338c89f43c526b2e33bfb44d4f3"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.040.historical-text-207ee29a"
+loci = ["Lamentabili sane exitu (3 jul. 1907, ASS 40, pp. 470-478)", "Pascendi Dominici gregis (ASS 40)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de Lamentabili sane exitu y Pascendi en Acta Sanctae Sedis vol. 40 (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:1d19c24fafe856398f44a452041562e38f2c5c8f17bec245044279fb6905d00b"
+
+[[bindings]]
+source_id = "artifact.papal.pius-x.hf-p-x-enc-19070908-pascendi-dominici-gregis.2026-10-26-vatican-la.latin-text-cc267546aed0"
+loci = ["Pascendi Dominici gregis (8 sep. 1907, omnium haereseon conlectum)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino oficial de la encíclica Pascendi Dominici gregis de san Pío X (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:2938c63a9e07b06ea454c00c933954065d0a8cefad831e8dc31919a4bebdf628"
+
+[[bindings]]
+source_id = "artifact.papal.pius-x.hf-p-x-motu-proprio-19100901-sacrorum-antistitum.2026-10-26-vatican-la.latin-text-f8bd98a36df8"
+loci = ["Sacrorum Antistitum, Iusiurandum (1 sep. 1910)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino oficial del motu proprio Sacrorum Antistitum y del Juramento antimodernista (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:1aaa4527cd21e046d210356aa64dba9bce97d40035232f753a8a7366cd772262"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.002.historical-text-270bc227"
+loci = ["Sacrorum Antistitum (AAS 2, pp. 655-680)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de Sacrorum Antistitum en Acta Apostolicae Sedis vol. 2 (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:0c83bf2dc8d0e1a4dd27ff1664d27018a5a2bf3992db1f21428e6ae4919a8978"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.009.ii.historical-text-3e09a238"
+loci = ["Codex Iuris Canonici (1917), can. 1325 §2 (p. 257) y can. 2314 §§1-2 (p. 438)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino del Código de Derecho Canónico de 1917 en Acta Apostolicae Sedis vol. 9, Pars II (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:bbe05ef810929175e58f6801dfa08b2de29da8a862d4a8e44388fe148824177d"
+
+[[bindings]]
+source_id = "artifact.papal.pius-xi.hf-p-xi-enc-19280106-mortalium-animos.2026-10-26-vatican-la.latin-text-74ed5b789c36"
+loci = ["Mortalium Animos (6 ene. 1928)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino oficial de la encíclica Mortalium Animos de Pío XI (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:f1e1d501c01d494a008fac70c75d32e17410718c0ada343aa4cc4ac43db26c03"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.020.historical-text-748f7bf4"
+loci = ["Mortalium Animos (AAS 20, pp. 5-16)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Original latino de Mortalium Animos en Acta Apostolicae Sedis vol. 20 (dominio público)."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:76959ebfb906c6dc7ddabccbd1652b04ecdcaa0cdbdd2bed85b45bbf20106d4e"
+
+# --- Ediciones españolas catalogadas y documentos magisteriales y canónicos contemporáneos ---
+
+[[bindings]]
+source_id = "edition.irenaeus.adversus-haereses.bibliaclerus-es"
+loci = ["1.26.1-3", "1.27.2", "3.3.4"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición española catalogada (Bibliaclerus, derechos restringidos); expuesta doctrinalmente en prosa sin reproducción literal."
+
+
+[[bindings]]
+source_id = "edition.augustine.de-civitate-dei.2026-12-12-diaz-de-beyral-spanish-wikisource"
+loci = ["11.9", "18.51"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica española histórica catalogada; los pasajes de los libros XI y XVIII se vierten directamente desde el original latino de CSEL 40."
+
+[[bindings]]
+source_id = "edition.papal.pius-x.hf-p-x-enc-19070908-pascendi-dominici-gregis.2026-10-26-vatican-es"
+loci = ["Pascendi Dominici gregis (edición española vaticana)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición española catalogada de la Santa Sede; la cita textual se vierte directamente del original latino de dominio público."
+
+[[bindings]]
+source_id = "edition.pius-xii.humani-generis.2026-10-26-vatican-es"
+loci = ["14", "18", "21", "36"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición española oficial catalogada; expuesta en prosa original sin reproducción literal."
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.2026-12-12-spanish-vatican-web"
+loci = ["817", "2089"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición española oficial catalogada del Catecismo de la Iglesia Católica; expuesta en prosa original sin reproducción literal."
+
+[[bindings]]
+source_id = "work.council-of-vienne.ad-nostrum-qui"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución conciliar catalogada contra las proposiciones antinomianas del Libre Espíritu; expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.council-of-florence.laetentur-caeli"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Decreto de unión del Concilio de Florencia sobre el primado universal del Romano Pontífice; expuesto en prosa original."
+
+[[bindings]]
+source_id = "work.clement-xii.in-eminenti"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Bula pontificia catalogada sobre las asociaciones masónicas; frontera contextual."
+
+[[bindings]]
+source_id = "work.papal.pius-xii.hf-p-xii-enc-30091943-divino-afflante-spiritu"
+loci = ["Divino Afflante Spiritu (30 sep. 1943)"]
+role = "official-control"
+states = ["cataloged"]
+context = "Encíclica catalogada sobre los estudios bíblicos; contexto posterior a la crisis modernista."
+
+[[bindings]]
+source_id = "work.second-vatican-council.lumen-gentium"
+loci = ["22"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución dogmática del Concilio Vaticano II (1964) sobre la colegialidad episcopal; expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.second-vatican-council.unitatis-redintegratio"
+loci = ["3"]
+role = "official-control"
+states = ["cataloged"]
+context = "Decreto sobre el ecumenismo del Concilio Vaticano II (1964); expuesto en prosa original."
+
+[[bindings]]
+source_id = "work.second-vatican-council.dei-verbum"
+loci = ["8-10"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución dogmática sobre la divina revelación (1965); expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.second-vatican-council.dignitatis-humanae"
+loci = ["2"]
+role = "official-control"
+states = ["cataloged"]
+context = "Declaración sobre la libertad religiosa (1965); expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.paul-vi.mysterium-fidei"
+loci = ["46"]
+role = "official-control"
+states = ["cataloged"]
+context = "Encíclica sobre la Eucaristía; edición protegida expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.holy-see.index-of-prohibited-books-notification-1966"
+loci = ["complete"]
+role = "official-control"
+states = ["cataloged"]
+context = "Notificación que suprimió la fuerza de ley eclesiástica del Índice de libros prohibidos; expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.catholic-church.codex-iuris-canonici-1983"
+loci = ["canon-750", "canon-751", "canon-1364", "canon-1371", "canon-1387"]
+role = "official-control"
+states = ["cataloged"]
+context = "Código de Derecho Canónico de 1983 (Iglesia latina); obra protegida expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.holy-see.cdf-declaration-masonic-1983"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Declaración sobre las asociaciones masónicas; frontera contextual."
+
+[[bindings]]
+source_id = "work.john-paul-ii.ecclesia-dei"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Motu proprio sobre las consagraciones episcopales de 1988; expuesto en prosa original."
+
+[[bindings]]
+source_id = "work.catholic-church.codex-canonum-ecclesiarum-orientalium"
+loci = ["canon-1436", "canon-1437"]
+role = "official-control"
+states = ["cataloged"]
+context = "Código de los Cánones de las Iglesias Orientales de 1990 (herejía y apostasía c. 1436; cisma c. 1437); expuesto en prosa original."
+
+[[bindings]]
+source_id = "work.holy-see.pclt-note-lefebvre-schism-1996"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Nota explicativa sobre la calificación canónica del cisma; expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.john-paul-ii.ad-tuendam-fidem"
+loci = ["4"]
+role = "official-control"
+states = ["cataloged"]
+context = "Motu proprio que codifica los tres niveles de asentimiento doctrinal; expuesto en prosa original."
+
+[[bindings]]
+source_id = "work.holy-see.cdf-declaration-dominus-iesus-2000"
+loci = ["5-22"]
+role = "official-control"
+states = ["cataloged"]
+context = "Declaración sobre la unicidad y universalidad salvífica de Jesucristo y de la Iglesia; expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.benedict-xvi.anglicanorum-coetibus"
+loci = ["art-1"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución apostólica que instituye ordinariatos personales; expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.francis.pascite-gregem-dei"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución apostólica de reforma del libro VI del CIC (vigente desde el 8 de diciembre de 2021); expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.holy-see.ddf-note-freemasonry-2023"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Nota del Dicasterio para la Doctrina de la Fe sobre la incompatibilidad masónica; frontera contextual."
+
+[[bindings]]
+source_id = "work.holy-see.mater-populi-fidelis"
+loci = ["1"]
+role = "official-control"
+states = ["cataloged"]
+context = "Nota doctrinal del DDF (aprobada por el papa León XIV el 7 de octubre de 2025) sobre títulos marianos; expuesta en prosa original."
+
+[[bindings]]
+source_id = "work.holy-see.ddf-decree-fsspx-2026"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Decreto penal sobre el cisma de las consagraciones episcopales de la FSSPX del 1 de julio de 2026; expuesto en prosa original."
+
+[[bindings]]
+source_id = "work.holy-see.ddf-explanatory-note-fsspx-2026"
+loci = ["complete-text"]
+role = "official-control"
+states = ["cataloged"]
+context = "Nota explicativa del DDF que distingue explícitamente el delito canónico de cisma de la herejía formal; expuesta en prosa original."

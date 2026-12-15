@@ -16,7 +16,7 @@ Aquí se estudian el Misal y el Breviario de 1962. Esta Misa se conoce también 
 | Publicación | ChatGPT | Claude | Gemini | Enfoque |
 | --- | --- | --- | --- | --- |
 | **El Ordinario y el orden de la Misa** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | — | Textos fijos, secuencia ritual y exposición teológica. |
-| **Cómo se compone la Misa** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Previsto · [en inglés](../../web/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Calendario, precedencia, clases de Misas, formularios y conmemoraciones. |
+| **Cómo se compone la Misa** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | [Leer](../../web/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass.html) | Calendario, precedencia, clases de Misas, formularios y conmemoraciones. |
 | **El calendario romano de 1962** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | — | Historia de su elaboración e inventarios recurrentes completos, universal y de los Estados Unidos. |
 
 <a id="seasonal-primers"></a>

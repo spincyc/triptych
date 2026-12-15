@@ -12,6 +12,12 @@
 \TriptychSetLanguage{es-US}
 \frenchspacing
 \renewcommand{\contentsname}{Índice}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\tablename}{Tabla}
+\AddToHook{package/endnotes/after}{\renewcommand{\notesname}{Notas}}
+\makeatletter
+\@ifpackageloaded{endnotes}{\renewcommand{\notesname}{Notas}}{}
+\makeatother
 
 % Genre-neutral table heads (common/preamble).
 \renewcommand{\tptlabelproper}{Propio}

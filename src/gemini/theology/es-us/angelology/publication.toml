@@ -1,0 +1,49 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'La ciudad de los espíritus invisibles: Angelología católica en la Sagrada Escritura, los Padres, la Jerarquía celeste y santo Tomás de Aquino'
+pdfsubject = 'Angelología católica sistemática y patrística según la Suma de teología I, cuestiones 50-64 y 106-114, y la Jerarquía celeste del Pseudo-Dionisio Areopagita'
+title = 'La ciudad de los\\[0.2em]espíritus invisibles'
+subtitle = 'Angelología católica en la Sagrada Escritura, los Padres,\\la \emph{Jerarquía celeste} y santo Tomás de Aquino'
+kind-line = 'Tratado sistemático y patrístico de referencia\\según la \emph{Suma de teología} I, qq.~50--64 y 106--114'
+overline = 'Triptych'
+tocdepth = '2'
+emergencystretch = '3em'
+headings = 'standard'
+penalties = 'none'
+titlepage = 'overline'
+closing = 'footnotesize'
+body = [
+  'sections/01-scripture-and-faith',
+  'sections/02-pre-christian-continuities',
+  'sections/03-patristic-witness',
+  'sections/04-celestial-hierarchy',
+  'sections/05-st-nature-qq50-53',
+  'sections/06-st-knowledge-qq54-58',
+  'sections/07-st-will-grace-qq59-62',
+  'sections/08-st-fall-qq63-64',
+  'sections/09-st-hierarchy-qq106-109',
+  'sections/10-st-ministry-qq110-114',
+  'sections/11-christ-mary-angels',
+  'sections/12-schools-and-byzantine',
+  'sections/13-liturgy-devotion-saints',
+  '\clearpage',
+]
+appendix = [
+  { source = 'appendices/01-orders-and-orderings', roles = ['exposition'] },
+  { source = 'appendices/02-pre-christian-continuities', roles = ['exposition'] },
+  { source = 'appendices/03-article-census', roles = ['exposition'] },
+  { source = 'appendices/04-aquinas-parallels', roles = ['exposition'] },
+  { source = 'appendices/05-dionysian-concordance', roles = ['exposition'] },
+  { source = 'appendices/06-magisterial-chronology', roles = ['chronology-display'] },
+  { source = 'appendices/07-calendar-scripture-names', roles = ['exposition'] },
+  { source = 'appendices/08-demons-and-first-sin', roles = ['exposition'] },
+  { source = 'appendices/09-terminology-and-witnesses', roles = ['exposition'] },
+  { source = 'appendices/90-scope', roles = ['scope-appendix'] },
+  { source = 'appendices/99-references', roles = ['references'] },
+]

@@ -1374,6 +1374,12 @@ $(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(FOUR_LAST_THINGS_DOCUMENTS))): \
 	$(SOURCE_ROOT)/articles/faith/four-last-things-shared/format.tex
 endif
 
+# Spanish Mariology companions reuse their provider's text-free graphite plates.
+$(foreach leaf,guadalupe rosary ark-of-the-covenant immaculate-conception,\
+  $(if $(wildcard $(SOURCE_ROOT)/theology/mariology/$(leaf)/artwork/*.png),\
+    $(eval $(BUILD_ROOT)/theology/es-us/mariology/$(leaf).pdf: \
+      $(wildcard $(SOURCE_ROOT)/theology/mariology/$(leaf)/artwork/*.png))))
+
 # `evaluations/` is pruned because nothing in it is rendered and the engine
 # writes into it while a run is in flight: the standing-findings record an
 # evaluation stage writes is a `.toml` under the leaf, so registering it made
