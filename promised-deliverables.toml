@@ -46,7 +46,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t13en"
   criterion = "Prepare and independently review the 2027-01-17 English study, comparison and homily for 13-second-after-epiphany."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "p28en"

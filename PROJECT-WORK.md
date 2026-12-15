@@ -25,21 +25,29 @@ and require independent verification and writing.
 | 17 January 2027 | Second Sunday after the Epiphany | Second Sunday in Ordinary Time, B | English and Spanish |
 
 **Research revised on 15 December.** The ten research inventories record
-649 uses of 397 sources. They draw on 252 distinct passages in the Catena.
+654 uses of 398 sources. They draw on 252 distinct passages in the Catena.
 The [collection register](docs/catena-collection.md) and
 [Septuagint index](docs/septuagint-index.md) include 119 new commentary
 passages. The two U.S. editions use their own Week II formularies for
 17 January. Both languages distinguish the English abridgment of Bellarmine
 on Psalm 39 from his Latin commentary in the 1874 Vivès edition.
 
-The first registration checks passed. Eight initial research reviews
-called for corrections. Both Spanish guides for 17 January returned to
-registration when the library lacked a calendar record used on 27 December.
-Both December calendar records now identify the pages read on the 15th.
-The ten source checks, library and inventory validation and strict
-source reader replay passed. `make check-sources` also passed. The six earlier English
-editions stand. Renewed checks, independent reviews, writing, reader
-conversion and local integration remain open.
+Two rounds of registration passed the ten local checks, library and
+inventory validation, strict source reader replay and `make check-sources`.
+The 1962 guides for 27 December and 3 January returned to research
+after the rights check. Their first runs stopped because four Spanish
+translations of Augustine had the wrong role. The new bindings limit
+them to consultation. Fresh checks of both guides found no restricted
+text in the studies. The Spanish Baptism study returned to research
+for the order of the chants and the optional Communion psalm.
+
+The [English Cana study](src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/)
+and both companions passed independent editorial review and source
+validation in run `1067aac19785b8df`. Their web review remains open.
+The two Spanish studies of the Holy Family and the English study of
+the Second Sunday in Ordinary Time also passed editorial review.
+Further checks, writing, review, reader conversion and local integration
+remain open. The six earlier English editions stand.
 
 ## Gemini Advent, Immaculate Conception, Christmas, and upcoming Sunday propers plus build-graph fixes, 20 December 2026
 
