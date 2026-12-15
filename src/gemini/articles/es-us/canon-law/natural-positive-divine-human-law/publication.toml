@@ -1,0 +1,36 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "Ley natural y positiva, divina y humana"
+pdfsubject = "Ley eterna, ley natural, ley divina positiva, ley eclesiástica y ley civil en la jurisprudencia católica y los Códigos latino y oriental vigentes"
+title = "Ley natural y positiva, divina y humana"
+subtitle = "Por qué las normas obligan de modos distintos en la conciencia, la Iglesia y la comunidad civil"
+description = "Estudio de jurisprudencia católica y derecho canónico vigente"
+note = "Estudio de referencia en filosofía del derecho y derecho canónico católico actualizado al 14 de diciembre de 2026; no constituye asesoría canónica ni jurídica civil. Véase el apéndice de alcance jurídico y vigencia para los códigos, las jurisdicciones y las enmiendas verificadas."
+title-page = "stacked"
+tocdepth = "1"
+widows = "strict"
+notes = "endnotes"
+notes-parskip = "0.45em"
+closing = "footnotesize"
+
+[document.main]
+body = [
+  "sections/01-cuatro-normas-una-conciencia",
+  "sections/02-naturaleza-convencion-y-ley-en-el-corazon",
+  "sections/03-la-sintesis-tomista",
+  "sections/04-dos-potestades-conciencia-y-magisterio",
+  "sections/05-derecho-canonico-vigente-latino-y-oriental",
+  "sections/06-obligaciones-concurrentes-y-casos-dificiles",
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  { source = "sections/85-apendice-canones", roles = ["argument"] },
+  '\clearpage',
+  { source = "sections/90-alcance-metodo-y-vigencia", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]

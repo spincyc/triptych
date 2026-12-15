@@ -1,0 +1,135 @@
+schema = 1
+record_type = "proper-study-renderings"
+document = "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
+language = "es-US"
+
+# ---------------------------------------------------------------------------
+# 1. Texto bíblico de estudio en dominio público: Sagrada Biblia, trad.
+#    Félix Torres Amat (Barcelona: Montaner y Simón, 1883-1884; Emendatio CC0 1.0)
+#    No es texto litúrgico oficial proclamado en la Misa.
+# ---------------------------------------------------------------------------
+
+[[renderings]]
+key = "ta-heb-10-11-14"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+locus = "Heb 10, 11-14"
+notes = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884); se conserva la ortografía original."
+
+[[renderings]]
+key = "ta-mal-1-11"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-44-malaquias-a09acbe5"
+locus = "Mal 1, 11"
+notes = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884); se conserva la ortografía original."
+
+[[renderings]]
+key = "ta-1cor-11-23-26"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+locus = "1 Cor 11, 23-26"
+notes = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884); se conserva la ortografía original."
+
+[[renderings]]
+key = "ta-sal-42-3-4"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 42 (43), 3-4"
+notes = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884); numeración doble (Vulgata / hebrea)."
+
+[[renderings]]
+key = "ta-jn-1-1-3-14"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+locus = "Jn 1, 1-3. 14"
+notes = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884); vv. 4-13 omitidos con [...]."
+
+# ---------------------------------------------------------------------------
+# 2. Traducciones propias directas del griego y del latín (Padres, concilios,
+#    liturgistas, bula pontificia y Canon Romano de 1570; uso analítico no litúrgico)
+# ---------------------------------------------------------------------------
+
+[[renderings]]
+key = "crisostomo-heb-17-3"
+voice = "own-rendering"
+language = "es-US"
+locus = "Homilía 17 sobre la Carta a los Hebreos, 3"
+original_source_id = "artifact.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.complete-discourses-e39141b2"
+original_language = "grc"
+original_locus = "Hom. 17 in Epist. ad Hebraeos, 3 (PG 63)"
+notes = "Traducción propia directa del original griego de Migne PG 63."
+
+[[renderings]]
+key = "ambrosio-de-mysteriis-9-52-54"
+voice = "own-rendering"
+language = "es-US"
+locus = "De mysteriis IX, 52-54"
+original_source_id = "artifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467"
+original_language = "la"
+original_locus = "IX, 52-54"
+notes = "Traducción propia directa del original latino de san Ambrosio (The Latin Library)."
+
+[[renderings]]
+key = "agustin-civitate-dei-10-6"
+voice = "own-rendering"
+language = "es-US"
+locus = "De civitate Dei X, 6"
+original_source_id = "passage.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.10.5-6"
+original_language = "la"
+original_locus = "X, 6 (CSEL 40/1, pp. 454-456)"
+notes = "Traducción propia directa del original latino de san Agustín (CSEL 40/1, Leipzig / Open Greek and Latin, CC BY-SA 4.0)."
+
+[[renderings]]
+key = "trento-sess-22-cap-3"
+voice = "own-rendering"
+language = "es-US"
+locus = "Concilio de Trento (1562), Sesión XXII, cap. III"
+original_source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-22-decretum-3"
+original_language = "la"
+original_locus = "Sessio XXII, Doctrina de sanctissimo Missae sacrificio, cap. III (Tauchnitz, 1887, p. 118)"
+notes = "Traducción propia directa del latín de Trento (ed. Tauchnitz, 1887)."
+
+[[renderings]]
+key = "durando-vi-2-gloria"
+voice = "own-rendering"
+language = "es-US"
+locus = "Rationale divinorum officiorum VI, 2"
+original_source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.2-gloria-checked-text-09b8036f"
+original_language = "la"
+original_locus = "VI, 2 (Lyon, 1612, t. II, fol. 256r)"
+notes = "Traducción propia directa del latín cotejado sobre la edición de Lyon (1612)."
+
+[[renderings]]
+key = "trento-sess-22-cap-4"
+voice = "own-rendering"
+language = "es-US"
+locus = "Concilio de Trento (1562), Sesión XXII, cap. IV"
+original_source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-22-decretum-4"
+original_language = "la"
+original_locus = "Sessio XXII, Doctrina de sanctissimo Missae sacrificio, cap. IV (Tauchnitz, 1887, p. 119)"
+notes = "Traducción propia directa del latín de Trento (ed. Tauchnitz, 1887)."
+
+[[renderings]]
+key = "pio-v-quo-primum-2"
+voice = "own-rendering"
+language = "es-US"
+locus = "San Pío V, Bula Quo primum tempore (14 de julio de 1570), § 2"
+original_source_id = "artifact.bullarium-romanum.volume-07.1862-turin-latin.reading-order-a11d40af8cde"
+original_language = "la"
+original_locus = "Quo primum tempore, § 2 (Bullarium Romanum, t. VII, Turín, 1862, pp. 839-840)"
+notes = "Traducción propia directa del latín de la bula Quo primum tempore."
+
+[[renderings]]
+key = "canon-1570-te-igitur-unde"
+voice = "own-rendering"
+language = "es-US"
+locus = "Canon Romano, Te igitur y Unde et memores (Missale Romanum, Roma, 1570)"
+original_source_id = "artifact.catholic-church.missale-romanum.rome-faletti-varisco-1570.canon-missae-checked-latin-67cc0088"
+original_language = "la"
+original_locus = "Canon Missae (Roma: Faletti y Varisco, 1570, pp. 281 y 284)"
+notes = "Traducción analítica propia y no litúrgica directamente del latín cotejado de 1570."

@@ -1,0 +1,635 @@
+schema = 2
+record_type = "bindings"
+document = "articles/es-us/faith/four-last-things-02-judgment"
+
+# ============================================================================
+# 1. Testigos litúrgicos verificados mediante cotejo de imágenes de página (2)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1604.canon-reading-38b1f81b"
+loci = ["Canon Missae: Memento etiam", "Canon Missae: Nobis quoque peccatoribus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Canon Romano latino de la edición típica vaticana de 1604, cotejado contra facsímiles de página (artifact.toml); respaldo literal en latín del Memento etiam y de Nobis quoque peccatoribus en la Sección 10."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:aa9b3ba7f622e8ad9a3a96002ff12d7347a64e0b8ab019f58c273bc959db808b"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.all-souls-twelve-bodies-la-checked-4a41c7e8"
+loci = ["Fidelium, Deus", "Absolve, Domine", "Dies irae (estrofas 1-8)", "Praesta, quaesumus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Propios latinos de la Conmemoración de todos los fieles difuntos según el Missale Romanum de Tours (Mame, 1922), cotejado contra imágenes de página (artifact.toml) y conservado en el uso de 1962; respaldo literal de la colecta, el tracto, las estrofas 1-8 del Dies irae y la poscomunión en la Sección 10."
+verified_on = "2026-12-14"
+source_fingerprint = "sha256:95ed01f597ff19f234504535fc3f95cacecdcaac72d4628d0b0c08d7f738baa0"
+
+# ============================================================================
+# 2. Biblia de Félix Torres Amat (1883-1884) — libros inspeccionados (33)
+#    Tope honesto: inspected (transcripción digital CC0 sin cotejo de páginas
+#    propio de estos versículos; sin verified_on).
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-04-numeros-9e0c0f29"
+loci = ["Nm.20.12"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la pena temporal de Moisés y Aarón ante las aguas de Meribá (Sección 6)."
+source_fingerprint = "sha256:e3112344d20abb94daa5b99db9f146968832e002ffff333ca931f4203d0a1d2d"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-10-2-samuel-733e5d3f"
+loci = ["2Sam.12.13-14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en bloque de 2 Sam (2 Re) 12, 13-14 sobre el perdón de la culpa de David y la pena temporal restante (Sección 6 y Apéndices A-B)."
+source_fingerprint = "sha256:c06187f3b4bc9396fe6d564fc1180cddfcf83e4698d7888a9910c947a5f6097b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-17-tobias-32fd58bc"
+loci = ["Tob.4.18"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la limosna ante el sepulcro en Tobías según la numeración de la Vulgata (Sección 8)."
+source_fingerprint = "sha256:80f505f18d569f2ec9be3f2d3bcc1d81be0496fe387051fa9576781e953927ab"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-20-job-7ad65b34"
+loci = ["Job.1.5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para los sacrificios expiatorios de Job por sus hijos (Sección 8)."
+source_fingerprint = "sha256:a361a5d2f3f68f54f02863ebd2ba9a48843c2fcb2e2cdd00f2a6a6cead41dbcb"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Sal.37.2", "Sal.64.2-3", "Sal.65.10-12", "Sal.72.2-3", "Sal.72.12-14", "Sal.84.10-12", "Sal.100.1", "Sal.111.7", "Sal.129.1-8", "Sal.142.2", "Sal.144.8-9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para las citas en bloque de Sal 65 (66), 10-12; Sal 84 (85), 10-12 y Sal 129 (130), 1-8; las citas literales en línea de Sal 37 (38), 2; Sal 64 (65), 3; Sal 100 (101), 1; Sal 129 (130), 7; Sal 142 (143), 2 y Sal 144 (145), 9; y las referencias a Sal 72 (73), 2-3. 12-14 y Sal 111 (112), 7 (Secciones 3, 6, 7, 9 y 10)."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-22-proverbios-c3143fbe"
+loci = ["Prov.24.16"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para las caídas cotidianas del justo (Sección 6)."
+source_fingerprint = "sha256:015ab32962b713877b0d901b139336c4ed74f0dc3152f97e99aac0fa2cc25e3e"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-23-eclesiastes-9bab3c75"
+loci = ["Ecl.12.14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para el juicio divino sobre toda obra oculta, buena o mala (Sección 3)."
+source_fingerprint = "sha256:17c853af8b567746b74026cfd2428d03adec4d56d7cac3aa21bb5da2637a409b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-25-sabiduria-f85a0e31"
+loci = ["Sab.3.6", "Sab.5.1-5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en bloque de Sab 5, 1-5 (Sección 3) y la cita literal en línea de Sab 3, 6 sobre el oro en el crisol (Sección 7)."
+source_fingerprint = "sha256:463464caaca04bff5e4d31bbf025277d468e675d6e6ffe69a05d71e5a16cc64b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-26-eclesiastico-76f3e51f"
+loci = ["Eclo.11.28-29"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para el juicio al final de la vida y el descubrimiento de las obras (Sección 2 y Apéndices A-B)."
+source_fingerprint = "sha256:fcf54d9648cbf1917d71f0f319e2b56ab494c583196a1f03e0733880ac568ace"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = ["Is.6.6-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en bloque de Is 6, 6-7 sobre la brasa ardiente que purifica los labios del profeta (Sección 7)."
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-32-daniel-002a31f1"
+loci = ["Dn.7.9-14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en línea de Dn 7, 10 (Sección 4) y las referencias al Anciano de días y al Hijo del hombre en Dn 7, 9-14 (Sección 1)."
+source_fingerprint = "sha256:0a4cb641931eef91a9d2e3b7d626d230f93bb1e41c4ac2097e4cc014b4079388"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-34-joel-a269b65c"
+loci = ["Jl.3.2"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la referencia tradicional al valle de Josafat en Jl 3, 2 (Sección 4)."
+source_fingerprint = "sha256:4c0323e054eb39f8fc62fd1764edfc2d6cd496a60e147806a2f1a4ba0f65057f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-43-zacarias-3366f110"
+loci = ["Zac.12.10", "Zac.13.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en línea de Zac 13, 9 sobre el oro y la plata acrisolados en el fuego (Sección 7) y la referencia a la contemplación del Traspasado en Zac 12, 10 (Sección 1 y Apéndice A)."
+source_fingerprint = "sha256:78b1576b06d04c56ccc8dcab487060d1fe8aae86e4c0353fa4799a6f7785a7a9"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-44-malaquias-a09acbe5"
+loci = ["Mal.3.2-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en línea de Mal 3, 2-3 sobre el fuego del fundidor en la Sección 5."
+source_fingerprint = "sha256:98c9afd3adeb27608089b8a95c5bee240f2a63db3218a39e2e64506bd6f2bb52"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-46-2-macabeos-6d21b98a"
+loci = ["2Mac.12.43-46"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en bloque de la colecta y oración por los difuntos en la Sección 5 (cotejada con el griego de Swete) y las referencias en la Sección 8 y Apéndices A-B."
+source_fingerprint = "sha256:ec15679420e5246dbf8b113bfca08ab01f96b6e0b334737df040553f8ccc6f78"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Mt.5.25-26", "Mt.10.26", "Mt.12.32", "Mt.12.36", "Mt.16.19", "Mt.18.18", "Mt.19.28", "Mt.24.14", "Mt.24.29-31", "Mt.25.31-46"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para las citas literales en bloque de Mt 24, 29-31 y Mt 25, 31-36. 40 (Sección 4); las citas literales en línea de Mt 5, 25-26; Mt 10, 26; Mt 12, 32; Mt 12, 36; Mt 16, 19; Mt 19, 28 y Mt 25, 46 (Secciones 3, 4, 5, 6 y 8); y las referencias a Mt 18, 18 y Mt 24, 14 (Secciones 4, 8, 9 y 10)."
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
+loci = ["Mc.13.32"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en línea de Mc 13, 32 sobre la reserva del día y la hora del juicio final (Sección 4)."
+source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Lc.12.13-14", "Lc.12.47-48", "Lc.16.22-28", "Lc.21.36", "Lc.23.31", "Lc.23.43"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en bloque del rico y Lázaro (Lc 16, 22. 25-26), las citas literales en línea de Lc 21, 36; Lc 23, 31 y Lc 23, 43, y las referencias a Lc 12, 13-14; Lc 12, 47-48 y Lc 16, 27-28 (Secciones 1, 2, 6 y 9)."
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["Jn.5.22-29", "Jn.19.37"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en bloque de Jn 5, 22-23. 26-29 sobre la potestad judicial del Hijo (Sección 1; citado en Sección 10) y la referencia al Traspasado en Jn 19, 37 (Sección 1 y Apéndice A)."
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Hch.1.7", "Hch.1.11", "Hch.10.42", "Hch.17.31"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para las citas literales en línea de Hch 10, 42 y Hch 17, 31 (Sección 1) y las referencias a Hch 1, 7 y Hch 1, 11 (Sección 4)."
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+loci = ["Rom.2.5-6", "Rom.2.11", "Rom.2.16", "Rom.8.34", "Rom.11.35-36", "Rom.14.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en línea de Rom 11, 35 (Sección 9), la paráfrasis de Rom 8, 34 (Sección 10) y las referencias a Rom 2, 5-6. 11. 16; Rom 11, 35-36 y Rom 14, 9 (Secciones 1, 3 y 9)."
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.3.11-15", "1Cor.3.17", "1Cor.4.5", "1Cor.6.2-3", "1Cor.11.31-32", "1Cor.12.26"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para las citas literales en bloque de 1 Cor 3, 11-15 (Sección 5) y 1 Cor 11, 31-32 (Sección 9), las citas literales en línea de 1 Cor 4, 5 (Sección 3), 1 Cor 6, 2-3 (Sección 4) y 1 Cor 12, 26 (Sección 8), y la referencia a 1 Cor 3, 17 (Sección 5)."
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-54-2-corintios-86d847a2"
+loci = ["2Cor.2.10", "2Cor.5.8-10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para las citas literales en línea de 2 Cor 5, 10 (Sección 1) y 2 Cor 5, 8 (Sección 2), y las referencias a 2 Cor 5, 10 (Sección 3) y 2 Cor 2, 10 (Sección 8)."
+source_fingerprint = "sha256:9181b25933425e3049b94bd5397726ed272127a52612bcb201fec4849639c695"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-56-efesios-4442f9e2"
+loci = ["Ef.4.32"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para Ef 4, 32 sobre el perdón gratuito en Cristo (Sección 9)."
+source_fingerprint = "sha256:e535817aa0da47898ff00412d809a6a73c0fd831c252fdf1190b56ea439ac9fe"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-57-filipenses-0c281109"
+loci = ["Flp.1.23", "Flp.2.10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en línea de Flp 1, 23 sobre el anhelo de estar con Cristo inmediatamente al morir (Sección 2) y la referencia a Flp 2, 10 sobre la exaltación de Cristo sobre toda criatura (Sección 1)."
+source_fingerprint = "sha256:46f7992880c3819910e97b2aa300fbecdafb4d2deb3fb140413984e88bb67eb5"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-58-colosenses-c6b18194"
+loci = ["Col.1.24"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en línea de Col 1, 24 sobre la participación en los padecimientos por el Cuerpo de Cristo (Sección 8)."
+source_fingerprint = "sha256:15bdd7b988acb85803a2e838a0848d5e53be8c3ff5f600247565fa906ae52e51"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-59-1-tesalonicenses-a4cec035"
+loci = ["1Tes.4.15-16", "1Tes.5.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para las citas literales en línea de 1 Tes 4, 15-16 y 1 Tes 5, 2 sobre el retorno del Señor (Sección 4 y Apéndice B)."
+source_fingerprint = "sha256:e24f50b894ae3b217e1622abf94665689cb03441a1ec54feb07d466d2329fe94"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-60-2-tesalonicenses-fc7b2be2"
+loci = ["2Tes.2.3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la apostasía y la manifestación del Anticristo previas al último día (Sección 4)."
+source_fingerprint = "sha256:19e111015c6acf4c114d026d794d2c4fe82558af255004ef53cf3cdcd06efaf7"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.4.15-16", "Heb.9.27", "Heb.12.29"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para las citas literales en línea de Heb 9, 27 (Sección 2) y Heb 12, 29 (Sección 7), y la paráfrasis de Heb 4, 15-16 (Sección 1)."
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-66-santiago-375be859"
+loci = ["Sant.2.12-13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en bloque de Sant 2, 12-13 y las referencias a Sant 2, 13 en la Sección 9."
+source_fingerprint = "sha256:10fcdf4bef42430b490723d6d7946048df2cdc6e766582069f8d7f3c3dd7d66b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-67-1-pedro-3d1458bc"
+loci = ["1Pe.1.6-7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la prueba de la fe como el oro acrisolado en el fuego (Sección 7)."
+source_fingerprint = "sha256:0241b83278712194fed181ea95a09681c49b78f60cf6e44187c878fe1e7cdb4a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-69-1-juan-682dcae7"
+loci = ["1Jn.2.1-2", "1Jn.4.10", "1Jn.5.16-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para la cita literal en línea de 1 Jn 5, 16-17 (Sección 6) y las referencias a Cristo Abogado y propiciación en 1 Jn 2, 1-2 y a su amor primero en 1 Jn 4, 10 (Sección 9)."
+source_fingerprint = "sha256:da87e3f481fe3cfd1d9c3fe32deb65db1541744051f94bf3dd0d3be39c0862ef"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Ap.1.7", "Ap.20.11-13", "Ap.21.27"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Inspeccionado en disco para el epígrafe de portada (Ap 20, 12), la cita literal en bloque de Ap 20, 11-13 (Sección 4) y las citas literales en línea de Ap 1, 7 (Sección 1) y Ap 21, 27 (Sección 5)."
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"
+
+# ============================================================================
+# 3. Vulgata Clementina — artefactos TSV rastreados e inspeccionados en disco (7)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.64.2-3", "Ps.129.1-8"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control latino de la Vulgata Clementina inspeccionado en disco para Sal 64 (65), 2-3 (ad te omnis caro veniet) y la numeración del Salmo 129 (130), De profundis (Sección 10)."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-46-2-machabees-4959f585"
+loci = ["2Mac.12.43-46"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control latino de la Vulgata Clementina inspeccionado en disco para la numeración y el texto latino de 2 Mac 12, 43-46 frente al griego de Swete (Sección 5)."
+source_fingerprint = "sha256:edd412041f8571573bad883b5ec88a8330a311e5908748cda7c148d49536e7b9"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = ["Mt.5.25-26"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control latino de la Vulgata Clementina inspeccionado en disco para la locución donec reddas novissimum quadrantem en Mt 5, 26 (Sección 5)."
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Lc.16.22-26"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control latino de la Vulgata Clementina inspeccionado en disco para la locución chaos magnum en Lc 16, 26 (Sección 2)."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+loci = ["1Cor.3.11-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control latino de la Vulgata Clementina inspeccionado en disco para las locuciones detrimentum patietur y quasi per ignem en 1 Cor 3, 15 (Sección 5)."
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-54-2-corinthians-3f55ae7b"
+loci = ["2Cor.5.8-10"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control latino de la Vulgata Clementina inspeccionado en disco para la locución propria corporis en 2 Cor 5, 10 (Sección 3)."
+source_fingerprint = "sha256:ea2cf7fbc67cab278014e3602d0ba89a0c5fed1d0c21d075ae20d83e28ec8d61"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+loci = ["Ap.20.11-13"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control latino de la Vulgata Clementina inspeccionado en disco para la locución et libri aperti sunt en Ap 20, 12 (Sección 4)."
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"
+
+# ============================================================================
+# 4. Controles griegos, conciliares, patrísticos, escolásticos y espirituales
+#    inspeccionados directamente en disco (18)
+# ============================================================================
+
+[[bindings]]
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.luke-main-102d65ec"
+loci = ["Lc 16, 26"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control del texto griego de San Lucas (SBLGNT v1.2, CC BY 4.0) inspeccionado en disco para chasma mega en Lc 16, 26 (Sección 2)."
+source_fingerprint = "sha256:c3c79e8b08ce2bf3117f3d480c4527f4fae6893718b86cb7011b79bc1db5bf81"
+
+[[bindings]]
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.revelation-main-61419de7"
+loci = ["Ap 20, 12"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control del texto griego del Apocalipsis (SBLGNT v1.2, CC BY 4.0) inspeccionado en disco para biblia enoichthesan en Ap 20, 12 (Sección 4)."
+source_fingerprint = "sha256:22b3cc0155e96f4d1265c394958ff8c51bad5332b10dc0c72ab0b2c63b3802e4"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg024.1st1k-grc1-4309b442"
+loci = ["2Macc.12.43-45"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Control del texto griego de 2 Macabeos 12, 43-45 (Swete LXX vol. 3 vía First1KGreek, CC BY-SA 4.0) inspeccionado en disco; confirma la variante de dos mil dracmas frente a las doce mil de la Vulgata (Sección 5)."
+source_fingerprint = "sha256:bdccfed88ae15abc8a5ffb0446578ec5d4c9f12d4316e6197002fd5a9e953f0f"
+
+[[bindings]]
+source_id = "segment.fourth-lateran-council.firmiter-credimus.2026-09-29-latin-patristica.complete-constitution"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino de la Constitución 1 del Concilio IV de Letrán (1215, DS 801) inspeccionado en disco; base de la traducción propia en la Sección 1."
+source_fingerprint = "sha256:92daebd55a99f65bc1817a2f2e4c4cf3016457cc7bb36218ca2a69bcc78901f5"
+
+[[bindings]]
+source_id = "artifact.bullarium-romanum.volume-04.1859-turin-latin.reading-order-54c82f9ea999"
+loci = ["Benedictus Deus (pp. 346-347, §§ 1-4; DS 1000-1002)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino de la constitución apostólica Benedictus Deus (1336) en Bullarium Romanum t. 4 (Turín, 1859, pp. 346-347), inspeccionado en disco; base de la traducción propia de p. 347, § 4 (numerada DS 1002) en la Sección 2."
+source_fingerprint = "sha256:d6417d4a8f129247a315e31747b5fcc8721899c642019b24ffe0e90416373448"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.2026-12-12-diaz-de-beyral-spanish-wikisource.book-20-text-a30cf0a2"
+loci = ["20.2", "20.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Versión española histórica de José Cayetano Díaz de Beyral (s. XIX; dominio público) de La ciudad de Dios XX, 2 y XX, 14, inspeccionada en disco y cotejada con el latín crítico de Hoffmann (Secciones 3 y 4)."
+source_fingerprint = "sha256:028280455210317f7ea37b778b1c868bf780d7036f5ea294e8cb65f8dd35c107"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+loci = ["20.2", "20.5", "20.14-15", "20.30", "21.13", "21.24", "21.26"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino crítico de Emanuel Hoffmann (CSEL 40/2, Open Greek and Latin, CC BY-SA 4.0) inspeccionado en disco; base de las traducciones propias de XXI, 13; XXI, 24 (dos pasajes) y XXI, 26, y del cotejo de XX, 2, 5, 14-15 y 30."
+source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+
+[[bindings]]
+source_id = "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.complete-greek-json-165ed5d1"
+loci = ["Mystagogical-5.9-10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto griego de Migne PG 33 (vía Sophia Scriptura, CC0 1.0) inspeccionado en disco; base de las traducciones propias de Catequesis XV (1, 22, 23, 26; referencia a XV, 25) y de Catequesis mistagógica V (Cat. XXIII), 9-10 (Secciones 1, 4 y 8)."
+source_fingerprint = "sha256:4691c529723d72c49af2a8f8ad603f22b88925600b7a5506b29253748a392a48"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
+loci = ["Homilia 41, 4 (PG 61)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto griego de Migne PG 61 (vía Sophia Scriptura, CC0 1.0) inspeccionado en disco; base de la traducción propia de Hom. XLI, 4 sobre los sufragios por los difuntos (Sección 8)."
+source_fingerprint = "sha256:ce13ef0b24860ac00efad18dc47b8f0abfc60598c56b90087bc6cf9b290e2e41"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.reading-970a5a81"
+loci = ["10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto griego de Migne PG 61 (París, 1862) inspeccionado en disco; base de la traducción propia de la Homilía X sobre el tribunal de Cristo (2 Cor 5, 10) en la Sección 3."
+source_fingerprint = "sha256:b82e9f877267530a55b48746a859b3243515c096a7d32eaba5a20eb084c3721f"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.complete-greek-homilies-35d0918c"
+loci = ["Homilia 3 (PG 62)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto griego de Migne PG 62 (París, 1860) inspeccionado en disco; base de la traducción propia de la Homilía III sobre la memoria apostólica de los difuntos en los divinos misterios (Sección 8)."
+source_fingerprint = "sha256:9456839f4246ba299803bdf230b633790213d5df6d8c9844195d568c3dabe664"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.complete-discourses-e39141b2"
+loci = ["Homilia 17 (PG 63, cols. 129-130)"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto griego de Migne PG 63 (París, 1862) inspeccionado en disco (línea 18, tras el Argumento en la línea 1) para la exposición de Heb 9, 27 en la Sección 2."
+source_fingerprint = "sha256:a64c30d93aeeadf2ca43a9bb2e503e33777ddcb7f06f20a569c2ade075e627c9"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-csel62-latin.complete-normalized-1bd75301"
+loci = ["sermon-20-res"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino crítico de Michael Petschenig (CSEL 62, p. 473; serm. 20, 58, vía Sophia Scriptura / Open Greek and Latin, CC BY-SA 4.0) inspeccionado en disco; base de la traducción propia sobre 1 Cor 3, 12-15 en la Sección 7."
+source_fingerprint = "sha256:cc08b25a69db011a2cabc94a340b86b7551ed6db53df4fc5142721e4c5e71061"
+
+[[bindings]]
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-normalized-aed86f23"
+loci = ["liber-4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino de Migne PL 26, col. 189a-c (libro IV, sobre Mt 25, 31-34; vía Sophia Scriptura, CC BY-SA 4.0) inspeccionado en disco para el comentario sobre el anuncio de la majestad judicial del Hijo del hombre dos días antes de la Pascua (Sección 4)."
+source_fingerprint = "sha256:ad72e3e396d7c287fd7d939fb708103d6ae2c7c13e68819ea6778aa3d231bd4d"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+loci = ["40.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino de Homilia XL, 7 (PL 76 vía Wikisource, CC BY-SA 3.0) inspeccionado en disco; base de la traducción propia sobre la fijeza del abismo entre Lázaro y el rico en la Sección 2."
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3027-text-f3dcf1f3"
+loci = ["II-II.30.4.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino del Corpus Thomisticum / edición leonina inspeccionado en disco; base de la traducción propia de ST II-II, q. 30, a. 4, c. sobre la primacía de la misericordia en Dios (Sección 9)."
+source_fingerprint = "sha256:c688ff7f1795234e7edc86749f5a3a1208b0d78d7a59c8c38a7dc0f9eadefaed"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth4084-text-98b85191"
+loci = ["III.86.1.corpus", "III.86.4.corpus", "III.86.4.reply-2", "III.86.4.reply-3", "III.86.5.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto latino del Corpus Thomisticum / edición leonina inspeccionado en disco; base de las traducciones propias en bloque de ST III, q. 86, a. 4 (c. y ad 2) y a. 5 (Sección 6) y de ST III, q. 86, a. 1 (Sección 9), así como de las referencias a q. 86, a. 1 (Sección 2) y q. 86, a. 4, ad 3 (Sección 6)."
+source_fingerprint = "sha256:407fa3b49dad10c293cebe8e2f2acf881760f126fadd369b7adf53bf7ccecc37"
+
+[[bindings]]
+source_id = "artifact.francis-de-sales.introduction-a-la-vie-devote.perisse-freres-french-gutenberg.gutenberg-53540-text-c2d4183f"
+loci = ["Parte I, cap. 14 (sexta meditación)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Texto francés en dominio público (París y Lyon: Périsse Frères, 1832) inspeccionado en disco para la sexta meditación sobre el juicio; expuesto doctrinalmente en prosa española en las Secciones 2 y 4 sin traducción propia bloqueada desde lengua moderna."
+source_fingerprint = "sha256:ee493f29c7284f8a952cf21e1a66a18caee81af7ef5c95b66364099de3e010cc"
+
+# ============================================================================
+# 5. Fuentes magisteriales, patrísticas, escolásticas y espirituales
+#    vinculadas bibliográficamente (18) — sin huella ni verified_on
+# ============================================================================
+
+[[bindings]]
+source_id = "edition.benedict-xii.benedictus-deus.latin-denzinger"
+loci = ["complete-text"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a la numeración Denzinger-Schönmetzer (DS 1000-1002) de Benedictus Deus; el texto latino fue inspeccionado directamente en Bullarium Romanum t. 4."
+
+[[bindings]]
+source_id = "edition.council-of-florence.laetentur-caeli.latin-denzinger"
+loci = ["complete-text"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a Laetentur caeli (1439, DS 1304-1306) para la retribución inmediata, el purgatorio y los sufragios en las Secciones 2, 5, 7 y 8 y en el Apéndice A."
+
+[[bindings]]
+source_id = "work.council-of-trent.canones-et-decreta"
+loci = ["sessio-6-canon-30", "sessio-22-decretum-2", "sessio-22-canon-3", "sessio-25-decretum-1", "sessio-25-decretum-5"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a las definiciones del Concilio de Trento sobre pena temporal (Ses. VI, can. 30), el sacrificio de la Misa por los difuntos (Ses. XXII, cap. 2 y can. 3), el Decreto sobre el purgatorio y el Decreto sobre las indulgencias (Ses. XXV)."
+
+[[bindings]]
+source_id = "work.council-of-trent.catechismus-romanus"
+loci = ["Parte I, Credo, arts. V y VII", "Parte II, Sacramento de la Penitencia (Satisfacción)"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica al Catecismo Romano del Concilio de Trento para los oficios de Cristo Juez, los dos juicios, la purificación y la satisfacción vicaria en las Secciones 1, 2, 3, 4, 5, 6 y 8 y en el Apéndice A."
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.latin-typical-1997"
+loci = ["1021-1022", "1030-1032", "1038-1041", "1471-1479"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica al Catecismo de la Iglesia Católica (edición típica latina de 1997) para juicio particular, purgatorio, juicio final e indulgencias; expuesto en prosa doctrinal sin reproducción literal."
+
+[[bindings]]
+source_id = "work.benedict-xvi.spe-salvi"
+loci = ["46", "47", "48"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a Spe salvi (2007), nn. 46-48, sobre la purificación final, el encuentro con Cristo como fuego purificador y la solidaridad de la comunión de los santos en las Secciones 5, 7 y 8 y en el Apéndice A."
+
+[[bindings]]
+source_id = "work.papal.paul-vi.hf-p-vi-apc-01011967-indulgentiarum-doctrina"
+loci = ["n. 5", "normas 1, 3-5, 7 y 20"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a la constitución apostólica Indulgentiarum doctrina (1 de enero de 1967) que rige la disciplina universal vigente de la Iglesia latina sobre indulgencias (Sección 8 y Apéndices A-B)."
+
+[[bindings]]
+source_id = "work.catholic-church.codex-iuris-canonici-1983"
+loci = ["canon-992", "canon-993", "canon-994", "canon-995", "canon-996", "canon-997"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica al Código de Derecho Canónico de 1983 (cc. 992-997) sobre la naturaleza, concesión y aplicación de las indulgencias (Sección 8 y Apéndices A-B)."
+
+[[bindings]]
+source_id = "work.apostolic-penitentiary.enchiridion-indulgentiarum"
+loci = ["norma 20"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica al Enchiridion Indulgentiarum (4.a ed., 1999), norma 20, sobre las condiciones de la indulgencia plenaria (Sección 8 y Apéndices A-B)."
+
+[[bindings]]
+source_id = "work.denzinger.enchiridion-symbolorum"
+loci = ["150", "801", "856-858", "1000-1002", "1304-1306", "1580", "1743", "1753", "1820", "1835"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a la numeración normalizada de Denzinger-Schönmetzer (DS) como índice de localización de los textos conciliares y pontificios citados."
+
+[[bindings]]
+source_id = "work.gregory-the-great.dialogi"
+loci = ["IV.39"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a los Diálogos IV, 39 de san Gregorio Magno sobre el fuego purificador para faltas leves después de la muerte (Sección 5)."
+
+[[bindings]]
+source_id = "work.gregory-the-great.moralia-in-iob"
+loci = ["14.58.79", "24.8.16"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a Morales sobre Job XIV, 58, 79 y XXIV, 8, 16 de san Gregorio Magno sobre el Libro de la vida y la rectitud del Juez (Secciones 4 y 9)."
+
+[[bindings]]
+source_id = "work.augustine-of-hippo.confessiones"
+loci = ["9.11.27", "9.12.31", "9.12.32", "9.13.34", "9.13.35", "9.13.36", "9.13.37"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a las Confesiones IX, 11-13 de san Agustín sobre la última petición de santa Mónica, el canto del Salmo 100 (101) y la Misa ofrecida por ella junto a su sepulcro (Secciones 8 y 9 y Apéndice A)."
+
+[[bindings]]
+source_id = "work.augustine.epistula-199"
+loci = ["199"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a la Carta 199 a Hesiquio de san Agustín (citada en el Suplemento, q. 88, a. 3) sobre la sobriedad ante los cálculos del último día (Sección 4)."
+
+[[bindings]]
+source_id = "work.thomas-aquinas.summa-theologiae"
+loci = ["I.21.1.corpus", "I.21.2.corpus", "I.21.3.corpus", "I.21.3.reply-2", "I.21.4.corpus", "I.21.4.reply-1", "I.21.4.reply-3", "I-II.87.1.corpus", "I-II.87.3.corpus", "I-II.87.4.corpus", "I-II.87.5.corpus", "I-II.87.6.corpus", "I-II.87.6.reply-3", "I-II.87.7.corpus", "I-II.87.8.corpus", "III.59.1.corpus", "III.59.2.corpus", "III.59.3.corpus", "III.59.4.corpus", "III.59.5.objection-1", "III.59.5.objection-2", "III.59.5.corpus", "III.59.5.reply-1", "III.59.6.corpus"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a la Suma de teología de santo Tomás de Aquino (I, q. 21; I-II, q. 87; III, q. 59) expuesta en las Secciones 1, 2, 3, 6, 8 y 9 y en el Apéndice A; los artículos citados literalmente (II-II, q. 30, a. 4; III, q. 86, aa. 1 y 4-5) se vinculan en sus artefactos latinos inspeccionados."
+
+[[bindings]]
+source_id = "work.anonymous-supplement-compiler.supplementum-tertiae-partis"
+loci = ["87.1.corpus", "87.2.corpus", "87.2.reply-3", "87.3.corpus", "88.1.objection-1", "88.1.objection-2", "88.1.objection-3", "88.1.corpus", "88.1.reply-1", "88.2.corpus", "88.3.objection-4", "88.3.corpus", "88.3.reply-2", "88.4.corpus", "89.1.corpus", "89.2.corpus", "89.3.corpus", "90.1.corpus", "90.2.corpus", "90.2.reply-2", "90.2.reply-4", "90.3.corpus", "97.1.reply-2"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica al Suplemento de la Tercera Parte (extractado de In IV Sent. de santo Tomás), atribuido expresamente al compilador anónimo póstumo en las Secciones 1, 3, 4 y 7 y en el Apéndice A."
+
+[[bindings]]
+source_id = "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+loci = ["Sal 37 (38), 1-4", "Sal 65 (66), 10 y 12", "Sal 84 (85), 10-12", "Sal 129 (130), 4-5"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a la Explanatio in Psalmos de san Roberto Belarmino, expuesta en prosa en las Secciones 6, 7, 9 y 10."
+
+[[bindings]]
+source_id = "work.alphonsus-liguori.apparecchio-alla-morte"
+loci = ["Consideraciones XXIV y XXV"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a Preparación para la muerte de san Alfonso María de Ligorio, expuesta en prosa en las Secciones 2, 4 y 10 sin traducción desde lengua moderna."

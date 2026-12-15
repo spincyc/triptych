@@ -1,0 +1,15 @@
+% Macros locales para src/gemini/articles/es-us/faith/four-last-things-01-death/
+% La tipografía de serie, el cuerpo en dos columnas y el colofón de derechos
+% residen en common/preamble.tex, common/language-es-us.tex y
+% articles/es-us/faith/four-last-things-shared/format.tex.
+
+\usepackage{xurl}
+\newcommand{\gk}[1]{\textit{#1}}
+
+\ifdefined\TriptychPrintEdition
+\renewenvironment{spanishwitness}[2]{%
+  \begin{quote}%
+  \raggedright
+  {\textsc{#1}\par}\nopagebreak
+}{\end{quote}}
+\fi

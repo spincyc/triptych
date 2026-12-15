@@ -1,0 +1,35 @@
+[document]
+type = "four-last-things-v1"
+pdftitle = "Los novísimos, I: En tus manos"
+pdfsubject = "Estudio católico discursivo sobre la muerte: Sagrada Escritura, liturgia, concilios, Padres, Doctores y santos"
+numeral = "Parte I"
+title = "En tus manos"
+subtitle = "La muerte, la victoria de la Cruz y el arte de morir en Cristo"
+epigraph = "Entonces Jesus clamando con una voz muy grande, dijo: Padre mio, en tus manos encomiendo mi espíritu. Y diciendo esto, espiró."
+epigraph-source = "Lucas 23, 46 (Biblia Torres Amat, 1884)"
+
+[document.main]
+front = "epigraph"
+notes = "endnotes"
+closing = "unindented"
+body = [
+  "sections/01-estipendio-del-pecado",
+  "sections/02-alma-y-cuerpo",
+  "sections/03-cristo-entra-en-la-muerte",
+  "sections/04-bautismo-y-prueba",
+  "sections/05-padres-peste-y-duelo",
+  "sections/06-martires-y-santos",
+  "sections/07-ars-moriendi",
+  "sections/08-iglesia-junto-al-lecho",
+  "sections/09-duelo-sepultura-y-sufragios",
+  "sections/10-completas-y-examen",
+]
+appendices = [
+  { source = "sections/85-ensenanza-graduada", roles = ["argument"] },
+  { source = "sections/90-alcance", roles = ["scope-appendix"] },
+  { source = "sections/95-referencias", roles = ["references"] },
+]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"

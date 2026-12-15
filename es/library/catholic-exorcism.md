@@ -4,7 +4,7 @@
 
 | Publicación | ChatGPT | Claude | Gemini | Enfoque |
 | --- | --- | --- | --- | --- |
-| CE-01 · **El exorcismo católico: historia, disciplina y práctica pastoral** | Previsto · [en inglés](../../web/gpt/history/catholic-exorcism/01-history-and-current-practice.html) | — | Previsto · [en inglés](../../web/gemini/history/catholic-exorcism/01-history-and-current-practice.html) | Historia, teología, disciplina, discernimiento y protección de personas vulnerables. |
+| CE-01 · **El exorcismo católico: historia, disciplina y práctica pastoral** | Previsto · [en inglés](../../web/gpt/history/catholic-exorcism/01-history-and-current-practice.html) | — | [Leer](../../web/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice.html) | Historia, teología, disciplina, discernimiento y protección de personas vulnerables. |
 
 ## Leer por tema {#read-by-subject}
 

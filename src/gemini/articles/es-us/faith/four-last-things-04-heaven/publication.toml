@@ -1,0 +1,35 @@
+[document]
+type = "four-last-things-v1"
+pdftitle = "Los novísimos, IV: Vengan, benditos"
+pdfsubject = "Estudio católico discursivo sobre el cielo: Sagrada Escritura, liturgia, concilios, Padres, Doctores y santos"
+numeral = "Parte IV"
+title = "Vengan, benditos"
+subtitle = "El cielo, la visión beatífica y la ciudad del Dios vivo"
+epigraph = '«Entonces el Rey dirá á los que estarán á su derecha: Venid, benditos de mi Padre, á tomar posesion del reino celestial, que os está preparado desde el principio del mundo.»'
+epigraph-source = "Mateo 25, 34 (Biblia Torres Amat, 1884)"
+
+[document.main]
+front = "epigraph"
+notes = "endnotes"
+closing = "unindented"
+body = [
+  "sections/01-corazon-inquieto-y-reino",
+  "sections/02-confesion-de-la-iglesia",
+  "sections/03-luz-de-gloria-y-trinidad",
+  "sections/04-muchas-moradas",
+  "sections/05-resurreccion-del-cuerpo",
+  "sections/06-dotes-cuerpo-glorificado",
+  "sections/07-comunion-maria-angeles",
+  "sections/08-cielos-nuevos-tierra-nueva",
+  "sections/09-esperanza-que-transforma",
+  "sections/10-liturgia-examen-oracion",
+]
+appendices = [
+  { source = "sections/85-ensenanza-graduada", roles = ["argument"] },
+  { source = "sections/90-alcance", roles = ["scope-appendix"] },
+  { source = "sections/95-referencias", roles = ["references"] },
+]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"

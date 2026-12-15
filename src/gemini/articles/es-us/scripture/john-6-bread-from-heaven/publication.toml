@@ -1,0 +1,31 @@
+[[structure]]
+role = 'source-bindings'
+source = 'research/source-bindings.toml'
+
+[document]
+type = 'article-v1'
+pdftitle = 'El pan del cielo: Juan 6, Belén y el pesebre'
+pdfsubject = 'Estudio bíblico católico de Juan 6, 25-69 y Lucas 2, 1-20: filología griega, de los Setenta, hebrea y de la Vulgata, exégesis patrística y escolástica, lecturas no sacramentales y liturgia romana'
+kicker = 'Sagrada Escritura'
+subkicker = 'Estudio de un pasaje bíblico'
+title = 'El pan del cielo'
+subtitle = 'Juan 6, Belén, el pesebre y el testimonio patrístico'
+emergencystretch = '2.5em'
+
+[document.main]
+notes = 'endnotes'
+body = [
+  'sections/01-de-cafarnaun-a-belen',
+  'sections/02-mana-sabiduria-y-carne',
+  'sections/03-belen-pesebre-y-panales',
+  'sections/04-testimonio-patristico-antiguo',
+  'sections/05-como-belen-encontro-juan-6',
+  'sections/06-fe-figura-y-carne-verdadera',
+  'sections/07-cosecha-liturgica',
+  '\clearpage',
+]
+appendices = [
+  { source = 'sections/80-registro-lexico-y-testimonios', roles = ['lexicon-register'] },
+  { source = 'sections/90-alcance-y-delimitaciones', roles = ['scope-appendix'] },
+  { source = 'sections/95-referencias', roles = ['references'] },
+]

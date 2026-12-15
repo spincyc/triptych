@@ -1,0 +1,35 @@
+[document]
+type = "four-last-things-v1"
+pdftitle = "Los novísimos, II: Se abrieron los libros"
+pdfsubject = "Estudio católico discursivo sobre el juicio y el purgatorio: Sagrada Escritura, liturgia, concilios, Padres, Doctores y santos"
+numeral = "Parte II"
+title = "Se abrieron los libros"
+subtitle = "El juicio particular y el juicio final, el purgatorio y la misericordia del Juez"
+epigraph = 'Y ví á los muertos, grandes y pequeños, estar delante del trono, y abriéronse los libros de las conciencias: y abrióse tambien otro Libro, que es el de la vida: y fueron juzgados los muertos, por las cosas escritas en los libros, segun sus obras.'
+epigraph-source = "Apocalipsis 20, 12 (Biblia Torres Amat, 1884)"
+
+[document.main]
+front = "epigraph"
+notes = "endnotes"
+closing = "unindented"
+body = [
+  "sections/01-christ-the-judge",
+  "sections/02-particular-judgment",
+  "sections/03-two-judgments",
+  "sections/04-return-and-general-judgment",
+  "sections/05-purgatory-confession",
+  "sections/06-guilt-and-temporal-punishment",
+  "sections/07-fire-that-cleanses",
+  "sections/08-indulgences-and-suffrages",
+  "sections/09-justice-and-mercy",
+  "sections/10-liturgy-examination-prayer",
+]
+appendices = [
+  { source = "sections/85-graded-teaching", roles = ["argument"] },
+  { source = "sections/90-scope", roles = ["scope-appendix"] },
+  { source = "sections/95-references", roles = ["references"] },
+]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"

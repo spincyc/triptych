@@ -1,0 +1,30 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+
+[document.main]
+pdftitle = "El exorcismo católico: historia, disciplina y práctica pastoral"
+pdfsubject = "Relato histórico a partir de las fuentes sobre el exorcismo católico, desde la Sagrada Escritura y la Iglesia antigua hasta el Ritual Romano, las tradiciones orientales, el derecho canónico moderno y la protección pastoral contemporánea"
+family-format = "history/es-us/biblical-translations/account-format"
+title = "El exorcismo católico"
+subtitle = "Historia, disciplina y práctica pastoral"
+description = "Relato histórico a partir de las fuentes sobre el exorcismo católico, desde la Sagrada Escritura y la Iglesia antigua hasta el Ritual Romano, las tradiciones orientales, el derecho canónico moderno y la protección pastoral contemporánea"
+series = "El exorcismo católico (CE-01)"
+body = [
+  "sections/00-cuestion-historica",
+  "sections/10-mundo-antiguo-y-escritura",
+  "sections/20-iglesia-patristica-e-iniciacion",
+  "sections/30-discernimiento-monastico-y-teologia",
+  "sections/40-occidente-medieval-y-tradiciones-orientales",
+  "sections/50-rituale-1614-y-loudun",
+  "sections/60-codificacion-moderna-y-reforma",
+  "sections/70-discernimiento-medicina-y-salvaguarda",
+]
+appendices = [
+  { source = "sections/80-alcance-y-metodo", roles = ["scope-appendix"] },
+  { source = "sections/90-cronologia", roles = ["timeline"] },
+  { source = "sections/100-referencias", roles = ["references"] },
+]
