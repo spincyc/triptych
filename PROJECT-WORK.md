@@ -213,6 +213,19 @@ to Christ. All three Holy Name sources passed content and assembly checks,
 and the review inputs matched. The December 27 homily in the 1962
 calendar and the amended U.S. study have reached independent review.
 
+The two December 27 reviews passed. In the 1962 homily Anna's service
+in the Temple illustrates the freedom of God's children. In the longer
+chant of the U.S. study distinguish the resolve to seek God's face
+in the Simple Gradual, p. 73, from the past tense in Challoner's
+Psalm 26:8. The 1962 source validation matched the fifteen Latin and
+fifteen English passages against the collation, with a separate check
+on all three documents.
+
+The Holy Name web study from `b7fdab62c3` passed independent review.
+It retains eleven bilingual texts, 62 notes and 134 internal links.
+The three local readers passed the narrow and wide layout checks.
+All four January studies now await catalogue and release work.
+
 ## The Catholic Canon of Scripture, 15 December 2026
 
 <!-- promised-deliverable: gpt-catholic-canon-2026-12-15 -->
