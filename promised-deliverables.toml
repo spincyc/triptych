@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-catholic-canon-2026-12-15"
 owner = "PROJECT-WORK.md"
 promise = "Give a concise synopsis and a sustained Catholic argument for one biblical canon, including its disputed books and portions."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "books"
@@ -57,7 +57,28 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "greek-source-records"
   criterion = "Include the Greek 2 Maccabees verse table and its TEI source record in the release inventory and verify the assembled Pages artifact."
-  status = "open"
+  status = "pass"
+  check = "contains"
+  path = "release/public-alpha.json"
+  needle = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/verse-text-tlg0527.tlg024.1st1k-grc1-4309b442/artifact.toml"
+  evidence = [
+    "PROJECT-WORK.md",
+    "release/public-alpha.json",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/research/source-bindings.toml",
+    "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/verse-text-tlg0527.tlg024.1st1k-grc1-4309b442/artifact.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "greek-tei-source"
+  criterion = "Retain the source record for the TEI edition from which the 2 Maccabees table was derived."
+  status = "pass"
+  check = "contains"
+  path = "release/public-alpha.json"
+  needle = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/tei-tlg0527.tlg024.1st1k-grc1-cdfe0b30/artifact.toml"
+  evidence = [
+    "release/public-alpha.json",
+    "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/tei-tlg0527.tlg024.1st1k-grc1-cdfe0b30/artifact.toml",
+  ]
 
 [[deliverables]]
 id = "gpt-es-studies-main-2026-12-14"

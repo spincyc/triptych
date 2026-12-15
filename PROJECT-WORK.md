@@ -40,9 +40,16 @@ passed the source checks and all eight print partitions. Verification
 of the assembled site found two records missing from the release inventory.
 The study uses Swete's Greek text of 2 Maccabees 6:19 and 6:28. The
 verse table and the TEI edition from which it derives each have an
-artifact record. The scoped release refresh added exactly these two
-records, preserving all 34,042 prior source hashes. Independent
-verification of the assembled site remains to be run.
+artifact record. The scoped release refresh in `d3a132d318` added
+exactly these two records, preserving all 34,042 prior source hashes.
+
+The local Pages build at `a976157e3b` passed the source gates, corpus
+index replay and release binding check. A separate verifier derived all
+34,044 site inputs, checked the assembled artifact and passed the
+GitHub Pages deployment target check. Both Faith catalogs link once
+to the article under Doctrine and Authority. The reader has all 14
+sections. The 11.34 MB native TeX file triggered a size warning within
+the permitted limit. These results establish local verification.
 
 ## Integration of 27 GPT Spanish editions, 14 December 2026
 
