@@ -28,9 +28,10 @@ The two catalogues are [1962](library/traditional-latin-mass.md) and
 Sunday of Advent in [1962](src/gpt/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent/)
 and [Year B](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/) confirmed the appointments,
 source schemas, six catalogue links and six release records. Converting
-the six editions individually reproduced the inspected text. Only the
-generated revision lines changed in the studies and comparisons. The
-full reader check awaits declarations for the six new publications.
+the six editions individually before the citation correction reproduced
+the inspected text. Only the generated revision lines changed in the
+studies and comparisons. The full reader check awaits declarations for
+the six new publications.
 
 The six new productions passed their scope and context steps under
 `proper-study` version 22, seeded at `3a022c7c90`. Each calendar has its
@@ -41,6 +42,25 @@ local customs do not govern the general calendar. For the Holy Family,
 the 1962 Missal, pp. 39–40, nos. 261 and 270, confirms the opening
 *Exsultat* and the agreement of the Secret with Lasance p. 181 on
 *deprecántes*. The earlier finding aid and comparison note are corrected.
+
+The chronology tables now identify Abraham as the father aged a hundred
+at Isaac's birth and explain the conflicting year for the manna in the Haydock
+edition. The Davidic attributions added for 22 verses of Vulgate Psalms
+28, 71 and 92 date neither their composition nor an event. The seven
+attribution tests and both strict coverage checks passed. The new
+attributions do not overlap the 90 existing guide records.
+
+The reader citation for the U.S. bishops' online biblical notes now spells
+out the conference's name under `orientation-v4`. This also changes the
+live notes of the 1962 Fourth Sunday of Advent. In the chronology page
+tests the only remaining failures are the same ten Spanish introductions
+flagged for “corpus” before the citation change. That sentence is present
+at `c572f42c01`. The U.S. Advent guide in English retains its v3 presentation.
+
+After the citation change, a local Chromium check at 390 and 1280 pixels
+found no page overflow in the six Advent readers. All 349 body references
+and 115 contents links resolved. The two expanded citations in the
+1962 study accounted for all changes to the body of the text.
 
 The new studies still require completed research, independent reviews,
 source and reader validation and local catalogue entries. The U.S. Holy

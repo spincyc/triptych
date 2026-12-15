@@ -378,6 +378,48 @@ bindings:
     sources:
       - bible:douay-rheims:Ps.26.1
 
+  # Christmas Sundays, reviewed 2026-12-14. These appointments supplement
+  # the Christ the King verses of Psalms 28 and 71 without changing them.
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 28, first: 1, last: 5}
+      - {book: Ps, chapter: 28, first: 7, last: 9}
+    note: >-
+      The Douay title reads "A psalm for David, at the finishing of the
+      tabernacle." It leaves the tabernacle unidentified. The regnal
+      years identify David and supply no date for that work.
+    sources:
+      - bible:douay-rheims:Ps.28.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 71, first: 2, last: 4}
+      - {book: Ps, chapter: 71, first: 7, last: 7}
+      - {book: Ps, chapter: 71, first: 9, last: 10}
+      - {book: Ps, chapter: 71, first: 12, last: 13}
+      - {book: Ps, chapter: 71, first: 15, last: 18}
+    note: >-
+      The Douay title reads "A psalm on Solomon." Bellarmine calls the
+      opening petition "A kind prayer of David’s" for his son (Psalm LXXI,
+      explanation of verse 1, O'Sullivan translation, 1866, printed p. 214,
+      PDF p. 224). His reading identifies the speaker. It supplies no
+      independent date for Solomon's anointing or the writing of the psalm.
+    sources:
+      - bible:douay-rheims:Ps.71.1
+      - artifact.robert-bellarmine.commentary-on-the-book-of-psalms.osullivan-duffy-1866.commons-ia-facsimile-78b290d4
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 92, first: 1, last: 2}]
+    note: >-
+      The Clementine title begins "Laus cantici ipsi David". The Douay
+      begins directly with the Lord's reign. The Clementine reference
+      to the day before the Sabbath and the founding of the earth gives
+      no date for David's prayer or for the writing of these verses.
+    sources:
+      - bible:clementine-vulgate:Ps.92.1
+      - bible:douay-rheims:Ps.92.1
+
   # === bind-passion ====================================================
   # --- The Passion, harmonised ------------------------------------------------
   # One binding per event, carrying one scope per Gospel, so that the harmony is

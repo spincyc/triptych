@@ -464,6 +464,8 @@ READER_SOURCE_FORMS = (
     (re.compile(r",? eBible\.org [A-Za-z0-9-]+"), ""),
     (re.compile(r"(?: —|:|,) USCCB (?:web state|online presentation)"),
      ", United States Conference of Catholic Bishops website"),
+    (re.compile(r", USCCB online notes and introductions"),
+     ", notes and introductions on the United States Conference of Catholic Bishops website"),
     (re.compile(r", English NPNF text as delivered by New Advent"),
      ", Nicene and Post-Nicene Fathers translation, New Advent website"),
     (re.compile(r"(?: —|,) New Advent (?:English )?web (?:presentation|delivery)"),
