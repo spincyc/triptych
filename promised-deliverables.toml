@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-es-studies-main-2026-12-14"
 owner = "PROJECT-WORK.md"
 promise = "Rebase the 27 Spanish GPT editions onto main, reconcile the library and push the verified result to origin/main."
-state = "candidate"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "reconcile"
@@ -16,7 +16,7 @@ state = "candidate"
   [[deliverables.requirements]]
   id = "main"
   criterion = "Confirm the verified integration reached origin/main and record the outcome of the automatic Pages workflow."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md"]
 

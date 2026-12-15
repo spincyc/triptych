@@ -29,7 +29,17 @@ Pages verification passed on `845616da9f`. The compressed site measured
 453.69 MB and its largest file 11.34 MB. Both exceeded warning thresholds
 and stayed within the respective 500 MB and 20 MB limits.
 
-The verified integration awaits the fast-forward to `origin/main`.
+The public branch advanced from `b0ab40e2f9` to
+[`5e1d66deff`](https://github.com/spincyc/triptych/commit/5e1d66deff0f12977b1b281d2d307d992dbd25a3)
+by fast-forward. A fresh fetch confirmed the exact head. The
+[Pages run](https://github.com/spincyc/triptych/actions/runs/49445713430)
+and [repository hygiene](https://github.com/spincyc/triptych/actions/runs/49445713633)
+both passed. All eight print partitions and the comparison with the
+published site passed. The
+[live manifest](https://mystago.gy/PUBLICATION-MANIFEST.json) identified
+`5e1d66deff` as the source revision. The 27 Spanish readers, their 27
+English counterparts and all seven Spanish catalog pages matched the
+verified local HTML byte for byte.
 
 ## GPT Spanish reference, formation and history editions, 14 December 2026
 
