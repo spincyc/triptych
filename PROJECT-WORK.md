@@ -5,7 +5,21 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-14.
+Last reconciled: 2026-12-15.
+
+## The Catholic Canon of Scripture, 15 December 2026
+
+<!-- promised-deliverable: gpt-catholic-canon-2026-12-15 -->
+
+The English Faith article in
+`src/gpt/articles/faith/the-catholic-canon-of-scripture/` opens with a
+synopsis, then argues for one canon on the authority of Christ's Church.
+It covers seven whole books, the longer Esther and Daniel, Jesus' words,
+apostolic use, reception and definition. The article distinguishes the
+possible quotation at Mark 10:19 from explicit citation. The independent
+reading and revisions are recorded in `research/cold-review.md`. The
+document content and web conversion passed. The shared inventories and
+reader index still require verification against the committed article.
 
 ## Integration of 27 GPT Spanish editions, 14 December 2026
 

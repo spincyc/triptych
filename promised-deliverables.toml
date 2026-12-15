@@ -1,6 +1,44 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-catholic-canon-2026-12-15"
+owner = "PROJECT-WORK.md"
+promise = "Give a concise synopsis and a sustained Catholic argument for one biblical canon, including its disputed books and portions."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "books"
+  criterion = "Account for the whole canon, the provenance of the seven books and the longer forms of Esther and Daniel, and differences among Christian Bibles."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/01-the-whole-bible.tex",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/04-seven-books.tex",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/05-esther-and-daniel.tex",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/11-one-canon.tex",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/12-the-seventy-three-books.tex",
+  ]
+
+  [[deliverables.requirements]]
+  id = "testimony"
+  criterion = "Distinguish Christ's possible quotations from echoes and foreshadowing. Examine apostolic, patristic, popular and conciliar testimony and explain why the Catholic canon binds."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/02-the-apostolic-charge.tex",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/06-the-words-of-christ.tex",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/07-the-apostolic-witness.tex",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/08-the-fathers.tex",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/09-the-church-at-prayer.tex",
+    "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/10-the-councils.tex",
+  ]
+
+  [[deliverables.requirements]]
+  id = "reader"
+  criterion = "Record sources and independent reader review, make the Faith edition discoverable and check the canonical source and web conversion."
+  status = "open"
+
+[[deliverables]]
 id = "gpt-es-studies-main-2026-12-14"
 owner = "PROJECT-WORK.md"
 promise = "Rebase the 27 Spanish GPT editions onto main, reconcile the library and push the verified result to origin/main."
