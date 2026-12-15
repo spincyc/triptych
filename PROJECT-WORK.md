@@ -24,15 +24,15 @@ The two catalogues are [1962](library/traditional-latin-mass.md) and
 | 3 January 2027 | 09 Most Holy Name of Jesus | PC-S09-ABC-DAY Epiphany, Mass during the Day |
 | 10 January 2027 | 11 Holy Family | PC-S10-B Baptism of the Lord |
 
-**Six new productions accepted locally, 15 December 2026.** The
+**Complete locally, 15 December 2026.** The
 [review history](workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md)
 links each study to its production review and full engine record.
 Separate checks confirmed the existing Advent guides. Each of the
 eight Masses has a full study, a short comparison and a parish homily.
 The six new sets received independent reviews of the research and of
 all three texts. Only the full studies received independent web
-inspection. The tracked reader index still needs to be refreshed and
-checked. No print edition, push or deployment was requested.
+inspection. No print edition was approved. These changes remain local
+to `feature/triptych/docs` without a push or deployment.
 
 ### Evidence and scope
 
@@ -68,6 +68,11 @@ and 24 date selectors worked. The combined catalogue contains 215 works,
 After archiving the runs, `make check-sources` passed with 190 GPT
 publications and 5,592 files in the inventory. Repeating the browser
 build and verification reproduced the same descriptor and reader texts.
+The release check found no stale bindings. The [reader index](src/index/documents/readers.json)
+at `20e138a918` derives from `e4b37f0493`. It adds exactly eighteen
+editions and preserves the 457 earlier reader records. All eight Sunday
+entries and 24 readers matched their catalogues. `make check-corpus-index`
+passed on the committed index.
 
 ### Shared chronology and earlier editions
 

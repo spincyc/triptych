@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-sunday-propers-2026-12-20"
 owner = "PROJECT-WORK.md"
 promise = "Provide separate GPT English propers guides for the next four Sundays in the 1962 and U.S. postconciliar calendars, 20 December 2026 through 10 January 2027."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "fourth-advent"
@@ -85,13 +85,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "local-readers"
   criterion = "Verify the local catalogues, release records, source library, reader conversions and tracked index for the four Sunday pairs."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md",
     "library/traditional-latin-mass.md",
     "library/novus-ordo-liturgy.md",
     "src/index/readers.json",
+    "src/index/documents/readers.json",
+    "src/index/documents/corpus.json",
     "release/public-alpha.json",
     "release/browser-products.json",
     "PROJECT-WORK.md",
