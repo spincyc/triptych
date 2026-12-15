@@ -62,10 +62,20 @@ found no page overflow in the six Advent readers. All 349 body references
 and 115 contents links resolved. The two expanded citations in the
 1962 study accounted for all changes to the body of the text.
 
-The new studies still require completed research, independent reviews,
-source and reader validation and local catalogue entries. The U.S. Holy
-Family study must preserve the difference between the published heading
-of Psalm 105 and the verses actually printed on the readings page.
+The [Catena](docs/catena-collection.md) and [Scripture index](docs/septuagint-index.md)
+now include 156 additional verified passages. The references follow the
+commentators' own biblical subjects, including those that differ from the
+appointed verses. The [canonical extents](src/sources/commentary/fragment-loci/)
+and [source records](src/sources/works/) retain those distinctions. The full
+library passed validation with 106,598 passages. Corrections to Augustine
+and Bellarmine are separately identified and traceable to the witnesses.
+
+The six source checks reconciled 360 local bindings to 441 decisions,
+including 255 distinct admitted passages. Independent research and text
+reviews, final source and reader validation and catalogue entries remain
+open. The U.S. Holy Family study must preserve the difference between the
+published heading of Psalm 105 and the verses printed on the readings
+page until the printed national Lectionary can be checked.
 
 ## The Catholic Canon of Scripture, 15 December 2026
 
