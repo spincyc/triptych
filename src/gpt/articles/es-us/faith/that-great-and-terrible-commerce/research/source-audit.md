@@ -1,0 +1,26 @@
+# Testimonios y decisiones del artículo
+
+Cotejo de 14 de diciembre de 2026. Los identificadores y lugares de la
+biblioteca figuran en source-bindings.toml. Las citas separadas se enumeran
+en renderings.toml.
+
+| Pasaje | Testimonio y decisión |
+| --- | --- |
+| 01 y 07 | Las ayudas de Macedonia y Acaya y su destino están en Rom 15, 25–28. El tiempo de la promesa, la visita de los hermanos, la igualdad y el agradecimiento están en 2 Cor 8–9. La pregunta por la tienda se deriva de Ex 16, 16–18. La familia que compra harina ilustra la ayuda. La carta no identifica compras ni beneficiarios individuales. |
+| 01 y 07, texto bíblico | Cotejo literal de 2 Cor 8, 9 y 9, 15 con la transcripción de Emendatio, texto de Félix Torres Amat, Barcelona, Montaner y Simón, 1883–1884. Se mantienen grafía y tratamiento. El impreso es de dominio público y la transcripción se ofrece bajo CC0. La Vulgata clementina en 8, 9 tiene *gratiam* y en 8, 14 *illorum abundantia*. La versión española añade la explicación espiritual en el segundo caso. Rom 15, 27 la ilumina sin cerrar la posibilidad de reciprocidad material. |
+| 02 | Lc 1, 26–38 y 2, 6–7.21 son la narración. La madre cansada es una comparación. El nacimiento y la filiación en Gál 3–4 y 2 Pe 1, 4 se exponen según la [versión española del Catecismo](https://www.vatican.va/archive/catechism_sp/p122a3p1_sp.html), 460, 464–470 y 475. |
+| Antífona | Breviario de Ratisbona, Pustet, 1888, transcripción cotejada de la p. 231, con las remisiones de pp. 223 y 233. La traducción propia de *animatum corpus* nombra el alma. *Sine semine* se vierte como «sin concurso de varón». Es comentario del oficio de ese libro, sin atribuir su distribución al calendario actual ni ofrecer un formulario para el culto. |
+| Música | Las [notas en francés](https://www.smclausanne.ch/archives/oeuvres-536.html) dan el haz y la espiral en III, la Cruz y el sacerdocio en VII. Se usa el sentido de estos pasajes, sin reproducir el programa ni la partitura. La reproducción tiene erratas. El folleto de Hyperion no estuvo disponible para este cotejo y se evita una cita textual del programa. El ejemplo de la moneda y el sentido del temor son propuestas del artículo. |
+| 03 | PL 54, col. 321, sermón 54, 4–5, latín. El reconocimiento óptico junta palabras. Se distingue al *negotiator*, la aceptación del temor y la mirada a Pedro. Se parafrasea, sin reconstruir una cita latina de la columna. Se contrasta con Mt 26 y Lc 22. La [columna griega de Gregorio Nacianceno](https://catholiclibrary.org/library/view?chunk.id=00000019&docId=Fathers-Synchronized-EN%2FGregory_of_Nazianzus__In_sanctum_pascha.en.html), discurso 45, 22, conserva las preguntas sobre el rescate y la distinción entre recibir y exigir. Se usó el griego pese a la dirección de la página bilingüe. Gn 22, 9–14 gobierna el ejemplo de Isaac. |
+| 03 y 05 | Texto latino de santo Tomás, *Corpus Thomisticum*, III, c. 48, aa. 2–4 y II-II, c. 19, aa. 2, 4–5, 9–10. No hay exigencia diabólica justa ni equivale el temor filial al temor del castigo. Sobre la reverencia, Heb 12, 22–29. Sin reproducción de las páginas electrónicas protegidas. |
+| 04 | [Instrucción General](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_sp.html), 72–75, versión española de la Santa Sede. No se prescribe el recorrido de la canasta. El lugar de los dones para los pobres está fuera de la mesa. Lc 22, Jn 10 y Heb 9–10 iluminan la libertad del sacrificio. Trento se recibe mediante el [Catecismo](https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html), 1362–1377. *Lumen gentium* 10–11 en español rige la participación de los bautizados. |
+| Agustín | Hoffmann, CSEL 40.1, X, 5–6. La frase breve de p. 456, *Hoc est sacrificium Christianorum*, es de dominio público y se traduce del latín. Se consultó la [codificación de Jouve](https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/Volumes/CSEL40_1/CSEL40_1.xml), Universidad de Leipzig, 2014, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). No se adapta ni se reproduce la codificación. |
+| 05 | Se conserva la continuidad entre 1 Cor 11, 17–22 y 23–34 y la unidad del pan de 10, 16–17. El Catecismo 1385 formula el deber de confesión. El [canon 916](https://www.vatican.va/archive/cod-iuris-canonici/esp/documents/cic_libro4_cann912-923_sp.html) da las condiciones de la excepción. |
+| 06 | Hch 8, 9–24 y [Catecismo 2121](https://www.vatican.va/archive/catechism_sp/p3s2c1a1_sp.html) determinan el objeto de la simonía. Mt 6 y 25 permiten preguntar por la honra de los pobres. La imagen de la tela se resume a partir de la selección española de san Juan Crisóstomo en *Dilexi te*, 41, notas 30–31. No se atribuye a san Juan la escena de la fotografía. |
+
+Los textos modernos de la Santa Sede se explican sin incorporarlos íntegros.
+El artículo carece de nuevas fórmulas de oración. La lectura independiente
+y sus decisiones se conservan por separado. Se comprobó la conversión de
+las cuatro citas a la edición web y la salida local de ocho páginas, con
+notas y referencias finales, revisión y derechos. No se certifica una
+edición impresa para distribución.

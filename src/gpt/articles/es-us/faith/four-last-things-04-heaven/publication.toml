@@ -1,0 +1,38 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "four-last-things-v1"
+pdftitle = 'Los novísimos. El fin para el que fuimos creados'
+pdfsubject = 'La visión de Dios, la comunión de los santos y la esperanza de la resurrección'
+title = 'El fin para el que fuimos creados'
+subtitle = 'El cielo'
+front = "print-title"
+notes = "none"
+notes-title = "Notas"
+closing = "scriptsize"
+
+[document.main]
+body = [
+  'sections/00-felipe',
+  'sections/10-deseo',
+  'sections/20-cara-a-cara',
+  'sections/30-libertad',
+  'sections/40-cantico',
+  'sections/50-santos',
+  'sections/60-corazon',
+  'sections/70-memoria',
+  'sections/80-justicia',
+  'sections/90-cuerpo',
+  'sections/100-pan',
+  'sections/110-ciudad',
+  'sections/120-oracion',
+  'sections/130-marta',
+  'sections/140-esperanza',
+  'sections/150-ven',
+]
+appendices = [
+  { source = 'sections/160-alcance', roles = ['scope-appendix'] },
+  'references',
+]

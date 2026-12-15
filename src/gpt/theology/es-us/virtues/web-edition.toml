@@ -1,0 +1,11 @@
+schema = 1
+record_type = "web-edition"
+document = "theology/es-us/virtues"
+eligibility = "conditional"
+basis = "wide-matrix"
+blocking_constructs = ["landscape"]
+rationale = "Los dos cuadros finales se imprimen en páginas apaisadas. El lector digital debe permitir el desplazamiento horizontal y conservar juntos los cinco encabezados."
+reviewed = "2026-12-14"
+inspected = "2026-12-14"
+inspected_by = "OpenAI GPT-6 Codex, U.S. Spanish integration review"
+inspection = "Automated Chromium inspection of the site-rendered body at 390 and 1440 CSS px, without the publication toolbar or native print action. Both widths showed es-US, 114 heading elements, 3 tables and 9 blockquotes. Checked the rights notice in Markdown, fragment targets, duplicate IDs and page width."

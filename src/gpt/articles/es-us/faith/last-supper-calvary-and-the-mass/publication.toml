@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "La Cena, la Cruz y la Misa"
+pdfsubject = "Cómo participamos hoy en la única ofrenda de Cristo"
+title = "La Cena, la Cruz y la Misa"
+subtitle = "Cómo participamos hoy en la única ofrenda de Cristo"
+title-page = "stacked"
+notes = "endnotes"
+notes-title = "Notas"
+closing = "plain"
+
+[document.main]
+body = [
+  'sections/01-una-puerta',
+  'sections/02-las-manos',
+  'sections/03-el-hijo-pregunta',
+  'sections/04-la-vispera',
+  'sections/05-una-vez',
+  'sections/06-la-fraccion',
+  'sections/07-el-nosotros',
+  'sections/08-el-ausente',
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

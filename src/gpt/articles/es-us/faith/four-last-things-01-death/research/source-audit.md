@@ -1,0 +1,50 @@
+# Testigos de La muerte
+
+Consulta y cotejo del 14 de diciembre de 2026. Las claves que siguen identifican las entregas de la tabla de acceso final. En source-bindings.toml se registran los artefactos disponibles en la biblioteca con sus huellas de procedencia. La suma del contenido de una descarga no equivale a la huella bibliográfica de un artefacto. Cada versículo citado se identifica por separado en renderings.toml.
+
+## Fundamento del ensayo
+
+| Secciones | Comprobación | Alcance |
+|---|---|---|
+| 00–20 | dead, 1005–1014, jud, 1021–1035, gs, 18. Jn 11, 1–44 y 12, 1–2, Gén 2, 7 y 3, 19, Rom 5, 12–21, Lc 13, 1–5. | La separación real del alma y del cuerpo, el destino eterno de la vida terrena, el don perdido y el límite del juicio sobre los sufrimientos de otros. La resurrección gloriosa de Jesús se distingue del retorno de Lázaro a la vida mortal. |
+| 30–40 | death, 624–630, unp, 632–635, dead, 1009–1011. Tomás de Aquino, th50, III, 50, 2 y 3, en especial los cuerpos de los artículos 49119 y 49128. Jn 19, 38–42 y 20, 19–29, Mc 14, 32–42, Heb 2, 8–18 y 4, 14–16, Lc 22, 31–34 y 54–62. | La divinidad inmortal del Hijo y su unión personal con el alma y el cuerpo separados en la muerte. Temor, libertad y confianza. La conjetura sobre la paciencia de Pedro se da como meditación. |
+| 50–60 | c13, III–VI, bautismo y muerte, martirio y uso recto de un mal. Rom 6, 3–14 y 1 Cor 15, 35–49. esc, 2–7 y explicación final. dead, 997–1001, jud, 1021–1023. | La doctrina de Letrán IV y de Benedicto XII se consulta en el Catecismo. No se presenta como nueva consulta de una edición crítica. La continuidad del yo humano, la resurrección futura y la Asunción se distinguen sin cronologías elaboradas. |
+| 70–90 | Lc 12, 13–40 y 23, 32–46. fr, I, XIII, consideraciones y afectos de la quinta meditación. alpdf, IV.1 y V.1–2. Regla de san Benito en el derivado latino registrado, capítulo 4 completo, líneas 24–27, entre otros instrumentos la visita al enfermo, sepultura, muerte, paz y esperanza. | Las versiones digitales españolas de Sales y Ligorio carecen en los pasajes consultados de atribución segura a un traductor individual. Son testimonios del argumento ascético. Las citas de otros autores insertas en sus consideraciones no se usan como si hubieran sido cotejadas en los originales. El deber monástico se aplica por analogía. |
+| 100–110 | cyp, página 7 del PDF, columnas impresas 593–594, XVI–XVII. Se leyó la imagen para evitar el OCR defectuoso del texto latino. cypr, selección castellana rotulada Tratado sobre la peste, 15–26, para la mortalidad común, la restricción del duelo y el regreso a la patria. pol, I, IV–V, VII–IX, XIV, XVII–XVIII. | En Cipriano se distinguen el deber de atender a los enfermos y la distinción entre disponibilidad y ocasión del martirio. La narración de Esmirna, consultada en español en edición bilingüe con griego, atestigua hospitalidad, intercesión, servicio de ochenta y seis años y conmemoración del mártir. Sin deducir edad exacta, año preciso ni cronología de testigos. |
+| 120–130 | recon, 1451–1460 y 1468. anoint, 1514–1525 y 1532. Jn 6, 55 en Torres Amat corresponde al 6, 54 citado en el Catecismo, 1524. care, 2276–2279 y sam, V, 1–4. | Exposición de la penitencia, el tiempo oportuno y los dones de la unción, y el viático. Se distingue renunciar a medios desproporcionados de provocar la muerte. Se mantienen los cuidados ordinarios y la atención paliativa. Aplicación particular fuera del ensayo, con remisión al paciente, sus profesionales y el consejo pastoral competente. |
+| 140 | c9, IX, 10, 23 a 13, 37, conversación y enfermedad de Mónica, llanto de Adeodato y de su padre, intercesión por ambos padres. ambl, libro II, 1–3 y 8, pp. 41–42 y 44 del volumen latino, y cypr, selección 15–26. 1 Tes 4, 13–18 según la numeración moderna. fun, 1684–1690, jud, 1030–1032. | Distintas voces cristianas sobre el llanto. El valor de la intercesión por los difuntos se funda en la enseñanza de la Iglesia sobre las exequias y la purificación final. |
+| 150–160 | dead, 1014, lg, 58 y 60–62. Mt 2, 13–23, Jn 19, 25–27 y Rom 14, 1–12. | La maternidad intercesora depende enteramente de Cristo. Se recoge el patronazgo de José sin narrar su muerte. No se compuso ni tradujo una fórmula para rezar. |
+
+## Derechos y estado de los testimonios
+
+Los trece versículos destacados proceden de la edición de Barcelona de Félix Torres Amat, 1883–1884. Se reprodujo literalmente cada fila de texto identificada en los cinco archivos TSV de la biblioteca, tras verificar la suma de cada archivo. La división de versículos, ortografía y amplificaciones de esa traducción se respetan. No se afirma una colación nueva contra las páginas impresas. La versión y su impresión son de dominio público en los Estados Unidos por antigüedad. [Emendatio](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) dedica su transcripción al dominio público mediante CC0 1.0 según THIRD_PARTY.md. Se distingue texto de estudio de proclamación litúrgica.
+
+Las ediciones de Agustín en español identifican a sus traductores en las cabeceras, según se recoge en las referencias. Las publicaciones de la Santa Sede se siguen en español. Para la Regla, Tomás y Ambrosio se consultó directamente el latín. El devocionario o el inglés no median las palabras de la Escritura. Las ediciones de Sabbatismus, Inversiones San Juan Diego, San Pedro Sula, 2026, indican CC BY-SA 4.0 para su edición. La obra de Policarpo presenta lado a lado su traducción española y el griego transmitido por Open Greek and Latin a partir de Kirsopp Lake. El ensayo comenta los asuntos del texto sin copiar su traducción ni su composición editorial. De los materiales modernos se distribuyen referencias y comentario propio, sin copiar páginas, notas editoriales, rúbricas ni oraciones. Las palabras de terceros quedan fuera de la licencia del ensayo, sin presunción de dominio público de ediciones modernas.
+
+## Testigos consultados en línea
+
+Descargas para estudio, con tamaño y huella SHA-256 del cuerpo recibido. El registro se refiere a la entrega digital, no a la totalidad de la obra mayor a la que pertenece. La interpretación se limita a los pasajes indicados. La ficha de la biblioteca identifica por separado la transcripción latina de la Regla.
+
+| Clave | Enlace | Bytes | SHA-256 |
+|---|---|---:|---|
+| death | [HTML](https://www.vatican.va/archive/catechism_sp/p122a4p3_sp.html) | 8959 | b66cdb1b18e4e9e2373d71091c546e9447ebdb05051563565f66e997faaff5b5 |
+| unp | [HTML](https://www.vatican.va/archive/catechism_sp/p122a5p1_sp.html) | 9606 | 731e09b090da5f50d51f976b5593e1e159432589a2aaecbeac23fddeecb61d20 |
+| dead | [HTML](https://www.vatican.va/archive/catechism_sp/p123a11_sp.html) | 25171 | a27e237e833e70c7eae77de21753b87cd0111a8a4530e47a7cd1cfb6eb65dcea |
+| jud | [HTML](https://www.vatican.va/archive/catechism_sp/p123a12_sp.html) | 35607 | 0ece6713b603f19b1a48bfe7bb42d53077cf4d4b05326997e59144a427c38774 |
+| gs | [HTML](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_sp.html) | 236454 | c57e6511f1d3a96d3ce2c3d652b4fb766e471bbca228fd409ee30356472e9957 |
+| esc | [HTML](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19790517_escatologia_sp.html) | 17412 | e40bc7ed26baa2ef944a874a02ea8a91bffd41a208d720f6506aaff5eff217b4 |
+| lg | [HTML](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_sp.html) | 240772 | 4a5d235a3d63c1a2ec5c768f3bb49edc802adfc0098f7d5ed63e1260879ef82b |
+| care | [HTML](https://www.vatican.va/archive/catechism_sp/p3s2c2a5_sp.html) | 48745 | 099c5fe99ed42151777e380260e4d35ffe0df1634b00c2ecea3cdecdf6df579b |
+| fun | [HTML](https://www.vatican.va/archive/catechism_sp/p2s2c4a2_sp.html) | 9851 | 8d67c41a23ed36e885c51ad78995af39ee2d6309c932bb025b536804e35b31a6 |
+| recon | [HTML](https://www.vatican.va/archive/catechism_sp/p2s2c2a4_sp.html) | 60021 | 555e3f37e0fff10eae539f8cdd51491e25f28daa995c3af230fa57fe0bc02009 |
+| anoint | [HTML](https://www.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html) | 25349 | ae0a608539b5f24c27418122550524d51eb9d4154520402d1bf6841a0e177611 |
+| sam | [HTML](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_sp.html) | 160390 | 3e48f9e08718cb8d7797a1ccef09ea24f869a0ca70305a7444c7a9e970cbf772 |
+| c9 | [HTML](https://www.augustinus.it/spagnolo/confessioni/conf_09_libro.htm) | 61329 | efd6821616e8044b08011b43a8b625836724aebb03276042999f9f8202c6580c |
+| c13 | [HTML](https://www.augustinus.it/spagnolo/cdd/cdd_13_libro.htm) | 101723 | 8cf269d22a856838d2ebad17ed46df3407d0d6f62678e61b4e2c43b658c344e0 |
+| th50 | [HTML](https://www.corpusthomisticum.org/sth4046.html) | 280618 | 56e1d8d54fb8c1a6c6c2fe7719244700f11508f68a58fe29c7b82fd7aa6f4798 |
+| fr | [HTML](https://www.santaclaradeestella.es/BIBLIOTECA/MISTICOS/Introduccion_a_la_vida_devota.htm) | 885782 | 2c26e7ba9fd90aef1069c311c4b10eca20c678fef5c120b6f12de745c0609326 |
+| alpdf | [PDF](https://conductitlan.org.mx/06_psicologiaclinica/PISCOLOGIA%20CLINICA/RECURSOS/L_Preparacion-para-la-muerte.pdf) | 823041 | e1bef0715e6a5c39e36f1a15e35a769f3e9ee09e86894ce93199e02f1190ef5d |
+| cyp | [PDF](https://www.documentacatholicaomnia.eu/02m/0200-0258,_Cyprianus_Carthaginensis,_Liber_de_Mortalitate,_MLT.pdf) | 960698 | 316e413fde6c586902f5df67a1fbeb01bcf984244cf2c596f09379cc77cc291d |
+| cypr | [PDF](https://www.mscperu.org/teologia/Padres/Cipriano/cipriano%20persentacion%20y%20textos.pdf) | 213777 | 434f29e6af4ff500bbf8fb90af80419611b04be294f77982ec3a28f824c4879e |
+| pol | [PDF](https://www.sabbatismus.com/content/books/martyrium-polycarpi-anonimo/martyrium-polycarpi-anonimo-facing-es.pdf) | 159231 | e4103db845a30509a148744f81cf3a36471651f59f82d9aa35a9a2b202612e8e |
+| ambl | [PDF](https://www.sabbatismus.com/content/books/de-excessu-fratris-sui-satyrus-ambrosio/de-excessu-fratris-sui-satyrus-ambrosio-pocket-la.pdf) | 415295 | affec57715ac8d6b0ddb5e3afc429bac68b10be82827dfdac2f0b1d02d6b99b4 |

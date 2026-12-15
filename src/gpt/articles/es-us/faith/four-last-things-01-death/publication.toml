@@ -1,0 +1,39 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "four-last-things-v1"
+pdftitle = 'Los novísimos. La hora que no se puede delegar'
+pdfsubject = 'Morir en Cristo, cuidar al enfermo y esperar la resurrección'
+title = 'La hora que no se puede delegar'
+subtitle = 'La muerte'
+front = "print-title"
+notes = "none"
+notes-title = "Notas"
+closing = "scriptsize"
+
+[document.main]
+body = [
+  'sections/00-el-nombre',
+  'sections/10-dos-hermanas',
+  'sections/20-el-polvo',
+  'sections/30-el-sabado-santo',
+  'sections/40-el-miedo',
+  'sections/50-la-fuente',
+  'sections/60-el-mismo',
+  'sections/70-la-hora',
+  'sections/80-el-condenado',
+  'sections/90-las-herramientas',
+  'sections/100-cartago',
+  'sections/110-una-hora',
+  'sections/120-el-viatico',
+  'sections/130-velar',
+  'sections/140-ostia',
+  'sections/150-la-casa',
+  'sections/160-pertenecer',
+]
+appendices = [
+  { source = 'sections/170-alcance', roles = ['scope-appendix'] },
+  'references',
+]

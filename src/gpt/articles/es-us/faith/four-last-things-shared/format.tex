@@ -1,0 +1,57 @@
+% GPT Four Last Things only; load after common/preamble.
+\usepackage{titlesec}
+\geometry{margin=0.85in}
+\setlength{\columnsep}{0.3in}
+\raggedbottom
+\linespread{1.04}
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2em}
+\tolerance=2000
+\widowpenalty=10000
+\clubpenalty=10000
+\titleformat{\section}{\large\bfseries\raggedright}{\thesection}{0.6em}{}
+\def\TriptychPrintEdition{}
+
+\newcommand{\FourLastThingsTitle}[2]{%
+  \hypersetup{pageanchor=false}
+  \begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \vspace*{0.18\textheight}
+  {\small\scshape Los novísimos\par}
+  \vspace{1.8em}
+  {\Huge\bfseries #1\par}
+  \vspace{0.9em}
+  {\Large\itshape #2\par}
+  \vfill
+  \end{titlepage}
+  \hypersetup{pageanchor=true}
+  \pagenumbering{roman}
+}
+
+\ifdefined\TriptychPrintEdition
+\newcommand{\FourLastThingsLink}[2]{\href{#1.pdf}{#2}}
+\else
+\newcommand{\FourLastThingsLink}[2]{\href{#1.html}{#2}}
+\fi
+
+\newcommand{\FourLastThingsNavigation}{%
+  \par\begingroup\small
+  \FourLastThingsLink{four-last-things-01-death}{La muerte}
+  \enspace·\enspace
+  \FourLastThingsLink{four-last-things-02-judgment}{El juicio}
+  \enspace·\enspace
+  \FourLastThingsLink{four-last-things-03-hell}{El infierno}
+  \enspace·\enspace
+  \FourLastThingsLink{four-last-things-04-heaven}{El cielo}
+  \par\endgroup
+  \ifdefined\TriptychPrintEdition
+  \begingroup
+  \setlength{\parskip}{0pt}
+  \tableofcontents
+  \endgroup
+  \twocolumn
+  \pagenumbering{arabic}
+  \else
+  \fi
+}

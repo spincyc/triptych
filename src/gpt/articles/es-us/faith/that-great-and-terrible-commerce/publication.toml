@@ -1,0 +1,31 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "Ese grande y terrible comercio"
+pdfsubject = "La pobreza de Cristo y los dones de la Iglesia"
+title = "Ese grande y terrible comercio"
+subtitle = "La pobreza de Cristo y los dones de la Iglesia"
+title-page = "stacked"
+notes = "endnotes"
+notes-title = "Notas"
+closing = "plain"
+
+[document.main]
+body = [
+  'sections/01-lo-que-faltaba',
+  'sections/02-manos',
+  'sections/03-el-mercader',
+  'sections/04-una-sola-ofrenda',
+  'sections/05-antes-de-comulgar',
+  'sections/06-el-don-y-su-precio',
+  'sections/07-jerusalen',
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

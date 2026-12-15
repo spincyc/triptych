@@ -1,0 +1,38 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "four-last-things-v1"
+pdftitle = 'Los novísimos. El infierno: el castigo eterno y la llamada a la conversión'
+pdfsubject = 'Los cinco hermanos del rico y la advertencia que todavía podemos escuchar'
+title = 'El infierno'
+subtitle = 'El castigo eterno y la llamada a la conversión'
+front = "print-title"
+notes = "none"
+notes-title = "Notas"
+closing = "scriptsize"
+
+[document.main]
+body = [
+  'sections/00-cinco-hermanos',
+  'sections/10-abismo',
+  'sections/20-sentencia',
+  'sections/30-perder-a-dios',
+  'sections/40-resurreccion',
+  'sections/50-eternidad',
+  'sections/60-puerta-estrecha',
+  'sections/70-pecado',
+  'sections/80-escandalo',
+  'sections/90-temor',
+  'sections/100-agustin',
+  'sections/110-perdon',
+  'sections/120-teresa',
+  'sections/130-oracion',
+  'sections/140-examen',
+  'sections/150-hoy',
+]
+appendices = [
+  { source = 'sections/160-alcance', roles = ['scope-appendix'] },
+  'references',
+]

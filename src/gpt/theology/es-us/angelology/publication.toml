@@ -1,0 +1,56 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Los ángeles y el don del ser'
+pdfsubject = 'Angelología en la Escritura, los Padres, la Jerarquía celeste y la Suma de teología de santo Tomás de Aquino'
+title = 'Los ángeles y el don del ser'
+subtitle = 'Naturaleza, gracia y ministerio'
+kind-line = 'La Sagrada Escritura, los Padres de la Iglesia,\\la \emph{Jerarquía celeste} y santo Tomás de Aquino'
+overline = 'Triptych'
+tocdepth = '2'
+contents-style = '\footnotesize'
+emergencystretch = '3em'
+headings = 'standard'
+penalties = 'none'
+titlepage = 'overline'
+closing = 'none'
+body = [
+  'sections/01-escritura',
+  'sections/02-fe',
+  'sections/03-antiguedad',
+  'sections/04-padres',
+  'sections/05-celestial-hierarchy',
+  'sections/06-recepcion',
+  'sections/07-naturaleza',
+  'sections/08-conocimiento',
+  'sections/09-amor',
+  'sections/10-caida',
+  'sections/11-comunicacion',
+  'sections/12-ministerio',
+  'sections/13-cristo',
+  'sections/14-escuelas',
+  'sections/15-liturgia',
+  'sections/16-devocion',
+  '\clearpage',
+]
+appendix = [
+  { source = 'appendices/01-ordenes', roles = ['exposition'] },
+  { source = 'appendices/02-antecedentes', roles = ['exposition'] },
+  { source = 'appendices/03-article-census', roles = ['exposition'] },
+  { source = 'appendices/04-paralelos', roles = ['exposition'] },
+  { source = 'appendices/05-concordancia', roles = ['exposition'] },
+  { source = 'appendices/06-cronologia', roles = ['chronology-display'] },
+  { source = 'appendices/07-calendario', roles = ['exposition'] },
+  { source = 'appendices/08-escritura', roles = ['exposition'] },
+  { source = 'appendices/09-demonios', roles = ['exposition'] },
+  { source = 'appendices/10-terminos', roles = ['exposition'] },
+  { source = 'appendices/90-scope', roles = ['scope-appendix'] },
+  { source = 'appendices/99-references', roles = ['references'] },
+  '\par\medskip{}',
+  '{\raggedright\scriptsize\input{theology/es-us/angelology/generation-metadata}\par}',
+]

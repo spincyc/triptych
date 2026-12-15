@@ -15,8 +15,8 @@ Aquí se estudian el Misal y el Breviario de 1962. Esta Misa se conoce también 
 
 | Publicación | ChatGPT | Claude | Gemini | Enfoque |
 | --- | --- | --- | --- | --- |
-| **El Ordinario y el orden de la Misa** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | — | Textos fijos, secuencia ritual y exposición teológica. |
-| **Cómo se compone la Misa** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Previsto · [en inglés](../../web/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Calendario, precedencia, clases de Misas, formularios y conmemoraciones. |
+| **El Ordinario y el orden de la Misa** | [Leer](../../web/gpt/liturgy/roman-rite/1962/es-us/ordinary/00-ordinary-of-the-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/ordinary/00-ordinary-of-the-mass.html) | — | Textos fijos, secuencia ritual y exposición teológica. |
+| **Cómo se compone la Misa** | [Leer](../../web/gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Previsto · [en inglés](../../web/gemini/liturgy/roman-rite/1962/reference/assembling-the-mass.html) | Calendario, precedencia, clases de Misas, formularios y conmemoraciones. |
 | **El calendario romano de 1962** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/reference/liturgical-calendar.html) | — | Historia de su elaboración e inventarios recurrentes completos, universal y de los Estados Unidos. |
 
 <a id="seasonal-primers"></a>
@@ -137,7 +137,7 @@ Pentecostés. La guía de invierno está prevista. [Misal de 1962, RGMR 298](htt
 
 *Para los cuatro últimos domingos del año:*
 [Los novísimos](faith.md#the-four-last-things) §<br>
-ChatGPT: Previsto · [La muerte](../../web/gpt/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/gpt/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/gpt/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/gpt/articles/faith/four-last-things-04-heaven.html)<br>
+ChatGPT: [La muerte](../../web/gpt/articles/es-us/faith/four-last-things-01-death.html) · [El juicio](../../web/gpt/articles/es-us/faith/four-last-things-02-judgment.html) · [El infierno](../../web/gpt/articles/es-us/faith/four-last-things-03-hell.html) · [El cielo](../../web/gpt/articles/es-us/faith/four-last-things-04-heaven.html)<br>
 Claude: Previsto · [La muerte](../../web/claude/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/claude/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/claude/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/claude/articles/faith/four-last-things-04-heaven.html)<br>
 Gemini: Previsto · [La muerte](../../web/gemini/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/gemini/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/gemini/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/gemini/articles/faith/four-last-things-04-heaven.html)
 

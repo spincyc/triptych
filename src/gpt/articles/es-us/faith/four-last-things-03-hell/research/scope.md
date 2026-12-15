@@ -1,0 +1,15 @@
+# El infierno. El castigo eterno y la llamada a la conversión
+
+Tercera lectura espiritual de la serie sobre los novísimos. Perfil de ensayo de fe y teología de guidance/articles.md. Versión original para católicos adultos de habla española en los Estados Unidos, en particular para quien se prepara cada año a morir en la amistad de Dios y para quien se inquieta por un difunto. Se propone una lectura al concluir el año litúrgico o durante el Adviento. No se prescribe un ejercicio, una duración ni una fecha.
+
+## Pregunta y respuesta
+
+¿Qué significa para nosotros, todavía a tiempo de volver a Cristo, la pena eterna de la que nos advierte el propio Salvador? En Lc 16 quedan en casa cinco hermanos. Su porvenir se deja abierto. A ellos se dirige la palabra que ya tienen a su alcance. El lector oye también en Mt 25 el juicio del Rey que hace suya la causa del pobre. La pena eterna de quien se mantiene hasta la muerte en el rechazo libre de Dios exige conversión hoy. Ese es el mismo hoy en que Jesús recibe al malhechor arrepentido y entra en casa de Zaqueo.
+
+El orden sigue el relato de Lázaro, la advertencia del juicio, la pérdida de la comunión con Dios, la suerte del cuerpo, la eternidad de la pena, la responsabilidad moral, el temor y la contrición, la intercesión y la perseverancia. Se han elegido ejemplos de la vida familiar, el reparto de bienes, el pago de salarios y el cuidado de enfermos. Son situaciones propuestas a la conciencia, sin pretender explicar la culpa de una persona concreta. El razonamiento sobre hacer justicia a un tercero no requiere exponerlo otra vez al peligro.
+
+## Delimitación
+
+La Revelación y la doctrina de la Iglesia rigen las afirmaciones sobre la suerte eterna. Se distinguen exégesis espiritual, enseñanza conciliar, síntesis catequética, orientaciones pontificias, teología de escuela, narración de una conversión, experiencia mística y consejos para la oración. Se trata con respeto la dificultad de la duración del castigo y la esperanza de la salvación de los demás. La discrepancia acerca del modo del fuego queda abierta. Se excluyen censos de condenados, procesos de beatificación, dictámenes individuales, descripción física del más allá y reglas de disciplina sacramental o civil. No se da consejo clínico, jurídico ni de dirección de conciencia. La historia de la doctrina, la geografía de los infiernos y los distintos sentidos históricos de cada término exceden el ensayo.
+
+Se estudiaron el original castellano de dos maestros españoles, las versiones españolas identificadas de obras de otras lenguas, el latín conciliar y escolástico, y textos del magisterio publicados en español por la Santa Sede. La Biblia de Torres Amat es texto histórico de estudio. El cierre no propone una plegaria de nueva composición. Las citas, los controles y las diferencias de numeración constan en los registros de investigación. Revisión del 14 de diciembre de 2026. La lectura editorial independiente está en cold-review.md. El ensayo carece de aprobación eclesiástica propia.
