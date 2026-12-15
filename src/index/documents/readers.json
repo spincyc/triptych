@@ -1,5 +1,5 @@
 {
- "generation_commit": "34ba4d60613f290a3182336f1a252433e9daacfa",
+ "generation_commit": "fd24fe54fbe2f0664353f93c1a9a4aa552352036",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -18064,6 +18064,456 @@
    "source_format": "latex",
    "title": "Fourth Sunday of Advent: Who Will See the Saviour?"
   },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "gpt, proper-study v22 run 4e969da12b589875, web-review iteration 0",
+    "inspection": "Compared the canonical study in the site's HTML renderer with the reviewed TeX, the 1962 Missal and the study records. Checked all fifteen pairs of texts, the four senses in each interpretation, both tables, 78 notes and links. Browser layout and companion readers were outside this inspection. Markdown SHA-256 5d7f653b023e9e6eb30c91a201bcb69d3954370ae7005e0a7de6e8d644ed291c.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Sunday within the Octave of the Nativity — The Heir and the King"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "gpt, proper-study v22 run 4e969da12b589875, web-review iteration 0",
+    "inspection": "Compared the canonical study in the site's HTML renderer with the reviewed TeX, the 1962 Missal and the study records. Checked all fifteen pairs of texts, the four senses in each interpretation, both tables, 78 notes and links. Browser layout and companion readers were outside this inspection. Markdown SHA-256 5d7f653b023e9e6eb30c91a201bcb69d3954370ae7005e0a7de6e8d644ed291c.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Sunday within the Octave of the Nativity — The Prayer of God's Children"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "gpt, proper-study v22 run 4e969da12b589875, web-review iteration 0",
+    "inspection": "Compared the canonical study in the site's HTML renderer with the reviewed TeX, the 1962 Missal and the study records. Checked all fifteen pairs of texts, the four senses in each interpretation, both tables, 78 notes and links. Browser layout and companion readers were outside this inspection. Markdown SHA-256 5d7f653b023e9e6eb30c91a201bcb69d3954370ae7005e0a7de6e8d644ed291c.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Sunday within the Octave of the Nativity — The Child in Joseph's Care"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT, proper-study v22, run 53e4a6366f5810a4, web-review 0",
+    "inspection": "Compared the canonical TeX, converted Markdown and site-rendered HTML with the Missal and cited witnesses. Checked eleven bilingual texts, both interpretations and their four senses, nine chronology groups, 62 notes, 134 internal links and ten external URLs. No browser layout inspection. Markdown SHA-256 dd3b45ea5f96fe3fe0f158df74f933699ab4bb42d2b0df6d97bdb9a7fb64951a.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Most Holy Name of Jesus: His Name and Ours"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT, proper-study v22, run 53e4a6366f5810a4, web-review 0",
+    "inspection": "Compared the canonical TeX, converted Markdown and site-rendered HTML with the Missal and cited witnesses. Checked eleven bilingual texts, both interpretations and their four senses, nine chronology groups, 62 notes, 134 internal links and ten external URLs. No browser layout inspection. Markdown SHA-256 dd3b45ea5f96fe3fe0f158df74f933699ab4bb42d2b0df6d97bdb9a7fb64951a.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Most Holy Name of Jesus — When Peter Says We"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT, proper-study v22, run 53e4a6366f5810a4, web-review 0",
+    "inspection": "Compared the canonical TeX, converted Markdown and site-rendered HTML with the Missal and cited witnesses. Checked eleven bilingual texts, both interpretations and their four senses, nine chronology groups, 62 notes, 134 internal links and ten external URLs. No browser layout inspection. Markdown SHA-256 dd3b45ea5f96fe3fe0f158df74f933699ab4bb42d2b0df6d97bdb9a7fb64951a.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Most Holy Name of Jesus — Who Will Rejoice at His Coming?"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run 318848c0b12851b6, web review 0",
+    "inspection": "Compared the canonical Markdown and site-rendered HTML with the TeX and cited sources. Checked both tables, all eleven appointments, both interpretations and their four senses, 57 notes, links and the colophon. No browser layout inspection. Markdown SHA-256 9d853faf25f9b7224d1475278ed8147962cdb823d7f77700a0c8590792bbe819.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Holy Family of Jesus, Mary and Joseph in the 1962 Roman Missal"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run 318848c0b12851b6, web review 0",
+    "inspection": "Compared the canonical Markdown and site-rendered HTML with the TeX and cited sources. Checked both tables, all eleven appointments, both interpretations and their four senses, 57 notes, links and the colophon. No browser layout inspection. Markdown SHA-256 9d853faf25f9b7224d1475278ed8147962cdb823d7f77700a0c8590792bbe819.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Holy Family of Jesus, Mary and Joseph — All the Days of My Life"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run 318848c0b12851b6, web review 0",
+    "inspection": "Compared the canonical Markdown and site-rendered HTML with the TeX and cited sources. Checked both tables, all eleven appointments, both interpretations and their four senses, 57 notes, links and the colophon. No browser layout inspection. Markdown SHA-256 9d853faf25f9b7224d1475278ed8147962cdb823d7f77700a0c8590792bbe819.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Holy Family of Jesus, Mary and Joseph — Going Home Together"
+  },
   "gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday",
    "command": [
@@ -22704,6 +23154,456 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Fourth Sunday of Advent, Year B: Concise study"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run f9df9fd74526cd90, web-review 0",
+    "inspection": "Compared the canonical study throughout with the TeX, generated chronology and HTML from the pinned site renderer. Checked both sets of four senses, 35 appointed targets, 69 chronology rows, 76 notes and 154 internal links. No browser inspection. Markdown SHA-256 d76ccae123b4d9173a0b45e36b8404cd5590d46d092bad2055eafd334f60639d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Holy Family of Jesus, Mary and Joseph, Year B"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run f9df9fd74526cd90, web-review 0",
+    "inspection": "Compared the canonical study throughout with the TeX, generated chronology and HTML from the pinned site renderer. Checked both sets of four senses, 35 appointed targets, 69 chronology rows, 76 notes and 154 internal links. No browser inspection. Markdown SHA-256 d76ccae123b4d9173a0b45e36b8404cd5590d46d092bad2055eafd334f60639d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Homily for the Holy Family of Jesus, Mary and Joseph, Year B"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run f9df9fd74526cd90, web-review 0",
+    "inspection": "Compared the canonical study throughout with the TeX, generated chronology and HTML from the pinned site renderer. Checked both sets of four senses, 35 appointed targets, 69 chronology rows, 76 notes and 154 internal links. No browser inspection. Markdown SHA-256 d76ccae123b4d9173a0b45e36b8404cd5590d46d092bad2055eafd334f60639d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Holy Family of Jesus, Mary and Joseph, Year B, concise study"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run 93070e5621f7d0aa, web-review iteration 0",
+    "inspection": "Compared the study Markdown and site-rendered HTML with all nine TeX components, including three tables, 26 appointed anchors, two sets of four senses and 71 linked notes. No browser layout inspection. Markdown SHA-256 af5e4961a5b53576600cac10663dd7d4fef4b6e7b764580654f7bac1acbb13be.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord, Mass during the Day"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run 93070e5621f7d0aa, web-review iteration 0",
+    "inspection": "Compared the study Markdown and site-rendered HTML with all nine TeX components, including three tables, 26 appointed anchors, two sets of four senses and 71 linked notes. No browser layout inspection. Markdown SHA-256 af5e4961a5b53576600cac10663dd7d4fef4b6e7b764580654f7bac1acbb13be.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Homily for the Epiphany of the Lord, Mass during the Day"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run 93070e5621f7d0aa, web-review iteration 0",
+    "inspection": "Compared the study Markdown and site-rendered HTML with all nine TeX components, including three tables, 26 appointed anchors, two sets of four senses and 71 linked notes. No browser layout inspection. Markdown SHA-256 af5e4961a5b53576600cac10663dd7d4fef4b6e7b764580654f7bac1acbb13be.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord, Mass during the Day, concise study"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study v22 run 2ca6b1a2a55ba7c8, web-review 0",
+    "inspection": "Compared the canonical Markdown and site-rendered HTML with the TeX. Checked both interpretations and their four senses, 30 appointed-text anchors, 71 notes, 59 chronology rows, 12 branches and internal links. No browser inspection. Markdown SHA-256 8031c404d024de2841bc83415f87a3fbcd0ea726c105cb76d83bf1059ae2fe55.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Baptism of the Lord, Year B. The Son at the Jordan and the children of God"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study v22 run 2ca6b1a2a55ba7c8, web-review 0",
+    "inspection": "Compared the canonical Markdown and site-rendered HTML with the TeX. Checked both interpretations and their four senses, 30 appointed-text anchors, 71 notes, 59 chronology rows, 12 branches and internal links. No browser inspection. Markdown SHA-256 8031c404d024de2841bc83415f87a3fbcd0ea726c105cb76d83bf1059ae2fe55.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Baptism of the Lord, Year B. The joy of another child of God"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study v22 run 2ca6b1a2a55ba7c8, web-review 0",
+    "inspection": "Compared the canonical Markdown and site-rendered HTML with the TeX. Checked both interpretations and their four senses, 30 appointed-text anchors, 71 notes, 59 chronology rows, 12 branches and internal links. No browser inspection. Markdown SHA-256 8031c404d024de2841bc83415f87a3fbcd0ea726c105cb76d83bf1059ae2fe55.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Baptism of the Lord, Year B. Concise study"
   },
   "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a",
