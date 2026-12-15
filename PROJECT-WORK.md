@@ -30,6 +30,19 @@ The Spanish catalogues link to the English editions of the six new
 studies and mark the translations as planned. All 65 language tests
 passed. The content and conversion checks passed for all eight guides.
 
+Two fresh builds agreed on all 3,149 files in 13 browser products.
+The 525 readers include all 507 from main and the 18 new ones.
+All 24 Sunday texts match the reviewed versions after allowing for
+revision times. The article on the canon matches main exactly.
+Of the 507 earlier readers, 307 are unchanged and 156 differ only in
+the time and the checksum it determines. Twenty more, including 14
+Spanish studies, expand a source credit for the U.S. bishops' conference.
+The other 24 incorporate the shared Psalm chronology described below.
+
+The release inventory added 392 inputs and updated 19. All 34,436 file
+hashes and the rights record digest matched. The authorization scope
+stayed the same.
+
 ## Four Sundays from Advent to January, GPT English studies
 
 <!-- promised-deliverable: gpt-sunday-propers-2026-12-20 -->
