@@ -7,6 +7,29 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-15.
 
+## The Catholic Canon of Scripture (Gemini Edition), 15 December 2026
+
+<!-- promised-deliverable: gemini-catholic-canon-2026-12-15 -->
+
+Independent Gemini Faith article at
+`src/gemini/articles/faith/the-catholic-canon-of-scripture/` (`article-faith` /
+`article-v1` with endnotes), authored without inspecting sibling provider
+editions and rebased onto `origin/main` (`006d0520f7`). Scope: a clean opening
+synopsis paired with deep primary-source treatment from a firm, straightforward
+Catholic point of view arguing why the seventy-three-book Catholic canon is the
+one true biblical canon — covering the seven deuterocanonical books and the
+longer Greek portions of Esther and Daniel, their textual and historical
+provenance, whether and where Christ quotes or echoes them, apostolic
+inter-scriptural witness and foreshadowing across the New Testament, Apostolic
+and Church Fathers (including fourth-century lists and St. Jerome vs. St.
+Augustine), longstanding liturgical and popular reception, conciliar definitions
+from Rome/Hippo/Carthage through Florence, Trent, Vatican I, and Vatican II, and
+the sixteenth-century truncation.
+
+Status: `in_progress` on local branch `feature/apocrypha` (rebased onto
+`006d0520f7`; source/catalog/inventory gates verified; browser products, release
+bindings, and corpus index next).
+
 ## Main integration of the four Sunday pairs, 15 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-15 -->

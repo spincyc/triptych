@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gemini"
-audited_on = "2026-12-14"
+audited_on = "2026-12-15"
 discovery_rule = "src/gemini/**/main.tex"
-publication_count = 84
-source_surface_file_count = 2350
-snapshot = "sha256:432d7ea2c254cda9db7f417a12d67054c91f786082726c706af02c93e87456c6"
+publication_count = 85
+source_surface_file_count = 2370
+snapshot = "sha256:0bcc0549fe2e282256d4560c1c37f1f9a9ab2b3b57bc7c09d02fb5b2ee6f29fb"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -198,6 +198,17 @@ inventory_state = "sources-categorized"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "articles/faith/that-great-and-terrible-commerce"
+relationship = "local"
+
+[[documents]]
+id = "articles/faith/the-catholic-canon-of-scripture"
+main = "src/gemini/articles/faith/the-catholic-canon-of-scripture/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "articles/faith/the-catholic-canon-of-scripture"
 relationship = "local"
 
 [[documents]]
@@ -2358,6 +2369,126 @@ path = "src/gemini/articles/faith/that-great-and-terrible-commerce/web-edition.t
 sha256 = "960b0f817071a73e351b04cd36a8cf9b80bb7575e6666d2b350d9d58dada8f8c"
 kind = "rendered-content"
 owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/main.tex"
+sha256 = "d3bf674fb5d2f40550561a2f45f3c532d14baf66c7d824f60b654735f1d8995c"
+kind = "publication-main"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/publication.toml"
+sha256 = "02987b4a3ae765ccf65d22fbe26d787abffcbbabeb9491459edea4c9844f07a6"
+kind = "publication-contract"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/research/cold-review.md"
+sha256 = "43d235605cbcb81b76d0881ec835768fc65d3d69ac7d97b906a66de3fb6023d5"
+kind = "research-record"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/research/scope.md"
+sha256 = "15f6cd4e0f707e1e63f63bb4dad3671350c2f1b2df6998ac103d9313c7a98512"
+kind = "research-scope"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/research/source-audit.md"
+sha256 = "17bf7fedd83e3e7ed324ea9cd9ede9852b198a4e30b268bb39761d60ad6adcf1"
+kind = "legacy-source-audit"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/research/source-bindings.toml"
+sha256 = "27c34884704260f505646e39a8d1f2a0cd4dc3a4408d5f233632a6a5ce8c79d8"
+kind = "source-binding"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/01-synopsis-one-church-one-canon.tex"
+sha256 = "b348b0294968c9c38dc7117dbb4b27e6f5f83d2ae6af73f8207f27ac821a5586"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/02-why-only-one-canon-exists.tex"
+sha256 = "441ce599c70c21c863422e6e0d70b472c8f131f18c0608921bdf42fc3c31ace4"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/03-second-temple-judaism-and-septuagint.tex"
+sha256 = "eabfd6d8fc234a3e0bd7721f280b1aff742ee299a28173481d86ee73fa94d9e8"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/04-the-seven-books-and-longer-scriptures.tex"
+sha256 = "9ab327bda7cca32a02b0cf74cc72a6b9ea672bd35c89945e8e2e97aaca605a40"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/05-christ-and-the-deuterocanon.tex"
+sha256 = "c937d3889d14c8ba74e0d425cd8287a5e965df7ac976dac96342308b3c3cad6b"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/06-interscriptural-provenance-apostolic-nt.tex"
+sha256 = "03c5ff0c435bd249de04ca52391e8a03558864a1075d9b93e2afcc45e1d88ce8"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/07-apostolic-and-patristic-witness.tex"
+sha256 = "1d3a7b4dcef427aada6655d80d1869267958a35e93632974e56e94ec9758ea84"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/08-worship-tradition-and-popular-acceptance.tex"
+sha256 = "c84274cb560e668c1cbc79d8d7d6a3b370f0ab49c51f95ca9303f2fff7843428"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/09-conciliar-definitions-and-magisterial-authority.tex"
+sha256 = "08d9e62b5242d721a5a7affe0e49218071fdfc197d5c68ddaef363b216b60468"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/10-sixteenth-century-truncation-and-one-canon.tex"
+sha256 = "537202ba4e12696ae44d1979f6e0cd20d9e4475903f0d5697e725f50cf81b1ad"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/90-complete-seventy-three-books.tex"
+sha256 = "11277f1e6ca7113c69807db8db219ed156de5f5b75143aff382b41a482c15ede"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/95-scope-method-qualifications.tex"
+sha256 = "6257e4a4c4aacec2a4165b2174ddb1900f0d80e9f725e6489f3193d592ffac2a"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/99-references.tex"
+sha256 = "1fbbeb61d05e0cfeac179e6d8ebc6e04e809fc48859cd76f8b67cb21d1f3231d"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gemini/articles/faith/the-catholic-canon-of-scripture/web-edition.toml"
+sha256 = "de2371ded4bdf88855733988a34c93bed16c63ab16da6388147c2cc27e7f5560"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
 
 [[files]]
 path = "src/gemini/articles/faith/the-due-return/main.tex"

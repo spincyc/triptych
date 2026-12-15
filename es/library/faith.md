@@ -55,7 +55,7 @@ Cada meditación puede leerse por separado, también como preparación para la m
 | --- | --- | --- | --- | --- |
 | **Angelología** | [Los ángeles y el don del ser](../../web/gpt/theology/es-us/angelology.html) | Previsto · [Los ángeles: naturaleza, conocimiento, voluntad, caída, orden y ministerio](../../web/claude/theology/angelology.html) | Previsto · [La ciudad de los espíritus invisibles](../../web/gemini/theology/angelology.html) | Tres tratados tomistas independientes sobre los ángeles, con la Jerarquía celeste, los Padres y la enseñanza y la oración de la Iglesia. |
 | **Cómo enseña la Iglesia católica** | [Leer](../../web/gpt/articles/es-us/faith/catholic-doctrinal-authority.html) | — | — | El dogma, la doctrina definitiva, la enseñanza auténtica, la disciplina, la opinión teológica, su desarrollo histórico y la respuesta propia de cada uno. |
-| **El canon católico de la Sagrada Escritura** | Previsto · [en inglés](../../web/gpt/articles/faith/the-catholic-canon-of-scripture.html) | — | — | Por qué la Iglesia reconoce setenta y tres libros, qué pasajes del Eclesiástico evoca Cristo y cómo los cristianos llegaron a leer los libros en disputa como Sagrada Escritura. |
+| **El canon católico de la Sagrada Escritura** | Previsto · [en inglés](../../web/gpt/articles/faith/the-catholic-canon-of-scripture.html) | — | Previsto · [en inglés](../../web/gemini/articles/faith/the-catholic-canon-of-scripture.html) | Por qué la Iglesia reconoce setenta y tres libros, qué pasajes del Eclesiástico evoca Cristo y cómo los cristianos llegaron a leer los libros en disputa como Sagrada Escritura. |
 
 ## Iglesia, liturgia y controversias modernas {#church-liturgy-and-modern-controversies}
 

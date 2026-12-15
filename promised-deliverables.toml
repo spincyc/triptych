@@ -1,6 +1,72 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gemini-catholic-canon-2026-12-15"
+owner = "PROJECT-WORK.md"
+promise = "Independently author, blind cold-review, remediate, and integrate the Gemini Faith article on the Catholic canon of Scripture, combining a clean synopsis with deep primary-source treatment from a firm, straightforward Catholic point of view."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "gemini-canon-synopsis-and-provenance"
+  criterion = "Deliver both a clear opening synopsis and deep primary-source coverage of the seventy-three-book canon, the seven deuterocanonical books, the longer Greek Esther and Daniel, their textual provenance, and Second Temple Jewish canon history."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/01-synopsis-one-church-one-canon.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/02-why-only-one-canon-exists.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/03-second-temple-judaism-and-septuagint.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/04-the-seven-books-and-longer-scriptures.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/90-complete-seventy-three-books.tex",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-canon-christ-and-nt"
+  criterion = "Examine from tracked Greek, Latin, and English witnesses whether and where Christ quotes, echoes, or presupposes these books, together with New Testament inter-scriptural provenance, callbacks, apostolic use, and foreshadowing."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/05-christ-and-the-deuterocanon.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/06-interscriptural-provenance-apostolic-nt.tex",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-canon-patristic-tradition-councils"
+  criterion = "Establish the Apostolic and patristic witness (including fourth-century lists and Jerome vs. Augustine), longstanding liturgical and popular acceptance, conciliar definitions through Trent and Vatican I/II, and the firm Catholic case against the sixteenth-century truncation."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/07-apostolic-and-patristic-witness.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/08-worship-tradition-and-popular-acceptance.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/09-conciliar-definitions-and-magisterial-authority.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/10-sixteenth-century-truncation-and-one-canon.tex",
+  ]
+
+  [[deliverables.requirements]]
+  id = "gemini-canon-audit-review-and-gates"
+  criterion = "Complete independent Gemini research records, source bindings, blind-reader cold review and remediation, English and Spanish Faith catalog entries, release record, Gemini source inventories, browser products, corpus index, web conversion check, and native print compilation."
+  status = "pending"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "library/faith.md",
+    "es/library/faith.md",
+    "release/publications/gemini/articles/faith/the-catholic-canon-of-scripture.json",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/publication.toml",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/web-edition.toml",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/research/scope.md",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/research/source-audit.md",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/research/source-bindings.toml",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/research/cold-review.md",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/95-scope-method-qualifications.tex",
+    "src/gemini/articles/faith/the-catholic-canon-of-scripture/sections/99-references.tex",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "src/index/corpus/index.json",
+  ]
+
+[[deliverables]]
 id = "gpt-sunday-propers-main-2026-12-15"
 owner = "PROJECT-WORK.md"
 promise = "Rebase and reconcile the four Sunday pairs with current main, then push to origin/main and verify publication."

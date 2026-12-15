@@ -1,0 +1,41 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "The Catholic Canon of Scripture"
+pdfsubject = "The seventy-three-book Catholic canon of Sacred Scripture, the omitted deuterocanonical books and portions, their provenance, Christ's words and actions, New Testament inter-scriptural witness, patristic testimony, liturgical tradition, and conciliar definitions"
+title-page = "kicker"
+kicker = "Triptych"
+subkicker = "Studies in Catholic Faith and Theology"
+title = "The Catholic Canon of Scripture"
+subtitle = "Seventy-Three Books, the Omitted Scriptures, and the Authority of the Church"
+note = "A Triptych study in Catholic faith and Sacred Scripture. See Scope, Method, and Qualifications for edition, translation, and doctrinal notes."
+tocdepth = "1"
+widows = "strict"
+notes = "endnotes"
+notes-parskip = "0.42em"
+
+[document.main]
+body = [
+  "sections/01-synopsis-one-church-one-canon",
+  "sections/02-why-only-one-canon-exists",
+  "sections/03-second-temple-judaism-and-septuagint",
+  "sections/04-the-seven-books-and-longer-scriptures",
+  "sections/05-christ-and-the-deuterocanon",
+  "sections/06-interscriptural-provenance-apostolic-nt",
+  "sections/07-apostolic-and-patristic-witness",
+  "sections/08-worship-tradition-and-popular-acceptance",
+  "sections/09-conciliar-definitions-and-magisterial-authority",
+  "sections/10-sixteenth-century-truncation-and-one-canon",
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  { source = "sections/90-complete-seventy-three-books", roles = ["canon-inventory"] },
+  '\clearpage',
+  { source = "sections/95-scope-method-qualifications", roles = ["scope-appendix"] },
+  '\clearpage',
+  { source = "sections/99-references", roles = ["references"] },
+]
