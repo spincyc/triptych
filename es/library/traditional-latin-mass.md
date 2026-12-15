@@ -76,11 +76,11 @@ Pentecostés. La guía de invierno está prevista. [Misal de 1962, RGMR 298](htt
 | 04 | **Cuarto Domingo de Adviento** | [Estudio completo](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/04-fourth-sunday-of-advent-homily.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/04-fourth-sunday-of-advent.html) | Previsto |
 | 05 | **Vigilia de la Natividad del Señor (24 de diciembre)** | Previsto | Previsto | Previsto |
 | 06 | **Natividad del Señor (25 de diciembre)** | Previsto | Previsto | Previsto |
-| 07 | **Domingo dentro de la Octava de la Natividad** | Previsto | Previsto | Previsto |
+| 07 | **Domingo dentro de la Octava de la Natividad** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity.html) | Previsto | Previsto |
 | 08 | **Octava de la Natividad (1 de enero)** | Previsto | Previsto | Previsto |
-| 09 | **Santísimo Nombre de Jesús** | Previsto | Previsto | Previsto |
+| 09 | **Santísimo Nombre de Jesús** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus.html) | Previsto | Previsto |
 | 10 | **Epifanía del Señor** | Previsto | Previsto | Previsto |
-| 11 | **Sagrada Familia (Primer Domingo después de Epifanía)** | Previsto | Previsto | Previsto |
+| 11 | **Sagrada Familia (Primer Domingo después de Epifanía)** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family.html) | Previsto | Previsto |
 | 12 | **Bautismo del Señor (13 de enero)** | Previsto | Previsto | Previsto |
 | 13 | **Segundo Domingo después de Epifanía** † | Previsto | Previsto | Previsto |
 | 14 | **Tercer Domingo después de Epifanía** † | Previsto | Previsto | Previsto |

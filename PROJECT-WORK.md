@@ -13,11 +13,22 @@ Last reconciled: 2026-12-15.
 
 The follow-up request covers rebasing the four English Sunday pairs,
 reconciling them with the Spanish releases and pushing the result to
-`origin/main`. The initial main tip is `9316042a30`. The six new
-productions have [independent reviews](workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md).
-Preserve their sources and original evidence, check both catalogues in
-each language, regenerate the shared inventories and index, then verify
-the release and the deployment.
+`origin/main`. The rebase through `092aea433a` incorporates 34
+intervening commits. These include the Spanish releases, the
+[study of the biblical canon](library/faith.md), the Spanish Faith
+catalogue entry and both Greek source records for 2 Maccabees.
+The two records on main match the files verified locally.
+
+The [independent reviews](workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md)
+retain their original identifiers. The seed `3a022c7c90` corresponds
+to `1b7398ffff` on this history. The replay through `5cc5c47b66`
+preserves the eight English publication directories byte for byte.
+The GPT inventory retains all 212 classifications from main and adds
+the six reviewed studies.
+
+The Spanish catalogues link to the English editions of the six new
+studies and mark the translations as planned. All 65 language tests
+passed. The content and conversion checks passed for all eight guides.
 
 ## Four Sundays from Advent to January, GPT English studies
 
