@@ -1,14 +1,14 @@
 migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
-audited_on = "2026-12-14"
+audited_on = "2026-12-15"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:56208948ccba3a8c68399097cfbf72660559fa0a88aaff7ffa08f04a9899a7ff"
+inventory_snapshot = "sha256:411b303c4767943466ea1de05e188ffb24d2ec35b2e955fc3755ea3a4f596404"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:d2e9253988c9103a4e36ad47de29bbbb5a7395d4762e2766b46f53ccdaeb10a3"
+classification_snapshot = "sha256:b8d33982d1efbbfd0534bda666f42617c60d9b1a78ceaf9eff467c792bac350a"
 canonical_catalog_snapshot = "sha256:d6e953b1a4d1c6228ad2e772290cab1b03956edf423bde02e4ee4044e8dd1ae6"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:e411bc010f591f1d532b320417315be2838e13dd158c4c498c4e0eb199fba128"
+snapshot = "sha256:a158be7eb4d12f5ea6ce02d6101db805889ae58991de4876b5338deefc196a32"
 families = []
 
 [[review_units]]
@@ -124,6 +124,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "articles/faith/that-great-and-terrible-commerce"
 surface_snapshot = "sha256:93408030755cf5c1ae3483415b83fe8c0c16ab7143fcd47e2058a94320be50f3"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/faith/the-catholic-canon-of-scripture"
+surface_snapshot = "sha256:1ea3f410bcf12bfc4bd2160183f65105432f464e9cc995ee960262786c3c0103"
 review_state = "pending"
 
 [[review_units]]

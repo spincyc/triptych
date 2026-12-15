@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gpt"
-audited_on = "2026-12-14"
+audited_on = "2026-12-15"
 discovery_rule = "src/gpt/**/main.tex"
-publication_count = 211
-source_surface_file_count = 5814
-snapshot = "sha256:56208948ccba3a8c68399097cfbf72660559fa0a88aaff7ffa08f04a9899a7ff"
+publication_count = 212
+source_surface_file_count = 5836
+snapshot = "sha256:411b303c4767943466ea1de05e188ffb24d2ec35b2e955fc3755ea3a4f596404"
 
 [[owners]]
 id = "owner.articles.es-us.faith.four-last-things"
@@ -367,6 +367,17 @@ inventory_state = "sources-categorized"
 source_categories = ["historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "articles/faith/that-great-and-terrible-commerce"
+relationship = "local"
+
+[[documents]]
+id = "articles/faith/the-catholic-canon-of-scripture"
+main = "src/gpt/articles/faith/the-catholic-canon-of-scripture/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["archival-material", "classical", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "articles/faith/the-catholic-canon-of-scripture"
 relationship = "local"
 
 [[documents]]
@@ -5952,6 +5963,138 @@ path = "src/gpt/articles/faith/that-great-and-terrible-commerce/web-edition.toml
 sha256 = "0bc0193ff9130a60a76f5b38b1380aba0dfd613075df047f1495949969472459"
 kind = "rendered-content"
 owners = ["articles/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/main.tex"
+sha256 = "beb091942d1c9cb4d079a62eadb37621ba2145be970d15abad2df7b895a7b31d"
+kind = "publication-main"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/publication.toml"
+sha256 = "add982dc97bd79eec07e5494f2c9b2527bef894f11394aece3bc144d9aa6d61e"
+kind = "publication-contract"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/research/chronology.md"
+sha256 = "e3337f9138f78335f35ec7054742a0dd3ca0d258ce29b060320ad5f03213f1d1"
+kind = "research-record"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/research/cold-review.md"
+sha256 = "58d01ce3a560b29da48c6d4c10eeebc964d616437fa8ee82b635613849e80d04"
+kind = "research-record"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/research/scope.md"
+sha256 = "6d2c2ebe690ecb6782a7c2a189886200faa3fffd8f63aee03c5a5884d452b0d7"
+kind = "research-scope"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/research/source-audit.md"
+sha256 = "6ba7992d4017875b5a5b759c486545b6c2c83b2df0853b5f16f88498ef73f957"
+kind = "legacy-source-audit"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/research/source-bindings.toml"
+sha256 = "1083ee7d683351e277a74b6490c67da5734f6c6fdaf5e642cf4364a58a430847"
+kind = "source-binding"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/01-the-whole-bible.tex"
+sha256 = "7488d37db255a1960206011aa31bce9703a2c75ed0dabede9603534be61a26f4"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/02-the-apostolic-charge.tex"
+sha256 = "44daea3d0bd5789fcbf340d22956d617dd5f875529410b655de97fb9f19dd2b4"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/03-israels-books.tex"
+sha256 = "a1723e609e17b4343d13b22741e23414756e416ab3b63570e3b2c4e7d70d47ca"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/04-seven-books.tex"
+sha256 = "47a9aa9bcc21cc6309d88b59b124cfb1442c98ebdbf34a6be385dd8234363227"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/05-esther-and-daniel.tex"
+sha256 = "c390f969f73f46788dfe6dd0187d6d962006ad8293c0c106e3ba7cc9e4c0676e"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/06-the-words-of-christ.tex"
+sha256 = "5a1dc94667a188d7ab617567a9ea2f8c6e935c3b81e23ea05640ca115349be3c"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/07-the-apostolic-witness.tex"
+sha256 = "f3fbbc2f493baea2b2a10647aa8dc24e5263320a092bffbc89a7c3e09ea03d6a"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/08-the-fathers.tex"
+sha256 = "2c89858bc5c20dfae61deb375636f45a18b58ec48e92f511d771c592126b6ac9"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/09-the-church-at-prayer.tex"
+sha256 = "16596b96a1e4c43abb7b5124777c412b41d5c6306bf4988f983386afdca98c6b"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/10-the-councils.tex"
+sha256 = "af2b3a8e1e9a211297bb0a23640aaf7920b46d30c44e33b677851ec32df50e37"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/11-one-canon.tex"
+sha256 = "d6697fdd74c3a9660d98abb855d0f90e47179db609cb976388c43a11d5ca3e05"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/12-the-seventy-three-books.tex"
+sha256 = "05354c8410f777f7ce20b5d32cf8f9e6357378b9690fc8db6b0e3e84b2de669d"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/13-scope.tex"
+sha256 = "fc5da62a26cf95a9af0c26b1971ac581dd9b5686b714c71a4966e827f79cc430"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/sections/14-references.tex"
+sha256 = "b72d3644ba4143b7e36645917a78651785893ae9f084b639976e5ff55d49dfd0"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
+
+[[files]]
+path = "src/gpt/articles/faith/the-catholic-canon-of-scripture/web-edition.toml"
+sha256 = "238ee73bb9f8c43a8c4a3e13c5177a1784db9736bb9ccd5502ad2a7ba6237fa2"
+kind = "rendered-content"
+owners = ["articles/faith/the-catholic-canon-of-scripture"]
 
 [[files]]
 path = "src/gpt/articles/faith/the-due-return/main.tex"
