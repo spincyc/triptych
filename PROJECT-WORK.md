@@ -7,6 +7,26 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-20.
 
+## Sunday propers through 17 January 2027 in English and Spanish
+
+<!-- promised-deliverable: gpt-sunday-propers-2027-01-17 -->
+
+The local feature branch rebased cleanly onto `006d0520f7`. The
+[production plan](guidance/liturgy/propers-production-plan.md) opens ten GPT
+studies, each with a comparison and a homily. The Spanish editions use the
+[research handoffs](workflows/handoffs/gpt-sunday-propers-2027-01-17/)
+and require independent verification and writing.
+
+| Sunday | 1962 Missal | U.S. postconciliar Missal | New editions |
+| --- | --- | --- | --- |
+| 27 December 2026 | Sunday within the Octave of the Nativity | Holy Family, B | Spanish |
+| 3 January 2027 | Most Holy Name of Jesus | Epiphany, Mass during the Day | Spanish |
+| 10 January 2027 | Holy Family | Baptism of the Lord, B | Spanish |
+| 17 January 2027 | Second Sunday after the Epiphany | Second Sunday in Ordinary Time, B | English and Spanish |
+
+**In progress.** The six earlier English editions stand. Source work,
+independent reviews, reader conversion and local integration remain open.
+
 ## Gemini Advent, Immaculate Conception, Christmas, and upcoming Sunday propers plus build-graph fixes, 20 December 2026
 
 Rebased `feature/triptych/propers` onto `origin/main` (`cf94c89f39`), ported the

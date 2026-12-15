@@ -1,6 +1,74 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-sunday-propers-2027-01-17"
+owner = "PROJECT-WORK.md"
+promise = "Rebase from main, add Spanish propers in both Missals for 27 December, 3 and 10 January, and prepare both languages for 17 January 2027."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "base"
+  criterion = "Reconcile the local feature branch with main and record the scope of the ten new editions."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+
+  [[deliverables.requirements]]
+  id = "t07"
+  criterion = "Prepare and independently review the 2026-12-27 Spanish study, comparison and homily for 07-sunday-within-octave-of-nativity."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p06"
+  criterion = "Prepare and independently review the 2026-12-27 Spanish study, comparison and homily for pc-s06-holy-family-of-jesus-mary-and-joseph-year-b."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "t09"
+  criterion = "Prepare and independently review the 2027-01-03 Spanish study, comparison and homily for 09-most-holy-name-of-jesus."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p09"
+  criterion = "Prepare and independently review the 2027-01-03 Spanish study, comparison and homily for pc-s09-epiphany-of-the-lord-abc-day."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "t11"
+  criterion = "Prepare and independently review the 2027-01-10 Spanish study, comparison and homily for 11-holy-family."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p10"
+  criterion = "Prepare and independently review the 2027-01-10 Spanish study, comparison and homily for pc-s10-baptism-of-the-lord-year-b."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "t13en"
+  criterion = "Prepare and independently review the 2027-01-17 English study, comparison and homily for 13-second-after-epiphany."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p28en"
+  criterion = "Prepare and independently review the 2027-01-17 English study, comparison and homily for pc-s28-second-sunday-in-ordinary-time-year-b."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "t13es"
+  criterion = "Prepare and independently review the 2027-01-17 Spanish study, comparison and homily for 13-second-after-epiphany."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p28es"
+  criterion = "Prepare and independently review the 2027-01-17 Spanish study, comparison and homily for pc-s28-second-sunday-in-ordinary-time-year-b."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "readers"
+  criterion = "Check all thirty web conversions, catalogue links, release records and current corpus indexes locally."
+  status = "open"
+
+[[deliverables]]
 id = "spanish-liturgical-calendars-main-2026-12-17"
 owner = "PROJECT-WORK.md"
 promise = "Reconcile the Spanish liturgical calendars, regression fixes and Pages budget with main, publish them and verify the deployed site."

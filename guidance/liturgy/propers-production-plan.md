@@ -605,6 +605,22 @@ locally cached.
 - Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c`.
 - Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c`.
 
+The 15 December 2026 request adds the U.S. Spanish studies for the
+three Sundays from 27 December through 10 January and both languages for
+17 January 2027. The authorization covers local preparation of the study,
+comparison and homily for each of the following GPT editions.
+
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity`.
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b`.
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus`.
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day`.
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family`.
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b`.
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany`.
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany`.
+- Authorized 2026-12-15: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`.
+
 On 20 December 2026 the maintainer authorized twenty-six additional Gemini proper
 targets on `feature/triptych/propers` under the three-document contract across
 both the 1962 Roman Missal and the postconciliar Roman Missal in English and
