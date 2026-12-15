@@ -30,7 +30,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | Judith (`Jdt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judith-catalogues.json) | 44 | 19 | 25 | 0 | 3 | 3 | 339 |
 | Esther (`Esth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-esther-catalogues.json) | 73 | 24 | 49 | 0 | 5 | 3 | 332 |
 | Job (`Job`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-job-catalogues.json) | 87 | 56 | 31 | 0 | 31 | 26 | 490 |
-| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 206 | 156 | 49 | 1 | 83 | 75 | 5641 |
+| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 206 | 156 | 49 | 1 | 83 | 75 | 5644 |
 | Proverbs (`Prov`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-proverbs-catalogues.json) | 121 | 81 | 40 | 0 | 41 | 36 | 2101 |
 | Ecclesiastes (`Eccles`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ecclesiastes-catalogues.json) | 69 | 48 | 21 | 0 | 25 | 24 | 612 |
 | Song of Songs (`Cant`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-canticles-catalogues.json) | 114 | 67 | 47 | 0 | 25 | 22 | 817 |
@@ -83,7 +83,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | James (`James`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-james-catalogues.json) | 93 | 53 | 40 | 0 | 15 | 12 | 361 |
 | 1 Peter (`1Pet`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-first-peter-catalogues.json) | 100 | 52 | 47 | 1 | 18 | 17 | 310 |
 | 2 Peter (`2Pet`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-second-peter-catalogues.json) | 72 | 29 | 42 | 1 | 9 | 8 | 281 |
-| 1 John (`1John`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-first-john-catalogues.json) | 92 | 43 | 47 | 2 | 17 | 16 | 591 |
+| 1 John (`1John`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-first-john-catalogues.json) | 92 | 43 | 47 | 2 | 17 | 16 | 592 |
 | 2 John (`2John`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-second-john-catalogues.json) | 67 | 21 | 46 | 0 | 3 | 4 | 74 |
 | 3 John (`3John`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-third-john-catalogues.json) | 61 | 18 | 43 | 0 | 3 | 4 | 84 |
 | Jude (`Jude`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-jude-catalogues.json) | 81 | 37 | 43 | 1 | 7 | 7 | 140 |

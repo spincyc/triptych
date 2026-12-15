@@ -24,18 +24,22 @@ and require independent verification and writing.
 | 10 January 2027 | Holy Family | Baptism of the Lord, B | Spanish |
 | 17 January 2027 | Second Sunday after the Epiphany | Second Sunday in Ordinary Time, B | English and Spanish |
 
-**Sources checked on 15 December.** The ten research inventories record
-638 uses of 388 sources. They draw on 240 distinct passages in the Catena.
+**Research revised on 15 December.** The ten research inventories record
+649 uses of 397 sources. They draw on 252 distinct passages in the Catena.
 The [collection register](docs/catena-collection.md) and
-[Septuagint index](docs/septuagint-index.md) include 115 new commentary
+[Septuagint index](docs/septuagint-index.md) include 119 new commentary
 passages. The two U.S. editions use their own Week II formularies for
 17 January. Both languages distinguish the English abridgment of Bellarmine
 on Psalm 39 from his Latin commentary in the 1874 Vivès edition.
 
-The ten local source disposition checks, library validation, strict
-source reader generation and replay (861 files) and `make check-sources`
-passed. The six earlier English editions stand. Independent reviews,
-writing, reader conversion and local integration remain open.
+The first registration checks passed. Eight initial research reviews
+called for corrections. Both Spanish guides for 17 January returned to
+registration when the library lacked a calendar record used on 27 December.
+Both December calendar records now identify the pages read on the 15th.
+The ten source checks, library and inventory validation and strict
+source reader replay passed. `make check-sources` also passed. The six earlier English
+editions stand. Renewed checks, independent reviews, writing, reader
+conversion and local integration remain open.
 
 ## Gemini Advent, Immaculate Conception, Christmas, and upcoming Sunday propers plus build-graph fixes, 20 December 2026
 

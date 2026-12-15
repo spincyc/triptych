@@ -496,10 +496,18 @@ The nineteenth-century translation is in the public domain in the United
 States and remains outside Triptych's CC BY 4.0 grant. The scan stays
 with Internet Archive.
 
+**Saint Bede, *Super epistolas catholicas expositio*, PL 93.**
+The Latin paragraph on 1 John 4:16a was transcribed from
+[column 110D of Migne's edition](https://www.documentacatholicaomnia.eu/02m/0627-0735,_Beda_Venerabilis,_Super_Epistolas_Catholicas_Expositio,_MLT.pdf#page=51).
+The nineteenth-century text is in the public domain in the United States
+and remains outside Triptych's CC BY 4.0 grant. The scan stays with
+Documenta Catholica Omnia. The corresponding English paragraph in
+Historical Christian Faith is a separate machine translation.
+
 **Saint Robert Bellarmine, *Explanatio in Psalmos*, Paris, Vivès, 1874.**
 The Latin extracts from [volume I](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T22-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
 (pp. 110, 130, 204, 260, 416–417 and 419) and [volume II](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T23-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
-(pp. 235–236 and 470) reproduce the historical commentary, checked
+(pp. 56–58, 235–236 and 470) reproduce the historical commentary, checked
 against the page images. Augustin Crampon supplied the accompanying
 translation from the Hebrew and its notes. The nineteenth-century imprint
 is public domain in the United States. The scans remain with the host.
