@@ -199,6 +199,20 @@ and text reviews. The [2027 register](src/gpt/liturgy/roman-rite/postconciliar/r
 identifies both national appointments. Each edition now depends on the
 corresponding shared formulary when built for print.
 
+Both web studies from `fa21964230` passed independent review. The six
+U.S. January readers passed layout checks at both widths, including 448
+body references and 168 contents links. At Epiphany the opening repeats
+the title. In the Baptism Communion, take care to distinguish the end of
+Psalm 44:9 from the start of verse 17. The dated page for the Baptism
+matched the saved witness when the reviewer's live request encountered
+a connection check.
+
+The 1962 Holy Name homily *When Peter Says We* passed independent
+review. Peter offers the man his hand. He attributes the power to heal
+to Christ. All three Holy Name sources passed content and assembly checks,
+and the review inputs matched. The December 27 homily in the 1962
+calendar and the amended U.S. study have reached independent review.
+
 ## The Catholic Canon of Scripture, 15 December 2026
 
 <!-- promised-deliverable: gpt-catholic-canon-2026-12-15 -->

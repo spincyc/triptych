@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "The Most Holy Name of Jesus"
+running-head = "The Most Holy Name of Jesus"
+
+[document.main]
+pdftitle = "The Most Holy Name of Jesus: His Name and Ours"
+pdfsubject = "The Mass of the Most Holy Name of Jesus in the 1962 Roman Missal, 3 January 2027"
+subtitle = "His Name and Ours"
+source-line = "1962 Roman Missal · Expansive study"
+occasion-line = "Sunday, 3 January 2027 · Second-class feast"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "obedience" },
+  { component = "worship" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "The Most Holy Name of Jesus — Who Will Rejoice at His Coming?"
+pdfsubject = "A concise study of the Mass of the Most Holy Name of Jesus in the 1962 Roman Missal, 3 January 2027"
+subtitle = "Who Will Rejoice at His Coming?"
+source-line = "1962 Roman Missal · Concise study"
+occasion-line = "Sunday, 3 January 2027 · Second-class feast"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "The Most Holy Name of Jesus — When Peter Says We"
+pdfsubject = "A homily for an adult parish assembly at the Mass of the Most Holy Name of Jesus in the 1962 Roman Missal, 3 January 2027"
+subtitle = "When Peter Says We"
+source-line = "1962 Roman Missal · Homily"
+occasion-line = "Sunday, 3 January 2027 · Adult parish assembly"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
