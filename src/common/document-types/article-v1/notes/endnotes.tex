@@ -2,7 +2,11 @@
 %% break before them closes the body region; any break after them opens the
 %% appendices.
 \phantomsection
+%@ if language
+\addcontentsline{toc}{section}{\notesname}
+%@ else
 \addcontentsline{toc}{section}{Notes}
+%@ end
 \begingroup
 @{notes-font}
 \setlength{\parskip}{@{notes-parskip}}

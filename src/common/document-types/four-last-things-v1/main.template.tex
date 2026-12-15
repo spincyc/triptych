@@ -2,12 +2,19 @@
 %% The series format sets the page, the headings and the title and navigation
 %% macros; the leaf's format.tex holds its own macros.
 \input{common/preamble}
+%@ if language
+\input{common/language-@{language}}
+%@ end
 \usepackage{ragged2e}
 \usepackage{titlesec}
 \usepackage{endnotes}
 \setcounter{tocdepth}{1}
 \setlength{\emergencystretch}{2em}
+%@ if language
+\input{articles/@{language}/faith/four-last-things-shared/format}
+%@ else
 \input{articles/faith/four-last-things-shared/format}
+%@ end
 %@ input? format
 %@ region preamble
 

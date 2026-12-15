@@ -6569,6 +6569,20 @@ def source_reader_shelf(relative: str) -> tuple[str, str, str] | None:
     return None
 
 
+def _reader_route_path(source_relative: str) -> str:
+    """Canonical language-neutral path for reader portal colors and shelves."""
+    leaf = source_relative.split("/", 2)[-1]
+    for suffix in (".md", ".html"):
+        if leaf.endswith(suffix):
+            leaf = leaf.removesuffix(suffix)
+            break
+    try:
+        leaf = _site_languages.collection_identity(leaf)
+    except ValueError:
+        pass
+    return "/" + leaf + "/"
+
+
 def liturgical_section(source_relative: str) -> str | None:
     """Map every reader surface to one durable liturgical-color portal."""
     shelf = source_reader_shelf(source_relative)
@@ -6600,7 +6614,7 @@ def liturgical_section(source_relative: str) -> str | None:
         return catalog_sections[source_relative]
     if not source_relative.startswith(("web/", "print/")):
         return None
-    normalized = "/" + source_relative.split("/", 1)[-1].split("/", 1)[-1] + "/"
+    normalized = _reader_route_path(source_relative)
     routes = (
         ("/articles/canon-law/", "black"),
         ("/theology/heresies/", "black"),
@@ -6819,7 +6833,7 @@ def reader_shelf_entry(source_relative: str) -> tuple[str, str] | None:
         ("/scripture/", "Scripture", "library/scripture.html"),
         ("/articles/", "Faith", "library/faith.html"),
     )
-    normalized = "/" + source_relative.split("/", 1)[-1].split("/", 1)[-1] + "/"
+    normalized = _reader_route_path(source_relative)
     for marker, calendar, destination in missal_shelves:
         if marker in normalized:
             return "missal:" + calendar, destination

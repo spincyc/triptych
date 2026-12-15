@@ -3258,6 +3258,19 @@ SHIM_LANGUAGE_OVERRIDES: dict[str, tuple[tuple[str, str], ...]] = {
         ("tptwebsummarywitnessclass", "Clase de testimonio"),
         ("tptwebsummaryloci", "Lugares principales"),
         ("tptwebsummaryclaim", "Afirmación rectora"),
+        # Historical account frames and tables.
+        ("tptwebwitnesslabel", "Testimonio:"),
+        ("tptwebwhatitestablishes", "Lo que establece:"),
+        ("tptweblimitlabel", "Límite:"),
+        ("tptwebactorrecord", "Acto o registro:"),
+        ("tptwebhistoricalresult", "Resultado histórico:"),
+        ("tptwebboundarylabel", "Límite:"),
+        ("tptwebclasslabel", "Clase"),
+        ("tptwebmeaninglabel", "Significado"),
+        ("tptwebdatelabel", "Fecha"),
+        ("tptwebeventoract", "Acontecimiento o acto"),
+        ("tptwebwitnessoredition", "Testimonio o edición"),
+        ("tptwebstatuslabel", "Condición"),
     ),
 }
 

@@ -240,6 +240,9 @@ BIOGRAPHY_BUILD_PDFS := $(filter $(BUILD_ROOT)/biographies/%,$(BUILD_PDFS))
 HISTORICAL_TRANSLATION_ROOT := $(SOURCE_ROOT)/history/biblical-translations
 HISTORICAL_TRANSLATION_SHARED := $(HISTORICAL_TRANSLATION_ROOT)/account-format.tex
 HISTORICAL_TRANSLATION_BUILD_PDFS := $(filter $(BUILD_ROOT)/history/biblical-translations/%,$(BUILD_PDFS))
+HISTORICAL_TRANSLATION_ES_US_ROOT := $(SOURCE_ROOT)/history/es-us/biblical-translations
+HISTORICAL_TRANSLATION_ES_US_SHARED := $(wildcard $(HISTORICAL_TRANSLATION_ES_US_ROOT)/account-format.tex)
+HISTORICAL_TRANSLATION_ES_US_BUILD_PDFS := $(filter $(BUILD_ROOT)/history/es-us/biblical-translations/%,$(BUILD_PDFS))
 PARISH_HISTORY_ROOT := $(SOURCE_ROOT)/history/catholic-parish-histories
 PARISH_HISTORY_SHARED := $(PARISH_HISTORY_ROOT)/parish-history-format.tex
 PARISH_HISTORY_BUILD_PDFS := $(filter $(BUILD_ROOT)/history/catholic-parish-histories/%,$(BUILD_PDFS))
@@ -1373,6 +1376,11 @@ FOUR_LAST_THINGS_DOCUMENTS := $(addprefix articles/faith/four-last-things-,01-de
 $(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(FOUR_LAST_THINGS_DOCUMENTS))): \
 	$(SOURCE_ROOT)/articles/faith/four-last-things-shared/format.tex
 endif
+ifneq ($(wildcard $(SOURCE_ROOT)/articles/es-us/faith/four-last-things-shared/format.tex),)
+FOUR_LAST_THINGS_ES_US_DOCUMENTS := $(addprefix articles/es-us/faith/four-last-things-,01-death 02-judgment 03-hell 04-heaven)
+$(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(FOUR_LAST_THINGS_ES_US_DOCUMENTS))): \
+	$(SOURCE_ROOT)/articles/es-us/faith/four-last-things-shared/format.tex
+endif
 
 # Spanish Mariology companions reuse their provider's text-free graphite plates.
 $(foreach leaf,guadalupe rosary ark-of-the-covenant immaculate-conception,\
@@ -1920,6 +1928,11 @@ $(HISTORICAL_TRANSLATION_BUILD_PDFS): $(HISTORICAL_TRANSLATION_SHARED)
 # check is for.
 $(BUILD_ROOT)/history/catholic-exorcism/01-history-and-current-practice.pdf: \
 	$(HISTORICAL_TRANSLATION_SHARED)
+ifneq ($(HISTORICAL_TRANSLATION_ES_US_SHARED),)
+$(HISTORICAL_TRANSLATION_ES_US_BUILD_PDFS): $(HISTORICAL_TRANSLATION_ES_US_SHARED)
+$(BUILD_ROOT)/history/es-us/catholic-exorcism/01-history-and-current-practice.pdf: \
+	$(HISTORICAL_TRANSLATION_ES_US_SHARED)
+endif
 $(PARISH_HISTORY_BUILD_PDFS): $(PARISH_HISTORY_SHARED)
 $(TRADITIONAL_INSTITUTE_BUILD_PDFS): $(TRADITIONAL_INSTITUTE_SHARED)
 $(BUILD_ROOT)/theology/mariology/angelus.pdf: \

@@ -92,6 +92,23 @@ class ProseChecks(unittest.TestCase):
         self.put(record, "main.tex", "\\begin{document}\n\\input{sections/argument}\n\\appendix\n\\legalappendix\n\\end{document}")
         self.assertEqual([], check(self.root, record))
 
+    def test_spanish_canon_law_legal_scope_block_is_accepted(self):
+        record = self.record("article-canon-law")
+        record["leaf"] = "articles/es-us/canon-law/example"
+        record["id"] = "gemini/articles/es-us/canon-law/example"
+        record["provider"] = "gemini"
+        record["source_dir"] = "src/gemini/articles/es-us/canon-law/example"
+        for role in ("scope", "source-audit"):
+            self.put(record, f"research/{role}.md", "Registro real actualizado al 2026-12-14.\n")
+        text = (
+            "\\section{Alcance jurídico y vigencia}\n"
+            "El Código de Derecho Canónico rige en la Iglesia latina y el CCEO en las Iglesias católicas orientales. "
+            "Las enmiendas fueron verificadas al 2026-12-14.\n"
+        )
+        self.role(record, "scope-appendix", "sections/scope.tex", text)
+        self.put(record, "main.tex", "\\begin{document}\nArgumento.\n\\input{sections/scope}\n\\end{document}")
+        self.assertEqual([], check(self.root, record))
+
     def test_parish_list_requires_a_source_import_and_resolved_refs(self):
         record = self.record("history-parish")
         self.role(record, "evidence-map", "research/evidence-map.md", "Officeholder and service date are witnessed.\n")

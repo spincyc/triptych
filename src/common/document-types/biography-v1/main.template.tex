@@ -2,6 +2,9 @@
 %% The collection's shared format is resolved per provider: each provider's
 %% src/<provider>/biographies/shared/biography-format.tex.
 \input{common/preamble}
+%@ if language
+\input{common/language-@{language}}
+%@ end
 \input{biographies/shared/biography-format}
 %@ option penalties
 %@ input? format
@@ -24,7 +27,11 @@
   \vspace{1.6em}
   {\large @{kind-line}\par}
   \vfill
+%@ if language
+  {\small Triptych: Estudios elaborados con IA sobre la fe, el culto y el derecho católicos\par}
+%@ else
   {\small Triptych: AI Driven Studies in Catholic Faith, Worship, and Law\par}
+%@ end
 \end{titlepage}
 
 \pagenumbering{roman}

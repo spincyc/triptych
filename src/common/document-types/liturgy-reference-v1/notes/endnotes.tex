@@ -2,7 +2,11 @@
 %% loads the endnotes package.
 \clearpage
 \phantomsection
+%@ if language
+\addcontentsline{toc}{section}{\notesname}
+%@ else
 \addcontentsline{toc}{section}{Notes}
+%@ end
 \begingroup
 \footnotesize
 \setlength{\parskip}{0.28em}

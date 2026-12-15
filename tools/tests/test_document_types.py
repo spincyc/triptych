@@ -433,6 +433,62 @@ class RepositoryTypeTests(unittest.TestCase):
         self.assertEqual(found.option_values("form"), ("shell", "standalone"))
         self.assertEqual(found.option_values("metadata"), ("edition-branch", "single"))
 
+    def test_if_else_end_branches_and_errors(self):
+        scratch = ROOT / ".scratch/tests/document-types"
+        scratch.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch) as tmp:
+            root = Path(tmp)
+            kind = root / types.TYPES_DIR / "branch-v1"
+            kind.mkdir(parents=True)
+            (kind / "type.toml").write_text(
+                'schema = 1\nrecord_type = "document-type"\nid = "branch-v1"\n'
+                'description = "If/else fixture."\nkinds = ["fixture-kind"]\n'
+                '[editions.main]\nrole = "canonical"\ntemplate = "main.template.tex"\n'
+                'entrypoint = "main.tex"\nfields = ["pdftitle"]\n'
+                'optional_fields = { subtitle = "" }\nregions = ["body"]\n',
+                encoding="utf-8",
+            )
+            (kind / "main.template.tex").write_text(
+                "\\begin{document}\n"
+                "%@ if subtitle\nSUB:@{subtitle}\n%@ else\nDEFAULT\n%@ end\n"
+                "%@ region body\n\\end{document}\n",
+                encoding="utf-8",
+            )
+            leaf = root / "src/gemini/fixture/leaf"
+            (leaf / "sections").mkdir(parents=True)
+            (leaf / "sections/a.tex").write_text("x\n", encoding="utf-8")
+            (leaf / "publication.toml").write_text(
+                PUBLICATION
+                + '[document]\ntype = "branch-v1"\n'
+                + '[document.main]\npdftitle = "T"\nbody = ["sections/a"]\n',
+                encoding="utf-8",
+            )
+            decl = types.declaration(root, leaf)
+            out_empty = types.render_edition(decl, "main", {})[0]
+            self.assertIn("DEFAULT\n", out_empty)
+            self.assertNotIn("SUB:", out_empty)
+
+            (leaf / "publication.toml").write_text(
+                PUBLICATION
+                + '[document]\ntype = "branch-v1"\n'
+                + '[document.main]\npdftitle = "T"\nsubtitle = "Hola"\nbody = ["sections/a"]\n',
+                encoding="utf-8",
+            )
+            decl2 = types.declaration(root, leaf)
+            out_set = types.render_edition(decl2, "main", {})[0]
+            self.assertIn("SUB:Hola\n", out_set)
+            self.assertNotIn("DEFAULT\n", out_set)
+
+            (kind / "main.template.tex").write_text("%@ else\n", encoding="utf-8")
+            with self.assertRaisesRegex(types.DocumentTypeError, "%@ else without %@ if"):
+                types.render_edition(decl2, "main", {})
+
+            (kind / "main.template.tex").write_text(
+                "%@ if subtitle\na\n%@ else\nb\n%@ else\nc\n%@ end\n", encoding="utf-8"
+            )
+            with self.assertRaisesRegex(types.DocumentTypeError, "duplicate %@ else"):
+                types.render_edition(decl2, "main", {})
+
 
 if __name__ == "__main__":
     unittest.main()

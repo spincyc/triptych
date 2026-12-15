@@ -1,0 +1,66 @@
+% Relatos históricos de Gemini (es-US): primitivas tipográficas compartidas.
+% Solo presentación; los juicios históricos y probatorios residen en cada obra.
+
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2.2em}
+
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+
+% Formato semántico para títulos de obras antiguas, patrísticas, conciliares y críticas.
+\newcommand{\work}[1]{\textit{#1}}
+
+% Prosa inicial de tesis sin recuadro ni etiqueta retórica.
+\newcommand{\historythesis}[1]{#1\par}
+
+% Recuadro de cautela probatoria (reconocido también por web-shim.tex).
+\newcommand{\witnesslimit}[1]{%
+  \begin{studyframe}\small #1\end{studyframe}}
+
+% Recuadros estructurados de testimonio y de acto oficial para expedientes representativos.
+\newcommand{\witnessrecord}[3]{%
+  \begin{studyframe}\small
+    \textbf{Testimonio:} #1\par
+    \textbf{Lo que establece:} #2\par
+    \textbf{Límite:} #3
+  \end{studyframe}}
+
+\newcommand{\statusframe}[3]{%
+  \begin{studyframe}\small
+    \textbf{Acto o registro:} #1\par
+    \textbf{Resultado histórico:} #2\par
+    \textbf{Límite:} #3
+  \end{studyframe}}
+
+% Cronología fechada de orientación que distingue hechos, testimonios, ediciones y actos.
+\newenvironment{accounttimeline}
+{\footnotesize
+ \renewcommand{\arraystretch}{1.12}%
+ \begin{longtable}{>{\bfseries\raggedright\arraybackslash}p{0.15\linewidth}
+                   >{\raggedright\arraybackslash}p{0.35\linewidth}
+                   >{\raggedright\arraybackslash}p{0.26\linewidth}
+                   >{\raggedright\arraybackslash}p{0.15\linewidth}}
+\toprule
+\textbf{Fecha} & \textbf{Acontecimiento o acto} & \textbf{Testimonio o edición} & \textbf{Condición}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot}
+{\end{longtable}}
+\newcommand{\timelineevent}[4]{#1 & #2 & #3 & #4\\}
+
+% Clave de niveles probatorios para el apéndice final de alcance.
+\newenvironment{evidencekey}
+{\small
+ \renewcommand{\arraystretch}{1.12}%
+ \begin{longtable}{>{\bfseries\raggedright\arraybackslash}p{0.11\linewidth}
+                   >{\raggedright\arraybackslash}p{0.82\linewidth}}
+\toprule
+\textbf{Clase} & \textbf{Significado}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot}
+{\end{longtable}}
+\newcommand{\evidenceclass}[2]{#1 & #2\\}

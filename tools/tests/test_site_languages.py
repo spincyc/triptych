@@ -99,7 +99,25 @@ class RecordTest(unittest.TestCase):
         self.assertEqual(chrome.catalog_page(ES_1962_LEAF, "library/traditional-latin-mass.md"),
                          "es/library/traditional-latin-mass.md")
         self.assertEqual(languages.publication_language("articles/faith/es-us/example"), "en-US")
-        self.assertIsNone(languages.counterpart("articles/faith/example", "es-US"))
+        self.assertIsNone(languages.counterpart("curriculums/ecclesiastical-latin/00-course-guide", "es-US"))
+        for english, spanish in (
+            ("articles/scripture/john-6-bread-from-heaven",
+             "articles/es-us/scripture/john-6-bread-from-heaven"),
+            ("articles/canon-law/natural-positive-divine-human-law",
+             "articles/es-us/canon-law/natural-positive-divine-human-law"),
+            ("liturgy/roman-rite/comparative/two-missals-one-sacrifice",
+             "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"),
+            ("biographies/st-john-paul-ii", "biographies/es-us/st-john-paul-ii"),
+            ("history/catholic-exorcism/01-history-and-current-practice",
+             "history/es-us/catholic-exorcism/01-history-and-current-practice"),
+            ("devotions/novenas/00-ascension-to-pentecost",
+             "devotions/es-us/novenas/00-ascension-to-pentecost"),
+        ):
+            with self.subTest(english=english):
+                self.assertEqual(languages.publication_language(spanish), "es-US")
+                self.assertEqual(languages.counterpart(english, "es-US"), spanish)
+                self.assertEqual(languages.counterpart(spanish, "en-US"), english)
+                self.assertEqual(languages.collection_identity(spanish), english)
         self.assertEqual(languages.collection_identity(ES_LEAF), ES_LEAF)
         with self.assertRaises(KeyError):
             languages.counterpart(EN_THEOLOGY_LEAF, "xx-XX")
@@ -130,6 +148,13 @@ class RecordTest(unittest.TestCase):
             ("theology/es-us/sacraments", "sacraments"),
             ("theology/es-us/sacraments-at-a-glance", "sacraments-summary"),
             ("theology/es-us/virtues", "virtues"),
+            ("articles/es-us/scripture/john-6-bread-from-heaven", "article-scripture"),
+            ("articles/es-us/faith/that-great-and-terrible-commerce", "article-faith"),
+            ("articles/es-us/canon-law/natural-positive-divine-human-law", "article-canon-law"),
+            ("liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice", "mass-comparison"),
+            ("biographies/es-us/example", "biography"),
+            ("history/es-us/catholic-exorcism/01-history-and-current-practice", "history-account"),
+            ("devotions/es-us/novenas/00-ascension-to-pentecost", "novena"),
         ):
             with self.subTest(leaf=leaf):
                 self.assertEqual(schema.classify(ROOT, ROOT / "src/gpt" / leaf), expected_kind)
@@ -254,17 +279,20 @@ class RecordValidationTest(unittest.TestCase):
             chrome.load(root)
 
     def test_overlapping_and_duplicate_unqualified_collections_are_refused(self):
-        root = self.record(lambda text: text.replace(
-            'unqualified_collections = ["liturgy/roman-rite/1962", "theology"]',
+        unqualified_re = re.compile(r"unqualified_collections\s*=\s*\[.*?\]", re.DOTALL)
+        root = self.record(lambda text: unqualified_re.sub(
             'unqualified_collections = ["theology", "theology/sacraments"]',
+            text,
+            count=1,
         ))
         with self.assertRaisesRegex(ValueError, "overlapping unqualified collection"):
             languages.load(root)
-        root2 = self.record(lambda text: text.replace(
-            'unqualified_collections = ["liturgy/roman-rite/1962", "theology"]',
+        root2 = self.record(lambda text: unqualified_re.sub(
             'unqualified_collections = ["liturgy/roman-rite/1962", "theology"]\n\n'
             '[[edition_locales]]\nid = "es-us-dup"\nlanguage = "es-US"\n'
             'unqualified_collections = ["theology"]',
+            text,
+            count=1,
         ))
         with self.assertRaisesRegex(ValueError, "overlapping unqualified collection"):
             languages.load(root2)
@@ -969,6 +997,27 @@ class PublisherTest(unittest.TestCase):
             doc_lib.catalog_page_href("es/library/faith.md", "sacraments", ES_THEOLOGY_LEAF),
             "es/library/faith.html",
         )
+
+    def test_spanish_reader_routes_keep_portal_colors_and_shelves(self):
+        for source, color, shelf in (
+            ("web/gemini/theology/es-us/heresies/heresies-in-catholic-history.md",
+             "black", ("Heresies", "library/heresies.html")),
+            ("web/gemini/theology/es-us/mariology/guadalupe.md",
+             "rose", ("Mariology", "library/mariology.html")),
+            ("web/gemini/articles/es-us/canon-law/natural-positive-divine-human-law.md",
+             "black", ("Law and Church Discipline", "library/law-and-church-discipline.html")),
+            ("web/gemini/articles/es-us/scripture/john-6-bread-from-heaven.md",
+             "gold", ("Scripture", "library/scripture.html")),
+            ("web/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice.md",
+             "white", ("Faith", "library/faith.html")),
+            ("web/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice.md",
+             "green", ("Catholic Exorcism", "library/catholic-exorcism.html")),
+            ("web/gemini/articles/es-us/faith/four-last-things-01-death.md",
+             "white", ("Faith", "library/faith.html")),
+        ):
+            with self.subTest(source=source):
+                self.assertEqual(self.tool.liturgical_section(source), color)
+                self.assertEqual(self.tool.reader_shelf_entry(source), shelf)
 
 
 def load_web_edition():

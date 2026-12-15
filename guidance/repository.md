@@ -648,10 +648,14 @@ and no other guidance restates them:
   (`misal-romano-tercera-edicion-es-us-2018` is `es-US`) or, for collections
   whose English paths carry no edition-locale, from its declared
   `unqualified_collections` language infix in `release/site-languages.toml`
-  — placing `es-us/` immediately below `liturgy/roman-rite/1962/` or
-  `theology/` (`liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent`,
-  `liturgy/roman-rite/1962/es-us/seasons/advent`, `theology/es-us/sacraments`,
-  `theology/es-us/sacraments-at-a-glance`), while keeping the remaining path
+  — placing `es-us/` immediately below `liturgy/roman-rite/1962/`,
+  `liturgy/roman-rite/comparative/`, `theology/`, `articles/`, `biographies/`,
+  `history/`, or `devotions/`
+  (`liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent`,
+  `liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice`,
+  `theology/es-us/sacraments`, `theology/es-us/sacraments-at-a-glance`,
+  `articles/es-us/scripture/john-6-bread-from-heaven`,
+  `history/es-us/catholic-exorcism/01-history-and-current-practice`), while keeping the remaining path
   and any companion suffix unchanged. An identity carrying neither a listed
   `edition-locale` nor a declared `unqualified_collections` infix is in the
   default language (`en-US`); double-marked paths and stray leading site-chrome

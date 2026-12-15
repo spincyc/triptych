@@ -8,6 +8,8 @@ from __future__ import annotations
 from pathlib import Path
 import re
 
+import _site_languages
+
 from .reference import (
     _normal, _plain, commands, markdown_tables, role_paths, role_text,
     source_view, substantive, table_rows,
@@ -52,18 +54,32 @@ def _legal_scope(root: Path, record: dict, view, errors: list[str]) -> None:
     # Some existing editions define a constant appendix macro in one source
     # and invoke it in their entrypoint; its heading is in the expanded view.
     text = view.text
+    spanish = _site_languages.publication_language(record.get("leaf", "")) == "es-US"
     headings = [a[0] for name in ("section", "subsection", "subsubsection", "paragraph") for _, a in commands(text, name)]
-    if not any(re.search(r"legal\s+scope", _plain(h), re.I) for h in headings):
+    heading_re = (
+        r"alcance\s+(?:jur[ií]dico|can[oó]nico|legal)|legal\s+scope"
+        if spanish
+        else r"legal\s+scope"
+    )
+    if not any(re.search(heading_re, _plain(h), re.I) for h in headings):
         errors.append("canon-law article requires a reader-facing Legal Scope and Currentness block")
     scope = role_text(root, record, "scope") + "\n" + text
     # These are presence checks, not an assessment of the law's correctness or
     # present force. Neither date nor jurisdiction is guessed from metadata.
-    requirements = {
-        "identified governing law": r"\b(?:CIC|CCEO|Codex|Code|body of law|bodies of law)\b",
-        "jurisdiction/persons": r"\b(?:jurisdiction|Latin Church|Eastern Catholic|persons|territor)\b",
-        "as-of date": r"\b20\d\d-\d\d-\d\d\b",
-        "amendments/currentness": r"\b(?:amendment|amendments|currentness|checked|effective|revised)\b",
-    }
+    if spanish:
+        requirements = {
+            "identified governing law": r"\b(?:CIC|CCEO|Codex|C[oó]digo|cuerpos?\s+normativos?|derecho\s+can[oó]nico)\b",
+            "jurisdiction/persons": r"\b(?:jurisdicci[oó]n|Iglesia\s+latina|Iglesias?\s+cat[oó]licas?\s+oriental(?:es)?|personas|fieles|territor)",
+            "as-of date": r"\b20\d\d-\d\d-\d\d\b",
+            "amendments/currentness": r"\b(?:enmiendas?|reformas?|modificaciones?|vigencia|vigente|verificad[oa]s?|comprobad[oa]s?|revisad[oa]s?|actualizad[oa]s?|en\s+vigor)\b",
+        }
+    else:
+        requirements = {
+            "identified governing law": r"\b(?:CIC|CCEO|Codex|Code|body of law|bodies of law)\b",
+            "jurisdiction/persons": r"\b(?:jurisdiction|Latin Church|Eastern Catholic|persons|territor)\b",
+            "as-of date": r"\b20\d\d-\d\d-\d\d\b",
+            "amendments/currentness": r"\b(?:amendment|amendments|currentness|checked|effective|revised)\b",
+        }
     for label, pattern in requirements.items():
         if not re.search(pattern, scope, re.I):
             errors.append(f"canon-law scope lacks {label}")

@@ -9,9 +9,17 @@
   \vspace{0.9em}
   {\Large @{subtitle}\par}
   \vspace{1.6em}
+%@ if language
+  {\large Un relato histórico a partir de las fuentes\par}
+%@ else
   {\large A source-first historical account\par}
+%@ end
   \vspace{0.6em}
   {\normalsize @{series}\par}
   \vfill
+%@ if language
+  {\small Triptych: Estudios elaborados con IA sobre la fe, el culto y el derecho católicos\par}
+%@ else
   {\small Triptych: AI Driven Studies in Catholic Faith, Worship, and Law\par}
+%@ end
 \end{titlepage}

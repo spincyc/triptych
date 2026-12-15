@@ -154,8 +154,14 @@
   \end{studybox}}
 \newcommand{\evidenceaxis}[3]{\begin{studyframe}\textbf{Claim:} #1\par\textbf{Witness:} #2\par\textbf{Limit:} #3\end{studyframe}}
 \newcommand{\evidenceframe}[3]{\begin{studyframe}\textbf{Witness:} #1\par\textbf{What it establishes:} #2\par\textbf{Limit:} #3\end{studyframe}}
-\newcommand{\witnessrecord}[3]{\begin{studyframe}\textbf{Witness:} #1\par\textbf{What it establishes:} #2\par\textbf{Limit:} #3\end{studyframe}}
-\newcommand{\statusframe}[3]{\begin{studyframe}\textbf{Act or record:} #1\par\textbf{Historical result:} #2\par\textbf{Boundary:} #3\end{studyframe}}
+\newcommand{\tptwebwitnesslabel}{Witness:}
+\newcommand{\tptwebwhatitestablishes}{What it establishes:}
+\newcommand{\tptweblimitlabel}{Limit:}
+\newcommand{\tptwebactorrecord}{Act or record:}
+\newcommand{\tptwebhistoricalresult}{Historical result:}
+\newcommand{\tptwebboundarylabel}{Boundary:}
+\newcommand{\witnessrecord}[3]{\begin{studyframe}\textbf{\tptwebwitnesslabel} #1\par\textbf{\tptwebwhatitestablishes} #2\par\textbf{\tptweblimitlabel} #3\end{studyframe}}
+\newcommand{\statusframe}[3]{\begin{studyframe}\textbf{\tptwebactorrecord} #1\par\textbf{\tptwebhistoricalresult} #2\par\textbf{\tptwebboundarylabel} #3\end{studyframe}}
 \newcommand{\tptwebtextualmovement}{Textual movement:}
 \newcommand{\tptwebprincipalloci}{Principal loci:}
 \newcommand{\tptwebdoctrinalcenter}{Doctrinal center:}
@@ -279,9 +285,11 @@
 \midrule\endhead}{\end{longtable}}
 \newcommand{\lifeevent}[4]{#1 & #2 & #3 & #4\\}
 
+\newcommand{\tptwebclasslabel}{Class}
+\newcommand{\tptwebmeaninglabel}{Meaning}
 \newenvironment{evidencekey}
 {\begin{longtable}{p{0.08\linewidth}p{0.85\linewidth}}
-\textbf{Class} & \textbf{Meaning}\\
+\textbf{\tptwebclasslabel} & \textbf{\tptwebmeaninglabel}\\
 \midrule\endhead}{\end{longtable}}
 \newcommand{\evidenceclass}[2]{#1 & #2\\}
 
@@ -297,9 +305,13 @@
 \midrule\endhead}{\end{longtable}}
 \newcommand{\traditionrow}[4]{#1 & #2 & #3 & #4\\}
 
+\newcommand{\tptwebdatelabel}{Date}
+\newcommand{\tptwebeventoract}{Event or act}
+\newcommand{\tptwebwitnessoredition}{Witness or edition}
+\newcommand{\tptwebstatuslabel}{Status}
 \newenvironment{accounttimeline}
 {\begin{longtable}{p{0.15\linewidth}p{0.35\linewidth}p{0.26\linewidth}p{0.15\linewidth}}
-\textbf{Date} & \textbf{Event or act} & \textbf{Witness or edition} & \textbf{Status}\\
+\textbf{\tptwebdatelabel} & \textbf{\tptwebeventoract} & \textbf{\tptwebwitnessoredition} & \textbf{\tptwebstatuslabel}\\
 \midrule\endhead}{\end{longtable}}
 \newcommand{\timelineevent}[4]{#1 & #2 & #3 & #4\\}
 

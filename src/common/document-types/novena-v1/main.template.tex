@@ -3,8 +3,14 @@
 %% leaf's format.tex holds its own macros and the preamble region adds any
 %% one-line declaration it needs after them.
 \input{common/preamble}
+%@ if language
+\input{common/language-@{language}}
+\input{devotions/@{language}/novenas/shared/novena-format}
+\input{devotions/@{language}/novenas/shared/common-prayers}
+%@ else
 \input{devotions/novenas/shared/novena-format}
 \input{devotions/novenas/shared/common-prayers}
+%@ end
 %@ input? format
 %@ region preamble
 

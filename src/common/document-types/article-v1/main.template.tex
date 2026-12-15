@@ -2,6 +2,9 @@
 %% The leaf's format.tex holds its own macros; the preamble region adds any
 %% one-line declaration it needs after them.
 \input{common/preamble}
+%@ if language
+\input{common/language-@{language}}
+%@ end
 \usepackage{ragged2e}
 \usepackage{endnotes}
 %@ option headings

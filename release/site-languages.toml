@@ -8,9 +8,10 @@ record_type = "site-languages"
 # A publication's language follows from its edition-locale (the path segment
 # under `liturgy/roman-rite/<family>/` that names the governing books and
 # territory) or, for collections with one underlying edition in both languages
-# (`unqualified_collections`, such as `liturgy/roman-rite/1962` and
-# `theology`), from a language marker inserted just below the collection root
-# (`es-us/` for `es-US`; guidance/repository.md). A publication carrying
+# (`unqualified_collections`, such as `liturgy/roman-rite/1962`,
+# `liturgy/roman-rite/comparative`, `theology`, `articles`, `biographies`,
+# `history`, and `devotions`), from a language marker inserted just below the
+# collection root (`es-us/` for `es-US`; guidance/repository.md). A publication carrying
 # neither is in the default language; double-marking or a leading site-chrome
 # prefix (`es/...`) on a publication identity is refused.
 #
@@ -55,7 +56,15 @@ counterpart = "roman-missal-third-edition-en-us-2011"
 [[edition_locales]]
 id = "es-us"
 language = "es-US"
-unqualified_collections = ["liturgy/roman-rite/1962", "theology"]
+unqualified_collections = [
+  "liturgy/roman-rite/1962",
+  "liturgy/roman-rite/comparative",
+  "theology",
+  "articles",
+  "biographies",
+  "history",
+  "devotions",
+]
 
 # ---------------------------------------------------------------------------
 # The site's chrome strings, one table per language. Every key of the default
