@@ -7,6 +7,23 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-15.
 
+## U.S. Spanish editions, Waves 4A and 5, 15 December 2026
+
+<!-- promised-deliverable: gpt-es-studies-4a-5-2026-12-15 -->
+
+The request covers eighteen U.S. Spanish studies on the workspace branch.
+Wave 4A comprises the canon of Scripture, the Immaculate Conception in
+Advent, Abraham, the linen cloths, Emmaus and Jerome. The English Emmaus
+study belongs to Gemini. The independent Spanish study belongs to GPT.
+Wave 5 comprises the three essays on the creature before God, trust in
+Providence, the general reference on apparitions, Champion, Lourdes,
+Fátima, the two law articles and both Roman calendar references.
+The Sunday studies of Wave 4B are a separate undertaking.
+
+Preparation began on `006d0520f7`. The scope includes independent reading,
+source and reader checks, the Spanish catalogs and local release records.
+It excludes publication to the remote and approval of a print edition.
+
 ## The Catholic Canon of Scripture (Gemini Edition), 15 December 2026
 
 <!-- promised-deliverable: gemini-catholic-canon-2026-12-15 -->
