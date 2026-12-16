@@ -1,8 +1,9 @@
 """Offline producers for disposable browser data, with canonical input scopes.
 
 Recipes own logical output paths. Every invocation receives an explicit empty
-staging destination; the old tracked projection and sealed caches are never
-producer inputs. A recipe declares only the data its producer reads: data
+staging destination. The manager may stage descriptor-verified files for
+ordinary builds. Cold producers receive no previous outputs.
+A recipe declares only the data its producer reads: data
 trees and individual files outside scripts/ and tools/. Its code is never
 listed here; `_browser_product_inputs` computes each producer's code closure,
 and `tools/browser-products audit` proves that the two together cover every
@@ -268,7 +269,8 @@ def _files(out: Path) -> set[str]:
     return found
 
 
-def _run(root: Path, out: Path, recipe: dict, environment: dict, *, cached_editions=None, reader_jobs=None) -> None:
+def _run(root: Path, out: Path, recipe: dict, environment: dict, *, cached_editions=None,
+         cached_source_packs: dict[str, Path] | None = None, reader_jobs=None) -> None:
     arguments = [value.replace("{root}", str(root)).replace("{out}", str(out)) for value in recipe["argv"]]
     arguments[0] = str(root / arguments[0])
     if reader_jobs is not None:
@@ -297,6 +299,22 @@ print(json.dumps(owner["build_products"](Path(sys.argv[3]), cached=cached)))
 """
         command = [sys.executable, "-B", "-c", program, str(root), arguments[0], str(out)]
         stdin = json.dumps({name: body.decode("utf-8") for name, body in cached_editions.items()}, ensure_ascii=False)
+    if cached_source_packs:
+        if recipe["id"] != "sources" or cached_editions:
+            raise RecipeError("only Sources can receive staged source packs")
+        # Pass paths to private, verified copies. The producer consumes one
+        # pack at a time and compares its contents with its fresh projection.
+        program = _COLD_INPUT_GUARD + """
+import json, runpy
+from pathlib import Path
+sys.argv = sys.argv[2:]
+sys.path.insert(0, os.path.dirname(sys.argv[0]))
+owner = runpy.run_path(sys.argv[0])
+packs = {name: Path(path) for name, path in json.load(sys.stdin).items()}
+raise SystemExit(owner["main"](sys.argv[1:], cached_source_packs=packs))
+"""
+        command = [sys.executable, "-B", "-c", program, str(root), *arguments]
+        stdin = json.dumps({name: str(path) for name, path in cached_source_packs.items()})
     if recipe["id"] in ADAPTERS:
         # The owning replay supplies fresh isolated source parsers without
         # consulting the former installed projection.
@@ -318,9 +336,12 @@ print(json.dumps(owner["build_products"](Path(sys.argv[3]), cached=cached)))
         raise RecipeError(f"{recipe['id']} producer exited {finished.returncode}: {detail[-3000:]}")
     if cached_editions:
         print(f"web-editions: {finished.stdout.strip()}", file=sys.stderr, flush=True)
+    if cached_source_packs:
+        print(f"sources: reused {len(cached_source_packs)} verified packs", file=sys.stderr, flush=True)
 
 
-def generate(root: Path, out: Path, product_ids=None, *, environment=None, cached_editions=None, record_jobs=None) -> dict:
+def generate(root: Path, out: Path, product_ids=None, *, environment=None, cached_editions=None,
+             cached_source_packs: dict[str, Path] | None = None, record_jobs=None) -> dict:
     """Derive selected families offline; omitted families never enter staging.
 
     Cross-layer checks consume product dependencies only after generation.
@@ -331,6 +352,8 @@ def generate(root: Path, out: Path, product_ids=None, *, environment=None, cache
     cannot re-enable a cache or bytecode this function disables. A recording
     pass shares its assigned CPU budget between families and reader conversions.
     """
+    if record_jobs is not None and cached_source_packs:
+        raise RecipeError("a recording pass requires cold source packs")
     if record_jobs is not None and (record_jobs < 1 or cached_editions):
         raise RecipeError("a recording pass requires a positive job budget and cold editions")
     _validate_recipes(list(RECIPES))
@@ -400,6 +423,8 @@ def generate(root: Path, out: Path, product_ids=None, *, environment=None, cache
             for recipe in order:
                 name = recipe["id"]
                 options = {"cached_editions": cached_editions} if name == "web-editions" and cached_editions else {}
+                if name == "sources" and cached_source_packs:
+                    options["cached_source_packs"] = cached_source_packs
                 if web_reader_jobs is not None and name == "web-editions":
                     options["reader_jobs"] = web_reader_jobs
                 runs[name] = pool.submit(_run, root, Path(state) / name, recipe, environment, **options)

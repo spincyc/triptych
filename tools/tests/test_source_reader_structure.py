@@ -51,7 +51,8 @@ class StructureOutputTests(unittest.TestCase):
         ]
         register = self.root / "src/sources/commentary/fragment-loci.yaml"
         register.parent.mkdir(parents=True)
-        register.write_text("""fragments:
+        register.write_text("""schema: triptych-commentary-fragment-loci/v1
+fragments:
 - passage_id: a
   english_versions:
   - {passage_id: e, coverage: excerpt, basis: collated}

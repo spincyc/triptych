@@ -2,6 +2,7 @@
 from contextlib import ExitStack
 import copy
 from collections import Counter
+import gzip
 import json
 import os
 from pathlib import Path
@@ -135,6 +136,68 @@ class BrowserProductsTests(unittest.TestCase):
     def test_check_hit_never_generates(self):
         products.check(self.root, cache_root=self.cache)
         products.build(self.root, cache_root=self.cache)
+        self.assertEqual(self.generated, [])
+
+    def test_selected_build_runs_in_a_temporary_snapshot_and_never_seals_a_partial_aggregate(self):
+        shutil.rmtree(self.cache)
+        command = [
+            sys.executable, "-B", "-c",
+            "import os, pathlib, sys\n"
+            "data = pathlib.Path(os.environ['TRIPTYCH_SELECTED_BROWSER_OUTPUT'])\n"
+            "assert [p.relative_to(data).as_posix() for p in data.rglob('*.json')] == ['structure/a/index.json']\n"
+            "pathlib.Path(sys.argv[1]).write_text(str(data))\n"
+            "sys.exit(7)",
+            str(self.root / "location"),
+        ]
+        arguments = ["build", "--root", str(self.root), "--cache-root", str(self.cache), "--family", "a", "--run"]
+        for _ in range(2):
+            self.assertEqual(products.main([*arguments, *command]), 7)
+            self.assertFalse(Path((self.root / "location").read_text()).exists())
+            self.assertEqual(products._cache_keys(self.cache), {self.family("a")["key"]})
+        self.assertEqual(self.generated, [("a",)])
+
+    def test_selected_child_cannot_wait_on_parent_cache_for_a_nested_build(self):
+        child = """
+import signal, sys
+from pathlib import Path
+signal.alarm(10)
+sys.path.insert(0, sys.argv[1])
+import _browser_products as p
+root = Path(sys.argv[2])
+with p._cache_lock(root):
+    pass
+try:
+    p.build(root)
+except p.ProductError as exc:
+    assert "cannot write a locked browser cache" in str(exc), str(exc)
+else:
+    raise AssertionError("parent lock was lost")
+"""
+        command = [sys.executable, "-B", "-c", child, str(Path(products.__file__).parent), str(self.root)]
+        self.assertEqual(products._run_selected(self.root, self.cache, ["a"], command), 0)
+
+    def test_selected_build_checks_inputs_snapshot_and_descriptor_after_command(self):
+        for mutation in ("source", "snapshot", "descriptor"):
+            with self.subTest(mutation=mutation):
+                before = (self.root / products.MANIFEST_RELATIVE).read_bytes()
+                def mutate(*args, env, **kwargs):
+                    path = {"source": self.root / "src/b/input.txt",
+                            "snapshot": Path(env["TRIPTYCH_SELECTED_BROWSER_OUTPUT"]) / "structure/a/index.json",
+                            "descriptor": self.root / products.MANIFEST_RELATIVE}[mutation]
+                    path.write_bytes(path.read_bytes() + b" ")
+                    return subprocess.CompletedProcess(args, 0)
+                with patch.object(products.subprocess, "run", side_effect=mutate), self.assertRaises(products.ProductError):
+                    products._run_selected(self.root, self.cache, ["a"], ["check"])
+                (self.root / "src/b/input.txt").write_text("one\n")
+                (self.root / products.MANIFEST_RELATIVE).write_bytes(before)
+
+    def test_selected_build_refuses_unknown_families_and_corrupt_current_entries(self):
+        self.payload().write_text("changed")
+        with patch.object(products.subprocess, "run") as run:
+            for names in (["absent"], ["a"]):
+                with self.assertRaises(products.ProductError):
+                    products._run_selected(self.root, self.cache, names, ["check"])
+            run.assert_not_called()
         self.assertEqual(self.generated, [])
 
     def test_cold_miss_builds_only_missing_family(self):
@@ -834,6 +897,31 @@ class BrowserIdentityLoopTests(unittest.TestCase):
         self.assertNotIn("guidance/policy.md", actual[None]["source_paths"])
         self.assertNotIn("scripts/requirements-tool.txt", actual[None]["source_paths"])
 
+    def test_chunked_array_matches_canonical_json_including_unicode_and_escaped_paths(self):
+        rows = [{"path": f'é/α/"file-{index}\n', "bytes": index} for index in range(8193)]
+        encoded = [products._json(row) for row in rows]
+        for size in (0, 1, 4095, 4096, 4097, 8193):
+            self.assertEqual(products._array_hash(encoded[:size]), products._sha(products._json(rows[:size])))
+
+    def test_shared_path_can_be_a_marker_in_one_family_and_hashed_in_another(self):
+        self.recipes.append(self.recipe("unfiltered", ["src/a"], [], []))
+        with patch.object(products.safe_files, "_external_identities", return_value=self.external):
+            expected = _c7_identity_reference(self.root, self.recipes)
+            self.assertEqual(products._identity_batch(self.root, self.recipes), expected)
+            with patch.dict(os.environ, {"TRIPTYCH_BROWSER_INPUT_WORKERS": "2"}):
+                self.assertEqual(products._identity_batch(self.root, self.recipes), expected)
+
+    def test_input_worker_override_respects_processor_budget(self):
+        with patch.dict(os.environ), patch.object(products, "_io_workers", return_value=3):
+            os.environ.pop("TRIPTYCH_BROWSER_INPUT_WORKERS", None)
+            self.assertEqual(products._input_workers(), 1)
+            os.environ["TRIPTYCH_BROWSER_INPUT_WORKERS"] = "8"
+            self.assertEqual(products._input_workers(), 3)
+            for invalid in ("", "0", "9", "12", "-1"):
+                os.environ["TRIPTYCH_BROWSER_INPUT_WORKERS"] = invalid
+                with self.assertRaises(products.ProductError):
+                    products._input_workers()
+
     def test_literal_scope_is_not_a_descendant_or_an_exact_file_prefix(self):
         found = {"scope", "scope/child", "scope/drop", "scope/drop/child", "scope/drop-neighbor/child",
                  "scope-neighbor/child", "exact", "exact/child", "requirements-note", "project.lock"}
@@ -1180,6 +1268,42 @@ class BrowserCandidateReuseTests(unittest.TestCase):
             products.build(self.root, cache_root=self.cache)
             self.assertEqual(calls[4:], [{fixed: b'{"fixed":true}'}])
             products.check(self.root, cache_root=self.cache)
+
+    def test_source_pack_reuse_is_private_build_only_and_rejects_damaged_candidates(self):
+        self.recipes[0].update(id="sources", output_prefixes=["structure/sources"])
+        fixed = "structure/sources/text-packs/000.json.gz"
+        changed = "structure/sources/edition-packs/011.json.gz"
+        calls = []
+        def generate(root, out, ids, *, cached_source_packs=None, record_jobs=None):
+            calls.append(cached_source_packs)
+            packed = gzip.compress(b'{"fixed":true}', mtime=0)
+            if cached_source_packs:
+                self.assertEqual(set(cached_source_packs), {fixed})
+                self.assertNotIn(self.cache, cached_source_packs[fixed].parents)
+                self.assertEqual(cached_source_packs[fixed].read_bytes(), packed)
+            for name, body in ((fixed, packed), (changed, gzip.compress(
+                    json.dumps((root / "src/a/input.txt").read_text()).encode(), mtime=0))):
+                (out / name).parent.mkdir(parents=True, exist_ok=True)
+                (out / name).write_bytes(body)
+            (out / "structure/sources/index.json").write_text("{}")
+        with patch.object(products, "_generate", side_effect=generate):
+            self.manifest = products.record(self.root, cache_root=self.cache)
+            previous = self.cache / self.family("sources")["key"]
+            (self.root / "src/a/input.txt").write_text("edited")
+            self.manifest = products.record(self.root, cache_root=self.cache)
+            self.assertEqual(calls, [None] * 4)
+            family = self.cache / self.family("sources")["key"]
+            aggregate = self.cache / products.products_identity(self.manifest)
+            shutil.rmtree(family)
+            shutil.rmtree(aggregate)
+            products.build(self.root, cache_root=self.cache)
+            self.assertFalse(calls[-1][fixed].exists())
+            shutil.rmtree(family)
+            shutil.rmtree(aggregate)
+            (previous / "data" / fixed).write_bytes(b"corrupt")
+            with self.assertRaisesRegex(products.ProductError, "inventory hint"):
+                products.build(self.root, cache_root=self.cache)
+            self.assertEqual(len(calls), 5)
 
     def test_prune_keeps_only_current_hints_and_still_rejects_arbitrary_files(self):
         self.new_input_epoch()

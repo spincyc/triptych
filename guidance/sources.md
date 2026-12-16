@@ -268,6 +268,15 @@ classification. Put an artifact at the narrowest work and edition owner that
 truthfully identifies it. Do not duplicate identical bytes under several
 publication leaves or source records.
 
+When adding a citation, reuse a passage ID if its edition, evidence, locus
+and precise selection already fit. For a new passage used only to locate a
+source, record the required bounds and pins without copying prose when the
+profile and every consumer allow it. Check what the reader will display.
+Raw lines can include words outside a selected excerpt. Where a checked
+transcription is needed, including Catena fragments, retain both `text` and
+`transcription_segments` under the [source schema](../src/sources/schema/README.md).
+Keep existing reviewed selections and their fingerprints intact.
+
 **Anything with an inherent order sorts in that order in a directory listing.**
 A listing is the first index anyone reads, and one that arrives alphabetically
 when its subject is chronological or canonical makes a reader reconstruct the

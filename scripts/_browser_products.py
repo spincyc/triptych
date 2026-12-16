@@ -21,6 +21,7 @@ from pathlib import Path, PurePosixPath
 import re
 import shutil
 import stat
+import subprocess
 import sys
 import tempfile
 from typing import Any, Iterator
@@ -156,9 +157,18 @@ def _io_workers() -> int:
     return max(1, min(8, count))
 
 
+def _input_workers() -> int:
+    # The canonical trees contain many small files. On a warm filesystem
+    # competing Python threads spend more time synchronizing than reading.
+    value = os.environ.get("TRIPTYCH_BROWSER_INPUT_WORKERS", "1")
+    if not re.fullmatch("[1-8]", value):
+        raise ProductError("TRIPTYCH_BROWSER_INPUT_WORKERS must be an integer from 1 to 8")
+    return min(int(value), _io_workers())
+
+
 def _paths(root: Path, trees, files, excludes=()) -> set[str]:
     """Physical membership includes ignored/new canonical inputs, without Git HEAD."""
-    workers = _io_workers()
+    workers = _input_workers()
 
     def walk(directory: int, prefix: str, out: set[str], allow_parallel: bool) -> None:
         before = os.fstat(directory)
@@ -286,7 +296,7 @@ def _rights(body: bytes) -> bytes:
 def _component(name: str) -> str:
     if name.startswith(("scripts/", "tools/")) or name == "Makefile":
         return "generator"
-    if "requirements" in name or PurePosixPath(name).name.endswith((".lock", "-lock.json")):
+    if "requirements" in name or name.endswith((".lock", "-lock.json")):
         return "lock"
     if name.startswith(("release/", "guidance/")) or name in {"LICENSE", "THIRD_PARTY.md", "AGENTS.md"} or any(token in name.lower() for token in ("rights", "artifact.toml", "web-edition.toml")):
         return "rights"
@@ -327,7 +337,7 @@ def _visit_files(root: Path, names, visit_file) -> None:
                 raise ProductError(f"input path descends through another declared file: {name}")
         node[leaf] = None
 
-    workers = _io_workers() if getattr(visit_file, "_parallel", False) else 1
+    workers = _input_workers() if getattr(visit_file, "_parallel", False) else 1
 
     def visit_dir(descriptor, leaf, descendants, name, allow_parallel):
         original = os.stat(leaf, dir_fd=descriptor, follow_symlinks=False)
@@ -392,6 +402,17 @@ def _input_hashes(root: Path, names: set[str]) -> dict:
     return values
 
 
+def _array_hash(rows: list[bytes]) -> str:
+    """Hash a canonical JSON array without materializing the entire encoding."""
+    digest = hashlib.sha256(b"[")
+    for start in range(0, len(rows), 4096):
+        if start:
+            digest.update(b",")
+        digest.update(b",".join(rows[start:start + 4096]))
+    digest.update(b"]")
+    return digest.hexdigest()
+
+
 def _identity_batch(root: Path, recipes=None, *, capture_files=None) -> dict:
     """One fresh content-hash pass for overlapping family closures per phase."""
     root = _safe_directory(root)
@@ -440,7 +461,6 @@ def _identity_batch(root: Path, recipes=None, *, capture_files=None) -> dict:
     names.update(external)
     for key in memberships:
         memberships[key].update(name for name, value in external.items() if value["manifest"] in memberships[key] or name in memberships[key])
-    categories = {name: _component(name) for name in names}
     values = _input_hashes(root, names - external.keys())
     values.update({name: {"path": name, "external": value} for name, value in external.items()})
     after, after_markers = discover()
@@ -449,8 +469,6 @@ def _identity_batch(root: Path, recipes=None, *, capture_files=None) -> dict:
     if memberships != after or markers != after_markers:
         raise ProductError("canonical input membership changed while hashing")
     del after, after_markers
-    for name in sorted({name for marked in markers.values() for name in marked} - categories.keys()):
-        categories[name] = _component(name)
     # Supply optional build-only recovery with already hashed canonical bytes.
     # External witnesses and normalized release-policy rows have different
     # identity semantics and cannot stand for a raw input fingerprint.
@@ -458,21 +476,30 @@ def _identity_batch(root: Path, recipes=None, *, capture_files=None) -> dict:
         records.update((name, values[name]) for name in memberships.get(family, ())
                        if name not in external and name != "release/public-alpha.json"
                        and not name.startswith("release/rights/"))
+    # Sort the union once and encode each canonical record once per fresh
+    # phase. Exclusions vary by family, even for the same path. A file can
+    # be a marker in one family and a hashed input in another.
+    ordered = sorted(names.union(*markers.values()))
+    categories = {name: _component(name) for name in ordered}
+    for name in values:
+        values[name] = _json(values[name])
     result = {}
     for key, members in memberships.items():
         components = {category: [] for category in ("content", "rights", "generator", "lock")}
         marked = markers[key]
-        keyed = sorted(members | set(marked))
+        keyed = [name for name in ordered if name in members or name in marked]
         for name in keyed:
-            components[categories[name]].append({"path": name, "excluded": marked[name]} if name in marked else values[name])
-        identity = {"schema": INPUT_SCHEMA, **{category: _sha(_json(items)) for category, items in components.items()},
-                    "membership": _sha(_json(keyed)), "count": len(keyed), "source_paths": sorted(members)}
+            row = _json({"path": name, "excluded": marked[name]}) if name in marked else values[name]
+            components[categories[name]].append(row)
+        identity = {"schema": INPUT_SCHEMA, **{category: _array_hash(items) for category, items in components.items()},
+                    "membership": _sha(_json(keyed)), "count": len(keyed),
+                    "source_paths": [name for name in keyed if name in members] if marked else keyed}
         identity["sha256"] = _sha(_json({name: value for name, value in identity.items() if name != "source_paths"}))
         result[key] = identity
     del values, categories, memberships, markers, external
     # `source_paths` of the aggregate is the union of family keys: what a held
     # publication context binds as browser-product canonical inputs.
-    result[None] = {**_aggregate(result), "source_paths": sorted(names)}
+    result[None] = {**_aggregate(result), "source_paths": [name for name in ordered if name in names]}
     return result
 
 
@@ -998,9 +1025,10 @@ def verified_products(root: Path, *, cache_root=None, product_ids=None) -> Itera
             _HELD.reset(token)
 
 
-def _generate(root, out, product_ids=None, *, cached_editions=None, record_jobs=None):
+def _generate(root, out, product_ids=None, *, cached_editions=None, cached_source_packs=None, record_jobs=None):
     from _browser_product_recipes import generate
-    generate(root, out, product_ids=product_ids, cached_editions=cached_editions, record_jobs=record_jobs)
+    generate(root, out, product_ids=product_ids, cached_editions=cached_editions,
+             cached_source_packs=cached_source_packs, record_jobs=record_jobs)
 
 
 def _copy_product_files(source: Path, files: dict, destination: Path):
@@ -1243,6 +1271,28 @@ def _reusable_web_editions(product: dict, cache_root: Path, entries: dict) -> di
     return cached
 
 
+def _stage_source_packs(product: dict, cache_root: Path, entries: dict, staging: Path) -> dict[str, Path]:
+    """Give the strict producer private copies of exact, current packs only."""
+    wanted = {name: item for name, item in product["files"].items()
+              if re.fullmatch(r"structure/sources/(?:text|edition)-packs/[0-9]+\.json\.gz", name)}
+    staged = {}
+    for key, hint in sorted(entries.items()):
+        if not wanted:
+            break
+        data = _candidate_family_data(cache_root, key, ("structure", "sources"))
+        if data is None:
+            continue
+        inventory = validate_candidate_entry(cache_root, key, hint)
+        matching = {name: item for name, item in wanted.items() if inventory.get(name) == item}
+        if matching:
+            _copy_product_files(data, matching, staging)
+            _compare(_inventory(_cache_entry_data(cache_root, key)), inventory)
+            for name in matching:
+                staged[name] = staging / name
+                del wanted[name]
+    return staged
+
+
 def last_build_stats() -> dict:
     """Noncanonical diagnostics from the current operation only."""
     return {key: list(value) for key, value in _BUILD_STATS.get().items()}
@@ -1271,18 +1321,29 @@ def _build(root: Path, cache_root) -> dict:
             raise ProductError("browser product descriptor changed during build")
         _remember_candidate(root, parent, aggregate)
         return checked
+    _prepare_families(root, cache_root, before, manifest, manifest["products"], stats)
+    _assemble(root, manifest, cache_root)
+    checked = check(root, cache_root=cache_root)
+    if checked != manifest or before != _read(root, MANIFEST_RELATIVE):
+        raise ProductError("browser product descriptor changed during build")
+    return checked
+
+
+def _prepare_families(root, cache_root, before, manifest, selected, stats):
+    """Install missing families. The caller verifies the complete result."""
+    parent = cache_directory(root, cache_root)
     history_inputs = {}
     needs_history = any(p["id"] == "act-history" and not os.path.lexists(parent / p["key"])
-                        for p in manifest["products"])
+                        for p in selected)
     _current(root, manifest, capture_files={"act-history": history_inputs} if needs_history else None)
     missing = []
-    for product in manifest["products"]:
-        entry = cache_directory(root, cache_root) / product["key"]
+    for product in selected:
+        entry = parent / product["key"]
         if entry.exists() or entry.is_symlink():
             _compare(_inventory(_cache_data(root, product, cache_root)), product["files"])
         else:
             missing.append(product)
-    entries = load_candidate_index(cache_directory(root, cache_root))["entries"]
+    entries = load_candidate_index(parent)["entries"]
     cold = []
     for product in missing:
         reused = _reuse_candidate(root, product, entries, cache_root)
@@ -1298,12 +1359,17 @@ def _build(root: Path, cache_root) -> dict:
         with tempfile.TemporaryDirectory(prefix="cold-", dir=_scratch(root)) as temporary:
             out = Path(temporary) / "data"
             ids = [product["id"] for product in missing]
-            web = next((product for product in missing if product["id"] == "web-editions"), None)
-            cached = _reusable_web_editions(web, cache_directory(root, cache_root), entries) if web and entries else {}
-            if cached:
-                _generate(root, out, ids, cached_editions=cached)
-            else:
-                _generate(root, out, ids)
+            options = {}
+            for product in missing:
+                if product["id"] == "web-editions":
+                    cached = _reusable_web_editions(product, parent, entries)
+                    if cached:
+                        options["cached_editions"] = cached
+                elif product["id"] == "sources":
+                    packs = _stage_source_packs(product, parent, entries, Path(temporary) / "packs")
+                    if packs:
+                        options["cached_source_packs"] = packs
+            _generate(root, out, ids, **options)
             stats["generated_families"] = ids
             expected = {name: value for product in missing for name, value in product["files"].items()}
             _compare(_inventory(out), expected)
@@ -1316,11 +1382,30 @@ def _build(root: Path, cache_root) -> dict:
         _current(root, manifest)
     if before != _read(root, MANIFEST_RELATIVE):
         raise ProductError("browser product descriptor changed during build")
-    _assemble(root, manifest, cache_root)
-    checked = check(root, cache_root=cache_root)
-    if checked != manifest or before != _read(root, MANIFEST_RELATIVE):
-        raise ProductError("browser product descriptor changed during build")
-    return checked
+
+
+def _run_selected(root: Path, cache_root, product_ids, command) -> int:
+    """Run a source check with a private snapshot, never a partial aggregate."""
+    root = _safe_directory(root)
+    stats = {"reused_families": [], "generated_families": []}
+    _BUILD_STATS.set(stats)
+    with _cache_lock(root, cache_root, exclusive=True):
+        before = _read(root, MANIFEST_RELATIVE)
+        manifest = _validate_manifest(_decode(before))
+        selected = _selected(manifest, product_ids)
+        parent = cache_directory(root, cache_root)
+        if any(not os.path.lexists(parent / product["key"]) for product in selected):
+            _prepare_families(root, cache_root, before, manifest, selected, stats)
+    # The child may independently acquire a verified context. Hold a shared
+    # lock and recheck the descriptor across the lock transition.
+    with verified_products(root, cache_root=cache_root, product_ids=product_ids) as products:
+        if products.products_identity != products_identity(manifest) or before != _read(root, MANIFEST_RELATIVE):
+            raise ProductError("browser product descriptor changed before selected checks")
+        environment = {**os.environ, "TRIPTYCH_SELECTED_BROWSER_OUTPUT": str(products.data_root),
+                       "TRIPTYCH_BROWSER_DATA_ROOT": str(parent)}
+        # Recursive Make needs its inherited jobserver descriptors.
+        result = subprocess.run(command, env=environment, close_fds=False, check=False)
+    return result.returncode if result.returncode >= 0 else 128 - result.returncode
 
 
 def _family_products(files, recipes, inputs):
@@ -1487,7 +1572,14 @@ def _cache_lock(root: Path, cache_root=None, *, exclusive=False):
     try:
         if not stat.S_ISREG(os.fstat(descriptor).st_mode):
             raise ProductError("browser cache lock must be a regular file")
-        fcntl.flock(descriptor, fcntl.LOCK_EX if exclusive else fcntl.LOCK_SH)
+        mode = fcntl.LOCK_EX if exclusive else fcntl.LOCK_SH
+        # A --run child cannot wait for its parent's shared lock to clear.
+        if exclusive and os.environ.get("TRIPTYCH_SELECTED_BROWSER_OUTPUT"):
+            mode |= fcntl.LOCK_NB
+        try:
+            fcntl.flock(descriptor, mode)
+        except BlockingIOError as error:
+            raise ProductError("cannot write a locked browser cache from a selected check") from error
         token = _LOCKS.set({**held, key: exclusive})
         try:
             yield
@@ -1560,6 +1652,10 @@ def main(argv=None, *, examples=None):
         child.add_argument("--json", action="store_true")
         if verb == "build":
             child.add_argument("--prune", action="store_true", help="remove obsolete cache keys after this build verifies the current store")
+            child.add_argument("--family", action="append", dest="families", metavar="ID",
+                               help="Prepare only this family for --run (repeatable).")
+            child.add_argument("--run", nargs=argparse.REMAINDER, metavar="COMMAND",
+                               help="Run a check with selected products in TRIPTYCH_SELECTED_BROWSER_OUTPUT.")
         if verb == "audit":
             child.add_argument("--family", action="append", dest="families", metavar="ID",
                                help="Audit only this family (repeatable); default every family.")
@@ -1571,6 +1667,10 @@ def main(argv=None, *, examples=None):
             manifest = load_manifest(args.root)
             _current(args.root, manifest)
         elif args.verb == "build":
+            if args.families or args.run is not None:
+                if not args.families or not args.run or args.prune or args.json:
+                    raise ProductError("selected builds require --family and --run COMMAND without --prune or --json")
+                return _run_selected(args.root, args.cache_root, args.families, args.run)
             manifest = build(args.root, cache_root=args.cache_root, prune=args.prune)
         else:
             manifest = globals()[args.verb](args.root, cache_root=args.cache_root)

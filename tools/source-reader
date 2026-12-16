@@ -67,6 +67,8 @@ Nothing is scraped in the browser. The page fetches what `structure` writes.
 from __future__ import annotations
 
 import argparse
+import gzip
+import io
 import importlib.machinery
 import importlib.util
 import json
@@ -75,12 +77,16 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
+import zlib
 from pathlib import Path
 from typing import Any, Iterable
 
 ROOT = Path(__file__).resolve().parents[1]
 # Below this the derivation is cheap and the tree is a sandbox, not the corpus.
 CORPUS_CACHE_FLOOR = 1000
+# Above this scale even a cache hit materializes a second copy of the texts.
+CORPUS_CACHE_RECORD_LIMIT = 100_000
 # Shared CLI helpers live outside tools/ so that tmt's registry scan, which
 # requires every file in tools/ to be a registered tool, stays clean.
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -460,12 +466,10 @@ def edition_stem(library, edition: dict) -> str:
 def corpus(library) -> list[dict]:
     """Every work, with its editions and their passages, in one pass.
 
-    Cached under `build/`, keyed by the trees it is derived from. Building it
-    counts the words of every readable passage, which means splitting the whole
-    retained corpus --- 1.57s, in every one of the twelve fresh processes
-    `tests/tools/source-reader.test` starts, for a projection that cannot
-    differ between them. Reloaded it costs 0.056s. `_tooling.cached_json` says
-    what makes that safe.
+    Keep a disk cache for medium collections. For a large library the
+    JSON round trip holds the complete readings, serialized text and a
+    second decoded corpus at once. Derive directly from loaded records
+    unless the caller explicitly requests the cache.
 
     Ownership is traversed the way `guidance/sources.md` requires: a passage
     belongs to the work reached through its EDITION, never through the artifact
@@ -474,7 +478,8 @@ def corpus(library) -> list[dict]:
     Basil filed under its container would be published with Philip Schaff's name
     on it.
     """
-    if os.environ.get("TRIPTYCH_CORPUS_CACHE") == "0":
+    cache = os.environ.get("TRIPTYCH_CORPUS_CACHE")
+    if cache == "0" or (cache != "1" and len(library.records) >= CORPUS_CACHE_RECORD_LIMIT):
         return _corpus(library)
     fingerprint, counted = tree_fingerprint(
         [path for path in (library.source_root, *library.publication_roots)
@@ -1276,7 +1281,71 @@ def _as_bytes(body: str | bytes) -> bytes:
     return bytes(body) if isinstance(body, (bytes, bytearray)) else body.encode("utf-8")
 
 
-def run_structure(arguments: argparse.Namespace) -> dict:
+def _pack_bytes(name: str, mapping: dict, candidates: dict[str, Path]) -> bytes:
+    """Reuse only compression. Every public field still comes from current sources."""
+    raw = _gzip_packs.canonical_json_bytes(mapping)
+    path = candidates.pop(f"{STRUCTURE_RELATIVE.as_posix()}/{name}", None)
+    if path is None:
+        return _gzip_packs.gzip_bytes(raw)
+
+    # The manager staged a file matching the descriptor and will compare the
+    # final compressed bytes again. Refuse changed input without a retry.
+    from _browser_products import ProductError, _read
+    try:
+        body = _read(path.parent, path.name)
+        with gzip.GzipFile(fileobj=io.BytesIO(body), mode="rb") as stream:
+            if stream.read(len(raw) + 1) != raw:
+                raise ReaderError(f"cached source pack differs from the current projection: {name}")
+    except (ProductError, OSError, EOFError, zlib.error) as error:
+        raise ReaderError(f"invalid cached source pack {name}: {error}") from error
+    return body
+
+
+def _structure_files(root: Path, works: list[dict], counted: dict, candidates: dict[str, Path]):
+    """Hold references to bucket members and materialize one pack at a time."""
+    from _septuagint import CROSSWALK, native_browser_product
+
+    discovery = discovery_files(spine(works, counted), gzip_shards=True, extra_manifest=_pack_manifest())
+    for name, body in discovery.items():
+        yield name, _as_bytes(body)
+    del discovery
+    if works and (root / CROSSWALK).is_file():
+        yield "native-scripture.json", _serialise(native_browser_product(root)).encode("utf-8")
+    versions = reviewed_versions(root, works) if works else {}
+    editions: dict[str, dict[str, tuple[dict, dict]]] = {}
+    texts: dict[str, dict[str, tuple[dict, dict, dict]]] = {}
+    for work in works:
+        for edition in work["editions"]:
+            path = f"{STRUCTURE_RELATIVE.as_posix()}/{edition['directory']}{edition['file']}"
+            bucket = _gzip_packs.bucket_name(path, EDITION_PACK_BUCKETS)
+            editions.setdefault(bucket, {})[path] = work, edition
+            for passage in edition["passages"]:
+                if not passage["reading"]["readable"]:
+                    continue
+                identifier = str(passage.get("id") or "")
+                if not SAFE_ID.fullmatch(identifier):
+                    raise ReaderError(f"passage id is not safe as a filename: {identifier!r}")
+                bucket = _gzip_packs.bucket_name(identifier, TEXT_PACK_BUCKETS)
+                texts.setdefault(bucket, {})[identifier] = work, edition, passage
+
+    for bucket in sorted(editions):
+        name = f"{EDITION_PACKS_DIRECTORY}/{bucket}.json.gz"
+        yield name, _pack_bytes(name, {
+            path: compact_edition_payload(edition_payload(work, edition, versions.get(edition["id"])))
+            for path, (work, edition) in editions.pop(bucket).items()
+        }, candidates)
+    for bucket in sorted(texts):
+        name = f"{TEXT_PACKS_DIRECTORY}/{bucket}.json.gz"
+        yield name, _pack_bytes(name, {
+            identifier: text_payload(*row) for identifier, row in texts.pop(bucket).items()
+        }, candidates)
+    if candidates:
+        raise ReaderError(f"unexpected cached source pack: {min(candidates)}")
+
+
+def run_structure(
+    arguments: argparse.Namespace, *, cached_source_packs: dict[str, Path] | None = None,
+) -> dict:
     from _browser_products import ProductError, assert_working_output, working_data_root
     explicit_out = getattr(arguments, "out", None)
     out = Path(explicit_out) if explicit_out is not None else working_data_root(ROOT)
@@ -1289,51 +1358,24 @@ def run_structure(arguments: argparse.Namespace) -> dict:
         except ProductError as error:
             raise ReaderError(str(error)) from error
 
+    if cached_source_packs and (arguments.check or not arguments.strict):
+        raise ReaderError("source pack reuse requires a strict build")
     library = load(arguments)
     works = corpus(library)
     counted = tally(works)
-    built = spine(works, counted)
-
-    raw_discovery = discovery_files(built, gzip_shards=True, extra_manifest=_pack_manifest())
-    files: dict[str, bytes] = {name: _as_bytes(body) for name, body in raw_discovery.items()}
-    versions = reviewed_versions(library.root, works) if works else {}
-    from _septuagint import CROSSWALK, native_browser_product
-    if works and (library.root / CROSSWALK).is_file():
-        files["native-scripture.json"] = _serialise(native_browser_product(library.root)).encode("utf-8")
-    edition_buckets: dict[str, dict[str, Any]] = {}
-    text_buckets: dict[str, dict[str, Any]] = {}
-    base = STRUCTURE_RELATIVE.as_posix()
-    for work in works:
-        for edition in work["editions"]:
-            logical_path = f"{base}/{edition['directory']}{edition['file']}"
-            ed_bucket = _gzip_packs.bucket_name(logical_path, EDITION_PACK_BUCKETS)
-            edition_buckets.setdefault(ed_bucket, {})[logical_path] = compact_edition_payload(
-                edition_payload(work, edition, versions.get(edition["id"]))
-            )
-            for passage in edition["passages"]:
-                reading = passage["reading"]
-                if not reading["readable"]:
-                    continue
-                identifier = str(passage.get("id") or "")
-                if not SAFE_ID.fullmatch(identifier):
-                    raise ReaderError(f"passage id is not safe as a filename: {identifier!r}")
-                text_bucket = _gzip_packs.bucket_name(identifier, TEXT_PACK_BUCKETS)
-                text_buckets.setdefault(text_bucket, {})[identifier] = text_payload(work, edition, passage)
-
-    for bucket, mapping in sorted(edition_buckets.items()):
-        files[f"{EDITION_PACKS_DIRECTORY}/{bucket}.json.gz"] = _gzip_packs.gzip_bytes(
-            _gzip_packs.canonical_json_bytes(mapping)
-        )
-    for bucket, mapping in sorted(text_buckets.items()):
-        files[f"{TEXT_PACKS_DIRECTORY}/{bucket}.json.gz"] = _gzip_packs.gzip_bytes(
-            _gzip_packs.canonical_json_bytes(mapping)
-        )
-
+    # The library and its input buffers can go before the first pack.
+    files = _structure_files(library.root if works else ROOT, works, counted, dict(cached_source_packs or {}))
+    del library
+    total = 0
     if arguments.check:
-        held = _existing(target)
-        drifted = sorted(
-            name for name in set(files) | set(held) if files.get(name) != held.get(name)
-        )
+        held = _existing_paths(target)
+        drifted = []
+        for name, body in files:
+            total += 1
+            path = held.pop(name, None)
+            if path is None or path.read_bytes() != body:
+                drifted.append(name)
+        drifted = sorted([*drifted, *held])
         if drifted:
             raise ReaderError(
                 f"{target} has drifted from the sources at "
@@ -1341,30 +1383,33 @@ def run_structure(arguments: argparse.Namespace) -> dict:
                 + (f" (and {len(drifted) - 3} more)" if len(drifted) > 3 else "")
                 + "; regenerate the working projection, review it, then record browser products explicitly"
             )
-        return {**counted, "files": len(files), "current": str(reported_target), "status": "ok"}
+        return {**counted, "files": total, "current": str(reported_target), "status": "ok"}
 
-    # This pass owns the directory and removes what it did not write. A file
-    # left behind after the record that produced it stopped being derived is the
-    # failure that looks like success: the page never asks for it, so nothing
-    # ever notices it is wrong.
-    if target.exists():
-        shutil.rmtree(target)
-    for name, body in files.items():
-        path = target / name
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(body)
-    return {**counted, "files": len(files), "written": str(reported_target), "status": "ok"}
+    # Stream into a sibling staging tree so an invalid late passage or pack
+    # cannot replace the previous working projection with partial output.
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=target.parent, prefix=".sources-") as scratch:
+        staged = Path(scratch) / "sources"
+        for name, body in files:
+            path = staged / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(body)
+            total += 1
+        if target.exists():
+            shutil.rmtree(target)
+        staged.rename(target)
+    return {**counted, "files": total, "written": str(reported_target), "status": "ok"}
 
 
-def _existing(target: Path) -> dict[str, bytes]:
+def _existing_paths(target: Path) -> dict[str, Path]:
     if not target.is_dir():
         return {}
     found = {*target.rglob("*.json"), *target.rglob("*.json.gz")}
-    return {
-        path.relative_to(target).as_posix(): path.read_bytes()
-        for path in sorted(found)
-        if path.is_file()
-    }
+    return {path.relative_to(target).as_posix(): path for path in found if path.is_file()}
+
+
+def _existing(target: Path) -> dict[str, bytes]:
+    return {name: path.read_bytes() for name, path in _existing_paths(target).items()}
 
 
 # --- check -----------------------------------------------------------------
@@ -1774,7 +1819,7 @@ EXAMPLES = {
 }
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: list[str] | None = None, *, cached_source_packs: dict[str, Path] | None = None) -> int:
     shared = argparse.ArgumentParser(add_help=False)
     shared.add_argument("--work", help="one work, by record id")
     shared.add_argument("--edition", help="one edition, by record id")
@@ -1853,7 +1898,7 @@ def main(argv: list[str] | None = None) -> int:
             "check": run_check,
             "list": run_list,
             "show": run_show,
-            "structure": run_structure,
+            "structure": lambda args: run_structure(args, cached_source_packs=cached_source_packs),
             "index": run_index,
         },
         renderer=render,

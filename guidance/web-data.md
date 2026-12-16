@@ -136,13 +136,29 @@ must match the current descriptor's size and SHA-256. The converter generates
 the other editions and a fresh index, and the build verifies the entire
 family against the current descriptor before sealing it.
 
-Pages explicitly bootstraps optional cache candidates from the immutable public
-archive pinned by `.github/browser-products-bootstrap.json`. The bounded
-bootstrap checks transport bytes and safe archive membership; ordinary build
-and check commands remain offline and establish acceptance independently.
-After a successful source/site build, CI saves verified current products before
-the independent artifact check, so an interrupted deployment can reuse that
-work. Artifact verification still precedes publication.
+The Sources writer can also reuse individual text and edition packs. It
+compares the uncompressed bytes of each privately staged candidate with a
+fresh strict projection of the current records. The compressed file must
+match the current descriptor. Indexes are regenerated and the entire family
+is verified before sealing. Neither pack reuse nor partial web-reader reuse
+is available to a cold recording pass.
+
+For a check that reads only certain families, use
+`tools/browser-products build --family ID --family ID --run COMMAND …`.
+The child receives the private snapshot in `TRIPTYCH_SELECTED_BROWSER_OUTPUT`.
+The tool holds a shared lock during the check and rechecks the snapshot and
+inputs on exit. Publication still requires the complete product set. Input
+scans default to one worker for local trees of small files. To measure a
+different filesystem, set `TRIPTYCH_BROWSER_INPUT_WORKERS` to an integer
+from 1 through 8. The process CPU budget caps the effective count.
+
+Pages restores cache candidates from Actions. The optional public bootstrap
+is disabled while `archive` in `.github/browser-products-bootstrap.json` is
+`null`. Pin an immutable archive only when measured reuse warrants both
+downloads. The bootstrap checks transport bytes and archive membership,
+including packed JSON. Ordinary builds and checks remain offline and
+establish acceptance independently. CI saves current products after the
+independent site check. The final gates still precede deployment.
 
 The complete browser descriptor is the one freshness proof for every generated
 publication family, the source-reader and act-history projections included. Its input

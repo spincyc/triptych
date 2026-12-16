@@ -92,10 +92,10 @@ class SourceLibraryTests(unittest.TestCase):
             check=False,
         )
 
-    def add_valid_vertical_fixture(self) -> bytes:
+    def add_valid_vertical_fixture(self, passage_text: str = "The City offers Sacrifice.") -> bytes:
         artifact_bytes = (
             "No match here.\n"
-            "The City offers Sacrifice.\n"
+            f"{passage_text}\n"
             "A second SACRIFICE witness.\n"
             "Companion: illustration.png\n"
         ).encode("utf-8")
@@ -171,8 +171,8 @@ class SourceLibraryTests(unittest.TestCase):
             states = ["inspected", "verified"]
             context = "The complete chapter and adjacent chapter were inspected."
             physical_line_ranges = [[2, 2]]
-            text = "The City offers Sacrifice."
-            transcription_segments = [{{ line = 2, text = "The City offers Sacrifice." }}]
+            text = "{passage_text}"
+            transcription_segments = [{{ line = 2, text = "{passage_text}" }}]
             verified_on = "2026-07-22"
             ''',
         )
@@ -445,6 +445,56 @@ class SourceLibraryTests(unittest.TestCase):
                 SOURCE_LIBRARY.source_fingerprint(cold, PASSAGE_ID),
                 SOURCE_LIBRARY.source_fingerprint(warm, PASSAGE_ID),
             )
+
+    def test_cached_transcription_round_trip_and_corruption_recovery(self) -> None:
+        text = "The City offers Sacrifice. " * 4 + "ὁ λόγος"
+        self.add_valid_vertical_fixture(text)
+        directory = self.root / ".scratch/source-cache"
+        with patch.dict(os.environ, {"TRIPTYCH_LIBRARY_CACHE": "1", "TRIPTYCH_LIBRARY_CACHE_DIR": str(directory)}), patch.object(
+            SOURCE_LIBRARY, "LIBRARY_CACHE_FLOOR", 0
+        ):
+            cold = SOURCE_LIBRARY.load_library(self.root)
+            self.assertEqual([], cold.errors)
+            entry = SOURCE_LIBRARY._library_cache_entry(self.root, True)
+            held = json.loads(entry.read_text())
+            row = held["records"][PASSAGE_ID]
+            self.assertEqual(text, cold.records[PASSAGE_ID].data["text"])
+            self.assertIsNone(row["data"]["text"])
+            self.assertEqual(hashlib.sha256(text.encode()).hexdigest(), row["joined_text_sha256"])
+            self.assertEqual(cold, SOURCE_LIBRARY._library_from_json(held))
+            self.assertIsNone(row["data"]["text"])
+            with patch.object(SOURCE_LIBRARY, "_load_source_records", side_effect=AssertionError("cache miss")):
+                warm = SOURCE_LIBRARY.load_library(self.root)
+            self.assertEqual(cold, warm)
+            self.assertEqual(SOURCE_LIBRARY.source_fingerprint(cold, PASSAGE_ID),
+                             SOURCE_LIBRARY.source_fingerprint(warm, PASSAGE_ID))
+
+            row["data"]["transcription_segments"][0]["text"] += " changed"
+            entry.write_text(json.dumps(held))
+            self.assertEqual(cold, SOURCE_LIBRARY.load_library(self.root))
+            self.assertNotEqual(held, json.loads(entry.read_text()))
+            del row["joined_text_sha256"]
+            with self.assertRaises(ValueError):
+                SOURCE_LIBRARY._library_from_json(held)
+
+    def test_only_exact_long_joins_are_compacted(self) -> None:
+        parts = ["Æternum " * 10, "λόγος" * 8]
+        for separator in (" ", "\n", "  "):
+            with self.subTest(separator=separator):
+                text = separator.join(parts)
+                data = {"text": text, "transcription_segments": [
+                    {"line": i, "text": part} for i, part in enumerate(parts, 1)
+                ]}
+                record = SOURCE_LIBRARY.Record(self.root, "passage", PASSAGE_ID, data)
+                row = SOURCE_LIBRARY._cache_record(record)
+                self.assertEqual(separator == " ", "joined_text_sha256" in row)
+                self.assertEqual(data, SOURCE_LIBRARY._cache_record_data(row))
+                self.assertEqual(text, data["text"])
+        for text, segments in (("short", [{"text": "short"}]), ("x" * 100, []),
+                               ("x" * 100, [None]), ("x" * 100, [{"text": 3}])):
+            data = {"text": text, "transcription_segments": segments}
+            record = SOURCE_LIBRARY.Record(self.root, "passage", PASSAGE_ID, data)
+            self.assertNotIn("joined_text_sha256", SOURCE_LIBRARY._cache_record(record))
 
     def test_passage_locus_refusal_names_the_work_locus_pattern(self) -> None:
         self.add_valid_vertical_fixture()

@@ -3527,7 +3527,7 @@ def _preflight_tree(
 
 
 LIBRARY_CACHE_DIR = ROOT / "build" / "source-library"
-LIBRARY_CACHE_VERSION = "5"
+LIBRARY_CACHE_VERSION = "6"
 # A sandbox library is a handful of manifests; the real one is over 22,000
 # files. Below this the load is already cheap and the entry would never be read
 # twice, so the suite's throwaway trees leave nothing behind.
@@ -3557,6 +3557,52 @@ def _library_cache_entry(root: Path, check_binding_fingerprints: bool) -> Path |
     return directory / f"{LIBRARY_CACHE_VERSION}-{fingerprint}-{suffix}.json"
 
 
+def _joined_transcription(data: dict[str, Any]) -> str | None:
+    segments = data.get("transcription_segments")
+    if not isinstance(segments, list) or not segments:
+        return None
+    parts = []
+    for segment in segments:
+        if not isinstance(segment, dict) or not isinstance(segment.get("text"), str):
+            return None
+        parts.append(segment["text"])
+    return " ".join(parts)
+
+
+def _cache_record(record: Record) -> dict[str, Any]:
+    """Omit only an exact duplicate in the disposable cache, never in TOML."""
+    row = {
+        "path": str(record.path),
+        "record_type": record.record_type,
+        "record_id": record.record_id,
+        "data": record.data,
+    }
+    text = record.data.get("text")
+    # Short strings can cost less than storing a digest. The validator permits
+    # whitespace variation, but a cache must preserve every character.
+    if (record.record_type == "passage" and isinstance(text, str)
+            and len(text) >= 96 and text == _joined_transcription(record.data)):
+        # Null is impossible in TOML. Keep the original key position and put
+        # the digest outside the manifest to avoid collisions with its fields.
+        row["data"] = {**record.data, "text": None}
+        row["joined_text_sha256"] = hashlib.sha256(text.encode()).hexdigest()
+    return row
+
+
+def _cache_record_data(row: dict[str, Any]) -> dict[str, Any]:
+    data = row["data"]
+    if "joined_text_sha256" not in row:
+        if "text" in data and data["text"] is None:
+            raise ValueError("missing passage text digest")
+        return data
+    if row["record_type"] != "passage" or data["text"] is not None:
+        raise ValueError("invalid cached passage text marker")
+    text = _joined_transcription(data)
+    if text is None or hashlib.sha256(text.encode()).hexdigest() != row["joined_text_sha256"]:
+        raise ValueError("cached passage transcription differs from its text digest")
+    return {**data, "text": text}
+
+
 def _library_as_json(library: Library) -> dict[str, Any]:
     """The library as plain data: every Path a string, every set a sorted list."""
     return {
@@ -3564,12 +3610,7 @@ def _library_as_json(library: Library) -> dict[str, Any]:
         "source_root": str(library.source_root),
         "publication_roots": [str(path) for path in library.publication_roots],
         "records": {
-            record_id: {
-                "path": str(record.path),
-                "record_type": record.record_type,
-                "record_id": record.record_id,
-                "data": record.data,
-            }
+            record_id: _cache_record(record)
             for record_id, record in library.records.items()
         },
         "bindings": [
@@ -3649,7 +3690,7 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
                 path=Path(row["path"]),
                 record_type=sys.intern(row["record_type"]),
                 record_id=row["record_id"],
-                data=_intern_data(row["data"]),
+                data=_intern_data(_cache_record_data(row)),
             )
     else:
         for record_id, row in raw_records.items():
@@ -3657,7 +3698,7 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
                 path=Path(row["path"]),
                 record_type=sys.intern(row["record_type"]),
                 record_id=row["record_id"],
-                data=row["data"],
+                data=_cache_record_data(row),
             )
     bindings = [
         Binding(
