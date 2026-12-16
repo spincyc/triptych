@@ -4,7 +4,7 @@ schema_version = 1
 id = "triptych-performance-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Reconcile with main, review CPU, memory, Git size and deployment costs, and implement the performance improvements locally."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "build"
@@ -37,7 +37,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "deployment"
   criterion = "Reduce redundant Pages work, preserve deployment and size checks, and prepare a verifiable option for hosting bulk data separately."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     ".github/workflows/pages.yml",

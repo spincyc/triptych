@@ -66,8 +66,30 @@ isolates membership checks. The complete calendar gate still reads and
 checks the sources. It used 447 CPU seconds and peaked at 3,425 MiB in
 the concurrent local run.
 
-Independent reader checks and site verification are in progress.
-Publishing or moving site data to another host is separate work.
+The Pages source job and independent corpus check passed. The latter
+replayed all five reader indexes across 200,100 files. A partial Sources
+cache with 761 unchanged text and edition packs reproduced all 861 files.
+Two single-worker key scans used 30.3 and 26.4 CPU seconds. An eight-worker
+scan between them used 63.0 CPU seconds for the same key. The timing tests
+ran alongside other builds. They do not establish an end-to-end CI speedup.
+
+All 945 editions compiled in four partitions with local TeX Live 2026
+from `7c803139cc`, producing 21,328 pages. The first two partitions
+initially picked up a host-only font map. Both passed after recompiling
+with the runtime maps isolated and all closure checks enabled. The
+verified site at `e2e3e92afb` includes the later release and index
+commits. Its print key matched the 945 receipt render hashes evaluated
+at the site revision. A hosted workflow still checks receipts and the
+site at the same revision.
+
+The site writer peaked at 2,884 MiB and the independent Pages verifier
+at 3,081 MiB. The verified site held 7,345 files and measured 632.16 MB
+uncompressed. The 456.52 MB archive left 43.48 MB to the limit. It and
+the largest file (11.34 MB) triggered warnings. The local mirror matched
+all 3,148 served browser files. Omitting 2,742 packs while retaining all
+plain JSON and preloads projected a 228.19 MB compressed archive. No
+hosting or production change was activated. The implementation and checks
+are local to `feature/perf`.
 
 ## Main integration of Spanish Waves 4A and 5, 15 December 2026
 
