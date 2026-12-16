@@ -22,8 +22,10 @@ class ProseChecks(unittest.TestCase):
         target.write_text(text, encoding="utf-8")
         return target
 
-    def record(self, kind="article-faith"):
+    def record(self, kind="article-faith", *, spanish=False):
         leaf = {"article-faith": "articles/faith/example", "article-canon-law": "articles/canon-law/example", "biography": "biographies/example", "history-account": "history/example/01-study", "history-parish": "history/catholic-parish-histories/01-example", "seasonal-handbook-1962": "liturgy/roman-rite/1962/seasons/example"}[kind]
+        if spanish:
+            leaf = leaf.replace("articles/", "articles/es-us/", 1)
         record = {"kind": kind, "provider": "gpt", "leaf": leaf, "id": f"gpt/{leaf}", "source_dir": f"src/gpt/{leaf}", "entrypoint": "main.tex", "structure": []}
         for role in ("scope", "source-audit"):
             self.role(record, role, f"research/{role}.md", "An actual research record.\n")
@@ -85,6 +87,24 @@ class ProseChecks(unittest.TestCase):
         self.assertEqual([], check(self.root, record))
         self.put(record, "sections/scope.tex", text.replace("Legal Scope and Currentness", "An argument"))
         self.assertTrue(any("Legal Scope and Currentness block" in e for e in check(self.root, record)))
+
+    def test_spanish_legal_scope_requires_heading_and_dated_evidence(self):
+        record = self.record("article-canon-law", spanish=True)
+        text = ("\\subsection{Ámbito jurídico y vigencia}\n"
+                "CIC de 1983, Iglesia latina. Reformas hasta el 2026-12-15.\n")
+        self.role(record, "scope-appendix", "sections/scope.tex", text)
+        self.put(record, "main.tex", "\\begin{document}\n\\input{sections/scope}\n\\end{document}")
+        self.assertEqual([], check(self.root, record))
+        for missing, diagnostic in (
+            ("Ámbito jurídico", "Ámbito jurídico y vigencia block"),
+            ("CIC", "identified governing law"),
+            ("Iglesia latina", "jurisdiction/persons"),
+            ("Reformas", "amendments/currentness"),
+            ("2026-12-15", "as-of date"),
+        ):
+            with self.subTest(missing=missing):
+                self.put(record, "sections/scope.tex", text.replace(missing, ""))
+                self.assertTrue(any(diagnostic in e for e in check(self.root, record)))
 
     def test_canon_law_constant_appendix_can_be_defined_in_an_import(self):
         record = self.record("article-canon-law")

@@ -9,7 +9,7 @@ from pathlib import Path
 import re
 
 from .reference import (
-    _normal, _plain, commands, markdown_tables, role_paths, role_text,
+    _normal, _plain, _spanish, commands, markdown_tables, role_paths, role_text,
     source_view, substantive, table_rows,
 )
 
@@ -53,8 +53,11 @@ def _legal_scope(root: Path, record: dict, view, errors: list[str]) -> None:
     # and invoke it in their entrypoint; its heading is in the expanded view.
     text = view.text
     headings = [a[0] for name in ("section", "subsection", "subsubsection", "paragraph") for _, a in commands(text, name)]
-    if not any(re.search(r"legal\s+scope", _plain(h), re.I) for h in headings):
-        errors.append("canon-law article requires a reader-facing Legal Scope and Currentness block")
+    spanish = _spanish(root, record)
+    label = "Ámbito jurídico y vigencia" if spanish else "Legal Scope and Currentness"
+    heading = r"ámbito\s+jurídico" if spanish else r"legal\s+scope"
+    if not any(re.search(heading, _plain(h), re.I) for h in headings):
+        errors.append(f"canon-law article requires a reader-facing {label} block")
     scope = role_text(root, record, "scope") + "\n" + text
     # These are presence checks, not an assessment of the law's correctness or
     # present force. Neither date nor jurisdiction is guessed from metadata.
@@ -64,6 +67,12 @@ def _legal_scope(root: Path, record: dict, view, errors: list[str]) -> None:
         "as-of date": r"\b20\d\d-\d\d-\d\d\b",
         "amendments/currentness": r"\b(?:amendment|amendments|currentness|checked|effective|revised)\b",
     }
+    if spanish:
+        requirements.update({
+            "identified governing law": r"\b(?:CIC|CCEO|Codex|Código de Derecho Canónico|Código de Cánones de las Iglesias Orientales)\b",
+            "jurisdiction/persons": r"\b(?:jurisdicción|Iglesia latina|Iglesias orientales|personas|territorio)\b",
+            "amendments/currentness": r"\b(?:enmiendas?|reformas?|revisad[oa]s?|verificad[oa]s?|en vigor)\b",
+        })
     for label, pattern in requirements.items():
         if not re.search(pattern, scope, re.I):
             errors.append(f"canon-law scope lacks {label}")
