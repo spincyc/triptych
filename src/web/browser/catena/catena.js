@@ -212,8 +212,12 @@
     if (held) return held;
     const done = fragmentTexts.get(target.path);
     if (done) return Promise.resolve(M.textCompleted(owner, done));
+    // Print and Expand can ask for a whole chapter at once. The bounded
+    // loaders share each bucket, then retain only the selected pair here.
+    const slice = (pack) => M.packSlice(pack, target.id);
     const load = target.mode === 'packed'
-      ? Promise.all([textPacks.load(target.textPath), appPacks.load(target.apparatusPath)]).then(([tp, ap]) => {
+      ? Promise.all([textPacks.load(target.textPath).then(slice),
+        appPacks.load(target.apparatusPath).then(slice)]).then(([tp, ap]) => {
         if (M.packMissing(tp, target.id) || M.packMissing(ap, target.id)) throw new T.NotFound(target.id);
         return M.packedTextPayload(target.id, tp, ap);
       })

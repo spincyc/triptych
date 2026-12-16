@@ -1014,17 +1014,42 @@
     return Object.freeze([...links.values()].filter(Boolean));
   }
 
+  // Only the projection's own frozen row list can reuse the index. A caller
+  // supplying a subset, reordered rows or a different chapter gets a fresh
+  // lookup restricted to that list and this exact owner.
+  const versionIndexes = new WeakMap();
+
+  function versionIndex(owner, chapterFragments) {
+    const complete = chapterFragments === owner.rows;
+    if (complete && versionIndexes.has(owner)) return versionIndexes.get(owner);
+    const unique = new Map();
+    const reverse = new Map();
+    for (const row of list(chapterFragments)) {
+      if (rowOwners.get(row) === owner) unique.set(row.id, unique.has(row.id) ? null : row);
+    }
+    for (const row of unique.values()) {
+      if (!row || !row.language || row.language === 'en' || !row.text_path || row.text_refused) continue;
+      for (const link of row.english_versions) {
+        const target = unique.get(link.passage_id);
+        if (!target || target.language !== 'en' || target.work_id !== row.work_id) continue;
+        if (!reverse.has(target)) reverse.set(target, []);
+        reverse.get(target).push({ fragment: row, coverage: link.coverage, basis: link.basis });
+      }
+    }
+    const index = { unique, reverse };
+    if (complete) versionIndexes.set(owner, index);
+    return index;
+  }
+
   function englishVersions(fragment, chapterFragments) {
     const owner = rowOwners.get(fragment);
     if (!owner || !fragment.work_id || !fragment.language || fragment.language === 'en' ||
         !fragment.english_versions.length) return [];
-    const rows = list(chapterFragments).filter((row) => rowOwners.get(row) === owner);
+    const { unique } = versionIndex(owner, chapterFragments);
     const versions = [];
     for (const link of fragment.english_versions) {
-      const matches = rows.filter((row) => row.id === link.passage_id);
-      if (matches.length !== 1) continue;
-      const target = matches[0];
-      if (target.work_id === fragment.work_id && target.language === 'en' &&
+      const target = unique.get(link.passage_id);
+      if (target && target.work_id === fragment.work_id && target.language === 'en' &&
           target.text_path && !target.text_refused) {
         versions.push({ fragment: target, coverage: link.coverage, basis: link.basis });
       }
@@ -1038,18 +1063,8 @@
     if (!owner) return [];
     if (fragment.language !== 'en') return englishVersions(fragment, chapterFragments);
     if (!fragment.work_id || !fragment.text_path || fragment.text_refused) return [];
-    const rows = list(chapterFragments).filter((row) => rowOwners.get(row) === owner);
-    const counts = new Map();
-    for (const row of rows) counts.set(row.id, (counts.get(row.id) || 0) + 1);
-    if (counts.get(fragment.id) !== 1 || !rows.includes(fragment)) return [];
-    const sources = [];
-    for (const row of rows) {
-      if (counts.get(row.id) !== 1 || row.work_id !== fragment.work_id || !row.language ||
-          row.language === 'en' || !row.text_path || row.text_refused) continue;
-      const link = row.english_versions.find((item) => item.passage_id === fragment.id);
-      if (link) sources.push({ fragment: row, coverage: link.coverage, basis: link.basis });
-    }
-    return sources;
+    const { reverse } = versionIndex(owner, chapterFragments);
+    return (reverse.get(fragment) || []).map((version) => ({ ...version }));
   }
 
   function versionLabels(versions, bookName, canon) {
@@ -2156,6 +2171,16 @@
   /** True only when `pack` is a valid plain bucket that genuinely lacks `id`. */
   function packMissing(pack, id) {
     return packEntry(pack, id).state === 'missing';
+  }
+
+  // While the other half of a fragment is in flight retain only this
+  // member. Preserve the distinction between an absent and an invalid entry.
+  function packSlice(pack, id) {
+    const entry = packEntry(pack, id);
+    if (entry.state === 'invalid') return null;
+    const slice = Object.create(null);
+    if (entry.state === 'ok') slice[id] = entry.value;
+    return slice;
   }
 
   /** Finalize a fragment body from split canonical text (Sources pack) and
@@ -3970,6 +3995,7 @@
     textAsked: textAsked,
     textTarget: textTarget,
     packMissing: packMissing,
+    packSlice: packSlice,
     packedTextPayload: packedTextPayload,
     fragmentRow: fragmentRow,
     textPayload: textPayload,

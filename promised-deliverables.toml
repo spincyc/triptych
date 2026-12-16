@@ -1,6 +1,32 @@
 schema_version = 1
 
 [[deliverables]]
+id = "triptych-performance-2026-12-16"
+owner = "PROJECT-WORK.md"
+promise = "Reconcile with main, review CPU, memory, Git size and deployment costs, and implement the performance improvements locally."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "build"
+  criterion = "Reduce repeated source and browser processing and bound memory, with tests and independently reproduced product identities."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "reader"
+  criterion = "Bound concurrent Catena pack loads, reuse chapter pairing work and test the original reader behavior."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "deployment"
+  criterion = "Reduce redundant Pages work, preserve deployment and size checks, and prepare a verifiable option for hosting bulk data separately."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "storage"
+  criterion = "Measure checkout and repository costs and reduce avoidable duplication without rewriting history or changing existing evidence."
+  status = "open"
+
+[[deliverables]]
 id = "gpt-es-studies-main-2026-12-15"
 owner = "PROJECT-WORK.md"
 promise = "Rebase Spanish Waves 4A and 5, reconcile the shared records, push to main and check the public result."

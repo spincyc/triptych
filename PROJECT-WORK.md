@@ -5,7 +5,22 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-15.
+Last reconciled: 2026-12-16.
+
+## Reader, build and deployment performance, 16 December 2026
+
+<!-- promised-deliverable: triptych-performance-2026-12-16 -->
+
+The request covers the cold review and the improvements to CPU, memory,
+Git storage, readers and deployment checks. The local branch starts at
+`f344b44c41` on main. The review found that the site builder finished
+last among parallel jobs in seven successful Pages runs. The latest
+[deployment](https://github.com/spincyc/triptych/actions/runs/49694863783)
+measured 456.52 MB against a 500 MB compressed artifact limit.
+
+Implementation and verification are in progress. Preserve publication
+checks, independent source proofs, existing evidence and history.
+Publishing a site or moving its data to another host is separate work.
 
 ## Main integration of Spanish Waves 4A and 5, 15 December 2026
 

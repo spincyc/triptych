@@ -186,9 +186,37 @@ window.Triptych = (function () {
     }
   }
 
-  function createPackLoader(maxEntries) {
+  function createPackLoader(maxEntries, concurrency = 4) {
     const limit = Number.isInteger(maxEntries) && maxEntries > 0 ? maxEntries : 16;
+    const slots = Number.isInteger(concurrency) && concurrency > 0 ? concurrency : 4;
     const cache = new Map();
+    // Keep a single promise per queued or active pack. Evicting one of these
+    // to make room in the LRU would repeat the fetch, inflation and JSON parse.
+    const pending = new Map();
+    const queue = [];
+    let active = 0;
+
+    async function startNext() {
+      if (active >= slots || !queue.length) return;
+      const { path, promise, resolve, reject } = queue.shift();
+      active += 1;
+      try {
+        const value = handedOn(await loadJSON(path), path);
+        // clear() detaches earlier work without abandoning its callers.
+        if (pending.get(path) === promise) {
+          cache.set(path, promise);
+          if (cache.size > limit) cache.delete(cache.keys().next().value);
+        }
+        resolve(value);
+      } catch (error) {
+        reject(error);
+      } finally {
+        if (pending.get(path) === promise) pending.delete(path);
+        active -= 1;
+        startNext();
+      }
+    }
+
     return {
       load: function (packPath) {
         if (cache.has(packPath)) {
@@ -197,17 +225,18 @@ window.Triptych = (function () {
           cache.set(packPath, hit);
           return hit;
         }
-        const pending = loadJSON(packPath);
-        cache.set(packPath, pending);
-        while (cache.size > limit) {
-          cache.delete(cache.keys().next().value);
-        }
-        pending.catch(function () {
-          if (cache.get(packPath) === pending) cache.delete(packPath);
+        if (pending.has(packPath)) return pending.get(packPath);
+        let resolve, reject;
+        const promise = new Promise(function (accept, fail) {
+          resolve = accept;
+          reject = fail;
         });
-        return pending;
+        pending.set(packPath, promise);
+        queue.push({ path: packPath, promise, resolve, reject });
+        startNext();
+        return promise;
       },
-      clear: function () { cache.clear(); }
+      clear: function () { cache.clear(); pending.clear(); }
     };
   }
 

@@ -30,7 +30,7 @@ function loadCore({ resources = {}, metaDataBase = '', search = '', noDecompress
     DecompressionStream: noDecompress ? undefined : DecompressionStream,
     fetch: async (url, options) => {
       fetches.push({ url: String(url), options });
-      if (onFetch) onFetch(String(url), options);
+      if (onFetch) await onFetch(String(url), options);
       const body = resources[String(url)];
       if (body === undefined) {
         return { ok: false, status: 404, text: async () => '', arrayBuffer: async () => new ArrayBuffer(0) };
@@ -92,6 +92,51 @@ test('createPackLoader deduplicates concurrent requests and evicts LRU entries',
   assert.equal(fetches.length, 3);
   await loader.load('b.json.gz'); // re-fetched
   assert.equal(fetches.length, 4);
+});
+
+test('pack requests share queued and active work even beyond the LRU capacity', async () => {
+  let release;
+  const gate = new Promise(resolve => { release = resolve; });
+  const names = Array.from({ length: 40 }, (_, n) => n + '.json.gz');
+  const resources = Object.fromEntries(names.map(id => ['../browse/' + id, JSON.stringify({ id })]));
+  const { T, fetches } = loadCore({ resources, onFetch: () => gate });
+  const loader = T.createPackLoader(2, 3);
+  const first = names.map(loader.load);
+  for (const [n, name] of names.entries()) assert.equal(loader.load(name), first[n]);
+  assert.equal(fetches.length, 3);
+  release();
+  assert.deepEqual((await Promise.all(first)).map(pack => pack.id), names);
+  assert.deepEqual(fetches.map(({ url }) => url), Object.keys(resources));
+});
+
+test('pack failure releases a slot and a retry makes a fresh request', async () => {
+  const resources = { '../browse/next.json': '{}' };
+  const { T, fetches } = loadCore({ resources });
+  const loader = T.createPackLoader(2, 1);
+  const first = loader.load('missing.json');
+  const next = loader.load('next.json');
+  await assert.rejects(first, T.NotFound);
+  await next;
+  resources['../browse/missing.json'] = '{"ok":true}';
+  assert.equal((await loader.load('missing.json')).ok, true);
+  assert.equal(fetches.length, 3);
+});
+
+test('clear detaches pending packs so a late completion cannot replace fresh data', async () => {
+  let release;
+  const gate = new Promise(resolve => { release = resolve; });
+  const resources = { '../browse/a.json': '{"id":"fresh"}' };
+  let count = 0;
+  const { T } = loadCore({ resources, onFetch: () => ++count === 1 ? gate : undefined });
+  const loader = T.createPackLoader(1, 2);
+  const old = loader.load('a.json');
+  loader.clear();
+  const fresh = loader.load('a.json');
+  assert.equal((await fresh).id, 'fresh');
+  resources['../browse/a.json'] = '{"id":"old"}';
+  release();
+  assert.equal((await old).id, 'old');
+  assert.equal(loader.load('a.json'), fresh);
 });
 
 test('meta triptych-data-base configures cross-origin dataBaseUrl with credentials omit', async () => {
