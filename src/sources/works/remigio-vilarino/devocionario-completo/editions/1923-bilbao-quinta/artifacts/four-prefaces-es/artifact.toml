@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.four-prefaces-es"
+edition_id = "edition.remigio-vilarino.devocionario-completo.1923-bilbao-quinta"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The 1923 Spanish wording is public domain in the United States by expiration of the publication term, even allowing restoration under 17 USC §§ 104A(a)(1)(B), 304–305. See https://www.copyright.gov/circs/circ38b.pdf and https://guides.library.cornell.edu/copyright/publicdomain. Only the historical wording is transcribed. No rights are asserted in the scan or OCR."
+derived_from = "artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.amadores-pdf-6b430b6f"
+provenance = "Remigio Vilariño, Devocionario completo, Bilbao, fifth edition, 1923. Checked the title and imprimatur on PDF pages 3–4 and all four Prefaces on PDF pages 157–158, 196, 206–207 and 315 at 200 dpi, with a second reading of the relevant lines at 400 dpi. The page images control wording."
+transformation = "Correct the embedded text against the images. Join print wraps and divided words. Preserve spelling including Angeles without an accent. Each row begins after Prefacio and ends at the colon introducing the separate Sanctus. Omit headings, running matter, rubrics and the abbreviated Santo cues. The first column identifies the corresponding body in the reader."
+retrieved = "2026-12-16"
+sha256 = "7ccd1d55ad3b92bea4c8b164046455987678c60a1008c53bd6de6f8acbe0758c"
+byte_size = 2639
+path = "src/sources/works/remigio-vilarino/devocionario-completo/editions/1923-bilbao-quinta/artifacts/four-prefaces-es/text.tsv"
+encoding = "utf-8"
+indexable = true
+notes = "These pages give the historical Spanish alone. No Latin printing used by Vilariño is identified. The four preface passages compare his wording with the corresponding Mame 1922 Latin. Existing comparisons with later Latin editions belong to the respective Ordinary inventories. The limits for the postconciliar reader are recorded in liturgical-spanish-us-rights-v1.toml under historical_prefaces."

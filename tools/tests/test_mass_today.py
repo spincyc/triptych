@@ -41,7 +41,8 @@ class BibleManifestProducts(unittest.TestCase):
             self.active = False
 
     def test_verified_manifest_controls_language_and_named_selection(self):
-        rows = [{"id": "latin", "language": "la"}, {"id": "english", "language": "en"}]
+        rows = [{"id": "latin", "language": "la"}, {"id": "english", "language": "en"},
+                {"id": "torres-amat", "language": "es"}]
         (self.data / "bibles.json").write_text(json.dumps({"bibles": rows}))
         legacy = self.root / "src/web/data"
         legacy.mkdir(parents=True)
@@ -58,6 +59,8 @@ class BibleManifestProducts(unittest.TestCase):
               patch.object(Path, "read_text", read)):
             self.assertEqual(today.indexed_bibles(), rows)
             self.assertEqual(today.default_bible("en"), rows[1])
+            self.assertEqual(today.default_bible("es"), rows[2])
+            self.assertIn("es", today.SUPPORTED_LANGUAGES)
             self.assertEqual(today.indexed_bible("latin"), rows[0])
         self.assertFalse(self.active)
 
@@ -82,6 +85,17 @@ class BibleManifestProducts(unittest.TestCase):
 
 
 class DatedFormState(unittest.TestCase):
+    def test_spanish_prayers_use_only_a_matching_witness(self):
+        proper = {"text": "Domine", "untranslated": [{"lang": "en", "state": "unavailable"}]}
+        gap = today.language_projection(proper, "es", None)
+        self.assertEqual(gap["status"], "unavailable")
+        self.assertNotIn("fallback", gap)
+        self.assertEqual(gap["reason"], "no-requested-language-text")
+        self.assertEqual(today._calendars.texts_of(proper, "es")[0][0], "")
+        proper["translations"] = [{"lang": "es", "text": "Señor", "source_label": "Testigo"}]
+        self.assertTrue(today.language_projection(proper, "es", None)["held"])
+        self.assertEqual(today._calendars.texts_of(proper, "es"), [("Señor", "Testigo", "")])
+
     def test_ordinary_hymns_receive_the_office_of_the_readable_branch(self):
         winner = {"key": "nativitate-domini-octave", "nature": "feast"}
         mass = today._SourceMass({"key": winner["key"]})

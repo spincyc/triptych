@@ -34,6 +34,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 import _calendar_ics  # noqa: E402
+import _missal_coverage  # noqa: E402
 import _reading_plan_ics  # noqa: E402
 from _corpus import (  # noqa: E402
     CorpusError,
@@ -3983,8 +3984,10 @@ def validate_proper_search_payload(payload: object, label: str, calendar: str) -
         if coverage["denominator"] != "represented-units":
             fail(f"{where}.coverage.denominator", "requires the represented-unit basis")
         languages = coverage["languages"]
-        if not isinstance(languages, list) or [entry.get("lang") for entry in languages if isinstance(entry, dict)] != ["la", "en"] or len(languages) != 2:
-            fail(f"{where}.coverage.languages", "must declare Latin then English")
+        if (not isinstance(languages, list)
+                or not all(isinstance(entry, dict) for entry in languages)
+                or tuple(entry.get("lang") for entry in languages) != _missal_coverage.LANGUAGES):
+            fail(f"{where}.coverage.languages", "must declare " + ", ".join(_missal_coverage.LANGUAGES) + " in order")
         for index, entry in enumerate(languages):
             here = f"{where}.coverage.languages[{index}]"
             entry = fields(entry, {
@@ -9253,6 +9256,32 @@ def parsed_html(path: Path) -> LinkParser:
     return parser
 
 
+def _day_language_fragments(output: Path) -> set[str]:
+    """Catalog links set a Bible and its prayer language, leaving the missal to the reader."""
+    def read(relative: str) -> dict:
+        path = output / SITE_DATA_ROOT / relative
+        return load_json_file(path, relative) if path.is_file() else {}
+
+    # Day offers the intersection of calendars with rubrics and Propers. A
+    # saved missal can be any of them, so each must offer this language.
+    calendars = {row["calendar"] for row in read("structure/rubrics/index.json").get("calendars", [])}
+    offered = [row for row in read("structure/propers/index.json").get("missals", []) if row["id"] in calendars]
+    if not offered:
+        return set()
+    bibles = read("bibles.json").get("bibles", [])
+    languages = {row["language"] for row in bibles if row.get("language")}
+    for missal in offered:
+        calendar = missal["id"]
+        reader = missal.get("reader_file")
+        stem = f"structure/propers/reader/{calendar}.json"
+        if not SAFE_TYPED_KEY_RE.fullmatch(calendar) or reader not in (stem, stem + ".gz"):
+            return set()
+        coverage = read(reader).get("coverage", {})
+        languages.intersection_update(row["lang"] for row in coverage.get("languages", []))
+    return {f'bible={row["id"]}&orations={row["language"]}' for row in bibles
+            if row.get("language") in languages}
+
+
 def _valid_scripture_track_fragment(
     target: Path, output_resolved: Path, fragment: str, cache: dict[str, object]
 ) -> bool:
@@ -9346,11 +9375,15 @@ def verify_links(output: Path, parse: Callable[[Path], LinkParser] = parsed_html
             if parts.fragment and target.suffix == ".html":
                 target_record = parsers.get(target.resolve())
                 target_parser = target_record[1] if target_record else None
-                if target_parser is None or unquote(parts.fragment) not in target_parser.ids:
-                    if not _valid_scripture_track_fragment(
-                        target, output_resolved, parts.fragment, fragment_cache
-                    ):
-                        errors.append(f"{relative}: missing fragment target: {href}")
+                if target_parser is not None and unquote(parts.fragment) in target_parser.ids:
+                    continue
+                if target == output_resolved / "liturgy/day.html" and parts.fragment.startswith("bible="):
+                    if "day" not in fragment_cache:
+                        fragment_cache["day"] = _day_language_fragments(output_resolved)
+                    if parts.fragment in fragment_cache["day"]:
+                        continue
+                if not _valid_scripture_track_fragment(target, output_resolved, parts.fragment, fragment_cache):
+                    errors.append(f"{relative}: missing fragment target: {href}")
     return errors
 
 

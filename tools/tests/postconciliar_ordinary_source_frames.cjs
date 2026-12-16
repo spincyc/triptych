@@ -144,7 +144,7 @@ if (mode === 'source') {
     assert(parent, 'the published semantic parent is retained: ' + key);
     assert.equal(parent.kind, 'rubric');
     assert.equal(parent.translations, null, 'no fragment claims the whole parent');
-    assert.deepEqual(parent.absent, {english: 'not-a-text', latin: 'not-a-text'});
+    assert.deepEqual(parent.absent, {english: 'not-a-text', latin: 'not-a-text', spanish: 'not-a-text'});
     cases++;
   }
   for (const key of [initial('signum-crucis'), ...greetingKeys,
@@ -160,15 +160,17 @@ if (mode === 'source') {
     [communion('beati-ad-cenam'), ['priest']],
     [communion('domine-non-sum-dignus'), ['all']]
   ]);
-  for (const [key, speakers] of roles) for (const lang of ['en', 'la']) {
+  for (const [key, speakers] of roles) for (const lang of ['en', 'la', 'es']) {
     const held = translation(key, lang);
     assert.deepEqual(held.turns.map(turn => turn.speaker), speakers, key + ':' + lang);
     assert(held.turns.every(turn => turn.dialogue_role === null));
     assert.equal(held.reading_note.trim().length > 0, true, key + ' has default qualification');
-    assert(!Object.hasOwn(held, 'target_wording'), 'no authenticated2008 identity is invented');
     if (lang === 'la') {
       assert.equal(held.relation, 'antecedent');
-      assert.equal(held.collation, 'uncollated');
+      assert.equal(held.collation, 'collated');
+      assert.equal(held.target_wording, 'word-exact');
+    } else {
+      assert(!Object.hasOwn(held, 'target_wording'), 'Latin target identity does not pass to a translation');
     }
     cases++;
   }
@@ -177,6 +179,8 @@ if (mode === 'source') {
     greetingIds.map((id, index) => [id, index === 0]));
   assert(group.options[3].name.startsWith('Bishop only'));
   assert.equal(elements.get(bishopKey).speaker, 'bishop');
+  assert.match(translation(bishopKey, 'es').reading_note, /Jn 20, 19 reservado al obispo/);
+  assert.match(translation(communion('beati-ad-cenam'), 'es').reading_note, /omite «nuptiarum»/);
   for (const lang of ['en', 'la']) {
     assert.match(translation(bishopKey, lang).reading_note, /John 20:19/);
     assert.match(translation(bishopKey, lang).reading_note, /Bishop-only/);
@@ -186,7 +190,7 @@ if (mode === 'source') {
     cases++;
   }
 } else if (mode === 'selection') {
-  for (const language of ['en', 'la']) for (const option of [null, ...greetingIds]) {
+  for (const language of ['en', 'la', 'es']) for (const option of [null, ...greetingIds]) {
     const events = adapt(option, language).events;
     const expected = option || greetingIds[0];
     const selected = greetingEvents(events);
@@ -211,7 +215,7 @@ if (mode === 'source') {
   }
   assert.throws(() => adapt('not-a-held-greeting', 'en'), /explicit Ordinary option is not held/);
 } else if (mode === 'rendering') {
-  for (const language of ['en', 'la']) for (const option of [null, ...greetingIds]) {
+  for (const language of ['en', 'la', 'es']) for (const option of [null, ...greetingIds]) {
     for (const display of ['selected', 'latin-and-selected']) {
       const frame = render(option, language, display);
       const expected = initial(option || greetingIds[0]);
@@ -231,7 +235,7 @@ if (mode === 'source') {
           const witness = ordinary.translations.find(row =>
             row.source_id === held.source_id && row.lang === side.lang);
           assert(witness);
-          assert.equal(source[0].textContent, 'Source: ' + witness.label);
+          assert.equal(source[0].textContent, (side.lang === 'es' ? 'Fuente · ' : 'Source: ') + witness.label);
           const spoken = side.node.querySelectorAll('.ordinary-turn-text');
           assert.equal(spoken.length, held.turns.length);
           assert(spoken.every(span => !span.textContent.includes(held.reading_note)));
@@ -253,9 +257,9 @@ if (mode === 'source') {
           assert.equal(turns.length, 1);
           assert.equal(turns[0].getAttribute('data-speaker'), 'bishop');
           const cue = side.node.querySelector('.ordinary-turn-cue');
-          assert.equal(cue.querySelector('.visually-hidden').textContent, 'Bishop');
+          assert.equal(cue.querySelector('.visually-hidden').textContent, side.lang === 'es' ? 'Obispo' : 'Bishop');
           const mark = cue.querySelector('.cue-mark');
-          assert.equal(mark.getAttribute('data-cue'), 'B');
+          assert.equal(mark.getAttribute('data-cue'), side.lang === 'es' ? 'O' : 'B');
           assert.equal(mark.getAttribute('aria-hidden'), 'true');
           assert.equal(mark.hasAttribute('data-dialogue-mark'), false);
           if (side.lang === 'en') assert.match(side.node.textContent,
@@ -276,7 +280,7 @@ if (mode === 'source') {
     ['versicle', 'response', 'versicle', 'response', 'versicle', 'response']);
   assert.match(english.reading_note, /sixfold/i);
   assert.match(english.reading_note, /not a verbatim.*1861|not.*approved/i);
-  for (const language of ['en', 'la']) for (const option of ['pa-i', 'pa-ii', 'pa-iii']) {
+  for (const language of ['en', 'la', 'es']) for (const option of ['pa-i', 'pa-ii', 'pa-iii']) {
     const choices = {'penitential-act': option};
     const events = adapt(null, language, '2027-01-06', 'solemnity', choices).events;
     const selected = events.filter(event => event.id === 'ordinary-element/' + initial('kyrie'));
@@ -293,7 +297,7 @@ if (mode === 'source') {
     cases++;
   }
 } else if (mode === 'order') {
-  for (const language of ['en', 'la']) for (const option of [null, ...greetingIds]) {
+  for (const language of ['en', 'la', 'es']) for (const option of [null, ...greetingIds]) {
     const events = adapt(option, language).events;
     const chosen = initial(option || greetingIds[0]);
     assertIncreasing(events, [initial('introitus'), initial('signum-crucis'),

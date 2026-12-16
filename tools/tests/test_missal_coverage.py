@@ -154,6 +154,28 @@ VIGIL_CONSULTATION_ROLES = {
 
 
 class CoverageTests(unittest.TestCase):
+    def test_spanish_has_its_own_source_and_coverage_partition(self):
+        owner = {"source": "mixed", "text": "Latin", "citations": [{"ref": "Psalm 1"}],
+                 "translations": [{"lang": "en", "source_id": "english", "text": "English"}]}
+        proper = coverage.unit(owner, target_id="proper", occurrence_id="proper")
+        ordinary = coverage.unit({"translations": [
+            {"lang": "es", "text": "Texto de prueba", "rights": "project-created",
+             "source_id": "spanish"},
+        ]}, target_id="ordinary", occurrence_id="ordinary", component="ordinary-body")
+        report = coverage.summarize([proper, ordinary], "selection")
+        coverage.validate_summary(report)
+        self.assertEqual([row["lang"] for row in report["languages"]], ["la", "en", "es"])
+        spanish = report["languages"][2]
+        self.assertEqual((spanish["targets"], spanish["available_targets"]), (2, 1))
+        self.assertEqual(spanish["scripture_targets"], 1)
+        self.assertEqual(spanish["relationships"]["study-translation"], 1)
+        self.assertEqual([row["id"] for row in spanish["witnesses"]], ["spanish"])
+        self.assertEqual(proper["languages"][2]["availability"], "not-sourced")
+        self.assertEqual(proper["languages"][2]["witnesses"], [])
+        report["languages"].pop()
+        with self.assertRaisesRegex(ValueError, "Spanish"):
+            coverage.validate_summary(report)
+
     def test_duplicate_witness_and_alias_do_not_inflate_targets_or_available_uses(self):
         witness = {"source_id": "edition.one", "artifact_id": "artifact.one", "label": "Witness"}
         owner = {"source": "composed", "translations": [
@@ -426,9 +448,9 @@ class GeneratorCoverageTests(unittest.TestCase):
 
     def test_generator_visits_nested_cycles_and_reuses_canonical_owner(self):
         propers = tool("mass-propers")
-        source = {"name": "Acclamation", "cycles": {
+        source = {"name": "Acclamation", "source": "scripture", "cycles": {
             "A": {"source": "composed", "text": "Latin"},
-            "B": {"source": "scripture", "verses": []},
+            "B": {"verses": []},
         }}
         owner = {"key": "owner", "name": "Owner", "propers": [source]}
         borrowed = {"key": "borrowed", "name": "Borrowed", "takes_from": {"mass": "owner"}}
@@ -453,6 +475,9 @@ class GeneratorCoverageTests(unittest.TestCase):
         self.assertEqual(english(report["coverage"])["occurrences"], 2)
         self.assertEqual(english(report["coverage"])["scripture_occurrences"], 2)
         self.assertIsNone(report["masses"][0]["propers"][0]["coverage"])
+        cycles = report["masses"][0]["propers"][0]["cycles"]
+        self.assertEqual(cycles["A"]["languages"][2]["status"], "unavailable")
+        self.assertEqual(cycles["B"]["languages"][2]["status"], "scripture-delegated")
         left, right = [coverage.proper_units(mass) for mass in report["masses"]]
         self.assertEqual(left[0]["target_id"], right[0]["target_id"])
         self.assertNotEqual(left[0]["occurrence_id"], right[0]["occurrence_id"])
@@ -631,11 +656,13 @@ class RealCorpusCoverageTests(unittest.TestCase):
         missal_text = {"Introit", "Lesson", "Gospel", "Offertory", "Communion"}
         self.assertEqual(set(roman), {"Collect", "Alleluia", "Sequence", "Secret", "Postcommunion"}
                          | missal_text)
-        for name, (latin, _) in roman.items():
+        for name, (latin, _, spanish) in roman.items():
             with self.subTest(name=name):
                 self.assertEqual((latin["availability"], latin["relationship"], latin["collation"],
                                   latin["publication_basis"]),
                                  ("available", "exact-target", "collated", "public-domain"))
+                self.assertEqual(spanish["availability"], "not-sourced")
+                self.assertEqual(spanish["witnesses"], [])
         # C3: the chants and readings carry the Missal's own wording, not a
         # Bible reconstruction. Their scriptural constituents stay typed apart,
         # on the unit's scripture component, and no unit is itself a
@@ -664,7 +691,7 @@ class RealCorpusCoverageTests(unittest.TestCase):
                            "Alleluia": "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945",
                            "Sequence": "edition.edward-caswall.lyra-catholica.london-1849"}
         self.assertEqual(set(roman), set(english_witness))
-        for name, (_, english_row) in roman.items():
+        for name, (_, english_row, _) in roman.items():
             with self.subTest(name=name, lang="en"):
                 if name in english_witness:
                     self.assertEqual((english_row["availability"], english_row["relationship"]),
@@ -673,12 +700,13 @@ class RealCorpusCoverageTests(unittest.TestCase):
                                      [english_witness[name]])
                     self.assertEqual([row["relationship"] for row in english_row["witnesses"]],
                                      ["historical-antecedent"])
-        latin_summary, english_summary = mass("roman-1962")["coverage"]["languages"]
+        latin_summary, english_summary, spanish_summary = mass("roman-1962")["coverage"]["languages"]
+        self.assertEqual((spanish_summary["targets"], spanish_summary["available"]), (10, 0))
         self.assertEqual((latin_summary["targets"], latin_summary["exact_target"]), (10, 10))
         self.assertEqual((english_summary["available"],
                           english_summary["relationships"]["historical-antecedent"]), (10, 10))
         # Pre-1955 inherits 1962's bodies uncollated: never exact-target there.
-        for name, (latin, english_row) in bodies("roman-pre-1955").items():
+        for name, (latin, english_row, _) in bodies("roman-pre-1955").items():
             with self.subTest(calendar="roman-pre-1955", name=name):
                 self.assertNotEqual(latin["relationship"], "exact-target")
                 if name == "Sequence":

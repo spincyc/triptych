@@ -131,17 +131,20 @@ class ScriptureBodyAccountingTests(unittest.TestCase):
                               cycle_family="cycles", cycle="A", translation_body_languages=["en"])
         for field in ("target_id", "occurrence_id", "component", "body_languages", "scripture_component"):
             self.assertEqual(before[field], after[field], field)
-        la_before, en_before = before["languages"]
-        la_after, en_after = after["languages"]
+        la_before, en_before, es_before = before["languages"]
+        la_after, en_after, es_after = after["languages"]
         self.assertEqual(la_before, la_after)
         self.assertEqual(la_after["relationship"], "bible-reconstruction")
+        self.assertEqual(es_before, es_after)
+        self.assertEqual(es_after["relationship"], "bible-reconstruction")
+        self.assertEqual(es_after["witnesses"], [])
         self.assertEqual(en_before["availability"], "not-publishable")
         self.assertEqual(en_after["availability"], "available")
         self.assertEqual(en_after["relationship"], "study-translation")
         for unit in (before, after):
             summary = coverage.summarize([unit], "selection")
             coverage.validate_summary(summary)
-            self.assertEqual([row["targets"] for row in summary["languages"]], [0, 1])
+            self.assertEqual([row["targets"] for row in summary["languages"]], [0, 1, 0])
         unscoped = coverage.unit(positive, target_id=target, occurrence_id="appointed")
         self.assertEqual(unscoped["component"], "scripture")
         self.assertNotIn("body_languages", unscoped)

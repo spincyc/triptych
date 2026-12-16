@@ -367,9 +367,67 @@ public_domain = "Refused. The Spanish translation dates from 2014 and 2017 with 
 standing_licence = "Refused. No standing grant for the Misal Romano's Spanish or the Leccionario is published by the CEM, the CEPL or the USCCB."
 existing_project_permission = "Refused. The project holds no written permission from any of them."
 authorized_syndication = "Open for readings only and not implemented. The USCCB Spanish daily-readings RSS feed may be displayed on a free site; it reaches no Missal text and never a stored corpus. The chosen presentation is a link to the day's page."
-earlier_witness = "Refused for the Misal Romano. No public-domain Spanish antecedent of a postconciliar oration is registered, and the antecedent route of liturgical-english-rights-v1.toml would need a named Spanish antecedent, a shown Latin identity and an enumerated difference list for each prayer. None is attempted here."
+earlier_witness = "Refused for the Misal Romano. The separately credited historical Prefaces in [historical_prefaces] are available only on their own evidence. No general permission follows from those four comparisons."
 project_translation = "Refused for orations. The maintainer's 2026-12-12 decision gives each oration as its Latin incipit with a Spanish description and no Spanish text; this record also holds that a project Spanish rendering of a reform-composed prayer would not escape the Latin claim."
 public_domain_bible = "Open, separately. A public-domain Spanish Bible may serve as a labelled study text, never as the Leccionario's text, under its own rights record and THIRD_PARTY.md entry."
+
+[historical_prefaces]
+recorded_on = "2026-12-16"
+basis = "public-domain"
+scope = """
+Remigio Vilariño, Devocionario completo, fifth edition (Bilbao, 1923),
+title and imprimatur on pp. 3–4, PDF SHA-256
+6b430b6ff83e34b45142aed2188945df170465a9f234bf44aee4d636d2fca2ff.
+The United States basis is publication before 1931. Four historical Spanish
+Prefaces through the introduction to the Sanctus were checked clause by
+clause against Mame 1922 and agree in substance. Nativity I is on printed
+pp. 155–156, Lent IV on p. 194, Exaltation of the Cross on pp. 204–205 and
+Dead I on p. 313. Vilariño prints only Spanish here. Each passage records
+the differences. The corresponding Latin entries in
+postconciliar-ordo-missae-v1.toml establish the comparison with 2002 and
+its limits for 2008. The Spanish is Vilariño’s historical wording throughout.
+This finding covers those words with that credit in source Git, generated
+browser data and study readers. It clears no modern Missal text, scan or OCR.
+"""
+
+[historical_sunday_prayers]
+recorded_on = "2026-12-16"
+basis = "public-domain"
+edition = "edition.remigio-vilarino.devocionario-completo.1923-bilbao-quinta"
+scope = """
+The United States basis and the scan identity are those of [historical_prefaces].
+Each admitted Collect, Secret or Postcommunion for a Sunday or named feast
+requires its own checked Vilariño passage and comparison with
+the traditional Latin at its appointed place. Only the particular 1962 or
+earlier witness for which that comparison is recorded may carry the historical
+Spanish. The Bonn witness is assessed independently. Preserve the devotional
+book’s printed conclusions, including abbreviations and ellipses. Only those
+credited historical words enter Git, generated data and study readers. No
+identity with the Spanish Misal Romano and no right to reproduce a modern
+translation follow from these findings.
+"""
+
+[historical_ordinary_study]
+recorded_on = "2026-12-16"
+basis = "project-created"
+work = "work.triptych.ordinary-study-spanish"
+scope = """
+New, unapproved Spanish for study of the older Ordinary witnesses already
+admitted under the liturgical text policy §§1, 8.2 and 10. Each selection
+names its calendar and Ordinary element and pins the independent historical
+Latin or Greek source. Only the public-domain source bodies and the named
+Triptych arrangements of preexisting words supply this study. The source
+record for the 1962 Canon continuation also identifies the narrow St Joseph
+clause decision in missale-romanum-1962-facsimile-rights-v1.toml.
+No qualified-public-domain source or wording composed by the reform enters
+these renderings. A shared prayer is read in its older form, with the
+historical witness named beside it. No identity with the current Missal is
+claimed. The three variable orations remain outside this study.
+Triptych’s new translations are offered under CC BY 4.0 for the source
+repository, its data projections and labelled study readers. This is no
+permission to reproduce the Misal Romano or a Leccionario, supply substitute
+texts for celebration or present a study translation as liturgically approved.
+"""
 
 [[permission_requests]]
 id = "spanish-sunday-collect"

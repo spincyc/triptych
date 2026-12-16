@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.sunday-orations-es-1c7ac532"
+edition_id = "edition.remigio-vilarino.devocionario-completo.1923-bilbao-quinta"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The 1923 Spanish wording is public domain in the United States by expiration of the publication term, even allowing restoration under 17 USC §§ 104A(a)(1)(B), 304–305. See https://www.copyright.gov/circs/circ38b.pdf and https://guides.library.cornell.edu/copyright/publicdomain. Only the historical wording is transcribed. No rights are asserted in the scan or OCR."
+derived_from = "artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.amadores-pdf-6b430b6f"
+provenance = "Remigio Vilariño, Devocionario completo, fifth edition, Bilbao, 1923. Checked individual Mass prayers within PDF pages 147–318 against their page images, using the embedded text to locate lines and reading doubtful forms at higher magnification. Each admitted appointment was compared with the full independently recorded Latin prayer. The devotional prints no parallel Latin here."
+transformation = "Transcribe the Spanish prayer following the heading, including the printed conclusion or its abbreviation. Omit headings, rubrics, unrelated adjacent material and running matter. The prayers commemorating the first Sunday after Pentecost are separately identified under Trinity. Join divided words and line wraps. Correct OCR against the image, retaining historical spelling and word order. Each TSV row adds the 1962 calendar key, printed page or range, one-based PDF page or range, and SHA-256 digests of the independently compared Latin texts. Only the final column transcribes Vilariño’s words."
+retrieved = "2026-12-16"
+sha256 = "1c7ac532f4ad9832d263770e23f40a6d2fec6aa163a145757dc0a6a5cdf05d73"
+byte_size = 63336
+path = "src/sources/works/remigio-vilarino/devocionario-completo/editions/1923-bilbao-quinta/artifacts/sunday-orations-es-1c7ac532/orations.tsv"
+encoding = "utf-8"
+indexable = true
+notes = "The source_latin_sha256 digest identifies the exact 1962 Latin body, including any final newline. The optional bonn_latin_sha256 digest identifies a separately collated pre-1955 body from the Bonn target overrides, excluding the physical text line ending. A blank cell provides no Bonn evidence. The historical text gives no authority for a later calendar, its rubrics or its Latin. No Spanish conclusion has been composed or expanded. The Mass appointment controls. The Immaculate Conception Collect on PDF p. 296 is clipped. No rubric assigns the related novena prayer on PDF pp. 382–383 to this Mass. The first All Souls Collect and Postcommunion on PDF pp. 311 and 315 change the type of conclusion. No rubric assigns the comparable prayers of the daily Requiem on PDF pp. 322 and 324 to those places. These three slots are excluded."

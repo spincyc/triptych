@@ -118,6 +118,10 @@ EDITIONS: dict[str, tuple[str, str]] = {
         "vulgate",
         "catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts",
     ),
+    "torres-amat": (
+        "vulgate",
+        "felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts",
+    ),
     "catholic-public-domain-version": (
         "vulgate",
         "ronald-conte/catholic-public-domain-version/editions"
@@ -173,6 +177,8 @@ class Departure(NamedTuple):
     cited_opening: str
     printed_opening: str
     note: str
+    # Some tables describe the printed verse and the verses it absorbs separately.
+    absorbed_note: str = ""
 
 
 # The declared departures, per edition. Nothing is derived from a count here:
@@ -292,6 +298,89 @@ DEPARTURES: dict[str, tuple[Departure, ...]] = {
             "alleluja lauda jerusalem dominum lauda deum tuum",
             "as at Psalm 115: the Vulgate opens Psalm 147 at verse 12 and this "
             "edition restarts it at 1",
+        ),
+    ),
+    "torres-amat": (
+        Departure(
+            19, IDENTITY, (1, 8), (1, 8),
+            "unto the end a psalm for david",
+            "para el fin salmo de david", "",
+        ),
+        Departure(
+            19, SPLIT, (9, 9), (9, 10),
+            "they are bound and have fallen but",
+            "ellos se hallaron envueltos en los lazos",
+            "this printing gives *Oh Señor, salva al rey* a verse of its own "
+            "where the concordance's witness carries it at the end of verse 9",
+        ),
+        Departure(
+            42, IDENTITY, (1, 3), (1, 3),
+            "a psalm for david judge me o",
+            normalize("Salmo de David. Júzgame tú, oh Dios"), "",
+        ),
+        Departure(
+            42, MERGED, (4, 4), (4, 4),
+            "and i will go in to the",
+            normalize("Y me acercaré al altar de Dios"),
+            "the verse boundary moves inside this psalm: this printing's verse 4 "
+            "carries *Cantaré tus alabanzas con la cítara* as well, which the "
+            "concordance's witness numbers 5, as the Clementine's verse 4 carries "
+            "*Confitebor tibi in cithara*",
+        ),
+        Departure(
+            42, DISPLACED, (5, 5), None,
+            "to thee o god my god i", "",
+            "the cited verse is divided between this printing's 4 and 5 and no "
+            "single printed verse carries it whole",
+        ),
+        Departure(
+            42, MERGED, (6, 6), (5, 5),
+            "hope in god for i will still",
+            normalize("¿Por qué estás tú triste, oh alma"),
+            "this printing's verse 5 opens with the *¿Por qué estás tú triste?* the "
+            "concordance's witness numbers 5 and goes on with its verse 6, *Espera en Dios*",
+        ),
+        Departure(
+            115, RENUMBER, (10, 19), (1, 10),
+            "i have believed therefore have i spoken",
+            normalize("Aleluya. Creí á Dios; por eso hablé"),
+            "the Vulgate numbers this psalm as the continuation of Psalm 114 and opens "
+            "it at verse 10; this printing restarts it at 1, as the Clementine e-text "
+            "does, so every verse stands nine lower",
+        ),
+        Departure(
+            125, IDENTITY, (1, 5), (1, 5),
+            "when the lord brought back the captivity",
+            normalize("Cántico gradual. Cuando el Señor hará volver"), "",
+        ),
+        Departure(
+            125, MERGED, (6, 7), (6, 6),
+            "going they went and wept casting their",
+            "cuando iban esparcian llorando sus semillas mas",
+            "this printing's verse 6 carries the cited verse and the next, *mas "
+            "cuando vuelvan*, as the Clementine's verse 6 does",
+            absorbed_note="this printing gives no verse 7; its words stand at the end of verse 6",
+        ),
+        Departure(
+            135, IDENTITY, (1, 25), (1, 25),
+            "alleluia praise the lord for he is",
+            normalize("Aleluya. Alabad al Señor, porque es infinitamente"), "",
+        ),
+        Departure(
+            135, MERGED, (26, 27), (26, 26),
+            "give glory to the god of heaven",
+            "bendecid pues al dios del cielo porque",
+            "this printing's verse 26 carries the cited verse and the next, "
+            "*Bendecid al Señor de los señores*, as the Clementine's verse 26 does",
+            absorbed_note="this printing gives no verse 27; its words stand at the end of verse 26",
+        ),
+        Departure(
+            147, RENUMBER, (12, 20), (1, 9),
+            "alleluia praise the lord o jerusalem praise",
+            normalize("Aleluya. Alaba al Señor, oh Jerusalem; alaba"),
+            "the Vulgate numbers this psalm as the continuation of Psalm 146 and opens "
+            "it at verse 12; this printing restarts it at 1, as the Clementine e-text "
+            "does, so every verse stands eleven lower",
         ),
     ),
     "catholic-public-domain-version": (
@@ -540,6 +629,11 @@ def _check_opening(
 def _check_shape(where: str, entry: Departure) -> None:
     if entry.relation not in RELATIONS:
         raise PsalterError(f"{where}: unknown relation {entry.relation!r}")
+    if entry.absorbed_note and (
+        entry.relation != MERGED or not entry.cited or entry.cited[0] == entry.cited[1]
+        or not entry.absorbed_note.strip()
+    ):
+        raise PsalterError(f"{where}: an absorbed verse note needs a merge of multiple verses")
     if entry.relation == DISPLACED and (entry.cited is None or entry.printed is not None):
         raise PsalterError(
             f"{where}: {DISPLACED} means no printed verse carries the cited one whole, "
@@ -740,7 +834,7 @@ def derive_aliases(edition: str, numbering: str) -> list[dict[str, str]]:
                     "cited_locus": cited_locus,
                     "resolves_to": f"{PSALMS_TOKEN}.{entry.psalm}.{entry.printed[0]}",
                     "kind": MERGED_VERSE,
-                    "note": entry.note,
+                    "note": entry.absorbed_note if verse != first and entry.absorbed_note else entry.note,
                 })
             elif entry.relation == DISPLACED:
                 rows.append({

@@ -38,7 +38,8 @@ class ScriptureLanguageBodyTests(unittest.TestCase):
   unit=V.unit(owner,target_id=target,occurrence_id=target,absence_kinds={'en':['rights-withheld']})
   self.assertEqual(unit['body_languages'],['en']);self.assertEqual(unit['component'],'proper-body');self.assertIn('scripture_component',unit)
   report=V.summarize([unit],'selection');V.validate_summary(report)
-  la,en=report['languages'];self.assertEqual(la['targets'],0);self.assertEqual(en['targets'],1);self.assertEqual(en['availability']['not-publishable'],1)
+  la,en,es=report['languages'];self.assertEqual(la['targets'],0);self.assertEqual(en['targets'],1);self.assertEqual(en['availability']['not-publishable'],1)
+  self.assertEqual((es['targets'],es['scripture_targets']),(0,1))
   del owner['untranslated'];pure=V.unit(owner,target_id=target,occurrence_id=target,absence_kinds={'en':['rights-withheld']})
   self.assertEqual(pure['component'],'scripture');self.assertNotIn('body_languages',pure)
   public['target']['mass']='wrong-target';owner['untranslated']=[public]

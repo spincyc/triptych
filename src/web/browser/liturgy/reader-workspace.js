@@ -38,7 +38,7 @@
   });
   const SHORT_DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const SHORT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const VULGATE_BIBLES = new Set(['douay-rheims', 'douay-rheims-american-1899', 'clementine-vulgate']);
+  const VULGATE_BIBLES = new Set(['douay-rheims', 'douay-rheims-american-1899', 'clementine-vulgate', 'torres-amat']);
 
   const BOOK_ALIASES = Object.freeze({
     'gen': 'Gen', 'genesis': 'Gen',
@@ -1194,7 +1194,9 @@
         empty.className = 'ws-note';
         empty.textContent = orations === 'la'
           ? 'Reading original Latin. No held English prayer witnesses are available for this selection.'
-          : 'No public English translation witness is held for this selection.';
+          : orations === 'es' ? 'No se dispone de una traducción al español para esta selección.'
+            : 'No public English translation witness is held for this selection.';
+        if (orations === 'es') empty.lang = 'es';
         popover.appendChild(empty);
       }
 
@@ -1410,7 +1412,7 @@
       addKv(dl, 'Missal', (snap.missal && snap.missal.label) || EDITION_FULL[edId] || edId);
       addKv(dl, 'Scripture', (snap.bible && snap.bible.label) || (state.bible && state.bible.id));
       const langCode = state.languages && state.languages.orations || 'la';
-      addKv(dl, 'Orations', langCode === 'la' ? 'Latin (original)' : (langCode === 'en' ? 'English' : langCode));
+      addKv(dl, 'Orations', langCode === 'la' ? 'Latin (original)' : win.Triptych.languageName(langCode));
       if (snap.mass && snap.mass.name) addKv(dl, 'Formulary', snap.mass.name);
       if (snap.formLabel) addKv(dl, 'Mass form', snap.formLabel);
       sec1.appendChild(dl);
@@ -1922,7 +1924,7 @@
         } else if (w && w.unresolved) {
           nameSpan.textContent = 'Translation';
         } else {
-          nameSpan.textContent = orations === 'en' ? 'English' : orations;
+          nameSpan.textContent = win.Triptych.languageName(orations);
         }
         witnessChip.appendChild(nameSpan);
 

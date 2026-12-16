@@ -20,7 +20,7 @@
 
 | Página | Qué muestra |
 | --- | --- |
-| Previsto · **[Misal de hoy](../liturgy/day.html)** | La Misa que corresponde a hoy, en ambos misales, con la rúbrica que explica cada elección. |
+| **[Misal de hoy](../liturgy/day.html#bible=torres-amat&orations=es)** (Previsto · Menús en español) | La Misa del día según el misal que elijan, con la Biblia de Torres Amat para estudiar las lecturas. Se indican las oraciones que no están disponibles en español. |
 | Previsto · [Los propios de la Misa](../liturgy/) | Cualquier Misa, en cualquiera de los dos misales. |
 | Previsto · [Calendarios litúrgicos (.ics)](../liturgy/calendars/index.html) | Calendarios iCalendar anuales de 12 meses (2026-2036) para ambos misales, con fiestas principales y secundarias, biografías de santos y meditaciones diarias, a los que pueden suscribirse. |
 | Previsto · [La historia de la salvación](../scripture/) | Un plan de lectura cronológico en tres niveles acumulativos (48, 120 o 365 lecturas), en siete traducciones. |

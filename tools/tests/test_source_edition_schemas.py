@@ -97,7 +97,7 @@ class SourceSchemaTests(unittest.TestCase):
             report = schemas.check_source_editions(ROOT)
         self.assertTrue(report["ok"], report["errors"])
         families = {row["id"]: row for row in report["families"]}
-        self.assertEqual(families["bible-edition"]["members"], 7)
+        self.assertEqual(families["bible-edition"]["members"], 8)
         self.assertEqual(families["reading-plan"]["members"], 1)
         self.assertEqual(families["reading-plan-volume"]["members"], 6)
         self.assertEqual(families["papal-reader"]["members"], 350)

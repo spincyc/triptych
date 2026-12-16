@@ -1573,7 +1573,7 @@
     const documentChoice = unresolvedChoiceDocument(
       result, branch, assembled.structure
     );
-    reading.replaceChildren(documentChoice.node);
+    window.TriptychSourceChoiceControls.replaceReading(reading, documentChoice.node, runtime);
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents([{
       id: documentChoice.id,
@@ -1690,12 +1690,12 @@
         const unplaced = T.typedUnplacedSeat(event);
         const region = unplaced && event.seat.region === 'before-frame'
           ? 'Before Ordinary frame' : (unplaced ? 'After Ordinary frame' : 'Propers');
-        exposeReaderLocus(section, branchLocus ? branchLocus + ' · ' + region : region,
-          event.editionSlotLabel || proper.name || 'Proper');
+        const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+        exposeReaderLocus(section, branchLocus ? branchLocus + ' · ' + region : region, label);
         documentFragment.appendChild(section);
         contents.push({
           id: prefix + event.id,
-          label: event.editionSlotLabel || proper.name || 'Proper',
+          label: label,
           element: section,
           group: unplaced ? 'Exceptional source-order propers' : 'Proper of the Mass'
         });
@@ -1823,7 +1823,7 @@
         row.contents.forEach(function (entry) { contents.push(entry); });
       }
     });
-    reading.replaceChildren(documentFragment);
+    window.TriptychSourceChoiceControls.replaceReading(reading, documentFragment, runtime);
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents(contents);
 
@@ -1981,9 +1981,10 @@
   }
 
   function januaryPrayerNode(event, state, ordinal, prefix, contents, division, heading) {
+    const label = T.massPartName(event.editionSlotLabel, state.languages.orations);
     const node = exposeReaderLocus(semanticNode(T.renderJanuaryPrayer(event.prayer, event.januarySource,
-      state, heading), event, ordinal, prefix), division || 'Proper of the Mass', event.editionSlotLabel);
-    contents.push({id: (prefix || '') + event.id, label: event.editionSlotLabel, element: node, group: 'Appointed propers'});
+      state, heading), event, ordinal, prefix), division || 'Proper of the Mass', label);
+    contents.push({id: (prefix || '') + event.id, label: label, element: node, group: 'Appointed propers'});
     return node;
   }
 
@@ -2121,18 +2122,19 @@
       if (event.seat && event.seat.placement === 'unseated' && !T.typedUnplacedSeat(event)) {
         throw new Error('a source Proper has an invalid unseated disposition: ' + event.id);
       }
+      const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
       const node = exposeReaderLocus(
         renderProperEvent(
           event, proper, eventOrdinal, structure, bible, fragments,
           state, 'h2', prefix, result
         ),
         branchLocus ? branchLocus + ' · Unframed source rite' : 'Unframed source rite',
-        event.editionSlotLabel || proper.name || 'Proper'
+        label
       );
       fragment.appendChild(node);
       contents.push({
         id: prefix + event.id,
-        label: event.editionSlotLabel || proper.name || 'Proper',
+        label: label,
         element: node,
         group: T.typedUnplacedSeat(event)
           ? 'Exceptional source-order propers' : 'Appointed propers'
@@ -2244,13 +2246,13 @@
         const ordinal = ordinals.get(event.id);
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
         if (!raw) throw new Error('production Ordinary section is missing for ' + event.id);
-        currentDivision = raw.name;
+        currentDivision = T.massPartName(raw.name, state.languages.ordinary);
         const node = exposeReaderLocus(
-          semanticNode(T.el('h2', 'mass-subheading ordinary-division', raw.name), event, ordinal, prefix),
-          namedDivision(raw.name), null
+          semanticNode(T.el('h2', 'mass-subheading ordinary-division', currentDivision), event, ordinal, prefix),
+          namedDivision(currentDivision), null
         );
         sectionNodes.set(raw.key, node);
-        contents.push({ id: prefix + event.id, label: raw.name, element: node, group: raw.name });
+        contents.push({ id: prefix + event.id, label: currentDivision, element: node, group: currentDivision });
         return node;
       },
       element: function (event) {
@@ -2270,7 +2272,7 @@
             prefix
           ),
           namedDivision(currentDivision || ordinary.title || 'Order of Mass'),
-          raw.name || null
+          T.massPartName(raw.name || null, state.languages.ordinary)
         );
         const localGroups = groups.filter(function (group) {
           return !listedGroups.has(group.group) && (
@@ -2334,15 +2336,16 @@
         const unplaced = T.typedUnplacedSeat(event);
         const unplacedDivision = unplaced && event.seat.region === 'before-frame'
           ? 'Before the Ordinary frame' : (unplaced ? 'After the Ordinary frame' : null);
+        const label = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
         const node = exposeReaderLocus(
           renderProperEvent(event, proper, ordinal, structure, bible, fragments, state, 'h3', prefix, result),
-          namedDivision(unplacedDivision || seatedSection && seatedSection.name ||
+          namedDivision(unplacedDivision || seatedSection && T.massPartName(seatedSection.name, state.languages.ordinary) ||
             currentDivision || 'Appointed propers'),
-          event.editionSlotLabel || proper.name || 'Proper'
+          label
         );
         contents.push({
           id: prefix + event.id,
-          label: event.editionSlotLabel || proper.name || 'Proper',
+          label: label,
           element: node,
           group: unplaced ? 'Exceptional source-order propers' : (currentDivision || 'Appointed propers')
         });

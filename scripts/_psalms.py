@@ -796,14 +796,14 @@ def addressed(book: str, converted: dict[str, list]) -> tuple[dict[str, list], d
 
 
 def lectionary_verse_map(entry: dict) -> dict | None:
-    """Read the separately witnessed OLM 448 divisions for its seven collated Bibles."""
+    """Read the separately witnessed OLM 448 divisions for the collated Bibles."""
     table = entry.get("lectionary_verse_map")
     if table is None:
         return None
     expected = {
         "vulgate": (55, [[10, 10], [11, 11], [12, 13]], {
             "catholic-public-domain-version", "clementine-vulgate", "douay-rheims",
-            "douay-rheims-american-1899"}),
+            "douay-rheims-american-1899", "torres-amat"}),
         "hebrew_unnumbered": (56, [[9, 9], [10, 11], [12, 13]], {
             "king-james-version", "revised-version-1895", "world-english-bible-catholic"}),
     }

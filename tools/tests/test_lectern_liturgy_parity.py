@@ -320,6 +320,23 @@ class LiturgyParityTests(unittest.TestCase):
             self.assertIsNotNone(found, name)
             self.assertEqual(default, found.group(1), name)
 
+    def test_spanish_reading_prayer_and_ordinary_survive_a_day_link(self) -> None:
+        from lectern import missal
+
+        self.assertEqual([missal.next_language(code) for code in ("la", "en", "es")],
+                         ["en", "es", "la"])
+        options = {"bible": "torres-amat", "orations": "es", "ordinary": True, "ordinaryLang": "es"}
+        route = bridge.call("liturgy", "readerUrl", "day", "roman-1962", "2026-11-29", options)
+        intent = bridge.call("liturgy", "openReaderLink", "https://mystago.gy/" + route, "day")["intent"]
+        for key in options:
+            self.assertEqual(intent[key], options[key], key)
+        day = bridge.call("liturgy", "day", "roman-1962", "2026-11-29", options)
+        text = " ".join(words(event["blocks"]) for event in day["rows"][0]["events"])
+        self.assertIn("En el nombre del Padre", text)
+        self.assertIn("Te rogamos, Señor, que ejercites tu poder", text)
+        self.assertIn("Torres Amat", day["bible"]["label"])
+        self.assertIn("Veránse empero antes fenómenos prodigiosos", text)
+
     def test_ordinary_choice_and_language_are_independent_of_orations(self) -> None:
         options = {"orations": "la", "ordinary": True, "ordinaryLang": "en",
                    "variants": {"eucharistic-prayer": "ep-ii"}, "cycle": "A"}

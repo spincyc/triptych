@@ -1464,7 +1464,8 @@ class ResolveAppointedPassages(unittest.TestCase):
         self.assertEqual(tense["loci"], {})
         self.assertIsNone(tense["unresolved"])
         self.assertEqual(tense["lectionary_reconstruction"]["printed_ref"], "Ps 55, 10. 11–12. 13–14")
-        self.assertEqual(len(tense["edition_loci"]), 7)
+        self.assertEqual(len(tense["edition_loci"]), 8)
+        self.assertIn("torres-amat", tense["edition_loci"])
 
     def test_served_structure_converts_every_cited_verse(self):
         """Every tracked structure file serves each psalm citation one set of verses.
@@ -1540,7 +1541,7 @@ class ResolveAppointedPassages(unittest.TestCase):
                 loci = citation["loci"]
                 if citation.get("lectionary_reconstruction"):
                     self.assertEqual((name, mass), ("postconciliar", "ot-24-saturday"))
-                    self.assertEqual(len(citation["edition_loci"]), 7)
+                    self.assertEqual(len(citation["edition_loci"]), 8)
                     self.assertEqual(loci, {})
                     continue
                 try:

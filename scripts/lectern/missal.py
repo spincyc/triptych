@@ -14,6 +14,23 @@ from textual.content import Content
 
 from .widgets import SUPERSCRIPT, Ink
 
+LANGUAGE_NAMES = {"la": "Latin", "en": "English", "es": "Spanish"}
+
+
+def ordinary_language_label(entry: dict) -> str:
+    label = entry.get("label") or entry.get("name") or entry.get("lang") or ""
+    if label == entry.get("lang") and label in LANGUAGE_NAMES:
+        return LANGUAGE_NAMES[label]
+    return format_coverage_notice(label)
+
+
+def next_language(language: str) -> str:
+    if language not in LANGUAGE_NAMES:
+        return "la"
+    codes = tuple(LANGUAGE_NAMES)
+    return codes[(codes.index(language) + 1) % len(codes)]
+
+
 _SAFE_URL = re.compile(r"https?://[^\s\"'<>\\]+")
 _SOURCE_ID_RE = re.compile(r"\b(?:edition|artifact|passage)\.[a-z0-9_.-]+\b", re.IGNORECASE)
 _COMPLETE_COVERAGE_RE = re.compile(
@@ -674,8 +691,7 @@ def witness_readings(view: dict):
 
 
 def witness_label(link: dict) -> str:
-    languages = {"la": "Latin", "en": "English"}
-    language = " and ".join(languages[code] for code in link.get("languages") or [link["language"]])
+    language = " and ".join(LANGUAGE_NAMES[code] for code in link.get("languages") or [link["language"]])
     extent = {"section": "section", "form": "selected form", "ordinary": "Ordinary"}[link["scope"]]
     return f"{language} · {link['edition_label']} · {extent}"
 

@@ -88,7 +88,7 @@ EXAMPLES = {
         Example(
             "tools/index-bible manifest --out .scratch/example-index",
             (
-                "offered: douay-rheims, douay-rheims-american-1899, clementine-vulgate, catholic-public-domain-ve... [+173 chars]",
+                "offered: douay-rheims, douay-rheims-american-1899, clementine-vulgate, catholic-public-domain-version, world-english-bible-catholic, torres-amat, king-james-version, revised-version-1895 -> <repo>/.scratch/example-index/bibles.json",
                 "withheld as unpublishable: knox",
             ),
             "WRITES bibles.json. --out here is untracked; the default writes the mutable browser-data working tree",
@@ -96,7 +96,7 @@ EXAMPLES = {
         Example(
             "tools/index-bible manifest --out .scratch/example-index --json",
             (
-                "{\"bible\":\"manifest\",\"offered\":[\"douay-rheims\",\"douay-rheims-american-1899\",\"clementine-vulgate\",... [+267 chars]",
+                "{\"bible\":\"manifest\",\"offered\":[\"douay-rheims\",\"douay-rheims-american-1899\",\"clementine-vulgate\",\"catholic-public-domain-version\",\"world-english-bible-catholic\",\"torres-amat\",\"king-james-version\",\"revised-version-1895\"],\"path\":\"<repo>/.scratch/example-index/bibles.json\",\"status\":\"ok\",\"unservable\":[],\"v\":1,\"withheld\":[\"knox\"]}",
             ),
             "WRITES bibles.json",
         ),
@@ -148,7 +148,7 @@ EXAMPLES = {
             (
                 "catholic-public-domain-version: 546 recorded, 16 derived from the concordance -> src/sources/bibles/catholic-public-domain-version/projection.tsv (current)",
                 "  recorded: renumber 33, merge 2, split 3, absent 504, unrecorded 4; concordance: displaced 16",
-                "... 12 more lines",
+                "... 14 more lines",
             ),
             "exit 0 and nothing written: every tracked projection.tsv is byte for byte what a "
             "fresh derivation makes. `recorded` is what only this edition can say and is in "
@@ -531,9 +531,9 @@ def projection_parts(name: str, artifacts: Path) -> tuple[list[Row], list[Row]]:
     left beside it. Two of the four derivations behind a projection do not depend
     on the edition at all — `psalm_rows` reads the system pair alone, so all three
     Hebrew-numbered editions produce the same 2380 `renumber` rows, and
-    `displaced_psalms` reads the concordance's own flag column, so all seven
+    `displaced_psalms` reads the concordance's own flag column, so all registered
     editions produce the same 16 `displaced` rows. Writing those out per edition
-    would copy the psalm concordance three times and its flagged column seven,
+    would copy the psalm concordance three times and repeat its flagged column,
     which is the exact fault the concordance exists to prevent. So the tracked
     file holds what only this edition can say — its own alias table and its own
     printed psalter — and the concordance half stays derived at read time from

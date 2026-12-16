@@ -471,6 +471,24 @@ class ReaderCoverageTests(unittest.TestCase):
                 self.assertEqual(claim[0]["attrs"]["data-unit-claim"], "bible-reconstruction")
                 self.assertIn("Missal wording not established", claim[0]["text"])
 
+    def test_spanish_mixed_unit_keeps_latin_gap_and_citation_separate(self):
+        mixed = {"name": "Alleluia", "source": "mixed", "text": "Fixture Latin body",
+                 "latin": {"withheld": False}, "citations": [CITATION],
+                 "translations": [translation(text="English witness only")]}
+        mixed["coverage"] = coverage.unit(mixed, target_id="mixed", occurrence_id="first")
+        summary = node(op="summary", units=[mixed["coverage"]])
+        self.assertEqual(summary, coverage.summarize([mixed["coverage"]], "selection"))
+        spanish = next(row for row in summary["languages"] if row["lang"] == "es")
+        self.assertEqual((spanish["available"], spanish["scripture_occurrences"]), (0, 1))
+        rows = render(mixed, "es")
+        self.assertNotIn("English witness only", json.dumps(rows))
+        self.assertEqual([row["lang"] for row in self.by_class(rows, "composed")], ["la"])
+        gap, = self.by_class(rows, "unit-absence")
+        self.assertEqual((gap["lang"], gap["attrs"]["data-unit-absence"]), ("es", "es:not-sourced"))
+        self.assertIn("original en latín", gap["text"])
+        claim, = self.by_class(rows, "unit-claim")
+        self.assertEqual((claim["lang"], claim["attrs"]["data-unit-claim"]), ("es", "bible-text"))
+
     def test_withheld_original_is_never_shown_as_a_fallback(self):
         withheld = {"name": "Collect", "source": "composed", "text": "protected Latin words",
                     "latin": {"withheld": True, "state": "rights-restricted", "held": False,

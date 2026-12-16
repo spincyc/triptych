@@ -107,15 +107,6 @@ def standing_words(standing: str) -> str:
     return mapping.get(standing, standing.replace("-", " ").capitalize())
 
 
-def _ordinary_lang_label(entry: dict) -> str:
-    label = entry.get("label") or entry.get("name") or entry.get("lang") or ""
-    if entry.get("lang") == "en" and label == "en":
-        return "English"
-    if entry.get("lang") == "la" and label == "la":
-        return "Latin"
-    return missal.format_coverage_notice(label)
-
-
 def _trim(text: str, limit: int) -> str:
     return text if len(text) <= limit else text[: max(1, limit - 1)] + "…"
 
@@ -312,10 +303,10 @@ class Day(MissalSurface):
             self.bible = (saved_bible if saved_bible in bible_ids else None) or opening.get("defaultBible") or self.bibles[0]["id"]
         if not self.orations:
             saved_orations = saved.get("orations")
-            self.orations = (saved_orations if saved_orations in ("en", "la") else None) or opening.get("defaultOrations") or "la"
+            self.orations = (saved_orations if saved_orations in missal.LANGUAGE_NAMES else None) or opening.get("defaultOrations") or "la"
         if not self.ordinary_language:
             saved_ord = saved.get("ordinary_language")
-            self.ordinary_language = (saved_ord if saved_ord in ("en", "la") else None) or opening.get("defaultOrdinaryLanguage") or "en"
+            self.ordinary_language = (saved_ord if saved_ord in missal.LANGUAGE_NAMES else None) or opening.get("defaultOrdinaryLanguage") or "en"
         if "textDisplay" not in self._explicit_prefs and saved.get("text_display") in ("selected", "latin-and-selected"):
             self.text_display = saved["text_display"]
         if "rubrics" not in self._explicit_prefs and isinstance(saved.get("rubrics"), bool):
@@ -489,7 +480,7 @@ class Day(MissalSurface):
         self.redraw()
 
     def action_orations(self) -> None:
-        self.orations = "la" if self.orations == "en" else "en"
+        self.orations = missal.next_language(self.orations)
         self.app.remember_pref("orations", self.orations)
         for selection in self.choices.values():
             selection.pop("witness", None)
@@ -556,7 +547,7 @@ class Day(MissalSurface):
 
     def action_ordinary_language(self) -> None:
         ordinary = (self.views.get(self.calendar) or {}).get("ordinary") or {}
-        languages = [(one["lang"], _ordinary_lang_label(one))
+        languages = [(one["lang"], missal.ordinary_language_label(one))
                      for one in ordinary.get("languages") or []]
         if not languages:
             self.app.notify("Open Missal mode (m) to choose this edition's Ordinary language.")
@@ -1087,7 +1078,7 @@ class Day(MissalSurface):
         view = self.views.get(self.calendar) or {}
         edition = next((one["short"] for one in self.calendars if one["id"] == self.calendar), "Missal edition")
         mode = "Compare" if self.comparing else ("Missal" if self.ordinary else "Read")
-        language = "Bilingual" if self.text_display == "latin-and-selected" else ("English" if self.orations == "en" else "Latin")
+        language = "Bilingual" if self.text_display == "latin-and-selected" else missal.LANGUAGE_NAMES[self.orations]
         return f"{self.date.strftime('%a %d %b %Y')} · {edition} · {mode} · {language} · {view.get('title') or '—'}"
 
     def show(self, date: dt.date, views: dict[str, dict], compared: dict | None = None) -> None:
@@ -1140,7 +1131,7 @@ class Day(MissalSurface):
         peer = next((one["short"] for one in self.calendars if one["id"] == self.peer()), "Missal edition")
         edition = next((one["short"] for one in self.calendars if one["id"] == self.calendar), "Missal edition")
         box.retitle(f"{compared.get('title') or 'Compare'} · {edition} & {peer}")
-        language = "English" if self.orations == "en" else "Latin"
+        language = missal.LANGUAGE_NAMES[self.orations]
         territory = self.compare_territory or "universal"
         box.border_subtitle = f"Compare · {language} orations · {territory} · V another missal · s territory"
         widgets = []
@@ -1348,10 +1339,10 @@ class Day(MissalSurface):
         box.retitle(edition)
 
         mode = "Missal" if state.get("ordinary") else "Read"
-        language = "English" if state.get("orations") == "en" else "Latin"
+        language = missal.LANGUAGE_NAMES[state["orations"]]
         sub_parts = [mode, f"{language} orations"]
         if state.get("ordinary"):
-            ord_lang = "English" if (state.get("ordinaryLang") or state.get("orations")) == "en" else "Latin"
+            ord_lang = missal.LANGUAGE_NAMES[state.get("ordinaryLang") or state["orations"]]
             sub_parts.append(f"{ord_lang} Ordinary")
         if state.get("textDisplay") == "latin-and-selected":
             sub_parts.append("Bilingual")

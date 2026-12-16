@@ -1,4 +1,4 @@
-# English translations for the text-bearing propers of the roman-1962 calendar.
+# Translations for the text-bearing propers of the roman-1962 calendar.
 #
 # This file sits in inventories/ rather than beside its calendar because the two
 # validators leave nowhere else: `check-calendar-masses` reads every .yaml under
@@ -1000,6 +1000,22 @@ measured.
 # `text_from` in `src/sources/calendars/roman-pre-1955/propers.yaml` records the
 # same asymmetry from the other side, and this is the field that lets the two be
 # compared by something other than a reader.
+
+[[sources]]
+id = "vilarino-1923"
+source_id = "edition.remigio-vilarino.devocionario-completo.1923-bilbao-quinta"
+artifact_id = "artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.sunday-orations-es-1c7ac532"
+spanish_orations_sha256 = "1c7ac532f4ad9832d263770e23f40a6d2fec6aa163a145757dc0a6a5cdf05d73"
+label = "Remigio Vilariño, S.J., Devocionario completo (Bilbao, 1923)"
+attests = "editio-typica-1920"
+attests_kind = "date-bound"
+attests_basis = "The 1923 fifth edition falls between the 1920 typical edition and the reforms of 1955. The historical devotional identifies no Latin exemplar for these Spanish prayers."
+witness_relation = "antecedent"
+witness_relation_basis = "The complete petition in each selected Spanish prayer was compared with its 1962 Latin counterpart. When present, the Bonn hash records an independent comparison with the earlier recension. Printed conclusions vary in wording and length."
+rights = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The 1923 Spanish wording is public domain in the United States by expiration of the publication term, even allowing restoration under 17 USC §§ 104A(a)(1)(B), 304–305. See https://www.copyright.gov/circs/circ38b.pdf and https://guides.library.cornell.edu/copyright/publicdomain. Only the historical wording is transcribed. No rights are asserted in the scan or OCR."
+caution = "Versión histórica para los fieles. Se conservan las conclusiones como las imprime Vilariño. No es una traducción oficial para uso litúrgico."
 
 [[sources]]
 id = "cummiskey-1861"

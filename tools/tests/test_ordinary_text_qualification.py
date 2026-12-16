@@ -39,6 +39,23 @@ class OrdinaryTextQualification(unittest.TestCase):
         self.assertNotIn(self.FULL_NOTE, shown)
         self.assertNotIn("[n. 1]", shown)
 
+    def test_spanish_source_voice_and_absence_do_not_depend_on_english(self):
+        element = self.element("dialogue")
+        element["translations"].append({
+            "lang": "es", "text": "La paz.", "reading_note": "Versión de estudio.",
+            "turns": [{"speaker": "bishop", "text": "La paz."}],
+        })
+        shown = self.render(element, lang="es")
+        self.assertIn("Fuente: Versión de estudio.", shown)
+        self.assertIn("Obispo: La paz.", shown)
+        self.assertNotIn(self.WORDS, shown)
+        element["translations"].pop()
+        element["absent"] = {"english": None, "spanish": "spanish-misal-restricted"}
+        gap = self.render(element, lang="es", absence_labels={
+            "spanish-misal-restricted": "Derechos reservados."})
+        self.assertIn("[Derechos reservados.]", gap)
+        self.assertNotIn(self.WORDS, gap)
+
     def test_full_source_apparatus_is_available_only_when_requested(self):
         shown = self.render(why=True)
         self.assertIn(f"[ Source note: {self.FULL_NOTE} ]", " ".join(shown.split()))

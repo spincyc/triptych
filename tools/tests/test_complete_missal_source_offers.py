@@ -15,6 +15,12 @@ from _missal_coverage import summarize, unit, validate_summary
 def ordinary_fixture(*, multiple: bool, own: bool = False) -> tuple[dict, dict, dict]:
     reports = fixture_reports()
     for row in reports[2]["coverage"]:
+        # This fixture holds no Spanish witness. Retain the missing elements
+        # in both the language report and the aggregate absence count.
+        row["language_coverage"].append(
+            {"lang": "es", "elements": 3, "held": 0, "missing": 3, "absent": 3})
+        row["language_absences"].append(dict(row["absent"][0], lang="es", count=3))
+        row["absent"][0]["count"] += 3
         units = []
         for index in range(3):
             translations = []
@@ -69,9 +75,9 @@ class CompleteMissalSourceOffersTests(unittest.TestCase):
                             if row["lang"] == "en")
             self.assertEqual((language["elements"], language["held"], language["missing"]),
                              (3, 2, 1))
-            self.assertEqual(filled["ordinary_source_offers_by_language"], {"en": 3, "la": 1})
+            self.assertEqual(filled["ordinary_source_offers_by_language"], {"en": 3, "es": 0, "la": 1})
             self.assertEqual(slots["expected_text_slots"]["modeled_ordinary_elements"], 3)
-            self.assertEqual(filled["ordinary_target_edition_held_by_language"], {"en": 0, "la": 0})
+            self.assertEqual(filled["ordinary_target_edition_held_by_language"], {"en": 0, "es": 0, "la": 0})
         for row in reports[2]["coverage"]:
             typed = next(item for item in row["typed_coverage"]["languages"]
                          if item["lang"] == "en")
@@ -89,8 +95,8 @@ class CompleteMissalSourceOffersTests(unittest.TestCase):
         report = REPORT.build_report(*ordinary_fixture(multiple=True, own=True))
         for family in report["families"]:
             filled = family["textual"]["filled_text_slots"]
-            self.assertEqual(filled["ordinary_source_offers_by_language"], {"en": 3, "la": 1})
-            self.assertEqual(filled["ordinary_target_edition_held_by_language"], {"en": 2, "la": 1})
+            self.assertEqual(filled["ordinary_source_offers_by_language"], {"en": 3, "es": 0, "la": 1})
+            self.assertEqual(filled["ordinary_target_edition_held_by_language"], {"en": 2, "es": 0, "la": 1})
             self.assertEqual(filled["lower_bound"], 5 if family["calendar"] == "postconciliar" else 4)
 
     def test_fabricated_own_bucket_cannot_upgrade_antecedent_witnesses(self):

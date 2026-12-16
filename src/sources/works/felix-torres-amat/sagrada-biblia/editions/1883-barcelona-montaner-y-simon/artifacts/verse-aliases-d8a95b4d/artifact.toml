@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-d8a95b4d"
+edition_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+artifact_type = "reference-table"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "project-created"
+rights_basis = "Triptych-created reference table. It records the numbering of public-domain biblical verses, quoting only a few words of public-domain text to identify them, and claims no exclusive right in the underlying facts."
+rights_jurisdiction = "United States"
+provenance = "Triptych compared Isaias 45:21–26 in the tracked Torres Amat transcription with Isaias 45:21–25 in the tracked Clementine text on 2026-12-16. The registered collation of Internet Archive AI158, leaf 0203, confirms the printed boundaries of verses 22–26. The earlier table documents the other correspondences."
+retrieved = "2026-12-16"
+sha256 = "d8a95b4deec1ccde2841f9893a3badb3ca915a9f377d89b641747d970e0eef5a"
+byte_size = 9870
+path = "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-aliases-d8a95b4d/verse-aliases.tsv"
+projected_from = ["artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-fb680fb9", "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8", "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1", "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"]
+transformation = "Preserve every row of the earlier table, including the refusal for a single printed verse at Isaias 45:23. Add one whole-range row for that same citation when a reader can take both printed verses together."
+indexable = true
+encoding = "utf-8"
+notes = "The one-verse source range 45:23–23 selects printed verses 23–24 together. The existing renumberings carry a reading through Clementine 45:25 to the final printed verse, 45:26. A lookup requiring a single printed verse for 45:23 still fails."

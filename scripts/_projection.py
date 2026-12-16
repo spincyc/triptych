@@ -191,7 +191,12 @@ def alias_table(edition_root: Path) -> dict[Locus, Locus | None]:
 
 
 def whole_runs(rows: list[Row]) -> dict:
-    """A complete native run may be consulted only with its complete source run."""
+    """A complete native run may be consulted only with its complete source run.
+
+    A split source verse is written as an explicit one-verse range, e.g.
+    Is.45.23-23. A point lookup still has no single carrier. A range lookup
+    can return both printed verses together, including inside a longer span.
+    """
     groups = {}
     members = set()
     refusing = {row.cited_locus for row in rows if not row.resolves_to}
@@ -199,13 +204,18 @@ def whole_runs(rows: list[Row]) -> dict:
         if row.kind != WHOLE_RANGE:
             continue
         spans = []
-        for printed in (row.cited_locus, row.resolves_to):
+        for printed, minimum in ((row.cited_locus, 1), (row.resolves_to, 2)):
             start, separator, end = printed.partition("-")
             first = point(start, printed)
-            if not separator or not end.isdecimal() or int(end) <= first.verse:
-                raise ProjectionError(f"{printed}: a whole-range alias needs a multiverse run")
+            if not separator or not end.isdecimal() or int(end) - first.verse + 1 < minimum:
+                raise ProjectionError(
+                    f"{printed}: a whole-range alias needs an explicit source run "
+                    "and a multiverse printed run"
+                )
             spans.append(tuple(Locus(first.token, first.chapter, i) for i in range(first.verse, int(end) + 1)))
         cited, native = spans
+        if not row.note.strip():
+            raise ProjectionError(f"{row.cited_locus}: a whole range needs a boundary explanation")
         if any(f"{c.token}.{c.chapter}.{c.verse}" not in refusing or c in members for c in cited):
             raise ProjectionError(f"{row.cited_locus}: a whole range needs disjoint, individually refused members")
         members.update(cited)

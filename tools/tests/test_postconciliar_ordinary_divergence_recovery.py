@@ -202,6 +202,7 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
             [
                 {"absent": 33, "elements": 83, "held": 50, "lang": "en", "missing": 33},
                 {"absent": 36, "elements": 83, "held": 47, "lang": "la", "missing": 36},
+                {"absent": 37, "elements": 83, "held": 46, "lang": "es", "missing": 37},
             ],
         )
         self.assertEqual(
@@ -209,6 +210,7 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
             [
                 {"collation": "uncollated", "count": 36, "lang": "en", "relation": "antecedent"},
                 {"collation": "not-applicable", "count": 14, "lang": "en", "relation": "own"},
+                {"collation": "uncollated", "count": 46, "lang": "es", "relation": "antecedent"},
                 {"collation": "collated", "count": 47, "lang": "la", "relation": "antecedent"},
             ],
         )
@@ -227,9 +229,9 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
             self.assertEqual(by_key[parent]["kind"], "rubric")
             self.assertIsNone(by_key[parent]["translations"])
             self.assertEqual(by_key[parent]["absent"],
-                             {"english": "not-a-text", "latin": "not-a-text"})
+                             {"english": "not-a-text", "latin": "not-a-text", "spanish": "not-a-text"})
             self.assertTrue(all(order.index(parent) < order.index(child) for child in children))
-            self.assertTrue(all({row["lang"] for row in by_key[child]["translations"]} == {"en", "la"}
+            self.assertTrue(all({row["lang"] for row in by_key[child]["translations"]} == {"en", "la", "es"}
                                 for child in children))
 
 

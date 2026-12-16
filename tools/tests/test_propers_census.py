@@ -1247,6 +1247,22 @@ class LanguageCapabilityTests(unittest.TestCase):
             row["lang"]: row for row in propers.proper_language_capabilities(proper)
         }[lang]
 
+    def test_spanish_requires_its_own_proper_even_beside_a_citation(self) -> None:
+        proper = {
+            "name": "Communion", "source": "mixed", "text": "Latin body",
+            "citations": [{"ref": "Psalm 1"}],
+            "translations": [{"lang": "en", "text": "English body"}],
+        }
+        self.assertEqual(self.state(proper, "es"), {
+            "lang": "es", "held": False, "available": False,
+            "status": "unavailable", "reason": {"kind": "no-translation-recorded"},
+        })
+        self.assertEqual(propers.select_texts(proper, "es"),
+                         [("", "", "Texto del Misal no disponible en español.")])
+        proper["translations"].append({"lang": "es", "text": "Texto de prueba"})
+        self.assertEqual(self.state(proper, "es")["status"], "full-text")
+        self.assertEqual(propers.select_texts(proper, "es"), [("Texto de prueba", "", "")])
+
     def test_requested_text_withheld_scripture_and_fallback_are_distinct(self) -> None:
         published = {
             "name": "Collect",
@@ -1268,6 +1284,7 @@ class LanguageCapabilityTests(unittest.TestCase):
         self.assertFalse(self.state(restricted, "la")["available"])
         self.assertEqual(self.state(restricted, "la")["reason"], "text-withheld")
         self.assertEqual(self.state(restricted, "en")["status"], "rights-withheld")
+        self.assertEqual(self.state(restricted, "es")["status"], "unavailable")
         self.assertFalse(self.state(restricted, "en")["held"])
         self.assertFalse(self.state(restricted, "en")["available"])
 
@@ -1294,6 +1311,7 @@ class LanguageCapabilityTests(unittest.TestCase):
         self.assertEqual(
             self.state(scripture, "en")["status"], "scripture-delegated"
         )
+        self.assertEqual(self.state(scripture, "es")["status"], "scripture-delegated")
         fallback = {"name": "Collect", "text": "Latin body", "untranslated": True}
         self.assertEqual(self.state(fallback, "en")["status"], "fallback-latin")
         self.assertEqual(

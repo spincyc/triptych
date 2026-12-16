@@ -65,11 +65,15 @@ class HaggaiPsalmSeamTests(unittest.TestCase):
                 self.assertEqual(problem, '')
                 # Parts remain in the citation; existing Bible reconstruction shows
                 # the whole opening verse, including its earlier dating clause.
-                opening = 'anno secundo Darii' if edition['language'] == 'la' else 'second year'
-                closing = 'dabo pacem' if edition['language'] == 'la' else 'peace'
+                opening, closing = {
+                    'la': ('anno secundo Darii', 'dabo pacem'),
+                    'en': ('second year', 'peace'),
+                    'es': ('año segundo del rey Darío', 'daré yo la paz'),
+                }[edition['language']]
                 self.assertIn(opening, text)
                 self.assertIn(closing, text)
                 self.assertNotIn('noni mensis', text)
+                self.assertNotIn('mes nono', text)
                 self.assertNotIn('ninth month', text)
                 self.assertNotIn('ninth', text)
                 self.assertNotIn('Ask now the priests', text)
@@ -91,7 +95,7 @@ class HaggaiPsalmSeamTests(unittest.TestCase):
         # The canonical source mapping must reach the positive peace assertion above.
         self.assertNotIn('I will give peace', text)
 
-    def test_printed_psalm_endpoint_is_preserved_in_all_seven_collated_editions(self):
+    def test_printed_psalm_endpoint_is_preserved_in_all_collated_editions(self):
         self.assertEqual(self.psalm['ref'], 'Psalm 56:10, 11-12, 13-14')
         self.assertEqual(self.psalm['ranges'][-1]['end']['verse'], 14)
         citation = self.propers.citation_structure(self.psalm, 'hebrew', self.tokens, self.tables)
@@ -118,6 +122,9 @@ class HaggaiPsalmSeamTests(unittest.TestCase):
                 self.assertEqual(problem, '')
                 self.assertIn(bible.verse('Ps', chapter, first), text)
                 self.assertIn(bible.verse('Ps', chapter, 13), text)
+                if name == 'torres-amat':
+                    self.assertIn('Un dia serán puestos en fuga mis enemigos', text)
+                    self.assertIn('en la luz de los vivientes', text)
                 self.assertNotIn(bible.verse('Ps', chapter, first - 1), text)
                 looked_up = self.propers.resolve_entry(self.psalm, {key: text}, 'hebrew', ed['numbering'])
                 self.assertEqual(looked_up['text'], text)

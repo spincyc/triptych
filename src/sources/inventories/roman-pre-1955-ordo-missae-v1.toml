@@ -1330,3 +1330,239 @@ after = "conclusio/dominus-vobiscum-ante-postcommunionem"
 propers = ["Postcommunion"]
 qualified = true
 locus = "Ritus servandus XI, 1, which appoints the prayers after Communion `eisdem modo, numero et ordine` as the orations at the beginning of Mass"
+
+# Spanish Ordinary studies, 2026-12-16. The source and the reader limits are
+# recorded in liturgical-spanish-us-rights-v1.toml. Every key is a complete
+# section/element address. The hash pins both selections and their scope.
+
+[[absences]]
+key = "spanish-study-unavailable"
+kind = "no-exemplar"
+label = "Sin versión de estudio en español para este pasaje."
+what = "No independently approved historical study source has been selected for this element."
+
+[spanish_absences]
+spanish-study-unavailable = [
+  "praeparatio/ordinarium-missae-heading",
+  "praeparatio/rubrica-sacerdos-ad-pedes-altaris",
+  "praeparatio/psalmus-xlii-heading",
+  "praeparatio/rubrica-ascensus-ad-altare",
+  "praeparatio/rubrica-inclinatus-ante-altare",
+  "praeparatio/rubrica-benedictio-incensi-et-introitus",
+  "praeparatio/rubrica-conversus-ad-populum",
+  "oblatio/rubrica-post-collectam",
+  "oblatio/a-cunctis",
+  "oblatio/rubrica-collecta-concede",
+  "oblatio/rubrica-epistola",
+  "oblatio/rubrica-munda-cor-meum",
+  "oblatio/munda-cor-meum",
+  "oblatio/dominus-sit-in-corde-meo",
+  "oblatio/rubrica-evangelium-proprium",
+  "oblatio/rubrica-post-evangelium",
+  "oblatio/rubrica-cum-sacerdote",
+  "oblatio/per-evangelica-dicta",
+  "oblatio/credo-heading",
+  "oblatio/nota-incarnationis",
+  "oblatio/rubrica-offertorium",
+  "oblatio/oblatio-hostiae-heading",
+  "oblatio/rubrica-vinum-et-aqua",
+  "oblatio/oblatio-calicis-heading",
+  "oblatio/rubrica-inclinatus-ante-altare",
+  "oblatio/rubrica-benedictio-panis-et-vini",
+  "oblatio/rubrica-benedictio-incensi",
+  "oblatio/rubrica-incensatio-oblatorum",
+  "oblatio/rubrica-incensatio-altaris",
+  "oblatio/rubrica-thuribulum-diacono",
+  "oblatio/accendat-in-nobis",
+  "oblatio/rubrica-lavabo",
+  "oblatio/rubrica-inclinatus-ante-medium-altaris",
+  "oblatio/rubrica-conversus-ad-populum",
+  "oblatio/rubrica-secreta",
+  "oblatio/secreta-ii",
+  "oblatio/rubrica-secreta-concede",
+  "oblatio/praefatio-heading",
+  "praefatio/praefatio-communis-heading",
+  "praefatio/rubrica-nota-asterisci",
+  "praefatio/praefatio-de-ss-trinitate-heading",
+  "praefatio/praefatio-de-nativitate-heading",
+  "praefatio/rubrica-nota-obeli",
+  "praefatio/praefatio-de-epiphania-heading",
+  "praefatio/praefatio-de-quadragesima-heading",
+  "praefatio/praefatio-de-sancta-cruce-heading",
+  "praefatio/praefatio-paschalis-heading",
+  "praefatio/praefatio-de-ascensione-heading",
+  "praefatio/praefatio-de-spiritu-sancto-heading",
+  "praefatio/praefatio-de-beata-maria-virgine-heading",
+  "praefatio/praefatio-de-apostolis-heading",
+  "praefatio/rubrica-nota-nominis",
+  "praefatio/praefatio-sacro-corde",
+  "praefatio/praefatio-christo-rege",
+  "praefatio/praefatio-sancto-ioseph",
+  "praefatio/praefatio-defunctis",
+  "canon/canon-heading",
+  "canon/commemoratio-vivorum-heading",
+  "canon/rubrica-oratio-silens",
+  "canon/communicantes-nativitate",
+  "canon/communicantes-epiphania",
+  "canon/communicantes-pascha",
+  "canon/communicantes-ascensione",
+  "canon/communicantes-pentecoste",
+  "canon/rubrica-manus-expansae",
+  "canon/hanc-igitur-pascha-pentecoste",
+  "canon/rubrica-elevatio-hostiae",
+  "canon/rubrica-elevatio-calicis",
+  "canon/commemoratio-defunctorum-heading",
+  "canon/rubrica-mentio-defunctorum",
+  "canon/rubrica-percussio-pectoris",
+  "communio/rubrica-commixtio",
+  "communio/rubrica-agnus-dei",
+  "communio/rubrica-agnus-dei-in-missis-defunctorum",
+  "communio/rubrica-oratio-omittenda",
+  "communio/rubrica-panem-coelestem",
+  "communio/rubrica-domine-non-sum-dignus",
+  "communio/rubrica-sumptio-corporis",
+  "communio/rubrica-sumptio-calicis",
+  "communio/rubrica-sumptio-sanguinis",
+  "communio/rubrica-ablutio-prima",
+  "conclusio/rubrica-ablutio-secunda",
+  "conclusio/rubrica-communio",
+  "conclusio/rubrica-postcommunio-secunda",
+  "conclusio/postcommunio-mundet",
+  "conclusio/rubrica-postcommunio-paschalis",
+  "conclusio/rubrica-oratio-addita",
+  "conclusio/oratio-et-famulos-heading",
+  "conclusio/et-famulos",
+  "conclusio/rubrica-in-missis-defunctorum",
+  "conclusio/rubrica-inclinatus-ante-altare",
+  "conclusio/rubrica-benedictio",
+  "conclusio/benedicat-vos-omnipotens-deus",
+]
+appointment-not-established = [
+  "praefatio/praefatio-diei",
+  "canon/communicantes-diei",
+  "canon/hanc-igitur-diei",
+]
+
+[[witnesses]]
+id = "edition.triptych.ordinary-study-spanish.2026-12-16"
+lang = "es"
+label = "Triptych, traducción de estudio de textos históricos del Ordinario"
+rights = "project-created"
+caution = "Versión de estudio elaborada con inteligencia artificial, sin revisión humana ni cotejo con la edición litúrgica. No se usa para la celebración."
+artifacts = ["artifact.triptych.ordinary-study-spanish.2026-12-16.ordinary-study-es"]
+turns_basis = "Each declared Spanish row translates the corresponding identified historical turn within the pinned Latin or Greek selection, including source-only actions and response signs. No additional actor or target ceremony is inferred."
+
+[witnesses.study_rows]
+"praeparatio/in-nomine-patris" = { element = "praeparatio-in-nomine-patris", basis_sha256 = "dba832a63e97d34137a7fa80b3d90471ee38d3300b7c20e47cd220ed83327e31", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/introibo-ad-altare-dei" = { element = "praeparatio-introibo-ad-altare-dei", basis_sha256 = "c17c1d4a7dddb9315f2b781c339fc399d55328eac83e1cd3de70e60992211c70", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [3], key = "priest-1", speaker = "priest" }, { seq = [4], key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"praeparatio/judica-me-deus" = { element = "praeparatio-judica-me-deus", basis_sha256 = "5299413c58495fcc9a8e7c6f24691464c58625b1fc2afc872eef8cc99798eca0", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [6], key = "priest-1", speaker = "priest" }, { seq = [7], key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"praeparatio/emitte-lucem-tuam" = { element = "praeparatio-emitte-lucem-tuam", basis_sha256 = "aecc2a633e5c2f2f298ec620e946ecf790adc58c43d921c2cece272558724c3d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [8], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [9], key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"praeparatio/confitebor-tibi-in-cithara" = { element = "praeparatio-confitebor-tibi-in-cithara", basis_sha256 = "2eab96b548075a7a5cf1e44bda0f454b26fc49a84f30f450e005a3b2f0291ee5", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [10], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [11], key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"praeparatio/gloria-patri" = { element = "praeparatio-gloria-patri", basis_sha256 = "f83e234e0976758362ef714399644985e8004d405c2cf9d11d39b7c0452cd1e3", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [12], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [13], key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"praeparatio/introibo-ad-altare-dei-repetitio" = { element = "praeparatio-introibo-ad-altare-dei-repetitio", basis_sha256 = "dcb0209a81c38787e0091d5f1314ea518f032ed5af538edeedc010dfb7f03e0d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [14], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [15], key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"praeparatio/confiteor-ministrorum" = { element = "praeparatio-confiteor-ministrorum", basis_sha256 = "3620e10a05897cfd75ade6ea87fafe0b87d355b0d737b69e043a461a72ddeb03", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [21], key = "confiteor-ministrorum", printed_marker = "R.", speaker = "server" }] }
+"praeparatio/aufer-a-nobis" = { element = "praeparatio-aufer-a-nobis", basis_sha256 = "493f1f5a3c75ca2178014bf8d8a5a25a3dde0e9e8cd9b8f9c6b293f13afcc06c", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/oramus-te-domine" = { element = "praeparatio-oramus-te-domine", basis_sha256 = "7d72e66f1f948673c6d77adf8cbef8cc7b627e6dcd56fda7fdc4985fca18a09b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/gloria-in-excelsis-heading" = { element = "praeparatio-gloria-in-excelsis-heading", basis_sha256 = "52ea71d9976734caf2b5600da6cfe0b1ceb0781f0665fa5b5f379a21cc153f7d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/gloria-in-excelsis" = { element = "praeparatio-gloria-in-excelsis", basis_sha256 = "73f68a316d7466e7a00a363852018be24c612db13e3fcb313327e0276540a420", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/laus-tibi-christe" = { element = "oblatio-laus-tibi-christe", basis_sha256 = "ba0ff6b40e44a0ba3d757cce938f53b64d6e4ded92409f6be0fa1d18c8deedf3", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [56], key = "laus-tibi-christe", printed_marker = "R.", speaker = "server" }] }
+"oblatio/credo-in-unum-deum" = { element = "oblatio-credo-in-unum-deum", basis_sha256 = "2d5313dcbd290ea9f024f8562a593578e51985efc846e7052b7d3667997bdf3d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/et-in-unum-dominum" = { element = "oblatio-et-in-unum-dominum", basis_sha256 = "d72e6d02ada8075a57c1dac73338b7d2cbe7475b4266a03b5a254ebe3c48b2dc", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/et-in-spiritum-sanctum" = { element = "oblatio-et-in-spiritum-sanctum", basis_sha256 = "283aa3f5e5b0e677886f1b33e30706a1a46d29cecb43860994f56f4c6bb7543a", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/oremus-ante-offertorium" = { element = "oblatio-oremus-ante-offertorium", basis_sha256 = "225ea7a4c06662e3198555383431c9e74b09f42f71e1449f621e364f8ce95cee", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/oremus-ante-pater-noster" = { element = "oblatio-oremus-ante-offertorium", basis_sha256 = "f53e4abcdcf3d357dbcb715743a0131733ac06e166c30bb24ef23f707b768435", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/deus-qui-humanae-substantiae" = { element = "oblatio-deus-qui-humanae-substantiae", basis_sha256 = "9e5bf84dcdc81c0f7aebe7ce3bf6d5eed9175695ed9d1314ff8c79d7abac3107", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/offerimus-tibi-domine" = { element = "oblatio-offerimus-tibi-domine", basis_sha256 = "d45ad34f2f5bf2a68a0c90ee5aa5b6b857c32c0238b388bb55deaa9b12ccacde", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/veni-sanctificator" = { element = "oblatio-veni-sanctificator", basis_sha256 = "b47eb19309428c06c747687651ee67a09149cc850ec24b09eefa816d8a1bc08e", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/per-intercessionem" = { element = "oblatio-per-intercessionem", basis_sha256 = "4d908bc6b336018e0197a827db81f259bc17ddfd97b149f35f1c2216dd2f6642", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/incensum-istud" = { element = "oblatio-incensum-istud", basis_sha256 = "ef0185714c7165706b5aad0f9af9a32a7c282e4643efaeafe62b9ac5e208b9a3", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/dirigatur-domine" = { element = "oblatio-dirigatur-domine", basis_sha256 = "5c2e874059cfc5bb16292c0ce08097fbccb27a9671be6b3e5e01b6d82d211e71", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/lavabo-inter-innocentes" = { element = "oblatio-lavabo-inter-innocentes", basis_sha256 = "ef73149baca78629453221300b051de68c1d78c00f22aaf56cf4167af4485a3a", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/ut-audiam-vocem-laudis" = { element = "oblatio-ut-audiam-vocem-laudis", basis_sha256 = "e57ab1f085169a5cc716eb838de55d789dd5750d869250bc8fb78d636613eb6d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/domine-dilexi-decorem" = { element = "oblatio-domine-dilexi-decorem", basis_sha256 = "14b3140b6a11b96d9b896ef2e44a794b050989a6e5760f535a084e059f8a4358", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/in-quorum-manibus" = { element = "oblatio-in-quorum-manibus", basis_sha256 = "0d9065f66914035ffcb5320e35623a634233d93a5589c98e4d9d859ac4bbc561", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/ego-autem-in-innocentia" = { element = "oblatio-ego-autem-in-innocentia", basis_sha256 = "5f1f258d5aca1fd80a023e32191350a3ff0eeffb95597de14fbc172d572d0ece", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/pes-meus-stetit" = { element = "oblatio-pes-meus-stetit", basis_sha256 = "8bdad3f49276990ac7f6c0d790b377d842a8083a6a1f9b235c09fd26eead5ffd", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/suscipe-sancta-trinitas" = { element = "oblatio-suscipe-sancta-trinitas", basis_sha256 = "68d8aeddf8b232e34f72f71391022779a9dd9be8c999c0c4e298d68393c6ed25", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/orate-fratres" = { element = "oblatio-orate-fratres", basis_sha256 = "ee7f0e13e6968b475a3b2ceaa4d7bdb13430b8a0ed9d93789ad1241e62259ae5", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/per-omnia-saecula" = { element = "oblatio-per-omnia-saecula", basis_sha256 = "845a72508e72ab74f23bdf66fb1d515a0d6f37c8559e9c94027571554832893f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [92], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [93], key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"oblatio/sursum-corda" = { element = "oblatio-sursum-corda", basis_sha256 = "52a0b3bddc243d01173e91a3e88123b4f55682431c34bb15e22d90b7c904d5d0", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [94], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [95], key = "server-1", printed_marker = "R.", speaker = "server" }, { seq = [96], key = "priest-2", printed_marker = "P.", speaker = "priest" }, { seq = [97], key = "server-2", printed_marker = "R.", speaker = "server" }, { seq = [98], key = "priest-3", printed_marker = "P.", speaker = "priest" }, { seq = [99], key = "server-3", printed_marker = "R.", speaker = "server" }] }
+"praefatio/praefatio-communis" = { element = "praefatio-praefatio-communis", basis_sha256 = "23d652d2f35765dedd3a1a860fe04fca7f4f2ab0a4e37c3c685b3fb4256c1605", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/sanctus" = { element = "praefatio-sanctus", basis_sha256 = "b9ff9070806b03b6b559154a3628bc57811acb9d75fd4b3e45ab54aa1da5651d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/sanctus-post-praefationem" = { element = "praefatio-sanctus", basis_sha256 = "7d38d8dfacc74645cc6f0449454122a9cac8474f378e9c0475416df1b6107df6", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/praefatio-de-spiritu-sancto" = { element = "praefatio-praefatio-de-spiritu-sancto", basis_sha256 = "da356123927b6cf2bd6a436d24b65426f19fd505242a17e9a264f8d190af5a7c", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/te-igitur" = { element = "canon-te-igitur", basis_sha256 = "a5ee1550fd85c69d5402d153db86e6113c2f3f47ce2f10984cf988a46ece8295", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/te-igitur-cultoribus" = { element = "canon-te-igitur-cultoribus", basis_sha256 = "1f4573abd24c0f34a76e9e801b2ff2b65a932dc0864b85e180829bd5b4fad391", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/memento-domine" = { element = "canon-memento-domine", basis_sha256 = "a03a7afd9788f12e019282d4cc12e9433d968c96687b0177d5512342168813f8", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/et-omnium-circumstantium" = { element = "canon-et-omnium-circumstantium", basis_sha256 = "417c59a8365bb7c429defe796cee748e57be56259dbc57c0e6156162effbce00", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/hanc-igitur" = { element = "canon-hanc-igitur", basis_sha256 = "5e00848ac78f9e36e72e91425d1ac7d9771e9e998d464deced9c54366cd2df72", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/quam-oblationem" = { element = "canon-quam-oblationem", basis_sha256 = "7a09380a37d6ae6dbc34444e728f493b9c8848f756a65164aefb9e2c71a641d9", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/qui-pridie" = { element = "canon-qui-pridie", basis_sha256 = "7c4e004fdb014383bd5a484cfb2463132f8967b60825ad6fb0742b2a951530c7", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/forma-corporis" = { element = "canon-forma-corporis", basis_sha256 = "7aa693f2366853eca193c6204ea52f0d161cc25ae97c9c1e5b36791b628702cb", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/haec-quotiescumque" = { element = "canon-haec-quotiescumque", basis_sha256 = "9c38f455fa3713b57bd06ca69d6b6e53125078dd5ffee6056d41ab58da2d0906", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/unde-et-memores" = { element = "canon-unde-et-memores", basis_sha256 = "40ee6fdc08ea7c62e25a9b55120fac6f7f66f7232e68bcc4c926a47b99b24368", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/supra-quae" = { element = "canon-supra-quae", basis_sha256 = "1899ccd6d506a25184c8d1fbb4b0ba1b909ee43545f9c8c2306b14216564cf8b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/memento-etiam" = { element = "canon-memento-etiam", basis_sha256 = "31c1ff766c5b16c1c73ce21554bb526efc6e77beb3dcca95299bfaa51fc35e38", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/ipsis-domine" = { element = "canon-ipsis-domine", basis_sha256 = "3748a193b465ce1b89a0b51eee7ed74e152cb5f3aa466132bf1837f8576ee036", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/nobis-quoque" = { element = "canon-nobis-quoque", basis_sha256 = "8bba40e46e5d7cbb00bb97414b318e5a61b1173a0d7dcc765173f315860b49d2", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/per-ipsum" = { element = "canon-per-ipsum", basis_sha256 = "06fc35f8385e156da316e3d226350cde391d518b14c2792d746332fb64981457", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/praeceptis-salutaribus" = { element = "communio-praeceptis-salutaribus", basis_sha256 = "b04efc925c1c8cce3b064d1f64b019bd0a8d20f8ff87af9123b39d738e436ab9", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/libera-nos" = { element = "communio-libera-nos", basis_sha256 = "e79c110e39717b101890696c84c2d9ff01a759513086dfec7db03b07d86d0d6c", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/pax-domini" = { element = "communio-pax-domini", basis_sha256 = "9e57fa3a73dafc64d7a029502232be883c226aaae427806386551dfed166824b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [149], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [150], key = "server-1", printed_marker = "R.", speaker = "server" }] }
+"communio/domine-jesu-christe-qui-dixisti" = { element = "communio-domine-jesu-christe-qui-dixisti", basis_sha256 = "45cf4109413ba3fdc8d0febb7defd707826381f1624f1f6a46d18a7563725fcc", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/domine-jesu-christe-fili-dei-vivi" = { element = "communio-domine-jesu-christe-fili-dei-vivi", basis_sha256 = "9405e9f308fee35a9a41231d8fea0f556c241b28686e6c62566d10e849f4b000", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/perceptio-corporis-tui" = { element = "communio-perceptio-corporis-tui", basis_sha256 = "a73df062f84a76c66bff84dab82655bc8f2703a8c9e2a584ceac3d306d3d47ff", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/panem-coelestem" = { element = "communio-panem-coelestem", basis_sha256 = "4213fa0bc6fd9317a0a90ac5e241dbdc7822ab68f4b1d9076286a2933c936164", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/domine-non-sum-dignus" = { element = "communio-domine-non-sum-dignus", basis_sha256 = "7e4f0523752c6fa6e3db0c9fd9be81dd7096b099a0b9c520b3d4a42d41a5ee5f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/corpus-domini-nostri" = { element = "communio-corpus-domini-nostri", basis_sha256 = "9f77e65aede4a48cdf7ff448e757204a7ade651e12d3d72e9c83f85ddf17b4a7", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/quid-retribuam-domino" = { element = "communio-quid-retribuam-domino", basis_sha256 = "555151a910b1b5249127a9f19e0c708fae8ea9c56cd94003521f31ad15e33b6d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/sanguis-domini-nostri" = { element = "communio-sanguis-domini-nostri", basis_sha256 = "f85001f600d3cf7c62bd280a9c2e5b3463c9ef14b9a774bac2519d6ed40f82f8", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/quod-ore-sumpsimus" = { element = "conclusio-quod-ore-sumpsimus", basis_sha256 = "2ad6062ababc5d4e9b9621a1346a543adb5323ba14701f58db80ff045df7a562", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/corpus-tuum-domine" = { element = "conclusio-corpus-tuum-domine", basis_sha256 = "bde86f4856234be33e4260b6ff0e552ec02813564976ea4f6b2cd280fea2096e", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/dominus-vobiscum-ite-missa-est" = { element = "conclusio-dominus-vobiscum-ite-missa-est", basis_sha256 = "51db4698e80f26245fccb09b1405d3259b0ccce4eedf83beb8fa6e09a09b89c8", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [184], key = "priest-1", speaker = "priest" }, { seq = [185], key = "server-1", printed_marker = "R.", speaker = "server" }, { seq = [186], key = "priest-2", speaker = "priest" }, { seq = [187], key = "server-2", printed_marker = "R.", speaker = "server" }] }
+"conclusio/placeat-tibi-sancta-trinitas" = { element = "conclusio-placeat-tibi-sancta-trinitas", basis_sha256 = "53e1f3618dbdb2f7fd1e256778c3fdaf4f194ce8ec9ebfc61a3c17fa73c71e87", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/in-principio-erat-verbum" = { element = "conclusio-in-principio-erat-verbum", basis_sha256 = "9fca249e146be1d49ca6650e4d2805ed834d98b6db2229969800d4ca7462e7e9", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/fuit-homo-missus-a-deo" = { element = "conclusio-fuit-homo-missus-a-deo", basis_sha256 = "81f932b1f3c39b69958fed957dec8f5104289f6d43c074040b8c56ec1cbd69d0", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/in-mundo-erat" = { element = "conclusio-in-mundo-erat", basis_sha256 = "16f3edc908fb506c9d71d6226fb86d02de208aa97dd4357cbdca77292a9d88ca", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/deo-gratias" = { element = "conclusio-deo-gratias", basis_sha256 = "dff2afa1f56c3d063d5c4dff5bd630b0dd2782340f9dfeddad44c728d2ff0068", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [204], key = "deo-gratias", printed_marker = "R.", speaker = "server" }] }
+"praeparatio/adjutorium-nostrum" = { element = "pre-1955-praeparatio-adjutorium-nostrum", basis_sha256 = "3cfeef4bccbd09dd17a7383636cc744e8e2c2f66321c73cbc8cb3320199c4ae6", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/confiteor-sacerdotis" = { element = "pre-1955-praeparatio-confiteor-sacerdotis", basis_sha256 = "0960f0c18a0ef4fd6d85f163084e6e72d39dd6dbd97e5b31a4d4d8618ae42386", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [206], key = "confiteor-sacerdotis", printed_marker = "P.", speaker = "priest" }] }
+"praeparatio/misereatur-tui" = { element = "pre-1955-praeparatio-misereatur-tui", basis_sha256 = "53ec73f15f8d9a97fcc526f2ba3b5823a1c5b159f4721ab1e80584a1cc802856", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/misereatur-vestri" = { element = "pre-1955-praeparatio-misereatur-vestri", basis_sha256 = "cb3cd528a29e056ae922d7ab3840da12eed47f738c1af045fa5b8ba495b45fca", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/indulgentiam" = { element = "pre-1955-praeparatio-indulgentiam", basis_sha256 = "c42644bc0b8bdb236538ec308dc7e2068c36fc7935e4476576cf23419d0bc098", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Se entiende «onmipotens» como «omnipotens»." }
+"praeparatio/deus-tu-conversus" = { element = "pre-1955-praeparatio-deus-tu-conversus", basis_sha256 = "69e6b853aac1f78df603d215f685fe9a80a142a5c6de4b5754b0995c8902125a", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/ostende-nobis" = { element = "pre-1955-praeparatio-ostende-nobis", basis_sha256 = "86b85cfbbb52406c4e55224d7a610393d6bca4c59ed86fe540ce28ecc20ad619", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/domine-exaudi" = { element = "pre-1955-praeparatio-domine-exaudi", basis_sha256 = "1f649b623d7911ee73f23466973416624331c8da33ec233e15a24ee223a515f3", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/dominus-vobiscum" = { element = "pre-1955-praeparatio-dominus-vobiscum", basis_sha256 = "969a8e5128fff8d6d74b1fd2d6245e3069c8167d786193e69325ae6c58d8c0b0", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/dominus-vobiscum-post-gloriam" = { element = "pre-1955-praeparatio-dominus-vobiscum", basis_sha256 = "0385573f19131486500b7b18a8fb5bca6b9f5660cba3673f344cfe28f8926e88", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/dominus-vobiscum-ante-offertorium" = { element = "pre-1955-praeparatio-dominus-vobiscum", basis_sha256 = "bfbdf3d16c5d07bed9b4589a418a425bd1ea1f2ff2201ce7dfb537a16583c01c", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/kyrie-eleison" = { element = "pre-1955-praeparatio-kyrie-eleison", basis_sha256 = "e63701bc80932341c93aaf17b34862ca8e85c2ac071f237de6f61c3988516e29", reading_note = "Traducción de estudio de Triptych del griego según Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/kyrie-eleison-repetitio" = { element = "pre-1955-praeparatio-kyrie-eleison", basis_sha256 = "066c8e48905e8b79c019c658f9192a2a90f7ad06348b8c5d0d9adedf0dbb4535", reading_note = "Traducción de estudio de Triptych del griego según Cummiskey (1861). Sin aprobación litúrgica." }
+"praeparatio/christe-eleison" = { element = "pre-1955-praeparatio-christe-eleison", basis_sha256 = "b7e3aeaaf829208df37f5f5f3cce59ff926158fb2a5655586d4b4259be57ef97", reading_note = "Traducción de estudio de Triptych del griego según Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/dominus-vobiscum-ante-evangelium" = { element = "pre-1955-oblatio-dominus-vobiscum-ante-evangelium", basis_sha256 = "c075819b05cbf714064b5af245a6f6222b0a933487819d6a10ad4a11c3087421", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/suscipe-sancte-pater" = { element = "pre-1955-oblatio-suscipe-sancte-pater", basis_sha256 = "fda9ae012f3881f34d635df914cae48a1ecd3def1cc5b8df75dfab2ed8abd93c", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/in-spiritu-humilitatis" = { element = "pre-1955-oblatio-in-spiritu-humilitatis", basis_sha256 = "aee6d0f90f7383c394d8fa9ebade43485150daf436565884d6a8ae9268417476", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Se entiende «nodie» como «hodie»." }
+"oblatio/ne-perdas-cum-impiis" = { element = "pre-1955-oblatio-ne-perdas-cum-impiis", basis_sha256 = "27d249497573e3937c4878847aaeb03c8d8a39d5da9f8b995fe68c86bfc7bb4c", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/gloria-patri" = { element = "pre-1955-oblatio-gloria-patri", basis_sha256 = "31b1f3fd82d3eda93312c36e5dd14b009688d37a246ab4aca398192b7ed0f758", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"oblatio/suscipiat-dominus" = { element = "pre-1955-oblatio-suscipiat-dominus", basis_sha256 = "0246d75b9000652153cc9f1b0dfcbf0384f4319a72c2242e6473d5ccb83638cf", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [221], key = "suscipiat-dominus", printed_marker = "R.", speaker = "server" }] }
+"praefatio/praefatio-de-ss-trinitate" = { element = "pre-1955-praefatio-praefatio-de-ss-trinitate", basis_sha256 = "a2e2715ce087ec0562b3a2b6204c1d1e0f79bffe7072388432b980ab65773678", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/praefatio-de-nativitate" = { element = "pre-1955-praefatio-praefatio-de-nativitate", basis_sha256 = "db92e4de93a04ecf973e688e49eb7c8bbc0dcba552be408a00f0fd1aff381900", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Se interpreta «infusit» en el sentido de «se infundió»." }
+"praefatio/praefatio-de-epiphania" = { element = "pre-1955-praefatio-praefatio-de-epiphania", basis_sha256 = "83826ea5c834ca9f96a10ea21a3f7f0640debba95e0eceb0cdf223c66be99d42", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/praefatio-de-quadragesima" = { element = "pre-1955-praefatio-praefatio-de-quadragesima", basis_sha256 = "50f402faaa2e8bdfcc689658e0c61a7162b09710897e10f4ec99fa11446ea68f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/praefatio-de-sancta-cruce" = { element = "pre-1955-praefatio-praefatio-de-sancta-cruce", basis_sha256 = "adaa6d3ea001ed9040115e2c947f6b9ee1fcee3b8516a2d96e35352288b1c42f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Se entiende «humam» como «humani»." }
+"praefatio/praefatio-paschalis" = { element = "pre-1955-praefatio-praefatio-paschalis", basis_sha256 = "f86024c56e6cd823e26244e8b90d0194613b6cf500c12b2810453d1710a15ce6", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/praefatio-de-ascensione" = { element = "pre-1955-praefatio-praefatio-de-ascensione", basis_sha256 = "81fa0c00f0d14fc9836f342bc8da333775066a5529737b7c1e1836ed67ba3a14", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/praefatio-de-beata-maria-virgine" = { element = "pre-1955-praefatio-praefatio-de-beata-maria-virgine", basis_sha256 = "c24f5984b07ac42767cbaf15f4c7131c0d1826dd566d91d0c24e089d6bf5ef4b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"praefatio/praefatio-de-apostolis" = { element = "pre-1955-praefatio-praefatio-de-apostolis", basis_sha256 = "a34f8037f39c84ec86946c277e4be5ad0560fcb034eb436187d6cc0dc641694d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/communicantes" = { element = "pre-1955-canon-communicantes", basis_sha256 = "51759adb54d068819671610cee855845dc2a92e2f84216a5872ac60cf806a23d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/simili-modo" = { element = "pre-1955-canon-simili-modo", basis_sha256 = "a460700180736f2bd0b0ab660bd083affa432c6a069b4a7509d298eb817d51ec", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/forma-sanguinis" = { element = "pre-1955-canon-forma-sanguinis", basis_sha256 = "18eaef85ac447b48654871c6e45a0b91af3aac300a12e041325e926e48c91051", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"canon/supplices" = { element = "pre-1955-canon-supplices", basis_sha256 = "e65fe60feab1e1e07e8e4c1573eb93b076209f2ddaf3d908fb20ddb2f5238114", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Se traduce «præferri» en el sentido de «ser llevados»." }
+"canon/per-quem" = { element = "pre-1955-canon-per-quem", basis_sha256 = "b7a64a572bc3377d3646a1e24394cbd3872fe9b1c1c36f992951d09dc5faca10", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Se entiende «ereas» como «creas»." }
+"canon/per-omnia-saecula" = { element = "pre-1955-canon-per-omnia-saecula", basis_sha256 = "35c44a9862d422f8bc3475c57aa3f60a1603b2f80b793ddae1086d1e2bb0643f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/per-omnia-saecula-post-libera-nos" = { element = "pre-1955-canon-per-omnia-saecula", basis_sha256 = "0ebfc15f5fd9e2f2134754a03c45abec57c1bc9abacd455093250108ff96af5b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/pater-noster" = { element = "pre-1955-communio-pater-noster", basis_sha256 = "245461313ccd2307468f129bda2ed9276779b0563913a240535607eb349dd91d", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"communio/agnus-dei" = { element = "pre-1955-communio-agnus-dei", basis_sha256 = "92f36f0c6bd51b5c75a4a3a36266493efa983737c26684f236044a03ccab2f4f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Cada asterisco indica dónde se retoma la invocación." }
+"conclusio/dominus-vobiscum-ante-postcommunionem" = { element = "pre-1955-conclusio-dominus-vobiscum-ante-postcommunionem", basis_sha256 = "9d58d7d613a0b1cf49dfc5f898a3f7bd46812eae7e97903b88241b7dc7acddfe", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/requiescant-in-pace" = { element = "pre-1955-conclusio-requiescant-in-pace", basis_sha256 = "e35dd06a5862a52bf588fc3470d615ad562f55453a55275643ea7a418810ee96", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"conclusio/initium-sancti-evangelii" = { element = "pre-1955-conclusio-initium-sancti-evangelii", basis_sha256 = "758ba2bfa0bdeba4cd4247ecbb7b09b3ad8a0311efdb05ffb1368dc0532bb763", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }

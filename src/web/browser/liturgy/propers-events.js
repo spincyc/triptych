@@ -69,7 +69,7 @@
     const wrapper = T.el('section', 'cycle-choice');
     wrapper.tabIndex = -1;
     wrapper.appendChild(T.el(held.heading || 'h2', null,
-      event.editionSlotLabel || proper.name || 'Proper'));
+      T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations)));
     wrapper.appendChild(T.el('p', 'cycle-choice-note',
       'Several cycles are held. They remain separate below until one is chosen.'));
     const controls = T.el('div', 'cycle-choice-controls');
@@ -284,11 +284,11 @@
       section: function (event) {
         const raw = sections.get(event.id.replace(/^ordinary-section\//, ''));
         if (!raw) throw new Error('production Ordinary section is missing for ' + event.id);
-        division = raw.name;
-        const node = semanticNode(T.el('h2', 'mass-subheading ordinary-division', raw.name),
+        division = T.massPartName(raw.name, state.languages.ordinary);
+        const node = semanticNode(T.el('h2', 'mass-subheading ordinary-division', division),
           event, ordinals.get(event.id));
-        node.dataset.readerLocusMajor = raw.name;
-        contents.push({ id: event.id, label: raw.name, element: node, group: 'Rites and divisions' });
+        node.dataset.readerLocusMajor = division;
+        contents.push({ id: event.id, label: division, element: node, group: 'Rites and divisions' });
         return node;
       },
       element: function (event) {
@@ -302,8 +302,8 @@
               { calendar: state.edition.id, formulary: mass && mass.key }),
           event, ordinals.get(event.id));
         node.dataset.readerLocusMajor = division;
-        node.dataset.readerLocusUnit = raw.name || raw.locus || 'Ordinary';
-        contents.push({ id: event.id, label: raw.name || raw.locus || 'Ordinary',
+        node.dataset.readerLocusUnit = T.massPartName(raw.name || raw.locus || 'Ordinary', state.languages.ordinary);
+        contents.push({ id: event.id, label: node.dataset.readerLocusUnit,
           element: node, group: division });
         return node;
       },
@@ -336,8 +336,8 @@
         const unplaced = T.typedUnplacedSeat(source);
         node.dataset.readerLocusMajor = unplaced
           ? 'Exceptional source-order propers' : division;
-        node.dataset.readerLocusUnit = source.editionSlotLabel || proper.name || 'Proper';
-        contents.push({ id: source.id, label: source.editionSlotLabel || proper.name || 'Proper',
+        node.dataset.readerLocusUnit = T.massPartName(source.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
+        contents.push({ id: source.id, label: node.dataset.readerLocusUnit,
           element: node, group: unplaced ? 'Exceptional source-order propers' : 'Appointed propers' });
         return node;
       }

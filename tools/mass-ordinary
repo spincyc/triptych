@@ -49,7 +49,7 @@ Ordinary, elements with no fixed text, composite spans, and quiet prayers for
 which no exact exemplar is held. A generic rightsholder key over those cases
 would turn unlike facts into one false claim.
 
-Two languages, one rule, and the relation that keeps them honest
+The facing languages and their relation to the selected edition
 ---------------------------------------------------------------
 An element of an inventory-declared section may name a text in either language,
 and `english` and `latin` are the same object under two names: a witness, an
@@ -128,6 +128,13 @@ A language block may also declare a nonempty `reading_note`: a concise,
 source-owned qualification shown beside the body during ordinary reading. The
 generator preserves it literally and never derives it from the longer research
 `note`, which remains available to Study and verbose consumers.
+
+The Spanish study is attached only after assembling the original frame.
+Each witness declares its own study_rows, keyed by complete element address.
+Each join uses one artifact, explicit source rows and a digest over both
+language selections. A Spanish reading_note identifies the historical source.
+Only the three-calendar selection recorded in liturgical-spanish-us-rights-v1
+is admitted. Uncovered elements each have a typed spanish_absences entry.
 
 What is NOT modelled here, deliberately: the witness's own spelling is never
 normalised toward the target's. The 1861 column prints `justum`, `coelis`,
@@ -439,22 +446,15 @@ SLOT_SIDES = ("before", "after")
 # nothing, and fell back to the English one --- so `--lang la` reported the
 # postconciliar Latin as rights-restricted, which was the English reason for
 # the other text. That resolved, printed, and was wrong.
-LANGUAGES = (
+FRAME_LANGUAGES = (
     {"lang": "en", "absent": "english"},
     {"lang": "la", "absent": "latin"},
 )
 
-ABSENT_SIDES = tuple(one["absent"] for one in LANGUAGES)
-
-# The inventory table an element names its text in, per language. It is derived
-# from LANGUAGES rather than written out again, and deliberately: `english` and
-# `latin` name the two sides of ONE fact --- which text, and if it is missing,
-# why --- so the block a text arrives in and the side its absence is recorded on
-# cannot be given different names and drift apart. One name per language and no
-# more: a general `texts = [...]` array keyed by arbitrary language would invite
-# a third language that the two-sided `absent` table above has no reason to
-# offer for, and an element could then carry words nothing could say the absence
-# of.
+# Resolve the original frame and all of its insertions and cuts first.
+# The separately declared Spanish study then binds to that exact source.
+ABSENT_SIDES = tuple(one["absent"] for one in FRAME_LANGUAGES)
+LANGUAGES = FRAME_LANGUAGES + ({"lang": "es", "absent": "spanish"},)
 SIDE_BLOCKS = {one["lang"]: one["absent"] for one in LANGUAGES}
 
 # A turn is an inventory-owned reading of rows the selected text artifact
@@ -2555,7 +2555,7 @@ def artifact_inserted(
                 entry, witnesses or {}, restricted or {}, library or {}, where, name
             )
             absent = absent_pair(entry, {}, absences, key, name)
-            for language in LANGUAGES:
+            for language in FRAME_LANGUAGES:
                 if any(row["lang"] == language["lang"] for row in translations):
                     if absent[language["absent"]] is not None:
                         raise SourceError(
@@ -3666,7 +3666,7 @@ def element_texts(entry: dict, witnesses: dict, restricted: dict, library: dict,
                   key: str, name: str) -> list[dict]:
     """Resolve the original sides and any bounded English source offers."""
     alternatives = scoped_english_blocks(entry, key, name)
-    held = [row for language in LANGUAGES
+    held = [row for language in FRAME_LANGUAGES
             if (row := side_text(entry, language["lang"], witnesses, restricted,
                                  library, key, name))]
     held.extend(side_text({"english": block}, "en", witnesses, restricted,
@@ -3718,7 +3718,7 @@ def from_inventory(
         # element could carry: an element with a Latin text and no English and
         # no reason would have passed it silently, and a silent gap under a
         # heading naming a missal reads as a rite that omits the prayer.
-        for language in LANGUAGES:
+        for language in FRAME_LANGUAGES:
             reached = any(row["lang"] == language["lang"] for row in held)
             if reached:
                 absent[language["absent"]] = None
@@ -3797,6 +3797,103 @@ def attach_ordinary_witness_links(
                 raise SourceError(f"{name}: unknown or duplicate Ordinary witness element {key!r}")
             joined.add((key, href))
             elements[key].setdefault("missal_witness_links", []).append(link)
+
+
+def spanish_basis(calendar: str, element: dict, latin: dict, spanish: dict) -> str:
+    """Pin both texts and their own attribution, roles, cuts and execution limits."""
+    fields = ("source_id", "rights", "text", "through", "turns", "applicability", "conditional_spans")
+    data = [calendar, element["key"], element["kind"],
+            *({k: row.get(k) for k in fields} for row in (latin, spanish))]
+    raw = json.dumps(data, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def attach_spanish_study(source: dict, sections: list[dict], witnesses: dict,
+                         restricted: dict, absences: dict, library: dict, name: str) -> None:
+    """A finite study of the historical Ordinary. No fallback across languages.
+
+    The selected Latin side is the evidence for each join, never a substitute
+    for missing Spanish. The row, speaker partition and reading qualifications
+    belong to the Spanish witness. No target-edition grade crosses this join.
+    """
+    pending = {e["key"]: e for s in sections for e in s["elements"]}
+    missing = source.get("spanish_absences", {})
+    if not isinstance(missing, dict):
+        raise SourceError(f"{name}: malformed Spanish Ordinary absences")
+    for reason, keys in missing.items():
+        if reason not in absences or not isinstance(keys, list) or not keys:
+            raise SourceError(f"{name}: invalid Spanish Ordinary absence {reason!r}")
+        for key in keys:
+            if not isinstance(key, str) or key not in pending:
+                raise SourceError(f"{name}: repeated or unknown Spanish Ordinary element {key}")
+            pending.pop(key)["absent"]["spanish"] = reason
+    for (identifier, lang), witness in witnesses.items():
+        if lang != "es":
+            continue
+        study = witness.get("study_rows")
+        artifacts = witness.get("artifacts", [])
+        if (not isinstance(study, dict) or not study or not isinstance(artifacts, list)
+                or len(artifacts) != 1 or not isinstance(witness.get("caution"), str)
+                or not witness["caution"].strip()):
+            raise SourceError(f"{name}: Spanish witness needs one artifact and explicit study rows")
+        artifact = artifacts[0]
+        record = library.get(artifact)
+        if (record is None or record.get("edition_id") != identifier or record.get("storage") != "tracked"
+                or witness["rights"] not in ("public-domain", "project-created")):
+            raise SourceError(f"{name}: invalid Spanish Ordinary witness {identifier}")
+        for key, match in study.items():
+            if key not in pending or not isinstance(match, dict):
+                raise SourceError(f"{name}: repeated or unknown Spanish Ordinary element {key}")
+            element = pending.pop(key)
+            fields = {"element", "basis_sha256", "reading_note", "turns", "through", "spanish_span"}
+            if set(match) - fields or any(
+                not isinstance(match.get(k), str) or not match[k].strip()
+                for k in ("element", "reading_note")
+            ):
+                raise SourceError(f"{name}: incomplete Spanish Ordinary evidence at {key}")
+            held = [t for t in element["translations"] or [] if t["lang"] == "la"]
+            if len(held) != 1 or held[0]["rights"] not in ("public-domain", "project-created"):
+                raise SourceError(f"{name}: changed or unavailable Spanish Ordinary basis at {key}")
+            latin = held[0]
+            entry = {"spanish": {
+                "witness": identifier, "artifact": artifact, "element": match["element"],
+                "relation": "antecedent", "collation": "uncollated",
+                "reading_note": match["reading_note"],
+                "note": match["reading_note"] + " " + witness["caution"],
+            }}
+            if "applicability" in latin:
+                entry["spanish"]["applicability"] = latin["applicability"]
+            if "turns" in match:
+                if not isinstance(witness.get("turns_basis"), str) or not witness["turns_basis"].strip():
+                    raise SourceError(f"{name}: no Spanish turn basis at {key}")
+                entry["spanish_turns"] = match["turns"]
+                entry["turns_basis"] = witness["turns_basis"]
+            elif latin.get("turns") and witness["rights"] == "project-created":
+                raise SourceError(f"{name}: missing Spanish turn partition at {key}")
+            row = side_text(entry, "es", witnesses, restricted, library, key, name)
+            if ("through" in match) != ("through" in latin):
+                raise SourceError(f"{name}: missing or extraneous Spanish junction at {key}")
+            if "through" in match:
+                if (not isinstance(match["through"], str) or not match["through"]
+                        or not row["text"].endswith(match["through"])):
+                    raise SourceError(f"{name}: invalid Spanish junction at {key}")
+                row["through"] = match["through"]
+            spans = latin.get("conditional_spans", [])
+            if len(spans) != int("spanish_span" in match):
+                raise SourceError(f"{name}: missing or extraneous Spanish conditional text at {key}")
+            if spans:
+                span = match["spanish_span"]
+                if (not isinstance(span, dict) or set(span) != {"text", "rubric"}
+                        or not all(isinstance(v, str) and v.strip() for v in span.values())
+                        or row["text"].count(span["text"]) != 1):
+                    raise SourceError(f"{name}: invalid Spanish conditional text at {key}")
+                row["conditional_spans"] = [spans[0] | span]
+            if spanish_basis(source["calendar"], element, latin, row) != match.get("basis_sha256"):
+                raise SourceError(f"{name}: Spanish Ordinary source or selection changed at {key}")
+            element["translations"].append(row)
+            element["absent"]["spanish"] = None
+    if pending:
+        raise SourceError(f"{name}: no Spanish text or absence for {next(iter(pending))}")
 
 
 def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> dict:
@@ -3880,6 +3977,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
             exclusions.append(exclusion)
         sections.append({"key": key, "name": section.get("name") or key, "elements": elements})
 
+    attach_spanish_study(source, sections, witnesses, restricted, absences, library, name)
     attach_ordinary_witness_links(source, sections, library, name)
     special_frames = special_mass_frame_table(source, sources, sections, name)
     slots = slot_table(source, sections, name, proper_rites)
@@ -4827,6 +4925,7 @@ def render_ordinary(
             if condition.get("kind") == "unappointed"
         }
         notices = witness_notices(one)
+        absence_labels = {row["key"]: row["label"] for row in one.get("absences", [])}
         for line in style.heading(one["title"], rule="="):
             print(line)
         if one.get("edition"):
@@ -4852,6 +4951,7 @@ def render_ordinary(
                 for line in element_lines(
                     element, lang, style, indent="  ",
                     show_rubrics=show_rubrics, why=verbose, notices=notices,
+                    absence_labels=absence_labels,
                 ):
                     print(line)
         if verbose:

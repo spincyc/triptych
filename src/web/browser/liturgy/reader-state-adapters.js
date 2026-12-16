@@ -4003,11 +4003,12 @@
     }
     const requestedMode = Object.prototype.hasOwnProperty.call(prepared.parsed.recognized, 'mode')
       ? prepared.parsed.recognized.mode : 'read';
-    const ordinaryLanguage = Object.prototype.hasOwnProperty.call(
-      prepared.parsed.recognized, 'ordinary-lang'
-    ) ? prepared.parsed.recognized['ordinary-lang'] : (requestedMode === 'missal' ? 'en' : null);
     const ordinaryLanguages = context.missals[prepared.missal] &&
       context.missals[prepared.missal].ordinaryLanguages || [];
+    const defaultLanguage = prepared.orations === 'es' && ordinaryLanguages.includes('es') ? 'es' : 'en';
+    const ordinaryLanguage = Object.prototype.hasOwnProperty.call(
+      prepared.parsed.recognized, 'ordinary-lang'
+    ) ? prepared.parsed.recognized['ordinary-lang'] : (requestedMode === 'missal' ? defaultLanguage : null);
     if (ordinaryLanguage && ordinaryLanguages.indexOf(ordinaryLanguage) < 0) {
       return { ok: false, errors: [{
         code: 'invalid-explicit-value', path: 'ordinary-lang',

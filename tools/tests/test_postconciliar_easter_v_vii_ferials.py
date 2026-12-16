@@ -141,25 +141,54 @@ class EasterVViiFerialTests(unittest.TestCase):
         self.assertEqual(sum(1 for _, m in self.mp.masses_of(self.doc) for _ in self.mp.propers_of(m)), 3517)
 
     def test_no_incipit_or_bible_fallback_in_projection_and_english_renderer(self):
-        for key in HELD:
+        from functools import lru_cache
+
+        # Each CLI selection reads the same calendar and release ledgers.
+        for name in ("load_calendar", "translation_overlay", "publication_records"):
+            self.enterContext(patch.object(self.mp, name, lru_cache(maxsize=2)(getattr(self.mp, name))))
+        restricted = {"easter-5-friday", "easter-6-monday", "easter-6-tuesday", "easter-7-saturday"}
+        ledger = tomllib.loads((INVENTORIES / "postconciliar-proper-translations-v1.toml").read_text())
+        english = {r["mass"]: r["translations"] for r in ledger["entries"]
+                   if r["mass"] in HELD and r["proper"] == "Gospel Acclamation"}
+        self.assertEqual(set(english), HELD - restricted)
+        for key in sorted(HELD):
+            published = key not in restricted
             proper, = [p for p in self.public_masses[key]["propers"] if p["name"] == "Gospel Acclamation"]
             self.assertFalse(proper["citations"])
-            self.assertFalse(proper.get("text"))
+            self.assertFalse(proper["incipit"])
+            self.assertIsNone(proper["text"])
+            self.assertTrue(proper["latin"]["withheld"])
             self.assertFalse(proper["latin"].get("text"))
-            if key in ADMITTED_20261114:
-                self.assertEqual({r["lang"]: r["status"] for r in proper["languages"]},
-                                 {"en": "full-text", "la": "unavailable"})
-                continue
-            self.assertEqual({r["lang"]: r["status"] for r in proper["languages"]},
-                             {"en": "unavailable", "la": "unavailable"})
-            self.assertTrue(all(not r["available"] and not r["held"] for r in proper["languages"]))
+            self.assertEqual(len(proper["languages"]), 3)
+            self.assertEqual({r["lang"]: (r["status"], r["available"], r["held"], r["reason"])
+                              for r in proper["languages"]}, {
+                "en": ("full-text", True, True, None) if published else
+                      ("rights-withheld", False, False, "rights-restricted"),
+                "la": ("unavailable", False, False, "text-withheld"),
+                "es": ("unavailable", False, False, {"kind": "no-translation-recorded"}),
+            }, key)
+            self.assertEqual({r["lang"]: r["availability"] for r in proper["coverage"]["languages"]},
+                             {"en": "available" if published else "not-publishable",
+                              "la": "unresolved", "es": "unresolved"}, key)
             args = argparse.Namespace(root=CALENDARS, calendar="postconciliar", mass=key, lang="en",
                 bible=None, bible_root=ROOT / "src/sources/bibles")
             shown = self.mp.run_show_one(args)
-            for i, appointed in enumerate(shown["appointed"]):
-                if appointed["proper"]["name"] == "Gospel Acclamation":
-                    self.assertEqual(self.mp.select_texts(appointed["proper"], "en", availability=args.absences[i]),
-                        [("", "", "en translation unavailable: not yet sourced; Latin text unavailable")])
+            (i, row), = [(i, a["proper"]) for i, a in enumerate(shown["appointed"])
+                         if a["proper"]["name"] == proper["name"]]
+            selected = self.mp.select_texts(row, "en", availability=args.absences[i])
+            if published:
+                expected, = english[key]
+                translation, = proper["translations"]
+                self.assertEqual((translation["lang"], translation["rights"], translation["text"]),
+                                 ("en", "project-created", expected["text"]))
+                self.assertEqual([text for text, _, _ in selected], [expected["text"]])
+            else:
+                self.assertIsNone(proper["translations"])
+                self.assertEqual(args.absences[i]["en"], "not-publishable")
+                self.assertEqual(selected, [
+                    ("", "", "en translation unavailable: rights restricted; Latin text unavailable")])
+            self.assertEqual(self.mp.select_texts(row, "es", availability=args.absences[i]),
+                             [("", "", "es translation unavailable: not resolved; Latin text unavailable")])
 
     def test_retained30_antiphon_owners_and_six_absent_roles_no_new_nodes(self):
         absent = {"easter-6-wednesday", "easter-6-thursday", "easter-7-saturday"}

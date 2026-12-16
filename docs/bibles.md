@@ -1,6 +1,6 @@
 # Bibles: their canons, their editions, and why citing them consistently is hard
 
-This repository resolves scripture citations — the readings and antiphons of two
+This repository resolves scripture citations — the readings and antiphons of the
 Roman calendars — against tracked Bible editions, and renders the words. That
 sounds like a lookup. It is not, and this document explains why.
 
@@ -16,6 +16,21 @@ as a failure.
 Everything below is checkable against files in this repository.
 
 ---
+
+## Spanish Scripture for study
+
+[Today’s Missal with Spanish readings](../liturgy/day.html#bible=torres-amat&orations=es)
+uses *La Sagrada Biblia* by Félix Torres Amat, a Spanish translation of the
+Vulgate. The reader follows the Barcelona printing of 1883–1884, with its
+Vulgate numbering, Gallican psalter and historical spelling. Emendatio’s
+transcription omits the printed notes and the italics that distinguish the
+translator’s explanations from the verse.
+
+Use this edition to study the passages appointed for Mass. For the Spanish
+wording used in the United States, consult the approved *Leccionario* and
+*Misal Romano*. [The guide to the Mass](the-mass.md#reading-the-mass-with-spanish-texts)
+explains how to find the U.S. bishops’ readings and choose the language
+of the prayers separately.
 
 ## Find a Septuagint book or passage
 
@@ -83,24 +98,22 @@ checking, and no signal when the check would have failed.
 
 ## The editions here belong to three different canons, and the differences are structural
 
-Six editions are indexed in this repository. Their book counts are not variations
-on a theme; they are different answers to what the Bible contains, and in three
-cases the same text is filed under a different book.
+The editions compared below differ in which books they include and where
+they place the same passage.
 
 | Edition | Books | Chapters | Verses | Numbering | Psalter |
 |---|---|---|---|---|---|
 | Douay-Rheims (Challoner), Gutenberg 1581 | 73 | 1334 | 35,804 | Vulgate | Gallican |
 | Douay-Rheims American 1899 (eBible engDRA) | 73 | 1334 | 35,811 | Vulgate | Gallican |
 | Clementine Vulgate (eBible latVUC, Latin) | 73 | 1334 | 35,809 | Vulgate | Gallican |
+| Catholic Public Domain Version | 73 | 1333 | 35,827 | Vulgate | Gallican |
+| Félix Torres Amat (Barcelona, 1883–1884, Spanish) | 73 | 1334 | 35,807 | Vulgate | Gallican |
 | World English Bible, Catholic Edition | 73 | 1328 | 35,379 | Hebrew | Masoretic |
 | King James with Apocrypha (1769 text) | 80 | 1362 | 36,822 | Hebrew | Masoretic |
 | Revised Version with Apocrypha (1895) | 80 | 1362 | 36,836 | Hebrew | Masoretic |
 
-A seventh edition, the Knox translation, is registered but is licensed rather
-than public domain; it is discussed under rights below.
-The Spanish Torres Amat translation (Barcelona 1883-1884 printing; 73 books, 1334
-chapters, 35,807 verses, Vulgate numbering, Gallican psalter) is registered in the
-source library for publication bindings but is not indexed for the reader or browser.
+The license for the Knox translation limits it to local use, as explained
+under rights below.
 
 The Catholic canon fixed at Trent is 73 books. The King James and the Revised
 Version print 80. The extra seven are not seven extra Catholic books.
@@ -682,8 +695,8 @@ no exclusive right in the underlying facts.
   concordance from. The five diverging books are handled by hand-recorded
   citation-by-citation resolutions.
 - The Clementine declares no per-book chapter or verse counts, so its book index
-  cannot be checked against its own text. The six editions carry four different
-  book-index header lines between them, and no schema governs any of them.
+  cannot be checked against its own text. The editions use different book-index
+  headers, and no schema governs them.
 - The Clementine's `verse-aliases` file is empty, so its thirteen unexplained
   differences from the Douay have nowhere to be recorded.
 

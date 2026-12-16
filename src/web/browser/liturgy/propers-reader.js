@@ -412,6 +412,7 @@
       }
     }
     const languages = T.orationLanguagesOf(structure);
+    if (bibleRow(bible).language === 'es' && languages.some(row => row.lang === 'es')) defaults.orations = 'es';
     const orations = choosePreference(
       parsed, remembered, defaults, 'orations',
       function (lang) { return languages.some(function (row) { return row.lang === lang; }); },
@@ -518,7 +519,9 @@
       } else {
         normalized.state.languages.translationWitness = witness;
       }
-    } else if (witnessState.deterministic) {
+    } else if (witnessState.deterministic && normalized.state.comparison?.dimension !== 'oration-language') {
+      // Language comparisons resolve each side's witnesses independently.
+      // A sole English source cannot supply the Spanish side (or vice versa).
       normalized.state.languages.translationWitness = witnessState.deterministic;
     }
     const checked = Contract.validateReaderState(normalized.state);
@@ -553,7 +556,7 @@
   }
 
   function replaceReading(node) {
-    reading.replaceChildren(node);
+    window.TriptychSourceChoiceControls.replaceReading(reading, node, runtime);
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents([]);
   }
@@ -866,11 +869,11 @@
       if (typedUnplacedSeat(event)) {
         section.dataset.readerLocusMajor = 'Exceptional source-order propers';
       }
-      section.dataset.readerLocusUnit = event.editionSlotLabel || proper.name || 'Proper';
+      section.dataset.readerLocusUnit = T.massPartName(event.editionSlotLabel || proper.name || 'Proper', state.languages.orations);
       fragment.appendChild(section);
       contents.push({
         id: event.id,
-        label: event.editionSlotLabel || proper.name || 'Proper',
+        label: section.dataset.readerLocusUnit,
         element: section
       });
     });
@@ -896,7 +899,7 @@
     if (eventLocation(location) && semanticIds.indexOf(eventLocation(location)) < 0) {
       return { invalidLocation: true, semanticIds: semanticIds };
     }
-    reading.replaceChildren(fragment);
+    window.TriptychSourceChoiceControls.replaceReading(reading, fragment, runtime);
     reading.setAttribute('aria-busy', 'false');
     readerShell.setContents(contents);
 

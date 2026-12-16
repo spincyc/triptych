@@ -1201,6 +1201,26 @@
       ? row.label : 'This text is not shown here';
   }
 
+  function ordinaryAbsence(file, lang, key, applicability) {
+    if (lang === 'es') {
+      const found = (file.absences || []).find(one => one.key === key);
+      let reason = key === 'not-a-text' ? 'Este elemento no contiene texto.'
+        : key === 'appointment-not-established' ? 'No se ha determinado el texto del Ordinario para este día.'
+          : found?.label || 'Texto del Ordinario no disponible en español.';
+      if (applicability) reason = applicability.state === 'unresolved'
+        ? 'No se ha determinado si este texto corresponde a la misa seleccionada.'
+        : 'Este texto no corresponde a la misa seleccionada.';
+      const note = T.el('p', 'notice', reason);
+      note.lang = 'es';
+      return note;
+    }
+    const reason = applicability ? (applicability.state === 'unresolved'
+      ? 'Applicability is unresolved: no appointed formulary context is established for this held source text.'
+      : 'This held source text is not applicable to the appointed formulary.')
+      : absenceWord(file, key);
+    return T.notice('its ' + T.languageName(lang) + '. ' + reason);
+  }
+
   function hasNoOrdinaryWords(element, file, lang) {
     // Only the explicit structural absence and its matching coverage may
     // silence a warning. Missing or contradictory metadata remains visible.
@@ -1232,9 +1252,11 @@
    * with nothing to be called is set without a title, exactly as the missal
    * sets it, and its page or number rides with the text instead.
    */
-  function elementHeading(element) {
+  function elementHeading(element, language) {
     if (!element.name) return null;
-    const heading = T.el(PART_HEADING, 'proper-name', element.name);
+    const name = T.massPartName(element.name, language);
+    const heading = T.el(PART_HEADING, 'proper-name', name);
+    if (name !== element.name) heading.lang = 'es';
     // The speaker is deliberately NOT set here any more. It rode in the heading
     // as a small grey span, which meant the 9 elements that carry a speaker and
     // no name showed none at all, and the rest showed it where a reader looking
@@ -1277,7 +1299,7 @@
       }
       if (span.rubric) {
         const note = T.el('p', 'composed-note ordinary-conditional-note', span.rubric);
-        note.lang = 'en';
+        note.lang = held.lang === 'es' ? 'es' : 'en';
         section.appendChild(note);
       }
     }
@@ -1285,7 +1307,7 @@
 
   function renderPairedElement(element, file, language, context) {
     const section = T.el('section', 'proper ordinary-element is-' + element.kind);
-    const heading = elementHeading(element);
+    const heading = elementHeading(element, language.lang);
     if (heading) section.appendChild(heading);
     if (hasNoOrdinaryWords(element, file, 'la') && element.latin_incipit && element.latin_incipit !== element.name) {
       const incipit = T.el('p', 'proper-incipit', element.latin_incipit);
@@ -1309,7 +1331,7 @@
         selected: selected, suppressHeading: true, suppressIncipit: lang !== 'la' });
       side.appendChild(body);
       if (raw && witness && !raw.reading_note) side.appendChild(T.el('p', 'composed-note ordinary-reading-source',
-        'Source: ' + (witness.label || raw.source_id)));
+        (lang === 'es' ? 'Fuente · ' : 'Source: ') + (witness.label || raw.source_id)));
       pair.appendChild(side);
     }
     section.appendChild(pair);
@@ -1323,17 +1345,19 @@
     // where the reader is looking when they want to know.
     const explicit = options || {};
     const requested = chosenLanguage(file);
-    if (!options && state.textDisplay === 'latin-and-selected' && requested && requested.lang !== 'la' &&
+    const translations = element.translations || [];
+    const showLatin = !options && requested?.lang === 'es' && translations.some(row => row.lang === 'la') &&
+      !translations.some(row => row.lang === 'es') && !hasNoOrdinaryWords(element, file, 'es');
+    if (!options && (state.textDisplay === 'latin-and-selected' || showLatin) && requested && requested.lang !== 'la' &&
         !['la', requested.lang].every((lang) => hasNoOrdinaryWords(element, file, lang))) {
       return renderPairedElement(element, file, requested, context);
     }
     const section = T.el('section', (options ? 'text-side-body is-' : 'proper ordinary-element is-') + element.kind);
 
-    const heading = explicit.suppressHeading ? null : elementHeading(element);
+    const heading = explicit.suppressHeading ? null : elementHeading(element, requested?.lang);
     if (heading) section.appendChild(heading);
 
     const language = explicit.language ? { lang: explicit.language } : chosenLanguage(file);
-    const translations = element.translations || [];
     const guarded = language && translations.some((one) => one.lang === language.lang &&
       Object.prototype.hasOwnProperty.call(one, 'applicability'));
     const selected = explicit.selected || (guarded &&
@@ -1344,10 +1368,11 @@
       : (options ? explicit.held : (language
         ? translations.find((one) => one.lang === language.lang) || null : null));
     if (held) {
+      const noteLanguage = held.lang === 'es' ? 'es' : 'en';
       if (held.reading_note) {
         const note = T.el('p', 'composed-note ordinary-reading-note',
           String(held.reading_note).replace(/Cummiskey,1861\b/g, 'Cummiskey, 1861'));
-        note.lang = 'en';
+        note.lang = noteLanguage;
         section.appendChild(note);
       }
       // No label above the words. "Composed text — not scripture" is true of
@@ -1375,13 +1400,13 @@
       const witness = witnessNote(file, held.source_id, held.lang);
       if (held.reading_note && held.source_id) {
         const source = T.el('p', 'composed-note ordinary-reading-source',
-          'Source: ' + (witness && witness.label || held.source_id));
-        source.lang = 'en';
+          (held.lang === 'es' ? 'Fuente · ' : 'Source: ') + (witness && witness.label || held.source_id));
+        source.lang = noteLanguage;
         section.appendChild(source);
       }
       if (held.reading_note && held.note && state.why) {
         const note = T.el('p', 'composed-note element-apparatus', held.note);
-        note.lang = 'en';
+        note.lang = noteLanguage;
         section.appendChild(note);
       }
       if (witness) {
@@ -1427,12 +1452,7 @@
     if ((options || guarded) && !held && !choice &&
         !(selected && selected.absenceKey === 'not-a-text' && !selected.applicability &&
           hasNoOrdinaryWords(element, file, language.lang))) {
-      const applicability = selected.applicability;
-      const reason = applicability ? (applicability.state === 'unresolved'
-        ? 'Applicability is unresolved: no appointed formulary context is established for this held source text.'
-        : 'This held source text is not applicable to the appointed formulary.')
-        : absenceWord(file, selected.absenceKey);
-      const note = T.notice('its ' + T.languageName(language.lang) + '. ' + reason);
+      const note = ordinaryAbsence(file, language.lang, selected.absenceKey, selected.applicability);
       note.setAttribute('data-text-absence', language.lang + ':' + selected.reason);
       section.appendChild(note);
     }
@@ -1460,9 +1480,7 @@
           !hasNoOrdinaryWords(element, file, language.lang)) continue;
       const absenceKey = (element.absent || {})[one.absent];
       const foundAbsence = absenceKey && (file.absences || []).find((row) => row.key === absenceKey);
-      const notice = T.notice(
-        'its ' + T.languageName(one.lang) + '. ' +
-        absenceWord(file, absenceKey));
+      const notice = ordinaryAbsence(file, one.lang, absenceKey);
       if (foundAbsence && foundAbsence.kind) notice.setAttribute('data-absence-kind', foundAbsence.kind);
       section.appendChild(notice);
     }

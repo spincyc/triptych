@@ -79,11 +79,11 @@ ASSEMBLY_MODEL = ROOT / "src" / "web" / "browser" / "liturgy" / "assembly-model.
 # in full so that a reworded placeholder is still recognised as one.
 PLACEHOLDER = "This entry is a placeholder"
 
-# `--lang` selects among the two language dimensions the held missal data
+# `--lang` selects among the language dimensions the held missal data
 # declares. It is intentionally closed: a new language becomes selectable
 # only when its capability/accounting contract lands with it. In particular,
 # a Latin fallback is not evidence that the requested language is available.
-SUPPORTED_LANGUAGES = ("en", "la")
+SUPPORTED_LANGUAGES = ("en", "la", "es")
 LANGUAGE_STATUSES = (
     "full-text",
     "incipit-only",
@@ -465,7 +465,7 @@ def latin_availability_note(proper: dict, lang: str) -> str | None:
         and isinstance(selection, dict)
         and not selection.get("held")
     ):
-        language = {"en": "English"}.get(lang, lang)
+        language = {"en": "English", "es": "Spanish"}.get(lang, lang)
         if availability_reason_has_state(
             selection.get("reason"), "rights-restricted"
         ):
@@ -711,7 +711,7 @@ def language_projection(proper: dict, lang: str, bible: dict | None) -> dict:
 
     # A canonical Latin text is carried as an explicit fallback only. It may
     # render in the human view, but it does not make English held or available.
-    if lang != "la" and proper.get("text"):
+    if lang == "en" and proper.get("text"):
         return {
             "requested": lang,
             "status": "fallback-latin",
@@ -751,6 +751,16 @@ def language_projection(proper: dict, lang: str, bible: dict | None) -> dict:
                 "resolved": resolved,
                 "complete": complete,
             },
+        }
+
+    if lang == "es":
+        return {
+            "requested": lang,
+            "status": "unavailable",
+            "held": False,
+            "available": False,
+            "complete": False,
+            "reason": untranslated_reason({"untranslated": untranslated}),
         }
 
     if lang != "la" and (body_unavailable or latin.get("withheld")):
@@ -3410,7 +3420,7 @@ def main(argv: list[str] | None = None) -> int:
             action=Stated,
             default=default(None),
             help=(
-                "language projection to print, en or la (default renderer: en; "
+                "language projection to print, en, la or es (default renderer: en; "
                 "machine output keeps canonical-record mode)"
             ),
         )

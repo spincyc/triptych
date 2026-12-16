@@ -79,7 +79,7 @@ EXAMPLES = {
                 "douay-rheims-american-1899: Douay-Rheims (American 1899) (public-domain)",
                 "clementine-vulgate: Clementine Vulgate (Latin) (public-domain)",
                 "catholic-public-domain-version: Catholic Public Domain Version (public-domain)",
-                "... 4 more lines",
+                "... 5 more lines",
             ),
         ),
         Example(
@@ -90,6 +90,7 @@ EXAMPLES = {
                 "clementine-vulgate",
                 "catholic-public-domain-version",
                 "world-english-bible-catholic",
+                "torres-amat",
                 "king-james-version",
                 "revised-version-1895",
             ),
@@ -213,6 +214,10 @@ TEX_SPECIALS = {
 # Passing these through as bytes would also work under inputenc; converting them
 # keeps the quotation marks and dashes correctly shaped in the T1 fonts.
 TEX_PUNCTUATION = {
+    "¿": r"\textquestiondown{}",
+    "¡": r"\textexclamdown{}",
+    "«": r"\guillemotleft{}",
+    "»": r"\guillemotright{}",
     "\u2018": "`",
     "\u2019": "'",
     "\u201c": "``",
@@ -970,7 +975,7 @@ class Substitutions:
 
 # The characters `tex` below passes through or rewrites without needing to
 # decide anything: printable ASCII, the accented letters the fonts carry, and
-# the seventeen it maps. Anything else --- a Hebrew letter to substitute, or a
+# the punctuation it maps. Anything else --- a Hebrew letter to substitute, or a
 # codepoint with no rule --- still goes through the loop, which is where the
 # recording and the refusals live.
 _TEX_TRANSLATION = str.maketrans({**TEX_PUNCTUATION, **TEX_SPECIALS})

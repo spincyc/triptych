@@ -61,6 +61,13 @@ SPEAKER_LABELS = {
 }
 
 
+SPANISH_SPEAKERS = {
+    "priest": "Sacerdote", "server": "Monaguillo", "all": "Todos",
+    "bishop": "Obispo", "communicant": "Comulgante", "lector": "Lector",
+    "deacon-or-priest": "Diácono o sacerdote", "deacon": "Diácono",
+}
+
+
 def wrap(text: str, indent: str, width: int = WIDTH) -> list[str]:
     out: list[str] = []
     for paragraph in str(text).strip().split("\n\n"):
@@ -80,7 +87,7 @@ def absence_side(lang: str) -> str:
     withheld under ICEL: a real reason, for the other text, printed under this
     one.
     """
-    return {"en": "english", "la": "latin"}.get(lang, lang)
+    return {"en": "english", "la": "latin", "es": "spanish"}.get(lang, lang)
 
 
 def source_note_lines(
@@ -92,7 +99,8 @@ def source_note_lines(
         note = translation.get("reading_note")
     if not isinstance(note, str) or not note.strip():
         return []
-    return [style.note(line) for line in wrap(f"[ Source note: {note} ]", indent)]
+    label = "Fuente" if translation.get("lang") == "es" else "Source note"
+    return [style.note(line) for line in wrap(f"[ {label}: {note} ]", indent)]
 
 
 def witness_notices(ordinary: dict | None) -> dict[tuple[str, str], str]:
@@ -155,6 +163,16 @@ def applicable_translation(
     return None, "inapplicable"
 
 
+def scope_note(lang: str, applicability: str) -> str:
+    if lang == "es":
+        return {
+            "inapplicable": "El texto disponible no corresponde a este formulario.",
+            "ambiguous": "Más de un texto corresponde a este formulario.",
+            "unresolved": "Falta determinar qué texto corresponde a este formulario.",
+        }[applicability]
+    return f"held source text; applicability {applicability} for this formulary context"
+
+
 def heading_and_rubric(text: object) -> tuple[str, str]:
     """A head's title line, and any rubric the book prints beneath it.
 
@@ -176,6 +194,7 @@ def element_lines(
     why: bool = False,
     context: dict | None = None,
     notices: dict | None = None,
+    absence_labels: dict | None = None,
 ) -> list[str]:
     """One element of the Ordinary, set as what it is. Never a blank.
 
@@ -187,6 +206,7 @@ def element_lines(
     wrong order. Hiding is only ever a matter of what is printed.
     """
     kind = str(element.get("kind") or "")
+    speakers = SPANISH_SPEAKERS if lang == "es" else SPEAKER_LABELS
     if kind == "rubric" and not show_rubrics:
         return []
 
@@ -206,7 +226,7 @@ def element_lines(
 
     if kind == "heading":
         if selected is None:
-            return [indent + style.note(f"[held source text; applicability {applicability} for this formulary context]")]
+            return [indent + style.note(f"[{scope_note(lang, applicability)}]")]
         lines.append("")
         title, rubric = heading_and_rubric(selected["text"])
         lines.extend(indent + one for one in style.heading(title, rule="-"))
@@ -223,8 +243,8 @@ def element_lines(
 
     if named:
         speaker = element.get("speaker")
-        header_speaker = (speaker if speaker in ("priest", "server", "all")
-                          else SPEAKER_LABELS.get(speaker))
+        header_speaker = (speaker if lang != "es" and speaker in ("priest", "server", "all")
+                          else speakers.get(speaker))
         title = str(named) + (f" ({header_speaker})" if header_speaker else "")
         lines.append("")
         lines.extend(indent + one for one in style.heading(title))
@@ -236,7 +256,7 @@ def element_lines(
     body = indent + "  "
     if held:
         if selected is None:
-            lines.append(body + style.note(f"[held source text; applicability {applicability} for this formulary context]"))
+            lines.append(body + style.note(f"[{scope_note(lang, applicability)}]"))
             return lines
         lines.extend(source_note_lines(selected, style, body, why=why))
         text = str(selected.get("text") or "")
@@ -256,7 +276,7 @@ def element_lines(
                         if show_rubrics:
                             lines.extend(style.note(line) for line in wrap(f"[ {words} ]", body))
                     else:
-                        speaker = SPEAKER_LABELS.get(turn.get("speaker"))
+                        speaker = speakers.get(turn.get("speaker"))
                         role = {"versicle": "℣", "response": "℟"}.get(turn.get("dialogue_role"))
                         cue = (role + (" — " + speaker if speaker else "")) if role else speaker
                         marker = turn.get("printed_marker")
@@ -277,7 +297,15 @@ def element_lines(
         lines.append("")
         lines.append(indent + style.note(f"[{kind or 'element'}]"))
     reason = (element.get("absent") or {}).get(absence_side(lang))
-    lines.append(body + style.note(f"[absent: {reason or 'not held'}]"))
+    if lang == "es":
+        label = {
+            "not-a-text": "Este elemento no tiene texto fijo.",
+            "appointment-not-established": "Falta determinar qué texto corresponde a este día.",
+        }.get(reason) or (absence_labels or {}).get(reason) or "Sin texto en español."
+        lines.append(body + style.note(f"[{label}]"))
+    else:
+        lines.append(body + style.note(f"[absent: {reason or 'not held'}]"))
     if element.get("latin_incipit") and element.get("latin_incipit") != element.get("name"):
-        lines.append(body + style.note(f"opens {element['latin_incipit']}"))
+        lead = "Empieza" if lang == "es" else "opens"
+        lines.append(body + style.note(f"{lead} {element['latin_incipit']}"))
     return lines

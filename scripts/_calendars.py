@@ -3462,13 +3462,16 @@ def texts_of(
         return [
             (
                 str(translation.get("text") or ""),
-                str(translation.get("source_id") or "this project") if named else "",
+                (str(translation.get("source_label") or translation.get("source_id") or "")
+                 if lang == "es" else str(translation.get("source_id") or "this project") if named else ""),
                 translation["caution"]
                 if isinstance(translation.get("caution"), str) else "",
             )
             for translation in found
         ]
     if proper.get("text"):
+        if lang == "es":
+            return [("", "", "Texto del Misal no disponible en español.")]
         scope = f" from {witness}" if witness else ""
         # A proper nobody has reached and one deliberately left without English
         # print the same Latin, and only one of them is work outstanding. The

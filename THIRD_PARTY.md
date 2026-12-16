@@ -129,7 +129,9 @@ the printing are public domain in the United States by age. The Internet
 Archive scans of the Biblioteca de la Universidad de Sevilla copy
 (AI156–AI159) used for collation carry the Public Domain Mark 1.0. Only
 verse-to-scan locators and a few words of public-domain text are kept in the
-project's collation and correction tables.
+project's collation and correction tables. The daily reader also presents
+the transcribed verses as a Spanish study Bible, distinct from the Spanish
+Leccionario used in the United States.
 
 The retained 1871 English *City of God* texts are normalized derivatives of
 Project Gutenberg eBooks 45304 and 45305. Marcus Dods edited the edition and is
@@ -759,6 +761,16 @@ domain. Users remain responsible for confirming the status applicable to
 their jurisdiction and intended use.
 
 ### Historical Spanish prayers
+
+The daily reader quotes selected orations and four prefaces from Remigio
+Vilariño, S.J., *Devocionario completo*, fifth edition (Bilbao, 1923). The
+Spanish wording is public domain in the United States by age. Each selection
+has a page reference to the [facsimile](https://amadoresdecristo.org/LIBROS/DevocionarioVilarino.pdf)
+and a separate checked transcription under `src/sources/works/remigio-vilarino/`.
+The scan and its OCR are excluded. Where the reader identifies Triptych as
+the source, Spanish study translations of fixed prayers derive from historical
+Latin texts as documented in `src/sources/works/triptych/ordinary-study-spanish/`.
+These are study aids. Neither source represents the approved Spanish Missal.
 
 The Spanish Marian studies and novenas draw on *El alma con Dios*, edición
 aumentada con la Semana Santa (Tornai, Desclée, Lefebvre y Cía., catalogued

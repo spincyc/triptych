@@ -1305,7 +1305,7 @@ def translation_manifest(masses: list[dict], witnesses: dict) -> list[dict]:
 # Capability and provenance answer different questions. These rows say only
 # what a generated Proper unit can render in a requested language; they never
 # say which edition attests the Latin or widen a translation's rights basis.
-PROPER_LANGUAGES = ("la", "en")
+PROPER_LANGUAGES = _missal_coverage.LANGUAGES
 LANGUAGE_STATUSES = (
     "full-text",
     "withheld",
@@ -1440,9 +1440,11 @@ def proper_language_capabilities(
                 False,
                 "delegated-to-scripture",
             )
-        elif lang != "la" and proper.get("text"):
+        elif lang == "es" or (lang == "en" and proper.get("text")):
+            # Only the English view offers the historical Latin fallback.
+            # A mixed Proper still needs its own Spanish witness beside the Bible.
             status, held, available, reason = (
-                "fallback-latin",
+                "unavailable" if lang == "es" else "fallback-latin",
                 False,
                 False,
                 (
@@ -1903,8 +1905,48 @@ def study_translation_source_context(calendar: str, root: Path, *,
                             root, calendar, registered_sources=sources, mass_keys=mass_keys))
     if trouble:
         raise ValueError("study translation Latin provenance: " + "; ".join(trouble))
-    document = target_document(root, calendar, load_calendar(root, calendar))
+    document = load_calendar(root, calendar)
+    # load_calendar already projects a child recension onto its own Latin.
+    # A second override would compare the projected text to the parent's hash.
+    if not document.get(_calendars.RECENSION_BASE):
+        document = target_document(root, calendar, document)
     return document, records, sources
+
+
+def checked_latin_body(entry: dict, document: dict, records: dict, path: Path) -> dict:
+    """Match an exact form, occurrence and cycle against publishable Latin."""
+    expected_sha = entry["source_latin_sha256"]
+    owner_masses = _calendars.mass_index(document)
+    identity = translation_record_identity(entry, document, owner_masses=owner_masses)
+    mass_key, form_id, name, cycle, occurrence = identity
+    mass = owner_masses.get(mass_key)
+    if mass is None:
+        raise ValueError(f"{path}: study translation names no Latin source mass {mass_key!r}")
+    form = ""
+    if form_id != FORM_ID_MAIN:
+        forms = [one for one in mass.get("forms") or [] if one.get("id") == form_id]
+        if len(forms) != 1:
+            raise ValueError(f"{path}: study translation has no exact Latin source form {form_id!r}")
+        form = str(forms[0].get("name") or "")
+    rows, trouble = _calendars._form_propers(mass, form)
+    if trouble:
+        raise ValueError(f"{path}: {trouble}")
+    owners = [one for one in rows if not one.get(_calendars.TAKES_FROM) and one.get("name") == name]
+    if not 1 <= occurrence <= len(owners):
+        raise ValueError(f"{path}: study translation has no exact Latin source occurrence {identity!r}")
+    proper = owners[occurrence - 1]
+    carried = sanitize_source_proper(
+        document, (mass_key, form, name), (*identity[:3], occurrence),
+        proper, records, SURFACES, owner_masses=owner_masses,
+    )
+    candidates = ([carried] if cycle == CYCLE_ALL else
+                  [one for _, key, one in cycle_owners(carried) if key == cycle])
+    if len(candidates) != 1 or not isinstance(candidates[0].get("text"), str) or not candidates[0]["text"].strip():
+        raise ValueError(f"{path}: study translation requires a complete publishable Latin source body for {identity!r}")
+    selected = candidates[0]
+    if hashlib.sha256(selected["text"].encode("utf-8")).hexdigest() != expected_sha:
+        raise ValueError(f"{path}: study translation source Latin hash is stale for {identity!r}")
+    return selected
 
 
 def validate_study_translation_binding(
@@ -1947,36 +1989,7 @@ def validate_study_translation_binding(
         raise ValueError(f"{path}: bound study English requires a project-created translation without source_id")
 
     document, records, sources = context or study_translation_source_context(calendar, root)
-    owner_masses = _calendars.mass_index(document)
-    identity = translation_record_identity(entry, document, owner_masses=owner_masses)
-    mass_key, form_id, name, cycle, occurrence = identity
-    mass = owner_masses.get(mass_key)
-    if mass is None:
-        raise ValueError(f"{path}: study translation names no Latin source mass {mass_key!r}")
-    form = ""
-    if form_id != FORM_ID_MAIN:
-        forms = [one for one in mass.get("forms") or [] if one.get("id") == form_id]
-        if len(forms) != 1:
-            raise ValueError(f"{path}: study translation has no exact Latin source form {form_id!r}")
-        form = str(forms[0].get("name") or "")
-    rows, trouble = _calendars._form_propers(mass, form)
-    if trouble:
-        raise ValueError(f"{path}: {trouble}")
-    owners = [one for one in rows if not one.get(_calendars.TAKES_FROM) and one.get("name") == name]
-    if not 1 <= occurrence <= len(owners):
-        raise ValueError(f"{path}: study translation has no exact Latin source occurrence {identity!r}")
-    proper = owners[occurrence - 1]
-    carried = sanitize_source_proper(
-        document, (mass_key, form, name), (*identity[:3], occurrence),
-        proper, records, SURFACES, owner_masses=owner_masses,
-    )
-    candidates = ([carried] if cycle == CYCLE_ALL else
-                  [one for _, key, one in cycle_owners(carried) if key == cycle])
-    if len(candidates) != 1 or not isinstance(candidates[0].get("text"), str) or not candidates[0]["text"].strip():
-        raise ValueError(f"{path}: study translation requires a complete publishable Latin source body for {identity!r}")
-    selected = candidates[0]
-    if hashlib.sha256(selected["text"].encode("utf-8")).hexdigest() != expected_sha:
-        raise ValueError(f"{path}: study translation source Latin hash is stale for {identity!r}")
+    selected = checked_latin_body(entry, document, records, path)
     latin = selected.get("latin") or {}
     provenance = latin.get("provenance") or {}
     publication = latin.get("publication") or {}
@@ -2377,6 +2390,7 @@ PUBLICATION_BINDING_FIELDS = frozenset(
 def validate_translation_publication_binding(
     entry: dict, calendar_root: Path, path: Path,
     witnesses: dict[str, dict] | None = None,
+    *, language: str = "en",
 ) -> None:
     """Fail closed on a source-backed publishable translation payload.
 
@@ -2557,7 +2571,11 @@ def validate_translation_publication_binding(
         raise ValueError(
             f"{path}: publication and verification passages name different targets"
         )
-    leaf_range = entry.get("ia_leaf_range")
+    if language == "es" and edition.get("language") != "es":
+        raise ValueError(f"{path}: Spanish publication must name a Spanish edition")
+    # The IA ledgers count leaves from zero. Scanned PDF pages start at one.
+    offset = 0 if language == "es" else 1
+    leaf_range = entry.get("pdf_page_range" if language == "es" else "ia_leaf_range")
     if (
         not isinstance(leaf_range, list)
         or len(leaf_range) != 2
@@ -2567,11 +2585,10 @@ def validate_translation_publication_binding(
         )
         or leaf_range[0] > leaf_range[1]
         or verification_passage.get("artifact_page_ranges")
-        != [[leaf_range[0] + 1, leaf_range[1] + 1]]
+        != [[leaf_range[0] + offset, leaf_range[1] + offset]]
     ):
-        raise ValueError(
-            f"{path}: verification passage does not match the exact IA leaf range"
-        )
+        unit = "PDF page" if language == "es" else "IA leaf"
+        raise ValueError(f"{path}: verification passage does not match the exact {unit} range")
 
     ranges = passage.get("physical_line_ranges")
     if (
@@ -2596,12 +2613,16 @@ def validate_translation_publication_binding(
     published = parsed[0]
     raw_english = published.get("english")
     encoded_english = published.get("english_json")
-    if (raw_english is None) == (encoded_english is None):
+    if language == "es":
+        publication_text = published.get("spanish")
+        if not publication_text or not publication_text.strip():
+            raise ValueError(f"{path}: no Spanish publication text")
+    elif (raw_english is None) == (encoded_english is None):
         raise ValueError(
             f"{path}: publication TSV row must carry exactly one of english "
             "or english_json"
         )
-    if encoded_english is not None:
+    elif encoded_english is not None:
         try:
             publication_text = json.loads(encoded_english)
         except (TypeError, json.JSONDecodeError) as exc:
@@ -2622,10 +2643,9 @@ def validate_translation_publication_binding(
     translations = [
         row for row in entry.get("translations") or [] if isinstance(row, dict)
     ]
-    if len(translations) != 1 or translations[0].get("lang") != "en":
-        raise ValueError(
-            f"{path}: publication-bound entry must carry one English translation"
-        )
+    if len(translations) != 1 or translations[0].get("lang") != language:
+        name = "Spanish" if language == "es" else "English"
+        raise ValueError(f"{path}: publication-bound entry must carry one {name} translation")
     if translations[0].get("rights") != "public-domain":
         raise ValueError(
             f"{path}: publication-bound translation must state public-domain rights"
@@ -2988,6 +3008,68 @@ def scripture_body_translation_problems(
     return []
 
 
+def spanish_orations(witness: dict, root: Path, calendar: str, mass_keys: set[str] | None):
+    """Read checked historical Spanish independently of the English ledger.
+
+    An inherited Sunday does not authorize the parent's wording. Each binding
+    names the exact Latin of one recension and the printed Spanish on one page
+    or spread. The TSV is the sole copy of the Spanish words.
+    """
+    column = {"roman-1962": "source_latin_sha256", "roman-pre-1955": "bonn_latin_sha256"}
+    if calendar not in column:
+        raise ValueError(f"no Spanish oration bindings for {calendar}")
+    records, problems = _source_library_records(root)
+    if problems:
+        raise ValueError("; ".join(problems))
+    artifact = records.get(witness.get("artifact_id")) or {}
+    repository = root.resolve().parents[2]
+    path = (repository / str(artifact.get("path") or "")).resolve()
+    digest = witness.get("spanish_orations_sha256")
+    if (not path.is_relative_to(repository) or not path.is_file()
+            or artifact.get("sha256") != digest
+            or hashlib.sha256(path.read_bytes()).hexdigest() != digest):
+        raise ValueError(f"{path}: missing or stale Spanish orations artifact")
+
+    context = None
+    fields = ("mass", "form_id", "proper", "cycle", "occurrence", "printed_page",
+              "pdf_pages", "source_latin_sha256", "bonn_latin_sha256", "spanish")
+    with path.open(encoding="utf-8", newline="") as stream:
+        reader = csv.DictReader(stream, delimiter="\t")
+        if tuple(reader.fieldnames or ()) != fields:
+            raise ValueError(f"{path}: invalid Spanish orations header")
+        for row in reader:
+            if len(row) != len(fields) or not all(row[key] for key in fields if key != "bonn_latin_sha256"):
+                raise ValueError(f"{path}:{reader.line_num}: incomplete Spanish oration")
+            if not row[column[calendar]] or mass_keys is not None and row["mass"] not in mass_keys:
+                continue
+            entry = dict(row, occurrence=int(row["occurrence"]), source_latin_sha256=row[column[calendar]])
+            identity = translation_record_identity(entry)
+            if entry["proper"] not in {"Collect", "Secret", "Postcommunion"}:
+                raise ValueError(f"{path}: not a historical oration {identity!r}")
+            pages = row["pdf_pages"].split("-")
+            if len(pages) > 2 or not all(page.isdecimal() and int(page) > 0 for page in pages):
+                raise ValueError(f"{path}: invalid PDF page range")
+            source = witness["source_id"]
+            stem = "passage." + source.removeprefix("edition.") + "."
+            target = "--".join(str(part).lower() for part in identity)
+            translation = {
+                "lang": "es", "rights": witness["rights"], "source_id": source,
+                "text": row["spanish"],
+            }
+            entry.update(
+                translations=[translation],
+                artifact_id=artifact.get("derived_from"), passage_id=stem + "verify-" + target,
+                pdf_page_range=[int(pages[0]), int(pages[-1])],
+                publication_artifact_id=artifact["id"], publication_artifact_sha256=digest,
+                publication_passage_id=stem + "publish-" + target,
+            )
+            validate_translation_publication_binding(entry, root, path, language="es")
+            if context is None:
+                context = study_translation_source_context(calendar, root, mass_keys=mass_keys)
+            checked_latin_body(entry, context[0], context[1], path)
+            yield identity, translation
+
+
 def translation_overlay(
     calendar: str, root: Path = DEFAULT_ROOT, *, mass_keys: set[str] | None = None
 ) -> tuple[dict, dict, list, dict]:
@@ -3264,6 +3346,18 @@ def translation_overlay(
             raise ValueError("; ".join(problems))
         overlay[identity] = projected
 
+    # Compose the languages only after each witness has passed its own
+    # publication checks and the child's exclusions have been applied.
+    for source_id, witness in witnesses.items():
+        if source_id != witness.get("source_id") or "spanish_orations_sha256" not in witness:
+            continue
+        for identity, translation in spanish_orations(witness, root, calendar, mass_keys):
+            existing = overlay.get(identity, {})
+            if (has_translation(existing, "es") or any(
+                    row.get("lang") == "es" and untranslated_record_identity(row) == identity
+                    for row in untranslated.get(identity[:3], []))):
+                raise ValueError(f"conflicting Spanish orations for {identity!r}")
+            overlay[identity] = dict(existing, translations=[*existing.get("translations", []), translation])
     result = (overlay, untranslated, stale, witnesses)
     if scoped_overlays is not None:
         scoped_overlays[overlay_cache_key] = result
@@ -3736,7 +3830,8 @@ def carry_translations(
             cautions = []
             for caution in (
                 witness.get("caution"),
-                recorded.get("witness_note") or recorded.get("harvest_note"),
+                (recorded.get("witness_note") or recorded.get("harvest_note"))
+                if item.get("lang") != "es" else None,
             ):
                 text = public_witness_caution(caution)
                 if text and text not in cautions:
@@ -4363,7 +4458,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                         cycle_proper = {
                             "name": carried.get("name"),
                             "citations": rows,
-                            "source": owner.get("source"),
+                            "source": owner.get("source") or carried.get("source"),
                             "text": owner.get("text"),
                             "latin": (
                                 public_latin_state(
@@ -4574,11 +4669,9 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                     if recorded.get("witness_relation") == "antecedent"
                     else None
                 )
-                source_owner = dict(owner)
-                source_owner["source"] = owner.get("source") or built_proper.get("source")
                 absence_kinds = body_absence_kinds(absence_records, cycle)
                 owner["coverage"] = _missal_coverage.unit(
-                    source_owner,
+                    owner,
                     target_id=_missal_coverage.identity(source_key, family or "all", cycle),
                     occurrence_id=_missal_coverage.identity(occurrence_key, family or "all", cycle),
                     witnesses=witnesses, cycle_family=family, cycle=cycle,
@@ -4587,7 +4680,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
                     absence_kinds=absence_kinds,
                     translation_body_languages=(
                         ["en"] if owner_identity in body_targets
-                        and source_owner.get("source") == "scripture" else None
+                        and owner.get("source") == "scripture" else None
                     ),
                 )
             propers.append(built_proper)
@@ -4745,7 +4838,7 @@ def calendar_structure(root: Path, calendar: str, tokens: dict[str, str], *,
         # The witnesses this missal's orations may be read in, in the order a
         # control should offer them; the first row of a language is its default.
         "translations": manifest,
-        # Declared for both languages even where one is wholly unavailable.
+        # Declare every language even where no Proper bodies are available.
         # These counts do not make a provenance or edition-attestation claim.
         "languages": language_capability(masses),
         "masses": masses,

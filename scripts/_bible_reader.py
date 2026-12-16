@@ -52,7 +52,8 @@ def load_books(artifacts: Path) -> dict[str, str]:
         names[normalize(row["modern_name"])] = row["token"]
     for row in rows:
         token = row["token"]
-        aliases = [token, row["douay_title"], *row["alternate_names"].split(";")]
+        aliases = [token, row["douay_title"], *row["alternate_names"].split(";"),
+                   row.get("edition_title", "")]
         if token == "Ps":
             aliases.append("Psalm")
         for alias in aliases:

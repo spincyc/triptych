@@ -72,6 +72,22 @@ EDITIONS: dict[str, dict[str, object]] = {
         "artifacts": "catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts",
         "verse_aliases_artifact_id": "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-aliases-721524f2",
     },
+    "torres-amat": {
+        "rank": 35,
+        "label": "Torres Amat (español, 1883–1884) — Biblia de estudio",
+        "edition": "La Sagrada Biblia, Félix Torres Amat, Barcelona, Montaner y Simón, "
+        "1883–1884. Transcripción de Emendatio. Texto de estudio distinto del Leccionario.",
+        "source_id": "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon",
+        "rights": "public-domain",
+        "publishable": True,
+        "numbering": "vulgate",
+        "language": "es",
+        "psalter": "gallican",
+        "psalm_titles": "numbered",
+        "artifacts": "felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts",
+        "verse_aliases_artifact_id": "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-d8a95b4d",
+        "book_index_artifact_id": "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.book-index-c15f4757",
+    },
     "king-james-version": {
         "rank": 40,
         "label": "King James, with Apocrypha",

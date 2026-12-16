@@ -77,7 +77,8 @@ class PostconciliarLentTwoAcclamationTest(unittest.TestCase):
         self.assertIsNone(unit.get("latin"))
         self.assertIsNone(unit.get("text"))
         self.assertEqual(unit["text_status"],{"state":"unavailable","scope":"proper-body"})
-        self.assertEqual({r["lang"]:r["status"] for r in unit["languages"]},{"la":"unavailable","en":"full-text"})
+        self.assertEqual({r["lang"]:r["status"] for r in unit["languages"]},
+                         {"la":"unavailable","en":"full-text","es":"unavailable"})
         self.assertFalse(unit.get("untranslated"))
 
     def test_english_accounting_has_no_silent_or_stale_units(self):

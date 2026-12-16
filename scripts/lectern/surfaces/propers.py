@@ -28,15 +28,6 @@ def _missal_chip(short: str) -> str:
     return match.group(1) if match else (short or "Missal").split()[0]
 
 
-def _ordinary_lang_label(entry: dict) -> str:
-    label = entry.get("label") or entry.get("name") or entry.get("lang") or ""
-    if entry.get("lang") == "en" and label == "en":
-        return "English"
-    if entry.get("lang") == "la" and label == "la":
-        return "Latin"
-    return missal.format_coverage_notice(label)
-
-
 def _format_browse_counts(counts: list[dict]) -> str:
     """Show language availability, omitting N/N ratios once complete."""
     parts = []
@@ -219,10 +210,10 @@ class Propers(MissalSurface):
             self.bible = (saved_bible if saved_bible in bible_ids else None) or opening.get("defaultBible") or self.bibles[0]["id"]
         if not self.orations:
             saved_orations = saved.get("orations")
-            self.orations = (saved_orations if saved_orations in ("en", "la") else None) or opening.get("defaultOrations") or "la"
+            self.orations = (saved_orations if saved_orations in missal.LANGUAGE_NAMES else None) or opening.get("defaultOrations") or "la"
         if not self.ordinary_language:
             saved_ord = saved.get("ordinary_language")
-            self.ordinary_language = (saved_ord if saved_ord in ("en", "la") else None) or opening.get("defaultOrdinaryLanguage") or "en"
+            self.ordinary_language = (saved_ord if saved_ord in missal.LANGUAGE_NAMES else None) or opening.get("defaultOrdinaryLanguage") or "en"
         if "textDisplay" not in self._explicit_prefs and saved.get("text_display") in ("selected", "latin-and-selected"):
             self.text_display = saved["text_display"]
         if "rubrics" not in self._explicit_prefs and isinstance(saved.get("rubrics"), bool):
@@ -556,7 +547,7 @@ class Propers(MissalSurface):
         edition = mass.get("editionShort") or view["calendar"]
         box.retitle(edition)
         mode = "Missal" if state.get("ordinary") else "Read"
-        language = "English" if state.get("orations") == "en" else "Latin"
+        language = missal.LANGUAGE_NAMES[state["orations"]]
         extra = []
         if state.get("cycle"):
             extra.append(f"Year {state['cycle']}")
@@ -564,7 +555,7 @@ class Propers(MissalSurface):
             extra.append("Bilingual")
         if state.get("ordinary"):
             ord_code = state.get("ordinaryLang") or state.get("orations")
-            ord_name = "English" if ord_code == "en" else ("Latin" if ord_code == "la" else str(ord_code))
+            ord_name = missal.LANGUAGE_NAMES.get(ord_code, str(ord_code))
             extra.append(f"{ord_name} Ordinary")
         if state.get("companion"):
             comp_label = next((b["label"] for b in self.bibles if b["id"] == state["companion"]), state["companion"])
@@ -679,7 +670,7 @@ class Propers(MissalSurface):
             self.fetch()
 
     def action_orations(self) -> None:
-        self.orations = "la" if self.orations == "en" else "en"
+        self.orations = missal.next_language(self.orations)
         self.app.remember_pref("orations", self.orations)
         for selection in self.choices.values():
             selection.pop("witness", None)
@@ -765,7 +756,7 @@ class Propers(MissalSurface):
 
     def action_ordinary_language(self) -> None:
         ordinary = (self.view or {}).get("ordinary") or {}
-        languages = [(one["lang"], _ordinary_lang_label(one))
+        languages = [(one["lang"], missal.ordinary_language_label(one))
                      for one in ordinary.get("languages") or []]
         if not languages:
             self.app.notify("Open Missal mode (m) to choose this edition's Ordinary language.")

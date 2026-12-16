@@ -191,6 +191,8 @@ class OrdinaryStructure(unittest.TestCase):
         # package): the Pustet 1862 paschal dismissal, the Wroclaw antiphonary
         # Lava me, the 1946 Lasance printing and three new study Englishes.
         expected_witnesses = {
+            ("edition.triptych.ordinary-study-spanish.2026-12-16", "es"): 42,
+            ("edition.remigio-vilarino.devocionario-completo.1923-bilbao-quinta", "es"): 4,
             (cummiskey, "en"): 24, (cummiskey, "la"): 24,
             ("edition.triptych.postconciliar-kyrie-greek-study-arrangement.study-arrangement-20261124", "la"): 1,
             ("edition.catholic-church.missale-romanum.pustet-ratisbon-1862", "la"): 2,
@@ -244,7 +246,9 @@ class OrdinaryStructure(unittest.TestCase):
             # The n. 131 parent is now a text-free structural anchor in both
             # languages; its old quiet-prayer and divergence reasons move to
             # the unavailable second alternative, so those counts hold.
-            "not-a-text": (19, "unavailable", "not-applicable"),
+            "not-a-text": (28, "unavailable", "not-applicable"),
+            "spanish-misal-restricted": (21, "rights-restricted", "rights-withheld"),
+            "spanish-outside-ordinary": (7, "unavailable", "outside-layer"),
             "official-exemplar-not-carried": (5, "unavailable", "witness-gap"),
             # 2026-11-14: Lava me and the two Fraction/Perceptio prayers hold
             # study English.
@@ -302,7 +306,7 @@ class OrdinaryStructure(unittest.TestCase):
         wholly_absent = [one for one in elements(file) if not one["translations"]]
         self.assertEqual((len(held_elements), len(wholly_absent)), (50, 33))
 
-        self.assertEqual({row["lang"] for row in source["witnesses"]}, {"la", "en"})
+        self.assertEqual({row["lang"] for row in source["witnesses"]}, {"la", "en", "es"})
         self.assertEqual(len({(row["id"], row["lang"]) for row in source["witnesses"]}),
                          len(source["witnesses"]))
         self.assertEqual(
@@ -344,7 +348,8 @@ class OrdinaryStructure(unittest.TestCase):
                 if option in {"dismissal-gospel", "dismissal-glorifying"}:
                     self.assertFalse(row["translations"])
                     self.assertEqual(row["absent"], {"english": "approved-english-publication-restriction",
-                                                    "latin": "editio-typica-new-matter"})
+                                                    "latin": "editio-typica-new-matter",
+                                                    "spanish": "spanish-misal-restricted"})
                     continue
                 sides = {side["lang"]: side for side in row["translations"]}
                 first = option == "dismissal-mass-ended"
@@ -357,7 +362,8 @@ class OrdinaryStructure(unittest.TestCase):
                 for side in sides.values():
                     self.assertEqual([turn["speaker"] for turn in side["turns"]], ["deacon-or-priest", "all"])
                     if not first:
-                        self.assertIn("James 2:16", side["reading_note"])
+                        self.assertIn("Sant 2, 16" if side["lang"] == "es" else "James 2:16",
+                                      side["reading_note"])
 
     def test_modern_kyrie_keeps_the_historical_greek_in_six_target_turns(self) -> None:
         kyrie = next(item for item in elements(self.files["postconciliar"])
@@ -369,7 +375,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertIn("Greek in Latin characters", greek["reading_note"])
         self.assertEqual(greek["text"].splitlines(), ["Kyrie eleison."] * 2
                          + ["Christe eleison."] * 2 + ["Kyrie eleison."] * 2)
-        for side in (greek, sides["en"]):
+        for side in (greek, sides["en"], sides["es"]):
             self.assertEqual([turn["dialogue_role"] for turn in side["turns"]],
                              ["versicle", "response"] * 3)
             self.assertTrue(all(turn["speaker"] is None for turn in side["turns"]))
@@ -688,7 +694,13 @@ class OrdinaryStructure(unittest.TestCase):
         # The source-specific Agnus Dei of a Requiem has its three petitions
         # and its own ending in both of the admitted language witnesses.
         expected.update(("roman-1962", "communio/agnus-dei-defunctorum", lang) for lang in ("en", "la"))
-        self.assertEqual(reached, expected)
+        # The Spanish study partitions each selected source with turns.
+        # Vilariño’s four Prefaces are whole paragraphs from a separate book.
+        spanish = {(calendar, key, "es") for calendar, key, lang in expected
+                   if lang == "la" and not (calendar == "roman-1962" and key in {
+                       "praefatio/praefatio-de-nativitate", "praefatio/praefatio-de-sancta-cruce",
+                       "praefatio/praefatio-de-quadragesima", "praefatio/praefatio-defunctis"})}
+        self.assertEqual(reached, expected | spanish)
         # Postconciliar: speakers priest/all; roles only where the 2002
         # Praefationes print versicle and response marks, none for the Pax.
         by_reach = {(calendar, key, lang): turns for calendar, key, lang, turns in found}
@@ -731,7 +743,14 @@ class OrdinaryStructure(unittest.TestCase):
         )
         self.assertTrue(post_turns[1]["text"].startswith("R. Suscipiat"))
         self.assertEqual([turn["printed_marker"] for turn in post_turns], [None, "R."])
+        def voices(rows):
+            return [(r["key"], r["speaker"], r["dialogue_role"], r["action"], r["printed_marker"])
+                    for r in rows]
+
         for calendar, key, lang, turns in found:
+            if lang == "es":
+                self.assertEqual(voices(turns), voices(by_reach[calendar, key, "la"]))
+                continue
             if key.startswith("canon/") and any(turn["action"] is True for turn in turns):
                 self.assertEqual(
                     [(turn["key"], turn["speaker"], turn["action"]) for turn in turns],
@@ -805,7 +824,7 @@ class OrdinaryStructure(unittest.TestCase):
         self.assertEqual(
             {row["key"]: row["count"] for row in roman["absences"]},
             {
-                "appointment-not-established": 6,
+                "appointment-not-established": 9,
                 # The Joseph continuation now has a separately identified
                 # project study rendering, with its action kept nonspoken.
                 "communicantes-continuation-english-lacks-1962-clause": 0,
@@ -819,6 +838,7 @@ class OrdinaryStructure(unittest.TestCase):
                 # three remaining no-facing-Latin rows; the lay missal's own
                 # apparatus has no Missal counterpart and is classified so.
                 "lay-apparatus-no-missal-counterpart": 13,
+                "spanish-study-unavailable": 29,
                 "no-facing-latin": 0,
                 "not-in-the-1962-ordo": 0,
                 "preface-not-in-witness": 0,
@@ -827,7 +847,7 @@ class OrdinaryStructure(unittest.TestCase):
                 "witness-own-english": 0,
             },
         )
-        self.assertEqual(sum(row["count"] for row in roman["absences"]), 19)
+        self.assertEqual(sum(row["count"] for row in roman["absences"]), 51)
         by_key = {element["key"]: element for element in elements(roman)}
         self.assertEqual(
             by_key["oblatio/accendat-in-nobis"]["absent"]["latin"],
@@ -847,8 +867,9 @@ class OrdinaryStructure(unittest.TestCase):
             {row["key"]: row["count"] for row in pre["absences"]},
             # 2026-10-19 (C2 G5): the recension's own appointment stand-ins.
             {
-                "appointment-not-established": 6,
+                "appointment-not-established": 9,
                 "no-facing-latin": 83,
+                "spanish-study-unavailable": 93,
                 "preface-not-in-witness": 4,
                 "proper-canon-form-not-held": 6,
             },
@@ -1105,6 +1126,38 @@ class OrdinaryStructure(unittest.TestCase):
                         "and names no reason",
                     )
 
+    def test_spanish_studies_preserve_source_scope_without_claiming_target_authority(self):
+        prefaces = ROOT / ("src/sources/works/remigio-vilarino/devocionario-completo/editions/"
+                           "1923-bilbao-quinta/artifacts/four-prefaces-es/text.tsv")
+        with prefaces.open(encoding="utf-8") as handle:
+            historical = {row["text"] for row in csv.DictReader(handle, delimiter="\t")}
+        self.assertEqual(len(historical), 4)
+        for name, file in self.files.items():
+            quoted = set()
+            for element in elements(file):
+                rows = {row["lang"]: row for row in element["translations"] or []}
+                if "es" not in rows:
+                    continue
+                latin, study = rows["la"], rows["es"]
+                self.assertIn(latin["rights"], ("public-domain", "project-created"))
+                self.assertIsNone(element["absent"]["spanish"])
+                self.assertNotIn("target_wording", study)
+                self.assertEqual(study["collation"], "uncollated")
+                self.assertEqual(study.get("applicability"), latin.get("applicability"))
+                self.assertEqual([span["said"] for span in study.get("conditional_spans", [])],
+                                 [span["said"] for span in latin.get("conditional_spans", [])])
+                self.assertEqual("through" in study, "through" in latin)
+                offer = next(row for row in element["coverage"]["languages"] if row["lang"] == "es")
+                self.assertEqual(offer["availability"], "available")
+                if study["rights"] == "project-created":
+                    self.assertEqual(offer["relationship"], "study-translation")
+                    self.assertIn("Sin aprobación litúrgica", study["reading_note"])
+                else:
+                    self.assertEqual(offer["relationship"], "historical-antecedent")
+                    self.assertIn("remigio-vilarino.", study["source_id"])
+                    quoted.add(study["text"])
+            self.assertEqual(quoted, set() if name == "roman-pre-1955" else historical)
+
     def test_the_index_names_every_calendar(self) -> None:
         listed = {row["calendar"] for row in load("index")["calendars"]}
         self.assertEqual(listed, set(self.files))
@@ -1209,6 +1262,40 @@ class OrdinaryTool(unittest.TestCase):
         spec = importlib.util.spec_from_loader(loader.name, loader)
         cls.tool_module = importlib.util.module_from_spec(spec)
         loader.exec_module(cls.tool_module)
+
+    def test_spanish_study_rejects_changed_sources_and_unexplained_gaps(self):
+        tool = self.tool_module
+        key = "praeparatio/in-nomine-patris"
+        source = {"calendar": "roman-1962"}
+        element = next(e for e in elements(load(source["calendar"])) if e["key"] == key)
+        latin, spanish = (next(r for r in element["translations"] if r["lang"] == lang)
+                          for lang in ("la", "es"))
+        inventory = tomllib.loads(ROMAN_1962_INVENTORY.read_text())
+        witness = next(w for w in inventory["witnesses"] if w["id"] == spanish["source_id"])
+        match = witness["study_rows"][key]
+        sources = ROOT / "src/sources"
+        manifest = sources / ("works/triptych/ordinary-study-spanish/editions/2026-12-16/"
+                              "artifacts/ordinary-study-es/artifact.toml")
+        record = tomllib.loads(manifest.read_text()) | {"_source_root": sources}
+        library = {record["id"]: record}
+
+        def assemble(base=latin, selection=match):
+            frame = element | {"translations": [base], "absent": {}}
+            witnesses = {} if selection is None else {
+                (witness["id"], "es"): witness | {"study_rows": {key: selection}}}
+            tool.attach_spanish_study(source, [{"elements": [frame]}], witnesses,
+                                      {}, {}, library, "test")
+            return frame["translations"][-1]
+
+        self.assertEqual(assemble(), spanish)
+        with self.assertRaisesRegex(tool.SourceError, "source or selection changed"):
+            assemble(latin | {"text": latin["text"] + "!"})
+        with self.assertRaisesRegex(tool.SourceError, "source or selection changed"):
+            assemble(selection=match | {"element": "praeparatio-psalmus-xlii-heading"})
+        with self.assertRaisesRegex(tool.SourceError, "unavailable Spanish Ordinary basis"):
+            assemble(latin | {"rights": "qualified-public-domain"})
+        with self.assertRaisesRegex(tool.SourceError, "no Spanish text or absence"):
+            assemble(selection=None)
 
     def test_special_mass_chants_and_optional_prayers_use_their_appointed_seats(self):
         ordinary = json.loads((DATA / "postconciliar.json").read_text())
@@ -2009,7 +2096,7 @@ process.stdin.on('end', () => {
             # 2026-11-14: the 1962 Missal's own rubrics and Preface headings
             # (qualified basis) give 52 more elements Latin; 13 of the 16 left
             # are the lay missal's apparatus, which no Missal prints.
-            [("en", 201, 3), ("la", 188, 16)],
+            [("en", 201, 3), ("la", 188, 16), ("es", 172, 32)],
         )
         self.assertEqual(
             [one["key"] for one in roman["exclusions"]],
@@ -3536,13 +3623,13 @@ process.stdout.write(JSON.stringify({
         """
         report = self.run_harness()
         self.assertEqual(
-            [one["lang"] for one in report["languages"]["postconciliar"]], ["en", "la"])
+            [one["lang"] for one in report["languages"]["postconciliar"]], ["en", "la", "es"])
         # 2026-11-12 private-preparation admission: n. 131 splits into a
         # text-free parent and two alternatives, and only the first carries
         # historical Latin and English (one more held side in each language).
         # 2026-11-14: the paschal dismissal, Lava me, Fraction and Perceptio.
         self.assertEqual(
-            [one["held"] for one in report["languages"]["postconciliar"]], [50, 47])
+            [one["held"] for one in report["languages"]["postconciliar"]], [50, 47, 46])
         # 2026-11-12 Roman Ordinary admissions: the source-appointed prayer
         # over the people adds one cue element held in both languages, and
         # four complete historical Prefaces plus the final blessing gain
@@ -3550,15 +3637,18 @@ process.stdout.write(JSON.stringify({
         # 2026-11-14: the 1962 Missal's own rubrics and Preface headings
         # (qualified basis) give 52 more elements Latin.
         self.assertEqual(
-            [one["held"] for one in report["languages"]["roman-1962"]], [201, 188])
+            [one["held"] for one in report["languages"]["roman-1962"]], [201, 188, 172])
         self.assertEqual([one["elements"] for one in
-                          report["languages"]["postconciliar"]], [83, 83])
+                          report["languages"]["postconciliar"]], [83, 83, 83])
         # Chrism supplies one newly held side in each language. The two scoped
         # Joseph English offers occupy one counted element, not two elements.
         elements = report["languages"]["roman-1962"][1]["elements"]
         self.assertEqual(elements - 188, 16)
 
         pater = report["kyrie_in_each"]
+        self.assertIn("Padre nuestro, que estás en los cielos", pater["es"])
+        self.assertIn("Sin aprobación litúrgica", pater["es"])
+        self.assertNotIn("Our Father, who art in heaven", pater["es"])
         self.assertIn("Our Father, who art in heaven", pater["en"])
         self.assertIn("Historical English (Cummiskey, 1861)", pater["en"])
         self.assertIn("SOURCE-ONLY DIVISION AND ENDING", pater["en"])

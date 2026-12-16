@@ -3386,3 +3386,131 @@ anchor = "ritus-initiales/gloria-in-excelsis"
 where = "before"
 propers = ["Entrance Antiphon"]
 note = "The Mass entrance chant accompanies entry into the church. At the altar the priest venerates it and may incense it, then goes to the chair for the Gloria and Collect."
+
+# Spanish Ordinary studies, 2026-12-16. The source and the reader limits are
+# recorded in liturgical-spanish-us-rights-v1.toml. Every key is a complete
+# section/element address. The hash pins both selections and their scope.
+
+[[absences]]
+key = "spanish-misal-restricted"
+kind = "rights-withheld"
+label = "La edición en español del Misal Romano tiene derechos reservados."
+what = "No eligible historical study text is joined here. Permission to publish the Spanish Missal is not held."
+
+[[absences]]
+key = "spanish-outside-ordinary"
+kind = "outside-layer"
+label = "El texto propio del día se busca fuera del Ordinario."
+what = "The selected text belongs to the appointed formulary or its readings."
+
+[spanish_absences]
+not-a-text = [
+  "ritus-initiales/introitus",
+  "ritus-initiales/salutatio",
+  "liturgia-verbi/lectio-prima",
+  "liturgia-verbi/lectio-secunda",
+  "liturgia-verbi/homilia",
+  "symbolum/oratio-universalis",
+  "ritus-communionis/praeparatio-sacerdotis",
+  "ritus-communionis/ecce-agnus-dei",
+  "ritus-conclusionis/recessus",
+]
+spanish-misal-restricted = [
+  "ritus-initiales/actus-paenitentialis-i",
+  "ritus-initiales/actus-paenitentialis-ii",
+  "ritus-initiales/actus-paenitentialis-iii",
+  "liturgia-verbi/evangelium",
+  "praeparatio-donorum/benedictus-es-panem",
+  "praeparatio-donorum/commixtio",
+  "praeparatio-donorum/benedictus-es-vinum",
+  "prex-eucharistica/communicantes",
+  "prex-eucharistica/qui-pridie",
+  "prex-eucharistica/prex-eucharistica-ii",
+  "prex-eucharistica/prex-eucharistica-iii",
+  "prex-eucharistica/prex-eucharistica-iv",
+  "prex-eucharistica/mysterium-fidei",
+  "ritus-communionis/libera-nos",
+  "ritus-communionis/domine-iesu-christe-qui-dixisti",
+  "ritus-communionis/fractio",
+  "ritus-communionis/perceptio-corporis-et-sanguinis",
+  "ritus-communionis/communio",
+  "ritus-conclusionis/benedictio",
+  "ritus-conclusionis/dimissio-evangelium",
+  "ritus-conclusionis/dimissio-glorificando",
+]
+spanish-outside-ordinary = [
+  "ritus-initiales/collecta",
+  "liturgia-verbi/psalmus-responsorius",
+  "liturgia-verbi/acclamatio-ante-evangelium",
+  "praeparatio-donorum/super-oblata",
+  "prex-eucharistica/praefatio",
+  "prex-eucharistica/praefatio-appointed",
+  "ritus-communionis/post-communionem",
+]
+
+[[witnesses]]
+id = "edition.triptych.ordinary-study-spanish.2026-12-16"
+lang = "es"
+label = "Triptych, traducción de estudio de textos históricos del Ordinario"
+rights = "project-created"
+caution = "Versión de estudio elaborada con inteligencia artificial, sin revisión humana ni cotejo con la edición litúrgica. No se usa para la celebración."
+artifacts = ["artifact.triptych.ordinary-study-spanish.2026-12-16.ordinary-study-es"]
+turns_basis = "Each declared Spanish row translates the corresponding identified historical turn within the pinned Latin or Greek selection, including source-only actions and response signs. No additional actor or target ceremony is inferred."
+
+[witnesses.study_rows]
+"ritus-initiales/gloria-in-excelsis" = { element = "praeparatio-gloria-in-excelsis", basis_sha256 = "1d51d8dfe3138dc555ddca33bba85dedc8a586d72ca0ae1b3d493ca142b6fdf9", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"prex-eucharistica/praefationis-dialogus" = { element = "oblatio-sursum-corda", basis_sha256 = "5f4507aa3cf06a88fca9d268bd17ffcfcb19d5dbf275188e09b723de0eaccedd", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [94], dialogue_role = "versicle", key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [95], dialogue_role = "response", key = "all-1", printed_marker = "R.", speaker = "all" }, { seq = [96], dialogue_role = "versicle", key = "priest-2", printed_marker = "P.", speaker = "priest" }, { seq = [97], dialogue_role = "response", key = "all-2", printed_marker = "R.", speaker = "all" }, { seq = [98], dialogue_role = "versicle", key = "priest-3", printed_marker = "P.", speaker = "priest" }, { seq = [99], dialogue_role = "response", key = "all-3", printed_marker = "R.", speaker = "all" }] }
+"prex-eucharistica/sanctus" = { element = "praefatio-sanctus", basis_sha256 = "7dc0280a570e61413c91ef6be55d81e3e9cfe68c172892a85a2c8ab155c3d4d2", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"prex-eucharistica/praefatio-christ-the-king" = { element = "praefatio-praefatio-christo-rege", basis_sha256 = "26792a2a822efbce8965860252e46ee726f9edb50863841f650ca87a7cb969e8", reading_note = "Traducción de estudio de Triptych del latín de Schott (1929). Sin aprobación litúrgica." }
+"prex-eucharistica/praefatio-saint-joseph-solemnity" = { element = "praefatio-praefatio-sancto-ioseph", basis_sha256 = "5620b988b877dd3e4ecd1f04ab8187b07e94c188836a7279bf95a6a599d19829", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica. Se conservan las dos opciones impresas en 1922." }
+"prex-eucharistica/praefatio-saint-joseph-commemoration" = { element = "praefatio-praefatio-sancto-ioseph", basis_sha256 = "699ab8959b168318b997c0971b05f6f889e90a4b156ce0058904b910de47d48d", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica. Se conservan las dos opciones impresas en 1922." }
+"prex-eucharistica/hanc-igitur" = { element = "canon-hanc-igitur", basis_sha256 = "b5693388e778700ba24f453902758a485929c7441141d3f093deeaa299d2438a", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"prex-eucharistica/quam-oblationem" = { element = "canon-quam-oblationem", basis_sha256 = "dbf43ec413f87522e43b620713aefc0cee27c2010e77433eb2434f5c6e1bcaaf", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"prex-eucharistica/unde-et-memores" = { element = "canon-unde-et-memores", basis_sha256 = "5326c1dd1a439889dc6cfcb5f8f3b3180c58ff968f93a84146e17db3f6863157", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"prex-eucharistica/supra-quae" = { element = "canon-supra-quae", basis_sha256 = "9cdc84c65ff6e0c6e45d463511cd4210eb290f12a722b95fe1e88af6a32793e2", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"prex-eucharistica/nobis-quoque" = { element = "canon-nobis-quoque", basis_sha256 = "8c6ab07fb23bf8afa92ad15dd54c9080b85ed9eea39abbbfdf4c247cfc2106a0", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"ritus-communionis/pax-domini" = { element = "communio-pax-domini", basis_sha256 = "52a3a885ec1e1f7626ee1899149d897370eef94e5d457098e9ce1ab3b8c4b4f8", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [149], key = "priest-1", printed_marker = "P.", speaker = "priest" }, { seq = [150], key = "all-1", printed_marker = "R.", speaker = "all" }] }
+"ritus-communionis/domine-non-sum-dignus" = { element = "communio-domine-non-sum-dignus", basis_sha256 = "33dcd2f76b69d4982bfb4aa276ae30251267b87dd49a1d349a018b62f8998b51", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [168], key = "domine-non-sum-dignus", speaker = "all" }] }
+"ritus-communionis/purificatio" = { element = "conclusio-quod-ore-sumpsimus", basis_sha256 = "49559585df045b8abee1eddee079aff0ab681c0fb20ccd6402f6552e522dd8bc", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"prex-eucharistica/per-quem" = { element = "pre-1955-canon-per-quem", basis_sha256 = "91d7c659ce4e5d759a22073243cbaa49652c32052e23ba3fb0072a17a8100143", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Se entiende «ereas» como «creas»." }
+"ritus-communionis/agnus-dei" = { element = "pre-1955-communio-agnus-dei", basis_sha256 = "9dde1e73214bf7ef40db91b5a997c17b29b87984139ea4a674302248560737f8", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Cada asterisco indica dónde se retoma la invocación." }
+"ritus-initiales/signum-crucis" = { element = "postconciliar-ritus-initiales-signum-crucis", basis_sha256 = "f1d8c8cff4d4838080f19e54e30ee87c5a48b964ed14a7f6f35449fa99f4fabd", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [242], key = "priest-sign-cross", speaker = "priest" }, { seq = [243], key = "people-amen", speaker = "all" }] }
+"ritus-initiales/greeting-trinitarian" = { element = "postconciliar-ritus-initiales-greeting-trinitarian", basis_sha256 = "07071d9406c5ca885e63475354dfbc82f359cd5ccc42552c66a7b6c626139d42", reading_note = "Traducción de estudio de Triptych del latín de la Vulgata Clementina. Sin aprobación litúrgica. Se omite el «Amén» final de 2 Cor 13, 13.", turns = [{ seq = [244], key = "greeting-trinitarian", speaker = "priest" }] }
+"ritus-initiales/greeting-grace-peace" = { element = "postconciliar-ritus-initiales-greeting-grace-peace", basis_sha256 = "d0e2f32bd86508bab6a29155420e9bced678324ece8708104a4c15f4eecbc5bc", reading_note = "Traducción de estudio de Triptych del latín de la Vulgata Clementina. Sin aprobación litúrgica. Se traduce 1 Cor 1, 3.", turns = [{ seq = [245], key = "greeting-grace-peace", speaker = "priest" }] }
+"ritus-initiales/greeting-lord" = { element = "postconciliar-ritus-initiales-greeting-lord", basis_sha256 = "f783f4e605e4456f48602a723fc10ea757525d9f3f3e04c1fb3a7da05361649a", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [246], key = "greeting-lord", printed_marker = "P.", speaker = "priest" }] }
+"ritus-initiales/greeting-bishop" = { element = "postconciliar-ritus-initiales-greeting-bishop", basis_sha256 = "6719d3e68a32261d4b3b16085ec30964498df3dad7378e79bd28412619697256", reading_note = "Traducción de estudio de Triptych del latín de la Vulgata Clementina. Sin aprobación litúrgica. Saludo de Jn 20, 19 reservado al obispo.", turns = [{ seq = [247], key = "bishop-greeting", speaker = "bishop" }] }
+"ritus-initiales/greeting-response" = { element = "postconciliar-ritus-initiales-greeting-response", basis_sha256 = "59e05e9e830fceed350ec3d6ab2a28a3b13305459d805f2d8e57ee44a240d2e2", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [248], key = "greeting-response", printed_marker = "R.", speaker = "all" }] }
+"symbolum/symbolum-nicaenum" = { element = "postconciliar-symbolum-symbolum-nicaenum", basis_sha256 = "a0fe56ccf02918cc8b14a332d0f3805da8fb68b090f003fcf98bd821d611ac2f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"symbolum/symbolum-apostolicum" = { element = "postconciliar-symbolum-symbolum-apostolicum", basis_sha256 = "ec9b1c349e51e244af8f5bdb51d10e48d7c516030a67c35d6a0ef0e3e995f41a", reading_note = "Traducción de estudio de Triptych del latín del Breviario romano (1888). Sin aprobación litúrgica." }
+"praeparatio-donorum/in-spiritu-humilitatis" = { element = "postconciliar-praeparatio-donorum-in-spiritu-humilitatis", basis_sha256 = "3dd0fdf452c58d3ed84170614c1d6fc02de9933ce6759901ef88fb01d98c8fa0", reading_note = "Traducción de estudio de Triptych del latín de Pustet (1862). Sin aprobación litúrgica." }
+"praeparatio-donorum/lava-me" = { element = "postconciliar-praeparatio-donorum-lava-me", basis_sha256 = "ebc01c807e03e2f20167a7b06ad5c51b78944b3d226eb49094073bf00671ca37", reading_note = "Traducción de estudio de Triptych del latín del Antifonario de Breslavia (R 503). Sin aprobación litúrgica." }
+"praeparatio-donorum/orate-fratres" = { element = "postconciliar-praeparatio-donorum-orate-fratres", basis_sha256 = "8e2a881d61cfa9d9866088b0cf23743603c2e1ce526bc1836f66cf92984240f3", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [255], key = "priest-summons", speaker = "priest" }, { seq = [256], key = "people-response", printed_marker = "R.", speaker = "all" }] }
+"prex-eucharistica/praefatio-bvm-i" = { element = "postconciliar-prex-eucharistica-praefatio-bvm-i", basis_sha256 = "4d1efbb9e4ff9c0e63d512007d62290727c37a144c396673430a7a1fa1b08ecc", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica." }
+"prex-eucharistica/te-igitur" = { element = "postconciliar-prex-eucharistica-te-igitur", basis_sha256 = "69e57d9ac87bad261fe74e3601064542359813ba6deaed0f73daaf1c5278e27f", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"prex-eucharistica/memento-domine" = { element = "postconciliar-prex-eucharistica-memento-domine", basis_sha256 = "7c52f11969c44d59b1acb59a8c51eeb11c8df7505eb69098d05b1e33a01fd1c5", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica." }
+"prex-eucharistica/supplices" = { element = "postconciliar-prex-eucharistica-supplices", basis_sha256 = "950ba153b22eae59eab92295ef412df99f5b1147966b78d3b146b1233c6ddc86", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica. Se traduce el cuerpo de la súplica sin la conclusión facultativa." }
+"prex-eucharistica/memento-etiam" = { element = "postconciliar-prex-eucharistica-memento-etiam", basis_sha256 = "5dd23823cb7c472853bd64198240b73251ae439aa773ba921fbbbf6718c0fcbc", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Se conserva la conclusión antigua con «el mismo»." }
+"prex-eucharistica/doxologia" = { element = "postconciliar-prex-eucharistica-doxologia", basis_sha256 = "9895fdb68ab95d1e0911cd21269188dc7b980ac666e0fe988bee45d688bcdfb9", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica.", turns = [{ seq = [265], key = "priest-doxology", speaker = "priest" }, { seq = [266], key = "priest-conclusion", printed_marker = "P.", speaker = "priest" }, { seq = [267], key = "people-amen", printed_marker = "R.", speaker = "all" }] }
+"ritus-communionis/pater-noster" = { element = "postconciliar-ritus-communionis-pater-noster", basis_sha256 = "3fead367cd334826011e2e19492fffff6108db251d0aa984a95e44fe960bb86b", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. La distribución de las voces y el «Amén» final son del libro de 1861." }
+"ritus-communionis/offerte-vobis-pacem" = { element = "postconciliar-ritus-communionis-offerte-vobis-pacem", basis_sha256 = "98cb15b8385d6be289dcdb47fb0e90d131f7b0667f28f4161acabd72474a1faf", reading_note = "Traducción de estudio de Triptych del latín del Misal ambrosiano (1712). Sin aprobación litúrgica. La respuesta del Misal ambrosiano queda fuera de esta invitación.", turns = [{ seq = [270], key = "invitation", speaker = "deacon-or-priest" }] }
+"ritus-communionis/domine-fili-dei-vivi" = { element = "postconciliar-ritus-communionis-domine-fili-dei-vivi", basis_sha256 = "5aec86c767587b7465a394e4888d4323446c9f7d8880b7271b7a335741703da5", reading_note = "Traducción de estudio de Triptych del latín de Cummiskey (1861). Sin aprobación litúrgica. Se omite la conclusión antigua de la oración." }
+"ritus-communionis/ecce-agnus" = { element = "postconciliar-ritus-communionis-ecce-agnus", basis_sha256 = "35032c6c1b16f7c8ca71aad38da05d8c6b51fdc7d0883819ab78049a1306e956", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [272], key = "ecce-agnus", speaker = "priest" }] }
+"ritus-communionis/beati-ad-cenam" = { element = "postconciliar-ritus-communionis-beati-ad-cenam", basis_sha256 = "ac7d09cd6e5535228c5d08efae3706d643e02d8b6d0254c061eac80af42a1e66", reading_note = "Traducción de estudio de Triptych del latín de la Vulgata Clementina. Sin aprobación litúrgica. En Ap 19, 9 se omite «nuptiarum» («de las bodas»).", turns = [{ seq = [273], key = "beati-ad-cenam", speaker = "priest" }] }
+"ritus-conclusionis/dimissio" = { element = "postconciliar-ritus-conclusionis-dimissio", basis_sha256 = "5cd8b1c39d06891b81a4c852d5d72abd996cbec034f6aea19f8b625397a46364", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica.", turns = [{ seq = [274], key = "dismissal", speaker = "deacon-or-priest" }, { seq = [275], dialogue_role = "response", key = "response", printed_marker = "R.", speaker = "all" }] }
+"ritus-conclusionis/dimissio-in-pace" = { element = "postconciliar-ritus-conclusionis-dimissio-in-pace", basis_sha256 = "9b9f6f7a138a90635e8f87a789a9f676f37adfa432ee485caf3935bcfc8ba89d", reading_note = "Traducción de estudio de Triptych del latín de Mame (1922). Sin aprobación litúrgica. La despedida procede de Sant 2, 16 (p. 740) y la respuesta, de la p. 352.", turns = [{ seq = [276], key = "dismissal", speaker = "deacon-or-priest" }, { seq = [277], dialogue_role = "response", key = "response", printed_marker = "R.", speaker = "all" }] }
+"ritus-conclusionis/dimissio-appointed" = { element = "postconciliar-ritus-conclusionis-dimissio-appointed", basis_sha256 = "c764c5d8c4dff30eb6710b2b8938cb1846180381502a54a6b8aa309ead5af4ca", reading_note = "Traducción de estudio de Triptych del latín de Pustet (1862). Sin aprobación litúrgica.", turns = [{ seq = [278], key = "dismissal", speaker = "deacon-or-priest" }, { seq = [279], dialogue_role = "response", key = "response", printed_marker = "R.", speaker = "all" }] }
+"ritus-initiales/kyrie" = { element = "postconciliar-ritus-initiales-kyrie", basis_sha256 = "9f1a136386d1fb51e85cc220fd66031a056e39f0bfed3ad45ff999cfae2bb77f", reading_note = "Traducción de estudio de Triptych del griego en las seis invocaciones dispuestas por Triptych. Sin aprobación litúrgica.", turns = [{ seq = [292], dialogue_role = "versicle", key = "call-1" }, { seq = [293], dialogue_role = "response", key = "call-2" }, { seq = [294], dialogue_role = "versicle", key = "call-3" }, { seq = [295], dialogue_role = "response", key = "call-4" }, { seq = [296], dialogue_role = "versicle", key = "call-5" }, { seq = [297], dialogue_role = "response", key = "call-6" }] }
+
+[[witnesses]]
+id = "edition.remigio-vilarino.devocionario-completo.1923-bilbao-quinta"
+lang = "es"
+label = "Remigio Vilariño, Devocionario completo (Bilbao, 1923)"
+rights = "public-domain"
+caution = "Texto histórico para el estudio. No se ha cotejado con la traducción litúrgica vigente."
+artifacts = ["artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.four-prefaces-es"]
+
+[witnesses.study_rows]
+"prex-eucharistica/praefatio-dead-i" = { element = "praefatio-dead-i", basis_sha256 = "c993250e1207881035cb07d95876648d1c1f201cbf85801e0758108c5ec4a781", reading_note = "Prefacio histórico de Remigio Vilariño, Devocionario completo (1923), p. 313." }
+"prex-eucharistica/praefatio-nativity-i" = { element = "praefatio-nativity-i", basis_sha256 = "aeec13509d4d7eebb9e48bca45836df2d47a951350ce5e0ba7035955ddcda656", reading_note = "Prefacio histórico de Remigio Vilariño, Devocionario completo (1923), pp. 155–156." }
+"prex-eucharistica/praefatio-lent-iv" = { element = "praefatio-lent-iv", basis_sha256 = "ff68556ec46f4fd2c1b150c4970e7ad45100962ec8cc844837c6962ed2ade420", reading_note = "Prefacio histórico de Remigio Vilariño, Devocionario completo (1923), p. 194." }
+"prex-eucharistica/praefatio-exaltation-cross" = { element = "praefatio-exaltation-cross", basis_sha256 = "b8452c61e8e016cdff984c1973948aa1fcfc4e027d23e90c7cd6ee027f4124d1", reading_note = "Prefacio histórico de Remigio Vilariño, Devocionario completo (1923), pp. 204–205." }

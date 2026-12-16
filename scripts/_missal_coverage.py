@@ -13,7 +13,7 @@ import tomllib
 
 SCHEMA = "triptych-missal-coverage/v1"
 UNIT_SCHEMA = "triptych-missal-unit-coverage/v1"
-LANGUAGES = ("la", "en")
+LANGUAGES = ("la", "en", "es")
 AVAILABILITIES = (
     "available", "not-publishable", "not-sourced", "unresolved",
     "inapplicable", "absent-in-witness",
@@ -462,7 +462,7 @@ def validate_summary(report: object) -> None:
         raise ValueError("canonical targets exceed occurrences")
     languages = report.get("languages")
     if not isinstance(languages, list) or [row.get("lang") for row in languages] != list(LANGUAGES):
-        raise ValueError("Missal coverage summary must declare Latin and English")
+        raise ValueError("Missal coverage summary must declare Latin, English and Spanish")
     witness_alternatives = 0
     for row in languages:
         for field in ("targets", "occurrences", "available", "available_targets",

@@ -595,7 +595,7 @@ module.exports = function liturgy(realm) {
   function normal(options) {
     const state = Object.assign({ orations: T.SOURCE_LANGUAGE }, options || {});
     if (state.sourceLocal1970 !== undefined && typeof state.sourceLocal1970 !== 'boolean') throw new Error('sourceLocal1970 must be an explicit boolean selection');
-    if (!['la', 'en'].includes(state.orations)) throw new Error('orations are la or en');
+    if (!['la', 'en', 'es'].includes(state.orations)) throw new Error('orations are la, en or es');
     if (state.textDisplay && !['selected', 'latin-and-selected'].includes(state.textDisplay)) {
       throw new Error('text display is selected or latin-and-selected');
     }

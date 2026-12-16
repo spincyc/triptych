@@ -1171,10 +1171,10 @@ tree or fetch binary evidence to fill a miss.
 
 ### Native print pages and source bundles
 
-Every admitted output has one print page: currently 441 provider outputs
-(including synthesis and homily companions), seven Bibles, 350 papal selections
-and six reading-plan volumes, 804 in all (up from 644 at the 2026-11-03
-migration). [`_native_print.py`](../scripts/_native_print.py)
+Each admitted output has one print page. The 2026-12-16 inventory comprises
+611 provider outputs (including synthesis and homily companions), eight Bibles,
+350 papal selections and six reading-plan volumes, 975 in all.
+[`_native_print.py`](../scripts/_native_print.py)
 owns that admitted universe, the route rule and the page itself. Publications
 print from `print/<provider>/<output>.html`, Bibles from `print/bibles/<id>.html`,
 and a source reader's edition from its reader path under `print/`. The page is

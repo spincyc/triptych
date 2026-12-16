@@ -1182,7 +1182,7 @@
     const opts = options || {};
     const context = opts.context || {};
     const remembered = opts.remembered || {};
-    const defaults = opts.defaults || {};
+    const defaults = Object.assign({}, opts.defaults);
     const errors = [];
     const sources = {};
 
@@ -1230,9 +1230,15 @@
     const bible = validOrDefault('bible', function (id) {
       return knownId(context.bibles, id);
     }, true);
+    // A Spanish Bible starts a new reader in Spanish where the edition
+    // supports it. URL choices and independent saved preferences still win.
+    if (bible && context.bibles[bible]?.language === 'es' &&
+        valuesOf(missalContext.orationLanguages).includes('es')) defaults.orations = 'es';
     const orations = validOrDefault('orations', function (lang) {
       return valuesOf(missalContext.orationLanguages).indexOf(lang) >= 0;
     }, true);
+    if (orations === 'es' && has(defaults, 'ordinary-lang') &&
+        valuesOf(missalContext.ordinaryLanguages).includes('es')) defaults['ordinary-lang'] = 'es';
 
     const state = {
       schema: STATE_SCHEMA,

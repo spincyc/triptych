@@ -4739,6 +4739,51 @@ class PublicAlphaTest(unittest.TestCase):
             errors = self.tool.verify_links(output)
         self.assertEqual(errors, ["index.html: duplicate HTML id attribute: dup"])
 
+    def test_day_catalog_links_require_a_published_bible_and_prayer_language_for_every_missal(self) -> None:
+        from _gzip_packs import write_gzip_json
+
+        fragment = "bible=torres-amat&orations=es"
+        calendars = ("roman-1962", "postconciliar")
+        self.write("site/liturgy/day.html", b'<main id="reader-document"></main>')
+        self.write("site/liturgy/index.html", b"<main></main>")
+        self.write_json("site/browse/bibles.json", {"bibles": [{"id": "torres-amat", "language": "es"}]})
+        self.write_json("site/browse/structure/rubrics/index.json",
+                        {"calendars": [{"calendar": calendar} for calendar in calendars]})
+        missals = [{"id": calendar, "reader_file": f"structure/propers/reader/{calendar}.json.gz"}
+                   for calendar in calendars]
+        self.write_json("site/browse/structure/propers/index.json", {"missals": missals})
+        for row in missals:
+            write_gzip_json(self.root / "site/browse" / row["reader_file"],
+                            {"coverage": {"languages": [{"lang": "en"}, {"lang": "es"}]}})
+
+        valid = f"liturgy/day.html#{fragment}"
+        for page, prefix in (("es/README.md", "../"), ("es/library/liturgy.md", "../../")):
+            self.assertIn(f"[Misal de hoy]({prefix}{valid})", (REPOSITORY_ROOT / page).read_text(encoding="utf-8"))
+        rejected = [valid.replace("torres-amat", "unpublished"), valid.replace("=es", "=en"),
+                    valid + "&orations=es", valid + "&extra=1", f"liturgy/index.html#{fragment}"]
+        self.write("site/index.html", "".join(f'<a href="{html.escape(href)}">Mass</a>'
+                                             for href in [valid, *rejected]).encode())
+        errors = self.tool.verify_links(self.root / "site")
+        self.assertCountEqual(errors, [f"index.html: missing fragment target: {href}" for href in rejected])
+        write_gzip_json(self.root / "site/browse" / missals[1]["reader_file"],
+                        {"coverage": {"languages": [{"lang": "en"}]}})
+        self.assertIn(f"index.html: missing fragment target: {valid}", self.tool.verify_links(self.root / "site"))
+
+    def test_proper_search_allows_only_ordered_language_coverage(self) -> None:
+        from _reader_publication_products import _tool
+        payload = _tool(REPOSITORY_ROOT, "mass-propers").search_structure({
+            "calendar": "roman-1962", "edition": "1962 Missal", "edition_short": "1962",
+            "masses": [{"key": "easter", "name": "Easter", "kind": "temporal", "propers": []}],
+        })
+        coverage = payload["rows"][0]["coverage"]
+        self.assertEqual([entry["lang"] for entry in coverage["languages"]], ["la", "en", "es"])
+        self.tool.validate_proper_search_payload(payload, "search", "roman-1962")
+        entry = coverage["languages"][0]
+        for codes in (("la", "en"), ("la", "es", "en"), ("la", "en", "fr"), ("la", "en", "es", "es")):
+            coverage["languages"] = [dict(entry, lang=language) for language in codes]
+            with self.subTest(codes=codes), self.assertRaisesRegex(self.tool.ReleaseError, "coverage.languages"):
+                self.tool.validate_proper_search_payload(payload, "search", "roman-1962")
+
     def test_comparative_liturgy_routes_to_faith_shelf_and_white_section(self) -> None:
         for route in (
             "web/gpt/liturgy/roman-rite/comparative/two-missals-one-sacrifice.md",

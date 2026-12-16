@@ -4,7 +4,9 @@
 
 Manuales de los tiempos litúrgicos, Ordinarios de la Misa, calendarios, diccionarios del presbiterio y estudios de los propios para los ritos romanos de 1962 y posconciliar.
 
-Previsto · **[Misal de hoy](../../liturgy/day.html)** · Previsto · [Consultar los propios de la Misa por misal y traducción](../../liturgy/) · Previsto · [Calendarios litúrgicos (.ics)](../../liturgy/calendars/index.html).
+**[Misal de hoy](../../liturgy/day.html#bible=torres-amat&orations=es)** (Previsto · Menús en español). Para estudiar las lecturas se ofrece la Biblia de Torres Amat. Se indican las oraciones que no están disponibles en español.
+
+Previsto · [Consultar los propios de la Misa por misal y traducción](../../liturgy/) · Previsto · [Calendarios litúrgicos (.ics)](../../liturgy/calendars/index.html).
 
 Previsto · **[Los libros eucarísticos a lo largo de la historia](../../history/?view=timeline)** — sigan los misales
 aprobados, los libros de celebración y las recensiones de los ritos católicos sobre un eje anual común,

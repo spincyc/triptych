@@ -25,8 +25,8 @@ three typed ones: this page, [`guidance/propers-for-agents.md`](https://github.c
 and the calendars' own README each carried a retyped copy of the same census,
 and all three disagreed.
 
-**[Browse the propers](../liturgy/)** — every Mass of both calendars, with each
-appointed passage rendered in the translation you choose.
+**[Browse the propers](../liturgy/)** — choose a missal and a Mass, then read
+the appointed passages in the Bible translation you select.
 
 **[Eucharistic Books Through History](../history/?view=timeline)** — follow how
 the Roman Missal and other Catholic liturgical books developed across centuries,
@@ -35,6 +35,40 @@ full historical synthesis in [Origin, Development, and Promulgation of the Catho
 and the [deep-research plan](catholic-rites-deep-research-plan.md), or inspect the
 versioned text history directly in [`spincyc/acta-missalis`](https://github.com/spincyc/acta-missalis)
 ([publication runbook](acta-missalis-publication.md)).
+
+## Reading the Mass with Spanish texts
+
+[Open today’s Mass with the Spanish study Bible](../liturgy/day.html#bible=torres-amat&orations=es).
+The link selects [Félix Torres Amat’s translation](bibles.md#spanish-scripture-for-study)
+for Scripture and requests the orations in Spanish. To change either choice,
+open **Date**, choose **Scripture** and **Orations**, then **Apply selection**.
+Choose **Mode** → **Missal** to read the propers in their places in the
+Ordinary. **Date** then offers a separate **Ordinary language** choice.
+
+Spanish prayer texts vary by missal and day. For the older calendars, selected
+Collects, Secrets and Postcommunions come from Remigio Vilariño’s 1923
+*Devocionario completo*. The reader keeps his printed endings, including
+abbreviations. His book also supplies four prefaces. Triptych’s other Spanish
+texts for the Ordinary are AI-generated study translations from historical
+sources. They have no liturgical approval. If the reader marks an appointed
+prayer unavailable in Spanish, the Mass still calls for that prayer.
+
+For the postconciliar Mass, follow **Lecturas del día en español (USCCB)**
+when it appears to see the U.S. bishops’ readings for that date. Check which
+Mass your parish celebrates, since the readings and psalm can vary. In
+**Missal** mode, **Ordinario y prefacios cantados** opens the bishops’ music
+for the Spanish Ordinary and prefaces.
+
+From the repository root, try the First Sunday of Advent.
+
+```sh
+tools/tpt mass-today show --date 2026-11-29 --calendar postconciliar --expanded --lang es --bible torres-amat
+```
+
+Omit `--date 2026-11-29` for today. In the interactive terminal reader
+(`tools/lectern open --surface day`), press `b` to cycle through Bibles,
+`o` to change the language of the orations, and `m` to enter Missal mode.
+There, `L` selects the language of the Ordinary.
 
 ---
 

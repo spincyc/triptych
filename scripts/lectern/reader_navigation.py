@@ -12,6 +12,7 @@ from textual.widgets import Static
 from . import bridge
 from .dialogs import JanuaryReading, MissalSource, Pick, Reading
 from .missal import (
+    LANGUAGE_NAMES,
     event_source_readings,
     event_related_readings,
     extract_scripture_citations,
@@ -408,7 +409,7 @@ class MissalSurface(Surface):
         accent = f"${self.surface_id()}-color"
         edition = next((one["short"] for one in self.calendars if one["id"] == self.calendar), self.calendar)
         bible = next((one["label"] for one in self.bibles if one["id"] == self.bible), self.bible)
-        names = {"en": "English", "la": "Latin"}
+        names = LANGUAGE_NAMES
         witness_text, witness_muted = self._current_witness_summary()
         companion_label = next((one["label"] for one in self.bibles if one["id"] == self.companion), self.companion) if self.companion else "none"
         options = [

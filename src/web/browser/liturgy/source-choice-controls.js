@@ -1807,7 +1807,43 @@
     });
   }
 
-  return Object.freeze({ adaptProperChoiceRequest: adaptProperChoiceRequest, renderProperChoice: renderProperChoice,
+  // One study notice for the whole selection, including both comparison
+  // sides and every territorial branch. A dated USCCB page belongs to Day,
+  // never to an undated formulary or to an earlier Missal.
+  function replaceReading(reading, content, runtime) {
+    const state = runtime.normalized && runtime.normalized.state;
+    const selections = state ? [state].concat(state.comparison?.sides || []) : [];
+    const edition = runtime.bibles.find(row => row.language === 'es' &&
+      selections.some(side => side.bible?.id === row.id));
+    const spanish = edition || selections.some(side =>
+      side.languages?.orations === 'es' || (side.options?.ordinary && side.languages?.ordinary === 'es'));
+    if (!spanish) return reading.replaceChildren(content);
+    const T = root.Triptych;
+    const note = T.el('p', 'unit-claim reader-spanish-notice',
+      (edition ? edition.label + '. ' : '') +
+      'Textos en español para el estudio. No sustituyen al Misal ni al Leccionario aprobados.');
+    note.lang = 'es';
+    note.setAttribute('role', 'note');
+    if (state.edition.id === 'postconciliar') {
+      const date = state.entrance === 'day' && state.civilDate;
+      const year = date && Number(date.slice(0, 4));
+      // The publisher's MMDDYY links cannot distinguish 2120 from 2020.
+      if (year >= 2020 && year <= Math.min(2099, new Date().getFullYear() + 1)) {
+        const link = T.el('a', null, 'Lecturas del día en español (USCCB)');
+        link.href = 'https://bible.usccb.org/es/bible/lecturas/' +
+          date.slice(5, 7) + date.slice(8, 10) + date.slice(2, 4) + '.cfm';
+        note.append(' ', link, '. Las lecturas y el salmo pueden variar en su parroquia.');
+      }
+      if (state.requestedMode === 'missal') {
+        const link = T.el('a', null, 'Ordinario y prefacios cantados');
+        link.href = 'https://www.usccb.org/es/prayer-and-worship/the-mass/musica-para-el-misal-romano';
+        note.append(' ', link, ' (USCCB).');
+      }
+    }
+    reading.replaceChildren(note, content);
+  }
+
+  return Object.freeze({ replaceReading, adaptProperChoiceRequest: adaptProperChoiceRequest, renderProperChoice: renderProperChoice,
     attachSourcePathChoices: attachSourcePathChoices, attachMemorialPrayers: attachMemorialPrayers,
     januaryPrayerChooser: januaryPrayerChooser, votiveChantChooser: votiveChantChooser,
     partialReadingDescription, withheldPositions, attachPartialReading, precedingServiceHash,

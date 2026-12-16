@@ -203,7 +203,7 @@
     input.runtime.branch = input.built.derived[0].options.find(function (one) {
       return (one.option || 'universal') === view.anchor.territorialContext;
     }) || null;
-    input.reading.replaceChildren(input.built.rendered.fragment);
+    root.TriptychSourceChoiceControls.replaceReading(input.reading, input.built.rendered.fragment, input.runtime);
     input.reading.setAttribute('aria-busy', 'false');
     input.readerShell.setContents(input.built.rendered.contents);
     input.title.textContent = 'Compare calendar results';

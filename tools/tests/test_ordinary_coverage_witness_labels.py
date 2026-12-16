@@ -89,12 +89,14 @@ for (const translations of [[en,la],[la,en]]) {
                                    for lang in ['en','la']]}
         source = {'schema':tool.SCHEMA,'calendar':'roman-1962','title':'Synthetic frame',
                   'advisory':'Synthetic fixture only','derived_from':'Synthetic source',
+                  'spanish_absences':{'es-unheld':['fixture/one']},
                   'sections':[{'key':'fixture','name':'Synthetic section','elements':[{}]}]}
         original = deepcopy(element)
         with mock.patch.object(tool,'read_toml',return_value=source), \
              mock.patch.object(tool,'restricted_witness_table',return_value={}), \
              mock.patch.object(tool,'witness_table',return_value=witnesses), \
-             mock.patch.object(tool,'absence_table',return_value={}), \
+             mock.patch.object(tool,'absence_table',return_value={
+                 'es-unheld': {'label':'Sin texto en español', 'kind':'no-exemplar'}}), \
              mock.patch.object(tool,'variant_table',return_value=([],{})), \
              mock.patch.object(tool,'appointment_table',return_value={}), \
              mock.patch.object(tool,'from_inventory',return_value=[deepcopy(element)]), \
@@ -104,7 +106,7 @@ for (const translations of [[en,la],[la,en]]) {
             report = tool.calendar_structure(ROOT/'src/sources',Path('roman-1962-ordo-missae-v1.toml'),{})
         child = report['sections'][0]['elements'][0]
         self.assertEqual(child['translations'],original['translations'])
-        self.assertEqual(child['absent'],original['absent'])
+        self.assertEqual(child['absent'],original['absent'] | {'spanish':'es-unheld'})
         for lang,label in [('en','Synthetic English witness'),('la','Synthetic Latin witness')]:
             self.assertEqual(language(child['coverage'],lang)['witnesses'][0]['label'],label)
             summary = language(report['coverage'],lang)

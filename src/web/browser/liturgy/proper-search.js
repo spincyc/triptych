@@ -117,6 +117,7 @@
     const scripture = languages.find(function (entry) { return entry.lang === 'la'; });
     return 'Represented non-Scripture Proper units only. ' +
       language('la', 'Latin') + '. ' + language('en', 'English') +
+      (languages.some(entry => entry.lang === 'es') ? '. ' + language('es', 'Español') : '') +
       '. Scripture appointments: ' + (scripture && scripture.scripture_occurrences || 0) +
       ' (Bible text is separate from exact Missal wording).';
   }

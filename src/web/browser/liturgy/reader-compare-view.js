@@ -253,6 +253,8 @@
         }
         if (cell.status === 'text-held' || cell.status === 'text-unavailable' &&
             (input.view.sides[index].result.request.textDisplay === 'latin-and-selected' ||
+              (input.view.sides[index].result.request.languages.orations === 'es' &&
+                cell.event.selected.kind === 'composed') ||
               input.view.sides[index].result.request.scriptureCompanion ||
               (cell.event.orationGroups || []).length || cell.event.orationContext)) {
           const proper = properFor(side, cell.event);

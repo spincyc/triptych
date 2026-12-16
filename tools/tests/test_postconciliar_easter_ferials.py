@@ -167,23 +167,66 @@ class EasterFerialTests(unittest.TestCase):
         self.assertEqual(len(list(L.body_owners(self.doc))), 329)
 
     def test_no_bible_fallback_in_public_or_resolved_english(self):
-        for key in UNAVAILABLE:
+        # Each CLI selection reads the same calendar and release ledgers.
+        for name in ("load_calendar", "translation_overlay", "publication_records"):
+            self.enterContext(patch.object(self.mp, name, lru_cache(maxsize=2)(getattr(self.mp, name))))
+        # OLM 272 has independent Lasance Latin and English releases. The
+        # other ten English texts are study translations of antecedents.
+        restricted = {"easter-3-wednesday", "easter-3-saturday", "easter-4-wednesday",
+                      "easter-4-thursday", "easter-4-saturday"}
+        ledger = tomllib.loads((INVENTORIES / "postconciliar-proper-translations-v1.toml").read_text())
+        english = {r["mass"]: r["translations"] for r in ledger["entries"]
+                   if r["mass"] in UNAVAILABLE and r["proper"] == "Gospel Acclamation"}
+        self.assertEqual(set(english), UNAVAILABLE - restricted)
+        for key in sorted(UNAVAILABLE):
+            latin = key == "easter-2-saturday"
+            published = key not in restricted
             public = next(m for m in self.public["masses"] if m["key"] == key)
-            proper = next(p for p in public["propers"] if p["name"] == "Gospel Acclamation")
+            proper, = [p for p in public["propers"] if p["name"] == "Gospel Acclamation"]
             self.assertFalse(proper["citations"])
-            self.assertFalse(proper.get("text"))
+            self.assertFalse(proper["incipit"])
+            self.assertEqual(proper["latin"]["withheld"], not latin)
             self.assertFalse(proper["latin"].get("text"))
-            self.assertEqual({r["lang"]: r["status"] for r in proper["languages"]},
-                             {"en": "unavailable", "la": "unavailable"})
-            self.assertTrue(all(not r["available"] and not r["held"] for r in proper["languages"]))
+            if latin:
+                native, = [p for p in self.masses[key]["propers"] if p["name"] == proper["name"]]
+                self.assertEqual(proper["text"], native["text"])
+                self.assertEqual(proper["latin"]["text_sha256"],
+                                 "25f2a27baa91440142ef50d70e6fe88c5052b07a75fb740d6c785cd10b17bc1f")
+            else:
+                self.assertIsNone(proper["text"])
+            self.assertEqual(len(proper["languages"]), 3)
+            self.assertEqual({r["lang"]: (r["status"], r["available"], r["held"], r["reason"])
+                              for r in proper["languages"]}, {
+                "en": ("full-text", True, True, None) if published else
+                      ("rights-withheld", False, False, "rights-restricted"),
+                "la": ("full-text", True, True, None) if latin else
+                      ("unavailable", False, False, "text-withheld"),
+                "es": ("unavailable", False, False, {"kind": "no-translation-recorded"}),
+            }, key)
+            self.assertEqual({r["lang"]: r["availability"] for r in proper["coverage"]["languages"]},
+                             {"en": "available" if published else "not-publishable",
+                              "la": "available" if latin else "unresolved",
+                              "es": "not-sourced" if latin else "unresolved"}, key)
             args = argparse.Namespace(root=CALENDARS, calendar="postconciliar", mass=key, lang="en",
                 bible=None, bible_root=ROOT / "src/sources/bibles")
             shown = self.mp.run_show_one(args)
-            for index, appointed in enumerate(shown["appointed"]):
-                row = appointed["proper"]
-                if row["name"] == "Gospel Acclamation":
-                    self.assertEqual(self.mp.select_texts(row, "en", availability=args.absences[index]),
-                        [("", "", "en translation unavailable: not yet sourced; Latin text unavailable")])
+            (i, row), = [(i, a["proper"]) for i, a in enumerate(shown["appointed"])
+                         if a["proper"]["name"] == proper["name"]]
+            selected = self.mp.select_texts(row, "en", availability=args.absences[i])
+            if published:
+                expected, = english[key]
+                translation, = proper["translations"]
+                self.assertEqual((translation["lang"], translation["rights"], translation["text"]),
+                                 ("en", "public-domain" if latin else "project-created", expected["text"]))
+                self.assertEqual([text for text, _, _ in selected], [expected["text"]])
+            else:
+                self.assertIsNone(proper["translations"])
+                self.assertEqual(args.absences[i]["en"], "not-publishable")
+                self.assertEqual(selected, [
+                    ("", "", "en translation unavailable: rights restricted; Latin text unavailable")])
+            self.assertEqual(self.mp.select_texts(row, "es", availability=args.absences[i]),
+                             [("", "", "Texto del Misal no disponible en español." if latin else
+                               "es translation unavailable: not resolved; Latin text unavailable")])
 
     def test_bounded_passage_has_six_page_locus_and_honest_limits(self):
         record = tomllib.loads(PASSAGE.read_text())

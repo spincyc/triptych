@@ -202,7 +202,7 @@
     input.runtime.compareView = built.view;
     input.runtime.result = built.view.sides[0].result;
     input.runtime.mass = built.mass;
-    input.reading.replaceChildren(built.rendered.fragment);
+    root.TriptychSourceChoiceControls.replaceReading(input.reading, built.rendered.fragment, input.runtime);
     input.reading.setAttribute('aria-busy', 'false');
     input.readerShell.setContents(built.rendered.contents);
     input.title.textContent = built.mass.name || built.mass.key;

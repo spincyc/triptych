@@ -276,7 +276,7 @@ class LentenFerialCourseTests(unittest.TestCase):
                                  {"state": "unavailable", "held": False, "available": False})
                 self.assertFalse(public["latin"].get("text"))
                 self.assertEqual({p["lang"]: p["status"] for p in public["languages"]},
-                                 {"la": "unavailable", "en": "unavailable"})
+                                 {"la": "unavailable", "en": "unavailable", "es": "unavailable"})
                 self.assertTrue(all(not p["held"] and not p["available"] for p in public["languages"]))
             self.assertEqual(found, len(wanted))
 
