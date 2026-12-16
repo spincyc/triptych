@@ -35,9 +35,9 @@ on 25 December. The two U.S. editions have separate registers and shared
 Missal records for Christmas and 1 January. All ten dated entries and the
 thirty corresponding build dependencies were checked.
 
-The source library at `923dbcb6ec` includes 129 new commentary passages
+The source library at `37755ed8f0` includes 129 new commentary passages
 linked to Psalms, Luke and Titus. The two Spanish altar Missal samples
-identified in `3dfdb0fc1c` establish the index entries and the proper
+identified in `744fe16a3d` establish the index entries and the proper
 insertion in the Roman Canon. Neither contains the pages of the Proper
 of Time for these feasts. The printed Mexican Lectionary remains unchecked.
 The [rights inventory](src/sources/inventories/liturgical-spanish-us-rights-v1.toml)
@@ -61,21 +61,43 @@ explains that the generated table and its evidence notes are in English.
 The eight English source handoffs account for 695 bindings. All eight
 passed the individual admission checks. The source library and its 861
 browser files passed validation. The [commentary register](docs/catena-collection.md)
-includes another 71 passages registered in `7a58ea52fa` and the link
+includes another 71 passages registered in `8c10ba1b66` and the link
 from Augustine’s Sermon 191 to John 1. The [book index](docs/septuagint-index.md)
 now counts 87,103 distinct fragments. The chronology test run covered
 330 cases, and the index check covered 20.
 
-The combined source checks, independent reviews, authorship, Spanish
-research and publication checks remain open. Each language has its own
-source record. Browser data, bindings and indexes will be checked
-together after publication decisions.
+The joint source checks passed, including the source inventories for
+283 publications. The first eight independent English research reviews
+returned 29 blocking findings. They include the extent of passages in
+Ambrose, Cyril and Chrysostom, the distinction between Vulgate and Hebrew
+verse numbering in Psalm 2, and the different readings of Isaiah 9 in
+the study Bible and the U.S. Lectionary. The English repairs and further
+reviews, the Spanish studies and the publication checks remain open.
 
 ## Main integration of the January Sunday guides, 16 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
 
-The maintainer will run the push to `origin/main`. The second rebase
+The maintainer will run the push to `origin/main`. The earlier command
+for `9ea1ce67bd` is superseded.
+
+### Third integration on `b77936f332`
+
+Five further commits on main added Spanish Scripture, Missal sources
+and a language display change. The rebase preserved the canonical Sunday
+and Christmas inputs, all thirty Sunday publication records, the four
+catalogs and the review archives. The combined source inventory accounts
+for all 275 publications at the Sunday checkpoint. The five upstream
+commits and the Sunday work agree on every shared publication entry.
+
+The branch retains the incoming release and reader indexes pending
+regeneration. The next check covers the Sunday and Christmas readers
+together, followed by a new handoff for the maintainer. The earlier
+verification below records what was tested at each previous revision.
+
+### Second integration on `4780cabf62`
+
+The second rebase
 incorporated the eight performance commits and the eighteen commits
 for Spanish Waves 6–8 and the two lives of Escrivá through `4780cabf62`. The four Sunday catalogs,
 the ten studies and their companions, and the review archives remain

@@ -126,6 +126,13 @@ state = "candidate"
   evidence = ["PROJECT-WORK.md", "release/browser-products.json", "release/public-alpha.json", "src/index/documents/readers.json"]
 
   [[deliverables.requirements]]
+  id = "combined-handoff"
+  criterion = "Reconcile the Spanish Scripture and Missal changes on main with the Sunday and Christmas readers, verify the combined release and provide the maintainer with a fast-forward command."
+  status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "release/browser-products.json", "release/public-alpha.json", "src/index/documents/readers.json"]
+
+  [[deliverables.requirements]]
   id = "publication"
   criterion = "Fast-forward origin/main and verify the resulting Pages workflow and the affected public routes."
   status = "open"
