@@ -42,3 +42,31 @@ dispositioned every finding and applied the fixes in one pass.
 | ADV-016 | Mixed address; Ps 115:3 cited as 116:3; «manual» unexplained; «León nunca». | Fixed: the reader is addressed throughout as *ustedes*, as the editorial standard's es-US section requires (own prose and own renderings), including the title notice and the address in Al lector, the weekly «En casa» counsel, confession, the Vigil, the holy night, the daily course and the appendix; «Sal 115, 3 (116, 12)» with the convention stated in the appendix; the Ambrosian Manuale explained; «En sus sermones de diciembre, León no habla del ayuno solo». |
 
 A second fresh reader verifies the remediation.
+
+## Review 2
+
+A second independent reader, a fresh Claude session with no part in the
+drafting or in review 1, reviewed the leaf on 2026-12-16 at commit
+0f4c5983a7. The reader did a whole cold read of the leaf first, then
+verified each review-1 disposition at the text and at the witness. All
+sixteen were verified, and the ADV-012 decline (the 1570 Advent Masses) was
+accepted. The reader also walked four years and days through the book alone
+(Ember Wednesday and St Thomas in 2026, first Sundays on 1 and 3 December),
+read the bound rubrics, law, councils, Fathers, Teresa, the Martyrology and
+the Directorio at their witnesses, refetched five registered artifacts with
+matching hashes, and reran the Spanish screens.
+
+Verdict: fail, with three blocking and six advisory findings. The author
+applied the fixes in one pass.
+
+| Id | Finding | Disposition |
+| --- | --- | --- |
+| ADV2-001 (blocking) | The Martyrology's Christmas proclamation was printed in the book's own translation and offered for reading aloud at home with kneeling. | Fixed: «La noche santa» prints the whole 1902 Latin with its rubrics as the text to read aloud; the Spanish is now a third-person explanation, said not to be read in its place; the own-rendering block and its record are removed; the Vigil counsel and the daily course point to the Latin, and the «Oración» entry no longer lists it. Swept for other recitation prompts: two «aprender de memoria» invitations to own renderings (Guigo, Ambrose) were dropped, and the antiphon counsel no longer offers the explanation in place of the Latin. |
+| ADV2-002 (blocking) | The ADV-002 remedy added a Greek-verb caveat inside the meditation and called the scenes ones that «se responden». | Fixed: the Greek sentence deleted, «se parecen» written; SBLGNT removed from the appendix, the references and the bindings. |
+| ADV2-003 (blocking) | The 1983 fasting age was given as «hasta que empiezan los sesenta». | Fixed: «hasta que cumplen cincuenta y nueve años (canon 1252)»; no other age statement in the leaf. |
+| ADV2-004 | Contents of the pre-1911 Breviary stated in the present tense as the 1962 Breviary's, with the caveat only in the appendix. | Fixed: a qualifier in «Al lector» and at the passages (Isaiah course in the daily course and the four weeks, the hymns, the Vigil homily); the great-antiphon paragraph now rests on Breviary n. 191 alone. Collation with a 1961-1962 Breviary declined: none is held. |
+| ADV2-005 | Three renderings shifted the Latin (Gregory hom. 1, 1 *ejus*; Bernard 3, 4 *non ita in omnes*; Bernard 4, 1 *delectati*). | Fixed as the reviewer proposed; notes added in `renderings.toml`. |
+| ADV2-006 | Glosses beyond the source (Jerome's first reason; the unborn John as the first on earth to recognize Christ; a continuous Hispanic discipline since Saragossa). | Fixed: Jerome's reason restated as his (Joseph's genealogy shows Mary's origin); «Antes que Isabel»; «en el año 380 ya pedía». |
+| ADV2-007 | Maxim closers and asserted significance in eight places. | Fixed: each cut or recast to what the source says. |
+| ADV2-008 | The *En clara vox* explanation read as a prayable substitute translation. | Fixed: recast in the third person («El himno dice … invita a pedir perdón»). |
+| ADV2-009 | Smaller points: the Psalm 24 title inside the introit block; St Saturninus missing from week I; the 1889 Advent-Friday fast without its 1962 limit beside it; *O Clavis* singled out as falling on a Sunday; Directorio n. 99 said to describe the novena too. | Fixed: title dropped; Saturninus added (29 November, when the first Sunday is the 27th or 28th); the limit stated in «Ayuno y limosna»; the *O Clavis* sentence removed; «describe las posadas». |

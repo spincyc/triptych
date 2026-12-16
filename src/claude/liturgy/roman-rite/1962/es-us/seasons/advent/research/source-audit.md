@@ -80,9 +80,9 @@ block quotation has a row in `renderings.toml`.
   the Clementine TSV. Ps 67:14 printed «si dormiatis inter medios cleros»,
   the image Bernard takes up in In adventu 5.1 (Torres Amat reads «en medio de
   peligros», so the Latin is given with a gloss, not TA).
-- Lk 2:7 and 23:53 in Greek: SBLGNT (Faithlife v1.2) read; the verbs differ
-  (esparganosen, enetylixen). The manger and burial parallel is now drawn
-  from the action, with the Greek difference stated; no verbal claim.
+- Lk 2:7 and 23:53: the manger and burial parallel is drawn from the action
+  only; no verbal claim and no Greek remark (the SBLGNT check made for cold
+  review 1 is no longer cited, after cold review 2, ADV2-002).
 - Torres Amat inline phrases added: Rom 13:11, Lc 1:38, Lc 2:7 «no hubo lugar
   para ellos en el meson», read in the TSV.
 
@@ -106,8 +106,10 @@ block quotation has a row in `renderings.toml`.
 - Augustine, sermons 185.1 and 191.1 (PL 38 checked texts), read.
 - Bede, In Lucam I on Lk 2:7 (PL 92 checked text), read.
 - Cyril of Jerusalem, Catechesis XV, 1, from the Greek (PG 33 JSON).
-- Martyrology 1902, 25 December, read; numbers checked; rubric on raised voice
-  and kneeling read.
+- Martyrology 1902, 25 December, p. 193: printed whole in its Latin with the
+  interposed rubrics, transcribed from the checked text; the Spanish is a
+  third-person explanation, not a rendering for recitation (cold review 2,
+  ADV2-001).
 - Bernard, In adventu 5.1: the closing clause «in isto ut dormiamus inter
   medios cleros» now rendered (it was dropped without a mark).
 - Teresa of Ávila, poem XI «¡Ah, pastores que veláis», Silverio 1919 tomo VI
@@ -168,3 +170,11 @@ block quotation has a row in `renderings.toml`.
   fast, 1955 decree, Guadalupe, posadas, misa de gallo and Teresa added; daily
   course fixed (week IV Saturday entry removed; 7, 8 and 12 December in a
   dated list); saints lists completed.
+- Cold review 2 (see `cold-review.md`): Martyrology given in Latin for
+  reading aloud; Greek-verb remark removed; 1983 fasting age corrected to
+  «hasta que cumplen cincuenta y nueve años» (c. 1252, «usque ad annum
+  inceptum sexagesimum»); 1888 Breviary contents qualified in 05, 20, 22, 30,
+  31, 32, 34, 36 and 90; Gregory hom. 1.1, Bernard 3.4 and 4.1 renderings
+  corrected; Jerome restatement and Ambrose gloss corrected; Saturninus
+  (29 November, 1962 Missal calendar, Comm.) added to week I; Psalm 24 title
+  dropped from the introit block, as the record already said.

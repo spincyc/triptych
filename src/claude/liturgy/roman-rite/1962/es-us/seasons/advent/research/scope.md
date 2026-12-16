@@ -132,7 +132,7 @@ approved calendar and the Ordo decide.
   witness for the hymns, O antiphons, Alma Redemptoris, first Vespers of
   Advent, the Isaiah course, the Sunday homily authors and Jerome's Vigil
   lesson; that these are unchanged in 1962 is probable but not verified, and
-  the appendix says so. Its general rubrics and the 7 December note are used
+  «Al lector», the passages concerned and the appendix say so. Its general rubrics and the 7 December note are used
   only as history. The text says when a reading belongs to the pre-1960
   arrangement (Breviary n. 220); the doubling of antiphons in 1962 rests on
   Breviary n. 191.
