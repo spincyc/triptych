@@ -41,7 +41,7 @@
 #   not-surveyed          nobody has looked; this is data, not an estimate
 #   no-verified-translation  a bounded search found no eligible English counterpart
 schema: triptych-commentary-translation-absences/v1
-updated: 2026-12-03
+updated: 2026-12-16
 
 question: >-
   for each work the catena holds, is there a public-domain English translation
@@ -393,6 +393,25 @@ absences:
   evidence: The publisher's page (https://stpaulcenter.com/product/commentary-on-isaiah/) lists the 2021
     translation. A bounded web search on 3 December 2026 found no older English.
   overturned_by: A redistribution grant or an identified public-domain translation of the passage.
+- work_id: work.augustine.sermo-191
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-16'
+  aliases_searched:
+  - Sermon 191
+  - Sermo CXCI
+  - In Natali Domini VIII
+  - De diversis 60
+  reason: The registered PL 38 witnesses supply Latin. The search found a modern English translation but established
+    no permission for reuse of its opening section and no verified public-domain English equivalent.
+  evidence: >-
+    The source library and containment inventory list the 1845 printing. The contents and copyright page of
+    Edmund Hill’s translation, The Works of Saint Augustine III/6 (New City Press, 1993), identify Sermon 191
+    under Christmas Day and credit the Augustinian Heritage Institute
+    (https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3AAGSTNSRMNS06).
+    The listing of the sermon on p. 42 (https://wesleyscholar.com/wp-content/uploads/2019/04/Augustine-Sermons-184-229.pdf#page=48)
+    supplies no redistribution authority.
+  overturned_by: A grant covering section 1 or a verified English translation with a public-domain basis.
 
 # Public-domain English that EXISTS beside what is already held. Recorded
 # because a route found and not taken is worth more written down than
