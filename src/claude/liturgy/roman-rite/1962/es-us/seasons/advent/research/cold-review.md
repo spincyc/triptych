@@ -70,3 +70,25 @@ applied the fixes in one pass.
 | ADV2-007 | Maxim closers and asserted significance in eight places. | Fixed: each cut or recast to what the source says. |
 | ADV2-008 | The *En clara vox* explanation read as a prayable substitute translation. | Fixed: recast in the third person («El himno dice … invita a pedir perdón»). |
 | ADV2-009 | Smaller points: the Psalm 24 title inside the introit block; St Saturninus missing from week I; the 1889 Advent-Friday fast without its 1962 limit beside it; *O Clavis* singled out as falling on a Sunday; Directorio n. 99 said to describe the novena too. | Fixed: title dropped; Saturninus added (29 November, when the first Sunday is the 27th or 28th); the limit stated in «Ayuno y limosna»; the *O Clavis* sentence removed; «describe las posadas». |
+
+## Review 3
+
+A third independent fresh Claude verifier checked the leaf on 2026-12-16 at
+commit 7d1d6eaead, against the commit review 2 read. All nine ADV2 findings
+were verified at the text and the witness (the 1902 Latin proclamation word
+for word against its transcription and OCR; canon 1252; PL 76, PL 183, CSEL
+32/4, the 1888 Vigil lessons, Torres Amat Ps 24, the 1962 calendar), and the
+declined collation with a 1961-1962 Breviary was accepted. No own rendering
+remains offered for recitation.
+
+Verdict: pass, with four advisory findings, applied in one last pass.
+
+| Id | Finding | Disposition |
+| --- | --- | --- |
+| ADV3-001 | The pre-1911 Breviary qualifier had become a repeated clause in six places, in process voice in «Al lector», inside the hymn meditation, and with «ese mismo Breviario» pointing outside its chapter. | Fixed: one general statement in «Al lector», about the 1888 Breviary and not the research; short references to «el Breviario de 1888» only in the daily course, week I, the hymn list and the Vigil homily; the clause removed from the hymn meditation; weeks II-IV restored to «En Maitines». |
+| ADV3-002 | Two sentences narrated the research or the book's restraint. | Fixed: «No consta si esa ley seguía obligando…» in «Ayuno y limosna»; the sentence on the Spanish explanation cut in «La noche santa». |
+| ADV3-003 | Five closers restated the quotation or paragraph just read. | Fixed: cut in the Ember days (Ambrose), the first week (Ps 24), the holy night (the dating sequence) and the history; the Vigil keeps only «Las cuatro razones miran a José, a quien el ángel llama “hijo de David”». |
+| ADV3-004 | At the crib the Christmas hymn stanza was given in the book's Spanish as the stanza. | Fixed: the Latin stanza *Foeno jacere pertulit* printed, followed by a third-person explanation. |
+
+The verifier's note on Bernard, *In adventu* 3, 4 («Ad omnes quidem
+indifferenter») was also applied: «A todos viene sin distinción».

@@ -131,8 +131,9 @@ approved calendar and the Ordo decide.
 - No 1962 Breviary is held. The 1888 Pustet winter Breviary (pre-1911) is the
   witness for the hymns, O antiphons, Alma Redemptoris, first Vespers of
   Advent, the Isaiah course, the Sunday homily authors and Jerome's Vigil
-  lesson; that these are unchanged in 1962 is probable but not verified, and
-  «Al lector», the passages concerned and the appendix say so. Its general rubrics and the 7 December note are used
+  lesson; that these are unchanged in 1962 is probable but not verified.
+  «Al lector» says so once, the appendix in full, and the body names the 1888
+  edition where the Isaiah course, the hymns and the Vigil homily first appear. Its general rubrics and the 7 December note are used
   only as history. The text says when a reading belongs to the pre-1960
   arrangement (Breviary n. 220); the doubling of antiphons in 1962 rests on
   Breviary n. 191.
