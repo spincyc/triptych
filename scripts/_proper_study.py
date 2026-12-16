@@ -98,9 +98,17 @@ REFERENCE_ONLY_RECORDS = (
 REFERENCE_ONLY_DECLARATION = 'appointed_text_completeness = "reference-only"'
 
 
+# One check this module runs on a gate's behalf. The gate itself allows a
+# command 1800 s (`GATE_TIMEOUT_SECONDS` in `_workflow.py`). The 240 s this limit
+# once was predates that budget: on a loaded host a library-loading check such
+# as `bindings-valid` now runs past it and fails a gate that would pass. This
+# limit sits under the gate's, so a hung check still reports its own name.
+CHECK_TIMEOUT_SECONDS = 1500
+
+
 def run(root: Path, *arguments: str) -> None:
     result = subprocess.run(arguments, cwd=root, capture_output=True, text=True,
-                            check=False, timeout=240)
+                            check=False, timeout=CHECK_TIMEOUT_SECONDS)
     if result.returncode:
         raise ValueError((result.stdout + result.stderr).strip() or
                          f"command failed: {' '.join(arguments)}")
