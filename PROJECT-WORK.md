@@ -41,20 +41,20 @@ them to consultation. Fresh checks of both guides found no restricted
 text in the studies. The Spanish Baptism study returned to research
 for the order of the chants and the optional Communion psalm.
 
-The [English Cana study](src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/)
-and both companions passed independent editorial review and source
-validation in run `1067aac19785b8df`. The canonical web review passed.
-All three readers converted from the source at `6099cc8983`.
+### Reviewed sources and readers
 
-The [Spanish 1962 Holy Family study](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/)
-and both companions passed independent editorial review and source
-validation in run `4a899585adce0c68`. Its web review remains open.
-The study and comparison passed editorial review for both the Spanish
-U.S. Holy Family and the English Second Sunday in Ordinary Time.
-The Spanish edition of the latter adds the evidence of Bede and
-Theodoret on the call of Samuel. Further checks, writing, review,
-conversion and local integration remain open. The six earlier
-English editions stand.
+Each row identifies a study, its comparison and its parish homily.
+The web review covers the study. The two companions have separate
+conversion checks.
+
+| Sunday | Missal | Language | Production record | Web review |
+| --- | --- | --- | --- | --- |
+| 2027-01-10 | 1962 | es-US | [`4a899585adce0c68`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/production-review.md) | Passed |
+| 2027-01-17 | 1962 | en-US | [`1067aac19785b8df`](src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/production-review.md) | Passed |
+| 2027-01-17 | U.S. | en-US | [`e87e22a7fa68bd5f`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/production-review.md) | Open |
+
+The six earlier English editions stand. Further checks, writing,
+review, conversion and local integration remain open.
 
 ## Gemini Advent, Immaculate Conception, Christmas, and upcoming Sunday propers plus build-graph fixes, 20 December 2026
 
