@@ -39,6 +39,6 @@ dispositioned every finding and applied the fixes in one pass.
 | ADV-013 | Jerome's question at the Vigil answered with the book's own reasons, including «y que callara». | Fixed: Jerome's four reasons rendered from the 1888 Breviary's lesson; the invented phrase removed. |
 | ADV-014 | Baltimore 1846 stated from an unread record. | Fixed: p. 244 read on the page image; decree I cited with its terms; binding now inspected. |
 | ADV-015 | An unmarked omission inside Bernard, In adventu 5.1. | Fixed: the clause rendered and its source in Ps 67:14 explained. |
-| ADV-016 | Mixed address; Ps 115:3 cited as 116:3; «manual» unexplained; «León nunca». | Fixed: usted throughout, including the title notice; «Sal 115, 3 (116, 12)» with the convention stated in the appendix; the Ambrosian Manuale explained; «En sus sermones de diciembre, León no habla del ayuno solo». |
+| ADV-016 | Mixed address; Ps 115:3 cited as 116:3; «manual» unexplained; «León nunca». | Fixed: the reader is addressed throughout as *ustedes*, as the editorial standard's es-US section requires (own prose and own renderings), including the title notice and the address in Al lector, the weekly «En casa» counsel, confession, the Vigil, the holy night, the daily course and the appendix; «Sal 115, 3 (116, 12)» with the convention stated in the appendix; the Ambrosian Manuale explained; «En sus sermones de diciembre, León no habla del ayuno solo». |
 
 A second fresh reader verifies the remediation.
