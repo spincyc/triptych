@@ -1,6 +1,111 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-nativity-propers-2026-12-16"
+owner = "PROJECT-WORK.md"
+promise = "Prepare English and Spanish studies, comparisons and homilies for the Vigil, Nativity and octave day in both Missals, including Mary, Mother of God, and verify the Holy Family sets."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "scope"
+  criterion = "Identify the two editions, both languages, the dates and all eight formularies or groups of formularies."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+
+  [[deliverables.requirements]]
+  id = "holy-family"
+  criterion = "Verify the twelve Holy Family reader and print routes for 27 December and 10 January in both languages."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "library/traditional-latin-mass.md", "es/library/traditional-latin-mass.md", "library/novus-ordo-liturgy.md", "es/library/novus-ordo-liturgy.md"]
+
+  [[deliverables.requirements]]
+  id = "t05en"
+  criterion = "Prepare and independently review the 2026-12-24 English study, comparison and homily for 05-vigil-of-the-nativity."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "t06en"
+  criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for 06-nativity-of-the-lord."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "t08en"
+  criterion = "Prepare and independently review the 2027-01-01 English study, comparison and homily for 08-octave-of-nativity."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p05ven"
+  criterion = "Prepare and independently review the 2026-12-24 English study, comparison and homily for pc-s05-nativity-of-the-lord-abc-vigil."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p05nen"
+  criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for pc-s05-nativity-of-the-lord-abc-night."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p05dawnen"
+  criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for pc-s05-nativity-of-the-lord-abc-dawn."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p05dayen"
+  criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for pc-s05-nativity-of-the-lord-abc-day."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p07en"
+  criterion = "Prepare and independently review the 2027-01-01 English study, comparison and homily for pc-s07-mary-holy-mother-of-god-abc."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "t05es"
+  criterion = "Prepare and independently review the 2026-12-24 Spanish study, comparison and homily for 05-vigil-of-the-nativity."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "t06es"
+  criterion = "Prepare and independently review the 2026-12-25 Spanish study, comparison and homily for 06-nativity-of-the-lord."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "t08es"
+  criterion = "Prepare and independently review the 2027-01-01 Spanish study, comparison and homily for 08-octave-of-nativity."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p05ves"
+  criterion = "Prepare and independently review the 2026-12-24 Spanish study, comparison and homily for pc-s05-nativity-of-the-lord-abc-vigil."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p05nes"
+  criterion = "Prepare and independently review the 2026-12-25 Spanish study, comparison and homily for pc-s05-nativity-of-the-lord-abc-night."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p05dawnes"
+  criterion = "Prepare and independently review the 2026-12-25 Spanish study, comparison and homily for pc-s05-nativity-of-the-lord-abc-dawn."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p05dayes"
+  criterion = "Prepare and independently review the 2026-12-25 Spanish study, comparison and homily for pc-s05-nativity-of-the-lord-abc-day."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "p07es"
+  criterion = "Prepare and independently review the 2027-01-01 Spanish study, comparison and homily for pc-s07-mary-holy-mother-of-god-abc."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "readers"
+  criterion = "Check the four catalogs, all forty-eight new reader and print routes, the indexes and local Pages build, and reconcile the sources and release inputs."
+  status = "open"
+
+[[deliverables]]
 id = "gpt-sunday-propers-main-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Rebase the ten Sunday guides onto current main, reconcile the shared records and push the combined work to origin/main."

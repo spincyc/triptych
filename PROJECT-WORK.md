@@ -7,6 +7,30 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-20.
 
+## The Nativity and its octave day in both Missals
+
+<!-- promised-deliverable: gpt-nativity-propers-2026-12-16 -->
+
+The [production plan](guidance/liturgy/propers-production-plan.md) opens sixteen GPT studies.
+Each has a concise comparison and a homily. The two U.S. languages
+have separate source checks, manuscripts and reviews. The request
+covers preparation on the feature branch.
+
+| Date | 1962 Missal | U.S. postconciliar Missal |
+| --- | --- | --- |
+| 24 December 2026 | Vigil of the Nativity | Vigil Mass in the evening |
+| 25 December 2026 | One study of the Masses at Night, Dawn and Day | Separate studies for Night, Dawn and Day |
+| 1 January 2027 | Octave Day of the Nativity | Mary, the Holy Mother of God |
+
+The Holy Family falls on 27 December in the U.S. Missal and 10 January
+in the 1962 Missal. The [Sunday set](#sunday-propers-through-17-january-2027-in-english-and-spanish)
+covers both dates in both languages. All twelve Holy Family readers
+and their print routes passed the local catalog and page checks.
+
+The sixteen additional studies await production and review. Their shared
+U.S. formularies live under each edition's `temporal/shared/formularies/`.
+The 1962 Christmas guide needs distinct chronology entries for each Mass.
+
 ## Main integration of the January Sunday guides, 16 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
