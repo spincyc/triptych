@@ -75,16 +75,35 @@ Spanish page is recorded in `renderings.toml`.
   proper on the Biblia Clerus page, matched to its registered SHA-256).
   Greccio: *Admirabile signum* 2 (Spanish), which reports Celano, and the
   Directory n. 104. The origin of the 25 December date (added after cold
-  review 3): Augustine, *De Trinitate* IV, 5, in Latin, for the belief that
-  Christ was conceived and died on 25 March; every statement of modern
-  scholarship (Clement of Alexandria and the pseudo-Cyprianic *De pascha
-  computus* on other dates, Tertullian and the 25 March tradition, Duchesne's
-  computation theory and its objection, the civil calendar's *Natalis Invicti*
-  and Aurelian, the sermon under Chrysostom's name, the author's own view)
-  only from C. C. Martindale's article «Christmas» in *The Catholic
-  Encyclopedia* (1908), read in the tracked article text, attributed in the
-  text and presented as disputed. The Chronograph's civil calendar was not
-  read in a primary witness. The reform from the Council to the U.S. Spanish
+  review 3, completed after cold review 4): Augustine, *De Trinitate* IV, 5,
+  in Latin, for the belief that Christ was conceived and died on 25 March.
+  The statements of modern scholarship (Clement of Alexandria and the
+  pseudo-Cyprianic *De pascha computus* on other dates; the 25 December words
+  in a manuscript of Hippolytus's commentary on Daniel and the judgement that
+  they are a certain interpolation, with Funk and Bonwetsch, and the reasons
+  given; Tertullian and the 25 March tradition; Duchesne's computation theory,
+  the article's own support for it and its objection; the civil calendar's
+  *Natalis Invicti* and Aurelian; the words of the sermon on the solstices;
+  the author's own view) come from C. C. Martindale's article «Christmas» in
+  *The Catholic Encyclopedia* (1908), read in the tracked article text and
+  attributed to the article in the text. Benedict XVI's general audience of
+  23 December 2009, paragraphs 4 and 5 counting the salutation as 1, was read
+  in the Spanish page fetched whole with curl on 2026-12-16 and newly
+  registered (SHA-256 `16b9ff3c…`, the same bytes cold review 4 fetched): it
+  names Hippolytus as the first to state the date clearly (quoted briefly)
+  and says the feast took the place of the Roman *Sol invictus*
+  (paraphrased). The two sides on Hippolytus are set side by side, each
+  attributed; Hippolytus himself is not quoted, and the registered Greek of
+  the commentary was not read. Two details of the solstice sermon are not
+  Martindale's, who quotes its Latin as Chrysostom's from an edition of 1588.
+  That it «corría con el nombre de san Juan Crisóstomo» rests on its being a
+  Latin sermon printed among Chrysostom's works, while Chrysostom preached in
+  Greek; cold review 4 identified it as *De solstitiis et aequinoctiis*, CPL
+  2277, among the Latin sermons transmitted under his name. That its *Sol
+  iustitiae* is Malachi's rests on the words of Mal 4, 2 and on the sermon's
+  own «de quo Malachias propheta dixit», which cold review 4 read in R.
+  Pearse's online transcription; that transcription was not read for the
+  book. The Chronograph's civil calendar was not read in a primary witness. The reform from the Council to the U.S. Spanish
   Missal: *Sacrosanctum Concilium* 107 in the Latin page and *Mysterii
   paschalis* and the 1970 and 2000 decrees in the 2002 Missal PDF, both
   fetched whole on 2026-12-16 and matched to their registered SHA-256; the
@@ -147,7 +166,13 @@ and the laying of the Child, now each told once (chapter 26, or chapter 20
 for the carols) and pointed to elsewhere by chapter number; and three Seton
 paraphrases corrected against O'Shea (her words to William at Pisa, the
 St Stephen note as a note and not a prayer, and the 1815 note as an Epiphany
-note and not one written after Communion).
+note and not one written after Communion). After cold review 4: the
+sentence that credited Augustine with deriving the birth from the Passion
+(he records a belief and a tradition), and the Aurelian and «gusto de la
+época» clauses, now marked as the article's; the two Mt 25 sentences that
+made the healthy and the settled the Lord's addressees, now addressed to
+those who visit and welcome; and the verse-numbering note inside the
+bereavement passage, moved into the witness label.
 
 ## Limits
 
@@ -163,8 +188,10 @@ note and not one written after Communion).
 - The *De Trinitate* and *Confessions* renderings rest on the Sophia
   Scriptura digital Latin, which the site marks as not yet checked; neither
   was collated with page images of PL 42 or CSEL 33.
-- Modern scholarship on the origin of the date is reported only as one
-  article of 1908 states it; no later study was read.
+- Modern scholarship on the origin of the date is reported as one article
+  of 1908 states it, with Benedict XVI's catechesis of 2009 on Hippolytus
+  and the *Sol invictus*; no later study was read, and the Hippolytus
+  passage was not read in a witness of the commentary.
 - The 1969 calendar, the AAS 1960 calendar, the OLM block, the CIC canons,
   GIRM 355 and the Hadrianum prayers other than the octave heading are relied
   on through their registered contexts; the 1969 commentary through its

@@ -181,3 +181,42 @@ review's class rule.
 The reviewer's note on `calendar-verification.md` (its lead sentence claimed
 every overlap with a Friday) is met by limiting the sentence to the distinct
 overlaps.
+
+## Review 4
+
+A fourth independent reviewer, again a fresh Claude reader, read the leaf on
+2026-12-16 at commit `bf7967acd8`, read-only, to verify the third review's
+dispositions. The reviewer used the series profile, the 1962 handbook profile
+for history, prayer and depth, and the editorial standard.
+
+**Verdict: fail, with 1 blocking and 3 advisory findings.** All six
+third-review findings were verified. The reviewer measured 21,693 body words
+and 26,217 reader-visible words without references, inside the profile's
+range, and found chapter 28 no longer thin.
+
+### What the reviewer read and tried
+
+- **Diff and text.** The whole diff since `429b0ce8a8`; chapters 14, 20, 26,
+  28, 29, 30, 33 and 37 in full, and the changed passages of 10, 24, 32, 34,
+  40, 42 and 44.
+- **Sources.** Twenty-seven checks, every hash matched where one is
+  registered. Among them: *De Trinitate* IV, 5 and *Confessions* IX, 12 in
+  the Sophia Scriptura Latin; every Martindale statement in chapter 14 in the
+  tracked article text; SC 107, *Mysterii paschalis* and the 2002 Missal
+  decrees; the *Directorio*, CCC 2181 and 2447 and the canons for the sick;
+  every Torres Amat quotation in chapter 28; the three Seton passages in
+  O'Shea; *In ep. Io.* 1, 1 in PL 35.
+- **Class sweeps.** Maxims, restated quotations, moral applications,
+  unwitnessed significance, self-narration, contrasts with positions nobody
+  holds, English leakage, *vosotros*, liturgical texts, cross-references,
+  rights notices: nothing new apart from the findings below.
+- **Preflight.** Exit 0, with every check passing.
+
+### Findings and dispositions
+
+| Id | Finding | Disposition |
+| --- | --- | --- |
+| PCN4-001 | The account of the date leaves out Hippolytus's commentary on Daniel, the earliest claimed witness to 25 December, which Martindale rejects as interpolated and Benedict XVI, general audience of 23 December 2009, accepts. | Fixed. Chapter 14 now gives the passage and both positions, each attributed and set out as a disagreement: Martindale's judgement that the words are a certain interpolation, with his reasons and with Funk and Bonwetsch; and Benedict XVI's «El primero que afirmó con claridad que Jesús nació el 25 de diciembre fue Hipólito de Roma», quoted briefly. Hippolytus is not quoted. The audience also stands beside Martindale in «El sol invicto», paraphrased: the feast took the place of the Roman Sol invictus. The opening now reads «El testimonio seguro más antiguo de la fiesta». The audience is registered as a new restricted Holy See Spanish source (main held no record of it): `work.benedict-xvi.general-audience-2009-12-23`, with its page artifact (SHA-256 `16b9ff3c…`, the same bytes the reviewer fetched) and passages 4 and 5, bound and listed in the references. |
+| PCN4-002 | Attribution slips: (a) Augustine credited with the computation; (b) the Aurelian clause in the book's own voice; (c) Martindale's support credited to Duchesne; (d) the audit's claim that every modern statement comes from Martindale. | Fixed. (a) «San Agustín recoge la creencia de que fue concebido el mismo día en que padeció… y la fecha que la tradición daba a su nacimiento». (b) «cuya fiesta, según el mismo artículo, había llegado…». (c) «El artículo añade que el gusto de la época…», with the Montanist point. (d) The audit now records the basis of «que corría con el nombre de san Juan Crisóstomo» and of the Malachi clause, which are not Martindale's. |
+| PCN4-003 | Two Mt 25 sentences address the healthy and the settled. | Fixed: «A quienes visiten a los enfermos, el Señor les dirá…» and «A quienes reciban al forastero, les dirá también…». |
+| PCN4-004 | A verse-numbering note inside the bereavement passage. | Fixed. The concordance is in the witness label («Torres Amat, 1 Tes 4, 12-13; en el *Leccionario*, 4, 13-14»), and the paragraph begins «El Señor lloró…». |
