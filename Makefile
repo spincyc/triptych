@@ -1962,6 +1962,23 @@ $(BUILD_ROOT)/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer.pdf
 $(BUILD_ROOT)/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer.pdf: \
 	$(wildcard $(ES_NOVENA_ROOT)/10-our-lady-of-mount-carmel/prayers/*.tex) \
 	$(ES_NOVENA_ROOT)/10-our-lady-of-mount-carmel/generation-metadata.tex
+
+# The Spanish edition translates the legends over the original map and
+# reuses the five plates. Supply those six files to isolated print bundles.
+ARK_ARTWORK := $(SOURCE_ROOT)/theology/mariology/ark-of-the-covenant/artwork
+$(BUILD_ROOT)/theology/es-us/mariology/ark-of-the-covenant.pdf: \
+	$(ARK_ARTWORK)/ark-journey-cartographic-graphite-v3.png \
+	$(addprefix $(ARK_ARTWORK)/,$(addsuffix -graphite-v2.png,ark-form tabernacle shiloh david-tent solomon-temple))
+
+ES_HISTORY := $(SOURCE_ROOT)/history/es-us
+$(filter $(BUILD_ROOT)/history/es-us/biblical-translations/%,$(BUILD_PDFS)): \
+	$(ES_HISTORY)/biblical-translations/account-format.tex
+$(filter $(BUILD_ROOT)/history/es-us/catholic-parish-histories/%,$(BUILD_PDFS)): \
+	$(ES_HISTORY)/catholic-parish-histories/parish-history-format.tex
+$(filter $(BUILD_ROOT)/history/es-us/traditional-priestly-institutes/%,$(BUILD_PDFS)): \
+	$(ES_HISTORY)/traditional-priestly-institutes/institution-format.tex
+$(filter $(BUILD_ROOT)/history/es-us/catholic-exorcism/%,$(BUILD_PDFS)): \
+	$(ES_HISTORY)/catholic-exorcism/account-format.tex
 endif
 $(HISTORICAL_TRANSLATION_BUILD_PDFS): $(HISTORICAL_TRANSLATION_SHARED)
 # A history outside that collection imports its account format across leaves,

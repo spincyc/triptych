@@ -433,6 +433,40 @@ class RecipeTests(unittest.TestCase):
                 printing._assert_papal_current(recipe, self.root)
 
 
+@unittest.skipUnless(shutil.which("make"), "requires Make")
+class SpanishPublicationDependencyTests(unittest.TestCase):
+    def test_shared_history_formats_and_ark_artwork_reach_selected_print_jobs(self):
+        from _edition_revision import GRAPHICS_RE
+
+        ark = "theology/es-us/mariology/ark-of-the-covenant"
+        formats = {
+            "biblical-translations": "account-format.tex",
+            "catholic-exorcism": "account-format.tex",
+            "catholic-parish-histories": "parish-history-format.tex",
+            "traditional-priestly-institutes": "institution-format.tex",
+        }
+        provider = ROOT / "src/gpt"
+        images = {"src/gpt/" + path for source in (provider / ark).rglob("*.tex")
+                  for path in GRAPHICS_RE.findall(source.read_text(encoding="utf-8"))}
+        self.assertEqual(len(images), 6)
+        expected = {ark: images}
+        for series, filename in formats.items():
+            directory = provider / "history/es-us" / series
+            entries = list(directory.glob("*/main.tex"))
+            self.assertTrue(entries, series)
+            for entry in entries:
+                expected[entry.parent.relative_to(provider).as_posix()] = {
+                    (directory / filename).relative_to(ROOT).as_posix()}
+        recipes = [printing.publication_recipe("gpt", doc) for doc in expected]
+        dependencies = printing._declared_dependencies_many(ROOT, recipes)
+        for recipe in recipes:
+            with self.subTest(document=recipe["document"]):
+                paths = set(dependencies[recipe["id"]])
+                self.assertFalse(expected[recipe["document"]] - paths)
+                if recipe["document"] != ark:
+                    self.assertFalse(images & paths)
+
+
 @unittest.skipUnless(shutil.which("pdflatex") and shutil.which("make"), "requires the native TeX toolchain")
 class DictionaryGeneratedRootTests(unittest.TestCase):
     def test_make_selects_isolated_generated_body_and_omissions_without_losing_bundle_default(self):
