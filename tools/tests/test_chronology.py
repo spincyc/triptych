@@ -1096,14 +1096,19 @@ bindings:
         # inspected titles; Ps.140's heading is the Clementine's, as Ps.94's is.
         # Ps.22 and Ps.62 were added on 2026-11-05 (PC-S58-A) and Ps.24 on
         # 2026-11-22 (Advent I, Year B), each from its inspected Douay title.
-        attributed = (22, 24, 32, 33, 39, 62, 70, 85, 94, 97, 107, 118, 137,
-                      140, 144)
+        # The January Sunday and Christmas propers also use the Davidic
+        # headings of Psalms 19, 23, 66, 96 and 109.
+        attributed = (19, 22, 23, 24, 32, 33, 39, 62, 66, 70, 85, 94, 96, 97,
+                      107, 109, 118, 137, 140, 144)
         # Ps.18.2-7 was added on 2026-12-06 (1962 Advent IV) from the Douay
         # and Clementine titles, bounded to verses 2-7 as its note records.
         self.assertEqual(
             {str(span) for item in bindings for span in item.scope},
             {f"Ps.{chapter}" for chapter in attributed}
             | {"Ps.2.8", "Ps.28.10-11", "Ps.71.1", "Ps.71.8", "Ps.71.11"}
+            # Acts 4 names the speaker of the opening of Psalm 2. Keep
+            # verse 8 with its older warrant and complete the Psalm 95 title.
+            | {"Ps.2.1-7", "Ps.2.9-13", "Ps.95.5", "Ps.95.11"}
             | {"Ps.8.2", "Ps.18.2-7"}
             | {"Ps.18.1", "Ps.18.8-15", "Ps.26.4-5", "Ps.26.7-9", "Ps.26.13",
                "Ps.30.15-16", "Ps.67.2", "Ps.67.6-7", "Ps.67.36",
@@ -1139,6 +1144,8 @@ bindings:
         # Other appointments now reach several neighbours of the F01
         # verses. Their own witnesses identify David without dating an event.
         for locus, source in (
+            ("Ps.2.7", "bible:douay-rheims:Acts.4.25"),
+            ("Ps.2.9", "bible:clementine-vulgate:Acts.4.26"),
             ("Ps.8.2", "bible:douay-rheims:Ps.8.1"),
             ("Ps.18.15", "bible:douay-rheims:Ps.18.1"),
             ("Ps.26.4", "bible:douay-rheims:Ps.26.1"),
@@ -1154,9 +1161,9 @@ bindings:
             self.assertEqual(len(matching), 1, locus)
             self.assertIn(source, matching[0].binding_sources, locus)
             self.assertEqual(matching[0].claim.disposition, "disputed", locus)
-        for locus in ("Ps.2.7", "Ps.2.9", "Ps.8.1", "Ps.8.3", "Ps.28.6", "Ps.71.5", "Ps.71.6",
+        for locus in ("Ps.8.1", "Ps.8.3", "Ps.28.6", "Ps.71.5", "Ps.71.6",
                       "Ps.26.6", "Ps.26.10", "Ps.26.14", "Ps.30.14", "Ps.30.17",
-                      "Ps.67.3", "Ps.67.5", "Ps.67.8", "Ps.67.35", "Ps.95.5", "Ps.95.11",
+                      "Ps.67.3", "Ps.67.5", "Ps.67.8", "Ps.67.35",
                       "Ps.71.14", "Ps.71.19", "Ps.92.3"):
             self.assertFalse([item for item in _chronology.chronology(locus).assertions
                               if item.relation == "traditional-attribution" and item.subject == subject], locus)
@@ -1193,6 +1200,8 @@ bindings:
             ("Ps.70.1", "historical-setting", "israel.monarchy.david-flight-from-absalom"),
             ("Ps.70.1", "superscription-setting", "israel.exile.first-captivity"),
             ("Ps.95.1", "superscription-setting", "israel.restoration.temple-raised-by-zorobabel"),
+            ("Ps.95.5", "superscription-setting", "israel.restoration.temple-raised-by-zorobabel"),
+            ("Ps.95.11", "superscription-setting", "israel.restoration.temple-raised-by-zorobabel"),
             ("Ps.97.1", "prophetic-referent", "life-of-christ.nativity"),
         ):
             answer = _chronology.chronology(locus)
@@ -6045,6 +6054,10 @@ class StoredDateAgreesWithItsLabelTests(unittest.TestCase):
     ERA_AD = re.compile(r"\bA\.?\s?D\.?\B|\bA\.\s?D\.")
 
     UNLABELLED = {
+        "event:israel.prophets.isaias-traditional-era#0": (
+            "The source label quotes Souvay’s latest apparent prophecy in "
+            "701 B.C. He dates the start of the ministry separately to the "
+            "last year of Ozias, 740 B.C. Both statements are checked below."),
         "event:life-of-christ.healing-of-the-rulers-son-at-cana#0": (
             "The exact source label gives the enclosing journey in A.U.C. "
             "779-780. A.D. 26-27 are explicitly derived from Maas's separate "
@@ -6140,6 +6153,19 @@ class StoredDateAgreesWithItsLabelTests(unittest.TestCase):
                     if missing:
                         adrift[identifier] = (date.label, missing)
         return checked, adrift
+
+    def test_isaias_ministry_has_two_separately_attested_endpoints(self) -> None:
+        claim = _chronology.load().events["israel.prophets.isaias-traditional-era"].claims[0]
+        self.assertEqual((claim.date.begin.year, claim.date.begin.era), (740, "bc"))
+        self.assertEqual((claim.date.end.year, claim.date.end.era), (701, "bc"))
+        self.assertEqual(claim.date.label, "no prophecies appear to be later than 701 B.C.")
+        key = "newadvent-08179b-d4ee13fd-article-text"
+        self.assertIn("artifact.catholic-encyclopedia.volume-8.new-york-1910." + key, claim.sources)
+        article = (REPOSITORY_ROOT / "src/sources/works/catholic-encyclopedia/volume-8"
+                   / "editions/new-york-1910/artifacts" / key / (key + ".txt")).read_text()
+        self.assertIn("from the closing year of Ozias, King of Juda", article)
+        self.assertIn("the year of the death of that prince (740 B.C.", article)
+        self.assertIn(claim.date.label, article)
 
     def test_no_stored_year_is_absent_from_the_label_that_justifies_it(
             self) -> None:
