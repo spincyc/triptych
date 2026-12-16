@@ -20,9 +20,48 @@ Providence, the general reference on apparitions, Champion, Lourdes,
 Fátima, the two law articles and both Roman calendar references.
 The Sunday studies of Wave 4B are a separate undertaking.
 
-Preparation began on `006d0520f7`. The scope includes independent reading,
-source and reader checks, the Spanish catalogs and local release records.
-It excludes publication to the remote and approval of a print edition.
+The eighteen Spanish studies are on the workspace branch based on
+`006d0520f7`. Seven [Spanish catalogs](es/README.md) list them. Seventeen
+have an English GPT counterpart. The Spanish Emmaus study presents the
+textual and patristic evidence in its own words and omits the plates and
+full Latin appendix of the Gemini study. Several historical surveys are
+shorter in Spanish. Each study records its sources and the changes made
+after an independent reading in `research/source-audit.md` and
+`research/cold-review.md`.
+
+Both law studies record the scope and currency of their authorities in
+`research/current-law-matrix.md`. The calendar inventories distinguish
+275 fixed dates and six national entries for 1962 from 222 general
+entries on 202 dates and 25 national observances on 24 dates in the
+later reference. For the latter, the base text checked was the 2002
+Latin Missal. The study uses the published corrections, subsequent
+decrees and U.S. proper. It does not claim a page-by-page collation of
+the 2008 Latin reprint or the 2018 Spanish altar book.
+
+All eighteen passed the document, metadata and reader checks and compiled
+as local TeX proofs. Forty Scripture quotations matched the Torres Amat
+text after normalization. The source checks passed. Two independent
+browser builds agreed on all 3,167 files. The only reader changes were
+the eighteen additions and the reader index. All 525 earlier reader
+texts retained their exact bytes.
+
+The first site verification identified 26 existing source records
+used by the new studies but absent from the release inventory. They
+include writings of Ambrose and Jerome, the Latin Code and papal
+documents. The scoped refresh at `305bf7132a` added those records
+and preserved all 34,896 earlier hashes. The 17 pairs of readers link
+in both directions. Each Spanish reader links to a print page and
+passed Chromium checks at widths of 390 and 1,440 pixels.
+
+The local site built at `305bf7132a` passed independent verification
+of all 34,922 site inputs and the assembled artifact. All 7,342 files
+fit the GitHub Pages limits. The 11.34 MB native TeX file again drew a
+size warning below the 20 MB limit. The full corpus and reader index
+check passed for 200,078 files and 162,640 records. The deliverables
+check passed for these waves and the earlier canon study.
+
+The eighteen studies are complete on the local workspace branch.
+There was no push, deployment or print approval.
 
 ## The Catholic Canon of Scripture (Gemini Edition), 15 December 2026
 
@@ -262,8 +301,8 @@ builds produced the same article and catalog entries. The source checks
 and site build in [Pages run 49559894123](https://github.com/spincyc/triptych/actions/runs/49559894123)
 both stopped because the Spanish Faith catalog lacked the new row.
 
-The Spanish catalog now lists the article under Doctrina y autoridad.
-It marks the translation as planned and links to the English reader.
+The catalog repair listed the article under Doctrina y autoridad.
+It marked the translation as planned and linked to the English reader.
 The mirror test reproduced the failure before the repair. All 65 site
 language tests, the Pages source checks and the public-alpha manifest
 validation passed afterward. Each rendered catalog links to the English
@@ -286,6 +325,11 @@ GitHub Pages deployment target check. Both Faith catalogs link once
 to the article under Doctrine and Authority. The reader has all 14
 sections. The 11.34 MB native TeX file triggered a size warning within
 the permitted limit. These results establish local verification.
+
+Wave 4A subsequently supplied the U.S. Spanish reader. Its direct
+link replaces the temporary English link in the Spanish Faith catalog.
+The two catalog checks now verify the Spanish and English links
+separately. The original repair is preserved at `661c47f867`.
 
 ## Integration of 27 GPT Spanish editions, 14 December 2026
 

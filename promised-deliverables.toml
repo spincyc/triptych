@@ -4,27 +4,91 @@ schema_version = 1
 id = "gpt-es-studies-4a-5-2026-12-15"
 owner = "PROJECT-WORK.md"
 promise = "Prepare six Wave 4A and twelve Wave 5 studies in U.S. Spanish, excluding the Sunday propers."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "scripture-and-faith"
   criterion = "Six Spanish works cover the canon, the Immaculate Conception in Advent, Abraham, the linen cloths, Emmaus and Jerome."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/es-us/faith/the-catholic-canon-of-scripture/publication.toml",
+    "src/gpt/articles/es-us/faith/the-immaculate-conception-in-advent/publication.toml",
+    "src/gpt/articles/es-us/scripture/abraham-and-the-daylight-stars/publication.toml",
+    "src/gpt/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/publication.toml",
+    "src/gpt/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/publication.toml",
+    "src/gpt/biographies/es-us/saint-jerome/publication.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "formation-and-mary"
   criterion = "The trilogy and the essay on Providence accompany the general reference on apparitions and the three studies of Champion, Lourdes and Fátima."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/es-us/faith/ontological-vertigo/publication.toml",
+    "src/gpt/articles/es-us/faith/the-due-return/publication.toml",
+    "src/gpt/articles/es-us/faith/at-the-end-of-every-why/publication.toml",
+    "src/gpt/articles/es-us/faith/trustful-surrender-to-divine-providence/publication.toml",
+    "src/gpt/theology/es-us/mariology/apparitions/publication.toml",
+    "src/gpt/theology/es-us/mariology/champion/publication.toml",
+    "src/gpt/theology/es-us/mariology/lourdes/publication.toml",
+    "src/gpt/theology/es-us/mariology/fatima/publication.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "law-and-calendars"
   criterion = "Both canon law studies have dated checks of governing law. Both Roman calendar references preserve their normative inventories and distinguish their scopes."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence/publication.toml",
+    "src/gpt/articles/es-us/canon-law/natural-positive-divine-human-law/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar/publication.toml",
+    "src/gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence/research/current-law-matrix.md",
+    "src/gpt/articles/es-us/canon-law/natural-positive-divine-human-law/research/current-law-matrix.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar/research/calendar-inventory.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar/research/calendar-inventory.md",
+  ]
 
   [[deliverables.requirements]]
   id = "review"
   criterion = "Independently read the Spanish studies and verify their evidence, publication manifests, catalog listings, reader conversions, local release and index records."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/es-us/faith/the-catholic-canon-of-scripture/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/the-immaculate-conception-in-advent/research/cold-review.md",
+    "src/gpt/articles/es-us/scripture/abraham-and-the-daylight-stars/research/cold-review.md",
+    "src/gpt/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/research/cold-review.md",
+    "src/gpt/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-jerome/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/ontological-vertigo/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/the-due-return/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/at-the-end-of-every-why/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/trustful-surrender-to-divine-providence/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/apparitions/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/champion/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/lourdes/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/fatima/research/cold-review.md",
+    "src/gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence/research/cold-review.md",
+    "src/gpt/articles/es-us/canon-law/natural-positive-divine-human-law/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar/research/cold-review.md",
+    "es/library/biographies.md",
+    "es/library/faith.md",
+    "es/library/law-and-church-discipline.md",
+    "es/library/mariology.md",
+    "es/library/novus-ordo-liturgy.md",
+    "es/library/scripture.md",
+    "es/library/traditional-latin-mass.md",
+    "src/sources/inventories/publications-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "src/index/readers.json",
+    "src/index/documents/readers.json",
+  ]
 
 [[deliverables]]
 id = "gemini-catholic-canon-2026-12-15"
@@ -258,12 +322,21 @@ state = "complete"
 
   [[deliverables.requirements]]
   id = "spanish-catalog"
-  criterion = "Keep the Spanish Faith catalog aligned with its English counterpart and identify the canon study as available in English."
+  criterion = "Keep the Spanish Faith catalog aligned with its English counterpart. Wave 4A replaces the planned translation and English fallback with the Spanish reader."
   status = "pass"
   check = "contains"
   path = "es/library/faith.md"
-  needle = "Previsto · [en inglés](../../web/gpt/articles/faith/the-catholic-canon-of-scripture.html)"
+  needle = "[Leer](../../web/gpt/articles/es-us/faith/the-catholic-canon-of-scripture.html)"
   evidence = ["es/library/faith.md", "library/faith.md", "tools/tests/test_site_languages.py"]
+
+  [[deliverables.requirements]]
+  id = "english-catalog"
+  criterion = "Keep the original canon study available in English through the corresponding Faith catalog."
+  status = "pass"
+  check = "contains"
+  path = "library/faith.md"
+  needle = "[Read](../web/gpt/articles/faith/the-catholic-canon-of-scripture.html)"
+  evidence = ["library/faith.md", "es/library/faith.md", "PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "greek-source-records"
