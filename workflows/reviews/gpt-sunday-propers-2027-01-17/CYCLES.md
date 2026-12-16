@@ -837,3 +837,10 @@ product identities and all 3,179 output hashes remained unchanged.
 The release check found no further differences. A fresh rendering
 and a second Chromium check gave the same counts for references,
 contents links and navigation.
+
+The [reader index](../../../src/index/documents/readers.json) derives
+from the committed inputs at `853fc25bdf`. It has 555 entries. The
+thirty additions match the expected entrypoints and decisions, and
+all 525 preceding entries are unchanged. Both the refresh and
+`make check-corpus-index` counted 201,116 files and 162,880 records.
+The index commit is `2367bbcd95`.

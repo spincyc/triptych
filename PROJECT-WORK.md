@@ -11,11 +11,12 @@ Last reconciled: 2026-12-20.
 
 <!-- promised-deliverable: gpt-sunday-propers-2027-01-17 -->
 
-The local feature branch rebased cleanly onto `006d0520f7`. The
-[production plan](guidance/liturgy/propers-production-plan.md) opens ten GPT
-studies, each with a comparison and a homily. The Spanish editions use the
-[research handoffs](workflows/handoffs/gpt-sunday-propers-2027-01-17/)
-and require independent verification and writing.
+**Complete locally on 16 December.** The branch
+`feature/triptych/propers` rebased cleanly onto `006d0520f7`. The ten
+GPT studies in the [production plan](guidance/liturgy/propers-production-plan.md)
+each have a comparison and a parish homily. The eight Spanish editions
+were researched and written independently using the
+[research handoffs](workflows/handoffs/gpt-sunday-propers-2027-01-17/).
 
 | Sunday | 1962 Missal | U.S. postconciliar Missal | New editions |
 | --- | --- | --- | --- |
@@ -32,8 +33,8 @@ passages. The two U.S. editions use their own Week II formularies for
 17 January. Both languages distinguish the English abridgment of Bellarmine
 on Psalm 39 from his Latin commentary in the 1874 Vivès edition.
 
-Two rounds of registration passed the ten local checks, library and
-inventory validation, strict source reader replay and `make check-sources`.
+The ten local checks, library and inventory validation, strict source
+reader replay and `make check-sources` passed.
 The 1962 guides for 27 December and 3 January returned to research
 after the rights check. Their first runs stopped because four Spanish
 translations of Augustine had the wrong role. The new bindings limit
@@ -67,10 +68,14 @@ the evidence. The six earlier English guides and their release records
 remain unchanged.
 
 All ten runs reached **ACCEPTED** on their first publication check.
-Each link above leads to the corresponding archive. The thirty local
-reader conversions passed at 390 and 1280 pixels in Chromium. The
-source inventory, browser records and corpus indexes require one
-last check with the archives in place.
+Each link above leads to the corresponding archive. All thirty readers
+passed at 390 and 1280 pixels in Chromium. The [source inventory](src/sources/inventories/publications-v1.toml),
+[browser products](release/browser-products.json) and
+[release bindings](release/public-alpha.json) passed at the local
+release checkpoint `853fc25bdf`. The [reader index](src/index/documents/readers.json)
+at `2367bbcd95` retains all 525 preceding entries and adds thirty.
+`make check-corpus-index` passed. No print copies were made. The
+branch remains local, with no push or deployment for this work.
 
 ## Gemini Advent, Immaculate Conception, Christmas, and upcoming Sunday propers plus build-graph fixes, 20 December 2026
 

@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-sunday-propers-2027-01-17"
 owner = "PROJECT-WORK.md"
 promise = "Rebase from main, add Spanish propers in both Missals for 27 December, 3 and 10 January, and prepare both languages for 17 January 2027."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "base"
@@ -126,7 +126,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "readers"
   criterion = "Check all thirty web conversions, catalogue links, release records and current corpus indexes locally."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "workflows/reviews/gpt-sunday-propers-2027-01-17/CYCLES.md",
