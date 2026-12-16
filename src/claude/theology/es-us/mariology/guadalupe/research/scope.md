@@ -87,6 +87,15 @@ File names, headings and every sentence are new Spanish; the counterpart's
   Holy Office's reproof of 1888 and the Antequera council, quotes the
   decrees in the promulgated Latin and explains the Roman *recognitio* from
   Wernz; §00, §30, §40, §50, §80 and §90 follow.
+- After cold review 5: the known Mexican particular law is two provincial
+  councils and one diocesan synod. The first synod of Chilapa (1893), whose
+  bishop ordered a «profesión de Fe en la Maravillosa Aparición» of first
+  communicants, seminarians, ordinands and new parish priests, is reported
+  from the 1897 *Historia* (§00, card, §70, §80, §90). §80's practical
+  counsel limits free public denial to outside Mexico and sends readers in
+  Mexican sees whose councils or synods may have legislated to the bishop;
+  the 1899 sees are named as in 1899. The 1888 note is weighed as an
+  excerpt.
 
 ## Method
 

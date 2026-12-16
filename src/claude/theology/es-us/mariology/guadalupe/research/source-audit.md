@@ -441,6 +441,43 @@ the digest of the bytes read.
     Council's acts in Internet Archive metadata found no copy (one candidate
     item proved to be the Maynooth statutes of 1956). The Durango,
     Guadalajara and Michoacán councils were not examined.
+- **Added after cold review 5** (16 December):
+  - *Historia de la aparición* (1897), vol. II, the PDF already registered
+    (sha256 c17a5bb6…, rechecked before use): pp. 365–367 (PDF pp.
+    383–385) rendered with pdftoppm at 200 dpi and read on the images.
+    p. 365 announces «las Actas del Concilio Provincial de Oaxaca
+    (Antequera) y de los dos Sínodos diocesanos de Chilapa». p. 366, ll.
+    8–38, and p. 367, ll. 1–2: the first diocesan synod of Chilapa, «A
+    fines de Abril de 1893», under «el Ilmo. Sr. Dr. D. Ramón Ibarra y
+    González»; on 24 April the clergy's procurator, Francisco Cáceres,
+    reported that the fifty-five synodal priests asked «que en los actos más
+    solemnes del Venerable Clero se haga con toda solemnidad la protesta de
+    Fe»; «Se aprobó en el Sínodo la Protesta, y el Señor Obispo expidió el
+    siguiente Decreto»; the decree, quoted with an omission marked by dots
+    after «Santísima Madre», «aprobamos y sancionamos la siguiente profesión
+    de Fe en la Maravillosa Aparición de la Santísima Virgen de Guadalupe,
+    presentada á Nos por el Venerable Clero: y mandamos que después de
+    hacerla en este Sínodo todos los Párrocos y Eclesiásticos que á él
+    asisten, se haga en lo sucesivo, 1° por los niños en el día de su
+    Primera Comunión; 2° por los alumnos internos de nuestro Seminario en el
+    día de su ingreso y en presencia del Rector y demás alumnos; 3° por los
+    ordenandos antes de recibir cualquier Orden, y 4° finalmente, por todos
+    los Párrocos al tomar posesión de sus Parroquias», with its purpose
+    («desagraviar al Señor … arraigaremos … esa creencia bendita,
+    perfectamente comprobada, en que ciframos nuestras delicias y más firmes
+    esperanzas»), cited «(Primer Sínodo Diocesano de Chilapa. Págs. 7 y
+    23.)». The text of the profession is not printed. p. 367, ll. 3–11: the
+    second synod, «á principios de Mayo de este año de 1895», proclaimed the
+    Virgin «Soberana de la Diócesis», founded an «Apostolado de la Soberanía
+    de Nuestra Señora de Guadalupe», ordered an altar to her in every parish
+    lacking one, and resolved that the bishop would ask for «Regina
+    Guadalupensis, ora pro nobis» in the Litany for Mexico. The synodal
+    acts themselves were not sought and not read.
+  - Same PDF, p. 310 (PDF p. 328), re-read at 250 dpi for the 1888 note:
+    the Latin reads «Inquisitores Generales . . . . . . summopere
+    reprehenderunt» and the bishop's Spanish «esta Sagrada Congregación . . . .
+    han reprendido»; both omissions are the circular's. The leaf now prints
+    the Latin omission as the witness's dots, not as an editorial «[…]».
 
 ## Source-library reconciliation (16 December)
 
@@ -550,6 +587,30 @@ reproduction terms.
   Mexican one and other councils were not examined. The decrees are quoted
   in the promulgated Latin, with the 1900 Spanish as the province's
   translation; the leaf's own voice says «recibir y venerar».
+
+- Sixth round (cold review 5): the Chilapa synodal decree of 1893, reported
+  on the same *Historia* pages as Antequera, had been left out, so «las
+  excepciones conocidas son leyes particulares de dos provincias», «como ley
+  de sus provincias» and «ninguno de esos actos impone … un deber de creer»
+  misstated the known particular law. The decree is now reported in §70
+  (table and text), §00, the card and §80, as diocesan law of a see later
+  bound by the 1899 edict, known only through the 1897 report, without the
+  profession's text, present force not established. §80's closing now says
+  that none of these acts could make the apparition a truth of faith (CCC
+  67), that the 1896 decrees say so expressly, and that the Chilapa decree
+  calls the belief «perfectamente comprobada». «Fuera de las provincias de
+  aquellos concilios … puede decirlo» became «Fuera de México, donde no se
+  conoce ley particular sobre la aparición», and the provinces and dioceses
+  whose councils or synods were not examined are sent to the bishop with
+  the rest. The 1899 sees are named as in 1899, with a clause that the
+  names need not designate today's dioceses (no witness on today's
+  boundaries was used). The 1888 note is printed with the circular's own
+  dots and weighed as an excerpt. Search narratives in the body («no se han
+  podido leer», «no se ha hallado», «no se ha examinado») became statements
+  of what is known; §90 keeps the limits. n. 440's «omnino prohibemus» is
+  rendered «prohibimos del todo», «loqui» «hablar»; «supremam … recognitionem»
+  «revisión suprema»; the 1896 declaration's temerity is said to be named in
+  the decree only among the grounds of a possible reproof.
 
 ## Refused or failed fetches
 

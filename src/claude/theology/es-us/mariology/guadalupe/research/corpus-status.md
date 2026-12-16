@@ -20,7 +20,8 @@ their own acts, and the leaf keeps them apart.
 
 ## Canonical status
 
-The leaf's answer has two levels, and it states both in §00, on the status
+The leaf's answer has two levels, the Holy See and Mexican particular law,
+and it states both in §00, on the status
 card and in §70 and §80.
 
 - **Holy See and universal law.** No act of the Holy See judges that the
@@ -37,8 +38,10 @@ card and in §70 and §80.
   Office's note of 9 July 1888 reproving «gravísimamente» the bishop of
   Tamaulipas's manner of acting and speaking against the apparitions (known
   through his circular, printed in the 1897 *Historia*, and García Ugarte).
-  It reproves one bishop's conduct; it declares nothing on the event.
-- **Provincial law.** The Fifth Mexican Provincial Council (1896), following
+  The circular gives the note as an excerpt, with an omission marked by
+  dots; what it reproduces reproves one bishop's conduct and declares
+  nothing on the event.
+- **Particular law: provincial.** The Fifth Mexican Provincial Council (1896), following
   the first provincial council of Antequera (1892–1893), declared in decrees
   nn. 434–440, in the promulgated Latin, that the apparition, «quamvis
   mysterium vel fidei dogma non sit», is «recipiendam ac venerandam», that
@@ -61,6 +64,27 @@ card and in §70 and §80.
   whether they bind there now, after the Codes of 1917 and 1983, is not
   established (no revoking act found, no canonical study found), and the
   leaf says so where it gives practical counsel (§80, §30).
+- **Particular law: diocesan.** In April 1893 Ramón Ibarra y González,
+  bishop of Chilapa (a see later bound by the 1899 edict), in his first
+  diocesan synod, approved by decree «la siguiente profesión de Fe en la
+  Maravillosa Aparición de la Santísima Virgen de Guadalupe» and ordered it
+  made «en lo sucesivo» by children on their First Communion, boarding
+  seminarians on entry, ordinands before any order and parish priests on
+  taking possession, calling it «esa creencia bendita, perfectamente
+  comprobada». A positive obligation, not a prohibition. Known only through
+  the 1897 *Historia* (vol. II, pp. 366–367, citing *Primer Sínodo
+  Diocesano de Chilapa*, pp. 7 and 23), which abbreviates the decree and
+  does not give the profession's text. Present force not established.
+- **Practical counsel (§80).** Outside Mexico, where no particular law on
+  the apparition is known, a denier may speak, with reasons and respect. In
+  the territories of the six sees of 1899 (named as in 1899, which need not
+  match today's dioceses), in Chilapa with its synodal decree, in the
+  province of Antequera, and in the other Mexican provinces and dioceses
+  whose councils or synods of those years may have legislated (Durango,
+  Guadalajara, Michoacán and the diocesan synods were not examined), public
+  denial is not treated as free while the force of those laws is unsettled,
+  and the reader is sent to the bishop. No such act could make the
+  apparition a truth of faith (CCC 67).
 
 The Dicastery for the Doctrine of the Faith documents
 index was searched on 14 and 16 December 2026 and holds nothing on Guadalupe,
@@ -82,8 +106,10 @@ says so.
 | 6 Mar 1894 | Congregation of Rites, with Leo XIII's approval, after the Promoter of the Faith was heard and the Mexican prelates had answered «Anotaciones» drawn from the anonymous 1891 pamphlets | Decree on a new proper Office and Mass | 12 December for all Mexico; the decree grounds the grant in the cult, the image's «antigua piedad y devoción», the benefits received and the 1754 patronage | Spanish version of the decree reproduced in Archbishop Alarcón's pastoral of 12 Apr 1894, quoted in García Ugarte 2025, ch. III; Latin text not found in ASS 26–27 | The decree does not mention the apparition. Alarcón's pastoral read it as an «explicit» authorization |
 | 6 Mar 1894 | Congregation of Rites (lessons approved with the decree; composed, the 1897 author says, by the Promoter of the Faith with the Cardinal Relator) | Proper Office, second-nocturn lessons IV–VI | Historical lessons for Matins narrating the apparitions, the roses and the image, the 1754 patronage and Leo XIII's grant and coronation | Latin text printed in *Historia de la aparición* (1897), vol. II, pp. 405–406, and the author's Spanish translation, pp. 406–407, page images; official 1894 printing not seen | Tells the event in the indicative under the clause «uti antiqua et constanti traditione mandatur» («según que por una antigua y constante tradición viene trasmitiéndose», 1897 translation); no judgment of the Holy See on the facts |
 | 2 Aug 1894 | Leo XIII | Letter *Perlibenti quidem* to the archbishops and bishops of the Mexican Republic | Grants the bishops' unanimous request to enrich the Office («assecondare la vostra unanime preghiera»); voices the pope's joy at the concord of the episcopate, clergy and people; exhorts the nation to devotion | Holy See Italian web («come i vostri annali riferiscono»); Latin in *Historia de la aparición* (1897), vol. II, p. 404, page image («ut annales referunt vestri»); Spanish of Zubiría 1894 in García Ugarte 2025, ch. I | Refers the image's renown from its origin to «your annals»; says nothing of a supernatural origin. The words «del origen sobrenatural de su Santa Imagen», which García Ugarte quotes in ch. III when discussing this letter, are the 1897 author's commentary, not the letter |
-| 9 July 1888 | Congregation of the Roman Inquisition (Holy Office); Card. Raffaele Monaco, secretary | Note to Eduardo Sánchez Camacho, bishop of Tamaulipas | The cardinals «summopere reprehenderunt tuum agendi loquendique modum contra miraculum seu apparitiones B. Mariae V. de Guadalupe» | The bishop's circular of 10 Aug 1888, published in *La Verdad* (Ciudad Victoria) no. 108, 17 Aug 1888, with the Latin, his Spanish («han reprendido gravísimamente tu modo de obrar y de hablar…») and his retraction, as reproduced in *Historia de la aparición* (1897), vol. II, pp. 310–311, page images; García Ugarte 2025, ch. II, pp. 140–141, after Poole 2006 | Reproves one bishop's conduct; declares nothing on the event and binds no one else. The original note was not seen |
+| 9 July 1888 | Congregation of the Roman Inquisition (Holy Office); Card. Raffaele Monaco, secretary | Note to Eduardo Sánchez Camacho, bishop of Tamaulipas | The cardinals «summopere reprehenderunt tuum agendi loquendique modum contra miraculum seu apparitiones B. Mariae V. de Guadalupe» | The bishop's circular of 10 Aug 1888, published in *La Verdad* (Ciudad Victoria) no. 108, 17 Aug 1888, with the Latin, his Spanish («han reprendido gravísimamente tu modo de obrar y de hablar…») and his retraction, as reproduced in *Historia de la aparición* (1897), vol. II, pp. 310–311, page images; García Ugarte 2025, ch. II, pp. 140–141, after Poole 2006 | Known as an excerpt: the circular marks an omission with dots («Inquisitores Generales . . . . . . summopere»). What it reproduces reproves one bishop's conduct, declares nothing on the event and binds no one else. The original note was not seen |
 | 1893 (acts approved 1894) | First Provincial Council of Antequera (Oaxaca), Archbishop Eulogio Gillow | Chapter on the cult of Our Lady of Guadalupe | As summarized: the apparition «dignísima de toda fe», tradition and monuments demonstrating «la verdad histórica de este hecho prodigioso»; speaking, writing or teaching against it forbidden, «no sea que … sea reprendido por la suprema Autoridad de la Santa Madre Iglesia» | Summary in *Historia de la aparición* (1897), vol. II, pp. 365–366, page images, which says the Congregation of the Council approved the acts in 1894 and that they were printed at the Vatican press (chapter at pp. 458–461); García Ugarte 2025, introduction, p. 37, n. 9 (dates) | Acts not read: exact text, Roman review and force unknown. The Fifth Mexican council's n. 437 says it follows its footsteps |
+| April 1893 | Ramón Ibarra y González, bishop of Chilapa, first diocesan synod | Decree approving the clergy's «protesta de Fe» | «aprobamos y sancionamos la siguiente profesión de Fe en la Maravillosa Aparición de la Santísima Virgen de Guadalupe»; to be made «en lo sucesivo» by children at First Communion, boarding seminarians on entry, ordinands before any order, parish priests on taking possession; the belief called «perfectamente comprobada» | *Historia de la aparición* (1897), vol. II, pp. 366–367, page images, citing *Primer Sínodo Diocesano de Chilapa*, pp. 7 and 23 | Diocesan law; positive obligation of a profession. Profession's text not given and decree abbreviated in the report; synodal acts not read. Chilapa was among the sees bound by the 1899 edict. Present force not established |
+| May 1895 | Same bishop, second diocesan synod of Chilapa | Synodal decisions | The Virgin of Guadalupe proclaimed sovereign of the diocese; an altar to her in every parish lacking one; other devotional measures | *Historia de la aparición* (1897), vol. II, p. 367, page image | Acts of cult; no judgment on the event beyond the first synod's |
 | 12 Oct 1895 | Próspero María Alarcón, archbishop of Mexico, under the 1887 brief | Canonical coronation | Honour of cult | García Ugarte 2025, ch. III; Pius XII 1945 | No judgment on the event |
 | 1896 | Fifth Mexican Provincial Council | Declaration on the apparition | «sin ser dogma de fe», a «tradición antigua, constante y universal» that authorizes belief and does not allow contradiction «sin mayor o menor temeridad» | García Ugarte 2025, introduction, quoting *Testimonios históricos guadalupanos* (1982), p. 1279 | Not an act of the Holy See; expressly not a matter of faith. It censures contradiction as more or less rash. Not in the authentic edition of the decrees; its relation to the reviewed text (next row) is not established, and it weighs less than the decrees |
 | 19 Aug 1898 – 19 Mar 1899 | Sacred Congregation of the Council (review, letter of 19 Aug 1898); Próspero María Alarcón as metropolitan (promulgation 12 Oct 1898; edict of 19 Jan 1899) | Review (*recognitio*) and promulgation of the Fifth Provincial Council's acts and decrees, returned with corrections; in force from 19 Mar 1899 in the archdiocese and the dioceses of Puebla, Veracruz, Chilapa, Tulancingo and Cuernavaca | Decrees nn. 434–440 on the cult of Our Lady of Guadalupe. Latin (promulgated text): n. 437 «vestigia Concilii Antequerensis prementes»; n. 438 «quamvis mysterium vel fidei dogma non sit, tamen ut antiquitus probatam, omnique fide dignissimam … esse recipiendam ac venerandam. Adeoque patere huius facti veritatem historicam»; n. 440 «Ne quis unquam in hac provincia … ab Apostolica Sede redarguatur, vel summopere reprehendatur eius agendi loquendique modus contra miraculum seu apparitiones …, omnino prohibemus, ne quid in contrarium loqui, scribere vel docere ullus praesumat». The province's Spanish (1900) renders n. 438 «debe sin embargo, admitirse y respetarse» and omits «in hac provincia» | Latin: *Acta et decreta Concilii Provincialis Mexicani Quinti*, 2nd ed., Mexico, Herrero, 1899, pp. 11–16 and 134–136, page images (the Roman edition of 1898, «in exemplari Romae typis vaticanis edito», which the promulgation names, not seen). Spanish and the edict: *Quinto Concilio Provincial Mexicano celebrado en 1896*, «edición auténtica en latín y castellano», México, 1900, pp. V–XIII and 123–126, page images (Latin column of p. 126 illegible in that scan) | Provincial law: promulgated as decrees «a Patribus … lata et ab Apostolica Sede recognita»; the edict names the dioceses bound. The review was the one prescribed for every provincial council (the Congregation's letter cites Sixtus V's *Immensa*); the edict calls it confirmation and «honrosísima aprobación». Under Wernz, *Ius Decretalium* II, n. 855, pp. 745–746, the *recognitio* does not make the decrees pontifical or universal nor approve all they state with supreme authority; they remain the council's decrees. Expressly not of faith. Which decrees Rome emended is not known. Force after the 1917 and 1983 Codes not established |
@@ -114,7 +140,8 @@ Ugarte (2025); the 1894 Office lessons after the Latin and the Spanish
 translation printed in the 1897 *Historia de la aparición* (no official
 printing seen); the Holy Office's note of 1888 after the bishop's circular
 as the 1897 *Historia* reprints it, and García Ugarte after Poole; the
-Antequera council's chapter after the 1897 *Historia*'s summary; the 1555 council
+Antequera council's chapter after the 1897 *Historia*'s summary; the 1893
+Chilapa synodal decree after the same work's report; the 1555 council
 constitutions after Martínez Baracs (2015); the 1666–1667 Roman
 reading after González Fernández (1999). The leaf states each as reported.
 ASS 19 (1886), 20 (1887), 26 (1893–1894) and 27 (1894) were searched in the
@@ -123,8 +150,10 @@ acts appears.
 
 The Fifth Mexican council's reviewed decrees, with Antequera's, are among
 the strongest pronouncements of any ecclesiastical authority on the
-apparition; other provincial councils of the 1890s (Durango, Guadalajara,
-Michoacán) were not examined. The ranking is the same in §70 and §80: the
+apparition, and the 1893 Chilapa synodal decree is the one known act that
+ordered a profession of belief in it; other provincial councils of
+the 1890s (Durango, Guadalajara, Michoacán) and other diocesan synods of
+those years were not examined. The ranking is the same in §70 and §80: the
 reviewed decrees weigh more than the 1896 declaration, which is known only
 through García Ugarte's quotation and is not in the authentic edition. The
 leaf gives the decrees' Latin with its own Spanish in §70 and §80 and weighs
@@ -163,6 +192,9 @@ the declaration's «temeridad» is a graded censure, not a note of heresy.
   apparitiones* — the Holy Office's note of 1888, given with the bishop's
   Spanish «han reprendido gravísimamente tu modo de obrar y de hablar…»,
   weighed as a reproof of one bishop's conduct.
+- *profesión de Fe en la Maravillosa Aparición* — the 1893 Chilapa synodal
+  decree's own words, quoted from the 1897 report, with «perfectamente
+  comprobada»; the text of the profession is not given and is not composed.
 - *recognitio* — the Roman review of provincial councils, explained by
   Wernz, *Ius Decretalium* II, n. 855: the decrees «maneant decreta
   Concilii».
@@ -171,6 +203,7 @@ the declaration's «temeridad» is a graded censure, not a note of heresy.
 
 Any new act of the Holy See or of the Archdiocese of Mexico concerning the
 events of 1531, the jubilee decree, a DDF document naming Guadalupe, the
-text of the Antequera decree, or a witness on the present force of the 1899
-provincial law requires this record to be updated before the leaf's
+text of the Antequera decree or of the Chilapa synodal acts, or a witness on
+the present force of the 1899 provincial law or the 1893 synodal decree
+requires this record to be updated before the leaf's
 narrative changes.

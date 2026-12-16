@@ -1,6 +1,6 @@
 # Cold reviews and their remediation — 2026-12-16
 
-Four independent cold reviews were made of this leaf on 16 December 2026.
+Five independent cold reviews were made of this leaf on 16 December 2026.
 
 ## Review 1
 
@@ -302,3 +302,61 @@ The verifier's report is the source of the finding summaries above. Each fix
 was checked by the author against the witness named in the disposition. The
 present force of the 1899 decrees, the text of the Antequera decree and the
 original of the 1888 note remain open. The edition was not printed here.
+
+## Review 5
+
+### Reviewer and object
+
+A fifth independent Claude verifier, fresh, with no part in the writing or
+in reviews 1 to 4, checked the leaf on 16 December 2026 at commit
+`ccc48c2e40` (review 4's remediation). It read the whole diff from
+`92b7c8aff2`, §00 with the status card, §70, §80 and §90 in full, §30 from
+its discussion of authority to the end, §40's opening and §50's changed
+passages, the review 4 dispositions and the new and changed source records.
+It read no author scratch, no English `sections/` and no other provider's
+leaf. It ran the content preflight (exit 0). It fetched the Wernz volume and
+the 1899 Latin edition itself and matched both against the registered
+digests, checked the 1897 *Historia*, the 1900 djvu text and García Ugarte
+against their digests, and read on the page images Wernz pp. 745–746, the
+1899 edition's title page, pp. 11 and 15–16 and nn. 434–440, and the
+*Historia* pp. 309–311 and 365–367. The verdict was **FAIL**, with two
+blocking and four advisory findings.
+
+### Review 4 findings
+
+All seven GUA4 findings were marked **VERIFIED**; none was found not fixed.
+The verifier judged the canonical answer consistent from section to section,
+found every Latin quotation of nn. 434–440 and of the promulgation matching
+the 1899 page images, found the study's account of Wernz faithful, the 1888
+note and the Antequera summary reported accurately, and §80's counsel for
+the dioceses bound in 1899 sound.
+
+### Findings and dispositions
+
+| Id | Kind | Finding | Disposition |
+| --- | --- | --- | --- |
+| GUA5-001 | blocking | The *Historia* pages cited for Antequera (vol. II, pp. 365–367) also report the first diocesan synod of Chilapa (1893), whose bishop ordered a «profesión de Fe en la Maravillosa Aparición»; the leaf omitted it, so «dos provincias», «como ley de sus provincias», «las excepciones conocidas» and «ninguno de esos actos impone…» misstated the known particular law. | Fixed. Read on the page images (p. 366, ll. 8–38; p. 367, ll. 1–11). §70 has a table row and a paragraph after Antequera: the clergy's request, the synod's approval, the decree «aprobamos y sancionamos la siguiente profesión de Fe en la Maravillosa Aparición de la Santísima Virgen de Guadalupe», and its four classes (children at First Communion, boarding seminarians on entry, ordinands before any order, parish priests on taking possession), with «esa creencia bendita, perfectamente comprobada»; weighed as diocesan law of a see bound from 1899 by the provincial decrees, known only through the 1897 report, which abbreviates the decree and does not give the profession's text, present force not established; the 1895 synod briefly. The profession's text is not composed. §70's opening now says «dos concilios provinciales y un sínodo diocesano de México», and its closing names Chilapa. §00 («como ley particular de sus provincias y diócesis», a sentence on Chilapa, the *Normas* paragraph), the card (competent authority, acts, status) and §00's closing sentence on the councils include the synod. §80: «leyes particulares mexicanas, de dos provincias y de una diócesis»; the subsection is retitled «El peso de las leyes particulares» and gains a paragraph on Chilapa; the practical counsel treats Chilapa as its own case; the closing now says none of these acts could make the apparition a truth of faith (CCC 67), that the 1896 decrees say so expressly of it, and that the Chilapa decree, whose profession is unknown, calls the belief «perfectamente comprobada». «Para ustedes» speaks of the laws for a province and dioceses of Mexico. §90 adds a second-hand item and an open question (the profession's text and the decree's force). `corpus-status.md` has rows for both synods and a diocesan-law bullet. |
+| GUA5-002 | blocking | §80's «Fuera de las provincias de aquellos concilios … puede decirlo» went beyond §90, which lists the Durango, Guadalajara and Michoacán councils as not examined. | Fixed. «Fuera de México, donde no se conoce ley particular sobre la aparición, quien piense que el relato no es histórico puede decirlo…»; inside Mexico the counsel to ask the bishop now covers «las demás provincias y diócesis mexicanas cuyos concilios o sínodos de aquellos años pudieron haber legislado sobre el asunto». §90's open question adds the unexamined diocesan synods. |
+| GUA5-003 | advisory | The 1888 note survives as an excerpt in the bishop's circular, with the circular's own dots, printed by the leaf as an editorial «[…]»; statements about what the note does not declare went a degree beyond the excerpt. | Fixed. §70 prints the Latin with the circular's dots and says the circular reproduces the note with an omission; its note says the circular gives an extract and the dots are the circular's. §70, §00, the card and §30 say «lo que la circular reproduce de la nota» (or «lo que de la nota se conoce») declares nothing on the event. `corpus-status.md` records the excerpt. |
+| GUA5-004 | advisory | Negatives in the body were stated as searches («no se han podido leer», «no se ha hallado», «no se ha examinado»). | Fixed. §70: «Las actas de Antequera se conocen sólo por ese resumen»; «Esa declaración no figura en la edición auténtica»; «No se conoce acto que la revoque, y no está establecido si sigue obligando en ellas después de los Códigos de 1917 y 1983». §80: «No se conoce acto que los revoque, y si siguen obligando hoy … no está establecido»; Antequera's decree «se conoce sólo por un resumen». A sweep of §00–§80 found no other. §90 keeps the limits. |
+| GUA5-005 | advisory | §80's present-tense counsel used the 1899 see names, which no longer designate the same territories. | Fixed without a witness for today's sees, which was not sought: «En los territorios de la arquidiócesis de México y de las diócesis de Puebla, Veracruz, Chilapa, Tulancingo y Cuernavaca tal como eran en 1899 (los nombres son los de 1899, y no designan necesariamente las diócesis de hoy)». No present-day see is named. |
+| GUA5-006 | advisory | Wording: (a) §80 said the declaration «nombra la misma censura que el decreto»; (b) §70 dropped «supremam»; (c) §70 rendered «omnino prohibemus» impersonally and «loqui» as «decir». | Fixed. (a) «Su censura es la temeridad, que el decreto nombra sólo entre las causas de una posible reprensión de Roma». (b) «completaron su revisión suprema con enmiendas y cambios». (c) «prohibimos del todo que nadie se atreva a hablar, escribir o enseñar nada en contrario». |
+
+None declined.
+
+### Source records changed
+
+- The 1897 *Historia* work description (chapter 18 now includes the Chilapa
+  synods, pp. 365–367), its edition notes (pp. 365–367, PDF pp. 383–385)
+  and artifact provenance (PDF pp. 383–385). No record added.
+- Bindings: the *Historia* binding's loci («vol. II, pp. 365-367») and
+  context (Chilapa; the 1888 excerpt); every fingerprint recomputed with the
+  source library's function.
+
+### Limits of this record
+
+The verifier's report is the source of the finding summaries above. Each fix
+was checked by the author against the page images named in the disposition.
+The text of the Chilapa profession, the synodal acts, the decree's present
+force, and the councils and synods not examined remain open. The edition was
+not printed here.
