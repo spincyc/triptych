@@ -209,6 +209,11 @@ ES_FOUR_LAST_THINGS_OWNER = "owner.articles.es-us.faith.four-last-things"
 ES_BIOGRAPHY_OWNER = "owner.biographies.es-us.shared"
 ES_NOVENA_OWNER = "owner.devotions.es-us.novenas.shared"
 ES_MARIAN_OWNER = "owner.theology.es-us.mariology.shared"
+ES_HISTORY_RENDER_OWNERS = {
+    f"history/es-us/{series}": f"owner.history.es-us.{series}"
+    for series in ("biblical-translations", "catholic-parish-histories",
+                   "traditional-priestly-institutes", "catholic-exorcism")
+}
 FOUR_LAST_THINGS_DOCUMENTS = {
     f"articles/faith/four-last-things-{part}"
     for part in ("01-death", "02-judgment", "03-hell", "04-heaven")
@@ -217,6 +222,10 @@ FOUR_LAST_THINGS_DOCUMENTS = {
 # Roots are relative to one provider tree (src/<provider>/) and are
 # materialized per provider by _nonpublication_owners.
 PROVIDER_NONPUBLICATION_OWNERS = (
+    *(
+        {"id": owner, "roots": [directory], "kind": "shared-render-owner", "providers": {"gpt"}}
+        for directory, owner in ES_HISTORY_RENDER_OWNERS.items()
+    ),
     {
         "id": ES_FOUR_LAST_THINGS_OWNER,
         "roots": ["articles/es-us/faith/four-last-things-shared"],
@@ -554,6 +563,8 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
         "history/catholic-parish-histories/": PARISH_HISTORY_OWNER,
         "history/traditional-priestly-institutes/": INSTITUTE_HISTORY_OWNER,
     }
+    if provider == "gpt":
+        history_render_owners.update({root + "/": owner for root, owner in ES_HISTORY_RENDER_OWNERS.items()})
     for prefix, owner_id in history_render_owners.items():
         if document.startswith(prefix):
             edges.append({"id": owner_id, "relationship": "render-import"})

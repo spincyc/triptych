@@ -35,6 +35,27 @@ class SourceInventoryTests(unittest.TestCase):
             with self.subTest(leaf=leaf):
                 self.assertEqual([e["id"] for e in shape(leaf, "gpt")[1]], [leaf, *expected])
 
+    def test_spanish_history_formats_are_owned_by_their_series(self) -> None:
+        tool = runpy.run_path(str(TOOL))
+        series = ("biblical-translations", "catholic-parish-histories",
+                  "traditional-priestly-institutes", "catholic-exorcism")
+        for name in series:
+            self.write(f"src/gpt/history/es-us/{name}/format.tex", "% shared\n")
+            self.write(f"src/gpt/history/es-us/{name}/01-example/main.tex", "% local\n")
+        inventory = tool["_bootstrap_data"](self.root, "2026-12-16", "gpt")
+        files = {row["path"]: row["owners"] for row in inventory["files"]}
+        documents = {row["id"]: row["record_owners"] for row in inventory["documents"]}
+        for name in series:
+            with self.subTest(series=name):
+                owner = f"owner.history.es-us.{name}"
+                family = f"history/es-us/{name}"
+                leaf = f"{family}/01-example"
+                self.assertEqual(files[f"src/gpt/{family}/format.tex"], [owner])
+                self.assertEqual(files[f"src/gpt/{leaf}/main.tex"], [leaf])
+                self.assertIn({"id": owner, "relationship": "render-import"}, documents[leaf])
+                english = tool["_document_shape"](f"history/{name}/01-example", "gpt")[1]
+                self.assertNotIn(owner, [edge["id"] for edge in english])
+
     def test_magnificat_artwork_research_has_a_provider_local_owner(self) -> None:
         tool = runpy.run_path(str(TOOL))
         dossier = "src/gemini/theology/mariology/magnificat-icon"
