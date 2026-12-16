@@ -1,5 +1,5 @@
 {
- "generation_commit": "6b486ebfe82a9c185b1e10a7769ddda26aa56518",
+ "generation_commit": "5a14a36b809bd5f464c9e5cd74e7676622c91efd",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -11774,6 +11774,155 @@
    "source_format": "latex",
    "title": "Natural and Positive, Divine and Human Law"
   },
+  "gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence": {
+   "canonical": "articles/es-us/canon-law/clerical-celibacy-chastity-and-continence",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/canon-law/clerical-celibacy-chastity-and-continence",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 34, tables 0, table body rows 0, block quotations 1.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence/generation-metadata.tex",
+    "src/gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence",
+    "src/common"
+   ],
+   "document": "articles/es-us/canon-law/clerical-celibacy-chastity-and-continence",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence",
+   "kind": "article-canon-law",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Celibato, castidad y continencia de los clérigos"
+  },
+  "gpt/articles/es-us/canon-law/natural-positive-divine-human-law": {
+   "canonical": "articles/es-us/canon-law/natural-positive-divine-human-law",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/canon-law/natural-positive-divine-human-law"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/canon-law/natural-positive-divine-human-law",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 51, tables 0, table body rows 0, block quotations 1.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/canon-law/natural-positive-divine-human-law/generation-metadata.tex",
+    "src/gpt/articles/es-us/canon-law/natural-positive-divine-human-law/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/canon-law/natural-positive-divine-human-law",
+    "src/common"
+   ],
+   "document": "articles/es-us/canon-law/natural-positive-divine-human-law",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/canon-law/natural-positive-divine-human-law/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/canon-law/natural-positive-divine-human-law",
+   "kind": "article-canon-law",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Ley natural y positiva, divina y humana"
+  },
+  "gpt/articles/es-us/faith/at-the-end-of-every-why": {
+   "canonical": "articles/es-us/faith/at-the-end-of-every-why",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/at-the-end-of-every-why"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/at-the-end-of-every-why",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 12, tables 0, table body rows 0, block quotations 4.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/at-the-end-of-every-why/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/at-the-end-of-every-why/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/at-the-end-of-every-why",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/at-the-end-of-every-why",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/at-the-end-of-every-why/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/at-the-end-of-every-why",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Al final de cada porqué"
+  },
   "gpt/articles/es-us/faith/catholic-doctrinal-authority": {
    "canonical": "articles/es-us/faith/catholic-doctrinal-authority",
    "command": [
@@ -12072,6 +12221,55 @@
    "source_format": "latex",
    "title": "La Cena, la Cruz y la Misa"
   },
+  "gpt/articles/es-us/faith/ontological-vertigo": {
+   "canonical": "articles/es-us/faith/ontological-vertigo",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/ontological-vertigo"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/ontological-vertigo",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 11, tables 0, table body rows 0, block quotations 3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/ontological-vertigo/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/ontological-vertigo/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/ontological-vertigo",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/ontological-vertigo",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/ontological-vertigo/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/ontological-vertigo",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Vértigo ontológico"
+  },
   "gpt/articles/es-us/faith/that-great-and-terrible-commerce": {
    "canonical": "articles/es-us/faith/that-great-and-terrible-commerce",
    "command": [
@@ -12121,6 +12319,302 @@
    "source_format": "latex",
    "title": "Ese grande y terrible comercio"
   },
+  "gpt/articles/es-us/faith/the-catholic-canon-of-scripture": {
+   "canonical": "articles/es-us/faith/the-catholic-canon-of-scripture",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/the-catholic-canon-of-scripture"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/the-catholic-canon-of-scripture",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 43, tables 0, table body rows 0, block quotations 6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/the-catholic-canon-of-scripture/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/the-catholic-canon-of-scripture/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/the-catholic-canon-of-scripture",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/the-catholic-canon-of-scripture",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/the-catholic-canon-of-scripture/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/the-catholic-canon-of-scripture",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El canon católico de la Sagrada Escritura"
+  },
+  "gpt/articles/es-us/faith/the-due-return": {
+   "canonical": "articles/es-us/faith/the-due-return",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/the-due-return"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/the-due-return",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 13, tables 0, table body rows 0, block quotations 2.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/the-due-return/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/the-due-return/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/the-due-return",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/the-due-return",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/the-due-return/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/the-due-return",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El retorno debido"
+  },
+  "gpt/articles/es-us/faith/the-immaculate-conception-in-advent": {
+   "canonical": "articles/es-us/faith/the-immaculate-conception-in-advent",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/the-immaculate-conception-in-advent"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/the-immaculate-conception-in-advent",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 6, tables 0, table body rows 0, block quotations 1.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/the-immaculate-conception-in-advent/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/the-immaculate-conception-in-advent/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/the-immaculate-conception-in-advent",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/the-immaculate-conception-in-advent",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/the-immaculate-conception-in-advent/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/the-immaculate-conception-in-advent",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Inmaculada Concepción en el Adviento"
+  },
+  "gpt/articles/es-us/faith/trustful-surrender-to-divine-providence": {
+   "canonical": "articles/es-us/faith/trustful-surrender-to-divine-providence",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/trustful-surrender-to-divine-providence"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/trustful-surrender-to-divine-providence",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 29, tables 0, table body rows 0, block quotations 7.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/trustful-surrender-to-divine-providence/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/trustful-surrender-to-divine-providence/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/trustful-surrender-to-divine-providence",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/trustful-surrender-to-divine-providence",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/trustful-surrender-to-divine-providence/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/trustful-surrender-to-divine-providence",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El abandono confiado en la divina Providencia"
+  },
+  "gpt/articles/es-us/scripture/abraham-and-the-daylight-stars": {
+   "canonical": "articles/es-us/scripture/abraham-and-the-daylight-stars",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/scripture/abraham-and-the-daylight-stars"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/scripture/abraham-and-the-daylight-stars",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 18, tables 0, table body rows 0, block quotations 4.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/scripture/abraham-and-the-daylight-stars/generation-metadata.tex",
+    "src/gpt/articles/es-us/scripture/abraham-and-the-daylight-stars/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/scripture/abraham-and-the-daylight-stars",
+    "src/common"
+   ],
+   "document": "articles/es-us/scripture/abraham-and-the-daylight-stars",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/scripture/abraham-and-the-daylight-stars/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/scripture/abraham-and-the-daylight-stars",
+   "kind": "article-scripture",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Abraham y las estrellas a plena luz del día"
+  },
+  "gpt/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs": {
+   "canonical": "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 19, tables 0, table body rows 0, block quotations 7.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/generation-metadata.tex",
+    "src/gpt/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+    "src/common"
+   ],
+   "document": "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+   "kind": "article-scripture",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cleofás, Emaús y los dos Josés"
+  },
   "gpt/articles/es-us/scripture/john-6-bread-from-heaven": {
    "canonical": "articles/es-us/scripture/john-6-bread-from-heaven",
    "command": [
@@ -12169,6 +12663,55 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "El pan del cielo"
+  },
+  "gpt/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb": {
+   "canonical": "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 24, tables 0, table body rows 0, block quotations 7.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/generation-metadata.tex",
+    "src/gpt/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+    "src/common"
+   ],
+   "document": "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+   "kind": "article-scripture",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los lienzos del sepulcro vacío"
   },
   "gpt/articles/faith/against-the-instrumentalists": {
    "canonical": "articles/faith/against-the-instrumentalists",
@@ -13159,6 +13702,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "San Agustín de Hipona"
+  },
+  "gpt/biographies/es-us/saint-jerome": {
+   "canonical": "biographies/es-us/saint-jerome",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-jerome"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/saint-jerome",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 31, tables 1, table body rows 29, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-jerome/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-jerome/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-jerome",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-jerome",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-jerome/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-jerome",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Jerónimo"
   },
   "gpt/biographies/es-us/saint-paul": {
    "canonical": "biographies/es-us/saint-paul",
@@ -17167,6 +17760,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Cómo preparar los textos de la misa con el Misal Romano de 1962"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar": {
+   "canonical": "liturgy/roman-rite/1962/es-us/reference/liturgical-calendar",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/es-us/reference/liturgical-calendar",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 41, tables 18, table body rows 326, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/reference/liturgical-calendar",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/reference/liturgical-calendar",
+   "kind": "calendar-reference",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El calendario litúrgico del Misal Romano de 1962"
   },
   "gpt/liturgy/roman-rite/1962/es-us/seasons/advent": {
    "canonical": "liturgy/roman-rite/1962/es-us/seasons/advent",
@@ -22217,6 +22860,56 @@
    "source_format": "latex",
    "title": "IV Domingo de Adviento, año B. ¿Qué casa le dará el Señor a David?"
   },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 46, tables 20, table body rows 324, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar",
+   "kind": "calendar-reference",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El calendario litúrgico del Misal Romano para los Estados Unidos"
+  },
   "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent",
    "command": [
@@ -25442,6 +26135,104 @@
    "source_format": "latex",
    "title": "El Ángelus. La Encarnación a lo largo del día"
   },
+  "gpt/theology/es-us/mariology/apparitions": {
+   "canonical": "theology/es-us/mariology/apparitions",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/apparitions"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/es-us/mariology/apparitions",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 78, tables 0, table body rows 0, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/apparitions/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/apparitions/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/apparitions",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/apparitions",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/apparitions/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/apparitions",
+   "kind": "marian-apparition",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Las apariciones de la Virgen María. El juicio de la Iglesia y la libertad del peregrino"
+  },
+  "gpt/theology/es-us/mariology/champion": {
+   "canonical": "theology/es-us/mariology/champion",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/champion"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/es-us/mariology/champion",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 42, tables 0, table body rows 0, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/champion/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/champion/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/champion",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/champion",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/champion/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/champion",
+   "kind": "marian-apparition",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Nuestra Señora de Champion. La catequista de Wisconsin"
+  },
   "gpt/theology/es-us/mariology/doctrinal-authority": {
    "canonical": "theology/es-us/mariology/doctrinal-authority",
    "command": [
@@ -25491,6 +26282,55 @@
    "source_format": "latex",
    "title": "Dogma, doctrina y devoción en la mariología"
   },
+  "gpt/theology/es-us/mariology/fatima": {
+   "canonical": "theology/es-us/mariology/fatima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/fatima"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/es-us/mariology/fatima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 87, tables 0, table body rows 0, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/fatima/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/fatima/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/fatima",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/fatima",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/fatima/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/fatima",
+   "kind": "marian-apparition",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Nuestra Señora de Fátima. Los tres pastorcitos y la oración por la paz"
+  },
   "gpt/theology/es-us/mariology/guadalupe": {
    "canonical": "theology/es-us/mariology/guadalupe",
    "command": [
@@ -25539,6 +26379,55 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Santa María de Guadalupe. La casa que pidió en el Tepeyac"
+  },
+  "gpt/theology/es-us/mariology/lourdes": {
+   "canonical": "theology/es-us/mariology/lourdes",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/lourdes"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/es-us/mariology/lourdes",
+    "eligibility": "eligible",
+    "inspected": "2026-12-15",
+    "inspected_by": "OpenAI GPT-6 Codex, U.S. Spanish integration review",
+    "inspection": "Automated Chromium inspection of the Spanish body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 70, tables 0, table body rows 0, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-15",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/lourdes/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/lourdes/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/lourdes",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/lourdes",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/lourdes/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/lourdes",
+   "kind": "marian-apparition",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Nuestra Señora de Lourdes. Bernardita, la Inmaculada Concepción y el cuidado de los enfermos"
   },
   "gpt/theology/es-us/mariology/marian-dogmas": {
    "canonical": "theology/es-us/mariology/marian-dogmas",
