@@ -193,6 +193,23 @@ contexts:
     label: Matthew’s genealogy reaches Joseph, Mary and Jesus
     sources: [bible:douay-rheims:Matt.1.16, bible:douay-rheims:Matt.1.17]
     basis: The genealogy names Joseph as Mary’s husband and Mary as the mother of Jesus before summing up the generations.
+  - scope: {book: Matt, chapter: 1, first: 18, last: 21}
+    label: An angel tells Joseph in a dream to take Mary as his wife. Matthew names no place
+    sources: [bible:douay-rheims:Matt.1.18, bible:douay-rheims:Matt.1.19, bible:douay-rheims:Matt.1.20, bible:douay-rheims:Matt.1.21]
+    basis: Joseph considers what to do. In his sleep he hears how Mary has conceived and what he is to call her son. The angel speaks of the birth as still to come.
+  - scope: {book: Matt, chapter: 1, first: 22, last: 23}
+    label: Matthew recalls the prophecy of Emmanuel
+    sources: [bible:douay-rheims:Matt.1.22, bible:douay-rheims:Matt.1.23]
+    basis: Matthew quotes the promise and explains the name as God with us.
+  - scope: {book: Matt, chapter: 1, first: 24, last: 24}
+    label: Joseph wakes and takes Mary as his wife
+    sources: [bible:douay-rheims:Matt.1.24]
+    basis: Joseph obeys the angel on waking. The verse gives no place.
+  - scope: {book: Matt, chapter: 1, first: 25, last: 25}
+    dated_occasion: true
+    label: Mary gives birth in Bethlehem and Joseph names the child Jesus
+    sources: [bible:douay-rheims:Matt.1.25, bible:douay-rheims:Matt.2.1]
+    basis: Matthew reports the birth and naming together. The next verse identifies Bethlehem in Juda as the place of the birth.
   - scope: {book: Matt, chapter: 2, first: 2, last: 2}
     whole_passage: true
     label: In Jerusalem the Magi say they have seen the king’s star
@@ -214,6 +231,40 @@ contexts:
     label: At the Transfiguration the voice from the cloud tells the disciples to listen to Jesus
     sources: [bible:douay-rheims:Mark.9.1, bible:douay-rheims:Mark.9.6, bible:clementine-vulgate:Mark.9.6]
     basis: Jesus takes Peter, James and John up a high mountain. The voice from the cloud names the beloved Son and commands the three to hear him.
+  - scope: {book: Luke, chapter: 2, first: 1, last: 14}
+    dated_occasion: true
+    label: Mary gives birth in Bethlehem and an angel brings the good news to shepherds nearby
+    sources: [bible:douay-rheims:Luke.2.4, bible:douay-rheims:Luke.2.6, bible:douay-rheims:Luke.2.7, bible:douay-rheims:Luke.2.8, bible:douay-rheims:Luke.2.10, bible:douay-rheims:Luke.2.11]
+    basis: Joseph travels from Nazareth to Bethlehem for the enrollment. Luke places the shepherds in the same region when the angel tells them the child is born.
+  - scope: {book: Luke, chapter: 2, first: 10, last: 11}
+    whole_passage: true
+    dated_occasion: true
+    label: An angel tells the shepherds that the Saviour has been born in Bethlehem
+    sources: [bible:douay-rheims:Luke.2.4, bible:douay-rheims:Luke.2.8, bible:douay-rheims:Luke.2.9, bible:douay-rheims:Luke.2.10, bible:douay-rheims:Luke.2.11]
+    basis: The angel names the city of David, which Luke has identified as Bethlehem.
+  - scope: {book: Luke, chapter: 2, first: 14, last: 14}
+    whole_passage: true
+    dated_occasion: true
+    label: Near Bethlehem the heavenly host praises God and proclaims peace on earth
+    sources: [bible:douay-rheims:Luke.2.4, bible:douay-rheims:Luke.2.8, bible:douay-rheims:Luke.2.13, bible:douay-rheims:Luke.2.14, bible:douay-rheims:Luke.2.15]
+    basis: The host joins the angel in the fields where the shepherds are watching. After the praise the shepherds set out for Bethlehem.
+  - scope: {book: Luke, chapter: 2, first: 15, last: 20}
+    dated_occasion: true
+    label: The shepherds find the child in Bethlehem and return praising God
+    sources: [bible:douay-rheims:Luke.2.15, bible:douay-rheims:Luke.2.16, bible:douay-rheims:Luke.2.20]
+    basis: The shepherds set out for Bethlehem in verse fifteen. The account of their visit identifies the child in the manger and ends with their return.
+  - scope: {book: Luke, chapter: 2, first: 16, last: 16}
+    whole_passage: true
+    dated_occasion: true
+    label: The shepherds find Mary, Joseph and the child in Bethlehem
+    sources: [bible:douay-rheims:Luke.2.15, bible:douay-rheims:Luke.2.16]
+    basis: The shepherds set out for Bethlehem and find the child lying in the manger.
+  - scope: {book: Luke, chapter: 2, first: 19, last: 19}
+    whole_passage: true
+    dated_occasion: true
+    label: In Bethlehem Mary ponders the shepherds’ words
+    sources: [bible:douay-rheims:Luke.2.15, bible:douay-rheims:Luke.2.16, bible:douay-rheims:Luke.2.17, bible:douay-rheims:Luke.2.18, bible:douay-rheims:Luke.2.19, bible:douay-rheims:Luke.2.20]
+    basis: Luke places Mary’s recollection between the shepherds’ arrival in Bethlehem and their return.
   - scope: {book: Luke, chapter: 2, first: 39, last: 40}
     label: The family returns to Nazareth, where the child grows strong
     sources: [bible:douay-rheims:Luke.2.39, bible:douay-rheims:Luke.2.40]
@@ -401,9 +452,9 @@ contexts:
       The psalm places the manifestation in Zion and summons heaven and earth
       to witness the judgment of God's people. It gives no dated occasion.
   - scope: {book: Ps, chapter: 79, first: 3, last: 3}
-    label: Israel asks the enthroned Shepherd to come to its rescue
+    label: Israel asks the Shepherd to shine forth before Ephraim, Benjamin and Manasses and to save Israel
     sources: [bible:douay-rheims:Ps.79.2, bible:douay-rheims:Ps.79.3, bible:douay-rheims:Ps.79.4]
-    basis: The names Ephraim, Benjamin and Manasses belong to the biblical verse. The Gradual selects only the petition for the Lord to rouse his strength and come.
+    basis: The first words complete the call for the Shepherd to shine forth before the three tribes. The verse then asks him to come and save. The Gradual for the Vigil of the Nativity ends with the names. The Gradual for the Third Sunday of Advent takes the petition.
   - scope: {book: Ps, chapter: 79, first: 2, last: 2}
     label: Israel calls on Joseph’s Shepherd. The psalm recalls the vine brought from Egypt
     sources:
@@ -841,7 +892,13 @@ contexts:
       - bible:douay-rheims:John.1.41
       - bible:douay-rheims:John.1.42
     basis: The acclamation joins Andrew’s words to Simon with the identification of Jesus Christ in the prologue. The full scene tells how Andrew came to meet Jesus.
+  - scope: {book: Ex, chapter: 16, first: 6, last: 7}
+    dated_occasion: true
+    label: Moses and Aaron promise Israel a sign that evening and the sight of God’s glory in the morning
+    sources: [bible:douay-rheims:Ex.16.1, bible:douay-rheims:Ex.16.6, bible:douay-rheims:Ex.16.7, bible:douay-rheims:Ex.16.12, bible:douay-rheims:Ex.16.13]
+    basis: The brothers announce what the people will know and see in the desert of Sin. The Lord promises flesh and bread. Quails come that evening.
   - scope: {book: Num, chapter: 6, first: 22, last: 27}
+    dated_occasion: true
     label: The Lord teaches Moses how Aaron and his sons are to bless Israel
     sources: [bible:douay-rheims:Num.6.22, bible:douay-rheims:Num.6.23, bible:douay-rheims:Num.6.24, bible:douay-rheims:Num.6.25, bible:douay-rheims:Num.6.26, bible:douay-rheims:Num.6.27]
     basis: The speech to Moses gives the priests the words to use and ends with the Lord’s promise to bless Israel.
@@ -946,6 +1003,7 @@ contexts:
     sources: [bible:douay-rheims:John.1.18]
     basis: The final verse of the prologue contrasts human inability to see God with the Son’s disclosure.
   - scope: [{book: Acts, chapter: 13, first: 16, last: 17}, {book: Acts, chapter: 13, first: 22, last: 25}]
+    dated_occasion: true
     label: At Antioch in Pisidia Paul proclaims Jesus as the promised descendant of David
     sources: [bible:douay-rheims:Acts.13.14, bible:douay-rheims:Acts.13.16, bible:douay-rheims:Acts.13.17, bible:douay-rheims:Acts.13.22, bible:douay-rheims:Acts.13.23, bible:douay-rheims:Acts.13.24, bible:douay-rheims:Acts.13.25]
     basis: The synagogue is at Antioch in Pisidia. Paul recalls Israel’s history and the preaching of John before Jesus came.
@@ -977,11 +1035,64 @@ contexts:
     label: Hebrews contrasts the service of the angels with the Son’s eternal reign
     sources: [bible:douay-rheims:Heb.1.7, bible:douay-rheims:Heb.1.8, bible:douay-rheims:Heb.1.9, bible:douay-rheims:Heb.1.10, bible:douay-rheims:Heb.1.11, bible:douay-rheims:Heb.1.12]
     basis: The address to the Son speaks of his throne and the permanence of his years.
+  - scope: {book: Heb, chapter: 13, first: 8, last: 8}
+    label: Jesus Christ remains the same yesterday, today and for ever
+    sources: [bible:douay-rheims:Heb.13.7, bible:douay-rheims:Heb.13.8, bible:douay-rheims:Heb.13.9]
+    basis: Between a call to imitate the faith of past leaders and a warning against strange doctrines, Hebrews declares the constancy of Christ.
+  - scope: {book: Cant, chapter: 1, first: 14, last: 14}
+    label: The lover praises his beloved and compares her eyes to doves
+    sources: [bible:douay-rheims:Cant.1.14]
+    basis: The speaker addresses his beloved directly.
+  - scope: {book: Cant, chapter: 2, first: 11, last: 14}
+    label: With winter past, the lover calls his beloved to come and let him hear her voice
+    sources: [bible:douay-rheims:Cant.2.11, bible:douay-rheims:Cant.2.12, bible:douay-rheims:Cant.2.13, bible:douay-rheims:Cant.2.14]
+    basis: Flowers, birdsong and the scent of vines accompany the invitation.
+  - scope: {book: Cant, chapter: 4, first: 10, last: 12}
+    label: The bridegroom praises the fragrance of his bride and calls her an enclosed garden
+    sources: [bible:douay-rheims:Cant.4.10, bible:douay-rheims:Cant.4.11, bible:douay-rheims:Cant.4.12]
+    basis: After comparing the scent of the ointments with spices and that of the garments with incense, he speaks of a garden and a sealed fountain.
+  - scope: {book: Cant, chapter: 4, first: 12, last: 12}
+    whole_passage: true
+    label: The bridegroom calls his bride an enclosed garden and a sealed fountain
+    sources: [bible:douay-rheims:Cant.4.12]
+    basis: Both images describe the bride in the same address.
+  - scope: {book: Cant, chapter: 5, first: 2, last: 2}
+    label: The beloved knocks and asks his bride to open to him
+    sources: [bible:douay-rheims:Cant.5.2]
+    basis: The bride hears the voice of her beloved at the door.
+  - scope: {book: Cant, chapter: 6, first: 3, last: 3}
+    label: The lover compares the beauty of his beloved to Jerusalem
+    sources: [bible:douay-rheims:Cant.6.3]
+    basis: Jerusalem supplies a comparison. The verse leaves the place of the conversation unnamed.
 
 settings:
+  composition.epistle-to-the-romans:
+    relation: composition
+    label: probably Corinth or nearby Cenchreae, for the Christians in Rome
+    sources: [passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-15-corinth-writing-site, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-romanos-argumentum, bible:douay-rheims:Rom.1.7]
+    basis: The note on Romans in the Haydock edition and a Lapide’s introduction propose Corinth. A Lapide gives Cenchreae near Corinth in the general list. The greeting names the recipients.
+  composition.epistle-to-the-galatians:
+    relation: composition
+    label: Ephesus, Rome, another Greek city or Antioch proposed. The place is uncertain
+    sources: [artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398, passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum]
+    basis: Challoner gives Ephesus and Calmet favors it. A Lapide gives the Roman tradition and the counterproposal of Ephesus or another city in Greece. He leaves the place in doubt. Aherne also reports the Antioch proposal.
+  composition.epistle-to-titus:
+    relation: composition
+    label: possibly on the way to Nicopolis or nearby. Prat suggests Macedonia or Corinth. Titus had remained in Crete
+    sources: [passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.titus-composition-chronology, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo, passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.argumentum, bible:douay-rheims:Tit.1.5, bible:douay-rheims:Tit.3.12, artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8]
+    basis: The letter names Crete as the place of Titus’s charge and Nicopolis as Paul’s plan for the winter. Challoner places the writing on a journey to Nicopolis, which he locates in Macedonia.
+      A Lapide’s list gives Greece. His introduction proposes Nicopolis in Epirus or its
+      vicinity. Prat also locates Nicopolis in Epirus and proposes Macedonia or, more
+      probably, Corinth for the dispatch of the letters. Titus 1:5 names Crete as the
+      scene of Titus’s work. Titus 3:12 speaks of a plan to spend the winter in Nicopolis.
+  composition.epistle-to-the-hebrews:
+    relation: composition
+    label: Italy, possibly Rome as Fonck proposes
+    sources: [passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo, artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92]
+    basis: Witham gives Rome or Italy. A Lapide’s list gives Rome. Fonck proposes Italy on the evidence of Hebrews 13:24 and Rome on the evidence of the inscription at the end of the Codex Alexandrinus.
   life-of-christ.circumcision:
     relation: narrated-event
-    label: the child is named Jesus before the journey to Jerusalem
+    label: the child is named Jesus before the journey to Jerusalem. Luke leaves the place unnamed
     sources: [bible:douay-rheims:Luke.2.21, bible:douay-rheims:Luke.2.22]
     basis: Luke joins the naming to the circumcision without naming a place. He introduces the journey to Jerusalem in the next verse.
   life-of-christ.presentation:
@@ -1134,6 +1245,15 @@ settings:
     basis: Daniel 1 sets the Judaean captives at Babylon, and 7:1 locates the vision in
       the reign of Baltasar king of Babylon. These are narrative settings; no independently
       established writing location is claimed.
+  composition.gospel-of-luke:
+    relation: composition
+    label: Achaia according to an ancient preface. The place is uncertain
+    sources:
+    - artifact.catholic-encyclopedia.volume-9.new-york-1910.newadvent-09420a-9b79d2a9
+    - bible:douay-rheims:Luke.1.3
+    basis: The Catholic Encyclopedia article on Luke reports the Prefatio vel
+      Argumentum Lucæ tradition that he wrote in Achaia. The evangelist names
+      Theophilus as his addressee and gives no place of writing in his prologue.
   composition.gospel-of-john:
     relation: composition
     label: Ephesus traditionally

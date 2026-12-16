@@ -1963,17 +1963,19 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             start = index == 0 or row.passages != ordered[index - 1].passages
             end = index == len(ordered) - 1 or row.passages != ordered[index + 1].passages
             row = row._replace(passage_start=start, passage_end=end)
-            # Put the passage description with its undated occasion, or beside
-            # the opening textual date if only writing or attribution is dated.
+            # A shared passage has the same context in each appointed form.
             occasion = row.group.relation in {"historical-setting", "narrated-event"}
             textual = row.group.relation in {"composition", "final-formation", "traditional-attribution"}
-            if (occasion and not row.group.claims) or (start and textual and row.passages not in undated_occasions):
-                # A shared passage has the same context in each appointed form.
-                passage = row.passages[0]
-                context = contexts.get((passage.element_key, passage.loci[0]))
-                if context:
-                    row = row._replace(context_label=context.label, context_sources=tuple(
-                        dict.fromkeys(context.sources + row.context_sources)))
+            # An event can span several episodes, each with its own caption.
+            # Keep its claims, setting and date when adding the description.
+            passage = row.passages[0]
+            context = contexts.get((passage.element_key, passage.loci[0]))
+            if context and (
+                (occasion and (not row.group.claims or (start and context.dated_occasion)))
+                or (start and textual and row.passages not in undated_occasions)
+            ):
+                row = row._replace(context_label=context.label, context_sources=tuple(
+                    dict.fromkeys(context.sources + row.context_sources)))
             ordered[index] = row
     if selected == ORIENTATION_V4:
         ordered = [_reader_row(row) for row in ordered]
@@ -2142,7 +2144,7 @@ def _spell_psalm_pieces(pieces: list[tuple[tuple, tuple]]) -> str:
     return "; ".join(blocks)
 
 
-def psalm_numbering_note(citation: Citation) -> str:
+def psalm_numbering_note(citation: Citation, *, explicit_chapters: bool = False) -> str:
     """Name a psalm citation's numbering and the other system's psalm.
 
     Vulgate and Hebrew psalm numbers differ across most of the psalter, and a
@@ -2176,7 +2178,10 @@ def psalm_numbering_note(citation: Citation) -> str:
                       for (first, last), pieces in pairs)
     named, named_other = SYSTEM_NAMES[source], SYSTEM_NAMES[other]
     if same_verses and all(len(targets) == 1 for targets in mapping.values()):
-        if all(targets == {chapter} for chapter, targets in mapping.items()):
+        # The concordance can agree on the psalm number while a printed
+        # witness divides its verses differently (notably the end of Ps 2).
+        # The current reader names the counterpart chapter even in this case.
+        if not explicit_chapters and all(targets == {chapter} for chapter, targets in mapping.items()):
             return f"({named} and {named_other} numbering agree)"
         chapters = ", ".join(str(next(iter(mapping[chapter]))) for chapter in mapping)
         return f"({named} numbering; {named_other} {chapters})"
@@ -2231,9 +2236,9 @@ def _citation_display_v3(citation: Citation) -> str:
     return re.sub(r"(?<=[0-9])([a-z]*)-(?=[0-9])", lambda match: match[1] + "\N{EN DASH}", text)
 
 
-def _short_numbering_note(citation: Citation) -> str:
+def _short_numbering_note(citation: Citation, *, explicit_chapters: bool = False) -> str:
     """A psalm citation's numbering note in the table's short form: "(Heb.; Vg. 97)"."""
-    note = psalm_numbering_note(citation)
+    note = psalm_numbering_note(citation, explicit_chapters=explicit_chapters)
     if note:
         note = note.replace("Vulgate", "Vg.").replace("Hebrew", "Heb.")
         note = note.replace(" numbering", "").replace(" and ", "/").replace(" agree", "")
@@ -2319,7 +2324,7 @@ def _passage_display_v4(name: str, citations: tuple[Citation, ...], calendar: st
     "2 Kings 7:1–5". A 1962 table keeps the Douay names throughout.
     """
     citations = tuple(_book_by_name(citation) for citation in citations)
-    notes = [_short_numbering_note(citation) for citation in citations]
+    notes = [_short_numbering_note(citation, explicit_chapters=True) for citation in citations]
     items = []
     for index, citation in enumerate(citations):
         text = _citation_display_v3(citation)

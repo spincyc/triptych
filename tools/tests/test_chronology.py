@@ -4447,6 +4447,14 @@ class RemediationTests(unittest.TestCase):
     # --- PCC-15: one apparatus, one ruling ---------------------------------
 
     HAYDOCK = "george-leo-haydock"
+    # These four passages contain introductions, an approximate Catalogue
+    # and a New Testament index. None uses the Anno Mundi apparatus.
+    EPISTLE_APPARATUS = {
+        "passage.george-leo-haydock.douay-rheims-with-haydock-commentary."
+        f"2014-loreto-feeney-memorial.{letter}-composition-chronology":
+            f"composition.epistle-to-{'' if letter == 'titus' else 'the-'}{letter}"
+        for letter in ("romans", "galatians", "titus", "hebrews")
+    }
 
     def test_the_haydock_chronology_is_ruled_one_way_across_the_edition(self) -> None:
         """Exodus 3, 5, 16 and 32 and Psalm 70 were `reported-excluded` under
@@ -4461,8 +4469,29 @@ class RemediationTests(unittest.TestCase):
             for index, claim in enumerate(holder.claims)
             if any(self.HAYDOCK in source for source in claim.sources)
         ]
-        self.assertGreaterEqual(len(family), 15)
+        epistles = set()
+        epoch = 0
         for identifier, claim in family:
+            sources = {s for s in claim.sources if self.HAYDOCK in s}
+            if sources <= self.EPISTLE_APPARATUS.keys():
+                self.assertEqual(len(sources), 1)
+                source, = sources
+                epistles.add(source)
+                self.assertEqual(identifier.split("#")[0], self.EPISTLE_APPARATUS[source])
+                self.assertIsNone(claim.reporting_exception)
+                # The Catalogue reports Calmet and others. Calmet also
+                # weighs competing proposals in the Galatians preface.
+                if "Catalogue" in claim.basis:
+                    self.assertEqual(claim.date.precision, "approximate-year")
+                    self.assertEqual(claim.basis_class, "reported-traditional")
+                elif claim.date.label == "the year of Christ 55":
+                    self.assertIn("Calmet prefers", claim.basis)
+                    self.assertEqual(claim.basis_class, "reported-traditional")
+                else:
+                    self.assertRegex(claim.basis, r"Haydock|Calmet")
+                    self.assertEqual(claim.basis_class, "traditional-catholic")
+                continue
+            epoch += 1
             if claim.basis_class == "scripture":
                 # A Scriptural claim may cite the edition for context; what it
                 # answers with is the verse, and this rule is about the values
@@ -4489,6 +4518,8 @@ class RemediationTests(unittest.TestCase):
                 "ussher-reported-by-a-ranked-catholic-source",
                 identifier,
             )
+        self.assertGreaterEqual(epoch, 15)
+        self.assertEqual(epistles, set(self.EPISTLE_APPARATUS))
 
     def test_every_lifted_claim_still_says_whose_computation_it_reports(self) -> None:
         """The lift's own display clause requires it, and the seven Kings claims
@@ -6082,6 +6113,20 @@ class StoredDateAgreesWithItsLabelTests(unittest.TestCase):
             "as 'Perhaps we may say 62' and the basis quotes in full; the "
             "claim's note says the begin endpoint carries a hedge the end "
             "does not."),
+        "unit:composition.epistle-to-the-romans#2": (
+            "Witham spells out fifty-seven as the first of two proposals "
+            "in the introduction to Romans, printed p. 1478."),
+        "unit:composition.epistle-to-the-romans#3": (
+            "Witham spells out fifty-eight as the second proposal on p. 1478."),
+        "unit:composition.epistle-to-the-romans#5": (
+            "The entry about Romans in the index on p. 1660 takes its year "
+            "58 from the marginal heading, checked below."),
+        "unit:composition.epistle-to-the-galatians#10": (
+            "The entry about Galatians in the index on p. 1660 takes its "
+            "year 56 from the marginal heading, checked below."),
+        "unit:composition.epistle-to-the-hebrews#3": (
+            "The Hebrews entry in the index on p. 1660 falls under 62, "
+            "before the next printed heading of 66. The line has no year."),
         "unit:composition.gospel-of-john#0": (
             "The label is '96 or one of the succeeding years'. The end, 100, "
             "is where this corpus stops 'the succeeding years'; the note "
@@ -6153,6 +6198,38 @@ class StoredDateAgreesWithItsLabelTests(unittest.TestCase):
                     if missing:
                         adrift[identifier] = (date.label, missing)
         return checked, adrift
+
+    def test_epistle_years_in_words_and_marginal_headings(self) -> None:
+        import tomllib
+
+        units = _chronology.load().units
+        folder = (REPOSITORY_ROOT / "src/sources/works/george-leo-haydock"
+                  / "douay-rheims-with-haydock-commentary/editions"
+                  / "2014-loreto-feeney-memorial/passages")
+        witham = "the year fifty-seven or fifty-eight"
+        for letter, index, label, year, page in (
+            ("romans", 2, witham, 57, 1560),
+            ("romans", 3, witham, 58, 1560),
+            ("romans", 5, "He also writes his epistle to the Romans.", 58, 1748),
+            ("galatians", 10, "He writes to the Galatians.", 56, 1748),
+            ("hebrews", 3, "S. Paul being set at liberty, writes to the Hebrews.", 62, 1748),
+        ):
+            with self.subTest(letter=letter, index=index):
+                claim = units["composition.epistle-to-the-" + letter].claims[index]
+                self.assertEqual(claim.date.label, label)
+                self.assertEqual((claim.date.begin.year, claim.date.begin.era), (year, "ad"))
+                self.assertEqual(claim.date.begin, claim.date.end)
+                record = tomllib.loads((folder / f"{letter}-composition-chronology.toml").read_text())
+                self.assertIn(record["id"], claim.sources)
+                self.assertIn("verified", record["states"])
+                self.assertTrue(any(a <= page <= b for a, b in record["artifact_page_ranges"]))
+                if page == 1560:
+                    self.assertIn("A.D. 57 or 58", record["context"])
+                    self.assertIn("Witham", claim.basis)
+                else:
+                    self.assertIn(f"A.D. {year}", record["context"].split("chronological index")[1])
+                    self.assertIn("1660", claim.basis)
+                    self.assertIn("heading", claim.note)
 
     def test_isaias_ministry_has_two_separately_attested_endpoints(self) -> None:
         claim = _chronology.load().events["israel.prophets.isaias-traditional-era"].claims[0]

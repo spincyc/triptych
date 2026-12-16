@@ -28,8 +28,9 @@ that are not true of the corpus, and a pushed message cannot be reworded.
 
 1. It said the corpus asserts "49-50, about 53-54 and 56 and nothing later"
    for the Galatians locus. It also asserts `A.D. 57 or 58`:
-   `tools/tpt scripture-chronology query Gal.5.16` returns four disputed
-   composition dates, and that is the fourth. `SUPPORTED` below prints it, and
+   the fourth of the original four disputed composition claims. The current
+   corpus preserves this source label on both alternatives. `SUPPORTED`
+   below prints it, and
    `test_a_date_the_corpus_supports_passes` executes the fact.
 2. It said `1055--1015 BC` sits "in a cell whose psalm the corpus holds
    undated". It does not. That figure is in the leaf's **Offertory** row,
@@ -890,9 +891,9 @@ class BoundLeafTests(unittest.TestCase):
         self.assertAccepted(CLAIMS_CHECK)
 
     def test_a_date_the_corpus_does_not_support_fails(self):
-        """Cornelius a Lapide's A.D. 58 for Galatians is a real reading of a
-        real source, and this corpus does not assert it. That is exactly the
-        case §14 is about: not a careless date, a researched one."""
+        """A manual claim must reproduce the source label. A Lapide reports
+        ‘anno Christi 58’ and Aherne gives ‘A.D. 57 or 58’. The shortened
+        English form is available only through the generated projection."""
         self.bind()
         self.write_record()
         self.write_dossier(SUPPORTED.replace("A.D.~57 or 58", "A.D.~58"))

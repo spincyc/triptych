@@ -804,11 +804,18 @@ class AnnotationProjectionTests(unittest.TestCase):
                 ),
                 1,
             )
+            key = f"triptychchronologyannotation@{element['key']}\\endcsname"
+            cell = rendered.split(key, 1)[1].split("\n}", 1)[0]
             for group in element["groups"]:
+                # Equal dates can have different sources. Each raw reading
+                # stays in this cell, while the visible date appears once.
+                shown = set()
                 for claim in group["claims"]:
                     raw = chronology.tex_escape(claim["label"])
-                    display = chronology.tex_escape(claim["display_label"])
-                    self.assertIn(f"{{{raw}}}{{{display}}}", rendered)
+                    value = claim["display_label"]
+                    display = "" if value.casefold() in shown else chronology.tex_escape(value)
+                    self.assertIn(f"{{{raw}}}{{{display}}}", cell)
+                    shown.add(value.casefold())
 
         # These are the exact compact forms that replace Proper 55's widest
         # copied source labels; all alternatives remain present above.
@@ -934,7 +941,7 @@ class AnnotationProjectionTests(unittest.TestCase):
                         "Composition", r"\textbf{Composition}", 1) + "}",
                 )
 
-        # The corpus's own mixed groups, as the 1962 leaves print them.
+        # The disputed Epistle and the preferred setting retain different headings.
         fifteenth = chronology.annotations(legacy_dossier(FIFTEENTH))
         sixteenth = chronology.annotations(chronology.dossier(SIXTEENTH))
         epistle = next(e for e in fifteenth.elements if e.key == "epistle")
@@ -943,8 +950,9 @@ class AnnotationProjectionTests(unittest.TestCase):
                        if g.relation == "superscription-setting")
         self.assertEqual(
             chronology._group_display(epistle.groups[0]),
-            "Composition: Preferred: A.D. 58; alternatives: A.D. 49–50, "
-            "c. A.D. 53–54, A.D. 56, A.D. 57–58.",
+            "Composition -- disputed: A.D. 49–50; c. A.D. 53–54; A.D. 55; A.D. 56; "
+            "A.D. 57; A.D. 58; c. A.D. 56; About twenty-three years after our "
+            "Lord’s ascension; The council of Jerusalem, four years before.",
         )
         self.assertEqual(
             chronology._group_display(setting),
