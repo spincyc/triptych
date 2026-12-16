@@ -168,7 +168,7 @@ def held_source_admissions(root):
 
 def _hold_pages_publication_sources(shards):
     assert Path("held-census-" + role).is_file()
-    assert shards == 8
+    assert shards == int(os.environ.get("PAGES_PRINT_SHARDS", "8"))
     assert os.environ["TRIPTYCH_NATIVE_REFERENCE_SHA256"] == ("a" if role == "verifier" else "b") * 64
     assert os.environ["TRIPTYCH_NATIVE_REFERENCE_DIR"].endswith("/" + role)
     Path("source-facts-" + role).touch()
@@ -200,8 +200,8 @@ def build_site(manifest, publications, preview):
 def artifact_authorization(manifest, items):
     return {}
 
-def validate_deployment_target(authorization, target):
-    assert target == "github-pages"
+def validate_deployment_target(authorization, target, *, output):
+    assert target == "github-pages" and output == OUTPUT_ROOT / "site"
     if failure == "target":
         raise ValueError("unmet target")
 
@@ -241,7 +241,7 @@ def prepare(root, products, out, *, runner, candidates):
 
 @unittest.skipUnless(hasattr(os, "pidfd_open"), "requires Linux process descriptors used on the Pages runner")
 class PagesCoordinatorTests(unittest.TestCase):
-    def run_build(self, failure=""):
+    def run_build(self, failure="", *, benchmark=False):
         scratch = ROOT / ".scratch/pages-coordinator-tests"
         scratch.mkdir(parents=True, exist_ok=True)
         temporary = tempfile.TemporaryDirectory(dir=scratch)
@@ -260,6 +260,10 @@ class PagesCoordinatorTests(unittest.TestCase):
                "COORDINATOR_PYTHON": sys.executable, "TRIPTYCH_WEB_FIGURE_CANDIDATES": "figure-candidates", "RUNNER_TEMP": str(work), "GITHUB_SHA": "a" * 40,
                "TEXLIVE_IMAGE": "ghcr.io/a/b@sha256:" + "a" * 64,
                "TRIPTYCH_NATIVE_REFERENCE_SHA256": "d" * 64, "TRIPTYCH_NATIVE_REFERENCE_DIR": "untrusted"}
+        if benchmark:
+            env.update(PAGES_PRINT_SHARDS="4", GITHUB_EVENT_NAME="workflow_dispatch", GITHUB_REF="refs/heads/feature/perf")
+        else:
+            env.pop("PAGES_PRINT_SHARDS", None)
         result = subprocess.run(
             [sys.executable, "-B", "-c", CALL_COORDINATOR, str(COORDINATOR)], cwd=work, env=env,
             capture_output=True, text=True, timeout=15,
@@ -286,6 +290,11 @@ class PagesCoordinatorTests(unittest.TestCase):
                   "artifact read-back and deployment target passed", "artifact, deployment target and final source checks passed"]
         positions = [result.stdout.index(event) for event in events]
         self.assertEqual(positions, sorted(positions))
+
+    def test_four_shard_dispatch_uses_the_same_count_in_both_source_checks(self):
+        work, result = self.run_build(benchmark=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertTrue((work / "checked-end").exists())
 
     def test_failed_source_gate_product_preparation_or_reference_prevents_artifact_access(self):
         for failure in ("gate", "prepare", "rights", "digest", "scan", "source-readers", "dirty-first", "digest-writer",

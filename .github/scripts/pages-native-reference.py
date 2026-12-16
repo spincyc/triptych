@@ -25,8 +25,18 @@ CORPUS_GATE = ("canonical-check (check-corpus-index)", "Run canonical source che
 DEPLOYMENT_GATE = ("Deployment source checks", "Run deployment source checks")
 
 
-def select_artifacts(artifacts, run_id, revision):
-    expected = {f"native-print-reference-{run_id}-shard-{n}": n for n in range(1, SHARDS + 1)}
+def shard_count(env):
+    count = env.get("PAGES_PRINT_SHARDS", str(SHARDS))
+    if count == str(SHARDS):
+        return SHARDS
+    if (count == "4" and env.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+            and env.get("GITHUB_REF", "").startswith("refs/heads/feature/")):
+        return 4
+    raise ValueError("invalid print shard count for this Pages run")
+
+
+def select_artifacts(artifacts, run_id, revision, shards=SHARDS):
+    expected = {f"native-print-reference-{run_id}-shard-{n}": n for n in range(1, shards + 1)}
     selected = {}
     for artifact in artifacts:
         n = expected.get(artifact["name"])
@@ -146,6 +156,7 @@ def fetch_partition(endpoint, artifact, destination):
 
 def prepare(env):
     revision, run_id = env["GITHUB_SHA"], env["GITHUB_RUN_ID"]
+    shards = shard_count(env)
     checkout = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
     if revision != checkout:
         raise ValueError("the checkout differs from the current Pages run")
@@ -158,21 +169,21 @@ def prepare(env):
         pending = {}
         # Matrix shards finish at different times. Download and authenticate
         # each immutable artifact by ID as soon as Actions makes it available.
-        with ThreadPoolExecutor(max_workers=SHARDS) as downloads:
+        with ThreadPoolExecutor(max_workers=shards) as downloads:
             run = f"{endpoint}/runs/{run_id}"
             next_job_check = time.monotonic() + 30
             completed_without_upload = set()
-            while len(pending) < SHARDS:
+            while len(pending) < shards:
                 pages = json.loads(subprocess.check_output([
                     "gh", "api", "--paginate", "--slurp", f"{run}/artifacts?per_page=100"]))
-                selected = select_artifacts((a for page in pages for a in page["artifacts"]), run_id, revision)
+                selected = select_artifacts((a for page in pages for a in page["artifacts"]), run_id, revision, shards)
                 for n in selected.keys() - pending.keys():
                     pending[n] = downloads.submit(fetch_partition, endpoint, selected[n], partitions / str(n))
-                if len(pending) < SHARDS:
+                if len(pending) < shards:
                     # A failed producer cannot upload its partition. Surface
                     # that failure while allowing normally queued shards to start.
                     if time.monotonic() >= next_job_check:
-                        missing = set(range(1, SHARDS + 1)) - pending.keys()
+                        missing = set(range(1, shards + 1)) - pending.keys()
                         jobs = {job["name"]: job for job in latest_jobs(run)}
                         for n in missing:
                             job = jobs.get(f"print-compile ({n})", {})
@@ -188,7 +199,7 @@ def prepare(env):
         merged = subprocess.check_output([
             sys.executable, ".github/scripts/verify-native-print.py", "merge",
             "--publication-sources", "--references", str(partitions), "--expected-keys", str(manifest), "--out", str(output),
-            "--shards", str(SHARDS), "--revision", revision, "--run-id", run_id,
+            "--shards", str(shards), "--revision", revision, "--run-id", run_id,
             "--run-attempt", env["GITHUB_RUN_ATTEMPT"]], text=True).strip()
         if not re.fullmatch(r"[0-9a-f]{64}", merged):
             raise ValueError("the native catalog merger did not produce its identity")
@@ -243,7 +254,7 @@ def prepared_inputs(reference, authenticate, report, *, figure_runner=None):
                 raise ValueError("invalid protected native reference digest")
             os.environ["TRIPTYCH_NATIVE_REFERENCE_SHA256"] = digest
             report("native reference authenticated")
-            tool._hold_pages_publication_sources(SHARDS)
+            tool._hold_pages_publication_sources(shard_count(os.environ))
             publications = tool.validate_manifest(manifest, require_active_release=True)
             included = tool.included_publications(publications, False)
             for key in included:

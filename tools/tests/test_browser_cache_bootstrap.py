@@ -92,6 +92,16 @@ class BrowserCacheBootstrapTests(unittest.TestCase):
         for key, hint in index["entries"].items():
             bootstrap.products.validate_candidate_entry(self.cache, key, hint)
 
+    def test_packed_json_stays_opaque_and_hash_bound(self):
+        name = "structure/sources/text-packs/000.json.gz"
+        body = gzip.compress(b"{}\n", mtime=0)
+        members = self.members({self.key: {name: body}})
+        self.pack(members[:-1] + [(members[-1][0], body + b"changed")])
+        self.rejected()
+        self.pack(members)
+        self.assertEqual(self.run_bootstrap()["added"], 1)
+        self.assertEqual((self.cache / self.key / "data" / name).read_bytes(), body)
+
     def test_long_pax_paths_are_safe_and_supported(self):
         name = "structure/" + "x" * 220 + ".json"
         self.pack(self.members({self.key: {name: b"{}\n"}}))
@@ -169,7 +179,9 @@ class BrowserCacheBootstrapTests(unittest.TestCase):
     def test_traversal_absolute_and_noncanonical_member_paths_are_rejected(self):
         for name in ("../escaped.json", "/tmp/escaped.json", self.key + "/data/../escaped.json",
                      self.key + "/data//escaped.json", self.key + "/data/./escaped.json", self.key + "\\data\\escaped.json",
-                     self.key + "/other/escaped.json", "not-a-key/data/escaped.json"):
+                     self.key + "/other/escaped.json", "not-a-key/data/escaped.json",
+                     self.key + "/data/../escaped.json.gz", self.key + "/data/bad.gz",
+                     self.key + "/data/bad.json.gz.gz"):
             with self.subTest(name=name):
                 self.pack(self.members() + [(name, b"{}")])
                 self.rejected()

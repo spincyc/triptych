@@ -181,11 +181,29 @@ class NativeReferenceDownloadTests(unittest.TestCase):
                         pages.fetch_partition("repo/actions", item, Path(directory) / "1")
                 self.assertFalse((Path(directory) / "escape").exists())
 
-    def test_all_eight_catalog_digests_reach_merger_and_workflow_output(self):
+    def test_smaller_matrix_is_confined_to_manual_feature_runs(self):
+        self.assertEqual(pages.shard_count({}), 8)
+        timing = {"GITHUB_REF": "refs/heads/feature/perf", "GITHUB_EVENT_NAME": "workflow_dispatch",
+                  "PAGES_PRINT_SHARDS": "4"}
+        self.assertEqual(pages.shard_count(timing), 4)
+        for change in ({"GITHUB_REF": "refs/heads/main"}, {"GITHUB_REF": "refs/tags/feature/x"},
+                       {"GITHUB_EVENT_NAME": "push"}, {"PAGES_PRINT_SHARDS": "2"}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                pages.shard_count({**timing, **change})
+
+    def test_all_catalog_digests_reach_merger_and_workflow_output(self):
+        for shards in (8, 4):
+            with self.subTest(shards=shards):
+                self.check_merger(shards)
+
+    def check_merger(self, shards):
         body = self.archive()
-        partitions = [self.artifact(n, body) for n in range(1, pages.SHARDS + 1)]
+        partitions = [self.artifact(n, body) for n in range(1, shards + 1)]
+        step = self.root / f"step-{shards}"
         env = {"GITHUB_SHA": self.revision, "GITHUB_RUN_ID": "42", "GITHUB_RUN_ATTEMPT": "2",
-               "GITHUB_REPOSITORY": "o/r", "GITHUB_OUTPUT": str(self.root / "step"),
+               "GITHUB_REPOSITORY": "o/r", "GITHUB_OUTPUT": str(step),
+               "GITHUB_REF": "refs/heads/feature/test", "GITHUB_EVENT_NAME": "workflow_dispatch",
+               "PAGES_PRINT_SHARDS": str(shards),
                "PAGES_NATIVE_REFERENCE_DIR": str(self.root / "merged")}
         expected = hashlib.sha256(b"test catalog\n").hexdigest()
 
@@ -202,7 +220,8 @@ class NativeReferenceDownloadTests(unittest.TestCase):
             self.assertIn("--publication-sources", cmd)
             refs = Path(cmd[cmd.index("--references") + 1])
             keys = json.loads(Path(cmd[cmd.index("--expected-keys") + 1]).read_bytes())
-            self.assertEqual({p.name for p in refs.iterdir()}, {str(n) for n in range(1, 9)})
+            self.assertEqual(cmd[cmd.index("--shards") + 1], str(shards))
+            self.assertEqual({p.name for p in refs.iterdir()}, {str(n) for n in range(1, shards + 1)})
             self.assertEqual(keys, {p.name: expected for p in refs.iterdir()})
             for part in refs.iterdir():
                 self.assertEqual((part / "catalog.json").read_bytes(), b"test catalog\n")
@@ -212,4 +231,4 @@ class NativeReferenceDownloadTests(unittest.TestCase):
                                                                                     side_effect=capture):
             pages.prepare(env)
         self.assertEqual((self.root / "merged.sha256").read_text().strip(), "b" * 64)
-        self.assertEqual((self.root / "step").read_text(), "native-reference-sha256=" + "b" * 64 + "\n")
+        self.assertEqual(step.read_text(), "native-reference-sha256=" + "b" * 64 + "\n")

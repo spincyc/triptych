@@ -13,6 +13,10 @@ on:
         description: Prior browser cache digest for a feature branch timing run
         required: false
         type: string
+      benchmark_four_print_shards:
+        description: Time the full print gate on four workers on a feature branch
+        type: boolean
+        default: false
 
 # Each job widens this explicitly. Only `deploy` can publish: it alone holds
 # the Pages write and OIDC grants after the verified site and print shards agree.
@@ -32,6 +36,8 @@ concurrency:
 # figures (TikZ to SVG); it installs none of these packages.
 env:
   BROWSER_CACHE_BASELINE: ${{ github.ref != 'refs/heads/main' && inputs.browser_cache_baseline || '' }}
+  # The matrix cannot read workflow env. Both expressions are checked together.
+  PAGES_PRINT_SHARDS: ${{ github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/heads/feature/') && inputs.benchmark_four_print_shards && '4' || '8' }}
   ARCH_IMAGE: archlinux@sha256:82b1b08faae9d61e3e7e13d562f4d09114d939105b0d59ff34140f3bd418593a
   ARCH_SNAPSHOT: "2026/09/04"
   ARCH_PACKAGES: >-
@@ -82,6 +88,12 @@ jobs:
       - name: Install source publication dependencies
         run: python -m pip install --disable-pip-version-check -r requirements-public-alpha.txt -r requirements-tools.txt
 
+      # Fail each worker before it starts costly preparation. Artifact validation
+      # still checks the published page map after assembly.
+      - &mirror-check
+        name: Check mirrored catalog pages
+        run: python -m unittest tools.tests.test_site_languages.RepositoryParityTest.test_every_mirror_matches_its_english_page
+
       # These are native browser compiler inputs, not generated PDFs. Cached
       # bytes remain untrusted until the committed runtime manifest verifies
       # every engine, package, font and notice. No TeX engine runs in this job;
@@ -120,12 +132,18 @@ jobs:
       # Web readers are converted from canonical TeX at build time (the
       # `web-editions` product family). Install exactly the pinned official
       # converter so a cold family reproduces the committed bytes.
-      - &browser-converter
-        name: Install the pinned web-edition converter
+      - name: Install the pinned web-edition converter
         run: |
           set -euo pipefail
           python scripts/_install_web_edition_pandoc.py --fetch --bin-dir "$RUNNER_TEMP/web-edition-toolchain"
           printf '%s\n' "$RUNNER_TEMP/web-edition-toolchain" >> "$GITHUB_PATH"
+
+      # The source runner's language suite can skip this case without Pandoc.
+      # Require it here once the pinned binary is first on PATH.
+      - name: Check Spanish notices with the pinned converter
+        run: |
+          test "$(command -v pandoc)" = "$RUNNER_TEMP/web-edition-toolchain/pandoc"
+          python -m unittest tools.tests.test_site_languages.WebEditionNoticeTest.test_pandoc_renders_the_spanish_notices
 
       # Only the checkout binds a figure's source, compiler, image, SVG size
       # and SHA-256. A restored file is just a candidate for those checks.
@@ -170,18 +188,21 @@ jobs:
           path: build/browser-data
           key: triptych-browser-products-v1-${{ hashFiles('release/browser-products.json') }}
 
-      - name: Identify every print bundle in the verified artifact
+      - name: Check Pages artifact budget and identify print bundles
         id: print-site-key
         run: |
-          key="$(python .github/scripts/verify-native-print.py site-key --site build/public-alpha/site --revision "$GITHUB_SHA")"
+          set -euo pipefail
+          python .github/scripts/check-pages-artifact-budget.py build/public-alpha/site &
+          budget_pid=$!
+          status=0
+          key="$(python .github/scripts/verify-native-print.py site-key --site build/public-alpha/site --revision "$GITHUB_SHA")" || status=$?
+          wait "$budget_pid" || status=$?
+          (( status == 0 )) || exit "$status"
           [[ "$key" =~ ^[0-9a-f]{64}$ ]] || exit 1
           printf 'key=%s\n' "$key" >> "$GITHUB_OUTPUT"
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
-
-      - name: Check Pages artifact budget
-        run: python .github/scripts/check-pages-artifact-budget.py build/public-alpha/site
 
       # The `github-pages` artifact is deployed only by `deploy`, after the
       # print gate has also passed.
@@ -225,12 +246,13 @@ jobs:
       - &source-dependencies
         name: Install source preparation dependencies
         run: python -m pip install --disable-pip-version-check -r requirements-public-alpha.txt -r requirements-tools.txt
+      - *mirror-check
 
       - name: Run canonical source check
         run: make check-corpus-index
 
-  # This runner verifies its own browser product bytes before their consumers.
-  # It needs the converter on a cold miss, and shares no output with the writer.
+  # This runner verifies its consumers' browser product families locally.
+  # Only the site builder needs the web-editions converter.
   source-checks:
     name: Deployment source checks
     runs-on: ubuntu-latest
@@ -245,9 +267,9 @@ jobs:
       - *source-history
       - *source-python
       - *source-dependencies
+      - *mirror-check
       - *browser-restore
       - *browser-bootstrap
-      - *browser-converter
       - name: Run deployment source checks
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
@@ -271,7 +293,7 @@ jobs:
       fail-fast: false
       max-parallel: 8
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+        shard: ${{ fromJSON(github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/heads/feature/') && inputs.benchmark_four_print_shards && '[1,2,3,4]' || '[1,2,3,4,5,6,7,8]') }}
     permissions:
       contents: read
     env:
@@ -300,8 +322,8 @@ jobs:
         with:
           python-version: "3.13"
 
-      - name: Install source preparation dependencies
-        run: python -m pip install --disable-pip-version-check -r requirements-public-alpha.txt -r requirements-tools.txt
+      - *source-dependencies
+      - *mirror-check
 
       - name: Prepare and validate the source partition
         run: |
@@ -396,7 +418,7 @@ jobs:
       - name: Match all compiled mounts to the verified artifact
         env:
           SITE_KEY: ${{ needs.build.outputs.print-site-key }}
-        run: python .github/scripts/verify-native-print.py join --receipts .scratch/print-shards --shards 8 --revision "$GITHUB_SHA" --site-key "$SITE_KEY"
+        run: python .github/scripts/verify-native-print.py join --receipts .scratch/print-shards --shards "$PAGES_PRINT_SHARDS" --revision "$GITHUB_SHA" --site-key "$SITE_KEY"
 
   # Publishing is this job's only act. Both gates must have passed the join,
   # and the compacted artifact budget has already been verified before upload.

@@ -40,6 +40,7 @@ SOURCE_COMMANDS = {
     ("tools/tpt", "mass-ordinary", "check"),
     ("-m", "unittest", "tools.tests.test_generated_proper_chronology_freshness", "-v"),
     ("-m", "unittest", "tools.tests.test_generated_documents_freshness", "-v"),
+    ("-m", "unittest", "tools.tests.test_site_languages", "-v"),
 }
 CANONICAL_GATE_COMMANDS = {
     "check-corpus-index": ("tools/tpt", "corpus-index", "check", "--readers"),
@@ -53,9 +54,18 @@ GENERATED_CONSUMERS = {
     ("tools/tpt", "calendar-rubrics", "check"),
     ("tools/tpt", "mass-ordinary", "check"),
 }
+SOURCE_PRODUCTS = (
+    "tools/browser-products", "build", "--family", "calendar", "--family", "ordinary",
+    "--family", "propers", "--family", "rubrics", "--family", "encyclicals",
+    "--family", "sources", "--run", shutil.which("make"), "--no-print-directory",
+    "--assume-old=prepare-browser-data", "pages-generated-checks",
+)
 BOOTSTRAP_CONDITION = "steps.browser-cache.outputs.cache-hit != 'true' || env.BROWSER_CACHE_BASELINE != ''"
 CACHE_ACTION = "55cc8345863c7cc4c66a329aec7e433d2d1c52a9"
 VERIFY_STEP = "Validate sources, build and verify public artifact"
+ARTIFACT_STEP = "Check Pages artifact budget and identify print bundles"
+MIRROR_TEST = "tools.tests.test_site_languages.RepositoryParityTest.test_every_mirror_matches_its_english_page"
+NOTICE_TEST = "tools.tests.test_site_languages.WebEditionNoticeTest.test_pandoc_renders_the_spanish_notices"
 VERIFY_OUTPUT = ("public-alpha.verify_output", "build/public-alpha/site", "False")
 VERIFY_TARGET = ("public-alpha.validate_deployment_target", "github-pages")
 RIGHTS_TESTS = {
@@ -151,6 +161,11 @@ import time
 
 args = sys.argv[1:]
 root = Path(os.environ["DEPLOYMENT_TEST_ROOT"])
+selected = os.environ.get("TRIPTYCH_SELECTED_BROWSER_OUTPUT")
+if selected and args[:2] in (["tools/tpt", "calendar-days"], ["tools/tpt", "calendar-rubrics"],
+                             ["tools/tpt", "mass-ordinary"], ["tools/tpt", "mass-propers"]):
+    assert args[-2:] == ["--out", selected]
+    args = args[:-2]
 if args[:5] == ["tools/tpt", "corpus-index", "check", "--readers", "--jobs"]:
     assert len(args) == 6 and 1 <= int(args[5]) <= 3 and os.environ["PYTHON_CPU_COUNT"] == args[5]
     (root / "corpus-workers").write_text(args[5])
@@ -189,6 +204,13 @@ if args[:1] == ["-c"]:
     os.execv(sys.executable, [sys.executable, *args])
 elif args == ["-"]:
     exec(compile(sys.stdin.read(), "workflow-stdin", "exec"))
+elif args[:2] == ["tools/browser-products", "build"]:
+    assert not selected
+    ready.parent.mkdir(parents=True, exist_ok=True)
+    ready.touch()
+    os.environ["TRIPTYCH_SELECTED_BROWSER_OUTPUT"] = str(root / "private verified data")
+    command = args[args.index("--run") + 1:]
+    os.execvp(command[0], command)
 elif args in (["tools/tpt", "browser-products", "build"], ["tools/tpt", "browser-products", "build", "--prune"]):
     ready.parent.mkdir(parents=True, exist_ok=True)
     ready.write_text("exact current products verified; no evidence downloads\n")
@@ -203,6 +225,10 @@ elif args == [".github/scripts/verify-native-print.py", "site-key", "--site", "b
 elif args == [".github/scripts/check-pages-artifact-budget.py", "build/public-alpha/site"]:
     if not (root / "build/public-alpha/site/index.html").is_file():
         raise SystemExit("artifact budget measured before site build")
+elif args[:2] == ["-m", "unittest"] and args[2:] in (
+        ["tools.tests.test_site_languages.RepositoryParityTest.test_every_mirror_matches_its_english_page"],
+        ["tools.tests.test_site_languages.WebEditionNoticeTest.test_pandoc_renders_the_spanish_notices"]):
+    pass
 elif args == ["scripts/_browser_cache_bootstrap.py", "--fetch"]:
     pass  # Optional untrusted candidates; the product build authenticates them.
 elif args == [".github/scripts/bootstrap-web-figures.py", ".scratch/pages-web-figures"]:
@@ -210,7 +236,10 @@ elif args == [".github/scripts/bootstrap-web-figures.py", ".scratch/pages-web-fi
 elif args == ["scripts/_native_tex_assets.py", "hydrate", "--fetch"]:
     pass  # Verify browser compiler inputs; no compiler executes in deployment.
 elif args[:3] == ["scripts/_install_web_edition_pandoc.py", "--fetch", "--bin-dir"] and len(args) == 4:
-    pass  # The pinned web-edition converter, for a cold web-editions family.
+    binary = Path(args[3]) / "pandoc"
+    binary.parent.mkdir(exist_ok=True)
+    binary.write_text("#!/bin/sh\nexit 99\n")
+    binary.chmod(0o755)
 elif args[:3] == ["tools/tpt", "native-print-compile", "prepare"] and "--export-reference" in args:
     export = Path(args[args.index("--export-reference") + 1])
     export.mkdir(parents=True, exist_ok=True)
@@ -239,7 +268,8 @@ elif (args == [".github/scripts/pages-native-reference.py", "--verify-site"] or
 elif args in ([".github/scripts/pages-native-reference.py"], ["--digest"]):
     if "DEPLOYMENT_TEST_REFERENCES" in os.environ:
         received = Path(os.environ["DEPLOYMENT_TEST_REFERENCES"])
-        if {item.name for item in received.iterdir()} != {str(number) for number in range(1, 9)}:
+        count = int(os.environ["PAGES_PRINT_SHARDS"])
+        if {item.name for item in received.iterdir()} != {str(number) for number in range(1, count + 1)}:
             raise SystemExit("the run did not upload every required partition")
     reference = Path(os.environ["PAGES_NATIVE_REFERENCE_DIR"])
     reference.mkdir(parents=True, exist_ok=True)
@@ -331,7 +361,7 @@ else:
     def pages(self):
         return yaml.safe_load((ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8"))
 
-    def run_partition(self, env, shard):
+    def run_partition(self, env, shard, shards=8):
         job = self.pages()["jobs"]["print-compile"]
         steps = job["steps"]
         prepare = next(step for step in steps if "--export-reference" in step.get("run", ""))
@@ -341,12 +371,12 @@ else:
         temporary = self.root / "partitions" / str(shard)
         temporary.mkdir(exist_ok=True, parents=True)
         shard_env = {**env, "GITHUB_RUN_ID": "1", "GITHUB_RUN_ATTEMPT": "1",
-                     "RUNNER_TEMP": str(temporary), "PRINT_SHARD": f"{shard}/8",
+                     "RUNNER_TEMP": str(temporary), "PRINT_SHARD": f"{shard}/{shards}",
                      "PRINT_COMPILE_OUT": str(temporary / "compile")}
         result = self.shell(prepare["run"], env=shard_env)
         if result.returncode == 0:
             index = temporary / "native-print-reference/index.json"
-            self.assertEqual(index.read_text(), f"{shard}/8")
+            self.assertEqual(index.read_text(), f"{shard}/{shards}")
             (Path(env["DEPLOYMENT_TEST_REFERENCES"]) / str(shard)).touch()
         return result
 
@@ -373,7 +403,7 @@ else:
                 break
         return executed
 
-    def run_pages_commands(self, *, env=None, cache_hit=False):
+    def run_pages_commands(self, *, env=None, cache_hit=False, benchmark=False):
         # The checkout's Git accelerators operate only on this fixture's own repository.
         if not (self.root / ".git").is_dir():
             subprocess.run(["git", "init", "-q", str(self.root)], check=True)
@@ -387,8 +417,13 @@ else:
         shutil.rmtree(references, ignore_errors=True)
         references.mkdir()
         env["DEPLOYMENT_TEST_REFERENCES"] = str(references)
-        for shard in self.pages()["jobs"]["print-compile"]["strategy"]["matrix"]["shard"]:
-            result = self.run_partition(env, shard)
+        # Simulate the two GitHub expression results. The contract test below
+        # pins both expressions and the feature-branch condition.
+        shards = 4 if benchmark else 8
+        env.update(PAGES_PRINT_SHARDS=str(shards), GITHUB_EVENT_NAME="workflow_dispatch" if benchmark else "push",
+                   GITHUB_REF="refs/heads/feature/test" if benchmark else "refs/heads/main")
+        for shard in range(1, shards + 1):
+            result = self.run_partition(env, shard, shards)
             if result.returncode:
                 return result
         corpus = self.pages()["jobs"]["corpus-check"]
@@ -427,6 +462,12 @@ else:
                 result = self.shell(step["run"], env=step_env)
                 if result.returncode:
                     return result
+                # GITHUB_PATH additions apply only to subsequent steps.
+                paths = Path(step_env["GITHUB_PATH"])
+                if paths.exists():
+                    for directory in paths.read_text().splitlines():
+                        env["PATH"] = directory + os.pathsep + env["PATH"]
+                    paths.unlink()
         return result
 
 
@@ -522,8 +563,8 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         writer = ("make", "-j3", "--assume-old=prepare-browser-data", "--assume-old=check-curriculum-source-rights", "pages-protected-writer",
                   "WEB_FIGURES_RUNNER=docker:" + self.pages()["env"]["TEXLIVE_IMAGE"])
         self.assertEqual(commands.count(prep_make), 1)
-        self.assertEqual([command for command in commands
-                          if "--assume-old=prepare-browser-data" in command], [writer])
+        self.assertCountEqual([command for command in commands
+                               if "--assume-old=prepare-browser-data" in command], [SOURCE_PRODUCTS, writer])
         self.assertLess(commands.index(prep_make), commands.index(writer))
         prepared = ("tools/tpt", "browser-products", "build", "--prune")
         self.assertEqual(commands.count(prepared), 1)
@@ -534,7 +575,7 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertLess(commands.index(writer_reference), commands.index(build))
         self.assertEqual(commands.count(("--digest", "verifier")), 1)
         self.assertLess(commands.index(("--digest", "verifier")), commands.index(verify))
-        source_prepared = ("tools/tpt", "browser-products", "build")
+        source_prepared = SOURCE_PRODUCTS
         self.assertEqual(commands.count(source_prepared), 1)
         for command in GENERATED_CONSUMERS:
             self.assertLess(commands.index(source_prepared), commands.index(command))
@@ -572,6 +613,14 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
                                  int(environment is env and "pages-site" in target.split()))
                 for command in expected:
                     self.assertEqual(self.commands().count(command), 1)
+
+    def test_four_worker_benchmark_preserves_all_gates_and_verification(self):
+        result = self.run_pages_commands(benchmark=True)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(len(list((self.root / "uploaded-partitions").iterdir())), 4)
+        commands = Counter(self.commands())
+        for command in (*SOURCE_COMMANDS, VERIFY_OUTPUT, VERIFY_TARGET):
+            self.assertEqual(commands[command], 1, command)
 
     def test_corpus_gate_failure_blocks_readback_after_all_partition_uploads(self):
         command = CANONICAL_GATE_COMMANDS["check-corpus-index"]
@@ -693,7 +742,8 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
     def test_each_new_source_gate_failure_prevents_verification_and_upload(self):
         # Pages assembles the site beside the gates, so a failed gate may leave
         # an assembled site on the runner. Read-back waits for every gate.
-        before_make = ["scripts/_native_tex_assets.py hydrate --fetch",
+        before_make = ["-m unittest " + MIRROR_TEST, "-m unittest " + NOTICE_TEST,
+                       "scripts/_native_tex_assets.py hydrate --fetch",
                        "scripts/_browser_cache_bootstrap.py --fetch",
                        "tools/tpt browser-products build --prune",
                        "--digest",
@@ -801,7 +851,8 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         result = self.run_pages_commands(cache_hit=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         commands = self.commands()
-        self.assertEqual(commands.count(("tools/tpt", "browser-products", "build")), 2)
+        self.assertEqual(commands.count(("tools/tpt", "browser-products", "build")), 1)
+        self.assertEqual(commands.count(SOURCE_PRODUCTS), 1)
         self.assertEqual(commands.count(("scripts/_native_tex_assets.py", "hydrate", "--fetch")), 1)
         self.assertNotIn(("tools/tpt", "browser-products", "prune"), commands)
         self.assertNotIn(("tools/tpt", "document-library", "structure", "--check"), commands)
@@ -863,8 +914,60 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         # Browser-reflow print preparation was removed. Web readers are converted
         # at build time by the pinned Pandoc, installed by its own verified lock.
         self.assertNotRegex(commands, r"(?i)_web_print|print-editions")
-        self.assertEqual(re.findall(r"(?i)\S*pandoc\S*", commands),
-                         ["scripts/_install_web_edition_pandoc.py"])
+        self.assertEqual(commands.count("scripts/_install_web_edition_pandoc.py --fetch"), 1)
+        names = [step["name"] for step in steps]
+        check = names.index("Check Spanish notices with the pinned converter")
+        self.assertLess(names.index("Install the pinned web-edition converter"), check)
+        self.assertLess(check, names.index(VERIFY_STEP))
+        self.assertNotIn("if", steps[check])
+        self.assertEqual(steps[check]["run"].splitlines(), [
+            'test "$(command -v pandoc)" = "$RUNNER_TEMP/web-edition-toolchain/pandoc"',
+            "python -m unittest " + NOTICE_TEST])
+
+    def test_mirror_check_precedes_each_workers_expensive_preparation(self):
+        jobs = self.pages()["jobs"]
+        for worker, preparation in (("build", "Restore native TeX runtime candidates"),
+                                    ("corpus-check", "Run canonical source check"),
+                                    ("source-checks", "Restore browser product candidates"),
+                                    ("print-compile", "Prepare and validate the source partition")):
+            with self.subTest(worker=worker):
+                steps = jobs[worker]["steps"]
+                names = [step["name"] for step in steps]
+                mirror = names.index("Check mirrored catalog pages")
+                self.assertEqual(steps[mirror]["run"], "python -m unittest " + MIRROR_TEST)
+                self.assertLess(mirror, names.index(preparation))
+        self.assertNotIn("pandoc", str(jobs["source-checks"]).lower())
+
+    def test_budget_and_site_key_overlap_and_both_must_pass_to_export_key(self):
+        step = next(s for s in self.pages()["jobs"]["build"]["steps"] if s["name"] == ARTIFACT_STEP)
+        self.assertEqual(step["id"], "print-site-key")
+        # Each command must see the other start, even on failure.
+        script = r'''
+        python() {
+          if [[ "$1" == *budget.py ]]; then
+            touch budget
+            timeout 3 bash -c 'until test -e key; do sleep .01; done' || return 2
+            return "$BUDGET_RESULT"
+          fi
+          touch key
+          timeout 3 bash -c 'until test -e budget; do sleep .01; done' || return 2
+          printf '%s\n' "$KEY"
+          return "$KEY_RESULT"
+        }
+        ''' + step["run"]
+        output = Path(self.env["GITHUB_OUTPUT"])
+        for budget, key, digest in ((0, 0, "b" * 64), (1, 0, "b" * 64), (0, 1, "b" * 64), (0, 0, "invalid")):
+            with self.subTest(budget=budget, key=key, digest=digest):
+                for path in (output, self.root / "key", self.root / "budget"):
+                    path.unlink(missing_ok=True)
+                result = self.shell(script, env={**self.env, "GITHUB_SHA": "a" * 40, "BUDGET_RESULT": str(budget),
+                                                 "KEY_RESULT": str(key), "KEY": digest})
+                if budget or key or digest == "invalid":
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertFalse(output.exists())
+                else:
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                    self.assertEqual(output.read_text(), "key=" + digest + "\n")
 
     def test_only_deploy_publishes_and_it_waits_for_the_print_compile_gate(self):
         workflow = self.pages()
@@ -888,18 +991,18 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertEqual(sorted(jobs["print-verify"]["needs"]), ["build", "corpus-check", "print-compile", "source-checks"])
         self.assertEqual(jobs["print-verify"]["permissions"], {"contents": "read"})
         steps = {step["name"]: step for step in jobs["build"]["steps"]}
-        self.assertIn("site-key --site build/public-alpha/site --revision", steps[
-            "Identify every print bundle in the verified artifact"]["run"])
-        self.assertLess(list(steps).index(VERIFY_STEP),
-                        list(steps).index("Identify every print bundle in the verified artifact"))
-        self.assertIn("check-pages-artifact-budget.py build/public-alpha/site", steps[
-            "Check Pages artifact budget"]["run"])
-        self.assertLess(list(steps).index("Check Pages artifact budget"),
-                        list(steps).index("Upload verified artifact"))
+        self.assertIn("site-key --site build/public-alpha/site --revision", steps[ARTIFACT_STEP]["run"])
+        self.assertLess(list(steps).index(VERIFY_STEP), list(steps).index(ARTIFACT_STEP))
+        self.assertIn("check-pages-artifact-budget.py build/public-alpha/site", steps[ARTIFACT_STEP]["run"])
+        self.assertLess(list(steps).index(ARTIFACT_STEP), list(steps).index("Upload verified artifact"))
         verify = jobs["print-verify"]["steps"][-1]
-        self.assertIn("join --receipts .scratch/print-shards --shards 8", verify["run"])
+        self.assertIn('join --receipts .scratch/print-shards --shards "$PAGES_PRINT_SHARDS"', verify["run"])
         self.assertEqual(verify["env"]["SITE_KEY"], "${{ needs.build.outputs.print-site-key }}")
-        self.assertEqual(jobs["print-compile"]["strategy"]["matrix"]["shard"], list(range(1, 9)))
+        guard = ("github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/heads/feature/')"
+                 " && inputs.benchmark_four_print_shards")
+        self.assertEqual(workflow["env"]["PAGES_PRINT_SHARDS"], "${{ " + guard + " && '4' || '8' }}")
+        self.assertEqual(jobs["print-compile"]["strategy"]["matrix"]["shard"],
+                         "${{ fromJSON(" + guard + " && '[1,2,3,4]' || '[1,2,3,4,5,6,7,8]') }}")
         self.assertEqual(jobs["print-compile"]["strategy"]["max-parallel"], 8)
         self.assertEqual(deploy["if"], "github.ref == 'refs/heads/main'")
         self.assertEqual(deploy["permissions"], {"pages": "write", "id-token": "write"})

@@ -132,8 +132,10 @@ Existing authored typography, artwork, content selection and source notices
 remain part of the recipe.
 
 Every admitted edition is also compiled before the site deploys. The Pages
-`print-compile` matrix divides the sorted admission list into eight disjoint
-partitions. Each runner prepares its bundles from the checkout and typesets
+`print-compile` matrix normally divides the sorted admission list into eight
+disjoint partitions. A manual Pages timing run on `feature/*` may select
+`benchmark_four_print_shards` to compile the full list in four partitions.
+Each runner prepares its bundles from the checkout and typesets
 them in the pinned TeX Live toolchain with the engine the bundle names and
 the browser's pass policy.
 It also exports its source partition for the Pages writer and verifier. Each
@@ -151,7 +153,7 @@ set. The gate requires a PDF and settled references within each edition's
 pass limit, exact admission membership, and closure over the bundle and the
 browser runtime's `texFiles`. Only `texmf.cnf`, `ls-R` and the engine format
 are exempt. XeTeX sees only the runtime's font faces.
-Before deployment, a read-only verification job checks all eight sets of
+Before deployment, a read-only verification job checks every partition's
 successful receipts against the exact site that passed artifact verification.
 It matches every edition ID, mounted file and invocation identity, and source
 revision. Shared text can be packaged differently in a partition. The site

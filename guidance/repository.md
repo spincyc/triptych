@@ -326,15 +326,21 @@ make check
 make public-site
 ```
 
-The Pages build job prepares browser products, then runs `make pages-site`
-while a separate verifier prepares its own expected inputs. A dedicated
-worker checks the full corpus index. Two print workers check chronology and
-the source graph before sharing their native source partitions. The writer
-and verifier independently retrieve all eight partitions from the same
-Actions run. After Make and every source gate succeed, the verifier opens
-the assembled site, checks its contents and confirms its GitHub Pages
-authorization. Cache retention and
-artifact upload follow successful verification. Locally, `make public-site`
+Each Pages worker with a full checkout checks mirrored catalog pages before
+expensive preparation. The build job prepares all browser products and runs
+the protected writer while a separate verifier prepares its expected inputs.
+The verifier opens the assembled site, checks its contents and confirms its
+GitHub Pages authorization. Cache retention, artifact size checks, print
+bundle identification and upload follow successful verification.
+
+A dedicated worker checks the full corpus index. The deployment source
+worker runs `make -j4 pages-source-checks`. Its generated checks share a
+verified snapshot of calendar, ordinary, propers, rubrics, encyclicals and
+sources. Only the build job converts web editions. Two print workers check
+chronology and the source graph before sharing their native source partitions.
+The writer and verifier independently retrieve every partition from the
+same Actions run. The final print receipt check waits for the verified build,
+all print workers and both source jobs. Locally, `make public-site`
 runs all source gates before building. The standalone command
 `tools/tpt public-alpha verify --deployment-target github-pages` derives
 its expected inputs from the checkout.
@@ -352,7 +358,9 @@ equivalent local command is `make check-native-print-compile`, documented in
 checks and uploads run-scoped artifacts. To reproduce an editorial push, supply
 the 64-character digest from its earlier “Cache restored from key” log as
 `browser_cache_baseline`. Both readers of the cache start from that version
-and validate it against the current checkout. Only the main branch deploys.
+and validate it against the current checkout. For timing runs on `feature/*`,
+`benchmark_four_print_shards` partitions the same catalog over four workers.
+All other runs use eight. Only the main branch deploys.
 
 `docs/printing.md` gives the single-document print commands. A print request
 selects one stable document identity, one declared edition, and an output

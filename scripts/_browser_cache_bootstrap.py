@@ -170,7 +170,7 @@ def _member_path(value: str):
         return value
     parts = value.split("/")
     _need(len(parts) >= 3 and re.fullmatch(r"[0-9a-f]{64}", parts[0]) and parts[1] == "data"
-          and value.endswith(".json"), "bootstrap member is outside a candidate data envelope")
+          and products._is_json_output(value), "bootstrap member is outside a candidate data envelope")
     return value
 
 
