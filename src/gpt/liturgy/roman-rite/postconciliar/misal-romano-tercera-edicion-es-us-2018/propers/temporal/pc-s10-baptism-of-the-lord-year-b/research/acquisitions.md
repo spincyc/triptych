@@ -1,0 +1,83 @@
+# Testigos examinados el 15 de diciembre de 2026
+
+Cada entrega se identifica por el último tramo del ID de [fuente](source-bindings.toml).
+Si se ha vinculado un pasaje, se indica tras el archivo que lo contiene.
+Allí constan el lugar exacto y el uso. La fecha es la adquisición registrada
+o la elaboración de la transcripción. Para datos derivados, la dirección
+puede corresponder al original. Tamaño y huella pertenecen al testigo
+consultado. El registro conserva la procedencia completa, los cambios y
+las condiciones jurídicas, incluidas las de cada transcripción. El
+[cotejo del día](scope.md) distingue alcance y límites.
+
+| Entrega o transcripción | Fecha | Bytes | Derechos | SHA-256 |
+| --- | --- | --- | --- | --- |
+| [usccb-pdf-d7997b57](https://www.usccb.org/resources/2027cal.pdf) | 2026-07-25 | 662348 | restricted | `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce` |
+| [usccb-pdf-d7997b57 · titulos-liturgicos-adviento-y-navidad](https://www.usccb.org/resources/2027cal.pdf) | 2026-07-25 | 662348 | restricted | `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce` |
+| [lectionary-21-web-text-b48e6672](https://bible.usccb.org/es/bible/lecturas/011027.cfm) | 2026-12-15 | 9020 | restricted | `b48e6672e89b8378ef4c2fbac76a708b558593d6008d9182a8fe7b87e6abaf38` |
+| [internet-archive-scan-pdf-ed4bc14e](https://archive.org/download/OLM1981/Ordo%20lectionum%20Missae%20%28editio%20typica%20altera%2C%201981%29.pdf) | 2026-07-25 | 21487058 | restricted | `ed4bc14e6c5f885be9cb220f4edbdd23c1db749b53c1489058d6e54cfaf7fd0d` |
+| [secondary-digital-pdf-0b458944](https://media.musicasacra.com/books/latin_missal2002.pdf) | 2026-07-23 | 3333382 | restricted | `0b458944824d2ee92854b9664f83e553af0342e0b15a9dc14b00e846405523d7` |
+| [official-pdf-74c8d174](https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2000/notitiae-44-%282008%29/Notitiae-503-504-2008.pdf) | 2026-07-23 | 1280566 | restricted | `74c8d1740284984d0f4d64b2223edf805dadfa55aec8a92f8cfba9ab901eca0f` |
+| [gr1974-36b3038c](https://archive.ccwatershed.org/media/pdfs/14/03/03/10-57-11_0.pdf) | 2026-11-30 | 75448259 | restricted | `36b3038c5eb7e1f908beeaa900f984c4b787c7d4fa11efbeef110752fde9ffd4` |
+| [gs-5d424f69](https://media.churchmusicassociation.org/books/graduale_simplex.pdf) | 2026-11-30 | 88131781 | restricted | `5d424f69f8e29b5863c5eb2b29378402b5b6569f41f1ad0dbf2aae56cf253b14` |
+| [wayback-2026-10-07-chapter-ii-4bc66e8c](https://web.archive.org/web/20261007230812id_/https://www.usccb.org/es/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2) | 2026-12-12 | 106154 | restricted | `4bc66e8cf8ddebebfa7541193c7f560e0417faed6d167bc060e24c0a2398ef19` |
+| [wayback-2026-03-13-chapter-iv-c86bfa00](https://web.archive.org/web/20260313142134id_/https://www.usccb.org/es/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-4) | 2026-12-14 | 126896 | restricted | `c86bfa002a3d88cb9417525e30245a3caeac6af59cd77401580be23c629669be` |
+| [wayback-2026-06-13-chapter-vii-fd465f07](https://web.archive.org/web/20260613160645id_/https://www.usccb.org/es/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-7) | 2026-12-12 | 54601 | restricted | `fd465f0702137c57c761692d2153138349130e3dc31f13a84234830228aa873b` |
+| [verse-text-13-1-cronicas-e415d651](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 123458 | public-domain | `e415d65147193a22a06053a2ceb5857088d6ac617ac06d5edf11cc8e11de56cd` |
+| [verse-text-21-salmos-cf02dd5e](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 280583 | public-domain | `cf02dd5e9090ca09c883dcff68e539151ef525cb591a49e4a1c19fd1952e0d43` |
+| [verse-text-25-sabiduria-f85a0e31](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 67949 | public-domain | `f85a0e31c5fe1c6e9c7dcf3e8ad5c3b193c69ea7f0d5d2616189e622674f32ee` |
+| [verse-text-27-isaias-9713dff8](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 228979 | public-domain | `9713dff8c9f7c49682f662c5b385752047b188254d24ed69df77636e14e2631a` |
+| [verse-text-31-ezequiel-d1f8ea0a](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 227286 | public-domain | `d1f8ea0abb038b30502cb61375a7e9f5dbd4a3edbea8f77357928a020cbac0a0` |
+| [verse-text-47-mateo-ffe80191](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 143800 | public-domain | `ffe801919f6052fd0de264cc0510eb6ab1695314adc8a0a8ba32814b57c038d3` |
+| [verse-text-48-marcos-2985cc80](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 91737 | public-domain | `2985cc8035a2f978707e8f7ebe99f9a32eafebb305f1259bc8e6a0b9672f6bc9` |
+| [verse-text-49-lucas-4892c304](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 156887 | public-domain | `4892c304e73d2626358c3e8ed8220398f98b247a07ac6ce97464a91e7906afb8` |
+| [verse-text-50-juan-0467ac80](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 114671 | public-domain | `0467ac8091443b02941394a22f0596130e167d1cd72b2959e164bb328f4554a7` |
+| [verse-text-51-hechos-de-los-apostoles-0b020d02](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 152539 | public-domain | `0b020d02247c0f68ccec7ea24e459487a211ee186c33ba5041164eb3774d7e6e` |
+| [verse-text-55-galatas-9efc7ee8](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 21181 | public-domain | `9efc7ee822c39c5b6c077d850e81325e0746ee2055c325e76039976deded3a01` |
+| [verse-text-67-1-pedro-3d1458bc](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 17137 | public-domain | `3d1458bcb0c34b5c4dd6b3b421b6bcb6e8e5a76b3ea90df5868c9ef0b99e4ef9` |
+| [verse-text-69-1-juan-682dcae7](https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip) | 2026-12-12 | 15602 | public-domain | `682dcae7742ff284485ea371d3f47b1da3bcae2a2a074889fe0ba6a79a32ed53` |
+| scan-collation-f5fb50f1 | 2026-12-14 | 29321 | project-created | `f5fb50f1e56a04d370c2b4461dd3f397fa3359d0c5ca9fb1dbf5084701782552` |
+| scan-corrections-26102476 | 2026-12-14 | 602 | project-created | `26102476f3ac7a5a38d79211665507698ad80d7285eceef1bb720869842aaeb6` |
+| [ia-ai158-leaf-0020-992aa3b2](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0020.jp2/full/max/0/default.jpg) | 2026-12-15 | 3402532 | public-domain | `992aa3b2cf19ce0a95e6364474a0e4ecb47c4f700201bd5ac410c2771d272ce8` |
+| [ia-ai158-leaf-0023-7446268a](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0023.jp2/full/max/0/default.jpg) | 2026-12-15 | 3648899 | public-domain | `7446268a21bbf5732b7ed927b64011713f6d9cc39a53669ffbf5387a8e82abe8` |
+| [ia-ai158-leaf-0031-9979e6e4](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0031.jp2/full/max/0/default.jpg) | 2026-12-15 | 3991439 | public-domain | `9979e6e4e32a774d03d9540023e9da8851a793ceb44ed027501baa5f4719632c` |
+| [ia-ai158-leaf-0032-e16c7b78](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0032.jp2/full/max/0/default.jpg) | 2026-12-15 | 3475004 | public-domain | `e16c7b78f9936af8e6a6560db19909fa50b80d29aa4db7dfd799f62125683c3e` |
+| [ia-ai158-leaf-0042-d565a02a](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0042.jp2/full/max/0/default.jpg) | 2026-12-15 | 3419951 | public-domain | `d565a02ac92c2cb63f3034191168a358daafcebc1c1c6c07a749f9941eee396d` |
+| [ia-ai158-leaf-0043-7c79b497](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0043.jp2/full/max/0/default.jpg) | 2026-12-15 | 3889749 | public-domain | `7c79b49759b89345303f62de81109a6026588107677b928b34d1d3d40443f7b7` |
+| [ia-ai158-leaf-0052-aa35e824](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0052.jp2/full/max/0/default.jpg) | 2026-12-15 | 3656465 | public-domain | `aa35e8245ed1fc7d711fdbc66d3f0c9a3e91ba28739a261c3549ed292513b83f` |
+| [ia-ai158-leaf-0064-56fc4f07](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0064.jp2/full/max/0/default.jpg) | 2026-12-15 | 3354883 | public-domain | `56fc4f0708117a1a59015b7bc2aa9ddf30fbe5604ed1ae2fef9b8fdb5dfc6c97` |
+| [ia-ai158-leaf-0178-bd7b6d90](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0178.jp2/full/max/0/default.jpg) | 2026-12-15 | 3613190 | public-domain | `bd7b6d90e2015bd1195d47fe24d8015e12aea789474bf980529173a453f1b008` |
+| [ia-ai158-leaf-0198-6f337b5e](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0198.jp2/full/max/0/default.jpg) | 2026-12-15 | 3355492 | public-domain | `6f337b5ea85eb0ff2814ad0a8c456d77e4e5c2d5b4791bdd59f4aa7e7d63e2f9` |
+| [ia-ai158-leaf-0208-e06ad7d6](https://iiif.archive.org/image/iiif/3/AI158%2fAI158_jp2.zip%2fAI158_jp2%2fAI158_0208.jp2/full/max/0/default.jpg) | 2026-12-15 | 3575460 | public-domain | `e06ad7d6ec63668bd8a47e5f9b2a519997e03608613ba3be769f6a8df357551e` |
+| [ia-ai159-leaf-0016-536248e7](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0016.jp2/full/max/0/default.jpg) | 2026-12-15 | 3637029 | public-domain | `536248e73f2ac2b3b058ce802d76f650af40a1d71eba8b6cb38e684c72d769a1` |
+| [ia-ai159-leaf-0050-58fd3dd6](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0050.jp2/full/max/0/default.jpg) | 2026-12-13 | 2840083 | public-domain | `58fd3dd6f59d7224fcfc44e023235a99c6a9d1d4172858a3fd0d7b1eb4383c20` |
+| [ia-ai159-leaf-0059-14a0371f](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0059.jp2/full/max/0/default.jpg) | 2026-12-15 | 3774671 | public-domain | `14a0371fa894b2b1d08badf729a661aba01eaafe7eb7582d95091b7f53203a4a` |
+| [ia-ai159-leaf-0111-9f075763](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0111.jp2/full/max/0/default.jpg) | 2026-12-15 | 3509416 | public-domain | `9f0757632fb0e237d5db273d86a00b31f80411ffe71a20addeadccd1ffef7980` |
+| [ia-ai159-leaf-0156-061ac423](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0156.jp2/full/max/0/default.jpg) | 2026-12-15 | 3502552 | public-domain | `061ac42370b2287472f0943a6245ee3ab0c8fe6caa049f731297045032a71da1` |
+| [ia-ai159-leaf-0253-0e512259](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0253.jp2/full/max/0/default.jpg) | 2026-12-15 | 3564558 | public-domain | `0e512259cec6fc125d08af68a5c95a186116f6484d6348fd88788accea6bd23a` |
+| [ia-ai159-leaf-0345-26c215e5](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0345.jp2/full/max/0/default.jpg) | 2026-12-15 | 3603001 | public-domain | `26c215e5db38b42ceb47c58b547734fab1a359afc2cf50ad474add7d8346a595` |
+| [ia-ai159-leaf-0348-33b670f1](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0348.jp2/full/max/0/default.jpg) | 2026-12-15 | 1908529 | public-domain | `33b670f1db278ed39c3946185897a99f97428a689d0a6a9c8f176fefa6ec8bb5` |
+| [latin-text-b8197766](https://la.wikisource.org/wiki/Special:Export/In_Evangelium_S._Marci_(Beda)) | 2026-10-13 | 495136 | public-domain | `b8197766e84dfbc56b1aee5ff09ebaa6b949131f964645733c907548b33049a2` |
+| [first-john-checked-paragraphs-ef6f1471](https://www.documentacatholicaomnia.eu/02m/0627-0735,_Beda_Venerabilis,_Super_Epistolas_Catholicas_Expositio,_MLT.pdf) | 2026-12-04 | 2662 | public-domain | `ef6f1471bbbe8f83886d92f39e9f4f693668c232f8b3e2d4a9d5eab2762e8eff` |
+| [complete-normalized-75a194a9 · 2-30-32](https://sophiascriptura.com/fathers/augustine-consensu-evangelistarum/read/) | 2026-12-09 | 505432 | licensed | `75a194a94814c473b82e4aa60de853d796f29eba593d8d3ee461e45ad5221df3` |
+| [complete-normalized-7305191e](https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/read/) | 2026-12-09 | 1720686 | licensed | `7305191e5860db6a240205d0ec54c105d23e13d0f287067693f783a8a383259f` |
+| [complete-126-sections-949b2e83 · homily-10](https://sophiascriptura.com/data/idx/text/augustine-tractatus-epistulam-ioannis.json) | 2026-12-04 | 240497 | licensed | `949b2e837490eeb2ee0275079d98516e02b8716d9862dc433a9e407ba683d57e` |
+| [wikisource-part-3-raw-7dc03d0b](https://la.wikisource.org/w/index.php?title=Enarrationes_in_Psalmos_(ed._Migne)/3&action=raw) | 2026-12-12 | 127039 | licensed | `7dc03d0b9f24a34022f1318480f81d410a7b334192887bc19d7125840a0e8948` |
+| [wikisource-part-5-latin](https://la.wikisource.org/w/index.php?title=Enarrationes_in_Psalmos_(ed._Migne)/5&action=raw) | 2026-10-23 | 392799 | licensed | `1ee71bb7cb370491355bb675968e16e019740ac5261e3e07356bbca171728e84` |
+| [wikisource-part-8-latin-text](https://la.wikisource.org/w/index.php?title=Enarrationes_in_Psalmos_(ed._Migne)/8&action=raw) | 2026-12-03 | 369849 | public-domain | `58e0eaecbd68255f7be2d2ad8a86e840f99e6cf3dd1f70a4c99ca592bada0c1e` |
+| [wikisource-part-9-latin-text](https://la.wikisource.org/w/index.php?title=Enarrationes_in_Psalmos_(ed._Migne)/9&action=raw) | 2026-09-05 | 341344 | public-domain | `b0998a4c48fe83f9cb26f304728b6f7b97d3526913d2d6bfc71d5d0b95183e26` |
+| [complete-normalized-89238f7c · 23](https://sophiascriptura.com/fathers/chrysostom-hom-acta/read/) | 2026-12-09 | 2071270 | licensed | `89238f7cba4333d861d0abc9c244bd938f6d6f189ca56a601481b6c9a9f120e6` |
+| [complete-normalized-582e48e9 · homily-12](https://sophiascriptura.com/fathers/chrysostom-hom-matthaeum/read/) | 2026-12-09 | 3940442 | licensed | `582e48e911c564847f21a8577171d311ecf551aa67060692fb07846ca88cc6ba` |
+| [complete-normalized-abc6dca5 · chapter-3](https://sophiascriptura.com/fathers/chrysostom-comm-galatas/read/) | 2026-12-09 | 362169 | licensed | `abc6dca502073886c4e5f939e72fa78bcda331ebed496ebf9f48f30607f3acf9` |
+| [complete-normalized-431d312b](https://sophiascriptura.com/fathers/jerome-commentarii-isaiam/read/) | 2026-12-08 | 1737253 | licensed | `431d312bddcc4884a2aba7bc8ab622318f1e350aa5b60441960247a34485e21c` |
+| [aquinas-isaiah-html-0ecdbd2b](https://www.corpusthomisticum.org/cis01b.html) | 2026-10-06 | 469129 | restricted | `0ecdbd2bb4dafc65dc5a2096f04c2fe6ad83276f42bc38e9a825a0fa57c72997` |
+| [aquinas-isaiah40-e257c197](https://www.corpusthomisticum.org/cis40.html) | 2026-10-13 | 101747 | restricted | `e257c1976d83aeea79b1595e8b1812a94604192215680040060ff0555a08b238` |
+| [chapters-50-66-5300798b](https://www.corpusthomisticum.org/cis50.html) | 2026-11-23 | 151512 | unresolved | `5300798b1f6652de2630e6e2fdab15d9b3b64ead517c44bf12b4c02163494f3a` |
+| [chapter-1-cbd03990](https://www.corpusthomisticum.org/cih01.html) | 2026-12-02 | 296212 | restricted | `cbd03990426a1768fe926ca540c90e63605d50b78c118d036fbda9b598b52851` |
+| [cps21-html-5e8fdbbe](https://www.corpusthomisticum.org/cps21.html) | 2026-07-28 | 271127 | unresolved | `5e8fdbbea9c1baf3cec1163cb88cca8744bc1f9cbca6a65b605c9a0a7f1366ed` |
+| [cps41-html-7879ef13](https://www.corpusthomisticum.org/cps41.html) | 2026-07-28 | 286376 | unresolved | `7879ef1346a1a21847de0adf00c1ec1b6237befb0b031980b8e4af66082ad9c7` |
+| [cgl-html-bbaaf5bd](https://www.corpusthomisticum.org/cgl.html) | 2026-08-21 | 344767 | restricted | `bbaaf5bdf2341d3e157b39223e3440ad6ef81a872990ac33da702a8f17c06c0f` |
+| [sth4027-text-9c530903](https://www.corpusthomisticum.org/sth4027.html) | 2026-12-09 | 322427 | public-domain | `9c530903b971bea5d2574efa7e52bee8fbbf86723a0d6955d8ff29f51ead4619` |
+| [vol-1-pdf-1c616a30](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T22-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf) | 2026-12-15 | 40530866 | public-domain | `1c616a30b2f93e3699282a4e81c1ae38cce5904e81d668c4051f466f2069d0e3` |
+| [vol-2-pdf-91c7c184](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T23-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf) | 2026-12-15 | 39711425 | public-domain | `91c7c1844e6fd64957595d344f1f862e38dc41aceec6df2dd97e95c5f9e8b112` |
+| [historical-book-ocr-e4500b54](https://archive.org/download/gelasiansacrame00wilsgoog/gelasiansacrame00wilsgoog_djvu.txt) | 2026-10-16 | 1095058 | public-domain | `e4500b548776621c720a0c7cb313f9de041969531da3814b7a4ef6444038a4e9` |
+| [pdf-text-layout-6ca97fd7](https://archive.org/download/gregoriansacrame00cath/gregoriansacrame00cath.pdf) | 2026-10-16 | 1063448 | public-domain | `6ca97fd74dee383bec70078151eaa0dc918a2b310389577d30690f4e503fdb53` |

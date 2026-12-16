@@ -76,7 +76,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "p10"
   criterion = "Prepare and independently review the 2027-01-10 Spanish study, comparison and homily for pc-s10-baptism-of-the-lord-year-b."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "t13en"
