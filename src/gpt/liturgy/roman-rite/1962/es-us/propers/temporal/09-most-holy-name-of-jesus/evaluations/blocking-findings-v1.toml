@@ -1,0 +1,130 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus"
+provider = "gpt"
+run_id = "5beba0ed28172038"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5beba0ed28172038"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5beba0ed28172038"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5beba0ed28172038"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "5beba0ed28172038"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-ACT-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:13, primeras dos frases"
+problem = "Al contar el arresto, «la resurrección de Jesús» recoge el anuncio de Hch 3, 15, pero deja implícito lo que irritó a los saduceos en Hch 4, 2, la predicación de la resurrección de los muertos en Jesús. «A la mañana siguiente» precisa más de lo que dice Hch 4, 5 sobre la hora de la reunión."
+required_result = "Para conservar el alcance del anuncio y el dato temporal de san Lucas, se puede decir «Pedro y Juan pasaron la noche en la cárcel por anunciar que en Jesús resucitarán los muertos. Al día siguiente los dos apóstoles comparecen ante el consejo de Jerusalén»."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-001"
+severity = "advisory"
+location = "research/interpretations.md, líneas 51 y 126–128"
+problem = "Dos expresiones abreviadas se prestan a equívoco al pasar a la prosa del estudio. «La Iglesia empieza de rodillas» puede entenderse como una rúbrica de postura. «Dios no haya escuchado la petición» puede oscurecer la distinción que se explica bien en las líneas 100–104 y en Agustín, Sal 85, §8, entre oír a los dos adversarios y concederles lo que piden."
+required_result = "Al redactar el estudio, explicitar lo que se canta y lo que se pide. Para el Introito, «La Iglesia comienza cantando que ante el nombre de Jesús se doble toda rodilla». Para el sentido moral, «Dios oyó a los dos y a ninguno le concedió la muerte del otro. Quien agradece que Dios le haya conservado la vida aprende a buscar el bien de su enemigo»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-REG-001"
+severity = "advisory"
+location = "sections/20-commentary.tex:73"
+problem = "En la explicación del Prefacio, «¿Qué luz han recibido? La que procede…» interrumpe el hilo con una pregunta de respuesta inmediata y una oración incompleta. Al escuchar el pasaje, queda lejos el antecedente de «han recibido»."
+required_result = "Unir la mención de los ojos a la de la luz y desarrollar su procedencia en una oración completa. «Enseguida el sacerdote habla de la luz que han recibido los ojos de nuestra alma. Esa luz procede de la gloria del Padre y nos ha llegado al hacerse hombre el Verbo, su Hijo eterno»."

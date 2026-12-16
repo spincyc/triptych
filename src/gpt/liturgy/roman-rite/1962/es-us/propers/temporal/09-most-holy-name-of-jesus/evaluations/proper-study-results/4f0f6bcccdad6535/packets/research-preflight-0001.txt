@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4f0f6bcccdad6535
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-03","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/t09.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"propers/verified.md:23\u201325,215\u2013220, Tracto votivo","problem":"La p. 35 del Misal de 1962, PDF 116, n.\u00ba 241, imprime adulesc\u00e9ntul\u00e6. El cotejo da adolescentulae, la graf\u00eda de la Clementina, y no declara esta normalizaci\u00f3n. La variante afecta a una Misa votiva de otra \u00e9poca.","required_result":"Conservar adulescentulae en la transcripci\u00f3n normalizada de T y, si interesa, se\u00f1alar la diferencia con Cant 1, 2 de la Clementina.","severity":"advisory"},{"id":"RES-006","location":"research/scope.md:108\u2013109, Tracto votivo","problem":"Las dos filas del Cantar solo valoran si hay comentario de la adaptaci\u00f3n lit\u00fargica. Entre los resultados s\u00ed hay ex\u00e9gesis directa de ambos vers\u00edculos. Gregorio de Nisa, Homil\u00edas sobre el Cantar I y V, texto griego de PG 44, l\u00edneas 2 y 6, explica el nombre como perfume derramado y la dulzura de la voz. Es una rama votiva ajena al 3 de enero.","required_result":"Distinguir las pistas de ex\u00e9gesis b\u00edblica de la b\u00fasqueda de una explicaci\u00f3n del Tracto. Si se conserva este testimonio, verificarlo en contexto y registrarlo con sus l\u00edmites, sin atribuir a Gregorio los a\u00f1adidos Iesu o nimis.","severity":"advisory"},{"id":"RES-007","location":"research/renderings.toml, cinco entradas own-rendering","problem":"Se identifican los originales, pero falta la indicaci\u00f3n de usar \u00abustedes\u00bb en las traducciones propias dirigidas a varios oyentes. Los extractos propuestos no plantean ahora una segunda persona plural.","required_result":"Dejar expl\u00edcita esta indicaci\u00f3n en las notas de traducci\u00f3n propia y respetar las formas hist\u00f3ricas de Torres Amat al citarlo.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

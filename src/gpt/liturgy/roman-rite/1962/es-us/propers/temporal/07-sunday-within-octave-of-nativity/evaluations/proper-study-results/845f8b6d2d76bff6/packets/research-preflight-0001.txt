@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 845f8b6d2d76bff6
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-27","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/t07.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"research/interpretations.md:53","problem":"\u00abUna prueba que casi la mata\u00bb puede entenderse como noticia de un peligro f\u00edsico para Mar\u00eda. En In Luc., l\u00ednea 21, Cirilo conserva la imagen de la espada y considera tanto la prueba como la Pasi\u00f3n misma de Cristo.","required_result":"Conservar la comparaci\u00f3n y las dos posibilidades. \u00abCirilo entiende la espada como la prueba que sufre Mar\u00eda o como la Pasi\u00f3n misma de su Hijo. Al verlo crucificado, es como si una espada la atravesara\u00bb.","severity":"advisory"},{"id":"RES-004","location":"propers/verified.md:15,29,87,123","problem":"La advertencia inicial explica bien la diferencia entre la transcripci\u00f3n de Emendatio y la hoja AI158-0053, pero las tres reproducciones asignan el n\u00famero 1 a la inscripci\u00f3n del Sal 92 (93). En el impreso figura delante de \u00abEl Se\u00f1or rein\u00f3\u00bb.","required_result":"Dejar la inscripci\u00f3n sin n\u00famero y colocar el 1 delante de \u00abEl Se\u00f1or rein\u00f3\u00bb en los tres lugares. Mantener la nota sobre la agrupaci\u00f3n en el archivo y los l\u00edmites distintos de cada canto.","severity":"advisory"},{"id":"RES-005","location":"research/renderings.toml:79,90,99,108","problem":"Las dos traducciones propias conservan el sentido del griego y ninguna se dirige al lector en segunda persona del plural. Falta la indicaci\u00f3n expresa de usar ustedes que pide el encargo espa\u00f1ol. En las dos preguntas de la BAC, \u00abcita breve\u00bb deja impl\u00edcito el l\u00edmite de su reproducci\u00f3n.","required_result":"En las notas para la redacci\u00f3n, indicar el tratamiento de ustedes si se ampl\u00eda una traducci\u00f3n propia con una apelaci\u00f3n al lector. Reservar las preguntas de la BAC para citas breves integradas en el p\u00e1rrafo, con atribuci\u00f3n y sin bloque de cita.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

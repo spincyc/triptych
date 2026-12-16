@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Checked Schuster III pp. 323\u2013327, Pustet p. 378 and Gu\u00e9ranger III pp. 259\u2013260. Distinguished the Sundays, the application about an enemy, the English translation and the commentary.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Checked Missal no. 240 against Torres Amat, AI158 leaf 0073, col. 103. The psalmist promises praise and asks all mortals to bless the holy name.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Declared the restricted notice artifact and confirmed its selection by the source-mode research dependency resolver. The modern Spanish translations remain comparison only.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Bound and admitted the existing English 105.33 for comparison with Latin \u00a737. Distinguished Chrysostom\u2019s first exposition from the recap on Acts 4:8\u201310, lines 6517\u20136531. Deferred the latter pending exact segmentation and note-call removal. Recomputed local binding digests.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Updated propers/verified.md and research/{scope.md,interpretations.md,review-dependencies.toml,renderings.toml,source-bindings.toml,source-dispositions.toml} within this edition. Existing acquisition receipts and bytes remain under .scratch/jan-set/t09/research-0000 (receipts, originals, SHA256SUMS, sch and sch-339.jpg through sch-343.jpg), with the full AI158-0073.jpg in .scratch/jan-set/evidence. Gregory uses the existing public-domain Sophia Scriptura Greek derivative 7c8f6d22 of PG 44, lines 2 and 6, for analysis of the biblical pericopes only. No shared additions or new downloads. Focused checks passed for all 70 binding fingerprints and loci, digests for 81 dispositions, four admitted excerpt transcriptions against retained bytes and existing Scripture edges, the source-mode dependency selection including copyright-html-24f243b7, and all five own-rendering notes. Full source-dispositions and seal checks remain with registration and the workflow gate.",
+  "stage": "research",
+  "summary": "Repaired the four research findings on Schuster, the Alleluia, the Augustinus.it notice and the NPNF witnesses. Also corrected the votive Tract, documented Gregory of Nyssa on both Song of Songs passages and specified ustedes in all five original rendering notes."
+}

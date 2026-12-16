@@ -16,7 +16,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t07"
   criterion = "Prepare and independently review the 2026-12-27 Spanish study, comparison and homily for 07-sunday-within-octave-of-nativity."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "p06"
@@ -33,7 +40,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t09"
   criterion = "Prepare and independently review the 2027-01-03 Spanish study, comparison and homily for 09-most-holy-name-of-jesus."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "p09"
