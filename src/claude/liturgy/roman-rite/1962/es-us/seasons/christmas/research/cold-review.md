@@ -85,3 +85,33 @@ VERIFIED at the text and the witness.
 | NAV2-006 | The season boundary and the crib advice were repeated. | Accepted. The boundary and crib sentences are cut from 24 and 28, and the boundary sentence from the head of 39; the one crib reminder is in 39, which refers to section 20 for the boundary. The definitions in 05 (the reader's first orientation) and 20, the 1960 change in the history of 12, and the scope sentence in 95 remain. |
 | NAV2-007 | Residual syllabus narration in 05 and 29. | Accepted. 05 keeps only the reading instructions and the pointers to the appendices; the last sentence of 29's opening paragraph is cut. |
 | NAV2-008 | Saturday 5 January did not say what becomes of St Telesphorus. | Accepted. 20 and appendix A now say that on Saturday 5 January the commemoration is made with St Mary on Saturday: it is ordinary (RG 109), and Saturday of St Mary is a IV class day (RG 91, the group heading over row 27, newly registered) admitting two commemorations (RG 111 d), made at Lauds and Mass (RG 108); the Missal's 5 January entry (p. 36) has no exception. No Ordo was consulted. Appendix A leaves the commemoration on Sunday 5 January (the Holy Name) to the Ordo, because RG 17 gives the feast the Sunday's rights and RG 111 b and c then point different ways. |
+
+## Review 3
+
+A third independent verifier, a fresh Claude reader working under the prefix
+NAV3, checked the review 2 remediation on 2026-12-16 at commit `593c994ff1`.
+It read the diff from `147576267b` in full and the changed chapters in context.
+It wrote nothing in the checkout. At the witnesses it checked:
+
+- RGBR 237–239 and RG 91 on the AAS 52 microfilm images (pp. 637 and 612),
+  after fetching the PDF whole and matching it to its registered digest;
+- RG 16–17, 77–79, 106–114 and RGBR 143–147, 161–163 and 178–180 on the
+  microfilm text layer;
+- the Missal of 1962, pp. 36 and 42, on the facsimile images;
+- the Patrologia Latina 54 sermon headings and incipits in the tracked OCR
+  artifact;
+- `tools/calendar-days` for five dates.
+
+It also ran `check-content-preflight`, which exited 0.
+
+**Verdict: pass.** All eight NAV2 findings were VERIFIED. None was NOT FIXED,
+and none was declined. The remediation introduced no blocking defect.
+
+| Id | Finding | Disposition |
+| --- | --- | --- |
+| NAV3-001 | Section 22 stated the Christmas-night Lauds exception as 1962 law. The exception is the 1888 rubric. The 1960 rubrics have no such clause: RGBR 145 places Lauds in the morning, and 179 a allows Matins to be separated from Lauds. | Accepted. The 1962 sentence now reads «después vienen las Laudes». The Christmas-night order stays in the past-tense 1888 paragraphs of 22 and 30. Audit row `c22-oficio` no longer claims the exception, and it is no longer bound to the 1888 witness. |
+| NAV3-002 | The Telesphorus commemoration on 5 January was stated unconditionally in 39, 20 and 22, while appendix A leaves Sunday 5 January to the Ordo. | Accepted. 39, the section 20 table and the section 22 list now say «si no es domingo». 39 adds that on a Sunday the Ordo says whether the commemoration is made. The audit rows `c20-tabla`, `c22-conmemoraciones` and `c39-epifania` say the same. |
+| NAV3-003 | Section 05 gave two reading deadlines that name the same night. | Accepted. The two are merged: «Antes de Nochebuena, lean las dos primeras partes». |
+
+The verifier's audit-hygiene note on `c12-13ene` was also acted on: the row now
+records only the RG 72 check it rests on.
