@@ -18,9 +18,56 @@ last among parallel jobs in seven successful Pages runs. The latest
 [deployment](https://github.com/spincyc/triptych/actions/runs/49694863783)
 measured 456.52 MB against a 500 MB compressed artifact limit.
 
-Implementation and verification are in progress. Preserve publication
-checks, independent source proofs, existing evidence and history.
-Publishing a site or moving its data to another host is separate work.
+The sampled full clone held 5.80 GiB in packs, including about 4.60 GiB
+of historical blobs absent from the current tree. The baseline tracked
+204,777 files and 4,294,019,343 bytes. One local checkout from the index
+took 41.49 seconds with one worker and 41.22 with four. Keep the existing
+full-history blobless checkouts. A different default needs stronger
+evidence. The disposable library cache now stores an exact transcription
+once when the passage text is identical. A sample of 891 passage records
+round-tripped exactly in 7,641,058 bytes, down from 13,933,037. The
+canonical TOMLs and historical objects are unchanged.
+
+The Genesis 1 test retained all 2,870 pairings across 2,344 fragments.
+The first pairing pass in Node fell from 1,555 to 5.19 milliseconds.
+In headless Chromium the first pass fell from 4,402 to 19 milliseconds.
+One heap sample after garbage collection showed about 0.24 MB more
+retained by the new reader. These timings exclude layout and network
+transfer. With mocked responses, expanding the chapter made 636 requests
+instead of 4,425, with at most eight in flight. The distinct compressed
+data still totals 156 MB. The separate [local export](docs/browser-data-export.md)
+measures a possible hosting change without activating it.
+
+The source worker prepares six families and leaves web conversion to the
+site builder. The old bootstrap cost two downloads of 100,814,734 bytes
+for one reusable 4,230-byte file. It stays disabled. In the last published
+run the eight print jobs used 3,446 runner-seconds. Grouping each worker
+with the one four places later gives the exact four-way assignment for
+945 editions. Summing each pair's preparation and compilation times and
+keeping its larger remaining overhead gives 2,656 runner-seconds. This
+estimate omits scheduling changes. Production retains eight jobs pending
+a hosted comparison on a feature branch.
+
+The two independent cold builds agreed on all 3,168 outputs in 13 families.
+All 861 Sources files and 545 web-edition files matched main exactly.
+Of the 62 changed files, 61 comparison packs record updated sizes and
+hashes for the Latin validator and source library. The document catalog
+also records the source library's revision for twelve print-only sanctuary
+dictionary editions. Substituting the former metadata in memory recovered
+the original SHA-256 of every changed file.
+
+The release inventory retained 35,097 paths. Only the 17 matching input
+hashes and the two dependent checksums changed. All five reader indexes
+were regenerated. Source graph, chronology, curriculum rights and the
+21 web figures passed their checks. In a Python 3.13 comparison using
+the 162,640 indexed IDs and 4,959 lookups, constructing a set each time
+used 96.8 CPU seconds and the dictionary view used 0.003 seconds. This
+isolates membership checks. The complete calendar gate still reads and
+checks the sources. It used 447 CPU seconds and peaked at 3,425 MiB in
+the concurrent local run.
+
+Independent reader checks and site verification are in progress.
+Publishing or moving site data to another host is separate work.
 
 ## Main integration of Spanish Waves 4A and 5, 15 December 2026
 

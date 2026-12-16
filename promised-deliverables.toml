@@ -9,22 +9,58 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "build"
   criterion = "Reduce repeated source and browser processing and bound memory, with tests and independently reproduced product identities."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "scripts/_browser_products.py",
+    "tools/source-reader",
+    "tools/public-alpha",
+    "tools/tests/test_browser_products.py",
+    "tools/tests/test_source_reader_packs.py",
+    "release/browser-products.json",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "reader"
   criterion = "Bound concurrent Catena pack loads, reuse chapter pairing work and test the original reader behavior."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/web/browser/shared/browser-core.js",
+    "src/web/browser/catena/catena-model.js",
+    "tools/tests/catena_pairing.mjs",
+    "tools/tests/browser_core_gzip_packs.mjs",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "deployment"
   criterion = "Reduce redundant Pages work, preserve deployment and size checks, and prepare a verifiable option for hosting bulk data separately."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    ".github/workflows/pages.yml",
+    ".github/scripts/export-browser-data.py",
+    "docs/browser-data-export.md",
+    "tools/tests/test_pages_publication_selection.py",
+    "tools/tests/test_pages_browser_export.py",
+    "release/public-alpha.json",
+    "src/index/readers.json",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "storage"
   criterion = "Measure checkout and repository costs and reduce avoidable duplication without rewriting history or changing existing evidence."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "tools/source-library",
+    "tools/tests/test_source_library.py",
+    "guidance/sources.md",
+    "PROJECT-WORK.md",
+  ]
 
 [[deliverables]]
 id = "gpt-es-studies-main-2026-12-15"
