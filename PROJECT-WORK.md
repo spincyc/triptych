@@ -27,8 +27,19 @@ from each new reader reproduced its reviewed Spanish text. The native
 print check compiled all eighteen studies in two passes each.
 
 The release inventory at `be4a4f9da1` has 35,097 entries. The corpus
-index at `a408838a06` covers 200,100 files. The local site checks and
-the publication checks remain open.
+index at `a408838a06` covers 200,100 files. The deployment source checks,
+independent site verification and Pages size checks passed locally.
+The 11.34 MB native TeX file remained within the 20 MB limit.
+
+The fast-forward from `d15a72ea65` to `d8203d6b86` started
+[Pages run 49694863783](https://github.com/spincyc/triptych/actions/runs/49694863783).
+All thirteen jobs passed, including the eight native print partitions
+and deployment. [Repository hygiene](https://github.com/spincyc/triptych/actions/runs/49694863650)
+passed too. Once deployment finished, all eighteen live Spanish readers,
+the seven Spanish catalogs, both English canon readers and the publication
+manifest matched the verified local files byte for byte. The
+[Spanish Faith catalog](https://mystago.gy/es/library/faith.html)
+provides the Spanish canon reader and the link to Gemini's English study.
 
 ## U.S. Spanish editions, Waves 4A and 5, 15 December 2026
 
@@ -83,8 +94,9 @@ size warning below the 20 MB limit. The full corpus and reader index
 check passed for 200,078 files and 162,640 records. The deliverables
 check passed for these waves and the earlier canon study.
 
-The eighteen studies are complete on the local workspace branch.
-There was no push, deployment or print approval.
+The original preparation ended with eighteen studies on the workspace
+branch. The later integration is recorded above. No print approval
+was part of either request.
 
 ## The Catholic Canon of Scripture (Gemini Edition), 15 December 2026
 

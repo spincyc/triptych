@@ -4,12 +4,12 @@ schema_version = 1
 id = "gpt-es-studies-main-2026-12-15"
 owner = "PROJECT-WORK.md"
 promise = "Rebase Spanish Waves 4A and 5, reconcile the shared records, push to main and check the public result."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "reconciliation"
   criterion = "Preserve all eighteen Spanish studies and the work on main, reconcile both canon entries, and verify the integrated readers, release records and local site."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "library/faith.md",
@@ -23,7 +23,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "publication"
   criterion = "Fast-forward origin/main, verify the Pages result and check the eighteen live readers."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md"]
 
