@@ -37,7 +37,7 @@ No section was added, removed or reordered.
 | 05 | A los lectores | How to use the book; Torres Amat notice; Vulgate psalm numbering stated once |
 | 10 | La Palabra se hizo carne (part opening) | Jn 1, 14; Leo, Sermo 21, 1 and 3, and 26, 2; Augustine, Sermo 185, 1; O admirabile commercium; John of the Cross, Romance IX |
 | 12 | Se dio a conocer | Leo, Sermo 31, 2 and 33, 3; Nazianzen, Or. 39, 16; Is 60, 1-3 |
-| 14 | Cómo llegó la Iglesia a celebrar la Navidad | Nazianzen, Or. 38, 1; the Hadrianum stations and octave; Marialis cultus 5; Greccio after Admirabile signum 2 |
+| 14 | Cómo llegó la Iglesia a celebrar la Navidad | The Depositio martyrum of the Chronograph of 354; Leo on the sun; Nazianzen, Or. 38, 1; the Hadrianum stations, Stephen and Innocents, and octave; the Telesphorus lesson; Marialis cultus 5; Greccio after Admirabile signum 2 and Directory n. 104 |
 | 20 | Cómo vivir el tiempo de Navidad (part opening) | Leo's call to rejoice; Bethlehem as «casa del pan» after Gregory |
 | 22 | La oración de cada día | Lc 2, 19; the Angelus; the Office and its Gospel canticles; Alma Redemptoris |
 | 24 | Una regla para el tiempo | Leo, Sermo 25, 6 |
@@ -46,14 +46,14 @@ No section was added, removed or reordered.
 | 29 | Misa, días de precepto y viernes | CIC cann. 1246-1251, 905, 917, 919, 12-13; the 1991 U.S. decree; Hawaii; 1966 statement |
 | 30 | A lo largo del tiempo (part opening: the Holy Night) | Lc 2, 10-11; Gregory, Hom. 8; Jesu Redemptor omnium; Rex pacificus |
 | 31 | El día de Navidad: la aurora y el día | Lc 2, 19; Heb 1, 1-2; Augustine, Sermo 191; A solis ortus cardine |
-| 32 | San Esteban, protomártir | Fulgentius; Hch 7, 58-59 (TA) |
-| 33 | San Juan, apóstol y evangelista | 1 Jn 1, 1-3; Jerome on Galatians |
-| 34 | Los Santos Inocentes, mártires | Sermo 10 de Sanctis; Sal 123, 7-8; Chrysostom, Hom. in Mt 9, 2 |
-| 35 | La Sagrada Familia de Jesús, María y José | Col 3, 12-14; Ambrose on Luke 2, 58; Paul VI at Nazareth; Directory n. 112 |
+| 32 | San Esteban, protomártir | Natale sancti Stephani in the Hadrianum; Fulgentius, Sermo 3; Hch 7, 58-59 (TA); Da nobis, quaesumus |
+| 33 | San Juan, apóstol y evangelista | 1 Jn 1, 1-3; Deus, qui per beatum apostolum Ioannem; Jerome on Galatians |
+| 34 | Los Santos Inocentes, mártires | Sermo 10 de Sanctis; Sal 123, 7-8; Deus, cuius hodierna die praeconium; Chrysostom, Hom. in Mt 9, 2 |
+| 35 | La Sagrada Familia de Jesús, María y José | Deus, qui praeclara nobis; Col 3, 12-14; Ambrose on Luke 2, 58; Paul VI at Nazareth; Directory n. 112 |
 | 36 | Los días de la octava y el fin del año | Leo, Sermo 26, 3; the Te Deum concession |
 | 37 | Santa María, Madre de Dios | Nm 6, 24-26; Lc 2, 21; Ambrose on Luke 2, 55 |
 | 38 | Los días de enero y sus santos | Nazianzen on Basil, Or. 43, 63; Bernard on the Name; the U.S. saints; Raymond |
-| 40 | La Epifanía del Señor | Leo, Sermo 32, 4 and 34, 3; Mt 2, 10-11; Deus, qui hodierna die |
+| 40 | La Epifanía del Señor | Universal Norms n. 7; Leo, Sermo 32, 4 and 34, 3; Mt 2, 10-11; Deus, qui hodierna die; Directory n. 118 |
 | 42 | La semana después de la Epifanía | 1 Jn 4, 16-20; Augustine on Cana, Tract. 8, 3 |
 | 44 | El Bautismo del Señor | Nazianzen, Or. 39, 15; Is 42, 1-3; Mc 1, 9-11; Deus, cuius Unigenitus |
 | 90 | Las lecturas de cada día | Every Mass of the season, every year, with OLM numbers and Office authors |
@@ -74,4 +74,7 @@ No section was added, removed or reordered.
 - Documents available only in English (U.S. law, Seton): paraphrased in Spanish,
   never quoted or translated.
 - Prayers: public-domain Latin from the 1888 Breviary and the 1862 and 1922
-  Missals, with Spanish explanation that is not offered as a text for prayer.
+  Missals, each followed by a third-person summary in Spanish of what it says,
+  never a line-by-line rendering (cold review 1, PCN-001). Collects of the
+  current Missal not printed in appendix B are named by incipit and
+  summarized in one sentence.

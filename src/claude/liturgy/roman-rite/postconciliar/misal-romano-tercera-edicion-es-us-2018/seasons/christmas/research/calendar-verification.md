@@ -9,7 +9,11 @@ Checks performed for this volume between 2026-12-13 and 2026-12-16.
   Baptism, registered passage `in-baptismate-domini-rubrica`).
 - Holy Family: the Sunday within the octave; Friday 30 December when Christmas
   is a Sunday.
-- Epiphany (United States): the Sunday from 2 to 8 January.
+- Epiphany (United States): the Sunday from 2 to 8 January (Universal Norms
+  n. 7, read on 2026-12-16 in the text layer of the 1969 *Calendarium Romanum*
+  PDF, bytes matched to the registered SHA-256 `745b2e78…`). Hence no Second
+  Sunday after Christmas ever occurs in the United States: the Sunday from 2
+  to 8 January is always the Epiphany (appendix C).
 - Baptism: the following Sunday, or the Monday when the Epiphany is on 7 or
   8 January.
 - Weekdays: OLM nn. 205-208 for 2-5 January before the Epiphany; n. 209 for
@@ -65,10 +69,17 @@ Ordinary Time (305).
   Baptism on a Monday: USCCB 2023 (the calendar gives the two readings joined
   by "or").
 - Weekday readings and psalms: the repository's postconciliar propers data.
+- Appendix C names 6-9 January 2027 as weekdays of Christmas Time with the
+  readings of the Wednesday to Saturday after the Epiphany (nn. 214-217), not
+  as "Día de Navidad" (cold review 1, PCN-013).
+- Holy Family in the year-end chapter: Sunday 31 December when Christmas is a
+  Monday (2028), added after cold review 1 (PCN-007).
 - Baptism of the Lord, Year B: Psalm 29, the Year B alternatives Isaiah 55:1-11,
   Isaiah 12 and 1 John 5:1-9, and Mark 1:7-11, read on the USCCB English
   readings page for 10 January 2027 (fetched 2026-12-16, HTTP 200, SHA-256
-  `bf48bc75c50db371…`, not registered; citations only, no text used).
+  `bf48bc75c50db371…`; the same bytes are registered on main as
+  `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-14-page-for-2027-01-10.lectionary-21-bf48bc75`,
+  now bound; citations only, no text used).
 
 ## Holy days
 
