@@ -1,0 +1,230 @@
+schema = 1
+record_type = "proper-study-renderings"
+document = "theology/es-us/mariology/guadalupe"
+language = "es-US"
+
+# The source and voice of every block quotation (spanishwitness) the leaf
+# prints. Written on 2026-12-14 and completed on 2026-12-16 by the author.
+#
+# Block quotations are set only from witnesses whose bytes may be
+# reproduced: the colonial prints and García Icazbalceta in their own Spanish
+# (public domain), the tracked Torres Amat text, and the author's own
+# renderings from the Latin of the AAS, ASS, Notitiae and the 1754 brief,
+# each printed under a label saying «traducción propia del latín». Modern
+# Holy See Spanish texts (Catecismo, Lumen gentium, Normas, Mater Populi
+# fidelis, Ecclesia in America, papal homilies and messages) are registered
+# restricted and are quoted only briefly, inline in the prose, never set as
+# blocks; they have no row here. No entry rests on an English translation.
+# Witnesses that wrote in Spanish are recorded with voice
+# "published-translation" because the contract has no voice for a Spanish
+# original; each says so in its notes.
+#
+# Scripture is quoted from the registered Torres Amat verse texts, exactly as
+# printed (1884 spelling), with the standing notice in the leaf. No text of
+# the Misal Romano, the Leccionario or the Liturgia de las Horas is quoted.
+#
+# Nahuatl is never set in spanishwitness: the contract's original languages
+# do not include Nahuatl. The leaf's own Spanish glosses of Nahuatl words and
+# phrases, given inline in its prose, are recorded in
+# research/renderings-nahuatl.toml.
+#
+# Colonial prints are transcribed from the page images with their spelling;
+# long s is given as s and abbreviations are expanded, as the leaf's notes say.
+
+# ---- §00 Lo que la Iglesia ha hecho
+
+[[renderings]]
+key = "non-est-equidem-1754-statuimus"
+voice = "own-rendering"
+language = "es"
+locus = "Benedicto XIV, Non est equidem, 25 May 1754, dispositive clause"
+original_source_id = "artifact.anonymous.coleccion-de-obras-y-opusculos-guadalupe-1785.madrid-lorenzo-de-san-martin-1785.ia-pdf-9ac0e221"
+original_language = "la"
+original_locus = "Colección 1785, pp. 41-42 (PDF pp. 63-64), from «Nos itaque, attentis iis omnibus» to «colendam esse statuimus»"
+notes = "Read on the page images. The clause on the pope's own love for the Virgin is omitted and marked. The rendering stops at statuimus, the last word read on p. 42."
+
+[[renderings]]
+key = "aas-1990-uti-scripta-ferunt"
+voice = "own-rendering"
+language = "es"
+locus = "John Paul II, Cultus liturgicus in honorem Beati Ioannis Didaci conceditur, 6 May 1990, opening"
+original_source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-82-1990.vatican-ocr-pdf-629766ef"
+original_language = "la"
+original_locus = "AAS 82 (1990), 853, from «Domina mea, puella» to «in colle Tepeiacensi»"
+notes = "The letter quotes a Latin version of the Nican mopohua; the Spanish is rendered from that Latin, not from the Nahuatl, as the leaf's note says."
+
+[[renderings]]
+key = "notitiae-1999-tepeyac"
+voice = "own-rendering"
+language = "es"
+locus = "Congregation for Divine Worship, decree Prot. 803/99/L, 25 March 1999, exposition"
+original_source_id = "artifact.holy-see.notitiae.volume-35-numbers-394-395-1999.official-pdf-62901f00"
+original_language = "la"
+original_locus = "Notitiae 35 (1999), nn. 394-395, p. 272 (PDF p. 51), from «Intima haec relatio» to the care of the poor"
+notes = "Read on the page images of the dicastery's facsimile."
+
+# ---- §10 Los estratos documentales
+
+[[renderings]]
+key = "torres-amat-ap-12-1"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+locus = "Ap 12, 1; Torres Amat Apoc 12:1"
+notes = "The whole verse, ending in a colon in the print; the leaf marks the continuation."
+
+[[renderings]]
+key = "sanchez-1648-fundamento"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.miguel-sanchez.imagen-de-la-virgen-maria-1648.mexico-bernardo-calderon-1648.ia-pdf-e15bb6a1"
+locus = "Sánchez 1648, preliminaries, «Fundamento de la historia», PDF pp. 31-32"
+notes = "Original Spanish, not a translation. Transcribed from the page images: long s as s; the abbreviations of que and quando expanded; the print's d[e] completed."
+
+[[renderings]]
+key = "becerra-tanco-1785-cuaderno"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.anonymous.coleccion-de-obras-y-opusculos-guadalupe-1785.madrid-lorenzo-de-san-martin-1785.ia-pdf-9ac0e221"
+locus = "Becerra Tanco, Felicidad de México, 4th ed., in Colección 1785, pp. 550-552 (PDF pp. 572-574)"
+notes = "Original Spanish, not a translation. Read on the page images; one clause on Fernando de Alva's person is omitted and marked."
+
+# ---- §20 El problema del silencio
+
+[[renderings]]
+key = "icazbalceta-1896-sermon"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.joaquin-garcia-icazbalceta.carta-origen-imagen-guadalupe.mexico-1896.ia-pdf-4c6be84f"
+locus = "García Icazbalceta, Carta, § 30, p. 15"
+notes = "Original Spanish. García Icazbalceta's summary of the witnesses' depositions on Bustamante's sermon of 8 September 1556, with his italics."
+
+[[renderings]]
+key = "icazbalceta-1896-enriquez"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.joaquin-garcia-icazbalceta.carta-origen-imagen-guadalupe.mexico-1896.ia-pdf-4c6be84f"
+locus = "García Icazbalceta, Carta, § 20, p. 9"
+notes = "Original Spanish. His summary of Viceroy Martín Enríquez's letter; he dates it 25 September 1575, O'Gorman 23 September."
+
+[[renderings]]
+key = "sahagun-icazbalceta-1896-tonantzin"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.joaquin-garcia-icazbalceta.carta-origen-imagen-guadalupe.mexico-1896.ia-pdf-4c6be84f"
+locus = "Sahagún, Historia general, book XI, as printed in García Icazbalceta, Carta, § 17, pp. 7-8, left column"
+notes = "Original Spanish of Sahagún, quoted at second hand from García Icazbalceta's edition; his italics marking what a Puebla writer cut are not reproduced, and the list of pilgrims is omitted and marked."
+
+[[renderings]]
+key = "non-est-equidem-1754-suplica"
+voice = "own-rendering"
+language = "es"
+locus = "Petition of Juan Francisco López, transcribed in Non est equidem, 1754"
+original_source_id = "artifact.anonymous.coleccion-de-obras-y-opusculos-guadalupe-1785.madrid-lorenzo-de-san-martin-1785.ia-pdf-9ac0e221"
+original_language = "la"
+original_locus = "Colección 1785, p. 12 (PDF p. 34), from «Sanctitati Vestrae humillime offert, doletque» to «quae modo collegit»"
+notes = "Read on the page image."
+
+[[renderings]]
+key = "icazbalceta-1896-silencio"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.joaquin-garcia-icazbalceta.carta-origen-imagen-guadalupe.mexico-1896.ia-pdf-4c6be84f"
+locus = "García Icazbalceta, Carta, § 28, p. 13"
+notes = "Original Spanish, with his italics."
+
+# ---- §30 La disputa sobre la historicidad
+
+[[renderings]]
+key = "icazbalceta-1896-pieza"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.joaquin-garcia-icazbalceta.carta-origen-imagen-guadalupe.mexico-1896.ia-pdf-4c6be84f"
+locus = "García Icazbalceta, Carta, § 68, p. 40 (PDF p. 57)"
+notes = "Original Spanish, read on the page image; the list of dramatic episodes is omitted and marked."
+
+# ---- §40 San Juan Diego
+
+[[renderings]]
+key = "aas-1990-haud-multae"
+voice = "own-rendering"
+language = "es"
+locus = "John Paul II, Cultus liturgicus in honorem Beati Ioannis Didaci conceditur, biography"
+original_source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-82-1990.vatican-ocr-pdf-629766ef"
+original_language = "la"
+original_locus = "AAS 82 (1990), 854, from «Haud multae sunt notitiae» to «quae anno MDXLVIII evenit»"
+
+[[renderings]]
+key = "aas-2002-decretum-praeambulum"
+voice = "own-rendering"
+language = "es"
+locus = "Congregation for the Causes of Saints, Decretum super miraculo for Juan Diego, 20 December 2001, opening"
+original_source_id = "artifact.acta-papal-archives.aas.094.vatican-pdf-2605b08b"
+original_language = "la"
+original_locus = "AAS 94 (2002), 488, from «Beatus Ioannes Didacus Cuauhtlatoatzin» to «rebus humanis est ereptus»"
+
+# ---- §50 La imagen
+
+[[renderings]]
+key = "cabrera-1785-cuatro-especies"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.anonymous.coleccion-de-obras-y-opusculos-guadalupe-1785.madrid-lorenzo-de-san-martin-1785.ia-pdf-9ac0e221"
+locus = "Cabrera, Maravilla americana, in Colección 1785, pp. 668-669 (PDF pp. 690-691)"
+notes = "Original Spanish, read on the page images; the short quotation that follows in the prose is from p. 669-670 (PDF pp. 691-692)."
+
+# ---- §70 La recepción eclesial
+
+[[renderings]]
+key = "aas-1910-patrocinio"
+voice = "own-rendering"
+language = "es"
+locus = "Pius X, brief of 16 June 1910"
+original_source_id = "artifact.acta-papal-archives.aas.002.historical-text-270bc227"
+original_language = "la"
+original_locus = "AAS 2 (1910), 569, from «proposuit, ut a Mexico iusiurandum renovaretur» to «auctoritate sua confirmaverit»"
+
+[[renderings]]
+key = "ass-1892-estatuas"
+voice = "own-rendering"
+language = "es"
+locus = "Congregation of Rites, Mexicana. Dubium quoad collocationem statuarum in Ecclesia, 15 July 1892"
+original_source_id = "artifact.acta-papal-archives.ass.025.historical-text-0cd99634"
+original_language = "la"
+original_locus = "ASS 25 (1892-1893), 116-117, from «in memorati templi» to «non exponantur super altare»"
+
+[[renderings]]
+key = "aas-1976-mirabile"
+voice = "own-rendering"
+language = "es"
+locus = "Paul VI, letter Gaudio spiritali to Cardinal Miranda y Gómez, 29 September 1976"
+original_source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-68-1976.vatican-ocr-pdf-b0101e98"
+original_language = "la"
+original_locus = "AAS 68 (1976), 602, from «Est quidem mirabile» to «vivendi copiam adipisceretur»"
+
+[[renderings]]
+key = "aas-1976-arausicana"
+voice = "own-rendering"
+language = "es"
+locus = "Paul VI, brief of 19 July 1976 on the patronage of the diocese of Orange in California"
+original_source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-68-1976.vatican-ocr-pdf-b0101e98"
+original_language = "la"
+original_locus = "AAS 68 (1976), 550-551, from «Cum Nobis conscii essemus» to «Villelmi R. Johnson, illius dioecesis Episcopi» and from «de Apostolica Nostra potestate» to «liturgicis privilegiis»"
+
+# ---- §80 Lo que obliga y lo que no
+
+[[renderings]]
+key = "torres-amat-1-tim-2-5"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-61-1-timoteo-89760517"
+locus = "1 Tim 2, 5; Torres Amat 1Tim 2:5"
+notes = "The whole verse, ending in a colon in the print; the leaf marks the continuation."
+
+[[renderings]]
+key = "torres-amat-jn-2-5"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+locus = "Jn 2, 5; Torres Amat John 2:5"
+notes = "The whole verse."
