@@ -1,0 +1,26 @@
+\usepackage{ragged2e}
+\usepackage{titlesec}
+
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{3em}
+
+\titleformat{\section}
+  {\Large\bfseries}{\thesection}{0.55em}{}
+\titleformat{\subsection}
+  {\large\bfseries}{\thesubsection}{0.55em}{}
+
+% The thesis opens the body directly as prose: no box and no label, as the
+% reader-first rule of guidance/editorial.md requires.
+\newcommand{\historythesis}[1]{#1\par}
+
+\newcommand{\evidenceframe}[3]{%
+  \begin{studyframe}
+  \textbf{Testimonio.} #1\par
+  \textbf{Qué acredita.} #2\par
+  \textbf{Límite.} #3
+  \end{studyframe}}
+
+\newcommand{\claimcheck}[2]{%
+  \begin{studybox}{Examen de la afirmación. #1}
+  #2
+  \end{studybox}}

@@ -1,0 +1,59 @@
+# CPH-02 · Testimonios y alcance de las afirmaciones
+
+D designa el Official Catholic Directory. Las imágenes y años corresponden al cotejo documentado en la auditoría. La guía de edificios y la cronología se apoyan en los mismos testimonios del cuerpo.
+
+| Pasaje | Fuente, fecha y naturaleza | Certeza y límite |
+| --- | --- | --- |
+| 00, 40. Delegación reiterada, Hanna en Ukiah, posible ayuda del hermano Paschal, Fenelon elige a Brunton y calcula misa semanal en Willits y Hopland | Carta archivada IE CA WA/1/4/10, extracto de junio de 1923 | Alta para el encargo y la previsión. Fecha propuesta por el archivo. No es decreto ni registro de cada misa. |
+| 10. Tierra de los pomo, protección de los recursos, ranchería de 1909 | Historia de Sherwood Valley Band, «About Us» | Alta como autorrepresentación actual. La orden federal tiene fecha posterior al arraigo. |
+| 10, 60. Tierra de los yuki, desplazamientos forzados, reserva desde 1856, muertes en el camino, constitución de 1936, matrimonios y seis pueblos nombrados | Historia de Round Valley Indian Tribes, «About Us», últimos párrafos | Alta como historia de la propia comunidad. D no da fe de la experiencia de los pueblos. |
+| 10. Ganadería, bosques, corteza, 1888 incorporación, ferrocarril en noviembre de 1901 vía Ukiah, carretera 101 | Plan municipal 2022 pp. 12–13, Visit Willits y recopilación histórica de 1979, noticia del 15 de noviembre | Alta en conjunto, media para fecha del tren. No se postula causa de la misión. |
+| 10, 60. Municipio en 1900, 1910, 1920, 1930, 1940, 1950 y 1960 | Tablas censales de California, Willits. 791, 1149, 1468, 1424, 1625, 2091 y 3410 habitantes | Alta para los cortes municipales. No se usan como padrón parroquial. |
+| 20. O’Grady en Ukiah con Hopland y hospital, sin Willits | D 1903 p. 172 n231 | Alta para esa entrada. No excluye presencia católica. |
+| 20, 92. Duffy y la primera mención de Willits, Fesenmeyer y el nombre de San Antonio, Quinn en Ukiah | D 1906 p. 182 n311. D 1910 p. 206, hoja de búsqueda 266. D 1911 p. 214. D 1923 p. 201 n280 | Alta. Cuatro reservas en 1910, localidades y estaciones en 1911, cinco reservas en 1923. Son responsables desde Ukiah. |
+| 20, 50. Brennan en la costa en septiembre de 1903, Ukiah en diciembre de 1912, cambio de provincia en 1920 y afiliación en 1924 | Ficha biográfica de Brennan y memoria parroquial de Elk | Alta para la cronología retrospectiva. Willits es destino de 1928. |
+| 00, 30, 85, 87, 92, 93. Iglesia para el 4 de abril de 1921, interior el 7 de mayo, primera comunión y grupo de confirmación con Riordan ese año | Fichas fotográficas IE CA WA/4/3/17, 4/9/4, 4/9/24 y 4/9/6 | Alta como atribución de archivo, sin deducir dedicación, domicilio, oficio ni ministro de la confirmación. |
+| 30, 93. Riordan y trabajadores de la industria maderera de Willits. Pascua de 1921 | IE CA WA/4/7/52, descripción y anotación del reverso | Alta para los datos transmitidos por la ficha. No se atribuye a los trabajadores un acto de culto ni se concreta el lugar de la toma. |
+| 30. Majestic, película muda Confession de siete rollos y función de 25 junio 1921. Boleto con 346,75 dólares | IE CA WA/7/14/3 y 4, objetos coetáneos descritos | Alta para el anuncio y la anotación. Uso de la cifra incierto. |
+| 30. Quinn a cargo de obra en Willits, labor entre los pomo y ministerio en Ukiah desde 1922, bendición de Santa María el 25 de marzo de 1924, Nebraska en 1925 | Ficha de Quinn y D 1923 | Media para atribución de obra. La foto de 1921 exige dejar abierta la etapa constructiva. |
+| 40. Datos de Brunton, Kilkenny 1894, Cork 1919 y Roseburg, nombre en D 1925, casa junto a la iglesia y visita en 1926 | Ficha de Brunton, D 1924 y 1925, IE CA WA/4/3/18 y 4/6/17 | Alta según archivos. Se desconoce la ocasión de la visita. |
+| 50. Jubileo de Brennan en 1929, votos y asistentes Riordan, Roche, Sharkett y O’Callaghan | IE CA WA/7/14/1, recorte de prensa catalogado | Alta para relato de la fiesta y telegramas. |
+| 50. Unas 50 familias, 25–35 alumnos, 60–75 asistentes, dos misas de mayo a octubre a las ocho y diez, una en invierno, campamento de junio y julio con 80 católicos | IE CA WA/7/14/2, resumen de informe contemporáneo, párrafos 1 y 2 | Alta como resumen, fecha aproximada hacia 1929. No sumar grupos ni deducir cifras anuales. |
+| 50. Asignación de 25 dólares al mes, comidas de los Van Cleemput, más de 3000 dólares en obras y 1900 de deuda al Bank of Italy | IE CA WA/7/14/2, párrafos 2 y 3 | Alta para el contenido comunicado por el archivo. No se diagnostica solvencia. |
+| 60. Estación en Covelo en 1935, con Sherwood y Laytonville en 1941, omisión en 1960 | D 1935 p. 171, 1941 p. 233 y 1960 p. 253 | Alta para la clasificación, sin inferir frecuencia ni cese. |
+| 70. Nueva diócesis con seis condados, catedral y provincia, traslado de documentos, decisión de 13 enero y fecha diocesana de 21 febrero de 1962, Maher primer obispo | Juan XXIII, Ineunte vere, AAS 54 pp. 839–841. Santa Rosa, Past Bishops y Description and Statistics | Alta para constitución y fechas distinguidas. No se examinó el acta local de ejecución. |
+| 70. Willits en Santa Rosa con capuchinos en 1963 y 1968, Culligan y Reina de la Paz en 1969, 61 West San Francisco Avenue en 1970 | D 1963 p. 712 y comunidades, D 1968 p. 783, D 1969 p. 793, D 1970 p. 801. Historia parroquial de Elk | Alta para sucesión de entradas. Sin fecha exacta del relevo o de compra de la propiedad. |
+| 80. Nichols en Willits, Clearlake en 1997, Mendocino en 2005 | Reseña de Santa Rosa y semblanza de 2010 | Alta para la distinción de localidades. Se prefiere el cargo de D y Santa Rosa. |
+| 85. Misas dominicales en inglés y español, miércoles en español, organización y dos años de catequesis para primera comunión y para confirmación. Covelo, 23300 Foothill Boulevard, segundo y cuarto sábados a las nueve | Parroquia, bienvenida, liturgia, sacramentos y organizaciones. Santa Rosa, fichas de ambas localidades | Alta al 16 de diciembre de 2026. El horario de la ficha general de Covelo es menos preciso. |
+| 85. Visita prevista de Vasa el 17 de abril a las 17 horas | Calendario 2026, Santa Rosa | Alta para programación, sin constancia del número confirmado. |
+| 85. Cena, 90 personas en mesas de ocho, saludo del padre Aaron, estimación de 150 familias de Carter, becas, ventas, Guadalupe con mariachi, recuperación después de la pandemia | Willits Weekly, agenda de octubre y crónica de Mathew Caine del 14 noviembre 2024, pp. 3–4 | Media como noticia local atribuida. Sin padrón ni continuidad étnica demostrada. |
+| 87. 1923 frente a 1903 | D 1941, 1960, 1963, 1968 y 1969. Santa Rosa 2024 p. 55 frente a 2026 p. 54 y buscador de parroquias | Alta para la discrepancia y para 1923 como año de residencia. No se identifica la razón del cambio. |
+
+## Sucesión y vacíos
+
+| Años o fecha de la fuente | Persona y cargo | Fuente y límite | Certeza |
+| --- | --- | --- | --- |
+| Hacia junio de 1923. Años 1924 y 1925 | Ambrose Brunton, capuchino. Primer párroco capuchino irlandés. Rector en D. | Carta de Fenelon, IE CA WA/1/4/10, y ficha de Brunton. D 1924, p. 210, y 1925, p. 214, n369, «Brenton». Pistas de 1926 a 1928. | Alta con la fecha aproximada de la carta |
+| Octubre de 1928 | Sebastian Brennan, capuchino destinado a Willits. | Ficha de Brennan. Jubileo en 1929, IE CA WA/7/14/1. Solo el texto de búsqueda de 1929 a 1934 lo llama rector. En 1934 pasa a Santa Inés. | Alta para el destino, indicio para rector |
+| 1935 | Finbarr O'Callaghan, capuchino. Rector en D y párroco en su ficha. | D 1935, p. 171, n230. Regresó a Irlanda en 1936 según la ficha. La entrada de 1936 sigue sin verificar. | Alta para el año y el regreso |
+| 1937 | Urban Riordan, capuchino, rector. | D 1937, p. 184, n243. | Alta para 1937 |
+| 1938 y 1941 | Celestine Quinlan, capuchino. Rector y luego párroco en D. | D 1938, p. 218, n269, y 1941, p. 233, n320. Pistas de 1939 y 1940 y de 1942 y 1943. | Alta solo para las dos páginas |
+| 1940 | Sylvan Murphy, posible administrador. | Solo el texto de búsqueda de D 1940. Figura también Quinlan. Queda por confirmar. | Baja |
+| Hacia 1943–1947 | Alban Cullen, capuchino. Ministerio local. | Ficha personal. No precisa el cargo en los años en que aparece Ahern. | Media para el intervalo, sin oficio probado |
+| 1944 | Donatus Ahern, capuchino, párroco. | D 1944, p. 265, n360. Pistas de 1945 a 1948. | Alta para 1944 |
+| 1949 y 17 de junio de 1954 | Isidore Kennedy, capuchino. Párroco según su ficha desde 1954. | D 1949, p. 201, n342, ya lo nombra. Falta 1950. Pistas de 1951 a 1956. La ficha fecha el nombramiento en 1954 y el traslado a Ukiah en 1957. Persiste la discrepancia. | Alta para la página y el nombramiento por separado |
+| 1957 | Celestine Quinlan, capuchino mencionado en la entrada. | D 1957, p. 242, n405. | Alta para la mención |
+| 1958 y 1960 | Alban Cullen, capuchino mencionado en la entrada. | D 1958, p. 246, n411, y 1960, p. 253, n396. Falta 1959. Pistas de 1961 y 1962. | Alta para ambas páginas |
+| 1963 y 1968 | Celestine Quinlan, capuchino mencionado en la entrada. | D 1963, p. 712, n845, y 1968, p. 783, n898. Los años intermedios se conocen solo por el texto de búsqueda. | Alta para ambas páginas |
+| 1969 y 1970 | Michael A. Culligan, sacerdote diocesano mencionado en la entrada. | D 1969, p. 793, n898, y 1970, p. 801, n892. Pistas de 1971 a 1973. Sin fecha exacta del relevo. | Alta para ambas páginas |
+| 1974 | Norman Van Sile, sacerdote mencionado en la entrada. | D 1974, p. 814, n897. Pistas de 1975, 1978 y 1979. Fragmentos e índices de 1976 y 1977. | Alta para 1974 |
+| 1980 | Roger A. Lamoureux, sacerdote mencionado en la entrada. | D 1980, p. 880, n947. Pista de 1981. | Alta para 1980 |
+| 1982 | Brendan G. Hanratty, sacerdote mencionado en la entrada. | D 1982, p. 886, n979. Pista de 1983. | Alta para 1982 |
+| 1984 | Monseñor James Walsh, sacerdote mencionado en la entrada. | D 1984, p. 811, n870. El texto de búsqueda de 1985 a 1992 permite seguir el apellido y añade más adelante la inicial E. | Alta para la forma de 1984 |
+| 1993 | Gary Sumpter, administrador. | D 1993, p. 971, n1112, sigla «SPK». La pista de 1994 coincide con la llegada de Nichols. | Alta para 1993 |
+| Desde 1994 según la diócesis. Año 1995 | Louis J. Nichols, administrador. | Reseña de Santa Rosa de 2025 y D 1995, p. 1027, n1190, sigla «SY». Pista de 1996. La semblanza de 2010 lo llama párroco de 1994 a 1997. | Alta para administrador, media para la salida |
+| 1997 | Relevo incierto, sin entrada fiable. | La semblanza de Nichols en la prensa y el obituario de Logan permiten aproximar el relevo. La fecha exacta sigue abierta. | Media como aproximación |
+| 1998 | Gary W. Logan, administrador. | D 1998, p. 1137, n1292. Pistas de 1999 y 2000. El obituario de 2020 le atribuye tres años en Willits y sitúa en 2000 el traslado a Oxnard. | Alta para 1998, media para el período |
+| Desde la salida de Logan hasta julio de 2009 | Sucesión incompleta, cargos sin determinar. | Faltan directorios accesibles y avisos locales suficientes para identificar a los responsables de este período. | Vacío documental |
+| Desde julio de 2009. Salida anunciada en 2016 | Tekleberahan W. Dini, administrador parroquial. Arquidiócesis de Adís Abeba, Etiopía. | Avisos de Santa Rosa en «Official Appointments», abril de 2016, entrada de Dini. Se comunica su regreso a Denver sin fecha de partida. | Alta para oficio e inicio, sin día de salida |
+| 18 de marzo de 2016. Años 2024 y 2026 | Arogyaiah (Aaron) Bandanadam, Misioneros de la Fe. Administrador parroquial. Párroco en el anuario de 2026. | «Official Appointments», abril de 2016. Missionari della Fede, boletín 13, diciembre de 2018, p. 4. Santa Rosa, 2024, p. 55, y 2026, p. 54. El buscador diocesano del 16 de diciembre de 2026 sigue dando el título de administrador. | Alta para los títulos y fechas publicados, sin acta del cambio |

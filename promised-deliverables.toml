@@ -9,7 +9,19 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "wave-6"
   criterion = "Nine U.S. Spanish works comprise two philosophical essays, three biographies and four Marian studies."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/es-us/faith/against-the-instrumentalists/publication.toml",
+    "src/gpt/articles/es-us/faith/in-defense-of-the-particular/publication.toml",
+    "src/gpt/biographies/es-us/tertullian/publication.toml",
+    "src/gpt/biographies/es-us/origen/publication.toml",
+    "src/gpt/biographies/es-us/saint-robert-bellarmine/publication.toml",
+    "src/gpt/theology/es-us/mariology/la-salette/publication.toml",
+    "src/gpt/theology/es-us/mariology/rue-du-bac/publication.toml",
+    "src/gpt/theology/es-us/mariology/ark-of-the-covenant/publication.toml",
+    "src/gpt/theology/es-us/mariology/immaculate-conception/publication.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "wave-7"
@@ -19,7 +31,21 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "wave-8"
   criterion = "Eleven U.S. Spanish works comprise four Faith essays, the heresies reference, two parish histories, three institute histories and the history of Catholic exorcism."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/es-us/faith/reading-metaphysics/publication.toml",
+    "src/gpt/articles/es-us/faith/what-the-church-asks/publication.toml",
+    "src/gpt/articles/es-us/faith/council-missal-and-crisis/publication.toml",
+    "src/gpt/articles/es-us/faith/freemasonry-and-the-catholic-church/publication.toml",
+    "src/gpt/theology/es-us/heresies/heresies-in-catholic-history/publication.toml",
+    "src/gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee/publication.toml",
+    "src/gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits/publication.toml",
+    "src/gpt/history/es-us/traditional-priestly-institutes/01-sspx/publication.toml",
+    "src/gpt/history/es-us/traditional-priestly-institutes/02-fssp/publication.toml",
+    "src/gpt/history/es-us/traditional-priestly-institutes/03-icksp/publication.toml",
+    "src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/publication.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "escriva"

@@ -1,0 +1,475 @@
+schema = 2
+record_type = "bindings"
+document = "theology/es-us/mariology/ark-of-the-covenant"
+
+[[bindings]]
+source_id = "artifact.second-vatican-council.lumen-gentium.2026-12-14-vatican-es.html-4a5d235a"
+loci = ["56", "60-62"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Cooperación libre de María, dependencia de la única mediación del Verbo hecho carne y oración maternal."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:2aa1e81afe7208014b87967ba9a41cec5d5f9ee1d2ff2803131bcd3965e6ee2d"
+
+[[bindings]]
+source_id = "artifact.holy-see.mater-populi-fidelis.2026-12-14-vatican-es.html-80099130"
+loci = ["34", "37"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "La Madre pide a Cristo en Caná. Participación en la misericordia divina y vida sacramental de la Iglesia."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:c90481d8c193b96dc5ca4f3db605b6a12272bab9637009575160bbf9e986bae2"
+
+[[bindings]]
+source_id = "work.catholic-church.catechism"
+loci = ["65-67", "464-469", "490-507", "966-970", "2676"]
+role = "official-control"
+states = ["cataloged"]
+context = "Una persona y dos naturalezas, maternidad, virginidad, santificación, gloria e intercesión. El título de arca en el avemaría."
+
+[[bindings]]
+source_id = "work.pius-ix.ineffabilis-deus"
+loci = ["definition"]
+role = "official-control"
+states = ["cataloged"]
+context = "Definición y antecedentes pontificios y tridentino."
+
+[[bindings]]
+source_id = "work.pius-xii.munificentissimus-deus"
+loci = ["12", "16-27", "44"]
+role = "official-control"
+states = ["cataloged"]
+context = "Predicación, liturgia, tipología y objeto de la definición."
+
+[[bindings]]
+source_id = "work.paul-vi.marialis-cultus"
+loci = ["6", "26"]
+role = "official-control"
+states = ["cataloged"]
+context = "Anunciación, títulos de arca y templo y obra del Espíritu."
+
+[[bindings]]
+source_id = "work.papal.john-paul-ii.hf-jp-ii-exh-15081989-redemptoris-custos"
+loci = ["18-20"]
+role = "official-control"
+states = ["cataloged"]
+context = "Entrega de los esposos."
+
+[[bindings]]
+source_id = "work.francis.misericordiae-vultus"
+loci = ["24"]
+role = "official-control"
+states = ["cataloged"]
+context = "Preparación de María como arca de la alianza."
+
+[[bindings]]
+source_id = "work.second-vatican-council.dei-verbum"
+loci = ["11-12", "16"]
+role = "official-control"
+states = ["cataloged"]
+context = "Lectura de los Testamentos y sentido literal."
+
+[[bindings]]
+source_id = "work.second-vatican-council.gaudium-et-spes"
+loci = ["48-49"]
+role = "official-control"
+states = ["cataloged"]
+context = "Bondad de la unión conyugal."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+loci = ["III.27.2.reply-2", "III.27.5.corpus", "III.28.1.corpus", "III.28.2.corpus", "III.28.3.corpus", "III.29.2.corpus", "III.35.4.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Límites de la tesis sobre el pecado original, dones de María, virginidad y desposorios, unidad de la persona."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+
+[[bindings]]
+source_id = "work.john-duns-scotus.ordinatio"
+loci = ["III, d. 3, pars 1, q. 1"]
+role = "context"
+states = ["cataloged"]
+context = "Redención por preservación."
+
+[[bindings]]
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.luke-main-102d65ec"
+loci = ["1:28", "1:35", "1:39", "1:41", "1:42", "1:43", "1:44", "1:56"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Formas del relato de la Visitación y de la Anunciación. Se transcriben y explican algunas."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:c3c79e8b08ce2bf3117f3d480c4527f4fae6893718b86cb7011b79bc1db5bf81"
+
+[[bindings]]
+source_id = "artifact.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton.verse-text-09-1-samuel-040d3206"
+role = "context"
+states = ["cataloged"]
+context = "Comparación de variantes y léxico griego por pasaje. La fuente y sus limitaciones se detallan en la investigación de la edición de estudio en inglés. No se redistribuyen los textos modernos ni se da una cifra total del Antiguo Testamento."
+loci = ["1Sam.5.10-6.17"]
+
+[[bindings]]
+source_id = "artifact.james-tauber.morphgnt-sblgnt.version-6.12-aaed91e.lemma-field-projection-9135bfb2"
+loci = ["Luke 1:42"]
+claim_keys = ["unique-verb"]
+role = "textual-control"
+states = ["cataloged", "acquired", "searched"]
+context = "Lematización de MorphGNT, licencia CC BY-SA 3.0. Verificación de la distribución en el Nuevo Testamento, separada del texto del SBLGNT."
+search_scope = "All 27 canonical-order MorphGNT book files in commit aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d, projected as one exact final-field lemma per physical line."
+searched_on = "2026-12-16"
+search_mode = "raw-line-literal-case-sensitive-v1"
+query = "ἀναφωνέω"
+method = "Recuento directo de las líneas iguales al lema en la proyección guardada. Confrontación de las formas de Lc 1 con el texto griego."
+matching_line_count = 1
+source_fingerprint = "sha256:0031ee993a421df3267bc35850b9d5d6555e0406d4dc13328abe37de3d92f7e1"
+
+[[bindings]]
+source_id = "artifact.james-tauber.morphgnt-sblgnt.version-6.12-aaed91e.lemma-field-projection-9135bfb2"
+loci = ["Matthew 17:5", "Mark 9:7", "Luke 1:35", "Luke 9:34", "Acts 5:15"]
+claim_keys = ["overshadowing", "unique-verb"]
+role = "textual-control"
+states = ["cataloged", "acquired", "searched"]
+context = "Lematización de MorphGNT, licencia CC BY-SA 3.0. Verificación de la distribución en el Nuevo Testamento, separada del texto del SBLGNT."
+search_scope = "All 27 canonical-order MorphGNT book files in commit aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d, projected as one exact final-field lemma per physical line."
+searched_on = "2026-12-16"
+search_mode = "raw-line-literal-case-sensitive-v1"
+query = "ἐπισκιάζω"
+method = "Recuento directo de las líneas iguales al lema en la proyección guardada. Confrontación de las formas de Lc 1 con el texto griego."
+matching_line_count = 5
+source_fingerprint = "sha256:0031ee993a421df3267bc35850b9d5d6555e0406d4dc13328abe37de3d92f7e1"
+
+[[bindings]]
+source_id = "artifact.james-tauber.morphgnt-sblgnt.version-6.12-aaed91e.lemma-field-projection-9135bfb2"
+loci = ["Luke 1:41", "Luke 1:44", "Luke 6:23"]
+claim_keys = ["david-john-leaping", "unique-verb"]
+role = "textual-control"
+states = ["cataloged", "acquired", "searched"]
+context = "Lematización de MorphGNT, licencia CC BY-SA 3.0. Verificación de la distribución en el Nuevo Testamento, separada del texto del SBLGNT."
+search_scope = "All 27 canonical-order MorphGNT book files in commit aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d, projected as one exact final-field lemma per physical line."
+searched_on = "2026-12-16"
+search_mode = "raw-line-literal-case-sensitive-v1"
+query = "σκιρτάω"
+method = "Recuento directo de las líneas iguales al lema en la proyección guardada. Confrontación de las formas de Lc 1 con el texto griego."
+matching_line_count = 3
+source_fingerprint = "sha256:0031ee993a421df3267bc35850b9d5d6555e0406d4dc13328abe37de3d92f7e1"
+
+[[bindings]]
+source_id = "artifact.catss.lxxm-morphology.unicode-fddec9b.github-archive-fddec9b-74c72484"
+role = "context"
+states = ["cataloged"]
+context = "Comparación de variantes y léxico griego por pasaje. La fuente y sus limitaciones se detallan en la investigación de la edición de estudio en inglés. No se redistribuyen los textos modernos ni se da una cifra total del Antiguo Testamento."
+
+[[bindings]]
+source_id = "artifact.centerblc.lxx-text-fabric.rlxx1935-4829f37.github-archive-4829f37-27cbb379"
+role = "context"
+states = ["cataloged"]
+context = "Comparación de variantes y léxico griego por pasaje. La fuente y sus limitaciones se detallan en la investigación de la edición de estudio en inglés. No se redistribuyen los textos modernos ni se da una cifra total del Antiguo Testamento."
+
+[[bindings]]
+source_id = "artifact.eliran-wong.lxx-rahlfs-1935-dataset.a1b5ff1.github-archive-a1b5ff1-113bbb98"
+role = "context"
+states = ["cataloged"]
+context = "Comparación de variantes y léxico griego por pasaje. La fuente y sus limitaciones se detallan en la investigación de la edición de estudio en inglés. No se redistribuyen los textos modernos ni se da una cifra total del Antiguo Testamento."
+
+[[bindings]]
+source_id = "edition.swete.old-testament-in-greek.cambridge-vol-1-1909"
+role = "context"
+states = ["cataloged"]
+context = "Comparación de variantes y léxico griego por pasaje. La fuente y sus limitaciones se detallan en la investigación de la edición de estudio en inglés. No se redistribuyen los textos modernos ni se da una cifra total del Antiguo Testamento."
+
+[[bindings]]
+source_id = "artifact.natural-earth.vector-map-data.version-5.1.2-f1890d9f.ne-10m-coastline-6f75ae0e"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["geojson/ne_10m_coastline.geojson"]
+
+[[bindings]]
+source_id = "artifact.natural-earth.vector-map-data.version-5.1.2-f1890d9f.ne-10m-lakes-2d036f53"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["geojson/ne_10m_lakes.geojson"]
+
+[[bindings]]
+source_id = "artifact.natural-earth.vector-map-data.version-5.1.2-f1890d9f.ne-10m-land-1ac90796"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["geojson/ne_10m_land.geojson"]
+
+[[bindings]]
+source_id = "artifact.natural-earth.vector-map-data.version-5.1.2-f1890d9f.ne-10m-rivers-lake-centerlines-bb854a90"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["geojson/ne_10m_rivers_lake_centerlines.geojson"]
+
+[[bindings]]
+source_id = "artifact.natural-earth.terms-of-use.web-2026-08-16.natural-earth-terms-html-e5ca9cd3"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["Terms of Use"]
+
+[[bindings]]
+source_id = "artifact.mapzen.terrain-tiles.joerd-docs-0b867651.formats-md-f37b923b"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["Terrarium"]
+
+[[bindings]]
+source_id = "artifact.mapzen.terrain-tiles.joerd-docs-0b867651.attribution-md-2ce4d341"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["Attribution", "The fine print"]
+
+[[bindings]]
+source_id = "artifact.mapzen.terrain-tiles.joerd-docs-0b867651.documentation-license-md-b91b121a"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["Creative Commons Attribution 4.0 International"]
+
+[[bindings]]
+source_id = "artifact.mapzen.terrain-tiles.aws-open-data-registry-web-2026-08-16.terrain-tiles-html-5ac8eee4"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["Description", "License", "Resources on AWS"]
+
+[[bindings]]
+source_id = "artifact.mapzen.terrain-tiles.joerd-docs-0b867651.data-sources-md-dcf07b15"
+role = "context"
+states = ["cataloged"]
+context = "Fuentes e información sobre derechos de la base física de los mapas procedente de la edición de estudio en inglés. Condiciones particulares y atribuciones en las Referencias y el registro cartográfico."
+loci = ["Source headers", "What is sourced at what zooms?", "Sources native resolution"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-01-genesis-52830a88"
+loci = ["Gen.3.15", "Gen.25.22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "La mujer y su descendencia. Rebeca."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:708818f1b72c2182e1044126b26d04ffed6e645d0b6065a1c419941b48b6c763"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-02-exodo-b5997fb6"
+loci = ["Ex.16.32-34", "Ex.24.3-8", "Ex.25.1-22", "Ex.26.31-35", "Ex.32.15-20", "Ex.34.1-10", "Ex.35.20-35", "Ex.37.1-9", "Ex.40.1-8", "Ex.40.32-36"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Orden, ejecución y presencia del Señor. Versificación histórica en Ex 40."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:5e343679d7f30d30e4cc37eaaea4abef26f3056149b7f413b550a25fa327f3e7"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-03-levitico-e1dc6f49"
+loci = ["Lev.16.2-19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Rito anual de expiación."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:46529566d59d8939048b313357a2c567acc83891aa0e2a8a45d8cd4f87b04744"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-04-numeros-9e0c0f29"
+loci = ["Num.4.1-20", "Num.7.1-9", "Num.7.89", "Num.10.33-36", "Num.14.39-45", "Num.17.1-11", "Num.33.1-49"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Servicio, viaje, altos y testimonio."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:e3112344d20abb94daa5b99db9f146968832e002ffff333ca931f4203d0a1d2d"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-05-deuteronomio-a85ba49b"
+loci = ["Deut.4.12-16", "Deut.10.1-5", "Deut.31.24-26"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Tablas y ley."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:4a3df13af7429a47d53e799ce7d09de05f43e1854909400a843c84f5f77b2218"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-06-josue-d84933d3"
+loci = ["Jos.3.1-17", "Jos.4.1-24", "Jos.6.1-25", "Jos.8.30-35", "Jos.18.1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Paso, Jericó y colocación de la tienda en Siló."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:2aa33c58f5732a0cce1b6b98cef223fc13ab6bf5c867c2d399e21a95c78eaa5f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-07-jueces-a0473e70"
+loci = ["Judg.20.18", "Judg.20.26-28"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Localización de la consulta según la tradición de la Vulgata."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:3f19655e0a0dcec0bdde4b4300148e55fb67e0038b84e5b7753d569239f4c0e1"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-09-1-samuel-91042a43"
+loci = ["1Kings.1.9", "1Kings.2.1-17", "1Kings.2.27-36", "1Kings.3.1-15", "1Kings.4.1-22", "1Kings.5.1-12", "1Kings.6.1-21", "1Kings.7.1-4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Siló, los hijos de Elí, cautiverio y devolución."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:fa9401661b7d49a609c414b3403df9de3691303741ba93e2ce1326ca80f2d5d8"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-10-2-samuel-733e5d3f"
+loci = ["2Kings.6.1-23", "2Kings.7.1-16", "2Kings.11.11", "2Kings.15.23-29", "2Kings.24.21"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Dos traslados, promesa, Urías, Absalón y Arauná. Se cita el versículo 6, 9."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:c06187f3b4bc9396fe6d564fc1180cddfcf83e4698d7888a9910c947a5f6097b"
+claim_keys = ["torres-amat-david-6"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-11-1-reyes-35655957"
+loci = ["3Kings.6.19-28", "3Kings.8.1-53"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "El templo y la oración de Salomón."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:9679e04903eb3fc664dbd79ce072d9195d587df163da81abd09ed4dc8c99adac"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-12-2-reyes-1e6915eb"
+loci = ["4Kings.25.13-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Inventario del saqueo."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:2664df2a7600830a688dfc68d400081d0bee186f6e635941cb95544706175212"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-13-1-cronicas-e415d651"
+loci = ["1Par.13.1-14", "1Par.15.1-28", "1Par.16.1-6", "1Par.16.37-42"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Lectura de la procesión y distinción del culto de Gabaón."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:63e627d96ef7ecbe557914afeea3aa346b9b2eb8c33561c9965e186052d17716"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-14-2-cronicas-d25656f7"
+loci = ["2Par.5.2-14", "2Par.35.3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Dedicación y orden de Josías."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:4d188daf3bd6dc731235eb05f8458e0e59868cde43d63af6d2535e1e5499eb6f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-15-esdras-1ead28d1"
+loci = ["1Esd.1.7-11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Retorno de los vasos sagrados."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:ef6fa0ae5d641b9a61d1616103592fbc63df71aeb33b772c90283ffa9b33b4ab"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Ps.131.8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "El arca y el descanso. Salmo 132 en numeración hebrea."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-28-jeremias-65ceb9ac"
+loci = ["Jer.3.16-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Oráculo de reunión."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:0f800b1446db35cf3952457d2406a182527aeb995a34d5d3f6a7d87b1ef6b01c"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-31-ezequiel-d1f8ea0a"
+loci = ["Ezech.44.1-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "La puerta que mira a oriente."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:fda8b4c71ab96c95ac107d8f0850c651345360f9fac589f1d8e47d39e81af950"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-46-2-macabeos-6d21b98a"
+loci = ["2Mach.2.1-8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "La tradición del escondite."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:ec15679420e5246dbf8b113bfca08ab01f96b6e0b334737df040553f8ccc6f78"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Matt.1.18-25", "Matt.2.13-23"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "José, esposo y custodio."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Luke.1.5-17", "Luke.1.26-56", "Luke.2.1-7", "Luke.2.22-52", "Luke.6.23", "Luke.9.34-35"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Anunciación, Visitación y templo. Cita del versículo 1, 43."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+claim_keys = ["torres-amat-isabel-1"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["John.1.1-18", "John.2.1-11", "John.19.25-27"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Verbo hecho carne, Caná y cruz."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Acts.5.15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Sombra de Pedro."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.11.17-34", "1Cor.15.20-23"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Cena del Señor, fraternidad y resurrección."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.9.1-15", "Heb.10.19-25"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Los bienes de la alianza nueva."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Apoc.11.19", "Apoc.12.1-6", "Apoc.12.17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Dos visiones contiguas y descendencia de la mujer."
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"

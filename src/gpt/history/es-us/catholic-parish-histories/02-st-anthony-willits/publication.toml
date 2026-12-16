@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+pdftitle = 'San Antonio en Willits. Misión, parroquia y una geografía católica del norte del condado de Mendocino'
+pdfsubject = 'De la misión de Ukiah a una comunidad de habla inglesa y española que atiende también a Covelo, California.'
+family-format = 'history/es-us/catholic-parish-histories/parish-history-format'
+title = 'San Antonio en Willits'
+subtitle = 'Misión, parroquia y una geografía católica del norte del condado de Mendocino'
+series-label = 'Relatos históricos'
+series = 'Historias de parroquias católicas \textbullet{} CPH-02'
+
+[document.main]
+body = [
+  'sections/00-domingo',
+  'sections/10-valle',
+  'sections/20-ukiah',
+  'sections/30-cine',
+  'sections/40-carta',
+  'sections/50-invierno',
+  'sections/60-estaciones',
+  'sections/70-diocesis',
+  'sections/80-administradores',
+  'sections/85-guadalupe',
+  'sections/87-nombre',
+  'sections/90-lugares',
+]
+appendices = [
+  { source = 'sections/91-alcance', roles = ['scope-appendix'] },
+  'sections/92-historical-pastors',
+  { source = 'sections/93-cronologia', roles = ['timeline'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]

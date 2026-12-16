@@ -42,7 +42,16 @@ of the sections on prayer and the history of his published writings.
 Each edition includes 27 chronological entries, 26 grouped references and
 a separate assessment of personal memories, traditions and reception.
 The local TeX proofs ran to 15 pages in English and 16 in Spanish.
-Seven studies and the catalogs, inventory, release records and corpus
+
+The remaining two Marian studies, Ambrose, Gregory and both parish
+histories passed the same manuscript checks. The Spanish series use four
+local print formats. The [Ark study](src/gpt/theology/es-us/mariology/ark-of-the-covenant/research/figuras.md)
+keeps two maps and five plates in print with a written route in the reader.
+The [Milwaukee history](src/gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee/research/evidence-map.md)
+presents conflicting accounts of the first rectors. The
+[Willits history](src/gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits/research/evidence-map.md)
+keeps the 1903 and 1923 dates distinct.
+John Chrysostom and the catalogs, inventory, release records and corpus
 index still require integration.
 
 The [Spanish exorcism audit](src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/research/source-audit.md)

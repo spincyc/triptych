@@ -1,0 +1,7 @@
+# San Ambrosio de Milán
+
+Biografía católica para lectores de habla española de Estados Unidos, con interés especial para catequistas, ministros y familias. Un episodio de la carta 20 a Marcelina abre la pregunta por las personas de cuya suerte se ocupaba el gobernador y por las que quedaron dentro o fuera de la solicitud del obispo. La defensa de Cástulo en Milán y la obstaculización de las reparaciones en Calínico hacen posible una comparación fundada en la palabra de Ambrosio.
+
+Desde el nacimiento en la Galia, probablemente en Tréveris, hasta la sepultura en la Pascua de 397, se tratan el servicio civil, la familia, la consagración, la enseñanza trinitaria, la política de las basílicas, la palabra cantada, los misterios de la iniciación, el conflicto con Teodosio y las últimas intercesiones. La vida de la comunidad posterior se aborda mediante la recepción de la tumba, los himnos y la fiesta. Se excluyen la reconstrucción textual de todo el corpus, un veredicto forense sobre reliquias, una atribución global del rito de Milán al siglo IV y la reconstrucción del lenguaje exacto de conversaciones privadas.
+
+Trabajo original en español de Estados Unidos. Fuentes primarias principalmente en latín, control de Agustín en la edición española de los agustinos y de la recepción en actos y documentos eclesiales. Revisión de datos cambiantes al 16 de diciembre de 2026. Los enlaces remiten a obras y traducciones sujetas a sus respectivas condiciones de uso. Una frase breve procede de la versión española pontificia. Sin aprobación eclesiástica propia.

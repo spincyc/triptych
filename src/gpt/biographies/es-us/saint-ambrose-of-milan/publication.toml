@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Ambrosio de Milán"
+pdfsubject = "Vida, obra y memoria eclesial del obispo de Milán"
+title = "San Ambrosio de Milán"
+subtitle = "El gobernador que tuvo que aprender a enseñar"
+kind-line = "Biografía histórica y hagiográfica"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+penalties = "strict"
+closing = "plain"
+body = [
+  'sections/01-cruzar',
+  'sections/02-gobierno',
+  'sections/03-ocho-dias',
+  'sections/04-hermanos',
+  'sections/05-precio',
+  'sections/06-la-curia',
+  'sections/07-las-basilicas',
+  'sections/08-agustin',
+  'sections/09-fuente',
+  'sections/10-teodosio',
+  'sections/11-los-ausentes',
+  'sections/12-la-noche',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['life-narrative', 'scope-appendix'] },
+  { source = 'sections/91-cronologia', roles = ['chronology-display'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]

@@ -1,0 +1,338 @@
+% Deterministic semantic layer for the Ark/New-Ark atlas plates.
+% The cartographic graphite plate supplies geography and relief only.  Every
+% place, route, status, number, label, and typological relation remains TeX.
+%
+% The source raster is one 3800x2436 composite.  Both commands below place it
+% at 31.2x20 cm and clip to one full-width panel at approximately 309 dpi.  The
+% projection rectangles and formulas therefore remain the exact v3 Web
+% Mercator registration while each panel becomes a full-width atlas plate.
+
+\newcommand{\ArkMapStyles}{%
+  \tikzset{
+    arkmap frame/.style={draw=black!62,line width=.55pt},
+    arkmap explicit/.style={draw=black,line width=1.2pt,
+      -{Stealth[length=2.4mm,width=1.7mm]}},
+    arkmap inferred/.style={draw=black,line width=1.1pt,
+      dash pattern=on 5pt off 3pt,-{Stealth[open,length=2.3mm,width=1.6mm]}},
+    arkmap sequence/.style={draw=black!78,line width=.95pt,densely dotted},
+    arkmap corridor/.style={draw=black!26,line width=3.3pt},
+    arkmap uncertain/.style={draw=black!72,line width=.7pt,densely dotted},
+    arkmap nt/.style={draw=black,line width=1.4pt,double=white,
+      double distance=.9pt,dash pattern=on 7pt off 2.5pt,
+      -{Stealth[open,length=2.5mm,width=1.7mm]}},
+    arkmap secure/.style={circle,draw=black,fill=black,inner sep=1.8pt},
+    arkmap probable/.style={circle,draw=black,fill=white,line width=.75pt,
+      inner sep=2.1pt},
+    arkmap traditional/.style={rectangle,rounded corners=.5pt,draw=black,
+      double=white,double distance=.8pt,fill=white,inner sep=2.1pt},
+    arkmap label/.style={fill=white,fill opacity=.94,text opacity=1,
+      inner sep=1.4pt,font=\fontsize{8}{8.7}\selectfont,align=left},
+    arkmap tiny/.style={fill=white,fill opacity=.94,text opacity=1,
+      inner sep=1.1pt,font=\fontsize{7}{7.65}\selectfont,align=left},
+    arkmap number/.style={circle,draw=black,fill=white,line width=.7pt,
+      minimum size=4.5mm,inner sep=.35pt,
+      font=\fontsize{6.3}{6.3}\selectfont\bfseries},
+    arkmap callout/.style={draw=black!72,line width=.5pt,
+      rounded corners=1.2pt,fill=white,fill opacity=.95,text opacity=1,
+      inner sep=3.2pt,font=\fontsize{6.8}{7.5}\selectfont,align=left},
+    arkmap ledger/.style={draw=black!62,line width=.45pt,
+      rounded corners=1pt,fill=white,fill opacity=.96,text opacity=1,
+      inner sep=2.7pt,font=\fontsize{6.4}{7.05}\selectfont,align=left},
+    arkmap key/.style={draw=black!65,line width=.45pt,
+      rounded corners=1pt,fill=white,fill opacity=.97,text opacity=1,
+      inner sep=2.8pt,font=\fontsize{6.15}{6.8}\selectfont,align=left},
+    arkmap region/.style={draw=black!74,line width=.75pt,densely dotted,
+      fill=white,fill opacity=.34},
+    arkmap leader/.style={draw=black!72,line width=.5pt}
+  }%
+}
+
+\newcommand{\ArkMapBase}{%
+  \node[anchor=south west,inner sep=0pt,opacity=.94] at (0,0) {%
+    \includegraphics[width=31.2cm,height=20cm]{theology/mariology/ark-of-the-covenant/artwork/ark-journey-cartographic-graphite-v3.png}};%
+}
+
+% Formulaic EPSG:3857 projection into the source-first regional panel.
+% Longitude is linear.  For latitude phi, M(phi)=ln(tan(45 degrees+phi/2));
+% north-up y is bottom+height*[M(phi)-M(south)]/[M(north)-M(south)].
+\newcommand{\ArkRegionalPoint}[3]{%
+  \pgfmathsetmacro{\arkProjectedX}{%
+    .344842 + 7.141970*((#2)-31.0)/(36.5-31.0)}%
+  \pgfmathsetmacro{\arkMercatorPoint}{ln(tan(45+(#3)/2))}%
+  \pgfmathsetmacro{\arkMercatorSouth}{ln(tan(45+27.4/2))}%
+  \pgfmathsetmacro{\arkMercatorNorth}{ln(tan(45+33.5/2))}%
+  \pgfmathsetmacro{\arkProjectedY}{%
+    .402299 + 9.195402*(\arkMercatorPoint-\arkMercatorSouth)/%
+    (\arkMercatorNorth-\arkMercatorSouth)}%
+  \coordinate (#1) at (\arkProjectedX,\arkProjectedY);%
+}
+
+% Formulaic EPSG:3857 projection into the source-first Levant panel.
+\newcommand{\ArkLevantPoint}[3]{%
+  \pgfmathsetmacro{\arkProjectedX}{%
+    7.865684 + 7.389474*((#2)-33.1)/(36.2-33.1)}%
+  \pgfmathsetmacro{\arkMercatorPoint}{ln(tan(45+(#3)/2))}%
+  \pgfmathsetmacro{\arkMercatorSouth}{ln(tan(45+31.2/2))}%
+  \pgfmathsetmacro{\arkMercatorNorth}{ln(tan(45+33.5/2))}%
+  \pgfmathsetmacro{\arkProjectedY}{%
+    1.754867 + 6.490266*(\arkMercatorPoint-\arkMercatorSouth)/%
+    (\arkMercatorNorth-\arkMercatorSouth)}%
+  \coordinate (#1) at (\arkProjectedX,\arkProjectedY);%
+}
+
+\newcommand{\ArkJourneyRegionalMap}{%
+\begin{tikzpicture}[x=2cm,y=2cm,line cap=round,line join=round]
+  \ArkMapStyles
+  \coordinate (regional-sw) at (.344842,.402299);
+  \coordinate (regional-ne) at (7.486812,9.597701);
+  \path[use as bounding box] (regional-sw) rectangle (regional-ne);
+
+  % Exact point proxies from the registered source record.  The Shittim/Moab
+  % centroid is only a broad-area layout centroid north/east of the Dead Sea.
+  \ArkRegionalPoint{r-sinai}{33.98}{28.56}
+  \ArkRegionalPoint{r-kadesh}{34.42}{30.65}
+  \ArkRegionalPoint{r-shiloh}{35.290}{32.056}
+  \ArkRegionalPoint{r-moab}{35.70}{31.80}
+  \ArkRegionalPoint{r-gilgal}{35.43}{31.86}
+  \ArkRegionalPoint{r-judah}{35.20}{31.65}
+  \ArkRegionalPoint{r-nazareth}{35.30}{32.70}
+
+  % The biblical mountain remains a disputed region.  Jebel Musa is a separate
+  % traditional locator and is not used as the route's evidentiary origin.
+  \coordinate (r-sinai-region) at ($(r-sinai)+(-.22,.18)$);
+  \coordinate (r-sinai-rest) at ($(r-sinai-region)+(.18,.52)$);
+
+  \begin{scope}
+    \clip (regional-sw) rectangle (regional-ne);
+    \ArkMapBase
+
+    \draw[arkmap uncertain] (r-sinai-region) ellipse (.52 and .38);
+    \draw[arkmap region] (r-moab) ellipse (.38 and .50);
+    \draw[arkmap region] (r-gilgal) ellipse (.26 and .22);
+    \draw[arkmap region] (r-judah) ellipse (.43 and .36);
+    \draw[arkmap region] (r-nazareth) ellipse (.24 and .20);
+
+    \draw[arkmap explicit] (r-sinai-region) -- (r-sinai-rest);
+    \draw[arkmap inferred] (r-sinai-rest) -- (r-kadesh);
+    \draw[arkmap inferred] (r-kadesh) -- (r-moab);
+    \draw[arkmap explicit] (r-moab) -- (r-gilgal);
+    \draw[arkmap sequence] (r-gilgal) -- (r-shiloh);
+    \draw[arkmap nt] (r-nazareth) -- (r-judah);
+
+    \node[arkmap traditional] at (r-sinai) {};
+    \node[arkmap number] at ($(r-sinai-region)+(-.27,.25)$) {1};
+    \node[arkmap probable] at (r-kadesh) {};
+    \node[arkmap number] at ($(r-kadesh)+(-.25,.25)$) {2};
+    \node[arkmap number] at ($(r-moab)+(.27,-.25)$) {3};
+    \node[arkmap number] at ($(r-gilgal)+(.25,-.18)$) {4};
+    \node[arkmap secure] at (r-shiloh) {};
+    \node[arkmap number] at ($(r-shiloh)+(-.23,.24)$) {7};
+    \node[arkmap number] at ($(r-nazareth)+(-.23,.23)$) {N1};
+    \node[arkmap number] at ($(r-judah)+(-.28,-.24)$) {N2};
+  \end{scope}
+
+  \draw[arkmap frame] (regional-sw) rectangle (regional-ne);
+  \node[arkmap label,font=\fontsize{10}{10.8}\selectfont\bfseries,
+    anchor=north west] at (.50,9.46) {RECORRIDO GENERAL};
+  \node[arkmap tiny,anchor=north west] at (.50,9.19)
+    {Del Sinaí al Jordán. La visita de María};
+
+  % A single ledger keeps every word away from the route.  Its placement has
+  % no geographical meaning; numbered badges retain the source geometry.
+  \node[arkmap ledger,anchor=north west,text width=4.05cm] at (.51,8.83)
+    {\textbf{ETAPAS}\\
+     \textbf{1} Región del Sinaí o del Horeb\\
+     \quad\raisebox{-.25ex}{\tikz\node[arkmap traditional,minimum size=2.4mm,
+       inner sep=.5pt] {};} Yébel Musa, por tradición\\
+     \textbf{2} Cadés, quizá Tell el-Qudeirat\\
+     \textbf{3} Moab, región de Sitín\\
+     \textbf{4} Zona del Jordán y Guilgal\\
+     \textbf{7} Siló, sitio identificado\\
+     \textbf{N1} Área de Nazaret\\
+     \textbf{N2} Pueblo de la sierra de Judá};
+
+  \node[arkmap callout,anchor=south west,text width=4.4cm] at (.51,.55)
+    {\textbf{El punto de partida.} Se discute dónde situar el monte. El itinerario comienza en la región del Sinaí. La tradición señala el Yébel Musa. Las líneas siguen el relato y dejan abierto el trazado de los caminos.};
+\end{tikzpicture}%
+}
+
+\newcommand{\ArkJourneyLevantMap}{%
+\begin{tikzpicture}[x=2cm,y=2cm,line cap=round,line join=round]
+  \ArkMapStyles
+  \coordinate (levant-sw) at (7.865684,1.754867);
+  \coordinate (levant-ne) at (15.255158,8.245133);
+  % Extra bands above and below the map hold witness and evidence keys without
+  % consuming or colliding with geography.
+  \path[use as bounding box] (7.865684,.38) rectangle (15.255158,9.44);
+
+  \ArkLevantPoint{jericho}{35.44}{31.87}
+  \ArkLevantPoint{shiloh}{35.290}{32.056}
+  \ArkLevantPoint{ashdod}{34.6561}{31.7560}
+  \ArkLevantPoint{gath}{34.8468}{31.7013}
+  \ArkLevantPoint{ekron}{34.8484}{31.7797}
+  \ArkLevantPoint{bethshemesh}{34.9747}{31.7505}
+  \ArkLevantPoint{kj}{35.1036}{31.8094}
+
+  % Region-only or city/sacred-area proxies: no point symbol is used.
+  \ArkLevantPoint{moab}{35.70}{31.80}
+  \ArkLevantPoint{gilgal}{35.43}{31.86}
+  \ArkLevantPoint{ebal}{35.25}{32.22}
+  \ArkLevantPoint{ebenezer}{34.98}{32.10}
+  \ArkLevantPoint{david}{35.230}{31.774}
+  \ArkLevantPoint{temple}{35.235}{31.778}
+  \ArkLevantPoint{nazareth}{35.30}{32.70}
+  \ArkLevantPoint{judah-town}{35.20}{31.65}
+  \ArkLevantPoint{judah-entry}{35.22}{31.72}
+  \ArkLevantPoint{einkarem}{35.16}{31.77}
+
+  \begin{scope}
+    \clip (levant-sw) rectangle (levant-ne);
+    \ArkMapBase
+
+    \draw[arkmap region] (moab) ellipse (.42 and .46);
+    \draw[arkmap region] (gilgal) ellipse (.28 and .24);
+    \draw[arkmap region] (ebal) ellipse (.38 and .30);
+    \draw[arkmap region] (ebenezer) ellipse (.34 and .26);
+    \draw[arkmap region] (david) ellipse (.24 and .18);
+    \draw[arkmap region] (temple) ellipse (.24 and .18);
+    \draw[arkmap region] (nazareth) ellipse (.25 and .21);
+    \draw[arkmap region] (judah-town) ellipse (.52 and .40);
+
+    % Shittim lies east of the lower Jordan, north/east of the Dead Sea.  The
+    % broad-region origin lets the explicit crossing reach Gilgal without
+    % drawing through the lake and remains neither a pin nor an event claim.
+    \draw[arkmap explicit] (moab) -- (gilgal);
+    \draw[arkmap explicit] ($(jericho)+(-.22,-.05)$)
+      arc[start angle=205,end angle=520,x radius=.26,y radius=.19];
+    \draw[arkmap sequence] (gilgal) -- (ebal);
+    \draw[arkmap sequence] (ebal) -- (shiloh);
+    \draw[arkmap inferred] (shiloh) -- (ebenezer);
+    \draw[arkmap inferred] (ebenezer) -- (ashdod);
+    \draw[arkmap explicit] (ashdod) -- (gath);
+    \draw[arkmap explicit] (gath) -- (ekron);
+    \draw[arkmap inferred] (ekron) -- (bethshemesh);
+    \draw[arkmap explicit] (bethshemesh) -- (kj);
+    \draw[arkmap corridor] (kj) -- (david);
+    \draw[arkmap explicit] (kj) -- (david);
+    \draw[arkmap explicit] (david) -- (temple);
+    \draw[arkmap nt] (nazareth) -- (judah-entry);
+
+    \node[arkmap traditional] at (einkarem) {};
+    \node[arkmap secure] at (jericho) {};
+    \node[arkmap secure] at (shiloh) {};
+    \node[arkmap secure] at (ashdod) {};
+    \node[arkmap secure] at (gath) {};
+    \node[arkmap secure] at (ekron) {};
+    \node[arkmap secure] at (bethshemesh) {};
+    \node[arkmap secure] at (kj) {};
+
+    % Compact numbered badges keep the registered points and routes visible.
+    \draw[arkmap leader] (nazareth) -- ($(nazareth)+(-.30,.27)$);
+    \node[arkmap number] at ($(nazareth)+(-.30,.27)$) {N1};
+    \draw[arkmap leader] (ebal) -- ($(ebal)+(-.35,.30)$);
+    \node[arkmap number] at ($(ebal)+(-.35,.30)$) {6};
+    \draw[arkmap leader] (shiloh) -- ($(shiloh)+(.38,.12)$);
+    \node[arkmap number] at ($(shiloh)+(.38,.12)$) {7};
+    \draw[arkmap leader] (ebenezer) -- ($(ebenezer)+(-.42,.12)$);
+    \node[arkmap number] at ($(ebenezer)+(-.42,.12)$) {8};
+    \draw[arkmap leader] (moab) -- ($(moab)+(.36,-.27)$);
+    \node[arkmap number] at ($(moab)+(.36,-.27)$) {3};
+    \draw[arkmap leader] (gilgal) -- ($(gilgal)+(.39,.04)$);
+    \node[arkmap number] at ($(gilgal)+(.39,.04)$) {4};
+    \draw[arkmap leader] (jericho) -- ($(jericho)+(.35,.29)$);
+    \node[arkmap number] at ($(jericho)+(.35,.29)$) {5};
+    \draw[arkmap leader] (ashdod) -- ($(ashdod)+(-.38,.34)$);
+    \node[arkmap number] at ($(ashdod)+(-.38,.34)$) {9};
+    \draw[arkmap leader] (gath) -- ($(gath)+(-.48,-.08)$);
+    \node[arkmap number] at ($(gath)+(-.48,-.08)$) {10};
+    \draw[arkmap leader] (ekron) -- ($(ekron)+(.16,.34)$);
+    \node[arkmap number] at ($(ekron)+(.16,.34)$) {11};
+    \draw[arkmap leader] (bethshemesh) -- ($(bethshemesh)+(.06,-.43)$);
+    \node[arkmap number] at ($(bethshemesh)+(.06,-.43)$) {12};
+    \draw[arkmap leader] (kj) -- ($(kj)+(-.13,.37)$);
+    \node[arkmap number] at ($(kj)+(-.13,.37)$) {13};
+    \draw[arkmap leader] (judah-town) -- ($(judah-town)+(-.12,-.48)$);
+    \node[arkmap number] at ($(judah-town)+(-.12,-.48)$) {N2};
+  \end{scope}
+
+  \draw[arkmap frame] (levant-sw) rectangle (levant-ne);
+  \node[arkmap label,font=\fontsize{10}{10.8}\selectfont\bfseries,
+    anchor=north west] at (7.98,9.33)
+    {EL RECORRIDO DEL ARCA \quad\textbar\quad EL CAMINO DE MARÍA};
+  \node[arkmap callout,anchor=north west,text width=13.6cm,
+    font=\fontsize{6.4}{7}\selectfont] at (7.98,9.03)
+    {\textbf{Variantes en los nombres de lugar.} En Jue 20, el hebreo y la traducción de la Septuaginta de Brenton dan Betel. La Vulgata clementina dice Siló en el v.~18. En 1 Sam 5, el hebreo y la Vulgata dan Ecrón como última ciudad filistea, y Brenton, Ascalón. Se dibuja un solo recorrido.};
+
+  \node[arkmap label,font=\fontsize{9}{9.7}\selectfont\bfseries,
+    anchor=north west] at (7.98,8.12) {DETALLE DEL LEVANTE};
+  \node[arkmap tiny,anchor=north west] at (7.98,7.86)
+    {Lugares identificados y zonas aproximadas. Los trayectos son esquemáticos.};
+
+  % Three atlas columns decode the badges in the otherwise empty northern band.
+  \node[arkmap ledger,anchor=north west,text width=3.55cm] at (8.00,7.58)
+    {\textbf{ETAPAS}\\
+     \textbf{3} Región de Moab y Sitín\\
+     \textbf{4} Jordán y Guilgal\\
+     \textbf{5} Jericó\\
+     \textbf{6} Montes Ebal y Garizín\\
+     \textbf{7} Siló};
+  \node[arkmap ledger,anchor=north west,text width=3.55cm] at (10.40,7.58)
+    {\textbf{ETAPAS}\\
+     \textbf{8} ¿Ebenézer? Zona posible\\
+     \textbf{9} Asdod\\
+     \textbf{10} Gat\\
+     \textbf{11} Ecrón\\
+     \textbf{12} Bet Semes};
+  \node[arkmap ledger,anchor=north west,text width=3.75cm] at (12.80,7.58)
+    {\textbf{ETAPAS}\\
+     \textbf{13} Quiriat Yearín\\
+     \textbf{N1} Zona de Nazaret\\
+     \textbf{N2} Montaña de Judá\\
+     \raisebox{-.25ex}{\tikz\node[arkmap traditional,minimum size=2.4mm,
+       inner sep=.5pt] {};} Ein Karem, por tradición};
+
+  % Jerusalem is below useful station-separation scale.  The leader ties a
+  % schematic sequence to the true city/sacred-area proxies without inventing
+  % geographic distance.
+  \draw[arkmap leader] (david) -- (14.03,2.40);
+  \node[arkmap callout,anchor=north east,text width=3.25cm] at (15.07,2.52)
+    {\textbf{16} Ciudad de David\\[-1pt]
+     \tikz[baseline=-.55ex]{\draw[arkmap explicit] (0,0)--(.65,0);}
+     \textbf{17} Templo\\[-1pt]
+     \emph{fin del recorrido terrestre}};
+
+  % The text-equivalent's stations 14--15 box belongs over this broad corridor.
+  \coordinate (kj-david-corridor) at ($(kj)!.50!(david)$);
+  \draw[arkmap leader] (kj-david-corridor) -- (10.65,2.37);
+  \node[arkmap callout,anchor=north east,text width=5.05cm] at (10.65,2.50)
+    {\textbf{14} Peres Uzá, sin ubicar.\\[-1pt]
+     \textbf{15} Obed Edom, tres meses. Lugar incierto.\\[-1pt]
+     Entre Quiriat Yearín y Jerusalén. El gentilicio «geteo» no permite situar la casa.};
+
+  \node[arkmap key,anchor=south west,text width=8.0cm] at (7.98,.43)
+    {\textbf{TRAYECTOS}\\[-1pt]
+      \tikz[baseline=-.5ex]{\draw[arkmap explicit] (0,0)--(.62,0);}
+      viaje narrado\quad
+      \tikz[baseline=-.5ex]{\draw[arkmap inferred] (0,0)--(.62,0);}
+      \mbox{inferencia}\\[-1pt]
+      \tikz[baseline=-.5ex]{\draw[arkmap sequence] (0,0)--(.62,0);}
+      \mbox{sitios citados}\quad
+      \tikz[baseline=-.5ex]{\draw[arkmap corridor] (0,0)--(.62,0);
+        \draw[arkmap explicit] (0,0)--(.62,0);}
+      \mbox{tramo sin ubicar}\\[-1pt]
+      \tikz[baseline=-.5ex]{\draw[arkmap nt] (0,0)--(.62,0);}
+      \mbox{María de camino a la región indicada}};
+  \node[arkmap key,anchor=south east,text width=5.15cm] at (15.14,.43)
+    {\textbf{LUGARES}\\[-1pt]
+      \tikz[baseline=-.65ex]{\node[arkmap secure] {};}
+      \mbox{sitio identificado}\quad
+      \tikz[baseline=-.65ex]{\node[arkmap probable] {};}
+      \mbox{posible lugar}\\[-1pt]
+      \tikz[baseline=-.65ex]{\node[arkmap traditional,minimum size=2.4mm,
+        inner sep=.5pt] {};}
+      \mbox{tradición}\quad
+      \tikz[baseline=-.6ex]{\draw[arkmap region] (0,0) ellipse (.15 and .09);}
+      \mbox{zona amplia}\\[-1pt]
+      \textbf{14--15} sin ubicación conocida};
+\end{tikzpicture}%
+}

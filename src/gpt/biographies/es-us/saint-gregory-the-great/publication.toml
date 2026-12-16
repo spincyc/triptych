@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Gregorio Magno"
+pdfsubject = "De la casa del Celio a la Cátedra de Pedro. La oración y el gobierno en la vida de Gregorio I"
+title = "San Gregorio Magno"
+subtitle = "El monje a quien le confiaron el pan de Roma"
+kind-line = "Biografía histórica"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+penalties = "strict"
+closing = "plain"
+body = [
+  'sections/01-la-casa',
+  'sections/02-el-monje',
+  'sections/03-la-ciudad',
+  'sections/04-el-pastor',
+  'sections/05-las-pesas',
+  'sections/06-la-guardia',
+  'sections/07-el-obispo',
+  'sections/08-los-anglos',
+  'sections/09-el-ultimo-invierno',
+  'sections/10-la-memoria',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['life-narrative', 'scope-appendix'] },
+  { source = 'sections/91-cronologia', roles = ['chronology-display'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]

@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'La Inmaculada Concepción de la Virgen María. La gracia del primer instante y la fiesta del 8 de diciembre'
+pdfsubject = 'Estudio del dogma y de la solemnidad en el rito romano'
+title = 'La Inmaculada Concepción de la Virgen María'
+subtitle = 'La gracia del primer instante y la fiesta del 8 de diciembre'
+kind-line = 'Estudio del dogma y de la solemnidad en el rito romano'
+note = 'La redención de María, la fe de la Iglesia y la celebración en los Estados Unidos'
+emergencystretch = '2.5em'
+tocdepth = '1'
+body = [
+  'sections/01-gracia',
+  'sections/02-palabra',
+  'sections/03-figuras',
+  'sections/04-memoria',
+  'sections/05-escuela',
+  'sections/06-definicion',
+  'sections/07-calendario',
+  'sections/08-misa',
+  'sections/09-precepto',
+  'sections/10-piedad',
+  { source = 'sections/96-sinopsis', roles = ['synopsis'] }
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/95-fechas', roles = ['timeline'] },
+  { source = 'sections/99-referencias', roles = ['references'] }
+]

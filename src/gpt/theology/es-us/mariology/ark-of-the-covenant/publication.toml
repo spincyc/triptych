@@ -1,0 +1,37 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'El arca de la alianza y la Madre del Señor. Del Sinaí a la casa de Isabel'
+pdfsubject = 'Estudio bíblico y teológico con mapas y guía de lectura'
+title = 'El arca de la alianza y la Madre del Señor'
+subtitle = 'Del Sinaí a la casa de Isabel'
+kind-line = 'Estudio bíblico y teológico con mapas y guía de lectura'
+note = 'La historia del arca de Israel, la Visitación y la fe de la Iglesia'
+emergencystretch = '2.5em'
+tocdepth = '1'
+body = [
+  'sections/01-sinai',
+  'sections/02-camino',
+  'sections/03-cautiverio',
+  'sections/04-casa',
+  'sections/05-templo',
+  'sections/06-visita',
+  'sections/07-mapas',
+  'sections/08-santuarios',
+  'sections/09-palabras',
+  'sections/10-voces',
+  'sections/11-jose',
+  'sections/12-dogmas',
+  'sections/13-iglesia',
+  'sections/14-guia',
+  { source = 'sections/96-sinopsis', roles = ['synopsis'] }
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] }
+]

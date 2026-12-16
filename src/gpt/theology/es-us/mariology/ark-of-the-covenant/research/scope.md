@@ -1,0 +1,9 @@
+# El arca y la Madre del Señor
+
+Edición de estudio en español de los Estados Unidos, 16 de diciembre de 2026. Se desarrolla en esta lengua el tema de la obra de GPT en inglés en theology/mariology/ark-of-the-covenant. Son propios de la edición el relato, el hilo de las dos preguntas, el léxico explicativo, la redacción de la guía y los cuadros doctrinales. Se conservan la secuencia de cuestiones, los expedientes documentales de apoyo y las seis ilustraciones de la obra de GPT, con rotulación propia. No se incorporó la investigación de otro proveedor.
+
+La pregunta de Isabel se lee a la luz de la de David y de la historia que comienza con el encargo a Moisés. La tipología tiene su centro en el Verbo encarnado. La maternidad de María es la de una persona libre que responde al Señor. La comparación excluye un doble salvador, la equiparación de José y Uzá, una lectura que desacredite la vida conyugal y la deducción automática de los cuatro dogmas a partir de un paralelo léxico o material.
+
+Trayectos del Sinaí a Jerusalén y de Nazaret a la montaña de Judá. Se distinguen la cronología de los libros, la fecha del testimonio de recepción y las hipótesis modernas. Se omiten rutas modernas de peregrinación, supuestos descubrimientos, atribuciones inseguras como prueba de antigüedad, reconstrucciones del final de María e intentos de fechar las fases del culto por las ilustraciones. Testigos patrísticos, doctrina, liturgia y devoción se tratan en registros distintos. La guía final para adultos propone lecturas y actos de caridad sin reproducir una oración para el culto ni atribuir indulgencias.
+
+El texto digital es autónomo, con las claves, todos los números, las variantes, las estaciones sin localización y la descripción de los cinco estudios gráficos. La publicación impresa conserva los dos mapas y las cinco láminas con su explicación. La obra carece de aprobación eclesiástica y de revisión especializada independiente.
