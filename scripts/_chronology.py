@@ -2046,15 +2046,14 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
         for previous, previous_whole in scopes:
             if verses.isdisjoint(previous):
                 continue
-            # Strictly nested whole-passage captions have a unique narrowest
-            # match. Equal or crossing scopes remain ambiguous.
-            if whole_passage and previous_whole and (verses < previous or previous < verses):
-                continue
-            short, broad = (verses, previous) if whole_passage else (previous, verses)
-            if whole_passage == previous_whole or not short < broad:
+            # A whole-appointment caption may include a narrower per-verse
+            # description, as when an acclamation joins John 1:17 and 41.
+            # The narrowest applicable caption wins. Two ordinary descriptions
+            # must still be disjoint, and equal or crossing scopes are ambiguous.
+            if not (whole_passage or previous_whole) or not (verses < previous or previous < verses):
                 raise ChronologyError(f"{where}: overlapping orientation descriptions")
         scopes.append((verses, whole_passage))
-        contexts.append((not whole_passage, len(verses), context))
+        contexts.append((len(verses), not whole_passage, context))
     return tuple(item[2] for item in sorted(contexts, key=lambda item: item[:2]))
 
 

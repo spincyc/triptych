@@ -166,7 +166,10 @@ ORIENTATION_TABLE_RECORD = "research/chronology-table.tex"
 # begins with `gospel` or ends in `-gospel` must be classified here.
 NATIVITY_FORMS = ("night", "dawn", "day")
 NATIVITY_GOSPELS = frozenset(f"{form}-gospel" for form in NATIVITY_FORMS)
-GOSPEL_PERICOPE_KEYS = frozenset({"gospel", "gospel-long", "gospel-short"}) | NATIVITY_GOSPELS
+GOSPEL_FORM_PAIRS = (("gospel-long", "gospel-short"), ("vigil-gospel-long", "vigil-gospel-short"),
+                     ("day-gospel-long", "day-gospel-short"))
+GOSPEL_PERICOPE_KEYS = (frozenset({"gospel"}) | NATIVITY_GOSPELS
+                        | frozenset(key for pair in GOSPEL_FORM_PAIRS for key in pair))
 NON_PERICOPE_GOSPEL_KEYS = frozenset({"gospel-acclamation"})
 
 # Optional, authored selection of an additional evidence profile to show as a
@@ -1730,10 +1733,16 @@ def _orientation_contexts_by_locus(found: Dossier) -> tuple[dict, dict]:
             for item in found.orientation_contexts:
                 covered = [locus for locus, point in members
                            if _chronology._scope_covers(item.scope, point.token, point.chapter, point.verse)]
-                if item.whole_passage and len(covered) != len(members):
-                    continue
-                for locus in covered:
-                    contexts.setdefault((element.key, locus), item)
+                # The loader orders nested contexts by size. Prefer a
+                # description of the entire appointment to any fallbacks
+                # collected for just some of its verses.
+                if len(covered) == len(members):
+                    for locus in covered:
+                        contexts[element.key, locus] = item
+                    break
+                if not item.whole_passage:
+                    for locus in covered:
+                        contexts.setdefault((element.key, locus), item)
     return contexts, passage_keys
 
 
@@ -1793,6 +1802,24 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
                     run += 1
                 partitions[element.key, locus] = (signature, run)
                 previous = signature
+
+    if selected == ORIENTATION_V4:
+        # Only a strictly nested reading can share its parent's answers.
+        # Reuse a long-form partition at the same locus when the complete
+        # evidence (including comparisons and episode) agrees. Its run
+        # number still separates equal answers on opposite sides of a
+        # different one. Both appointment keys retain their exact reaches.
+        for long_key, short_key in GOSPEL_FORM_PAIRS:
+            longer, shorter = found.element(long_key), found.element(short_key)
+            if not longer or not shorter or not set(shorter.loci) < set(longer.loci):
+                continue
+            if (shorter.status, shorter.reason) != (longer.status, longer.reason):
+                continue
+            for locus in shorter.loci:
+                parent = partitions[long_key, locus]
+                child = partitions[short_key, locus]
+                if parent[0][1:] == child[0][1:]:
+                    partitions[short_key, locus] = parent
 
     def add(element: Element, loci: tuple[str, ...], group: AnnotationGroup) -> None:
         if shared:
@@ -1910,6 +1937,12 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
         estimate = (found.orientation_calendar_estimates.get((
             group.claims[0].subject, group.relation, group.claims[0].profile))
             if shared and group.claims and not group.anchor_context else None)
+        if (selected == ORIENTATION_V4 and len(passages) == 2
+                and passages[0].loci == passages[1].loci):
+            # Avoid repeating a shared reference while keeping both labels.
+            first, second = (text.removeprefix(p.name + ": ") for text, p in zip(displays, passages))
+            if first == second:
+                displays = [f"{passages[0].name} and {passages[1].name}: {first}"]
         rows.append(OrientationRow(row_key, tuple(passages), group,
                                    "; ".join(dict.fromkeys(displays)),
                                    "", setting.sources if setting else (),
@@ -1935,7 +1968,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             occasion = row.group.relation in {"historical-setting", "narrated-event"}
             textual = row.group.relation in {"composition", "final-formation", "traditional-attribution"}
             if (occasion and not row.group.claims) or (start and textual and row.passages not in undated_occasions):
-                # V3 partitions retain one element and one context per passage.
+                # A shared passage has the same context in each appointed form.
                 passage = row.passages[0]
                 context = contexts.get((passage.element_key, passage.loci[0]))
                 if context:

@@ -51,9 +51,17 @@ inputs on `4780cabf62`. One expects the former individual file for
 *Postquam Summus Pontifex*. The other expects the Epiphany prayer in
 the table of untranslated orations.
 
-Each study still needs its own research, authorship, independent reviews
-and publication checks. The browser data, binding and index updates
-belong to the collective publication check.
+The eight English research packets passed their first checks. The
+shared chronology keeps the appointed limits of the longer and shorter
+Gospels and prints their common dates once. The same rule covers the
+Holy Family. Psalm headings identify the traditional author separately
+from the occasion and the time of composition. The Spanish introduction
+explains that the generated table and its evidence notes are in English.
+
+The English sources are in registration. Independent reviews, authorship,
+Spanish research and publication checks remain open. Each language has
+its own source record. Browser data, bindings and indexes will be
+checked together after publication decisions.
 
 ## Main integration of the January Sunday guides, 16 December 2026
 

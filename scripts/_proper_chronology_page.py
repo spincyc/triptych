@@ -165,9 +165,9 @@ PAGE_TEXT = {
             "calendario. Un intervalo de propuestas resume la extensión de las fechas "
             "numéricas que dan las fuentes, con los vacíos entre propuestas. Las "
             "ocasiones y los acontecimientos sin fecha se distinguen de las fechas de "
-            "composición. Las alternativas completas y su fundamento siguen a la tabla. "
-            "La tabla y su fundamento proceden del corpus cronológico del proyecto y "
-            "se presentan, por ahora, en inglés."
+            "composición. Las notas que siguen a la tabla exponen las distintas "
+            "propuestas y su fundamento. Por ahora, tanto la tabla como las notas "
+            "se presentan en inglés."
         ),
         "evidence-intro": (
             "Para cada pasaje, tal como lo nombra la tabla: qué se fecha, cómo se "

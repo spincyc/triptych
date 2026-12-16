@@ -76,6 +76,30 @@ class SharedTableTests(unittest.TestCase):
         self.assertEqual({r.passages[0].element_key for r in events}, {"gospel-long", "gospel-short"})
         self.assertEqual(len({r.context_label for r in events}), 1)
 
+    def test_nested_gospel_forms_share_only_their_common_answers(self):
+        document = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
+                    "propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b")
+        found = chronology.dossier(document, provider="gpt")
+        rows = chronology.orientation_rows(found, chronology.ORIENTATION_V4)
+        shared = [r for r in rows if any(p.element_key == "gospel-short" for p in r.passages)]
+        self.assertTrue(shared)
+        for row in shared:
+            long, short = row.passages
+            self.assertEqual((long.element_key, short.element_key), ("gospel-long", "gospel-short"))
+            self.assertIn(long.name, row.passage_display)
+            self.assertIn(short.name, row.passage_display)
+            self.assertLessEqual(set(short.loci), set(long.loci))
+        events = [r for r in shared if r.group.relation == "narrated-event"]
+        self.assertEqual([r.passages[1].loci for r in events],
+                         [("Luke.2.22",), ("Luke.2.39", "Luke.2.40")])
+        self.assertEqual(events[-1].passage_display.count("Luke 2:39–40"), 1)
+        # A disagreement about the episode must keep all the answers separate.
+        altered = found.element("gospel-short")
+        altered = altered._replace(claims=tuple(c for c in altered.claims if c.relation != "narrated-event"))
+        changed = found._replace(elements=(found.element("gospel-long"), altered))
+        rows = chronology.orientation_rows(changed, chronology.ORIENTATION_V4)
+        self.assertTrue(all(len(row.passages) == 1 for row in rows if "Luke.2.22" in row.passages[0].loci))
+
     def test_every_orientation_consumer_has_ordered_disjoint_passages_and_complete_evidence(self):
         manifests = [p for p in ROOT.glob("src/*/liturgy/**/proper-components.toml")
                      if tomllib.loads(p.read_text()).get("chronology_presentation")]
@@ -97,7 +121,14 @@ class SharedTableTests(unittest.TestCase):
                 order = [min(chronology._locus_order(locus) for p in row.passages for locus in p.loci)
                          for row in rows if row.passage_start]
                 self.assertEqual(order, sorted(order))
-                self.assertTrue(all(len(row.passages) == 1 for row in rows))
+                for row in rows:
+                    if len(row.passages) != 1:
+                        self.assertEqual(projection.presentation, chronology.ORIENTATION_V4)
+                        pair = {p.element_key: p.loci for p in row.passages}
+                        long, short = next((a, b) for a, b in chronology.GOSPEL_FORM_PAIRS if a in pair)
+                        self.assertEqual(set(pair), {long, short})
+                        self.assertLess(set(found.element(short).loci), set(found.element(long).loci))
+                        self.assertLessEqual(set(pair[short]), set(pair[long]))
                 for index, row in enumerate(rows):
                     if not row.passage_start:
                         self.assertEqual(row.passages, rows[index - 1].passages)
@@ -260,6 +291,21 @@ class SharedTableTests(unittest.TestCase):
                 rows = chronology.orientation_rows(found, chronology.ORIENTATION_V3)
                 captions = [(row.context_label, row.context_sources) for row in rows if row.context_label]
                 self.assertEqual(captions, [(expected.label, expected.sources)])
+
+    def test_prologue_verse_cannot_split_the_joined_acclamation(self):
+        gospel = self.found.element("gospel")
+        for verses, label in (
+            ((17,), "John contrasts the law"),
+            ((15, 16, 17, 18), "John contrasts the law"),
+            ((17, 41), "Andrew announces the Messiah"),
+        ):
+            with self.subTest(verses=verses):
+                element = gospel._replace(loci=tuple(f"John.1.{v}" for v in verses))
+                found = self.found._replace(elements=(element,))
+                contexts, _ = chronology._orientation_contexts_by_locus(found)
+                self.assertTrue(contexts[gospel.key, "John.1.17"].label.startswith(label))
+                if 41 in verses:
+                    self.assertEqual(contexts[gospel.key, "John.1.17"], contexts[gospel.key, "John.1.41"])
 
     def test_psalm_144_caption_follows_the_appointed_verses(self):
         ordinary = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
