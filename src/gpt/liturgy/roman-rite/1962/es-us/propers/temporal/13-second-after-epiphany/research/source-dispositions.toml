@@ -1,0 +1,651 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "misal-tipico"
+binding_index = 1
+binding_sha256 = "2e75bfc9152dd55d4cde118a727b5f21473db8463e8d3faff051b5da68ae68ae"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Enero (PDF 47), RG 12,17-18,77,91-93,95,106-109,111,127, RGMR 427-428,434,466-471,475,477-478,480-482,485,494,500-501,504-505,509-510, nn. 1,8,295-306,308,1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El calendario y las rúbricas determinan la celebración. El propio fija el texto latino y los límites de cada lectura."
+
+[[sources]]
+id = "benziger-ocr"
+binding_index = 2
+binding_sha256 = "8d552c92d3dbc56312ea5ce37cd77c7aba5d8bd849f95431437efb947c6ab050"
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
+source_fingerprint = "sha256:5c2d162e9079b438862a80692742bb1e85a16c60e9730040aeef4a0275a32144"
+locus = "physical lines 24444–24645"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Índice de búsqueda del propio. El número del salmo del Ofertorio está mal reconocido."
+
+[[sources]]
+id = "misal-oraciones"
+binding_index = 3
+binding_sha256 = "26252ce568231b8084890b0de0f287dc1db7df64b62d899bd5a621b058d0a3dd"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-epiphany-2-orations"
+source_fingerprint = "sha256:07bb7b324d7a61282e1707308102900ccba56554c30bb413f99b61caf8acdbea"
+locus = "Misal de 1962, pp. 44–45, nn. 297, 303 y 305, PDF 125–126."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto latino de la Colecta, la Secreta y la Poscomunión."
+
+[[sources]]
+id = "misal-epistola"
+binding_index = 4
+binding_sha256 = "5ddf8874551d89eb6b5c3e4bc4f647b4e3ab16bbac323135fc134a4076587271"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.primary-epiphany-2-epistle-word-collation-2026-10-20"
+source_fingerprint = "sha256:c51681feebeb0809aa05f84cbb438e0616200e5b4d352483a47a0cc733fbec22"
+locus = "Misal de 1962, p. 44, col. izq., n. 298, hasta el Gradual n. 299, PDF 125."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo palabra por palabra de la Epístola con la imagen del Misal."
+
+[[sources]]
+id = "pustet-impreso"
+binding_index = 5
+binding_sha256 = "783c82c19239228d4089f4bc9f2ec3823947c8660b75ef27313ab98208e4d4a7"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 1–2, 37–39, 251–252 (PDF 87–88, 123–125, 337–338)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El impreso de 1862 documenta los antecedentes del latín y las diferencias en las conmemoraciones."
+
+[[sources]]
+id = "pustet-texto"
+binding_index = 6
+binding_sha256 = "9ac48e6a25ab7688963a8e2edc560ff7f892f04dd8ac079cf32daafe218342c9"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "lines 17406–17599"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Transcripción de las fórmulas latinas de 1862 para el cotejo del propio."
+
+[[sources]]
+id = "clementina-salmos"
+binding_index = 7
+binding_sha256 = "157f9d98b94aeb9610f7d12b31eb02e04ba415bd8d59e72ed0aafdb15ba1f572"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.65.1-20 · Ps.106.1-43 · Ps.148.1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico continuo para el cotejo de la numeración y las variantes de los cantos."
+
+[[sources]]
+id = "clementina-romanos"
+binding_index = 8
+binding_sha256 = "2efe059c9d5a6feb51f4e75af6f4623d918212afb00cc7a6cf2b885c03d97d13"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Rom.12.1-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico del capítulo entero, incluida la continuación del v. 16 que omite la Epístola."
+
+[[sources]]
+id = "clementina-juan"
+binding_index = 9
+binding_sha256 = "a9d69701cc8fc216eded344eb902e377e72d9da76a569f878c3cca904fa4b5bb"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+locus = "John.2.1-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico para el cotejo del Evangelio y la selección de palabras en la Comunión."
+
+[[sources]]
+id = "crisostomo-juan-22"
+binding_index = 10
+binding_sha256 = "c1fca4f196bd3e3b982bf374801d10e599dc5267ed603d71a4266c4d71494916"
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-22"
+source_fingerprint = "sha256:c9de30da44161b298619ec0214c9b695ea2f6d2f78deafee17e6aa965b9e8ce1"
+locus = "Juan Crisóstomo, Homilías sobre Juan, homilía 22, §§1-3."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El §2 explica por qué a los sirvientes les habría costado convencer a los demás. El §3 distingue quién puede dar fe del origen del vino y quién de su calidad."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-22"]
+
+[[sources]]
+id = "crisostomo-juan-23"
+binding_index = 11
+binding_sha256 = "99a13cf68d65b84cc8224813b8d2b04fca981517f76b2a11737346dcb76d2c64"
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-23"
+source_fingerprint = "sha256:8ee292fad4a1cf3e9936db18b24ca0e03234fc1e0c51f154c512ca52f0a89670"
+locus = "Juan Crisóstomo, Homilías sobre Juan, homilía 23, §§1-3."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El texto griego cotejado conserva la homilía completa. Primer signo, gloria y memoria de los discípulos."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-23"]
+
+[[sources]]
+id = "crisostomo-romanos-21"
+binding_index = 12
+binding_sha256 = "4ca9f4b2572bc2c1ce047cdc69ad706966c77eb5b8a1049d98b102973ffcf61a"
+source_id = "passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-21"
+source_fingerprint = "sha256:494387b9ad96e894ae31da286e640e2a16562024cbdcbc78a045d5cb4d8c32cf"
+locus = "Juan Crisóstomo, Homilías sobre Romanos, homilía 21, §§1-3."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El texto griego cotejado conserva la homilía completa. Alegría al socorrer y hospitalidad de Abrahán."
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-21"]
+
+[[sources]]
+id = "crisostomo-romanos-22"
+binding_index = 13
+binding_sha256 = "4b70a6e1e6fd81060a57b6b074ef86bc3769e48118da5582752d5567323f2510"
+source_id = "passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-22"
+source_fingerprint = "sha256:e8e3ede356533676fa01c32db9ad1a786f47602610606ec7666a31f57f32edcb"
+locus = "Juan Crisóstomo, Homilías sobre Romanos, homilía 22, §§1-2."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El texto griego cotejado conserva la homilía completa. Participar en el gozo, llorar y acoger al humilde."
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-22"]
+
+[[sources]]
+id = "tomas-romanos-12-2"
+binding_index = 14
+binding_sha256 = "cc5603ed7957436865ee9a6c03819024f8ba117a036eb5f7c75048b763993dd0"
+source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
+source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
+locus = "Super Romanos, cap. 12, lect. 2 [86220], desde Sicut enim in uno corpore hasta la exhortación a la hospitalidad."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Se consultó el latín medieval para una traducción propia. Corpus Thomisticum reserva los derechos de la edición electrónica y no consta permiso para redistribuirla."
+missing_criteria = ["Acreditar el permiso para publicar esta lección o cotejarla con un impreso latino de libre reproducción.", "Verificar la transcripción de la lección en el testigo autorizado."]
+scripture_extents = [
+  { token = "Rom", first_chapter = 12, first_verse = 4, last_chapter = 12, last_verse = 13 },
+]
+
+[[sources]]
+id = "tomas-romanos-12-3"
+binding_index = 14
+binding_sha256 = "cc5603ed7957436865ee9a6c03819024f8ba117a036eb5f7c75048b763993dd0"
+source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
+source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
+locus = "Super Romanos, cap. 12, lect. 3 [86221], desde Benedicite hasta el final del capítulo."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Se consultó el latín medieval para una traducción propia. Corpus Thomisticum reserva los derechos de la edición electrónica y no consta permiso para redistribuirla."
+missing_criteria = ["Acreditar el permiso para publicar esta lección o cotejarla con un impreso latino de libre reproducción.", "Verificar la transcripción de la lección en el testigo autorizado."]
+scripture_extents = [
+  { token = "Rom", first_chapter = 12, first_verse = 14, last_chapter = 12, last_verse = 21 },
+]
+
+[[sources]]
+id = "gueranger-cana"
+binding_index = 15
+binding_sha256 = "0c0725dd5f936f77dae5507804e595bb63ebb1000e743a8482e9d00c0ccb1c93"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "The Liturgical Year, Navidad II, trad. Laurence Shepherd, Duffy, 1868, pp. 258–259 y 264–270."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "La meditación sobre las tinajas y la gloria del Hijo comienza antes de la p. 258. En la misa del Santo Nombre se conmemora el domingo y Caná se lee como último Evangelio. La comparación histórica deja abierta la delimitación del comentario."
+missing_criteria = ["Localizar y cotejar el comienzo del argumento que continúa en la p. 258.", "Distinguir en el original francés la referencia a Agustín de las palabras de Guéranger y comprobar la traducción de Shepherd."]
+scripture_extents = [
+  { token = "John", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 11 },
+]
+
+[[sources]]
+id = "enciclopedia-pablo"
+binding_index = 16
+binding_sha256 = "6390e75792382c3cf3f7056ba5e4e285b10db51e40b1436f683b67c917061e29"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "St. Paul, lines 45,123"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Consulta cronológica. Se examinó la datación propuesta y su grado de certeza."
+
+[[sources]]
+id = "enciclopedia-efesios"
+binding_index = 17
+binding_sha256 = "30d3a6f2fb8e88bbd07bbefe3078ec67c52da43cf46beab6d630e15e4eacfcf4"
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae-article-text"
+source_fingerprint = "sha256:1f1fff0c74949e159b7c41798a891333e64322a070bdbc6ded225800858f1456"
+locus = "Epistle to the Ephesians, line 69"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Consulta cronológica. Se examinó la datación propuesta y su grado de certeza."
+
+[[sources]]
+id = "enciclopedia-nuevo-testamento"
+binding_index = 18
+binding_sha256 = "e1fe2f296b4879a8b3b5fc46c3db0bc6ebfad402d2241d18ff5fd1a28c8e4ce1"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The New Testament, line 35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Consulta cronológica. Se examinó la datación propuesta y su grado de certeza."
+
+[[sources]]
+id = "enciclopedia-juan"
+binding_index = 19
+binding_sha256 = "309d1ddeae6f5cadd1c59092246d2a596037546211113b06f9367264c1d53cf9"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c-article-text"
+source_fingerprint = "sha256:2d7748398f07ac0668c1cedf99f2140fdcbbeee432e46056d379c5b1e6d4dcfb"
+locus = "Gospel of St. John, lines 55,95,107,109"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Consulta cronológica. Se examinó la datación propuesta y su grado de certeza."
+
+[[sources]]
+id = "usccb-salmos-html"
+binding_index = 20
+binding_sha256 = "23cb4ca4b69be7370618798bbe749d3860024b87c6f24c7a39bddab4499cc6d1"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-13-usccb-web.psalms-introduction-eff6920a"
+source_fingerprint = "sha256:98b60061e2a932cbd0a71ac849f2b1bea77b56e57b8d2e5af595798135c87361"
+locus = "The Book of Psalms, first two paragraphs, HTML lines 914–916"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La introducción propone un límite cronológico para la colección de salmos. Deja abierta la fecha de cada uno."
+
+[[sources]]
+id = "usccb-juan"
+binding_index = 23
+binding_sha256 = "bf9a31a83112f0bdd5adaadf66dfe6d603c2e4c971cdd6880b5adaa5ba3357b6"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-15-usccb-web.john-reader-0e5b04e1"
+source_fingerprint = "sha256:8b57cd26ac51a903c977cba735e7ec7d3571f9623ac054c7ae4f62cd8b942862"
+locus = "John, introduction, L80"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Consulta cronológica. Se examinó la datación propuesta y su grado de certeza."
+
+[[sources]]
+id = "usccb-salmos-extracto"
+binding_index = 24
+binding_sha256 = "c2818c159a424615f71c2627a04de5965e4f8393840869ac77ca89cd83f8b150"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-15-usccb-web.psalms-reader-63262eba"
+source_fingerprint = "sha256:db94290091cc28c22a3f50df244d8598020ef66c96e087d3e726c48aa0ca3cc4"
+locus = "Psalms, introduction, paragraphs 1–2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La introducción propone un límite cronológico para la colección de salmos. Deja abierta la fecha de cada uno."
+
+[[sources]]
+id = "ordo-enero-17"
+binding_index = 21
+binding_sha256 = "63ffc9be0a183fa2862d29302cdb0f8597be3e0c1b565790b45d4b261c55d147"
+source_id = "passage.icrsp-france.ordo.2026-12-15-web.2027-01-17"
+source_fingerprint = "sha256:9efa0cce4314fd57f7c0ec170b9d9b3f959efd89b8a904a185c968701196cc1b"
+locus = "Ordo de la provincia francesa, 17 de enero de 2027."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Comprobación del color, la precedencia, el formulario y el prefacio. Se excluyen los usos locales."
+
+[[sources]]
+id = "tomas-juan-2-1"
+binding_index = 22
+binding_sha256 = "0c2c4fc0d81b6cda4acf731a9a3ccf3c368c830d3016f8b8b3ed6722aa2b49cc"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-15-corpus-thomisticum.chapter-2-f0cb0f77"
+source_fingerprint = "sha256:f1ec404a7b2bcca0a5c95d4020d884ce75106cb3fbaa4a893eb1babf27a7d716"
+locus = "Super Ioannem, cap. 2, lect. 1 [87435], de las bodas en Caná a la fe de los discípulos."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Se consultó el latín medieval para una traducción propia. Corpus Thomisticum reserva los derechos de la edición electrónica y no consta permiso para redistribuirla."
+missing_criteria = ["Acreditar el permiso para publicar esta lección o cotejarla con un impreso latino de libre reproducción.", "Verificar la transcripción de la lección en el testigo autorizado."]
+scripture_extents = [
+  { token = "John", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 11 },
+]
+
+[[sources]]
+id = "agustin-salmo-65"
+binding_index = 25
+binding_sha256 = "edebf329a7f0f494b946002553c540b1a2f4bacdc078c0b9c80dc256087e6766"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-15-spanish-bac-augustinus-it.esposizione-salmo-082-a685a620"
+source_fingerprint = "sha256:3c8e7f69599b17eae54a3a140504de596448264f0d9b9bb542d2cfb5b434ec55"
+locus = "Enarraciones, Sal 65, §§ 1–4, 9 y 21. Trad. Miguel Fuertes Lanero (BAC, Augustinus.it)."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Resurrección, obras y gloria, pasión y testimonio. La reserva de derechos de la edición española impide incorporar la traducción sin autorización. Se utiliza en exposición indirecta."
+missing_criteria = ["Documentar el permiso de reproducción de la traducción española para los párrafos señalados.", "Cotejar el fragmento autorizado con la versión consultada el 15 de diciembre de 2026."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 65, first_verse = 1, last_chapter = 65, last_verse = 2 },
+  { token = "Ps", first_chapter = 65, first_verse = 4, last_chapter = 65, last_verse = 4 },
+  { token = "Ps", first_chapter = 65, first_verse = 16, last_chapter = 65, last_verse = 17 },
+]
+
+[[sources]]
+id = "agustin-salmo-106"
+binding_index = 26
+binding_sha256 = "c9db91715ef123e64023d412643302cdfc4ce1bdd583d28351f5e4cbd8c265a8"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-15-spanish-bac-augustinus-it.esposizione-salmo-131-05df6bad"
+source_fingerprint = "sha256:f1ee0b89f91d0337d47b60fd86d00838aedd450ecc004d5ba30511930b501556"
+locus = "Enarraciones, Sal 106, §§ 6 y 11. Trad. Miguel Fuertes Lanero (BAC, Augustinus.it)."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Tercera prueba, hastío del alimento y don del gusto. La reserva de derechos de la edición española impide incorporar la traducción sin autorización. Se utiliza en exposición indirecta."
+missing_criteria = ["Documentar el permiso de reproducción de la traducción española para los párrafos señalados.", "Cotejar el fragmento autorizado con la versión consultada el 15 de diciembre de 2026."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 106, first_verse = 18, last_chapter = 106, last_verse = 22 },
+]
+
+[[sources]]
+id = "agustin-salmo-148"
+binding_index = 27
+binding_sha256 = "54cb7c3dc893b9ddd5bc39349a5b80496633be429c5a8c3bde2ab7a45a3ce693"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-15-spanish-bac-augustinus-it.esposizione-salmo-206-6868f74d"
+source_fingerprint = "sha256:52045d3d29058d44623fa12e38ac38873f5253b1ade966e3c29baa979e8c1bbf"
+locus = "Enarraciones, Sal 148, §§ 3–6. Trad. Balbino Martín Pérez (BAC, Augustinus.it)."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Trabajadores en el campo, restauración de Jerusalén, invitación a los ángeles. La reserva de derechos de la edición española impide incorporar la traducción sin autorización. Se utiliza en exposición indirecta."
+missing_criteria = ["Documentar el permiso de reproducción de la traducción española para los párrafos señalados.", "Cotejar el fragmento autorizado con la versión consultada el 15 de diciembre de 2026."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 148, first_verse = 1, last_chapter = 148, last_verse = 5 },
+]
+
+[[sources]]
+id = "agustin-juan-8"
+binding_index = 28
+binding_sha256 = "dadb5c820f5bb94e440df68c5a375e10f2da6ef833312a68d07ac6a8b93843da"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-12-15-spanish-bac-augustinus-it.omelia-008-5f150e49"
+source_fingerprint = "sha256:30878b8986a33099978061641d602754a21586cfee6f138a45a7eaf52857eadb"
+locus = "Tratados sobre el Evangelio de san Juan, 8, §§ 1–13. Trad. Miguel Fuertes Lanero y José Anoz Gutiérrez (BAC, Augustinus.it)."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La cosecha anual, el Esposo, la maternidad y la hora de la pasión. La reserva de derechos de la edición española impide incorporar la traducción sin autorización. Se utiliza en exposición indirecta."
+missing_criteria = ["Documentar el permiso de reproducción de la traducción española para los párrafos señalados.", "Cotejar el fragmento autorizado con la versión consultada el 15 de diciembre de 2026."]
+scripture_extents = [
+  { token = "John", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 4 },
+]
+
+[[sources]]
+id = "agustin-juan-9"
+binding_index = 29
+binding_sha256 = "0e980bce0f523a29ae576369dcc1bb793aaae4ef4fa0eebecf877163e8838042"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-12-15-spanish-bac-augustinus-it.omelia-009-dc9ccd97"
+source_fingerprint = "sha256:3e078bb167d285dbdabc5611cf6f723e6d7fd43c27f4d565b3c6be7084c9e61d"
+locus = "Tratados sobre el Evangelio de san Juan, 9, §§ 1–17. Trad. Miguel Fuertes Lanero y José Anoz Gutiérrez (BAC, Augustinus.it)."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Matrimonio, dos Testamentos, medidas de las tinajas y universalidad. La reserva de derechos de la edición española impide incorporar la traducción sin autorización. Se utiliza en exposición indirecta."
+missing_criteria = ["Documentar el permiso de reproducción de la traducción española para los párrafos señalados.", "Cotejar el fragmento autorizado con la versión consultada el 15 de diciembre de 2026."]
+scripture_extents = [
+  { token = "John", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 11 },
+]
+
+[[sources]]
+id = "belarmino-65"
+binding_index = 30
+binding_sha256 = "fac3404da99e6fb5d4a0b7caa135d04174d2f2bb3931f4d90e4490de02ed1d50"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Explanatio in Psalmos, Sal 65, título, principio y final del n. 1, nn. 3–5 y 15–16. Vivès, I, pp. 416–417 y 419."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Se cotejaron por separado el título, la invitación al júbilo y la atribución de la gloria a Dios. El impreso reúne en el n. 1 dos versículos de la Clementina. El n. 15 explica el orden de las palabras de Venite, audite."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-65-title", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-65-explanation-1-jubilation", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-65-explanation-1-glory", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-65-explanation-3-4", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-65-explanation-5", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-65-explanation-15", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-65-explanation-16"]
+
+[[sources]]
+id = "belarmino-65-hebreo"
+binding_index = 30
+binding_sha256 = "fac3404da99e6fb5d4a0b7caa135d04174d2f2bb3931f4d90e4490de02ed1d50"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Explanatio in Psalmos, Sal 65, n. 1, entre gloriæ Dei y Denique. Vivès, I, p. 416a."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "En la explicación de Psalmum dicite la imagen deja incierta una palabra en cursiva tras habetur in hebræo."
+missing_criteria = ["Cotejar la palabra dañada con otro ejemplar de la impresión de Vivès y verificar el tramo intermedio."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 65, first_verse = 2, last_chapter = 65, last_verse = 2 },
+]
+
+[[sources]]
+id = "belarmino-106-inicio"
+binding_index = 31
+binding_sha256 = "c43ba0e7041ea84ee818f7247edd06b24cb1d85f95a9803da8fc637ea83f900b"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Explanatio in Psalmos, Sal 106, título y comentario hasta la discusión de Suscepit eos, antes de Omnem escam. Vivès, II, pp. 232–235."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El contexto de las primeras liberaciones comprende una comparación del hebreo con los Setenta. La capa de texto de la p. 235b confunde caracteres hebreos con cifras y signos."
+missing_criteria = ["Cotejar y delimitar cada explicación desde el título y comprobar la lectura y el orden de las formas hebreas en el comentario al v. 17."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 106, first_verse = 1, last_chapter = 106, last_verse = 17 },
+]
+
+[[sources]]
+id = "belarmino-106"
+binding_index = 31
+binding_sha256 = "c43ba0e7041ea84ee818f7247edd06b24cb1d85f95a9803da8fc637ea83f900b"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Explanatio in Psalmos, Sal 106, nn. 17–22, desde Omnem escam hasta requirere. Vivès, II, pp. 235b–236a."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El latín cotejado distingue el mandato de Dios y la posible profecía del Verbo encarnado. Belarmino invita a quienes han perdido el gusto por la palabra de Dios a pedir que se les cure el paladar del corazón (palatum cordis)."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-106-explanation-18", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-106-explanation-18-22"]
+
+[[sources]]
+id = "belarmino-148"
+binding_index = 31
+binding_sha256 = "c43ba0e7041ea84ee818f7247edd06b24cb1d85f95a9803da8fc637ea83f900b"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Explanatio in Psalmos, Sal 148, nn. 1–2 y primera frase de los nn. 3–4, desde Ab angelis hasta dicitur. Vivès, II, p. 470a."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Belarmino distingue a los ángeles de los astros y cita al Crisóstomo al incluir entre las milicias celestes a los querubines y serafines."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-148-explanation-1-2", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-148-explanation-3-stars"]
+
+[[sources]]
+id = "belarmino-148-astros"
+binding_index = 31
+binding_sha256 = "c43ba0e7041ea84ee818f7247edd06b24cb1d85f95a9803da8fc637ea83f900b"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Explanatio in Psalmos, Sal 148, resto de los nn. 3–4 desde Ac primo nominat solem. Vivès, II, p. 470a–b."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El resto de la exposición sobre el sol, la luna y las aguas pasa de una columna a otra y la extracción mezcla notas marginales con el argumento sobre los cielos."
+missing_criteria = ["Reconstruir y cotejar la continuidad entre las dos columnas y separar del cuerpo del texto las glosas marginales sobre las aguas."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 148, first_verse = 3, last_chapter = 148, last_verse = 4 },
+]
+
+[[sources]]
+id = "torres-amat-ai158-0039"
+binding_index = 32
+binding_sha256 = "bf9cb9de1814de0979ca29a20844d90add6fdb91bc532d57d1ba4dd42b02611b"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0039-4af204b8"
+source_fingerprint = "sha256:6555d0c4f68995a07723abe8bafaab4aad0d49cb574899638f8a40fbab0000e4"
+locus = "AI158-0039, Ps.65.1-2, Ps.65.4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del texto bíblico de Barcelona para comprobar las palabras, la grafía y las cursivas que distinguen los añadidos del traductor."
+
+[[sources]]
+id = "torres-amat-ai158-0040"
+binding_index = 33
+binding_sha256 = "7fe003171256039ea30af1bbc0c26982ef3f44aeb9442f5fdf1cea38979b6d1e"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0040-fe698c4d"
+source_fingerprint = "sha256:d2fee174d58a5d1d037e2c5db8f6dd96fe5a25ccae413edbb9a1165fc334a03d"
+locus = "AI158-0040, Ps.65.16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del texto bíblico de Barcelona para comprobar las palabras, la grafía y las cursivas que distinguen los añadidos del traductor."
+
+[[sources]]
+id = "torres-amat-ai158-0059"
+binding_index = 34
+binding_sha256 = "b2b21eecba5a9c4ec224c4878615e6586d490d59feefa1d71be0d9581e6d7261"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0059-d11bd205"
+source_fingerprint = "sha256:ed93d668bafc7c62f392a2abbdadb8f03d2c8a61c415b8b51489beb73437f386"
+locus = "AI158-0059, Ps.106.20-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del texto bíblico de Barcelona para comprobar las palabras, la grafía y las cursivas que distinguen los añadidos del traductor."
+
+[[sources]]
+id = "torres-amat-ai158-0076"
+binding_index = 35
+binding_sha256 = "1dca3fc2ab2acf2a220dc82736049e69a21cae63936f9beccdc64a1a9a85dfbb"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0076-7030d222"
+source_fingerprint = "sha256:eaf8fedddeeac1aff917730479e123da32416196b63497d2b0e623f3e39a6653"
+locus = "AI158-0076, Ps.148.2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del texto bíblico de Barcelona para comprobar las palabras, la grafía y las cursivas que distinguen los añadidos del traductor."
+
+[[sources]]
+id = "torres-amat-ai159-0111"
+binding_index = 36
+binding_sha256 = "b0c74780898767e1fc17de02aea38c5a3274b9b10662b098cffb2c5abf77b8e7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0111-9f075763"
+source_fingerprint = "sha256:b8a2a38583dcac1309c8eaa300e59244481f07d9aea477be25fade19f83f3731"
+locus = "AI159-0111, John.2.1-11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del texto bíblico de Barcelona para comprobar las palabras, la grafía y las cursivas que distinguen los añadidos del traductor."
+
+[[sources]]
+id = "torres-amat-juan-nota-13"
+binding_index = 36
+binding_sha256 = "b0c74780898767e1fc17de02aea38c5a3274b9b10662b098cffb2c5abf77b8e7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0111-9f075763"
+source_fingerprint = "sha256:b8a2a38583dcac1309c8eaa300e59244481f07d9aea477be25fade19f83f3731"
+locus = "Torres Amat, Barcelona, IV, AI159 0111, col. 132, nota 13 a Jn 2, 11."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La nota aclara el adverbio añadido en cursiva. La columna acredita la lectura, pero la nota carece de firma y la atribución de la traducción bíblica no determina la autoría de cada glosa."
+missing_criteria = ["Comparar la nota 13 con el aparato de las ediciones de Madrid y comprobar su autoría y fecha."]
+scripture_extents = [
+  { token = "John", first_chapter = 2, first_verse = 11, last_chapter = 2, last_verse = 11 },
+]
+
+[[sources]]
+id = "torres-amat-ai159-0201"
+binding_index = 37
+binding_sha256 = "3c964388637fc91be994230c5ecc4ade0aeccacccca2371c9972367c7ce81b0b"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0201-b9747404"
+source_fingerprint = "sha256:b8aae6310938fccf38fe7c34507eaa444ee06abcfaae294b25f34a701c8f8212"
+locus = "AI159-0201, Rom.12.6-16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del texto bíblico de Barcelona para comprobar las palabras, la grafía y las cursivas que distinguen los añadidos del traductor."
+
+[[sources]]
+id = "torres-amat-cotejo-6fcf70b4"
+binding_index = 38
+binding_sha256 = "cc9f63b0ee068ded98e7be339e67310ae54e8310079b3d507d4691eb5a12578c"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+locus = "Ps.65.1-2 · Ps.65.4 · Ps.65.16 · Ps.106.20-21 · Ps.148.2 · John.2.1-11 · Rom.12.6-16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tabla de cotejo de la transcripción. La búsqueda no encontró filas para estos versículos."
+
+[[sources]]
+id = "torres-amat-cotejo-f5fb50f1"
+binding_index = 39
+binding_sha256 = "c8e8ec0216496df487c7d10da51ff352e18ed316a37dae7213a283f64d2dd964"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+locus = "Ps.65.1-2 · Ps.65.4 · Ps.65.16 · Ps.106.20-21 · Ps.148.2 · John.2.1-11 · Rom.12.6-16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tabla de cotejo de la transcripción. La búsqueda no encontró filas para estos versículos."
+
+[[sources]]
+id = "torres-amat-correcciones-26102476"
+binding_index = 40
+binding_sha256 = "c471f70eeb266894eb4a45bf00f1d03aa9c98c50711e4648004df86c42ab1090"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+locus = "Ps.65.1-2 · Ps.65.4 · Ps.65.16 · Ps.106.20-21 · Ps.148.2 · John.2.1-11 · Rom.12.6-16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tabla de correcciones de la transcripción. La búsqueda no encontró filas para estos versículos."
+
+[[sources]]
+id = "torres-amat-correcciones-713b360d"
+binding_index = 41
+binding_sha256 = "08d15bef292ce2aaebc50de42e28a9abce297b7e4f47dfc79b4c8eac206027b9"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+source_fingerprint = "sha256:79142ff1e415cd29c40db41431a314fa78167a7196522269a49bcec7ea69e928"
+locus = "Ps.65.1-2 · Ps.65.4 · Ps.65.16 · Ps.106.20-21 · Ps.148.2 · John.2.1-11 · Rom.12.6-16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tabla de correcciones de la transcripción. La búsqueda no encontró filas para estos versículos."
+
+[[sources]]
+id = "torres-amat-usfm-salmos"
+binding_index = 42
+binding_sha256 = "7d81142f94171a4f0a6b9cf824a4c96b0d56d63c053c474e9c67ef057f8321ad"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-21-psa-62452afc"
+source_fingerprint = "sha256:2015fcb739e3977d4e48f5c8ccff62e292877659df22504168678bf9c4884523"
+locus = "Ps.65.1-20 · Ps.106.1-43 · Ps.148.1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio de Torres Amat, transcrito por Emendatio. El impreso permite distinguir las cursivas que el USFM omite."
+
+[[sources]]
+id = "torres-amat-usfm-juan"
+binding_index = 43
+binding_sha256 = "2efeb7066af31470e622d49f9bf9cb3a3c91d4eeb6d7a39845beb7ae0cc72a22"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-50-jhn-d488fece"
+source_fingerprint = "sha256:8c67f3097467613a7024b5f1a74acacebb41fefc38f8957b1930b394b98126cd"
+locus = "John.2.1-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio de Torres Amat, transcrito por Emendatio. El impreso permite distinguir las cursivas que el USFM omite."
+
+[[sources]]
+id = "torres-amat-usfm-romanos"
+binding_index = 44
+binding_sha256 = "e402df0da3be80dec86be5fe7d47b8e9731830fcfb706490a89e8d6292131c6b"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-52-rom-c3bd0037"
+source_fingerprint = "sha256:98523050a17cd648eef6ef963d3eb4f428886f5e70638aa60016c2f80ff041fd"
+locus = "Rom.12.1-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio de Torres Amat, transcrito por Emendatio. El impreso permite distinguir las cursivas que el USFM omite."
+
+[[sources]]
+id = "osullivan-65-explanation-16"
+binding_index = 45
+binding_sha256 = "f8ef0e99d1de24f80a452c3f7b0d716ba1df3a5a6137207712958062184161dd"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 65, explanation 16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La explicación del v. 16 conserva la invitación y el temor de Dios. Se omite la observación de Belarmino sobre el orden de las palabras en hebreo y griego (Vivès, I, p. 419a, n. 15)."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-65-explanation-16"]
+
+[[sources]]
+id = "osullivan-106-explanation-17-22"
+binding_index = 45
+binding_sha256 = "f8ef0e99d1de24f80a452c3f7b0d716ba1df3a5a6137207712958062184161dd"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 106, explanation 17–22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "En la aplicación al hastío de la palabra de Dios se conserva la imagen del gusto. Se omite la referencia al corazón que figura en la expresión latina palatum cordis (Vivès, II, p. 236a)."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-106-explanation-17-22"]
+
+[[sources]]
+id = "osullivan-148-explanation-1-2"
+binding_index = 45
+binding_sha256 = "f8ef0e99d1de24f80a452c3f7b0d716ba1df3a5a6137207712958062184161dd"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 148, explanation 1–2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Se atribuye a los Padres en conjunto la identificación de las milicias celestes con los ángeles. Falta el nombre del Crisóstomo, que figura en Vivès, II, p. 470a."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-148-explanation-1-2"]
