@@ -115,3 +115,12 @@ and none was declined. The remediation introduced no blocking defect.
 
 The verifier's audit-hygiene note on `c12-13ene` was also acted on: the row now
 records only the RG 72 check it rests on.
+
+## Cambio tipográfico posterior a la revisión
+
+2026-12-16, by the coordinator, after the reviews above. In `sections/12-historia.tex` the
+century numeral in one heading, `\subsubsection*{Lo que cambió en el siglo XX}`, is now set in capitals
+(`XX`) instead of small capitals (`\textsc{xx}`). The print font, Latin Modern,
+has no bold small capitals, so native print, in the browser and in the Pages
+gate, refused the heading. No wording changed. Small-capital numerals in the body
+text are unchanged; they print correctly.

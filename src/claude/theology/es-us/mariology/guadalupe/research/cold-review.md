@@ -360,3 +360,12 @@ was checked by the author against the page images named in the disposition.
 The text of the Chilapa profession, the synodal acts, the decree's present
 force, and the councils and synods not examined remain open. The edition was
 not printed here.
+
+## Cambio tipográfico posterior a la revisión
+
+2026-12-16, by the coordinator, after the reviews above. In `sections/10-estratos-documentales.tex` the
+century numeral in one heading, `\subsubsection{Los documentos españoles del siglo~XVI}`, is now set in capitals
+(`XVI`) instead of small capitals (`\textsc{xvi}`). The print font, Latin Modern,
+has no bold small capitals, so native print, in the browser and in the Pages
+gate, refused the heading. No wording changed. Small-capital numerals in the body
+text are unchanged; they print correctly.
