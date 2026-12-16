@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-15"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:3092864720e7ef8559ebce3d952060019a502da75e9d8dc1dcbefe8cad219ab3"
+inventory_snapshot = "sha256:1c3cf9a51449190b0b4a67902d00bf1fe8da80e996d00ed7c8087150f8c1bd6f"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:03833735ea7872106899d89daf8632660c24ac5873f001741fb320465e5eba51"
-canonical_catalog_snapshot = "sha256:679cb0679e2ef16646fb1ae6e1f7a3f12a739284e9efff748dd788b21d0c3187"
+classification_snapshot = "sha256:f860bfa0f40c0acc754927f191a740771f64cc5e696f274a8392f34e0ee3570f"
+canonical_catalog_snapshot = "sha256:d519996ee55a94297eb8975ffe3e18000689ac42951f7dc6e4fd6c15751aabc2"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:8666e8c47cdcaf1595e14fa2a38ef5947c083bb5c8af2cf850e4faff345a0975"
+snapshot = "sha256:7e35b282cf08a5285ce7611a950084b4051778ed99deb9587a8fb2abae2e64d1"
 families = []
 
 [[review_units]]
@@ -19,6 +19,21 @@ review_state = "pending"
 [[review_units]]
 owner_id = "articles/canon-law/natural-positive-divine-human-law"
 surface_snapshot = "sha256:bb75d584a21d5f06b5fc36f0c0188934516fd14a86b49e4ceb95330f2f1159eb"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/canon-law/clerical-celibacy-chastity-and-continence"
+surface_snapshot = "sha256:96497d011e26b73193ac320fa7f66fb291f9234bd3a4a4660529f2bf2135532a"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/canon-law/natural-positive-divine-human-law"
+surface_snapshot = "sha256:d5a51aaf37e138065a9b2f71d387e02e02045e40e858c498dc5fc72b6bbeabc3"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/at-the-end-of-every-why"
+surface_snapshot = "sha256:d38ea0887451fb99f87d53174f57e6177cf9af688d76f1e660e6180654871dee"
 review_state = "pending"
 
 [[review_units]]
@@ -52,13 +67,53 @@ surface_snapshot = "sha256:ed8d2d5b43f9091cab38f441fc0f2265644eec82019174c3a7787
 review_state = "pending"
 
 [[review_units]]
+owner_id = "articles/es-us/faith/ontological-vertigo"
+surface_snapshot = "sha256:8e980ec65ae9fb4a2df09f750208cdb6b87b99823e21f91158f18f1c62e90960"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "articles/es-us/faith/that-great-and-terrible-commerce"
 surface_snapshot = "sha256:68f571382eb1825af4fac0117b3e44fa8895d7b80ac5050a23136d236f5e5cf0"
 review_state = "pending"
 
 [[review_units]]
+owner_id = "articles/es-us/faith/the-catholic-canon-of-scripture"
+surface_snapshot = "sha256:ed8780aafa70f3cdd161e47abba189bb5ecdd52ac42ac317d7c5b62bca770392"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/the-due-return"
+surface_snapshot = "sha256:a359e9828b3827ed70c67fc6fb4e4ad78806b182ae32cc5035d3e8933cec0e99"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/the-immaculate-conception-in-advent"
+surface_snapshot = "sha256:93be78f42e28478cceeead2ad33c35565555da6066e25e400160bbcdd449e387"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/trustful-surrender-to-divine-providence"
+surface_snapshot = "sha256:ae227e21fadf8cd015766289c0ceef7ea3b022105bc39656a1c92bc95ecd6836"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/scripture/abraham-and-the-daylight-stars"
+surface_snapshot = "sha256:e3a1353bd0ed4b7399d1185442211212c79924b2410e8d3b8576c70a1fcbda94"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"
+surface_snapshot = "sha256:5b790dae4e9ec93f0b5284f93d0dacf2219e95c408ad35d2523caab85e429a53"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "articles/es-us/scripture/john-6-bread-from-heaven"
 surface_snapshot = "sha256:c53f44f673c33f77272b50758a6101738a41ac5154855d2650680012aede65ec"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"
+surface_snapshot = "sha256:5e5cf90fa24be76bfb8da9a2491f6a40d9e70cefe74992741d3b98b45b994997"
 review_state = "pending"
 
 [[review_units]]
@@ -164,6 +219,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "biographies/es-us/saint-augustine-of-hippo"
 surface_snapshot = "sha256:d1767369d7cb43b86cda221cc724c0fcc930e785a700e21b4c5fe45be124000b"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/saint-jerome"
+surface_snapshot = "sha256:035f8ca42b10b5bd1645a9d03b4e1547288fe275594856d723e9e0539021a022"
 review_state = "pending"
 
 [[review_units]]
@@ -517,6 +577,11 @@ surface_snapshot = "sha256:e5a0a513367090b40884097e7e67bdbf3f6c68a37eee69f199a7d
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/reference/liturgical-calendar"
+surface_snapshot = "sha256:523e9b8741de7712b5fe456b98d6d6ce028c52a91764dda11658c5610091ecd2"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/seasons/advent"
 surface_snapshot = "sha256:f95b3ce8514330a85def4b943dace29c6456f74cd33f2559d13c91a4732c3862"
 review_state = "pending"
@@ -817,6 +882,11 @@ surface_snapshot = "sha256:ee29caccab20ee6685799ed0a50b795a1567d466d0708eaf8f0e0
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar"
+surface_snapshot = "sha256:3953a1b05b114b4597e09342ab7976d38bfedfe87135ad3718165bc0b6d5f564"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"
 surface_snapshot = "sha256:c68457309ad5ca9971212ce1cdbadedb93a9b1e9981a026a0b79c6177352b219"
 review_state = "pending"
@@ -1067,13 +1137,33 @@ surface_snapshot = "sha256:bca6dba19b1db253d59aa47be3f86fa2acda66723c694211313e2
 review_state = "pending"
 
 [[review_units]]
+owner_id = "theology/es-us/mariology/apparitions"
+surface_snapshot = "sha256:c4fd0eb849e8b9121a9d6bcda9035b0dc3459539cc8c3925b485a7c51224afc2"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/champion"
+surface_snapshot = "sha256:27e219ffebbc1a0b9e364825d159a1f0aa53d2bce19151e254f4303fb22559b5"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "theology/es-us/mariology/doctrinal-authority"
 surface_snapshot = "sha256:b5e644f1954d65c10fa6abd7ccf64aff057de1c5dc7002a9a57b654d05d05911"
 review_state = "pending"
 
 [[review_units]]
+owner_id = "theology/es-us/mariology/fatima"
+surface_snapshot = "sha256:41229a1078d1dc5a9663ba7acfc1ed2e2cdb6c97710b0990dc5e7ab1c3b90e72"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "theology/es-us/mariology/guadalupe"
 surface_snapshot = "sha256:b8000d56e0854375306c77c259609fa41b4c950873a4aca9296c878bf52a6c1a"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/lourdes"
+surface_snapshot = "sha256:3d60dde47ebeb24ba9c6b4249f419984b6ab1de3892155298a1d022b4008812e"
 review_state = "pending"
 
 [[review_units]]

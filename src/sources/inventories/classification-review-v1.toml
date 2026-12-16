@@ -1,8 +1,8 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
 audited_on = "2026-12-15"
-publication_snapshot = "sha256:1ae7aed74e5c5c4c0f8f7b4f6716b531d76a1b6d62a96a1f4524a7ab8c2f8b18"
-classification_snapshot = "sha256:03833735ea7872106899d89daf8632660c24ac5873f001741fb320465e5eba51"
+publication_snapshot = "sha256:5fe2f542c729411e46efa40bb3b3f7253702f0a0b716d5733882665eecfdfcae"
+classification_snapshot = "sha256:f860bfa0f40c0acc754927f191a740771f64cc5e696f274a8392f34e0ee3570f"
 
 [[classifications]]
 document = "articles/canon-law/clerical-celibacy-chastity-and-continence"
@@ -11,6 +11,18 @@ source_categories = ["canon-law", "finding-aid", "historical-primary", "institut
 [[classifications]]
 document = "articles/canon-law/natural-positive-divine-human-law"
 source_categories = ["canon-law", "classical", "finding-aid", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/canon-law/clerical-celibacy-chastity-and-continence"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/canon-law/natural-positive-divine-human-law"
+source_categories = ["canon-law", "classical", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/faith/at-the-end-of-every-why"
+source_categories = ["historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/es-us/faith/catholic-doctrinal-authority"
@@ -37,12 +49,44 @@ document = "articles/es-us/faith/last-supper-calvary-and-the-mass"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
+document = "articles/es-us/faith/ontological-vertigo"
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
 document = "articles/es-us/faith/that-great-and-terrible-commerce"
 source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
+document = "articles/es-us/faith/the-catholic-canon-of-scripture"
+source_categories = ["archival-material", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/faith/the-due-return"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/faith/the-immaculate-conception-in-advent"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/faith/trustful-surrender-to-divine-providence"
+source_categories = ["historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/scripture/abraham-and-the-daylight-stars"
+source_categories = ["classical", "historical-primary", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
 document = "articles/es-us/scripture/john-6-bread-from-heaven"
 source_categories = ["historical-primary", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"
+source_categories = ["historical-primary", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "articles/faith/against-the-instrumentalists"
@@ -127,6 +171,10 @@ source_categories = ["classical", "historical-primary", "patristic", "scripture"
 [[classifications]]
 document = "biographies/es-us/saint-augustine-of-hippo"
 source_categories = ["historical-primary", "institutional-current", "magisterial", "patristic", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
+document = "biographies/es-us/saint-jerome"
+source_categories = ["finding-aid", "historical-primary", "magisterial", "patristic", "scripture", "secondary"]
 
 [[classifications]]
 document = "biographies/es-us/saint-paul"
@@ -409,6 +457,10 @@ document = "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"
 source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial"]
 
 [[classifications]]
+document = "liturgy/roman-rite/1962/es-us/reference/liturgical-calendar"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
 document = "liturgy/roman-rite/1962/es-us/seasons/advent"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
 
@@ -649,6 +701,10 @@ document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-
 source_categories = ["institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture"]
 
 [[classifications]]
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
 document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/advent"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scripture"]
 
@@ -781,12 +837,28 @@ document = "theology/es-us/mariology/angelus"
 source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
+document = "theology/es-us/mariology/apparitions"
+source_categories = ["archival-material", "canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/es-us/mariology/champion"
+source_categories = ["archival-material", "canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
 document = "theology/es-us/mariology/doctrinal-authority"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
 
 [[classifications]]
+document = "theology/es-us/mariology/fatima"
+source_categories = ["archival-material", "canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
 document = "theology/es-us/mariology/guadalupe"
 source_categories = ["archival-material", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/es-us/mariology/lourdes"
+source_categories = ["archival-material", "canon-law", "dataset-survey", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
 document = "theology/es-us/mariology/marian-dogmas"
