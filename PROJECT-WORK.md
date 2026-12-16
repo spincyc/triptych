@@ -7,6 +7,17 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-15.
 
+## Main integration of Spanish Waves 4A and 5, 15 December 2026
+
+<!-- promised-deliverable: gpt-es-studies-main-2026-12-15 -->
+
+The follow-up request covers rebasing the eighteen reviewed studies
+onto current main, reconciling the shared records and pushing to
+`origin/main`. The first fetch found the Gemini canon study at
+`d15a72ea65`. Its English reader and Spanish catalog fallback must
+remain available alongside the GPT readers. The Sunday studies of
+Wave 4B remain separate.
+
 ## U.S. Spanish editions, Waves 4A and 5, 15 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-4a-5-2026-12-15 -->
