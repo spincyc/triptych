@@ -2,11 +2,12 @@
 
 La edición de GPT sigue las claves, el orden y las variantes del
 [registro posconciliar](../../../../../../../../guidance/liturgy/postconciliar-propers-registry.md).
-La [autorización del 13 de diciembre de 2026](../../../../../../../../guidance/liturgy/propers-production-plan.md)
-abarca los cuatro domingos de Adviento del ciclo B. Las demás fórmulas quedan
-sin evaluar. Cada [formulario](formula-dispositions.md) tiene un solo titular
-para los tres ciclos. La [fecha y las lecturas](occurrences-2026.md)
-pertenecen a la celebración concreta.
+Las [autorizaciones de diciembre de 2026](../../../../../../../../guidance/liturgy/propers-production-plan.md)
+abarcan los domingos de Adviento, la Sagrada Familia, la Misa del día de
+la Epifanía, el Bautismo del Señor y el II Domingo del Tiempo Ordinario.
+Cada [formulario](formula-dispositions.md) tiene un solo titular para los
+tres ciclos. Las fechas y lecturas se registran por año civil en
+[2026](occurrences-2026.md) y [2027](occurrences-2027.md).
 
 Rige el *Misal Romano*, tercera edición para las diócesis de los Estados
 Unidos, confirmado por la Congregación para el Culto Divino y la Disciplina de
