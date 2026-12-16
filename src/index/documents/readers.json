@@ -1,5 +1,5 @@
 {
- "generation_commit": "7c803139cc831c48efc4083f4f438d0cefced353",
+ "generation_commit": "4b20366990508fff75fb659bf7933fae577d58da",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -11874,6 +11874,55 @@
    "source_format": "latex",
    "title": "Ley natural y positiva, divina y humana"
   },
+  "gpt/articles/es-us/faith/against-the-instrumentalists": {
+   "canonical": "articles/es-us/faith/against-the-instrumentalists",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/against-the-instrumentalists"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/against-the-instrumentalists",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 10, tables 0, table body rows 0, block quotations 1.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/against-the-instrumentalists/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/against-the-instrumentalists/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/against-the-instrumentalists",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/against-the-instrumentalists",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/against-the-instrumentalists/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/against-the-instrumentalists",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Contra los instrumentalistas"
+  },
   "gpt/articles/es-us/faith/at-the-end-of-every-why": {
    "canonical": "articles/es-us/faith/at-the-end-of-every-why",
    "command": [
@@ -11971,6 +12020,55 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Cómo enseña la Iglesia católica"
+  },
+  "gpt/articles/es-us/faith/council-missal-and-crisis": {
+   "canonical": "articles/es-us/faith/council-missal-and-crisis",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/council-missal-and-crisis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/council-missal-and-crisis",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 27, tables 0, table body rows 0, block quotations 2.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/council-missal-and-crisis/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/council-missal-and-crisis/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/council-missal-and-crisis",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/council-missal-and-crisis",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/council-missal-and-crisis/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/council-missal-and-crisis",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Concilio, misal y crisis"
   },
   "gpt/articles/es-us/faith/four-last-things-01-death": {
    "canonical": "articles/es-us/faith/four-last-things-01-death",
@@ -12172,6 +12270,104 @@
    "source_format": "latex",
    "title": "Los novísimos. El fin para el que fuimos creados"
   },
+  "gpt/articles/es-us/faith/freemasonry-and-the-catholic-church": {
+   "canonical": "articles/es-us/faith/freemasonry-and-the-catholic-church",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/freemasonry-and-the-catholic-church"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/freemasonry-and-the-catholic-church",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 17, tables 0, table body rows 0, block quotations 2.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/freemasonry-and-the-catholic-church/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/freemasonry-and-the-catholic-church/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/freemasonry-and-the-catholic-church",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/freemasonry-and-the-catholic-church",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/freemasonry-and-the-catholic-church/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/freemasonry-and-the-catholic-church",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La masonería y la Iglesia católica"
+  },
+  "gpt/articles/es-us/faith/in-defense-of-the-particular": {
+   "canonical": "articles/es-us/faith/in-defense-of-the-particular",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/in-defense-of-the-particular"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/in-defense-of-the-particular",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 11, tables 0, table body rows 0, block quotations 4.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/in-defense-of-the-particular/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/in-defense-of-the-particular/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/in-defense-of-the-particular",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/in-defense-of-the-particular",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/in-defense-of-the-particular/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/in-defense-of-the-particular",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "En defensa de lo particular"
+  },
   "gpt/articles/es-us/faith/last-supper-calvary-and-the-mass": {
    "canonical": "articles/es-us/faith/last-supper-calvary-and-the-mass",
    "command": [
@@ -12269,6 +12465,55 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Vértigo ontológico"
+  },
+  "gpt/articles/es-us/faith/reading-metaphysics": {
+   "canonical": "articles/es-us/faith/reading-metaphysics",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/reading-metaphysics"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/reading-metaphysics",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 14, tables 0, table body rows 0, block quotations 1.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/reading-metaphysics/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/reading-metaphysics/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/reading-metaphysics",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/reading-metaphysics",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/reading-metaphysics/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/reading-metaphysics",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Leer metafísica"
   },
   "gpt/articles/es-us/faith/that-great-and-terrible-commerce": {
    "canonical": "articles/es-us/faith/that-great-and-terrible-commerce",
@@ -12516,6 +12761,55 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "El abandono confiado en la divina Providencia"
+  },
+  "gpt/articles/es-us/faith/what-the-church-asks": {
+   "canonical": "articles/es-us/faith/what-the-church-asks",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/articles/es-us/faith/what-the-church-asks"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "articles/es-us/faith/what-the-church-asks",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 11, tables 0, table body rows 0, block quotations 2.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/articles/es-us/faith/what-the-church-asks/generation-metadata.tex",
+    "src/gpt/articles/es-us/faith/what-the-church-asks/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/articles/es-us/faith/what-the-church-asks",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/what-the-church-asks",
+   "edition": "main",
+   "entrypoint": "src/gpt/articles/es-us/faith/what-the-church-asks/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/articles/es-us/faith/what-the-church-asks",
+   "kind": "article-faith",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Lo que pide la Iglesia"
   },
   "gpt/articles/es-us/scripture/abraham-and-the-daylight-stars": {
    "canonical": "articles/es-us/scripture/abraham-and-the-daylight-stars",
@@ -13653,6 +13947,106 @@
    "source_format": "latex",
    "title": "The Linen Cloths at the Empty Tomb"
   },
+  "gpt/biographies/es-us/origen": {
+   "canonical": "biographies/es-us/origen",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/origen"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/origen",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 34, tables 1, table body rows 22, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/origen/generation-metadata.tex",
+    "src/gpt/biographies/es-us/origen/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/origen",
+    "src/common"
+   ],
+   "document": "biographies/es-us/origen",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/origen/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/origen",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Orígenes"
+  },
+  "gpt/biographies/es-us/saint-ambrose-of-milan": {
+   "canonical": "biographies/es-us/saint-ambrose-of-milan",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-ambrose-of-milan"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/saint-ambrose-of-milan",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 40, tables 1, table body rows 28, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-ambrose-of-milan/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-ambrose-of-milan/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-ambrose-of-milan",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-ambrose-of-milan",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-ambrose-of-milan/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-ambrose-of-milan",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Ambrosio de Milán"
+  },
   "gpt/biographies/es-us/saint-augustine-of-hippo": {
    "canonical": "biographies/es-us/saint-augustine-of-hippo",
    "command": [
@@ -13703,6 +14097,56 @@
    "source_format": "latex",
    "title": "San Agustín de Hipona"
   },
+  "gpt/biographies/es-us/saint-gregory-the-great": {
+   "canonical": "biographies/es-us/saint-gregory-the-great",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-gregory-the-great"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/saint-gregory-the-great",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 42, tables 1, table body rows 26, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-gregory-the-great/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-gregory-the-great/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-gregory-the-great",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-gregory-the-great",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-gregory-the-great/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-gregory-the-great",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Gregorio Magno"
+  },
   "gpt/biographies/es-us/saint-jerome": {
    "canonical": "biographies/es-us/saint-jerome",
    "command": [
@@ -13752,6 +14196,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "San Jerónimo"
+  },
+  "gpt/biographies/es-us/saint-john-chrysostom": {
+   "canonical": "biographies/es-us/saint-john-chrysostom",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-john-chrysostom"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/saint-john-chrysostom",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 43, tables 1, table body rows 19, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-john-chrysostom/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-john-chrysostom/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-john-chrysostom",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-john-chrysostom",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-john-chrysostom/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-john-chrysostom",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Juan Crisóstomo"
+  },
+  "gpt/biographies/es-us/saint-john-of-damascus": {
+   "canonical": "biographies/es-us/saint-john-of-damascus",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-john-of-damascus"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/saint-john-of-damascus",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 31, tables 1, table body rows 18, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-john-of-damascus/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-john-of-damascus/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-john-of-damascus",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-john-of-damascus",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-john-of-damascus/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-john-of-damascus",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Juan Damasceno"
+  },
+  "gpt/biographies/es-us/saint-josemaria-escriva": {
+   "canonical": "biographies/es-us/saint-josemaria-escriva",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-josemaria-escriva"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/saint-josemaria-escriva",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 36, tables 1, table body rows 27, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-josemaria-escriva/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-josemaria-escriva/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-josemaria-escriva",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-josemaria-escriva",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-josemaria-escriva/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-josemaria-escriva",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Josemaría Escrivá"
   },
   "gpt/biographies/es-us/saint-paul": {
    "canonical": "biographies/es-us/saint-paul",
@@ -13851,6 +14445,56 @@
    "source_format": "latex",
    "title": "San Pedro"
   },
+  "gpt/biographies/es-us/saint-robert-bellarmine": {
+   "canonical": "biographies/es-us/saint-robert-bellarmine",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/saint-robert-bellarmine"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/saint-robert-bellarmine",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 35, tables 1, table body rows 33, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/saint-robert-bellarmine/generation-metadata.tex",
+    "src/gpt/biographies/es-us/saint-robert-bellarmine/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/saint-robert-bellarmine",
+    "src/common"
+   ],
+   "document": "biographies/es-us/saint-robert-bellarmine",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/saint-robert-bellarmine/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/saint-robert-bellarmine",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Roberto Belarmino"
+  },
   "gpt/biographies/es-us/saint-thomas-aquinas": {
    "canonical": "biographies/es-us/saint-thomas-aquinas",
    "command": [
@@ -13900,6 +14544,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Santo Tomás de Aquino"
+  },
+  "gpt/biographies/es-us/tertullian": {
+   "canonical": "biographies/es-us/tertullian",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/es-us/tertullian"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/es-us/tertullian",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 26, tables 1, table body rows 15, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/es-us/tertullian/generation-metadata.tex",
+    "src/gpt/biographies/es-us/tertullian/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/es-us/tertullian",
+    "src/common"
+   ],
+   "document": "biographies/es-us/tertullian",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/es-us/tertullian/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/es-us/tertullian",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Tertuliano"
   },
   "gpt/biographies/origen": {
    "canonical": "biographies/origen",
@@ -14038,6 +14732,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Saint Jerome: Scripture, Asceticism, and the Labor of Words"
+  },
+  "gpt/biographies/saint-josemaria-escriva": {
+   "canonical": "biographies/saint-josemaria-escriva",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/biographies/saint-josemaria-escriva"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "biographies/saint-josemaria-escriva",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the en-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 36, tables 1, table body rows 27, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/biographies/saint-josemaria-escriva/generation-metadata.tex",
+    "src/gpt/biographies/saint-josemaria-escriva/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/biographies/saint-josemaria-escriva",
+    "src/common"
+   ],
+   "document": "biographies/saint-josemaria-escriva",
+   "edition": "main",
+   "entrypoint": "src/gpt/biographies/saint-josemaria-escriva/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/biographies/saint-josemaria-escriva",
+   "kind": "biography",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Saint Josemaría Escrivá"
   },
   "gpt/biographies/saint-paul": {
    "canonical": "biographies/saint-paul",
@@ -16769,6 +17513,403 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Saint Anthony in Willits: Mission, Parish, and a Catholic Geography of Northern Mendocino County"
+  },
+  "gpt/history/es-us/biblical-translations/01-septuagint": {
+   "canonical": "history/es-us/biblical-translations/01-septuagint",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/history/es-us/biblical-translations/01-septuagint"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/es-us/biblical-translations/01-septuagint",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 42, tables 1, table body rows 22, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/history/es-us/biblical-translations/01-septuagint/generation-metadata.tex",
+    "src/gpt/history/es-us/biblical-translations/01-septuagint/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/history/es-us/biblical-translations/01-septuagint",
+    "src/common"
+   ],
+   "document": "history/es-us/biblical-translations/01-septuagint",
+   "edition": "main",
+   "entrypoint": "src/gpt/history/es-us/biblical-translations/01-septuagint/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/history/es-us/biblical-translations/01-septuagint",
+   "kind": "history-translation",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Septuaginta. Formación y pervivencia de las Escrituras judías en griego"
+  },
+  "gpt/history/es-us/biblical-translations/02-vulgate": {
+   "canonical": "history/es-us/biblical-translations/02-vulgate",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/history/es-us/biblical-translations/02-vulgate"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/es-us/biblical-translations/02-vulgate",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 47, tables 1, table body rows 24, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/history/es-us/biblical-translations/02-vulgate/generation-metadata.tex",
+    "src/gpt/history/es-us/biblical-translations/02-vulgate/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/history/es-us/biblical-translations/02-vulgate",
+    "src/common"
+   ],
+   "document": "history/es-us/biblical-translations/02-vulgate",
+   "edition": "main",
+   "entrypoint": "src/gpt/history/es-us/biblical-translations/02-vulgate/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/history/es-us/biblical-translations/02-vulgate",
+   "kind": "history-translation",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Vulgata. La obra de Jerónimo y la formación de la Biblia latina"
+  },
+  "gpt/history/es-us/catholic-exorcism/01-history-and-current-practice": {
+   "canonical": "history/es-us/catholic-exorcism/01-history-and-current-practice",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/history/es-us/catholic-exorcism/01-history-and-current-practice"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/es-us/catholic-exorcism/01-history-and-current-practice",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 103, tables 0, table body rows 0, block quotations 9.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/generation-metadata.tex",
+    "src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice",
+    "src/common"
+   ],
+   "document": "history/es-us/catholic-exorcism/01-history-and-current-practice",
+   "edition": "main",
+   "entrypoint": "src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/history/es-us/catholic-exorcism/01-history-and-current-practice",
+   "kind": "history-account",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El exorcismo católico: historia, disciplina y práctica pastoral"
+  },
+  "gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee": {
+   "canonical": "history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 45, tables 1, table body rows 27, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee/generation-metadata.tex",
+    "src/gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee",
+    "src/common"
+   ],
+   "document": "history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee",
+   "edition": "main",
+   "entrypoint": "src/gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee",
+   "kind": "history-parish",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Estanislao en Milwaukee. Una parroquia de inmigrantes polacos construida, amenazada y restaurada"
+  },
+  "gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits": {
+   "canonical": "history/es-us/catholic-parish-histories/02-st-anthony-willits",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/es-us/catholic-parish-histories/02-st-anthony-willits",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 51, tables 1, table body rows 24, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits/generation-metadata.tex",
+    "src/gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits",
+    "src/common"
+   ],
+   "document": "history/es-us/catholic-parish-histories/02-st-anthony-willits",
+   "edition": "main",
+   "entrypoint": "src/gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits",
+   "kind": "history-parish",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "San Antonio en Willits. Misión, parroquia y una geografía católica del norte del condado de Mendocino"
+  },
+  "gpt/history/es-us/traditional-priestly-institutes/01-sspx": {
+   "canonical": "history/es-us/traditional-priestly-institutes/01-sspx",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/history/es-us/traditional-priestly-institutes/01-sspx"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "history/es-us/traditional-priestly-institutes/01-sspx",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 26, tables 0, table body rows 0, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/history/es-us/traditional-priestly-institutes/01-sspx/generation-metadata.tex",
+    "src/gpt/history/es-us/traditional-priestly-institutes/01-sspx/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/history/es-us/traditional-priestly-institutes/01-sspx",
+    "src/common"
+   ],
+   "document": "history/es-us/traditional-priestly-institutes/01-sspx",
+   "edition": "main",
+   "entrypoint": "src/gpt/history/es-us/traditional-priestly-institutes/01-sspx/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/history/es-us/traditional-priestly-institutes/01-sspx",
+   "kind": "history-account",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Fraternidad Sacerdotal San Pío X. Fundación, conflicto y dos rupturas episcopales"
+  },
+  "gpt/history/es-us/traditional-priestly-institutes/02-fssp": {
+   "canonical": "history/es-us/traditional-priestly-institutes/02-fssp",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/history/es-us/traditional-priestly-institutes/02-fssp"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "history/es-us/traditional-priestly-institutes/02-fssp",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 23, tables 0, table body rows 0, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/history/es-us/traditional-priestly-institutes/02-fssp/generation-metadata.tex",
+    "src/gpt/history/es-us/traditional-priestly-institutes/02-fssp/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/history/es-us/traditional-priestly-institutes/02-fssp",
+    "src/common"
+   ],
+   "document": "history/es-us/traditional-priestly-institutes/02-fssp",
+   "edition": "main",
+   "entrypoint": "src/gpt/history/es-us/traditional-priestly-institutes/02-fssp/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/history/es-us/traditional-priestly-institutes/02-fssp",
+   "kind": "history-account",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Fraternidad Sacerdotal de San Pedro. Fundación, crecimiento y patrimonio litúrgico"
+  },
+  "gpt/history/es-us/traditional-priestly-institutes/03-icksp": {
+   "canonical": "history/es-us/traditional-priestly-institutes/03-icksp",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/history/es-us/traditional-priestly-institutes/03-icksp"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "history/es-us/traditional-priestly-institutes/03-icksp",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 26, tables 0, table body rows 0, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/history/es-us/traditional-priestly-institutes/03-icksp/generation-metadata.tex",
+    "src/gpt/history/es-us/traditional-priestly-institutes/03-icksp/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/history/es-us/traditional-priestly-institutes/03-icksp",
+    "src/common"
+   ],
+   "document": "history/es-us/traditional-priestly-institutes/03-icksp",
+   "edition": "main",
+   "entrypoint": "src/gpt/history/es-us/traditional-priestly-institutes/03-icksp/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/history/es-us/traditional-priestly-institutes/03-icksp",
+   "kind": "history-account",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El Instituto de Cristo Rey Sumo Sacerdote. Orígenes africanos, vida de los canónigos y expansión mundial"
   },
   "gpt/history/traditional-priestly-institutes/01-sspx": {
    "canonical": "history/traditional-priestly-institutes/01-sspx",
@@ -21967,6 +23108,55 @@
    "source_format": "latex",
    "title": "Christmas: What the Shepherds Heard"
   },
+  "gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice": {
+   "canonical": "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 59, tables 0, table body rows 0, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+   "kind": "mass-comparison",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Dos misales, un solo sacrificio. El Misal Romano de 1962 y el Misal posconciliar"
+  },
   "gpt/liturgy/roman-rite/comparative/two-missals-one-sacrifice": {
    "canonical": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
    "command": [
@@ -26086,6 +27276,55 @@
    "source_format": "latex",
    "title": "Los ángeles y el don del ser"
   },
+  "gpt/theology/es-us/heresies/heresies-in-catholic-history": {
+   "canonical": "theology/es-us/heresies/heresies-in-catholic-history",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/heresies/heresies-in-catholic-history"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "theology/es-us/heresies/heresies-in-catholic-history",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 153, tables 4, table body rows 259, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/heresies/heresies-in-catholic-history/generation-metadata.tex",
+    "src/gpt/theology/es-us/heresies/heresies-in-catholic-history/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/heresies/heresies-in-catholic-history",
+    "src/common"
+   ],
+   "document": "theology/es-us/heresies/heresies-in-catholic-history",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/heresies/heresies-in-catholic-history/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/heresies/heresies-in-catholic-history",
+   "kind": "heresies",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Las herejías en la historia de la Iglesia"
+  },
   "gpt/theology/es-us/mariology/angelus": {
    "canonical": "theology/es-us/mariology/angelus",
    "command": [
@@ -26183,6 +27422,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Las apariciones de la Virgen María. El juicio de la Iglesia y la libertad del peregrino"
+  },
+  "gpt/theology/es-us/mariology/ark-of-the-covenant": {
+   "canonical": "theology/es-us/mariology/ark-of-the-covenant",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/ark-of-the-covenant"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/ark-of-the-covenant",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 83, tables 0, table body rows 0, block quotations 2.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/ark-of-the-covenant/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/ark-of-the-covenant/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/ark-of-the-covenant",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/ark-of-the-covenant",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/ark-of-the-covenant/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/ark-of-the-covenant",
+   "kind": "marian-monograph",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El arca de la alianza y la Madre del Señor. Del Sinaí a la casa de Isabel"
   },
   "gpt/theology/es-us/mariology/champion": {
    "canonical": "theology/es-us/mariology/champion",
@@ -26379,6 +27668,106 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Santa María de Guadalupe. La casa que pidió en el Tepeyac"
+  },
+  "gpt/theology/es-us/mariology/immaculate-conception": {
+   "canonical": "theology/es-us/mariology/immaculate-conception",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/immaculate-conception"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/immaculate-conception",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 63, tables 0, table body rows 0, block quotations 5.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/immaculate-conception/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/immaculate-conception/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/immaculate-conception",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/immaculate-conception",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/immaculate-conception/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/immaculate-conception",
+   "kind": "marian-monograph",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Inmaculada Concepción de la Virgen María. La gracia del primer instante y la fiesta del 8 de diciembre"
+  },
+  "gpt/theology/es-us/mariology/la-salette": {
+   "canonical": "theology/es-us/mariology/la-salette",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/la-salette"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/la-salette",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 39, tables 0, table body rows 0, block quotations 0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/la-salette/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/la-salette/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/la-salette",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/la-salette",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/la-salette/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/la-salette",
+   "kind": "marian-apparition",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Nuestra Señora de La Salette. Las lágrimas de María y el pan de los hijos"
   },
   "gpt/theology/es-us/mariology/lourdes": {
    "canonical": "theology/es-us/mariology/lourdes",
@@ -26578,6 +27967,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "El Santo Rosario. El Evangelio contemplado con María"
+  },
+  "gpt/theology/es-us/mariology/rue-du-bac": {
+   "canonical": "theology/es-us/mariology/rue-du-bac",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/theology/es-us/mariology/rue-du-bac"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/rue-du-bac",
+    "eligibility": "eligible",
+    "inspected": "2026-12-16",
+    "inspected_by": "OpenAI GPT-6 Codex, bilingual integration review",
+    "inspection": "Automated Chromium inspection of the es-US body at 390 and 1440 CSS px with the site Markdown renderer and reader styles, without the toolbar or native print action. Verified language, rights notice, page width, fragment targets, unique IDs and visible TeX. Headings 34, tables 0, table body rows 0, block quotations 1.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-16",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/theology/es-us/mariology/rue-du-bac/generation-metadata.tex",
+    "src/gpt/theology/es-us/mariology/rue-du-bac/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/theology/es-us/mariology/rue-du-bac",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/rue-du-bac",
+   "edition": "main",
+   "entrypoint": "src/gpt/theology/es-us/mariology/rue-du-bac/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/theology/es-us/mariology/rue-du-bac",
+   "kind": "marian-apparition",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Medalla Milagrosa. Santa Catalina Labouré y la capilla de la rue du Bac"
   },
   "gpt/theology/es-us/sacraments": {
    "canonical": "theology/es-us/sacraments",
