@@ -1,0 +1,31 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'La Medalla Milagrosa. Santa Catalina Labouré y la capilla de la rue du Bac'
+pdfsubject = 'Las manifestaciones de 1830, la investigación de París y la conversión de Alfonso Ratisbonne'
+title = 'La Medalla Milagrosa'
+subtitle = 'Santa Catalina Labouré y la capilla de la rue du Bac'
+kind-line = 'Las manifestaciones de 1830, la investigación de París y la conversión de Alfonso Ratisbonne'
+note = 'Historia y sentido cristiano de la medalla de la Inmaculada'
+emergencystretch = '2.5em'
+tocdepth = '1'
+body = [
+  'sections/01-el-altar',
+  'sections/02-las-manos',
+  'sections/03-la-medalla',
+  'sections/04-paris',
+  'sections/05-roma',
+  'sections/06-santidad',
+  'sections/07-la-fiesta',
+  'sections/08-confianza'
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/95-fechas', roles = ['timeline'] },
+  { source = 'sections/99-referencias', roles = ['references'] }
+]

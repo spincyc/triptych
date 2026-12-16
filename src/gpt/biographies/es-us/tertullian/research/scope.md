@@ -1,0 +1,7 @@
+# Tertuliano de Cartago
+
+Vida histórica para católicos de habla española en Estados Unidos. GPT, es-US, 16 de diciembre de 2026. El propósito es reconstruir en qué circunstancias un hombre casado pasó de aconsejar la viudez a exigirla, de invitar a la reconciliación a restringirla y cómo se recibió su enseñanza. La vida se apoya principalmente en sus escritos de hacia 197 a 212 o después. África romana, con Roma y Frigia solo en las disputas que lo afectan. El bloque doméstico es central a la cronología relativa. El contraste con la acción judicial del procónsul es síntesis histórica.
+
+Incluye la conversión, la formación retórica, el culto, el ministerio discutido, el debate sobre la carne y la Trinidad, la Escritura, la revisión de sus propios textos, la Nueva Profecía y el recuerdo africano. Quedan fuera la atribución de todas las obras dudosas, la identificación completa de la Biblia latina que usó y un inventario de su transmisión. Ni título de santo ni culto supuestos. Las fechas de la tradición tardía no fechan episodios personales.
+
+Fuentes del autor en latín, noticias africanas antiguas, memoria de Jerónimo, juicio de Agustín y recepción pontificia y catequética. Las únicas citas extensas en relación con su frase son breves pasajes de las ediciones españolas oficiales para comentario, sin licencia de reproducción integral. El cotejo de loci, la secuencia y las variantes se detallan en los tres registros adjuntos. Investigación y redacción propias, sin revisión especializada ni aprobación eclesiástica.

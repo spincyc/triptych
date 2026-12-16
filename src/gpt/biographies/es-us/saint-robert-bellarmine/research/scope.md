@@ -1,0 +1,7 @@
+# San Roberto Belarmino
+
+Biografía católica de investigación y de lectura espiritual para hogares, universitarios y catequistas de habla española en Estados Unidos. El recorrido de 1542 a 1621 por Toscana, Roma, Piamonte, Padua, Brabante, París y Capua sigue al mismo hombre al pasar de la predicación al juicio de doctrinas y al gobierno episcopal. La cuestión central es qué puede pedir de una conciencia el maestro que ha recibido autoridad en la Iglesia. La escena de la portería se lee en el latín de APUG 2743, página digital 7.
+
+Incluye la formación incompleta, el curso universitario, el alcance del poder indirecto, la suerte de la Vulgata, la inversión de la voz en los catecismos, los casos de Bruno y Galileo, la suspensión del debate sobre la gracia y la movilidad del clero en una diócesis del sur de Italia. La causa posterior se prolonga hasta el culto en Estados Unidos y el patronazgo de Capua. Se excluyen una edición sinóptica de los catecismos, la reconstrucción de los ocho artículos perdidos, una decisión sobre la validez procesal del precepto a Galileo y una historia exhaustiva del Santo Oficio.
+
+Comprobación al 16 de diciembre de 2026. Trabajo original en español de Estados Unidos con una cita breve de la audiencia de Benedicto XVI y paráfrasis propias del latín, del italiano y de materiales en castellano. Las obras modernas y sus reproducciones siguen sujetas a los derechos respectivos. Sin aprobación eclesiástica. La reseña de la causa depende en parte de la audiencia de 2011 y no añade por ello un segundo testimonio independiente.

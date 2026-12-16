@@ -25,9 +25,27 @@ Gregory the Great and John of Damascus. Wave 8 covers the four remaining
 Faith essays, the heresies reference, both parish histories, three priestly
 institutes and the history of Catholic exorcism.
 
-Preparation is in progress. The new editions require their own evidence,
-editorial review, reader checks and local integration. No push, deployment
-or print approval forms part of this request.
+The Spanish works are native U.S. Spanish studies with their own research,
+language and editorial records. Their length and organization can differ
+from the English studies. Where other providers alone cover a subject in
+English, the Spanish catalog preserves those links. No push, deployment or
+print approval forms part of this request.
+
+The first manuscript checkpoint includes seven works in Wave 6, the two
+translation histories, the Missal comparison, John of Damascus, and all
+of Wave 8 except the two parish histories. These twenty studies passed
+scoped document, metadata and web checks after independent reading. The
+remaining nine editions, all catalog entries, inventory and release records
+and the corpus index still require integration.
+
+The [Spanish exorcism audit](src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/research/source-audit.md)
+records two corrections to the English references. In André Jacob's
+catalog the rites on folios 84r–95r belong to Barberini gr. 329. The
+heading for gr. 336 comes later. The explanation of the rites of
+initiation from the Eparchy of Newton places the renunciations on page 2.
+The [Spanish life of Bellarmine](src/gpt/biographies/es-us/saint-robert-bellarmine/research/source-audit.md)
+uses the digital pagination of APUG 2743 for its autobiographical episodes.
+The earlier English studies retain their original references.
 
 ## Reader, build and deployment performance, 16 December 2026
 

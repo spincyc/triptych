@@ -1,0 +1,31 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "Tertuliano"
+pdfsubject = "Vida, familia, controversias y escritos de un cristiano de Cartago"
+title = "Tertuliano"
+subtitle = "La casa, el tribunal y la penitencia en Cartago"
+kind-line = "Biografía histórica"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+penalties = "strict"
+closing = "plain"
+body = [
+  'sections/01-la-esposa',
+  'sections/02-cartago',
+  'sections/03-la-acusacion',
+  'sections/04-el-agua',
+  'sections/05-las-escrituras',
+  'sections/06-la-profecia',
+  'sections/07-escapula',
+  'sections/08-memoria',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['life-narrative', 'scope-appendix'] },
+  { source = 'sections/91-cronologia', roles = ['chronology-display'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]

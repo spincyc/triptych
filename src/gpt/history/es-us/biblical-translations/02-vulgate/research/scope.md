@@ -1,0 +1,9 @@
+# BT-02 · La Vulgata
+
+Historia GPT para lectores católicos de habla española de los Estados Unidos. Desde las citas latinas del África de los siglos II y III hasta la recepción de la Neovulgata y la conmemoración de 2020. Comprobaciones bibliográficas y textuales al 16 de diciembre de 2026. La pregunta es qué parte de la Biblia latina recibida por Occidente llegó de Jerónimo y cómo se reunieron las restantes. El caso de Jonás permite seguir el camino de una palabra desde una controversia en el norte de África hasta una Biblia de familia.
+
+Incluye la diversidad de la Vetus Latina, revisión de los Evangelios, salterios, nuevas traducciones en Belén, manuscritos ingleses y francos, París, la imprenta de Maguncia, Roma y las ediciones críticas de Oxford, Roma y Stuttgart. Se distingue el latín traducido del griego del trabajo con hebreo y arameo. La palabra Vulgata conserva sus sentidos antiguos y modernos en contexto. Se distingue la aprobación para los usos públicos descritos por Trento del juicio de un editor sobre las variantes.
+
+Quedan fuera una colación completa de las Biblias manuscritas, una identificación botánica de la planta, una historia exhaustiva de la exégesis y disposiciones de uso del español en la liturgia. Los límites de atribución del Salterio romano, de los libros apostólicos fuera de los Evangelios y del testimonio de los judíos de Oea se indican en el cuerpo. La cita de Torres Amat sigue la impresión de Barcelona. No hay traducciones propias de textos bíblicos u oficiales. La licencia CC BY 4.0 de la exposición no altera los derechos de los testimonios.
+
+Se confrontaron los pasajes y la serie de fechas en el mapa y se revisaron las tres cartas de la controversia, las citas y los pronunciamientos en español. No se alega revisión especializada independiente, autorización eclesiástica ni inspección de un tiraje.

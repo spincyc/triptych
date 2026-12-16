@@ -1,0 +1,11 @@
+# Criterios para las fechas
+
+- Hacia 635 y hacia 670. La Academia Bávara separa el cambio de dominio en Damasco, que atañe a la generación del abuelo, de la fecha convencional del nacimiento. No hay partida de nacimiento ni una edad segura al tomar el hábito.
+- Bajo Abd al-Málik. Posible participación en las tareas fiscales del padre. La sucesión y el idioma de los registros sirven de contexto, sin fechar el nombramiento ni el cese de Mansur.
+- Hacia 700 según Benedicto XVI o entre 705 y 720 según la Academia Bávara. Son hipótesis de distinto origen. No se distribuyen entre el viaje y la tonsura para fingir un acuerdo. El sacerdocio y la predicación en Palestina no permiten señalar un año de ordenación.
+- 730. Caída de Germán. La alusión que se encuentra en la segunda defensa exige una redacción posterior al suceso. La afirmación de que algunos no entendieron la primera asegura su prioridad relativa. La falta de una alusión idéntica en la primera no fija el año. La tercera reorganiza la argumentación. No se presume un intervalo exacto.
+- Obras doctrinales, sermones y poesía. Se sigue la secuencia de lectura de las obras, sin fechar su publicación en bloque ni aceptar la fecha propuesta por la traductora Allies para las tres homilías. No se identifica la vigilia con una noche datable.
+- Hacia 749 o algo después. Estimación tradicional y matiz de la Academia Bávara. La lectura habitual de Hieria (754) presupone la muerte. La vida litúrgica de OCA la coloca hacia 780 y presenta a Juan personalmente ante los iconoclastas. La condena no acredita la presencia del condenado.
+- 787. Nicea II, sesiones VI y VII. La prohibición de 754 y su refutación se transmiten juntas. 843 pertenece a la restauración de las imágenes en Constantinopla tras una segunda crisis.
+- Siglo XI y peregrinación de 1106 a 1108. Vida árabe y visita del abad Daniel respectivamente. En el XII, traducción de Burgundio. En el XIII, Suma III, 15, 7. Se trata de testigos diferentes de su recepción, sin valor para fijar el día de la muerte.
+- 19 de agosto de 1890, decreto romano. Oficios desde 1892, con fiesta el 27 de marzo. El 4 de diciembre señalado por Benedicto XVI en 2009 y por OCA es la fecha litúrgica, no una nueva propuesta de cronología.

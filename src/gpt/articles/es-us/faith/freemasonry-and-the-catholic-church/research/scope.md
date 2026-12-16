@@ -1,0 +1,7 @@
+# La masonería y la Iglesia católica
+
+Artículo de fe y teología en español de Estados Unidos. Investigación y redacción autónomas. El punto de partida de la búsqueda fue la bibliografía de la edición inglesa de GPT, con nueva comprobación en testigos de cada institución. Pregunta rectora. ¿Qué compromete en su palabra un bautizado que se inicia en una logia, aun en la hipótesis favorable de una fraternidad teísta y benéfica?
+
+Se asume un lector adulto, familiar o afiliado, sin formación jurídica. La interpretación teológica sigue principalmente la doctrina sobre el acto de fe, la declaración de 1983 y el razonamiento publicado en 1985. El ejemplo del tribunal, las dos promesas y las familias son invenciones ilustrativas. Se distinguen institución, iniciación, conciencia y foro externo. Las páginas históricas ilustran cómo pesar una fuente institucional y una investigación pública, sin prometer el catálogo universal de pronunciamientos o una edición de ritos. La exposición jurídica se limita al derecho latino universal con comprobación del índice complementario estadounidense. Véase current-law-matrix.md.
+
+No se atribuye pertenencia oculta ni culpa personal. No hay consejo jurídico, práctica clínica, autorización exorcística, guion ritual ni oración para uso público o privado. Se remite de inmediato al ordinario o al canonista competente. La nota episcopal española se maneja como orientación, sin atribuirle legislación estadounidense.

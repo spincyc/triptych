@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Las herejías en la historia de la Iglesia'
+pdfsubject = 'La fe confesada, las proposiciones censuradas y la suerte de las comunidades desde los apóstoles hasta el siglo XXI'
+title = 'Las herejías en la historia de la Iglesia'
+subtitle = 'Qué se discutió y qué confesó la Iglesia'
+kind-line = 'Historia documental desde los apóstoles hasta el siglo XXI'
+note = 'Los juicios sobre las doctrinas tienen límites al aplicarse a las personas. Véase el apéndice sobre el alcance de la obra.'
+tocdepth = '2'
+contents-style = '\footnotesize\linespread{0.93}\selectfont'
+emergencystretch = '3em'
+body = [
+  'sections/05-apostoles',
+  'sections/10-regla-de-fe',
+  'sections/20-concilios',
+  'sections/30-voluntad-e-imagen',
+  'sections/40-sacramentos-y-pobreza',
+  'sections/50-autoridad-y-reforma',
+  'sections/60-reformas',
+  'sections/70-gracia-y-oracion',
+  'sections/80-razon-y-revelacion',
+  'sections/90-sintesis',
+]
+appendix = [
+  { source = 'sections/95-cronologia', roles = ['timeline'] },
+  { source = 'sections/96-censo', roles = ['exposition'] },
+  { source = 'sections/97-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

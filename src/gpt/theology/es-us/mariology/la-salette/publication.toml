@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Nuestra Señora de La Salette. Las lágrimas de María y el pan de los hijos'
+pdfsubject = 'La aparición de 1846, el juicio de Grenoble y los secretos de los pastores'
+title = 'Nuestra Señora de La Salette'
+subtitle = 'Las lágrimas de María y el pan de los hijos'
+kind-line = 'La aparición de 1846, el juicio de Grenoble y los secretos de los pastores'
+note = 'Historia de la peregrinación y del ministerio de la reconciliación'
+emergencystretch = '2.5em'
+tocdepth = '1'
+body = [
+  'sections/01-el-pan',
+  'sections/02-la-montana',
+  'sections/03-domingo',
+  'sections/04-grenoble',
+  'sections/05-ars',
+  'sections/06-secretos',
+  'sections/07-roma',
+  'sections/08-reconciliacion',
+  'sections/09-los-peregrinos'
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/95-fechas', roles = ['timeline'] },
+  { source = 'sections/99-referencias', roles = ['references'] }
+]

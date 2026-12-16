@@ -1,0 +1,28 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+pdftitle = "La Fraternidad Sacerdotal de San Pedro. Fundación, crecimiento y patrimonio litúrgico"
+pdfsubject = "Seminarios, vida común y servicio a las diócesis"
+title = "La Fraternidad Sacerdotal de San Pedro"
+subtitle = "Fundación, crecimiento y patrimonio litúrgico"
+family-format = "history/es-us/traditional-priestly-institutes/institution-format"
+description = "Seminarios, vida común y servicio a las diócesis"
+series-label = "Relatos históricos"
+series = 'Institutos sacerdotales tradicionales \textbullet{} TPI-02'
+
+[document.main]
+body = [
+  'sections/01-hauterive',
+  'sections/10-formacion',
+  'sections/20-capitulo',
+  'sections/30-patrimonio',
+  'sections/40-crecimiento',
+]
+appendices = [
+  { source = 'sections/80-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/90-fechas', roles = ['timeline'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

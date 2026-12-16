@@ -1,0 +1,7 @@
+# Orígenes de Alejandría
+
+Biografía histórica de GPT para los católicos de habla española de Estados Unidos, es-US, 16 de diciembre de 2026. Desde la muerte de Leónidas hasta las persecuciones de Decio y el reinado de Galo, con antecedentes familiares y recepción hasta el redescubrimiento de las homilías en 2012. ¿Cómo se formó un maestro de la Escritura que aconsejó a obispos y terminó por convertirse él mismo en objeto de censura? La continuidad entre el estudio del texto en sus variantes y la pregunta por la propia conducta se propone como interpretación, no como tesis atribuida al autor.
+
+Alejandría, Roma, Arabia, Palestina, Antioquía y la tradición del entierro en Tiro. Lengua griega, Biblia de los Setenta, cristianismo anterior a Nicea. Conflictos con Demetrio, enseñanza en Cesarea, recepción latina y origenismo. Entran la autoridad doctrinal de los actos de 543 y 553 y la discrepancia entre reconstrucciones de Sobre los principios. No se agotan el corpus, la historia de los concilios o las controversias de los monasterios. No se decide el destino personal de Orígenes.
+
+Autobiografía indirecta en cartas, predicación conservada en traducción, tradición de Eusebio, elogio escolar, actos de recepción, indicios codicológicos y discusión crítica. Las condiciones de acceso, citas y derechos se especifican por fuente. Cotejo de las noticias antiguas, verificación de los breves pasajes españoles y del párrafo griego de Juan. Sin colación de las Héxaplas ni aprobación eclesiástica.

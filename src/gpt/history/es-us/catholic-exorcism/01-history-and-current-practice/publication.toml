@@ -1,0 +1,38 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+pdftitle = "El exorcismo católico: historia, disciplina y práctica pastoral"
+pdfsubject = "Del Evangelio a los rituales y a la atención de quienes piden ayuda en la Iglesia de hoy"
+family-format = "history/es-us/catholic-exorcism/account-format"
+title = "El exorcismo católico"
+subtitle = "Historia, disciplina y práctica pastoral"
+description = "La oración de la Iglesia por los catecúmenos y por quienes sufren"
+series-label = "Relatos históricos"
+series = "CE-01"
+
+[document.main]
+body = [
+  "sections/01-la-casa",
+  "sections/02-contextos",
+  "sections/03-evangelio",
+  "sections/04-padres",
+  "sections/05-libros",
+  "sections/06-oriente",
+  "sections/07-ritual",
+  "sections/08-reforma",
+  "sections/09-loudun",
+  "sections/10-continuidad",
+  "sections/11-demonologia",
+  "sections/12-derecho",
+  "sections/13-discernimiento",
+  "sections/14-recepcion",
+  "sections/15-pastoral",
+]
+appendices = [
+  { source = "sections/16-alcance", roles = ["scope-appendix"] },
+  { source = "sections/17-cronologia", roles = ["historical-account"] },
+  { source = "sections/18-referencias", roles = ["references"] },
+]

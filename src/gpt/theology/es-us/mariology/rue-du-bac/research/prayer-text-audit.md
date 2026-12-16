@@ -1,0 +1,5 @@
+# Invocación de la medalla
+
+El 16-XII-2026 se cotejaron la oración de san Juan Pablo II del 31-V-1980 en la edición francesa y la castellana de la Santa Sede, en ambos casos inmediatamente después del avemaría. La versión castellana publicada conserva una variación en el tratamiento de la Virgen respecto a la página española de las Hijas de la Caridad. Se explica la intención de la súplica y se da acceso al documento vaticano sin reproducir la fórmula ni ensamblar una versión nueva.
+
+Se consultaron el devocionario histórico El alma con Dios (1902), los resultados de búsqueda de impresos castellanos en Internet Archive y Google Books y las ediciones de la novena que devolvió la búsqueda. El devocionario profesa la preservación del pecado original al rezar el viacrucis pero no se localizó en él la oración de la medalla. Los resultados modernos no suministran una edición española de dominio público cotejada para esta invocación. Se reserva la cita directa para la bendición bíblica de Isabel en Lc 1, 42, con su propia referencia. No se reclama una aprobación litúrgica o una indulgencia por esta redacción.

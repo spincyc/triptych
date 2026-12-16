@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "Concilio, misal y crisis"
+pdfsubject = "Lo que cambió en la parroquia y lo que obliga a la fe"
+title = "Concilio, misal y crisis"
+subtitle = "Lo que cambió en la parroquia y lo que obliga a la fe"
+title-page = "stacked"
+notes = "endnotes"
+notes-title = "Notas"
+closing = "plain"
+
+[document.main]
+body = [
+  'sections/01-parroquia',
+  'sections/02-pedro',
+  'sections/03-concilio',
+  'sections/04-misal',
+  'sections/05-recuentos',
+  'sections/06-encuesta',
+  'sections/07-causa',
+  'sections/08-comunion',
+  'sections/09-julio',
+  'sections/10-regreso',
+]
+appendices = [
+  '\clearpage',
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

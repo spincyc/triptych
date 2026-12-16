@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Dos misales, un solo sacrificio. El Misal Romano de 1962 y el Misal posconciliar"
+pdfsubject = "Historia de la Misa, doctrina eucarística y disciplina de la Iglesia latina"
+title = "Dos misales, un solo sacrificio"
+subtitle = "El Misal Romano de 1962 y el Misal posconciliar"
+title-detail = "Historia de la Misa, doctrina eucarística y disciplina de la Iglesia latina"
+title-notice = "Estudio comparado para los Estados Unidos. Disciplina al 16 de diciembre de 2026."
+closing = "footnotesize"
+
+body = [
+  'sections/01-domingo',
+  'sections/10-sacrificio',
+  'sections/20-historia',
+  { source = 'sections/40-orden', roles = ['synopsis','exposition'] },
+  'sections/45-plegaria',
+  'sections/47-mesa',
+  'sections/50-validez',
+  'sections/55-comunion',
+  'sections/60-disciplina',
+  'sections/70-domingo',
+]
+apparatus = [
+  { source = 'sections/80-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/85-comunidades', roles = ['exposition'] },
+  { source = 'sections/90-fechas', roles = ['timeline'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

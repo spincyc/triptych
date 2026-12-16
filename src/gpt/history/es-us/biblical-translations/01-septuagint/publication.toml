@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+pdftitle = 'La Septuaginta. Formación y pervivencia de las Escrituras judías en griego'
+pdfsubject = 'De la traducción de la Ley en Egipto a la Biblia griega de los cristianos y las ediciones críticas'
+family-format = 'history/es-us/biblical-translations/account-format'
+title = 'La Septuaginta'
+subtitle = 'Formación y pervivencia de las Escrituras judías en griego'
+series-label = 'Relatos históricos'
+series = 'Historia de las traducciones bíblicas \textbullet{} BT-01'
+
+[document.main]
+body = [
+  'sections/00-ninive',
+  'sections/10-egipto',
+  'sections/20-aristeas',
+  'sections/30-pentateuco',
+  'sections/40-nieto',
+  'sections/50-libros',
+  'sections/60-revision',
+  'sections/70-iglesia',
+  'sections/80-columnas',
+  'sections/90-ediciones',
+]
+appendices = [
+  { source = 'sections/91-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/93-cronologia', roles = ['timeline'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]

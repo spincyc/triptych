@@ -1,0 +1,9 @@
+# BT-01 · La Septuaginta
+
+Edición GPT para católicos de habla española en Estados Unidos. Historia de textos y de su recepción, desde el Egipto ptolemaico hasta las ediciones en uso el 16 de diciembre de 2026. ¿Por qué se habla de una sola versión cuando hay dos Daniel y discrepancias hasta en la predicación de Jonás? El nombre de la primera traducción judía de la Torá se extendió a una cultura bíblica griega en la que coexistían traducción, composición y revisión. La recepción eclesial unió obras con historias distintas.
+
+La Torá o Pentateuco designa los cinco libros. Griego antiguo se dice de la forma temprana que se puede reconstruir en cada caso, texto masorético de la tradición hebrea transmitida por los masoretas y edición literaria de un estado de composición. El canon y el contenido de un códice plantean preguntas distintas. El lector encontrará casos concretos de vocabulario, transmisión material, recepción judía y cristiana, versiones rivales y crítica textual. Se excluyen un censo de variantes, una cronología de toda la Escritura y una historia general del canon.
+
+La pregunta inicial y la conclusión siguen los tres y los cuarenta días. A diferencia de una datación del episodio bíblico, se documentan la forma del pregón y la interpretación de Agustín. Permanecen abiertos el patrocinio real, las manos del Pentateuco, los límites de kaige, la historia de la versión llamada de Teodoción y la configuración de las Héxaplas. El mapa separa el grado de certeza de cada propuesta del testimonio material.
+
+Se cotejaron los pasajes distintivos griegos y las tres citas breves en español. No hay traducción propia de la Escritura, oración, imagen o edición crítica reproducida. La prosa de Triptych se publica bajo CC BY 4.0. Derechos ajenos y créditos de Swete en las referencias y en la auditoría. Revisión del autor para este texto. Ninguna aprobación eclesiástica, revisión filológica independiente o inspección de un impreso se deduce de ella.

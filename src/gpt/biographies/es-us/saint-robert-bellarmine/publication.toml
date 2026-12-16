@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Roberto Belarmino"
+pdfsubject = "Vida, controversias y ministerio pastoral de san Roberto Belarmino"
+title = "San Roberto Belarmino"
+subtitle = "La palabra del maestro y la conciencia del discípulo"
+kind-line = "Biografía histórica y hagiográfica"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+penalties = "strict"
+closing = "plain"
+body = [
+  'sections/01-porteria',
+  'sections/02-vivo',
+  'sections/03-lovaina',
+  'sections/04-controversias',
+  'sections/05-preguntas',
+  'sections/06-el-santo-oficio',
+  'sections/07-capua',
+  'sections/08-juramento',
+  'sections/09-galileo',
+  'sections/10-retiro',
+  'sections/11-altar',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['life-narrative', 'scope-appendix'] },
+  { source = 'sections/91-cronologia', roles = ['chronology-display'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]

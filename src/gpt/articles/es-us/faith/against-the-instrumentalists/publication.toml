@@ -1,0 +1,30 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "Contra los instrumentalistas"
+pdfsubject = "La criatura ante Dios. Lo que sabemos al medir"
+title = "Contra los instrumentalistas"
+subtitle = "La criatura ante Dios. Lo que sabemos al medir"
+title-page = "stacked"
+notes = "endnotes"
+notes-title = "Notas"
+closing = "plain"
+
+[document.main]
+body = [
+  'sections/01-la-balanza',
+  'sections/02-el-patron',
+  'sections/03-el-alcance',
+  'sections/04-el-silencio',
+  'sections/05-la-piedra',
+  'sections/06-las-causas',
+  'sections/07-el-regreso',
+]
+appendices = [
+  '\clearpage',
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

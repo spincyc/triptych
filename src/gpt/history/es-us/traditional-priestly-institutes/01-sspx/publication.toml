@@ -1,0 +1,29 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+pdftitle = "La Fraternidad Sacerdotal San Pío X. Fundación, conflicto y dos rupturas episcopales"
+pdfsubject = "De Friburgo y Écône a la declaración de diciembre de 2026"
+title = "La Fraternidad Sacerdotal San Pío X"
+subtitle = "Fundación, conflicto y dos rupturas episcopales"
+family-format = "history/es-us/traditional-priestly-institutes/institution-format"
+description = "De Friburgo y Écône a la declaración de diciembre de 2026"
+series-label = "Relatos históricos"
+series = 'Institutos sacerdotales tradicionales \textbullet{} TPI-01'
+
+[document.main]
+body = [
+  'sections/01-friburgo',
+  'sections/10-seminario',
+  'sections/20-obispos',
+  'sections/30-encuentros',
+  'sections/40-econe',
+  'sections/50-declaracion',
+]
+appendices = [
+  { source = 'sections/80-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/90-fechas', roles = ['timeline'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

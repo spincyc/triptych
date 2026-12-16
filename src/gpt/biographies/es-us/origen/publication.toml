@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "Orígenes"
+pdfsubject = "La vida de Orígenes de Alejandría y la transmisión de su enseñanza bíblica"
+title = "Orígenes"
+subtitle = "Un maestro entre Alejandría y Cesarea"
+kind-line = "Biografía histórica"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+penalties = "strict"
+closing = "plain"
+body = [
+  'sections/01-la-carta',
+  'sections/02-los-alumnos',
+  'sections/03-maestros',
+  'sections/04-demetrio',
+  'sections/05-cesarea',
+  'sections/06-el-jordan',
+  'sections/07-homilias',
+  'sections/08-los-principios',
+  'sections/09-los-amigos',
+  'sections/10-el-griego',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['life-narrative', 'scope-appendix'] },
+  { source = 'sections/91-cronologia', roles = ['chronology-display'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]

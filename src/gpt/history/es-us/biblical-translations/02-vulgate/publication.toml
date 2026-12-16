@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+pdftitle = 'La Vulgata. La obra de Jerónimo y la formación de la Biblia latina'
+pdfsubject = 'Del latín de los primeros cristianos a las ediciones romanas, las Biblias críticas y la Neovulgata'
+family-format = 'history/es-us/biblical-translations/account-format'
+title = 'La Vulgata'
+subtitle = 'La obra de Jerónimo y la formación de la Biblia latina'
+series-label = 'Relatos históricos'
+series = 'Historia de las traducciones bíblicas \textbullet{} BT-02'
+
+[document.main]
+body = [
+  'sections/00-sombra',
+  'sections/10-latinas',
+  'sections/20-damaso',
+  'sections/30-salmos',
+  'sections/40-belen',
+  'sections/50-oea',
+  'sections/60-biblia',
+  'sections/70-manuscritos',
+  'sections/80-imprenta',
+  'sections/81-critica',
+  'sections/82-neovulgata',
+  'sections/83-herencia',
+]
+appendices = [
+  { source = 'sections/91-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/93-cronologia', roles = ['timeline'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]

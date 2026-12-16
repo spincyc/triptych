@@ -1,0 +1,28 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "historical-account-v1"
+pdftitle = "El Instituto de Cristo Rey Sumo Sacerdote. Orígenes africanos, vida de los canónigos y expansión mundial"
+pdfsubject = "De Mouila a Gricigliano y a las iglesias de Estados Unidos"
+title = "El Instituto de Cristo Rey Sumo Sacerdote"
+subtitle = "Orígenes africanos, vida de los canónigos y expansión mundial"
+family-format = "history/es-us/traditional-priestly-institutes/institution-format"
+description = "De Mouila a Gricigliano y a las iglesias de Estados Unidos"
+series-label = "Relatos históricos"
+series = 'Institutos sacerdotales tradicionales \textbullet{} TPI-03'
+
+[document.main]
+body = [
+  'sections/01-mouila',
+  'sections/10-gricigliano',
+  'sections/20-decretos',
+  'sections/30-iglesias',
+  'sections/40-gobierno',
+]
+appendices = [
+  { source = 'sections/80-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/90-fechas', roles = ['timeline'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

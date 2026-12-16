@@ -1,0 +1,5 @@
+# Santa Catalina Labouré y la Medalla Milagrosa
+
+Estudio español de Estados Unidos original de GPT para familias, peregrinos y catequistas. Se aplica el perfil de juicio de apariciones. Comprende las manifestaciones de 1830, el servicio de Catalina, los testimonios impresos y la acuñación, la investigación parisina, el juicio romano sobre Ratisbonne, la causa de canonización, las dos caras de la medalla, la memoria local, la Asociación, la indulgencia y la práctica responsable. La unidad de análisis y el estado al 16-XII-2026 figuran en corpus-status.md. Las fiestas son las de las jurisdicciones citadas, no una ordenación del calendario de Estados Unidos.
+
+No se pretende demostrar la autenticidad médica de curaciones, dar una edición crítica de las notas, agotar las asociaciones o identificar de modo retrospectivo a la vidente por las iniciales de los primeros textos. Aplicaciones a la vida de familia y al cuidado de enfermos propias de esta obra. No se reivindica examen especializado humano, aprobación eclesial ni revisión de una edición impresa.
