@@ -71,8 +71,31 @@ The joint source checks passed, including the source inventories for
 returned 29 blocking findings. They include the extent of passages in
 Ambrose, Cyril and Chrysostom, the distinction between Vulgate and Hebrew
 verse numbering in Psalm 2, and the different readings of Isaiah 9 in
-the study Bible and the U.S. Lectionary. The English repairs and further
-reviews, the Spanish studies and the publication checks remain open.
+the study Bible and the U.S. Lectionary. The revised research files
+and registers for all eight studies await independent review.
+
+The [commentary register](docs/catena-collection.md) and biblical book
+index at `257bb3eccc` include two more passages, Augustine on seeing
+God’s salvation and Cyril’s replies to the objection about the manger.
+The revised Scripture references for 26 passages include the end of
+Ambrose’s treatment of Mary at Luke 2:19 and the division within Titus
+3:8 in Chrysostom. Nine whole-work reviews retain the same units.
+The book index counts 87,105 distinct passages.
+
+The chronology at `4b9a144926` distinguishes Joseph’s dream from the
+birth, the visit of the shepherds from the announcement, and the
+verses in the Vulgate from their Hebrew counterparts. It retains the
+dispute on Romans and Galatians and distinguishes the introductions,
+Catalogue and chronological index in Haydock. The reruns passed all
+273 corpus tests, 45 projection tests and 56 workflow tests. The 18
+freshness checks passed with the earlier review files unchanged.
+
+The revised English research set has 748 bindings and 966 dispositions.
+All eight individual admission checks passed. The source library and
+861 generated source files passed validation. The two Missal test
+failures above recurred on the same inputs from `b77936f332`.
+The new independent reviews, authorship, Spanish studies and combined
+publication checks remain open.
 
 ## Main integration of the January Sunday guides, 16 December 2026
 
