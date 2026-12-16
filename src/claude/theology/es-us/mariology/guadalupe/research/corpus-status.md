@@ -33,10 +33,19 @@ says so.
 
 | Date | Authority | Act | Object | Witness | Does not establish |
 | --- | --- | --- | --- | --- | --- |
+| 1555–1556 | Alonso de Montúfar, archbishop of Mexico; First Mexican Provincial Council | Diocesan jurisdiction over the hermitage; council constitutions printed 10 Feb 1556; sermon of 6 Sep 1556 and the *Información* | Refoundation of the cult; inquiry into the origins of hermitages and images | Martínez Baracs 2016, p. 325 and n. 35; Martínez Baracs 2024, p. 1873; García Icazbalceta, *Carta* §§ 30–31 | No mention of an apparition by the archbishop or his witnesses |
+| 1665–1667 | Bishop of Puebla governing the archdiocese *sede vacante*; viceroy; Congregation of Rites | *Informaciones* sent to Rome; petition for Office and Mass | Read by the Congregation in 1667 without known reply; the file lost in Rome | García Icazbalceta, *Carta* §§ 54, 57; González Fernández 1999 (Catholic.net), notes 7–8 | No Roman act resulted |
+| 1737 | Civil and ecclesiastical chapters of Mexico; archbishop | Election of patroness during the epidemic; feast of precept | City patronage | Petition transcribed in the 1754 brief (Colección 1785, pp. 3–12) | No judgment on the event |
 | 25 May 1754 | Benedict XIV | Brief *Non est equidem* | Election of 1737 confirmed: principal patroness of New Spain; proper Office and Mass; feast 12 December | Colección 1785, pp. 3–60, page images | The apparition: the petition rests its account on «constant tradition» and admits that no eyewitness documents were found |
+| 25 May 1754 | Benedict XIV (Office approved by the Congregation of Rites, 24 Apr 1754) | Proper Office, lesson VI | Historical lesson for Matins | Colección 1785, pp. 25–26, page images | Tells the event as reported: *apparuisse fertur*, *dicitur designasse* |
+| 8 Feb 1887 | Leo XIII | Brief authorizing the coronation | Faculty to the archbishop of Mexico, or a bishop he chooses, to impose a gold diadem on the image (petition 24 Sep 1886; approval by cable received 25 Jan 1887; brief received 12 Mar 1887) | García Ugarte 2025, ch. II, quoting the archbishops' 1887 pastoral in Spanish; Latin text not found in ASS 19–20 | Honour of cult; no judgment on the event |
 | 15 July 1892 | Congregation of Rites | Dubium *Mexicana* | Statues of Zumárraga and Juan Diego in the church, not over the altar | ASS 25, 116–117 | Says Juan Diego is the one to whom the Virgin *fertur* appeared; no judgment on the event |
+| 6 Mar 1894 | Congregation of Rites, with Leo XIII's approval, after the Promoter of the Faith was heard and the Mexican prelates had answered «Anotaciones» drawn from the anonymous 1891 pamphlets | Decree on a new proper Office and Mass | 12 December for all Mexico; the decree grounds the grant in the cult, the image's «antigua piedad y devoción», the benefits received and the 1754 patronage | Spanish version of the decree reproduced in Archbishop Alarcón's pastoral of 12 Apr 1894, quoted in García Ugarte 2025, ch. III; Latin text not found in ASS 26–27 | The decree does not mention the apparition. Alarcón's pastoral read it as an «explicit» authorization; Leo XIII's letter of 2 Aug 1894 is quoted by García Ugarte as speaking of «el origen sobrenatural de su Santa Imagen»; the Office's lessons are not transcribed, so whether they drop the 1754 *fertur* is not established |
+| 12 Oct 1895 | Próspero María Alarcón, archbishop of Mexico, under the 1887 brief | Canonical coronation | Honour of cult | García Ugarte 2025, ch. III; Pius XII 1945 | No judgment on the event |
+| 1896 | Fifth Mexican Provincial Council | Declaration on the apparition | «sin ser dogma de fe», a «tradición antigua, constante y universal» that authorizes belief and does not allow contradiction «sin mayor o menor temeridad» | García Ugarte 2025, introduction, quoting *Testimonios históricos guadalupanos* (1982), p. 1279 | Not an act of the Holy See; expressly not a matter of faith; binding only in that province under the discipline of its time |
+| 23 June 1908 | Pius X | Minor-basilica title for the collegiate church | Honour of the church | García Ugarte 2025, ch. III, after Pompa y Pompa 1938, p. 159 | No judgment on the event |
 | 23 Feb and 16 June 1910 | Pius X | Letter to the Mexican bishops; brief | Devotion commended; the 1737 patronage and 1754 confirmation recalled | AAS 2, 98–99, 569–570 | No judgment on the event |
-| 16 Aug 1910 | Congregation of Rites | Agenda item | Proposed patronage of Latin America | AAS 2, 651 | The resulting act was not located |
+| 16 Aug 1910 | Congregation of Rites | Agenda item | Proposed patronage of Latin America | AAS 2, 651 | The resulting act is not in AAS 2; García Ugarte dates the concession 24 Aug 1910 (ch. II–III) |
 | 12 Oct 1945 | Pius XII | Spanish radio message | Fiftieth anniversary of the 1895 coronation; the tilma painted, «como refiere la tradición», by brushes not of this world | Holy See Spanish web | Reported tradition, not a determination |
 | 19 July 1976 | Paul VI | Brief for the diocese of Orange, California | Our Lady of Guadalupe principal patroness of Orange | AAS 68, 550–551 | No judgment on the event |
 | 29 Sep 1976 | Paul VI | Letter *Gaudio spiritali* | Papal praise of the devotion; Jn 2, 5 cited | AAS 68, 602–604 | No judgment on the event |
@@ -51,12 +60,23 @@ says so.
 | 2008 | Congregation for Divine Worship | Variations of the General Roman Calendar | 9 Dec Juan Diego and 12 Dec Guadalupe added | *Notitiae* 44, 369 | No judgment on the event |
 | 4 Nov 2025 | Dicastery for the Doctrine of the Faith | *Mater Populi fidelis* nn. 43–44 | Tepeyac as an example of Mary's maternity; warning against political use | Holy See Spanish web | Not a judgment on the 1531 events |
 | 12 Dec 2025 and 12 Dec 2026 | Leo XIV | Homilies | Papal preaching on the Nican mopohua | Holy See Spanish web | Not a judgment |
-| 12 Oct 2026 – 12 Oct 2027 | Apostolic Penitentiary (reported) | Guadalupan jubilee year | Indulgence and jubilee | Press reports only | Decree text not located; stated as news |
+| 12 Oct 2026 – 12 Oct 2027 | Apostolic Penitentiary (reported) | Guadalupan jubilee year | Indulgence and jubilee | Press reports only | Decree not published on the Holy See site as of 16 Dec 2026; stated as news |
 
-Not read in any witness: the 1887 coronation brief, the 1894 Office
-revision, the 1896 provincial-council edict and any act resulting from the
-1910 agenda item. The leaf does not rest on them. The 1895 coronation is given
-on the word of Pius XII's 1945 message.
+Known only through a historian's report, not read in their own witness:
+the 1887 coronation brief (Spanish dispositive as printed in the archbishops'
+pastoral), the 1894 decree and Office, Leo XIII's letter of 2 August 1894,
+the 1896 provincial-council declaration, the 1908 minor-basilica title and
+the 1910 patronage concession, all after García Ugarte (2025); the 1555
+council constitutions after Martínez Baracs (2016); the 1666–1667 Roman
+reading after González Fernández (1999). The leaf states each as reported.
+ASS 19 (1886), 20 (1887), 26 (1893–1894) and 27 (1894) were searched in the
+tracked texts for «Guadalup» on 16 December 2026: none of the 1887 or 1894
+acts appears.
+
+The 1896 declaration is the strongest pronouncement of any ecclesiastical
+authority on the apparition and the leaf gives it in full in §70 and weighs
+it in §80: it is a provincial council's act, it says expressly that the
+apparition is not of faith, and its censure is «temeridad».
 
 ## Status vocabulary in the leaf
 
@@ -69,6 +89,10 @@ on the word of Pius XII's 1945 message.
   coronation: approval of public veneration, not of the event.
 - *canonización* — of Juan Diego's sanctity; *Normas* n. 13 is cited for its
   limits.
+- *apparuisse fertur* — the 1754 Office's own formula for the event,
+  quoted in §00 and §70.
+- *tradición … sin mayor o menor temeridad* — the 1896 provincial council's
+  qualification, quoted as its own and weighed as a provincial act.
 
 ## Update rule
 

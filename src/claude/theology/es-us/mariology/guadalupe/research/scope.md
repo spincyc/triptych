@@ -59,9 +59,28 @@ File names, headings and every sentence are new Spanish; the counterpart's
   first act in the series.
 - §70 adds Paul VI's 1976 brief for the diocese of Orange, California, for
   the U.S. reader.
+- After cold review 1 (research/cold-review.md): §00 quotes lesson VI of the
+  1754 Office; §10 sets out three pre-1648 strata with both sides' readings;
+  §20 gives the defenders' replies on the silence at strength; §30 adds a
+  protagonists table, one evidentiary rule for both sides and six
+  subsubsections (1556, the Nican mopohua's date and author, annals, wills
+  and *Informaciones*, the Códice Escalada, the kind of truth, tradition);
+  §40 adds the 1995 controversy and the 1998 historical commission; §50 adds
+  the examinations of the image from 1666 to 1982; §70 adds the acts of
+  1555–1556, 1666–1667, 1887, 1894, 1896, 1908 and 1910 in six
+  subsubsections; §80 weighs the 1896 provincial council's declaration.
+
+## Method
+
+- Every act is read for what it decides and what it narrates.
+- One evidentiary standard for both sides of the historicity dispute: author,
+  date, distance from the events, what the witness can prove by itself.
+- What is known only through another author's report is marked «según» in
+  the text, named in the note, and listed once in §90.
 
 ## Out of scope
 
 The shrine's history after 1976 except for Holy See acts; Guadalupe in art,
-literature and politics; technical studies of the cloth; a full translation
-of the Nican mopohua.
+literature and politics; laboratory judgment of its own on the cloth (the
+examinations are reported from their authors or commentators); a full
+translation of the Nican mopohua.
