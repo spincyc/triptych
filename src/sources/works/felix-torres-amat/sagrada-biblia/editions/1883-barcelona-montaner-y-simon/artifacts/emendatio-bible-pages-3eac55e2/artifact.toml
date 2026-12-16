@@ -1,0 +1,17 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.emendatio-bible-pages-3eac55e2"
+edition_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+artifact_type = "reference-table"
+media_type = "application/json"
+storage = "remote"
+rights_status = "unresolved"
+rights_basis = "The project's CC0 record identifies the Emendatio transcription. This separate API response maps addresses to scans. No independent redistribution basis for the entire response has been established here."
+rights_jurisdiction = "United States"
+source_url = "https://emendatio.reverdin.eu/api/v1/bible-pages/es-torres-amat-1884.json"
+provenance = "Searched the Barcelona edition's artifact records for 3eac55e2 and es-torres-amat-1884.json. The USFM archive and scan-collation records identify the page map by URL and hash. A full HTTPS GET returned 200 on 16 December 2026. The digest of the exact response agrees with those records."
+retrieved = "2026-12-16"
+sha256 = "3eac55e2aeaf1b4f2c647a6ae58b0177287f236208b77b14ae9875cd9389fbb4"
+byte_size = 1572637
+indexable = false
+notes = "Four volumes (AI156 through AI159), 73 book keys in chapters and verses, 35,807 verse entries and two group keys (SIR, 2CO). A verse can point to multiple scans. The JSON contains no statement of completeness. Use the individual leaves to establish the printing. Only metadata retained because the basis for redistributing this distinct file remains unresolved."

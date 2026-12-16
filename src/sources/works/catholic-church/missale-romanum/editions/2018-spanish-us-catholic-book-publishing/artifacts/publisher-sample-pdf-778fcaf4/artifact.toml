@@ -1,0 +1,38 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing.publisher-sample-pdf-778fcaf4"
+edition_id = "edition.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing"
+artifact_type = "publisher-issued-sample-pdf"
+media_type = "application/pdf"
+storage = "restricted"
+rights_status = "restricted"
+rights_basis = "The Spanish translation and United States adaptations are subject to src/sources/inventories/liturgical-spanish-us-rights-v1.toml. No redistribution grant for this PDF, its layout or its artwork was established. Metadata and locators only."
+rights_jurisdiction = "United States"
+source_url = "https://b2c-cbp-assets.s3.amazonaws.com/pdfs/9781947070202.pdf"
+provenance = """
+A public web search for ‘site:catholicbookpublishing.com "misal romano" altar edition’
+led to https://catholicbookpublishing.com/products/misal-romano-deluxe-altar-edition-red.
+The indexed product page offered “Look Inside” for ISBN 9781947070202.
+Direct retrieval of the product HTML returned HTTP 429. The linked publisher PDF
+was fetched in full over HTTPS, HTTP 200. The chapel sample at
+https://b2c-cbp-assets.s3.amazonaws.com/pdfs/9781947070219.pdf returned identical
+bytes. Both were hashed. PDF pages 1, 2, 5 and 10 were read as images.
+"""
+retrieved = "2026-12-16"
+sha256 = "778fcaf4941691f996878367c05a95ab6d4cbe2669a0ba52426fc79e4f56f19e"
+byte_size = 1424964
+page_count = 17
+indexable = false
+notes = """
+The sample has no completeness statement. Its title page identifies the book
+despite the file's metadata title “i believe text”. PDF pp. 2–5 are the general
+index, printed pp. 5*–8*. Page 5* places the Nativity of the Lord at p. 35 and
+Mary, Mother of God at p. 44. Page 8* lists the announcement of the Nativity
+within Appendix II (opening at p. 1285) and formularies for the universal
+prayer in Appendix VI (p. 1321). The index supplies neither the internal
+page of the announcement nor the numbering of individual formularies.
+The selected leaves omit these sections. PDF p. 10, printed p. 379, shows
+the ordinary gesture in the Nicene Creed and a reference to alternative
+music in Appendix II, pp. 1300–1301. The Christmas exception requires a
+separate witness.
+"""
