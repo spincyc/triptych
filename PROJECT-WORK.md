@@ -58,10 +58,18 @@ Holy Family. Psalm headings identify the traditional author separately
 from the occasion and the time of composition. The Spanish introduction
 explains that the generated table and its evidence notes are in English.
 
-The English sources are in registration. Independent reviews, authorship,
-Spanish research and publication checks remain open. Each language has
-its own source record. Browser data, bindings and indexes will be
-checked together after publication decisions.
+The eight English source handoffs account for 695 bindings. All eight
+passed the individual admission checks. The source library and its 861
+browser files passed validation. The [commentary register](docs/catena-collection.md)
+includes another 71 passages registered in `7a58ea52fa` and the link
+from Augustine’s Sermon 191 to John 1. The [book index](docs/septuagint-index.md)
+now counts 87,103 distinct fragments. The chronology test run covered
+330 cases, and the index check covered 20.
+
+The combined source checks, independent reviews, authorship, Spanish
+research and publication checks remain open. Each language has its own
+source record. Browser data, bindings and indexes will be checked
+together after publication decisions.
 
 ## Main integration of the January Sunday guides, 16 December 2026
 
