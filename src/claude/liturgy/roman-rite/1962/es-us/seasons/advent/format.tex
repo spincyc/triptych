@@ -1,0 +1,29 @@
+% Adviento: manual (edición de Claude, es-US): ajustes tipográficos propios.
+% Solo presentación. Toda afirmación está en las secciones y en los registros
+% de investigación.
+%
+% Edición web: esta hoja se declara apta, así que no usa entornos apaisados,
+% ni multicols, ni TikZ, ni maquetación ajustada a la página. Las lecturas de
+% cada día y la regla son listas, de modo que una lectura lineal transmite la
+% misma instrucción. El modelo de documento no carga propers-format, así que
+% aquí se definen los dos recursos que el texto usa de él; la edición web los
+% recibe de scripts/web-shim.tex, que no lee este archivo.
+
+\usepackage{xurl}
+
+\newcommand{\work}[1]{\textit{#1}}
+\newenvironment{latinproper}{\begin{quote}\itshape}{\end{quote}}
+
+% Los signos de versículo y respuesta del Breviario no están en la codificación
+% T1; se componen como una V y una R tachadas, para transcribir el texto tal
+% como está impreso.
+\usepackage{graphicx}
+\newcommand{\Vsign}{\leavevmode\hbox{\rlap{\kern0.16em\raisebox{0.12ex}{\scalebox{0.85}[1.0]{/}}}V}}
+\newcommand{\Rsign}{\leavevmode\hbox{\rlap{\kern0.16em\raisebox{0.12ex}{\scalebox{0.85}[1.0]{/}}}R}}
+\DeclareUnicodeCharacter{2123}{\Vsign}
+\DeclareUnicodeCharacter{211F}{\Rsign}
+
+\setlength{\emergencystretch}{3.0em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
