@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Sagrada Familia de Jesús, María y José'
+source-line = 'Misal Romano, tercera edición para los Estados Unidos. Leccionario, n.º 17'
+running-head = 'Sagrada Familia, año B'
+
+[document.main]
+pdftitle = 'Sagrada Familia de Jesús, María y José, año B'
+pdfsubject = 'La promesa a Abrahán y la paz de Cristo en la familia'
+subtitle = 'S. Familiæ Iesu, Mariæ et Ioseph'
+occasion-line = 'Domingo dentro de la octava de Navidad, año B. 27 de diciembre de 2026'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'promised-son' },
+  { component = 'peace-at-home' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Sagrada Familia de Jesús, María y José, año B. Síntesis'
+pdfsubject = 'La descendencia prometida a Abrahán y la paz que Cristo da a los hogares'
+subtitle = 'La promesa hecha a Abrahán y la paz en casa'
+occasion-line = 'Síntesis. Año B, 27 de diciembre de 2026'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Homilía para la fiesta de la Sagrada Familia de Jesús, María y José, año B'
+pdfsubject = 'La paz de Cristo y el ánimo del hijo a quien corregimos'
+subtitle = 'Cuando un hijo pierde el ánimo'
+occasion-line = 'Homilía del 27 de diciembre de 2026. Sirácida, Colosenses y Evangelio largo'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

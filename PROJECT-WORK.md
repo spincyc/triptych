@@ -49,6 +49,7 @@ conversion checks.
 
 | Sunday | Missal | Language | Production record | Web review |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | U.S. | es-US | [`23cde979f5ed083b`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/production-review.md) | Open |
 | 2027-01-10 | 1962 | es-US | [`4a899585adce0c68`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/production-review.md) | Passed |
 | 2027-01-17 | 1962 | en-US | [`1067aac19785b8df`](src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/production-review.md) | Passed |
 | 2027-01-17 | U.S. | en-US | [`e87e22a7fa68bd5f`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/production-review.md) | Open |
