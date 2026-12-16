@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "theology-reference-v1"
+
+[document.main]
+pdftitle = "Las apariciones de la Virgen María. El juicio de la Iglesia y la libertad del peregrino"
+pdfsubject = "La fe en Jesucristo, el discernimiento de los testimonios y el alcance de las decisiones sobre apariciones marianas"
+title = "Las apariciones de la Virgen María"
+subtitle = "El juicio de la Iglesia y la libertad del peregrino"
+kind-line = "Testimonios, tradiciones y decisiones de los pastores"
+note = "Estudio histórico y teológico con un índice de cincuenta y un casos"
+emergencystretch = "2.5em"
+tocdepth = "1"
+body = [
+  "sections/01-altar",
+  "sections/02-testigos",
+  "sections/03-peregrinos",
+  "sections/04-casas",
+  "sections/05-fatima",
+  "sections/06-reconciliacion",
+  "sections/07-palabra",
+  "sections/08-seis",
+  "sections/09-tradiciones",
+  "sections/10-decisiones",
+  "sections/11-familia"
+]
+appendix = [
+  { source = "sections/90-alcance", roles = ["scope-appendix"] },
+  { source = "sections/95-indice", roles = ["exposition"] },
+  { source = "sections/99-referencias", roles = ["references"] }
+]

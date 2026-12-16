@@ -1,0 +1,37 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "theology-reference-v1"
+
+[document.main]
+pdftitle = "Nuestra Señora de Fátima. Los tres pastorcitos y la oración por la paz"
+pdfsubject = "Las apariciones de 1917, el secreto y la respuesta de la Iglesia"
+title = "Nuestra Señora de Fátima"
+subtitle = "Los tres pastorcitos y la oración por la paz"
+kind-line = "Las apariciones de 1917, el secreto y la respuesta de la Iglesia"
+note = "Estudio histórico y teológico para las comunidades católicas de Estados Unidos"
+emergencystretch = "2.5em"
+tocdepth = "1"
+body = [
+  "sections/01-cova",
+  "sections/02-angel",
+  "sections/03-junio-julio",
+  "sections/04-valinhos",
+  "sections/05-octubre",
+  "sections/06-guerra",
+  "sections/07-juicio",
+  "sections/08-secreto",
+  "sections/09-tercera",
+  "sections/10-sobre",
+  "sections/11-sabados",
+  "sections/12-consagracion",
+  "sections/13-pastorcitos",
+  "sections/14-corazon"
+]
+appendix = [
+  { source = "sections/90-alcance", roles = ["scope-appendix"] },
+  { source = "sections/95-fechas", roles = ["timeline"] },
+  { source = "sections/99-referencias", roles = ["references"] }
+]

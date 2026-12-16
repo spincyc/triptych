@@ -1,0 +1,5 @@
+# Control del índice
+
+El umbral, la fecha, las URL, el objeto, las señales documentadas y las seis clases editoriales constan en el registro de juicios. El índice conserva una entrada por caso e identifica expresamente los seis actos de Nihil obstat. Cotejo al 15 de diciembre de 2026 de 51 entradas con 51 filas. Los doce juicios históricos sobre el propio hecho son Nuestra Señora de Laus, Alfonso Ratisbonne, La Salette, Lourdes, Champion, Pontmain, Fátima, Beauraing, Banneux, Betania, Kibeho, San Nicolás de los Arroyos. Ninguna marca se deriva solo de una consagración, visita, oración, beatificación, curación, testimonio, permiso o título. La ausencia de marca no es un grado de santidad ni una censura.
+
+Antes de incorporar un nuevo caso hay que completar su fila con las fuentes de competencia, intervenciones, límites, indicios y fecha. La jurisdicción es católica salvo en la fila copta ortodoxa. Dozulé aparece como contraste procesal ajeno a las apariciones marianas. La regla no pretende producir una lista mundial ni una clasificación por popularidad.
