@@ -11,11 +11,35 @@ Last reconciled: 2026-12-20.
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
 
-The latest request assigns the push to the maintainer. Main has
-advanced by eight performance commits to `58ab1b0db1`. The next
-step is to reconcile the reviewed work with this revision, check
-the outgoing range and supply the exact fast-forward command.
-The checks below describe the first integration.
+The maintainer will run the push to `origin/main`. The second rebase
+incorporated the eight performance commits and the eighteen commits
+for Spanish Waves 6–8 and the two lives of Escrivá through `4780cabf62`. The four Sunday catalogs,
+the ten studies and their companions, and the review archives remain
+byte-identical to the first integration. The Makefile retains the new
+Pages and Spanish print rules alongside the Sunday formularies. The
+web converter preserves both the Spanish history labels and opening
+omission marks.
+
+Both browser builds agreed. The 574 readers from the first integration
+and all 29 newly added readers on main retain their exact bytes. The
+combined reader index has 603 entries. The Holy Family guides for
+27 December in the U.S. Missal and 10 January in the 1962 Missal are
+available in both languages.
+
+The release at `a7c95cc745` retains the upstream authorization terms
+and binds 36,485 input paths. The binding check found no stale entries.
+The index at `fbbb06551f` passed with 202,358 files and 162,985 records.
+The source checks passed. The first local build and verifier saw
+different commits while the rebase finished. At a single revision
+(`56e9c3ba4b`), the Pages build, independent verification and
+artifact size check passed. The four catalogs link to all thirty new
+readers. Each has a working local route and a print page.
+
+The fast-forward and the subsequent Pages run and live checks remain
+pending. The checkpoint table below connects the original reviews to
+both rebases.
+
+### First integration on `f344b44c41`
 
 The follow-up request covers rebasing the ten reviewed guides, reconciling
 the shared records and pushing the combined work to `origin/main`.
@@ -59,38 +83,35 @@ size warnings. All 574 readers have a manifest entry and an HTML route.
 The four catalogs link to all thirty new readers. Their print routes,
 language labels, headings and internal links passed inspection.
 
-The local work is ready for a fast-forward from `f344b44c41`.
-Git could not authenticate to `origin` during the push check.
-Publication remains blocked pending an authenticated push, the
-Pages workflow and verification of the live readers and catalogs.
+The first push attempt lacked Git credentials. The second integration
+above supersedes that local revision.
 
-The identifiers in the original reviews refer to the local history.
-These checkpoints locate the same work after the rebase.
+### Reviewed checkpoints
 
-| Checkpoint | Before rebase | After rebase |
-| --- | --- | --- |
-| Research scope | `c4e81621bd` | `70a771b768` |
-| Spanish research paths | `bd277f878e` | `e9a5b71eab` |
-| Samuel and Psalm 19 | `0ac959cef8` | `877a090c9a` |
-| Sunday sources | `6f19fba662` | `1876c2a2e3` |
-| Gospel readings | `2ec9582349` | `dd21efc95d` |
-| 1962, 17 January, English | `6099cc8983` | `91985e4d13` |
-| 1962, 10 January, Spanish | `2b2c0dde11` | `b40c740965` |
-| U.S. formularies | `c600e4e85b` | `eb5c6a677b` |
-| U.S., 17 January, English | `1872ec4dfb` | `a3e7dafcf6` |
-| U.S., 27 December, Spanish | `8cd80601f8` | `9595534664` |
-| Spanish handoffs for 17 January | `c33979424e` | `f647121a0a` |
-| 1962, 27 December and 3 January, Spanish | `8134c479cf` | `4f1869f0da` |
-| 1962, 17 January, Spanish | `ddb0d61a14` | `a7a8ce930d` |
-| U.S., 3 January, Spanish | `8a790c1d89` | `2769965ff3` |
-| U.S., 17 January, Spanish | `88762cdccf` | `4316506c8f` |
-| Opening ellipsis | `59a06de233` | `7e6e6f62f0` |
-| U.S., 10 January, Spanish | `751433c01a` | `c0cb3fbb03` |
-| Catalogs | `41026ad224` | `f25aa4a296` |
-| Accepted records | `5530bb358a` | `cf0fcab108` |
-| Release | `853fc25bdf` | `d9fe7ace2b` |
-| Index | `2367bbcd95` | `d5beb85d2b` |
-| Local verification | `767613a42d` | `5bdc60519a` |
+| Checkpoint | Original | First rebase | Second rebase |
+| --- | --- | --- | --- |
+| Research scope | `c4e81621bd` | `70a771b768` | `d68b6eea20` |
+| Spanish research paths | `bd277f878e` | `e9a5b71eab` | `9a7e6e9d2f` |
+| Samuel and Psalm 19 | `0ac959cef8` | `877a090c9a` | `5b7704322d` |
+| Sunday sources | `6f19fba662` | `1876c2a2e3` | `0cfe61bce0` |
+| Gospel readings | `2ec9582349` | `dd21efc95d` | `bf28879046` |
+| 1962, 17 January, English | `6099cc8983` | `91985e4d13` | `228d701152` |
+| 1962, 10 January, Spanish | `2b2c0dde11` | `b40c740965` | `a65218a162` |
+| U.S. formularies | `c600e4e85b` | `eb5c6a677b` | `09879b5594` |
+| U.S., 17 January, English | `1872ec4dfb` | `a3e7dafcf6` | `b3a4857d1c` |
+| U.S., 27 December, Spanish | `8cd80601f8` | `9595534664` | `23a22a62ee` |
+| Spanish handoffs for 17 January | `c33979424e` | `f647121a0a` | `109df48f00` |
+| 1962, 27 December and 3 January, Spanish | `8134c479cf` | `4f1869f0da` | `92f7148cd6` |
+| 1962, 17 January, Spanish | `ddb0d61a14` | `a7a8ce930d` | `12809edea1` |
+| U.S., 3 January, Spanish | `8a790c1d89` | `2769965ff3` | `29227fb16d` |
+| U.S., 17 January, Spanish | `88762cdccf` | `4316506c8f` | `be91be3ffa` |
+| Opening ellipsis | `59a06de233` | `7e6e6f62f0` | `2f69ca9a36` |
+| U.S., 10 January, Spanish | `751433c01a` | `c0cb3fbb03` | `66e337262f` |
+| Catalogs | `41026ad224` | `f25aa4a296` | `da4165be0b` |
+| Accepted records | `5530bb358a` | `cf0fcab108` | `728e3e2be5` |
+| Release | `853fc25bdf` | `d9fe7ace2b` | `a7c95cc745` |
+| Index | `2367bbcd95` | `d5beb85d2b` | `fbbb06551f` |
+| Local verification | `767613a42d` | `5bdc60519a` | `2e88ec4026` |
 
 ## Sunday propers through 17 January 2027 in English and Spanish
 
