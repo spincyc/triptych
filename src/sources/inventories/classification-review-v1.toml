@@ -1,8 +1,8 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
-audited_on = "2026-12-15"
-publication_snapshot = "sha256:5fe2f542c729411e46efa40bb3b3f7253702f0a0b716d5733882665eecfdfcae"
-classification_snapshot = "sha256:f860bfa0f40c0acc754927f191a740771f64cc5e696f274a8392f34e0ee3570f"
+audited_on = "2026-12-16"
+publication_snapshot = "sha256:f703e6cbb38cc5f77980da0b3f6b0e2c4e0ccd47e616f9dbd9d37a7fbeeb2f34"
+classification_snapshot = "sha256:5b39b9575080fe13f907ec6e1c0a707eccc00884e29e6605198a885c7c8e0b66"
 
 [[classifications]]
 document = "articles/canon-law/clerical-celibacy-chastity-and-continence"
@@ -21,12 +21,20 @@ document = "articles/es-us/canon-law/natural-positive-divine-human-law"
 source_categories = ["canon-law", "classical", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
+document = "articles/es-us/faith/against-the-instrumentalists"
+source_categories = ["institutional-current", "magisterial", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
 document = "articles/es-us/faith/at-the-end-of-every-why"
 source_categories = ["historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/es-us/faith/catholic-doctrinal-authority"
 source_categories = ["canon-law", "historical-primary", "magisterial", "patristic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/faith/council-missal-and-crisis"
+source_categories = ["canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "scripture", "secondary"]
 
 [[classifications]]
 document = "articles/es-us/faith/four-last-things-01-death"
@@ -45,12 +53,24 @@ document = "articles/es-us/faith/four-last-things-04-heaven"
 source_categories = ["canon-law", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
 
 [[classifications]]
+document = "articles/es-us/faith/freemasonry-and-the-catholic-church"
+source_categories = ["archival-material", "canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/faith/in-defense-of-the-particular"
+source_categories = ["magisterial", "scholastic", "scripture"]
+
+[[classifications]]
 document = "articles/es-us/faith/last-supper-calvary-and-the-mass"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/es-us/faith/ontological-vertigo"
 source_categories = ["classical", "historical-primary", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/faith/reading-metaphysics"
+source_categories = ["magisterial", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/es-us/faith/that-great-and-terrible-commerce"
@@ -71,6 +91,10 @@ source_categories = ["canon-law", "historical-primary", "institutional-current",
 [[classifications]]
 document = "articles/es-us/faith/trustful-surrender-to-divine-providence"
 source_categories = ["historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/faith/what-the-church-asks"
+source_categories = ["liturgical", "magisterial", "prayer-devotional", "scripture"]
 
 [[classifications]]
 document = "articles/es-us/scripture/abraham-and-the-daylight-stars"
@@ -169,12 +193,36 @@ document = "articles/scripture/the-linen-cloths-at-the-empty-tomb"
 source_categories = ["classical", "historical-primary", "patristic", "scripture", "secondary"]
 
 [[classifications]]
+document = "biographies/es-us/origen"
+source_categories = ["archival-material", "classical", "finding-aid", "historical-primary", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "biographies/es-us/saint-ambrose-of-milan"
+source_categories = ["classical", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
 document = "biographies/es-us/saint-augustine-of-hippo"
 source_categories = ["historical-primary", "institutional-current", "magisterial", "patristic", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
+document = "biographies/es-us/saint-gregory-the-great"
+source_categories = ["finding-aid", "historical-primary", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
 document = "biographies/es-us/saint-jerome"
 source_categories = ["finding-aid", "historical-primary", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "biographies/es-us/saint-john-chrysostom"
+source_categories = ["archival-material", "classical", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "biographies/es-us/saint-john-of-damascus"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "biographies/es-us/saint-josemaria-escriva"
+source_categories = ["archival-material", "canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
 document = "biographies/es-us/saint-paul"
@@ -185,8 +233,16 @@ document = "biographies/es-us/saint-peter"
 source_categories = ["classical", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scripture", "secondary"]
 
 [[classifications]]
+document = "biographies/es-us/saint-robert-bellarmine"
+source_categories = ["archival-material", "canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
 document = "biographies/es-us/saint-thomas-aquinas"
 source_categories = ["archival-material", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "biographies/es-us/tertullian"
+source_categories = ["archival-material", "classical", "finding-aid", "historical-primary", "magisterial", "patristic", "scripture", "secondary"]
 
 [[classifications]]
 document = "biographies/origen"
@@ -199,6 +255,10 @@ source_categories = ["archival-material", "finding-aid", "historical-primary", "
 [[classifications]]
 document = "biographies/saint-jerome"
 source_categories = ["finding-aid", "historical-primary", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "biographies/saint-josemaria-escriva"
+source_categories = ["archival-material", "canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
 document = "biographies/saint-paul"
@@ -419,6 +479,38 @@ source_categories = ["archival-material", "dataset-survey", "finding-aid", "hist
 [[classifications]]
 document = "history/catholic-parish-histories/02-st-anthony-willits"
 source_categories = ["archival-material", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "secondary"]
+
+[[classifications]]
+document = "history/es-us/biblical-translations/01-septuagint"
+source_categories = ["archival-material", "classical", "finding-aid", "historical-primary", "institutional-current", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "history/es-us/biblical-translations/02-vulgate"
+source_categories = ["archival-material", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scripture", "secondary"]
+
+[[classifications]]
+document = "history/es-us/catholic-exorcism/01-history-and-current-practice"
+source_categories = ["archival-material", "canon-law", "classical", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee"
+source_categories = ["archival-material", "canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "secondary"]
+
+[[classifications]]
+document = "history/es-us/catholic-parish-histories/02-st-anthony-willits"
+source_categories = ["archival-material", "canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "secondary"]
+
+[[classifications]]
+document = "history/es-us/traditional-priestly-institutes/01-sspx"
+source_categories = ["canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "history/es-us/traditional-priestly-institutes/02-fssp"
+source_categories = ["canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+
+[[classifications]]
+document = "history/es-us/traditional-priestly-institutes/03-icksp"
+source_categories = ["canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
 
 [[classifications]]
 document = "history/traditional-priestly-institutes/01-sspx"
@@ -673,6 +765,10 @@ document = "liturgy/roman-rite/1962/seasons/christmas"
 source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture"]
 
 [[classifications]]
+document = "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
+source_categories = ["canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
 document = "liturgy/roman-rite/comparative/two-missals-one-sacrifice"
 source_categories = ["canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
 
@@ -833,12 +929,20 @@ document = "theology/es-us/angelology"
 source_categories = ["classical", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
+document = "theology/es-us/heresies/heresies-in-catholic-history"
+source_categories = ["archival-material", "canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
 document = "theology/es-us/mariology/angelus"
 source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
 document = "theology/es-us/mariology/apparitions"
 source_categories = ["archival-material", "canon-law", "dataset-survey", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/es-us/mariology/ark-of-the-covenant"
+source_categories = ["dataset-survey", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "theology/es-us/mariology/champion"
@@ -857,6 +961,14 @@ document = "theology/es-us/mariology/guadalupe"
 source_categories = ["archival-material", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
+document = "theology/es-us/mariology/immaculate-conception"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/es-us/mariology/la-salette"
+source_categories = ["archival-material", "canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
 document = "theology/es-us/mariology/lourdes"
 source_categories = ["archival-material", "canon-law", "dataset-survey", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
@@ -871,6 +983,10 @@ source_categories = ["archival-material", "canon-law", "finding-aid", "historica
 [[classifications]]
 document = "theology/es-us/mariology/rosary"
 source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scripture", "secondary"]
+
+[[classifications]]
+document = "theology/es-us/mariology/rue-du-bac"
+source_categories = ["archival-material", "canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
 
 [[classifications]]
 document = "theology/es-us/sacraments"

@@ -1,14 +1,14 @@
 migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
-audited_on = "2026-12-15"
+audited_on = "2026-12-16"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:1c3cf9a51449190b0b4a67902d00bf1fe8da80e996d00ed7c8087150f8c1bd6f"
+inventory_snapshot = "sha256:043e9ca5bb2759fb09a13a0c29e600e37fcaf47305a44455f35f0ce3d0d69759"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:f860bfa0f40c0acc754927f191a740771f64cc5e696f274a8392f34e0ee3570f"
-canonical_catalog_snapshot = "sha256:d519996ee55a94297eb8975ffe3e18000689ac42951f7dc6e4fd6c15751aabc2"
+classification_snapshot = "sha256:5b39b9575080fe13f907ec6e1c0a707eccc00884e29e6605198a885c7c8e0b66"
+canonical_catalog_snapshot = "sha256:2a498eafc1963809eb1ca9f826e00d17b63bc3b92011a31d22d1168980a17100"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:7e35b282cf08a5285ce7611a950084b4051778ed99deb9587a8fb2abae2e64d1"
+snapshot = "sha256:d2259ecb1bccc7ed57a253f6416dd3bbdf2b2d1396c3dd601e533c00c571e674"
 families = []
 
 [[review_units]]
@@ -32,6 +32,11 @@ surface_snapshot = "sha256:d5a51aaf37e138065a9b2f71d387e02e02045e40e858c498dc5fc
 review_state = "pending"
 
 [[review_units]]
+owner_id = "articles/es-us/faith/against-the-instrumentalists"
+surface_snapshot = "sha256:81b3ccf919dde3d5540e3c6e0e8a5b5c0396109211d26ab65707b92e639ed85e"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "articles/es-us/faith/at-the-end-of-every-why"
 surface_snapshot = "sha256:d38ea0887451fb99f87d53174f57e6177cf9af688d76f1e660e6180654871dee"
 review_state = "pending"
@@ -39,6 +44,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "articles/es-us/faith/catholic-doctrinal-authority"
 surface_snapshot = "sha256:cbd7b2ac152d5d9c7f9c273ae0802cf9df03abd6cf5ede8e6180e47186dbac08"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/council-missal-and-crisis"
+surface_snapshot = "sha256:5827ca0d15240ffc21bb5b22a316aadb26ff4b9048e488bc7c310278bc73b717"
 review_state = "pending"
 
 [[review_units]]
@@ -62,6 +72,16 @@ surface_snapshot = "sha256:3939ae6df8c2e312fcdc2f2ffd4f82d4fa369f3ca8602bb2fc64b
 review_state = "pending"
 
 [[review_units]]
+owner_id = "articles/es-us/faith/freemasonry-and-the-catholic-church"
+surface_snapshot = "sha256:fe2d66fe7ffb637b50c8ff5d39aafbca2b87a9c4beb47d485def4e080358d152"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/in-defense-of-the-particular"
+surface_snapshot = "sha256:6e2f3832c648b477281b2f8c88cb45311b069af91fb712cb9336f28abb560d79"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "articles/es-us/faith/last-supper-calvary-and-the-mass"
 surface_snapshot = "sha256:ed8d2d5b43f9091cab38f441fc0f2265644eec82019174c3a7787b4be4eba213"
 review_state = "pending"
@@ -69,6 +89,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "articles/es-us/faith/ontological-vertigo"
 surface_snapshot = "sha256:8e980ec65ae9fb4a2df09f750208cdb6b87b99823e21f91158f18f1c62e90960"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/reading-metaphysics"
+surface_snapshot = "sha256:96d83e4c6f664620495ff4f91975d8fd27322d29eff116865b7ed6c4820e471a"
 review_state = "pending"
 
 [[review_units]]
@@ -94,6 +119,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "articles/es-us/faith/trustful-surrender-to-divine-providence"
 surface_snapshot = "sha256:ae227e21fadf8cd015766289c0ceef7ea3b022105bc39656a1c92bc95ecd6836"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "articles/es-us/faith/what-the-church-asks"
+surface_snapshot = "sha256:ef94a2344c128a351c14be823af8d0aca03d5216da45a05f3b21e7e26fba744e"
 review_state = "pending"
 
 [[review_units]]
@@ -217,13 +247,43 @@ surface_snapshot = "sha256:374b862a0bd08868d2637b0b8f6cf2442f7d1b764158d5d312aa0
 review_state = "pending"
 
 [[review_units]]
+owner_id = "biographies/es-us/origen"
+surface_snapshot = "sha256:a8e6b9b08f8d489dd62da91f6ad59be1cae2601ed7c8c16f9727017e40857901"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/saint-ambrose-of-milan"
+surface_snapshot = "sha256:0c86e0b547e7868920f9f090e9cf37d79b0eebca04b25da27c745540fc175393"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "biographies/es-us/saint-augustine-of-hippo"
 surface_snapshot = "sha256:d1767369d7cb43b86cda221cc724c0fcc930e785a700e21b4c5fe45be124000b"
 review_state = "pending"
 
 [[review_units]]
+owner_id = "biographies/es-us/saint-gregory-the-great"
+surface_snapshot = "sha256:c440ed75f949b88f2cb21213b0ec32fb0888a9fdb46338a9c918eb889292c7f8"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "biographies/es-us/saint-jerome"
 surface_snapshot = "sha256:035f8ca42b10b5bd1645a9d03b4e1547288fe275594856d723e9e0539021a022"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/saint-john-chrysostom"
+surface_snapshot = "sha256:59304549f9802e29b357f7b09c470b4e9fa2b1d982883c1006fe3e2e00399145"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/saint-john-of-damascus"
+surface_snapshot = "sha256:d80c6b7a8b9ee9a658734a0649c102800f752b06f02303f3b5c7b5a40c096ea9"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/saint-josemaria-escriva"
+surface_snapshot = "sha256:7973fbda8c02c68afb18d6c76442dc88c80194fd1fb73e66317f3dbbf2908563"
 review_state = "pending"
 
 [[review_units]]
@@ -237,8 +297,18 @@ surface_snapshot = "sha256:55bac10e0bb622c03808771d43cf0f66f869710102a2af1d0ce37
 review_state = "pending"
 
 [[review_units]]
+owner_id = "biographies/es-us/saint-robert-bellarmine"
+surface_snapshot = "sha256:2f2c13659c00491e0caeedf6d3b7cf794dcc6bbdd60e4eafa6660ee4c1697cc9"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "biographies/es-us/saint-thomas-aquinas"
 surface_snapshot = "sha256:a6a4ffe87d9fc7013cbdcb36381b2a4f228c06498ccf69815008d6614d4c6aaf"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/es-us/tertullian"
+surface_snapshot = "sha256:ceadd6baacc11da29990b2627c6da1f6ec2ff0f91857c8df0db6a5845edd8b6f"
 review_state = "pending"
 
 [[review_units]]
@@ -254,6 +324,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "biographies/saint-jerome"
 surface_snapshot = "sha256:6afccf5e7bece9fe8a55cefe6820d2ea81fa923ec88cfb0cd97f58a1693f23fe"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "biographies/saint-josemaria-escriva"
+surface_snapshot = "sha256:750b90d258d125ecadcc662440e16ce17a5475655d7c9a9494874c0b67dc8348"
 review_state = "pending"
 
 [[review_units]]
@@ -529,6 +604,46 @@ review_state = "pending"
 [[review_units]]
 owner_id = "history/catholic-parish-histories/02-st-anthony-willits"
 surface_snapshot = "sha256:ccfee033b334ccb94c8f10334163981875b0e35a177f12605ff5308e036045ce"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "history/es-us/biblical-translations/01-septuagint"
+surface_snapshot = "sha256:aae3e3ef1df42c1214a649173e03daaa0c60ca2fdb46708a555c6c81a8ad7e70"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "history/es-us/biblical-translations/02-vulgate"
+surface_snapshot = "sha256:5c718ff506ee148dd58a11f4a1e2f8a14584df4db917fc2ed8399df4918ae2e5"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "history/es-us/catholic-exorcism/01-history-and-current-practice"
+surface_snapshot = "sha256:8664d9370e30ac9de3a1b7fc0059362571b297b52820c0cf329e9dfeeacf957b"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee"
+surface_snapshot = "sha256:a6fca250fbe55066046215f1f8ffba783bd37d7ffea04240beb17de141b0af50"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "history/es-us/catholic-parish-histories/02-st-anthony-willits"
+surface_snapshot = "sha256:2205391634856089f20d1fa83bd85f979d981b5e1e51b6e3ac916c13e3029664"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "history/es-us/traditional-priestly-institutes/01-sspx"
+surface_snapshot = "sha256:0b412665307d1d85bcdb48a95cacf4f38591584af8aeb8e1ae8a2828d71b716d"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "history/es-us/traditional-priestly-institutes/02-fssp"
+surface_snapshot = "sha256:5fb484bb5506482e6fed998a241763d1af45a379f998b783f93955315859113a"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "history/es-us/traditional-priestly-institutes/03-icksp"
+surface_snapshot = "sha256:865495b32259fe8aa697b5d46b5493e42993961d9ecc104e49a0abea9516aa05"
 review_state = "pending"
 
 [[review_units]]
@@ -847,6 +962,11 @@ surface_snapshot = "sha256:db432ea63a554d032fbb0dfc72b23f33aef58946471db1cc20987
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
+surface_snapshot = "sha256:c7f758748156feee0d277312240528b1addc94b7614803450042db488d0df3e6"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/comparative/two-missals-one-sacrifice"
 surface_snapshot = "sha256:8fec9dc393aa44a1846a81d7f9bd7b92da7f0c26e34be8c116d3528572f66353"
 review_state = "pending"
@@ -1082,6 +1202,26 @@ surface_snapshot = "sha256:0d7981977deb83cc9f67f903423e49d58dc5a1eaa30a374707dcf
 review_state = "pending"
 
 [[review_units]]
+owner_id = "owner.history.es-us.biblical-translations"
+surface_snapshot = "sha256:0fc98f02e359949d5bfa6ff78f9d43bdfc6b0e52a381da46a8da885fddf8e225"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "owner.history.es-us.catholic-exorcism"
+surface_snapshot = "sha256:2d8de56977427ae486c665e480ed756dcc5b6f4caadee99a26aae83675b5d6a8"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "owner.history.es-us.catholic-parish-histories"
+surface_snapshot = "sha256:8543696881e7096c8126e3d5b8d6ae6d9826fde583ada4f9e7652ac5087aef24"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "owner.history.es-us.traditional-priestly-institutes"
+surface_snapshot = "sha256:a64e06cdd79acad420dad1d3da4526efb2ad717d09c4453487125283267d3ab8"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "owner.history.traditional-priestly-institutes"
 surface_snapshot = "sha256:4feffe59d07ec0cd683cb57246557623718861e06b72466b4a156f4be80cf017"
 review_state = "pending"
@@ -1132,6 +1272,11 @@ surface_snapshot = "sha256:39144b0c9f505a7e007e1f6b8bfa5319499eec607e9da98e9b0af
 review_state = "pending"
 
 [[review_units]]
+owner_id = "theology/es-us/heresies/heresies-in-catholic-history"
+surface_snapshot = "sha256:ab14b5a49880d92845fb5215fe54193f128e89eaa8b29b7a4b707845207ec8d7"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "theology/es-us/mariology/angelus"
 surface_snapshot = "sha256:bca6dba19b1db253d59aa47be3f86fa2acda66723c694211313e2c48151b4405"
 review_state = "pending"
@@ -1139,6 +1284,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "theology/es-us/mariology/apparitions"
 surface_snapshot = "sha256:c4fd0eb849e8b9121a9d6bcda9035b0dc3459539cc8c3925b485a7c51224afc2"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/ark-of-the-covenant"
+surface_snapshot = "sha256:de0598608728c333d3221ba60995e414e8901f07f472618881968436bef80dad"
 review_state = "pending"
 
 [[review_units]]
@@ -1162,6 +1312,16 @@ surface_snapshot = "sha256:b8000d56e0854375306c77c259609fa41b4c950873a4aca9296c8
 review_state = "pending"
 
 [[review_units]]
+owner_id = "theology/es-us/mariology/immaculate-conception"
+surface_snapshot = "sha256:cc5106c19d2c8dd1b432732e152de87f951c0a8e70d23649409e48304928726a"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/la-salette"
+surface_snapshot = "sha256:26525672cbf2696c3d4d8cfb93aff0a6fcb39fbaad88f039070c7f20ced1e980"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "theology/es-us/mariology/lourdes"
 surface_snapshot = "sha256:3d60dde47ebeb24ba9c6b4249f419984b6ab1de3892155298a1d022b4008812e"
 review_state = "pending"
@@ -1179,6 +1339,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "theology/es-us/mariology/rosary"
 surface_snapshot = "sha256:ea333cdebd8f33c0d102b746ee1d5006cb5836e25734d12f91a4ab385ed7d5dd"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "theology/es-us/mariology/rue-du-bac"
+surface_snapshot = "sha256:7b030dddb221dc4957209eb71cf22afcd8a673878a1e0f6fb05ce4ef78827619"
 review_state = "pending"
 
 [[review_units]]
