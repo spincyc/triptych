@@ -1462,6 +1462,53 @@ The separate coverage check reported nine discrepancies between
 held fragments. Running the check against the sources at `b77936f332`
 produced identical diagnostics. Those extents remain unchanged.
 
+## Claude Christmas proper studies in both Missals and both languages, 16 December 2026
+
+<!-- promised-deliverable: claude-1962-05-vigil-nativity-2026-12-24 -->
+<!-- promised-deliverable: claude-1962-06-nativity-2026-12-25 -->
+<!-- promised-deliverable: claude-1962-08-octave-nativity-2027-01-01 -->
+<!-- promised-deliverable: claude-1962-11-holy-family-2027-01-10 -->
+<!-- promised-deliverable: claude-pc-s05-vigil-2026-12-24 -->
+<!-- promised-deliverable: claude-pc-s05-night-2026-12-25 -->
+<!-- promised-deliverable: claude-pc-s05-dawn-2026-12-25 -->
+<!-- promised-deliverable: claude-pc-s05-day-2026-12-25 -->
+<!-- promised-deliverable: claude-pc-s06-holy-family-year-b-2026-12-27 -->
+<!-- promised-deliverable: claude-pc-s07-mary-mother-of-god-2027-01-01 -->
+<!-- promised-deliverable: claude-es-1962-05-vigil-nativity-2026-12-24 -->
+<!-- promised-deliverable: claude-es-1962-06-nativity-2026-12-25 -->
+<!-- promised-deliverable: claude-es-1962-08-octave-nativity-2027-01-01 -->
+<!-- promised-deliverable: claude-es-1962-11-holy-family-2027-01-10 -->
+<!-- promised-deliverable: claude-es-pc-s05-vigil-2026-12-24 -->
+<!-- promised-deliverable: claude-es-pc-s05-night-2026-12-25 -->
+<!-- promised-deliverable: claude-es-pc-s05-dawn-2026-12-25 -->
+<!-- promised-deliverable: claude-es-pc-s05-day-2026-12-25 -->
+<!-- promised-deliverable: claude-es-pc-s06-holy-family-year-b-2026-12-27 -->
+<!-- promised-deliverable: claude-es-pc-s07-mary-mother-of-god-2027-01-01 -->
+
+**In progress: authorized; seeding.** On 2026-12-16 the maintainer asked for
+Claude's proper studies of the Vigil of the Nativity, the Nativity, the Octave
+of the Nativity, Mary, the Holy Mother of God, and the Holy Family, in the
+1962 and the U.S. postconciliar Missals, in English and in U.S. Spanish, and
+confirmed the twenty identities the production plan now authorizes:
+
+| Celebration | 1962 | U.S. postconciliar |
+| --- | --- | --- |
+| Vigil of the Nativity, 24 December 2026 | `05-vigil-of-the-nativity` | `pc-s05-nativity-of-the-lord-abc-vigil` |
+| Nativity, 25 December 2026 | `06-nativity-of-the-lord` (one identity; the Missal prints three Masses) | `pc-s05-nativity-of-the-lord-abc-night`, `-abc-dawn`, `-abc-day` |
+| Holy Family | `11-holy-family` (10 January 2027) | `pc-s06-holy-family-of-jesus-mary-and-joseph-year-b` (27 December 2026) |
+| Octave of the Nativity; Mary, the Holy Mother of God, 1 January 2027 | `08-octave-of-the-nativity` | `pc-s07-mary-holy-mother-of-god-abc` |
+
+Each identity has an English study and a U.S. Spanish edition (the 1962 ones
+under `liturgy/roman-rite/1962/es-us/`, the postconciliar ones under
+`misal-romano-tercera-edicion-es-us-2018`). A Spanish run starts only after
+its English counterpart is accepted, because it keeps that counterpart's
+section architecture. Each run is driven on its own local branch and merged
+back into `feature/triptych/propers` after acceptance. The four `PC-S05`
+targets share one formulary owner record, so the Night, Dawn and Day runs
+start from the Vigil run's reviewed owner. These are independent Claude
+productions; GPT's `11` and Year B `pc-s06` leaves are not inputs. Publication
+to `main` is not yet authorized.
+
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-6-8-main-2026-12-16 -->
