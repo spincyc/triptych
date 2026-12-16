@@ -7,6 +7,28 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-16.
 
+## Spanish studies, Waves 6–8, and the life of St. Josemaría Escrivá, 16 December 2026
+
+<!-- promised-deliverable: gpt-es-studies-6-8-escriva-2026-12-16 -->
+
+The local work starts at `f344b44c41`. The request covers 27 GPT studies
+in U.S. Spanish and a new in-depth life of St. Josemaría Escrivá in both
+English and U.S. Spanish. The [biography catalog](library/biographies.md)
+and the [Spanish library](es/README.md) will list the editions.
+The 1962 and postconciliar proper guides are outside this work.
+
+Wave 6 covers the two companions to *The Creature Before God*, Tertullian,
+Origen, Bellarmine, La Salette, Rue du Bac, the Ark of the Covenant and the
+Immaculate Conception. Wave 7 covers both biblical translation histories,
+the comparison of the Missals and the lives of Ambrose, John Chrysostom,
+Gregory the Great and John of Damascus. Wave 8 covers the four remaining
+Faith essays, the heresies reference, both parish histories, three priestly
+institutes and the history of Catholic exorcism.
+
+Preparation is in progress. The new editions require their own evidence,
+editorial review, reader checks and local integration. No push, deployment
+or print approval forms part of this request.
+
 ## Reader, build and deployment performance, 16 December 2026
 
 <!-- promised-deliverable: triptych-performance-2026-12-16 -->

@@ -1,6 +1,42 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-es-studies-6-8-escriva-2026-12-16"
+owner = "PROJECT-WORK.md"
+promise = "Prepare Spanish Waves 6, 7 and 8 together with an in-depth biography of St. Josemaría Escrivá in English and U.S. Spanish on the local branch."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "wave-6"
+  criterion = "Nine U.S. Spanish works comprise two philosophical essays, three biographies and four Marian studies."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "wave-7"
+  criterion = "Seven U.S. Spanish works comprise both biblical translation histories, the comparison of the Missals and four patristic lives."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "wave-8"
+  criterion = "Eleven U.S. Spanish works comprise four Faith essays, the heresies reference, two parish histories, three institute histories and the history of Catholic exorcism."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "escriva"
+  criterion = "The two full lives cover the historical setting, priesthood, founding and development of Opus Dei, teaching, writings, disputed matters, death, canonization and reception. Each has a chronology and a tradition audit."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "review"
+  criterion = "Read each of the 29 editions independently, resolve material findings and verify publication sources and reader conversion."
+  status = "open"
+
+  [[deliverables.requirements]]
+  id = "integration"
+  criterion = "Register the new Spanish collections, link each edition in its language, and verify the local source, release and index records."
+  status = "open"
+
+[[deliverables]]
 id = "triptych-performance-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Reconcile with main, review CPU, memory, Git size and deployment costs, and implement the performance improvements locally."
