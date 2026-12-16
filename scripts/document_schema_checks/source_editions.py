@@ -36,7 +36,9 @@ def _held_browser_products(root):
           f"browser products require {BROWSER_DESCRIPTOR}; prepare the verified cache first")
     from _browser_products import ProductError, verified_products
     try:
-        with verified_products(root) as products:
+        # The source registry reads papal admissions and every source discovery
+        # shard/edition pack. Publication still verifies the complete store.
+        with verified_products(root, product_ids=("encyclicals", "sources")) as products:
             yield products
     except ProductError as error:
         raise ValueError(f"{BROWSER_DESCRIPTOR}: {error}") from error

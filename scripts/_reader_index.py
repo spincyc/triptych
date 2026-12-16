@@ -10,7 +10,8 @@ explicit maintenance operations, never reader startup dependencies.
 from __future__ import annotations
 
 from argparse import Namespace
-from contextlib import contextmanager
+from contextlib import ExitStack, contextmanager
+from contextvars import ContextVar
 import hashlib
 from importlib.machinery import PathFinder, SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
@@ -45,6 +46,7 @@ OUTPUTS = {
 COLD_CACHE_FLAGS = ('TRIPTYCH_LIBRARY_CACHE', 'TRIPTYCH_CORPUS_CACHE',
                     'TRIPTYCH_YAML_CACHE', 'TRIPTYCH_CONTAINMENT_CACHE',
                     'TRIPTYCH_SOURCE_LIBRARY_CACHE')
+_SOURCE_REPLAY = ContextVar('reader_source_replay', default=None)
 
 
 def _under(path, prefix):
@@ -158,6 +160,13 @@ def _build_surface(surface, root, index, *, check=False):
         owner = _tool(root, 'source-reader')
         library = owner.load(Namespace(strict=True))
         files = owner.reader_index_files(library, owner.corpus(library))
+        replay = _SOURCE_REPLAY.get()
+        if check and replay is not None:
+            # History uses the same strict graph without binding fingerprints.
+            # Its replay pins every manifest it uses and rechecks those bytes
+            # on exit. No graph survives the paired checks or enters a cache.
+            from _eucharistic_texts import replay_library
+            replay.enter_context(replay_library(root, preloaded=library))
         return {'src/index/sources/' + name: body.encode('utf-8') for name, body in files.items()}
     if surface == 'liturgy':
         from _reader_products import build_reader_indexes
@@ -222,15 +231,31 @@ def _has_dynamic_exception(exc):
     return False
 
 
-def _check_worker(surface, root, identity):
-    # Parallel reader-surface workers share one host; keep nested pools bounded.
-    os.environ['PYTHON_CPU_COUNT'] = '1'
+def _check_groups(order):
+    paired = 'sources' in order and 'history' in order
+    return [('sources', 'history') if paired and name == 'sources' else (name,)
+            for name in order if not paired or name != 'history']
+
+
+def _check_group(group, root, index):
+    if len(group) == 1:
+        return _check_surface(group[0], root, index)
+    with ExitStack() as replay:
+        token = _SOURCE_REPLAY.set(replay)
+        try:
+            for surface in group:
+                _check_surface(surface, root, index)
+        finally:
+            _SOURCE_REPLAY.reset(token)
+
+
+def _check_worker(group, root, identity):
     from _corpus_index import CorpusIndex, CorpusIndexError
     index = CorpusIndex(root, _bind=False)
     if index.identity != identity:
         raise CorpusIndexError('corpus index changed during reader verification')
     try:
-        _check_surface(surface, root, index)
+        _check_group(group, root, index)
     except CorpusIndexError as exc:
         if _has_dynamic_exception(exc):
             raise CorpusIndexError(str(exc)) from None
@@ -241,7 +266,7 @@ def _check_worker(surface, root, identity):
         # process across a spawn pool, which otherwise masks the real failure
         # behind BrokenProcessPool / ModuleNotFoundError.
         if _has_dynamic_exception(exc):
-            raise CorpusIndexError(f'{surface} reader check failed: {exc}') from None
+            raise CorpusIndexError(f'{"/".join(group)} reader check failed: {exc}') from None
         raise
 
 
@@ -249,8 +274,8 @@ def _check_all(root, jobs):
     from _corpus_index import CorpusIndex, _refresh_unlocked
     index = CorpusIndex(root)
     if jobs == 1:
-        for surface in ORDER:
-            _check_surface(surface, root, index)
+        for group in _check_groups(ORDER):
+            _check_group(group, root, index)
         report = _refresh_unlocked(root, check=True, expected_identity=index.identity)
     else:
         # Submit heaviest surfaces first and overlap the read-only full corpus
@@ -259,11 +284,21 @@ def _check_all(root, jobs):
         from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
         from multiprocessing import get_context
         priority = {'documents': 0, 'commentary': 1, 'sources': 2, 'history': 3, 'liturgy': 4}
-        scheduled = sorted(ORDER, key=lambda name: priority.get(name, 99))
+        scheduled = _check_groups(sorted(ORDER, key=lambda name: priority.get(name, 99)))
         # A fresh interpreter needs no fork-server socket in the caller's TMPDIR.
         with (ProcessPoolExecutor(max_workers=min(jobs, len(scheduled)), mp_context=get_context('spawn')) as pool,
               ThreadPoolExecutor(max_workers=1) as full_check):
-            checks = [pool.submit(_check_worker, surface, root, index.identity) for surface in scheduled]
+            # Python 3.13+ reads PYTHON_CPU_COUNT at interpreter startup.
+            # Spawn workers before starting the independent full-check thread.
+            previous = os.environ.get('PYTHON_CPU_COUNT')
+            try:
+                os.environ['PYTHON_CPU_COUNT'] = '1'
+                checks = [pool.submit(_check_worker, group, root, index.identity) for group in scheduled]
+            finally:
+                if previous is None:
+                    os.environ.pop('PYTHON_CPU_COUNT', None)
+                else:
+                    os.environ['PYTHON_CPU_COUNT'] = previous
             refresh_future = full_check.submit(_refresh_unlocked, root, check=True, expected_identity=index.identity)
             for check in checks:
                 check.result()

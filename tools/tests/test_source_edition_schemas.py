@@ -240,8 +240,9 @@ class VerifiedProductSourceTests(unittest.TestCase):
         self.write(schemas.BROWSER_DESCRIPTOR, json.dumps(self.descriptor) + "\n")
 
     @contextmanager
-    def verified(self, root):
+    def verified(self, root, *, product_ids):
         self.assertEqual(root, self.root)
+        self.assertEqual(set(product_ids), {"encyclicals", "sources"})
         descriptor = json.loads((root / schemas.BROWSER_DESCRIPTOR).read_text())
         with tempfile.TemporaryDirectory(dir=self.seed.parent) as temporary:
             data = Path(temporary) / "data"

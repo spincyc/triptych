@@ -279,7 +279,8 @@ override _TRIPTYCH_BOUNDED_PDF_JOB_OPTION = $(if $(strip $(_TRIPTYCH_MAKE_PARALL
 	check-document-schemas check-document-content check-artifact-delivery \
 	check-snapshot-delivery check-papal-inputs \
 	prepare-browser-data check-browser-products check-corpus-index deployment-source-gates \
-	pages-site pages-site-members pages-source-checks pages-protected-writer public-site-artifact pages-native-reference \
+	pages-site pages-site-members pages-source-checks pages-source-products pages-generated-checks \
+	pages-protected-writer public-site-artifact pages-native-reference \
 	deployment-calendar-days deployment-calendar-ics deployment-calendar-masses deployment-calendar-rubrics deployment-propers deployment-reading-plan-ics \
 	check-source-evidence print-document \
 	check-source-inventory check-source-inventory-tool \
@@ -546,9 +547,29 @@ DEPLOYMENT_SOURCE_MEMBERS := check-document-catalogue check-curriculum-source-ri
 # the independently scheduled source runner, including future gate additions.
 PAGES_CANONICAL_SOURCE_GATES := check-corpus-index check-proper-chronology-current check-source-graph
 PAGES_REMOTE_SOURCE_GATES := $(filter-out $(PAGES_CANONICAL_SOURCE_GATES) check-curriculum-source-rights,$(DEPLOYMENT_SOURCE_MEMBERS))
-pages-source-checks: $(PAGES_REMOTE_SOURCE_GATES)
-ifneq ($(filter pages-source-checks,$(MAKECMDGOALS)),)
+PAGES_GENERATED_SOURCE_GATES := check-document-schemas deployment-calendar-days deployment-propers \
+	deployment-calendar-rubrics check-mass-ordinary
+pages-source-checks: pages-source-products $(filter-out $(PAGES_GENERATED_SOURCE_GATES),$(PAGES_REMOTE_SOURCE_GATES))
+ifneq ($(filter pages-source-checks pages-generated-checks,$(MAKECMDGOALS)),)
 $(PAGES_REMOTE_SOURCE_GATES): private export PYTHON_CPU_COUNT := 1
+endif
+
+# This runner never publishes. Keep its consumers inside a verified snapshot
+# of just the families they read. Call the tool directly so the jobserver
+# descriptors reach the recursive Make. A dry run must not prepare products.
+pages-source-products:
+	+@$(if $(findstring n,$(filter-out -%,$(firstword $(MAKEFLAGS)))),echo )$(PYTHON) tools/browser-products build \
+		--family calendar --family ordinary --family propers --family rubrics \
+		--family encyclicals --family sources --run $(MAKE) --no-print-directory \
+		--assume-old=prepare-browser-data pages-generated-checks
+
+pages-generated-checks: $(PAGES_GENERATED_SOURCE_GATES)
+override _PAGES_CHECK_OUTPUT :=
+ifeq ($(MAKECMDGOALS),pages-generated-checks)
+ifeq ($(strip $(TRIPTYCH_SELECTED_BROWSER_OUTPUT)),)
+$(error pages-generated-checks requires the verified browser-products snapshot)
+endif
+override _PAGES_CHECK_OUTPUT := --out "$${TRIPTYCH_SELECTED_BROWSER_OUTPUT}"
 endif
 
 # The Actions coordinator waits for this target before independent artifact
@@ -614,13 +635,13 @@ deployment-calendar-masses:
 	@$(PYTHON) tools/tpt check-calendar-masses
 
 deployment-calendar-days: | prepare-browser-data
-	@$(PYTHON) tools/tpt calendar-days check
+	@$(PYTHON) tools/tpt calendar-days check $(_PAGES_CHECK_OUTPUT)
 
 deployment-propers: | prepare-browser-data
-	@$(PYTHON) tools/tpt mass-propers structure --check
+	@$(PYTHON) tools/tpt mass-propers structure --check $(_PAGES_CHECK_OUTPUT)
 
 deployment-calendar-rubrics: | prepare-browser-data
-	@$(PYTHON) tools/tpt calendar-rubrics check
+	@$(PYTHON) tools/tpt calendar-rubrics check $(_PAGES_CHECK_OUTPUT)
 
 deployment-calendar-ics:
 	@$(PYTHON) tools/tpt calendar-ics check
@@ -1248,7 +1269,7 @@ check-propers-structure: | prepare-browser-data
 # and refuses a browser file that no longer matches. Needs no third-party
 # module, so it is a plain failure and never a skip.
 check-mass-ordinary: | prepare-browser-data
-	@$(PYTHON) tools/tpt mass-ordinary check
+	@$(PYTHON) tools/tpt mass-ordinary check $(_PAGES_CHECK_OUTPUT)
 
 # An indexed bible is keyed by the reference strings the calendars actually
 # make, so a calendar that gains a citation leaves every index stale, and

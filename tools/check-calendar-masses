@@ -15,6 +15,7 @@ import re
 import subprocess
 import sys
 import unicodedata
+from collections.abc import KeysView
 from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
@@ -1422,7 +1423,7 @@ def text_structure_problems(text: object, structure: object) -> list[str]:
     return _MASS_PROPERS.text_structure_problems(text, structure, witness_line_count)
 
 
-def source_ids() -> tuple[set[str] | None, str | None]:
+def source_ids() -> tuple[KeysView[str] | None, str | None]:
     """Every id the source library registers, and why it could not be read.
 
     Taken from the tool that owns the source graph rather than re-globbed here,
@@ -1435,7 +1436,8 @@ def source_ids() -> tuple[set[str] | None, str | None]:
     twice would report one defect under two names.
     """
     records, trouble = source_records()
-    return (set(records) if records is not None else None, trouble)
+    # Thousands of translation and witness checks need membership only.
+    return (records.keys() if records is not None else None, trouble)
 
 
 def untranslated_witness_problems(where: str, row: dict) -> list[str]:

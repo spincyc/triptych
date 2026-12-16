@@ -8,6 +8,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -296,8 +297,11 @@ class CorpusIndexTests(unittest.TestCase):
 
     def test_parallel_check_replays_content_and_membership_in_worker(self):
         self.put('tools/source-reader', """from pathlib import Path
+import os
 def load(args):
     assert args.strict
+    if os.getenv('READER_TEST_WORKER') and hasattr(os, 'process_cpu_count'):
+        assert os.process_cpu_count() == os.cpu_count() == 1
 def corpus(loaded):
     return []
 def reader_index_files(loaded, works):
@@ -311,7 +315,9 @@ def reader_index_files(loaded, works):
               patch.dict(os.environ, TMPDIR=str(scratch)),
               patch.object(tempfile, 'tempdir', str(scratch))):
             corpus.refresh(self.root, readers=True)
-            report = corpus.refresh(self.root, readers=True, check=True, jobs=2)
+            with patch.dict(os.environ, PYTHON_CPU_COUNT='8', READER_TEST_WORKER='1'):
+                report = corpus.refresh(self.root, readers=True, check=True, jobs=2)
+                self.assertEqual(os.environ['PYTHON_CPU_COUNT'], '8')
             self.assertEqual(report['reader_surfaces'], ['sources'])
             self.assertEqual(report['hashed'], report['files'])
             self.assertEqual(report['parsed'], report['records'])
@@ -321,6 +327,38 @@ def reader_index_files(loaded, works):
                     self.put('.scratch/injected-result', value)
                     with self.assertRaisesRegex(corpus.CorpusIndexError, message):
                         corpus.refresh(self.root, readers=True, check=True, jobs=2)
+
+    def test_paired_checks_share_only_the_fresh_graph_and_recheck_history_inputs(self):
+        import _eucharistic_texts as texts
+        import _reader_history_products as history
+        import tomllib
+        record = SimpleNamespace(path=self.root / self.work)
+        original = record.path.read_bytes()
+        record.data = tomllib.loads(original.decode())
+        graph = SimpleNamespace(root=self.root, errors=[])
+        reader = SimpleNamespace(corpus=lambda library: [], reader_index_files=lambda *_: {'fixture.json': '{}'})
+        def load(args):
+            self.assertTrue(args.strict)
+            self.assertEqual(os.environ['TRIPTYCH_LIBRARY_CACHE'], '0')
+            return graph
+        reader.load = load
+        def history_check(root):
+            self.assertIs(texts._load_library(root), graph)
+            texts._REPLAY_GRAPH.get().pin(record, original)
+            record.path.write_bytes(original.replace(b'Never', b'Later'))
+            return {}
+        def check(surface, root, index):
+            readers.build_surface(surface, root, index, check=True)
+        group, = readers._check_groups(('sources', 'history'))
+        with (patch.object(readers, '_tool', return_value=reader),
+              patch.object(readers, '_check_surface', side_effect=check),
+              patch.object(history, 'build_index', side_effect=history_check),
+              patch.object(texts, '_library_module') as library):
+            with self.assertRaisesRegex(texts.AdapterError, 'manifest changed'):
+                readers._check_group(group, self.root, None)
+            library.return_value.load_library.assert_not_called()
+        self.assertIsNone(texts._REPLAY_GRAPH.get())
+        self.assertIsNone(readers._SOURCE_REPLAY.get())
 
     def test_full_index_check_parses_the_bytes_it_just_hashed(self):
         original = corpus._safe_read

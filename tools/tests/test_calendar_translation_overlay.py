@@ -140,6 +140,16 @@ class ExactUntranslatedSchemaTests(unittest.TestCase):
         self.checker.act_history = lambda: ()
         self.checker._SOURCE_RECORDS = ({}, None)
 
+    def test_membership_uses_the_loaded_graph_without_copying_its_ids(self):
+        records, _ = self.checker._SOURCE_RECORDS
+        ids, trouble = self.checker.source_ids()
+        self.assertIsNone(trouble)
+        records["witness"] = object()
+        self.assertIn("witness", ids)
+        self.assertNotIn("absent", ids)
+        self.checker._SOURCE_RECORDS = (None, "unreadable")
+        self.assertEqual(self.checker.source_ids(), (None, "unreadable"))
+
     def tearDown(self) -> None:
         self.temporary.cleanup()
 

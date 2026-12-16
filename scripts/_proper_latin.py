@@ -13,6 +13,7 @@ as the witness never implies permission to reproduce it.
 """
 from __future__ import annotations
 
+from collections.abc import Set
 from contextlib import contextmanager
 from contextvars import ContextVar
 from dataclasses import dataclass
@@ -1122,7 +1123,7 @@ def sidecar_problems(
     *,
     inventory_root: Path,
     required: bool,
-    registered_source_ids: set[str] | None = None,
+    registered_source_ids: Set[str] | None = None,
 ) -> list[str]:
     """Validate exact, bidirectional coverage of direct calendar text owners."""
     problems: list[str] = []
