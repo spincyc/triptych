@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-es-studies-6-8-escriva-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Prepare Spanish Waves 6, 7 and 8 together with an in-depth biography of St. Josemaría Escrivá in English and U.S. Spanish on the local branch."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "wave-6"
@@ -113,7 +113,22 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "integration"
   criterion = "Register the new Spanish collections, link each edition in its language, and verify the local source, release and index records."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "es/library/biographies.md",
+    "es/library/catholic-exorcism.md",
+    "es/library/faith.md",
+    "es/library/heresies.md",
+    "es/library/historical-accounts.md",
+    "es/library/mariology.md",
+    "library/biographies.md",
+    "src/sources/inventories/publications-v1.toml",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "src/index/readers.json",
+    "src/index/documents/readers.json",
+  ]
 
 [[deliverables]]
 id = "triptych-performance-2026-12-16"

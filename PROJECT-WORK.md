@@ -64,8 +64,41 @@ the proper guides. The 27 new Spanish subjects account for every
 selected gap. With the new bilingual life, 79 of 140 have a Spanish
 edition, up from 51 of 139. The remaining 61 are the 37 Latin course
 titles, 14 server-training works and ten pictorial dictionaries.
-The seven catalogs and 29 alpha declarations are in place. The source
-inventory, build, release checks and corpus index remain open.
+
+The seven catalogs and 29 alpha declarations give each edition one
+catalog entry. The twelve additional links in the Spanish exorcism
+catalog are chapter references. Twenty Spanish readers link directly
+to a GPT English edition. The other eight subjects have English editions
+by other providers, which the Spanish catalogs continue to identify.
+
+All 29 editions passed their content, metadata and web checks. Their
+594 source bindings refer to 444 distinct records. The GPT inventory
+now covers 265 publications and 21 shared owners. `make check-sources`
+passed. The separate family classification ledger still records all
+286 review units as pending.
+
+All 29 standalone print bundles compiled, producing 500 pages in total.
+The Ark study now declares the shared map and five plates, and each
+Spanish history series declares its print format. Individual builds of
+the Ark study and eight histories matched the corresponding bundle
+PDFs byte for byte. Checks covered text bounds, fonts, references
+and rights notices. The workspace could not report the memory limit to
+`tools/pdf-review`. These proofs carry no print layout approval.
+
+The two browser builds agreed on 3,197 files. The 29 new readers brought
+the total to 573. All 544 earlier readers retained their exact bytes.
+The independent site check at `ac42f3f6d7` verified 35,883 source paths,
+the locally built artifact and the GitHub Pages limits. The unchanged
+TeX runtime's compressed ICU file triggered a size warning at 11.34 MB.
+Chromium checks at 390 and 1,440 pixels covered headings, internal links,
+language, rights notices and horizontal overflow. Both lives of Escrivá
+displayed all 27 chronology rows. The corpus and reader indexes passed
+verification and are committed separately at `37120fa9a8`.
+
+`make check-deployment-sources` passed with zero source schema errors
+across 437 documents and 613 outputs. The three file size warnings
+concern unchanged papal document inventories. The work is complete
+locally on `feature/triptych/spanish`. Nothing was pushed or deployed.
 
 The [Spanish exorcism audit](src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/research/source-audit.md)
 records two corrections to the English references. In André Jacob's
