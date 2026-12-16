@@ -1290,8 +1290,8 @@ is_typical_edition = false
 kind = "vernacular-official-translation"
 label = "Misal Romano, Tercera Edición, for use in the dioceses of the United States, Spanish, 2018"
 attests_act = "de-editione-typica-tertia-2000"
-aliases_tried = []
-aliases_that_hit = []
+aliases_tried = ["Misal Romano", "Misal Romano, tercera edición"]
+aliases_that_hit = ["Misal Romano", "Misal Romano, tercera edición"]
 rights = "third-party-copyright"
 rights_basis = """
 Added 2026-12-12 for the edition-locale
@@ -1314,19 +1314,37 @@ written `third-party-copyright` as for the 2011 English row, although the book
 has more than one rightsholder; the record names each.
 """
 may_publish_text = "no"
-digitisation = "No official complete digital altar book is known to this audit, and none is registered. The USCCB's Spanish General Instruction web page, read for the notice above, is a separate text and not this book."
-retrievable = "unresolved"
-retrievable_basis = "No bounded external repository search for a complete copy of the altar book was made for this row, so the verdict is `unresolved`, not `not-located`."
-bound_reached = "Only the confirmation, dates, base text and copyright notice were established, from the USCCB's own newsletter and web page. No publisher preview, printing or digital edition was sought or inspected; the printed publishers are not identified here."
+digitisation = "Two publisher samples of the U.S. Spanish altar book, both inspected on 2026-12-16. Neither supplies the complete volume."
+retrievable = "bounded"
+retrievable_basis = """
+Catholic Book Publishing and Liturgical Press each link a public sample.
+Their four altar and chapel routes yielded two distinct PDFs. The artifact
+records give the search terms, URLs, byte counts, hashes and image checks.
+The complete book remains uncollated.
+"""
+bound_reached = """
+Catholic Book Publishing, 17 sample pages, includes the title and the
+general index (pp. 5*–8*), with references to the Nativity on p. 35 and
+Mary, Mother of God on p. 44. The sample shows the Nicene Creed on p. 379.
+Liturgical Press, four sample pages, shows the Roman Canon on pp. 663–665,
+including the Christmas commemoration for the feast and octave. Neither PDF
+contains the Proper of Time pages for these celebrations.
+[verified 2026-12-16]
+artifact.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing.publisher-sample-pdf-778fcaf4
+artifact.catholic-church.missale-romanum.2018-spanish-us-liturgical-press.publisher-sample-pdf-2579deae
+"""
 note = """
-`recensions.json` parents this expression on the 2008 emended reprint, as it
-does the 2011 English. That parent is assumed for symmetry: whether the Spanish
-translation follows the 2008 variations everywhere has not been established
-from the book.
+The USCCB decree of publication dated 14 September 2017 identifies the
+emended third typical edition of 2008 as the basis of this translation
+[verified 2026-12-16, Committee on Divine Worship Newsletter, September
+2017, p. 34, https://www.usccb.org/resources/newsletter-2017-09_0.pdf,
+SHA-256 4fedb08138b487243bdc201c9a1fccce518518ce9b731dee54ceeba028ef1f06].
+The decree establishes the parent recorded in `recensions.json`. It does
+not verify how either printing implements any individual amendment.
 """
 priority = 5
 priority_basis = "Do not acquire for publication. Cite only; a copy would serve collation of wording this project may not publish."
-evidence = "sourced"
+evidence = "verified"
 
 # ===== Group: the Latin uses and orders =====================================
 #
@@ -2475,10 +2493,10 @@ books_group_roman_line = 21
 typical_editions = 19
 witnesses_not_typical = 14
 retrievable_whole = 23
-retrievable_bounded = 2
+retrievable_bounded = 3
 retrievable_restricted = 1
 retrievable_not_located = 4
-retrievable_unresolved = 3
+retrievable_unresolved = 2
 may_publish_yes = 15
 may_publish_conditional = 1
 may_publish_no = 10
@@ -2524,9 +2542,9 @@ movements. Treat every remaining `not-located` as provisional on the same
 ground: each one now names the repository searched, and none of them names every
 repository there is.
 
-The 33rd row, `misal-romano-spanish-us-2018`, was added on 2026-12-12 without
-a repository search and is therefore `unresolved`; it moves no other count's
-reading.
+The 33rd row, `misal-romano-spanish-us-2018`, was `unresolved` when
+added on 2026-12-12. Two publisher previews established `bounded` access
+on 2026-12-16. The publication and rights counts are unchanged.
 """
 
 # --- Recommended acquisition order ------------------------------------------
