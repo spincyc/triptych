@@ -52,20 +52,25 @@ performed. Written 2026-12-16 from the author's own reading of each record betwe
 | `c12-octava` | 12-historia | The Hadrianum keeps the octave of the Lord at St Mary ad Martyres; Stephen 26, Innocents 28 at St Paul, Silvester 31. | `had-octave`, `had-sts` | passages read |
 | `c12-1913` | 12-historia | 1913: Pius X restored the Sunday office; the Holy Name to the Sunday between 2 and 5 January. | `aas5-mp`, `aas5-src` | passages read |
 | `c12-1955` | 12-historia | 1955: simplification of rubrics, octaves and vigils reduced. | `cum-nostra` | passage read |
+| `c12-13ene` | 12-historia | The 1962 calendar keeps 13 January as the Commemoration of the Baptism of the Lord, II class; the tempus Epiphaniae runs to that day. | `cal-13`, `rg72` | calendar row read on the AAS 52 microfilm page |
 | `c12-1960` | 12-historia | 1960: octave of II class, days within II class, octave day I class renamed Octava Nativitatis Domini; Thomas and Silvester to commemorations. | `rg67`, `rg68`, `var-cal`, `var-temp`, `calendarium` | passages read |
 | `c14-companeros` | 14-los-companeros | Stephen, John, Innocents II class with commemoration of the octave; other feasts kept out of the octave (RG 68 f). | `rg68`, `missal` | passages read |
 | `c14-fulgencio` | 14-los-companeros | Fulgentius: yesterday the King's birth, today the soldier's triumph (own rendering). | `br-fulg-l4` | rendered from the passage |
+| `c14-esteban-visperas` | 14-los-companeros | The 1888 Breviary ordered a commemoration of St Stephen at II Vespers of Christmas; the 1962 Office has none, since ordinary commemorations are made only at Lauds and Mass (RG 108) and a feast commemoration is ordinary (RG 109). | `br-hodie`, `rg108`, `rg109` | passages read; 1888 arrangement stated in the past tense |
+| `c14-colectas` | 14-los-companeros | What the Collects of Stephen, John and the Innocents ask. | `ep-stephen`, `ep-john`, `ep-inn` | Latin read in the projection passages; paraphrased |
 | `c14-beleth` | 14-los-companeros | Beleth on the companions of the Bridegroom. | `bel-70` | passage read |
 | `c14-jeronimo` | 14-los-companeros | Jerome tells of the aged John repeating Filioli, diligite alterutrum. | `br-jer` | passage read; paraphrased |
-| `c20-tabla` | 20-una-regla-para-los-doce-dias | Table of days 24 Dec 2026 - 5 Jan 2027 with rank, Mass and commemorations. | `missal`, `rg30`, `rg67`, `rg68`, `rg69`, `rg111`, `rg17`, `rg26`, `rg78`, `var-temp`, `rg91` | tools/calendar-days runs (scope.md) checked against the rubric and Missal passages |
-| `c20-otros-anos` | 20-una-regla-para-los-doce-dias | In other years: Sunday within the octave and Holy Name move by RG 69 and RG 17 a. | `rg69`, `rg17` | passages read |
+| `c20-tabla` | 20-una-regla-para-los-doce-dias | Fixed-date table of the general calendar, 24 December to 5 January, with rank, Mass and commemorations. | `missal`, `rg30`, `rg67`, `rg68`, `rg69`, `rg111`, `rg17`, `rg26`, `rg78`, `var-temp`, `rg91` | tools/calendar-days runs (scope.md) checked against the rubric and Missal passages |
+| `c20-otros-anos` | 20-una-regla-para-los-doce-dias | Year-variable cases: Sunday 26-31 December (RG 69; commemoration limits RG 111); Christmas on a Sunday; Holy Name on a Sunday 2-5 January or 2 January (RG 17 a); Saturday 2-5 January of St Mary (RG 26, 78); 1 January not of precept on Saturday or Monday. | `rg69`, `rg111`, `rg17`, `rg26`, `rg78`, `usccb-1246`, `missal` | passages read; weekday cases computed for each weekday of 25 December |
+| `c20-tiempo` | 20-una-regla-para-los-doce-dias | Tempus Nativitatis to None of 5 January and tempus Epiphaniae to 13 January together make the tempus natalicium. | `rg72` | passage read |
+| `c20-repite` | 20-una-regla-para-los-doce-dias | 29-31 December share one Mass and Gospel; the 2-5 January ferias repeat the Mass of 1 January. | `missal`, `var-temp` | passages read |
 | `c22-gloria-credo` | 22-misa-y-oficio | Gloria every day; Creed through the octave, ratione octavae on Stephen and Innocents. | `rgmr475`, `missal` | passages read |
 | `c22-prefacio` | 22-misa-y-oficio | Nativity preface through the octave and 2-5 January. | `rgmr484`, `missal` | passages read |
 | `c22-communicantes` | 22-misa-y-oficio | Proper Communicantes within the octave in all Masses. | `rgmr501`, `missal` | passages read |
 | `c22-rojo-inocentes` | 22-misa-y-oficio | 1960: Innocents in red, with Te Deum, Gloria and Alleluia. | `var-temp` | passage read |
 | `c22-conmemoraciones` | 22-misa-y-oficio | Privileged and ordinary commemorations; limits on II class days. | `rg108`, `rg111`, `missal` | passages read |
-| `c22-oficio` | 22-misa-y-oficio | 1888 Matins with three nocturns; 1960 one nocturn on Sundays and octave days; the order of the octave Office. | `rgbr162`, `rgbr175`, `rgbr176`, `br-invit` | passages read |
-| `c22-noche` | 22-misa-y-oficio | On Christmas night Matins ends with Te Deum and collect, then the first Mass, then Lauds. | `br-matins-close`, `br-tedeum-inn` | passages read on PDF pp. 48 and 242 |
+| `c22-oficio` | 22-misa-y-oficio | 1962 Matins: three nocturns and nine lessons for I and II class feasts and the octave day (RGBR 161 a, c); one nocturn and three lessons for ferias, vigils, days within the octave (162 b, c, e) and Sundays (162 a); nocturn I Scripture, II life or assigned sermon, III homily on the Gospel (217-219 a); 29-31 December Scripture (175); Sunday (176). Office texts and the Fathers are cited from the 1888 Breviary; identity of each 1962 lesson not verified. | `rgbr161-162`, `rgbr162`, `rgbr217-219`, `rgbr175`, `rgbr176`, `br-invit` | AAS 52 passages read on the microfilm page images; 1888 structure read in the Pustet passages |
+| `c22-noche` | 22-misa-y-oficio | In the 1888 Breviary, on Christmas night Matins ended with Te Deum and collect, then the first Mass, then Lauds (stated in the past tense). | `br-matins-close`, `br-tedeum-inn` | passages read on PDF pp. 48 and 242 |
 | `c22-te-deum-inocentes` | 22-misa-y-oficio | The 1888 Breviary omitted Te Deum on the Innocents unless on Sunday; 1960 orders it. | `br-tedeum-inn`, `var-temp`, `rgbr237` | passages read |
 | `c22-visperas` | 22-misa-y-oficio | Rex pacificus (I Vespers) and Hodie Christus natus est (II Vespers) printed with explanation. | `br-rex`, `br-hodie` | Latin compared with the passages |
 | `c24-1917` | 24-fiesta-y-ayuno | 1917 law: Christmas vigil a day of fast and abstinence; abstinence and fast defined; ages; holydays; servile work. | `c1252-1`, `c1252-2`, `c1252-4`, `c1250-17`, `c1251-17`, `c1254-17`, `c1247`, `c1248-17` | passages read |
@@ -78,24 +83,29 @@ performed. Written 2026-12-16 from the author's own reading of each record betwe
 | `c26-1917` | 26-comunion | 1917: three Masses on Christmas (c. 806 §1); Midnight Mass (c. 821); Communion and fast from midnight (cc. 857, 858 §1, 867). | `c806`, `c808`, `c821`, `c857`, `c858`, `c867` | passages read |
 | `c26-1953-1957` | 26-comunion | 1953: water does not break the fast; 1957: three hours for food, one for liquids. | `christus-dominus`, `sacram-comm` | passages read |
 | `c26-hoy` | 26-comunion | 1983: one hour fast (c. 919 §1), sick and elderly (§3), second Communion within a Mass (c. 917); priest Masses (c. 905). | `c919`, `c917`, `c905` | passages read; restricted text paraphrased only |
-| `c28-hogares` | 28-hogares | Lc 2, 19-20 in Torres Amat; first Mass in nocte. | `ta-lc`, `missal` | compared with the TSV |
-| `c29-enfermos` | 29-enfermos-dolientes-y-solos | Leo lesson iv (Nemo ab hujus alacritatis); c. 1248 §2 and c. 919 §3 for the sick. | `br-leo-l4`, `c1248`, `c919` | passages read |
+| `c28-hogares` | 28-hogares | Lc 2, 19-20 in Torres Amat; first Mass in nocte; 1 January collect; 1 January of precept except on Saturday or Monday. | `ta-lc`, `missal`, `ep-oct`, `usccb-1246` | compared with the TSV; passages read |
+| `c28-sagrada-familia` | 28-hogares | In the 1962 calendar the Holy Family is kept on the first Sunday after the Epiphany (RG 17 b), not within the Christmas octave. | `rg17b` | read on the AAS 52 microfilm page image |
+| `c29-enfermos` | 29-enfermos-dolientes-y-solos | Leo lesson iv (Nemo ab hujus alacritatis); c. 1248 §2 and c. 919 §3 for the sick; Simeon takes the Child in his arms in Lc 2, 28-32, before the Sunday Gospel Lc 2, 33-40. | `br-leo-l4`, `c1248`, `c919`, `ta-lc`, `missal` | passages read; Torres Amat Lc 2, 28 checked in the TSV |
 | `c29-duelo` | 29-enfermos-dolientes-y-solos | Innocents sermon: life eternal before the use of this one. | `br-inn-l45` | passage read |
-| `c30-noche` | 30-la-noche-santa | Vigil Mass Hodie scietis, collect Deus qui nos redemptionis; Midnight Mass; collects; O magnum mysterium; Sancta et immaculata; Communicantes noctem sacratissimam. | `missal`, `ep-vigil`, `ep-night`, `br-omagnum`, `br-sancta`, `br-l89`, `rg30` | Latin compared with passages |
+| `c30-vigilia-lectura` | 30-la-noche-santa | Vigil Matins have one nocturn of three lessons from the homily on the Gospel of the day (RGBR 162 c, 222 a); the Breviary gives Jerome on Matthew, lessons i and iii in own renderings. | `rgbr161-162`, `rgbr222`, `br-vigil-jer` | rubrics read; lessons rendered from the Pustet pp. 174-175 transcription |
+| `c30-noche` | 30-la-noche-santa | Vigil Mass Hodie scietis, collect Deus qui nos redemptionis; Midnight Mass; collects; O magnum mysterium; Sancta et immaculata; Communicantes noctem sacratissimam. | `missal`, `ep-vigil`, `ep-night`, `br-omagnum`, `br-sancta`, `br-l89`, `rg30`, `rgbr161-162` | Latin compared with passages |
 | `c30-escritura` | 30-la-noche-santa | Torres Amat Mt 1, 20-21; Tit 2, 11-14; Lc 2; Is 9. | `ta-mt`, `ta-tit`, `ta-lc`, `ta-is` | compared with the TSV |
-| `c30-padres` | 30-la-noche-santa | Ambrose (lesson viii) and Augustine (lesson ix) in own renderings. | `br-amb-l8`, `br-aug-l9` | rendered from the passages |
+| `c31-padres` | 31-la-aurora-y-el-dia | Ambrose (lesson viii) and Augustine (lesson ix) in own renderings. | `br-amb-l8`, `br-aug-l9` | rendered from the passages |
 | `c31-aurora` | 31-la-aurora-y-el-dia | Dawn Mass Lux fulgebit with commemoration of St Anastasia; collects; Quem vidistis; day Mass Puer natus; Gregory homily; Hodie Christus. | `missal`, `ep-dawn`, `ep-anast`, `br-matins-close`, `br-greg-l7`, `br-hodie`, `ta-heb`, `ta-jn`, `ta-lc` | Latin compared with passages |
 | `c32-esteban` | 32-san-esteban | Stephen: station, Sederunt principes, collect, Fulgentius, readings. | `missal`, `ep-stephen`, `br-fulg-l4`, `br-fulg-l46`, `ta-hch`, `ta-sal`, `ta-mt`, `ta-lc` | passages read |
 | `c33-juan` | 33-san-juan | John: In medio Ecclesiae, collect, Augustine tract 124, Jerome, Creed and preface ratione octavae, readings. | `missal`, `ep-john`, `br-aug124`, `br-jer`, `ta-eclo`, `ta-jn`, `ta-1jn` | passages read |
 | `c34-inocentes` | 34-santos-inocentes | Innocents: station St Paul, Ex ore infantium, collect, sermon 10, Salvete flores, Te Deum change, readings. | `missal`, `ep-inn`, `br-inn-l45`, `br-inn-l46`, `br-tedeum-inn`, `var-temp`, `ta-sal`, `ta-ap`, `ta-mt` | passages read |
-| `c35-domingo` | 35-domingo-infraoctava | Sunday within the octave: Dum medium silentium, collect, commemoration of the feast not of the octave; Leo 9 no longer read since 1960; Ambrose homily. | `missal`, `ep-sun`, `rg69`, `rgbr176`, `rgbr162`, `br-leo9`, `br-amb-sun`, `ta-sab`, `ta-gal`, `ta-lc` | passages read |
-| `c36-paso` | 36-el-paso-del-ano | 29-31 December: commemorations of Thomas and Silvester; Vespers of 31 December are I Vespers of the octave day with Lauds antiphons; evening Mass on 31 December satisfies 1 January; Te Deum. | `missal`, `ep-thomas`, `ep-silv`, `var-cal`, `rgbr175`, `br-admirabile`, `c1248`, `had-sts`, `baltimore-tedeum` | passages read |
-| `c37-octava` | 37-la-octava | 1 January: I class, renamed; collect Deus qui salutis aeternae; Lc 2, 21; Leo 7; Ambrose; O admirabile and Quando natus es; Beleth two Masses; Hadrianum octave. | `missal`, `missal-octave`, `ep-oct`, `rg67`, `var-temp`, `var-cal`, `br-leo7-l45`, `br-amb-circ`, `br-admirabile`, `br-quando`, `br-circ-v2`, `bel-71`, `had-octave`, `ta-lc`, `ta-tit`, `ta-sal` | passages read |
-| `c38-nombre` | 38-el-santisimo-nombre | Holy Name: RG 17 a placement; 1913 decree; collect; Bernard; Luis de León; readings. | `rg17`, `aas5-mp`, `aas5-src`, `missal`, `ep-name`, `br-bern-l4`, `br-bern-l6`, `onis-150`, `onis-172`, `ta-flp`, `ta-hch`, `ta-mt` | passages read |
-| `c39-epifania` | 39-hacia-la-epifania | 2-5 January ferias; Saturday of St Mary on 2 January 2027; Telesphorus commemoration; 1888 octave of Innocents and vigil of Epiphany; 1955 change; Mt 2, 1-2. | `var-temp`, `rg26`, `rg78`, `rg24`, `rgmr495`, `missal`, `br-epiph-vigil`, `cum-nostra`, `rg72`, `ta-mt`, `ta-sal` | passages read |
-| `c90-lecturas` | 90-lecturas-diarias | Daily readings: incipits and citations of each Mass; Torres Amat texts of the readings. | `missal`, `ta-mt`, `ta-lc`, `ta-jn`, `ta-hch`, `ta-gal`, `ta-tit` | blocks generated from the TSV and compared |
+| `c35-domingo` | 35-domingo-infraoctava | Sunday within the octave: Dum medium silentium, collect, commemoration of a II class feast falling that day but not of the octave or of Thomas or Silvester; Leo 9 no longer read since 1960; third lesson the homily on the Gospel, Ambrose in 1888. | `missal`, `ep-sun`, `rg69`, `rg111`, `rgbr176`, `rgbr162`, `br-leo9`, `br-amb-sun`, `ta-sab`, `ta-gal`, `ta-lc` | passages read |
+| `c36-paso` | 36-el-paso-del-ano | 29-31 December: commemorations of Thomas and Silvester; Vespers of 31 December are I Vespers of the octave day, in 1888 with the Lauds antiphons; evening Mass on 31 December satisfies 1 January when it is of precept; Te Deum. | `missal`, `ep-thomas`, `ep-silv`, `var-cal`, `rgbr175`, `br-admirabile`, `c1248`, `usccb-1246`, `had-sts`, `baltimore-tedeum` | passages read |
+| `c36-lecturas` | 36-el-paso-del-ano | Readings for 29, 30 and 31 December: the end of Ambrose lesson viii; Leo, ninth Christmas sermon, lesson iv (own renderings); Augustine, Sermon 185. | `br-amb-l8`, `br-leo9`, `aug185` | rendered from the passages |
+| `c37-octava` | 37-la-octava | 1 January: I class, renamed; of precept except on Saturday or Monday; collect Deus qui salutis aeternae, also after the Alma Redemptoris; Lc 2, 21; Leo 7; Ambrose; O admirabile and Quando natus es; Hadrianum octave. | `missal`, `missal-octave`, `ep-oct`, `rg67`, `var-temp`, `var-cal`, `br-leo7-l45`, `br-amb-circ`, `br-admirabile`, `br-quando`, `br-circ-v2`, `br-alma-xmas`, `had-octave`, `usccb-1246`, `ta-lc`, `ta-tit`, `ta-sal`, `ta-gal` | passages read |
+| `c38-nombre` | 38-el-santisimo-nombre | Holy Name: RG 17 a placement (2 January when Christmas falls on Sunday, Monday or Tuesday); 1913 decree; collect; Bernard; Luis de León; readings. | `rg17`, `aas5-mp`, `aas5-src`, `missal`, `ep-name`, `br-bern-l4`, `br-bern-l6`, `onis-150`, `onis-172`, `ta-flp`, `ta-hch`, `ta-mt` | passages read |
+| `c39-epifania` | 39-hacia-la-epifania | 2-5 January ferias; Holy Name; Saturday of St Mary with Mass Vultum tuum and Gospel Lc 2, 15-20; Telesphorus commemoration; 1888 octave of Innocents and vigil of Epiphany; 1955 change; Mt 2, 1-2; 13 January Commemoration of the Baptism; Holy Family on the Sunday after the Epiphany. | `var-temp`, `rg26`, `rg78`, `rg24`, `rgmr495`, `missal`, `missal-sab2`, `br-epiph-vigil`, `cum-nostra`, `rg72`, `cal-13`, `rg17b`, `rg17`, `ta-mt`, `ta-sal` | passages read; Saturday Gospel read on the Missal page image |
+| `c39-lecturas` | 39-hacia-la-epifania | Readings for 2 and 5 January: Leo, first Christmas sermon, lessons v and iv (own renderings). | `br-leo-l5`, `br-leo-l4` | rendered from the passages |
+| `c90-lecturas` | 90-lecturas-diarias | Daily readings by fixed date: incipits and citations of each Mass, with the Sunday and Saturday cases; the Saturday Mass Gospel Lc 2, 15-20; Torres Amat texts of the readings; a located reading of the Fathers or Luis de León for every date. | `missal`, `missal-sab2`, `rg69`, `rg111`, `rg17`, `rg78`, `usccb-1246`, `ta-mt`, `ta-lc`, `ta-jn`, `ta-hch`, `ta-gal`, `ta-tit` | blocks generated from the TSV and compared; each reading reference checked against its section |
 | `c92-oraciones` | 92-oraciones | Jesu Redemptor omnium, A solis ortus cardine, Alma Redemptoris Mater with its Christmastide versicle and prayer, the invitatory, the Te Deum, and the three Gospel canticles. | `br-jesu`, `br-asolis`, `br-alma`, `br-alma-xmas`, `br-invit`, `baltimore-tedeum`, `ta-lc` | Latin printed from the artifacts line by line; canticles from the TSV |
-| `c95-alcance` | 95-alcance | Scope: what is and is not reproduced; Breviary of 1888; Torres Amat; law. | `missal`, `br-invit`, `ta-lc`, `c1246` | records read |
+| `c95-alcance` | 95-alcance | Scope: span and what lies outside it (Holy Family, 13 January); what is and is not reproduced; Breviary of 1888 and what the 1962 Office shares with it; Torres Amat; law. | `missal`, `br-invit`, `ta-lc`, `c1246`, `rg72`, `rg17b`, `cal-13`, `rgbr161-162`, `rgbr217-219`, `rg108` | records read |
+| `c95-tabla` | 95-alcance | Worked table of the days of 2026-2027. | `missal`, `rg30`, `rg67`, `rg68`, `rg69`, `rg111`, `rg17`, `rg26`, `rg78`, `var-temp`, `rg91`, `usccb-1246` | tools/calendar-days runs (scope.md) checked against the rubric and Missal passages |
 
 ## Source aliases
 
@@ -134,6 +144,7 @@ performed. Written 2026-12-16 from the author's own reading of each record betwe
 | `br-jesu` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-first-vespers-hymn-jesu-redemptor-omnium` |
 | `br-l89` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lessons-8-9-headings-incipits` |
 | `br-leo-l4` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lesson-4-leo-sermo-1` |
+| `br-leo-l5` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lesson-5-leo-sermo-1` |
 | `br-leo-l6` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lesson-6-leo-sermo-1` |
 | `br-leo7-l45` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-january-1-lessons-4-5-leo-sermo-7` |
 | `br-leo9` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-sunday-octave-lessons-4-6-leo-sermo-9` |
@@ -144,6 +155,7 @@ performed. Written 2026-12-16 from the author's own reading of each record betwe
 | `br-sancta` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-responsory-6-sancta-et-immaculata` |
 | `br-tedeum-inn` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-te-deum-rubric-and-innocents-lauds` |
 | `br-telesphorus` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-hist-telesphorus-three-masses` |
+| `br-vigil-jer` | `passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-vigil-lessons-1-3-jerome` |
 | `c1108` | `passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.canon-1108-paragraph-2` |
 | `c1246` | `passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1246` |
 | `c1247` | `passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-1247-paragraphs-1-3` |
@@ -167,6 +179,7 @@ performed. Written 2026-12-16 from the author's own reading of each record betwe
 | `c905` | `passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-905` |
 | `c917` | `passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-917` |
 | `c919` | `passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-919` |
+| `cal-13` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-es-1962-calendarium-13-ianuarii` |
 | `calendarium` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-calendarium-christmas-entries` |
 | `christus-dominus` | `passage.acta-papal-archives.aas.045.1953-acta-aas-045.christmas-handbook-1962-law-christus-dominus-1953-norm-i` |
 | `cum-nostra` | `passage.holy-see.acta-apostolicae-sedis.volume-47-1955.christmas-handbook-1962-hist-cum-nostra-christmas` |
@@ -191,6 +204,7 @@ performed. Written 2026-12-16 from the author's own reading of each record betwe
 | `had-sts` | `passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-stephen-innocents-silvester` |
 | `missal` | `passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-handbook-1962-propers-collation` |
 | `missal-octave` | `passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-handbook-1962-hist-octave-titles-ranks-stations` |
+| `missal-sab2` | `passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-es-1962-sabbato-ii-gospel` |
 | `nccb-17` | `passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-17` |
 | `nccb-22` | `passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-22-23` |
 | `nccb-24` | `passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-24-25` |
@@ -201,8 +215,10 @@ performed. Written 2026-12-16 from the author's own reading of each record betwe
 | `paenitemini` | `passage.papal.paul-vi.hf-p-vi-apc-19660217-paenitemini.2026-10-26-vatican-la.norm-ii` |
 | `pl54-leo26` | `passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-26-2-christmas-es` |
 | `rg108` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-108` |
+| `rg109` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109` |
 | `rg111` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-111-b-d` |
 | `rg17` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-17` |
+| `rg17b` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-es-1962-rg-17-b` |
 | `rg24` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-nn-24-25` |
 | `rg26` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-26` |
 | `rg30` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-30` |
@@ -213,9 +229,12 @@ performed. Written 2026-12-16 from the author's own reading of each record betwe
 | `rg72` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-72` |
 | `rg78` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-78` |
 | `rg91` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-91-tabella-christmas-rows` |
+| `rgbr161-162` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-es-1962-rgbr-161-162` |
 | `rgbr162` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-breviarii-n-162-a` |
 | `rgbr175` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-175` |
 | `rgbr176` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-176` |
+| `rgbr217-219` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-es-1962-rgbr-217-219` |
+| `rgbr222` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-breviarii-n-222-a` |
 | `rgbr237` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-237` |
 | `rgmr475` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-475` |
 | `rgmr484` | `passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-484` |
@@ -245,12 +264,16 @@ performed. Written 2026-12-16 from the author's own reading of each record betwe
 
 ## Not verified, and therefore not claimed
 
-- No 1962 Breviary is held. The Office texts quoted are those of the 1888 Breviary; where
-  the 1960 rubrics changed the Office (one nocturn on Sundays and on days within the
-  octave; Te Deum on the Innocents), the text says so from the AAS 52 passages. The 1962
-  nocturn structure of II class feasts (RGBR 161) was not read, so nothing is said of it.
+- No 1962 Breviary is held. The Office texts quoted are those of the 1888 Breviary. RGBR
+  161-162 and 217-219 were read on the AAS 52 microfilm page images: they fix the 1962
+  structure (three nocturns for I and II class feasts and the octave day; Scripture,
+  sermon or life, homily), which matches the 1888 arrangement on those days. Whether each
+  1962 lesson has the same text as the 1888 lesson was not verified; sections 22 and 95
+  say so. Readings proposed for 30 December and the Sunday within the octave come from
+  1888 lessons that the 1962 Office no longer reads, and are labelled as such.
 - No public-domain Spanish 1962 hand missal is held; no Spanish Mass text is printed.
 - The Hadrianum entry for St John (27 December) exists in Wilson's text layer but was not
   verified or registered; the history chapter names only Stephen, Innocents and Silvester.
-- Whether 2 January 2027 is kept as St Mary on Saturday depends on the local Ordo; the
-  handbook says so.
+- Whether a Saturday between 2 and 5 January is kept as St Mary on Saturday, and what
+  then becomes of the commemoration of St Telesphorus on 5 January, depends on the local
+  Ordo; the handbook sends the reader to it.

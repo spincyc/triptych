@@ -64,12 +64,12 @@ loci = ["Luke.1.46-55", "Luke.1.68-79", "Luke.2.1-14", "Luke.2.15-17", "Luke.2.1
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
-claim_keys = ["c05-textos", "c28-hogares", "c30-escritura", "c31-aurora", "c32-esteban", "c35-domingo", "c37-octava", "c90-lecturas", "c92-oraciones", "c95-alcance"]
-context = "Torres Amat, La Sagrada Biblia (Barcelona: Montaner y Simón, 1883), Lucas (Luke; printed title \"El Santo Evangelio de Nuestro Señor Jesu Christo segun San Lucas\"). Relied on in sections 05, 28, 30, 31, 32, 35, 37, 90, 92, 95 (10 audit rows)."
+claim_keys = ["c05-textos", "c28-hogares", "c29-enfermos", "c30-escritura", "c31-aurora", "c32-esteban", "c35-domingo", "c37-octava", "c90-lecturas", "c92-oraciones", "c95-alcance"]
+context = "Torres Amat, La Sagrada Biblia (Barcelona: Montaner y Simón, 1883), Lucas (Luke; printed title \"El Santo Evangelio de Nuestro Señor Jesu Christo segun San Lucas\"). Relied on in sections 05, 28, 29, 30, 31, 32, 35, 37, 90, 92, 95 (11 audit rows)."
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
-loci = ["John.1.1-14", "John.6.51-52", "John.21.20-24"]
+loci = ["John.1.1-14", "John.6.51-52", "John.21.19-24", "John.21.20-24"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
@@ -91,8 +91,8 @@ loci = ["Gal.4.1-7", "Gal.4.4-5", "Gal.4.6-7"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:27a97077ce42593d9680d9d1edaddd13fc10a504897525429c01e8133cf88363"
-claim_keys = ["c10-escritura", "c35-domingo", "c90-lecturas"]
-context = "Torres Amat, La Sagrada Biblia (Barcelona: Montaner y Simón, 1883), Gálatas (Galatians; printed title \"Epístola del Apóstol San Pablo á los Galatas\"). Relied on in sections 10, 35, 90 (3 audit rows)."
+claim_keys = ["c10-escritura", "c35-domingo", "c37-octava", "c90-lecturas"]
+context = "Torres Amat, La Sagrada Biblia (Barcelona: Montaner y Simón, 1883), Gálatas (Galatians; printed title \"Epístola del Apóstol San Pablo á los Galatas\"). Relied on in sections 10, 35, 37, 90 (4 audit rows)."
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-57-filipenses-0c281109"
@@ -181,8 +181,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-11-19"
 source_fingerprint = "sha256:b65d5ec10cf3f85e96f17b0f941a4291e6dbe54d2047451dfea66a322618777c"
-claim_keys = ["c10-agustin"]
-context = "Sermo CLXXXV, in Migne's Patrologia Latina volume 38. Relied on in sections 10 (1 audit rows)."
+claim_keys = ["c10-agustin", "c36-lecturas"]
+context = "Sermo CLXXXV, in Migne's Patrologia Latina volume 38. Relied on in sections 10, 36 (2 audit rows)."
 
 [[bindings]]
 source_id = "passage.augustine.sermo-191.1845-migne-pl38.191.1"
@@ -208,8 +208,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-11-18"
 source_fingerprint = "sha256:09f618bc536fe51936a674b3d8fdad521f5486bef8a2c924548631d8c77a0835"
-claim_keys = ["c92-oraciones"]
-context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 92 (1 audit rows)."
+claim_keys = ["c37-octava", "c92-oraciones"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 37, 92 (2 audit rows)."
 
 [[bindings]]
 source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-first-vespers-hymn-jesu-redemptor-omnium"
@@ -244,8 +244,17 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-11-19"
 source_fingerprint = "sha256:545f4f6ee7af040cac63d51baeba39195852785bbaa9d12eb8d53a75da7c468e"
-claim_keys = ["c05-textos", "c29-enfermos"]
-context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 05, 29 (2 audit rows)."
+claim_keys = ["c05-textos", "c29-enfermos", "c39-lecturas"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 05, 29, 39 (3 audit rows)."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lesson-5-leo-sermo-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-19"
+source_fingerprint = "sha256:fff50ebcc1dcf9572179a98158a0ac9d598edab97c10b8563b51c9d37260224f"
+claim_keys = ["c39-lecturas"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 39 (1 audit rows)."
 
 [[bindings]]
 source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-lesson-6-leo-sermo-1"
@@ -325,8 +334,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-14"
 source_fingerprint = "sha256:6bb58642b5c8700f2465146e27d6879bf8eb0c0c45c681aa483b775c5a5d2eec"
-claim_keys = ["c30-padres"]
-context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 30 (1 audit rows)."
+claim_keys = ["c31-padres", "c36-lecturas"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 31, 36 (2 audit rows)."
 
 [[bindings]]
 source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-christmas-lesson-9-augustine-tract-1"
@@ -334,8 +343,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-14"
 source_fingerprint = "sha256:47d39a0bb794af3360d44d24b9c99625e693544d9ad555904b726477a21e7580"
-claim_keys = ["c30-padres"]
-context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 30 (1 audit rows)."
+claim_keys = ["c31-padres"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 31 (1 audit rows)."
 
 [[bindings]]
 source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-epiphany-vigil-and-innocents-octave"
@@ -397,8 +406,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-14"
 source_fingerprint = "sha256:e37af03ae85e6741663e78fbeabc26747a7e24cb496db4f1975036ef4f24b7fa"
-claim_keys = ["c35-domingo"]
-context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 35 (1 audit rows)."
+claim_keys = ["c35-domingo", "c36-lecturas"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 35, 36 (2 audit rows)."
 
 [[bindings]]
 source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-te-deum-rubric-and-innocents-lauds"
@@ -408,6 +417,15 @@ verified_on = "2026-12-14"
 source_fingerprint = "sha256:b96684f9c698437dd21c9a2821de174d10ceba6eb5e0eade6613cacef785800a"
 claim_keys = ["c22-noche", "c22-te-deum-inocentes", "c34-inocentes"]
 context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 22, 34 (3 audit rows)."
+
+[[bindings]]
+source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-es-1962-vigil-lessons-1-3-jerome"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:ceacd901c8a58fb8d93c845c108960bbe44910eee14b875c7756bbafe79765dd"
+claim_keys = ["c30-vigilia-lectura"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 30 (1 audit rows)."
 
 [[bindings]]
 source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-hist-telesphorus-three-masses"
@@ -433,8 +451,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:da3a5b7483259b983c4a9aebc5fcbc258ee0e5c089caeb681d12a4b6710d8202"
-claim_keys = ["c22-visperas", "c31-aurora"]
-context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 22, 31 (2 audit rows)."
+claim_keys = ["c14-esteban-visperas", "c22-visperas", "c31-aurora"]
+context = "Breviarium Romanum, editio prima post typicam, pars hiemalis. Relied on in sections 14, 22, 31 (3 audit rows)."
 
 [[bindings]]
 source_id = "passage.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-holy-name-lesson-4-bernard"
@@ -707,6 +725,15 @@ claim_keys = ["c26-hoy", "c29-enfermos"]
 context = "Codex Iuris Canonici, Books I-V and VII — Vatican Latin web state. Relied on in sections 26, 29 (2 audit rows)."
 
 [[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-es-1962-sabbato-ii-gospel"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:629b5fa2ceb52289f5836adef602fea0ca468e4f29ea337bc8a9df782de26b69"
+claim_keys = ["c39-epifania", "c90-lecturas"]
+context = "Missale Romanum, editio typica. Relied on in sections 39, 90 (2 audit rows)."
+
+[[bindings]]
 source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-handbook-1962-hist-octave-titles-ranks-stations"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
@@ -721,8 +748,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:135fc67f27da511274dc82ae4d1bf7e07b64d21894a721e6d9cf37a5d4894cfd"
-claim_keys = ["c10-concede", "c12-anastasia", "c12-tres-misas", "c14-companeros", "c20-tabla", "c22-communicantes", "c22-conmemoraciones", "c22-gloria-credo", "c22-prefacio", "c28-hogares", "c30-noche", "c31-aurora", "c32-esteban", "c33-juan", "c34-inocentes", "c35-domingo", "c36-paso", "c37-octava", "c38-nombre", "c39-epifania", "c90-lecturas", "c95-alcance"]
-context = "Missale Romanum, editio typica. Relied on in sections 10, 12, 14, 20, 22, 28, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 90, 95 (22 audit rows)."
+claim_keys = ["c10-concede", "c12-anastasia", "c12-tres-misas", "c14-companeros", "c20-otros-anos", "c20-repite", "c20-tabla", "c22-communicantes", "c22-conmemoraciones", "c22-gloria-credo", "c22-prefacio", "c28-hogares", "c29-enfermos", "c30-noche", "c31-aurora", "c32-esteban", "c33-juan", "c34-inocentes", "c35-domingo", "c36-paso", "c37-octava", "c38-nombre", "c39-epifania", "c90-lecturas", "c95-alcance", "c95-tabla"]
+context = "Missale Romanum, editio typica. Relied on in sections 10, 12, 14, 20, 22, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 90, 95 (26 audit rows)."
 
 [[bindings]]
 source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-missae-offertorium"
@@ -788,6 +815,42 @@ claim_keys = ["c26-1953-1957"]
 context = "Acta Apostolicae Sedis, volume 49. Relied on in sections 26 (1 audit rows)."
 
 [[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-es-1962-calendarium-13-ianuarii"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:ca82eba86b41fb13f5c27da7184e6b184be7f62272eb4b2b9f453bf4cc3ea2e3"
+claim_keys = ["c12-13ene", "c39-epifania", "c95-alcance"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 12, 39, 95 (3 audit rows)."
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-es-1962-rg-17-b"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:e9095d346be313478671f7b7c983e1dddf98be97fd7006056025f4fcbcc58e39"
+claim_keys = ["c28-sagrada-familia", "c39-epifania", "c95-alcance"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 28, 39, 95 (3 audit rows)."
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-es-1962-rgbr-161-162"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:0fde44004feeeeb544bf2fcc2f5c8a150955222f9f5c57380c9f50aae40fe023"
+claim_keys = ["c22-oficio", "c30-noche", "c30-vigilia-lectura", "c95-alcance"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 22, 30, 95 (4 audit rows)."
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-es-1962-rgbr-217-219"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-16"
+source_fingerprint = "sha256:b7f78ddaf7f09487d495a5840d678bcecab666f6b163edf99ebf6b5c347e8312"
+claim_keys = ["c22-oficio", "c95-alcance"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 22, 95 (2 audit rows)."
+
+[[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-calendarium-christmas-entries"
 role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
@@ -811,8 +874,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:79d06f388d0258e2f1564df7086dadc40e291863d3104df9a5f0c13bd7632728"
-claim_keys = ["c12-1960", "c20-tabla", "c22-rojo-inocentes", "c22-te-deum-inocentes", "c34-inocentes", "c37-octava", "c39-epifania"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 12, 20, 22, 34, 37, 39 (7 audit rows)."
+claim_keys = ["c12-1960", "c20-repite", "c20-tabla", "c22-rojo-inocentes", "c22-te-deum-inocentes", "c34-inocentes", "c37-octava", "c39-epifania", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 12, 20, 22, 34, 37, 39, 95 (9 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-108"
@@ -820,8 +883,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:7f7d62e456abc703c4104f5c1221724990d1ff4b3255f390ccf76ff04db23389"
-claim_keys = ["c22-conmemoraciones"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 22 (1 audit rows)."
+claim_keys = ["c14-esteban-visperas", "c22-conmemoraciones", "c95-alcance"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 14, 22, 95 (3 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-111-b-d"
@@ -829,8 +892,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:644072e57e2e4f89cfd0d82113d8561dd1a4aefd564dfa7f0d44e89c44b9f245"
-claim_keys = ["c20-tabla", "c22-conmemoraciones"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 22 (2 audit rows)."
+claim_keys = ["c20-otros-anos", "c20-tabla", "c22-conmemoraciones", "c35-domingo", "c90-lecturas", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 22, 35, 90, 95 (6 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-17"
@@ -838,8 +901,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:536faf5d50fc52efd131bb4dd54bd5d9cce6f6ce86555278108ec5aa8860fd03"
-claim_keys = ["c20-otros-anos", "c20-tabla", "c38-nombre"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 38 (3 audit rows)."
+claim_keys = ["c20-otros-anos", "c20-tabla", "c38-nombre", "c39-epifania", "c90-lecturas", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 38, 39, 90, 95 (6 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-26"
@@ -847,8 +910,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:5572466179c6d7271bad73a0711292b63fe0d3f0474c9343e33f6403de86cf63"
-claim_keys = ["c20-tabla", "c39-epifania"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 39 (2 audit rows)."
+claim_keys = ["c20-otros-anos", "c20-tabla", "c39-epifania", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 39, 95 (4 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-67"
@@ -856,8 +919,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:ac976046f8c9811997692496a114ffc347428b4b75181b20a30091f928f40b9b"
-claim_keys = ["c12-1960", "c20-tabla", "c37-octava"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 12, 20, 37 (3 audit rows)."
+claim_keys = ["c12-1960", "c20-tabla", "c37-octava", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 12, 20, 37, 95 (4 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-68"
@@ -865,8 +928,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:a152cd23dacbaeb4ccd6c9d5a8ce66f9b7a9e474e9772d0519f3e7521f24ddba"
-claim_keys = ["c12-1960", "c14-companeros", "c20-tabla"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 12, 14, 20 (3 audit rows)."
+claim_keys = ["c12-1960", "c14-companeros", "c20-tabla", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 12, 14, 20, 95 (4 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-69"
@@ -874,8 +937,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:1b0cb926331a97ac0471ce437a18ea92b306dd9d6c0dbf13b8eeea79f973ee9d"
-claim_keys = ["c20-otros-anos", "c20-tabla", "c35-domingo"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 35 (3 audit rows)."
+claim_keys = ["c20-otros-anos", "c20-tabla", "c35-domingo", "c90-lecturas", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 35, 90, 95 (5 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-72"
@@ -883,8 +946,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:37abf048c30660e7045a5e45dcfc5787d6ef86bb888e769b8aa66fcc73cb54db"
-claim_keys = ["c05-tiempo", "c39-epifania"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 05, 39 (2 audit rows)."
+claim_keys = ["c05-tiempo", "c12-13ene", "c20-tiempo", "c39-epifania", "c95-alcance"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 05, 12, 20, 39, 95 (5 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-78"
@@ -892,8 +955,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:6d3536f45d749d58b600ed7b1a9ed9a4a7aeddce4699f59d8bb942e145188bc4"
-claim_keys = ["c20-tabla", "c39-epifania"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 39 (2 audit rows)."
+claim_keys = ["c20-otros-anos", "c20-tabla", "c39-epifania", "c90-lecturas", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 39, 90, 95 (5 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-91-tabella-christmas-rows"
@@ -901,8 +964,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:d96cd2ab3bae7f319160a4688849395d6f9d748182b82b98df853b4df94aa3e3"
-claim_keys = ["c20-tabla"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20 (1 audit rows)."
+claim_keys = ["c20-tabla", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 95 (2 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-175"
@@ -977,13 +1040,31 @@ claim_keys = ["c22-oficio", "c35-domingo"]
 context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 22, 35 (2 audit rows)."
 
 [[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-breviarii-n-222-a"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:8d5a1ce189c83ba7359ef02ab37d41f8be81852c09ce0502d226303ca2fd1d02"
+claim_keys = ["c30-vigilia-lectura"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 30 (1 audit rows)."
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-11-18"
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+claim_keys = ["c14-esteban-visperas"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 14 (1 audit rows)."
+
+[[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-30"
 role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-11-18"
 source_fingerprint = "sha256:8a50c0d4b964cd724e7c7fce70ecd5ddb82e3e4b07a355d8465e448e6d4c1371"
-claim_keys = ["c20-tabla", "c30-noche"]
-context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 30 (2 audit rows)."
+claim_keys = ["c20-tabla", "c30-noche", "c95-tabla"]
+context = "Acta Apostolicae Sedis, volume 52. Relied on in sections 20, 30, 95 (3 audit rows)."
 
 [[bindings]]
 source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-71"
@@ -1036,8 +1117,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:27c992739b3b67103c2239668d19efab1313c08571b73b0dec71145752f55801"
-claim_keys = ["c12-beleth", "c37-octava"]
-context = "Summa de ecclesiasticis officiis, printed as Rationale divinorum officiorum in Migne's Patrologia Latina volume 202. Relied on in sections 12, 37 (2 audit rows)."
+claim_keys = ["c12-beleth"]
+context = "Summa de ecclesiasticis officiis, printed as Rationale divinorum officiorum in Migne's Patrologia Latina volume 202. Relied on in sections 12 (1 audit rows)."
 
 [[bindings]]
 source_id = "passage.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.jesus-nombre-propio-p150"
@@ -1117,8 +1198,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-09-03"
 source_fingerprint = "sha256:9c4b45c488011abc428f7f6dd0915f79268f01e7922a3672ab33f8d45b1e65b3"
-claim_keys = ["c37-octava"]
-context = "Roman 1962 Latin Proper Editorial Projection, 3 September 2026. Relied on in sections 37 (1 audit rows)."
+claim_keys = ["c28-hogares", "c37-octava"]
+context = "Roman 1962 Latin Proper Editorial Projection, 3 September 2026. Relied on in sections 28, 37 (2 audit rows)."
 
 [[bindings]]
 source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sunday-within-octave-of-nativity-collect"
@@ -1180,8 +1261,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-10-22"
 source_fingerprint = "sha256:b6cc5d1d54f8b8742c84adc699d8a9fd4dbc98fe59907016244fc01bde0ede4c"
-claim_keys = ["c34-inocentes"]
-context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Relied on in sections 34 (1 audit rows)."
+claim_keys = ["c14-colectas", "c34-inocentes"]
+context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Relied on in sections 14, 34 (2 audit rows)."
 
 [[bindings]]
 source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-22.phase3-second-day-within-octave-s-stephani-collect"
@@ -1189,8 +1270,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-10-22"
 source_fingerprint = "sha256:a35380a37642aff51d53ac69317edd2f49bdd32749ad59b4cb6252c3d40f7c2c"
-claim_keys = ["c32-esteban"]
-context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Relied on in sections 32 (1 audit rows)."
+claim_keys = ["c14-colectas", "c32-esteban"]
+context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Relied on in sections 14, 32 (2 audit rows)."
 
 [[bindings]]
 source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-22.phase3-third-day-within-octave-s-ioannis-collect"
@@ -1198,8 +1279,8 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-10-22"
 source_fingerprint = "sha256:f7ae48abee04202da2852e604475bdb29017a1fd15553fac7ffd36d561e375b4"
-claim_keys = ["c33-juan"]
-context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Relied on in sections 33 (1 audit rows)."
+claim_keys = ["c14-colectas", "c33-juan"]
+context = "Roman 1962 Latin Proper Editorial Projection, 22 October 2026. Relied on in sections 14, 33 (2 audit rows)."
 
 [[bindings]]
 source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-29-sanctoral-english-completion.comm-s-silvestri-i-papae-confessoris--collect--1"
@@ -1225,8 +1306,8 @@ role = "official-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-09"
 source_fingerprint = "sha256:41a49900697f145d62edef8a016013e3900349edac3ee9ed7b08dbaec1a8c880"
-claim_keys = ["c24-precepto"]
-context = "Canon 1246, §2 - Holy Days of Obligation - USCCB web presentation, retrieved 2026-12-09. Relied on in sections 24 (1 audit rows)."
+claim_keys = ["c20-otros-anos", "c24-precepto", "c28-hogares", "c36-paso", "c37-octava", "c90-lecturas", "c95-tabla"]
+context = "Canon 1246, §2 - Holy Days of Obligation - USCCB web presentation, retrieved 2026-12-09. Relied on in sections 20, 24, 28, 36, 37, 90, 95 (7 audit rows)."
 
 [[bindings]]
 source_id = "passage.united-states-conference-of-catholic-bishops.complementary-norm-canons-1252-1253.english-usccb-web-wayback-2026-04-17.amendment"

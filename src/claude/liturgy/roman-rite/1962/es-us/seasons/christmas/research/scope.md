@@ -8,7 +8,18 @@ Leaf: `src/claude/liturgy/roman-rite/1962/es-us/seasons/christmas`
 The Christmas season of the 1962 Roman Rite under the 1960 *Codex Rubricarum*,
 from I Vespers of the Nativity (24 December) through None of 5 January, which is
 where the books end the *tempus Nativitatis* (RG 72 b). The Epiphany and its time are
-outside. The 2026-2027 civil year is used for the day-by-day course.
+outside, as are the Holy Family (first Sunday after the Epiphany, RG 17 b) and the
+Commemoration of the Baptism on 13 January; the handbook names both as beyond its span.
+
+The body is written by fixed date. The year-variable cases (a Sunday between 26 and
+31 December; Christmas on a Sunday; the Holy Name on a Sunday between 2 and 5 January
+or on 2 January; a Saturday between 2 and 5 January; 1 January on a Saturday or
+Monday) are given as rules in section 20 and at each date of appendix A. The 2026-2027
+civil year is worked as an example only in the scope appendix (95).
+
+Terms: *tiempo de Navidad* is RG 72's *tempus natalicium* (to 13 January); *tiempo de
+la Natividad* is the *tempus Nativitatis* (to None of 5 January); *tiempo de la
+Epifanía* is the *tempus Epiphaniae* (from I Vespers of the Epiphany to 13 January).
 
 Reader: an adult U.S. Hispanic Catholic who attends, or wants to attend, the 1962
 Mass. Address is *ustedes* throughout; no *vosotros* outside Torres Amat's own
@@ -70,8 +81,27 @@ rubrics and the Missal:
 | Tue 5 Jan | feria + comm. St Telesphorus | feria, comm. St Telesphorus | Missal; Variationes 22 |
 
 The tool's own notice ("Computed, not celebrated … a finding aid only") is reflected
-in the handbook: the table in 20 and the scope appendix send the reader to the
-diocesan calendar and the Ordo.
+in the handbook: the fixed-date table in 20 and the worked table in 95 send the reader
+to the diocesan calendar and the Ordo.
+
+The year-variable rules in section 20 were worked out from RG 17 a, 26, 69, 78 and 111
+for each weekday of 25 December, then spot-checked on 2026-12-16 with the same tool
+for other years:
+
+| date | tool | rule it confirms |
+|---|---|---|
+| 2022-12-26 | St Stephen; "25 December is a Sunday" (no Sunday within the octave) | Christmas on a Sunday: no Sunday within the octave |
+| 2022-12-31 | VII day + comm. St Silvester | same |
+| 2023-01-02 | Holy Name | Christmas on a Sunday: Holy Name on 2 January |
+| 2024-12-29 | Sunday within the octave + St Thomas candidate | Sunday on 29 December |
+| 2025-01-04 | feria takes the octave-day Mass (a Saturday) | Saturday 2-5 January: St Mary by RG 78, per the Ordo |
+| 2025-01-05 | Holy Name + comm. St Telesphorus | Holy Name on a Sunday 2-5 January |
+| 2029-12-30 | Sunday within the octave | Christmas on a Tuesday |
+| 2030-01-02 | Holy Name | Christmas on a Tuesday: no Sunday 2-5 January |
+| 2030-01-05 | feria + comm. St Telesphorus (a Saturday) | Saturday 5 January |
+| 2020-12-27 | Sunday within the octave + St John | Sunday on 27 December: St John as commemoration |
+| 2021-01-02 | feria takes the octave-day Mass (a Saturday) | 2 January on a Saturday |
+| 2021-01-03 | Holy Name | Holy Name on Sunday 3 January |
 
 The 2 January reading differs from the tool's bare "feria": RG 78 makes a Saturday
 with a IV class feria the Saturday of St Mary, and RG 26 counts the ferias of
@@ -91,6 +121,24 @@ with a IV class feria the Saturday of St Mary, and RG 26 counts the ferias of
   the edition already registered: artifact `jesus-pp150-172-173-checked-940e868f`,
   passages
   `jesus-nombre-propio-p150` and `jesus-piedad-y-salud-pp172-173`.
+
+Added on 2026-12-16 in answer to cold review 1 (see `cold-review.md`):
+
+- AAS 52 (1960): checked-transcription artifact
+  `christmas-es-1962-rubricae-calendarium-checked-text-ef1fa5df`, read on the microfilm
+  page images (printed pp. 599, 625, 634, 686), and passages `christmas-es-1962-rg-17-b`,
+  `christmas-es-1962-rgbr-161-162`, `christmas-es-1962-rgbr-217-219` and
+  `christmas-es-1962-calendarium-13-ianuarii`.
+- Pustet 1888: artifact `christmas-es-1962-pustet-vigil-jerome-checked-217a4626` (printed
+  pp. 174-175) and passage `christmas-es-1962-vigil-lessons-1-3-jerome`.
+- Missal 1962 (CMAA facsimile): text-free passage `christmas-es-1962-sabbato-ii-gospel`
+  (Saturday Mass II, Gospel Lc 2, 15-20, p. [45]).
+
+Before registering these, `src/sources/` on the rebased base was searched for the same
+works: no record of the 1888 vigil lessons, of RG 17 b, RGBR 161-162 or 217-219, of the
+13 January calendar row or of the Saturday Mass Gospel existed, and no record this leaf
+had registered earlier was duplicated by main. The Leo PL 54 edition on main
+(`ballerini-pl54-garnier-1881`) holds Sermon 95 only, not Sermon 26.
 
 ## 6. Retrieval limits
 
