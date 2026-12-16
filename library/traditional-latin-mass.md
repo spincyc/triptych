@@ -86,6 +86,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 <!-- triptych-publication-id: gemini:liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/11-holy-family -->
 <!-- triptych-publication-id: gemini:liturgy/roman-rite/1962/propers/temporal/11-holy-family -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/41-second-after-pentecost -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/43-third-after-pentecost -->
@@ -149,7 +150,7 @@ Pentecost. The winter guide is planned. [1962 Missal, RGMR 298](https://www.cler
 | 10 | **Epiphany of the Lord** | Planned | Planned | Planned |
 | 11 | **Holy Family (First Sunday after the Epiphany)** | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family-homily.html) | Planned | [Full Study Guide](../web/gemini/liturgy/roman-rite/1962/propers/temporal/11-holy-family.html) · [Synthesis](../web/gemini/liturgy/roman-rite/1962/propers/temporal/11-holy-family-synthesis.html) · [Homily](../web/gemini/liturgy/roman-rite/1962/propers/temporal/11-holy-family-homily.html) |
 | 12 | **Baptism of the Lord (Jan 13)** | Planned | Planned | Planned |
-| 13 | **Second Sunday after the Epiphany** † | Planned | Planned | Planned |
+| 13 | **Second Sunday after the Epiphany** † | [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany-homily.html) | Planned | Planned |
 | 14 | **Third Sunday after the Epiphany** † | Planned | Planned | Planned |
 | 15 | **Fourth Sunday after the Epiphany** † | Planned | Planned | Planned |
 | 16 | **Fifth Sunday after the Epiphany** † | Shared readings, resumed setting: [Full Study Guide](../web/gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany-homily.html) <!-- triptych-publication-reference: liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany --> <!-- triptych-publication-reference: liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany-synthesis --> <!-- triptych-publication-reference: liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany-homily --> | Planned | Planned |

@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "e87e22a7fa68bd5f"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "e87e22a7fa68bd5f"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-CIT-001"
@@ -128,3 +140,11 @@ severity = "advisory"
 location = "sections/30-witness.tex:51, first sentence"
 problem = "The sentence shifts Preface VII from thanksgiving for gifts already restored to hope of recovering them. The pastoral hope fits the deathbed scene, but the wording makes it sound like the prayer’s own account. Order of Mass no. 58, p. 584, and the Latin sumus ad tua dona reparati express restoration already received, as sections/40-belonging.tex:65 explains."
 required_result = "Keep the completed gift in the account of the Preface and draw the hope in the next sentence if needed. For example, “In the seventh Preface we thank the Father for restoring through Christ’s obedience the gifts we lost through our disobedience.”"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/20-treatment.tex:13, canonical Markdown line 231 and note 5"
+problem = "The opening sentence attributes a particular sweetness to Augustine’s experience of the title Most High. In Expositions LXVI §8 he contrasts Christ’s lowliness in his enemies’ hands with his exaltation above the angels. The following sentences explain that contrast accurately."
+required_result = "At the next prose revision, begin directly with Augustine’s comparison. For example, “At the words ‘Most High,’ Augustine recalls how low Christ stooped in the hands of his enemies. Now even the angels who praise him are beneath him.”"

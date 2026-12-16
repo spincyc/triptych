@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "23cde979f5ed083b"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "23cde979f5ed083b"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-ORT-001"
@@ -120,3 +132,11 @@ severity = "advisory"
 location = "research/interpretations.md:45"
 problem = "En «Sus ochenta y cuatro años de viudez de Ana», el posesivo parece remitir a Ambrosio y duplica «de Ana». La distinción entre la duración de la viudez y la edad de Ana está bien fundada."
 required_result = "Nombrar a cada testigo como sujeto de su afirmación. «San Ambrosio, al comentar el Evangelio de Lucas (II, 62), cuenta ochenta y cuatro años de viudez. En la proclamación en español, los ochenta y cuatro años indican la edad de Ana» (Lc 2, 37)."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-ES-001"
+severity = "advisory"
+location = "sections/10-treatment.tex:75 and sections/30-promised-son.tex:51 (canonical Markdown lines 363 and 435)"
+problem = "En «anuncia su venida a Cristo» se puede entender por un momento que Cristo recibe el anuncio. En «después de oír a Simeón, san Lucas dice» parece que quien oyó a Simeón fue Lucas. El contexto aclara ambas frases, pero al leerlas en voz alta se pierde por un instante quién realiza la acción."
+required_result = "Acercar cada persona a su verbo. En el comentario del salmo, «Agustín reconoce a Cristo en quien anuncia su venida. Oye también a los miembros de su cuerpo, que quieren obedecer con él». En el relato del templo, «San Lucas cuenta que, al oír a Simeón en el templo, el padre y la madre del niño se admiraban (Lc 2, 33)»."

@@ -85,6 +85,7 @@ Each Sunday occupies one row across the three-year Lectionary cycle; available e
 <!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b -->
 <!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a -->
 <!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s27-most-holy-body-and-blood-of-christ-year-a -->
+<!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b -->
 <!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s37-eleventh-sunday-in-ordinary-time-year-a -->
 <!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s38-twelfth-sunday-in-ordinary-time-year-a -->
 <!-- triptych-publication-id: liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s39-thirteenth-sunday-in-ordinary-time-year-a -->
@@ -136,7 +137,7 @@ Each Sunday occupies one row across the three-year Lectionary cycle; available e
 | **Pentecost Sunday** | Planned | Planned | Planned |
 | **Most Holy Trinity** | Year A: [Full Study Guide](../pdf/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a.pdf) | Planned | Planned |
 | **Most Holy Body and Blood of Christ** | Year A: [Full Study Guide](../pdf/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s27-most-holy-body-and-blood-of-christ-year-a.pdf) | Planned | Planned |
-| **Second Sunday in Ordinary Time** | Planned | Planned | Planned |
+| **Second Sunday in Ordinary Time** | Year B: [Full Study Guide](../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b.html) · [Synthesis](../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b-homily.html) | Planned | Planned |
 | **Third Sunday in Ordinary Time** | Planned | Planned | Planned |
 | **Fourth Sunday in Ordinary Time** | Planned | Planned | Planned |
 | **Fifth Sunday in Ordinary Time** | Planned | Planned | Planned |

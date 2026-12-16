@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "1067aac19785b8df"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "1067aac19785b8df"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -128,3 +140,11 @@ severity = "advisory"
 location = "sections/40-joy-of-another.tex:21"
 problem = "“Thomas finds two things” can sound like a complete enumeration. In Super Ioannem 2, lecture 1 [87435], on John 2:3, Thomas treats mercy and reverence as the paragraph says, then expressly adds Mary's diligence in speaking while the supply is failing. The two points developed here are accurate."
 required_result = "Avoid implying a total by opening with “Thomas sees both mercy and reverence in Mary's words.” Alternatively, include the third observation that she speaks before the need becomes extreme."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/40-joy-of-another.tex:51, canonical Markdown line 429"
+problem = "The last sentence, “We have just considered how hard it can be to listen to the good news of a friend,” briefly narrates the discussion and repeats the point of the preceding visit."
+required_result = "Keep Bellarmine’s point about imitation and state the difficulty in the visitor’s own terms. For example, replace the last two sentences with “Can I stay to hear the whole story when my friend has been given the work I wanted?”"

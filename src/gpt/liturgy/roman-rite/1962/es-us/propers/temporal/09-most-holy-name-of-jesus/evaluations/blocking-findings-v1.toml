@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "5beba0ed28172038"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 5
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5beba0ed28172038"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-ACT-001"
@@ -128,3 +140,19 @@ severity = "advisory"
 location = "sections/20-commentary.tex:73"
 problem = "En la explicación del Prefacio, «¿Qué luz han recibido? La que procede…» interrumpe el hilo con una pregunta de respuesta inmediata y una oración incompleta. Al escuchar el pasaje, queda lejos el antecedente de «han recibido»."
 required_result = "Unir la mención de los ojos a la de la luz y desarrollar su procedencia en una oración completa. «Enseguida el sacerdote habla de la luz que han recibido los ojos de nuestra alma. Esa luz procede de la gloria del Padre y nos ha llegado al hacerse hombre el Verbo, su Hijo eterno»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "scripts/_markdown_render.py:79-82, HTML footnote return links for the canonical Markdown at lines 606-670"
+problem = "All 33 working return links inherit the English tooltip ‘Jump back to footnote N in the text’ from the shared Markdown renderer. The note text, arrow and targets are correct. The English occurs only in the generated title attribute."
+required_result = "When localizing the shared HTML renderer for es-US, use Spanish return-link titles such as «Volver a la llamada de la nota 1» and «Volver a la llamada de la nota 33», retaining the existing targets and default-language behavior."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "research/scope.md:173-174, compared with research/chronology-table.tex and canonical Markdown lines 485-504"
+problem = "The research note counts nineteen chronology rows. The generated source and the rendered table both contain twenty data rows in the stated nine groups. All twenty rows agree and no date is missing from the reader."
+required_result = "At the next revision of the research record, state the count accurately, for example «La tabla reúne veinte filas en nueve grupos»."
