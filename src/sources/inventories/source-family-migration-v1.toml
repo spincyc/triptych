@@ -2,13 +2,13 @@ migration_ledger_schema = 1
 record_type = "reviewed-source-family-migration-ledger"
 audited_on = "2026-12-16"
 inventory_path = "src/sources/inventories/publications-v1.toml"
-inventory_snapshot = "sha256:043e9ca5bb2759fb09a13a0c29e600e37fcaf47305a44455f35f0ce3d0d69759"
+inventory_snapshot = "sha256:a4d5bea040437557330fa092c968d74d2eadad28f5ce79c2938de0cf9b1f8579"
 classification_review_path = "src/sources/inventories/classification-review-v1.toml"
-classification_snapshot = "sha256:5b39b9575080fe13f907ec6e1c0a707eccc00884e29e6605198a885c7c8e0b66"
-canonical_catalog_snapshot = "sha256:6ed7b126d62342ab1589fe6eebfa056d2f7b4e02c4676fd6164d72ed382cee20"
+classification_snapshot = "sha256:16ab1fb788b24c36bbead10f680f5f16be386dd80b371db707b7cda0cd38a227"
+canonical_catalog_snapshot = "sha256:bbe0dccb6d6624114e05488118c28ed0b0dafbb6c08c27b4ed604807b4776ef1"
 coverage_granularity = "owner-record-family"
 atomic_citation_coverage = false
-snapshot = "sha256:4bbea175f1afac51af6bcb3dfc4cf78a75d8495aab7697c30af12449c60b5421"
+snapshot = "sha256:53b619ab8b8bd6d2b712fac3af74e2771bf76b9c4949f2a0dc90c646c1fd8b55"
 families = []
 
 [[review_units]]
@@ -687,6 +687,26 @@ surface_snapshot = "sha256:ee171e9c5f11991d35439fee19282648aa2cf35b0e31fc6f14389
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity"
+surface_snapshot = "sha256:9e3d1351b10f2a7a0c5307cf00a14bacc1d40d00c02adb3be57cbcffe2ab5f59"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus"
+surface_snapshot = "sha256:189c5d49133d4e2c05aa8a438c01165ddda75770ab861fb68708ef3586138fa3"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family"
+surface_snapshot = "sha256:8844c02519dfb65fc1c9615a992200dff7faeea8f063115331999e1b7021ba50"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany"
+surface_snapshot = "sha256:776feffa047f87b6af0eabfd65f79fcb0aba83a7ea42b23f2686ad75fd43ee23"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"
 surface_snapshot = "sha256:e5a0a513367090b40884097e7e67bdbf3f6c68a37eee69f199a7db3bc58fb583"
 review_state = "pending"
@@ -749,6 +769,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/1962/propers/temporal/11-holy-family"
 surface_snapshot = "sha256:acfb909794d6b9d43b98bfa142bfb7eb472bdb0956aaf8ab2e881b2f0ad351c1"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany"
+surface_snapshot = "sha256:3d7aac416cefa5664785ad18b0749c1ee1a8a2c4fbc60da3ff8fb8aea1b8d4d0"
 review_state = "pending"
 
 [[review_units]]
@@ -1002,6 +1027,26 @@ surface_snapshot = "sha256:ee29caccab20ee6685799ed0a50b795a1567d466d0708eaf8f0e0
 review_state = "pending"
 
 [[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+surface_snapshot = "sha256:79184a7f974fbe9ed111208442fd309e53ec259995f297a08a1c4931efdbfa5e"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day"
+surface_snapshot = "sha256:9318c650389a09ce428f028cac8812828e344f7a5cc1402d5b6a34432f414bdb"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b"
+surface_snapshot = "sha256:d8effef9126ab31cf901bfd04ab837feddb35fa28ea99f460543f5344c94afea"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b"
+surface_snapshot = "sha256:4dcba52eced91ad92d98aebaec405747770c2e3e44d62f174da2043d2f1df557"
+review_state = "pending"
+
+[[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar"
 surface_snapshot = "sha256:3953a1b05b114b4597e09342ab7976d38bfedfe87135ad3718165bc0b6d5f564"
 review_state = "pending"
@@ -1064,6 +1109,11 @@ review_state = "pending"
 [[review_units]]
 owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s27-most-holy-body-and-blood-of-christ-year-a"
 surface_snapshot = "sha256:e9d637044780aaa247f36389e773a0170341a3bcefc5f1b8132373f012a314b2"
+review_state = "pending"
+
+[[review_units]]
+owner_id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b"
+surface_snapshot = "sha256:82c3fd2435f51db1ab2d71439e5a9affad574d53368f89daa05813d975cbd198"
 review_state = "pending"
 
 [[review_units]]
@@ -1238,12 +1288,12 @@ review_state = "pending"
 
 [[review_units]]
 owner_id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
-surface_snapshot = "sha256:850ff189787482008316d6b15986a1a369c07e502be429fe55f4e3ce2d7b6d25"
+surface_snapshot = "sha256:e0bed2b3506d4d66ceafa4e4005df14061b78c7498af75d4cbbfe69c88b7cc6d"
 review_state = "pending"
 
 [[review_units]]
 owner_id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
-surface_snapshot = "sha256:253c5a6d1bb01ed49313032ee9c6c95ca142548cdeb81be28a0c382c16bf24ba"
+surface_snapshot = "sha256:ac42941d762fbe8b5dea5044156b2d5f57f8014ed532590288d7b20992dcd434"
 review_state = "pending"
 
 [[review_units]]

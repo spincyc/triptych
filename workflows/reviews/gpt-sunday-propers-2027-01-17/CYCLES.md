@@ -818,3 +818,22 @@ records alongside the accepted runs.
 
 Acceptance covers local source texts and readers. No print edition
 was produced or approved. Nothing was deployed.
+
+## Recheck with the archives
+
+The final source inventory counted 7,001 files in 228 GPT
+publications. The family register and `make check-sources` passed.
+Schema validation found no errors across the 399 documents, their
+595 outputs and thirteen source families.
+
+The browser record and its independent check reproduced the same
+descriptor. The [current recipes](../../../scripts/_browser_product_recipes.py)
+exclude the contents of an existing `evaluations/` directory. The
+[source library](../../../tools/source-library) also stops at that
+directory. The account of these directories in
+[Web data](../../../guidance/web-data.md) describes an earlier
+implementation. After the archives were committed, all thirteen
+product identities and all 3,179 output hashes remained unchanged.
+The release check found no further differences. A fresh rendering
+and a second Chromium check gave the same counts for references,
+contents links and navigation.
