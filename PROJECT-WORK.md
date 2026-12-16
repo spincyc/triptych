@@ -16,7 +16,75 @@ the shared records and pushing the combined work to `origin/main`.
 The first fetch found eighteen commits through `f344b44c41`, including
 the Gemini canon study and the eighteen Spanish publications of Waves
 4A and 5. The earlier checkpoints below identify the original local
-history through `767613a42d`. Integration and publication are pending.
+history through `767613a42d`.
+
+The rebase preserved the ten manuscripts, their companions, their
+review archives and the original author dates. Both Spanish liturgy
+catalogs retain the upstream calendar guides. The combined catalog
+lists 271 works, 418 documents and 614 outputs.
+
+All ten studies passed the publication checks again. The source
+inventory now covers 246 GPT publications and 7,386 files. The source
+checks passed. At `d9fe7ace2b` the release inventory gained 605 entries
+and updated 17. The terms stayed the same. The independent check found
+no stale bindings among the 35,702 site inputs.
+
+The browser builds agreed on 3,198 files in thirteen products. All
+thirty new readers matched the reviewed versions byte for byte.
+Of the 544 earlier readers, 351 kept identical bytes and 192 changed
+only in revision time and checksum. The Spanish Claude study for the
+Second Sunday of Advent also regained the opening omission mark in
+[Isaiah](src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/05-textos.tex).
+Reversing just those differences reproduced all 544 previous checksums.
+The reader index at `d5beb85d2b` preserves all 544 entries and adds
+thirty. The corpus check counted 201,598 files and 162,919 records.
+
+The 160 conversion tests passed. The prose suite had one failure on
+both the base and the rebased sources when an ancestor directory was
+named `propers`. The hygiene check skips any absolute path containing
+that name. All twelve tests passed in a neutral directory on both
+revisions. A separate check applied the same two hygiene rules directly
+to the 195 public TeX files of the new guides and found no violations.
+
+The Pages source checks passed. The local build produced 21 figures.
+Independent verification for GitHub Pages and the size check passed.
+The 11.34 MB native TeX file and 458.37 MB compressed archive raised
+size warnings. All 574 readers have a manifest entry and an HTML route.
+The four catalogs link to all thirty new readers. Their print routes,
+language labels, headings and internal links passed inspection.
+
+The local work is ready for a fast-forward from `f344b44c41`.
+Git could not authenticate to `origin` during the push check.
+Publication remains blocked pending an authenticated push, the
+Pages workflow and verification of the live readers and catalogs.
+
+The identifiers in the original reviews refer to the local history.
+These checkpoints locate the same work after the rebase.
+
+| Checkpoint | Before rebase | After rebase |
+| --- | --- | --- |
+| Research scope | `c4e81621bd` | `70a771b768` |
+| Spanish research paths | `bd277f878e` | `e9a5b71eab` |
+| Samuel and Psalm 19 | `0ac959cef8` | `877a090c9a` |
+| Sunday sources | `6f19fba662` | `1876c2a2e3` |
+| Gospel readings | `2ec9582349` | `dd21efc95d` |
+| 1962, 17 January, English | `6099cc8983` | `91985e4d13` |
+| 1962, 10 January, Spanish | `2b2c0dde11` | `b40c740965` |
+| U.S. formularies | `c600e4e85b` | `eb5c6a677b` |
+| U.S., 17 January, English | `1872ec4dfb` | `a3e7dafcf6` |
+| U.S., 27 December, Spanish | `8cd80601f8` | `9595534664` |
+| Spanish handoffs for 17 January | `c33979424e` | `f647121a0a` |
+| 1962, 27 December and 3 January, Spanish | `8134c479cf` | `4f1869f0da` |
+| 1962, 17 January, Spanish | `ddb0d61a14` | `a7a8ce930d` |
+| U.S., 3 January, Spanish | `8a790c1d89` | `2769965ff3` |
+| U.S., 17 January, Spanish | `88762cdccf` | `4316506c8f` |
+| Opening ellipsis | `59a06de233` | `7e6e6f62f0` |
+| U.S., 10 January, Spanish | `751433c01a` | `c0cb3fbb03` |
+| Catalogs | `41026ad224` | `f25aa4a296` |
+| Accepted records | `5530bb358a` | `cf0fcab108` |
+| Release | `853fc25bdf` | `d9fe7ace2b` |
+| Index | `2367bbcd95` | `d5beb85d2b` |
+| Local verification | `767613a42d` | `5bdc60519a` |
 
 ## Sunday propers through 17 January 2027 in English and Spanish
 

@@ -4,19 +4,19 @@ schema_version = 1
 id = "gpt-sunday-propers-main-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Rebase the ten Sunday guides onto current main, reconcile the shared records and push the combined work to origin/main."
-state = "in_progress"
+state = "blocked"
 
   [[deliverables.requirements]]
   id = "integration"
   criterion = "Preserve the accepted guides and the upstream publications, then verify the combined catalogs, releases, readers, indexes and site."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md", "workflows/reviews/gpt-sunday-propers-2027-01-17/CYCLES.md", "src/index/documents/readers.json", "release/browser-products.json", "release/public-alpha.json"]
 
   [[deliverables.requirements]]
   id = "publication"
   criterion = "Fast-forward origin/main and verify the resulting Pages workflow and the affected public routes."
-  status = "open"
+  status = "blocked"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md"]
 
