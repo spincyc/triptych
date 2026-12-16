@@ -1,0 +1,1336 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/christmas"
+
+# Publication-local record of how this volume used the reusable source library.
+# Written on 2026-12-16 by the author session. `inspected` means the author read
+# the stated loci in this work, in tracked files or in bytes fetched whole and
+# matched to the registered SHA-256. `["cataloged"]` records a registered source
+# relied on through its registered context, or a source whose registered
+# artifact carries no hash; the context says which. Nothing here is `verified`.
+
+
+# ---- Scripture: Torres Amat study text, read in the tracked verse files.
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-04-numeros-9e0c0f29"
+loci = [
+  "Num.6.24-26",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e3112344d20abb94daa5b99db9f146968832e002ffff333ca931f4203d0a1d2d"
+context = "Aaronic blessing, chapter 37 (Mary, Mother of God). Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = [
+  "Ps.123.7-8",
+  "Ps.30.6",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+context = "Psalm 123 (Vulgate) on the Holy Innocents, chapter 34, and the inline Psalm 30, 6 at St Stephen, chapter 32. Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-24-cantar-de-los-cantares-6803996b"
+loci = [
+  "Song.1.2",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:603f3341ea451044e8765b71dd21a772038b974b15db3c78a9f37625735705e3"
+context = "Inline Cant 1, 2 (Bálsamo derramado es tu Nombre) introducing Bernard on the Holy Name, chapter 38. Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = [
+  "Isa.60.1-3",
+  "Isa.62.4",
+  "Isa.42.1-3",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+context = "Isaiah 60, 1-3 (chapter 12, the Epiphany light), the inline Is 62, 4 at the Vigil Mass (chapter 30) and the first Servant song Is 42, 1-3 at the Baptism (chapter 44). Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = [
+  "Matt.2.18",
+  "Matt.2.10-11",
+  "Matt.4.17",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+context = "Mt 2, 18 (chapter 28), Mt 2, 10-11 (chapter 40) and the inline Mt 4, 17 (chapter 42). Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
+loci = [
+  "Mark.1.9-11",
+  "Mark.6.37",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
+context = "Mc 1, 9-11, the Year B Gospel of the Baptism (chapter 44), and the inline Mc 6, 37 (chapter 42). Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = [
+  "Luke.1.46-55",
+  "Luke.1.68-79",
+  "Luke.2.10-11",
+  "Luke.2.14",
+  "Luke.2.19-21",
+  "Luke.2.29-32",
+  "Luke.2.40",
+  "Luke.2.48",
+  "Luke.2.51",
+  "Luke.4.21",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+context = "Lc 2, 10-11 and 2, 19-20 (chapters 22, 30, 31), the inline Lc 2, 14 (chapter 22), Lc 2, 21 (chapter 37), Lc 2, 40. 48. 51 (chapter 35), Lc 4, 21 (chapter 42), and the three Gospel canticles of appendix B (Lc 1, 46-55; 1, 68-79; 2, 29-32). Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary. Lc 1, 55 is printed with a closing period the transcription lacks."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = [
+  "John.1.1",
+  "John.1.14",
+  "John.1.38-39",
+  "John.3.30",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+context = "Jn 1, 14 (chapter 10), the inline Jn 1, 1 (chapters 31, 36), Jn 1, 38-39 (chapter 38) and Jn 3, 30 (chapter 12). Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = [
+  "Acts.7.58-59",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+context = "The death of Stephen, Torres Amat Hch 7, 58-59, which the Lectionary numbers 7, 59-60 (Vulgate verse division), chapter 32. Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-55-galatas-9efc7ee8"
+loci = [
+  "Gal.4.6",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27a97077ce42593d9680d9d1edaddd13fc10a504897525429c01e8133cf88363"
+context = "Inline Gál 4, 6 (Abba, esto es, Padre mio), chapter 37. Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-56-efesios-4442f9e2"
+loci = [
+  "Eph.3.6",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e535817aa0da47898ff00412d809a6a73c0fd831c252fdf1190b56ea439ac9fe"
+context = "Inline Ef 3, 6 at the Epiphany, chapter 40. Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-58-colosenses-c6b18194"
+loci = [
+  "Col.3.12-14",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:15bdd7b988acb85803a2e838a0848d5e53be8c3ff5f600247565fa906ae52e51"
+context = "Col 3, 12-14 at the Holy Family, chapter 35. Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = [
+  "Heb.1.1-2",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+context = "Heb 1, 1-2 at the Mass during the Day, chapter 31. Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-69-1-juan-682dcae7"
+loci = [
+  "1John.1.1-3",
+  "1John.4.8",
+  "1John.4.16-20",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da87e3f481fe3cfd1d9c3fe32deb65db1541744051f94bf3dd0d3be39c0862ef"
+context = "1 Jn 1, 1-3 (chapter 33), the inline 1 Jn 4, 8 (chapter 33) and 1 Jn 4, 16. 19-20 (chapter 42). Torres Amat study text, read in the tracked verse file; printed with the 1883 spelling as a public-domain study text, not the proclaimed Lectionary."
+
+# ---- Fathers in Latin and Greek: the originals of the own renderings.
+
+[[bindings]]
+source_id = "artifact.leo-the-great.sermones.2026-sophia-scriptura-pl54-latin.complete-latin-json-86b255bf"
+loci = [
+  "21.1",
+  "21.2",
+  "21.3",
+  "22.6",
+  "25.6",
+  "26.2",
+  "26.3",
+  "26.4",
+  "26.5",
+  "27.4",
+  "27.5",
+  "31.2",
+  "32.4",
+  "33.3",
+  "33.5",
+  "34.3",
+  "36.3",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:70c5a4765f1378eba004f8524939ee3305be81aaa25bfb16bd33a7a953a9d1ba"
+context = "Latin of Leo's Christmas and Epiphany sermons, rendered into Spanish from the 'o' field of each unit (the site English was not read as a witness): 25.6, 26.2, 26.3, 31.2, 32.4, 33.3 and 34.3 in blocks; 26.5 and 33.5 paraphrased; 21.1-3, 22.6, 26.4, 27.4-5 and 36.3 read for context. Remote artifact fetched whole and matched to its registered SHA-256 before reading. CC BY-SA 4.0 digital text, attributed in the References."
+
+[[bindings]]
+source_id = "artifact.gregory-of-nazianzus.orationes.2026-sophia-scriptura-pg35-36-greek.complete-greek-json-e09ae6c7"
+loci = [
+  "38.1",
+  "39.15",
+  "39.16",
+  "43.19",
+  "43.24",
+  "43.57",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:13583ce631f488a3ad67ce2105f254805876b3b8fce34b9eccdccab5091c52f6"
+context = "Greek OCR of Orations 38, 39 and 43, rendered from the 'o' field with corrupted readings restored by sense: 38.1 (chapter 14), 39.15 (chapter 44), 39.16 (chapter 12), 43.63 in unit 43.57 (chapter 38); 43.19 and 43.24 read for the friendship of Basil and Gregory. Remote artifact fetched whole and matched to its registered SHA-256. CC0 1.0."
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-greek-json-2a029a48"
+loci = [
+  "9.2",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:64e29113f9992148f442edb9b50847d48450b446dd7badef6d5accceb17d23f6"
+context = "Greek of Homily 9 on Matthew, section 2, on the Innocents (chapter 34), rendered into Spanish. CC0 1.0."
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-latin-json-690bb131"
+loci = [
+  "2.55",
+  "2.58",
+  "2.59",
+  "2.65",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:11f9e5acbaca8b0a4ab5ee84f8d76c96d71b1a2b42cde011365d7629b600bcfa"
+context = "Latin of Ambrose on Luke 2: 2.55 (chapter 37) and 2.58 (chapter 35) in blocks, 2.59 and 2.65 paraphrased (chapter 35). CC BY-SA 4.0 digital text of Schenkl's CSEL 32/4, attributed in the References."
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-latin-json-d40a0446"
+loci = [
+  "8.1",
+  "8.3",
+  "124.5",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c9a2f7c9231d78b9d2bd7ea72f5cad365cd2acfb2c3fc2c3ce75c33d59404311"
+context = "Latin of the Tractates on John: 8.3 in a block and 8.1 paraphrased (Cana, chapter 42); 124.5 paraphrased (the two lives, chapter 33). CC BY-SA 4.0 digital text, attributed in the References."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.185.1-checked-text-c5c00bfd"
+loci = [
+  "185.1",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9c816e0bafe7f8f1e0cc9982c54e2543640dad06ce9deaa6f5dd0172125b76f1"
+context = "Checked Latin of Sermo 185, 1 (PL 38), rendered into Spanish in chapter 10, with its opening Expergiscere, homo given inline."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-191.1845-migne-pl38.191.1-checked-text-29aef2f4"
+loci = [
+  "191.1",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:87a3edf098389cedfec45a92431106c8eff8eb3f29d00ae57682bc40e6609725"
+context = "Checked Latin of Sermo 191, 1 (PL 38), the chain of paradoxes, rendered into Spanish in chapter 31."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-bethlehem-checked-text-3f9b22a4"
+loci = [
+  "8.1",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7c1df577bd538c2962971ce23d75526a9512ca0be7ba9f65fff054f14f643aff"
+context = "Checked Latin of Homily 8, 1: Bethlehem as domus panis, the inline «casa del pan» of chapter 20; compared with the Breviary lesson rendered in chapter 30."
+
+# ---- The 1888 Breviary (Pustet, pars hiemalis): lessons, hymns and antiphons.
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.christmas-handbook-1962-pustet-octave-lessons-checked-f666ae53"
+loci = [
+  "p. 177",
+  "p. 194",
+  "pp. 200-201",
+  "p. 206",
+  "p. 415",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f2ab617b0ab8a8e1beba7264616da369148030aed5c65da27591f9c29ee13861"
+context = "Checked Latin of the octave lessons and antiphons: Fulgentius on Stephen (p. 194, chapter 32), Jerome on John (pp. 200-201, chapter 33), Sermo 10 de Sanctis on the Innocents (p. 206, chapter 34), Bernard on the Holy Name (p. 415, chapter 38), Leo and Ambrose lessons read for context, and the antiphon Rex pacificus (p. 177, chapter 30)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-checked-6b9fc0b3"
+loci = [
+  "pp. 183-187",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04de590bbc607a19f945d89d66c4bcb59f37f014cb47c152ea3ff1400f66ef56"
+context = "Checked Latin of Christmas Matins: Leo, Sermo 21, 1 and 3 as lessons iv and vi (chapter 10), Gregory, Homily 8 as lesson vii (chapter 30)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-jesu-redemptor-omnium-checked-302eada7"
+loci = [
+  "pp. 177-178",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ab0691d2ccf2b3bf52563ef64d631d0848670770e86d88c3b61d98424171bf67"
+context = "Hymn Jesu Redemptor omnium at I Vespers of Christmas, printed in full in appendix B and described in chapter 30."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-a-solis-ortus-cardine-checked-b8b9c1bf"
+loci = [
+  "p. 189",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cc52766fca0a1755a24e65f3250f40768194d35c55f92692ab6465927aa7b809"
+context = "Hymn A solis ortus cardine at Lauds of Christmas, printed in full in appendix B and described in chapter 31; no author is named in the text."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-o-admirabile-commercium-checked-08f14bd6"
+loci = [
+  "p. 231",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dff2bad96a841e2ccdbe7f0ab9f8559b733fc49dcf301ab624314ae14b5e53da"
+context = "Antiphon O admirabile commercium at Lauds and Vespers of 1 January, printed in appendix B and explained in chapter 10."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261118-alma-redemptoris-checked-c6549c28"
+loci = [
+  "pp. 130-131",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:174e2de0593b83133ec226db5487daf47c3b9e382f39178c55299181cae2140a"
+context = "Alma Redemptoris Mater with the Christmastide versicle Post partum and the collect Deus, qui salutis aeternae, printed in appendix B and described in chapter 22."
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.ia-djvu-text-3a2a496d"
+loci = [
+  "p. 211",
+  "pp. 445-447",
+]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9a7f0f1c2f8fce50f4bdf1111e28f9e91d2bea0cb5581004cc2591a2e36fc5eb"
+context = "The optical text layer, read for what the checked records do not carry: the lessons of St Thomas Becket (lesson vi, paraphrased in chapter 36) and St Raymond of Penyafort (pp. 445-447, paraphrased in chapter 38), and the hymn Salvete flores martyrum at Lauds and Vespers of the Innocents, paraphrased in chapter 34. OCR only, not collated with page images; nothing is quoted from it."
+
+# ---- Missals and sacramentaries: the public-domain Latin collects and their history.
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.gap-campaign-20261114-advent-christmas-latin"
+loci = [
+  "mary-mother-of-god-main-collect",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1a92c444c2a0bf5362efc7fd3f5f7cdb0a2450397eccbef970d0ad6419f5c040"
+context = "Row mary-mother-of-god-main-collect, p. 30: the collect Deus, qui salutis aeternae, printed in appendix B."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.gap-campaign-20261114-held-v5-latin"
+loci = [
+  "epiphany-day-collect",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f27c2176b9c4248d9340a144970d4622722d45348cbb6dfec2310cfe86e4d1a7"
+context = "Row epiphany-day-collect, p. 47: Deus, qui hodierna die, printed in appendix B and explained in chapter 40."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.gap-campaign-20261114-advent-christmas-latin"
+loci = [
+  "baptism-of-the-lord-main-collect",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:673ac720104d1b671b99335fc6b9267063acad72e0be62f0391b994c119ed5cc"
+context = "Row baptism-of-the-lord-main-collect, p. 51: Deus, cujus Unigenitus, printed in appendix B and explained in chapter 44."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.gap-campaign-20261114-advent-christmas-mary-mother-of-god-main-collect-comparison"
+role = "official-control"
+states = ["cataloged"]
+context = "Registered comparison establishing that the 2002 collect of 1 January agrees word for word with the 1862 witness printed in appendix B; relied on as registered."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.gap-campaign-20261114-held-v5-epiphany-day-collect-comparison"
+role = "official-control"
+states = ["cataloged"]
+context = "Registered comparison of the 2002 Epiphany collect with the 1922 witness printed in appendix B; relied on as registered."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.gap-campaign-20261114-advent-christmas-baptism-of-the-lord-main-collect-comparison"
+role = "official-control"
+states = ["cataloged"]
+context = "Registered comparison of the 2002 Baptism collect Deus, cuius Unigenitus with the 1922 witness; the repository propers data record that the 2002 Missal prints it under Vel as the alternative to Omnipotens sempiterne Deus, qui Christum (chapter 44)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.in-baptismate-domini-rubrica"
+role = "official-control"
+states = ["cataloged"]
+context = "The Monday rule for the Baptism when the Epiphany falls on 7 or 8 January (chapter 44, appendix C)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.postconciliar-nativity-collects-comparison-20261023"
+role = "official-control"
+states = ["cataloged"]
+context = "The Christmas collects described by Latin incipit in chapters 30 and 31; relied on as registered."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-tertia-2002.whole-missal-20261124-saint-stephen-first-martyr-collect"
+role = "official-control"
+states = ["cataloged"]
+context = "The collect of St Stephen described in chapter 32."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.s-raymundi-penafort-confessoris-orations"
+role = "context"
+states = ["cataloged"]
+context = "The former collect of St Raymond, described in chapter 38 and not quoted."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-christmas-stations"
+role = "context"
+states = ["cataloged"]
+context = "The three Christmas stations and the Hadrianum as the papal book sent to Charlemagne (chapters 14, 31)."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-humanae-substantiae"
+role = "context"
+states = ["cataloged"]
+context = "Deus, qui humanae substantiae dignitatem in the Hadrianum (chapter 31)."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-octave-day"
+role = "context"
+states = ["cataloged"]
+context = "The Marian prayers of the octave day (chapters 14, 37)."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-stephen-innocents-silvester"
+role = "context"
+states = ["cataloged"]
+context = "The Stephen collect Da nobis, quaesumus in the Hadrianum (chapter 32)."
+
+[[bindings]]
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.english-completion-20261029-postconciliar-phase3-temporal-nativity-night-collect-all-1-source"
+role = "context"
+states = ["cataloged"]
+context = "Deus, qui hanc sacratissimam noctem in the Hadrianum (chapter 30)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-nativity-octave-checked-text-cac181bc"
+loci = [
+  "p. 16",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:014cf0143da941162dd4cb3889828f9fc723c6fb2e97743513b110520c08d26c"
+context = "Heading IN OCTABAS DOMINI AD SANCTAM MARIAM AD MARTYRES, p. 16, rendered inline as «en la octava del Señor» (chapter 14)."
+
+# ---- Calendar, Lectionary and Office: the books that fix the days.
+
+[[bindings]]
+source_id = "passage.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.calendarium-romanum-editio-typica-1969.christmas-handbook-pc-32-38"
+role = "official-control"
+states = ["cataloged"]
+context = "Universal Norms nn. 32-38 on Christmas Time and its bounds (appendix C)."
+
+[[bindings]]
+source_id = "passage.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.latin-missale-romanum-typica-tertia-2002.complete-text"
+role = "official-control"
+states = ["cataloged"]
+context = "The Norms as printed in the 2002 Missal, for the transfer of the Epiphany (chapter 14, appendix C)."
+
+[[bindings]]
+source_id = "passage.catholic-church.commentarius-in-annum-liturgicum-instauratum.1969-calendarium-romanum-editio-typica.christmas-handbook-pc-tempus-nativitatis"
+role = "context"
+states = ["cataloged"]
+context = "The 1969 commentary on Christmas Time, paraphrased in chapters 14 and 44, not quoted."
+
+[[bindings]]
+source_id = "passage.catholic-church.commentarius-in-annum-liturgicum-instauratum.1969-calendarium-romanum-editio-typica.christmas-handbook-pc-festa-domini-et-bmv"
+role = "context"
+states = ["cataloged"]
+context = "The devotional feasts of the Lord and the Virgin and their dates (Holy Name, Holy Family), chapter 14."
+
+[[bindings]]
+source_id = "passage.catholic-church.calendarium-romanum-generale.1969-calendarium-romanum-editio-typica.christmas-handbook-pc-ianuarius-december"
+role = "official-control"
+states = ["cataloged"]
+context = "The 1969 General Calendar entries for December and January (chapters 14, 38)."
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-calendarium-christmas-entries"
+role = "context"
+states = ["cataloged"]
+context = "The 1960 calendar: 1 January as the octave of the Nativity (chapter 14)."
+
+[[bindings]]
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.feriae-temporis-nativitatis-202-218"
+role = "official-control"
+states = ["cataloged"]
+context = "The arrangement of the weekday series nn. 202-218 and the restriction of nn. 209-210 to years when the Epiphany falls on 7 or 8 January (appendices A and C)."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.christmas-handbook-pc-christmas-time-2026-2027"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:109ae510d1de75fbf124c2d10427fbbf7c42bc5bb84aadfd4fcd5e1c60bf59e4"
+context = "The day-by-day entries for 24 December 2026 to 14 January 2027, with readings and Lectionary numbers, read in an extract of the PDF fetched whole and matched to its registered SHA-256: the worked year in appendix C and the numbers in appendix A."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.christmas-handbook-pc-proper-calendar-usa"
+role = "currentness-control"
+states = ["cataloged"]
+context = "The U.S. proper calendar: Seton, Neumann, Bessette (chapter 38)."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2023.christmas-handbook-pc-christmas-time-2022-2023"
+role = "currentness-control"
+states = ["cataloged"]
+context = "The Sunday-Christmas case: Holy Family on Friday 30 December with one reading before the Gospel, nn. 207-210 with the alternatives of n. 209, the Baptism on Monday with one reading before the Gospel (chapters 35, 44, appendices A and C)."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2024.christmas-handbook-pc-christmas-time-2023-2024"
+role = "currentness-control"
+states = ["cataloged"]
+context = "The Monday-Christmas case: 1 January not a holy day of obligation, the Baptism on Monday 8 January (appendix C)."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.christmas-handbook-pc-christmas-time-2025-2026"
+role = "currentness-control"
+states = ["cataloged"]
+context = "The Thursday-Christmas case: John on 27 December (n. 697), the Holy Name on 3 January (n. 206), no Seton memorial when 4 January is the Epiphany (chapters 33, 38, appendix A)."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.christmas-handbook-pc-collation-miscellaneous-note-4"
+role = "official-control"
+states = ["cataloged"]
+context = "The Honolulu decree of 23 March 1992 and the indult of 26 May 1990 (chapter 29, appendix C)."
+
+# ---- The Office of Readings: authors of the second reading, from the French and Italian presentations of the same Latin Office.
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20230106"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20230107"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20230109"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20240104"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20240105"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20240106"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20250103"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20250104"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20251227"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20260103"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261225"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261226"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261227"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261228"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261229"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261230"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20261231"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270101"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270102"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270103"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270104"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270105"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270106"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270107"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270108"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270109"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-aelf-french-web.christmas-handbook-pc-office-of-readings-20270110"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20261224"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20261225"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20261226"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20261227"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20261228"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20261229"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20261230"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20261231"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270101"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270102"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270103"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270105"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270106"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270107"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270108"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270109"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270110"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+[[bindings]]
+source_id = "passage.catholic-church.liturgia-horarum.2026-12-09-cei-italian-web.christmas-handbook-pc-office-of-readings-20270111"
+role = "context"
+states = ["cataloged"]
+context = "The author of the patristic reading on this civil date, from the registered context (appendix A, chapter 22); the Spanish Liturgia de las Horas used in the United States was not consulted."
+
+# ---- Law.
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1246"
+role = "official-control"
+states = ["cataloged"]
+context = "Holy days of precept and the conference power to suppress or transfer them (chapter 29, appendix C)."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1247"
+role = "official-control"
+states = ["cataloged"]
+context = "What keeping a holy day requires (chapter 29)."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-1248"
+role = "official-control"
+states = ["cataloged"]
+context = "Satisfying the precept the evening before (chapter 29)."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1250"
+role = "official-control"
+states = ["cataloged"]
+context = "Fridays as penitential days (chapter 29)."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1251"
+role = "official-control"
+states = ["cataloged"]
+context = "Friday abstinence except on a solemnity (chapter 29)."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-905"
+role = "official-control"
+states = ["cataloged"]
+context = "How often a priest may celebrate (chapter 29)."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-917"
+role = "official-control"
+states = ["cataloged"]
+context = "Communion a second time the same day (chapter 29)."
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.christmas-handbook-1962-canon-919"
+role = "official-control"
+states = ["cataloged"]
+context = "The eucharistic fast (chapter 29)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.vatican-liber1-html"
+loci = [
+  "canon-12",
+  "canon-13",
+]
+role = "official-control"
+states = ["cataloged"]
+context = "Canons 12 §3 and 13 on who is bound by particular law (chapter 29); cited, not quoted."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.complementary-norm-canon-1246.english-usccb-web-2026-12-09.christmas-handbook-pc-decree-1991"
+role = "official-control"
+states = ["cataloged"]
+context = "The U.S. decree of 13 December 1991 on holy days, with the abrogation of 1 January when it falls on Saturday or Monday; paraphrased in Spanish, not quoted (chapter 29, appendix C)."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-22-23"
+role = "official-control"
+states = ["cataloged"]
+context = "Friday as a day of penance (chapter 29); paraphrased, not quoted."
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.pastoral-statement-on-penance-and-abstinence.english-usccb-web-wayback-2026-09-14.paragraph-24-25"
+role = "official-control"
+states = ["cataloged"]
+context = "Abstinence outside Lent replaced by freely chosen penance (chapter 29); paraphrased, not quoted."
+
+[[bindings]]
+source_id = "passage.catholic-church.institutio-generalis-missalis-romani.latin-missale-romanum-typica-tertia-2002.355"
+role = "official-control"
+states = ["cataloged"]
+context = "n. 355a: only the collect of a memorial within the Christmas octave (chapter 36)."
+
+[[bindings]]
+source_id = "artifact.apostolic-penitentiary.enchiridion-indulgentiarum.latin-vatican-web-2026-12-09.official-latin-eb163fd1"
+loci = [
+  "26",
+]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0e882b33bce8538292f0c2ea52f7ffb438a9d540e9a16e198540ab46e39f3513"
+context = "Concession 26 §1 (Te Deum on 31 December, Veni Creator on 1 January), read in the Latin page fetched whole and matched to its registered SHA-256; paraphrased in chapter 36 and appendix C."
+
+# ---- Holy See documents in Spanish: brief quotation or paraphrase only.
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.99"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6129dfddb254610730031838d7159a90793cc94da532cdd1fa323da5cc1f0b2d"
+context = "No. 99, the posadas, quoted briefly (chapter 26)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.103"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a19a035960fa679f1d062e7961288cc931e70dacaf74668c50d7b3a537c889e7"
+context = "No. 103, the Christmas novena and Vespers of 17-23 December (chapter 26)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.104"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8dd001cd9f82512f25b43c5d0a99327d8d49f34a23b53a52fa4b8e8a9f0f00a0"
+context = "No. 104, the crib and Greccio (chapter 26)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.106"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0835f4dc12bc868af637b678e718107bcf85ab5be581cf4a2bd4e04172d477ee"
+context = "No. 106, the manifestations of the Lord (chapter 44)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.108"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:15331a74ecb4df1e75d54d9be5c280b26168493f4b2c828823c838e555f959eb"
+context = "No. 108, consumerism (chapter 26)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.109"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5277ca83d6c35d47341a74ce532766861b160d79d39c8bf8ef1710c9ef6d8205"
+context = "No. 109, carols, the tree, gifts for the poor and the supper, quoted briefly (chapter 26)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.111"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56cae20439c61a01e60081842992b1849360a6ec29936258bef94eb7eccc0677"
+context = "No. 111, the Midnight Mass, quoted briefly (chapter 26)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.112"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0c447c7044736ad7ddfda438baaacff930485e2b2a67057ba1f86774495a917e"
+context = "No. 112, family rites on the Holy Family (chapter 35)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.118"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:24479ed060fd33c74cfb5d9e0a1cfec8df9ba0f0cca91fd20c49680f6f5a801a"
+context = "No. 118, Epiphany customs (chapter 40)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.119"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:674c9e272972bb404c1d18b3a396d2af06a0004cc268a94072378cde367fb536"
+context = "No. 119, sprinkling and baptismal preaching (chapter 44)."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-12-14-spanish-vatican-web.120"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3da2cac8d67c8d590feed4ebfe20559f356dda11cd846f6c4a861617c12ecc81"
+context = "No. 120, the Presentation as the old close of the Christmas cycle (chapters 26, 44)."
+
+[[bindings]]
+source_id = "passage.catholic-church.catechism.2026-12-14-spanish-vatican-web.2181"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:41feacc3b3e0dbb034704d65cc3c1c246afa7793edb907083c1f49c3855f8ddc"
+context = "No. 2181: illness among the serious reasons that excuse from the precept (chapter 28); page bytes matched to the registered SHA-256."
+
+[[bindings]]
+source_id = "passage.francis.admirabile-signum.2026-12-14-spanish-vatican-web.1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:523ebd041eba93bdb5d57c3a86bf03df507c18ecad71033dd3022a034d59b6bb"
+context = "Section 1, quoted briefly (chapter 26); page bytes matched to the registered SHA-256."
+
+[[bindings]]
+source_id = "passage.francis.admirabile-signum.2026-12-14-spanish-vatican-web.2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ebdac0eb5a6183100ce35d0a21a98baa05b6fb81189fc4459f8b220e5bf67af3"
+context = "Section 2: Greccio as told in the Franciscan sources (chapter 14), paraphrased."
+
+[[bindings]]
+source_id = "artifact.paul-vi.address-nazareth-1964-01-05.2026-12-14-spanish-vatican-web.page-html-ac2efe1d"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:54a9af6be48d368e97e4bd5e47b490d7670d38545c745c78bbeff4e42657c615"
+context = "The lessons of Nazareth: silence, family life, work (chapter 35), paraphrased; page bytes matched to the registered SHA-256."
+
+[[bindings]]
+source_id = "artifact.papal.paul-vi.hf-p-vi-exh-19740202-marialis-cultus.2026-10-26-vatican-es.html"
+role = "context"
+states = ["cataloged"]
+context = "No. 5 on 1 January and the ancient Roman indication (chapters 14, 37), paraphrased. The registered artifact carries no hash; the page was fetched again on 2026-12-16 (HTTP 200, SHA-256 d57276f9649e07c97996d19e090074882a87e7f00bf9fbb06329a35b4610e611) and no. 5 read in those bytes, which are not retained."
+
+[[bindings]]
+source_id = "artifact.papal.paul-vi.hf-p-vi-apl-19770619-regni-caelorum.2026-10-26-vatican-la.html"
+role = "context"
+states = ["cataloged"]
+context = "The Latin decretal letter of the canonization of John Neumann, for the facts of his life and death (chapter 38). The registered artifact carries no hash; the page was fetched again in this work and read in those bytes, which are not retained."
+
+[[bindings]]
+source_id = "artifact.papal.benedict-xvi.hf-ben-xvi-apl-20101017-andrea-bessette.2026-10-26-vatican-la.html"
+role = "context"
+states = ["cataloged"]
+context = "The Latin decretal letter Quae stulta of the canonization of André Bessette, for the facts of his life (chapter 38). The registered artifact carries no hash; the page was fetched again in this work and read in those bytes, which are not retained."
+
+# ---- Saints and poets.
+
+[[bindings]]
+source_id = "artifact.john-of-the-cross.romances-in-principio-erat-verbum.1914-gerardo-toledo-tomo-3.romance-9-checked-text-eeb4d436"
+loci = [
+  "romance-9",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d77dd5a06199a1d25964a4233d1893f2423c970c43ce442ecd3ff93a5f4d0745"
+context = "Romance IX, stanzas 4-6, quoted in chapter 10 in the spelling of the 1914 edition."
+
+[[bindings]]
+source_id = "artifact.lope-de-vega.pastores-de-belen.1872-rosell-bae-38.item-76-checked-text-b8621abd"
+loci = [
+  "item-76-lullaby",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8812a374be3c70de1a3dab97ea6712f2ab1f2fff0f0004b3bc3e860e704f920"
+context = "The Virgin's lullaby Pues andais en las palmas, stanzas 1, 2 and 4, quoted in chapter 26 in the 1872 spelling, stanza 3 omitted and marked."
+
+[[bindings]]
+source_id = "artifact.teresa-of-avila.poesias.1919-silverio-burgos-tomo-6.christmas-poems-xi-xvii-checked-text-37d3300a"
+loci = [
+  "poem-xii",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:267aeb52f9e2243a24f45c8723ea8d093268512a61cb80ade77a81cfcbffc33b"
+context = "Poem XII, refrain and first stanza, quoted in chapter 26 in the 1919 spelling."
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-journal-pisa-20-27-december-1803"
+role = "context"
+states = ["cataloged"]
+context = "Christmas 1803 at Pisa, paraphrased in Spanish from her own English (chapter 28)."
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-2.christmas-handbooks-b-note-st-stephen"
+role = "context"
+states = ["cataloged"]
+context = "Her note on St Stephen, paraphrased (chapter 32)."
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-2.christmas-handbooks-b-christmas-1811-annina-and-letter-to-babad"
+role = "context"
+states = ["cataloged"]
+context = "Annina's Christmas note of 1811, paraphrased (chapter 38)."
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-2.christmas-handbooks-b-note-epiphany-1815"
+role = "context"
+states = ["cataloged"]
+context = "The Epiphany of 1805 remembered in 1815, paraphrased (chapter 40)."
+
+[[bindings]]
+source_id = "passage.elizabeth-ann-seton.memoir-letters-and-journal.oshea-1869-volume-1.christmas-handbooks-b-letter-to-philip-filicchi-january-1805"
+role = "context"
+states = ["cataloged"]
+context = "January 1805, the star of faith, paraphrased (chapter 40)."
+
+# ---- Registered for this volume and not used in its text.
+
+[[bindings]]
+source_id = "edition.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-184.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-185.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-186.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-187.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-188.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-189.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-190.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-191.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-192.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-193.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-194.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-195.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-196.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-199.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-200.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-201.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-202.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-203.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.augustine.sermo-204.2026-12-14-spanish-bac-augustinus-it"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.benedict-xvi.homily-2006-12-24.2026-12-14-spanish-vatican-web"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.benedict-xvi.homily-2011-12-24.2026-12-14-spanish-vatican-web"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.benedict-xvi.homily-2012-01-08.2026-12-14-spanish-vatican-web"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.benedict-xvi.homily-2012-12-24.2026-12-14-spanish-vatican-web"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "edition.benedict-xvi.homily-2013-01-06.2026-12-14-spanish-vatican-web"
+role = "lead"
+states = ["cataloged"]
+context = "Spanish witness registered for this volume by the witness subagent; read and set aside, nothing quoted or paraphrased from it."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-104"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-106"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-107"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-109"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-110"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-111"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-112"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-113"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-114"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-115"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-117"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-118"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."
+
+[[bindings]]
+source_id = "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.christmas-handbook-pc-119"
+role = "lead"
+states = ["cataloged"]
+context = "The English text of the Directory, read before the Spanish was registered; the Spanish text is the witness used."

@@ -1,0 +1,50 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "El tiempo de Navidad: guía para vivir el tiempo que va del nacimiento del Señor a su Bautismo"
+pdfsubject = "Guía para vivir el tiempo de Navidad en las diócesis de los Estados Unidos, desde las primeras Vísperas de la Natividad hasta el Bautismo del Señor, según el Misal Romano, tercera edición, y el Leccionario en español que se usa en el país: el nacimiento de la Cabeza y las manifestaciones del Señor; cómo llegó la Iglesia a celebrar este tiempo; la fiesta, la oración, una regla para el tiempo, el Nacimiento y el hogar, la Navidad en el dolor, y la ley de los días de precepto, de los viernes y del ayuno eucarístico; la Noche Santa y las tres misas, san Esteban, san Juan, los Santos Inocentes, la Sagrada Familia, los últimos días del año, Santa María Madre de Dios, los días de enero, la Epifanía y el Bautismo del Señor, con los Padres de la Iglesia en cada uno; con las lecturas de cada día para todos los años, las oraciones e himnos del tiempo y el calendario en todos sus casos."
+pdfkeywords = 'Navidad, Natividad del Señor, Misal Romano, Leccionario, Estados Unidos, Sagrada Familia, Santa María Madre de Dios, Epifanía, Bautismo del Señor, Padres de la Iglesia, posadas, Día de Reyes'
+title-style = "series-detail"
+series-line = 'Guías Triptych de los tiempos litúrgicos'
+title = 'El tiempo de Navidad'
+subtitle = 'Guía para vivir el tiempo que va del nacimiento del Señor a su Bautismo'
+title-detail = '''\textit{Misal Romano}, tercera edición, y \textit{Leccionario},\\[0.35em]
+según se usan en las diócesis de los Estados Unidos'''
+title-notice = '''Para la ley de la Iglesia y los horarios de su iglesia, sigan a su
+parroquia y su calendario; el apéndice \textit{Fechas, libros y ley} dice en
+qué se apoya esta guía.'''
+body = [
+  'sections/05-a-los-lectores',
+  'sections/10-el-nacimiento-de-la-cabeza',
+  'sections/12-se-dio-a-conocer',
+  'sections/14-historia',
+  'sections/20-celebrar-la-fiesta',
+  'sections/22-oracion',
+  'sections/24-regla',
+  'sections/26-nacimiento-y-hogar',
+  'sections/28-dolor',
+  'sections/29-ley',
+  'sections/30-noche-santa',
+  'sections/31-aurora-y-dia',
+  'sections/32-esteban',
+  'sections/33-juan',
+  'sections/34-inocentes',
+  'sections/35-sagrada-familia',
+  'sections/36-fin-de-ano',
+  'sections/37-madre-de-dios',
+  'sections/38-dias-de-enero',
+  'sections/40-epifania',
+  'sections/42-despues-de-epifania',
+  'sections/44-bautismo',
+]
+apparatus = [
+  'sections/90-lecturas-diarias',
+  'sections/92-oraciones',
+  { source = 'sections/95-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]
