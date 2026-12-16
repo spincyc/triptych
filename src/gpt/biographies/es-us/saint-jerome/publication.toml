@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Jerónimo"
+pdfsubject = "La vida de un presbítero, monje y traductor de la Biblia en Belén"
+title = "San Jerónimo"
+subtitle = "La Biblia en casa de Paula y Eustoquia"
+kind-line = "Biografía histórica y hagiográfica"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+penalties = "strict"
+closing = "plain"
+body = [
+  'sections/00-el-encargo',
+  'sections/01-estridon',
+  'sections/02-el-desierto',
+  'sections/03-damaso',
+  'sections/04-el-aventino',
+  'sections/05-belen',
+  'sections/06-los-libros',
+  'sections/07-los-amigos',
+  'sections/08-hipona',
+  'sections/09-las-perdidas',
+  'sections/10-memoria',
+  'sections/11-el-maestro',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['life-narrative', 'scope-appendix'] },
+  { source = 'sections/91-cronologia', roles = ['chronology-display'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]

@@ -1,0 +1,5 @@
+# La Inmaculada Concepción en el Adviento
+
+Artículo de fe conforme al perfil de artículos, para familias y catequistas de habla española en Estados Unidos. ¿Por qué se proclama la concepción virginal de Jesús el día en que se celebra la concepción de María? ¿Cómo obra María libremente si ha recibido la gracia desde que empezó a existir? El contraste entre dos aclamaciones del mismo Adviento permite plantear juntas las dos preguntas. El argumento comienza en la Visitación y vuelve a la Anunciación a la luz de la definición de 1854, del Concilio Vaticano II y del Catecismo. La distinción entre pecado original y personal tiene un ejemplo familiar.
+
+Rito romano posconciliar en los Estados Unidos, edición del Misal en español de 2018, Adviento de 2026, año litúrgico 2027. La referencia al precepto de la Iglesia latina queda circunscrita al martes 8, sin pronunciarse sobre traslados, causas excusantes ni otras jurisdicciones. Consulta al 15 de diciembre de 2026. No se ofrece un propio, una fórmula de oración, una homilía ni una reconstrucción de la niñez de la Virgen.

@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "evidence-map"
+source = "research/evidence-map.md"
+
+[document]
+type = "article-v1"
+pdftitle = "Los lienzos del sepulcro vacío"
+pdfsubject = "El sudario, el asombro de Pedro y la fe del discípulo amado en la mañana de Pascua"
+title = "Los lienzos del sepulcro vacío"
+subtitle = "Lo que Pedro y el discípulo amado vieron la mañana de Pascua"
+kicker = "Sagrada Escritura"
+subkicker = "San Juan y san Lucas"
+headings = "section"
+emergencystretch = "2.5em"
+closing = "plain"
+
+[document.main]
+body = [
+  'sections/01-la-carrera',
+  'sections/02-el-entierro',
+  'sections/03-el-sudario',
+  'sections/04-creyo',
+  'sections/05-pedro',
+  'sections/06-la-servilleta',
+  'sections/07-la-limosna',
+]
+appendices = [
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

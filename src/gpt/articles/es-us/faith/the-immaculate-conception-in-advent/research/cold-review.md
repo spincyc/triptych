@@ -1,0 +1,10 @@
+# Lectura independiente del 15 de diciembre de 2026
+
+Leí el título, subtítulo, las tres secciones con sus notas completas, el alcance y las cuatro entradas de referencias, incluida la atribución de Lc 1, 38. No hay tablas ni imágenes. Contrasté después las tres secciones y el apartado de alcance del artículo inglés y la auditoría de las lecturas. Las líneas se refieren a sections/ antes de los cambios.
+
+- Registro. En 90-alcance.tex:3 «cayó» hacía sonar la celebración a mera coincidencia de calendario. Añadí el día 13 y la voz de quienes celebramos. Conservé allí los datos de precepto, incluidos los de Hawái, para que el pasaje del pesebre cierre la meditación.
+- Encuadre. En 01-dos-saludos.tex:7 la cuenta de dos proclamaciones podía sonar exhaustiva. Circunscribí la comparación a las dos Misas documentadas. La afirmación de 9 sobre «el primer don» podía sugerir una serie de dones por clasificar. La sustituí por el acto de Cristo que redime a su Madre.
+- Voz católica. En 02-la-madre.tex:7–11 seguía faltando el paso de reconocer mi intriga a pedir la gracia de la reconciliación. Lo añadí y recuperé el lugar de nuestra propia parroquia en la alabanza universal del salmo. En 03-la-promesa.tex:3, la persona que está a nuestro lado hace tangible el plural de Efesios. En 11 restituí en paráfrasis el nudo de Eva según Lumen gentium 56, comprobado en la edición española indicada. La cita de la libre cooperación y el texto de Torres Amat se conservaron intactos.
+- Lectura en voz alta y oportunidades. En 02-la-madre.tex:9 el bautismo sonaba anterior a la explicación de la pérdida. El orden nuevo parte de la inocencia personal del recién nacido. En 03-la-promesa.tex:5 precisé el sexto mes (Lc 1, 36). Entre 13 y 15 volví a la aclamación del cuarto domingo para que el lector pueda rezar con el contraste que abrió la reflexión.
+
+Tras las correcciones releí los dos saludos, la transición entre pecado personal y original, el párrafo de Efesios, la aceptación de la Virgen y el regreso a la liturgia. Se mantienen la promesa de David, el pesebre y la distinción entre la proclamación litúrgica y el texto de estudio.

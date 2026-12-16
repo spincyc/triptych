@@ -1,0 +1,5 @@
+# El canon católico de la Sagrada Escritura
+
+Artículo de fe para familias y catequistas de habla española en los Estados Unidos. El punto de partida es una pregunta que se puede hacer con dos Biblias en casa. ¿Por qué buscar el libro de la Sabiduría entre los libros inspirados si en una de ellas ni siquiera figura en el índice? Se distinguen la inspiración divina, la recepción eclesial y la definición solemne. El Catálogo al final permite volver a la pregunta y encontrar los libros.
+
+Se estudian los siete libros, las secciones griegas de Ester y Daniel, los encuentros con los Evangelios y las cartas apostólicas, los testimonios antiguos a favor y en contra, la oración de la Iglesia, los catálogos y la autoridad de los concilios. Se toman en serio los grados de certeza de las alusiones y de las fechas de composición. La selección de testimonios orientales y occidentales ilustra diferencias concretas sin pretensión de ofrecer la historia de cada Iglesia. Las lecturas actuales se circunscriben a las Misas de difuntos y a dos días de 2026 en el rito romano posconciliar en los Estados Unidos. Consulta hasta el 15 de diciembre de 2026.

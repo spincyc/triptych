@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "El canon católico de la Sagrada Escritura"
+pdfsubject = "Por qué recibimos los setenta y tres libros de la Biblia"
+title = "El canon católico de la Sagrada Escritura"
+subtitle = "Por qué recibimos los setenta y tres libros de la Biblia"
+title-page = "stacked"
+notes = "endnotes"
+notes-title = "Notas"
+closing = "plain"
+
+[document.main]
+body = [
+  'sections/01-una-biblia',
+  'sections/02-la-carta',
+  'sections/03-los-libros-de-israel',
+  'sections/04-siete-libros',
+  'sections/05-ester-y-daniel',
+  'sections/06-las-palabras-de-jesus',
+  'sections/07-los-apostoles',
+  'sections/08-los-padres',
+  'sections/09-la-oracion',
+  'sections/10-los-concilios',
+  'sections/11-una-sola-regla',
+]
+appendices = [
+  '\clearpage',
+  { source = 'sections/12-los-setenta-y-tres', roles = ['canon-list'] },
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]
