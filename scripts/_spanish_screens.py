@@ -204,7 +204,7 @@ VOSOTROS_IRREGULARS = ("sois", "vais", "dais", "veis", "erais", "ibais")
 # `asís` of asir stays refused while `de/en/a Asís` is allowed.)
 NOT_VERBS = frozenset({
     "dieciséis", "veintiséis",
-    "país", "anís", "cutís", "parís", "luís",
+    "país", "anís", "cutís", "parís", "luís", "heraís",
     "maravedís", "adonís", "tamarís", "colibrís",
     "rabís", "israelís", "sefardís", "rubís", "esquís", "maniquís",
     "jabalís", "bisturís", "marroquís", "parchís", "iranís", "iraquís",

@@ -223,7 +223,7 @@ class SpanishVerbForms(SpanishLeaf, unittest.TestCase):
 
     def test_nouns_in_is_are_not_verbs(self):
         self.replace("Pablo da gracias",
-                     "El país espera, como París. En la fiesta de san "
+                     "Heraís nació en el país. En París, en la fiesta de san "
                      "Francisco de Asís, dieciséis de los veintiséis esperan. Pablo da gracias")
         self.assertEqual(self.check("spanish-verb-forms")[0], [])
 
