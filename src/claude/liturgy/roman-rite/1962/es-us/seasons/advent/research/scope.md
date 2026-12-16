@@ -46,14 +46,21 @@ not from the English leaf.
   omission of the Psalm 24 title, which the label states.
 - Fathers: own renderings from the registered Latin or Greek, labelled
   «traducción propia del latín/griego»; recorded in `renderings.toml`.
-  Luis de León in his own Castilian.
+  Luis de León and Teresa of Ávila (poem XI, Silverio 1919) in their own
+  Castilian; the *Directorio sobre la piedad popular y la liturgia* in brief
+  inline quotations from the Holy See's Spanish page (restricted).
 - No Spanish text of the Misal Romano, Leccionario or Liturgia de las Horas;
   no Spanish translation composed for vocal prayer. Latin prayers are printed
   in Latin and explained in Spanish prose; Torres Amat canticles and psalms are
   offered for Spanish vocal prayer.
-- No English witness rendered into Spanish. English sources (Hefele, the
-  Raccolta, Guéranger, the 1966 U.S. statement, the 1889 Manual) are used for
-  facts, rubrics, or the Latin they print.
+- No English witness rendered into Spanish. English sources (the Raccolta,
+  Guéranger, the 1966 U.S. statement, the 1889 Manual, Zimmerman's 1913
+  authenticity list for Teresa) are used for facts, rubrics, attribution or
+  the Latin they print. Councils are cited from their Latin (Mansi for
+  Saragossa, Maassen for Tours and Mâcon).
+- The book does not narrate itself in the body: no "este libro" or chapter
+  syllabus in running prose; cross-references only where the reader is sent
+  to use something (the daily readings, the prayers, the dates appendix).
 - Chant texts: quoted in full only where the text was read (propers.yaml text
   fields, the Breviary, the Vulgate); otherwise named by incipit.
 
@@ -90,12 +97,28 @@ Overlaps and the rules applied in the text:
   (1 Dec): the feast's Mass with commemoration of the Ember day, under the
   particular-only preference of n. 24 as stated in 33; on Sunday IV (30 Nov):
   the Sunday, Thomas not commemorated (nn. 15, 111).
+- Thomas in week III whenever the first Sunday is 1-3 Dec (Ember Saturday,
+  Ember Friday, or the Thursday between); in week IV otherwise. In 1962 the
+  universal II-class feast is preferred to the II-class feria, which is
+  commemorated (n. 24); at his Vespers the feria's commemoration carries the
+  great antiphon O Oriens (privileged commemorations at Vespers, nn. 108-109).
+- 7 December (vigil of the Immaculate Conception): a day of fast and
+  abstinence in 1962 by the decree of 25 July 1957 (AAS 49, 638); no fast
+  when it is Sunday (first Sunday 30 Nov; CIC 1917 c. 1252 §4). No liturgical
+  vigil since 1 January 1956 (Cum nostra hac aetate, tit. II n. 9).
+- 12 December (Our Lady of Guadalupe): no Mass in the 1962 Missal, neither in
+  the Proprium de Sanctis nor among the Masses pro aliquibus locis (typical
+  facsimile read). Sunday III when the first Sunday is 28 Nov; otherwise a
+  feria of week II or III.
 - 24 December on Sunday (first Sunday 3 Dec): the Vigil, first class, replaces
   Sunday IV without commemoration (n. 30).
+- Week IV always runs from Sunday IV (18-24 Dec) to 23 December: its Saturday
+  is always the Vigil, and the Ember days never fall in it.
 - O antiphons 17-23 December by date, whatever the weekday.
 
 Worked year 2026 (in 95): I Vespers Sat 28 Nov; Sunday I 29 Nov; Andrew Mon
-30 Nov; Immaculate Conception Tue 8 Dec; Sunday III 13 Dec; Ember 16, 18,
+30 Nov; Sunday II 6 Dec; vigil fast Mon 7 Dec; Immaculate Conception Tue 8 Dec;
+12 Dec a Saturday; Sunday III 13 Dec; Ember 16, 18,
 19 Dec; Sunday IV 20 Dec (O Clavis David); Thomas Mon 21 Dec; Vigil Thu
 24 Dec. Cross-checked with `tools/calendar-days day --calendar roman-1962`
 for 29 and 30 Nov, 8, 13, 16, 19, 20, 21 and 24 Dec 2026 (output kept in the
@@ -105,15 +128,29 @@ approved calendar and the Ordo decide.
 
 ## Limits
 
-- No 1962 Breviary is held. The 1888 Pustet winter Breviary (pre-1911) is used
-  only for texts the later reforms did not change in the points used (hymns,
-  O antiphons, Alma Redemptoris, first Vespers of Advent, the Isaiah course,
-  the Sunday homily authors), and the text says when a reading belongs to the
-  pre-1960 arrangement (Breviary n. 220).
-- The 1846 Baltimore patronage is cited from its registered record (p. 244);
-  the page was not read for this leaf.
-- Guadalupe: not in the 1962 universal calendar; the text sends readers to the
-  approved diocesan calendar. Posadas and Misa de gallo customs: no registered
-  source; not described.
-- Teresa of Ávila and John of the Cross: no tracked Spanish text used.
-  Spanish translations on vatican.va are restricted and were not quoted.
+- No 1962 Breviary is held. The 1888 Pustet winter Breviary (pre-1911) is the
+  witness for the hymns, O antiphons, Alma Redemptoris, first Vespers of
+  Advent, the Isaiah course, the Sunday homily authors and Jerome's Vigil
+  lesson; that these are unchanged in 1962 is probable but not verified, and
+  the appendix says so. Its general rubrics and the 7 December note are used
+  only as history. The text says when a reading belongs to the pre-1960
+  arrangement (Breviary n. 220); the doubling of antiphons in 1962 rests on
+  Breviary n. 191.
+- U.S. law in 1962: only the universal law is stated as 1962 law (CIC 1917,
+  the 1957 and 1959 decrees). Whether the 1889 *Manual*'s Advent-Friday fast or
+  other U.S. indults still bound in 1962 is not established by any source held;
+  the body gives the 1889 *Manual* as 1889 practice and the appendix states
+  the limit.
+- Guadalupe: no 1962 Mass (verified in the typical facsimile); no 1962
+  particular calendar for U.S. dioceses was consulted, so the text says only
+  that a parish following a particular calendar that includes the feast
+  follows it. Posadas, Christmas novena and misa de gallo: presented from the
+  *Directorio* (nn. 99, 103, 111) without regional forms or dates, which no
+  registered source gives.
+- Pius V and Trent: stated only from the bull *Quo primum* as the 1962
+  typical Missal prints it and from the 1888 Breviary's title page and
+  rubrics; no 1570 Missal Advent witness was read, so the text does not say
+  what the 1570 Advent Masses contained.
+- Teresa of Ávila: poem XI only, from the Silverio 1919 records adopted
+  byte-identical from another lane of the wave (no tracked text of the
+  *Camino* was used). John of the Cross: not used.

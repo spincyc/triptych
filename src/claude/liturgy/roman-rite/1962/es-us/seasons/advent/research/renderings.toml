@@ -9,7 +9,7 @@ language = "es-US"
 # verse with the verse TSV before this record was written. Fathers and other
 # Latin and Greek texts are the handbook's own renderings from the registered
 # original-language witness, labelled «traducción propia del latín/griego».
-# Luis de León is quoted in his own Castilian. No entry rests on an English
+# Luis de León and Teresa of Ávila are quoted in their own Castilian. No entry rests on an English
 # translation, and no Spanish liturgical translation is quoted.
 
 # ---- Scripture: Torres Amat study text ----
@@ -280,6 +280,14 @@ source_id = "artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castel
 locus = "De los nombres de Cristo, «Pimpollo», ed. Onís 1914, vol. 1, pp. 76-77 (OCR lines ~3818-3836)"
 notes = "texto original castellano. Not a translation: Luis de León wrote in Spanish. OCR «He-rra» read as «tierra» against the page context."
 
+[[renderings]]
+key = "teresa-poesia-xi"
+voice = "published-translation"
+language = "es"
+source_id = "passage.teresa-of-avila.poesias.1919-silverio-burgos-tomo-6.poem-xi"
+locus = "Poesías XI, «Al nacimiento de Jesús», ¡Ah, pastores que veláis, ed. Silverio de Santa Teresa, tomo VI (Burgos 1919), pp. 92-93, lines 1-8 and 15-20 of the poem"
+notes = "texto original castellano. Not a translation: Teresa wrote in Spanish. Quoted from the registered checked text exactly, keeping Silverio's spelling (Mirá, Comenzalde); the editor's footnote call (3) after Comenzalde is omitted; lines 9-14 omitted and marked. Attribution: Zimmerman (Stanbrook 1913, p. xviii, no. 11) lists the piece as resting on a fragment of the autograph at Florence."
+
 # ---- Own renderings from the Latin and Greek ----
 
 [[renderings]]
@@ -367,7 +375,37 @@ original_source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1
 original_language = "la"
 original_locus = "In adventu Domini sermo 5, 1 (PL 183)"
 locus = "San Bernardo, Sermones de Adviento 5, 1"
-notes = "The middle coming."
+notes = "The middle coming. The quotation begins at the second sentence (Tertius enim quidam adventus); the sentences on the two visible comings and the two psalm verses on virtus and gloria are omitted and marked; the closing clause «in isto ut dormiamus inter medios cleros» is rendered (cold review 1, ADV-015)."
+
+[[renderings]]
+key = "zaragoza-c4"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.mansi.sacrorum-conciliorum-collectio.florence-1759-tomus-3.tomus-3-coll-633-635"
+original_language = "la"
+original_locus = "Concilium Caesaraugustanum (aera 418), c. IV, Mansi III col. 634, «Viginti & uno die … sed concurrere ad ecclesiam»"
+locus = "Concilio de Zaragoza, canon 4"
+notes = "The Roman dates are rendered literally, with their modern equivalents in square brackets. The anathema clause that follows is not rendered."
+
+[[renderings]]
+key = "macon-c9"
+voice = "own-rendering"
+language = "es"
+original_source_id = "passage.friedrich-maassen.concilia-aevi-merovingici.1893-hannover-mgh-concilia-1.macon-c9"
+original_language = "la"
+original_locus = "Concilium Matisconense a. 583, c. IX, Maassen p. 157, ll. 14-17"
+locus = "Concilio de Mâcon, canon 9"
+notes = "Rendered from Maassen's text; «secunda, quarta et sexta sabbati» rendered as Monday, Wednesday and Friday. Date as Maassen's running head gives it (a. 583)."
+
+[[renderings]]
+key = "jer-mt-1-18"
+voice = "own-rendering"
+language = "es"
+original_source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.ia-djvu-text-3a2a496d"
+original_language = "la"
+original_locus = "Hieronymus, Commentarius in Matthaeum I, on Mt 1:18, as lesson i of Matins of the Vigil of the Nativity, Breviarium Romanum 1888 pp. 174-175, «Quare non de simplici virgine … sed de uxore generatum» (OCR lines ~32669-32694)"
+locus = "San Jerónimo, Comentario a san Mateo I, sobre Mt 1, 18"
+notes = "Read in the tracked OCR of the 1888 Breviary; OCR slips (seciindo, fiigiens, ^gyptum) read as secundo, fugiens, Aegyptum. Whole lesson rendered (cold review 1, ADV-013)."
 
 [[renderings]]
 key = "bern-adv-5-2"

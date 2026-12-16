@@ -1,0 +1,44 @@
+# Cold review
+
+## Review 1
+
+One independent reader, a fresh Claude session with no part in the
+drafting, reviewed the leaf on 2026-12-16 at commit 7b18f088d1 (the lane's
+first commit; the lane was later moved onto a new base without change to the
+leaf). The reader read the series profile and its Spanish paragraph, the
+editorial standard with its es-US section, the Proper of Time profile's
+Spanish text policy, every section of the leaf and its research records.
+
+What the reader tried: recomputed every possible first Sunday (27 November
+to 3 December) and walked each year through the weekly chapters and the
+daily course; read the quoted Bernard, Leo, Gregory and Jerome against the
+registered Latin; read the Latin canons of Saragossa (Mansi III) and Mâcon
+(Maassen, MGH Concilia I) beside the text's account of them; read Luke 2:7
+and 23:53 in the SBL Greek New Testament; compared the Isaiah lesson headings
+with the 1888 Breviary; checked the Baltimore and fast-law statements against
+their bindings; and tried, without success, to read the 1957 vigil-fast
+decree in the registered AAS 49 records.
+
+Verdict: fail, with four blocking and twelve advisory findings. The author
+dispositioned every finding and applied the fixes in one pass.
+
+| Id | Finding | Disposition |
+| --- | --- | --- |
+| ADV-001 (blocking) | Week IV said the Ember days may fall in it; they always follow the third Sunday. | Fixed: «La cuarta semana» names only St Thomas; the dates appendix and scope state that the Ember days never fall in week IV. |
+| ADV-002 (blocking) | The manger and tomb were said to share one Lucan verb; the Greek has two. | Fixed: «Envuelto en pañales» draws the parallel from the action, states that the Greek verbs differ (SBLGNT bound), and makes no verbal claim; the Vulgate-only argument and its binding are gone. |
+| ADV-003 (blocking) | Saragossa c. 4 and Mâcon c. 9 were cited through Hefele's English, and Mâcon dated 581, though the Latin is registered. | Fixed: «Cómo aprendió la Iglesia» renders both canons from Mansi III col. 634 and Maassen p. 157; Mâcon dated 583 as Maassen gives it; Hefele removed from body, references and bindings. |
+| ADV-004 (blocking) | The body narrated the book and its production. | Fixed across the leaf: the cited lines and every other instance (al lector, the three comings, history, prayer, fasting, rule, confession, the four weeks, Ember days, antiphons, Vigil, Bethlehem, swaddling bands, holy night, daily readings); the scope appendix renamed «Fechas, fuentes y límites» and rewritten without the book as subject; the title notice revised. |
+| ADV-005 | The 1888 Breviary was presented as 1962 practice, with one claim stronger than the record. | Fixed: the appendix says the 1888 Breviary was not collated with a 1961-1962 Breviary and that identity is probable but unverified; the body no longer names the 1888 edition except as history; the 1962 doubling of the great antiphons rests on Breviary n. 191. |
+| ADV-006 | Great antiphons: the 1962 rule on a feast left open, and «por primera vez … nombre divino» contradicted the O Adonai note. | Fixed: the 1962 rule for St Thomas stated from nn. 24, 108 and 109; the O Emmanuel note rephrased. |
+| ADV-007 | Guadalupe, the posadas and the misa de gallo underserved. | Fixed: a Guadalupe subsection in week II, with the 1962 Missal checked (no Mass in the Proprium or among the Masses pro aliquibus locis) and Directorio n. 102; a posadas and novena subsection with the great antiphons (nn. 99, 103); the misa de gallo named, with n. 111 and the 1957 and present eucharistic fast; «raíces en España» widened; a 12 December line in the daily course. The Directorio is bound to the Spanish edition already on main, with four new Advent passage records. The posadas' dates and regional forms are not given, because no registered source gives them. |
+| ADV-008 | No women's voices. | Fixed: St Teresa's carol «¡Ah, pastores que veláis» in its Castilian, in «La noche santa», from the Silverio 1919 records adopted byte-identical from another lane of the wave. |
+| ADV-009 | Fast law not carried to what the 1962 worshipper encountered; a 1957 decree unverified. | Fixed: the decree of 25 July 1957 read in AAS 49 p. 638 (OCR and page image); 7 December added to the law, the first and second weeks, the daily course and the appendix; the 1889 Manual kept as 1889 practice, with the 1962 limit stated in the appendix. |
+| ADV-010 | Day course: a week IV Saturday entry that can never apply; 8 December only under week II; no 12 December. | Fixed: the entry removed and its Leo reading moved to 23 December; 7, 8 and 12 December in a dated list. |
+| ADV-011 | Saints lists incomplete for some years. | Fixed: Sabbas added to week I; week II lists every weekday saint possible (4 December omitted because in week II it can only be the Sunday); St Thomas added to week III with the 1962 rule. |
+| ADV-012 | The history jumped from the twelfth century to 1960. | Fixed in part: a new subsection on Trent and Pius V (Quo primum as the 1962 Missal prints it), the pre-1960 Sunday rank and transfer rules and the Immaculate Conception vigil (1888 Breviary), and the 1955 decree; the 1960 paragraph now says that no feast, not even the patron's, displaces an Advent Sunday. Declined in part: what the 1570 Advent Masses contained, because no 1570 Advent witness was read. |
+| ADV-013 | Jerome's question at the Vigil answered with the book's own reasons, including «y que callara». | Fixed: Jerome's four reasons rendered from the 1888 Breviary's lesson; the invented phrase removed. |
+| ADV-014 | Baltimore 1846 stated from an unread record. | Fixed: p. 244 read on the page image; decree I cited with its terms; binding now inspected. |
+| ADV-015 | An unmarked omission inside Bernard, In adventu 5.1. | Fixed: the clause rendered and its source in Ps 67:14 explained. |
+| ADV-016 | Mixed address; Ps 115:3 cited as 116:3; «manual» unexplained; «León nunca». | Fixed: usted throughout, including the title notice; «Sal 115, 3 (116, 12)» with the convention stated in the appendix; the Ambrosian Manuale explained; «En sus sermones de diciembre, León no habla del ayuno solo». |
+
+A second fresh reader verifies the remediation.
