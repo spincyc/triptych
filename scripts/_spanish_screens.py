@@ -390,6 +390,9 @@ def verb_form_problems(where: str, text: str,
         # «asís» of asir. Keep checking the verb outside the place name.
         if hit.group() == "Asís" and re.search(r"\b(?:de|en|a)[\s~]+$", words[:hit.start()]):
             continue
+        # Keep «adís» (adir) distinct from the first word of «Adís Abeba».
+        if hit.group() == "Adís" and re.match(r"[\s~]+Abeba\b", words[hit.end():]):
+            continue
         form = vosotros_form(hit.group(0), words[hit.end():hit.end() + 6])
         if form is None:
             continue

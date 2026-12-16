@@ -231,6 +231,12 @@ class SpanishVerbForms(SpanishLeaf, unittest.TestCase):
         self.replace("Pablo da gracias", "Si os asís a la cruz, Pablo da gracias")
         self.refused("spanish-verb-forms", "'asís'")
 
+    def test_adis_only_in_the_city_name(self):
+        self.replace("Pablo da gracias", "En Adís Abeba, Pablo da gracias")
+        self.assertEqual(self.check("spanish-verb-forms")[0], [])
+        self.replace("Pablo da gracias", "Adís la herencia. Pablo da gracias")
+        self.refused("spanish-verb-forms", "'Adís'")
+
     def test_numerals_and_plurals_in_eis_and_is_are_not_verbs(self):
         self.replace(
             "Pablo da gracias",
