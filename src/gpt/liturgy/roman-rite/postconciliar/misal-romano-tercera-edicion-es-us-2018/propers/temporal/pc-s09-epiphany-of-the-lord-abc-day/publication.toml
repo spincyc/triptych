@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Epifanía del Señor'
+source-line = 'Misal Romano, tercera edición (Estados Unidos, 2018) · Leccionario, n.º 20'
+running-head = 'Epifanía del Señor · Misa del día'
+
+[document.main]
+pdftitle = 'Epifanía del Señor, Misa del día'
+pdfsubject = 'La pregunta de los magos y el rey que libra al pobre. Estudio de la Misa del 3 de enero de 2027'
+subtitle = 'In Epiphania Domini · Misa del día'
+occasion-line = 'Estudio completo · Domingo 3 de enero de 2027 · Año B'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'finding-the-child' },
+  { component = 'kings-in-need' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Epifanía del Señor, Misa del día. Síntesis'
+pdfsubject = 'La pregunta de los magos y el homenaje de los reyes en la Misa del día del 3 de enero de 2027'
+subtitle = 'Lo que los magos buscaban y lo que los reyes necesitaban'
+occasion-line = 'Misa del día · Síntesis · Domingo 3 de enero de 2027 · Año B'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Epifanía del Señor, Misa del día. Homilía'
+pdfsubject = 'Los reyes y los pobres de Dios en la Misa de la Epifanía del 3 de enero de 2027'
+subtitle = 'Lo que le pedimos al niño cuando le llevamos un regalo'
+occasion-line = 'Misa del día · Homilía · Domingo 3 de enero de 2027 · Año B'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
