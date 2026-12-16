@@ -3,7 +3,8 @@
 La edición de GPT sigue las claves, el orden y las variantes del
 [registro posconciliar](../../../../../../../../guidance/liturgy/postconciliar-propers-registry.md).
 Las [autorizaciones de diciembre de 2026](../../../../../../../../guidance/liturgy/propers-production-plan.md)
-abarcan los domingos de Adviento, la Sagrada Familia, la Misa del día de
+abarcan los domingos de Adviento, las cuatro Misas de Navidad, la Sagrada
+Familia, Santa María, Madre de Dios, la Misa del día de
 la Epifanía, el Bautismo del Señor y el II Domingo del Tiempo Ordinario.
 Cada [formulario](formula-dispositions.md) tiene un solo titular para los
 tres ciclos. Las fechas y lecturas se registran por año civil en
@@ -27,8 +28,15 @@ sobre el año litúrgico y sobre el calendario* (NUALC / GNLYC) y la *Ordenació
 de las Lecturas de la Misa* (OLM).
 
 El [registro de derechos](../../../../../../../sources/inventories/liturgical-spanish-us-rights-v1.toml)
-documenta las ediciones y el alcance de la consulta. No se dispone de un
-ejemplar cotejado del Misal de altar en español. La referencia latina se
+documenta las ediciones y el alcance de la consulta. El 16 de diciembre
+de 2026 se consultaron dos muestras del Misal de altar en español para
+los formularios de Navidad y el día octavo. El [índice de Catholic Book
+Publishing](https://b2c-cbp-assets.s3.amazonaws.com/pdfs/9781947070202.pdf#page=2), pp. 5* y 8*, permite localizar los
+formularios y los apéndices. Una página del [Canon romano en la edición
+de Liturgical Press](https://litpress.org/Products/GetSample/4473/9780814644737#page=4), p. 665,
+presenta la mención propia de Navidad y su octava. El cotejo de las
+oraciones del Propio del tiempo en el libro de altar queda pendiente.
+La referencia latina se
 controla con la tercera edición típica de 2002, en reproducción digital
 del [Misal](https://media.musicasacra.com/books/latin_missal2002.pdf),
 SHA-256 `0b458944824d2ee92854b9664f83e553af0342e0b15a9dc14b00e846405523d7`.
