@@ -220,3 +220,19 @@ range, and found chapter 28 no longer thin.
 | PCN4-002 | Attribution slips: (a) Augustine credited with the computation; (b) the Aurelian clause in the book's own voice; (c) Martindale's support credited to Duchesne; (d) the audit's claim that every modern statement comes from Martindale. | Fixed. (a) «San Agustín recoge la creencia de que fue concebido el mismo día en que padeció… y la fecha que la tradición daba a su nacimiento». (b) «cuya fiesta, según el mismo artículo, había llegado…». (c) «El artículo añade que el gusto de la época…», with the Montanist point. (d) The audit now records the basis of «que corría con el nombre de san Juan Crisóstomo» and of the Malachi clause, which are not Martindale's. |
 | PCN4-003 | Two Mt 25 sentences address the healthy and the settled. | Fixed: «A quienes visiten a los enfermos, el Señor les dirá…» and «A quienes reciban al forastero, les dirá también…». |
 | PCN4-004 | A verse-numbering note inside the bereavement passage. | Fixed. The concordance is in the witness label («Torres Amat, 1 Tes 4, 12-13; en el *Leccionario*, 4, 13-14»), and the paragraph begins «El Señor lloró…». |
+
+## Review 5
+
+A fifth independent Claude reader with no part in the writing verified the
+remediation of review 4 on 16 December 2026 at `17c40782a5`: the diff from
+`bf7967acd8`, chapters 14 and 28 in full, and the reference changes. It
+checked Martindale's position against the registered *Catholic
+Encyclopedia* article text, and fetched the general audience of 23 December
+2009 from vatican.va, whose bytes match the registered artifact
+(SHA-256 `16b9ff3c…`, 43,488 bytes). It also checked the Augustine wording
+against the registered *De Trinitate* text, and the new source record's
+restricted rights, which the book's 19-word quotation and one attributed
+paraphrase respect. The content preflight exited 0.
+
+The verdict was **PASS**: PCN4-001 to PCN4-004 VERIFIED, with no new blocking
+or advisory finding. Nothing was changed after this review.

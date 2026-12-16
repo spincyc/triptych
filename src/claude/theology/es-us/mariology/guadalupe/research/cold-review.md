@@ -1,6 +1,7 @@
 # Cold reviews and their remediation — 2026-12-16
 
-Five independent cold reviews were made of this leaf on 16 December 2026.
+Six independent cold reviews were made of this leaf on 16 December 2026;
+the sixth was a fresh verification of the fifth review's remediation.
 
 ## Review 1
 
@@ -369,3 +370,28 @@ century numeral in one heading, `\subsubsection{Los documentos españoles del si
 has no bold small capitals, so native print, in the browser and in the Pages
 gate, refused the heading. No wording changed. Small-capital numerals in the body
 text are unchanged; they print correctly.
+
+## Review 6
+
+### Reviewer and object
+
+A sixth independent Claude reader with no part in the writing verified the
+remediation of review 5 on 16 December 2026: the diff from `ccc48c2e40` to
+`b176e751d1`, §00, §70 from the provincial acts on, §80 and §90 in full, and
+the typographic change above (`9a91feeed7`). It read the 1897 *Historia*,
+vol. II, pp. 310 and 365–367, on the page images of the registered PDF
+(SHA-256 `c17a5bb6…`, rechecked). The content preflight exited 0. The
+verdict was **PASS**: all six GUA5 findings VERIFIED, the canonical answer
+consistent from chapter to chapter, no new blocking finding, two new
+advisory findings.
+
+### Findings and dispositions
+
+| Id | Severity | Finding | Disposition |
+| --- | --- | --- | --- |
+| GUA6-001 | advisory | §80 names «la provincia de Antequera» in its present-tense counsel without the extent it had when its council met, the defect GUA5-005 fixed for the 1899 sees. | Fixed by the coordinator: «…cuyo decreto se conoce sólo por un resumen, en el territorio que la provincia tenía en 1892--1893». No present-day see is named; §70 dates the council 1892–1893. |
+| GUA6-002 | advisory | §80's «Fuera de México, donde no se conoce ley particular» does not disclose that the acts of the 1899 Latin American Plenary Council were sought and not examined (`source-audit.md`). | Fixed by the coordinator: §90's open questions gain «Si el concilio plenario de América Latina, celebrado en Roma en 1899, legisló sobre la aparición. Sus actas no se han examinado, y que fuera de México no se conozca ley particular sobre ella no excluye que ese concilio la diera.» |
+
+The two fixes are advisory-only wording within §80 and §90, checked by the
+coordinator against the verifier's findings; no source, binding or other
+chapter changed.
