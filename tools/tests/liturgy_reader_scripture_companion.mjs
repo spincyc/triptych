@@ -142,9 +142,9 @@ test('legacy loader stays selected-only and same-edition accompaniment makes one
   const production=runtime();
   const loaded=await production.T.fetchFragments(english,[simple]);
   assert.equal(Object.hasOwn(loaded,'companion'),false);
-  assert.deepEqual(production.requests,['src/sources/bibles/douay-rheims/chapters/John/1.json']);
+  assert.deepEqual(production.requests,['src/web/data/bibles.json','src/sources/bibles/douay-rheims/chapters/John/1.json']);
   const same=runtime(); const held=await same.T.fetchFragments(latin,[simple],{scriptureCompanion:companion},bibles);
-  assert.deepEqual(same.requests,['src/sources/bibles/clementine-vulgate/chapters/John/1.json']);
+  assert.deepEqual(same.requests,['src/web/data/bibles.json','src/sources/bibles/clementine-vulgate/chapters/John/1.json']);
   const node=same.T.renderProper(citationProper(simple),latin,held);
   assert.equal(classes(node,'scripture-side').length,1); assert.equal(classes(node,'verse').length,2);
   assert.equal(classes(node,'scripture-pair').length,0);
@@ -167,6 +167,23 @@ test('citation-level pairs retain each edition language numbering witness rights
   assert.equal(classes(node,'proper-name').length,1);
   assert.equal(json(classes(sides[0],'citation')[0]),json(T.renderCitation(simple,latin,loaded.companion.fragments,'vulgate',{showRef:false})));
   assert.equal(json(classes(sides[1],'citation')[0]),json(T.renderCitation(simple,english,loaded.fragments,'vulgate',{showRef:false})));
+});
+
+test('Torres Amat and the named Latin companion show their own words and witnesses',async()=>{
+  const spanish=bibles.find(row=>row.id==='torres-amat');
+  const {node,requests}=await renderedCitation(simple,spanish);
+  const sides=classes(node,'scripture-side');
+  assert.deepEqual(sides.map(side=>side.attrs['data-bible-edition']),[latin.id,spanish.id]);
+  assert.deepEqual(sides.map(side=>side.attrs['data-text-language']),['la','es']);
+  assert.match(sides[0].textContent,/In principio erat Verbum/);
+  assert.match(sides[1].textContent,/En el principio era ya el Verbo/);
+  assert.match(sides[1].textContent,/Torres Amat/);
+  assert.doesNotMatch(sides[1].textContent,/In principio erat Verbum|In the beginning was the Word/);
+  assert.deepEqual(requests.sort(),[
+    'src/sources/bibles/clementine-vulgate/chapters/John/1.json',
+    'src/sources/bibles/torres-amat/chapters/John/1.json',
+    'src/web/data/bibles.json'
+  ]);
 });
 
 test('real KJV Epiphany refusal remains precise beside the held Clementine citation',async()=>{
@@ -304,15 +321,26 @@ test('shared URL helper preserves prayer/Compare peers and semantic place while 
   assert.throws(()=>Actions.scriptureCompanionUrl(location,'douay-rheims'),/Invalid/);
 });
 
-test('default shared loader and Scripture DOM stay byte-identical for non-liturgy callers',{skip:!process.env.TRIPTYCH_SCRIPTURE_BASELINE_ROOT},async()=>{
+test('default shared loader and prior editions stay byte-identical, with Spanish verse labels for Torres Amat',{skip:!process.env.TRIPTYCH_SCRIPTURE_BASELINE_ROOT},async()=>{
   const before=runtime(resolve(process.env.TRIPTYCH_SCRIPTURE_BASELINE_ROOT)),after=runtime();
   for(const edition of bibles) {
     const old=await before.T.fetchFragments(edition,[simple]); const fresh=await after.T.fetchFragments(edition,[simple]);
     assert.equal(JSON.stringify([...fresh.fragments]),JSON.stringify([...old.fragments]),edition.id);
     assert.equal(JSON.stringify(fresh.chapters),JSON.stringify(old.chapters),edition.id);
     assert.equal(Object.hasOwn(fresh,'companion'),false);
-    assert.equal(json(after.T.renderCitation(simple,edition,fresh.fragments,'vulgate')),json(before.T.renderCitation(simple,edition,old.fragments,'vulgate')),edition.id);
-    assert.equal(json(after.T.renderProper(citationProper(simple),edition,fresh.fragments)),json(before.T.renderProper(citationProper(simple),edition,old.fragments)),edition.id);
+    function expected(node) {
+      if (edition.id==='torres-amat') {
+        const labels=classes(node,'visually-hidden').filter(label=>/^(Verse|Versículo) \d+\. $/.test(label.textContent));
+        assert.equal(labels.length,2);
+        labels.forEach((label,index)=>{
+          label.textContent='Versículo '+(index+1)+'. ';
+          label.lang='es';
+        });
+      }
+      return json(node);
+    }
+    assert.equal(json(after.T.renderCitation(simple,edition,fresh.fragments,'vulgate')),expected(before.T.renderCitation(simple,edition,old.fragments,'vulgate')),edition.id);
+    assert.equal(json(after.T.renderProper(citationProper(simple),edition,fresh.fragments)),expected(before.T.renderProper(citationProper(simple),edition,old.fragments)),edition.id);
   }
   assert.deepEqual(after.requests,before.requests);
 });
