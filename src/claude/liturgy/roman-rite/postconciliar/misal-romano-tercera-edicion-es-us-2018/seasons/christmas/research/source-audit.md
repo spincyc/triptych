@@ -74,7 +74,9 @@ Spanish page is recorded in `renderings.toml`.
   page. Law: Latin canons (registered passages), the U.S. decree of 1991 and the
   1966 statement (English, registered, paraphrased in Spanish), Hawaii
   (USCCB calendar note), GIRM 355a (registered), Enchiridion concession 26 §1
-  (Latin page fetched and matched).
+  (Latin page fetched and matched). The rule for two consecutive days of
+  precept rests on cann. 1247 and 1248 §1 alone; no U.S. or Holy See statement
+  on the question is registered, and none is used.
 - **The days (30-44).** Readings and Lectionary numbers: see
   `calendar-verification.md`. Collects named by Latin incipit; the three printed
   in appendix B agree with the 2002 Missal by the registered comparisons. Saints:
@@ -103,7 +105,14 @@ given for Church practice without a witness, and the book's references to
 itself; the term *comites Christi*, for which no witness was found; the claim
 that the image of the flowers passed from the sermon to the hymn; the
 announcement of Easter placed "after the Gospel"; and unwitnessed claims about
-what many parishes do.
+what many parishes do. After cold review 2: the closing maxims, applications
+and inventories of the reader's life that remained (chapters 10, 14, 20, 22,
+24, 26, 28, 30-36, 38 and 40); the Christmas supper, the gifts for the poor
+and the gifts of the Kings, each now told once, and the crib customs no longer
+repeated in chapter 24; Seton's Epiphany of 1805, now told once (chapter 40)
+and only as her January 1805 letter and 1815 note tell it; the claim that the
+Office of the octave days has "sus salmos propios"; and the Office of Readings
+on the morning of 24 December, now stated only for a weekday.
 
 ## Limits
 

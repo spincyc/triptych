@@ -7,7 +7,7 @@
   2002 Missal set them, with the United States transfer of the Epiphany to the
   Sunday from 2 to 8 January and the Monday Baptism when the Epiphany falls on
   7 or 8 January. The morning of 24 December appears only as Advent's last
-  morning; the Presentation (2 February) only as the end of the domestic cycle.
+  morning (the Fourth Sunday of Advent when Christmas is a Monday); the Presentation (2 February) only as the end of the domestic cycle.
 - **Territory.** Latin-rite dioceses of the United States, with Hawaii's
   particular law on holy days noted.
 - **Books.** The *Misal Romano*, tercera edición, for U.S. dioceses (2018); the

@@ -80,3 +80,59 @@ the collects and the Seton material accurate.
 | PCN-016 | The Torres Amat date was inconsistent. | Fixed: "1883--1884" in chapters 05, 95 and 99. |
 | PCN-017 | "Un santo de la tierra de muchos lectores". | Fixed: deleted. |
 | PCN-018 | No `web-edition.toml`. | Declined. The brief forbids the author to edit web-edition inspection stamps, so the decision rests with the coordinator. |
+
+## Review 2
+
+A second independent reviewer, also a fresh Claude reader, read the revised
+leaf on 2026-12-16 at commit `a4e2f05ff0`, read-only. The reviewer used the
+editorial standard, the series profile, the liturgical-text publication policy
+and the evidence records, and formed the new findings before opening the first
+review. All seventeen first-review findings the reviewer was asked to check
+were verified at the text. PCN-018 was left to the coordinator.
+
+**Verdict: fail, with 2 blocking and 7 advisory findings.**
+
+### What the reviewer read and tried
+
+- **Torres Amat.** All 19 block quotations and the inline quotations were
+  compared by script with the registered 1883 verse files. All match.
+- ***Directorio*.** Every number cited was read in the Vatican Spanish text,
+  with the bytes matched to the registered hash. Every quotation is verbatim.
+- **Norms and commentary.** *Normae universales* nn. 7, 32-33 and 35 and the
+  1969 *Commentarius* were checked.
+- **Fathers.**
+  - Nazianzen, Or. 38, 1, 39, 15, 39, 16 and 43, 63, against the PG 36 page
+    images, with the hashes matched.
+  - Thirteen units of Leo, against the PL 54 text.
+  - Augustine, *Sermo* 185, 1 and *Tract. in Io.* 8, 1, 8, 3, 14, 5 and
+    124, 5.
+  - Ambrose, *Exp. Luc.* 2, 55, 58, 59 and 65.
+  - Chrysostom, *Hom. in Mt.* 9, 2.
+  - Fulgentius, *Sermo* 3, 1.
+  - Gregory, *Hom. in Ev.* 8, 1.
+
+  All were found faithful.
+- **Saints.** Neumann and Bessette were checked against the Latin decretal
+  letters, and Seton against the O'Shea payloads.
+- **Collects, calendar and law.** The reviewer checked the collects, the
+  seven-case table, the 2026-27 day list, the canons, the 1991 decree, the
+  1966 statement and Hawaii.
+- **Trials.**
+  - Christmas on a Monday, 2028-29, failed at Sunday 24 December and worked
+    from Christmas onward.
+  - The Epiphany on 8 January, 2033-34, worked throughout.
+- **Gates.** The content-preflight checks were run read-only. All passed.
+
+### Findings and dispositions
+
+| Id | Finding | Disposition |
+| --- | --- | --- |
+| PCN2-001 | When Christmas is a Monday, chapter 30 gave Sunday 24 December a weekday Mass (Lc 1, 67-79), and chapter 29 omitted the Sunday-24/Monday-25 pair. Chapter 29 also gave the Sunday-Christmas case, which is not two days in a row. No dated overlap of the season's start was verified. | Fixed. Chapter 30 gives the weekday Mass of the 24th only for a weekday. When Christmas is a Monday (2028, 2034), it gives the Fourth Sunday of Advent, with its own readings and its own precept. Chapter 29 now names the two real pairs: Christmas on a Saturday with Sunday 26, and Sunday 24 with Christmas on a Monday. For each it gives the Masses that meet each precept, on cann. 1247 and 1248 § 1 only. The Sunday-Christmas sentence is gone. Appendix A states the Office of Readings of the 24th for a weekday only. `calendar-verification.md` now has a dated-overlaps table, with every date resolved by `calendar-days`. |
+| PCN2-002 | Seven closing maxims, a restated quotation and a relatable inventory survived the first sweep. | Fixed. The seven sentences were deleted, and in chapter 20 the *Directorio* n. 109 sentence now ends the paragraph. A second sweep of every paragraph's last sentence removed others of the same classes in chapters 10, 14, 20, 22, 24, 26, 28, 30-36, 38 and 40. It also removed customs told twice: the Christmas supper and the gifts for the poor are now told only in chapter 20, the gifts of the Kings only in chapter 40, and the crib customs only in chapter 26. |
+| PCN2-003 | Metaphors, generalizations and asserted significance in chapters 12, 26, 30 and 31. | Fixed at each place. Chapter 31 has no "dos movimientos" and no "juntas forman un camino". Chapter 12 drops the hemisphere clause and "Los Padres", and names only Augustine. Chapter 30 drops "que se pasa por alto". Chapter 26 keeps only the ox and the ass with Is 1, 3. |
+| PCN2-004 | Seton's Epiphany of 1805 was told twice, and two paraphrases drifted from O'Shea. | Fixed. Chapter 28 ends at her husband's death. Chapter 40 says she read Bourdaloue's sermon for the feast, which, on the Magi's question, concludes that the star of faith, once lost, must be sought where alone it is found; "se preguntó dónde estaba su estrella" is gone. Chapter 32 now reads "una joven que se tenía por miserable en aquella casa, como ella misma se había tenido en Livorno". |
+| PCN2-005 | Appendix C cited Norms n. 7 for the Monday Baptism. | Fixed. Appendix C cites n. 7 after the Epiphany Sunday and "rúbrica del *Misal*" after the Monday Baptism. |
+| PCN2-006 | The heading "La fiesta y el ayuno" is about Friday penance, and the text cited only can. 1251. | Fixed. The heading is now "La fiesta y el viernes", and chapters 20 and 29 cite cann. 1250-1251. |
+| PCN2-007 | "casi todos los años" for the week after the Epiphany. | Fixed. Chapter 42 now says "Cuando la Epifanía cae entre el 2 y el 6 de enero". |
+| PCN2-008 | The Or. 39, 15 block stopped mid-period without a mark. | Fixed. The block ends with [\dots], and `renderings.toml` records the cut. |
+| PCN2-009 | Sermon 36 was listed in the references but not cited. | Fixed. "y 36" was dropped from chapter 99. The Leo binding still lists 36.3 among the units read for context. |

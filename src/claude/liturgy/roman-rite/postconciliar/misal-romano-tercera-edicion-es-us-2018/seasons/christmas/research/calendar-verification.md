@@ -59,6 +59,51 @@ Thursday 7, weekday, Raymond bracketed (215); Friday 8 and Saturday 9 (216,
 217); Sunday 10, Baptism, Year B option (21); Monday 11, first week in
 Ordinary Time (305).
 
+## Dated overlaps
+
+Every overlap the seven cases produce between a fixed date and a Sunday, a
+Friday or another day of precept, added after cold review 2 (PCN2-001). Each
+date was resolved on 2026-12-16 with `tools/calendar-days day --calendar
+postconciliar --date <date>`. The tool is a computed finding aid, not an
+occurrence witness: it emits the Epiphany under both options (6 January and the
+transferred Sunday), leaves coinciding days unranked, and does not carry the
+U.S. proper memorials. The last column names where the book treats each case.
+
+| Date | Day | What coincides | `calendar-days` | In the book |
+|---|---|---|---|---|
+| 24 Dec 2028 (also 2034, and 2023) | Sunday | Fourth Sunday of Advent in the morning, Christmas vigil Mass in the evening; two precepts on consecutive days | `advent-4`, Lectionary A in 2028 and 2034, B in 2023 | ch. 30 (morning of the 24th), ch. 29 (two days in a row), appendix A (the Office of Readings of the 24th stated for a weekday only). The registered USCCB 2024 passage records 24 December 2023 as the Fourth Sunday of Advent (n. 11). |
+| 25 Dec 2028 | Monday | Christmas, of precept | `nativity` | ch. 29 |
+| 31 Dec 2028 | Sunday | Holy Family; St Sylvester not kept | `holy-family`, `saint-sylvester-i-pope` | ch. 36, appendix C |
+| 1 Jan 2029 | Monday | Mary, Mother of God; precept abrogated | `mary-mother-of-god` | ch. 29 (1991 decree) |
+| 7 Jan 2029 | Sunday | Epiphany; St Raymond not kept | `epiphany` (transferred), `saint-raymond-penyafort-priest` | ch. 38, ch. 40 |
+| 8 Jan 2029 | Monday | Baptism, not of precept, one reading before the Gospel | `baptism-of-the-lord` (transferred) | ch. 29, ch. 44, appendices A and C |
+| 9 Jan 2029 | Tuesday | Ordinary Time | `ot-1-tuesday` | appendix C |
+| 24 Dec 2027 | Friday | Advent morning Mass on an ordinary Friday | `advent-december-24` | ch. 29 (Fridays), ch. 30 |
+| 25-26 Dec 2027 | Saturday-Sunday | Christmas, then the Holy Family; St Stephen not kept; two precepts on consecutive days | `nativity`; `holy-family`, `saint-stephen-first-martyr` | ch. 29 (two days in a row), ch. 32 |
+| 1 Jan 2028 | Saturday | Mary, Mother of God; precept abrogated | `mary-mother-of-god` | ch. 29 |
+| 2 Jan 2028 | Sunday | Epiphany; Sts Basil and Gregory not kept | `epiphany` (transferred), `saints-basil-great-gregory-nazianzen-bishops` | ch. 38 |
+| 24 Dec 2033 | Saturday | Advent morning Mass; the evening vigil Mass is already of Christmas, which is the Sunday: one precept | `advent-december-24` | ch. 30 |
+| 30 Dec 2033 | Friday | Holy Family, not of precept, one reading before the Gospel; a feast, not a solemnity, so the Friday is an ordinary Friday | `holy-family` | ch. 29, ch. 35, ch. 36 |
+| 1 Jan 2034 | Sunday | Mary, Mother of God on a Sunday: one precept | `mary-mother-of-god` | ch. 29 |
+| 7 Jan 2034 | Saturday | Weekday of 7 January (Cana); St Raymond optional | `christmas-january-7-transferred-epiphany`, `saint-raymond-penyafort-priest` | ch. 38, appendix A |
+| 8-9 Jan 2034 | Sunday-Monday | Epiphany, then the Baptism on Monday | `epiphany` (transferred); `baptism-of-the-lord` (transferred) | ch. 40, ch. 44, appendix C |
+| 25 Dec 2026 and 1 Jan 2027 | Friday | Solemnities on a Friday: no Friday penance | `nativity`; `mary-mother-of-god` | ch. 20, ch. 29, appendix C |
+| 27 Dec 2026 | Sunday | Holy Family; St John not kept | `holy-family`, `saint-john-apostle-evangelist` | ch. 33, appendix C |
+| 3 Jan 2027 | Sunday | Epiphany; the Holy Name not kept | `epiphany` (transferred), `most-holy-name-jesus` | appendix C |
+| 26 Dec 2031 | Friday | St Stephen on a Friday: Friday penance still asked | `saint-stephen-first-martyr` | ch. 29 |
+| 28 Dec 2031 | Sunday | Holy Family; Holy Innocents not kept | `holy-family`, `holy-innocents-martyrs` | ch. 34 |
+| 4 Jan 2032 | Sunday | Epiphany; St Elizabeth Ann Seton not kept | `epiphany` (transferred) | ch. 38 |
+| 27 Dec 2030 | Friday | St John on a Friday: Friday penance still asked | `saint-john-apostle-evangelist` | ch. 29 |
+| 29 Dec 2030 | Sunday | Holy Family; St Thomas Becket not kept | `holy-family`, `saint-thomas-becket-bishop-martyr` | ch. 36 |
+| 5 Jan 2031 | Sunday | Epiphany; St John Neumann not kept | `epiphany` (transferred) | ch. 38 |
+| 28 Dec 2029 | Friday | Holy Innocents on a Friday: Friday penance still asked | `holy-innocents-martyrs` | ch. 29 |
+| 30 Dec 2029 | Sunday | Holy Family | `holy-family` | ch. 35, ch. 36 |
+| 6 Jan 2030 | Sunday | Epiphany on 6 January under both options; St André Bessette not kept | `epiphany` (both options) | ch. 38, ch. 40 |
+
+Before cold review 2, chapter 30 described the morning of 24 December only as a
+weekday, and chapter 29 gave the Sunday-Christmas case, which is not two days
+in a row, in place of the Monday-Christmas pair. Both were corrected.
+
 ## Lectionary numbers and readings
 
 - Numbers 13-18, 20, 21, 202-205, 212-217 and 696, 698: USCCB 2027.
