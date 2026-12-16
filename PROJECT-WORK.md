@@ -11,10 +11,10 @@ Last reconciled: 2026-12-16.
 
 <!-- promised-deliverable: gpt-es-studies-6-8-escriva-2026-12-16 -->
 
-The local work starts at `f344b44c41`. The request covers 27 GPT studies
+The local work started at `f344b44c41`. The request covers 27 GPT studies
 in U.S. Spanish and a new in-depth life of St. Josemaría Escrivá in both
 English and U.S. Spanish. The [biography catalog](library/biographies.md)
-and the [Spanish library](es/README.md) will list the editions.
+and the [Spanish library](es/README.md) list the editions.
 The 1962 and postconciliar proper guides are outside this work.
 
 Wave 6 covers the two companions to *The Creature Before God*, Tertullian,
@@ -51,8 +51,21 @@ The [Milwaukee history](src/gpt/history/es-us/catholic-parish-histories/01-st-st
 presents conflicting accounts of the first rectors. The
 [Willits history](src/gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits/research/evidence-map.md)
 keeps the 1903 and 1923 dates distinct.
-John Chrysostom and the catalogs, inventory, release records and corpus
-index still require integration.
+
+The life of John Chrysostom identifies the Greek and English divisions
+of the third homily on the statues. All 29 publications now have their
+own evidence, independent review and verified reader conversion. The
+[heresies reference](src/gpt/theology/es-us/heresies/heresies-in-catholic-history/research/corpus-inventory.md)
+includes 123 dossiers and 259 timeline entries. All twelve topic links
+to the Spanish exorcism history resolve to headings in that reader.
+
+The audit counted distinct English work paths across providers outside
+the proper guides. The 27 new Spanish subjects account for every
+selected gap. With the new bilingual life, 79 of 140 have a Spanish
+edition, up from 51 of 139. The remaining 61 are the 37 Latin course
+titles, 14 server-training works and ten pictorial dictionaries.
+The seven catalogs and 29 alpha declarations are in place. The source
+inventory, build, release checks and corpus index remain open.
 
 The [Spanish exorcism audit](src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/research/source-audit.md)
 records two corrections to the English references. In André Jacob's

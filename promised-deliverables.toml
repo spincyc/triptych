@@ -26,7 +26,17 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "wave-7"
   criterion = "Seven U.S. Spanish works comprise both biblical translation histories, the comparison of the Missals and four patristic lives."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/history/es-us/biblical-translations/01-septuagint/publication.toml",
+    "src/gpt/history/es-us/biblical-translations/02-vulgate/publication.toml",
+    "src/gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/publication.toml",
+    "src/gpt/biographies/es-us/saint-ambrose-of-milan/publication.toml",
+    "src/gpt/biographies/es-us/saint-john-chrysostom/publication.toml",
+    "src/gpt/biographies/es-us/saint-gregory-the-great/publication.toml",
+    "src/gpt/biographies/es-us/saint-john-of-damascus/publication.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "wave-8"
@@ -66,7 +76,39 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "review"
   criterion = "Read each of the 29 editions independently, resolve material findings and verify publication sources and reader conversion."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/articles/es-us/faith/against-the-instrumentalists/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/in-defense-of-the-particular/research/cold-review.md",
+    "src/gpt/biographies/es-us/tertullian/research/cold-review.md",
+    "src/gpt/biographies/es-us/origen/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-robert-bellarmine/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/la-salette/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/rue-du-bac/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/ark-of-the-covenant/research/cold-review.md",
+    "src/gpt/theology/es-us/mariology/immaculate-conception/research/cold-review.md",
+    "src/gpt/history/es-us/biblical-translations/01-septuagint/research/cold-review.md",
+    "src/gpt/history/es-us/biblical-translations/02-vulgate/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-ambrose-of-milan/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-john-chrysostom/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-gregory-the-great/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-john-of-damascus/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/reading-metaphysics/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/what-the-church-asks/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/council-missal-and-crisis/research/cold-review.md",
+    "src/gpt/articles/es-us/faith/freemasonry-and-the-catholic-church/research/cold-review.md",
+    "src/gpt/theology/es-us/heresies/heresies-in-catholic-history/research/cold-review.md",
+    "src/gpt/history/es-us/catholic-parish-histories/01-st-stanislaus-milwaukee/research/cold-review.md",
+    "src/gpt/history/es-us/catholic-parish-histories/02-st-anthony-willits/research/cold-review.md",
+    "src/gpt/history/es-us/traditional-priestly-institutes/01-sspx/research/cold-review.md",
+    "src/gpt/history/es-us/traditional-priestly-institutes/02-fssp/research/cold-review.md",
+    "src/gpt/history/es-us/traditional-priestly-institutes/03-icksp/research/cold-review.md",
+    "src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/research/cold-review.md",
+    "src/gpt/biographies/saint-josemaria-escriva/research/cold-review.md",
+    "src/gpt/biographies/es-us/saint-josemaria-escriva/research/cold-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "integration"

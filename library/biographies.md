@@ -2,7 +2,7 @@
 
 [Return to History](history.md)
 
-These lives distinguish contemporary evidence from later tradition.
+These lives distinguish contemporary evidence from later tradition. Within each group, lives follow the approximate order of birth or, where that is unknown, the earliest activity that can be dated.
 
 ## Apostles
 
@@ -35,3 +35,9 @@ These lives distinguish contemporary evidence from later tradition.
 | --- | --- | --- | --- |
 | **Tertullian: The Rhetorician of Carthage and the Cost of Rigor** | [PDF](../pdf/gpt/biographies/tertullian.pdf) · [Read](../web/gpt/biographies/tertullian.html) | [PDF](../pdf/claude/biographies/tertullian.pdf) · [Read](../web/claude/biographies/tertullian.html) | Carthage, apologetics, Christian practice, New Prophecy, transmission, and Catholic reception. |
 | **Origen: Scripture, School, and the Long Trial of a Teacher** | [PDF](../pdf/gpt/biographies/origen.pdf) · [Read](../web/gpt/biographies/origen.html) | [PDF](../pdf/claude/biographies/origen.pdf) · [Read](../web/claude/biographies/origen.html) | Alexandrian formation, teaching, textual scholarship, conflict, survival, and later controversies. |
+
+## Priests and Founders
+
+| Biography | ChatGPT | Focus |
+| --- | --- | --- |
+| **Saint Josemaría Escrivá** | [Read](../web/gpt/biographies/saint-josemaria-escriva.html) | Ministry in Madrid, the founding of Opus Dei, the Spanish Civil War, sanctifying work, the Roman years, controversies and canonization. |

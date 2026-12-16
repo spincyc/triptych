@@ -156,12 +156,12 @@ beside the claims they govern.
 
 ## Catalog order
 
-The biographies library groups lives in this order: Apostles, Church Fathers,
-Doctors of the Church, and Early Christian Writers. Place a subject in the first
-applicable group so that an Apostle who is also received as a Father, or a
-Father who is also a Doctor, appears only once. Within each group, order lives
-chronologically by birth or plausible birth range when known; when birth is
-not recoverable, use the earliest securely dateable biographical activity.
+The biographies library opens with Apostles, followed by Church Fathers,
+Doctors of the Church, Early Christian Writers, and Priests and Founders.
+Place a subject in the first applicable group so that an Apostle who is also
+received as a Father, or a Father who is also a Doctor, appears only once.
+Within each group, order lives by birth date or plausible birth range. When
+birth is unknown, use the earliest securely dated biographical activity.
 State the convention on the library page, preserve uncertainty rather than
 inventing a sorting date, and omit or mark an empty group without disturbing
 the sequence.

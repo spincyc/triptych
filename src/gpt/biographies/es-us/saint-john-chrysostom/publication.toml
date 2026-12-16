@@ -1,0 +1,37 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Juan Crisóstomo"
+pdfsubject = "Vida y predicación de san Juan Crisóstomo en Antioquía, Constantinopla y el destierro"
+title = "San Juan Crisóstomo"
+subtitle = "El predicador y los que se quedaban a escucharlo"
+kind-line = "Biografía histórica y hagiográfica"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+penalties = "strict"
+closing = "plain"
+body = [
+  'sections/01-silencio',
+  'sections/02-antusa',
+  'sections/03-monte',
+  'sections/04-basilio',
+  'sections/05-sinagoga',
+  'sections/06-las-estatuas',
+  'sections/07-mesa',
+  'sections/08-otra-ciudad',
+  'sections/09-eutropio',
+  'sections/10-efeso',
+  'sections/11-encina',
+  'sections/12-vigilia',
+  'sections/13-cartas',
+  'sections/14-memoria',
+]
+appendix = [
+  { source = 'sections/90-alcance', roles = ['life-narrative', 'scope-appendix'] },
+  { source = 'sections/91-cronologia', roles = ['chronology-display'] },
+  { source = 'sections/99-fuentes', roles = ['references'] },
+]
