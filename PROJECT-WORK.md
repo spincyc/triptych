@@ -35,8 +35,15 @@ The first manuscript checkpoint includes seven works in Wave 6, the two
 translation histories, the Missal comparison, John of Damascus, and all
 of Wave 8 except the two parish histories. These twenty studies passed
 scoped document, metadata and web checks after independent reading. The
-remaining nine editions, all catalog entries, inventory and release records
-and the corpus index still require integration.
+[English](src/gpt/biographies/saint-josemaria-escriva/publication.toml)
+and [Spanish](src/gpt/biographies/es-us/saint-josemaria-escriva/publication.toml)
+lives of Escrivá received a second independent reading after expansion
+of the sections on prayer and the history of his published writings.
+Each edition includes 27 chronological entries, 26 grouped references and
+a separate assessment of personal memories, traditions and reception.
+The local TeX proofs ran to 15 pages in English and 16 in Spanish.
+Seven studies and the catalogs, inventory, release records and corpus
+index still require integration.
 
 The [Spanish exorcism audit](src/gpt/history/es-us/catholic-exorcism/01-history-and-current-practice/research/source-audit.md)
 records two corrections to the English references. In André Jacob's

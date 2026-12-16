@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "Saint Josemaría Escrivá"
+pdfsubject = "The founder of Opus Dei and the universal call to holiness"
+title = "Saint Josemaría Escrivá"
+subtitle = "A priest and the work of ordinary days"
+kind-line = "A historical and hagiographic biography"
+penalties = "strict"
+closing = "plain"
+body = [
+  "sections/00-two-addresses",
+  "sections/01-family",
+  "sections/02-visits",
+  "sections/03-students",
+  "sections/04-war",
+  "sections/05-book",
+  "sections/06-rome",
+  "sections/07-women",
+  "sections/08-spain",
+  "sections/09-navarra",
+  "sections/10-death",
+  "sections/11-cause",
+  "sections/12-work",
+]
+appendix = [
+  { source = "sections/90-scope", roles = ["scope-appendix"] },
+  { source = "sections/91-dates", roles = ["chronology-display"] },
+  { source = "sections/99-references", roles = ["references"] },
+]

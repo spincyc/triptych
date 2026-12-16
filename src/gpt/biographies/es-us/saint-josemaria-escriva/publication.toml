@@ -1,0 +1,36 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "biography-v1"
+
+[document.main]
+pdftitle = "San Josemaría Escrivá"
+pdfsubject = "El fundador del Opus Dei y la llamada universal a la santidad"
+title = "San Josemaría Escrivá"
+subtitle = "Un sacerdote y el trabajo de cada día"
+kind-line = "Biografía histórica y hagiográfica"
+series-line = "Triptych. Estudios elaborados con IA sobre la fe, el culto y el derecho católicos"
+penalties = "strict"
+closing = "plain"
+body = [
+  "sections/00-direcciones",
+  "sections/01-familia",
+  "sections/02-visitas",
+  "sections/03-estudiantes",
+  "sections/04-guerra",
+  "sections/05-camino",
+  "sections/06-roma",
+  "sections/07-mujeres",
+  "sections/08-espana",
+  "sections/09-navarra",
+  "sections/10-muerte",
+  "sections/11-causa",
+  "sections/12-trabajo",
+]
+appendix = [
+  { source = "sections/90-alcance", roles = ["scope-appendix"] },
+  { source = "sections/91-cronologia", roles = ["chronology-display"] },
+  { source = "sections/99-fuentes", roles = ["references"] },
+]

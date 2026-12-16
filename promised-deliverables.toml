@@ -24,7 +24,18 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "escriva"
   criterion = "The two full lives cover the historical setting, priesthood, founding and development of Opus Dei, teaching, writings, disputed matters, death, canonization and reception. Each has a chronology and a tradition audit."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/biographies/saint-josemaria-escriva/publication.toml",
+    "src/gpt/biographies/es-us/saint-josemaria-escriva/publication.toml",
+    "src/gpt/biographies/saint-josemaria-escriva/research/chronology.md",
+    "src/gpt/biographies/saint-josemaria-escriva/research/tradition-audit.md",
+    "src/gpt/biographies/saint-josemaria-escriva/research/source-audit.md",
+    "src/gpt/biographies/es-us/saint-josemaria-escriva/research/chronology.md",
+    "src/gpt/biographies/es-us/saint-josemaria-escriva/research/tradition-audit.md",
+    "src/gpt/biographies/es-us/saint-josemaria-escriva/research/source-audit.md",
+  ]
 
   [[deliverables.requirements]]
   id = "review"
