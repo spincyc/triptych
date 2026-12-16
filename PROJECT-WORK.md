@@ -7,6 +7,17 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-20.
 
+## Main integration of the January Sunday guides, 16 December 2026
+
+<!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
+
+The follow-up request covers rebasing the ten reviewed guides, reconciling
+the shared records and pushing the combined work to `origin/main`.
+The first fetch found eighteen commits through `f344b44c41`, including
+the Gemini canon study and the eighteen Spanish publications of Waves
+4A and 5. The earlier checkpoints below identify the original local
+history through `767613a42d`. Integration and publication are pending.
+
 ## Sunday propers through 17 January 2027 in English and Spanish
 
 <!-- promised-deliverable: gpt-sunday-propers-2027-01-17 -->
