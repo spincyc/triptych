@@ -134,6 +134,34 @@ Added on 2026-12-16 in answer to cold review 1 (see `cold-review.md`):
 - Missal 1962 (CMAA facsimile): text-free passage `christmas-es-1962-sabbato-ii-gospel`
   (Saturday Mass II, Gospel Lc 2, 15-20, p. [45]).
 
+Added on 2026-12-16 in answer to cold review 2:
+
+- AAS 52 (1960): checked-transcription artifact
+  `christmas-es-1962-rubricae-review-2-checked-text-371bd542`, read on the microfilm
+  page images (printed pp. 612 and 637), and passages `christmas-es-1962-rgbr-238-a-239`
+  (the Te Deum omitted in the Office of the Season to the vigil of the Nativity
+  inclusive, the third responsory in its place) and `christmas-es-1962-rg-91-iv-classis`
+  (the group heading of the IV class days over row 27, Saturday of St Mary).
+- Missal 1962 (CMAA facsimile): text-free passage
+  `christmas-es-1962-13-ianuarii-rubric` (p. 42: the Holy Family on 13 January when
+  the first Sunday after the Epiphany falls then, with no commemoration of the
+  Baptism or of the Sunday).
+
+Saturday 5 January: the commemoration of St Telesphorus is ordinary (RG 109), and a
+IV class day such as Saturday of St Mary admits two commemorations (RG 111 d), made
+at Lauds and Mass (RG 108); the Missal's entry for 5 January (p. 36) carries no
+exception, and `tools/calendar-days` gives the commemoration for Saturday
+5 January 2030. Sunday 5 January (the Holy Name) is left to the Ordo: RG 17 gives
+the feast the rights of the Sunday it replaces, and RG 111 b admits on a II class
+Sunday only the commemoration of a II class feast, while RG 111 c admits one
+ordinary commemoration on other II class days; the tool gives the commemoration
+for 5 January 2025, but no Ordo was consulted.
+
+The PL 54 numbers of Leo's sermons on the Nativity (I-X = Sermons 21-30; the
+Breviary's first, seventh and ninth = 21, 27 and 29) were read from the sermon
+headings and incipits in the PL 54 OCR text artifact (`ia-djvu-text-581056f8`),
+not on the page images; no Latin is quoted from them.
+
 Before registering these, `src/sources/` on the rebased base was searched for the same
 works: no record of the 1888 vigil lessons, of RG 17 b, RGBR 161-162 or 217-219, of the
 13 January calendar row or of the Saturday Mass Gospel existed, and no record this leaf

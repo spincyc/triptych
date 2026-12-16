@@ -57,3 +57,31 @@ the audit, bindings and renderings were then rebuilt from the revised text.
 | NAV-013 | Appendix A promised a Spanish Gospel every day; 2 January omitted the Gospel. | Accepted. The introduction now says that a Gospel printed on another date is referenced there; 2 January gives Lc 2, 15-20 for the Saturday Mass (checked on the Missal facsimile, p. [45], and registered). |
 | NAV-014 | "El Breviario de 1888 lee…" without saying what the 1962 Office reads; edition and page in captions. | Accepted. Section 22 states the 1962 Matins and the citation policy once; sections 05 and 95 say that "el Breviario" is the 1888 book; the day chapters say where the Breviary places each lesson, and use the past tense where 1962 differs (the Sunday). Captions now give work, locus and office or lesson only; edition and pages are in the references. Leo's sermons keep the Breviary's designation (first, seventh, ninth on the Nativity) rather than the Patrologia numbers. |
 | NAV-015 | "Por la ola de su sangre de Cristo"; the Hadrianum's medial point in running text. | Accepted: "de la sangre de Cristo"; the Hadrianum prayer is now quoted as two separate Latin phrases without the medial point. |
+
+## Review 2
+
+A second independent reviewer, a fresh Claude reader working under the prefix
+NAV2, read the remediated leaf on 2026-12-16 at commit `147576267b`. It had not
+seen the drafting or the first review when it began, and it wrote nothing in the
+checkout. It read the whole publication in `main.tex` order with
+`publication.toml`, `format.tex`, `research/source-audit.md` and the structure of
+`research/renderings.toml`, counted about 27,700 words, kept Christmas 2029
+(Sunday within the octave on 30 December, the Holy Name on 2 January, Saturday
+5 January) and Sunday 27 December 2026 as test days from the book alone, computed
+the section 20 decision list for Christmas 2022–2030, and checked thirty-three
+samples at their witnesses (AAS 52, *Cum nostra*, the 1913 decree, the 1959
+decree, Pustet 1888, PL 38, 54 and 202, the Hadrianum, Onís, Torres Amat).
+
+**Verdict: fail** (one blocking finding). All fifteen findings of review 1 were
+VERIFIED at the text and the witness.
+
+| Id | Finding | Disposition |
+| --- | --- | --- |
+| NAV2-001 | The 1962 vigil was told that its Matins end with the Te Deum, and Lauds were said to follow Matins unconditionally. | Accepted. Section 22 now says that after the last lesson the Te Deum is sung except at the vigil, and that Lauds follow except on Christmas night; its Te Deum paragraph says that the vigil omits it and says the third responsory instead (RGBR 238 a, 239). RGBR 238 a and 239 were transcribed from the AAS 52 microfilm (p. 637) and registered, bound to the Office claims, and cited in the references next to 237. Sweep: the vigil reading in 30 now says that the third responsory follows lesson iii; Christmas Matins (30), the octave days (22, 36), the ferias (39) and the Te Deum in 92 were checked and are correct as they stand. |
+| NAV2-002 | 13 January was called the Commemoration of the Baptism unconditionally; when the Epiphany is a Sunday the Holy Family is kept that day and the Baptism is not. | Accepted. The case is added to the section 20 decision list and to the scope sentence in 95; 12 and 39 now name 13 January only as the end of the season. The Missal rubric of 13 January (p. 42) was read on the facsimile and registered as a text-free passage; RG 17 b was already bound. |
+| NAV2-003 | Three closing sentences survived the earlier sweep (28, 92, and the Advent clause of 22). | Accepted: all three cut; 22 ends on "Con estas Vísperas comienza el tiempo de la Natividad". |
+| NAV2-004 | Bernard: "la lección siguiente" for lesson vi, and *Vide* rendered as a plural. | Accepted: "la lección sexta" and "Mira ahora lo mismo". |
+| NAV2-005 | Leo cited in two numbering systems without a key. | Accepted. The section 10 caption reads "sexto sermón sobre la Natividad, 2"; the references give the PL 54 numbers (Sermon 26 for the sixth; 21, 27 and 29 for the Breviary's first, seventh and ninth; the ten sermons are 21–30), read from the sermon headings and incipits in the PL 54 OCR text. |
+| NAV2-006 | The season boundary and the crib advice were repeated. | Accepted. The boundary and crib sentences are cut from 24 and 28, and the boundary sentence from the head of 39; the one crib reminder is in 39, which refers to section 20 for the boundary. The definitions in 05 (the reader's first orientation) and 20, the 1960 change in the history of 12, and the scope sentence in 95 remain. |
+| NAV2-007 | Residual syllabus narration in 05 and 29. | Accepted. 05 keeps only the reading instructions and the pointers to the appendices; the last sentence of 29's opening paragraph is cut. |
+| NAV2-008 | Saturday 5 January did not say what becomes of St Telesphorus. | Accepted. 20 and appendix A now say that on Saturday 5 January the commemoration is made with St Mary on Saturday: it is ordinary (RG 109), and Saturday of St Mary is a IV class day (RG 91, the group heading over row 27, newly registered) admitting two commemorations (RG 111 d), made at Lauds and Mass (RG 108); the Missal's 5 January entry (p. 36) has no exception. No Ordo was consulted. Appendix A leaves the commemoration on Sunday 5 January (the Holy Name) to the Ordo, because RG 17 gives the feast the Sunday's rights and RG 111 b and c then point different ways. |
