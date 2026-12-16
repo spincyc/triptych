@@ -1,0 +1,47 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = 'Navidad: los doce días del nacimiento del Señor'
+pdfsubject = 'Manual para guardar el tiempo de la Natividad, primera parte del tiempo de Navidad en el rito romano de 1962, desde las primeras Vísperas de la Natividad hasta la Nona del 5 de enero: el misterio del nacimiento y los compañeros de la octava; cómo Roma llegó a celebrar la fiesta, sus tres misas y su octava; una regla para los doce días, la misa y el Oficio, la fiesta y el ayuno de antes y de ahora, la Comunión, y consejo para los hogares, los enfermos, los que están de luto y los que están solos; la Nochebuena, la aurora y el día, san Esteban, san Juan, los santos Inocentes, el domingo infraoctava, el paso del año, la octava, el Santísimo Nombre de Jesús y los días que llevan a la Epifanía; con lecturas para cada día tomadas de los Padres y de fray Luis de León, las oraciones e himnos latinos del tiempo y la ley de entonces y de ahora.'
+pdfkeywords = 'Navidad, Natividad, rito romano de 1962, octava de Navidad, Nochebuena, Misa de Gallo, santos Inocentes, Santísimo Nombre de Jesús, Padres de la Iglesia, Te Deum, Alma Redemptoris Mater'
+title-style = "series-detail"
+series-line = 'Un manual de temporada de Triptych'
+title = 'Navidad'
+subtitle = 'Los doce días del nacimiento del Señor'
+title-detail = '''\textit{Missale Romanum} y \textit{Breviarium Romanum} de 1962\\[0.35em]
+según las \textit{Rubricae Breviarii et Missalis Romani} del 26 de julio de 1960'''
+title-notice = '''Para la ley de la Iglesia y para los oficios de su propia iglesia, sigan
+a su parroquia y su calendario; \textit{Acerca de este libro} dice en qué se apoyan estas páginas.'''
+body = [
+  'sections/05-al-lector',
+  'sections/10-el-nacimiento-de-la-cabeza',
+  'sections/12-historia',
+  'sections/14-los-companeros',
+  'sections/20-una-regla-para-los-doce-dias',
+  'sections/22-misa-y-oficio',
+  'sections/24-fiesta-y-ayuno',
+  'sections/26-comunion',
+  'sections/28-hogares',
+  'sections/29-enfermos-dolientes-y-solos',
+  'sections/30-la-noche-santa',
+  'sections/31-la-aurora-y-el-dia',
+  'sections/32-san-esteban',
+  'sections/33-san-juan',
+  'sections/34-santos-inocentes',
+  'sections/35-domingo-infraoctava',
+  'sections/36-el-paso-del-ano',
+  'sections/37-la-octava',
+  'sections/38-el-santisimo-nombre',
+  'sections/39-hacia-la-epifania',
+]
+apparatus = [
+  'sections/90-lecturas-diarias',
+  'sections/92-oraciones',
+  { source = 'sections/95-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

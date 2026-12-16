@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.jesus-pp150-172-173-checked-940e868f"
+edition_id = "edition.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Luis de León's sixteenth-century Spanish text is public domain worldwide, and Federico de Onís's printed Volume 3 (Madrid, Ediciones de La Lectura, colophon 18 February 1922) is public domain in the United States by publication before 1931 (U.S. Copyright Office, Circular 22). This focused transcription reproduces only Luis de León's dialogue as printed there and adds no authorship; Onís's notes are not reproduced."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/delosnombresdecr03le"
+provenance = "Prepared on 2026-12-14 for the U.S. Spanish 1962 Christmas handbook. Base text: the registered Internet Archive OCR of Volume 3 (artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.ia-ocr-vol-3-54c92be7, physical lines 5618-5645 and 6458-6492), extracted mechanically. Each OCR misreading was corrected by reading Internet Archive's page images of the same scan (https://archive.org/download/delosnombresdecr03le/page/n155_w900.jpg, n177 and n178, printed pp. 150, 172 and 173 by the running folios and by the item's page-number map delosnombresdecr03le_page_numbers.json), fetched with curl; the page images are not retained. The finished file was compared word by word with the OCR extract, and each remaining difference is an OCR error resolved on the image."
+retrieved = "2026-12-14"
+sha256 = "940e868fb8c603108bd490ea56f701baa5fbb874ed0f24b0f7e4f55b951843ce"
+byte_size = 2484
+path = "src/sources/works/luis-de-leon/de-los-nombres-de-cristo/editions/1914-onis-clasicos-castellanos/artifacts/jesus-pp150-172-173-checked-940e868f/texto.txt"
+derived_from = "artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.ia-ocr-vol-3-54c92be7"
+transformation = "One sentence (or the chapter heading) per LF-terminated UTF-8 line, each prefixed by a braced locator giving the printed page. Joined: line wraps, division hyphens and a sentence running across pp. 172-173. Removed: the margin line numbers and the footnote marks. Rendered in ordinary letters: the small capitals of the name JESÚS on pp. 172-173 (written Jesús). Kept as printed: the sixteenth-century spelling of the edition (dezir, assí, proprio, hazer, ay, semejança, fuerças), accents, and pointing. The p. 172 span begins mid-sentence at como diziendo, the clause that follows Onís's italic quotation of Exodus 34, 6-7."
+indexable = true
+encoding = "utf-8"
+notes = "Libro Tercero, chapter Jesús: the opening (p. 150) and the passage on piedad y salud (pp. 172-173). 11 LF-terminated lines."
