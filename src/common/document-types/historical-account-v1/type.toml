@@ -25,7 +25,7 @@ role = "canonical"
 template = "main.template.tex"
 entrypoint = "main.tex"
 fields = ["pdftitle", "pdfsubject", "family-format"]
-optional_fields = { title = "", subtitle = "", description = "", series = "", notes-font = '\small', notes-parskip = "0.45em" }
+optional_fields = { title = "", subtitle = "", description = "", series = "", series-label = "Historical Accounts", notes-title = "Notes", notes-font = '\small', notes-parskip = "0.45em" }
 regions = ["body"]
 optional_regions = ["preamble", "front", "appendices"]
 options = { title-page = "stacked", notes = "none", closing = "metadata" }

@@ -159,15 +159,22 @@
 \newcommand{\rosarythesis}[1]{#1\par}
 \newcommand{\novenaidentity}[1]{\begin{studybox}{\tptwebnovenaidentity}#1\end{studybox}}
 \newcommand{\novenaexamination}[1]{\begin{studybox}{\tptwebnovenaexamination}#1\end{studybox}}
-\newcommand{\claimcheck}[2]{\begin{studybox}{Claim check: #1}#2\end{studybox}}
+\newcommand{\tptwebhistoryclaim}{Claim check:}
+\newcommand{\tptwebhistorywitness}{Witness:}
+\newcommand{\tptwebhistoryfinding}{What it establishes:}
+\newcommand{\tptwebhistorylimit}{Limit:}
+\newcommand{\tptwebhistoryact}{Act or record:}
+\newcommand{\tptwebhistoryresult}{Historical result:}
+\newcommand{\tptwebhistoryboundary}{Boundary:}
+\newcommand{\claimcheck}[2]{\begin{studybox}{\tptwebhistoryclaim{} #1}#2\end{studybox}}
 \newcommand{\recitationcompanionnotice}[1]{%
   \begin{studybox}{\tptwebcompanionnotice}
   \tptwebcompanionstart{} \textit{#1}\tptwebcompanionend
   \end{studybox}}
 \newcommand{\evidenceaxis}[3]{\begin{studyframe}\textbf{\tptwebbioclaim} #1\par\textbf{\tptwebbiowitness} #2\par\textbf{\tptwebbiolimit} #3\end{studyframe}}
-\newcommand{\evidenceframe}[3]{\begin{studyframe}\textbf{Witness:} #1\par\textbf{What it establishes:} #2\par\textbf{Limit:} #3\end{studyframe}}
-\newcommand{\witnessrecord}[3]{\begin{studyframe}\textbf{Witness:} #1\par\textbf{What it establishes:} #2\par\textbf{Limit:} #3\end{studyframe}}
-\newcommand{\statusframe}[3]{\begin{studyframe}\textbf{Act or record:} #1\par\textbf{Historical result:} #2\par\textbf{Boundary:} #3\end{studyframe}}
+\newcommand{\evidenceframe}[3]{\begin{studyframe}\textbf{\tptwebhistorywitness} #1\par\textbf{\tptwebhistoryfinding} #2\par\textbf{\tptwebhistorylimit} #3\end{studyframe}}
+\newcommand{\witnessrecord}[3]{\begin{studyframe}\textbf{\tptwebhistorywitness} #1\par\textbf{\tptwebhistoryfinding} #2\par\textbf{\tptwebhistorylimit} #3\end{studyframe}}
+\newcommand{\statusframe}[3]{\begin{studyframe}\textbf{\tptwebhistoryact} #1\par\textbf{\tptwebhistoryresult} #2\par\textbf{\tptwebhistoryboundary} #3\end{studyframe}}
 \newcommand{\tptwebtextualmovement}{Textual movement:}
 \newcommand{\tptwebprincipalloci}{Principal loci:}
 \newcommand{\tptwebdoctrinalcenter}{Doctrinal center:}

@@ -89,6 +89,8 @@ class RecordTest(unittest.TestCase):
             ("articles", "scripture/john-6-bread-from-heaven"),
             ("devotions", "novenas/00-ascension-to-pentecost-daily-prayer"),
             ("biographies", "saint-peter"),
+            ("history", "biblical-translations/02-vulgate"),
+            ("liturgy/roman-rite/comparative", "two-missals-one-sacrifice"),
         ):
             english, spanish = f"{base}/{work}", f"{base}/es-us/{work}"
             self.assertEqual(languages.edition_locale(spanish), "es-us")
@@ -103,7 +105,7 @@ class RecordTest(unittest.TestCase):
         self.assertEqual(chrome.catalog_page(ES_1962_LEAF, "library/traditional-latin-mass.md"),
                          "es/library/traditional-latin-mass.md")
         self.assertEqual(languages.publication_language("articles/faith/es-us/example"), "en-US")
-        self.assertIsNone(languages.counterpart("history/example", "es-US"))
+        self.assertIsNone(languages.counterpart("curriculums/example", "es-US"))
         self.assertEqual(languages.collection_identity(ES_LEAF), ES_LEAF)
         with self.assertRaises(KeyError):
             languages.counterpart(EN_THEOLOGY_LEAF, "xx-XX")
@@ -144,6 +146,11 @@ class RecordTest(unittest.TestCase):
             ("articles/es-us/faith/four-last-things-01-death", "article-faith"),
             ("articles/es-us/scripture/john-6-bread-from-heaven", "article-scripture"),
             ("biographies/es-us/saint-peter", "biography"),
+            ("history/es-us/biblical-translations/02-vulgate", "history-translation"),
+            ("history/es-us/catholic-parish-histories/02-st-anthony-willits", "history-parish"),
+            ("history/es-us/traditional-priestly-institutes/02-fssp", "history-account"),
+            ("history/es-us/catholic-exorcism/01-history-and-current-practice", "history-account"),
+            ("liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice", "mass-comparison"),
             ("devotions/es-us/novenas/10-our-lady-of-mount-carmel", "novena"),
             ("devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer", "novena-companion"),
         ):
@@ -720,6 +727,9 @@ class PublisherTest(unittest.TestCase):
     def test_localized_readers_keep_their_specific_shelf_and_color(self):
         for leaf, shelf, color in (
             ("theology/es-us/mariology/rosary", "mariology", "rose"),
+            ("history/es-us/biblical-translations/02-vulgate", "historical-accounts", "gold"),
+            ("history/es-us/catholic-exorcism/01-history-and-current-practice", "catholic-exorcism", "green"),
+            ("liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice", "faith", "white"),
             ("articles/es-us/scripture/john-6-bread-from-heaven", "scripture", "gold"),
             ("articles/es-us/faith/catholic-doctrinal-authority", "faith", "white"),
         ):

@@ -3,6 +3,9 @@
 %% format.tex holds its own macros and the preamble region adds any one-line
 %% declaration it needs after them.
 \input{common/preamble}
+%@ if language
+\input{common/language-@{language}}
+%@ end
 \input{@{family-format}}
 %@ input? format
 %@ region preamble

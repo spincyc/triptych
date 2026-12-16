@@ -659,6 +659,8 @@ and no other guidance restates them:
   — placing `es-us/` immediately below the registered collection root
   (`articles/es-us/faith/`, `biographies/es-us/`, `devotions/es-us/novenas/`,
   `liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent`,
+  `history/es-us/biblical-translations/`,
+  `liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice`,
   `liturgy/roman-rite/1962/es-us/seasons/advent`, `theology/es-us/sacraments`,
   `theology/es-us/sacraments-at-a-glance`), while keeping the remaining path
   and any companion suffix unchanged. The postconciliar Ordinary pairs the

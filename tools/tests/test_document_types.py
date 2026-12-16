@@ -406,6 +406,31 @@ class LeafArgumentTests(unittest.TestCase):
 
 
 class RepositoryTypeTests(unittest.TestCase):
+    def test_historical_accounts_localize_the_series_and_listed_endnotes(self):
+        account = types.discover_types(ROOT)["historical-account-v1"]
+
+        def render(document, **labels):
+            leaf = Path(self.enterContext(tempfile.TemporaryDirectory())) / "src/gpt" / document
+            leaf.mkdir(parents=True)
+            (leaf / "generation-metadata.tex").touch()
+            decl = types.Declaration(
+                "gpt", document, leaf, "history-account", account,
+                {"pdftitle": "Historia", "pdfsubject": "Roma", "family-format": "format",
+                 "series": "H-1", **labels},
+                {"main": {"body": [], "notes": "listed"}},
+            )
+            return types.render_edition(decl, "main")[0]
+
+        english = render("history/example")
+        self.assertNotIn(r"\input{common/language-", english)
+        self.assertIn(r"Historical Accounts \textbullet{} H-1", english)
+        self.assertIn(r"\addcontentsline{toc}{section}{Notes}", english)
+
+        spanish = render("history/es-us/example", **{"series-label": "Relatos históricos", "notes-title": "Notas"})
+        self.assertIn(r"\input{common/language-es-us}", spanish)
+        self.assertIn(r"Relatos históricos \textbullet{} H-1", spanish)
+        self.assertIn(r"\addcontentsline{toc}{section}{Notas}", spanish)
+
     def test_every_type_loads_and_every_slot_names_a_projection(self):
         projections = types.discover_projections()
         found = types.discover_types(ROOT)
