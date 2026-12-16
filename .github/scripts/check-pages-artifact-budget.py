@@ -41,7 +41,18 @@ def _fmt_mb(num_bytes: int) -> str:
     return f"{num_bytes / 1_000_000:.2f} MB"
 
 
-def measure_site(site_dir: Path, *, measure_tar_gz: bool = True) -> dict:
+def _tar_gz_size(files) -> int:
+    sink = _CountingSink()
+    # Measure the same level-6 stream for the full site and any projection.
+    with gzip.GzipFile(filename="", mode="wb", fileobj=sink, compresslevel=6, mtime=0) as gz:
+        with tarfile.open(fileobj=gz, mode="w|") as tar:
+            for rel, path in files:
+                tar.add(path, arcname=rel, recursive=False)
+    return sink.count
+
+
+def measure_site(site_dir: Path, *, measure_tar_gz: bool = True,
+                 project_offload: frozenset[str] | None = None) -> dict:
     if not site_dir.is_dir():
         raise ValueError(f"site directory does not exist: {site_dir}")
     total_bytes = 0
@@ -74,17 +85,8 @@ def measure_site(site_dir: Path, *, measure_tar_gz: bool = True) -> dict:
         by_top[top][1] += size
         file_entries.append((rel, path))
 
-    tar_gz_bytes: int | None = None
-    if measure_tar_gz:
-        sink = _CountingSink()
-        # Match actions/upload-pages-artifact's default gzip level (6).
-        with gzip.GzipFile(filename="", mode="wb", fileobj=sink, compresslevel=6, mtime=0) as gz:
-            with tarfile.open(fileobj=gz, mode="w|") as tar:
-                for rel, path in file_entries:
-                    tar.add(path, arcname=rel, recursive=False)
-        tar_gz_bytes = sink.count
-
-    return {
+    tar_gz_bytes = _tar_gz_size(file_entries) if measure_tar_gz else None
+    metrics = {
         "total_bytes": total_bytes,
         "total_files": total_files,
         "largest_path": largest_path,
@@ -92,8 +94,17 @@ def measure_site(site_dir: Path, *, measure_tar_gz: bool = True) -> dict:
         "manifest_bytes": manifest_bytes,
         "checksums_bytes": checksums_bytes,
         "tar_gz_bytes": tar_gz_bytes,
+        "tar_gz_headroom_bytes": COMPRESSED_TAR_GZ_FAIL - tar_gz_bytes if measure_tar_gz else None,
         "by_top": {k: {"files": v[0], "bytes": v[1]} for k, v in sorted(by_top.items(), key=lambda item: -item[1][1])},
     }
+    if project_offload is not None:
+        if not measure_tar_gz:
+            raise ValueError("offload projection requires full archive measurement")
+        # A second measurement is opt-in. The deployment gate always uses the full site.
+        metrics["projected_tar_gz_bytes"] = _tar_gz_size(
+            (name, path) for name, path in file_entries if name not in project_offload
+        )
+    return metrics
 
 
 def evaluate_budget(metrics: dict) -> tuple[list[str], list[str]]:
@@ -167,6 +178,11 @@ def format_summary_markdown(metrics: dict, warnings: list[str], errors: list[str
         f"| `PUBLICATION-MANIFEST.json` | {_fmt_mb(metrics['manifest_bytes'])} | — | {_fmt_mb(MANIFEST_FILE_FAIL)} |",
         f"| `SHA256SUMS` | {_fmt_mb(metrics['checksums_bytes'])} | — | {_fmt_mb(MANIFEST_FILE_FAIL)} |",
         "",
+    ])
+    if metrics.get("tar_gz_bytes") is not None:
+        remaining = COMPRESSED_TAR_GZ_FAIL - metrics["tar_gz_bytes"]
+        lines.extend([f"Compressed archive margin to the hard limit is {_fmt_mb(remaining)}.", ""])
+    lines.extend([
         "### Top-level directory breakdown",
         "",
         "| Directory | Files | Size |",

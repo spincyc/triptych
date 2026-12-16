@@ -2210,6 +2210,33 @@ class PublicAlphaTest(unittest.TestCase):
                 self.tool.verify_output(self.manifest, publications, output, False)
             self.assertEqual(render.call_count, prepared)
 
+    def test_verified_snapshot_consumer_runs_only_after_verification_and_before_recheck(self):
+        publications, output = self.build_verified_artifact()
+        seen = []
+
+        def consume(snapshot, topology):
+            self.assertNotEqual(output.resolve(), snapshot.resolve())
+            self.assertEqual((output / "index.html").read_bytes(), (snapshot / "index.html").read_bytes())
+            self.assertIn("index.html", topology)
+            seen.append(snapshot)
+            (output / "index.html").write_bytes(b"changed")
+            topology.clear()
+
+        with self.assertRaisesRegex(self.tool.ReleaseError, "changed during verification"):
+            self.tool.verify_output(self.manifest, publications, output, False, verified_snapshot=consume)
+        self.assertEqual(len(seen), 1)
+        with self.assertRaisesRegex(self.tool.ReleaseError, "rendered page does not match"):
+            self.tool.verify_output(self.manifest, publications, output, False, verified_snapshot=consume)
+        self.assertEqual(len(seen), 1)
+
+    def test_source_expectations_reject_changed_line_endings(self):
+        publications, output = self.build_verified_artifact()
+        index = output / "index.html"
+        index.write_bytes(index.read_bytes().replace(b"\n", b"\r\n"))
+        self.tool.write_checksums(output)
+        with self.assertRaisesRegex(self.tool.ReleaseError, "rendered page does not match"):
+            self.tool.verify_output(self.manifest, publications, output, False)
+
     def test_prepared_html_is_scoped_to_policy_admissions_routes_and_operation(self) -> None:
         scope = {("gpt", "work")}
         with mock.patch.object(self.tool, "render_source_page", return_value="fresh") as render:
@@ -2221,14 +2248,14 @@ class PublicAlphaTest(unittest.TestCase):
                         ids, preview, {"x": 1} if auth is None else auth
                     )
                     return render_page("README.md", route)
-                self.assertEqual(get(), "fresh")
+                self.assertEqual(get(), digest(b"fresh"))
                 render.assert_not_called()
                 for args in ((set(), False, None, "index.html"), (scope, True, None, "index.html"),
                              (scope, False, {"x": 2}, "index.html"), (scope, False, None, "moved.html")):
-                    self.assertEqual(get(*args), "fresh")
+                    self.assertEqual(get(*args), digest(b"fresh"))
                 self.assertEqual(render.call_count, 4)
             with self.tool.held_repository_inputs():
-                self.assertEqual(get(), "fresh")
+                self.assertEqual(get(), digest(b"fresh"))
             self.assertEqual(render.call_count, 5)
 
     def test_verifier_passes_when_every_site_source_matches_its_approved_hash(
@@ -3124,6 +3151,32 @@ class PublicAlphaTest(unittest.TestCase):
             "web/gpt/review-work.html",
         )
         self.assertNotIn("held-work", entries)
+
+    def test_structure_pack_inspection_checks_privacy_and_exclusions_even_on_invalid_data(self):
+        from _gzip_packs import gzip_bytes
+
+        self.add_unapproved_publication("held-work", "hold")
+        publications, output = self.build_verified_artifact()
+        manifest = "browse/bibles.json"
+        relative = "browse/structure/docs.json.gz"
+        self.write(manifest, b'{"bibles":[{"id":"offered","numbering":"vulgate"}]}')
+        (output / manifest).parent.mkdir(exist_ok=True)
+        (output / relative).parent.mkdir(exist_ok=True)
+        shutil.copyfile(self.root / manifest, output / manifest)
+        for suffix in (b"", b"\xff"):
+            raw = b'{"path":"file:///local","url":"web/gpt/held-work.html"}' + suffix
+            self.write(relative, gzip_bytes(raw))
+            shutil.copyfile(self.root / relative, output / relative)
+            self.tool.write_checksums(output)
+            files = {entry: self.root / entry for entry in (manifest, relative)}
+            with mock.patch.object(self.tool, "web_data_files", return_value=files):
+                with self.assertRaises(self.tool.ReleaseError) as failure:
+                    self.tool.verify_output(self.manifest, publications, output, False)
+            message = str(failure.exception)
+            self.assertIn(f"{relative}: contains local file URL", message)
+            self.assertIn(f"{relative}: advertises excluded publication held-work", message)
+            if suffix:
+                self.assertIn(f"cannot read {relative}", message)
 
     def test_verifier_rejects_an_excluded_web_route_in_copied_json(self) -> None:
         self.add_unapproved_publication("held-work", "hold")
@@ -4629,6 +4682,33 @@ class PublicAlphaTest(unittest.TestCase):
         self.assertIn(".catalogue-propers-3.catalogue-propers-id.catalogue-propers-id-wide tr", css)
         self.assertIn(".catalogue-table-handbooks tbody tr > td[data-label]", css)
         self.assertIn(".section-white .native-print-actions .native-print-actions__download", css)
+
+    def test_page_shares_provider_read_across_shell_and_languages_only_for_that_render(self):
+        self.tool.PAGE_MAP["es/README.md"] = "es/index.html"
+        route = "print/bibles/work.html"
+        page = {"title": "Title", "html": "<h1>Title</h1>"}
+        with self.tool.held_repository_inputs(), mock.patch.object(
+            self.tool, "_manifest_text", wraps=self.tool._manifest_text
+        ) as read:
+            self.tool.render_print_page(route, page, False, {})
+            self.assertEqual(read.call_count, 1)
+            self.tool.MANIFEST_PATH.write_text("{")
+            with self.assertRaisesRegex(self.tool.ReleaseError, "Cannot read"):
+                self.tool.render_print_page(route, page, False, {})
+            self.assertEqual(read.call_count, 2)
+
+    def test_catalogue_link_inventories_are_local_to_each_rewrite(self):
+        route = "web/gpt/work.html"
+        links = "[Read](../web/gpt/work.html)\n[PDF](../pdf/gpt/work.pdf)\n"
+        self.write("src/web/data/bibles.json", b"{}")
+        with (mock.patch.object(self.tool, "web_browser_pages", return_value={}) as browser,
+              mock.patch.object(self.tool, "publication_reader_routes", side_effect=[{route}, set()]) as readers):
+            def rewrite():
+                return self.tool.rewrite_links("library/test.md", "library/test.html", links, {("gpt", "work")})
+            self.assertEqual(rewrite().count(route), 2)
+            self.assertEqual(rewrite().count("print/gpt/work.html"), 2)
+            self.assertEqual(browser.call_count, 2)
+            self.assertEqual(readers.call_count, 2)
 
     def test_print_page_loads_reader_stylesheet_before_native_print_stylesheet(self) -> None:
         page = {

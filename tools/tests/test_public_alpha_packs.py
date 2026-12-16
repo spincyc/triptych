@@ -219,7 +219,31 @@ class PublicAlphaPacksTest(unittest.TestCase):
         output = self.root / "assembled"
         with mock.patch.object(self.tool, "web_browser_pages", return_value={}):
             self.tool.assemble_web_data(output, True, {})
-        self.assertEqual(self.tool.verify_web_data(output), [])
+        import _gzip_packs
+        inspect_pack = mock.Mock()
+        with self.tool.held_repository_inputs():
+            self.tool.web_data_files()  # Source validation has its own independent read.
+            with mock.patch.object(_gzip_packs, "gunzip_bytes", wraps=_gzip_packs.gunzip_bytes) as read:
+                self.assertEqual(self.tool.verify_web_data(output, inspect_pack=inspect_pack), [])
+            compressed_reads = [call for call in read.call_args_list if _gzip_packs.is_gzip(call.args[0])]
+            self.assertEqual(len(compressed_reads), 2)
+            self.assertEqual(inspect_pack.call_count, 2)
+            self.assertEqual({call.args[0] for call in inspect_pack.call_args_list}, {
+                f"browse/structure/catena/apparatus-packs/{apparatus_bucket}.json.gz",
+                f"browse/structure/sources/text-packs/{text_bucket}.json.gz",
+            })
+
+        # Reusing the Catena join's JSON cannot bypass Scripture validation.
+        source_pack = output / f"browse/structure/sources/text-packs/{text_bucket}.json.gz"
+        write_gzip_json(source_pack, {passage_id: {
+            "text": "In principio", "token": "Gen", "loci": {"vulgate": [{"chapter": 0}]},
+        }})
+        errors = self.tool.verify_web_data(output)
+        self.assertTrue(any("invalid chapter for Gen" in error for error in errors), errors)
+        for invalid in (gzip_bytes(b'{"bad": "\xff"}'), gzip_bytes(b'{"bad":'), gzip_bytes(b"{}")[:-1]):
+            source_pack.write_bytes(invalid)
+            errors = self.tool.verify_web_data(output)
+            self.assertTrue(any("cannot read" in error and source_pack.name in error for error in errors), errors)
 
         # Removing the passage text from sources breaks cross-family verification.
         write_gzip_json(

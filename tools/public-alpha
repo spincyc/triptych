@@ -21,10 +21,11 @@ import sys
 import tempfile
 import tomllib
 import unicodedata
+import zlib
 from collections import Counter, defaultdict
 from collections.abc import Callable, Iterable
 from datetime import date, datetime, timedelta, timezone
-from functools import cache, lru_cache
+from functools import cache, cached_property, lru_cache
 from pathlib import Path, PurePosixPath
 from urllib.parse import parse_qsl, unquote, urlencode, urlsplit
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
@@ -633,7 +634,7 @@ def mark_cross_language_links(content: str, output_relative: str, tag: str) -> s
     return HREF_RE.sub(mark, content)
 
 
-def language_counterpart(source_relative: str, output_relative: str, target, trail) -> tuple[str, bool]:
+def language_counterpart(source_relative: str, output_relative: str, target, trail, *, providers=None) -> tuple[str, bool]:
     """Where the language switch sends a reader of this page who picks `target`.
 
     Returns (destination, planned). A chrome page opens its mirror; a
@@ -643,7 +644,7 @@ def language_counterpart(source_relative: str, output_relative: str, target, tra
     language, else that language's home page.
     """
     match = PUBLICATION_PAGE_RE.fullmatch(output_relative)
-    if match and match.group(2) in _reader_providers():
+    if match and match.group(2) in (providers if providers is not None else _reader_providers()):
         provider, leaf = match.group(2), match.group(3)
         other = _site_languages.counterpart(leaf, target.tag)
         if other is not None and other != leaf:
@@ -661,7 +662,7 @@ def language_counterpart(source_relative: str, output_relative: str, target, tra
     return target.prefix + "index.html", True
 
 
-def language_switch(source_relative: str, output_relative: str, tag: str, trail) -> str:
+def language_switch(source_relative: str, output_relative: str, tag: str, trail, *, providers=None) -> str:
     """The header's language switch: works without script, one entry per language."""
     languages = published_languages()
     if len(languages) < 2:
@@ -676,7 +677,8 @@ def language_switch(source_relative: str, output_relative: str, tag: str, trail)
             href = PurePosixPath(output_relative).name
             entries.append(f'<li><a href="{html.escape(href, quote=True)}"{attributes} aria-current="true">{name}</a></li>')
             continue
-        destination, planned = language_counterpart(source_relative, output_relative, language, trail)
+        destination, planned = language_counterpart(source_relative, output_relative, language, trail,
+                                                   providers=providers)
         href = relative_link(output_relative, destination)
         mark = (" " + planned_tag(language.tag)) if planned else ""
         entries.append(f'<li><a href="{html.escape(href, quote=True)}"{attributes}>{name}{mark}</a></li>')
@@ -689,13 +691,13 @@ def language_switch(source_relative: str, output_relative: str, tag: str, trail)
     )
 
 
-def language_alternates(source_relative: str, output_relative: str, tag: str, trail) -> str:
+def language_alternates(source_relative: str, output_relative: str, tag: str, trail, *, providers=None) -> str:
     """Reciprocal `<link rel="alternate" hreflang>` links for non-planned counterparts."""
     languages = published_languages()
     if len(languages) < 2:
         return ""
     match = PUBLICATION_PAGE_RE.fullmatch(output_relative)
-    if match and match.group(2) in _reader_providers():
+    if match and match.group(2) in (providers if providers is not None else _reader_providers()):
         self_context = publication_reader_contexts().get((match.group(2), match.group(3)))
         if self_context is None or self_context["current"]["href"] != output_relative:
             return ""
@@ -706,7 +708,8 @@ def language_alternates(source_relative: str, output_relative: str, tag: str, tr
         if language.tag == tag:
             destination, planned = output_relative, False
         else:
-            destination, planned = language_counterpart(source_relative, output_relative, language, trail)
+            destination, planned = language_counterpart(source_relative, output_relative, language, trail,
+                                                       providers=providers)
             if planned:
                 continue
             has_other = True
@@ -1227,7 +1230,11 @@ def web_edition_record(provider: str, output: str) -> dict:
                 or hashlib.sha256(markdown.encode("utf-8")).hexdigest() != row["markdown_sha256"]):
             raise ReleaseError(f"web edition does not match its index: {provider}/{output}")
         return record
-    return held_source_inventory(f"web-edition:{provider}/{output}", derive)
+    records = held_source_inventory("web-edition-records", dict)
+    key = (provider, output)
+    if key not in records:
+        records[key] = derive()
+    return records[key]
 
 
 def web_edition_key(source_relative: str) -> tuple[str, str] | None:
@@ -1242,7 +1249,12 @@ def source_markdown(source_relative: str) -> str:
     """A page's Markdown: a web reader's from its verified product, else the file."""
     key = web_edition_key(source_relative)
     if key is not None:
-        return web_edition_record(*key)["markdown"]
+        # The writer may have prefetched this record. After consumption its
+        # verified product remains available, but no page needs its decoded
+        # text to stay resident throughout verification.
+        markdown = web_edition_record(*key)["markdown"]
+        held_source_inventory("web-edition-records", dict).pop(key, None)
+        return markdown
     return (ROOT / source_relative).read_text(encoding="utf-8")
 
 
@@ -2373,11 +2385,14 @@ def _is_json_data_path(name: str) -> bool:
     return name.endswith(".json") or name.endswith(".json.gz")
 
 
-def load_json_file(path: Path, label: str) -> object:
+def load_json_file(path: Path, label: str, *, inspect_text: Callable[[str], None] | None = None) -> object:
     from _gzip_packs import gunzip_bytes
     try:
-        return json.loads(gunzip_bytes(path.read_bytes()).decode("utf-8"))
-    except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
+        text = gunzip_bytes(path.read_bytes()).decode("utf-8")
+        if inspect_text is not None:
+            inspect_text(text)
+        return json.loads(text)
+    except (OSError, EOFError, zlib.error, UnicodeError, json.JSONDecodeError, ValueError) as exc:
         raise ReleaseError(f"cannot read {label}: {exc}") from exc
 
 
@@ -6132,6 +6147,29 @@ def filter_catalog(
     )
 
 
+class _LinkRoutes:
+    """Lazy route inventories for one rewrite, with exactly its admitted IDs."""
+
+    def __init__(self, included_ids):
+        self.included_ids = included_ids
+
+    @cached_property
+    def readers(self):
+        return publication_reader_routes(self.included_ids)
+
+    @cached_property
+    def browser(self):
+        return web_browser_pages()
+
+    @cached_property
+    def calendars(self):
+        return set(_calendar_ics.site_calendar_routes())
+
+    @cached_property
+    def reading_plans(self):
+        return set(_reading_plan_ics.site_reading_plan_calendar_routes())
+
+
 def source_to_output(
     source_relative: str,
     output_relative: str,
@@ -6139,6 +6177,7 @@ def source_to_output(
     included_ids: set[tuple[str, str]],
     *,
     document_page: bool = False,
+    routes: _LinkRoutes | None = None,
 ) -> str | None:
     """Resolve one source link to its published route.
 
@@ -6163,6 +6202,8 @@ def source_to_output(
     resolved_text = resolved.as_posix()
 
     destination = PAGE_MAP.get(resolved_text)
+    if routes is None:
+        routes = _LinkRoutes(included_ids)
     native_pdf_request = False
     # A reading page is rendered from browser HTML rather than from a source
     # document, so a link to one matches no entry above and would be dropped as
@@ -6179,7 +6220,7 @@ def source_to_output(
     if destination is None and web_data_manifest_path().is_file():
         if resolved_text in WEB_BROWSER_ENTRANCES:
             destination = f"{resolved_text}/index.html"
-        elif resolved_text in web_browser_pages():
+        elif resolved_text in routes.browser:
             destination = resolved_text
         elif is_unserved_browser_page(resolved_text):
             # Silence here is what hid the defect above, so a link that names a
@@ -6189,7 +6230,7 @@ def source_to_output(
             raise ReleaseError(
                 f"{source_relative} links to {resolved_text}, which is inside a "
                 "served reading directory and is not one of its pages: "
-                + ", ".join(sorted(web_browser_pages()))
+                + ", ".join(sorted(routes.browser))
             )
     if (
         destination is None
@@ -6209,7 +6250,7 @@ def source_to_output(
             CALENDAR_ICS_PAGE_OUTPUT,
         }:
             destination = CALENDAR_ICS_PAGE_OUTPUT
-        elif resolved_text in set(_calendar_ics.site_calendar_routes()):
+        elif resolved_text in routes.calendars:
             destination = resolved_text
     if destination is None and reading_plan_ics_declared():
         if resolved_text in {
@@ -6217,7 +6258,7 @@ def source_to_output(
             READING_PLAN_ICS_PAGE_OUTPUT,
         }:
             destination = READING_PLAN_ICS_PAGE_OUTPUT
-        elif resolved_text in set(_reading_plan_ics.site_reading_plan_calendar_routes()):
+        elif resolved_text in routes.reading_plans:
             destination = resolved_text
     if destination is None and resolved_text in artifact_license_source_paths():
         license_path = ROOT.joinpath(*resolved.parts)
@@ -6228,7 +6269,7 @@ def source_to_output(
         if pdf_match and (pdf_match.group(1), pdf_match.group(2)) in included_ids:
             if document_page:
                 reader = publication_reader_path(pdf_match.group(1), pdf_match.group(2))
-                if reader in publication_reader_routes(included_ids):
+                if reader in routes.readers:
                     destination = reader
                 else:
                     destination = publication_print_path(pdf_match.group(1), pdf_match.group(2))
@@ -6251,7 +6292,7 @@ def source_to_output(
         if page_match and (page_match.group(1), page_match.group(2)) in included_ids:
             destination = resolved_text
             if (resolved_text.startswith("web/")
-                    and resolved_text not in publication_reader_routes(included_ids)):
+                    and resolved_text not in routes.readers):
                 # An output without a reviewed reader has only its print page;
                 # from a catalogue, make native PDF generation the main link.
                 destination = publication_print_path(page_match.group(1), page_match.group(2))
@@ -6366,6 +6407,7 @@ def rewrite_links(
     included_ids: set[tuple[str, str]],
 ) -> str:
     catalogue = is_catalogue_source(source_relative)
+    routes = _LinkRoutes(included_ids)
     tag = page_language(source_relative, output_relative)
     output_lines: list[str] = []
     for line in markdown_text.splitlines():
@@ -6386,7 +6428,7 @@ def rewrite_links(
                 return match.group(0)
             rewritten = source_to_output(
                 source_relative, output_relative, target, included_ids,
-                document_page=catalogue,
+                document_page=catalogue, routes=routes,
             )
             if rewritten is None:
                 restricted_record = re.match(r"^(?:\.\./)*(?:src|guidance)/", target) is not None
@@ -7116,7 +7158,10 @@ def prefetch_reader_markdown() -> None:
         source = "web/" + "/".join(key) + ".md"
         rewritten = rewrite_links(source, publication_reader_path(*key), markdown, included)
         try:
-            prepared[source] = (rewritten, render_markdown(rewritten, ROOT))
+            prepared[source] = (
+                hashlib.sha256(rewritten.encode("utf-8")).digest(),
+                render_markdown(rewritten, ROOT).encode("utf-8"),
+            )
         except MarkdownRenderError as exc:
             raise ReleaseError(str(exc)) from exc
     _HELD_SOURCE_INVENTORIES[-1][(str(ROOT.resolve()), "prepared-reader-markdown")] = prepared
@@ -7128,9 +7173,9 @@ def _page_markdown_html(source_relative: str, markdown_text: str) -> str:
     if source_relative.startswith("web/") and _HELD_SOURCE_INVENTORIES:
         prepared = _HELD_SOURCE_INVENTORIES[-1].get((str(ROOT.resolve()), "prepared-reader-markdown"))
         item = prepared.pop(source_relative, None) if prepared else None
-        if item is not None and item[0] == markdown_text:
+        if item is not None and item[0] == hashlib.sha256(markdown_text.encode("utf-8")).digest():
             require_locked_markdown_dependency()
-            return item[1]
+            return item[1].decode("utf-8")
     return render_markdown(page_body_markdown(source_relative, markdown_text), ROOT)
 
 
@@ -7172,8 +7217,9 @@ def render_page(
     if target is not None:
         from _native_print import reader_action_link
         action = reader_action_link(output_relative, target)
+    providers = _page_providers(output_relative)
     content, reader_head, reader_body = publication_reader_shell(
-        content, output_relative, action=action)
+        content, output_relative, action=action, providers=providers)
     actions = ""
     if action and not reader_head:
         from _native_print import reader_action
@@ -7195,6 +7241,7 @@ def render_page(
         declared_description=(site_strings(tag)["site_description"]
                               if english_source(source_relative) == "README.md" else ""),
         actions=actions,
+        providers=providers,
     )
 
 
@@ -7226,6 +7273,7 @@ def wrap_in_layout(
     declared_robots: str = "",
     content_element: str = "main",
     actions: str = "",
+    providers=None,
 ) -> str:
     """Put one page's content inside the site's chrome.
 
@@ -7291,7 +7339,7 @@ def wrap_in_layout(
     if advertised:
         social += social_meta(output_relative, title, description)
     alternates = (
-        language_alternates(source_relative, output_relative, tag, trail)
+        language_alternates(source_relative, output_relative, tag, trail, providers=providers)
         if advertised
         else ""
     )
@@ -7325,7 +7373,7 @@ def wrap_in_layout(
         "{{NAV_HOME}}": html.escape(strings["nav_home"], quote=False),
         "{{NAV_ABOUT}}": html.escape(strings["nav_about"], quote=False),
         "{{NAV_FEEDBACK}}": html.escape(strings["nav_feedback"], quote=False),
-        "{{LANGUAGE_SWITCH}}": language_switch(source_relative, output_relative, tag, trail),
+        "{{LANGUAGE_SWITCH}}": language_switch(source_relative, output_relative, tag, trail, providers=providers),
         "{{FOOTER_DISCLAIMER}}": html.escape(strings["footer_disclaimer"], quote=False),
         "{{FOOTER_LICENSING}}": licensing,
         "{{FOOTER_PRIVACY}}": html.escape(strings["footer_privacy"], quote=False),
@@ -7851,8 +7899,13 @@ def _reader_providers():
     return previous["providers"]
 
 
+def _page_providers(relative: str):
+    """Read the current declaration once for a page's shell, switch and alternates."""
+    return _reader_providers() if PUBLICATION_PAGE_RE.fullmatch(relative) else None
+
+
 def publication_reader_shell(content: str, relative: str, output_id: str = "", *,
-                             action: str = "") -> tuple[str, str, str]:
+                             action: str = "", providers=None) -> tuple[str, str, str]:
     """Add screen navigation outside the exact canonical content/print parts.
 
     `action` is the page's Generate PDF link: it leads the reader toolbar's
@@ -7863,7 +7916,7 @@ def publication_reader_shell(content: str, relative: str, output_id: str = "", *
     parts = PurePosixPath(relative).parts
     if len(parts) < 3 or parts[0] not in {"web", "print"}:
         return standalone, "", ""
-    if parts[1] not in _reader_providers():
+    if parts[1] not in (providers if providers is not None else _reader_providers()):
         return standalone, "", ""
     provider, separator, leaf = output_id.removeprefix("publication:").partition("/") if output_id else (parts[1], "/", "/".join(parts[2:]).removesuffix(".html"))
     context = publication_reader_contexts().get((provider, leaf)) if separator else None
@@ -7888,12 +7941,14 @@ def publication_reader_shell(content: str, relative: str, output_id: str = "", *
 
 def render_print_page(relative: str, page: dict, preview: bool, authorization: dict,
                       *, actions: str = "") -> str:
-    content, reader_head, reader_body = publication_reader_shell(page["html"], relative, page.get("output_id", ""))
+    providers = _page_providers(relative)
+    content, reader_head, reader_body = publication_reader_shell(
+        page["html"], relative, page.get("output_id", ""), providers=providers)
     rendered = wrap_in_layout(
         relative, relative, page_classes(relative, relative), page["title"],
         breadcrumb(relative, relative), content, preview, authorization,
         head_extra=reader_head + page.get("head_extra", ""), body_extra=page.get("body_extra", "") + reader_body,
-        actions=actions,
+        actions=actions, providers=providers,
     )
     if len(rendered.encode("utf-8")) > PREVIEW_DOCUMENT_LIMIT:
         raise ReleaseError(f"{relative}: print HTML exceeds the existing 1 MB budget")
@@ -9345,7 +9400,8 @@ def verify_catalog_reachability(
 
 
 def verify_web_data(
-    output: Path, pdf_aliases: dict[str, str] | None = None
+    output: Path, pdf_aliases: dict[str, str] | None = None, *,
+    inspect_pack: Callable[[str, str], None] | None = None,
 ) -> list[str]:
     """Compare copied machinery and data with independently validated inputs."""
     expected = web_data_files()
@@ -9410,14 +9466,31 @@ def verify_web_data(
     # the served structure resolves has verse text beside it, in the numbering
     # that edition declares, since the browser ships no numbering logic of its own.
     loci: dict[str, set[tuple[str, int]]] = {}
+    visited: set[Path] = set()
+
+    def read_structure(path: Path, label: str) -> object:
+        # An apparatus or text pack can carry Scripture loci like any other
+        # structure. Feed all consumers of this immutable snapshot in one
+        # pass, retaining neither the expanded text nor the decoded object.
+        inspect_text = None
+        if inspect_pack is not None and path.name.endswith(".json.gz"):
+            relative = path.relative_to(output).as_posix()
+            inspect_text = lambda text: inspect_pack(relative, text)
+        data = load_json_file(path, label, inspect_text=inspect_text)
+        visited.add(path)
+        try:
+            structure_loci(data, loci, offered)
+        except ReleaseError as exc:
+            errors.append(str(exc))
+        return data
+
+    errors.extend(_verify_catena_source_text_packs(data_root, read_structure))
     for path in sorted(
         p for p in (data_root / "structure").rglob("*")
-        if p.is_file() and _is_json_data_path(p.name)
+        if p not in visited and p.is_file() and _is_json_data_path(p.name)
     ):
         try:
-            structure_loci(
-                load_json_file(path, path.relative_to(output).as_posix()), loci, offered,
-            )
+            read_structure(path, path.relative_to(output).as_posix())
         except ReleaseError as exc:
             errors.append(str(exc))
     pack_chapters_cache: dict[tuple[str, str], set[str]] = {}
@@ -9463,17 +9536,16 @@ def verify_web_data(
                 f"{bible_id}: the structure files cite chapters the artifact has no "
                 f"fragment for: {missing[:10]!r} ({len(missing)} in all)"
             )
-    errors.extend(_verify_catena_source_text_packs(data_root))
     return errors
 
 
-def _verify_catena_source_text_packs(data_root: Path) -> list[str]:
+def _verify_catena_source_text_packs(data_root: Path, read_structure=load_json_file) -> list[str]:
     """Prove every packed Catena passage ID resolves in Sources' shared text packs."""
     catena_index_path = data_root / "structure/catena/index.json"
     if not catena_index_path.is_file():
         return []
     try:
-        catena_index = load_json_file(catena_index_path, "structure/catena/index.json")
+        catena_index = read_structure(catena_index_path, "structure/catena/index.json")
     except ReleaseError as exc:
         return [str(exc)]
     if not isinstance(catena_index, dict) or "apparatus_packs" not in catena_index:
@@ -9500,7 +9572,7 @@ def _verify_catena_source_text_packs(data_root: Path) -> list[str]:
     sources_index_path = data_root / "structure/sources/index.json"
     if sources_index_path.is_file():
         try:
-            sources_index = load_json_file(sources_index_path, "structure/sources/index.json")
+            sources_index = read_structure(sources_index_path, "structure/sources/index.json")
         except ReleaseError as exc:
             errors.append(str(exc))
         else:
@@ -9523,7 +9595,7 @@ def _verify_catena_source_text_packs(data_root: Path) -> list[str]:
     for pack_path in sorted(apparatus_dir.glob("*.json.gz")):
         rel = pack_path.relative_to(data_root).as_posix()
         try:
-            entries = load_json_file(pack_path, rel)
+            entries = read_structure(pack_path, rel)
         except ReleaseError as exc:
             errors.append(str(exc))
             continue
@@ -9543,11 +9615,12 @@ def _verify_catena_source_text_packs(data_root: Path) -> list[str]:
                     present = set()
                 else:
                     try:
-                        loaded = load_json_file(target_path, target_rel)
+                        loaded = read_structure(target_path, target_rel)
                         present = {
                             k for k, v in loaded.items()
                             if isinstance(v, dict) and isinstance(v.get("text"), str) and v["text"]
                         } if isinstance(loaded, dict) else set()
+                        del loaded
                     except ReleaseError as exc:
                         errors.append(str(exc))
                         present = set()
@@ -9893,6 +9966,7 @@ def _verify_output_contents(
     output_fd: int,
     preview: bool,
     temporary_parent_fd: int | None = None,
+    verified_snapshot: Callable[[Path, dict[str, os.stat_result]], None] | None = None,
 ) -> None:
     """Capture a held artifact safely, then verify only its immutable copy."""
     topology = _scan_artifact_topology(output_fd)
@@ -9910,14 +9984,17 @@ def _verify_output_contents(
     with _capture_artifact_snapshot(output_fd, topology, temporary_parent_fd) as snapshot:
         try:
             _verify_snapshot_contents(manifest, publications, snapshot, preview)
+            if verified_snapshot is not None:
+                verified_snapshot(snapshot, dict(topology))
         finally:
             _require_artifact_topology_matches(output_fd, topology)
 
 
 def _verification_source_page_renderer(included_ids, preview, authorization, *, prepare=False):
-    """Use only canonical HTML prepared inside this verifier's held source operation."""
+    """Keep only SHA-256 expectations from this verifier's canonical UTF-8 HTML."""
     def render(source, route):
-        return render_source_page(source, route, included_ids, preview, authorization)
+        page = render_source_page(source, route, included_ids, preview, authorization)
+        return hashlib.sha256(page.encode("utf-8")).hexdigest()
 
     retained = held_source_inventory("verified-source-page-expectations", dict)
     if not retained and not prepare:
@@ -10032,9 +10109,7 @@ def _verify_snapshot_contents(
     expected_source_page = _verification_source_page_renderer(included_ids, preview, expected_authorization)
     for source_relative, output_relative in rendered_pages.items():
         html_path = output / output_relative
-        if html_path.is_file() and html_path.read_text(
-            encoding="utf-8", errors="replace"
-        ) != expected_source_page(source_relative, output_relative):
+        if html_path.is_file() and sha256(html_path) != expected_source_page(source_relative, output_relative):
             errors.append(f"{output_relative}: rendered page does not match its approved source")
 
     for figure, source_path in included_web_figures(included_ids).items():
@@ -10202,18 +10277,9 @@ def _verify_snapshot_contents(
     # snapshot. Discard its parsed links and anchors with this verification.
     from _gzip_packs import gunzip_bytes
     parse_html = cache(parsed_html)
-    for path in output.rglob("*"):
-        relative = path.relative_to(output).as_posix()
+
+    def inspect_artifact_text(path: Path, relative: str, text: str) -> None:
         is_gzip_json = path.name.endswith(".json.gz")
-        if (not path.is_file() or (path.suffix not in TEXT_SUFFIXES | {".svg"}
-                and not is_gzip_json
-                and path.name not in {"robots.txt", "SHA256SUMS", "_headers"}
-                and relative not in native_source_texts)):
-            continue
-        if is_gzip_json or (relative in native_source_texts and path.suffix == ".bin"):
-            text = gunzip_bytes(path.read_bytes()).decode("utf-8", errors="replace")
-        else:
-            text = path.read_text(encoding="utf-8", errors="replace")
         privacy_text = public_native_loader_privacy_text(relative, text)
         for literal, pattern, label in privacy_patterns:
             if literal in privacy_text and pattern.search(privacy_text):
@@ -10249,6 +10315,34 @@ def _verify_snapshot_contents(
                     f"{relative}: advertises excluded publication "
                     f"{publication_label(excluded_key, primary)}"
                 )
+
+    inspected_packs: set[str] = set()
+
+    def inspect_pack(relative: str, text: str) -> None:
+        inspect_artifact_text(output / relative, relative, text)
+        inspected_packs.add(relative)
+
+    errors.extend(verify_web_data(output, pdf_aliases, inspect_pack=inspect_pack))
+    # Only an actual inspection above exempts a file from this pass. This
+    # includes unexpected packs, invalid UTF-8, and early manifest failures.
+    for path in output.rglob("*"):
+        relative = path.relative_to(output).as_posix()
+        is_gzip_json = path.name.endswith(".json.gz")
+        if (relative in inspected_packs or not path.is_file() or (path.suffix not in TEXT_SUFFIXES | {".svg"}
+                and not is_gzip_json
+                and path.name not in {"robots.txt", "SHA256SUMS", "_headers"}
+                and relative not in native_source_texts)):
+            continue
+        if is_gzip_json or (relative in native_source_texts and path.suffix == ".bin"):
+            try:
+                text = gunzip_bytes(path.read_bytes()).decode("utf-8", errors="replace")
+            except (OSError, EOFError, zlib.error) as exc:
+                errors.append(f"cannot read {relative}: {exc}")
+                continue
+        else:
+            text = path.read_text(encoding="utf-8", errors="replace")
+        inspect_artifact_text(path, relative, text)
+        del text
 
     robots = (output / "robots.txt").read_text(encoding="utf-8", errors="replace") if (output / "robots.txt").is_file() else ""
     controlled_hosting = requires_unadvertised_controls(expected_authorization)
@@ -10300,7 +10394,6 @@ def _verify_snapshot_contents(
     errors.extend(verify_link_previews(output, preview, expected_authorization))
     errors.extend(verify_links(output, parse_html))
     errors.extend(verify_catalog_reachability(manifest, included, output, parse_html))
-    errors.extend(verify_web_data(output, pdf_aliases))
     checksum_path = output / "SHA256SUMS"
     if not checksum_path.is_file():
         errors.append("artifact is missing SHA256SUMS")
@@ -10316,11 +10409,17 @@ def verify_output(
     publications: dict[tuple[str, str], dict],
     output: Path,
     preview: bool,
+    *,
+    verified_snapshot: Callable[[Path, dict[str, os.stat_result]], None] | None = None,
 ) -> None:
-    """Verify the fixed artifact while holding every parent directory open."""
+    """Verify the fixed artifact while holding every parent directory open.
+
+    The optional consumer may stage data from the verified private copy only.
+    Publication must wait for the topology and source checks to finish.
+    """
     if browser_products_declared() and not _HELD_SOURCE_INVENTORIES:
         with held_repository_inputs():
-            return verify_output(manifest, publications, output, preview)
+            return verify_output(manifest, publications, output, preview, verified_snapshot=verified_snapshot)
     expected = OUTPUT_ROOT / ("preview" if preview else "site")
     if output != expected:
         raise ReleaseError(f"refusing unsafe verification path: {output} is not {expected}")
@@ -10336,6 +10435,7 @@ def verify_output(
                 output_fd,
                 preview,
                 parent_fd,
+                verified_snapshot,
             )
             _require_entry_matches_fd(
                 parent_fd, target, output_fd, OUTPUT_ROOT / target
@@ -10770,6 +10870,8 @@ def _build_site_contents(
 
     included_ids = set(included)
     rendered_pages = {**PAGE_MAP, **included_document_pages(included_ids)}
+    rendered_routes = set(rendered_pages.values())
+    reader_routes = publication_reader_routes(included_ids)
     for source_relative, output_relative in rendered_pages.items():
         writer.text(
             output_relative,
@@ -10785,8 +10887,8 @@ def _build_site_contents(
         writer.copy(path, web_figure_route(figure))
     for provider, leaf in included:
         for relative in (publication_reader_path(provider, leaf), publication_print_path(provider, leaf)):
-            if relative not in rendered_pages.values() and (
-                    relative.startswith("print/") or relative in publication_reader_routes(included_ids)):
+            if relative not in rendered_routes and (
+                    relative.startswith("print/") or relative in reader_routes):
                 writer.text(relative, render_publication_print_page(provider, leaf, relative, preview, authorization))
     for relative, page in source_print_pages().items():
         writer.text(relative, render_source_print_page(relative, page, preview, authorization))
