@@ -27,9 +27,33 @@ in the 1962 Missal. The [Sunday set](#sunday-propers-through-17-january-2027-in-
 covers both dates in both languages. All twelve Holy Family readers
 and their print routes passed the local catalog and page checks.
 
-The sixteen additional studies await production and review. Their shared
-U.S. formularies live under each edition's `temporal/shared/formularies/`.
-The 1962 Christmas guide needs distinct chronology entries for each Mass.
+### Sources and chronology
+
+The [Christmas reading questions](workflows/handoffs/gpt-nativity-propers-2026-12-16/)
+and the appointment records distinguish the evening Vigil from the Masses
+on 25 December. The two U.S. editions have separate registers and shared
+Missal records for Christmas and 1 January. All ten dated entries and the
+thirty corresponding build dependencies were checked.
+
+The source library at `923dbcb6ec` includes 129 new commentary passages
+linked to Psalms, Luke and Titus. The two Spanish altar Missal samples
+identified in `3dfdb0fc1c` establish the index entries and the proper
+insertion in the Roman Canon. Neither contains the pages of the Proper
+of Time for these feasts. The printed Mexican Lectionary remains unchecked.
+The [rights inventory](src/sources/inventories/liturgical-spanish-us-rights-v1.toml)
+continues to govern the use of those texts.
+
+The 1962 Christmas chronology distinguishes the readings of all three
+Masses and the three prayers for St. Anastasia at Dawn. The chronology
+corpus, existing guides and focused tests passed. Two additional source
+tests in `test_missal_source_artifact_integrity.py` fail with the same
+inputs on `4780cabf62`. One expects the former individual file for
+*Postquam Summus Pontifex*. The other expects the Epiphany prayer in
+the table of untranslated orations.
+
+Each study still needs its own research, authorship, independent reviews
+and publication checks. The browser data, binding and index updates
+belong to the collective publication check.
 
 ## Main integration of the January Sunday guides, 16 December 2026
 

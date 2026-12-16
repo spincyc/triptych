@@ -163,11 +163,10 @@ ORIENTATION_TABLE_RECORD = "research/chronology-table.tex"
 # The element keys that carry a Gospel pericope, in any appointed form. Under
 # orientation-v2 only these receive the narrated-event row; v1 gave one to any
 # key beginning `gospel`, which caught the Gospel acclamation. A new key that
-# begins `gospel` must be classified here before v2 will project it.
-GOSPEL_PERICOPE_KEYS = frozenset({
-    "gospel", "gospel-long", "gospel-short",
-    "night-gospel", "dawn-gospel", "day-gospel",
-})
+# begins with `gospel` or ends in `-gospel` must be classified here.
+NATIVITY_FORMS = ("night", "dawn", "day")
+NATIVITY_GOSPELS = frozenset(f"{form}-gospel" for form in NATIVITY_FORMS)
+GOSPEL_PERICOPE_KEYS = frozenset({"gospel", "gospel-long", "gospel-short"}) | NATIVITY_GOSPELS
 NON_PERICOPE_GOSPEL_KEYS = frozenset({"gospel-acclamation"})
 
 # Optional, authored selection of an additional evidence profile to show as a
@@ -694,18 +693,28 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
             f"mass {key}: the calendar cannot resolve this formulary: "
             f"{'; '.join(problems)}"
         )
+    # Calendar form ids distinguish repeated slots, even when their verses
+    # agree. The Christmas leaf names its three Masses in missal order.
+    forms = mass.get("forms") or []
     form_ids = {
-        str(form.get("name") or ""): str(form.get("id") or "")
-        for form in (mass.get("forms") or [])
+        str(form["name"]): str(form["id"])
+        for form in forms
         if isinstance(form, dict) and form.get("name") and form.get("id")
     }
+    nativity = key == "nativitate-domini-octave"
+    if nativity and (len(form_ids) != len(forms) or tuple(form_ids.values()) != NATIVITY_FORMS):
+        raise ChronologyWiringError(f"mass {key}: expected night, dawn and day in order")
     out = []
-    for _label, proper, _provenance in entries:
+    for label, proper, _provenance in entries:
         name = str(proper.get("name") or "")
-        form_id = form_ids.get(str(_label or ""), "") if form_ids else ""
-        key_str = f"{form_id}-{element_key(name)}" if form_id else element_key(name)
-        display_name = f"{name} ({form_id.title()} Mass)" if form_id else name
-        where = f"mass {key} proper {display_name!r}"
+        form_id = form_ids.get(label)
+        slot = element_key(name)
+        if nativity and not form_id:
+            raise ChronologyWiringError(f"mass {key}: unknown form {label!r}")
+        if form_id:
+            slot = f"{form_id}-{slot}"
+            name = f"{form_id.title()} {name}" if nativity else f"{name} ({form_id.title()} Mass)"
+        where = f"mass {key} proper {name!r}"
         refs: list[str] = []
         loci: list[str] = []
         citations: list[Citation] = []
@@ -719,7 +728,7 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
         seen: dict[str, None] = {}
         for locus in loci:
             seen.setdefault(locus, None)
-        out.append((key_str, display_name, tuple(refs), tuple(seen), tuple(citations)))
+        out.append((slot, name, tuple(refs), tuple(seen), tuple(citations)))
     return out
 
 
@@ -1544,7 +1553,8 @@ def annotations(found: Dossier, *, presentation: str | None = None) -> Annotatio
 
         # Gospel dossiers promise both the episode and the text's composition.
         # `composition-only` otherwise makes the first one disappear silently.
-        if element.key == "gospel" and "narrated-event" not in by_relation:
+        if ((element.key == "gospel" or element.key in NATIVITY_GOSPELS)
+                and "narrated-event" not in by_relation):
             has_locus_specific_event = any(
                 claim.relation == "narrated-event"
                 for claim in element.claims
