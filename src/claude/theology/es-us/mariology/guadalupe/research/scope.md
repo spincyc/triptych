@@ -79,6 +79,14 @@ File names, headings and every sentence are new Spanish; the counterpart's
   Spanish, and gives the 1896 council's decrees as reviewed by the
   Congregation of the Council (1898) and put in force in the province
   (1899), from the authentic edition of 1900; §00, §30 and §80 weigh them.
+- After cold review 4: the answer to the central question is stated at two
+  levels everywhere (the Holy See has approved the cult without judging the
+  facts; the 1896 provincial decrees, following Antequera, declared the
+  apparition's historical truth for their province, bound from 19 March
+  1899 in six named dioceses, present force not established). §70 adds the
+  Holy Office's reproof of 1888 and the Antequera council, quotes the
+  decrees in the promulgated Latin and explains the Roman *recognitio* from
+  Wernz; §00, §30, §40, §50, §80 and §90 follow.
 
 ## Method
 

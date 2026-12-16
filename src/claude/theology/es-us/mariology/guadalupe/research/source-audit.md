@@ -63,6 +63,8 @@ the digest of the bytes read.
 | `leo-xiii.perlibenti-quidem.2026-12-16-vatican-it.html-d60167df` | d60167dfdf8e81a1… | 2026-12-16 | restricted / restricted |
 | `anonymous.historia-de-la-aparicion-guadalupe-1897.mexico-la-europa-1897-ia.ia-pdf-c17a5bb6` | c17a5bb6622c8188… | 2026-12-16 | remote / unresolved |
 | `fifth-mexican-provincial-council.acta-et-decreta-1896.mexico-el-catecismo-1900-ia.ia-pdf-fa1155d2` | fa1155d23397a685… | 2026-12-16 | remote / unresolved |
+| `fifth-mexican-provincial-council.acta-et-decreta-1896.mexico-herrero-1899-ia.ia-pdf-d3d6a57d` | d3d6a57daf7ba810… | 2026-12-16 | remote / unresolved |
+| `franz-xaver-wernz.ius-decretalium.prati-giachetti-1915-tomus-ii-pars-2-ia.ia-pdf-da7eb67e` | da7eb67e6bfbed4d… | 2026-12-16 | remote / unresolved |
 | `edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019.parte-segunda-capitulo-cuarto-3758ea00` | 3758ea008f759d83… | 2026-12-14 | restricted / restricted |
 
 ## Passage checks
@@ -314,6 +316,132 @@ the digest of the bytes read.
     pope's joy at the concord («quanta gioia Ci derivi dalla grandissima
     armonia»).
 
+- **Added after cold review 4** (16 December):
+  - *Acta et decreta Concilii Provincialis Mexicani Quinti celebrati an.
+    Dom. MDCCCXCVI*, «Editio secunda melius digesta et notabiliter aucta»,
+    Mexici, apud Herrero Fratres, 1899, Internet Archive item
+    `actaetdecretacon00cath_0` (Princeton Theological Seminary Library
+    copy). The djvu text was
+    fetched (sha256 55acdf7a…, SHA-1 equal to the listing) to find the
+    pages; the PDF was fetched whole (d3d6a57d…, 28,992,766 bytes, SHA-1
+    b8f8b8c4… equal to the listing) and pages were rendered with pdftoppm at
+    200 dpi and read on the images: title page (PDF p. 7); the *Litterae
+    recognitionis ex S. C. Concilii*, dated «die 19 Augusti 1898» (pp.
+    11–13, PDF pp. 15–17); the promulgation decree of 12 October 1898 (pp.
+    15–16, PDF pp. 19–20): «emendationibus ac modificationibus adiectis,
+    supremam perfecerunt illius recognitionem», «Decreta omnia et singula a
+    Patribus Concilii Provincialis Mexicani Quinti lata et ab Apostolica Sede
+    recognita, prout in exemplari Romae typis vaticanis edito continentur»,
+    binding «a proxima die 12 Decembris»; chapter II, *De cultu Beatissimae
+    Virginis Mariae de Guadalupe*, nn. 434–440 (pp. 134–136, PDF pp.
+    138–140): n. 434 «miraculosam … apparitionem, quam constanti et antiqua
+    traditione a maioribus accepimus»; n. 437 «Quoad ipsam vero
+    apparitionem atque miram … Effigiem, vestigia Concilii Antequerensis
+    prementes, sequentia ad memoriam revocare, declarare et statuere
+    duximus»; n. 438 «Mirabilem illam apparitionem quamvis mysterium vel
+    fidei dogma non sit, tamen ut antiquitus probatam, omnique fide
+    dignissimam (quippe quae traditione nunquam interrupta validisque
+    monumentis fulcitur) esse recipiendam ac venerandam. Adeoque patere
+    huius facti veritatem historicam …»; n. 439 on Leo XIII's coronation and
+    *Perlibenti quidem*; n. 440 «Ne quis unquam in hac provincia vel
+    imprudentiae, vel temeritatis, vel audaciae, vel scandali atque
+    impietatis causa ab Apostolica Sede redarguatur, vel summopere
+    reprehendatur eius agendi loquendique modus contra miraculum seu
+    apparitiones Beatissimae Virginis Mariae de Guadalupe, omnino
+    prohibemus, ne quid in contrarium loqui, scribere vel docere ullus
+    praesumat». The 1899 print has «provincia» lowercase at n. 440; the 1900
+    print, «Provincia». The Roman edition of 1898 named in the promulgation
+    was not found and not seen.
+  - The 1900 edition again (already registered): p. 123 (PDF p. 141),
+    n. 434 in both columns, read on the image at 110 dpi; p. 124 (PDF
+    p. 142) at 150 dpi, where the Latin of nn. 437–438 agrees with 1899 and
+    the Spanish of n. 437 reads «siguiendo las huellas del Concilio
+    Antequerense, hemos tenido á bien recordar, declarar y establecer lo
+    siguiente»; the Spanish of n. 440 has no equivalent of «in hac
+    provincia». In the OCR text (not the images): the promulgation decree's
+    footnote, «Por no haber llegado oportunamente los ejemplares del
+    Concilio, un nuevo Edicto difirió indefinidamente la obligación», and
+    the edict's «legítimamente confirmados por la Suprema Autoridad de la
+    Iglesia» and «confirmado por la Santa Sede Apostólica el 19 de Agosto de
+    1898».
+  - Franz Xaver Wernz, *Ius Decretalium*, t. II, *Ius constitutionis
+    Eccles. catholicae*, pars secunda, «Editio tertia emendata et aucta»,
+    Prati, Giachetti, 1915, Internet Archive item `iusdecretaliumad0002wern`
+    (Trent University Library copy). The djvu text
+    was fetched (sha256 5ff70fa0…, SHA-1 equal to the listing) to find the
+    passage; the PDF was fetched whole (da7eb67e…, 44,584,859 bytes, SHA-1
+    e9a80396… equal to the listing) and pages were rendered at 200 dpi and
+    read on the images: title page (PDF p. 7); n. 855, V, pp. 745–746 (PDF
+    pp. 761–762): «Confirmatio Conciliorum provincialium per Rom. Pontificem
+    licet Litteris Apostolicis in forma communi vel etiam specifica dari
+    possit, tamen de iure non necessaria et ex disciplina vigenti ordinarie
+    saltem in forma specifica non conceditur»; the acts «ad Sedem
+    Apostolicam transmittere debet, ut ibidem de more expendantur et
+    recognoscantur» before lawful and valid promulgation; «Quae recognitio
+    est correctio atque censura …»; «sane non efficit, ut decreta Concilii
+    transformentur in decreta pontificia et ad universalem Ecclesiam
+    extendantur, vel ut omnia et singula in actis relata et in decretis
+    statuta, si forte aliqua sint falsa vel invalida, suprema auctoritate
+    approbentur aut valida reddantur; attamen non ita est deprimenda, quasi
+    nihil auctoritatis addat …. Etenim est testimonium authenticum
+    Superioris competentis Concilium rite fuisse convocatum et celebratum
+    neque in decretis correctione facta aliquid reperiri censura dignum.
+    Inde fit, ut decreta illa etsi maneant decreta Concilii, tamen facilius
+    executioni mandentur et ab impugnationibus magis sint immunia». N. 855,
+    VI (promulgation by the metropolitan, pp. 746–747) was read in the OCR
+    text only and is not quoted. This is the witness for GUA4-003.
+  - Pontifical Council for Legislative Texts, nota esplicativa «La natura
+    giuridica e l'estensione della "recognitio" della Santa Sede», 28 April
+    2006, Italian page on vatican.va (sha256 45db6f19…, 26,451 bytes), read
+    locally as text: the recognitio of particular councils since Sixtus V
+    is a careful review of legitimacy and congruity with universal norms,
+    and the norms remain those of the authority that issues them. It agrees
+    with Wernz but postdates the 1898 review and the 1917 Code; it is not
+    cited in the leaf and not registered.
+  - *Historia de la aparición* (1897), vol. II (already registered), read on
+    the page images: pp. 309–311 (PDF pp. 327–329, book II, chapter 16), the
+    bishops' protest of 1887, Leo XIII's order to the Inquisition to examine
+    it, and the circular of Eduardo Sánchez Camacho, bishop of Tamaulipas,
+    published in *La Verdad*, Ciudad Victoria, no. 108, 17 August 1888, with
+    Cardinal Monaco's note of 9 July 1888, «Eminentissimi Domini Cardinales
+    una mecum Inquisitores Generales …… summopere reprehenderunt tuum agendi
+    loquendique modum contra miraculum seu apparitiones B. Mariæ V. de
+    Guadalupe», the bishop's Spanish «han reprendido gravísimamente tu modo
+    de obrar y de hablar contra el milagro ó apariciones de la Santísima
+    Virgen María de Guadalupe», and his retraction dated «C. Victoria, Agosto
+    10 de 1888»; pp. 365–366 (PDF pp. 383–384, chapter 18, at 250 dpi), the
+    first provincial synod of Oaxaca (1893), its acts approved by the
+    Congregation of the Council in 1894 and printed at the Vatican press,
+    and the author's summary of its chapter on the cult of Our Lady of
+    Guadalupe (acts pp. 458–461): the apparition, «en cuya tilma se apareció
+    milagrosamente pintada la Santa Imagen», «dignísima de toda fe», with
+    monuments that demonstrate «la verdad histórica de este hecho
+    prodigioso», and the prohibition «no sea que por causa ó de imprudencia,
+    ó de temeridad ó de audacia, ó de escándalo ó de impiedad, sea reprendido
+    por la suprema Autoridad de la Santa Madre Iglesia», which the author
+    refers to the 1888 decree. The chapter headings were checked in the OCR
+    table of contents.
+  - García Ugarte 2025 (already registered), read in its PDF (PDF page =
+    printed page): cap. II, pp. 138–141 (Sánchez Camacho's printed letter of
+    9 May 1887 and pastoral of 31 December 1887; the bishop of Querétaro's
+    proposal of 19 June 1887; «La Santa Sede no la aprobó [la renuncia],
+    pero sí le envió una notificación, el 9 de julio de 1888, firmada por el
+    cardenal Mónaco (Raffaele), reprendiendo su modo de obrar y de hablar en
+    contra de las apariciones … (Poole, 2006: 65)»; the publication in *La
+    Verdad* of 17 August 1888 and the retraction); introducción, p. 37,
+    n. 9 (the provincial councils of Oaxaca 1892–1893, Mexico 1896, Durango
+    1896–1897, Guadalajara 1896 and Michoacán 1897, after Martínez Ferrer).
+  - Diccionario de Historia de la Iglesia en América Latina (DHIAL), article
+    «Concilios provinciales en el siglo XIX»
+    (https://www.dhial.org/diccionario/index.php?title=CONCILIOS_PROVINCIALES_EN_EL_SIGLO_XIX;
+    sha256 7a01fee2…, 74,124 bytes), read locally as text as a lead for the
+    Antequera acts (*Acta et decreta concilii Antequerensis I*, Rome, Vatican
+    press, 1894) and the later councils. Not cited and not registered.
+  - Searches for the Antequera acts and the 1899 Latin American Plenary
+    Council's acts in Internet Archive metadata found no copy (one candidate
+    item proved to be the Maynooth statutes of 1956). The Durango,
+    Guadalajara and Michoacán councils were not examined.
+
 ## Source-library reconciliation (16 December)
 
 The lane's first round had registered its own Spanish Holy See editions,
@@ -408,6 +536,21 @@ reproduction terms.
   which the leaf now reports with their text; the §90 list no longer
   suggests that Martínez Baracs examined the Escalada codex.
 
+- Fifth round (cold review 4): the leaf's answer to its central question is
+  now the same in every section. Sentences that said «la Iglesia» had not
+  judged the facts, or that the event stayed «en el lugar de la tradición»,
+  are limited to the Holy See and universal law, with the provincial
+  exception named (§00, card, §40, §50, §70, §80). The decrees' force is
+  stated as from 19 March 1899 in six named dioceses, with present force
+  open (§00, card, §30, §70, §80, §90). «No obligaron fuera de ella», «en
+  ninguna otra», «no los hizo ley de la Iglesia universal» and «ningún acto
+  de la Santa Sede le reprocha» were removed: the last overlooked the Holy
+  Office's note of 1888, now reported in §00, §30 and §70. «El más fuerte»
+  became «entre los más fuertes», since Antequera's decree preceded the
+  Mexican one and other councils were not examined. The decrees are quoted
+  in the promulgated Latin, with the 1900 Spanish as the province's
+  translation; the leaf's own voice says «recibir y venerar».
+
 ## Refused or failed fetches
 
 AAS 82 download cut by an HTTP/2 stream reset (retried, full file matching the registered digest); one Leo XIV messages index URL
@@ -420,7 +563,10 @@ jornada.com.mx, historiamexicana.colmex.mx and religionnews.com refused
 automated requests (403) and were not used; Florencia's IIIF images 404.
 Third round: vatican.va's Latin path for *Perlibenti quidem* 404; Internet
 Archive's djvu text of *Historia de la aparición* vol. I returned 500.
-Fourth round: none.
+Fourth round: none. Fifth round: the Google Books volumes API returned 429
+(quota exceeded); the HathiTrust catalog search returned 403; the Spanish
+and other-language versions of the 2006 PCLT note on vatican.va returned
+404. None was used.
 
 ## Incidental exposure
 

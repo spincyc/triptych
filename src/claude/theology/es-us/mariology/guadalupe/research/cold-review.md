@@ -1,6 +1,6 @@
 # Cold reviews and their remediation — 2026-12-16
 
-Three independent cold reviews were made of this leaf on 16 December 2026.
+Four independent cold reviews were made of this leaf on 16 December 2026.
 
 ## Review 1
 
@@ -224,3 +224,81 @@ None declined.
 The verifier's report is the source of the finding summaries above. Each fix
 was checked by the author against the witness named in the disposition. The
 edition was not printed here.
+
+## Review 4
+
+### Reviewer and object
+
+A fourth independent Claude verifier, fresh, with no part in the writing or
+in reviews 1 to 3, checked the leaf on 16 December 2026 at commit
+`92b7c8aff2` (review 3's remediation). It read the whole diff from
+`2a904b6bea`, §00, §70, §80 and §90 in full, §30 and §40 in context, and the
+`research/` records and new source records. It read no author scratch, no
+English `sections/` and no other provider's leaf. It ran the content
+preflight (exit 0), checked the registered digests of the 1900 council
+edition and the 1897 *Historia* against its own fetches, and read the 1900
+edition's title page, pp. V–IX and XI–XIII, nn. 434–440 and 480 and its
+index on the page images and in the OCR text. The verdict was **FAIL**,
+with three blocking and four advisory findings.
+
+### Review 3 findings
+
+All nine GUA3 findings were marked **VERIFIED**; none was found not fixed.
+The verifier matched the 1897 Spanish of the 1894 lessons IV–VI against the
+page images letter for letter, confirmed the 1898–1899 dates, signatories,
+territorial list and quotations on the 1900 page images, and found that the
+1896 declaration García Ugarte quotes after *Testimonios históricos
+guadalupanos* is not in the 1900 volume, as far as its OCR text and index
+can be searched.
+
+### Findings and dispositions
+
+The failure was that the leaf's answer to its central question (what has
+competent authority decided about the events of 1531, and what does it
+oblige?) differed from section to section after the council's decrees were
+found. The answer is now one, stated in §00, on the status card, in §30,
+§70 and §80, and in `corpus-status.md`: the Holy See has approved the cult
+and has not judged the facts; the Fifth Mexican Provincial Council,
+following the council of Antequera, declared the apparition's historical
+truth and forbade contradicting it, in provincial decrees reviewed in Rome,
+in force from 19 March 1899 in six named dioceses, whose present force is
+not established.
+
+| Id | Kind | Finding | Disposition |
+| --- | --- | --- | --- |
+| GUA4-001 | blocking | The decrees' present force was asserted on the card and in §80, implied lapsed in §70 and left open in §90; §80's counsel («libre», «decirlas con respeto») prejudged it for the dioceses bound. | Fixed. Everywhere the force is stated in the past and dated: put in force on 19 March 1899 in the archdiocese of Mexico and the dioceses of Puebla, Veracruz, Chilapa, Tulancingo and Cuernavaca (card, §00, §30, §70 table and text, §80). Whether they still bind after the Codes of 1917 and 1983 is stated as not established at each place, with the reason (no revoking act found, no canonical study found), and is an open question in §90; no witness settles it. §80's practical paragraph now names the provincial law and its open status where the counsel is given: outside those provinces, a denier may speak, with reasons and respect; in the dioceses named in the 1899 edict, the study does not treat public denial as free while the law's force is unsettled, and advises asking the bishop; the same for Antequera's province. «Bajo la ley universal» limits «que esa ley deja libre». «Para ustedes» adds that the 1899 law was given for a province of Mexico, not for dioceses in the United States. |
+| GUA4-002 | blocking | Sentences said «la Iglesia» had approved only the cult, had made no judgment on the facts, or had left the event «en el lugar de la tradición», contradicting the decrees. | Fixed. Limited to the Holy See, with the provincial exception named: §00 («Lo que la Santa Sede ha aprobado es el culto», a new paragraph on the provincial decrees, «La Santa Sede no ha procedido…», and the *Normas* paragraph); the card's «Estado según las Normas» field, which now gives the classification «devoción recibida sin juicio sobre los hechos» only «en lo que toca a la Santa Sede» and says the provincial decrees are legacy acts cited in their own formulas; §70's opening and closing (the Holy See's own texts keep the event in the place of tradition; the provincial council declared its historical truth, ordered it received and venerated, forbade contradicting it and denied it was dogma); §80 («la Santa Sede nunca ha declarado sobrenaturales»). The sweep of the whole leaf found three more, also limited: §40's opening («La Santa Sede no ha juzgado las apariciones»), and §50's «Lo que dice la Iglesia» paragraph and claims table («Ningún acto de la Santa Sede declara…»), which now report that the Mexican decrees call the image «miram Effigiem» without saying how it was formed, and that the summary of Antequera speaks of it as «milagrosamente pintada». |
+| GUA4-003 | blocking | What the 1898 review does and does not make of the decrees was asserted without a canonical witness; n. 440's purpose clause was not reported; §30's «ningún acto de la Santa Sede le reprocha» did not account for it. | Fixed with a witness: Franz Xaver Wernz, *Ius Decretalium*, t. II, 3rd ed., Prato, 1915, n. 855, V, pp. 745–746, read on the page images. Papal confirmation of provincial councils was not required and not ordinarily given in specific form; the *recognitio* by the Congregation of the Council was correction and censure, which «sane non efficit, ut decreta Concilii transformentur in decreta pontificia et ad universalem Ecclesiam extendantur», nor approves with supreme authority everything stated in them, but attests that, once corrected, nothing in them deserves censure, so that the decrees «etsi maneant decreta Concilii» are more easily executed. §70 states the answer with this witness, after quoting the edict's «legítimamente confirmados por la Suprema Autoridad de la Iglesia» and the promulgation's «emendationibus ac modificationibus adiectis, supremam perfecerunt illius recognitionem»; §00, the card and §80 give it briefly. «No los hizo ley de la Iglesia universal» is removed from §80. n. 440's Latin purpose clause is quoted in §70 and §30 with the leaf's own Spanish. The clause's source was traced to the Holy Office's note of 9 July 1888, which reproved the bishop of Tamaulipas «summopere» for his «agendi loquendique modum contra miraculum seu apparitiones»; n. 440 repeats those words. §30 now says that no known universal law forbids the historical judgment, reports the 1888 note as a reproof of one bishop's conduct that declares nothing on the event, and weighs n. 440's clause as looking to a possible reproof, not citing a general censure. §70 has a new subsubsection on 1888; §00 and the card report it. The 2006 note of the Pontifical Council for Legislative Texts on *recognitio* was read and agrees, but postdates the act and is not cited. |
+| GUA4-004 | advisory | §80 called the declaration the strongest act and rested the practical rule on it; §70 gave it «peso propio». | Fixed. §70 and §80 now rank alike: the reviewed decrees weigh more than the declaration, which is known only by García Ugarte's quotation, is not in the authentic edition, and has no shown force of its own («su peso es el de esa cita, y lo que obligó en la provincia fue el texto revisado»). The practical rule rests on the decrees. The decree's own «temeritatis» is reported as the place where the two texts touch. |
+| GUA4-005 | advisory | n. 437 follows the Council of Antequera, which the leaf neither reported nor searched for. | Fixed as far as the sources allow. n. 437's words are quoted where the decrees are introduced (§70) and in §00. The Antequera acts (Rome, Vatican press, 1894) were searched for in Internet Archive metadata and not found; the Google Books API (429) and the HathiTrust catalog (403) refused. Their chapter is reported through the 1897 *Historia*, vol. II, pp. 365–366, read on the page images, which summarizes it (the apparition «dignísima de toda fe», monuments showing «la verdad histórica de este hecho prodigioso», a prohibition with the same purpose clause) and says the Congregation of the Council approved the acts in 1894. The leaf states that reference and its limit (§70 table and text, §80, §90). «Los actos más fuertes» became «entre los actos más fuertes»; «en ninguna otra» and «fuera de ella no obligó nunca» were removed. The Durango, Guadalajara and Michoacán councils of 1896–1897 (García Ugarte, intro., p. 37, n. 9) were not examined; §90 lists them as open. |
+| GUA4-006 | advisory | The 1900 Spanish was quoted and weighed as the reviewed text; the promulgated text is the Roman Latin. | Fixed. The Latin of nn. 434, 437, 438 and 440 was read on the page images of the 1899 Mexican second Latin edition (the 1900 scan's Latin column at n. 440 being illegible) and is quoted in §70 and §80 with the leaf's own Spanish; §90 says the promulgated text is the Roman edition of 1898 («in exemplari Romae typis vaticanis edito»), not seen, and that the 1900 Spanish is cited as the province's translation. §70 notes that this Spanish renders «esse recipiendam ac venerandam» as «admitirse y respetarse» and omits «in hac provincia». In the leaf's own voice the verbs are «recibir y venerar». `corpus-status.md` is corrected. |
+| GUA4-007 | advisory | §90 listed the declaration twice and put a first-hand reading in the second-hand list; its 1894 open question followed the translation. | Fixed. The duplicate item is removed (the declaration stays in the García Ugarte item; the 1900 and 1899 readings are under «Fuentes y cómo se leyeron»). The 1894 open question now quotes «uti antiqua et constanti traditione mandatur». Two second-hand items were added (the 1888 note; the Antequera chapter). |
+
+None declined.
+
+### Source records added or changed
+
+- Added: edition `mexico-herrero-1899-ia` of the lane's
+  `fifth-mexican-provincial-council/acta-et-decreta-1896` (the 1899 Mexican
+  second Latin edition, Princeton Theological Seminary copy), with remote
+  artifact `ia-pdf-d3d6a57d` (sha256 d3d6a57d…, 368 pages, rights unresolved
+  for the scan).
+- Added: work `franz-xaver-wernz/ius-decretalium`, edition
+  `prati-giachetti-1915-tomus-ii-pars-2-ia` (tome II, part 2, third edition,
+  Trent University Library copy), with remote artifact `ia-pdf-da7eb67e`
+  (sha256 da7eb67e…, 800 pages, rights unresolved for the scan).
+- Changed (lane records only): the council work's description (Latin
+  formulas, Antequera, the 1888 echo) and its 1900 edition's notes (n. 434,
+  the deferral, the Spanish renderings); the 1897 *Historia* work
+  description, edition notes and artifact provenance (pp. 309–311 and
+  365–366 added).
+- Bindings: two added (51 in all); the 1897 *Historia*, the 1900 council
+  edition and García Ugarte bindings updated; every fingerprint recomputed
+  with the source library's function.
+
+### Limits of this record
+
+The verifier's report is the source of the finding summaries above. Each fix
+was checked by the author against the witness named in the disposition. The
+present force of the 1899 decrees, the text of the Antequera decree and the
+original of the 1888 note remain open. The edition was not printed here.
