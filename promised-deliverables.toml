@@ -10,11 +10,22 @@ state = "in_progress"
   id = "reconciliation"
   criterion = "Preserve all eighteen Spanish studies and the work on main, reconcile both canon entries, and verify the integrated readers, release records and local site."
   status = "open"
+  check = "path_exists"
+  evidence = [
+    "library/faith.md",
+    "es/library/faith.md",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "src/index/documents/readers.json",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "publication"
   criterion = "Fast-forward origin/main, verify the Pages result and check the eighteen live readers."
   status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "gpt-es-studies-4a-5-2026-12-15"

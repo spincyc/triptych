@@ -18,6 +18,18 @@ onto current main, reconciling the shared records and pushing to
 remain available alongside the GPT readers. The Sunday studies of
 Wave 4B remain separate.
 
+The replay through `5a14a36b80` preserves the reviewed manuscripts
+and Gemini's English edition. The Spanish Faith catalog links to the
+GPT Spanish reader and the Gemini English reader. The two browser
+builds agreed on 3,168 files. All 526 readers on main retained their
+exact bytes. Removing only the derived revision date and its checksum
+from each new reader reproduced its reviewed Spanish text. The native
+print check compiled all eighteen studies in two passes each.
+
+The release inventory at `be4a4f9da1` has 35,097 entries. The corpus
+index at `a408838a06` covers 200,100 files. The local site checks and
+the publication checks remain open.
+
 ## U.S. Spanish editions, Waves 4A and 5, 15 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-4a-5-2026-12-15 -->
