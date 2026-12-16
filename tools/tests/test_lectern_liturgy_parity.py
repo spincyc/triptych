@@ -331,11 +331,13 @@ class LiturgyParityTests(unittest.TestCase):
         for key in options:
             self.assertEqual(intent[key], options[key], key)
         day = bridge.call("liturgy", "day", "roman-1962", "2026-11-29", options)
-        text = " ".join(words(event["blocks"]) for event in day["rows"][0]["events"])
-        self.assertIn("En el nombre del Padre", text)
-        self.assertIn("Te rogamos, Señor, que ejercites tu poder", text)
+        events = day["rows"][0]["events"]
+        ordinary = " ".join(words(event["blocks"]) for event in events if event["kind"] == "ordinary-element")
+        propers = {event["slot"]: words(event["blocks"]) for event in events if event["kind"] == "proper"}
+        self.assertIn("En el nombre del Padre", ordinary)
+        self.assertIn("Te rogamos, Señor, que ejercites tu poder", propers["Collect"])
         self.assertIn("Torres Amat", day["bible"]["label"])
-        self.assertIn("Veránse empero antes fenómenos prodigiosos", text)
+        self.assertIn("Veránse empero antes fenómenos prodigiosos", propers["Gospel"])
 
     def test_ordinary_choice_and_language_are_independent_of_orations(self) -> None:
         options = {"orations": "la", "ordinary": True, "ordinaryLang": "en",
@@ -492,6 +494,16 @@ class LiturgyParityTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("textual") and shutil.which("node"), "Textual and node are required")
 class SurfaceParityTests(unittest.IsolatedAsyncioTestCase):
+    def test_day_heading_waits_for_the_selected_language(self) -> None:
+        from lectern.surfaces.day import Day
+
+        day = Day()
+        self.assertNotRegex(day.where(), r"Latin|English|Spanish")
+        day.orations = "es"
+        self.assertIn(" · Spanish · ", day.where())
+        day.text_display = "latin-and-selected"
+        self.assertIn(" · Bilingual · ", day.where())
+
     async def test_all_souls_communion_source_opens_both_exact_editions(self) -> None:
         from unittest.mock import patch
         from lectern.app import TriptychApp

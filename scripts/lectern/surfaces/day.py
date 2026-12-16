@@ -1078,8 +1078,10 @@ class Day(MissalSurface):
         view = self.views.get(self.calendar) or {}
         edition = next((one["short"] for one in self.calendars if one["id"] == self.calendar), "Missal edition")
         mode = "Compare" if self.comparing else ("Missal" if self.ordinary else "Read")
-        language = "Bilingual" if self.text_display == "latin-and-selected" else missal.LANGUAGE_NAMES[self.orations]
-        return f"{self.date.strftime('%a %d %b %Y')} · {edition} · {mode} · {language} · {view.get('title') or '—'}"
+        # The top bar is drawn before the reader loads the saved language.
+        language = "Bilingual" if self.text_display == "latin-and-selected" else missal.LANGUAGE_NAMES.get(self.orations)
+        parts = (self.date.strftime("%a %d %b %Y"), edition, mode, language, view.get("title") or "—")
+        return " · ".join(part for part in parts if part)
 
     def show(self, date: dt.date, views: dict[str, dict], compared: dict | None = None) -> None:
         if date != self.date:
