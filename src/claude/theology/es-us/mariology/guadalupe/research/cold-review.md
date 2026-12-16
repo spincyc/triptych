@@ -1,6 +1,6 @@
 # Cold reviews and their remediation — 2026-12-16
 
-Two independent cold reviews were made of this leaf on 16 December 2026.
+Three independent cold reviews were made of this leaf on 16 December 2026.
 
 ## Review 1
 
@@ -163,3 +163,64 @@ The reviewer's report is the source of the finding summaries above. Each fix
 was checked by the author against the witness named in the disposition;
 the reattribution in GUA2-001 rests on the 1897 page image. The edition was
 not printed here.
+
+## Review 3
+
+### Reviewer and object
+
+A third independent Claude verifier, fresh, with no part in the writing or
+in reviews 1 and 2, checked the leaf on 16 December 2026 at commit
+`2a904b6bea` (review 2's remediation). It read the whole diff, §00, §30,
+§50, §70, §80 and §90 in full, the changed context of §10, §20 and §40, and
+the `research/` records and new source records. It read no author scratch,
+no English `sections/` and no other provider's leaf. It ran the content
+preflight (exit 0) and checked the registered digests of eleven sources
+against its own fetches. The verdict was **PASS**, with nine advisory
+findings.
+
+### Review 2 findings
+
+All fourteen GUA2 findings were marked **VERIFIED**, including the four
+blocking ones (GUA2-001 to 004) and the substantive advisory GUA2-005; none
+was found not fixed.
+
+On GUA2-001 the verifier confirmed the reading recorded under review 2: on
+the page image of the 1897 *Historia de la aparición*, vol. II, p. 404, the
+words «y del origen sobrenatural de su Santa Imagen» are the anonymous
+Jesuit author's commentary on *Perlibenti quidem*, printed after the Latin
+of the letter. They are neither Leo XIII's words nor a summary by the
+bishops, as review 2 had supposed; García Ugarte (ch. III) quotes them as
+if they were the letter's.
+
+### Findings and dispositions
+
+| Id | Kind | Finding | Disposition |
+| --- | --- | --- | --- |
+| GUA3-001 | advisory (treated as blocking at the coordinator's direction) | Lessons IV–V of the 1894 Office were given in the author's own rendering, although the 1897 *Historia* prints a Spanish translation that keeps the decisive clause. | Fixed. §70 now quotes the 1897 author's published Spanish, transcribed from the page images as printed: vol. II, p. 406, body ll. 3–8 («En el año mil quinientos treinta y uno de nuestra redención … le erigiese un templo»), and p. 407, body ll. 7–11 («Obedece Diego este mandato … cerca de la ciudad»), with the clause «según que por una antigua y constante tradición viene trasmitiéndose». The Latin clause stands beside it. Lesson VI is quoted from p. 407, ll. 33–34. §00, §30, §70 and §90 use the 1897 wording of the clause. `renderings.toml` records the block as a published translation; the binding's loci add pp. 406–407. |
+| GUA3-002 | advisory | Collation notes in the §70 endnotes. | Fixed. «leído en las imágenes de página», «leída en la imagen de página» and «No se ha visto un impreso oficial del oficio de 1894» are removed from the endnotes; §90 keeps the bounds. |
+| GUA3-003 | advisory | The 1896 scope and lapse statements lacked a canonical ground and a recorded search; the Roman review of the council's decrees was unaddressed. | Fixed. The council's authentic Latin–Spanish edition (México, 1900) was found and read on its page images. The Congregation of the Council reviewed the decrees and returned them with corrections (letter of 19 August 1898, citing Sixtus V's *Immensa*). Alarcón promulgated them on 12 October 1898 as «formulados por los Padres … y revisados por la Sede Apostólica», and by edict of 19 January 1899, with his metropolitan authority, put them in force from 19 March 1899 in the dioceses of the province, which the edict names. That edict is now the witness for the territorial scope. The reviewed decrees nn. 438 and 440 say that the apparition «debe sin embargo, admitirse y respetarse» and forbid «hablar, escribir ó enseñar alguna cosa en contrario», while denying that it is dogma of faith. §70 gives them, and §00, §30 and §80 weigh them. «No se conoce acto alguno que la haya revocado» is removed. The relation of the declaration García Ugarte quotes to the reviewed text, and the decrees' force under the 1917 and 1983 Codes, are listed among the open questions in §90. One record was added (below). |
+| GUA3-004 | advisory | The ACI Prensa citation had no stable link. | Fixed. §99 gives the aciprensa.com address, the update date (17 November 2026) and the access date. The audit records that the address redirects to the canonical EWTN News page of the same article. |
+| GUA3-005 | advisory | O'Gorman part II, ch. IV was cited from an unregistered artifact. | Fixed. The chapter PDF (sha256 3758ea00…, fetched 14 December) is registered as an artifact of the lane's O'Gorman edition and bound. |
+| GUA3-006 | advisory | *Perlibenti quidem* was described as thanking the bishops. | Fixed. The §70 table and corpus-status say that it grants the bishops' unanimous request, voices the pope's joy at their concord and exhorts the nation to devotion. |
+| GUA3-007 | advisory | A phrase from ZENIT's introduction («un éxito positivo…») was attributed to González. | Fixed. §40 attributes it to ZENIT's presentation; the note says that note 15 repeats it. |
+| GUA3-008 | advisory | The §70 closing omitted the 1896 censure. | Fixed. The closing adds that the declaration «censura como temeraria su negación en aquella provincia». |
+| GUA3-009 | advisory | §90 suggested that Martínez Baracs examined the Escalada codex. | Fixed. The list item limits Martínez Baracs's critical examination to the annals. |
+
+None declined.
+
+### Source records added or changed
+
+- Added: `fifth-mexican-provincial-council/acta-et-decreta-1896` (work;
+  edition `mexico-el-catecismo-1900-ia`; remote facsimile PDF of the
+  University of Michigan copy, sha256 fa1155d2…, rights unresolved for the
+  scan).
+- Added: artifact `parte-segunda-capitulo-cuarto-3758ea00` under the lane's
+  O'Gorman edition `unam-iih-digital-2019`. The edition record is unchanged.
+- Changed: the lane's 1897 *Historia* edition note, which now gives the
+  page images read as pp. 404–407.
+
+### Limits of this record
+
+The verifier's report is the source of the finding summaries above. Each fix
+was checked by the author against the witness named in the disposition. The
+edition was not printed here.

@@ -62,6 +62,8 @@ the digest of the bytes read.
 | `francisco-de-florencia.estrella-del-norte-de-mexico-1688.mexico-1688-jcb-ia.ia-ocr-58e57d2b` | 58e57d2bb6b88bd5… | 2026-12-16 | restricted / restricted |
 | `leo-xiii.perlibenti-quidem.2026-12-16-vatican-it.html-d60167df` | d60167dfdf8e81a1… | 2026-12-16 | restricted / restricted |
 | `anonymous.historia-de-la-aparicion-guadalupe-1897.mexico-la-europa-1897-ia.ia-pdf-c17a5bb6` | c17a5bb6622c8188… | 2026-12-16 | remote / unresolved |
+| `fifth-mexican-provincial-council.acta-et-decreta-1896.mexico-el-catecismo-1900-ia.ia-pdf-fa1155d2` | fa1155d23397a685… | 2026-12-16 | remote / unresolved |
+| `edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019.parte-segunda-capitulo-cuarto-3758ea00` | 3758ea008f759d83… | 2026-12-14 | restricted / restricted |
 
 ## Passage checks
 
@@ -222,15 +224,20 @@ the digest of the bytes read.
     text, for his replies to the lost-documents explanations.
   - O'Gorman, part II ch. IV, p. 102: the *auto cabeza* of the 1556
     *Información* («si el dicho padre provincial había dicho alguna cosa de
-    que debiese ser reprendido»), in the UNAM chapter PDF already held in
-    scratch (`222c_04_02_04_CapituloCuarto`); that chapter's artifact is not
-    registered and the leaf cites it as O'Gorman, *Destierro de sombras*.
+    que debiese ser reprendido»), in the UNAM chapter PDF fetched on 14
+    December with the other chapters
+    (https://historicas.unam.mx/publicaciones/publicadigital/libros/222c/222c_04_02_04_CapituloCuarto.pdf,
+    sha256 3758ea00…, 1,315,563 bytes). Registered after cold review 3 as an
+    artifact of the lane's O'Gorman edition and bound.
   - González Fernández (Catholic.net): the method passage, the paragraph
     ending «La cuestión está abierta (39)» (before the conclusions), and
     conclusion 8. The words «sigue siendo discutido con vehemencia» stand
     twice: in the page's opening part, signed «Redacción», and in
     González's own section on the sources, after his note 25; the leaf
-    attributes them to González in that section.
+    attributes them to González in that section. The words «un éxito
+    positivo en la resolución de las dudas» about the 1998 congress stand in
+    the opening part and in note 15, both in the third person; the leaf
+    attributes them to ZENIT's presentation.
   - Leo XIV, message of 5 February 2026 (already registered): «la
     inculturación no equivale a una sacralización de las culturas» and
     «asumidas, purificadas y transfiguradas», now cited in §20 as well.
@@ -240,7 +247,72 @@ the digest of the bytes read.
     cardinal's communiqué, the Apostolic Penitentiary, 12 October 2026 – 12
     October 2027. A second report of 14 October 2026 (ac801bc7…) was read and
     not cited. Not registered: the leaf cites the report for one fact and
-    does not quote it.
+    does not quote it. After cold review 3 the address
+    https://aciprensa.com/noticias/128357/papa-leon-xiv-jubileo-basilica-guadalupe
+    was fetched whole (aceb9c9b…, 266,744 bytes): it redirects to the
+    canonical EWTN News address
+    https://www.ewtnnews.com/es/mundo/america/papa-leon-xiv-jubileo-basilica-guadalupe,
+    the article saved on 16 December, with the same headline, author and
+    facts, published 10 September 2026 at 21:19 UTC and «Actualizado 17 de
+    noviembre de 2026» (dateModified 2026-11-17). The live page changes with
+    its surrounding markup, so its digest will differ from fetch to fetch;
+    §99 gives the ACI Prensa address with the update and access dates.
+
+- **Added after cold review 3** (16 December):
+  - *Historia de la aparición* (1897), vol. II, pp. 406–407 (PDF pp. 424–425),
+    rendered again at 200 and 400 dpi and read on the images: the author's
+    Spanish translation of the 1894 lessons («las Lecciones que damos
+    traducidas al castellano»), lesson IV from «En el año mil quinientos
+    treinta y uno de nuestra redención» (p. 406, body ll. 3–8), with
+    «según que por una antigua y constante tradición viene trasmitiéndose»,
+    and lesson V's sign from «Obedece Diego este mandato» to «en el collado
+    cerca de la ciudad» (p. 407, body ll. 7–11); lesson VI's end, «célebre por
+    sus milagros y por el culto que se la tributa» (p. 407, body ll. 33–34).
+    Lines counted on the 400 dpi images by horizontal projection and checked
+    by eye. The print reads
+    «habia» without accent; the quotation keeps it. A footnote on p. 407
+    records that a decree of the Congregation of Rites of 17 July 1896 added
+    words on the coronation to the end of lesson VI; not used.
+  - *Quinto Concilio Provincial Mexicano celebrado en 1896*, México, Imprenta
+    de «El Catecismo», 1900 («edición auténtica en latín y castellano»),
+    Internet Archive item `quintoconciliop00provgoog` (Google scan of the
+    University of Michigan copy), found by a metadata search of Internet
+    Archive for «concilio provincial mexicano». The djvu text was fetched
+    (sha256 1d41697b…, SHA-1 equal to the listing) to find the pages; the PDF
+    was fetched whole (fa1155d2…, 20,422,258 bytes, SHA-1 equal to the
+    listing; no text layer) and pages were rendered with pdftoppm and read on
+    the images: title page (PDF p. 9); the Congregation of the Council's
+    letter, «Ex Sacra Congregatione Concilii, die 19 Augusti 1898», Card. A.
+    Di Pietro, prefect, returning the acts with corrections «in adiuncto
+    folio» and saying that the council of 1771 «no llegó á tener fuerza de
+    ley, por no haberse sometido á la revisión prescrita por Sixto V en su
+    Constitución Immensa» (pp. V–VII); Alarcón's promulgation of 12 October
+    1898, «Decreta … a Patribus … lata et ab Apostolica Sede recognita» /
+    «formulados por los Padres del V Concilio Provincial Mexicano y revisados
+    por la Sede Apostólica», binding from 12 December 1898, with the footnote
+    that a later edict deferred the obligation indefinitely (pp. VIII–IX);
+    the edict of 19 January 1899 making the council binding from 19 March
+    1899 in «todas y cada una de las Diócesis de esta Provincia Eclesiástica
+    de México, á saber: Puebla, Veracruz, Chilapa, Tulancingo y Cuernavaca»,
+    and speaking of the decrees' «honrosísima aprobación» and confirmation
+    by the Holy See (pp. XI–XIII); decrees nn. 437–440 (pp. 123–126), with
+    n. 438 «aunque aquella portentosa aparición no sea un misterio ó dogma
+    de fe, debe sin embargo, admitirse y respetarse», «muy digna de toda fe»,
+    «de tal manera se manifiesta la verdad histórica de este hecho», and
+    n. 440 «Ne quis unquam in hac Provincia vel imprudentiae, vel
+    temeritatis …» / «prohibimos completamente que ninguno se atreva á
+    hablar, escribir ó enseñar alguna cosa en contrario». The Latin column
+    of p. 126 is illegible in the scan; the Spanish column is read. The
+    wording of the declaration García Ugarte quotes after *Testimonios
+    históricos guadalupanos* («Juzgando un deber … sin mayor o menor
+    temeridad») was searched in the djvu text («tranquiliz»,
+    «contradecirla», «temeridad») and not found in this volume; its relation
+    to the decrees is left open in §90.
+  - Leo XIII, *Perlibenti quidem*, vatican.va Italian (already registered):
+    the first body paragraph grants the request («Abbiamo ritenuto giusto
+    assecondare la vostra unanime preghiera») and the second voices the
+    pope's joy at the concord («quanta gioia Ci derivi dalla grandissima
+    armonia»).
 
 ## Source-library reconciliation (16 December)
 
@@ -328,6 +400,14 @@ reproduction terms.
   chapter is dated 2015 throughout. All corrected in the leaf and the
   records.
 
+- Fourth round (cold review 3): the 1894 lessons are quoted in the 1897
+  author's published Spanish instead of the author's own rendering of the
+  Latin; *Perlibenti quidem* grants the bishops' request rather than
+  thanking them; the 1998 congress phrase is ZENIT's, not González's; the
+  1896 council's decrees were reviewed in Rome and put in force in 1899,
+  which the leaf now reports with their text; the §90 list no longer
+  suggests that Martínez Baracs examined the Escalada codex.
+
 ## Refused or failed fetches
 
 AAS 82 download cut by an HTTP/2 stream reset (retried, full file matching the registered digest); one Leo XIV messages index URL
@@ -340,6 +420,7 @@ jornada.com.mx, historiamexicana.colmex.mx and religionnews.com refused
 automated requests (403) and were not used; Florencia's IIIF images 404.
 Third round: vatican.va's Latin path for *Perlibenti quidem* 404; Internet
 Archive's djvu text of *Historia de la aparición* vol. I returned 500.
+Fourth round: none.
 
 ## Incidental exposure
 

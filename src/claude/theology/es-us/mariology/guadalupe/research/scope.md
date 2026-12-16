@@ -75,6 +75,10 @@ File names, headings and every sentence are new Spanish; the counterpart's
   aparición*; §50 states where the examinations of the image agree and
   where they disagree; §30, §70 and §80 give the 1896 censure with its
   scope.
+- After cold review 3: §70 quotes the 1894 lessons in the 1897 published
+  Spanish, and gives the 1896 council's decrees as reviewed by the
+  Congregation of the Council (1898) and put in force in the province
+  (1899), from the authentic edition of 1900; §00, §30 and §80 weigh them.
 
 ## Method
 
