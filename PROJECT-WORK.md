@@ -7,6 +7,18 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-16.
 
+## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
+
+<!-- promised-deliverable: gpt-es-studies-6-8-main-2026-12-16 -->
+
+The follow-up request calls for a local rebase and a fast-forward
+command for the maintainer. The push and deployment remain with the
+maintainer. The eight changes through `58ab1b0db1` on main revised
+the reader, site and build tools. The replay through `7aad12197d`
+preserved the 29 editions, their sources, the seven catalogs and the
+performance review on main. The shared release records and indexes
+need regeneration with the combined inputs and local verification.
+
 ## Spanish studies, Waves 6–8, and the life of St. Josemaría Escrivá, 16 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-6-8-escriva-2026-12-16 -->
@@ -87,13 +99,13 @@ and rights notices. The workspace could not report the memory limit to
 
 The two browser builds agreed on 3,197 files. The 29 new readers brought
 the total to 573. All 544 earlier readers retained their exact bytes.
-The independent site check at `ac42f3f6d7` verified 35,883 source paths,
+Before the rebase the independent site check verified 35,883 source paths,
 the locally built artifact and the GitHub Pages limits. The unchanged
 TeX runtime's compressed ICU file triggered a size warning at 11.34 MB.
 Chromium checks at 390 and 1,440 pixels covered headings, internal links,
 language, rights notices and horizontal overflow. Both lives of Escrivá
-displayed all 27 chronology rows. The corpus and reader indexes passed
-verification and are committed separately at `37120fa9a8`.
+displayed all 27 chronology rows. The original corpus and reader indexes
+passed verification before the rebase.
 
 `make check-deployment-sources` passed with zero source schema errors
 across 437 documents and 613 outputs. The three file size warnings
