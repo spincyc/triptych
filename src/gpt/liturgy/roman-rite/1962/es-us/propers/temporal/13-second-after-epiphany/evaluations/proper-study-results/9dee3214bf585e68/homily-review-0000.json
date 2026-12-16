@@ -1,0 +1,208 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/90-apparatus.tex:15, en relaci\u00f3n con sections/homily/10-body.tex:41",
+      "problem": "La referencia a Jn 2, 1-11. 18-22 omite los dos vers\u00edculos que sit\u00faan la petici\u00f3n del signo \u00abpoco despu\u00e9s de las bodas de Can\u00e1, en Jerusal\u00e9n\u00bb. Torres Amat menciona los pocos d\u00edas de estancia en Cafarna\u00fan en el v. 12 y la subida a Jerusal\u00e9n en el v. 13. El relato de la homil\u00eda es correcto.",
+      "required_result": "Ampliar la referencia del tomo IV a \u00abJn 2, 1-13. 18-22 y Rm 12, 4-16\u00bb para incluir el tiempo y el lugar de la escena.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "known-by-his-works"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "known-by-his-works",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joy-of-another"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-of-another",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/homily.tex": "16f3338da83f979827add889230088fe541e758a5b98805dbadd8602064c8630",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/context.md": "52a888cdee85186c7c03dbda8c21d2cb6e541faac02bfba6dc69af5bfeea8a91",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/interpretations.md": "2712f80d69b06b9176c964d6e633e401b189b1e108b9fe5798f2b61957624280",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/renderings.toml": "292e7225cb384a9d86834ae25f892083436c6afbd239c6ad5841f51c4c7f8725",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/scope.md": "d942566db5ea1c66e48c61ce0022679ae13d4169219eb5191d7703b080f97cd7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/source-bindings.toml": "d940ea0eebcd3f6860e1bfae4f1793c056ac30ccf471a110de3076efaf622ed6",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/sections/homily/10-body.tex": "fba7d9cd87a7b67a4a8f6828fc64e4a33eecb441a8de37324e3ac62e3d8e6c57",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/sections/homily/90-apparatus.tex": "21169a5334599160814fc62fda9f6cb3cc4f368bf5514b325709d603443d3836"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "9dee3214bf585e68",
+            "bd277f878ee6ed47ba60c5b2042dea2227d03f31",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "La homil\u00eda \u00abLa alegr\u00eda de los que nos invitan a su mesa\u00bb y su nota pasan la revisi\u00f3n tras cotejar los 14 archivos sellados, las dos interpretaciones, el Misal de 1962 (pp. 43-45), Torres Amat (Jn 2, Rm 12 y Sal 65 (66)) y la homil\u00eda 22 del Cris\u00f3stomo sobre Romanos en griego. En las l\u00edneas 13-15 y 29-33, el elogio al esposo que necesitaba ayuda ense\u00f1a a escuchar con alegr\u00eda el bien que Dios ha hecho por otro, sin inventar la reacci\u00f3n de los sirvientes (1406 palabras, unos 10 minutos y 25 segundos a 135 palabras por minuto, sin ensayo cronometrado)."
+}

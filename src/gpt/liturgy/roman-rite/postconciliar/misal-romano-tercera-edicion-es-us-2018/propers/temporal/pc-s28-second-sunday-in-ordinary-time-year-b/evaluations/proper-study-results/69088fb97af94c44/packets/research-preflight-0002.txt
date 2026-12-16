@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 69088fb97af94c44
+COMMIT: bd277f878ee6ed47ba60c5b2042dea2227d03f31
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-17","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/p28es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-007","location":"research/source-bindings.toml:23 and research/acquisitions.md:9","problem":"The occurrence calculation in instance/manifest.md:28 cites OLM 103\u2013104. The checked Praenotanda range begins at 104. Section 104 and its note already explain the resumption and omitted week.","required_result":"Align the recorded inspection range with the citation by checking and recording \u00a7103 where used, or narrow the reference to the relevant part of \u00a7104.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

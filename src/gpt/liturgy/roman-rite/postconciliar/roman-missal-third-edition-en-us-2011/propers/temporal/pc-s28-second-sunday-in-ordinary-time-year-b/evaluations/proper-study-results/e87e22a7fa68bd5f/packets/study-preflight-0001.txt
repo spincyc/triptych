@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: e87e22a7fa68bd5f
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-17","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-007","location":"sections/10-texts.tex:195\u2013197","problem":"The general Communion chant is said to end with rejoicing in God\u2019s name. In the Roman Gradual p. 359 the rejoicing is at the start, in God\u2019s salvation. The closing verb is \u2018magnificabimur\u2019, corresponding to Challoner\u2019s \u2018we shall be exalted\u2019 immediately below.","required_result":"Identify the end by the exaltation in God\u2019s name or simply omit the redundant description, retaining the distinction between the Gradual\u2019s verse numbering and Challoner\u2019s.","severity":"advisory"},{"id":"STU-008","location":"sections/20-treatment.tex:7","problem":"The paragraph says Bellarmine reads the Vulgate title. In the cited O\u2019Sullivan abridgment on Psalm 65, explanations 1\u20132 and 4\u20136, he speaks of resurrection joy and the crossings, without expressly discussing the title. The title itself is present in the Clementine text and Challoner at verse 1.","required_result":"Attribute the heading to the psalm and the interpretation to Bellarmine, for example, \u2018The Vulgate calls this a song of the resurrection. Bellarmine hears in the opening invitation the joy of all who hope to rise.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

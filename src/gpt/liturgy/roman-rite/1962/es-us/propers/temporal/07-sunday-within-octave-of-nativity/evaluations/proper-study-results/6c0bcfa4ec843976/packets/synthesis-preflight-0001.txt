@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 6c0bcfa4ec843976
+COMMIT: 2ec9582349588d378fb4a57553eb9f4e6d7f0fb7
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-27","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/t07.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/concise/04-themes.tex:8,23","problem":"Al decir primero que el Se\u00f1or \u00abse ci\u00f1e de fuerza\u00bb y luego que \u00abesta vez se a\u00f1ade que se ci\u00f1e de poder\u00bb, cuesta distinguir qu\u00e9 a\u00f1ade el Aleluya. En la p. 22 del Misal, tanto el n. 141 como el 145 hablan de revestirse de fortaleza. El primero termina en \u00abpraecinxit se\u00bb y el segundo a\u00f1ade \u00abvirtute\u00bb.","required_result":"Hacer audible la diferencia con dos frases breves. En la l\u00ednea 8, \u00abCantamos que el Se\u00f1or se reviste de majestad y de fortaleza. El vers\u00edculo termina cuando el Se\u00f1or se ci\u00f1e\u00bb. En la l\u00ednea 23, \u00abEn el Aleluya se a\u00f1ade con qu\u00e9 se ci\u00f1e el Se\u00f1or. La \u00faltima palabra del vers\u00edculo es virtute, con poder\u00bb.","severity":"advisory"},{"id":"SYN-003","location":"sections/concise/10-commentary.tex:8","problem":"\u00abPara saber qui\u00e9nes eran\u00bb deja al oyente buscando un antecedente plural tras \u00abun hombre\u00bb y \u00abla tutela\u00bb. La frase siguiente pasa directamente a la promesa a Abrah\u00e1n.","required_result":"Nombrar a los herederos en la transici\u00f3n. Podr\u00eda decirse \u00ab\u00bfQui\u00e9nes son, pues, esos herederos? Pablo acaba de recordarles a los g\u00e1latas que Dios prometi\u00f3 la herencia a Abrah\u00e1n mucho antes de dar la ley a Mois\u00e9s\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

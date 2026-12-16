@@ -771,3 +771,50 @@ A fresh conversion of all thirty documents matched the ten studies
 to their reviewed bytes. The Spanish readers retained all fourteen
 bracketed ellipses in the source files. The source inventory covered
 6,659 files in 228 GPT publications at this point.
+
+The catalogue counted 253 works, 399 documents and 595 issues.
+The browser build and verification covered all thirteen products,
+with 3,179 files. The thirty conversions from the approved sources
+matched the corresponding Markdown in the verified products. The
+local preview included the eighteen earlier English readers for
+navigation and the four catalogues.
+
+The first preview lacked the shared scripts. With these in place,
+opening the files directly still left the Sunday selector inactive.
+It permits navigation within a single HTTP or HTTPS origin. In a
+local HTTP preview Chromium opened all thirty new readers at widths
+of 390 and 1280 pixels. All 1,458 internal references and 690 contents
+links resolved. All thirty selectors opened a different Sunday in
+the same language, calendar and format.
+
+The proposed release update covered 625 inputs. Of these, 59 were
+already in the repository and had no entry in the release record.
+Each matched the SHA-256 in a successful review. The rest concern
+the present changes. The source library, source inventories and
+`make check-sources` passed.
+
+The scoped refresh added 608 files and updated seventeen entries.
+The comparison with the authorization on the base commit verified
+each changed digest. Only the aggregate digest changed in the rights
+record. The site inventory now covers 35,044 files.
+
+## Acceptance
+
+All ten runs reached **ACCEPTED** on the first publication check.
+That check covered each set of three documents, the release bindings,
+the local alpha decisions, the document catalogue and the three web
+conversions. It also verified the inputs to the five independent
+reviews again. The [work register](../../../PROJECT-WORK.md) links
+each accepted run to its record.
+
+The ten archives preserve all 332 packets and all 332 results, with
+no manual interventions. Thirty results requested changes. Three
+automated checks failed earlier in these runs. The two Spanish
+January 17 guides needed the current source projection. The 1962
+study also needed the more specific labels for the commentaries
+on Romans. Each check passed on repetition after correction. The
+two earlier runs that stopped at the rights check have their own
+records alongside the accepted runs.
+
+Acceptance covers local source texts and readers. No print edition
+was produced or approved. Nothing was deployed.

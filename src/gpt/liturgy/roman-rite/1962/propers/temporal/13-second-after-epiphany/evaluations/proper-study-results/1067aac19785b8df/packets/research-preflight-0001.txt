@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 1067aac19785b8df
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-17","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"research/source-bindings.toml:206\u2013219, research/source-dispositions.toml:461\u2013471 and 485\u2013493, research/scope.md:79\u201380","problem":"The DjVu locator range starts at line 18570 on printed p. 256 and includes p. 257, while its binding starts at p. 258. The first sentence on p. 258 begins on p. 257 (PDF 271), which also contains Gu\u00e9ranger's direct treatment of the hour in John 2:4. The later pages support the more limited claims already made.","required_result":"Align the search-text loci with the stated line range and distinguish the locator's wider reach from the pages verified on images. If retaining the opening sentence of p. 258, check its start on p. 257 and include that page in the image record. Record any further treatment of Mary's exchange at its actual verses.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

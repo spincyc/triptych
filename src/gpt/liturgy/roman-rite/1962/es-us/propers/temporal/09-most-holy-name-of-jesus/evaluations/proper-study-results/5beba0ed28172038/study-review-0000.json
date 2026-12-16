@@ -1,0 +1,361 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-REG-001",
+      "location": "sections/20-commentary.tex:73",
+      "problem": "En la explicaci\u00f3n del Prefacio, \u00ab\u00bfQu\u00e9 luz han recibido? La que procede\u2026\u00bb interrumpe el hilo con una pregunta de respuesta inmediata y una oraci\u00f3n incompleta. Al escuchar el pasaje, queda lejos el antecedente de \u00abhan recibido\u00bb.",
+      "required_result": "Unir la menci\u00f3n de los ojos a la de la luz y desarrollar su procedencia en una oraci\u00f3n completa. \u00abEnseguida el sacerdote habla de la luz que han recibido los ojos de nuestra alma. Esa luz procede de la gloria del Padre y nos ha llegado al hacerse hombre el Verbo, su Hijo eterno\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "obedience",
+          "kind": "interpretive-lane",
+          "path": "sections/30-obedience.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "worship",
+          "kind": "interpretive-lane",
+          "path": "sections/40-worship.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "obedience"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "obedience",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "worship"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "worship",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/generated/scriptural-date-location.tex": "025d4a52ee74abb506151f32f8a3747930afe0e89d89f13a006c1edad98d4852",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/main.tex": "1f4f6b78000c03055f8ea1a89b0d5332157f9384f99f0be6f58744e7cba46383",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/propers/verified.md": "a686730f45f83a98cf0a4f0061e7a05c4aa27334a508a9956351d9366139dbb9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/chronology-annotations.tex": "0448cbb17e9de6287577c42e0b89c8049146776ce546b424433a1acd38f7fe60",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/chronology-table.tex": "d83b9a1fce7332c1404c771d098b5b19670c39e2e5b045cb62fc55e83209cb77",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/chronology.toml": "ff2c69023d238a4bd4955f35088911326aa9187cb04d3caaeacdec66c8d15f54",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/interpretations.md": "c2d8363532061f9bc34b903c254a69d07110f3a305325443e4c89218b1af8dee",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/scope.md": "c8ac4f9d060215931fd0f5d9ce9e2dc89d49cd2c927344cba2a792be6b5dd4f9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/source-bindings.toml": "8c16997308939158087b287f3569282a6b20af5dc509007b2a3582b48d63b30c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/00-opening.tex": "2e338864991de9fb17c31f30f60cf0bccd4a7dc008d6d1d648529f539f68069f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/10-appointed-text.tex": "adeef162757270cf06242bb2e46afdab511a76a026389f95912b7360f14f0fa2",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/20-commentary.tex": "55a574886c8c9ae1e6fcc3ba818955de8d4948b1ecb08114b84d4857e2000fab",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/30-obedience.tex": "abbb527c11e7d91a8bcdcfcd2af781d8682a8527edb42a5bddbdd3173d5e70ed",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/40-worship.tex": "753da9cc5f1bbfbd78e3808841be4023510e795a544b8eff2eb2270a33eec7ca",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/50-comparison.tex": "420eb361afee21a8620ac7d068b493415451893fc39e7257a6038f65949f7072",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/90-apparatus.tex": "ffc660d9d7d17b3039b90654f61381d4e51616365459d05330b6b45b72c2fbd9"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "5beba0ed28172038",
+            "2ec9582349588d378fb4a57553eb9f4e6d7f0fb7",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "PASS for the canonical Spanish study of the Most Holy Name of Jesus (1962, 3 January 2027), limited to authored study content and excluding the generated chronology and print layout, with both interpretations and their four senses checked across all eleven elements against the Missale Romanum, Torres Amat scans and cited commentators, including the Greek and Latin sources for the five original renderings. In sections/30-obedience.tex:43\u201345 the study explains why neither eternal generation nor the Incarnation could reward the later Passion and how the Resurrection manifested Christ\u2019s divinity, faithfully following Aquinas on Philippians 2, lecture 3 (87838)."
+}

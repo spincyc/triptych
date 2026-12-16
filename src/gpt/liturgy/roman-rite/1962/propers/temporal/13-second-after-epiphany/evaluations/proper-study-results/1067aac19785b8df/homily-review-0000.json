@@ -1,0 +1,195 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:33 and sections/homily/90-apparatus.tex:11",
+      "problem": "The invitation to go on in Psalm 65 (66) correctly leads to the cry and the hearing in verses 17 and 19. The detail \u2018in his trouble\u2019 appears earlier, in verse 14, outside the note\u2019s range of 16\u201320.",
+      "required_result": "Keep the invitation to read on and say \u2018If you go on in the psalm, you learn that this man cried out to God and God heard him.\u2019 Alternatively, mention his trouble as part of the earlier context and add verse 14 to the reference.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "known-by-his-works"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "known-by-his-works",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joy-of-another"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-of-another",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/homily.tex": "68c225374d7ed9d55745a95cf6ee8099349e296e27a447aae29b6b49fffa3c3e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/context.md": "73725508b8c31f599a5c7169d86aac123538de6012177e535c9d6a6861f9728a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/interpretations.md": "7ea88b6103a4d6fa37813691837f7d3995bbb9b8f6cec91b860e86fa03bc82b7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/scope.md": "86e78a7c3e7fc74f6de1b467a65f514d516a082dc5f2f91c5db61afd3b677dbf",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/source-bindings.toml": "c9477e6604ce0db85750f1a711a7ffdc6a9deacee9e941b252c784dd41c474a1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/homily/10-body.tex": "d16f016c95bed76d33ae459ff30d8a7409654d41a56fcb16d88d8208db83e848",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/homily/90-apparatus.tex": "f106ca2a05d312cffad791e09ec300a40856e5af5ae41174ef9947e31d0037bb"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "1067aac19785b8df",
+            "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS for Rejoicing with a Friend, homily.tex and its note, checked against both studies, the 1962 Missal pp. 44\u201345, Challoner, Aquinas on John 2, Chrysostom on Romans 12 and Augustine on John and Psalm 148 (1,368 words, estimated 11 minutes 24 seconds at 120 words per minute, no timed delivery or print review). In sections/homily/10-body.tex lines 27\u201335 what the same paycheck would mean to each family helps distinguish disappointment from envy, and the steward\u2019s praise of the bridegroom, Romans 12:15 and the Offertory explain why the disappointed friend should ask to hear the good news."
+}

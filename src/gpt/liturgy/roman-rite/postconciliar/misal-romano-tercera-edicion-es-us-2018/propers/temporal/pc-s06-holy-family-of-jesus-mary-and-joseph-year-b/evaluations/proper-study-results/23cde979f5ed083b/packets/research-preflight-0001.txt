@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 23cde979f5ed083b
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-27","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/p06.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-004","location":"research/source-bindings.toml:31,39,79 y research/source-dispositions.toml:45,56,111","problem":"Los tres archivos de base est\u00e1n incluidos en la revisi\u00f3n. Sus localizadores, sin embargo, omiten las Normas universales 6a, 35a y c, 59\u201360 invocadas en instance/manifest.md:11, los nn. 5 y 7 de la introducci\u00f3n del Graduale Romanum usados en research/context.md:52 y las l\u00edneas L20, L22 y L154 del testigo espa\u00f1ol que respaldan el t\u00edtulo, el n\u00famero y los cr\u00e9ditos de research/context.md:7-9.","required_result":"Completar los localizadores de los tres testigos en ambos registros con las secciones y l\u00edneas efectivamente consultadas para que se puedan comprobar tambi\u00e9n esas decisiones.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

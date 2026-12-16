@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4a899585adce0c68
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-10","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/t11.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-004","location":"research/interpretations.md:47","problem":"The paraphrase los tendones de un cuerpo obscures Chrysostom\u2019s repetition of \u03c3\u03cd\u03bd\u03b4\u03b5\u03c3\u03bc\u03bf\u03c2 in Colossians VIII.2. He pairs \u1f40\u03c3\u03c4\u1fb6 with \u03c3\u03cd\u03bd\u03b4\u03b5\u03c3\u03bc\u03bf\u03b9 to explain how the parts are held together.","required_result":"Use los ligamentos que unen los huesos or an equivalent that preserves the link between the physical bond and v\u00ednculo.","severity":"advisory"},{"id":"RES-005","location":"research/scope.md:43\u201347","problem":"The rendering guidance identifies the original languages and labels, but omits the requested reminder about plural address. The three samples themselves have no conflicting verb forms.","required_result":"Flag ustedes for plural address in the study\u2019s own Spanish renderings and retain historical forms in verbatim witnesses.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

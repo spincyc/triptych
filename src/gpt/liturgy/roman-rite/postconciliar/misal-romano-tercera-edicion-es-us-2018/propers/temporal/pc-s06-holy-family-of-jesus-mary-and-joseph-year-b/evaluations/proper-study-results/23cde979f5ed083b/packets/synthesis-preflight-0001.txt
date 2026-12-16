@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 23cde979f5ed083b
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-27","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/p06.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-004","location":"sections/synthesis-04-themes.tex:16","problem":"Al o\u00edr \u00abhan recibido, junto con Pablo, la palabra del Hijo en persona\u00bb, se puede entender que el Hijo habl\u00f3 personalmente a todos esos oyentes. El Cris\u00f3stomo distingue el \u00abnosotros\u00bb de Pablo de quienes oyeron directamente al Se\u00f1or y menciona la predicaci\u00f3n de los ap\u00f3stoles (Homil\u00edas sobre la carta a los Hebreos I, 1).","required_result":"Evitar la ambig\u00fcedad de \u00aben persona\u00bb asociando el env\u00edo del Hijo con la iniciativa de Dios. \u00abAl decir que Dios nos ha hablado, Pablo se cuenta entre sus oyentes. A quienes se cre\u00edan menos favorecidos que sus mayores, Dios les ha enviado a su propio Hijo\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

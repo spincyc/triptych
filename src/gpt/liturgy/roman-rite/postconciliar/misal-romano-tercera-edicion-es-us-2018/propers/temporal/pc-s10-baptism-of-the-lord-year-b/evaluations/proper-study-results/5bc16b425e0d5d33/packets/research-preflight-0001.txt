@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 5bc16b425e0d5d33
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-10","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/p10.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-LOC-001","location":"research/scope.md:130\u2013132 y research/source-dispositions.toml:519\u2013523 (beda-mc-9)","problem":"El intervalo 246\u2013249 rebasa por una l\u00ednea el pasaje admitido mark-9-1-7, que ocupa las l\u00edneas 242\u2013248. La l\u00ednea 247 contiene la distinci\u00f3n entre el Hijo y los servidores y la esperanza de la visi\u00f3n futura. La 249 inicia el comentario al descenso del monte.","required_result":"Acotar la referencia de ambos registros a \u00abBeda, In Marcum III, sobre Mc 9, 6, l\u00ednea 247\u00bb o a \u00abl\u00edneas 246\u2013248\u00bb si se conserva el contexto inmediato.","severity":"advisory"},{"id":"RES-ES-001","location":"research/interpretations.md:1,109,163\u2013166 y research/scope.md:421\u2013422","problem":"En los apuntes internos, \u00ablas dos lecturas\u00bb y especialmente \u00abla primera lectura\u00bb designan los dos argumentos del estudio. Esta \u00faltima expresi\u00f3n tambi\u00e9n designa la proclamaci\u00f3n de Isa\u00edas y puede confundir el sentido del pasaje si se traslada a la redacci\u00f3n.","required_result":"Dar a los argumentos nombres inequ\u00edvocos. Por ejemplo, \u00abDos interpretaciones del Bautismo del Se\u00f1or\u00bb, \u00abEsta interpretaci\u00f3n perder\u00eda su fundamento\u00bb y \u00abEl primer argumento nos lleva a reconocer al Hijo aun en el crucificado\u00bb. Reservar \u00abprimera lectura\u00bb para el pasaje del Leccionario.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

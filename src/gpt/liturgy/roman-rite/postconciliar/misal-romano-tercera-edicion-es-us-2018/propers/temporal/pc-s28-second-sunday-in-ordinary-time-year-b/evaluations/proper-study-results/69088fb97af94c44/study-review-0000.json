@@ -1,0 +1,539 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-PREFACIO-VIII-001",
+      "location": "sections/30-witness.tex:75, en relaci\u00f3n con sections/10-texts.tex:169 y sections/20-treatment.tex:83",
+      "problem": "\u00abCon el VIII agradecemos al Hijo y al Esp\u00edritu\u00bb cambia el destinatario de la acci\u00f3n de gracias. En el Misal latino de 2002, Ordinario de la Misa, n.\u00ba 59 (PDF p. 330), el sacerdote se dirige al Padre, \u00absancte Pater\u00bb. El Padre quiso reunir consigo a sus hijos por la sangre del Hijo y la fuerza del Esp\u00edritu. Las otras dos descripciones dejan t\u00e1cito el papel del Padre, de modo que el lector no puede corregir el equ\u00edvoco. La misma oraci\u00f3n llama a la Iglesia cuerpo de Cristo y templo del Esp\u00edritu, una relaci\u00f3n directa con 1 Cor 6, 15. 19 que puede aclarar la importancia de esa reuni\u00f3n.",
+      "repair_target": "study",
+      "required_result": "Identificar al Padre como destinatario y distinguir su acci\u00f3n de los medios de la reuni\u00f3n. Para el pasaje sobre el testimonio, \u00abCon el prefacio VIII damos gracias al Padre por reunir a sus hijos dispersos. As\u00ed podemos profesar juntos la fe\u00bb. Para la explicaci\u00f3n del n.\u00ba 59, \u00abEl Padre re\u00fane a sus hijos por la sangre de Cristo y la fuerza del Esp\u00edritu\u00bb. Cabe explicar despu\u00e9s c\u00f3mo la Iglesia entera recibe los nombres de cuerpo y templo que iluminan lo que Pablo dice de nuestros miembros.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-ANDRES-001",
+      "location": "sections/00-opening.tex:3",
+      "problem": "\u00abA partir de ese momento nadie nos dice qu\u00e9 hizo Andr\u00e9s\u00bb se entiende en el contexto de la escena, pero deja abierta una afirmaci\u00f3n sobre el resto del Evangelio. Juan vuelve a contar acciones de Andr\u00e9s en Jn 6, 8-9 y 12, 22.",
+      "required_result": "Ce\u00f1ir la observaci\u00f3n al \u00faltimo vers\u00edculo del pasaje. Por ejemplo, \u00abEn lo que queda de la escena ya no se habla de Andr\u00e9s. San Juan nos cuenta c\u00f3mo mir\u00f3 Jes\u00fas a Sim\u00f3n y qu\u00e9 nombre le anunci\u00f3\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-EUCARISTIA-001",
+      "location": "sections/40-belonging.tex:71",
+      "problem": "La distinci\u00f3n entre el don presente y la gloria es exacta. La imagen del viajero corresponde m\u00e1s directamente a la primera objeci\u00f3n y su respuesta en Suma teol\u00f3gica III, 79, 2. La nota y las fuentes del estudio se\u00f1alan solo las respuestas principales de los art\u00edculos 1 y 2. En el cuerpo del segundo art\u00edculo, Tom\u00e1s precisa que tanto el alimento espiritual como la unidad son ya nuestros y solo ser\u00e1n perfectos en la gloria. Esa precisi\u00f3n permite contestar de modo m\u00e1s directo la pregunta del apartado.",
+      "required_result": "Aprovechar el argumento exacto de las dos respuestas principales ya citadas. Por ejemplo, \u00abLa Eucarist\u00eda sostiene nuestra vida espiritual como el alimento sostiene el cuerpo. Santo Tom\u00e1s explica que ya gozamos de la unidad que significa el pan, aunque solo en la gloria ser\u00e1 perfecta\u00bb. Se puede enlazar esa distinci\u00f3n con la petici\u00f3n de caridad y la casa de san Agust\u00edn.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-texts.tex",
+          "references": [
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "witness",
+          "kind": "interpretive-lane",
+          "path": "sections/30-witness.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "belonging",
+          "kind": "interpretive-lane",
+          "path": "sections/40-belonging.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory",
+        "offerings",
+        "sunday-i",
+        "sunday-ii",
+        "sunday-iii",
+        "sunday-iv",
+        "sunday-v",
+        "sunday-vi",
+        "sunday-vii",
+        "sunday-viii",
+        "communion-psalm",
+        "communion-john",
+        "gradual-communion",
+        "gradual-communion-general",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "John Cassian",
+            "Theodoret of Cyrus",
+            "Cornelius a Lapide",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "witness"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Cuando el disc\u00edpulo habla y su maestro lo escucha"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "component_keys": [
+            "belonging"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "belonging",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El cuerpo que el Cordero rescat\u00f3"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/generated/scriptural-date-location.tex": "7e59842dbb4c3bc4b0c19f51f916044affd5ffd8f28838e09d40a7afb32aa115",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/main.tex": "70deb8d7bb875d762cd167782911a7a2354e62532a686c3886b4284fcf62b09c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/chronology-annotations.tex": "2f2e4743caaeef82b80ceb3b736eb59147dff89e1f9a6108723524f8057c5956",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/chronology-table.tex": "01a00e7018db4ee7eb89f939da403a3c03b4f445464517d29d8b13d8fb82ef2c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/interpretations.md": "652e094761bae06409c49b5105975b36be89bd272709a8bf48e6beefdba2d7d5",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/scope.md": "9057d252a2a0ef347eae0e1b5c8c669faf4a3c81e8c86f1a19dac9c645d7ef54",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/source-bindings.toml": "f38523eb8a21f3ac8d85f7bb94912d40eaf4986c994ef7ac0f608d4be9492867",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/00-opening.tex": "f16d54473b9c3785692ca577d791138db68941408f9a686b72e063644c7ca052",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/01-map.tex": "d0fd134f8b5817821365477666d9cc4614b5026f3d317e38a343584dfb8e07a4",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/10-texts.tex": "a26e8785982896a48d66382ee49aaaef9c5646d256f506f96fca937ba30249a0",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/20-treatment.tex": "8ea634888eb0635b04b7bebfb65c5dee39edb2bc2f77633411f1eefed5b6032d",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/30-witness.tex": "6a8e1425a37b8be1540f2557c0cad9cfecf515b36dedce816bee03fbdaad0d20",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/40-belonging.tex": "26e648c9a954e2a51d5f00265a3071ded8a952b71fd5a1dcbb0f99400b388b03",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/50-comparison.tex": "ec6838f9d61f139cf90393ac5578beab332561525e6b144a251a4ac426a3e615",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/90-apparatus.tex": "655ca255445ec0da048632273aa4f0a0d3f430f773b6189381d20af8f2c5d015"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "69088fb97af94c44",
+            "bd277f878ee6ed47ba60c5b2042dea2227d03f31",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Revis\u00e9 el estudio can\u00f3nico en espa\u00f1ol del II Domingo del Tiempo Ordinario, ciclo B (17 de enero de 2027), sus 8.559 palabras de exposici\u00f3n, las 25 unidades y las 21 citas con los registros y testimonios, incluidos los facs\u00edmiles de Torres Amat, la p\u00e1gina espa\u00f1ola del n.\u00ba 65, el Misal latino y los Graduales, sin evaluar una edici\u00f3n impresa ni dar por cotejado el libro de altar espa\u00f1ol. Las dos interpretaciones desarrollan sus cuatro sentidos y explican bien por qu\u00e9 el cumplimiento acredita la palabra de Samuel en 1 Sam 3, 19 (Beda, Cuestiones 2, y L\u00e1pide, 3, 19) y c\u00f3mo la distinci\u00f3n entre pecar con el cuerpo y contra \u00e9l ilumina 1 Cor 6, 18 (Tom\u00e1s, VI, lecci\u00f3n 3), pero hay que corregir a qui\u00e9n se dirige el prefacio VIII."
+}

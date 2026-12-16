@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Rechecked all nine leaves. AI158-0042 col. 50 ends at Ps 71 (72), 12. Verse 13 starts 0043 col. 51, followed there by vv. 15\u201318 in the selection. Updated the verified record, bindings 28\u201329 and matching dispositions and hashes. Recorded both italic pronouns in v. 10, \u00able ofrecer\u00e1n\u00bb and \u00abtraer\u00e1nle\u00bb, and the shorter GS offertory.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Verified Missal PDF pp. 65, 67, 70\u201372 and 307\u2013308. Updated binding 3 and its disposition and hash. The context cites the calendar norms. The verified record distinguishes the profession of faith and Creed choice in Ordo Missae 18\u201319 from the universal prayer in 20. The coordinator aligned the shared formulary.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Read Augustine, Tractate 26.1\u201320, especially 26.13, and Bellarmine, Viv\u00e8s I, pp. 162\u2013167, especially lemma 10. Updated scope, interpretation matrix, bindings 34, 79, 89 and dispositions. Reused the admitted John 6:41\u201359 passage. Distinguished the GS general Communion antiphon from the proper and the Psalm 33 analogy. Identified both readings of Psalm 28 (29), 11 for the two GS options. Bellarmine\u2019s whole Psalm 28 commentary remains deferred for Catena pending a verified two-column transcription.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Addressed RES-004 in research/renderings.toml. All ten own-rendering notes now specify ustedes for plural addressees and preserve singular address. All 18 Scripture records are unchanged. Updated propers/verified.md and research/context.md, scope.md, interpretations.md, source-bindings.toml and source-dispositions.toml. Regenerated research/chronology.toml and chronology-annotations.tex after the appointment hashes changed. The chronology table is unchanged.\n\nRechecked binding digests, source fingerprints and 27 acquisition receipts. Both chronology checks passed. Independently checked all 99 dispositions against binding digests, fingerprints and the 37 admitted passages against their controlling witnesses and canonical Scripture edges. The source-mode source-dispositions validator was interrupted by SIGTERM before it returned a result. Source registration still needs to run that check. Repeated all 18 uncapped discovery queries and the formulary query. See .scratch/jan-set/p09/research-0001/ for discover.json, formulary, digests, record-check.log, annotations-check.log and confirm.log. No new shared source records or acquisitions were needed.\n\nUse .scratch/jan-set/p09/research-0000/ for receipts, receipt-table, headers and original responses including bell1.pdf, rd0, rd1 and rd2. See .scratch/jan-set/evidence/ for receipts, p09.txt and AI*.jpg, and .scratch/jan-set/p28en/resolve-context-0000/ for la.pdf, cal.pdf, gr.pdf, gs.pdf, olm.pdf and variationes.pdf. The Latin Augustine witness is registered as passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-026. Restricted USCCB bindings 14 and 73\u201375 retain their existing pins without a fresh payload comparison. The printed Mexican Leccionario, US Spanish altar book, complete 2008 reprint and local choices remain unconfirmed.",
+  "stage": "research",
+  "summary": "Corrected the Epiphany Psalm 71 collation and Missal citations and added the direct readings of Augustine on John 6 and Bellarmine on Psalm 28. The research now links 89 bindings to 99 dispositions, including 37 distinct admitted passages."
+}

@@ -1,0 +1,204 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-ACT-001",
+      "location": "sections/homily/10-body.tex:13, primeras dos frases",
+      "problem": "Al contar el arresto, \u00abla resurrecci\u00f3n de Jes\u00fas\u00bb recoge el anuncio de Hch 3, 15, pero deja impl\u00edcito lo que irrit\u00f3 a los saduceos en Hch 4, 2, la predicaci\u00f3n de la resurrecci\u00f3n de los muertos en Jes\u00fas. \u00abA la ma\u00f1ana siguiente\u00bb precisa m\u00e1s de lo que dice Hch 4, 5 sobre la hora de la reuni\u00f3n.",
+      "required_result": "Para conservar el alcance del anuncio y el dato temporal de san Lucas, se puede decir \u00abPedro y Juan pasaron la noche en la c\u00e1rcel por anunciar que en Jes\u00fas resucitar\u00e1n los muertos. Al d\u00eda siguiente los dos ap\u00f3stoles comparecen ante el consejo de Jerusal\u00e9n\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "obedience"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "obedience",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "worship"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "worship",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/homily.tex": "5dc04698bc75f66f4be674c80cf9e8895620fd1dddfef5de1d15c9bc74fde51d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/interpretations.md": "c2d8363532061f9bc34b903c254a69d07110f3a305325443e4c89218b1af8dee",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/scope.md": "c8ac4f9d060215931fd0f5d9ce9e2dc89d49cd2c927344cba2a792be6b5dd4f9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/source-bindings.toml": "8c16997308939158087b287f3569282a6b20af5dc509007b2a3582b48d63b30c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/homily/10-body.tex": "adc533cb16705e6d51426d9f07a816795ee75c33463e2690a73d7dfe7a0b590c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/homily/90-apparatus.tex": "30495e034ecca4a9b17a6f3385b156907b4699f64f5a5e94cd11c7755a34fc40"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "5beba0ed28172038",
+            "2ec9582349588d378fb4a57553eb9f4e6d7f0fb7",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS para la homil\u00eda del Sant\u00edsimo Nombre de Jes\u00fas y su nota tras cotejar las dos interpretaciones, el Misal de 1962 (pp. 34-36), Torres Amat y el comentario latino de san Agust\u00edn al Sal 85 (86), con 1427 palabras habladas y una duraci\u00f3n estimada de 10 minutos y 34 segundos a 135 por minuto, sin ensayo cronometrado. En las l\u00edneas 21-33 el paso del v. 12 al 5 en el Ofertorio (Torres Amat, tomo III, col. 62) lleva al oyente de agradecer su propia vida, como indica Agust\u00edn en el n. 8, a pedir por quien lo ofendi\u00f3 en el nombre que recibi\u00f3 el Ni\u00f1o y anunci\u00f3 Pedro (Lc 2, 21 y Hch 4, 8-12)."
+}

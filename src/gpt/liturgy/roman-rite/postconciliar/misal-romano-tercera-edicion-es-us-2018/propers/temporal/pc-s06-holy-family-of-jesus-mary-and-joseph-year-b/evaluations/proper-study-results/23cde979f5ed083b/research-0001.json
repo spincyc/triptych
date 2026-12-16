@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Cotej\u00e9 las seis secciones de De consensu evangelistarum II, 2\u20137 en lat\u00edn. Incorpor\u00e9 la ex\u00e9gesis de Mt 1, 16, con el argumento de Lc 2, 33, en la investigaci\u00f3n, las interpretaciones y el v\u00ednculo y la disposici\u00f3n 84. Distingu\u00ed la explicaci\u00f3n de Cirilo sobre Lc 2, 48-49 y la s\u00edntesis del estudio.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "El n.\u00ba 12a acaba con la pregunta de Jes\u00fas seg\u00fan el Graduale Romanum, p. 51. El estudio atribuye la incomprensi\u00f3n de los padres y el regreso a Nazaret a la continuaci\u00f3n de Lucas (2, 50-51).",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Verifiqu\u00e9 las filas generadas de Sal 83, 104 y 127 con las respuestas identificadas y Col 3, 12-21 como forma larga. Se conservan la adaptaci\u00f3n de Sal 127, 1 y la forma breve de Colosenses solo para comparaci\u00f3n.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Archivos modificados en research/ de la celebraci\u00f3n: chronology-annotations.tex, chronology-inputs.toml, chronology.toml, interpretations.md, scope.md, source-bindings.toml, source-dispositions.toml. El control local source-dispositions --mode source pas\u00f3 con 84 v\u00ednculos y 84 disposiciones. Pasaron proper-chronology record --check y annotations --presentation orientation-v4 --check. La tabla conserva las mismas claves y fechas. Para RES-004 cotej\u00e9 los nn. 6a, 35a y c, 59\u201360 de las Normas universales y los nn. 5 y 7 de la introducci\u00f3n del Gradual en .scratch/jan-set/p28en/resolve-context-0000/la.pdf y gr.pdf, y L20, L22 y L154 en .scratch/jan-set/p06/research-0000/122726.txt. Las correcciones constan en ambos registros. El HTML anterior sigue sin estar disponible. Reutilic\u00e9 passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-2-7, ya admitido para Mt 1, 1-16 y Lc 3, 23-38. Comprob\u00e9 sus seis apartados en los dos archivos registrados de Sophia Scriptura, sin cotejo nuevo del ejemplar impreso. No hay adquisiciones ni cambios comunes pendientes. Las consultas y el control local constan en .scratch/jan-set/p06/research-0001/discover.log y dispositions.log.",
+  "stage": "research",
+  "summary": "Comprob\u00e9 la explicaci\u00f3n de Agust\u00edn sobre la paternidad de Jos\u00e9 y la distingu\u00ed del argumento de Cirilo y de la aplicaci\u00f3n del estudio al hogar. Delimit\u00e9 el canto de Comuni\u00f3n, regener\u00e9 la cronolog\u00eda y complet\u00e9 los localizadores de los tres testigos lit\u00fargicos."
+}

@@ -1,0 +1,302 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-ORT-001",
+      "location": "sections/homily-90-notes.tex:4",
+      "problem": "El recuento es correcto, pero \u00ab1.411\u00bb separa los millares con punto, uso que desaconseja la [Ortograf\u00eda de la RAE, apartado 4.1.1.3](https://www.rae.es/diccionario-estudiante/docs/ortografia.pdf#page=18).",
+      "required_result": "Escribir \u00abEl texto hablado consta de 1411 palabras\u00bb o \u00abLa homil\u00eda tiene mil cuatrocientas once palabras\u00bb. Conservar el recuento y la estimaci\u00f3n de duraci\u00f3n.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "sirach",
+            "genesis",
+            "household",
+            "covenant",
+            "gradual",
+            "simple-response",
+            "colossians-long",
+            "colossians-short",
+            "hebrews",
+            "peace",
+            "son",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "alleluia-psalm",
+            "gospel-long",
+            "gospel-short",
+            "gradual-offertory",
+            "simple-offertory",
+            "simple-offertory-psalm",
+            "offerings",
+            "nativity-i",
+            "nativity-ii",
+            "nativity-iii",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-first",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect",
+        "sirach",
+        "genesis",
+        "household",
+        "covenant",
+        "gradual",
+        "simple-response",
+        "colossians-long",
+        "colossians-short",
+        "hebrews",
+        "peace",
+        "son",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "alleluia-psalm",
+        "gospel-long",
+        "gospel-short",
+        "gradual-offertory",
+        "simple-offertory",
+        "simple-offertory-psalm",
+        "offerings",
+        "nativity-i",
+        "nativity-ii",
+        "nativity-iii",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "gradual-communion-first",
+        "gradual-communion-psalm",
+        "simple-communion",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "promised-son"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "sirach",
+            "genesis",
+            "household",
+            "covenant",
+            "gradual",
+            "simple-response",
+            "colossians-long",
+            "colossians-short",
+            "hebrews",
+            "peace",
+            "son",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "alleluia-psalm",
+            "gospel-long",
+            "gospel-short",
+            "gradual-offertory",
+            "simple-offertory",
+            "simple-offertory-psalm",
+            "offerings",
+            "nativity-i",
+            "nativity-ii",
+            "nativity-iii",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-first",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "promised-son",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Por qu\u00e9 Abrah\u00e1n espera recobrar a Isaac"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "John Paul II",
+            "Cyril of Alexandria",
+            "Leon Strieder"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "peace-at-home"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "sirach",
+            "genesis",
+            "household",
+            "covenant",
+            "gradual",
+            "simple-response",
+            "colossians-long",
+            "colossians-short",
+            "hebrews",
+            "peace",
+            "son",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "alleluia-psalm",
+            "gospel-long",
+            "gospel-short",
+            "gradual-offertory",
+            "simple-offertory",
+            "simple-offertory-psalm",
+            "offerings",
+            "nativity-i",
+            "nativity-ii",
+            "nativity-iii",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-first",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "peace-at-home",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "La paz de Cristo y el \u00e1nimo de los hijos"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/homily.tex": "fca41a301f87568bb269da8ad4c3bca886c644c51e8d0f1732d177cddadac02b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md": "0fd6ae7f2fec4c93b303753e5b94a45708f34d1e41fe312433b5062fc14e018e",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homily-10-spoken.tex": "bacda1ba18993c4d95d8993ca62ad3f0a809e7c1c106ff7894efc7e6ad19da04",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homily-90-notes.tex": "6bbc7001fbcbcecf7081d310e98c5faeafe52b519da7a8691a5d35837af69571"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "23cde979f5ed083b",
+            "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS para la homil\u00eda de la Sagrada Familia del 27 de diciembre de 2026 y su nota tras cotejar los diez archivos, el estudio sobre la paz en casa, la serie com\u00fan con Lc 2, 22-40 de la USCCB, Torres Amat, el Misal latino de 2002 (pp. 161-162), Cirilo sobre Lc 2, 34-35, Ambrosio II, 60-61 y el Cris\u00f3stomo sobre Colosenses VIII, 3 y X, 1. En la l\u00ednea 17 el examen del coraz\u00f3n revela que una correcci\u00f3n justa puede encubrir un desquite, y el peligro de desalentar al hijo en Col 3, 21 explica la reparaci\u00f3n ante quienes oyeron la humillaci\u00f3n (l\u00ednea 35), distinta de las invitaciones de Adviento y situada entre las dos oraciones de la fiesta (1411 palabras, de 10 min 5 s a 10 min 51 s a 130-140 palabras por minuto, sin cronometraje humano ni cotejo del Misal espa\u00f1ol impreso)."
+}

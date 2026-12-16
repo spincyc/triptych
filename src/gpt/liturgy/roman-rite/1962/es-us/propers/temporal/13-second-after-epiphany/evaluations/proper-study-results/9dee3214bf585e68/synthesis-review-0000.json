@@ -1,0 +1,318 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-PS148-001",
+      "location": "sections/concise/10-commentary.tex:108-110",
+      "problem": "\u00abAl explicar el Sal 148, 2\u00bb atribuye al comentario directo del vers\u00edculo del Aleluya la pregunta de san Agust\u00edn y la escena de la vi\u00f1a. En la edici\u00f3n espa\u00f1ola citada, Enarraciones sobre los Salmos, Sal 148, n. 3, Agust\u00edn comenta la invitaci\u00f3n a alabar desde el cielo del v. 1 y pregunta por qu\u00e9 se exhorta a quienes ya alaban. El n. 5 vuelve al v. 1 y habla de los \u00e1ngeles. El comentario expreso de los vv. 2-5 empieza en el n. 6. El estudio extenso sit\u00faa la imagen en la invitaci\u00f3n inicial del salmo y luego la aplica al Aleluya. Al precisar aqu\u00ed el v. 2, la s\u00edntesis convierte esa aplicaci\u00f3n en una atribuci\u00f3n textual nueva.",
+      "repair_target": "synthesis",
+      "required_result": "Conservar la imagen y la referencia al n. 3. En la l\u00ednea 108 se puede escribir \u00abAl comentar el comienzo del Sal 148, san Agust\u00edn se pregunta por qu\u00e9 el salmista exhorta a los seres del cielo a alabar al Se\u00f1or si ya lo alaban sin cesar\u00bb. En la l\u00ednea 110, aplicar la comparaci\u00f3n al canto de la Misa, por ejemplo \u00abAl cantar el segundo vers\u00edculo en el Aleluya, tambi\u00e9n nosotros nos alegramos de la alabanza de los \u00e1ngeles\u00bb. Mantener la relaci\u00f3n con el Prefacio.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "known-by-his-works"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "known-by-his-works",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joy-of-another"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-of-another",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/generated/scriptural-date-location-page.tex": "45f38a73ff9000249b1a19d2fa7b76a97a4cc4b51806920054cd6d2a35b8ec83",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/chronology-annotations.tex": "63d2bc7265e6d892358e7503a7c32c28a4cd54cf7314e7ff476c91258d46fca3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/chronology-table.tex": "f70672c46e062219bbc679d2618edaf8e451d6b22bfa8d05ff78337620f8d6ec",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/chronology.toml": "1203be9acfa824a579d022b5a4a6a5c838a9a20c371233f182ef337a060450b0",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/context.md": "52a888cdee85186c7c03dbda8c21d2cb6e541faac02bfba6dc69af5bfeea8a91",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/interpretations.md": "2712f80d69b06b9176c964d6e633e401b189b1e108b9fe5798f2b61957624280",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/renderings.toml": "292e7225cb384a9d86834ae25f892083436c6afbd239c6ad5841f51c4c7f8725",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/scope.md": "d942566db5ea1c66e48c61ce0022679ae13d4169219eb5191d7703b080f97cd7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/source-bindings.toml": "d940ea0eebcd3f6860e1bfae4f1793c056ac30ccf471a110de3076efaf622ed6",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/sections/concise/01-inventory.tex": "259db99c9f3bf87b0b2e17fe01076ab2d971550f1ec72e558ee822b16a1fb8d9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/sections/concise/02-overview.tex": "5f21f60a32ddf41b0a5f89d5de82257ed03832d7c45173ca9464abdaa732bcb2",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/sections/concise/04-themes.tex": "58b6db14227ba661a3504bface9671d855b751871a32471d04b3fba21478848b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/sections/concise/10-commentary.tex": "e6842365166368696ba59d3ebb1e8a41bc85b280e5427c105efff31c2280896c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/sections/concise/90-apparatus.tex": "a6c31118fff20d1dfd7a825d5c3346e771712b32be59e766bd6d19de28e4761c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/synthesis.tex": "2194c2a29075eed6b6e49def4b62fc6bf3b709953ec436299f919c2f647a6c6d"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "9dee3214bf585e68",
+            "bd277f878ee6ed47ba60c5b2042dea2227d03f31",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis del Segundo Domingo despu\u00e9s de Epifan\u00eda (17 de enero de 2027, 3 451 palabras de exposici\u00f3n) permite distinguir el reconocimiento de la obra de Cristo y la participaci\u00f3n en la alegr\u00eda ajena en el elogio al esposo y en el Ofertorio (10-commentary.tex, l\u00edneas 18-20 y 98-100). Contrast\u00e9 las once partes, los cuatro sentidos y el comentario con el estudio extenso, el Misal de 1962, la Clementina, Torres Amat, las seis citas griegas o latinas del Cris\u00f3stomo, Tom\u00e1s y Belarmino y los pasajes de Agust\u00edn. En la tabla, Jn 2, 1-11 lleva a las bodas de Can\u00e1 de Galilea, de fecha incierta, y separa la composici\u00f3n tradicionalmente situada en \u00c9feso, con propuestas hacia los a\u00f1os 90-100. Revisi\u00f3n de fuentes sin paginaci\u00f3n ni inspecci\u00f3n de la edici\u00f3n web. Se requiere corregir una atribuci\u00f3n al explicar el Aleluya."
+}

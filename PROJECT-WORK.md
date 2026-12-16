@@ -49,23 +49,28 @@ conversion checks.
 
 | Sunday | Missal | Language | Production record | Web review |
 | --- | --- | --- | --- | --- |
-| 2026-12-27 | 1962 | es-US | [`6c0bcfa4ec843976`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/research/production-review.md) | Passed |
-| 2026-12-27 | U.S. | es-US | [`23cde979f5ed083b`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/production-review.md) | Passed |
-| 2027-01-03 | 1962 | es-US | [`5beba0ed28172038`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/production-review.md) | Passed |
-| 2027-01-03 | U.S. | es-US | [`41c872a84bb611bf`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/production-review.md) | Passed |
-| 2027-01-10 | 1962 | es-US | [`4a899585adce0c68`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/production-review.md) | Passed |
-| 2027-01-10 | U.S. | es-US | [`5bc16b425e0d5d33`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/production-review.md) | Passed |
-| 2027-01-17 | 1962 | en-US | [`1067aac19785b8df`](src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/production-review.md) | Passed |
-| 2027-01-17 | U.S. | en-US | [`e87e22a7fa68bd5f`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/production-review.md) | Passed |
-| 2027-01-17 | 1962 | es-US | [`9dee3214bf585e68`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/production-review.md) | Passed |
-| 2027-01-17 | U.S. | es-US | [`69088fb97af94c44`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/production-review.md) | Passed |
+| 2026-12-27 | 1962 | es-US | [`6c0bcfa4ec843976`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/evaluations/proper-study-results/6c0bcfa4ec843976/record.md) | Passed |
+| 2026-12-27 | U.S. | es-US | [`23cde979f5ed083b`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/23cde979f5ed083b/record.md) | Passed |
+| 2027-01-03 | 1962 | es-US | [`5beba0ed28172038`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/evaluations/proper-study-results/5beba0ed28172038/record.md) | Passed |
+| 2027-01-03 | U.S. | es-US | [`41c872a84bb611bf`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/evaluations/proper-study-results/41c872a84bb611bf/record.md) | Passed |
+| 2027-01-10 | 1962 | es-US | [`4a899585adce0c68`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/evaluations/proper-study-results/4a899585adce0c68/record.md) | Passed |
+| 2027-01-10 | U.S. | es-US | [`5bc16b425e0d5d33`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/evaluations/proper-study-results/5bc16b425e0d5d33/record.md) | Passed |
+| 2027-01-17 | 1962 | en-US | [`1067aac19785b8df`](src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/evaluations/proper-study-results/1067aac19785b8df/record.md) | Passed |
+| 2027-01-17 | U.S. | en-US | [`e87e22a7fa68bd5f`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/e87e22a7fa68bd5f/record.md) | Passed |
+| 2027-01-17 | 1962 | es-US | [`9dee3214bf585e68`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/evaluations/proper-study-results/9dee3214bf585e68/record.md) | Passed |
+| 2027-01-17 | U.S. | es-US | [`69088fb97af94c44`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/69088fb97af94c44/record.md) | Passed |
 
 All thirty documents passed independent source review. The ten web
 studies passed inspection. The [review notes](workflows/reviews/gpt-sunday-propers-2027-01-17/CYCLES.md)
 cover the findings, the separate companion checks and the limits of
 the evidence. The six earlier English guides and their release records
-remain unchanged. The shared catalogues, browser products and indexes
-await final verification.
+remain unchanged.
+
+All ten runs reached **ACCEPTED** on their first publication check.
+Each link above leads to the corresponding archive. The thirty local
+reader conversions passed at 390 and 1280 pixels in Chromium. The
+source inventory, browser records and corpus indexes require one
+last check with the archives in place.
 
 ## Gemini Advent, Immaculate Conception, Christmas, and upcoming Sunday propers plus build-graph fixes, 20 December 2026
 

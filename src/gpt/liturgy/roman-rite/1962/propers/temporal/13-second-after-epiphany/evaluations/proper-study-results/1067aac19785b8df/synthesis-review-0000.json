@@ -1,0 +1,309 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/10-commentary.tex lines 8 and 36",
+      "problem": "The compression blurs where Chrysostom's argument ends. Line 8 explicitly credits him with the observation that the steward describes common practice. In Homilies on John 22 \u00a7\u00a72\u20133 (PG 59 Greek text, lines 56\u201357) he quotes John 2:10, reports the objection and relies on the sobriety of the official taster. The observation about custom is the study's inference from the steward's generalization. At line 36 the words about attending to the instructions to the servants also run into Chrysostom's account. Homily 23 \u00a71 (line 58) speaks of the disciples' existing admiration and disposition to observe the events. The expansive study marks the particular application as a possibility in sections/30-known-by-his-works.tex line 47.",
+      "repair_target": "synthesis",
+      "required_result": "Let the steward's generalization stand on John 2:10 and assign the argument about the taster to Chrysostom. For example, \u2018The steward describes what hosts generally do. John never says how much these guests drank. Chrysostom asks who judged the wine.\u2019 At line 36 preserve the boundary with a sentence such as \u2018Chrysostom says that the disciples already admired Jesus and were ready to watch what he did. They might, for instance, have listened closely to his instructions to the servants.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex line 40, last sentence",
+      "problem": "\u2018He goes on to see in the messenger the Word made flesh\u2019 fuses two explanations and turns a possibility into a definite identification. In O'Sullivan's Bellarmine on Psalm 106:17\u201322 (historical text, line 3813), the messenger is a figure for God's effective command. Bellarmine adds \u2018unless, perhaps, he alludes to the mission of the Word incarnate\u2019. The expansive study preserves the qualification at sections/30-known-by-his-works.tex line 37.",
+      "repair_target": "synthesis",
+      "required_result": "Keep the figurative command and the possible allusion distinct. For example, \u2018Bellarmine also suggests that the psalmist may be speaking of God sending his Word made flesh to heal the sick and save sinners.\u2019",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "known-by-his-works"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "known-by-his-works",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joy-of-another"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-of-another",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/generated/scriptural-date-location-page.tex": "9a40647b346b82ef0fed686ba839c3f0ef77b4376b4528f1d7d27c0ef1b8e080",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/chronology-annotations.tex": "bc6eed31ffbe6927e4f2ff78a5d48d282b9336fd5cadd1f254001af02db7ff4e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/chronology-table.tex": "f70672c46e062219bbc679d2618edaf8e451d6b22bfa8d05ff78337620f8d6ec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/chronology.toml": "5a3dfd38294d938290534b754dd5f99945b1d6c2410909813207f178ed4716b7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/context.md": "73725508b8c31f599a5c7169d86aac123538de6012177e535c9d6a6861f9728a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/interpretations.md": "7ea88b6103a4d6fa37813691837f7d3995bbb9b8f6cec91b860e86fa03bc82b7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/scope.md": "86e78a7c3e7fc74f6de1b467a65f514d516a082dc5f2f91c5db61afd3b677dbf",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/source-bindings.toml": "c9477e6604ce0db85750f1a711a7ffdc6a9deacee9e941b252c784dd41c474a1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/concise/01-inventory.tex": "11087360415c517003ed713c96a3c432eacc396a33595dd2df1bfb284f0a3f31",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/concise/02-overview.tex": "9c8c822823733c45552783b26a7ed0940569b6a916a2f9a521c1e426b6a76782",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/concise/04-themes.tex": "dc2295073ddf66df523b0104bd31801451c50558303e23e979af68e4be0ed9c8",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/concise/10-commentary.tex": "f6428f8a455ba6d59f10c7465b3821c02a0b1b07bb086e04ec3337ed18e18ec4",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/concise/90-apparatus.tex": "4b452a0d7bed9de34e02f0f2b6f870341aff81f089983c214478cde3bba39ffd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/synthesis.tex": "8df6473336adeb2a2bc97cac6c5156381afa7c2c83736b882a8e698698c19d0e"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "1067aac19785b8df",
+            "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Who Kept the Good Wine? distinguishes recognizing the giver from rejoicing when someone else receives the credit (10-commentary.tex, lines 12\u201316 and 44\u201354), but comparison with the expansive study, 1962 Missal, Lasance, Challoner, Augustine, Chrysostom, Thomas and Bellarmine requires two repairs to attribution and certainty. All 17 sealed files matched, the ordered map and four senses precede about 3,390 words of exposition, and the generated table locates John 2:1\u201311 at the wedding in Cana of Galilee with its date unresolved, separately from composition traditionally at Ephesus around AD 90\u2013100, and Romans 12:6\u201316 addressed to Rome from probably Corinth in AD 57\u201358 (source review only, no print pagination)."
+}

@@ -1,0 +1,473 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-BEL-001",
+      "location": "research/scope.md:283\u2013287",
+      "problem": "La frase \u00abla luz al conocimiento de los misterios\u00bb desplaza la explicaci\u00f3n de la bendici\u00f3n a la frase siguiente del Sal 117 (118), 26-27. En el facs\u00edmil de Belarmino, Viv\u00e8s, II, p. 291, columna derecha, lema 25, \u00abannuntiantes mysteria divina in salutem vestram\u00bb explica \u00abBenediximus\u00bb, mientras que \u00ablucem miserationum suarum\u00bb explica \u00abilluxit nobis\u00bb. La diferencia importa porque el Aleluya omite la bendici\u00f3n que el ofertorio conserva.",
+      "repair_target": "research",
+      "required_result": "Corregir el registro de la interpretaci\u00f3n de ambas cl\u00e1usulas a partir de la p\u00e1gina ya documentada. Por ejemplo, \u00abEn la bendici\u00f3n, Belarmino oye a los profetas anunciar a los fieles los misterios de la salvaci\u00f3n. Al comentar la luz, explica que el Se\u00f1or nos muestra su misericordia\u00bb. Conservar la diferencia entre los dos cantos.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-BEL-002",
+      "location": "sections/20-treatment.tex:91, cotejado con sections/synthesis-05-commentary.tex:94",
+      "problem": "El estudio dice que Belarmino \u00abentiende la luz del v. 27 como el conocimiento que Dios nos da de sus misterios\u00bb. Vuelve a mencionar correctamente los misterios al comentar la bendici\u00f3n del v. 26. La s\u00edntesis distingue la misericordia de los misterios conforme al texto latino de Belarmino, II, p. 291, lema 25, pero la explicaci\u00f3n de la luz que presenta contradice la del estudio del que debe proceder.",
+      "repair_target": "study",
+      "required_result": "Corregir la frase del estudio sobre el v. 27, por ejemplo, \u00abPara Belarmino, Dios nos ilumina al mostrarnos su misericordia\u00bb. Mantener el anuncio de los misterios en la explicaci\u00f3n de la bendici\u00f3n y preservar la distinci\u00f3n ya acertada de la s\u00edntesis.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-AUG-001",
+      "location": "sections/synthesis-05-commentary.tex:86\u201390, en particular la l\u00ednea 90",
+      "problem": "\u00abEl amor que Dios le pide tambi\u00e9n le dar\u00e1 trabajo\u00bb presenta al lector dos amores que le imponen sendas cargas. En Tratados sobre la primera carta de san Juan, X, 4, Agust\u00edn opone los desvelos que impone la codicia a la dulzura de amar a Dios (\u00abCum labore amatur quod amas: sine labore amatur Deus\u00bb) y luego explica el mandato de llevar las cargas unos de otros. Se pierde as\u00ed su respuesta a la dificultad de 1 Jn 5, 3. El estudio, sections/40-adoption.tex:69, deja para la aplicaci\u00f3n personal la dificultad de tratar a cierto hermano.",
+      "repair_target": "synthesis",
+      "required_result": "Recuperar el argumento de Agust\u00edn y distinguir de \u00e9l el esfuerzo concreto que puede costarnos ayudar a alguien. Por ejemplo, \u00abEl due\u00f1o ha llenado la casa de bienes y ahora, por miedo a los ladrones, no puede dormir. \u00bfY qu\u00e9 le pide Dios? Que lo ame. Para explicar c\u00f3mo cumplimos ese mandato, Agust\u00edn recuerda que hemos de ayudarnos unos a otros a llevar nuestras cargas\u00bb. La aplicaci\u00f3n al hermano que necesita acogida puede desarrollarse en la l\u00ednea 96.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-JER-001",
+      "location": "sections/synthesis-05-commentary.tex:42",
+      "problem": "\u00abLe recuerdan la voz del Padre y la paloma\u00bb permite entender que Jer\u00f3nimo remite expresamente a la voz del Jord\u00e1n. En Comentario a Isa\u00edas, XII, sobre Is 42, 1-7, explica qui\u00e9n habla en la profec\u00eda (\u00abex persona Patris super Christo\u00bb) y s\u00ed menciona expl\u00edcitamente la paloma. El lector distinguir\u00eda mejor la voz en la profec\u00eda de la que luego oye en el Evangelio si se precisara el referente.",
+      "required_result": "Precisar a qu\u00e9 palabras se refiere Jer\u00f3nimo, por ejemplo, \u00abPara Jer\u00f3nimo, el Padre habla aqu\u00ed de su Hijo. En el Esp\u00edritu que da a su elegido reconoce al que descendi\u00f3 en forma de paloma\u00bb. Si se conserva la relaci\u00f3n con la voz del Jord\u00e1n, puede presentarse como invitaci\u00f3n al lector, \u00abAl o\u00edr al Padre hablar as\u00ed de su elegido, podemos recordar lo que dijo en el Jord\u00e1n\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect-adoption",
+        "collect-transformation",
+        "first-reading",
+        "first-reading-b",
+        "psalm",
+        "psalm-b",
+        "gradual-blessing",
+        "gradual-anointing",
+        "simple-response",
+        "second-reading",
+        "second-reading-b",
+        "acclamation",
+        "acclamation-b",
+        "gradual-alleluia",
+        "gradual-david",
+        "simple-alleluia",
+        "simple-alleluiatic",
+        "gospel",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communion",
+        "gradual-communion",
+        "gradual-communion-psalm",
+        "simple-communion",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "witness"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "La paloma se\u00f1ala a Jes\u00fas"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "adoption"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "adoption",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Hijo nos abre el cielo"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/generated/scriptural-date-location-page.tex": "a04761db5ee787fb7b395e51f21fc7ac0164e97149585294613f2c06fc11a3f2",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/chronology-annotations.tex": "1a8218a5d36a7cdb60eb43f91ae0789850ae41553cb603fe63632d37b225d7d1",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/chronology-table.tex": "f56b2fd7b9aa05631cbbf2d3a526169439c4628ff659aa40fadbb0dca8d3ba0c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/interpretations.md": "84fddb427ef6caa6fb5c19a7f45aa34727d6b8dcb505e042303cf32c4ecac11e",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/renderings.toml": "05f345306cfd3b106fcf1447f8b3a79016ae2745476b25673d08fab08a3faf2e",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/sections/synthesis-01-inventory.tex": "6c9ee122719209e09a83814142429ccd6128d5e28066b39dae5e48ba51f55943",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/sections/synthesis-02-overview.tex": "e71ebb825343474c87e6728b21edb615fad241b4799162f8307494232705d160",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/sections/synthesis-04-themes.tex": "374247b67e494e1fc04bc7c1bb0ac51524f0d14cc4759de4f41d75c8b4e1e53f",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/sections/synthesis-05-commentary.tex": "123fd6e3523e7d100c83b9677b2d8314503769d2e8e555aeb5c053145bb37584",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/sections/synthesis-90-apparatus.tex": "d8c4b3dd1e0b37dc1f259effd14117dce8a0a0f95b9bc6eb9e3fd3586dcad8aa",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/synthesis.tex": "a04fb36c60dc273979867d86e61ff22ca51ed8f1ae2bcd8d80a8e5ec2b12e7ae"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "5bc16b425e0d5d33",
+            "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Le\u00ed primero la s\u00edntesis del Bautismo del Se\u00f1or del 10 de enero de 2027 (3754 palabras expositivas), distingu\u00ed el testimonio sobre el Hijo y el don de la adopci\u00f3n y comprob\u00e9 que la tabla sit\u00faa la predicaci\u00f3n de Juan de Mc 1, 7-8 junto al Jord\u00e1n en 27\u201329 d. C. y deja sin precisar la fecha del bautismo de Jes\u00fas all\u00ed en Mc 1, 9-11. El cotejo con el estudio, las fuentes lit\u00fargicas, las lecturas de la USCCB, Torres Amat y los comentaristas griegos y latinos exige corregir las atribuciones a Belarmino y Agust\u00edn antes de aceptar la s\u00edntesis en esta revisi\u00f3n de fuentes, que no incluye la presentaci\u00f3n web ni impresa."
+}

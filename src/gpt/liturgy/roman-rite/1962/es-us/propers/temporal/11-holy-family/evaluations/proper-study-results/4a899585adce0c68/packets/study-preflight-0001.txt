@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4a899585adce0c68
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-10","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/t11.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-002","location":"sections/30-fathers-business.tex:57; sections/10-appointed-text.tex:64","problem":"El vers\u00edculo del Gradual empieza por \u00abUnam petii\u00bb, no por \u00abpetii\u00bb solo. La primera palabra expresa justamente la unidad del deseo que se acaba de explicar con santo Tom\u00e1s.","required_result":"Recuperar la expresi\u00f3n completa. Por ejemplo, \u00abAl empezar el Gradual, el salmista dice Unam petii a Domino, una sola cosa he pedido al Se\u00f1or. Y enseguida a\u00f1ade hanc requiram, esa seguir\u00e9 buscando\u00bb.","severity":"advisory"},{"id":"STU-003","location":"research/production-review.md:7","problem":"Al contar grupos de letras con las exclusiones declaradas, incluidas las notas completas con sus llaves anidadas, obtuve 317, 2 239, 2 045, 2 045 y 226 palabras. La primera interpretaci\u00f3n tiene 17 menos de las anotadas y el total es 6 872. La diferencia no afecta la profundidad del estudio.","required_result":"Conservar el recuento inicial como antecedente y a\u00f1adir el recuento comprobado de la revisi\u00f3n, con la misma regla de exclusi\u00f3n y el total que corresponda a la nueva redacci\u00f3n.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
