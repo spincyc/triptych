@@ -1,0 +1,28 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = 'El calendario litúrgico del Misal Romano de 1962'
+pdfsubject = 'El año litúrgico, el calendario universal y las fiestas propias de los Estados Unidos en la edición de 1962'
+title = 'El calendario litúrgico'
+subtitle = 'El Misal Romano de 1962'
+title-detail = 'El año del Señor, el santoral y las fiestas propias de los Estados Unidos'
+body = [
+  'sections/10-historia',
+  'sections/20-dia',
+  'sections/30-temporal',
+  'sections/50-enero-junio',
+  'sections/60-julio-diciembre',
+  'sections/70-estados-unidos',
+]
+apparatus = [
+  { source = 'sections/80-cum-sanctissima', roles = ['exposition'] },
+  { source = 'sections/90-consulta', roles = ['exposition'] },
+  { source = 'sections/91-cronologia', roles = ['timeline'] },
+  { source = 'sections/95-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

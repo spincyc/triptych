@@ -1,0 +1,7 @@
+# Ministerio, continencia y familia
+
+Artículo canónico de orientación histórica y teológica para los católicos de habla española en Estados Unidos, en particular candidatos, esposas y formadores. Fecha de referencia y consulta 2026-12-15. La cuestión sobre el consentimiento de la esposa exige distinguir matrimonio anterior, nueva unión, vida conyugal, abstinencia, estado clerical, voto religioso y orden recibido. Los ejemplos domésticos son ilustraciones, sin hechos particulares supuestos fuera de los que cada uno indica. Se presuponen válidos los sacramentos y ausentes otras concesiones.
+
+El derecho común oriental y el latino se estudian por separado. Las normas universales de admisión no resuelven por sí mismas la oferta local de formación. La selección de fuentes particulares y noticias diocesanas abarca el diaconado y el presbiterado por separado. No se atribuyen censos, criterios privados de dispensa, vigencia de facultades temporales, aptitud de un candidato ni penas individuales. El estado de la revisión histórica y jurídica consta en los cuadros y en la auditoría. Sin aprobación eclesiástica ni peritaje jurídico.
+
+En la Iglesia latina, el Código de 1983 rige a los fieles de esa Iglesia. Las Iglesias orientales se rigen por el Código de 1990. La vigencia y las reformas de los cánones sobre adscripción y derecho penal están documentadas en el cuadro jurídico. Se han cotejado las disposiciones publicadas al 2026-12-15.

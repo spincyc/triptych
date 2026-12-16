@@ -1,0 +1,5 @@
+# Agua y peregrinación
+
+L8 y L9, 25 de febrero, explican la excavación y los gestos. L1 describe el emplazamiento, la caliza, la prolongación kárstica de unos diez metros, las piscinas de 1882 y las obras de 1974. L6 testimonia la pregunta histórica por una fuente anterior. El examen conjunto no proporciona un estudio del caudal subterráneo antes de febrero de 1858. Se habla de descubrimiento.
+
+L11, «Realizar el gesto del agua», califica el agua de común y explica el recurso a la intercesión. Catecismo 1667–1671 y 2111 para la bendición y la superstición. El empleo del agua no se presenta como garantía, tratamiento ni sustitutivo de asistencia sanitaria. El gesto no es idéntico al bautismo. L12 lleva una actualización de septiembre de 2021. L19 es un horario variable. No se deduce de ellos ni cierre permanente ni derecho a inmersión. La protección de menores y personas vulnerables se apoya en L36. Las aplicaciones familiares y parroquiales se ofrecen como ejemplos pastorales, no como protocolo médico ni como resumen del derecho local de protección.

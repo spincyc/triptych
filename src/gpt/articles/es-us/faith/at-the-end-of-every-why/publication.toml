@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "Al final de cada porqué"
+pdfsubject = "La criatura ante Dios, III. La amistad con Dios"
+title = "Al final de cada porqué"
+subtitle = "La criatura ante Dios, III. La amistad con Dios"
+title-page = "stacked"
+notes = "endnotes"
+notes-title = "Notas"
+closing = "plain"
+
+[document.main]
+body = [
+  'sections/01-el-recado',
+  'sections/02-amigos',
+  'sections/03-el-mandamiento',
+  'sections/04-el-relevo',
+  'sections/05-a-solas',
+  'sections/06-pedir',
+  'sections/07-el-hambre',
+  'sections/08-las-lagrimas',
+  'sections/09-el-porque',
+]
+appendices = [
+  '\clearpage',
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

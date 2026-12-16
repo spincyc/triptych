@@ -1,0 +1,25 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = 'El calendario litúrgico del Misal Romano para los Estados Unidos'
+pdfsubject = 'Tercera edición del Misal Romano en español para los Estados Unidos y modificaciones del calendario hasta el 17 de julio de 2026'
+title = 'El calendario litúrgico'
+subtitle = 'El Misal Romano para los Estados Unidos'
+title-detail = 'Tercera edición en español de 2018. Calendario actualizado al 17 de julio de 2026'
+body = [
+  'sections/10-historia',
+  'sections/20-precedencia',
+  'sections/30-tiempos',
+  'sections/50-calendario-general',
+  'sections/60-estados-unidos',
+]
+apparatus = [
+  { source = 'sections/90-cronologia', roles = ['timeline'] },
+  { source = 'sections/95-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

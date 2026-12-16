@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "theology-reference-v1"
+
+[document.main]
+pdftitle = "Nuestra Señora de Lourdes. Bernardita, la Inmaculada Concepción y el cuidado de los enfermos"
+pdfsubject = "Las dieciocho apariciones de Massabielle y el discernimiento de las curaciones"
+title = "Nuestra Señora de Lourdes"
+subtitle = "Bernardita, la Inmaculada Concepción y el cuidado de los enfermos"
+kind-line = "Las dieciocho apariciones de Massabielle y el discernimiento de las curaciones"
+note = "Estudio histórico y teológico para las comunidades católicas de Estados Unidos"
+emergencystretch = "2.5em"
+tocdepth = "1"
+body = [
+  "sections/01-primera",
+  "sections/02-quincena",
+  "sections/03-manantial",
+  "sections/04-capilla",
+  "sections/05-inmaculada",
+  "sections/06-juicio",
+  "sections/07-fuente",
+  "sections/08-oficina",
+  "sections/09-dos-curaciones",
+  "sections/10-nevers",
+  "sections/11-procesion",
+  "sections/12-enfermos"
+]
+appendix = [
+  { source = "sections/90-alcance", roles = ["scope-appendix"] },
+  { source = "sections/95-fechas", roles = ["timeline"] },
+  { source = "sections/99-referencias", roles = ["references"] }
+]

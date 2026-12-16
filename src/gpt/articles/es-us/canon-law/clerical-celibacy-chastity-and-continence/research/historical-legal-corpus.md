@@ -1,0 +1,7 @@
+# Disciplina histórica
+
+- [Ancira 10](https://www.newadvent.org/fathers/3802.htm), [Neocesarea 1](https://www.newadvent.org/fathers/3803.htm), [Nicea 3](https://www.newadvent.org/fathers/3801.htm) y [Gangra 4](https://www.newadvent.org/fathers/3804.htm). Nupcias posteriores, convivencia y comunión son cuestiones distintas. [Cánones apostólicos 5, 17–18, 26](https://www.newadvent.org/fathers/3820.htm), colección antigua sin atribución apostólica directa.
+- Elvira 33, latín y discusión textual en ficha 71. La comparación con el c. 18 favorece entender la entrada en el ministerio, con reserva sobre sintaxis y fecha.
+- [Trullo 6, 12–13, 30, 48](https://www.newadvent.org/fathers/3814.htm). Distinguir obispo y grados inferiores. La interpretación de Cartago en el c. 13 difiere del tenor latino. Se estudia la disciplina bizantina.
+- [Letrán I](https://www.papalencyclicals.net/councils/ecum09.htm), [II](https://www.papalencyclicals.net/councils/ecum10.htm) y [IV](https://www.papalencyclicals.net/councils/ecum12-2.htm), cánones de la sección 03. Los bienes figuran como contexto y no como causa exclusiva. [Trento XXIV](https://www.papalencyclicals.net/councils/trent/twenty-fourth-session.htm), cc. 1, 9–10. Vigencia histórica del Código de 1917, cc. 132, 949 y 1072.
+- Nota A de Pontificia praecepta en italiano para los actos de 1890, 1929 y 1930 y su consecuencia pastoral. Las cifras históricas estimadas no se convierten en censos.

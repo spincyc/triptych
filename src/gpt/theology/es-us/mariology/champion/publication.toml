@@ -1,0 +1,34 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "theology-reference-v1"
+
+[document.main]
+pdftitle = "Nuestra Señora de Champion. La catequista de Wisconsin"
+pdfsubject = "Las apariciones a Adele Brise, la primera comunión de los niños y el juicio del obispo de Green Bay"
+title = "Nuestra Señora de Champion"
+subtitle = "La catequista de Wisconsin"
+kind-line = "Las apariciones a Adele Brise y el juicio del obispo de Green Bay"
+note = "Estudio histórico y teológico para las familias, los catequistas y los peregrinos"
+emergencystretch = "2.5em"
+tocdepth = "1"
+body = [
+  "sections/01-comunion",
+  "sections/02-caminos",
+  "sections/03-pauline",
+  "sections/04-encargo",
+  "sections/05-escuela",
+  "sections/06-incendio",
+  "sections/07-juicio",
+  "sections/08-santuario",
+  "sections/09-causa",
+  "sections/10-trigo",
+  "sections/11-catequesis"
+]
+appendix = [
+  { source = "sections/90-alcance", roles = ["scope-appendix"] },
+  { source = "sections/95-fechas", roles = ["timeline"] },
+  { source = "sections/99-referencias", roles = ["references"] }
+]

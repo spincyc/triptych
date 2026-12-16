@@ -1,0 +1,31 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "Vértigo ontológico"
+pdfsubject = "La criatura ante Dios, I. El don de existir"
+title = "Vértigo ontológico"
+subtitle = "La criatura ante Dios, I. El don de existir"
+title-page = "stacked"
+notes = "endnotes"
+notes-title = "Notas"
+closing = "plain"
+
+[document.main]
+body = [
+  'sections/01-la-voz',
+  'sections/02-el-baston',
+  'sections/03-el-ser',
+  'sections/04-la-casa',
+  'sections/05-el-pajarillo',
+  'sections/06-quien-llama',
+  'sections/07-el-vertigo',
+  'sections/08-lo-que-quiere-dios',
+]
+appendices = [
+  '\clearpage',
+  { source = 'sections/90-alcance', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]
