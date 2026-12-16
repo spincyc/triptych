@@ -13,12 +13,19 @@ Spanish page is recorded in `renderings.toml`.
   (1 Jn 1, 1, «lo que palparon nuestras manos») was corrected to the
   transcription's words. Lc 1, 55 is printed with a closing period the
   transcription lacks. Verse numbers follow the Vulgate; Hch 7, 58-59 (TA) =
-  Lectionary 7, 59-60 is noted in the text.
+  Lectionary 7, 59-60 is noted in the text, and so are 1 Tes 4, 12-13 (TA) =
+  Lectionary 4, 13-14 and Mal 4, 2 (TA) = 3, 20.
 - **Own renderings (Latin, Greek).** Made directly from the registered Latin or
   Greek: the checked Pustet 1888 lessons, the checked PL 38 and PL 76 texts,
   and the Sophia Scriptura digital texts of Leo, Ambrose, Augustine's Tractates,
   Gregory Nazianzen and Chrysostom, reading only their original-language
-  fields. Nazianzen's Greek is a heavily corrupted OCR; on 2026-12-16 each of
+  fields. After cold review 3 three Augustine texts were added in the same
+  way: *De Trinitate* IV, 5 (PL 42) and *Confessions* IX, 12, 33 (Knöll, CSEL
+  33), each from the site's whole data file fetched with curl on 2026-12-16,
+  hashed and registered as a remote artifact (bytes not retained, since the
+  pages name no digitizer for their CC BY-SA text); and the first homily on
+  1 John, 1, 1, from the tracked PL 35 text already in the library (Open Greek
+  and Latin, CC BY-SA 4.0). Nazianzen's Greek is a heavily corrupted OCR; on 2026-12-16 each of
   the four Nazianzen renderings (Or. 38, 1; 39, 15; 39, 16; 43, 63) was
   collated with the printed Greek of Migne, PG 36 (Paris, 1858), on page images
   of the Internet Archive scan fetched with curl, hashed and registered as
@@ -33,7 +40,7 @@ Spanish page is recorded in `renderings.toml`.
   in their editions' spelling. Lope's lullaby omits stanza 3 (marked) and keeps
   the 1872 abbreviation «Que se duerme, etc.» in stanza 2.
 - **Restricted Spanish pages.** The Directory on Popular Piety (nn. 99, 109,
-  111, 118) and *Admirabile signum* (n. 1) are quoted inline in a few words,
+  111, 118, 249, 251) and *Admirabile signum* (n. 1) are quoted inline in a few words,
   from bytes fetched whole and matched to the registered SHA-256; no restricted
   text is reproduced at length or registered. The Directory passages are
   registered under main's Spanish edition
@@ -67,11 +74,31 @@ Spanish page is recorded in `renderings.toml`.
   1969: commentary (registered context) and the 2002 Missal (the 3 January
   proper on the Biblia Clerus page, matched to its registered SHA-256).
   Greccio: *Admirabile signum* 2 (Spanish), which reports Celano, and the
-  Directory n. 104.
+  Directory n. 104. The origin of the 25 December date (added after cold
+  review 3): Augustine, *De Trinitate* IV, 5, in Latin, for the belief that
+  Christ was conceived and died on 25 March; every statement of modern
+  scholarship (Clement of Alexandria and the pseudo-Cyprianic *De pascha
+  computus* on other dates, Tertullian and the 25 March tradition, Duchesne's
+  computation theory and its objection, the civil calendar's *Natalis Invicti*
+  and Aurelian, the sermon under Chrysostom's name, the author's own view)
+  only from C. C. Martindale's article «Christmas» in *The Catholic
+  Encyclopedia* (1908), read in the tracked article text, attributed in the
+  text and presented as disputed. The Chronograph's civil calendar was not
+  read in a primary witness. The reform from the Council to the U.S. Spanish
+  Missal: *Sacrosanctum Concilium* 107 in the Latin page and *Mysterii
+  paschalis* and the 1970 and 2000 decrees in the 2002 Missal PDF, both
+  fetched whole on 2026-12-16 and matched to their registered SHA-256; the
+  2018 date as in appendix C.
 - **Practice (20-29).** Customs are described as customs, by place, without
   dates not found in a source. The Directory (Spanish) nn. 99, 103-104, 106,
-  108-112, 118-120 read in the Spanish page. CCC 2181 read in the Spanish
-  page. Law: Latin canons (registered passages), the U.S. decree of 1991 and the
+  108-112, 118-120, 249 and 251 read in the Spanish page. CCC 2181 and 2447
+  read in the Spanish pages (2447 fetched on 2026-12-16 and matched). Chapter
+  28 (rebuilt after cold review 3): Torres Amat (1 Tes, Sant, Lc 14, Mt 25,
+  Rom 12, Heb 13), Augustine's *Confessions* IX, 12, the Directory nn. 111,
+  249 and 251, CCC 2181 and 2447, cann. 919 §3, 921-922, 1001 and 1004 (Book
+  IV page re-fetched on 2026-12-16 with an identical SHA-256; new canon
+  passages registered under main's Latin edition), and Seton's Pisa journal
+  (O'Shea vol. I, pp. 130-131). Law: Latin canons (registered passages), the U.S. decree of 1991 and the
   1966 statement (English, registered, paraphrased in Spanish), Hawaii
   (USCCB calendar note), GIRM 355a (registered), Enchiridion concession 26 §1
   (Latin page fetched and matched). The rule for two consecutive days of
@@ -112,7 +139,15 @@ and the gifts of the Kings, each now told once, and the crib customs no longer
 repeated in chapter 24; Seton's Epiphany of 1805, now told once (chapter 40)
 and only as her January 1805 letter and 1815 note tell it; the claim that the
 Office of the octave days has "sus salmos propios"; and the Office of Readings
-on the morning of 24 December, now stated only for a weekday.
+on the morning of 24 December, now stated only for a weekday. After cold
+review 3: the closing paragraph of chapter 10 that restated Leo, the
+restatements in chapters 28, 33 and 37 and the Leo clause in chapter 24; the
+crib at Candlemas, the Directory n. 120, the Rosca and tamales, the carols
+and the laying of the Child, now each told once (chapter 26, or chapter 20
+for the carols) and pointed to elsewhere by chapter number; and three Seton
+paraphrases corrected against O'Shea (her words to William at Pisa, the
+St Stephen note as a note and not a prayer, and the 1815 note as an Epiphany
+note and not one written after Communion).
 
 ## Limits
 
@@ -125,6 +160,11 @@ on the morning of 24 December, now stated only for a weekday.
 - The Telesphorus lesson and the antiphon *Hodie caelesti sponso* rest on the
   1888 Breviary's OCR layer; only the antiphon's incipit is printed.
 - Fulgentius's sermon number rests on the Italian Office's heading alone.
+- The *De Trinitate* and *Confessions* renderings rest on the Sophia
+  Scriptura digital Latin, which the site marks as not yet checked; neither
+  was collated with page images of PL 42 or CSEL 33.
+- Modern scholarship on the origin of the date is reported only as one
+  article of 1908 states it; no later study was read.
 - The 1969 calendar, the AAS 1960 calendar, the OLM block, the CIC canons,
   GIRM 355 and the Hadrianum prayers other than the octave heading are relied
   on through their registered contexts; the 1969 commentary through its

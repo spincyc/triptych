@@ -136,3 +136,48 @@ were verified at the text. PCN-018 was left to the coordinator.
 | PCN2-007 | "casi todos los años" for the week after the Epiphany. | Fixed. Chapter 42 now says "Cuando la Epifanía cae entre el 2 y el 6 de enero". |
 | PCN2-008 | The Or. 39, 15 block stopped mid-period without a mark. | Fixed. The block ends with [\dots], and `renderings.toml` records the cut. |
 | PCN2-009 | Sermon 36 was listed in the references but not cited. | Fixed. "y 36" was dropped from chapter 99. The Leo binding still lists 36.3 among the units read for context. |
+
+## Review 3
+
+A third independent reviewer, again a fresh Claude reader, read the leaf on
+2026-12-16 at commit `429b0ce8a8`, read-only. The reviewer used the series
+profile, the 1962 handbook profile for history, prayer and depth, the
+liturgical-text publication policy and the editorial standard, and checked
+the second review's findings before forming new ones.
+
+**Verdict: pass, with 0 blocking and 6 advisory findings.** All nine
+second-review findings were verified. The reviewer measured about 23,980
+reader-visible words without references (body 19,459), at the low end of the
+profile's range, and noted that chapter 28 had been left thin. The author was
+asked to fix every finding by replacing rather than deleting, so that the
+book gains substance, and to hold the chapter 10 closer to the second
+review's class rule.
+
+### What the reviewer read and tried
+
+- **Diff and text.** The whole diff since `a4e2f05ff0`, then every body
+  section and appendices A and C.
+- **Records and payloads.** The calendar record, the audit and scope diffs,
+  the relevant renderings and bindings, the O'Shea Seton payloads (both
+  hashes matched), *Sermo* 185, 1, the USCCB 2024 calendar passage and the
+  registered Latin of cann. 1247 and 1248.
+- **Trials.** Christmas on a Monday (2028), on a Saturday (2027) and on a
+  Sunday (2022), with the book alone: all passed.
+- **Calendar.** `calendar-days` re-run on 17 dates covering 15 rows of the
+  dated-overlaps table: every output matched.
+- **Extent.** `pandoc -f latex -t plain` word counts by part and by revision.
+
+### Findings and dispositions
+
+| Id | Finding | Disposition |
+| --- | --- | --- |
+| PCN3-001 | A closing application of Leo in chapter 10, and restatements in chapters 28, 33 and 37; a Leo clause in chapter 24 repeating chapter 20. | Fixed. The chapter 10 paragraph «Lo que esto pide de nosotros» is deleted, under the second review's class rule. Chapter 33 replaces the paraphrase of the 1 Jn 1 block with Augustine's commentary on that passage (*In ep. Io.* 1, 1, rendered from the Latin), and the sentence on the epistle's weekday reading is gone. Chapter 37 replaces the pointer to Leo with Mt 5, 9 and a concrete counsel. The Leo clause in chapter 24 is dropped. The chapter 28 sentence on the Holy Family in Egypt is replaced in the rebuild (PCN3-003). |
+| PCN3-002 | The crib at Candlemas told six times, *Directorio* n. 120 twice, the Rosca and tamales twice, the carols twice and the laying of the Child twice. | Fixed. The Candlemas custom, with the godparents, the Rosca's tamales, the taking down of the crib and n. 120, is told once, in chapter 26. Chapters 20, 40, 42 and 44 point to it with `cap.~\ref{sec:hogar}`. The carols stay in chapter 20; the chapter 26 sentence is gone. The laying of the Child is told in chapter 26, which now also says who usually lays it, and chapter 30 keeps a one-line pointer. |
+| PCN3-003 | Chapter 28 left thin by the cuts, and one-sentence stubs in chapters 20 and 34. | Fixed by rebuilding chapter 28 (649 to 1,891 words, measured as the reviewer did) with concrete counsel for each situation. Bereaved: 1 Tes 4, 12-13 (Torres Amat); Augustine's weeping for Monica, *Confessions* IX, 12, 31-33, rendered from the Latin; suffrages and the Mass for the dead, *Directorio* nn. 251 and 249; Rom 12, 15. Seton at Pisa, retold more fully. Sick: CCC 2181 and 2447, cann. 919 §3, 921-922, 1001 and 1004, Sant 5, 14-15, Mt 25, 36. Far away: the Midnight Mass in the parish of residence, *Directorio* n. 111 on the universal prayer, Mt 25, 35 and Heb 13, 2 for hosts. Alone: counsel for those alone and Lc 14, 12-14 for hosts. Inner suffering: Sant 5, 13. The chapter 20 generosity stub now quotes *Directorio* nn. 109 and 111 and gives household practices. The chapter 34 stub is folded into the opening paragraph. |
+| PCN3-004 | «Si es día de semana» on a Saturday; «el precepto del día»; the precept bullets omitted the Night Mass. | Fixed. Chapter 30 reads «Si no es domingo» and «cumple el precepto de la Navidad». Both bullets in chapter 29 now give «la misa de la vigilia o la de la noche, la tarde o la noche del» 24th. |
+| PCN3-005 | Three Seton paraphrases drift from O'Shea. | Fixed against the payloads. Chapter 28: she told William at midnight that Christmas day had begun (vol. I, p. 130). Chapter 32: a note written on a St Stephen's day, in which she hoped God would put the right words in her mouth (vol. II, pp. 174-175). Chapter 40: a note of the Epiphany of 1815 remembering 1805, with its content (vol. II, p. 176), and no longer "after Communion". |
+| PCN3-006 | The history gives no account of why 25 December. | Fixed. Chapter 14 adds an account of the date question, presented as disputed: the disagreement of the ancients; the computation from the Passion and conception, with Augustine, *De Trinitate* IV, 5, rendered from the Latin, and Duchesne's theory and its objection; the *Natalis Invicti* explanation at its strength, with the Christians' own solar language and Mal 4, 2; and the article's author's own view. Modern scholarship is reported only through C. C. Martindale's article «Christmas» in *The Catholic Encyclopedia* (1908), read in the registered text and named in the chapter. A new paragraph carries the history from *Sacrosanctum Concilium* 107 and *Mysterii paschalis* to the Missal of 1970, the third typical edition and the U.S. Spanish edition of 2018. |
+
+The reviewer's note on `calendar-verification.md` (its lead sentence claimed
+every overlap with a Friday) is met by limiting the sentence to the distinct
+overlaps.

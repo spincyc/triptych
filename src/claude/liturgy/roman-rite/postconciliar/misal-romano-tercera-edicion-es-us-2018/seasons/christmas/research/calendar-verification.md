@@ -61,8 +61,10 @@ Ordinary Time (305).
 
 ## Dated overlaps
 
-Every overlap the seven cases produce between a fixed date and a Sunday, a
-Friday or another day of precept, added after cold review 2 (PCN2-001). Each
+Every distinct overlap the seven cases produce between a fixed date and a
+Sunday, a Friday or another day of precept, added after cold review 2
+(PCN2-001). Ordinary Fridays in the octave or with a January memorial are not
+listed one by one: the book treats them as any other Friday. Each
 date was resolved on 2026-12-16 with `tools/calendar-days day --calendar
 postconciliar --date <date>`. The tool is a computed finding aid, not an
 occurrence witness: it emits the Epiphany under both options (6 January and the
