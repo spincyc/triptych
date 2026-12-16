@@ -1,6 +1,10 @@
-# Cold review 1 and its remediation — 2026-12-16
+# Cold reviews and their remediation — 2026-12-16
 
-## Reviewer and object
+Two independent cold reviews were made of this leaf on 16 December 2026.
+
+## Review 1
+
+### Reviewer and object
 
 An independent Claude reader with no part in the writing reviewed the leaf
 cold on 16 December 2026. The review covered the first complete draft as
@@ -8,7 +12,7 @@ committed at `fc3458448d`, which was later rebased onto main as `b3ffb98b9d`
 with no content change. The verdict was **FAIL**, with five blocking and
 fourteen advisory findings.
 
-## What the reviewer read and checked
+### What the reviewer read and checked
 
 - **Read:** every body section, the references, `format.tex`, the
   `research/` records and the profile `guidance/theology/mariology.md`,
@@ -28,11 +32,11 @@ fourteen advisory findings.
 - **Rule checks:** register (*ustedes*), English leakage, liturgical text,
   vocal prayer, restricted-text reproduction, and Nahuatl handling.
 
-## Findings and dispositions
+### Findings and dispositions
 
 The section numbers are the leaf's file prefixes.
 
-### Blocking
+#### Blocking
 
 | Id | Finding (one line) | Disposition |
 | --- | --- | --- |
@@ -42,7 +46,7 @@ The section numbers are the leaf's file prefixes.
 | GUA-004 | Depth fell short of parity with the English counterpart. | **Fixed.** The subsubsections in §30 (six), §50 (five plus a summary) and §70 (six) match the English structure. Word counts now meet or exceed the counterpart in every chapter (see the lane report). §90 has seven subsections and §99 five. |
 | GUA-005 | The body narrated its own research and referred to itself. | **Fixed.** Consultation narration («no se consultó aquí», «leído en la imagen de página», «se ha localizado») was removed from §00–§80. So were «en estas páginas» and the running-prose cross-references; the only one kept is §90 → the status card. Negative results are stated with the evidence's own verb («No se conoce…»). Limits and how each source was read are stated once, in §90 and in `source-audit.md`. The claims-table headers in `format.tex` were renamed. |
 
-### Advisory
+#### Advisory
 
 | Id | Finding (one line) | Disposition |
 | --- | --- | --- |
@@ -63,7 +67,7 @@ The section numbers are the leaf's file prefixes.
 
 None declined.
 
-## Further corrections made during remediation
+### Further corrections made during remediation
 
 - **Arroyo page:** Arroyo's note on the lost documentation is on p. 159, not
   p. 162; corrected in §30.
@@ -85,8 +89,77 @@ None declined.
   records were removed in favour of main's records, as recorded in
   `source-audit.md`.
 
-## Limits of this record
+### Limits of this record
 
 The reviewer's report is the source of the finding summaries above. Each
 fix was checked by the author against the witness named in the disposition.
 The edition was not printed here.
+
+## Review 2
+
+### Reviewer and object
+
+A second independent Claude reader, fresh, with no part in the writing or in
+review 1, reviewed the leaf cold on 16 December 2026 at commit `3e2706d82d`
+(review 1's remediation). The reader formed an answer to the study's
+question before opening review 1 or its dispositions, read no author
+scratch and no other provider's leaf, and only word-counted the English
+counterpart's sections. Web-search snippets were used as leads only. The
+verdict was **FAIL**, with four blocking and ten advisory findings.
+
+### What the reviewer read and checked
+
+- **Prior findings:** all 19 findings of review 1 were checked against
+  their witnesses and marked **VERIFIED**; none was found not fixed.
+- **Sources checked:** 33 loci in their own witnesses across §00–§80, among
+  them the 1785 *Colección*, ASS 25, AAS 2, García Ugarte chs. I–III and
+  the introduction, Martínez Baracs 2015 and 2024, Laird, Gamboa Ojeda,
+  Cuadriello, Arroyo Martínez Fabre, Florencia, the Basílica pages and
+  González Fernández, plus Leo XIII's *Perlibenti quidem* on vatican.va.
+- **Gate run:** the content preflight, one check at a time; every check
+  passed (bindings-valid 45, quotation-sources 22, references-used 39,
+  restricted-not-reproduced 45 bound and 36 restricted, none reproduced).
+- **Rule checks:** *ustedes*, English leakage, liturgical text, vocal
+  prayer, self-narration, attributions, and the editorial guidance on
+  headings and «lectura».
+
+### Findings and dispositions
+
+| Id | Kind | Finding | Disposition |
+| --- | --- | --- | --- |
+| GUA2-001 | blocking | Words not in Leo XIII's letter of 2 August 1894 («origen sobrenatural de su Santa Imagen») were given as his, and the letter was said to be known only through García Ugarte. | Fixed. §70 now quotes *Perlibenti quidem* in the Latin printed in the 1897 *Historia de la aparición* (vol. II, p. 404, page image), «ut annales referunt vestri», in Zubiría's 1894 Spanish after García Ugarte ch. I, with the vatican.va Italian in the note. The page image shows that the «origen sobrenatural» words are the 1897 Jesuit author's commentary on the letter, not a summary by the bishops as the review supposed; §70 attributes them to him and notes that García Ugarte ch. III quotes that commentary. The weighing in §70 was redone; §00, §30, §90, §99 and the corpus-status record were adjusted. Two source records added (below). |
+| GUA2-002 | blocking | The summary of the image examinations contradicted the cited witnesses (fineness, preparation, samples). | Fixed. §50 gives the 1666 painters' «hilos toscos», Florencia's «tan rala la manta» and «ni fue pintada, ni impresa, ni estampada», fineness as Bartolache's claim against 1666, Callahan's «tela sin apresto» (Arroyo p. 165) with its basis in photographs, and the 1982 report as Cuadriello summarizes it, with his «hasta que no se tome una muestra». The closing paragraph and the claims table now state where the examinations agree (colour through to the reverse, retouches and additions, the erased crown, the «ocho») and where they disagree (cloth, preparation), and that none rests on a sample of known provenance. |
+| GUA2-003 | blocking | A §30 heading and paragraph narrated the study's evidentiary rule. | Fixed. The subsection «Una sola regla para las dos partes» was deleted; the rule is in §90's method paragraph; §30 gives each document's status beside it. |
+| GUA2-004 | blocking | The 1896 censure was softened and its lapse asserted without a witness. | Fixed. §70 says the declaration censures contradiction as more or less rash; §30's practical conclusion names the censure and its scope (provincial, not of faith, graded); §80 says it never bound outside that province and that no act is known to have revoked it within it. |
+| GUA2-005 | advisory | The 1894 Office's lessons were unread while the §70 closing ran across them. | Fixed. The Latin of lessons IV–VI was read in the 1897 *Historia de la aparición*, vol. II, pp. 405–406 (page images). They narrate the events in the indicative under «uti antiqua et constanti traditione mandatur». §70 gives lessons IV–V in an own rendering (a narrative lesson, not a prayer) and lesson VI's «prodigiis atque cultu celebrem»; §00 and the §70 closing now include the 1894 clause; §90 records that no official printing of the 1894 Office was seen. |
+| GUA2-006 | advisory | Laird's position was stated two ways. | Fixed. §10 now says, with Laird, that Valeriano «no pudo haber escrito» the text. |
+| GUA2-007 | advisory | Florencia's locus was off (nn. 170–171) and his reconciliation omitted. | Fixed. Cap. 24, nn. 270–272, fols. 139v–141r (OCR prints n. 272 as «171»), with his reconciliation «puede ser que se deje ver con diferencia en el envés»; binding, edition note and audit corrected. |
+| GUA2-008 | advisory | Citation and spelling inconsistencies. | Fixed. Martínez Baracs's chapter is dated 2015 (imprint) throughout, the digital date in the audit; «Prabez» as the 1785 print has it, with Laird's «Praves» noted in §10; Brading's 1660–1680 dating cited to Gamboa p. 548; Arroyo given in full at his first citation in §20. |
+| GUA2-009 | advisory | The 1892 dubium was rendered two ways. | Fixed. «aunque sea (fuera) a la manera de orantes» in §00 and §70. |
+| GUA2-010 | advisory | The 1998 commission was characterized without a source, and the conclusions misdescribed. | Fixed. §40 gives the president's own description of aim and method (sections II–III and n. 15 of his article) and says that the documentary silence is treated before the conclusions, in the paragraph ending «La cuestión está abierta», while conclusion 8 leaves open Juan Diego's social origin. |
+| GUA2-011 | advisory | Residual asymmetries in the evidentiary framing. | Fixed. «cuatro hechos» became «cuatro argumentos»; the burden-of-proof reply is García Icazbalceta's own (§§ 29 and 43, pp. 14 and 23); «Se ha dicho que» was replaced by the 1556 *auto cabeza* after O'Gorman p. 102; «fuera del círculo» gave way, in §10 and §30, to the statement that the reports of Dibble, the Banco de México and the Instituto de Física on the Escalada have not been published; §10 gives the apparitionist pre-1548 dating and Burrus with Martínez Baracs's reason (p. 321); for the 1537 will §30 keeps to the Basílica's own statements, that the original is not found today and that its two clauses were published in photographs in 1921. |
+| GUA2-012 | advisory | An unsourced magisterial claim in §20; «lectura» used for interpretive positions. | Fixed. §20 cites Leo XIV's message of 5 February 2026; every listed «lectura» was replaced («interpretación», «apreciaciones», «examen crítico», «aplicación tipológica»). |
+| GUA2-013 | advisory | Residual self-narration; a nervous-disclaimer heading. | Fixed. Each listed phrase was removed or rewritten; the card's «Comprobación de vigencia» field was removed (the currentness record stays in §90); «Ni magia ni desconfianza» became «La imagen y el culto que se le debe». |
+| GUA2-014 | advisory | Uncited or loosely attributed items. | Fixed. The jubilee is cited to ACI Prensa (10 September 2026), reporting the archbishop's communiqué; the acid-and-bomb row to Arroyo p. 166 and the eye-reflection row to Arroyo p. 163; the 1910 Italian is labelled «traducción propia del italiano»; the «vehemencia» sentence is attributed to González in his section on the sources (the page's opening, signed by the newsroom, repeats it). |
+
+None declined.
+
+### Source records added or changed
+
+- Added: `leo-xiii/perlibenti-quidem` (work; edition `2026-12-16-vatican-it`;
+  restricted official-html artifact, sha256 d60167df…).
+- Added: `anonymous/historia-de-la-aparicion-guadalupe-1897` (work; edition
+  `mexico-la-europa-1897-ia`; remote facsimile PDF of the Princeton
+  Theological Seminary copy, sha256 c17a5bb6…, rights unresolved).
+- Changed: the lane-created Florencia edition record
+  `francisco-de-florencia/estrella-del-norte-de-mexico-1688/editions/mexico-1688-jcb-ia`,
+  whose note now gives nn. 267–272; only this leaf binds it.
+- Cited without a record: the ACI Prensa report of 10 September 2026
+  (digest in the source audit).
+
+### Limits of this record
+
+The reviewer's report is the source of the finding summaries above. Each fix
+was checked by the author against the witness named in the disposition;
+the reattribution in GUA2-001 rests on the 1897 page image. The edition was
+not printed here.

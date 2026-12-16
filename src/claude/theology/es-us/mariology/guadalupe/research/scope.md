@@ -69,6 +69,12 @@ File names, headings and every sentence are new Spanish; the counterpart's
   the examinations of the image from 1666 to 1982; §70 adds the acts of
   1555–1556, 1666–1667, 1887, 1894, 1896, 1908 and 1910 in six
   subsubsections; §80 weighs the 1896 provincial council's declaration.
+- After cold review 2: §30's subsection on the evidentiary rule was removed
+  and the rule moved to §90's method paragraph; §70 reads the 1894 Office's
+  lessons and Leo XIII's *Perlibenti quidem* in the 1897 *Historia de la
+  aparición*; §50 states where the examinations of the image agree and
+  where they disagree; §30, §70 and §80 give the 1896 censure with its
+  scope.
 
 ## Method
 

@@ -60,6 +60,8 @@ the digest of the bytes read.
 | `fidel-gonzalez-fernandez.comision-historica-juan-diego-zenit-1999.catholic-net-web-2026-12-16.web-html-fa650240` | fa650240eeabf5bf… | 2026-12-16 | restricted / restricted |
 | `holy-see.juan-diego-cuauhtlatoatzin-biografia-2002.2026-12-16-vatican-es.html-c7ad72b5` | c7ad72b5fbd19fd6… | 2026-12-16 | restricted / restricted |
 | `francisco-de-florencia.estrella-del-norte-de-mexico-1688.mexico-1688-jcb-ia.ia-ocr-58e57d2b` | 58e57d2bb6b88bd5… | 2026-12-16 | restricted / restricted |
+| `leo-xiii.perlibenti-quidem.2026-12-16-vatican-it.html-d60167df` | d60167dfdf8e81a1… | 2026-12-16 | restricted / restricted |
+| `anonymous.historia-de-la-aparicion-guadalupe-1897.mexico-la-europa-1897-ia.ia-pdf-c17a5bb6` | c17a5bb6622c8188… | 2026-12-16 | remote / unresolved |
 
 ## Passage checks
 
@@ -77,7 +79,8 @@ the digest of the bytes read.
   the images.
 - **Becerra Tanco**: Colección pp. 550–552 (PDF pp. 572–574) on the images;
   p. 553 (the songs «antes de la inundación de esta Ciudad»), pp. 561–562
-  (Gaspar de Praves and «Don Juan Valeriano») and the Advertencia
+  (Gaspar de Prabez, so spelled in the 1785 print; Laird writes «Praves»;
+  and «Don Juan Valeriano») and the Advertencia
   pp. 496–497 (first edition «por su Autor», no year; second, posthumous,
   1675, by Antonio de Gama) in the djvu text.
 - **Lesson VI of the 1754 Office**: Colección pp. 25–26 (PDF pp. 47–48) on
@@ -123,7 +126,10 @@ the digest of the bytes read.
     2002, pp. 412–413), p. 170 (Florencia), pp. 174–175 and n. 18
     (Bartolache; «no es cosa especial»), pp. 187–189 and n. 38 (1982),
     n. 47, p. 201.
-  - Martínez Baracs 2016: p. 317 and nn. 5–13 (state of the question),
+  - Martínez Baracs 2015 (book imprint 2015; digital publication 16 August
+    2016, which the library edition record names): p. 317 and nn. 5–13
+    (state of the question), p. 321 (apparitionists date the text before
+    1548; the documented argument for 1555–1556 «no ha sido suficiente»),
     p. 325 and nn. 34–35 (council constitutions; Hojacastro), pp. 326–327
     (1555 works, annals, Cantares).
   - Martínez Baracs 2024: p. 1871 (Becerra Tanco 1666), p. 1873 (Montúfar's
@@ -131,7 +137,8 @@ the digest of the bytes read.
   - Laird 2016: Spanish abstract; pp. 55–59 (attribution chain; the 1561
     letter's *templum (quod vulgo Guadalope dicitur)*).
   - León-Portilla 2000: pp. 111–116; León-Portilla 2009: pp. 166, 169.
-  - Gamboa Ojeda 2002: pp. 549–550.
+  - Gamboa Ojeda 2002: p. 548 (Brading's two traditions; the indigenist
+    one formed in the 1660s–1680s), pp. 549–550.
   - Arroyo Martínez Fabre 2024: pp. 154–155 (Schulenburg), p. 157 (wills),
     p. 159 and n. 2 (lost documentation, floods, paper), pp. 164–165
     (Callahan–Smith). Page ends located by the printed folio lines.
@@ -147,9 +154,13 @@ the digest of the bytes read.
   ZENIT 19 December 1999 as republished by Catholic.net (conclusions,
   notes 7–8, 18, 39, 47); Holy See biography of Juan Diego (2002). Saved
   bytes, text extracted locally.
-- **Florencia 1688**: cap. 24, nn. 170–171 read in the Internet Archive
-  djvu text of the John Carter Brown Library copy only; the page images
-  could not be fetched (IIIF 404).
+- **Florencia 1688**: cap. 24, nn. 267–272 (fols. 139–141r; the reverse at
+  n. 270, «Esto que aquí digo» at n. 271, the reconciliation «puede ser, que
+  se dexe ver con diferencia en el enves» at n. 272, which the OCR prints as
+  «171») read in the Internet Archive djvu text of the John Carter Brown
+  Library copy only; the page images could not be fetched (IIIF 404). The
+  first round's «nn. 170–171» was the OCR's misprint and is corrected in the
+  leaf, the binding and the edition record.
 - **Searched without result**: ASS 19, 20, 26 and 27 (tracked texts) for
   the 1887 brief and the 1894 decree; AAS 2 for a 1910 patronage decree
   (only the agenda item at p. 651). No independent published examination
@@ -158,6 +169,78 @@ the digest of the bytes read.
 - **Not read**: Bartolache's *Manifiesto satisfactorio* (the available
   facsimile has no text layer); it is reported after Cuadriello and García
   Icazbalceta.
+
+- **Added after cold review 2** (16 December):
+  - Leo XIII, *Perlibenti quidem*, 2 August 1894: the vatican.va Italian page
+    fetched whole and hashed (d60167df…); text extracted locally. The `es`
+    path of the same document was also fetched (47ba36f4…): same Italian
+    text under a Spanish page frame; not registered. The `la` path returned
+    404. Sentence read: «un'ammirabile serie di vicende — come i vostri
+    annali riferiscono — ha indotto alla venerazione, fin dall'origine, di
+    codesta sua Immagine»; no «soprannaturale».
+  - *Historia de la aparición* (1897), vol. II, Internet Archive item
+    `historiadelaapar02unsa` (Princeton Theological Seminary Library copy):
+    the djvu text was fetched to find the pages (sha256 ce0ca9a3…); the PDF
+    was fetched whole (c17a5bb6…, 45,725,769 bytes, SHA-1 equal to the
+    item's listing) and PDF pp. 422–424 (printed pp. 404–406) were rendered
+    with pdftoppm and read on the images: the Latin of *Perlibenti quidem*
+    («cuius Imaginem istam admirabilis rerum ordo, ut annales referunt
+    vestri, ab origine ipsa commendat») and the author's commentary «Habla,
+    á no dudarlo, el Sumo Pontífice de la Aparición de la Virgen, y del
+    origen sobrenatural de su Santa Imagen; … y se remite en todo á lo que
+    en nuestros Anales tenemos registrado acerca de las Apariciones» (p. 404);
+    the report that the Promoter of the Faith composed the lessons with the
+    Cardinal Relator (p. 405); the Latin of lessons IV–VI in the footnote,
+    opening «uti antiqua et constanti traditione mandatur, sese videndam
+    praebuit» (pp. 405–406). Volume I's djvu text returned HTTP 500 and was
+    not needed.
+  - García Ugarte 2025, ch. I (after Zubiría 1894): the Spanish of the letter,
+    «cuya imagen, una admirable Providencia, como refieren vuestras
+    historias, hizo célebre en su mismo origen». Her ch. III words on the
+    letter («y del origen sobrenatural de su Santa Imagen … y se remite en
+    todo a lo que en nuestros Anales…») match the 1897 commentary word for
+    word (1897 djvu text and page image p. 404); the leaf attributes them to
+    the 1897 author. Her ch. III passage itself cites the 1897 volume for the
+    triduo that precedes it. The 1897 volume agrees with her ch. III on the
+    Promoter of the Faith's «Anotaciones» (*Adnotationes*), the triduo and
+    the bishops' collective letter of thanks in October.
+  - Internet Archive *Album de la coronación* (1895), item
+    `gri_33125000821617`: djvu text fetched (sha256 d34f465a…) and searched
+    only; it gives a Spanish of the letter close to Zubiría's. Not
+    registered or cited.
+  - Florencia 1688, nn. 267–272 re-read in the djvu text (see above).
+  - Cuadriello 2017, n. 15 («tupidas e incorporadas con los hilos toscos del
+    otro lienzo»), p. 170 (Florencia's «tan rala la manta»), p. 188 (the 1982
+    reverse: «manchones que, en efecto, se habían corrido traspasando la
+    delgada capa de preparación»), p. 189 («hasta que no se tome una
+    muestra»).
+  - Arroyo Martínez Fabre 2024: p. 163 (Marcué 1929, Salinas Chávez 1951,
+    Torroella 1956, Aste Tönsmann from 1979), p. 165 (Callahan's «tela sin
+    apresto», after Callahan, Smith and Cervantes 1981, p. 75), p. 166 (the
+    acid of 1785 and the bomb of 1921). Page ends by the «indd» footer lines.
+  - García Icazbalceta, *Carta*, § 29 (p. 14) and § 43 (p. 23), in the djvu
+    text, for his replies to the lost-documents explanations.
+  - O'Gorman, part II ch. IV, p. 102: the *auto cabeza* of the 1556
+    *Información* («si el dicho padre provincial había dicho alguna cosa de
+    que debiese ser reprendido»), in the UNAM chapter PDF already held in
+    scratch (`222c_04_02_04_CapituloCuarto`); that chapter's artifact is not
+    registered and the leaf cites it as O'Gorman, *Destierro de sombras*.
+  - González Fernández (Catholic.net): the method passage, the paragraph
+    ending «La cuestión está abierta (39)» (before the conclusions), and
+    conclusion 8. The words «sigue siendo discutido con vehemencia» stand
+    twice: in the page's opening part, signed «Redacción», and in
+    González's own section on the sources, after his note 25; the leaf
+    attributes them to González in that section.
+  - Leo XIV, message of 5 February 2026 (already registered): «la
+    inculturación no equivale a una sacralización de las culturas» and
+    «asumidas, purificadas y transfiguradas», now cited in §20 as well.
+  - ACI Prensa (EWTN News, Spanish): Diego López Colín, «El Papa León XIV
+    concede un Año Jubilar Guadalupano con indulgencia plenaria», 10
+    September 2026, fetched whole (d0a72f20…) and read in extracted text: the
+    cardinal's communiqué, the Apostolic Penitentiary, 12 October 2026 – 12
+    October 2027. A second report of 14 October 2026 (ac801bc7…) was read and
+    not cited. Not registered: the leaf cites the report for one fact and
+    does not quote it.
 
 ## Source-library reconciliation (16 December)
 
@@ -200,9 +283,9 @@ records:
   identical extracted text. Archdiocese of Mexico home page: HTTP 403 on both
   days. Basilica home page: «Hacia el Año Jubilar…», no decree text.
 - Guadalupan jubilee year (12 October 2026 – 12 October 2027) granted
-  through the Apostolic Penitentiary: known from press reports found by web
-  search on 14 and 16 December only; decree text not located. Stated in the
-  leaf as news.
+  through the Apostolic Penitentiary: known from Cardinal Aguiar Retes's
+  communiqué as reported by ACI Prensa (10 September 2026); decree text not
+  located. Stated in the leaf as reported, with the press citation.
 
 ## Quotation and rights
 
@@ -237,6 +320,14 @@ reproduction terms.
   runs through Sigüenza's claim that Fernando de Alva owned a Valeriano
   manuscript (not that Sigüenza owned it). All corrected in the leaf.
 
+- Third round (cold review 2): the words «y del origen sobrenatural de su
+  Santa Imagen», given in the second round as Leo XIII's after García
+  Ugarte ch. III, are the 1897 *Historia*'s commentary; the letter says «ut
+  annales referunt vestri». Florencia's paragraphs are nn. 270–272, not
+  170–171. Brading's 1660–1680 dating is on Gamboa p. 548. Martínez Baracs's
+  chapter is dated 2015 throughout. All corrected in the leaf and the
+  records.
+
 ## Refused or failed fetches
 
 AAS 82 download cut by an HTTP/2 stream reset (retried, full file matching the registered digest); one Leo XIV messages index URL
@@ -247,6 +338,8 @@ Icazbalceta PDF returned a 500 page (retried with HTTP/1.1, full file);
 some archive.org requests returned 502 (retried). Second round:
 jornada.com.mx, historiamexicana.colmex.mx and religionnews.com refused
 automated requests (403) and were not used; Florencia's IIIF images 404.
+Third round: vatican.va's Latin path for *Perlibenti quidem* 404; Internet
+Archive's djvu text of *Historia de la aparición* vol. I returned 500.
 
 ## Incidental exposure
 
