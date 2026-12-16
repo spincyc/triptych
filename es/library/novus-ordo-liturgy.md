@@ -15,7 +15,7 @@ La Misa comúnmente llamada *Novus Ordo*, estudiada a partir del *Misal Romano* 
 | Publicación | ChatGPT | Claude | Gemini | Enfoque |
 | --- | --- | --- | --- | --- |
 | **El Ordinario de la Misa** | [Leer](../../web/gpt/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/ordinary/00-order-of-mass.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/00-order-of-mass.html) | — | Las partes de la Misa según la edición típica latina de 2008 y el Misal Romano en español para los Estados Unidos de 2018. |
-| **El calendario litúrgico romano posconciliar** | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.html) | — | Calendario recurrente, universal y de los Estados Unidos, para la tercera edición típica; actualizado al 17 de julio de 2026. |
+| **El calendario litúrgico romano posconciliar** | [Leer](../../web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/reference/liturgical-calendar.html) | — | Calendario recurrente, universal y de los Estados Unidos, para la tercera edición típica; actualizado al 17 de julio de 2026. |
 
 ## Manuales de los tiempos litúrgicos {#seasonal-handbooks}
 

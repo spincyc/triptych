@@ -6,8 +6,8 @@ Para el espacio de trabajo interactivo de derecho canónico —con búsqueda de 
 
 | Publicación | ChatGPT | Claude | Gemini | Enfoque |
 | --- | --- | --- | --- | --- |
-| **Celibato, castidad y continencia de los clérigos** | Previsto · [en inglés](../../pdf/gpt/articles/canon-law/clerical-celibacy-chastity-and-continence.pdf) | Previsto · [en inglés](../../web/claude/articles/canon-law/clerical-celibacy-chastity-and-continence.html) | — | La disciplina latina y oriental, el diaconado permanente y las veinticuatro Iglesias católicas *sui iuris*; actualizado al 15 de julio de 2026. |
-| **Ley natural y positiva, divina y humana** | Previsto · [en inglés](../../web/gpt/articles/canon-law/natural-positive-divine-human-law.html) | Previsto · [en inglés](../../web/claude/articles/canon-law/natural-positive-divine-human-law.html) | Previsto · [en inglés](../../web/gemini/articles/canon-law/natural-positive-divine-human-law.html) | Normas morales, reveladas, eclesiásticas, civiles, contractuales y propias de los oficios en los Códigos latino y oriental. |
+| **Celibato, castidad y continencia de los clérigos** | [Leer](../../web/gpt/articles/es-us/canon-law/clerical-celibacy-chastity-and-continence.html) | Previsto · [en inglés](../../web/claude/articles/canon-law/clerical-celibacy-chastity-and-continence.html) | — | La disciplina latina y oriental, el diaconado permanente y las veinticuatro Iglesias católicas *sui iuris*. La edición en español recoge las reformas hasta el 15 de diciembre de 2026. |
+| **Ley natural y positiva, divina y humana** | [Leer](../../web/gpt/articles/es-us/canon-law/natural-positive-divine-human-law.html) | Previsto · [en inglés](../../web/claude/articles/canon-law/natural-positive-divine-human-law.html) | Previsto · [en inglés](../../web/gemini/articles/canon-law/natural-positive-divine-human-law.html) | Normas morales, reveladas, eclesiásticas, civiles, contractuales y propias de los oficios en los Códigos latino y oriental. La edición en español incluye las reformas de 2026. |
 
 ## Herejías {#heresies}
 
