@@ -4,12 +4,22 @@ schema_version = 1
 id = "gpt-es-studies-6-8-main-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Rebase Spanish Waves 6–8 and both lives of Escrivá onto main, reconcile the shared records and prepare a fast-forward command for the maintainer."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "reconciliation"
   criterion = "Preserve the 29 editions and the changes on main. Verify the combined browser products, release inventory, corpus indexes and local site before handing off the push."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "release/browser-products.json",
+    "release/public-alpha.json",
+    "release/rights/public-alpha-2026-07-15.md",
+    "src/index/corpus/index.json",
+    "src/index/documents/readers.json",
+    "src/index/readers.json",
+  ]
 
 [[deliverables]]
 id = "gpt-es-studies-6-8-escriva-2026-12-16"

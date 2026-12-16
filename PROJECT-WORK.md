@@ -16,8 +16,23 @@ command for the maintainer. The push and deployment remain with the
 maintainer. The eight changes through `58ab1b0db1` on main revised
 the reader, site and build tools. The replay through `7aad12197d`
 preserved the 29 editions, their sources, the seven catalogs and the
-performance review on main. The shared release records and indexes
-need regeneration with the combined inputs and local verification.
+performance review on main. All 29 native print bundles compiled again
+in 500 pages. The source checks and 66 language and print tests passed.
+
+Both browser builds agreed on 3,197 files. All 544 readers from main
+and the 29 additional readers matched their reviewed versions byte for
+byte. The release inventory at `65e5418de1` binds 35,883 paths and
+retains the existing release terms. The independent corpus check at
+`673b6d5a58` verified 200,860 files and all five reader indexes.
+
+`make check-deployment-sources` passed with zero schema errors across
+437 documents and 613 outputs. The local site passed independent
+verification for GitHub Pages. Checks covered all 29 catalog entries and
+print destinations, 20 language pairs and 12 chapter links. The 7,438 files compressed
+to 458.52 MB, leaving 41.48 MB below the limit. The archive and the
+11.34 MB TeX runtime component exceeded their warning thresholds.
+The local history is ready for a fast-forward from `58ab1b0db1`.
+No push or deployment was performed.
 
 ## Spanish studies, Waves 6–8, and the life of St. Josemaría Escrivá, 16 December 2026
 
