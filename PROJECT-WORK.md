@@ -25,7 +25,7 @@ and require independent verification and writing.
 | 17 January 2027 | Second Sunday after the Epiphany | Second Sunday in Ordinary Time, B | English and Spanish |
 
 **Research revised on 15 December.** The ten research inventories record
-654 uses of 398 sources. They draw on 252 distinct passages in the Catena.
+658 uses of 402 sources. They draw on 252 distinct passages in the Catena.
 The [collection register](docs/catena-collection.md) and
 [Septuagint index](docs/septuagint-index.md) include 119 new commentary
 passages. The two U.S. editions use their own Week II formularies for
@@ -43,11 +43,18 @@ for the order of the chants and the optional Communion psalm.
 
 The [English Cana study](src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/)
 and both companions passed independent editorial review and source
-validation in run `1067aac19785b8df`. Their web review remains open.
-The two Spanish studies of the Holy Family and the English study of
-the Second Sunday in Ordinary Time also passed editorial review.
-Further checks, writing, review, reader conversion and local integration
-remain open. The six earlier English editions stand.
+validation in run `1067aac19785b8df`. The canonical web review passed.
+All three readers converted from the source at `6099cc8983`.
+
+The [Spanish 1962 Holy Family study](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/)
+and both companions passed independent editorial review and source
+validation in run `4a899585adce0c68`. Its web review remains open.
+The study and comparison passed editorial review for both the Spanish
+U.S. Holy Family and the English Second Sunday in Ordinary Time.
+The Spanish edition of the latter adds the evidence of Bede and
+Theodoret on the call of Samuel. Further checks, writing, review,
+conversion and local integration remain open. The six earlier
+English editions stand.
 
 ## Gemini Advent, Immaculate Conception, Christmas, and upcoming Sunday propers plus build-graph fixes, 20 December 2026
 

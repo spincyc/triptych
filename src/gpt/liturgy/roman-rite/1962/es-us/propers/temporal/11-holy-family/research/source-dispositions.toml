@@ -1,0 +1,1016 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family"
+numbering = "vulgate"
+
+[[sources]]
+id = "misal-vaticano"
+binding_index = 1
+binding_sha256 = "26746bd49f1608bca7224e77ac41f996314a72e18bd8fe31e318fa3082ce0dac"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "PDF 10, 17, 29, 31-32, 47, pp. 1, 39-40, 285 (PDF 82, 120-121, 366), nn. 261-273, 1074"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Calendario, rúbricas, texto completo, alternativas excluidas, modelos de conclusión y Prefacio de Epifanía."
+
+[[sources]]
+id = "benziger-ocr"
+binding_index = 2
+binding_sha256 = "3cc13e514a703d0cd0e47aee6c62bcc112131350c3b7df69b8bf059ae347f92e"
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
+source_fingerprint = "sha256:5c2d162e9079b438862a80692742bb1e85a16c60e9730040aeef4a0275a32144"
+locus = "DjVu 23872-24077"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Recorte para localizar el formulario y su límite en la feria. Contiene errores de OCR."
+
+[[sources]]
+id = "mame-1922"
+binding_index = 3
+binding_sha256 = "653b2897ef2ddd7ca0a75588fb19148a2e55b3e6645ff283ec4b33604cf5bb67"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+locus = "pp. 500-502, PDF 614-616, pp. 1, 3, 330, PDF 115, 117, 444, Canon Missae, p. 349, PDF 463"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Antecedente de los once textos. La Secreta de la p. 502 se abrevia. La p. 3 llega hasta Qui y la p. 349 ofrece el modelo completo durante la fracción, incluida la respuesta. Se excluyen las conmemoraciones y el régimen de octava."
+
+[[sources]]
+id = "oraciones-mame"
+binding_index = 4
+binding_sha256 = "0e8719620e55b42689e78f91d1163d8dc243655f984ae6c62f586b263547cf96"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.holy-family-orations"
+source_fingerprint = "sha256:c85134f30cf4829b7f72d77cc447f6f61f455831e106c428e83f29deda266bd3"
+locus = "Sanctae Familiae Jesu, Mariae, Joseph, pp. 500 y 502, Colecta, Secreta y Poscomunión"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tres oraciones confirmadas en pp. 500 y 502 de Mame. No se atribuye la fiesta a Pustet."
+
+[[sources]]
+id = "oraciones-vaticano"
+binding_index = 5
+binding_sha256 = "fe0484e776b28c37429309adc1b595c6e209a0da8429a52a0fa1a936c0941936"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-holy-family-orations"
+source_fingerprint = "sha256:f13720cb74f84e5558e185170cb0955a90879a35d68323537dc1becb4d537257"
+locus = "Sanctae Familiae Iesu, Mariae, Ioseph, nn. 262, 270 y 272, pp. 39-40"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto de las tres oraciones controlado en los nn. 262, 270 y 272."
+
+[[sources]]
+id = "ordo-icrsp"
+binding_index = 6
+binding_sha256 = "c2432932bea585a67de769362f823cb8e45cc9a09483664f38c2511e19704020"
+source_id = "passage.icrsp-france.ordo.2026-12-15-web.2027-01-10"
+source_fingerprint = "sha256:2ef270278b7238ca4cc51c3df928697804820290cc787542ee0fd9ac4b9e64a2"
+locus = "Ordo, 10 de enero de 2027, notas y Misa"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Entrada del 10 de enero, Misa y notas. Corroboración provincial. Se excluyen la solemnidad externa y la oración local."
+
+[[sources]]
+id = "rubricas-aas"
+binding_index = 7
+binding_sha256 = "a0c9e6d98b579bed6c1a433c227fbfb84ac2e3d17f8c3e9a369e948153845fa7"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-237"
+source_fingerprint = "sha256:dda3a470b76247d950c618eeb917aa777dbe43e6f573b9d07cbc940d1a1db3c9"
+locus = "AAS 52 (1960), p. 637, n. 237c, líneas 55-56"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "AAS 52, p. 637, líneas 55-56 de la transcripción. Te Deum de las fiestas, rúbrica 237c."
+
+[[sources]]
+id = "clementina-proverbios"
+binding_index = 8
+binding_sha256 = "49a30873d7df6c277733f52654ea6adee51d9df535c909a3c6884dd2c2c7c4e5"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+locus = "Prov.1.1, Prov.23.24-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementina. Se comparan la atribución o el contexto inicial y las palabras empleadas o adaptadas en el Misal."
+
+[[sources]]
+id = "clementina-salmos"
+binding_index = 9
+binding_sha256 = "4ff33240fb537c2ab91461de2eb82c1b99a8f45c1ce49d11d43981440b8b2b65"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.26.1, Ps.26.4, Ps.26.10-12, Ps.83.1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementina. Se comparan la atribución o el contexto inicial y las palabras empleadas o adaptadas en el Misal."
+
+[[sources]]
+id = "clementina-colosenses"
+binding_index = 10
+binding_sha256 = "f755ae4c0c8282888c65fb0aec430fc1a76be135460b520d930bb2b93d729d73"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-58-colossians-f1d99c90"
+source_fingerprint = "sha256:06c3c5e04fba34cae98e1467242b5e3fc63bbef88a55a37845bf7527b33da821"
+locus = "Col.1.1-2, Col.3.12-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementina. Se comparan la atribución o el contexto inicial y las palabras empleadas o adaptadas en el Misal."
+
+[[sources]]
+id = "clementina-isaias"
+binding_index = 11
+binding_sha256 = "1eb09a46dbb59acc1cae812ef85efdfba5f72fca22bf460f86be180096eca483"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Is.1.1, Is.45.15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementina. Se comparan la atribución o el contexto inicial y las palabras empleadas o adaptadas en el Misal."
+
+[[sources]]
+id = "clementina-lucas"
+binding_index = 12
+binding_sha256 = "6eaac62a118bcd40b7c48eea4f59c5c124bf646280dad8ccaa64d799af8f4673"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.1.1-4, Luke.2.22, Luke.2.41-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementina. Se comparan la atribución o el contexto inicial y las palabras empleadas o adaptadas en el Misal."
+
+[[sources]]
+id = "torres-amat-salmos"
+binding_index = 13
+binding_sha256 = "7ab4c3bbe9882df7cfafb2e63e11a91d0a983e5010703dc8e3f90cd273fd4198"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.26.4, Ps.83.2-3, Ps.83.5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio cotejado con las imágenes para cortes, grafía y cursivas."
+
+[[sources]]
+id = "torres-amat-proverbios"
+binding_index = 14
+binding_sha256 = "52a5922017d1bd8bdd2d665ea1bc9e318969e1d58905c94f3b9188d4dacd7027"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-22-proverbios-c3143fbe"
+source_fingerprint = "sha256:015ab32962b713877b0d901b139336c4ed74f0dc3152f97e99aac0fa2cc25e3e"
+locus = "Prov.23.24-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio cotejado con las imágenes para cortes, grafía y cursivas."
+
+[[sources]]
+id = "torres-amat-isaias"
+binding_index = 15
+binding_sha256 = "6ba0d9150e10a50c2c7e5a3ed67b112a23eeaae82a876b029a679a6091110704"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Is.45.15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio cotejado con las imágenes para cortes, grafía y cursivas."
+
+[[sources]]
+id = "torres-amat-lucas"
+binding_index = 16
+binding_sha256 = "0b29e2cb439d75e6db9ad6b49e52415a5fad852b6611b42d3927d0303dfe41b7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Luke.2.22, Luke.2.42-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio cotejado con las imágenes para cortes, grafía y cursivas."
+
+[[sources]]
+id = "torres-amat-colosenses"
+binding_index = 17
+binding_sha256 = "68b5c8c43e6cddc077fff0bbe1cc55ecd4918fa3b1e09d58ccf9fac5cbac3a13"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-58-colosenses-c6b18194"
+source_fingerprint = "sha256:15bdd7b988acb85803a2e838a0848d5e53be8c3ff5f600247565fa906ae52e51"
+locus = "Col.3.12-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio cotejado con las imágenes para cortes, grafía y cursivas."
+
+[[sources]]
+id = "torres-amat-scan-collation-6fcf70b4"
+binding_index = 18
+binding_sha256 = "39e5ec89e0a21900c8d74af64d264029bdefab86efd20bed2460a17291512bc1"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+locus = "Prov.23.24-25, Ps.26.4, Ps.83.2-3, Ps.83.5, Is.45.15, Col.3.12-17, Luke.2.22, Luke.2.42-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La tabla se consultó para detectar discrepancias de transcripción en los 25 versículos. Ninguno figura entre las correcciones."
+
+[[sources]]
+id = "torres-amat-scan-collation-f5fb50f1"
+binding_index = 19
+binding_sha256 = "30f774be5855b019072b3155b3704f123a1952580e0522450d13753d7ceb378a"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+locus = "Prov.23.24-25, Ps.26.4, Ps.83.2-3, Ps.83.5, Is.45.15, Col.3.12-17, Luke.2.22, Luke.2.42-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La tabla se consultó para detectar discrepancias de transcripción en los 25 versículos. Ninguno figura entre las correcciones."
+
+[[sources]]
+id = "torres-amat-scan-corrections-26102476"
+binding_index = 20
+binding_sha256 = "0a332cb53cccf9bd870a10df79bd39fdbd56194e1b47c414c435ea76ef2389e1"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+locus = "Prov.23.24-25, Ps.26.4, Ps.83.2-3, Ps.83.5, Is.45.15, Col.3.12-17, Luke.2.22, Luke.2.42-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La tabla se consultó para detectar discrepancias de transcripción en los 25 versículos. Ninguno figura entre las correcciones."
+
+[[sources]]
+id = "torres-amat-scan-corrections-713b360d"
+binding_index = 21
+binding_sha256 = "cc6870b9258e6d54ef42e6cf4e69aba70a4ff986ca8b075ed71548b79578ecca"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+source_fingerprint = "sha256:79142ff1e415cd29c40db41431a314fa78167a7196522269a49bcec7ea69e928"
+locus = "Prov.23.24-25, Ps.26.4, Ps.83.2-3, Ps.83.5, Is.45.15, Col.3.12-17, Luke.2.22, Luke.2.42-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La tabla se consultó para detectar discrepancias de transcripción en los 25 versículos. Ninguno figura entre las correcciones."
+
+[[sources]]
+id = "torres-amat-verse-aliases-fb680fb9"
+binding_index = 22
+binding_sha256 = "0afe9a1bb573fba73455a3624733f15161395f1519f81b56fcd5cf5a312e9866"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-fb680fb9"
+source_fingerprint = "sha256:b43f826c3837619de09c2c1058722602a1bec44c4e404fcf0182696e06e782f2"
+locus = "Is.45.23-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La tabla de equivalencias registra la división de Is 45, 23 y el desplazamiento de los versículos siguientes. El v. 15 conserva su número."
+
+[[sources]]
+id = "torres-amat-ai158-leaf-0022"
+binding_index = 23
+binding_sha256 = "27e527c2d1ff6635faa69e1ad1d67960d62991735522908ea35794603f161188"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0022-63e3562b"
+source_fingerprint = "sha256:3c28289a0627695d5aa404124ad59e4788b8253047280add078ffb81d1d94c4a"
+locus = "col. 18, Sal 26, 1. 4 y nota 5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen de la edición de Barcelona para distinguir grafía, redonda, cursiva y notas del traductor."
+
+[[sources]]
+id = "torres-amat-ai158-leaf-0050"
+binding_index = 24
+binding_sha256 = "e2257c85c32e056f1cb0133a2dc35ecc14b8fb470f6bc58e961cee20eadf6a90"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0050-da4143b0"
+source_fingerprint = "sha256:7445ec97e089fff8e0df137047d61279c926b0bba9d2aeb5a8898ee0699e85c1"
+locus = "col. 61, Sal 83, 1-3. 5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen de la edición de Barcelona para distinguir grafía, redonda, cursiva y notas del traductor."
+
+[[sources]]
+id = "torres-amat-ai158-leaf-0091"
+binding_index = 25
+binding_sha256 = "23eaea1c1c399fe1bfaa9b37990a286c24774b0f038ee035636404eff587c0cf"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0091-e8d25a88"
+source_fingerprint = "sha256:d6ddd5e4107b7810653a05adaf912b4faed9a95760e72821bb22b1e0e4e51473"
+locus = "col. 132, Prov 23, 24-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen de la edición de Barcelona para distinguir grafía, redonda, cursiva y notas del traductor."
+
+[[sources]]
+id = "torres-amat-ai158-leaf-0203"
+binding_index = 26
+binding_sha256 = "e24fb2b443edfc1f05296e1e59785e66f35d0af0b7e050592122c8832f2c6d23"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0203-9d0bff0e"
+source_fingerprint = "sha256:064f9cbc1ff0438b21af181afbd359c1daf47af9af51299de54dd82f818a6fa3"
+locus = "col. 323, Is 45, 15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen de la edición de Barcelona para distinguir grafía, redonda, cursiva y notas del traductor."
+
+[[sources]]
+id = "torres-amat-ai159-leaf-0075"
+binding_index = 27
+binding_sha256 = "3853bee5490d34cbaca6718da487812f926a2bad4ac7933d894dad12344a9a41"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0075-a65a4885"
+source_fingerprint = "sha256:ae0cf20cf81327d95934f3f4fe39c00ddc9d0e6295aa6908bb3fb0bcda65f2af"
+locus = "cols. 83-84, Lc 2, 22. 42-51"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen de la edición de Barcelona para distinguir grafía, redonda, cursiva y notas del traductor."
+
+[[sources]]
+id = "torres-amat-ai159-leaf-0076"
+binding_index = 28
+binding_sha256 = "a0f7d1adfc01ea38dee30239b58944e8ab424a2137168e12888563c045b7009e"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0076-4013e369"
+source_fingerprint = "sha256:b2fe5d55d41d8f4a9cce46d4056e67dcf7c3d117ce8bdc10cc8ebc498d28d760"
+locus = "col. 85, Lc 2, 52 y nota 2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen de la edición de Barcelona para distinguir grafía, redonda, cursiva y notas del traductor."
+
+[[sources]]
+id = "torres-amat-ai159-leaf-0276"
+binding_index = 29
+binding_sha256 = "97c2368ab557d66e2465bd3dff3b2acbc74e3286b47624cc1c0423d9a8b804a7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0276-39b41e96"
+source_fingerprint = "sha256:9d257f0ceafc6b3def9ece61c85e304aa4ea34dfc6eac6fec18bb1e855fb8cdd"
+locus = "col. 306, Col 3, 12-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen de la edición de Barcelona para distinguir grafía, redonda, cursiva y notas del traductor."
+
+[[sources]]
+id = "torres-amat-ai159-leaf-0277"
+binding_index = 30
+binding_sha256 = "a913462490144fa7676ab38f1f0535ae79403bb324e6016da8c39fcc36ad5de5"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0277-de4df215"
+source_fingerprint = "sha256:88b55c3eb384d9e830b8ffd6c9abd86d7dda96b6b3e1d372979a8ba6bd20004b"
+locus = "col. 307, Col 3, 13-17 y nota sobre la paz"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen de la edición de Barcelona para distinguir grafía, redonda, cursiva y notas del traductor."
+
+[[sources]]
+id = "ambrosio-lucas-ii-53"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 53, línea 82"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Los pastores se apresuran a buscar a Cristo."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-53"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-54"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 54, línea 85"
+relationship = "analogue"
+disposition = "admitted"
+reason = "María guarda en el corazón lo aprendido de los pastores."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-54"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-55"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 55, línea 85"
+relationship = "analogue"
+disposition = "admitted"
+reason = "La circuncisión de Lc 2, 21 manifiesta que el Hijo se somete a la Ley. Precede a la presentación del Ofertorio."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-55"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-56"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 56, línea 85"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ambrosio parte de la presentación en Jerusalén de Lc 2, 22b, que se canta en el Ofertorio. En el contexto de los vv. 21-23 relaciona la ley del primogénito con la santidad del Hijo anunciado a María."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-56"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-57"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 57, línea 85"
+relationship = "analogue"
+disposition = "admitted"
+reason = "La objeción de Acab se refiere a la ley del primogénito en Lc 2, 23, posterior al final del Ofertorio en 2, 22b."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-57"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-58"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 58, línea 88"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Los ancianos se unen al testimonio de los pastores."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-58"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-59"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 59, línea 91"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Simeón recibe al niño en el templo y pide partir en paz."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-59"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-60"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 60, línea 91"
+relationship = "analogue"
+disposition = "admitted"
+reason = "La profecía de Simeón distingue la caída y la resurrección de muchos."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-60"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-61"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 61, línea 94"
+relationship = "analogue"
+disposition = "admitted"
+reason = "La espada que penetra el alma de María se entiende a la luz de la palabra de Dios."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-61"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-62"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 62, línea 94"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Ana da testimonio junto con Simeón."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-62"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-63"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 63, línea 97"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ambrosio interpreta el hallazgo al tercer día a la luz de la resurrección."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-63"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-64"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 64, línea 100"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Las dos generaciones de Cristo y el contraste con Caná explican por qué Ambrosio ve una corrección en la respuesta."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-64"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-65"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 65, línea 103"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La obediencia del Hijo revela su piedad filial."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-65"]
+
+[[sources]]
+id = "ambrosio-lucas-ii-66"
+binding_index = 31
+binding_sha256 = "431c03c2df26c680b47e94600024e4d9db420f6eb4d7c59f02b168c89e9fe484"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-ii-4084596e"
+source_fingerprint = "sha256:3847ea12c5eedcafb3dc33024c78f997d518de28e1a0f88b547de5e54777886e"
+locus = "Expositio evangelii secundum Lucam II, 66, línea 103"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La entrega de los padres funda la obligación de corresponder a sus cuidados."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-66"]
+
+[[sources]]
+id = "crisostomo-colosenses-viii"
+binding_index = 32
+binding_sha256 = "59f77fb705dcd5feb51200f7ee6a8bef8b19bba7cdb6f16dcdc49d3565938da3"
+source_id = "passage.john-chrysostom.homilies-on-colossians.migne-pg62-paris-1860.homily-08"
+source_fingerprint = "sha256:424a60871311be4469cf97a7e40568565c097cb3e3b3a408a855e174d9f4da7f"
+locus = "In Colossenses, homilía VIII, §§2-3, PG 62, cols. 351-360, en el contexto de la homilía entera"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Col 3, 5-15. Se leyeron la homilía completa y en especial §§2-3 sobre perdón, amor y arbitraje de la paz."
+passage_ids = ["passage.john-chrysostom.homilies-on-colossians.migne-pg62-paris-1860.homily-08"]
+
+[[sources]]
+id = "crisostomo-colosenses-ix"
+binding_index = 33
+binding_sha256 = "3c7916a904a4c197a63a4304480de3d5663559860a48b2f024cc8b3622da0538"
+source_id = "passage.john-chrysostom.homilies-on-colossians.migne-pg62-paris-1860.homily-09"
+source_fingerprint = "sha256:e7913c7f19c04f5fe75e5dfd7db3a8a9941b5318f45016eb75cbac4e349486f0"
+locus = "In Colossenses, homilía IX, §§1-2, PG 62, cols. 359-366, en el contexto de la homilía entera"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Col 3, 16-17. Homilía completa. En §2 los salmos y los hijos, el mercado y la acción de gracias antes y después de la comida."
+passage_ids = ["passage.john-chrysostom.homilies-on-colossians.migne-pg62-paris-1860.homily-09"]
+
+[[sources]]
+id = "agustin-latin-26-i-1-4"
+binding_index = 34
+binding_sha256 = "4528f0e4635fcfdc213753ad41a6e29a9b519f6b7cdc72534fe9bb57425d3aa2"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-raw-7dc03d0b"
+source_fingerprint = "sha256:690aa5f2b309598647869eff1044ca2d85995501166c2b51227915f134a1db44"
+locus = "Enarrationes in Psalmos XXVI, I, §§1-4, línea 129"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ante los adversarios el nuevo creyente pide perseverar en la fe y llegar a ver a Dios."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.26.1-4"]
+
+[[sources]]
+id = "agustin-latin-83-5-6"
+binding_index = 35
+binding_sha256 = "1df3821e04f2ce453cde1a18542f472c1c31ad59a044d0ee332a6a2577b3ba34"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarrationes in Psalmos LXXXIII, §§5-6, líneas 58-59"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El cuerpo de Cristo anhela los atrios del Señor y se alegra en la esperanza bajo la presión del lagar."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.83.5-6"]
+
+[[sources]]
+id = "agustin-latin-83-7"
+binding_index = 35
+binding_sha256 = "1df3821e04f2ce453cde1a18542f472c1c31ad59a044d0ee332a6a2577b3ba34"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarrationes in Psalmos LXXXIII, §7, línea 60"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El corazón y la carne se alegran. La casa del pájaro y el nido de la tórtola explican la contemplación y las obras."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.83.7"]
+
+[[sources]]
+id = "agustin-latin-83-8"
+binding_index = 35
+binding_sha256 = "1df3821e04f2ce453cde1a18542f472c1c31ad59a044d0ee332a6a2577b3ba34"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarrationes in Psalmos LXXXIII, §8, línea 61"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Todos poseen entera la Jerusalén celestial. La alabanza perdura cuando ya nadie necesita socorro."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.83.8"]
+
+[[sources]]
+id = "agustin-bac-26"
+binding_index = 36
+binding_sha256 = "f7b2746ac578864c92a50be6dc8d400cac406a0fd10f6b94ca16f32f7ff92718"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-15-spanish-bac-augustinus-it.esposizione-salmo-029-693a2d44"
+source_fingerprint = "sha256:8d4280c9d5639508c37625de451f296109fd39029aad378e8b80ebaeb6e08c40"
+locus = "Exposición primera del Salmo 26, §§1-14, en especial §4"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Versión de José Cosgaya García, OSA, revisión de Pío de Luis Vizcaíno, OSA. La BAC y la Federación Agustiniana Española reservan los derechos de distribución. Se consultó para contrastar la interpretación con el latín."
+missing_criteria = ["Obtener autorización expresa para difundir la versión española del Salmo 26 en la colección de comentarios."]
+scripture_extents = [{ token = "Ps", first_chapter = 26, first_verse = 1, last_chapter = 26, last_verse = 14 }]
+
+[[sources]]
+id = "agustin-bac-83"
+binding_index = 37
+binding_sha256 = "8c619ec429bce2df56e6272f332845e29ae1afe1f2da65fc42c0b283d0356043"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-15-spanish-bac-augustinus-it.esposizione-salmo-102-381b9208"
+source_fingerprint = "sha256:32dc1d1d93f655aa4cce50657447c654b0d69c5c3877da98b0ca797f894671dc"
+locus = "Salmo 83, §§1-17, en especial §§5-8"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Versión de Miguel Fuertes Lanero, OSA. La BAC y la Federación Agustiniana Española reservan los derechos de distribución. Se consultó para contrastar la interpretación con el latín."
+missing_criteria = ["Obtener autorización expresa para difundir la versión española del Salmo 83 en la colección de comentarios."]
+scripture_extents = [{ token = "Ps", first_chapter = 83, first_verse = 1, last_chapter = 83, last_verse = 13 }]
+
+[[sources]]
+id = "augustinus-derechos"
+binding_index = 38
+binding_sha256 = "0f45e7ad92cdf34d51974b052e337757ee767629d15da7789bb3275df483d978"
+source_id = "artifact.augustinus-it.spanish-copyright-notice.2026-12-12-web-state.copyright-html-24f243b7"
+source_fingerprint = "sha256:81a92547b1394d4a02a8c40bd1a3860ac6f83c5cb1f95378f0f678cae6997cb3"
+locus = "Nota de copyright"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Reserva de derechos y prohibición de distribución."
+
+[[sources]]
+id = "augustinus-presentacion"
+binding_index = 39
+binding_sha256 = "749e02e2544f67dd042c6f545371ad43781f3b5ec696ba2866d35a64ed1e7dea"
+source_id = "artifact.augustinus-it.spanish-welcome-page.2026-12-12-web-state.benvenuto-html-0a4160af"
+source_fingerprint = "sha256:df9ba420e27f2328f8962145e2cf2e706f28a3525614fbbe01833a7d7824f527"
+locus = "Bienvenido, presentación de la versión española"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Origen de la edición española en la BAC y patrocinio de la FAE."
+
+[[sources]]
+id = "origen-proverbios-223"
+binding_index = 40
+binding_sha256 = "d3ad99014d02160557626a603503229d614163f04ccdf02f45f5fb7b40b747b0"
+source_id = "passage.origen.fragmenta-in-proverbia.2026-sophia-scriptura-pg17-greek.223"
+source_fingerprint = "sha256:5f1b2bc3bbf818b5d25992968a060c08ac5847ddd6fc13c1e023cab957f1fb0f"
+locus = "Fragmenta in Proverbia, atribuidos a Orígenes, PG 17, col. 223, línea 36"
+relationship = "analogue"
+disposition = "admitted"
+reason = "La columna figura en la colección. La mención de la madre corresponde a Prov 23, 22 y no acredita una explicación de los vv. 24-25. Se excluye del argumento."
+passage_ids = ["passage.origen.fragmenta-in-proverbia.2026-sophia-scriptura-pg17-greek.223"]
+
+[[sources]]
+id = "lapide-proverbios-24"
+binding_index = 41
+binding_sha256 = "53d4c6f8b2c74c17744b2753f222b3266518189ed392aadb4f31737964d4b117"
+source_id = "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-latin.chapter-23-verse-24"
+source_fingerprint = "sha256:839dd613ea6cdea5e6cee7330f3e6fcc16fa18ccb6b38d41b5435c8d4dfc4230"
+locus = "In Proverbia 23, 24, líneas 5466-5467"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Contraste de versiones del gozo del padre."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-latin.chapter-23-verse-24"]
+
+[[sources]]
+id = "lapide-proverbios-25"
+binding_index = 42
+binding_sha256 = "ba623c5449bacbe1220e11f418474084c0bff3c4666a20700a70b883982a7e33"
+source_id = "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-latin.chapter-23-verse-25"
+source_fingerprint = "sha256:101b857beaea820f181a949a59d7bb11dbcf83efda342ffc2b1aca417ecd33b7"
+locus = "In Proverbia 23, 25, líneas 5468-5473"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El consejo al hijo se desprende de la alegría de los padres. La atribución a Beda queda indirecta."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-latin.chapter-23-verse-25"]
+
+[[sources]]
+id = "lapide-lucas-22"
+binding_index = 43
+binding_sha256 = "192dffc33212b2219d464364feca5840da643fb22e53a3c012c8362a0846c653"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-22"
+source_fingerprint = "sha256:e2d19ac6871a9aba745aa25ef46ae6263165cff2e311a69e82298e01fbc85be3"
+locus = "In Lucam 2, 22, líneas 600-615"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Distingue las prescripciones y la presentación del primogénito."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-22"]
+
+[[sources]]
+id = "lapide-lucas-48"
+binding_index = 44
+binding_sha256 = "5c0d4f97972b86f8414ebfb4ade0faa9c7be258e6b20754b3b2e9edb0855ef34"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-48"
+source_fingerprint = "sha256:8be42219c62623cba097ba62856d5032df5509c497a030c120a836705ba5b1a9"
+locus = "In Lucam 2, 48, líneas 747-754"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La pregunta de la madre expresa asombro y dolor."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-48"]
+
+[[sources]]
+id = "lapide-lucas-49"
+binding_index = 45
+binding_sha256 = "3aef9c7614f1e085cce7e8067d84f53034a16e21bc74a7922014ac4414211c6a"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-49"
+source_fingerprint = "sha256:ee219c30525a75cc351888c7cf54b905aee884ce64342ea656ac129b45e5410b"
+locus = "In Lucam 2, 49, líneas 755-760"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Rechaza la reprensión, concede la fuerza de la pregunta."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-49"]
+
+[[sources]]
+id = "lapide-lucas-50"
+binding_index = 46
+binding_sha256 = "5100cc190c481a82b9e44abf3bcc28eb9e0f2fb5fc61d706db906f66ac9c9b55"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-50"
+source_fingerprint = "sha256:524a710149b0f73d1db1a03f8e99514088c51b492c5079f6c4272403375b6ab3"
+locus = "In Lucam 2, 50, líneas 761-762"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ambos padres desconocen el modo de cumplir la misión."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-50"]
+
+[[sources]]
+id = "lapide-lucas-51"
+binding_index = 47
+binding_sha256 = "cc6dde8434798f67fd92ca0647eecbfa8470660a4f5be3c0d2aa94420cf09875"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-51"
+source_fingerprint = "sha256:39a27193752c5e700d3fdd5986051c6cfeb32b8f169871e3d81fb8479f3e69e8"
+locus = "In Lucam 2, 51, líneas 763-781"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Regreso libre y sujeción según la humanidad."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-51"]
+
+[[sources]]
+id = "lapide-lucas-52"
+binding_index = 48
+binding_sha256 = "575146875104942f496ddb72d5610549e7977870da9d9809b850cbf6663f2527"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-52"
+source_fingerprint = "sha256:284ceb6cc005dd536e7e8f7cff61d16a0801a58f2652232fb7a62e72c4f836c6"
+locus = "In Lucam 2, 52, líneas 782-790"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Manifestación, experiencia y ejercicio de la sabiduría."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-52"]
+
+[[sources]]
+id = "jeronimo-isaias-xiii"
+binding_index = 49
+binding_sha256 = "e94ad8011ceb5e182732f463e3644ab801e59b71ac293644f417197e4f84c486"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.13-45-14"
+source_fingerprint = "sha256:e0db25cd9fc07fe65021604b8d954d775cc24b63746b5e49ed22ff96f454ea9a"
+locus = "Commentarii in Isaiam XIII, unidad que comienza en Is 45, 14, PL 24, 461c-465c, línea 413"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La unidad ya registrada incluye el comentario a los vv. 14-17. La corrupción de la transcripción impide citarla literalmente o fundar en ella la interpretación de la referencia a Ciro."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.13-45-14"]
+
+[[sources]]
+id = "tomas-colosenses-3-3"
+binding_index = 50
+binding_sha256 = "ce1a5ad2bd4631f47bc80fcac1ad426016de970220949370ba204bc94845e0f5"
+source_id = "artifact.thomas-aquinas.super-colossenses.latin-corpusthomisticum-web-2026-11-05.ccl-html-d055308f"
+source_fingerprint = "sha256:1181b99646ceacb96e1ba4f36adbc6f23277001fcf4c4ba8471d1160c54e951f"
+locus = "Super Colossenses 3, lect. 3 [87858]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El comentario sobre las virtudes y el vínculo de la caridad se leyó en la edición electrónica de difusión restringida del Corpus Thomisticum."
+missing_criteria = ["Cotejar el texto latino de la lección [87858] con un testigo redistribuible independiente de la revisión electrónica."]
+scripture_extents = [{ token = "Col", first_chapter = 3, first_verse = 12, last_chapter = 3, last_verse = 17 }]
+
+[[sources]]
+id = "tomas-salmo-26-3"
+binding_index = 51
+binding_sha256 = "c3dc7a9b3de033def14e0bd66df87c466deb6795984ac0dd2ff5ad16827e3deb"
+source_id = "artifact.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.cps21-html-5e8fdbbe"
+source_fingerprint = "sha256:d7e2f9d87d27ac76392972b00af3983181d6071724944573eae45a7c370b68dd"
+locus = "Super Psalmo 26, n. 3 [87017]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Tomás comenta la petición de Sal 26 (27), 4. La referencia a Sal 83 (84), 5 es una cita interna. No consta permiso de difusión para esta versión electrónica."
+missing_criteria = ["Acreditar la autorización de reproducción de esta versión de la reportatio o cotejar el n. 3 en una edición de libre difusión."]
+scripture_extents = [{ token = "Ps", first_chapter = 26, first_verse = 4, last_chapter = 26, last_verse = 4 }]
+
+[[sources]]
+id = "tomas-isaias-45"
+binding_index = 52
+binding_sha256 = "818a3412c6ea0261eac832a522aa66f2657a03fb00bc141cfb1dd9eea05cdd5f"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
+source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
+locus = "Super Isaiam 45 [85005], sobre el v. 15"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Se examinó en el capítulo sobre Ciro la confesión de los pueblos en el v. 15. El Corpus Thomisticum reserva la revisión digital."
+missing_criteria = ["Identificar una edición latina de libre difusión y cotejar el argumento sobre el Dios escondido en [85005]."]
+scripture_extents = [{ token = "Is", first_chapter = 45, first_verse = 15, last_chapter = 45, last_verse = 15 }]
+
+[[sources]]
+id = "schuster-evangelio-octava"
+binding_index = 53
+binding_sha256 = "fc889ac85b12c249282ae8dc21ce424fb167dc242841f4ceafab09ff19a87071"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.ia-original-volume-1-13aa55ad"
+source_fingerprint = "sha256:ebc4de4527c14f714355a5f72f7075cc3e57cb1471b9effa4350c1238a8bbd12"
+locus = "The Sacramentary I, Sunday within the Octave of the Epiphany, pp. 405-407, PDF 421-423"
+relationship = "analogue"
+disposition = "deferred"
+reason = "Schuster explica el episodio evangélico en otra Misa. El volumen identifica a Arthur Levelis-Marke como traductor, pero la ficha de la obra incluye el inglés entre las lenguas originales."
+missing_criteria = ["Distinguir en la ficha de la obra el original italiano de la traducción inglesa de Levelis-Marke.", "Establecer el texto de las pp. 406-407 mediante una transcripción cotejada con las imágenes."]
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 41, last_chapter = 2, last_verse = 52 }]
+
+[[sources]]
+id = "enciclopedia-pablo"
+binding_index = 54
+binding_sha256 = "db9d27b54d7ae7597aeea0f07b9b5cb1f35002f4a97ccf9b94db2d62df89f714"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "St. Paul, line 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Prat, grupo de cartas de la prisión."
+
+[[sources]]
+id = "enciclopedia-salmos"
+binding_index = 55
+binding_sha256 = "3ecc349d3d6030181cbe17b61076ba92162fab4ef486b053744f1d8589b111d1"
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
+source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
+locus = "Psalms, lines 158, 162, 174–176"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Drum, títulos y colección de los hijos de Coré."
+
+[[sources]]
+id = "enciclopedia-nuevo-testamento"
+binding_index = 56
+binding_sha256 = "ccaf82c2a56715cf8e0e1ed55e1f964844298f281697cb008777eab0f501d386"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The New Testament, lines 21, 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Durand sobre la fecha de Lucas."
+
+[[sources]]
+id = "enciclopedia-candelaria"
+binding_index = 57
+binding_sha256 = "2c334c68702f6b5db6d351a932fb2575e9314afb6009390cc0734468799150a5"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03245b-5d312e9f-article-text"
+source_fingerprint = "sha256:d440cb7aef8a647460f3977b8a0f18e86a43daf3d2a274068e1d77977d7d84ea"
+locus = "Candlemas, line 7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Holweck, intervalo desde el nacimiento."
+
+[[sources]]
+id = "enciclopedia-colosenses"
+binding_index = 58
+binding_sha256 = "19686002f5a96bd2f34c43227c082f594f1ec7851e12bf4ba1359f585e029acd"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04131b-08367306-article-text"
+source_fingerprint = "sha256:91a33dc8f172eab755c244ee0c93a4bad335ab7be33df8716c8264711389df78"
+locus = "Epistle to the Colossians, lines 3–7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Aherne, cautiverio y destinatarios en Frigia."
+
+[[sources]]
+id = "enciclopedia-isaias"
+binding_index = 59
+binding_sha256 = "0f453ade7af871907ba541352b4a60995671b14ec3da836ce37c2919235d9bd6"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"
+source_fingerprint = "sha256:f4d698ee3bc68e9257a7106cb2a663c8b5a4d2c78d05e3b3ad9cc535e938c5c8"
+locus = "Isaias, Life, lines 7–11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Souvay, ministerio y límites."
+
+[[sources]]
+id = "enciclopedia-vida-cristo"
+binding_index = 60
+binding_sha256 = "dcd2771de05c1d544083fe2e008098450a2f88556f7feba04b26c8b168b3d158"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"
+source_fingerprint = "sha256:fe5c1682bc9df4a6ffe2e0a61f7ac28267f049a6ffef975b9a78bc795774f656"
+locus = "Chronology of the Life of Jesus Christ, lines 47–69"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La edad a la vuelta de Jerusalén."
+
+[[sources]]
+id = "enciclopedia-destierros"
+binding_index = 61
+binding_sha256 = "ce67239e6ab18c2bd9423e90205116bae615c682f1a611d16101facd8a62ea65"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03315a-9cb437e2-article-text"
+source_fingerprint = "sha256:3254b80370b68a4603c9cb337e17cd9c051ebbe56f5de893a18193d614dafc83"
+locus = "Captivities of the Israelites, lines 41, 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Ciro y el retorno."
+
+[[sources]]
+id = "enciclopedia-cronologia"
+binding_index = 62
+binding_sha256 = "5cc96eea462ed7c71aa6892e62fec806af1c730c1620589aefde55c916fac609"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+locus = "Biblical Chronology, line 179"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cronología del retorno."
+
+[[sources]]
+id = "enciclopedia-david"
+binding_index = 63
+binding_sha256 = "3cac62cb1737f4e6357f3e8f94a9bcc06e68d92fd16e57f1106224b0ad7b70a8"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "King David, lines 3, 5, 13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Corbett, reinado, unciones y ciudades."
+
+[[sources]]
+id = "douay-cronologia-salmos"
+binding_index = 64
+binding_sha256 = "7f7b99d950e16f9a93ff9baa9573942f3e2a2148d1f345340cbd2c9703d897ed"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.26.1-4, Ps.26.12, Ps.83.1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims, revisión de Challoner. Solo para la cronología común. Los títulos de David y de los hijos de Coré, los testigos falsos y la subida a Sion. El texto de estudio procede de Torres Amat."
+
+[[sources]]
+id = "douay-cronologia-proverbios"
+binding_index = 65
+binding_sha256 = "e9987329dd3396e19740617ed4cc96f2cf013f3749e3fa65ee3e7bf5dd02520d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-22-proverbs-e8c05f66"
+source_fingerprint = "sha256:483bdfb997b52fe6fb5c5a8fe17893eca7b6ee57a54ae75da6c25b001a3b670c"
+locus = "Prov.23.22-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims, revisión de Challoner. Solo para la cronología común. El consejo al hijo y el gozo de los padres. El texto de estudio procede de Torres Amat."
+
+[[sources]]
+id = "douay-cronologia-isaias"
+binding_index = 66
+binding_sha256 = "9f2ecc50f7971ec20aff7de058322f5f8193e9325be13ccb6362488b2cde04ee"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+locus = "Is.45.1, Is.45.5, Is.45.8, Is.45.13, Is.45.15, Is.45.17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims, revisión de Challoner. Solo para la cronología común. Ciro, la ciudad, los cautivos y la salvación de Israel. El texto de estudio procede de Torres Amat."
+
+[[sources]]
+id = "douay-cronologia-lucas"
+binding_index = 67
+binding_sha256 = "3db8b31df0f7ac3bf431e9e32a69c04caf703ed296a5697223d96ea18a916d6c"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke.2.22, Luke.2.27, Luke.2.39, Luke.2.41-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims, revisión de Challoner. Solo para la cronología común. La presentación en Jerusalén y la visita de Pascua a los doce años. El texto de estudio procede de Torres Amat."
+
+[[sources]]
+id = "douay-cronologia-colosenses"
+binding_index = 68
+binding_sha256 = "1cf30da6872395f344d0005edcc81549755c67b5ec4bdc215c95b196bf79d26e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-58-colossians-d17592ce"
+source_fingerprint = "sha256:5cf6c513d39ffc83a9faab86e624dd181f93dfa845f96437b40365ff711ed0ca"
+locus = "Col.3.15-16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Douay-Rheims, revisión de Challoner. Solo para la cronología común. La paz en el cuerpo y la palabra de Cristo en la comunidad. El texto de estudio procede de Torres Amat."
+
+[[sources]]
+id = "belarmino-dedicatoria"
+binding_index = 69
+binding_sha256 = "e99382c46fecdb0ec725dcffa20ed04ffcf2d0553d0df53a8e2b0860afba77db"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Dedicatoria a Pablo V, I, PDF 3-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La dedicatoria de Belarmino menciona las interrupciones de la composición y su término sin precisar año para este salmo."
+
+[[sources]]
+id = "belarmino-sal-83-argumento"
+binding_index = 70
+binding_sha256 = "86f7b80dd5ef8ce818124017ffcbf50a537833859f13eb2bdb6c26afbb94df1b"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Psalm 83, Titulus et argumentum (Vivès, II, 56)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El título nombra a los hijos de Coré. Belarmino descarta que el deseo de los atrios se explique por la vuelta de Babilonia. Lo refiere al cielo incluso en sentido literal."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-title"]
+
+[[sources]]
+id = "belarmino-sal-83-1"
+binding_index = 70
+binding_sha256 = "86f7b80dd5ef8ce818124017ffcbf50a537833859f13eb2bdb6c26afbb94df1b"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Psalm 83, explicatio 1 (Vivès, II, 56–57, excerpt at 57a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El primer lema coincide con Sal 83 (84), 2-3a del Introito. Belarmino contrapone el plural de las moradas al único tabernáculo de Jerusalén."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-explanation-1"]
+
+[[sources]]
+id = "belarmino-sal-83-5"
+binding_index = 70
+binding_sha256 = "86f7b80dd5ef8ce818124017ffcbf50a537833859f13eb2bdb6c26afbb94df1b"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Psalm 83, explicatio 5 (Vivès, II, 57b–58a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La explicación del v. 5 del Gradual distingue el nido temporal de la casa eterna, donde quienes aman a Dios nunca se cansan de alabarlo."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-explanation-5"]
+
+[[sources]]
+id = "belarmino-osullivan"
+binding_index = 71
+binding_sha256 = "e391ffa92eeda5714bad62f2bf6a7eb5e65d3a97567e3d8c6eb1490118f77e4a"
+source_id = "edition.robert-bellarmine.commentary-on-the-book-of-psalms.osullivan-duffy-1866"
+locus = "Commentary on the Book of Psalms, Duffy, 1866, Sal 83 (84)"
+relationship = "lead"
+disposition = "lead"
+reason = "Versión inglesa de John O’Sullivan, Duffy, 1866. Pista bibliográfica sin lectura. El argumento se comprobó en latín."

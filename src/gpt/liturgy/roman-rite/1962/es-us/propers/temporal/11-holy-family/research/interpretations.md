@@ -1,0 +1,77 @@
+# Dos interpretaciones de la Misa de la Sagrada Familia
+
+Las referencias al [texto cotejado](../propers/verified.md) siguen la numeración del Misal. El [alcance](scope.md) identifica los testigos, sus límites y las versiones consultadas. Las conexiones entre piezas y las consecuencias pastorales son propuestas de esta edición. Los autores comentan pasajes concretos.
+
+## ¿Por qué deja el templo quien tiene que estar en lo de su Padre? · `fathers-business`
+
+**Tesis.** La obligación que Jesús reconoce en Jerusalén sigue vigente en Nazaret. Su obediencia tiene el valor de un acto de amor filial precisamente porque el Hijo que la ofrece a María y a José comparte el poder de su Padre. Buscar a Dios toda la vida puede llevar a atender a una persona cuando ya se ha salido del templo.
+
+### La dificultad de las dos preguntas
+
+María dice *pater tuus* y expresa la aflicción de ambos. Jesús responde *Patris mei* y añade *oportet*. Lucas ya ha llamado padres a los dos que buscan al niño. El Hijo da a conocer una exigencia que ellos no pueden determinar. La expresión *in his, quae Patris mei sunt* admite una lectura ligada al lugar donde se lo encuentra y otra ligada a su cometido. Torres Amat opta por «las cosas que miran al servicio de mi Padre». *In propria patris mei* es la forma del lema de Ambrosio. Hay que distinguir las tres voces.
+
+San Ambrosio, *Exposición del Evangelio según san Lucas* II, 63-66, interpreta lo que excede las fuerzas de esa edad a la luz de las dos generaciones de Cristo, del Padre y de su madre. En §64 escribe *hic mater arguitur*. María esperaba todavía lo ordinario en un muchacho. La compara con la madre que más adelante, en Caná, toma la iniciativa al confiar en el poder de su Hijo. La corrección abre un aprendizaje. En §65 Ambrosio discute con quien toma la condición de enviado como prueba de inferioridad respecto al Padre. Aplicado ese criterio a Nazaret, también la autoridad de la madre supondría que el Hijo necesita de su poder. La conclusión es insostenible. La sujeción revela la piedad del que honra. En §66 la prueba moral es concreta. El temor de la madre por su hijo dura más que el parto. El padre siembra para quienes lo sobrevivirán. El hijo puede devolverles servicios.
+
+Cornelio a Lápide, sobre Lc 2, 48-50, discute expresamente la reprensión. Admite el filo de la pregunta. Como en María no hubo culpa, la intención que le atribuye a Jesús es enseñar, consolar y explicar su proceder. Aplica el v. 50 a ambos padres. Ellos conocen la identidad del Hijo y desconocen cómo y cuándo se cumplirá su misión. Si se sigue a Ambrosio, la expectativa humana de María necesita rectificación. Si se sigue a Lápide, una pregunta apremiante puede instruirla sin censurarla. El desacuerdo es real aun cuando ninguno exige imputarle pecado.
+
+El beato Ildefonso Schuster, *The Sacramentary* I, pp. 406-407, comenta el domingo dentro de la octava, Lc 2, 41-52. Del encargo de velar por el niño deduce que María tiene el deber de preguntarle por la ausencia. La sabiduría que asombra a los doctores no anula ese encargo. El límite del conocimiento paterno concierne a las circunstancias concretas de la obediencia al Padre. Así se entiende por qué preguntar puede ser obligatorio aun cuando la respuesta exceda la comprensión de los padres. No se le atribuye una decisión entre Ambrosio y Lápide.
+
+Hay otra prueba en *proficiebat*. Lucas distingue escuchar, preguntar y responder. Lápide sobre el v. 52 distingue una sabiduría que se hace patente a otros, la experiencia que realmente aumenta y el ejercicio creciente de la sabiduría en obras. Mantiene la plenitud de la ciencia infusa. La nota de Torres Amat destaca la manifestación. Agotar el crecimiento en la impresión del observador perdería las otras dos distinciones. En el v. 51 Lápide sostiene el regreso voluntario y entiende la sujeción según la humanidad. Su aplicación posterior a religiosos no establece una regla de obediencia irrestricta para los hogares.
+
+### La petición del Gradual y el recorrido de la Misa
+
+Santo Tomás, *Super Psalmo* 26, n. 3 [87017], parte de la fuerza del amor para reunir las facultades en un deseo. *Hanc requiram* hace de la petición una búsqueda perseverante. Ana, que sirve en el templo, le sirve de ejemplo. Distingue el edificio, la Iglesia en camino y la Iglesia en la gloria. La fe, la caridad y la conducta conforme a ellas explican cómo se habita en la Iglesia hasta el fin. Él mismo cita Sal 83 (84), 5. La conexión de las dos mitades del Gradual tiene así apoyo fuera de la Misa. Aplicarla al regreso del niño es un paso del estudio.
+
+¿De qué moradas habla el Introito? San Roberto Belarmino, *Explanatio in Psalmos* 83, *Titulus et argumentum* y explicación 1 (Vivès, II, pp. 56-57), considera insuficiente explicar el deseo del salmista por la vuelta a Jerusalén. Repara en el plural *tabernacula*. En Jerusalén había un solo tabernáculo. Belarmino recuerda que, según Jn 14, 2, en la casa del Padre hay muchas moradas. Para él, incluso en sentido literal, el alma desfallece por llegar al cielo. Al cantar *anima mea*, el salmista se cuenta entre los peregrinos que suspiran por esa patria. Si se sigue a Belarmino, el deseo del Introito alcanza ya las moradas eternas que pide la Poscomunión. En cambio, quien parte de los altares y de la subida a Sion del propio salmo puede reconocer primero el deseo de visitar el santuario. El relato de Lucas sitúa a Jesús en el templo. Acercar los atrios del salmo a ese lugar es una comparación del estudio.
+
+| Elemento | Aporte a esta interpretación |
+| --- | --- |
+| Introito 261 | Prov 23, 24a. 25 desea la alegría de ambos padres. Al deseo de los atrios del Sal 83 (84), 2-3a, se une en el Evangelio el dolor de los padres en el templo. Ni la justicia del hijo ni el amor de los padres evitan toda perplejidad. |
+| Colecta 262 | La Iglesia pide al mismo Jesús que estuvo sujeto que la instruya por los ejemplos de su Familia con ayuda de María y José. Quien obedeció enseña. |
+| Epístola 263 | *Habitet* invierte la dirección del deseo. Quienes desean morar con Dios han de hacer sitio entre ellos a la palabra de Cristo. En la enseñanza mutua también puede aprender quien tiene autoridad. |
+| Gradual 264 | El «yo» de la petición ve en los muchos que alaban el fin de su búsqueda. La cláusula del Sal 26 sobre contemplar, comentada por Tomás, ya no se canta. |
+| Aleluya 265 | El *Rex* oculto es aclamado antes de ver al niño. Tomás, *Super Isaiam* 45 [85005], distingue la invisibilidad del Dios que salva de la impotencia de los ídolos. La realeza es el giro del canto. |
+| Evangelio 268 | La obligación en el templo y la obediencia al volver se predican del mismo Hijo. María conserva incluso las palabras cuyo alcance se le escapa. |
+| Ofertorio 269 | Al retroceder a la infancia se ve a ambos padres llevar al niño ante el Señor. Ambrosio II, 56 parte de la presentación en Jerusalén y reconoce en la ley del primogénito la promesa del Hijo santo anunciada a María. La circuncisión del §55 y la objeción sobre Acab del §57 corresponden a Lc 2, 21 y 23, fuera del canto. Quienes lo presentan respetarán una misión que les excede. |
+| Secreta 270 | La víctima de propiciación se ofrece a Dios. Las familias reciben el beneficio pedido. No se lee la Presentación de Lucas como sacrificio del niño a manos de sus padres. |
+| Prefacio 1074 | La aparición del Unigénito en nuestra mortalidad permite afirmar todo el peso de una infancia humana y atribuirle a él la restauración por la luz de su inmortalidad. |
+| Comunión 271 | La selección de *descendit* y *subditus* resuelve la pregunta inicial. El que debe ocuparse de lo de su Padre se deja acompañar a casa. |
+| Poscomunión 272 | El alimento recibido hace posible la imitación continua. La compañía eterna de la Colecta se concreta en la hora de la muerte. Cristo recibe en las moradas eternas a quienes empezaron por anhelar los atrios. |
+
+**Sentidos.** En el literal, la familia busca a Jesús en Jerusalén al volver de la Pascua. El deseo de los atrios admite las dos interpretaciones expuestas. Para Belarmino, la patria celestial es ya el objeto de ese deseo. En el alegórico Ambrosio II, 63 lee el hallazgo al tercer día como señal de la resurrección, sin atribuir esa comprensión a los padres en aquel momento. En el moral se debe buscar a quien falta, preguntar por su ausencia y retribuir los cuidados con servicio. En el anagógico el término de la búsqueda es ser recibido por el Hijo más allá del día en que la familia pueda velar por nosotros.
+
+## ¿Qué queda por hacer después de perdonar? · `bond-of-peace`
+
+**Tesis.** Quien renuncia a la venganza todavía puede vivir pendiente de la deuda ajena. Pablo añade al perdón la caridad y la paz porque llama a los creyentes a actuar juntos como un cuerpo. Su canto agradecido anticipa una tarea que seguirá siendo posible cuando ya no haya daños que reparar.
+
+### El vínculo, el árbitro y la alegría
+
+San Juan Crisóstomo, *Homilías sobre Colosenses* VIII, §§2-3, toma en serio *si quis … habet querelam*. El perdón del Señor como medida admite la posibilidad de una ofensa considerable. Se puede perdonar sin amar. Por eso al predicador le importa que Pablo diga vínculo. Una cima señala un grado de perfección. Un vínculo mantiene unidas las partes de las que depende la perfección. Recurre a las ataduras de una nave y de una casa y a los ligamentos que unen los huesos. Para hablar de esos ligamentos (*σύνδεσμοι*) emplea la misma palabra con que Pablo llama a la caridad vínculo (*σύνδεσμος*) de perfección. Ante un insulto injusto se enfrentan el impulso de devolverlo y el de soportarlo. La paz actúa como árbitro. Tiene título para decidir porque Dios hizo las paces por iniciativa propia sin esperar compensación.
+
+El lema griego *ἡ εἰρήνη τοῦ Θεοῦ βραβευέτω* en VIII da pie a ese arbitraje. El Misal tiene *pax Christi exsultet*. Santo Tomás, *Super Colossenses* 3, lect. 3 [87858], comenta *Exultet*. La caridad enlaza las virtudes, une al amado con quien ama y hace que la persona se adhiera al fin último, Dios. Amar lleva a concordar en la voluntad. La paz de Cristo, que reconcilió al hombre con Dios, trae consigo la alegría. El predicador griego explica cómo dirimir una disputa interior. El latino explica el gozo que se sigue de la paz. Torres Amat imprime «triunfe». Su nota registra una variante del sustantivo. No se puede hacer pasar ni el arbitraje ni la alegría por traducción literal de las tres formas a la vez.
+
+Crisóstomo VIII, §§4-5, vuelve a la reciprocidad y pide gratitud aun en la aflicción. Al tratar el duelo permite el llanto. El pasaje contra amuletos no se convierte en consejo a una familia afligida. IX, §§1-2, se dirige a los laicos responsables de una casa. Quien aprende ha de llegar a enseñar. Cantar salmos aligera la tarea y forma a los niños desde lo que aprenden sobre la elección de compañeros. Se puede cantar interiormente, con atención, aun en el mercado. Antes y después de comer hay ocasión de dar gracias. Estas prácticas aclaran qué se hace juntos después de desistir de la represalia.
+
+San Agustín, *Enarraciones* 83, §§5-8, pregunta quién canta en el lagar. La única voz es la del cuerpo unido a su cabeza. La presión deja salir el deseo, acompañado ya de la alegría de la esperanza. El nido temporal de las buenas obras del §7 prepara la pregunta del §8 por los bienes y la actividad de los moradores. En la Jerusalén celestial cada hermano recibe la totalidad sin reducir la parte de otro. Si todos están sanos, ¿a quién habrá que curar? ¿A quién habrá que reconciliar donde reine la paz? La alabanza permanece porque el amor de quien ve a Dios no se agota. Belarmino, en la explicación 5 del mismo salmo (Vivès, II, pp. 57-58), contrasta también el nido pasajero con la casa eterna. Encuentra en el amor que nunca se cansa la razón de que la alabanza tampoco canse. El salmo da así razón de lo que Pablo puede pedir que empiece ahora.
+
+| Elemento | Aporte a esta interpretación |
+| --- | --- |
+| Introito 261 | Lápide distingue en Prov 23 la observación sobre el padre y la exhortación al hijo a alegrar a ambos por su conducta. La alegría es un bien compartido. Sería abusivo hacer al hijo responsable del bienestar emocional de un adulto. El salmo presta un deseo común a la asamblea. |
+| Colecta 262 | Al pedir ayuda para aprender, la Iglesia se sitúa entre quienes necesitan recibir antes de poder enseñar o corregir. |
+| Epístola 263 | Los elegidos ya son amados. La queja, el perdón recibido, el vínculo y el cuerpo único desembocan en acciones comunes de palabra y obra. Las normas domésticas de los vv. 18 y siguientes quedan fuera. |
+| Gradual 264 | La respuesta a la petición individual es una casa de muchos. El futuro *laudabunt* exige pensar qué sobrevive a la reparación del agravio. |
+| Aleluya 265 | El Salvador que permanece oculto frente a los ídolos de Is 45 es aclamado como Rey. Que pueda juzgar una ofensa sin testigos es aplicación a la disputa interior de Crisóstomo. |
+| Evangelio 268 | María expresa el daño sentido y recibe una respuesta que aún no entiende. El regreso conjunto prueba que la paz admite preguntas difíciles. Lucas no identifica a ningún culpable. Una ofensa real en otro hogar puede exigir protección y reparación. |
+| Ofertorio 269 | El gesto conjunto de presentar al Hijo dirige a ambos padres hacia un bien que ninguno puede reclamar en exclusiva. |
+| Secreta 270 | La petición por nuestras familias une paz y gracia a la ofrenda propiciatoria y a la intercesión de María con José. Se pide que Dios afiance esa paz. |
+| Prefacio 1074 | La acción de gracias al Padre con los ángeles hace del *gratias agentes* una obra común. Los mortales restaurados por Cristo ya pueden alabar. |
+| Comunión 271 | El servicio ordinario del Hijo tras el diálogo muestra qué puede seguir a unas palabras dolorosas. No obliga a quien sufre violencia a regresar al peligro. |
+| Poscomunión 272 | Quien ha sido alimentado puede imitar. También quien cuidó de otros necesitará acogida al morir. En la casa que pide la Iglesia acabará la necesidad de esos cuidados y quedará el amor. |
+
+**Sentidos.** El literal distingue la queja posible en Colosas del dolor efectivo en Jerusalén. El alegórico reconoce en el cantor al cuerpo de Cristo reunido por la paz de su cabeza. El moral pone a prueba la próxima palabra después de un insulto y pregunta si deja lugar al bien del otro. El anagógico reconoce en la alabanza una obra del amor cuando haya cesado la necesidad de perdonar.
+
+## Cómo distinguir las dos inferencias
+
+En la primera interpretación, si obedecer demostrara inferioridad de poder, la escena final desmentiría la filiación que revela el niño. Ambrosio muestra por qué ese criterio falla. Schuster explica por qué también la pregunta de la madre honra una obligación. El Gradual lleva a preguntar dónde se permanece con Dios al salir del templo. En la segunda interpretación bastaría un perdón sin amor para refutar que renunciar a la venganza agote el mandato. El caso de Crisóstomo obliga a explicar qué une las virtudes y a las personas. Agustín permite preguntar qué harán juntas en la casa.
+
+La Comunión concentra la diferencia. Para la primera, quien baja a Nazaret sigue cumpliendo la exigencia del Padre. Para la segunda, después del dolor expresado es posible servir. Confundirlas convertiría la obediencia de Jesús en confesión de culpa y la paz de Pablo en silencio obligatorio. La Poscomunión desplaza el acento de quién nos recibe a qué podremos hacer juntos para siempre.
