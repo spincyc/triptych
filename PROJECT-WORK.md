@@ -52,7 +52,16 @@ registry.
 source gates, the site build, independent GitHub Pages verification and
 the artifact budget. The 473.48 MB archive has 26.52 MB of headroom.
 The archive, uncompressed site and largest file exceeded warning levels
-and stayed within the hard limits. The fast-forward to main is pending.
+and stayed within the hard limits. Main advanced from `58289ae21a` to
+`aea0550a5c`. Pages run [49983393600](https://github.com/spincyc/triptych/actions/runs/49983393600)
+passed the source, site, print, receipt and deployment jobs. The live
+catalogue and history comparison matched the verified local products.
+
+That run double-compiled all 21 SVGs because the previous figure record
+predated their current source identities. The pinned toolchain, providers,
+sizes and hashes still agree. The follow-up binds the current source IDs
+to those same bytes. The Pages bootstrap fetched 21 verified candidates
+and the 24 figure and bootstrap tests passed.
 
 ## Spanish commentary sources for Catena Omnia, 16 December 2026
 
