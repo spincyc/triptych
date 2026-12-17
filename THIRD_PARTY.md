@@ -2501,3 +2501,71 @@ John Chrysostom’s *In illud: In faciem ei restiti* (*On Galatians 2:11*) follo
 **Cornelius a Lapide, *Commentarius in Genesim*.** Lapide.org (`farant/lapide`, commit `acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45`) publishes the complete Genesis commentary in Latin (aligned post-hoc from Surya OCR of the 1891 Paris Vivès UANL print) and in English translated by Claude Opus 4.6 (Anthropic), dedicating its HTML, Latin, and English texts to the public domain under CC0 1.0. Complete 51-file raw HTML bundles and whitespace-normalized reading texts are tracked verbatim covering Genesis chapters 1–50 and the closing Synopsis Historiae, Chronologiae, et Doxologia (Gen 1:1–50:25). [Publisher and edition history](https://github.com/farant/lapide/blob/acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45/README.md) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 **Cornelius a Lapide, *Commentarius in Exodum*.** Lapide.org (`farant/lapide`, commit `acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45`) publishes the complete Book of Exodus commentary in Latin (aligned post-hoc from OCR of the 1891 Paris Vivès UANL print) and in English translated by Claude Opus 4.6 (Anthropic), dedicating its HTML, Latin, and English texts to the public domain under CC0 1.0. Complete 41-file raw HTML bundles and whitespace-normalized reading texts are tracked verbatim covering the Argumentum, Exodus chapters 1–40 (Ex 1:1–40:36), and the closing Doxologia Dei Salvatoris. [Publisher and edition history](https://github.com/farant/lapide/blob/acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45/README.md) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+### Spanish commentary in Catena Omnia (16 December 2026)
+
+The [Spanish acquisitions register](src/sources/commentary/acquisitions/2026-12-16-spanish.json)
+identifies the editions for each work. The individual artifact records
+give the retrieval URLs, hashes, credits, rights and changes to the text.
+
+**Sabbatismus.** Spanish translations, alignments and editions © 2026
+Inversiones San Juan Diego (Sabbatismus). The [publisher’s terms, section 3](https://www.sabbatismus.com/terminos-y-condiciones/)
+license them under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Triptych extracts the Spanish paragraphs from the bilingual EPUBs,
+normalizes layout and whitespace, omits navigation and editorial matter,
+and selects passages for comparison. These texts and selections retain
+the same license. The publisher identifies the original-language sources
+in each volume.
+
+- **Ambrose of Milan** — [Apología del profeta David](https://www.sabbatismus.com/san-ambrosio-de-milan/apologia-prophetae-david/), [Segunda apología del profeta David](https://www.sabbatismus.com/san-ambrosio-de-milan/apologia-altera-prophetae-david/), [Sobre Caín y Abel](https://www.sabbatismus.com/san-ambrosio-de-milan/de-cain-et-abel/), [Sobre el paraíso](https://www.sabbatismus.com/san-ambrosio-de-milan/de-paradiso/).
+- **Augustine of Hippo** — [Anotaciones sobre Job](https://www.sabbatismus.com/san-agustin-de-hipona/annotationes-in-job/), [Epístolas, including Letters 130 and 167](https://www.sabbatismus.com/san-agustin-de-hipona/epistolas/), [La Ciudad de Dios](https://www.sabbatismus.com/san-agustin-de-hipona/de-civitate-dei/).
+- **Bede the Venerable** — [Exposición del Evangelio de Marcos](https://www.sabbatismus.com/san-beda-el-venerable/in-marci-evangelium-expositio/).
+- **Bernard of Clairvaux** — [En alabanza de la Virgen Madre](https://www.sabbatismus.com/san-bernardo-de-claraval/de-laudibus-virginis-matris/), [Sermones del tiempo litúrgico](https://www.sabbatismus.com/san-bernardo-de-claraval/sermones-de-tempore/).
+- **Clement of Rome** — [Carta a los corintios](https://www.sabbatismus.com/content/books/epistula-ad-corinthios-clemente-de-roma/epistula-ad-corinthios-clemente-de-roma-bi-es.epub).
+- **Gregory the Great** — [Homilías sobre los Evangelios](https://www.sabbatismus.com/san-gregorio-magno/homiliae-in-evangelia/).
+- **Hilary of Poitiers** — [Comentario al Evangelio de Mateo](https://www.sabbatismus.com/san-hilario-de-poitiers/commentarius-in-evangelium-matthaei/), [Tratado de los misterios](https://www.sabbatismus.com/san-hilario-de-poitiers/tractatus-mysteriorum/), [Tratados sobre los Salmos](https://www.sabbatismus.com/san-hilario-de-poitiers/tractatus-super-psalmos/).
+- **Irenaeus of Lyons** — [Contra las herejías](https://www.sabbatismus.com/content/books/adversus-haereses-ireneo-de-lyon/adversus-haereses-ireneo-de-lyon-bi-es.epub).
+- **Jerome**
+
+  - [Comentario a Abdías](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-abdiam/)
+  - [Comentario a Ageo](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-aggaeum/)
+  - [Comentario a Amós](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-amos/)
+  - [Comentario a Daniel](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-danielem/)
+  - [Comentario a Ezequiel](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-ezechielem/)
+  - [Comentario a Habacuc](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-abacuc/)
+  - [Comentario a Isaías](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentarium-in-isaiam/)
+  - [Comentario a Jeremías](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-jeremiam/)
+  - [Comentario a Joel](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-joelem/)
+  - [Comentario a Jonás](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-jonam/)
+  - [Comentario a Malaquías](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-malachiam/)
+  - [Comentario a Miqueas](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-michaeam/)
+  - [Comentario a Nahúm](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-naum/)
+  - [Comentario a Oseas](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-osee/)
+  - [Comentario a Sofonías](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-sophoniam/)
+  - [Comentario a Zacarías](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-zachariam/)
+  - [Comentario a la Epístola a Filemón](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-epistolam-ad-philemonem/)
+  - [Comentario a la Epístola a Tito](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-epistolam-ad-titum/)
+  - [Comentario a la Epístola a los Efesios](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-epistolam-ad-ephesios/)
+  - [Comentario a la Epístola a los Gálatas](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-epistolam-ad-galatas/)
+  - [Comentario al Eclesiastés](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentarius-in-eclesiasten/)
+  - [Comentario al Evangelio de Mateo](https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-evangelium-matthaei/).
+- **Leo the Great** — [Sermones de san León Magno](https://www.sabbatismus.com/san-leon-magno/sermones/).
+- **Peter Chrysologus, bishop of Ravenna** — [Sermones de san Pedro Crisólogo](https://www.sabbatismus.com/san-pedro-crisologo/sermones/).
+
+**Augustine of Hippo, La ciudad de Dios.** José Cayetano Díaz de Beyral’s
+Spanish translation appears in the Madrid edition of 1893, Librería de
+la Viuda de Hernando y C.ª, Biblioteca Clásica CLXXII–CLXXV. The text is
+in the United States public domain. The [Spanish Wikisource transcription](https://es.wikisource.org/wiki/La_ciudad_de_Dios)
+differs from the printing. The selections retain the historical text
+without wiki markup.
+
+Lapide.org, *Comentarios a la Sagrada Escritura*, Spanish commentaries on Genesis, Exodus, Leviticus, Numbers and Deuteronomy. The publisher credits Claude Opus 4.6 (Anthropic), describes Surya OCR of the Vivès print held by the Universidad Autónoma de Nuevo León and reports consulting Latin and English when preparing further languages. The Spanish index warns of possible errors in OCR and translation. The publisher dedicates the source pages to the public domain under CC0 1.0. Triptych extracted the Spanish reading texts from 193 HTML pages. Navigation and contents lists were omitted from the reading texts and whitespace was normalized. [Spanish index](https://lapide.org/index_es.html) · [Edition and dedication](https://github.com/farant/lapide/blob/acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45/README.md) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+Salvador Daniel Escobedo Casillas, “San Miguel Arcángel en los comentarios de Cornelio a Lapide,” *Anales de Teología* 22.2 (2020), pp. 327–346. The journal identifies CC BY-NC 4.0. Only remote metadata and page references for the Spanish excerpts from Daniel, Jude and Revelation are retained. [Journal record](https://revistas.ucsc.cl/index.php/analesdeteologia/article/view/1404) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+**Other Spanish witnesses.** For the 1795 homiliary translated by Juan
+de Molina, modern printings, publisher previews, liturgical selections,
+and online translations without a verified redistribution grant, only
+bibliographic records, acquisition evidence and locators are included.
+The [locator register](src/sources/commentary/acquisitions/2026-12-16-spanish-locators.json)
+distinguishes checked references from provisional heading matches.

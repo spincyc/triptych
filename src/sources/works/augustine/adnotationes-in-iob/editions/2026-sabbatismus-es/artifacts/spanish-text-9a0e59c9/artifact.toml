@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.adnotationes-in-iob.2026-sabbatismus-es.spanish-text-9a0e59c9"
+edition_id = "edition.augustine.adnotationes-in-iob.2026-sabbatismus-es"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "San Agustín de Hipona, Anotaciones sobre Job. Translation and alignment © Inversiones San Juan Diego (Sabbatismus). https://www.sabbatismus.com/san-agustin-de-hipona/annotationes-in-job/ CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Spanish headings and text extracted and reflowed. The extracted text and selections retain this license."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-16"
+provenance = "Extracted mechanically from the complete SHA-256-pinned parent, with no translation, correction or model intervention."
+sha256 = "9a0e59c93de09015aeb80af81a1e1fd87d298495b73f32e9e76d8b9d8cb55292"
+byte_size = 169369
+indexable = true
+derived_from = "artifact.augustine.adnotationes-in-iob.2026-sabbatismus-es.bilingual-epub-372cb0cc"
+transformation = "Read XHTML documents in OPF spine order after title.xhtml. In body order emit each Spanish h2 heading and the p.tr of each div.pair. Concatenate descendant text, collapse whitespace within each item and write one UTF-8 line per item ending with LF. Omit Latin, navigation and formatting. Preserve source spelling and punctuation."
+license = "CC-BY-SA-4.0"
+notes = "One XHTML chapter. Line 1 gives editorial chronology. The annotations on Job follow. Comparison with CSEL 28.2 shows substantial omissions in the last two divisions, 38 and 39. All 459 Spanish heading and paragraph lines. No translation generated here."
+path = "src/sources/works/augustine/adnotationes-in-iob/editions/2026-sabbatismus-es/artifacts/spanish-text-9a0e59c9/annotationes-in-job.txt"
+encoding = "utf-8"

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.spanish-86d196df"
+edition_id = "edition.bede.in-marci-evangelium-expositio.2026-sabbatismus-es"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Exposición del Evangelio de Marcos. Translation and alignment © Inversiones San Juan Diego (Sabbatismus). CC BY-SA 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. The EPUB colophon and metadata identify the translation and the public-domain Latin source. See https://www.sabbatismus.com/san-beda-el-venerable/in-marci-evangelium-expositio/ and https://www.sabbatismus.com/terminos-y-condiciones/ §3. Spanish paragraphs extracted and whitespace normalized. This selection retains the same licence."
+license = "CC-BY-SA-4.0"
+rights_jurisdiction = "International"
+provenance = "532 aligned Spanish paragraphs extracted from the complete bilingual EPUB at https://www.sabbatismus.com/content/books/in-marci-evangelium-expositio-beda/in-marci-evangelium-expositio-beda-bi-es.epub. The letter to Acca and all four books, through the final return to Galilee after Mark 16:20, in 19 numbered XHTML chapters. The publisher identifies PL 92, cols. 131–302. The Latin is paired with Spanish at paragraph level."
+retrieved = "2026-12-16"
+sha256 = "86d196df9a40bf5dd81a7f41d153da73bc2bc1d00c4c901f4ad080830061437d"
+byte_size = 592322
+path = "src/sources/works/bede/in-marci-evangelium-expositio/editions/2026-sabbatismus-es/artifacts/spanish-86d196df/source.txt"
+derived_from = "artifact.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.bilingual-4d5ec430"
+transformation = "Read OEBPS/chNNN.xhtml in ascending numeric order. In each div.pair take the descendant text of p.tr, collapse Unicode whitespace to single spaces and trim. Write one Spanish member per line as UTF-8 with a final LF. Exclude headings, navigation, colophon and parallel Latin. Retain the publisher’s wording and inline references."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.apologia-prophetae-david.2026-sabbatismus-spanish.spanish-paragraphs-c13405a1"
+edition_id = "edition.ambrose.apologia-prophetae-david.2026-sabbatismus-spanish"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/apologia-prophetae-david-ambrosio/apologia-prophetae-david-ambrosio-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 98328
+sha256 = "c13405a1ea812960027518e89d3751f9a2924d23e52681beb8fd10095a7ab1ab"
+provenance = "All 104 Spanish paragraphs in 12 XHTML text members of the bilingual EPUB. The opening discusses David and Uriah. The closing discussion of the altar and sacrifice corresponds to §85 in Schenkl. The EPUB omits some section numbers and includes editorial summaries within the flow of the text."
+rights_status = "licensed"
+rights_basis = "The EPUB title leaf and package credit the Spanish translation and alignment to Inversiones San Juan Diego (Sabbatismus) under CC BY-SA 4.0. The publisher identifies its Latin source as public domain. The same license covers the Spanish extraction and excerpts. https://www.sabbatismus.com/terminos-y-condiciones/ https://creativecommons.org/licenses/by-sa/4.0/"
+indexable = true
+license = "CC-BY-SA-4.0"
+derived_from = "artifact.ambrose.apologia-prophetae-david.2026-sabbatismus-spanish.bilingual-epub-ff4ad27a"
+transformation = "Read all ch*.xhtml members in OPF spine order. In each div.pair extract the text of p.tr facing p.la. Collapse whitespace and write one paragraph per UTF-8 line. Keep embedded numbering, references, typographic markers and editorial paragraphs. Omit separate headings, navigation and title matter."
+path = "src/sources/works/ambrose/apologia-prophetae-david/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-c13405a1/source.txt"
+encoding = "utf-8"

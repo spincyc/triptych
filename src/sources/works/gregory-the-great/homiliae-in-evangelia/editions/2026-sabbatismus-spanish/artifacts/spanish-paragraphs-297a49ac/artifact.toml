@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.spanish-paragraphs-297a49ac"
+edition_id = "edition.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/homiliae-in-evangelia-gregorio-magno/homiliae-in-evangelia-gregorio-magno-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 736286
+sha256 = "297a49ac3328f3e19b45891d7d86e47b0d10d0df844eae8ef25951e8baa70cdb"
+provenance = "All 432 Spanish paragraphs in 62 XHTML text members of the bilingual EPUB. The editorial notice and prefatory letter precede Homilies I–XL. The Gospel lections sometimes occupy separate spine entries. The linked selections omit editorial matter and the lections that precede the exposition."
+rights_status = "licensed"
+rights_basis = "The EPUB title leaf and package credit the Spanish translation and alignment to Inversiones San Juan Diego (Sabbatismus) under CC BY-SA 4.0. The publisher identifies its Latin source as public domain. The same license covers the Spanish extraction and excerpts. https://www.sabbatismus.com/terminos-y-condiciones/ https://creativecommons.org/licenses/by-sa/4.0/"
+indexable = true
+license = "CC-BY-SA-4.0"
+derived_from = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.bilingual-epub-0e9f2b8c"
+transformation = "Read all ch*.xhtml members in OPF spine order. In each div.pair extract the text of p.tr facing p.la. Collapse whitespace and write one paragraph per UTF-8 line. Keep embedded numbering, references, typographic markers and editorial paragraphs. Omit separate headings, navigation and title matter."
+path = "src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-297a49ac/source.txt"
+encoding = "utf-8"

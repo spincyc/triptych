@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.de-civitate-dei.2026-sabbatismus-es.spanish-text-e1538f3e"
+edition_id = "edition.augustine.de-civitate-dei.2026-sabbatismus-es"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "San Agustín de Hipona, La Ciudad de Dios. Translation and alignment © Inversiones San Juan Diego (Sabbatismus). https://www.sabbatismus.com/san-agustin-de-hipona/de-civitate-dei/ CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Spanish headings and text extracted and reflowed. The extracted text and selections retain this license."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-16"
+provenance = "Extracted mechanically from the complete SHA-256-pinned parent, with no translation, correction or model intervention."
+sha256 = "e1538f3e166d94633306f2bc423e646c2dcd9d1c294f0bda124179f2428b7258"
+byte_size = 2477200
+indexable = true
+derived_from = "artifact.augustine.de-civitate-dei.2026-sabbatismus-es.bilingual-epub-ee818ccf"
+transformation = "Read XHTML documents in OPF spine order after title.xhtml. In body order emit each Spanish h2 heading and the p.tr of each div.pair. Concatenate descendant text, collapse whitespace within each item and write one UTF-8 line per item ending with LF. Omit Latin, navigation and formatting. Preserve source spelling and punctuation."
+license = "CC-BY-SA-4.0"
+notes = "641 XHTML chapters, including book introductions. This is an independent Spanish version, separate from the Díaz de Beyral translation. All 1731 Spanish heading and paragraph lines. No translation generated here."
+path = "src/sources/works/augustine/de-civitate-dei/editions/2026-sabbatismus-es/artifacts/spanish-text-e1538f3e/de-civitate-dei.txt"
+encoding = "utf-8"

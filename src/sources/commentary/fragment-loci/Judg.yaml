@@ -17139,3 +17139,95 @@ fragments:
     first_verse: 1
     last_chapter: 22
     last_verse: 14
+- passage_id: passage.ambrose.apologia-david-altera.2026-sabbatismus-spanish.16
+  work_id: work.ambrose.apologia-david-altera
+  numbering: vulgate
+  extent:
+    token: Judg
+    first_chapter: 14
+    first_verse: 5
+    last_chapter: 16
+    last_verse: 19
+  basis: 'Sabbatismus, OEBPS/ch004.xhtml, pair 12. Sets Samson’s strength and fall (Judg 14:5–16:19: strangling the lion,
+    burning crops, conquered by a woman) and Solomon’s fall beside David’s sin and humble confession (2 Kings 11:2–12:13,
+    citing Ps 6:2–3) to show that human weakness is universal and calls for humility rather than presumption.'
+  additional_extents:
+  - token: 2Kings
+    first_chapter: 11
+    first_verse: 2
+    last_chapter: 12
+    last_verse: 13
+  - token: Ps
+    first_chapter: 6
+    first_verse: 2
+    last_chapter: 6
+    last_verse: 3
+  no_harvest_alias: 'Checked Ambrose of Milan groups in src/sources/commentary/work-aliases.yaml: the harvest carries a group
+    only for Ambrose’s distinct earlier treatise Apologia prophetae David (CPL 138, work.ambrose.apologia-prophetae-david)
+    and has no separate group for Apologia David altera (Apologia altera prophetae David, CPL 139).'
+  english_versions:
+  - passage_id: passage.ambrose.apologia-david-altera.2026-sophia-scriptura-claude.16
+    coverage: whole
+    basis: Sophia Scriptura covers the same argument at 16. The English follows the Schenkl unit compared with the facing
+      Latin of the Spanish edition.
+- passage_id: passage.ambrose.apologia-prophetae-david.2026-sabbatismus-spanish.16
+  work_id: work.ambrose.apologia-prophetae-david
+  work_alias:
+    author: Ambrose of Milan
+    work: Apologia prophetae David
+  numbering: vulgate
+  extent:
+    token: Judg
+    first_chapter: 11
+    first_verse: 30
+    last_chapter: 11
+    last_verse: 39
+  additional_extents:
+  - token: Judg
+    first_chapter: 14
+    first_verse: 5
+    last_chapter: 14
+    last_verse: 6
+  - token: Judg
+    first_chapter: 16
+    first_verse: 4
+    last_chapter: 16
+    last_verse: 19
+  basis: 'Sabbatismus, OEBPS/ch004.xhtml, pair 3. Surveys other fallen biblical heroes: Samson, who strangled a lion (Judg
+    14:5–6) and burned Philistine crops yet burned with love for one woman (Judg 16:4–19), and Jephthah, conquered by his
+    own rash vow against his daughter (Judg 11:30–39).'
+  english_versions:
+  - passage_id: passage.ambrose.apologia-prophetae-david.2026-sophia-scriptura-claude.16
+    coverage: whole
+    basis: Sophia Scriptura covers the same argument at 16. The English follows the Schenkl unit compared with the facing
+      Latin of the Spanish edition.
+- passage_id: passage.bernard-of-clairvaux.homiliae-super-missus-est.2026-sabbatismus-es.2.7
+  work_id: work.bernard-of-clairvaux.homiliae-super-missus-est
+  work_alias:
+    author: Bernard of Clairvaux
+    work: Homiliae super 'Missus est'
+  numbering: vulgate
+  extent:
+    token: Judg
+    first_chapter: 6
+    first_verse: 37
+    last_chapter: 6
+    last_verse: 40
+  basis: The alternating dew on Gideon’s fleece and the surrounding ground figures the movement of grace. The psalm’s
+    rain on the fleece illuminates the Annunciation. Sabbatismus, OEBPS/ch018.xhtml §1. The paired Latin agrees with
+    the held Latin passage throughout after word normalization.
+  text_date: 1125
+  text_date_basis: Luddy’s note to Bernard’s preface places the composition around 1125. https://archive.org/details/stbernardssermon0001prie_y4z3/page/n74/mode/1up
+  additional_extents:
+  - token: Ps
+    first_chapter: 71
+    first_verse: 6
+    last_chapter: 71
+    last_verse: 6
+  english_versions:
+  - passage_id: passage.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy.2.7
+    coverage: whole
+    basis: The Spanish and English correspond through the same Latin unit at 2.7. The complete Luddy translation of
+      this section runs between the independently collated source cuts in both historical printings. PL 183 cols. 64–64.
+      https://archive.org/details/patrologiaecursu0183mign/page/n37/mode/1up Luddy, printed pp. 75–76, PDF pp. 97–98.
+      https://archive.org/details/stbernardssermon0001prie_y4z3/page/n96/mode/1up

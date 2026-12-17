@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.leo-the-great.sermones.2026-sabbatismus-spanish.spanish-paragraphs-b065e794"
+edition_id = "edition.leo-the-great.sermones.2026-sabbatismus-spanish"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/sermones-leon-magno/sermones-leon-magno-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 766461
+sha256 = "b065e794027b4c896a77cb58408c84f437f6c39e21a0a356153e30ee89b41cd4"
+provenance = "All 512 Spanish paragraphs in 506 XHTML text members of the bilingual EPUB. Sermons I–XCVI, with the introductory summaries distinguished from the sermon text. The publisher follows the Ballerini text through Corpus Corporum with stated corrections and omits editorial prefaces, variants and notes. Its modern Scripture numbering does not control Catena references."
+rights_status = "licensed"
+rights_basis = "The EPUB title leaf and package credit the Spanish translation and alignment to Inversiones San Juan Diego (Sabbatismus) under CC BY-SA 4.0. The publisher identifies its Latin source as public domain. The same license covers the Spanish extraction and excerpts. https://www.sabbatismus.com/terminos-y-condiciones/ https://creativecommons.org/licenses/by-sa/4.0/"
+indexable = true
+license = "CC-BY-SA-4.0"
+derived_from = "artifact.leo-the-great.sermones.2026-sabbatismus-spanish.bilingual-epub-2ef7c6c0"
+transformation = "Read all ch*.xhtml members in OPF spine order. In each div.pair extract the text of p.tr facing p.la. Collapse whitespace and write one paragraph per UTF-8 line. Keep embedded numbering, references, typographic markers and editorial paragraphs. Omit separate headings, navigation and title matter."
+path = "src/sources/works/leo-the-great/sermones/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-b065e794/source.txt"
+encoding = "utf-8"

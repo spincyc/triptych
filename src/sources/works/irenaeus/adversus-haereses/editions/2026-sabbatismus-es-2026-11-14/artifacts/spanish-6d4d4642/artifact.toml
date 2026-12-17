@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.spanish-6d4d4642"
+edition_id = "edition.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_jurisdiction = "International"
+source_url = "https://www.sabbatismus.com/content/books/adversus-haereses-ireneo-de-lyon/adversus-haereses-ireneo-de-lyon-bi-es.epub"
+provenance = "Five prefaces and 168 chapters across books I–V (31, 35, 25, 41 and 36 chapters). From the Sabbatismus books catalogue at https://www.sabbatismus.com/libros/ via https://www.sabbatismus.com/san-ireneo-de-lyon/adversus-haereses/ This Spanish reading text preserves the embedded biblical references and section numbers."
+retrieved = "2026-12-16"
+sha256 = "6d4d464234d15d0a08d56a6ca327af84de9a6ea3bff36523f2c10a3fd5f0f0e6"
+byte_size = 1114317
+indexable = true
+rights_basis = "Translation and alignment © Inversiones San Juan Diego (Sabbatismus). The title page and OPF credit the Spanish translation under CC BY-SA 4.0. Section 3 of https://www.sabbatismus.com/terminos-y-condiciones/ applies that license to the translations, alignments and editions. https://creativecommons.org/licenses/by-sa/4.0/ This Spanish extraction and the excerpts retain the same license."
+derived_from = "artifact.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.bilingual-52fa2cac"
+transformation = "Follow the EPUB spine through OEBPS/ch*.xhtml. Write the document title and then the text of each Spanish p.tr in order, one per line, UTF-8 with LF. Omit front matter, parallel text, styling and navigation. Omit the two separate editorial notices preceding V.31 and V.32."
+license = "CC-BY-SA-4.0"
+path = "src/sources/works/irenaeus/adversus-haereses/editions/2026-sabbatismus-es-2026-11-14/artifacts/spanish-6d4d4642/source.txt"
+encoding = "utf-8"

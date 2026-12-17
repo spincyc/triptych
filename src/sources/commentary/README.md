@@ -13,6 +13,29 @@ preserve the bounded research evidence and future implementation constraints.
 They are research metadata, not an import, fragment-admission approval or
 completion of the parent-owned promise check.
 
+## Spanish commentary
+
+Start with the [work register](acquisitions/2026-12-16-spanish.json).
+Look up the `work_id` on the Scripture fragment, including for a passage
+printed in an anthology. Each entry lists the editions represented at
+the time of the search, the Spanish witnesses identified, the number of
+Spanish fragments admitted and the limits of the evidence. A single
+excerpt can establish a match for a work. It cannot establish coverage
+of the whole work.
+
+For a Spanish passage, read its Vulgate ranges and `english_versions`
+in [the Scripture shards](fragment-loci/). The
+[passage concordance](acquisitions/2026-12-16-spanish-concordance.json)
+links additional counterparts, including Latin and Greek texts. The
+comparison notes identify the common material when divisions differ.
+Each passage retains its own boundaries, translator and rights record.
+
+The [locator register](acquisitions/2026-12-16-spanish-locators.json)
+points to texts available for comparison by page or section. Its
+separate list of *Catena aurea* headings records possible matches for
+further examination. Neither a heading nor a shared Bible reference
+suffices to admit a passage.
+
 ## Whole-Bible collection
 
 Work through the 73-book Catholic canon in order. Begin with Genesis, including

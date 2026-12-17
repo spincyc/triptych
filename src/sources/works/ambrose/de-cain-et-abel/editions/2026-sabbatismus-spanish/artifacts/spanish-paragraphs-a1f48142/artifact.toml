@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.de-cain-et-abel.2026-sabbatismus-spanish.spanish-paragraphs-a1f48142"
+edition_id = "edition.ambrose.de-cain-et-abel.2026-sabbatismus-spanish"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/de-cain-et-abel-ambrosio/de-cain-et-abel-ambrosio-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 139708
+sha256 = "a1f4814236693713fc73d33e9a301dd0f8a60dcfa4825771a4f92656d9b1e46b"
+provenance = "All 110 Spanish paragraphs in 21 XHTML text members of the bilingual EPUB. Two books, through I.47 and II.38. The EPUB passes directly from I.20 to I.22. The end of II.29 in Schenkl falls in II.30 here. The first book’s fifth section occupies two pairs."
+rights_status = "licensed"
+rights_basis = "The EPUB title leaf and package credit the Spanish translation and alignment to Inversiones San Juan Diego (Sabbatismus) under CC BY-SA 4.0. The publisher identifies its Latin source as public domain. The same license covers the Spanish extraction and excerpts. https://www.sabbatismus.com/terminos-y-condiciones/ https://creativecommons.org/licenses/by-sa/4.0/"
+indexable = true
+license = "CC-BY-SA-4.0"
+derived_from = "artifact.ambrose.de-cain-et-abel.2026-sabbatismus-spanish.bilingual-epub-03129fea"
+transformation = "Read all ch*.xhtml members in OPF spine order. In each div.pair extract the text of p.tr facing p.la. Collapse whitespace and write one paragraph per UTF-8 line. Keep embedded numbering, references, typographic markers and editorial paragraphs. Omit separate headings, navigation and title matter."
+path = "src/sources/works/ambrose/de-cain-et-abel/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-a1f48142/source.txt"
+encoding = "utf-8"

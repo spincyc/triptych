@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.de-civitate-dei.2026-12-16-diaz-de-beyral-spanish-wikisource.book-03-text-bdc20aea"
+edition_id = "edition.augustine.de-civitate-dei.2026-12-16-diaz-de-beyral-spanish-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Agustín de Hipona, La ciudad de Dios, translated directly from Latin by José Cayetano Díaz de Beyral. Madrid, Librería de la Viuda de Hernando y C.ª, 1893, title page of each of four volumes. United States public domain by publication date. Only the historical Spanish text is retained without wiki markup."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-16"
+provenance = "Extracted mechanically from the complete SHA-256-pinned parent, with no translation, correction or model intervention."
+sha256 = "bdc20aea13f66995a984075f008fb0bb46fda96f59bfea107592a88aaebfcea9"
+byte_size = 112345
+indexable = true
+derived_from = "artifact.augustine.de-civitate-dei.2026-12-16-diaz-de-beyral-spanish-wikisource.book-03-wikitext-578560b7"
+transformation = "Remove HTML comments and the encabezado template. Unwrap t2 and t3 headings, strip category links, retain labels of wiki links or their targets if unlabelled, and remove poem and small tags. Trim trailing whitespace per line and exterior blank lines, reduce three or more consecutive LF to two and end with one LF. Preserve punctuation and transcription faults."
+notes = "Book III as transcribed on Spanish Wikisource, 167 lines including any chapter list. The transcription carries visible errors. No editorial repairs or full image collation."
+path = "src/sources/works/augustine/de-civitate-dei/editions/2026-12-16-diaz-de-beyral-spanish-wikisource/artifacts/book-03-text-bdc20aea/libro-iii.txt"
+encoding = "utf-8"

@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.epistulae.2026-sabbatismus-es.spanish-text-76f7f376"
+edition_id = "edition.augustine.epistulae.2026-sabbatismus-es"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "San Agustín de Hipona, Epístolas. Translation and alignment © Inversiones San Juan Diego (Sabbatismus). https://www.sabbatismus.com/san-agustin-de-hipona/epistolas/ CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Spanish headings and text extracted and reflowed. The extracted text and selections retain this license."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-16"
+provenance = "Extracted mechanically from the complete SHA-256-pinned parent, with no translation, correction or model intervention."
+sha256 = "76f7f37616cd25adc25dbe7d9ade875c31923a8a4518feee19dee27922eae96b"
+byte_size = 3299858
+indexable = true
+derived_from = "artifact.augustine.epistulae.2026-sabbatismus-es.bilingual-epub-21f8d49a"
+transformation = "Read XHTML documents in OPF spine order after title.xhtml. In body order emit each Spanish h2 heading and the p.tr of each div.pair. Concatenate descendant text, collapse whitespace within each item and write one UTF-8 line per item ending with LF. Omit Latin, navigation and formatting. Preserve source spelling and punctuation."
+license = "CC-BY-SA-4.0"
+notes = "508 spine chapters, including separate headings and letter subdivisions. The collection includes other correspondents. The title page claims more than 200 letters. No claim that every letter is present. All 3078 Spanish heading and paragraph lines. No translation generated here."
+path = "src/sources/works/augustine/epistulae/editions/2026-sabbatismus-es/artifacts/spanish-text-76f7f376/epistolas.txt"
+encoding = "utf-8"

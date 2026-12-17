@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sabbatismus-spanish.spanish-paragraphs-343583be"
+edition_id = "edition.hilary-of-poitiers.commentarius-in-matthaeum.2026-sabbatismus-spanish"
+artifact_type = "extracted-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/commentarius-in-evangelium-matthaei-hilario-de-poitiers/commentarius-in-evangelium-matthaei-hilario-de-poitiers-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 392305
+sha256 = "343583be35e4a190ed645450f770468733c8981ac0e1b3b88c258a8fbf710266"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_basis = "Comentario al Evangelio de Mateo. Spanish translation and alignment © Inversiones San Juan Diego (Sabbatismus), CC BY-SA 4.0, as stated on the EPUB title leaf and in the package metadata. The publisher identifies the Latin text as public domain. https://creativecommons.org/licenses/by-sa/4.0/ https://www.sabbatismus.com/san-hilario-de-poitiers/commentarius-in-evangelium-matthaei/ The Spanish column is extracted with whitespace changes under the same licence."
+provenance = "Every Spanish translation paragraph in the bilingual publisher EPUB, 674 paired paragraphs in 361 content files. The paired Latin remains in the referenced EPUB."
+indexable = true
+derived_from = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sabbatismus-spanish.ebook-1645d40e"
+encoding = "utf-8"
+transformation = "Follow the EPUB spine after the title leaf. Read the text of each div.pair > p.tr in XHTML order, collapse whitespace and write one trimmed paragraph per UTF-8 line, terminated by LF. Exclude the Latin column and separate headings. Preserve embedded numbering, editorial material and any untranslated wording."
+path = "src/sources/works/hilary-of-poitiers/commentarius-in-matthaeum/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-343583be/spanish.txt"

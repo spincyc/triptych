@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentariorum-in-epistolam-ad-galatas.2026-sabbatismus-spanish.spanish-paragraphs-5fe4f562"
+edition_id = "edition.jerome.commentariorum-in-epistolam-ad-galatas.2026-sabbatismus-spanish"
+artifact_type = "extracted-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/commentariorum-in-epistolam-ad-galatas-jeronimo/commentariorum-in-epistolam-ad-galatas-jeronimo-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 361757
+sha256 = "5fe4f56256a2b64572f74b165e2911adb1c3a0ea36c60677e74aba140396cb76"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_basis = "Comentario a la Epístola a los Gálatas. Spanish translation and alignment © Inversiones San Juan Diego (Sabbatismus), CC BY-SA 4.0, as stated on the EPUB title leaf and in the package metadata. The publisher identifies the Latin text as public domain. https://creativecommons.org/licenses/by-sa/4.0/ https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-epistolam-ad-galatas/ The Spanish column is extracted with whitespace changes under the same licence."
+provenance = "Every Spanish translation paragraph in the bilingual publisher EPUB, 303 paired paragraphs in 4 content files. The paired Latin remains in the referenced EPUB."
+indexable = true
+derived_from = "artifact.jerome.commentariorum-in-epistolam-ad-galatas.2026-sabbatismus-spanish.ebook-c8254b07"
+encoding = "utf-8"
+transformation = "Follow the EPUB spine after the title leaf. Read the text of each div.pair > p.tr in XHTML order, collapse whitespace and write one trimmed paragraph per UTF-8 line, terminated by LF. Exclude the Latin column and separate headings. Preserve embedded numbering, editorial material and any untranslated wording."
+path = "src/sources/works/jerome/commentariorum-in-epistolam-ad-galatas/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-5fe4f562/spanish.txt"

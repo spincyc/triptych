@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.spanish-3f8a92f0"
+edition_id = "edition.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sermones del tiempo litúrgico. Translation and alignment © Inversiones San Juan Diego (Sabbatismus). CC BY-SA 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. The EPUB colophon and metadata identify the translation and the public-domain Latin source. See https://www.sabbatismus.com/san-bernardo-de-claraval/sermones-de-tempore/ and https://www.sabbatismus.com/terminos-y-condiciones/ §3. Spanish paragraphs extracted and whitespace normalized. This selection retains the same licence."
+license = "CC-BY-SA-4.0"
+rights_jurisdiction = "International"
+provenance = "561 aligned Spanish paragraphs extracted from the complete bilingual EPUB at https://www.sabbatismus.com/content/books/sermones-de-tempore-bernardo/sermones-de-tempore-bernardo-bi-es.epub. The complete 561 numbered XHTML files include 82 sermons in 24 groups. The publisher identifies PL 183, cols. 35–360 via Corpus Corporum. Sabbatismus omits the editorial apparatus and issues the Missus est homilies separately. The seven Advent sermons occupy chapters 1–41."
+retrieved = "2026-12-16"
+sha256 = "3f8a92f00b511fdac2e75ba622182095175615712cc20930f64d50ced835c346"
+byte_size = 953399
+path = "src/sources/works/bernard-of-clairvaux/sermones-de-tempore/editions/2026-sabbatismus-es/artifacts/spanish-3f8a92f0/source.txt"
+derived_from = "artifact.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.bilingual-31616012"
+transformation = "Read OEBPS/chNNN.xhtml in ascending numeric order. In each div.pair take the descendant text of p.tr, collapse Unicode whitespace to single spaces and trim. Write one Spanish member per line as UTF-8 with a final LF. Exclude headings, navigation, colophon and parallel Latin. Retain the publisher’s wording and inline references."
+encoding = "utf-8"
+indexable = true

@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.de-paradiso.2026-sabbatismus-spanish.spanish-paragraphs-695a7fd5"
+edition_id = "edition.ambrose.de-paradiso.2026-sabbatismus-spanish"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/de-paradiso-ambrosio/de-paradiso-ambrosio-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 124040
+sha256 = "695a7fd5e408efd653671a25c9da1d4e41982d2317d9d9723c6d010a98edbb0a"
+provenance = "All 96 Spanish paragraphs in 16 XHTML text members of the bilingual EPUB. An editorial notice and fifteen chapter summaries accompany §§1–77, from the planting of Paradise to the curse on the ground. The facing text agrees with the Latin in the publisher’s Latin-English EPUB for the indexed units."
+rights_status = "licensed"
+rights_basis = "The EPUB title leaf and package credit the Spanish translation and alignment to Inversiones San Juan Diego (Sabbatismus) under CC BY-SA 4.0. The publisher identifies its Latin source as public domain. The same license covers the Spanish extraction and excerpts. https://www.sabbatismus.com/terminos-y-condiciones/ https://creativecommons.org/licenses/by-sa/4.0/"
+indexable = true
+license = "CC-BY-SA-4.0"
+derived_from = "artifact.ambrose.de-paradiso.2026-sabbatismus-spanish.bilingual-epub-3e788477"
+transformation = "Read all ch*.xhtml members in OPF spine order. In each div.pair extract the text of p.tr facing p.la. Collapse whitespace and write one paragraph per UTF-8 line. Keep embedded numbering, references, typographic markers and editorial paragraphs. Omit separate headings, navigation and title matter."
+path = "src/sources/works/ambrose/de-paradiso/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-695a7fd5/source.txt"
+encoding = "utf-8"

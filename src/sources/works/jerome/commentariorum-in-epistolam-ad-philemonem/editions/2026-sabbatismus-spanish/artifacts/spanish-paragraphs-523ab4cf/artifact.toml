@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentariorum-in-epistolam-ad-philemonem.2026-sabbatismus-spanish.spanish-paragraphs-523ab4cf"
+edition_id = "edition.jerome.commentariorum-in-epistolam-ad-philemonem.2026-sabbatismus-spanish"
+artifact_type = "extracted-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/commentariorum-in-epistolam-ad-philemonem-jeronimo/commentariorum-in-epistolam-ad-philemonem-jeronimo-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 54899
+sha256 = "523ab4cf5aace15cf170a4b32c512ac3d9e7e564f6f3bbb629a9bb74d1d936d1"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_basis = "Comentario a la Epístola a Filemón. Spanish translation and alignment © Inversiones San Juan Diego (Sabbatismus), CC BY-SA 4.0, as stated on the EPUB title leaf and in the package metadata. The publisher identifies the Latin text as public domain. https://creativecommons.org/licenses/by-sa/4.0/ https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-epistolam-ad-philemonem/ The Spanish column is extracted with whitespace changes under the same licence."
+provenance = "Every Spanish translation paragraph in the bilingual publisher EPUB, 41 paired paragraphs in 2 content files. The paired Latin remains in the referenced EPUB."
+indexable = true
+derived_from = "artifact.jerome.commentariorum-in-epistolam-ad-philemonem.2026-sabbatismus-spanish.ebook-480fc75d"
+encoding = "utf-8"
+transformation = "Follow the EPUB spine after the title leaf. Read the text of each div.pair > p.tr in XHTML order, collapse whitespace and write one trimmed paragraph per UTF-8 line, terminated by LF. Exclude the Latin column and separate headings. Preserve embedded numbering, editorial material and any untranslated wording."
+path = "src/sources/works/jerome/commentariorum-in-epistolam-ad-philemonem/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-523ab4cf/spanish.txt"

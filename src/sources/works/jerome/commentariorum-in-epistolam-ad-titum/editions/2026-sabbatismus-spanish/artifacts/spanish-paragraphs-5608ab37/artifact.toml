@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-spanish.spanish-paragraphs-5608ab37"
+edition_id = "edition.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-spanish"
+artifact_type = "extracted-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/commentariorum-in-epistolam-ad-titum-jeronimo/commentariorum-in-epistolam-ad-titum-jeronimo-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 133979
+sha256 = "5608ab37da03765f090d3a269208b841e900088c4872520a3674d00d25cccd1b"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_basis = "Comentario a la Epístola a Tito. Spanish translation and alignment © Inversiones San Juan Diego (Sabbatismus), CC BY-SA 4.0, as stated on the EPUB title leaf and in the package metadata. The publisher identifies the Latin text as public domain. https://creativecommons.org/licenses/by-sa/4.0/ https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-epistolam-ad-titum/ The Spanish column is extracted with whitespace changes under the same licence."
+provenance = "Every Spanish translation paragraph in the bilingual publisher EPUB, 132 paired paragraphs in 1 content files. The paired Latin remains in the referenced EPUB."
+indexable = true
+derived_from = "artifact.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-spanish.ebook-48947ad8"
+encoding = "utf-8"
+transformation = "Follow the EPUB spine after the title leaf. Read the text of each div.pair > p.tr in XHTML order, collapse whitespace and write one trimmed paragraph per UTF-8 line, terminated by LF. Exclude the Latin column and separate headings. Preserve embedded numbering, editorial material and any untranslated wording."
+path = "src/sources/works/jerome/commentariorum-in-epistolam-ad-titum/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-5608ab37/spanish.txt"

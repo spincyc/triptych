@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.homiliae-super-missus-est.2026-sabbatismus-es.spanish-4c4f9d28"
+edition_id = "edition.bernard-of-clairvaux.homiliae-super-missus-est.2026-sabbatismus-es"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "En alabanza de la Virgen Madre. Translation and alignment © Inversiones San Juan Diego (Sabbatismus). CC BY-SA 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. The EPUB colophon and metadata identify the translation and the public-domain Latin source. See https://www.sabbatismus.com/san-bernardo-de-claraval/de-laudibus-virginis-matris/ and https://www.sabbatismus.com/terminos-y-condiciones/ §3. Spanish paragraphs extracted and whitespace normalized. This selection retains the same licence."
+license = "CC-BY-SA-4.0"
+rights_jurisdiction = "International"
+provenance = "54 aligned Spanish paragraphs extracted from the complete bilingual EPUB at https://www.sabbatismus.com/content/books/de-laudibus-virginis-matris-bernardo/de-laudibus-virginis-matris-bernardo-bi-es.epub. The author’s preface, opening Gospel text, four homilies (9, 17, 14 and 11 numbered sections) and closing apology, in 54 XHTML chapters. The publisher identifies PL 183, cols. 55–88, via Corpus Corporum. The editor’s Monitum, notes and variants are omitted."
+retrieved = "2026-12-16"
+sha256 = "4c4f9d28ac960bf8b344f0e04817090446778dd39583cf137fb5be256f650891"
+byte_size = 101734
+path = "src/sources/works/bernard-of-clairvaux/homiliae-super-missus-est/editions/2026-sabbatismus-es/artifacts/spanish-4c4f9d28/source.txt"
+derived_from = "artifact.bernard-of-clairvaux.homiliae-super-missus-est.2026-sabbatismus-es.bilingual-6e21f06a"
+transformation = "Read OEBPS/chNNN.xhtml in ascending numeric order. In each div.pair take the descendant text of p.tr, collapse Unicode whitespace to single spaces and trim. Write one Spanish member per line as UTF-8 with a final LF. Exclude headings, navigation, colophon and parallel Latin. Retain the publisher’s wording and inline references."
+encoding = "utf-8"
+indexable = true

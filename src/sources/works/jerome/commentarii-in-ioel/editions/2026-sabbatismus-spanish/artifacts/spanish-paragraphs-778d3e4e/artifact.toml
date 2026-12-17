@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarii-in-ioel.2026-sabbatismus-spanish.spanish-paragraphs-778d3e4e"
+edition_id = "edition.jerome.commentarii-in-ioel.2026-sabbatismus-spanish"
+artifact_type = "extracted-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+source_url = "https://www.sabbatismus.com/content/books/commentariorum-in-joelem-jeronimo/commentariorum-in-joelem-jeronimo-bi-es.epub"
+retrieved = "2026-12-16"
+byte_size = 130307
+sha256 = "778d3e4e561f35e7e9b0d6d3bdcc6e6e6d9704398698e4dee36cf7abf8afd29b"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_basis = "Comentario a Joel. Spanish translation and alignment © Inversiones San Juan Diego (Sabbatismus), CC BY-SA 4.0, as stated on the EPUB title leaf and in the package metadata. The publisher identifies the Latin text as public domain. https://creativecommons.org/licenses/by-sa/4.0/ https://www.sabbatismus.com/san-jeronimo-de-estridon/commentariorum-in-joelem/ The Spanish column is extracted with whitespace changes under the same licence."
+provenance = "Every Spanish translation paragraph in the bilingual publisher EPUB, 118 paired paragraphs in 1 content files. The paired Latin remains in the referenced EPUB."
+indexable = true
+derived_from = "artifact.jerome.commentarii-in-ioel.2026-sabbatismus-spanish.ebook-2b03b285"
+encoding = "utf-8"
+transformation = "Follow the EPUB spine after the title leaf. Read the text of each div.pair > p.tr in XHTML order, collapse whitespace and write one trimmed paragraph per UTF-8 line, terminated by LF. Exclude the Latin column and separate headings. Preserve embedded numbering, editorial material and any untranslated wording."
+path = "src/sources/works/jerome/commentarii-in-ioel/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-778d3e4e/spanish.txt"

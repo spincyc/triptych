@@ -7,6 +7,39 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-16.
 
+## Spanish commentary sources for Catena Omnia, 16 December 2026
+
+<!-- promised-deliverable: catena-spanish-sources-2026-12-16 -->
+
+The request covers Spanish versions of every work represented by a
+Catena fragment. The [work register](src/sources/commentary/acquisitions/2026-12-16-spanish.json)
+accounts for all 342 works named by 86,783 fragments at `b77936f332`,
+including works printed in collections. The reader interfaces are unchanged.
+
+Spanish witnesses are registered for 182 works. Of these, 46 have
+6,775 reading passages in 54 Scripture shards. The other 136 have
+limited edition evidence or unresolved reuse rights. Of the remaining
+160 works, 51 have leads, nine have specific access obstacles and
+100 had no match in the sources searched. The register records the
+next question for each work. Full Spanish parity remains open.
+
+The 239 new edition records include 16 for collections and other
+sources carrying a constituent text. The 1,581 artifact records include
+72 retained files. The [credits](THIRD_PARTY.md) identify the licensed
+Sabbatismus translations, Lapide.org’s published machine translations
+and the historical Díaz de Beyral translation of Augustine.
+The [passage concordance](src/sources/commentary/acquisitions/2026-12-16-spanish-concordance.json)
+and the Scripture fragments together identify 13,427 correspondences.
+The [locator register](src/sources/commentary/acquisitions/2026-12-16-spanish-locators.json)
+adds 2,270 page or section references across 90 works. Its 372
+provisional *Catena aurea* heading matches are listed separately.
+For Augustine, many page matches use a comparison of the Latin parallel
+with the held Latin text and vocabulary checks in the paired Spanish
+sections. Such matches help locate the text. They do not certify the
+accuracy of a translation.
+
+The source graph, Scripture links and generated indexes are under review.
+
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-6-8-main-2026-12-16 -->
