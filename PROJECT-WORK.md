@@ -256,6 +256,17 @@ The shorter form omits verses 6–8 and 15–18. The first run has
 24 results and 24 corresponding packets. The corrections require
 a fresh run.
 
+### Source checks for fourteen studies
+
+The source inventory covers 289 GPT documents, including the first
+fourteen Christmas studies in progress. The 404 files of these studies
+retained their checksums throughout `make check-sources`. The English
+Dawn homily and both English Vigil comparisons passed independent
+review. The web reviews of the English 1962 Christmas and octave
+studies also passed. The Spanish U.S. Vigil research now traces
+seven notes to Bellarmine’s Latin and distinguishes the editor’s
+contribution.
+
 ### Reviewed Christmas manuscripts
 
 The three source documents in each row passed independent review
