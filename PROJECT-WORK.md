@@ -5,9 +5,9 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-16.
+Last reconciled: 2026-12-17.
 
-## Make dependencies and peak memory, 16 December 2026
+## Make dependencies and peak memory, 16–17 December 2026
 
 <!-- promised-deliverable: build-graph-performance-2026-12-16 -->
 
@@ -29,8 +29,9 @@ In isolated comparisons on `b77936f332`, calendar validation used 2,043 MiB
 peak RSS, down from 6,574 MiB with matching results. Replaying the library
 cache used 1,503 MiB, down from 2,057 MiB for the same 163,083 records and
 16,178 bindings, at a cost of about three more CPU seconds. An incremental
-five-reader refresh used 340 MiB, down from 478 MiB with all 996 files identical. The
-site rights scan used 58 MiB, down from 196 MiB for the same 15,673 IDs.
+five-reader refresh used 340 MiB, down from 478 MiB with all 996 files
+identical. The site rights scan used 58 MiB, down from 196 MiB for the
+same 15,673 IDs.
 These are per-operation measurements. Concurrent cold proofs still use
 independent processes.
 
@@ -62,6 +63,14 @@ predated their current source identities. The pinned toolchain, providers,
 sizes and hashes still agree. The follow-up binds the current source IDs
 to those same bytes. The Pages bootstrap fetched 21 verified candidates
 and the 24 figure and bootstrap tests passed.
+
+The second local release check reused all 21 figures without starting
+Docker. Main advanced to `3d0011eeb27d9480b792fccb8d660af9fbad3b10`
+on 17 December. [Pages](https://github.com/spincyc/triptych/actions/runs/49992687189)
+and [repository hygiene](https://github.com/spincyc/triptych/actions/runs/49992687084)
+passed. The deployed publication manifest and the entire 7,513-entry
+checksum list matched the local build byte for byte, as did direct reads
+of the home page, catalogue, a comparison and a print page.
 
 ## Spanish commentary sources for Catena Omnia, 16 December 2026
 

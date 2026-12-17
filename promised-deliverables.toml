@@ -4,7 +4,7 @@ schema_version = 1
 id = "build-graph-performance-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Give derived artifacts one Make producer, discover independent additions with wildcards, reduce memory usage, drive automated development and delivery through Make and publish the isolated performance changes to main."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "graph"
@@ -30,7 +30,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "delivery"
   criterion = "Verify and fast-forward the reviewed performance work alone to main."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md", "release/browser-products.json", "release/public-alpha.json", "src/index/documents/readers.json"]
 
