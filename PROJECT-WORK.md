@@ -58,6 +58,12 @@ Spanish edition records and Catena identify the language and the
 translation correctly. A change to the reader label remains outside
 this source request.
 
+The independent corpus and reader index check passed. Two clean
+browser builds agreed byte for byte. Only the Catena and Source
+Library output files changed. In Chromium, the existing Spanish
+translation selection displayed Augustine on Genesis 1:1 and
+2 Peter 3:3–13 and Bede on Mark 1:1–3.
+
 The separate coverage check reported nine discrepancies between
 [recorded work extents](src/sources/commentary/work-extents.yaml) and
 held fragments. Running the check against the sources at `b77936f332`
