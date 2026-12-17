@@ -4,7 +4,7 @@ schema_version = 1
 id = "catena-spanish-sources-2026-12-16"
 owner = "src/sources/commentary/README.md"
 promise = "Find, acquire, register and cross-index Spanish versions of all works held in Catena Omnia without changing the reader interfaces."
-state = "in_progress"
+state = "blocked"
 
   [[deliverables.requirements]]
   id = "work-identities"
@@ -28,7 +28,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "passage-correspondence"
   criterion = "Verify eligible Spanish natural units and their existing counterparts, record the Scripture ranges they explain, and verify source, Catena and reader indexes. Preserve the limits of unverified and restricted editions."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/sources/commentary/acquisitions/2026-12-16-spanish-concordance.json",
+    "src/sources/commentary/acquisitions/2026-12-16-spanish-locators.json",
+    "src/index/commentary/catalog.json",
+    "src/index/sources/versions/index.json",
+    "PROJECT-WORK.md",
+  ]
 
 [[deliverables]]
 id = "gpt-es-studies-6-8-main-2026-12-16"

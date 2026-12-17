@@ -17,7 +17,8 @@ accounts for all 342 works named by 86,783 fragments at `b77936f332`,
 including works printed in collections. The reader interfaces are unchanged.
 
 Spanish witnesses are registered for 182 works. Of these, 46 have
-6,775 reading passages in 54 Scripture shards. The other 136 have
+6,775 reading passages stored in 54 Scripture shards. Counting further
+Scripture ranges, these appear in 865 chapters in 61 books. The other 136 have
 limited edition evidence or unresolved reuse rights. Of the remaining
 160 works, 51 have leads, nine have specific access obstacles and
 100 had no match in the sources searched. The register records the
@@ -38,12 +39,24 @@ with the held Latin text and vocabulary checks in the paired Spanish
 sections. Such matches help locate the text. They do not certify the
 accuracy of a translation.
 
-Source-library validation and the containment audit passed. The
-commentary audit found no invalid manifests among 171,717 records.
+The full `make check-sources` run passed, including source-library
+validation and the containment audit. The commentary audit found
+no invalid manifests among 171,717 records.
 Catena validation accepted 93,558 fragments. Searches without a result limit
 across all 73 books returned the same set of fragment IDs, including
 every new Spanish passage. The source-family inventory and the
 [collection counts](docs/catena-collection.md) reflect these additions.
+
+All 6,775 passages appear in the generated chapter and apparatus
+records. Their text, language, edition and controlling artifact
+matched the source manifests. The Catena catalogue adds the Spanish
+translation voice and retains every previous passage ID. The Source
+Library indexes all 6,767 Spanish–English links in both directions.
+Its existing reverse link calls any non-English counterpart “Original
+passage,” even when the counterpart is a Spanish translation. The
+Spanish edition records and Catena identify the language and the
+translation correctly. A change to the reader label remains outside
+this source request.
 
 The separate coverage check reported nine discrepancies between
 [recorded work extents](src/sources/commentary/work-extents.yaml) and
