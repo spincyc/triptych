@@ -1406,7 +1406,9 @@ static-hosting limits:
   - `sources`: 512 hash buckets `structure/sources/text-packs/<000..511>.json.gz`,
     256 hash buckets `structure/sources/edition-packs/<000..255>.json.gz` (with
     repeated artifact metadata folded onto `artifacts[]`), and gzipped
-    `catalogue/*.json.gz` shards.
+    `catalogue/*.json.gz` shards. Within each text bucket, the writer orders
+    entries by language and then passage ID so gzip can reuse nearby phrases.
+    Readers still look up each passage by its ID.
   - `catena`: per-book `structure/catena/books/<NN-book>.json.gz` and 128
     textless apparatus buckets `structure/catena/apparatus-packs/<000..127>.json.gz`;
     canonical passage `text` is read from `sources`'s shared `text-packs` and

@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import os
 from pathlib import Path
+import subprocess
 import sys
 import tempfile
 from types import SimpleNamespace
@@ -42,6 +43,28 @@ class SourcePackTests(unittest.TestCase):
         args = argparse.Namespace(**{"out": out, "strict": True, "check": False, **options})
         reader.run_structure(args, cached_source_packs=candidates)
         return {path.relative_to(out).as_posix(): path for path in out.rglob("*-packs/*.json.gz")}
+
+    def test_text_pack_groups_languages_without_changing_lookup_or_cache_checks(self):
+        first = dict(self.passage, id="passage.z")
+        second = dict(self.passage, id="passage.y")
+        english = dict(self.edition, id="edition.en", language="en", file="en.json",
+                       passages=[first, second])
+        self.work["editions"].append(english)
+        self.work["languages"].append("en")
+        expected = {p["id"]: reader.text_payload(self.work, edition, p)
+                    for edition in self.work["editions"] for p in edition["passages"]}
+        with patch.object(reader, "TEXT_PACK_BUCKETS", 1):
+            name = "structure/sources/text-packs/00.json.gz"
+            path = self.build("first")[name]
+            actual = packs.read_json_or_gz(path)
+            self.assertEqual(actual, expected)
+            self.assertEqual(list(actual), ["passage.y", "passage.z", "passage.test"])
+            english["passages"].reverse()
+            self.assertEqual(self.build("second")[name].read_bytes(), path.read_bytes())
+            self.build("third", {name: path})
+            path.write_bytes(packs.gzip_bytes(packs.canonical_json_bytes(expected)))
+            with self.assertRaisesRegex(reader.ReaderError, "differs"):
+                self.build("stale", {name: path})
 
     def test_partial_reuse_still_derives_current_editions_and_checks_all_bytes(self):
         original = self.build("first")
@@ -104,8 +127,9 @@ class SourcePackTests(unittest.TestCase):
             "    assert cached_source_packs == {'pack': Path(argv[-1]) / 'candidate'}\n"
             "    Path(argv[-1], 'seen').touch()\n")
         recipe = next(item for item in recipes.RECIPES if item["id"] == "sources")
-        recipes._run(self.root, self.root, recipe, dict(os.environ),
-                     cached_source_packs={"pack": self.root / "candidate"})
+        command, stdin = recipes._command(self.root, self.root, recipe,
+                                          cached_source_packs={"pack": self.root / "candidate"})
+        subprocess.run(command, cwd=self.root, input=stdin, text=True, check=True)
         self.assertTrue((self.root / "seen").exists())
 
 
