@@ -1,15 +1,35 @@
 schema_version = 1
 
 [[deliverables]]
+id = "spanish-liturgical-calendars-main-2026-12-17"
+owner = "PROJECT-WORK.md"
+promise = "Reconcile the Spanish liturgical calendars, regression fixes and Pages budget with main, publish them and verify the deployed site."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "integration"
+  criterion = "Preserve the main branch history and the reviewed site inputs, regenerate the indexes from the integrated changes and check the outgoing range."
+  status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "release/public-alpha.json", "src/index/corpus/index.json", "src/index/documents/readers.json"]
+
+  [[deliverables.requirements]]
+  id = "delivery"
+  criterion = "Fast-forward main, check the Pages workflow and verify the live Spanish hub and feeds against the expected calendar files."
+  status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "spanish-liturgical-calendars-2026-12-17"
 owner = "PROJECT-WORK.md"
 promise = "Complete Spanish iCalendar coverage, repair the known test failures and increase the compressed Pages size limit."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "calendars"
   criterion = "Supply Spanish links, subscriptions and event content for all 33 liturgical feeds, retaining the dates, celebrations and English files."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["tools/calendar-ics", "tools/public-alpha", "scripts/_calendar_ics.py", "tools/tests/test_calendar_ics.py", "PROJECT-WORK.md"]
 
@@ -30,9 +50,9 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "budget"
   criterion = "Raise the compressed Pages archive budget, enforce the boundary and verify the larger site."
-  status = "open"
+  status = "pass"
   check = "path_exists"
-  evidence = [".github/scripts/check-pages-artifact-budget.py", "PROJECT-WORK.md"]
+  evidence = [".github/scripts/check-pages-artifact-budget.py", "tools/tests/test_public_alpha_packs.py", "PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "build-graph-performance-2026-12-16"

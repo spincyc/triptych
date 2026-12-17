@@ -56,3 +56,25 @@ are now reserved for the two calendars' celebrations on 1 January. The
 repeat check passes across all eleven years in each profile. The test
 also compares dates, celebrations, roles and subject IDs with the English
 events, verifies each citation and checks the annual subscription limit.
+
+## Earlier uses of the Burgos edition
+
+The new acquisition makes the full OCR available for offline comparison.
+It matches the earlier remote record byte for byte, including its SHA-256
+and its length of 1,373,155 bytes. The acquisition changes the evidence
+available locally and the description of its retention.
+
+Three earlier Spanish studies cited this artifact. I checked the 1962
+Advent handbook's account of accompanying Christ in the garden in chapter
+IX and the two Advent handbooks' accounts of prayer in chapter XI. Teresa
+distinguishes drawing water by hand from using a wheel and recalls working
+the winding mechanism. She describes lowering the bucket and finding no
+water, and compares flowers to virtues. The third study in the series on
+the last things cites chapter XXXII, pages 263–268. Those pages describe
+the experience of hell, compassion for souls in danger and the resolve
+to observe the Rule. A fourth study, *At the End of Every Why*,
+compares David Lewis's English with chapters VII, VIII and XI. The
+Spanish supports the account of leaving prayer, the comparison with
+friendship and the detail about listening for the clock on page 58.
+
+All four research records now pin the inspected acquisition. Their loci, claims, review states and published text stand.

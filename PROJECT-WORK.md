@@ -7,6 +7,16 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-17.
 
+## Spanish liturgical calendars on main, 17 December 2026
+
+<!-- promised-deliverable: spanish-liturgical-calendars-main-2026-12-17 -->
+
+Reconcile the Spanish liturgical calendars, regression fixes and Pages
+limit with main and publish them together. The local release check passed
+on the same site inputs. The current base is `4cccf4e9d7`. The two languages
+cover 66 liturgical feeds, of which 33 are new. The reader indexes must
+follow the integrated commits. Delivery and the live checks are pending.
+
 ## Spanish liturgical calendars and release checks, 17 December 2026
 
 <!-- promised-deliverable: spanish-liturgical-calendars-2026-12-17 -->
@@ -37,7 +47,35 @@ The verified Spanish selections include 197 passages from Augustine,
 154 from Fray Luis de León and 106 from Santa Teresa de Jesús.
 All 116 calendar, language, export and budget tests passed, including
 the comparison of 15,422 events in each language across 33 files.
-The site build and comparison of the existing feeds are pending.
+Every Spanish meditation matched the cited text. The cited chapters
+in the two Advent handbooks and the articles on prayer and the last
+things were checked before updating their Teresa references. The source
+library validated all 16,178 bindings. The independent browser builds
+agreed on 3,198 files. Compared with the previous release only the pack
+describing Teresa's edition changed.
+
+Chromium checked the download, Google Calendar and calendar app targets
+for all 33 Spanish files, the chosen year across language switches, and
+the download links with JavaScript disabled. The event links opened
+Torres Amat and Spanish prayers in the shared Missal. Its controls remain
+in English. A shared header can still overflow with enlarged text at
+some narrow widths. The calendar tables themselves reflowed.
+
+The final regression run passed 273 tests and skipped one optional
+replay without a local archive. The source-reader and calendar shell
+tests passed separately. The registry check covered 66 tools. The full
+concurrent shell sweep was stopped under heavy system load.
+
+The local release check passed on `c6347dacba`, with the figure and site
+outputs isolated and the same budget check pointed at that site. The
+Pages verifier accepted 7,672 files. The compressed archive measured
+505.13 MB against the new 600 MB limit. The 762.05 MB uncompressed site
+and 11.34 MB largest file also stayed below their hard limits. All three
+measurements still trigger warnings. The largest Spanish liturgical feed
+was 911,833 bytes. All 209 existing calendar files matched the deployed
+checksums and all 242 calendars matched between the two final builds.
+The new liturgical feeds have been verified locally. Deployment is a
+separate operation.
 
 ## Make dependencies and peak memory, 16–17 December 2026
 

@@ -2560,9 +2560,10 @@ differs from the printing. The selections retain the historical text
 without wiki markup.
 
 **Spanish liturgical calendars.** In addition to the Wikisource text of
-Augustine, the calendars quote Fray Luis de León, [*De los nombres de
-Cristo*](src/sources/works/luis-de-leon/de-los-nombres-de-cristo/editions/1914-onis-clasicos-castellanos/edition.toml),
-edited by Federico de Onís (Madrid, 1914, 1917 and 1922), and Santa Teresa
+Augustine, the calendars quote Fray Luis de León, *De los nombres de
+Cristo*, edited by Federico de Onís (Madrid, [volume I, 1914](https://archive.org/details/delosnombresdecr01le),
+[volume II, 1917](https://archive.org/details/delosnombresdecr02le) and
+[volume III, 1922](https://archive.org/details/delosnombresdecr03le)), and Santa Teresa
 de Jesús, [*Libro de la vida*](https://archive.org/details/obrasdestateresa01tere_0),
 edited by Silverio de Santa Teresa (Burgos, 1915). The historical Spanish
 texts are in the United States public domain. The repository retains the
