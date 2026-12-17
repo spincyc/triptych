@@ -1,0 +1,130 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity"
+provider = "gpt"
+run_id = "3dda9f073b397a64"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "3dda9f073b397a64"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "3dda9f073b397a64"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "3dda9f073b397a64"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "3dda9f073b397a64"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/90-apparatus.tex:44-48, research/production-review.md:149-150"
+problem = "Los dos lugares remiten a II, 55 de san Ambrosio y dan las páginas 71-73 de CSEL 32, 4. Sophia Scriptura sitúa el apartado 55 entero en la página 71. El intervalo abarca también los apartados 56 y 57. El número de apartado permite localizar sin dificultad la explicación de Isaías."
+required_result = "En la nota basta indicar «tomo 32, 4, p. 71». Si se desea conservar la extensión del cotejo en el registro, se puede precisar «II, 55 (CSEL 32, 4, p. 71), en el contexto de los apartados 55-57 (pp. 71-73)»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-CIT-001"
+severity = "advisory"
+location = "sections/concise/90-apparatus.tex:3-7,21-24 y sections/concise/04-themes.tex:19-20"
+problem = "La repetición de la antífona y el Gloria son correctos. Al abreviar la primera referencia se perdieron las rúbricas que permiten comprobarlos. El n. 226 del Misal imprime el comienzo de la doxología y el n. 231 indica el Credo. La repetición se prescribe en el n. 427 y el Gloria depende del Te Deum de maitines según el n. 431a y el n. 237d del Breviario."
+required_result = "Se pueden recuperar las dos indicaciones del estudio extenso en la primera referencia con estas frases breves. «Rúbricas generales del Misal Romano, nn. 427 y 431a». «Rúbricas del Breviario romano, n. 237d, Acta Apostolicae Sedis 52 (1960), p. 637»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-LAT-001"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:74-76"
+problem = "El sustantivo es el mismo, pero «se oye la palabra Angelus» puede llevar a quien sigue la Misa de oído a buscar esa misma terminación en el Evangelio. El Misal trae «magni consilii Angelus» en el n. 226 y «ab Angelo» en el n. 231."
+required_result = "Conviene hacer audibles las dos formas sin interrumpir la comparación entre el Hijo y Gabriel. «En el Introito oímos Angelus, mensajero. En el Evangelio volvemos a oír la misma palabra en la expresión ab Angelo, por el ángel»."
