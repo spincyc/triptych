@@ -125,6 +125,19 @@ class SeptuagintNativeFragmentTests(unittest.TestCase):
                 self.assertEqual(fragment["source_reader"], "sources/#passage=" + fragment["passage_id"])
                 self.assertTrue(fragment["print_url"].startswith("https://"))
 
+    def test_origen_on_infant_baptism_links_both_texts_to_swetes_one_day_clause(self):
+        key = "tlg0527.tlg032.1st1K-grc1"
+        stem = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-"
+        expected = {stem + suffix for suffix in ("pl26-latin.14", "claude.14")}
+        for query in (("14", "5", None), (None, None, 320)):
+            entries = self.cat.lookup("native", key, *query)["native_fragments"]
+            found = {e["passage_id"]: e for e in entries if e["passage_id"] in expected}
+            self.assertEqual(set(found), expected)
+            for entry in found.values():
+                self.assertEqual((entry["evidence"], entry["print_page"]), ("running-text", 544))
+        earlier = self.cat.lookup("native", key, "14", "4", None)["native_fragments"]
+        self.assertTrue(expected.isdisjoint(e["passage_id"] for e in earlier))
+
     def test_chapter_and_book_show_only_their_own_native_fragments(self):
         key = "tlg0527.tlg005.1st1K-grc1"
         results = self.cat.lookup("native", key, None, None, None)["native_fragments"]
