@@ -94,8 +94,27 @@ The revised English research set has 748 bindings and 966 dispositions.
 All eight individual admission checks passed. The source library and
 861 generated source files passed validation. The two Missal test
 failures above recurred on the same inputs from `b77936f332`.
-The new independent reviews, authorship, Spanish studies and combined
-publication checks remain open.
+
+### Second English research review
+
+Four reviews returned the research for correction. Four found it
+adequate for drafting and identified a further point to check.
+All eight studies depend on the same commentary index. The revised
+references in fourteen passages affect twenty-four biblical books.
+The book totals gained 81 links, including the two witnesses to
+Origen’s use of Job 14:5. Psalm 2:7 at Dawn required the full Latin
+of Bellarmine. The English abridgment omits his judgment on Acts 13:33.
+
+The [credits for Bede on Acts](https://www.sermonindex.net/books/early-church-fathers-writings-volume-96/15)
+identify the modern English translation and its license. The separate
+download agreed with chapters 2–4 of volume 96 across 32,525 words
+after setting aside verse labels, punctuation and capitalization.
+Individual English passages still require inspection before admission.
+
+The eight revised English registers passed their individual checks
+on 782 source bindings and 1,006 dispositions. The [source corrections](docs/septuagint-index.md)
+are in `aaf070f2b0`. A new review of the shared evidence and the
+manuscripts in both languages remains due.
 
 ## Main integration of the January Sunday guides, 16 December 2026
 
@@ -103,6 +122,28 @@ publication checks remain open.
 
 The maintainer will run the push to `origin/main`. The earlier command
 for `9ea1ce67bd` is superseded.
+
+### Fourth integration on `58289ae21a`
+
+The [Spanish commentary register](src/sources/commentary/acquisitions/2026-12-16-spanish.json)
+and 6,775 Spanish passages arrived during the second English review.
+The combined index counts 93,880 passage identifiers. The fourth
+rebase accounted for all forty local commits and preserved all
+thirty Sunday publication records and all ten review archives.
+The revised Sunday inventory has 275 publications with the same
+review states. The working file checksums for all eight Christmas
+studies matched after the rebase.
+
+The two retrievals of *La ciudad de Dios* yielded identical Spanish
+texts of books XVI and XVIII. The 15 December records own those texts.
+Two book segments in the edition of 16 December supply its 21 passages.
+The exact lines and excerpts matched. Four selections have identifiers
+in both dated editions. Those identifiers keep the Sunday references
+and the Spanish concordance intact.
+
+The Spanish Christmas research will use the sixteen matching sources
+already in the new catalog. The release inputs and reader indexes
+still await the combined publication checks and a new push command.
 
 ### Third integration on `b77936f332`
 

@@ -127,7 +127,7 @@ state = "candidate"
 
   [[deliverables.requirements]]
   id = "combined-handoff"
-  criterion = "Reconcile the Spanish Scripture and Missal changes on main with the Sunday and Christmas readers, verify the combined release and provide the maintainer with a fast-forward command."
+  criterion = "Reconcile the Spanish Scripture, Missal and commentary changes on main with the Sunday and Christmas readers, verify the combined release and provide the maintainer with a fast-forward command."
   status = "open"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md", "release/browser-products.json", "release/public-alpha.json", "src/index/documents/readers.json"]
