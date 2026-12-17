@@ -76,3 +76,78 @@ The content schema and the generation, component and content checks passed for o
 The generated documents passed the currency check. The packet and result hashes matched the run records for research review 2, study review 1, concise study review 1 and homily review 0. Recomputing all four sets of review inputs in source mode reproduced the accepted records. No blocking findings remain. The three advisories and the observation about the print layout of the chronology remain in the evaluation record.
 
 This check covered evidence metadata and the source editions. It included no fresh inspection of external witness files, web review or print export.
+
+## Expansive study, author iteration 2
+
+This revision follows the 17 December expansion of the evidence for the U.S. Mass at Dawn. The two interpretations still address Lectionary 15. The Vigil, Night and Day sets remain distinct pastoral alternatives. The same counting method gives 10,370 substantive words, including 175 in the opening, 4,859 in the detailed explanations, 2,510 and 2,549 in the two interpretations, and 277 in the comparison. The length above the planning range reflects the separate treatment of the three other sets and the chants.
+
+I checked the order of Psalm 117 against the Roman Gradual, pp. 45–46. The account now names 26, 27 and 23 in sequence. I compared the Simple Gradual, pp. 64–69, with the biblical verses printed for study. The second musical verse on p. 65 ends at the invitation to sit. Bellarmine, Psalm 109, explanation 1, draws on Hebrews 1:13–14 to picture the angels standing ready to serve the seated Son. Hebrews at the Day Mass ends at 1:6. The connection to the praise of the child at Bethlehem is the study’s. Ambrose, *Exposition of Luke* II.52, himself compares that praise with Psalm 148 and the angels’ service in Mark 1:13. His example of two simultaneous speakers in II.13 leads to Gabriel’s promise of an endless kingdom. The shepherds return praising God in Luke 2:20, with no destination specified.
+
+For the Vigil psalm I compared Augustine’s Latin sermon I on Psalm 88, §§2 and 16–17, with English Psalm LXXXIX, §§1–2, 4–5 and 16. The refrain uses the first half of verse 2. The distinction between the singer’s mouth and God’s truth belongs to the rest of the verse. Bernard’s six titles are summarized from the Sabbatismus Spanish edition of his second sermon on the Circumcision, §§4–5. His question about the name Jesus concerns Isaiah 9 and Luke 2:21, beyond the Gospel at Dawn. For the Day reading I checked Jerome’s comparison of Isaiah’s messenger and the apostles at *On Isaiah* XIV, PL 24, col. 519C, against the Latin at binding 20 and the Paris printing, PDF p. 264.
+
+I reread both interpretations against the questions raised by the sign in Luke 2:12 and the washing in Titus 3:5. Bede distinguishes agreement with the report from imitation of the angels. Chrysostom’s ruined house explains the need for rebirth. Thomas explains how the same person can receive forgiveness and adoption. The application to a false accusation remains the study’s own. The edition and rights limits recorded above still apply. No print export was requested or made. The earlier source and web checks concern the versions then examined.
+
+The 106 available witness files matched their indexed hashes. I compared the 174 numbered lines of Challoner with the corresponding verses, omitting the four psalm titles as indicated in the study. All 43 appointed texts have distinct labels matching the manifest and the lists in both interpretations. The sealed research files, the chronology and the companion sources retained their hashes.
+
+The web probe with Pandoc 3.11 and Python Markdown 3.10.3 rejected the TeX copyright command in the new reference. After I used the copyright character, the conversion succeeded and preserved the credit to Sabbatismus. The final Markdown SHA-256 is `b2362d30f934273118a3376006a07bb256d7bc8eda534b2ee83490dfad62a389`. This conversion leaves web generation and independent review to their own stages.
+
+The content schema and its validators passed for one publication and three outputs. The generated documents were current. The study passed the component, generation metadata, provenance and web declaration checks. The completed research preflight verified 90 bindings, 129 chronology rows and the use of all 13 references. It found no reproduction of the 36 restricted sources. Both interpretations cover the whole formulary and the four senses.
+
+## Expansive study, author iteration 3
+
+The Mass at Dawn retains Lectionary 15 for both interpretations. The revised study has 10,419 substantive words by the same count. The opening has 175, the explanations 4,896, the interpretations 2,522 and 2,549, and the comparison 277. The source and rights limits above still apply.
+
+For STU-PS88-FIRSTBORN I compared the Vigil selection (no. 13, witness 46) with Challoner, Psalm 88:27–29. The king calls God his Father in v. 27. The singers skip v. 28 and resume at v. 29 with the covenant. Bellarmine compares the way David and Christ address God and sees David here as a figure of Christ. Christ is only-begotten in his divinity and firstborn among many brothers in his humanity. His resurrection to everlasting life explains the latter title. His rule over kings is a further promise. I read O’Sullivan, Psalm 88, explanations 26–28 (binding 36, lines 3171–3175), and confirmed the wording of 26 and 27 in the right column of Duffy 1866, p. 274 (witness 82, PDF p. 284).
+
+For STU-POSTCOMMUNION-OBJECT I checked the U.S. Missal, p. 174 (PDF p. 172), and the Latin Missal of 2002, *Ad Missam in aurora*, Post communionem (PDF p. 106). Both verbs concern the mystery of the Nativity. In the first interpretation, growing in love for the child as we ponder the shepherds’ report with Mary is an application of Luke 2:16–19.
+
+The conversion probe with Pandoc 3.11 and Python Markdown 3.10.3 preserved both corrections and the Psalm 88 citation. Its Markdown SHA-256 is `5a2fa08a20dba6c415c7fddcad13ea2169e56a2db6a5b8ac07fda6968796e908`. This was an author check. Independent study and web review remain separate. No print export was requested or made.
+
+The live document assembly was current. Content schema validation with the owning checks passed for one publication and three outputs. The research component check, generation metadata, run provenance and web declaration passed. The sealed research, chronology and companion sources retained their previous hashes.
+
+Research preflight checked 90 bindings, including 36 restricted sources, and found no reproduction of restricted texts. All 13 reference entries were used. The 43 appointed-text labels match the manifest. The chronology checks covered 33 scriptural elements and 129 rows.
+
+## Concise study, author iteration 2
+
+The revised synthesis has 4,053 substantive words by the same count, 666 in the themes and 3,387 in the commentary. The two interpretations concern U.S. Lectionary 15. Read without their titles, the accounts still explain why Mary can learn from the shepherds and why a baptized man can defend a neighbor who has hurt him. The shepherds can report what they heard before seeing the child. In Titus the works that believers are to do in 3:8 follow the mercy they received in 3:4–7.
+
+For SYN-004 I compared the U.S. Dawn psalm with Challoner 96:6 and Augustine, Latin Psalm 96 §10. The heavens announce God's justice and all peoples see his glory. Luke 2:20 reports the shepherds' return without specifying a destination. Bede, *On Luke* I, col. 336, distinguishes the agreement of sight and report from imitation of the angels. The Prayer after Communion in the U.S. Missal, p. 174, and the Latin Missal of 2002, PDF p. 106, concerns knowing and loving the mystery of the Nativity. Asking for kindness toward a neighbor is an application.
+
+I compared Ambrose, *Exposition of Luke* II.52, on the angels in Psalm 148 and Mark 1:13, with Bellarmine on Psalm 109:1 (O’Sullivan, p. 352). The second verse of the chant in the Simple Gradual, p. 65, ends with the invitation to sit. Bellarmine's comparison with the standing angels uses Hebrews 1:13–14, beyond the Day selection. In the Roman Gradual, pp. 45–46, Psalm 117:26a and 27a precede 23. The builders in verse 22 belong to the context of the chant. The comparison with a false accusation is the study’s own.
+
+The existing synthesis declaration and all six components remain current. Document refresh left the entrypoints and generated chronology unchanged. The expansive study, homily and sealed research inputs retained their hashes. The 106 indexed witness files matched their hashes. Content schema validation passed for one publication with three outputs. The synthesis component check, generation metadata, run provenance, web declaration and synthesis preflight passed. The checks covered 90 bindings, 36 restricted sources, all 11 references and 129 chronology rows. The Pandoc 3.11 and Python Markdown 3.10.3 conversion of the synthesis preserved the revisions (Markdown SHA-256 `a229ca2e4d190e5329ff858cd353e881a6ee314dac64f74094d41ad23f70908e`).
+
+This was an author check. No print export was requested or made. The previously recorded limitation of the shared chronology layout remains.
+
+## Homily, author iteration 1
+
+The homily is for an adult parish assembly at the U.S. Mass at Dawn on 25 December 2026 with Lectionary no. 15. Its 24 paragraphs contain 1,381 spoken words, counting contractions once and excluding the title and notes. At 125 words per minute that is about 11 minutes. I read the speech silently for sense and cadence. There was no audible rehearsal or timed human delivery.
+
+I compared the U.S. readings with Challoner and read the surrounding passages in Luke 1:26–35, 2:7–20 and Titus 2:14, 3:1–8. In the U.S. Gospel the Lord makes the event known to the shepherds in Luke 2:15. They in turn make the message known to others in v. 17. In Challoner the telling is clear from v. 18. Mary knew where she had laid Jesus. The shepherds could tell her that an angel had described the sign to them before they arrived. For the first interpretation, `seeing-the-word`, I checked Ambrose, *Exposition of Luke* II.51–54, and Thomas Aquinas, *Summa theologiae* III, q. 36, arts. 4–5. For HOM-001, both texts of v. 20 describe the return and the praise without specifying a destination. The conclusion follows the shepherds back from Bethlehem and recalls the angels in vv. 13–14.
+
+In `mercy-and-works` the command to speak gently in Titus 3:2 can seem to ask only for restraint. The men who spoke in Bethlehem show what another person might need to hear from us. Titus 3:4–7 puts the washing between the account of mutual hatred and the charge to do good. A baptized person who has received mercy can defend the very person who disappointed him. I checked Thomas, *On Titus* III, lecture 1, on 3:4–7, and John Chrysostom, *Homilies on Titus* V on 3:3–8a and VI on 3:8b. The example of a brother's hospital visit is hypothetical. In the First Sunday of Advent homily for Year B the listener owes a visit. Here the listener saw a visit and can correct a false charge. I kept the invitation to speak once and the explanation of how the correction protects the accuser too.
+
+I checked the Collect, Creed rubric, Prayer over the Offerings and Prayer after Communion in the U.S. Missal, p. 174. The Latin Missal of 2002, Mass at Dawn, *Post communionem*, agrees on the object of the last petition. We ask to know and love the mystery of the Nativity. The application to two siblings who both need the Savior's mercy belongs to the homily.
+
+The 106 available witness files matched their indexed hashes. The document refresh found the assembly current. The study, synthesis, chronology and sealed research files retained their hashes. The homily component, generation metadata, run provenance and web declaration checks passed. The selected web conversion with Pandoc 3.11 and Python Markdown 3.10.3 preserved all 24 paragraphs, allowing for typographic apostrophes. Its Markdown SHA-256 was `9fa2cf8495493445264a54c1dcac1da9a0ed98c8783758ebeb9187c9c63cc8f8`. This was an author check. No print export was made.
+
+The selected content schema and its owning validators passed for one publication and three outputs. The homily preflight confirmed all 90 bindings and use of all five references. It found no reproduction of the 36 restricted sources.
+
+## Source validation after revision, 17 December 2026
+
+The content schema and its validators passed for all three outputs of the U.S. Mass at Dawn. The edition registry and the occurrence for 25 December identify Lectionary 15. The instance manifest points to the shared U.S. Nativity formulary. The manifest and both chronology records have the same 43 keys in order. The seven appointment dependency hashes matched. The 33 biblical elements yield 129 distinct rows in the table used by both studies.
+
+The generated assembly was current. The expansive study, concise study and homily import their nine, six and two components respectively in the declared order. Each imports the generation record once. Its workflow version, digest, run and seed commit match the packet.
+
+The packet and result hashes matched the records for research review 3, study review 3, synthesis review 2 and homily review 1. The inputs recomputed in source mode matched all four accepted records. Research covered 90 bindings and 160 source dispositions. Three research advisories and one synthesis advisory remain in the evaluation record. None of the four reviews has a blocking finding.
+
+| Source identity | SHA-256 |
+| --- | --- |
+| Content (33 inputs) | `95a4fc961e615a9336f06633eb34851cd0220c3c258e82ad0f18d2399c4508a4` |
+| Evidence metadata (313 inputs) | `99abaab433de3ee99659d8d0482c31f1ac87d685add3b0cf1233a1c2acf62495` |
+| Rendering (1,924 inputs) | `b19980ba976eba5b43ea02bd7b9f0ddd5fd6192b02ae35c52d8e38190737a88f` |
+| Expansive study | `1e6dfd96c15d81de955c91577dd5fc5c00bd5b362d5c5d5ac740ef8526143e69` |
+| Concise study | `c3ac09ac97f12ee7e22d0dbe9bd266c40c0d7d9da7bc0dccd1ec73e0e67847fa` |
+| Homily | `2bab727a8d128d7bedfee0857dabe0549167053171a1afd61491662bfb6e70af` |
+
+The earlier identities apply to the sources before revision. This check covered source files and evidence metadata. It included no fresh inspection of external witness files, web review or print export. The one-page chronology layout remains unverified.

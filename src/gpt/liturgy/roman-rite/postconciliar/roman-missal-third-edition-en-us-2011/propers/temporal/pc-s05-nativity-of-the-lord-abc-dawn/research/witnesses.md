@@ -1,6 +1,6 @@
 # Witnesses and retrieval records
 
-Use the one-based numbers in [source bindings](source-bindings.toml) for the checked locations and the exact reviewed fingerprint of each witness. Each link to a source record identifies the edition, extent, provenance and basis for rights. Dates here are the dates on the registered artifacts. The inspection on 16 December 2026 used copies matched by size and digest. Extraction of text from a scan does not authenticate a printing. A numbered web display measures that display alone.
+Use the one-based numbers in [source bindings](source-bindings.toml) for the checked locations and the exact reviewed fingerprint of each witness. Each link to a source record identifies the edition, extent, provenance and basis for rights. Dates here are the dates on the registered artifacts. The inspections on 16–17 December 2026 used copies matched by size and digest. Extraction of text from a scan does not authenticate a printing. A numbered web display measures that display alone.
 
 The [shared owner](../../shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md) controls the common Missal evidence at 2–7 and the file checksums of the Graduals at 12–13. The corresponding registration entries hold the retrieval metadata for the [U.S. Missal](../../../../../../../../../sources/works/catholic-church/missale-romanum/editions/2011-english-us-unidentified-digital-printing/artifacts/third-party-pdf-1cf11339/artifact.toml), [Latin Missal](../../../../../../../../../sources/works/catholic-church/missale-romanum/editions/vatican-typica-tertia-2002/artifacts/secondary-digital-pdf-0b458944/artifact.toml), [variations](../../../../../../../../../sources/works/holy-see/notitiae/editions/volume-44-numbers-503-504-2008/artifacts/official-pdf-74c8d174/artifact.toml), [newsletter](../../../../../../../../../sources/works/united-states-conference-of-catholic-bishops/divine-worship-newsletter-2021-02/editions/2021-february-official-pdf/artifacts/official-pdf-e06d7b65/artifact.toml), [Antiphonary](../../../../../../../../../sources/works/catholic-church/missale-romanum/editions/2010-english-icel-antiphonary/artifacts/antiphonary-pdf/artifact.toml), [eMissal](../../../../../../../../../sources/works/catholic-church/missale-romanum/editions/australian-liturgy-us-emissal-2021/artifacts/publisher-html-4ea52314/artifact.toml). The Directory segment at 54 is part of the Notitiae scan at 53. Rights may differ between the historical work, a modern translation and its digital delivery. Hashes refer to the complete registered object, including when only a few lines were examined. The underlying files of derived witnesses are identified in their linked records.
 
@@ -86,55 +86,58 @@ The [shared owner](../../shared/formularies/pc-s05-nativity-of-the-lord/propers/
 | 85 | [Bellarmine · Explanatio in Psalmos · Vivès I, Paris 1874](../../../../../../../../../sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/artifacts/vol-1-pdf-1c616a30/artifact.toml) | [Source](<https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T22-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf>) | 2026-12-15 | public-domain | 40530866 | `1c616a30b2f93e3699282a4e81c1ae38cce5904e81d668c4051f466f2069d0e3` |
 | 86 | [Bede · Expositio Actuum XIII · PL 92, Paris 1862, Philadelphia copy](../../../../../../../../../sources/works/jacques-paul-migne/patrologia-latina-volume-92/editions/1862-paris/artifacts/dco-philadelphia-7afb4cdb/artifact.toml) | [Source](<https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_092_%28AD_1862%29_Divinity_School_Philadelphia%2C_MLT.pdf>) | 2026-12-16 | public-domain | 46314274 | `7afb4cdb99e23d5a542472f0fcab785391657fb09fa71abbfac6a5548ef463cd` |
 | 87 | [Bede · Commentary on Acts · SermonIndex AI-assisted English](../../../../../../../../../sources/works/bede/expositio-actuum-apostolorum/editions/2026-sermonindex-ai/artifacts/complete-english-9638c87f/artifact.toml) | [Source](<https://www.sermonindex.net/fathers/downloads/the-venerable-bede-commentary-on-acts-english.txt>) | 2026-12-16 | licensed | 186521 | `9638c87f894a2712b716c42b640fd60ce0c9136faf9a5ca1bb83ebd63159fc0c` |
+| 88 | [Bernard · Sermones del tiempo litúrgico · Spanish translation © Inversiones San Juan Diego (Sabbatismus)](../../../../../../../../../sources/works/bernard-of-clairvaux/sermones-de-tempore/editions/2026-sabbatismus-es/artifacts/spanish-3f8a92f0/artifact.toml) | [Bilingual EPUB](<https://www.sabbatismus.com/content/books/sermones-de-tempore-bernardo/sermones-de-tempore-bernardo-bi-es.epub>) · Spanish extraction | 2026-12-16 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 953399 | `3f8a92f00b511fdac2e75ba622182095175615712cc20930f64d50ced835c346` |
+| 89 | [Augustine · LXXXIX §16 · corrected NPNF I.8](../../../../../../../../../sources/works/augustine/enarrationes-in-psalmos/editions/2026-09-05-english-npnf8-ccel-web-2026-09-05/artifacts/checked-psalm-88-16-027c148e/artifact.toml) | Checked transcription from 34 and 73 | 2026-12-16 | public-domain | 2422 | `027c148e0a795a04fcfcaa6fe3bcea37209ebf2df40617ae1b6b4658375b65a0` |
+| 90 | [augustine · enarrationes-in-psalmos · latin-migne-corpus-corporum-wikisource-web-2026-09-05](../../../../../../../../../sources/works/augustine/enarrationes-in-psalmos/editions/latin-migne-corpus-corporum-wikisource-web-2026-09-05/artifacts/wikisource-part-9-latin-text/artifact.toml) | [Source](<https://la.wikisource.org/w/index.php?title=Enarrationes_in_Psalmos_(ed._Migne)/9&action=raw>) | 2026-09-05 | public-domain | 341344 | `b0998a4c48fe83f9cb26f304728b6f7b97d3526913d2d6bfc71d5d0b95183e26` |
 
 ## Holdings search
 
-The counts record the uncapped `commentary-work-index discover` sweep of 16 December 2026 in Vulgate numbering. Each row gives the query as submitted. The two extra Isaiah queries test numbering collisions. The last Psalm 2 query tests an omitted Vulgate verse. Three further queries check the limits of the homilies on Titus and the Gospel exposition. Full verses bound partial-verse searches. The two holdings columns use the separate statuses returned by the tool. All counts are local to a query. An index hit establishes neither an inspected witness nor an opinion of its author.
+The counts record the uncapped `commentary-work-index discover` sweep of 17 December 2026 in Vulgate numbering (`--numbering vulgate --max-results 0 --json`). A separate uncapped comparison used the 41 distinct appointment citations in [the chronology input](chronology-inputs.toml) without expanding partial verses. Six used Hebrew numbering and 35 used Vulgate numbering. The table below reports the whole-verse searches only. Each row gives the query as submitted. The two extra Isaiah queries test numbering collisions. The last Psalm 2 query tests an omitted Vulgate verse. Three further queries check the limits of the homilies on Titus and the Gospel exposition. Full verses bound partial-verse searches. The two holdings columns use the separate statuses returned by the tool. All counts are local to a query. An index hit establishes neither an inspected witness nor an opinion of its author.
 
 | Passage | Work leads | Held | Held in container | Fragments without lead |
 | --- | ---: | ---: | ---: | ---: |
-| Isaiah 9:2,6 | 12 | 6 | 0 | 31 |
+| Isaiah 9:2,6 | 12 | 6 | 0 | 35 |
 | Isaiah 9:1,5 | 12 | 6 | 0 | 8 |
-| Luke 1:33 | 16 | 10 | 0 | 11 |
+| Luke 1:33 | 16 | 10 | 0 | 12 |
 | Isaiah 62:11-12 | 11 | 6 | 0 | 4 |
 | Isaiah 62:1-5 | 11 | 6 | 0 | 4 |
-| Isaiah 9:2-7 | 12 | 6 | 0 | 34 |
-| Isaiah 9:1-6 | 12 | 6 | 0 | 33 |
+| Isaiah 9:2-7 | 12 | 6 | 0 | 39 |
+| Isaiah 9:1-6 | 12 | 6 | 0 | 37 |
 | Isaiah 52:7-10 | 11 | 6 | 0 | 7 |
 | Acts 13:16-17,22-25 | 8 | 4 | 0 | 0 |
 | Titus 2:11-14 | 14 | 8 | 1 | 2 |
 | Titus 3:4-7 | 15 | 8 | 2 | 2 |
-| Hebrews 1:1-6 | 10 | 6 | 0 | 15 |
-| Luke 2:14 | 16 | 10 | 0 | 5 |
+| Hebrews 1:1-6 | 10 | 6 | 0 | 16 |
+| Luke 2:14 | 16 | 10 | 0 | 6 |
 | Luke 2:10-11 | 16 | 10 | 0 | 5 |
 | Luke 2:11 | 16 | 10 | 0 | 5 |
 | Luke 2:15-20 | 16 | 10 | 0 | 2 |
-| Luke 2:1-14 | 16 | 10 | 0 | 17 |
-| Matthew 1:1-25 | 15 | 7 | 2 | 104 |
-| Matthew 1:18-25 | 15 | 7 | 2 | 31 |
-| John 1:1-18 | 17 | 9 | 1 | 173 |
-| John 1:1-5,9-14 | 17 | 9 | 1 | 135 |
-| Zechariah 9:9 | 12 | 5 | 0 | 6 |
+| Luke 2:1-14 | 16 | 10 | 0 | 18 |
+| Matthew 1:1-25 | 15 | 7 | 2 | 115 |
+| Matthew 1:18-25 | 15 | 7 | 2 | 38 |
+| John 1:1-18 | 17 | 9 | 1 | 179 |
+| John 1:1-5,9-14 | 17 | 9 | 1 | 141 |
+| Zechariah 9:9 | 12 | 5 | 0 | 7 |
 | Psalm 92:1 | 13 | 7 | 0 | 52 |
-| Psalm 2:7 | 15 | 9 | 0 | 58 |
-| Psalm 2:1,6,8-11,13 | 15 | 9 | 0 | 75 |
-| Psalm 96:1,6,11-12 | 13 | 6 | 0 | 54 |
-| Psalm 88:4-5,16-17,27,29 | 13 | 7 | 0 | 61 |
-| Psalm 88:2 | 13 | 7 | 0 | 44 |
-| Psalm 95:1-3,11-13 | 12 | 7 | 0 | 63 |
-| Psalm 97:1-6 | 13 | 7 | 0 | 54 |
-| Psalm 97:3 | 13 | 7 | 0 | 52 |
-| Psalm 117:26-27 | 15 | 9 | 0 | 54 |
-| Psalm 117:23 | 15 | 9 | 0 | 48 |
-| Psalm 109:3 | 14 | 9 | 0 | 54 |
-| Psalm 109:1-5,7 | 14 | 9 | 0 | 96 |
-| Psalm 97:1-2 | 13 | 7 | 0 | 52 |
-| Psalm 97:1-4 | 13 | 7 | 0 | 54 |
+| Psalm 2:7 | 15 | 9 | 0 | 60 |
+| Psalm 2:1,6,8-11,13 | 15 | 9 | 0 | 77 |
+| Psalm 96:1,6,11-12 | 13 | 6 | 0 | 55 |
+| Psalm 88:4-5,16-17,27,29 | 13 | 7 | 0 | 64 |
+| Psalm 88:2 | 13 | 7 | 0 | 45 |
+| Psalm 95:1-3,11-13 | 12 | 7 | 0 | 65 |
+| Psalm 97:1-6 | 13 | 7 | 0 | 55 |
+| Psalm 97:3 | 13 | 7 | 0 | 53 |
+| Psalm 117:26-27 | 15 | 9 | 0 | 55 |
+| Psalm 117:23 | 15 | 9 | 0 | 49 |
+| Psalm 109:3 | 14 | 9 | 0 | 56 |
+| Psalm 109:1-5,7 | 14 | 9 | 0 | 101 |
+| Psalm 97:1-2 | 13 | 7 | 0 | 53 |
+| Psalm 97:1-4 | 13 | 7 | 0 | 55 |
 | Psalm 92:1-2 | 13 | 7 | 0 | 52 |
-| Psalm 95:11,13 | 12 | 7 | 0 | 52 |
-| Psalm 95:1-3,8-9,13 | 12 | 7 | 0 | 53 |
-| Psalm 33:2-23 | 14 | 9 | 0 | 78 |
-| Psalm 97:1,4-9 | 13 | 7 | 0 | 52 |
+| Psalm 95:11,13 | 12 | 7 | 0 | 53 |
+| Psalm 95:1-3,8-9,13 | 12 | 7 | 0 | 54 |
+| Psalm 33:2-23 | 14 | 9 | 0 | 83 |
+| Psalm 97:1,4-9 | 13 | 7 | 0 | 53 |
 | Psalm 2:12 | 15 | 9 | 0 | 50 |
 | Titus 3:8 | 15 | 8 | 2 | 2 |
 | Luke 2:20 | 16 | 10 | 0 | 2 |

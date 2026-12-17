@@ -50,28 +50,16 @@ run_id = "594513b0a474d448"
 workflow = "proper-study"
 workflow_version = 22
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
-observation_count = 1
-
-[[stages]]
-stage = "homily-review"
-iteration = 0
-disposition = "PASS"
-run_id = "594513b0a474d448"
-workflow = "proper-study"
-workflow_version = 22
-standing = 0
-accepted_count = 0
-advisory_count = 1
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
-stage = "research-review"
-iteration = 2
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 run_id = "594513b0a474d448"
 workflow = "proper-study"
@@ -82,8 +70,32 @@ advisory_count = 0
 observation_count = 0
 
 [[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "594513b0a474d448"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 3
+disposition = "PASS"
+run_id = "594513b0a474d448"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
 disposition = "PASS"
 run_id = "594513b0a474d448"
 workflow = "proper-study"
@@ -94,7 +106,7 @@ advisory_count = 1
 observation_count = 0
 
 [[stages]]
-stage = "synthesis-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
 run_id = "594513b0a474d448"
@@ -102,34 +114,37 @@ workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 1
+advisory_count = 0
+observation_count = 0
 
 [[advisories]]
-stage = "homily-review"
-id = "HOM-001"
+stage = "research-review"
+id = "RES-FORMULARY-COUNTS"
 severity = "advisory"
-location = "sections/homily-10-spoken.tex:47, first sentence"
-problem = "“Went home” supplies a destination Luke leaves open. The shepherds were watching their flock in 2:8, and both the U.S. Gospel and Challoner say only that they returned in 2:20. The conclusion depends on their praise, so the extra detail is unnecessary."
-required_result = "Keep the return and the praise without specifying a destination. “On their way back the shepherds were praising God.”"
+location = "research/scope.md:9"
+problem = "The phrase “40 loci across all four forms, including the ten for Dawn” conflates the two sides of the comparison. The formulary search counts 40 commentary loci against 43 Mass elements. Elements 23–32 belong to Dawn. Both match lists are indeed empty."
+required_result = "Distinguish the 40 commentary loci from the 43 elements across the four forms, ten of them at Dawn. Retain the negative result for both comparisons."
 
 [[advisories]]
-stage = "study-review"
-id = "STU-PS117-ORDER"
+stage = "research-review"
+id = "RES-HOLDINGS-SNAPSHOT"
 severity = "advisory"
-location = "sections/10-treatment.tex:51"
-problem = "The words “moving back three verses” follow the reference to light in Psalm 117:27a. Verse 23 is three verses before the opening verse 26, but four before verse 27. The Roman Gradual, pp. 45–46, and sections/20-texts.tex:293–297 give the sequence correctly."
-required_result = "Name the verses directly, for example, “After the words about light in verse 27, we return to verse 23 to sing of our wonder at what the Lord has done.”"
+location = "research/witnesses.md:95,107,112–113,115,118"
+problem = "The survey date alone does not distinguish two versions of the index on 17 December. The sealed index includes the additions in 22130e087c for Chrysostom on Matthew III and Augustine on Psalm 109. They explain all five changes in fragments without a lead. All 46 rows still agree on leads and holdings."
+required_result = "Identify the survey as preceding the additional cross-references in 22130e087c, or date a fresh comparison and give the current fragment counts of 2 for Acts 13:16–17,22–25, 7 each for Luke 2:10–11 and 2:11, 22 for Luke 2:1–14 and 181 for John 1:1–18."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-PS88-HEADING"
+severity = "advisory"
+location = "research/scope.md:111"
+problem = "The cited lines of binding 34 contain §§1–2 but exclude the heading “Psalm LXXXIX. [4129]” confirmed on the printed page."
+required_result = "Cite line 43923 for the heading and retain lines 43925–43944 for §§1–2."
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-004"
+id = "SYN-PS117-APPLICATION"
 severity = "advisory"
-location = "sections/synthesis-04-themes.tex:16"
-problem = "The phrase “proclaim God’s justice for all to see” blurs the two actions in Psalm 97:6. In both U.S. Lectionary 15 and Challoner (Psalm 96:6, sections/20-texts.tex:54), the heavens announce justice and the peoples see glory. The distinction helps the reader follow the later comparison of hearing and seeing."
-required_result = "Keep both objects distinct. For example, “The heavens tell of God’s justice, and every nation beholds his glory.”"
-
-[[observations]]
-stage = "synthesis-review"
-location = "research/chronology-table.tex:5–183 and src/common/chronology-passage-table.tex:3–4"
-note = "The 129 generated rows at 11.5-point line spacing exceed a single page even before wrapping, so the shared layout will need attention for a future print edition."
+location = "sections/synthesis-05-commentary.tex:68, in light of lines 58 and 66 and sections/40-mercy-and-works.tex:47"
+problem = "The speaker already knows his enemy is innocent of the new charge. After the builders misjudge the stone, ‘look again at the case’ briefly suggests that the facts need reconsidering. The full study directs the reader back to the man, which keeps the question of speaking in his defense in view."
+required_result = "Make the object of the speaker’s judgment explicit. One possible ending is ‘If the builders could misjudge that stone, I can misjudge the man I am tempted to leave without a defender.’"
