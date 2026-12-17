@@ -38,19 +38,19 @@ state = "complete"
 id = "spanish-story-of-salvation-main-2026-12-17"
 owner = "PROJECT-WORK.md"
 promise = "Rebase the Spanish Scripture reading plan onto main, reconcile the release records and publish the verified result to main."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "integration"
   criterion = "Preserve upstream build changes, refresh the browser products, release bindings and reader indexes, and pass the local release checks."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md", "release/browser-products.json", "release/public-alpha.json", "src/index/documents/readers.json"]
 
   [[deliverables.requirements]]
   id = "delivery"
   criterion = "Fast-forward main and verify the Pages run and the deployed Spanish reader and calendar feeds."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md"]
 

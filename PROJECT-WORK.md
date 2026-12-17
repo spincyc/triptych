@@ -76,14 +76,35 @@ of the home page, catalogue, a comparison and a print page.
 
 <!-- promised-deliverable: spanish-story-of-salvation-main-2026-12-17 -->
 
-The Spanish edition is to reach main by fast-forward after reconciliation
-and release checks. Its source changes were rebased from `58289ae21a` onto
+The Spanish edition was rebased from `58289ae21a` onto
 `243475ed24`, retaining the new Make targets and site builder. Independent
 builds agreed on 3,198 browser files. All 62 upstream product changes
 survived and only `structure/readings/narrative-spine.json` changed against
 the new base. The 151 reader, language, print and calendar tests passed.
-The release checks and verification of the deployed reader and feeds
-remain open.
+
+The release records bind the updated inputs. The reader and corpus
+indexes were regenerated against `4179392691`. The parallel release check
+passed on `e5ca71976f`, including independent Pages verification. The
+budget check measured the same site in an isolated output directory.
+The site was 735.39 MB and its compressed archive was 499.35 MB, leaving
+0.65 MB under the compressed limit. All 88 English calendars matched
+the previous deployment byte for byte.
+
+Main advanced by fast-forward to `e5ca71976f`. The
+[Pages run](https://github.com/spincyc/triptych/actions/runs/50024683552)
+and [repository hygiene](https://github.com/spincyc/triptych/actions/runs/50024683545)
+passed, including all eight print jobs and print verification. Of 7,637
+deployed checksums, 7,634 matched the local build, including all 88
+Spanish calendars. The other three were SVGs that matched the pinned
+Pages digests in `.github/web-figure-digests.json`.
+
+Direct downloads matched the publication manifest, the shared plan,
+the [Spanish reader](https://mystago.gy/es/scripture/index.html), its
+track page, the three volume entry pages, the
+[calendar page](https://mystago.gy/es/scripture/calendars/index.html)
+and twelve feeds, including every 2028 variant. In Chromium at mobile
+width, the first calendar event for each level opened Genesis in Torres
+Amat with 48, 120 and 365 reading choices respectively.
 
 ## La historia de la salvación, 16 December 2026
 
