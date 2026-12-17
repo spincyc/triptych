@@ -29,6 +29,7 @@ if str(ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(ROOT / "scripts"))
 
 import _calendars  # noqa: E402
+import _calendar_ics_es as es  # noqa: E402
 from _site_identity import SITE_NAME, SITE_ORIGIN  # noqa: E402
 
 CALENDARS_DIR = ROOT / "src/sources/calendars"
@@ -38,6 +39,7 @@ MODEL_PATH = ROOT / "src/web/browser/liturgy/assembly-model.js"
 # Current year (2026) plus the next ten full civil years (2027-2036).
 DEFAULT_FIRST_YEAR = 2026
 DEFAULT_LAST_YEAR = 2036
+LANGUAGES = ("en-US", "es-US")
 
 # Deterministic DTSTAMP so identical canonical inputs always emit byte-identical .ics files.
 DETERMINISTIC_DTSTAMP = "20261208T000000Z"
@@ -143,18 +145,21 @@ IMPLIED_1962_COMMEMORATIONS: dict[str, dict[str, Any]] = {
         "med_group": "advent",
         "subjects": [],
         "note": "Privileged commemoration of the Advent feria, made at both Low and Sung Mass (1962 General Rubrics, no. 109e).",
+        "note_es": "Conmemoración privilegiada de la feria de Adviento en la Misa rezada y en la cantada (Rúbricas generales de 1962, n. 109e).",
     },
     "implied:advent-feria-late": {
         "title": "Greater Feria of Advent",
         "med_group": "advent",
         "subjects": [],
         "note": "Privileged commemoration of the Greater Feria of Advent, made at both Low and Sung Mass (1962 General Rubrics, no. 109d–e).",
+        "note_es": "Conmemoración privilegiada de la feria mayor de Adviento en la Misa rezada y en la cantada (Rúbricas generales de 1962, n. 109d–e).",
     },
     "implied:christmas-octave-day": {
         "title": "Octave of the Nativity of the Lord",
         "med_group": "christmas",
         "subjects": ["nativity-of-the-lord"],
         "note": "Privileged commemoration of the Octave of the Nativity, made at both Low and Sung Mass (1962 General Rubrics, no. 109c).",
+        "note_es": "Conmemoración privilegiada de la octava de Navidad en la Misa rezada y en la cantada (Rúbricas generales de 1962, n. 109c).",
     },
 }
 
@@ -190,6 +195,11 @@ class CalendarProfile:
     calname_suffix: str
     territory: tuple[str, ...]
     description: str
+    language: str = "en-US"
+
+    def route(self, year: int) -> str:
+        prefix = "es/" if self.language == "es-US" else ""
+        return f"{prefix}liturgy/calendars/{self.id}-{year}.ics"
 
 
 PUBLISHED_PROFILES: tuple[CalendarProfile, ...] = (
@@ -245,6 +255,14 @@ PUBLISHED_PROFILES: tuple[CalendarProfile, ...] = (
 
 PROFILES_BY_ID: dict[str, CalendarProfile] = {p.id: p for p in PUBLISHED_PROFILES}
 
+
+def profiles_for(language: str = "en-US") -> tuple[CalendarProfile, ...]:
+    if language == "es-US":
+        return tuple(es.profile_in_spanish(p) for p in PUBLISHED_PROFILES)
+    if language != "en-US":
+        raise CalendarIcsError(f"unsupported calendar language: {language}")
+    return PUBLISHED_PROFILES
+
 CALENDAR_RIGHTS_NOTICE = (
     " Computed finding aid for the General Roman Calendar; verify local celebrations against "
     "a competent annual Ordo. Biographical notes are licensed CC BY 4.0 (Triptych); "
@@ -296,8 +314,43 @@ def companion_source_paths(repo_root: Path = ROOT) -> list[str]:
     return paths
 
 
+def _spanish_subjects(base: Path, subjects: dict, links: dict) -> tuple[dict, dict]:
+    """Share subject IDs, sources and feast bindings. Require all translated fields."""
+    translated = {}
+    for path in sorted((base / "subjects").glob("*.yaml")):
+        doc = yaml.load(path.read_text(encoding="utf-8"), Loader=yaml.CSafeLoader)
+        if doc.get("schema") != "triptych-calendar-ics-subjects-es-US/v1":
+            raise CalendarIcsError(f"{path.name}: invalid Spanish subject schema")
+        for sid, fields in doc["subjects"].items():
+            if sid in translated or sid not in subjects:
+                raise CalendarIcsError(f"{path.name}: duplicate or unknown Spanish subject {sid}")
+            if set(fields) != {"title", "dates", "blurb"} or not all(
+                isinstance(s, str) and s.strip() for s in fields.values()
+            ):
+                raise CalendarIcsError(f"{path.name}: incomplete Spanish subject {sid}")
+            if not 30 <= len(fields["blurb"].split()) <= 125 or FORBIDDEN_PROSE_RE.search(fields["blurb"]):
+                raise CalendarIcsError(f"{path.name}: invalid Spanish biography {sid}")
+            translated[sid] = {**subjects[sid], **fields}
+    if translated.keys() != subjects.keys():
+        raise CalendarIcsError(f"missing Spanish subjects: {sorted(subjects.keys() - translated.keys())}")
+    titles = yaml.load((base / "titles.yaml").read_text(encoding="utf-8"), Loader=yaml.CSafeLoader)
+    if titles.pop("schema", None) != "triptych-calendar-ics-titles-es-US/v1":
+        raise CalendarIcsError("invalid Spanish calendar title schema")
+    for cal in ("roman-1962", "postconciliar"):
+        unknown = titles[cal].keys() - links[cal].keys()
+        if unknown:
+            raise CalendarIcsError(f"{cal}: unknown Spanish title keys {sorted(unknown)}")
+        for key, link in links[cal].items():
+            ids = link["subjects"]
+            if len(ids) == 1:
+                titles[cal].setdefault(key, translated[ids[0]]["title"])
+            if ids and not (isinstance(titles[cal].get(key), str) and titles[cal][key].strip()):
+                raise CalendarIcsError(f"{cal}: missing Spanish calendar title {key}")
+    return translated, titles
+
+
 @lru_cache(maxsize=4)
-def load_companions(repo_root: Path = ROOT) -> dict[str, Any]:
+def load_companions(repo_root: Path = ROOT, language: str = "en-US") -> dict[str, Any]:
     """Load calendar-links.yaml, subjects/*.yaml, and meditations/*.yaml."""
     base = repo_root / "src/sources/calendar-ics"
     links_path = base / "calendar-links.yaml"
@@ -312,6 +365,19 @@ def load_companions(repo_root: Path = ROOT) -> dict[str, Any]:
             if sid in subjects:
                 raise CalendarIcsError(f"duplicate subject id '{sid}' in {p.name}")
             subjects[sid] = rec
+
+    titles = {}
+    if language == "es-US":
+        base = base / "es-US"
+        subjects, titles = _spanish_subjects(base, subjects, links)
+        # The site and standalone downloads must reject an unverified selection
+        # even when the operator has not run calendar-ics check separately.
+        errors = []
+        _validate_meditations(repo_root, base, subjects, True, errors)
+        if errors:
+            raise CalendarIcsError("\n".join(errors))
+    elif language != "en-US":
+        raise CalendarIcsError(f"unsupported calendar language: {language}")
 
     meditations: dict[str, dict[str, Any]] = {}
     by_feast_key: dict[str, list[str]] = {}
@@ -338,6 +404,7 @@ def load_companions(repo_root: Path = ROOT) -> dict[str, Any]:
     return {
         "links": links,
         "subjects": subjects,
+        "titles": titles,
         "meditations": meditations,
         "by_feast_key": by_feast_key,
         "by_subject_id": by_subject_id,
@@ -450,7 +517,51 @@ def validate_companions(
     if orphans:
         errors.append(f"orphan subjects not linked in calendar-links.yaml: {orphans[:10]}")
 
-    # Validate meditations/*.yaml
+    # Never substitute the English pool for a missing Spanish quotation.
+    counts = _validate_meditations(repo_root, base, all_subs, verify_verbatim, errors)
+    try:
+        spanish_meds = len(load_companions(repo_root, "es-US")["meditations"])
+    except (CalendarIcsError, KeyError, OSError, yaml.YAMLError) as exc:
+        errors.append(f"es-US: {exc}")
+        spanish_meds = 0
+    return {
+        "ok": not errors,
+        "errors": errors,
+        "spanish_meditations": spanish_meds,
+        "counts": {
+            "subjects": len(all_subs),
+            **counts,
+            "roman_1962_links": len(links.get("roman-1962") or {}),
+            "postconciliar_links": len(links.get("postconciliar") or {}),
+        },
+    }
+
+
+def _spanish_witness(source: Path, relative: str, artifact: dict) -> tuple[str, tuple[str, ...]]:
+    """Bind passages to an identified Spanish text and retain its punctuation and accents."""
+    edition = tomllib.loads((source.parents[2] / "edition.toml").read_text(encoding="utf-8"))
+    data = source.read_bytes()
+    if (edition.get("language") != "es" or artifact.get("edition_id") != edition.get("id")
+            or artifact.get("path") != relative or artifact.get("sha256") != hashlib.sha256(data).hexdigest()
+            or edition.get("work_id") not in es.WORKS):
+        raise CalendarIcsError(f"expected the registered Spanish witness {relative}")
+
+    def reflow(text: str) -> str:
+        return " ".join(re.sub(r"-\s*\n\s*", "", text).split())
+
+    raw = data.decode("utf-8")
+    readings = [reflow(raw)]
+    if edition["work_id"] == "work.luis-de-leon.de-los-nombres-de-cristo":
+        # Onís prints marginal line numbers every fifth line.
+        readings.append(reflow(re.sub(
+            r"^[ \t]*(?:5|10|15|20|25|30)[ \t]+|[ \t]+(?:5|10|15|20|25|30)[ \t]*$",
+            "", raw, flags=re.M,
+        )))
+    return edition["work_id"], tuple(readings)
+
+
+def _validate_meditations(repo_root, base, all_subs, verify_verbatim, errors):
+    spanish = base.name == "es-US"
     all_meds: dict[str, str] = {}
     groups_covered: set[str] = set()
     reusable_groups: dict[str, int] = {}
@@ -458,6 +569,7 @@ def validate_companions(
     author_roles: dict[str, set[str]] = {}
     source_editions: dict[str, set[str]] = {}
     source_cache: dict[Path, tuple[str, str]] = {}
+    witnesses: dict[Path, tuple[str, tuple[str, ...]]] = {}
 
     for p in sorted((base / "meditations").glob("*.yaml")):
         doc = yaml.load(p.read_text(encoding="utf-8"), Loader=yaml.CSafeLoader)
@@ -518,7 +630,7 @@ def validate_companions(
             src_rel = str(rec.get("source_path") or "")
             if src_rel and rec.get("edition"):
                 source_editions.setdefault(src_rel, set()).add(str(rec["edition"]))
-            if not src_rel.startswith("src/sources/works/"):
+            if not src_rel.startswith("src/sources/works/") or ".." in Path(src_rel).parts:
                 errors.append(f"{prefix}: source_path must be under src/sources/works/")
                 continue
             if any(tok in src_rel.lower() for tok in FORBIDDEN_SOURCE_PATH_TOKENS):
@@ -539,7 +651,19 @@ def validate_companions(
                     f"(storage={art.get('storage')}, rights={art.get('rights_status')})"
                 )
                 continue
-            if verify_verbatim:
+            if spanish and verify_verbatim:
+                if src_full not in witnesses:
+                    try:
+                        witnesses[src_full] = _spanish_witness(src_full, src_rel, art)
+                    except (CalendarIcsError, OSError, ValueError) as exc:
+                        errors.append(f"{prefix}: {exc}")
+                        continue
+                work_id, readings = witnesses[src_full]
+                if tuple(rec.get(k) for k in ("author", "work", "author_role")) != es.WORKS[work_id]:
+                    errors.append(f"{prefix}: citation disagrees with {work_id}")
+                if not any(" ".join(text.split()) in reading for reading in readings):
+                    errors.append(f"{prefix}: verbatim mismatch against {src_rel}")
+            elif verify_verbatim:
                 if src_full not in source_cache:
                     raw = src_full.read_text(encoding="utf-8", errors="replace")
                     norm = _normalize_for_match(raw)
@@ -567,17 +691,7 @@ def validate_companions(
         if len(eset) > 1:
             errors.append(f"inconsistent edition strings for {sp}: {sorted(eset)}")
 
-    return {
-        "ok": not errors,
-        "errors": errors,
-        "counts": {
-            "subjects": len(all_subs),
-            "meditations": len(all_meds),
-            "groups_covered": len(groups_covered),
-            "roman_1962_links": len(links.get("roman-1962") or {}),
-            "postconciliar_links": len(links.get("postconciliar") or {}),
-        },
-    }
+    return {"meditations": len(all_meds), "groups_covered": len(groups_covered)}
 
 
 # ------------------------------------------------------- calendar derivation
@@ -982,6 +1096,13 @@ def _subject_heading(subject_ids: list[str], subjects_map: dict[str, dict[str, A
     return "About the Saint:"
 
 
+def _day_url(profile: CalendarProfile, date_iso: str) -> str:
+    url = f"{SITE_ORIGIN}/liturgy/day.html#date={date_iso}&missal={profile.calendar}"
+    if profile.language == "es-US":
+        url += "&bible=torres-amat&orations=es&ordinary-lang=es"
+    return url
+
+
 def _compose_description(
     *,
     profile: CalendarProfile,
@@ -1000,26 +1121,34 @@ def _compose_description(
 ) -> str:
     parts: list[str] = []
 
-    header_bits = [f"Rank: {rank_label} ({role_tag})"]
+    spanish = profile.language == "es-US"
+    if spanish:
+        role = "principal" if role_tag == "Primary" else "secundaria"
+        header_bits = [f"Grado: {es.RANKS[rank_label]} ({role})"]
+    else:
+        header_bits = [f"Rank: {rank_label} ({role_tag})"]
     if season_label:
-        header_bits.append(f"Season: {season_label}")
+        header_bits.append(f"Tiempo: {season_label}" if spanish else f"Season: {season_label}")
     if lectionary:
-        cyc = f"Year {lectionary['sunday']}"
+        cyc = ("Año " if spanish else "Year ") + str(lectionary["sunday"])
         if include_weekday_cycle and lectionary.get("weekday"):
-            cyc += f", Weekday Cycle {lectionary['weekday']}"
-        header_bits.append(f"Lectionary: {cyc}")
+            cyc += (", ciclo ferial " if spanish else ", Weekday Cycle ") + str(lectionary["weekday"])
+        header_bits.append(("Leccionario: " if spanish else "Lectionary: ") + cyc)
     parts.append(" | ".join(header_bits))
 
     if latin_title:
-        parts.append(f"Latin title: {latin_title}")
+        parts.append(("Título latino: " if spanish else "Latin title: ") + latin_title)
     if also_today:
-        parts.append("Also observed today: " + "; ".join(also_today))
+        parts.append(("También hoy: " if spanish else "Also observed today: ") + "; ".join(also_today))
     for note in rubrical_notes:
         parts.append(note)
 
     subjects_map = companions["subjects"]
     if subject_ids:
-        bio_blocks: list[str] = [_subject_heading(subject_ids, subjects_map)]
+        heading = _subject_heading(subject_ids, subjects_map)
+        if spanish:
+            heading = "La celebración:" if heading == "About the Feast:" else "Santoral:"
+        bio_blocks = [heading]
         for sid in subject_ids:
             sub = subjects_map[sid]
             bio_blocks.append(f"{sub['title']} ({sub['dates']}): {sub['blurb']}")
@@ -1027,14 +1156,22 @@ def _compose_description(
         parts.append("\n".join(bio_blocks))
 
     parts.append("")
-    parts.append("Meditation:")
+    parts.append("Meditación:" if spanish else "Meditation:")
     parts.append(meditation["text"].strip())
-    parts.append(_format_citation(meditation))
+    if spanish:
+        parts.append(f"— {meditation['author']}, {meditation['work']}, {meditation['locus']} "
+                     f"({meditation['edition']}, dominio público)")
+    else:
+        parts.append(_format_citation(meditation))
 
     parts.append("")
-    day_url = f"{SITE_ORIGIN}/liturgy/day.html#date={date_iso}&missal={profile.calendar}"
-    parts.append(f"Today's Mass: {day_url}")
-    parts.append("Finding aid for the General Roman Calendar; verify local feasts against an annual Ordo.")
+    day_url = _day_url(profile, date_iso)
+    if spanish:
+        parts.append(f"Liturgia del día: {day_url}")
+        parts.append("Calendario Romano General. Consulten el Ordo local.")
+    else:
+        parts.append(f"Today's Mass: {day_url}")
+        parts.append("Finding aid for the General Roman Calendar; verify local feasts against an annual Ordo.")
     return "\n".join(parts)
 
 
@@ -1046,11 +1183,29 @@ def resolve_span_events(
     repo_root: Path = ROOT,
 ) -> tuple[dict[str, Any], dict[int, list[dict[str, Any]]]]:
     """Resolve all primary and secondary VEVENT records for [first_year, last_year]."""
-    companions = load_companions(repo_root)
+    companions = load_companions(repo_root, profile.language)
+    spanish = profile.language == "es-US"
+
+    uid_prefix = ("es-" if spanish else "") + profile.id
+
+    def tr(en_text: str, es_text: str) -> str:
+        return es_text if spanish else en_text
+
+    def spanish_title(key: str) -> str:
+        titles = companions["titles"][profile.calendar]
+        return titles.get(key) or es.seasonal_title(key, profile)
+
+    def transfer(key: str, title: str, dest: str) -> str:
+        if spanish:
+            return f"{spanish_title(key)} (al {dest})" if dest != "another date" else spanish_title(key)
+        return f"{title} (transferred to {dest})"
+
     links = companions["links"]
     meta, year_docs, derived_by_date = _derive_calendar_span(
         str(Path(repo_root).resolve()), profile.calendar, first_year, last_year
     )
+    if spanish:
+        meta = {**meta, "edition": es.EDITIONS[profile.calendar]}
 
     cal_doc = _calendars.load_document(Path(repo_root) / "src/sources/calendars", profile.calendar, effective=True)
     propers_by_key = {
@@ -1099,10 +1254,15 @@ def resolve_span_events(
                     w_key = w_formulary["key"]
                     p_title, p_latin = _display_title(profile.calendar, w_key, winner["name"], links)
                     primary_notes.append(
-                        "Saturday Mass of Our Lady (Class IV; kept when no feast occurs)."
+                        tr("Saturday Mass of Our Lady (Class IV; kept when no feast occurs).",
+                            "Misa de Santa María en sábado (IV clase), cuando no hay fiesta.")
                     )
                 elif w_key is None:
-                    p_title, rgmr_note = _format_implied_1962_feria(date_iso, winner, links)
+                    if spanish:
+                        borrowed = w_formulary["key"]
+                        p_title, rgmr_note = es.implied_feria(cur, borrowed, spanish_title(borrowed))
+                    else:
+                        p_title, rgmr_note = _format_implied_1962_feria(date_iso, winner, links)
                     p_latin = None
                     if rgmr_note:
                         primary_notes.append(rgmr_note)
@@ -1110,11 +1270,14 @@ def resolve_span_events(
                     p_title, p_latin = _display_title(profile.calendar, w_key, winner["name"], links)
 
                 if winner.get("source") == "arrived":
-                    primary_notes.append("Transferred to this date under the 1962 rubrics.")
+                    primary_notes.append(tr("Transferred to this date under the 1962 rubrics.",
+                        "Celebración trasladada a esta fecha según las rúbricas de 1962."))
                 if w_key == "nativitate-domini-octave":
-                    primary_notes.append("Three Masses are appointed for Christmas Day: Midnight, Dawn, and Daytime.")
+                    primary_notes.append(tr("Three Masses are appointed for Christmas Day: Midnight, Dawn, and Daytime.",
+                        "El día de Navidad hay tres Misas: de la noche, de la aurora y del día."))
                 elif w_key == "commemoratione-omnium-fidelium-defunctorum":
-                    primary_notes.append("Priests are permitted to offer up to three Masses for the faithful departed (Benedict XV, Incruentum altaris).")
+                    primary_notes.append(tr("Priests are permitted to offer up to three Masses for the faithful departed (Benedict XV, Incruentum altaris).",
+                        "Los sacerdotes pueden celebrar hasta tres Misas por los fieles difuntos (Benedicto XV, Incruentum altaris)."))
 
                 p_rank = _rank_label_1962(winner, "Class IV")
                 p_link = cal_links.get(w_key) if w_key else None
@@ -1155,7 +1318,7 @@ def resolve_span_events(
                                 "category": "SECONDARY,COMMEMORATION",
                                 "subjects": list(spec["subjects"]),
                                 "med_group": spec["med_group"],
-                                "notes": [spec["note"]],
+                                "notes": [spec["note_es" if spanish else "note"]],
                             })
                         continue
 
@@ -1166,22 +1329,28 @@ def resolve_span_events(
                         sec_notes: list[str] = []
                         if disp == "attached":
                             sec_notes.append(
-                                "Inseparable mutual commemoration under a single conclusion (1962 General Rubrics, no. 110)."
+                                tr("Inseparable mutual commemoration under a single conclusion (1962 General Rubrics, no. 110).",
+                                    "Conmemoración mutua inseparable bajo una sola conclusión (Rúbricas generales de 1962, n. 110).")
                             )
                         elif lid == "commemoration:greater-litanies":
                             sec_notes.append(
-                                "Privileged commemoration of the Greater Litanies made in the Mass of Saint Mark where no procession is held (1962 General Rubrics, nos. 81, 108–109f)."
+                                tr("Privileged commemoration of the Greater Litanies made in the Mass of Saint Mark where no procession is held (1962 General Rubrics, nos. 81, 108–109f).",
+                                    "Donde no hay procesión, se hace la conmemoración privilegiada de las letanías mayores en la Misa de san Marcos (Rúbricas generales de 1962, nn. 81, 108–109f).")
                             )
                         else:
                             ckind = loser.get("kind") or "ordinary"
                             if ckind == "privileged":
-                                sec_notes.append("Privileged commemoration (made at both Low and Sung Mass).")
+                                sec_notes.append(tr("Privileged commemoration (made at both Low and Sung Mass).",
+                                    "Conmemoración privilegiada en la Misa rezada y en la cantada."))
                             elif branch.get("sungDiffers"):
-                                sec_notes.append("Ordinary commemoration (made at Low Mass; omitted at Sung non-conventual Mass).")
+                                sec_notes.append(tr("Ordinary commemoration (made at Low Mass; omitted at Sung non-conventual Mass).",
+                                    "Conmemoración ordinaria en la Misa rezada. Se omite en la Misa cantada no conventual."))
                             else:
-                                sec_notes.append("Ordinary commemoration.")
+                                sec_notes.append(tr("Ordinary commemoration.",
+                                    "Conmemoración ordinaria."))
                         if l_key in choice_ids or lid in choice_ids:
-                            sec_notes.append("A separate festive Mass may be permitted locally under the 1962 rubrics.")
+                            sec_notes.append(tr("A separate festive Mass may be permitted locally under the 1962 rubrics.",
+                                "Las rúbricas de 1962 permiten en ciertos lugares una Misa festiva aparte."))
                         l_link = cal_links.get(l_key)
                         l_display = re.sub(r"^Commemoration of\s+", "", l_title)
                         if l_display:
@@ -1208,9 +1377,9 @@ def resolve_span_events(
                         })
                     elif disp == "transferred":
                         dest = loser.get("destination") or "another date"
-                        transferred_out.append(f"{l_title} (transferred to {dest})")
+                        transferred_out.append(transfer(l_key, l_title, dest))
                     elif disp == "omitted":
-                        impeded_out.append(l_title)
+                        impeded_out.append(spanish_title(l_key) if spanish else l_title)
 
                 for row in branch.get("readable") or []:
                     rkey = row.get("key") or row.get("id")
@@ -1221,9 +1390,11 @@ def resolve_span_events(
                         )
                         r_link = cal_links.get(rkey)
                         add_note = (
-                            "Mass of the Rogations celebrated where the procession of the Greater Litanies is held (1962 General Rubrics, no. 81)."
+                            tr("Mass of the Rogations celebrated where the procession of the Greater Litanies is held (1962 General Rubrics, no. 81).",
+                                "Donde se celebra la procesión de las letanías mayores, se dice la Misa de rogativas (Rúbricas generales de 1962, n. 81).")
                             if rkey == "rogation-mass"
-                            else "Additional liturgical observance appointed alongside today's principal Mass."
+                            else tr("Additional liturgical observance appointed alongside today's principal Mass.",
+                                "Celebración adicional junto a la Misa principal de hoy.")
                         )
                         secondary_specs.append({
                             "key": rkey,
@@ -1239,11 +1410,12 @@ def resolve_span_events(
                         })
 
                 if branch.get("sungDiffers"):
-                    primary_notes.append("Low Mass retains ordinary commemorations; Sung non-conventual Mass omits them.")
+                    primary_notes.append(tr("Low Mass retains ordinary commemorations; Sung non-conventual Mass omits them.",
+                        "La Misa rezada conserva las conmemoraciones ordinarias. La Misa cantada no conventual las omite."))
                 if transferred_out:
-                    primary_notes.append("Transferred from today: " + "; ".join(transferred_out) + ".")
+                    primary_notes.append(tr("Transferred from today: ", "Traslados de hoy: ") + "; ".join(transferred_out) + ".")
                 if impeded_out:
-                    primary_notes.append("Impeded on this date: " + "; ".join(impeded_out) + ".")
+                    primary_notes.append(tr("Impeded on this date: ", "Celebraciones impedidas: ") + "; ".join(impeded_out) + ".")
 
             else:
                 # postconciliar
@@ -1269,7 +1441,8 @@ def resolve_span_events(
                     p_latin = None
                     p_rank = "Weekday"
                     primary_notes.append(
-                        "Ordinary Time weekday: Mass prayers may be taken from any Ordinary Time Sunday (General Instruction of the Roman Missal, no. 363)."
+                        tr("Ordinary Time weekday: Mass prayers may be taken from any Ordinary Time Sunday (General Instruction of the Roman Missal, no. 363).",
+                            "En esta feria se pueden tomar las oraciones de cualquier domingo del Tiempo Ordinario (Instrucción General del Misal Romano, n. 363).")
                     )
                     p_link = cal_links.get(w_key)
                     p_subjects = list(p_link["subjects"]) if p_link else []
@@ -1296,12 +1469,14 @@ def resolve_span_events(
                     )
                     if season_label == "Ordinary Time" and p_rank == "Weekday":
                         primary_notes.append(
-                            "Ordinary Time weekday: if no optional memorial is kept, Mass prayers may be taken from any Ordinary Time Sunday (General Instruction of the Roman Missal, no. 363)."
+                            tr("Ordinary Time weekday: if no optional memorial is kept, Mass prayers may be taken from any Ordinary Time Sunday (General Instruction of the Roman Missal, no. 363).",
+                                "Si no se celebra una memoria libre, se pueden tomar las oraciones de cualquier domingo del Tiempo Ordinario (Instrucción General del Misal Romano, n. 363).")
                         )
                     is_coinciding_oblig = "2671/98" in str(choice_obj.get("locus") or "")
                     if is_coinciding_oblig:
                         primary_notes.append(
-                            "Two obligatory memorials coincide today; both are observed as optional memorials alongside the weekday (Congregation for Divine Worship, Notification Prot. n. 2671/98/L, 8 December 1998)."
+                            tr("Two obligatory memorials coincide today; both are observed as optional memorials alongside the weekday (Congregation for Divine Worship, Notification Prot. n. 2671/98/L, 8 December 1998).",
+                                "Hoy coinciden dos memorias obligatorias. Ambas se celebran como memorias libres y puede elegirse la feria (Congregación para el Culto Divino, notificación 2671/98/L, 8 de diciembre de 1998).")
                         )
                     p_link = cal_links.get(w_key)
                     p_subjects = list(p_link["subjects"]) if p_link else []
@@ -1311,9 +1486,11 @@ def resolve_span_events(
                         mkey = mem["key"]
                         m_link = cal_links.get(mkey)
                         mem_note = (
-                            "Observed as an optional memorial today because two obligatory memorials coincide (Congregation for Divine Worship, Notification Prot. n. 2671/98/L, 8 December 1998)."
+                            tr("Observed as an optional memorial today because two obligatory memorials coincide (Congregation for Divine Worship, Notification Prot. n. 2671/98/L, 8 December 1998).",
+                                "Al coincidir dos memorias obligatorias, hoy se celebra como memoria libre (Congregación para el Culto Divino, notificación 2671/98/L, 8 de diciembre de 1998).")
                             if is_coinciding_oblig
-                            else "May be celebrated instead of the weekday Mass."
+                            else tr("May be celebrated instead of the weekday Mass.",
+                                "Puede celebrarse en lugar de la Misa ferial.")
                         )
                         secondary_specs.append({
                             "key": mkey,
@@ -1340,13 +1517,17 @@ def resolve_span_events(
                         (propers_by_key.get(w_key) or {}).get("rank") if w_key else None,
                     )
                     if winner.get("source") == "arrived":
-                        primary_notes.append("Transferred to this date under the Universal Norms on the Liturgical Year.")
+                        primary_notes.append(tr("Transferred to this date under the Universal Norms on the Liturgical Year.",
+                            "Celebración trasladada a esta fecha según las Normas universales sobre el año litúrgico."))
                     if w_key == "nativity":
-                        primary_notes.append("Four Masses are appointed for the Nativity of the Lord: Vigil (previous evening), Night, Dawn, and Daytime.")
+                        primary_notes.append(tr("Four Masses are appointed for the Nativity of the Lord: Vigil (previous evening), Night, Dawn, and Daytime.",
+                            "En la Natividad del Señor hay cuatro Misas: vespertina de la vigilia, de la noche, de la aurora y del día."))
                     elif w_key == "advent-december-24":
-                        primary_notes.append("Morning Mass of 24 December; the Vigil Mass of the Nativity of the Lord is celebrated this evening.")
+                        primary_notes.append(tr("Morning Mass of 24 December; the Vigil Mass of the Nativity of the Lord is celebrated this evening.",
+                            "Misa matutina del 24 de diciembre. Por la tarde se celebra la vigilia de la Natividad del Señor."))
                     elif w_key == "commemoration-all-faithful-departed-all-souls":
-                        primary_notes.append("Priests are permitted to offer up to three Masses for the faithful departed (Benedict XV, Incruentum altaris).")
+                        primary_notes.append(tr("Priests are permitted to offer up to three Masses for the faithful departed (Benedict XV, Incruentum altaris).",
+                        "Los sacerdotes pueden celebrar hasta tres Misas por los fieles difuntos (Benedicto XV, Incruentum altaris)."))
                     p_link = cal_links.get(w_key) if w_key else None
                     p_subjects = list(p_link["subjects"]) if p_link else []
                     p_med_group = p_link["meditation_group"] if p_link else default_med_group
@@ -1373,13 +1554,14 @@ def resolve_span_events(
                                 "category": "SECONDARY,REDUCED-MEMORIAL",
                                 "subjects": list(l_link["subjects"]) if l_link else [],
                                 "med_group": l_link["meditation_group"] if l_link else default_med_group,
-                                "notes": ["Memorial reduced in Lent to an optional commemoration by its Collect (General Instruction of the Roman Missal, no. 355a)."],
+                                "notes": [tr("Memorial reduced in Lent to an optional commemoration by its Collect (General Instruction of the Roman Missal, no. 355a).",
+                                    "En Cuaresma, la memoria se reduce a una conmemoración facultativa con la oración colecta (Instrucción General del Misal Romano, n. 355a).")],
                             })
                         elif disp == "transferred":
                             dest = loser.get("destination") or "another date"
-                            transferred_out.append(f"{l_title} (transferred to {dest})")
+                            transferred_out.append(transfer(l_key, l_title, dest))
                         elif disp == "omitted" and l_meta.get("kind") in {"sanctoral", "marian", "christological"}:
-                            impeded_out.append(l_title)
+                            impeded_out.append(spanish_title(l_key) if spanish else l_title)
 
                     for row in branch.get("readable") or []:
                         rkey = row.get("key") or row.get("id")
@@ -1396,14 +1578,29 @@ def resolve_span_events(
                                 "category": "SECONDARY,ADDITIONAL-MASS",
                                 "subjects": list(r_link["subjects"]) if r_link else [],
                                 "med_group": r_link["meditation_group"] if r_link else default_med_group,
-                                "notes": ["Additional liturgical observance appointed alongside today's principal Mass."],
+                                "notes": [tr("Additional liturgical observance appointed alongside today's principal Mass.",
+                                "Celebración adicional junto a la Misa principal de hoy.")],
                             })
 
                     if transferred_out:
-                        primary_notes.append("Transferred from today: " + "; ".join(transferred_out) + ".")
+                        primary_notes.append(tr("Transferred from today: ", "Traslados de hoy: ") + "; ".join(transferred_out) + ".")
                     if impeded_out:
-                        primary_notes.append("Impeded on this date: " + "; ".join(impeded_out) + ".")
+                        primary_notes.append(tr("Impeded on this date: ", "Celebraciones impedidas: ") + "; ".join(impeded_out) + ".")
 
+            if spanish:
+                season_label = es.SEASONS[season_key]
+                if w_key:
+                    p_title = spanish_title(w_key)
+                for spec in secondary_specs:
+                    key = spec.get("lookup_key", spec["key"])
+                    if spec["key"] == "commemoration:greater-litanies":
+                        key = spec["key"]
+                    title = spanish_title(key)
+                    if spec["category"] == "SECONDARY,COMMEMORATION":
+                        title = title.removeprefix("Conmemoración de ")
+                        title = title[0].upper() + title[1:]
+                    spec["title"] = title
+                    spec["summary_prefix"] = es.RANKS[spec["summary_prefix"]]
             also_today = [f"{s['summary_prefix']}: {s['title']}" for s in secondary_specs]
 
             # Primary event
@@ -1418,10 +1615,11 @@ def resolve_span_events(
                 avoid_ids=p_avoid,
             )
             prev_primary_med_id = p_med_id
-            p_slug = re.sub(r"[^a-z0-9-]+", "-", (w_key or p_title).lower()).strip("-")[:60] or "day"
+            uid_key = w_key or ("feria" if spanish else p_title)
+            p_slug = re.sub(r"[^a-z0-9-]+", "-", uid_key.lower()).strip("-")[:60] or "day"
             p_include_wd = (
                 profile.calendar == "postconciliar"
-                and season_label == "Ordinary Time"
+                and season_key == "ordinary-time"
                 and p_rank in PC_WEEKDAY_CYCLE_RANKS
             )
             p_desc = _compose_description(
@@ -1443,10 +1641,10 @@ def resolve_span_events(
                 "date": date_iso,
                 "role": "primary",
                 "key": w_key,
-                "uid": f"{profile.id}-{cur.strftime('%Y%m%d')}-primary-{p_slug}@mystago.gy",
+                "uid": f"{uid_prefix}-{cur.strftime('%Y%m%d')}-primary-{p_slug}@mystago.gy",
                 "summary": p_title,
                 "categories": "PRIMARY,LITURGICAL-DAY",
-                "url": f"{SITE_ORIGIN}/liturgy/day.html#date={date_iso}&missal={profile.calendar}",
+                "url": _day_url(profile, date_iso),
                 "description": p_desc,
                 "subjects": p_subjects,
                 "meditation_id": p_med_id,
@@ -1468,7 +1666,7 @@ def resolve_span_events(
                 s_slug = re.sub(r"[^a-z0-9-]+", "-", sec["key"].lower()).strip("-")[:55] or f"sec-{idx_sec}"
                 s_include_wd = (
                     profile.calendar == "postconciliar"
-                    and season_label == "Ordinary Time"
+                    and season_key == "ordinary-time"
                     and sec["rank"] in PC_WEEKDAY_CYCLE_RANKS
                 )
                 s_desc = _compose_description(
@@ -1481,7 +1679,7 @@ def resolve_span_events(
                     include_weekday_cycle=s_include_wd,
                     latin_title=sec["latin"],
                     also_today=[],
-                    rubrical_notes=[f"Primary celebration today: {p_title}."] + sec["notes"],
+                    rubrical_notes=[tr("Primary celebration today: ", "Celebración principal: ") + p_title + "."] + sec["notes"],
                     subject_ids=sec["subjects"],
                     companions=companions,
                     meditation=s_med,
@@ -1490,15 +1688,18 @@ def resolve_span_events(
                     "date": date_iso,
                     "role": "secondary",
                     "key": sec["key"],
-                    "uid": f"{profile.id}-{cur.strftime('%Y%m%d')}-secondary-{idx_sec}-{s_slug}@mystago.gy",
+                    "uid": f"{uid_prefix}-{cur.strftime('%Y%m%d')}-secondary-{idx_sec}-{s_slug}@mystago.gy",
                     "summary": f"{sec['summary_prefix']}: {sec['title']}",
                     "categories": sec["category"],
-                    "url": f"{SITE_ORIGIN}/liturgy/day.html#date={date_iso}&missal={profile.calendar}",
+                    "url": _day_url(profile, date_iso),
                     "description": s_desc,
                     "subjects": sec["subjects"],
                     "meditation_id": s_med_id,
                 })
 
+            if spanish:
+                for event in day_events:
+                    event["categories"] = es.CATEGORIES[event["categories"]]
             events_by_year[y].extend(day_events)
             cur += timedelta(days=1)
 
@@ -1552,11 +1753,13 @@ def render_ics_bytes(
 ) -> bytes:
     """Serialize events into strict RFC 5545 UTF-8 bytes with CRLF line endings."""
     calname = f"{meta['edition']} — {profile.calname_suffix} ({span_label})"
-    caldesc = profile.description + CALENDAR_RIGHTS_NOTICE
+    spanish = profile.language == "es-US"
+    caldesc = profile.description + (es.RIGHTS if spanish else CALENDAR_RIGHTS_NOTICE)
+    product = "Calendario litúrgico//ES" if spanish else "Liturgical Calendar//EN"
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
-        f"PRODID:-//{SITE_NAME}//Liturgical Calendar//EN",
+        f"PRODID:-//{SITE_NAME}//{product}",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
         "REFRESH-INTERVAL;VALUE=DURATION:P1D",
@@ -1593,12 +1796,13 @@ def site_calendar_routes(
     first_year: int = DEFAULT_FIRST_YEAR,
     last_year: int = DEFAULT_LAST_YEAR,
 ) -> list[str]:
-    """Return every yearly 12-month .ics relative route published under liturgy/calendars/."""
-    routes: list[str] = []
-    for prof in PUBLISHED_PROFILES:
-        for y in range(first_year, last_year + 1):
-            routes.append(f"liturgy/calendars/{prof.id}-{y}.ics")
-    return routes
+    """Yearly downloads and subscriptions in every published language."""
+    return [
+        profile.route(year)
+        for language in LANGUAGES
+        for profile in profiles_for(language)
+        for year in range(first_year, last_year + 1)
+    ]
 
 
 def build_site_calendar_payloads(
@@ -1609,26 +1813,25 @@ def build_site_calendar_payloads(
 ) -> dict[str, dict[str, Any]]:
     """Build every published yearly 12-month .ics payload deterministically."""
     payloads: dict[str, dict[str, Any]] = {}
-    for prof in PUBLISHED_PROFILES:
-        meta, by_year = resolve_span_events(prof, first_year, last_year, repo_root=repo_root)
-        for y in range(first_year, last_year + 1):
-            y_events = by_year[y]
-            y_route = f"liturgy/calendars/{prof.id}-{y}.ics"
-            y_bytes = render_ics_bytes(
-                meta=meta,
-                profile=prof,
-                span_label=str(y),
-                events=y_events,
-                source_url=f"{SITE_ORIGIN}/{y_route}",
-            )
-            payloads[y_route] = {
-                "profile": prof.id,
-                "calendar": prof.calendar,
-                "edition": meta["edition"],
-                "span": str(y),
-                "kind": "yearly",
-                "events": len(y_events),
-                "bytes": y_bytes,
-                "sha256": hashlib.sha256(y_bytes).hexdigest(),
-            }
+    for language in LANGUAGES:
+        for prof in profiles_for(language):
+            meta, by_year = resolve_span_events(prof, first_year, last_year, repo_root=repo_root)
+            for year, events in by_year.items():
+                route = prof.route(year)
+                data = render_ics_bytes(
+                    meta=meta, profile=prof, span_label=str(year), events=events,
+                    source_url=f"{SITE_ORIGIN}/{route}",
+                )
+                if len(data) >= 1_000_000:
+                    raise CalendarIcsError(f"{route} exceeds 1 MB ({len(data)} bytes)")
+                payloads[route] = {
+                    "profile": prof.id,
+                    "calendar": prof.calendar,
+                    "edition": meta["edition"],
+                    "span": str(year),
+                    "kind": "yearly",
+                    "events": len(events),
+                    "bytes": data,
+                    "sha256": hashlib.sha256(data).hexdigest(),
+                }
     return payloads

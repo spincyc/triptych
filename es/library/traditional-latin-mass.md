@@ -2,7 +2,7 @@
 
 [Volver a Liturgia](liturgy.md)
 
-Aquí se estudian el Misal y el Breviario de 1962. Esta Misa se conoce también como *Misa tradicional en latín* o *Forma extraordinaria*. Sigan la genealogía histórica de esta edición y sus comparaciones textuales en Previsto · **[Los libros eucarísticos a lo largo de la historia (Missale Romanum de 1962)](../../history/?view=timeline)**, o suscríbanse a Previsto · [calendarios litúrgicos anuales de 12 meses (.ics, 2026-2036)](../../liturgy/calendars/index.html).
+Aquí se estudian el Misal y el Breviario de 1962. Esta Misa se conoce también como *Misa tradicional en latín* o *Forma extraordinaria*. Sigan la genealogía histórica de esta edición y sus comparaciones textuales en Previsto · **[Los libros eucarísticos a lo largo de la historia (Missale Romanum de 1962)](../../history/?view=timeline)**, o suscríbanse a los [calendarios litúrgicos anuales (.ics, 2026–2036)](../liturgy/calendars/index.html).
 
 [Obras básicas y de referencia](#core-and-reference-works) ·
 [Manuales de los tiempos litúrgicos](#seasonal-handbooks) ·

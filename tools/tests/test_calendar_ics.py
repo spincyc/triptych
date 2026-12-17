@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -42,7 +43,29 @@ class CompanionValidationTests(unittest.TestCase):
         self.assertTrue(report["ok"], f"companion errors: {report['errors'][:10]}")
         self.assertGreaterEqual(report["counts"]["subjects"], 380)
         self.assertGreaterEqual(report["counts"]["meditations"], 350)
+        self.assertGreaterEqual(report["spanish_meditations"], 450)
         self.assertEqual(report["counts"]["groups_covered"], len(ics.VALID_GROUPS))
+
+    def test_spanish_download_rejects_changed_words_and_attribution(self) -> None:
+        relative = Path("src/sources/calendar-ics")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            shutil.copytree(ROOT / relative, root / relative)
+            (root / "src/sources/works").symlink_to(ROOT / "src/sources/works", target_is_directory=True)
+            path = root / relative / "es-US/meditations/04-vida.yaml"
+            original = path.read_text(encoding="utf-8")
+            for changed, error in (
+                (original.replace("text: '", "text: 'Palabras añadidas. ", 1), "verbatim mismatch"),
+                (original.replace("Santa Teresa de Jesús", "San Agustín de Hipona", 1), "citation disagrees"),
+            ):
+                path.write_text(changed, encoding="utf-8")
+                with self.assertRaisesRegex(ics.CalendarIcsError, error):
+                    ics.load_companions(root, "es-US")
+
+    def test_spanish_subjects_require_complete_localization(self) -> None:
+        base = ROOT / "src/sources/calendar-ics/es-US"
+        with self.assertRaisesRegex(ics.CalendarIcsError, "missing Spanish subjects"):
+            ics._spanish_subjects(base, {**ics.load_companions()["subjects"], "new-saint": {}}, {})
 
     def test_companion_source_paths_excludes_readme(self) -> None:
         paths = ics.companion_source_paths(ROOT)
@@ -264,11 +287,69 @@ class CalendarDerivationAndIcsTests(unittest.TestCase):
         self.assertIn("John the Baptist", self._events_on(self.pc_univ_years, "2033-06-23")[0]["summary"])
         self.assertIn("Sacred Heart", self._events_on(self.pc_univ_years, "2033-06-24")[0]["summary"])
 
+    def test_spanish_parity_and_citations_for_every_event(self) -> None:
+        source = ics.load_companions(ROOT, "es-US")
+        english = {
+            "roman-1962": self.r62_years,
+            "postconciliar-universal": self.pc_univ_years,
+            "postconciliar-sunday-transfers": self.pc_sun_years,
+        }
+        uids = set()
+        for profile in ics.profiles_for("es-US"):
+            meta, years = ics.resolve_span_events(profile, 2026, 2036, repo_root=ROOT)
+            previous = None
+            for year, events in years.items():
+                url = f"{ics.SITE_ORIGIN}/es/liturgy/calendars/{profile.id}-{year}.ics"
+                raw = ics.render_ics_bytes(
+                    meta=meta, profile=profile, span_label=str(year), events=events, source_url=url
+                )
+                self.assertLess(len(raw), 1_000_000, url)
+                lines = _unfold_ics(raw)
+                self.assertIn("URL:" + url, lines)
+                self.assertIn("REFRESH-INTERVAL;VALUE=DURATION:P1D", lines)
+                self.assertEqual(lines.count("BEGIN:VEVENT"), len(events))
+                daily = set()
+                for en, es in zip(english[profile.id][year], events, strict=True):
+                    for key in ("date", "role", "key", "subjects"):
+                        self.assertEqual(en[key], es[key])
+                    self.assertTrue(es["uid"].startswith("es-" + profile.id + "-"))
+                    self.assertNotIn(es["uid"], uids)
+                    uids.add(es["uid"])
+                    self.assertEqual(es["url"], en["url"] + "&bible=torres-amat&orations=es&ordinary-lang=es")
+                    self.assertEqual(es["categories"], ics.es.CATEGORIES[en["categories"]])
+                    body = es["description"]
+                    self.assertTrue(body.startswith("Grado: "))
+                    self.assertIn("Liturgia del día: " + es["url"], body)
+                    self.assertNotRegex(body, r"Rank:|Season:|Today's Mass:|Meditation:|About the (Saint|Feast)")
+                    mid = es["meditation_id"]
+                    self.assertNotIn((es["date"], mid), daily)
+                    daily.add((es["date"], mid))
+                    if es["role"] == "primary":
+                        self.assertNotEqual(previous, mid, es["date"])
+                        previous = mid
+                    passage = source["meditations"][mid]
+                    self.assertIn(
+                        f"Meditación:\n{passage['text'].strip()}\n— {passage['author']}, {passage['work']}, "
+                        f"{passage['locus']} ({passage['edition']}, dominio público)", body
+                    )
+            if profile.id == "postconciliar-sunday-transfers":
+                self.assertIn("Ascensión", self._events_on(years, "2026-05-17")[0]["summary"])
+                self.assertIn("Bautismo", self._events_on(years, "2029-01-08")[0]["summary"])
+                self.assertEqual("Lunes después de la Epifanía", self._events_on(years, "2026-01-05")[0]["summary"])
+            if profile.id == "postconciliar-universal":
+                self.assertIn("Ascensión", self._events_on(years, "2026-05-14")[0]["summary"])
+                self.assertIn("Juan Bautista", self._events_on(years, "2033-06-23")[0]["summary"])
+                jan20 = self._events_on(years, "2026-01-20")
+                self.assertIn("Leccionario: Año A, ciclo ferial II", jan20[0]["description"])
+                self.assertIn("Memoria libre: San Fabián", jan20[1]["summary"])
+                self.assertIn("Memoria libre: San Sebastián", jan20[2]["summary"])
+
     def test_rfc5545_serialization_determinism_and_yearly_size_under_1mb(self) -> None:
-        # Verify published site routes are strictly 33 individual 12-month calendars (11 years x 3 profiles)
         routes = ics.site_calendar_routes()
-        self.assertEqual(len(routes), 33)
-        self.assertTrue(all(r.endswith(".ics") and "-2026-2036" not in r for r in routes))
+        self.assertCountEqual(routes, [
+            f"{prefix}liturgy/calendars/{pid}-{year}.ics"
+            for prefix in ("", "es/") for pid in ics.PROFILES_BY_ID for year in range(2026, 2037)
+        ])
         # S12: verify every single-year .ics file stays under Google Calendar's 1 MB limit and carries live refresh headers
         for prof_id, meta, years in (
             ("roman-1962", self.r62_meta, self.r62_years),

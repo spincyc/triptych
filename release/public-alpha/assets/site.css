@@ -1789,6 +1789,7 @@ a.footnote-backref { text-decoration: none; }
 
 /* ---- Compact .ics calendar hubs (liturgy/calendars & scripture/calendars) ---- */
 .ics-year-bar {
+  container-type: inline-size;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1869,7 +1870,7 @@ a.footnote-backref { text-decoration: none; }
   outline: 3px solid var(--focus-ring);
   outline-offset: 2px;
 }
-.ics-year-panel { margin: 0.5rem 0 1.25rem; }
+.ics-year-panel { container-type: inline-size; margin: 0.5rem 0 1.25rem; }
 .ics-year-panel[hidden] { display: none; }
 .ics-year-heading {
   display: flex;
@@ -1938,6 +1939,19 @@ a.footnote-backref { text-decoration: none; }
   font-size: var(--text-sm);
 }
 .ics-notes { margin-top: 1.1rem; }
+
+/* Enlarged text can outgrow the available space before the viewport narrows. */
+@container (max-width: 32rem) {
+  .ics-actions, .ics-actions .ics-size { white-space: normal; }
+  .ics-quarters { grid-template-columns: minmax(0, 1fr); }
+}
+
+@container (max-width: 18rem) {
+  .ics-year-controls { flex-wrap: wrap; width: 100%; column-gap: 4px; }
+  .ics-year-label { flex-basis: 100%; }
+  .ics-year-select { flex: 1 1 0; padding-inline: 0.2rem; }
+  .ics-step-btn { min-width: min(2.25rem, 44px); padding-inline: 0; }
+}
 
 @media (max-width: 48rem) {
   .ics-year-pills { display: none; }

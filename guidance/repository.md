@@ -702,8 +702,10 @@ and no other guidance restates them:
 - The Scripture plan, its track reader, static volumes and reading calendars
   have Spanish counterparts under `es/scripture/` and `es/reading-plans/`.
   Both languages share the plan's identities and schedule. The Spanish
-  editions use the Torres Amat Bible. Other browser apps (`liturgy/`, `catena/`, `history/`, `law/`,
-  `texts/`, `sources/`, `encyclicals/`, the calendars), `docs/`, `LICENSE`
+  editions use the Torres Amat Bible. Annual liturgical calendars and
+  subscriptions have a Spanish counterpart under `es/liturgy/calendars/`.
+  Other browser apps (the rest of `liturgy/`, `catena/`, `history/`, `law/`,
+  `texts/`, `sources/`, `encyclicals/`), `docs/`, `LICENSE`
   and `THIRD_PARTY.md` are not mirrored. A mirror lists them under their
   Spanish names with the planned tag and links the English page. Legal texts
   say in Spanish that the English text governs.

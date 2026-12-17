@@ -106,7 +106,7 @@
         "calendar-rubrics"
       ],
       "stage": "draft",
-      "usage": "calendar-ics {check,day,generate} [--profile ID] [--calendar NAME] [--territory OPT] [--first Y] [--last Y] [--date D] [--out DIR] [--combined] [--json]"
+      "usage": "calendar-ics {check,day,generate} [--language en-US|es-US] [--profile ID] [--calendar NAME] [--territory OPT] [--first Y] [--last Y] [--date D] [--out DIR] [--no-combined] [--json]"
     },
     "calendar-rubrics": {
       "idempotent": true,

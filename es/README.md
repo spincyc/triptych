@@ -22,7 +22,7 @@
 | --- | --- |
 | **[Misal de hoy](../liturgy/day.html#bible=torres-amat&orations=es)** (Previsto · Menús en español) | La Misa del día según el misal que elijan, con la Biblia de Torres Amat para estudiar las lecturas. Se indican las oraciones que no están disponibles en español. |
 | Previsto · [Los propios de la Misa](../liturgy/) | Cualquier Misa, en cualquiera de los dos misales. |
-| Previsto · [Calendarios litúrgicos (.ics)](../liturgy/calendars/index.html) | Calendarios iCalendar anuales de 12 meses (2026-2036) para ambos misales, con fiestas principales y secundarias, biografías de santos y meditaciones diarias, a los que pueden suscribirse. |
+| [Calendarios litúrgicos (.ics)](liturgy/calendars/index.html) | Suscríbanse a los calendarios anuales de ambos misales (2026–2036). Incluyen las celebraciones principales y secundarias, vidas de los santos y pasajes de obras espirituales para meditar cada día. |
 | [La historia de la salvación](scripture/) | De la creación a la nueva Jerusalén en 48, 120 o 365 lecturas. Elijan entre ocho ediciones de la Biblia, entre ellas la de Torres Amat. |
 | [Calendarios de la historia de la salvación (.ics)](scripture/calendars/index.html) | Calendarios anuales (2026–2036) para cada nivel, con el texto de las lecturas de la Biblia de Torres Amat y un enlace al lector. |
 | Previsto · [Catena Omnia](../catena/) | Un capítulo y los comentarios que se conservan sobre él, del más antiguo al más reciente. |

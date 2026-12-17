@@ -28,8 +28,16 @@ and checks now exercise the actual edition and text packs. Focused tests
 covered these changes, with one optional archive replay unavailable.
 The Law reader again preserves paragraph links, including across language
 changes and browser navigation. Its six previously failing URL checks
-passed along with the related tests. Calendar and site verification are
-in progress.
+passed along with the related tests.
+
+The Spanish [calendar sources](src/sources/calendar-ics/README.md)
+cover all 385 subjects and 28 groups. The [independent review](workflows/reviews/spanish-liturgical-calendars-2026-12-17/cold-review.md)
+led to three exclusions and corrections to the feast notices.
+The verified Spanish selections include 197 passages from Augustine,
+154 from Fray Luis de León and 106 from Santa Teresa de Jesús.
+All 116 calendar, language, export and budget tests passed, including
+the comparison of 15,422 events in each language across 33 files.
+The site build and comparison of the existing feeds are pending.
 
 ## Make dependencies and peak memory, 16–17 December 2026
 

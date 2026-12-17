@@ -2559,6 +2559,16 @@ in the United States public domain. The [Spanish Wikisource transcription](https
 differs from the printing. The selections retain the historical text
 without wiki markup.
 
+**Spanish liturgical calendars.** In addition to the Wikisource text of
+Augustine, the calendars quote Fray Luis de León, [*De los nombres de
+Cristo*](src/sources/works/luis-de-leon/de-los-nombres-de-cristo/editions/1914-onis-clasicos-castellanos/edition.toml),
+edited by Federico de Onís (Madrid, 1914, 1917 and 1922), and Santa Teresa
+de Jesús, [*Libro de la vida*](https://archive.org/details/obrasdestateresa01tere_0),
+edited by Silverio de Santa Teresa (Burgos, 1915). The historical Spanish
+texts are in the United States public domain. The repository retains the
+Internet Archive OCR used to check these quotations. Each event identifies
+the work, location and edition of its passage.
+
 Lapide.org, *Comentarios a la Sagrada Escritura*, Spanish commentaries on Genesis, Exodus, Leviticus, Numbers and Deuteronomy. The publisher credits Claude Opus 4.6 (Anthropic), describes Surya OCR of the Vivès print held by the Universidad Autónoma de Nuevo León and reports consulting Latin and English when preparing further languages. The Spanish index warns of possible errors in OCR and translation. The publisher dedicates the source pages to the public domain under CC0 1.0. Triptych extracted the Spanish reading texts from 193 HTML pages. Navigation and contents lists were omitted from the reading texts and whitespace was normalized. [Spanish index](https://lapide.org/index_es.html) · [Edition and dedication](https://github.com/farant/lapide/blob/acc0fb6bf5cf9710b00255d3c22c38eb54ae3b45/README.md) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Salvador Daniel Escobedo Casillas, “San Miguel Arcángel en los comentarios de Cornelio a Lapide,” *Anales de Teología* 22.2 (2020), pp. 327–346. The journal identifies CC BY-NC 4.0. Only remote metadata and page references for the Spanish excerpts from Daniel, Jude and Revelation are retained. [Journal record](https://revistas.ucsc.cl/index.php/analesdeteologia/article/view/1404) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).

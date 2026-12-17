@@ -181,6 +181,10 @@ POSTCONCILIAR_PICTORIAL_GALLERY_ASSET_ROOT = PurePosixPath(
 )
 CALENDAR_ICS_SOURCE_RELATIVE = PurePosixPath("src/sources/calendar-ics/calendar-links.yaml")
 CALENDAR_ICS_PAGE_OUTPUT = "liturgy/calendars/index.html"
+CALENDAR_ICS_PAGES = {
+    tag: _site_languages.language(tag).prefix + CALENDAR_ICS_PAGE_OUTPUT
+    for tag in _calendar_ics.LANGUAGES
+}
 READING_PLAN_ICS_SOURCE_RELATIVE = PurePosixPath("src/sources/reading-plans/narrative-spine.yaml")
 READING_PLAN_ICS_PAGE_OUTPUT = "scripture/calendars/index.html"
 READING_PLAN_ICS_PAGES = {
@@ -480,6 +484,7 @@ FIXED_ARTIFACT_INPUT_PATHS = {
     "tools/calendar-rubrics",
     "tools/reading-plan-ics",
     "scripts/_calendar_ics.py",
+    "scripts/_calendar_ics_es.py",
     "scripts/_reading_plan_ics.py",
     "scripts/_reading_plan_language.py",
     "scripts/_calendars.py",
@@ -570,13 +575,24 @@ def target_language(destination: str) -> str:
     return page_language("", destination)
 
 
+def localized_reader_page(reader: str, tag: str) -> str | None:
+    """The counterpart of a generated calendar or Scripture page outside PAGE_MAP."""
+    if reader == CALENDAR_ICS_PAGE_OUTPUT:
+        return CALENDAR_ICS_PAGES.get(tag)
+    if reader == READING_PLAN_ICS_PAGE_OUTPUT:
+        return READING_PLAN_ICS_PAGES.get(tag)
+    if tag in READING_PLAN_ICS_PAGES and reader in READING_PLAN_BROWSER_PAGES:
+        return _site_languages.language(tag).prefix + reader
+    return None
+
+
 def language_page(destination: str, tag: str) -> str | None:
     """The built chrome page in language `tag` that stands for `destination`, if any."""
-    candidate = _site_languages.language(tag).prefix + _site_chrome.unprefixed(destination)
-    if tag in READING_PLAN_ICS_PAGES and _site_chrome.unprefixed(destination) in (
-        *READING_PLAN_BROWSER_PAGES, READING_PLAN_ICS_PAGE_OUTPUT,
-    ):
-        return candidate
+    reader = _site_chrome.unprefixed(destination)
+    localized = localized_reader_page(reader, tag)
+    if localized:
+        return localized
+    candidate = _site_languages.language(tag).prefix + reader
     return candidate if candidate in set(PAGE_MAP.values()) else None
 
 
@@ -651,17 +667,17 @@ def language_counterpart(source_relative: str, output_relative: str, target, tra
     language, else that language's home page.
     """
     reader = _site_chrome.unprefixed(output_relative.removeprefix("print/"))
-    if target.tag in READING_PLAN_ICS_PAGES:
-        if reader in (*READING_PLAN_BROWSER_PAGES, READING_PLAN_ICS_PAGE_OUTPUT):
-            return target.prefix + reader, False
-        if reader.startswith("reading-plans/narrative-spine-"):
-            # The same tier and period are available in the other language's Bible.
-            counterpart = re.sub(
-                r"-(?:douay-rheims|king-james-version|torres-amat)(?=\.html$|/)",
-                "-douay-rheims" if target.default else "-torres-amat", reader,
-            )
-            prefix = "print/" if output_relative.startswith("print/") else ""
-            return prefix + target.prefix + counterpart, False
+    localized = localized_reader_page(reader, target.tag)
+    if localized:
+        return localized, False
+    if target.tag in READING_PLAN_ICS_PAGES and reader.startswith("reading-plans/narrative-spine-"):
+        # The same tier and period are available in the other language's Bible.
+        counterpart = re.sub(
+            r"-(?:douay-rheims|king-james-version|torres-amat)(?=\.html$|/)",
+            "-douay-rheims" if target.default else "-torres-amat", reader,
+        )
+        prefix = "print/" if output_relative.startswith("print/") else ""
+        return prefix + target.prefix + counterpart, False
     match = PUBLICATION_PAGE_RE.fullmatch(output_relative)
     if match and match.group(2) in (providers if providers is not None else _reader_providers()):
         provider, leaf = match.group(2), match.group(3)
@@ -5886,7 +5902,7 @@ def expected_artifact_files(
     if has_1962_pictorial or has_postconciliar_pictorial:
         expected.add(PICTORIAL_SCRIPT_ASSET)
     if calendar_ics_declared():
-        expected.add(CALENDAR_ICS_PAGE_OUTPUT)
+        expected.update(CALENDAR_ICS_PAGES.values())
         expected.update(_calendar_ics.site_calendar_routes())
     if reading_plan_ics_declared():
         expected.update(READING_PLAN_ICS_PAGES.values())
@@ -6185,11 +6201,10 @@ def source_to_output(
     ):
         destination = POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT
     if destination is None and calendar_ics_declared():
-        if resolved_text in {
-            "liturgy/calendars",
-            CALENDAR_ICS_PAGE_OUTPUT,
-        }:
-            destination = CALENDAR_ICS_PAGE_OUTPUT
+        if resolved_text in CALENDAR_ICS_PAGES.values():
+            destination = resolved_text
+        elif f"{resolved_text}/index.html" in CALENDAR_ICS_PAGES.values():
+            destination = f"{resolved_text}/index.html"
         elif resolved_text in routes.calendars:
             destination = resolved_text
     if destination is None and reading_plan_ics_declared():
@@ -8276,68 +8291,122 @@ def _format_ics_size(byte_count: int) -> str:
     return f"{kb:,} KB"
 
 
+def _ics_subscription(
+    route: str, title: str, year: int, *, spanish: bool, google_safe: bool = True, compact: bool = False
+) -> str:
+    """Both subscription methods must point at the same localized file as the download."""
+    webcal = urlsplit(public_site_url(route))._replace(scheme="webcal").geturl()
+    name = html.escape(f"{title}, {year}")
+    if spanish:
+        app = "Aplicación" if compact else "Aplicación de calendario"
+        app_label = "Suscribirse en la aplicación de calendario a"
+        google_label = "Suscribirse en Google Calendar a"
+    else:
+        app = "App" if compact else "Calendar app"
+        app_label = "Subscribe in calendar app to"
+        google_label = "Subscribe in Google Calendar to"
+    link = f'<a href="{html.escape(webcal)}" aria-label="{app_label} {name}">{app}</a>'
+    if not google_safe:
+        return link + ' <span class="ics-size">(Apple / Outlook · &gt; 1 MB)</span>'
+    google = "https://calendar.google.com/calendar/r?" + urlencode({"cid": webcal})
+    return (f'<a href="{html.escape(google)}" aria-label="{google_label} {name}">'
+            + ("Google" if compact else "Google Calendar") + "</a> · " + link)
+
+
+def _ics_download(
+    route: str, title: str, year: int, size: int, *, spanish: bool, short: str | None = None
+) -> str:
+    name = PurePosixPath(route).name
+    label = ("Descargar" if spanish else "Download") + f" {title}, {year} (.ics)"
+    return (f'<a href="{html.escape(name)}" aria-label="{html.escape(label)}">{html.escape(short or name)}</a> '
+            f'<span class="ics-size">({_format_ics_size(size)})</span>')
+
+
 def render_calendar_ics_page(
     preview: bool,
     authorization: dict,
     payloads: dict[str, dict] | None = None,
+    language: str = "en-US",
 ) -> str:
     if payloads is None:
         payloads = calendar_ics_payloads()
     escape = html.escape
+    output = CALENDAR_ICS_PAGES[language]
+    profiles = _calendar_ics.profiles_for(language)
+    es = language == "es-US"
     first_y = _calendar_ics.DEFAULT_FIRST_YEAR
     last_y = _calendar_ics.DEFAULT_LAST_YEAR
-    webcal_origin = SITE_ORIGIN.replace("https://", "webcal://", 1).replace("http://", "webcal://", 1)
+
+    def tr(english, spanish):
+        return spanish if es else english
+
     blocks = [
-        "# Liturgical Calendars (.ics)",
+        tr("# Liturgical Calendars (.ics)", "# Calendarios litúrgicos (.ics)"),
         "",
-        "Yearly 12-month iCalendar (`.ics`) feeds for the 1962 Roman Missal "
-        "(*Traditional Latin Mass*) and Postconciliar Roman Missal (*Novus Ordo*), "
-        f"covering {first_y}–{last_y}. Each file stays under 1 MB for live subscriptions, "
-        "carrying daily primary and secondary feasts, saint notes, and public-domain meditations. "
-        'See also <a href="../day.html">Today’s Missal</a> and '
-        '<a href="../../scripture/calendars/index.html">The Story of Salvation Calendars (.ics)</a>.',
+        tr(
+            "Yearly iCalendar (`.ics`) feeds for the 1962 Roman Missal "
+            "and the Postconciliar Roman Missal, "
+            f"covering {first_y}–{last_y}. Each file stays under 1 MB for live subscriptions, "
+            "carrying daily primary and secondary feasts, saint notes, and public-domain meditations. "
+            'See also <a href="../day.html">Today’s Missal</a> and '
+            '<a href="../../scripture/calendars/index.html">The Story of Salvation Calendars (.ics)</a>.',
+            f"Elijan un año ({first_y}–{last_y}) y el Misal Romano de 1962 "
+            "o el Misal Romano posconciliar. Cada archivo iCalendar (`.ics`) ocupa menos "
+            "de 1 MB e incluye las celebraciones principales y secundarias, vidas de los santos y "
+            "pasajes para la meditación diaria.\n\n"
+            'Consulten también el <a href="../../../liturgy/day.html#bible=torres-amat&amp;orations=es">'
+            'Misal de hoy</a> (menús en inglés) y los '
+            '<a href="../../scripture/calendars/index.html">calendarios de La historia de la salvación (.ics)</a>.',
+        ),
         "",
-        *_render_ics_year_toolbar(first_y, last_y),
+        *_render_ics_year_toolbar(first_y, last_y, spanish=es),
     ]
 
     for year in range(first_y, last_y + 1):
+        label = tr(f"Liturgical calendars for {year}", f"Calendarios litúrgicos de {year}")
         blocks.extend([
             f'<section class="ics-year-panel" id="year-{year}" data-ics-year="{year}">',
             f'<h2 class="ics-year-heading">{year}</h2>',
-            f'<table class="ics-table" aria-label="Liturgical calendars for {year}">',
-            '<thead><tr><th scope="col">Calendar</th>'
-            + ('<th scope="col">Live subscribe</th>' if not preview else "")
-            + '<th scope="col">Download (.ics)</th></tr></thead><tbody>',
+            f'<table class="ics-table" aria-label="{label}">',
+            '<thead><tr><th scope="col">' + tr("Calendar", "Calendario") + '</th>'
+            + ('' if preview else '<th scope="col">' + tr("Live subscribe", "Suscripción") + '</th>')
+            + '<th scope="col">' + tr("Download", "Descarga") + ' (.ics)</th></tr></thead><tbody>',
         ])
-        for prof in _calendar_ics.PUBLISHED_PROFILES:
-            y_route = f"liturgy/calendars/{prof.id}-{year}.ics"
+        for prof in profiles:
+            y_route = prof.route(year)
             y_item = payloads[y_route]
-            y_name = PurePosixPath(y_route).name
-            y_size = _format_ics_size(len(y_item["bytes"]))
+            download = _ics_download(y_route, prof.label, year, len(y_item["bytes"]), spanish=es)
             sub_cell = ""
             if not preview:
-                webcal_url = f"{webcal_origin}/{y_route}"
-                gcal_url = "https://calendar.google.com/calendar/r?" + urlencode({"cid": webcal_url})
-                lbl = f"{prof.label}, {year}"
-                sub_cell = (
-                    '<td class="ics-actions">'
-                    f'<a href="{escape(gcal_url, quote=True)}" '
-                    f'aria-label="Subscribe in Google Calendar to {escape(lbl, quote=True)}">Google Calendar</a>'
-                    f' · <a href="{escape(webcal_url, quote=True)}" '
-                    f'aria-label="Subscribe in calendar app to {escape(lbl, quote=True)}">Calendar app</a></td>'
-                )
+                links = _ics_subscription(y_route, prof.label, year, spanish=es)
+                sub_cell = f'<td class="ics-actions">{links}</td>'
+            count = f'{y_item["events"]:,} ' + tr("entries", "eventos")
             blocks.append(
                 "<tr>"
                 f'<td><span class="ics-title">{escape(prof.label)}</span>'
-                f'<span class="ics-meta">{escape(prof.description)} · {y_item["events"]:,} entries</span></td>'
-                f"{sub_cell}"
-                f'<td><a href="{escape(y_name, quote=True)}">{escape(y_name)}</a> '
-                f'<span class="ics-size">({y_size})</span></td>'
-                "</tr>"
+                f'<span class="ics-meta">{escape(prof.description)} · {count}</span></td>'
+                f"{sub_cell}<td>{download}</td></tr>"
             )
         blocks.extend(["</tbody></table>", "</section>", ""])
 
     blocks.extend([
+        '<details class="ics-notes"><summary>Suscripción, alcance y derechos de uso</summary>',
+        "<p>En esta vista previa pueden descargar los archivos. Las suscripciones están disponibles "
+        "en el sitio publicado.</p>" if preview else
+        "<p>Elijan <strong>Google Calendar</strong> para suscribirse allí o "
+        "<strong>Aplicación de calendario</strong> para abrir Calendario de Apple, Outlook o Thunderbird. "
+        "También pueden copiar el enlace al archivo <code>.ics</code> y pegarlo en la opción de suscripción "
+        "por URL de su calendario. Las suscripciones se actualizan automáticamente. Cada archivo abarca un "
+        "año civil completo. En diciembre, suscríbanse al año siguiente y conserven los anteriores. "
+        "Los eventos de todo el día dejan libre su horario.</p>",
+        "<p>Estos calendarios se calculan a partir del Calendario Romano General. Para confirmar las fiestas "
+        "propias de su diócesis, comunidad religiosa o parroquia y otros traslados, consulten el "
+        "<em>Ordo</em> anual correspondiente.</p>",
+        "<p>Las notas biográficas de Triptych se ofrecen bajo la licencia CC BY 4.0. Para la meditación "
+        "diaria se citan pasajes de obras de dominio público. Proceden de <em>La ciudad de Dios</em>, "
+        "de san Agustín de Hipona, del <em>Libro de la vida</em>, de santa Teresa de Jesús, y de "
+        "<em>De los nombres de Cristo</em>, de fray Luis de León. Cada pasaje lleva su referencia.</p></details>",
+    ] if es else [
         '<details class="ics-notes"><summary>How to subscribe, scope, and rights</summary>',
         "<p>Select <strong>Google Calendar</strong> to subscribe directly in Google Calendar, "
         "select <strong>Calendar app</strong> (<code>webcal://</code>) for Apple Calendar, "
@@ -8356,11 +8425,11 @@ def render_calendar_ics_page(
         "saints, and spiritual authors remain in the public domain; see the "
         '<a href="../../third-party.html">third-party material notice</a>.</p></details>',
     ])
-    script = relative_link(CALENDAR_ICS_PAGE_OUTPUT, CALENDAR_ICS_SCRIPT_ASSET)
+    script = relative_link(output, CALENDAR_ICS_SCRIPT_ASSET)
     return render_page(
         CALENDAR_ICS_SOURCE_RELATIVE.as_posix(),
         "\n".join(blocks) + "\n",
-        CALENDAR_ICS_PAGE_OUTPUT,
+        output,
         preview,
         authorization,
         body_extra=f'<script src="{script}" defer></script>',
@@ -8390,32 +8459,18 @@ def render_reading_plan_ics_page(
     es = language == "es-US"
     first_y = _reading_plan_ics.DEFAULT_FIRST_YEAR
     last_y = _reading_plan_ics.DEFAULT_LAST_YEAR
-    webcal_origin = SITE_ORIGIN.replace("https://", "webcal://", 1).replace("http://", "webcal://", 1)
     escape = html.escape
 
     def tr(english, spanish):
         return spanish if es else english
 
     def subscription(feed, year, *, compact=False):
-        webcal = f"{webcal_origin}/{feed.route(year)}"
-        name = escape(f"{feed.title}, {year}")
-        app = tr("App", "Aplicación") if compact else tr("Calendar app", "Aplicación de calendario")
-        app_label = tr("Subscribe in calendar app to", "Suscribirse en la aplicación de calendario a")
-        link = f'<a href="{escape(webcal)}" aria-label="{app_label} {name}">{app}</a>'
-        if not feed.google_safe:
-            return link + ' <span class="ics-size">(Apple / Outlook · &gt; 1 MB)</span>'
-        google = "https://calendar.google.com/calendar/r?" + urlencode({"cid": webcal})
-        google_label = tr("Subscribe in Google Calendar to", "Suscribirse en Google Calendar a")
-        return (f'<a href="{escape(google)}" aria-label="{google_label} {name}">'
-                + ("Google" if compact else "Google Calendar") + "</a> · " + link)
+        return _ics_subscription(feed.route(year), feed.title, year, spanish=es,
+                                 google_safe=feed.google_safe, compact=compact)
 
     def download(feed, year, short=None):
         route = feed.route(year)
-        size = _format_ics_size(len(payloads[route]["bytes"]))
-        name = PurePosixPath(route).name
-        label = tr("Download", "Descargar") + f" {feed.title}, {year} (.ics)"
-        return (f'<a href="{escape(name)}" aria-label="{escape(label)}">{escape(short or name)}</a> '
-                f'<span class="ics-size">({size})</span>')
+        return _ics_download(route, feed.title, year, len(payloads[route]["bytes"]), spanish=es, short=short)
 
     def annual_row(feed, year):
         item = payloads[feed.route(year)]
@@ -8441,7 +8496,7 @@ def render_reading_plan_ics_page(
             'Los calendarios incluyen el **texto íntegro de cada lectura en la Biblia de Torres Amat**, '
             'la nota cuando la hay y un enlace al lector. Los pasajes largos se dividen en partes numeradas '
             'para el mismo día. También pueden descargar el calendario diario con solo las citas, notas y enlaces. '
-            'Vean también los <a href="../../../liturgy/calendars/index.html">calendarios litúrgicos en inglés (.ics)</a>.',
+            'Vean también los <a href="../../liturgy/calendars/index.html">calendarios litúrgicos (.ics)</a>.',
         ),
         "",
         *_render_ics_year_toolbar(first_y, last_y, spanish=es),
@@ -10157,14 +10212,12 @@ def _verify_snapshot_contents(
             artifact_path = output / route
             if artifact_path.is_file() and sha256(artifact_path) != item["sha256"]:
                 errors.append(f"{route}: generated .ics feed does not match canonical inputs")
-        ics_page_path = output / CALENDAR_ICS_PAGE_OUTPUT
-        expected_ics_page = render_calendar_ics_page(preview, expected_authorization, expected_ics)
-        if ics_page_path.is_file() and ics_page_path.read_text(
-            encoding="utf-8", errors="replace"
-        ) != expected_ics_page:
-            errors.append(
-                f"{CALENDAR_ICS_PAGE_OUTPUT}: generated calendar page does not match canonical inputs"
-            )
+        for language, route in CALENDAR_ICS_PAGES.items():
+            expected_page = render_calendar_ics_page(preview, expected_authorization, expected_ics, language)
+            if (output / route).is_file() and (output / route).read_text(
+                encoding="utf-8", errors="replace"
+            ) != expected_page:
+                errors.append(f"{route}: generated calendar page does not match canonical inputs")
     if reading_plan_ics_declared():
         expected_rp_ics = reading_plan_ics_payloads()
         for route, item in expected_rp_ics.items():
@@ -10894,10 +10947,8 @@ def _build_site_contents(
         ics_payloads = calendar_ics_payloads()
         for route, item in ics_payloads.items():
             writer.bytes(route, item["bytes"])
-        writer.text(
-            CALENDAR_ICS_PAGE_OUTPUT,
-            render_calendar_ics_page(preview, authorization, ics_payloads),
-        )
+        for language, route in CALENDAR_ICS_PAGES.items():
+            writer.text(route, render_calendar_ics_page(preview, authorization, ics_payloads, language))
     if reading_plan_ics_declared():
         rp_ics_payloads = reading_plan_ics_payloads()
         for route, item in rp_ics_payloads.items():

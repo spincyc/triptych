@@ -16,9 +16,9 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "witnesses"
   criterion = "Use only verbatim Spanish meditations from researched, identified public-domain works, with verifiable citations and no synthesized reflections."
-  status = "open"
+  status = "pass"
   check = "path_exists"
-  evidence = ["src/sources/calendar-ics/README.md", "scripts/_calendar_ics.py", "tools/tests/test_calendar_ics.py"]
+  evidence = ["src/sources/calendar-ics/README.md", "workflows/reviews/spanish-liturgical-calendars-2026-12-17/cold-review.md", "scripts/_calendar_ics.py", "tools/tests/test_calendar_ics.py"]
 
   [[deliverables.requirements]]
   id = "regressions"

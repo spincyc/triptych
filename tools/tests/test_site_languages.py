@@ -14,6 +14,7 @@ import tempfile
 import tomllib
 import unittest
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -655,6 +656,85 @@ class PublisherTest(unittest.TestCase):
                     self.assertNotIn("planned-tag", switch)
                     self.assertIn('href="' + self.tool.relative_link(source, target) + '"', switch)
 
+    def test_liturgical_calendar_links_resolve_in_each_language(self):
+        from unittest import mock
+        site = self.tool
+        # Generated hubs and feeds are independent of the browser's data manifest.
+        with mock.patch.object(site, "web_data_manifest_path", return_value=ROOT / "absent.json"):
+            for language, prefix in (("en-US", ""), ("es-US", "es/")):
+                route = prefix + "liturgy/calendars/index.html"
+                self.assertEqual(site.CALENDAR_ICS_PAGES[language], route)
+                self.assertEqual(site.language_page("liturgy/calendars/index.html", language), route)
+                for catalog in ("README.md", "library/liturgy.md", "library/traditional-latin-mass.md",
+                                "library/novus-ordo-liturgy.md"):
+                    source = prefix + catalog
+                    output = site.PAGE_MAP[source]
+                    link = site.relative_link(output, route)
+                    line, = (row for row in (ROOT / source).read_text().splitlines()
+                             if "liturgy/calendars/index.html" in row)
+                    with self.subTest(source=source):
+                        self.assertIn(f"]({link})", site.rewrite_links(source, output, line, set()))
+                        self.assertNotRegex(line, r"Previsto · \[[Cc]alendarios litúrgicos")
+                source = prefix + "README.md"
+                self.assertEqual(site.source_to_output(source, site.PAGE_MAP[source],
+                                                       "liturgy/calendars/#year=2032", set()),
+                                 "liturgy/calendars/index.html#year=2032")
+                feed = "liturgy/calendars/roman-1962-2026.ics"
+                self.assertEqual(site.source_to_output(source, site.PAGE_MAP[source], feed, set()), feed)
+
+    def test_liturgical_calendar_hubs_switch_and_subscribe_to_localized_feeds(self):
+        from unittest import mock
+        site = self.tool
+        years = range(2026, 2037)
+        profiles = ("roman-1962", "postconciliar-universal", "postconciliar-sunday-transfers")
+        with mock.patch.object(site, "native_print_pages", return_value={"readers": {}}):
+            for lang, prefix, other in (("en-US", "", "es-US"), ("es-US", "es/", "en-US")):
+                routes = {f"{prefix}liturgy/calendars/{profile}-{year}.ics"
+                          for year in years for profile in profiles}
+                feeds = {route: {"events": 489, "bytes": b"x" * 2048} for route in routes}
+                page = site.render_calendar_ics_page(False, {}, feeds, lang)
+                preview = site.render_calendar_ics_page(True, {}, feeds, lang)
+                switch = site.relative_link(site.CALENDAR_ICS_PAGES[lang], site.CALENDAR_ICS_PAGES[other])
+                with self.subTest(language=lang):
+                    for html in (page, preview):
+                        parser = site.LinkParser()
+                        parser.feed(html)
+                        self.assertFalse(parser.duplicate_ids)
+                        self.assertIn(f'<html lang="{lang}">', html)
+                        self.assertIn(f'href="{switch}" hreflang="{other}" lang="{other}"', html)
+                        self.assertIn('href="../../scripture/calendars/index.html"', html)
+                        self.assertIn('href="../../library/liturgy.html"', html)
+                        self.assertIn("data-ics-toolbar hidden", html)
+                        self.assertEqual(html.count('class="ics-year-panel"'), len(years))
+                        self.assertCountEqual(
+                            (url for url in parser.links if url.endswith(".ics") and not urlsplit(url).scheme),
+                            (Path(path).name for path in routes),
+                        )
+                    self.assertNotIn('href="webcal://', preview)
+                    self.assertNotIn('href="https://calendar.google.com/', preview)
+                    self.assertNotIn('class="ics-actions"', preview)
+                    self.assertNotIn('rel="alternate"', preview)
+                    self.assertIn(f'rel="alternate" hreflang="{other}"', page)
+                    live = site.LinkParser()
+                    live.feed(page)
+                    expected = [site.SITE_ORIGIN.replace("https://", "webcal://") + "/" + path for path in routes]
+                    self.assertCountEqual((u for u in live.links if u.startswith("webcal://")), expected)
+                    self.assertCountEqual(
+                        (parse_qs(urlsplit(u).query)["cid"][0] for u in live.links
+                         if u.startswith("https://calendar.google.com/")), expected)
+                    if lang == "es-US":
+                        for text in ("Calendarios litúrgicos", "Año siguiente", "Todos los años", "489 eventos",
+                                     "Misal Romano de 1962", "Misal Romano posconciliar", "menús en inglés",
+                                     "La ciudad de Dios", "Libro de la vida", "De los nombres de Cristo",
+                                     'src="../../../assets/calendar-ics.js" defer'):
+                            self.assertIn(text, page)
+                        self.assertNotIn("Roman Missal", page)
+            data = {feed.route(year): {"events": 120, "bytes": b"ics"}
+                    for feed in site._reading_plan_ics.feeds_by_id("es-US").values() for year in years}
+            plan = site.render_reading_plan_ics_page(False, {}, data, "es-US")
+            self.assertIn('href="../../liturgy/calendars/index.html"', plan)
+            self.assertNotIn("calendarios litúrgicos en inglés", plan)
+
     def test_spanish_scripture_pages_share_controls_assets_and_static_fallbacks(self):
         for name in ("index.html", "track.html"):
             route = "es/scripture/" + name
@@ -670,6 +750,7 @@ class PublisherTest(unittest.TestCase):
             self.assertIn('src="../../scripture/plan-model.js" defer', page)
             self.assertIn('href="../library/scripture.html"', page)
             self.assertIn('href="calendars/index.html"', page)
+            self.assertIn('href="../liturgy/calendars/index.html"', page)
             self.assertIn("section-gold", page)
             self.assertEqual(page.count("<main"), 1)
             self.assertEqual(set(re.findall(r' id="([^"]+)"', original)),
