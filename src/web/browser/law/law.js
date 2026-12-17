@@ -54,8 +54,9 @@
   const fragmentCache = new Map();
   const unitPackLoader = T.createPackLoader(16);
 
-  let currentCanonKey = '';
-  let currentUnitId = '';
+  // Keep the resolved lookup separate from edits still in the input box.
+  // Only an explicit unit link selects a unit, never the first row by default.
+  let currentLookup = {};
   let currentActId = '';
   let currentViewTitle = 'The Code, Canon by Canon';
   let canonToken = 0;
@@ -145,26 +146,46 @@
     bannerEl.textContent = msg;
   }
 
-  function hashPairs(overrides) {
-    const o = overrides || {};
+  function parseHash(hash) {
+    const unit = hash.get('unit') || '';
+    const canon = hash.get('canon') || '';
+    const par = hash.get('par') || '';
+    return {
+      unit: unit,
+      canon: canon && par && !unit ? canon + ' §' + par : canon,
+      q: hash.get('q') || '',
+      line: hash.get('line') || '',
+      act: hash.get('act') || hash.get('station') || '',
+      lang: hash.get('lang') || 'bilingual'
+    };
+  }
+
+  function hashPairs(lookup) {
     const pairs = [];
-    const canonVal = 'canon' in o ? o.canon : '';
-    const unitVal = 'unit' in o ? o.unit : '';
-    const queryVal = 'q' in o ? o.q : '';
-    const lineVal = 'line' in o ? o.line : (lineSelect.value || '');
-    const actVal = 'act' in o ? o.act : currentActId;
-    const langVal = 'lang' in o ? o.lang : (langSelect.value || 'bilingual');
-    if (canonVal) pairs.push(['canon', canonVal]);
-    if (unitVal) pairs.push(['unit', unitVal]);
-    if (queryVal) pairs.push(['q', queryVal]);
-    if (lineVal) pairs.push(['line', lineVal]);
-    if (actVal) pairs.push(['act', actVal]);
-    if (langVal && langVal !== 'bilingual') pairs.push(['lang', langVal]);
+    const entry = lookup.entry;
+    const line = 'line' in lookup ? lookup.line : (entry && entry.line) || lineSelect.value;
+    if (entry && !lookup.unit && entry.asked_item) {
+      // The item belongs in the citation grammar, alongside its paragraph.
+      pairs.push(['canon', C.citationOf({
+        canon: entry.canon, paragraph: entry.asked, item: entry.asked_item
+      })]);
+    } else if (entry) {
+      pairs.push(['canon', entry.canon]);
+      if (lookup.unit) pairs.push(['unit', lookup.unit]);
+      else if (entry.asked) pairs.push(['par', entry.asked]);
+    } else if (lookup.canon) {
+      pairs.push(['canon', lookup.canon]);
+    } else if (lookup.q) {
+      pairs.push(['q', lookup.q]);
+    }
+    if (line) pairs.push(['line', line]);
+    if (currentActId) pairs.push(['act', currentActId]);
+    if (langSelect.value && langSelect.value !== 'bilingual') pairs.push(['lang', langSelect.value]);
     return pairs;
   }
 
-  function syncHash(overrides, replace) {
-    const pairs = hashPairs(overrides);
+  function syncHash(replace) {
+    const pairs = hashPairs(currentLookup);
     if (replace) T.replaceHash(pairs);
     else T.writeHash(pairs);
   }
@@ -205,11 +226,8 @@
         renderScopeSummary();
         renderTimeline();
         if (structureLoaded) renderStructure();
-        syncHash({
-          canon: currentCanonKey ? citationInput.value.trim() : '',
-          unit: currentUnitId,
-          line: nextLine
-        }, false);
+        currentLookup.line = nextLine;
+        syncHash(false);
       });
       scopeSummaryEl.appendChild(card);
     });
@@ -217,8 +235,7 @@
   }
 
   function renderLanding() {
-    currentCanonKey = '';
-    currentUnitId = '';
+    currentLookup = {};
     currentViewTitle = 'The Code, Canon by Canon';
     T.clear(canonMain);
     canonMain.setAttribute('aria-busy', 'false');
@@ -325,18 +342,8 @@
   async function openCanon(entry, options) {
     const opts = options || {};
     const token = ++canonToken;
-    currentCanonKey = entry.key;
-    const focusUnit = opts.unitId || (entry.rows[0] && entry.rows[0].unit) || '';
-    currentUnitId = focusUnit;
-
-    if (opts.updateHash !== false) {
-      syncHash({
-        canon: entry.canon,
-        unit: opts.unitId || '',
-        q: '',
-        line: entry.line || lineSelect.value
-      }, Boolean(opts.replace));
-    }
+    currentLookup = { entry: entry, unit: opts.unitId };
+    if (opts.updateHash !== false) syncHash(opts.replace);
 
     canonMain.setAttribute('aria-busy', 'true');
     T.clear(canonMain);
@@ -364,7 +371,7 @@
       box.appendChild(T.el('p', null, 'Could not load ' + C.canonCitation(entry.canon) + ': ' + (error.message || error)));
       const retry = T.el('button', 'link-button', 'Retry loading this canon');
       retry.type = 'button';
-      retry.addEventListener('click', function () { openCanon(entry, { replace: true }); });
+      retry.addEventListener('click', function () { openCanon(entry, { unitId: opts.unitId, replace: true }); });
       box.appendChild(retry);
       canonMain.appendChild(box);
     }
@@ -449,8 +456,8 @@
       perm.href = '#unit=' + encodeURIComponent(para.unit) + '&line=' + encodeURIComponent(vm.line);
       perm.addEventListener('click', function (ev) {
         ev.preventDefault();
-        currentUnitId = para.unit;
-        syncHash({ canon: vm.canon, unit: para.unit, q: '', line: vm.line }, false);
+        currentLookup = { entry: currentLookup.entry, unit: para.unit };
+        syncHash(false);
         announce('Address updated to ' + para.unit);
       });
       h3.appendChild(perm);
@@ -665,7 +672,7 @@
     const query = String(rawQuery || '').trim();
     if (!query) {
       renderLanding();
-      if (opts.push) syncHash({ canon: '', unit: '', q: '' }, false);
+      if (opts.push) syncHash(false);
       return;
     }
 
@@ -703,14 +710,11 @@
 
       canonMain.setAttribute('aria-busy', 'false');
       T.clear(canonMain);
+      currentLookup = resolved.kind === 'search' ? { q: query } : { canon: query };
+      if (opts.updateHash !== false) syncHash(opts.replace);
 
       if (resolved.kind === 'citation-multiple') {
-        currentCanonKey = '';
-        currentUnitId = '';
         currentViewTitle = 'Disambiguate ' + query;
-        if (opts.updateHash !== false) {
-          syncHash({ canon: query, unit: '', q: '', line: lineSelect.value }, Boolean(opts.replace));
-        }
         canonMain.appendChild(T.el('h2', 'panel-title',
           resolved.entries.length + ' canons match "' + query + '"'));
         const distinctBodies = new Set(resolved.entries.map(function (e) { return e.line; })).size;
@@ -743,11 +747,6 @@
       }
 
       if (resolved.kind === 'citation-missing' || resolved.kind === 'citation-invalid') {
-        currentCanonKey = '';
-        currentUnitId = '';
-        if (opts.updateHash !== false) {
-          syncHash({ canon: query, unit: '', q: '', line: lineSelect.value }, Boolean(opts.replace));
-        }
         const box = T.el('div', 'lookup-missing lookup-none');
         box.appendChild(T.el('h2', 'panel-title', 'No exact match for "' + query + '"'));
         box.appendChild(T.el('p', null, resolved.reason));
@@ -764,12 +763,7 @@
       }
 
       if (resolved.kind === 'search') {
-        currentCanonKey = '';
-        currentUnitId = '';
         currentViewTitle = 'Search: ' + query;
-        if (opts.updateHash !== false) {
-          syncHash({ canon: '', unit: '', q: query, line: lineSelect.value }, Boolean(opts.replace));
-        }
         renderSearchResults(query, resolved.hits);
       }
     } catch (error) {
@@ -1003,13 +997,7 @@
     const token = ++stationToken;
     currentActId = actId;
     renderTimeline();
-    if (opts.push) {
-      syncHash({
-        canon: currentCanonKey ? citationInput.value.trim() : '',
-        unit: currentUnitId,
-        act: actId
-      }, false);
-    }
+    if (opts.push) syncHash(false);
 
     stationAside.hidden = false;
     T.clear(stationAside);
@@ -1048,11 +1036,7 @@
       currentActId = '';
       stationAside.hidden = true;
       renderTimeline();
-      syncHash({
-        canon: currentCanonKey ? citationInput.value.trim() : '',
-        unit: currentUnitId,
-        act: ''
-      }, false);
+      syncHash(false);
     });
     head.appendChild(closeBtn);
     stationAside.appendChild(head);
@@ -1303,42 +1287,35 @@
    * --------------------------------------------------------------------- */
 
   async function applyHash(params) {
-    const hash = params || T.readHash();
-    const lineParam = hash.get('line') || '';
-    const langParam = hash.get('lang') || 'bilingual';
-    const actParam = hash.get('act') || hash.get('station') || '';
-    const unitParam = hash.get('unit') || '';
-    const canonParam = hash.get('canon') || '';
-    const queryParam = hash.get('q') || '';
-
-    lineSelect.value = lineParam;
+    const wanted = parseHash(params || T.readHash());
+    lineSelect.value = wanted.line;
     if (lineSelect.selectedIndex < 0) lineSelect.value = '';
-    langSelect.value = langParam;
+    langSelect.value = wanted.lang;
     if (langSelect.selectedIndex < 0) langSelect.value = 'bilingual';
 
     renderScopeSummary();
     renderTimeline();
     if (structureLoaded) renderStructure();
 
-    if (actParam) {
-      openStation(actParam, { push: false, scroll: false });
+    if (wanted.act) {
+      openStation(wanted.act, { push: false, scroll: false });
     } else if (currentActId) {
       currentActId = '';
       stationAside.hidden = true;
       renderTimeline();
     }
 
-    if (unitParam) {
-      citationInput.value = canonParam || unitParam;
-      await openUnitById(unitParam, { replace: true, updateHash: false, focus: false });
-    } else if (canonParam) {
-      citationInput.value = canonParam;
+    if (wanted.unit) {
+      citationInput.value = wanted.canon || wanted.unit;
+      await openUnitById(wanted.unit, { replace: true, updateHash: false, focus: false });
+    } else if (wanted.canon) {
+      citationInput.value = wanted.canon;
       modeSelect.value = 'auto';
-      await runLookup(canonParam, { replace: true, updateHash: false });
-    } else if (queryParam) {
-      citationInput.value = queryParam;
+      await runLookup(wanted.canon, { replace: true, updateHash: false });
+    } else if (wanted.q) {
+      citationInput.value = wanted.q;
       modeSelect.value = 'search';
-      await runLookup(queryParam, { replace: true, updateHash: false });
+      await runLookup(wanted.q, { replace: true, updateHash: false });
     } else {
       citationInput.value = '';
       renderLanding();
@@ -1418,17 +1395,20 @@
       if (citationInput.value.trim()) {
         runLookup(citationInput.value, { push: true });
       } else {
-        syncHash({ canon: '', unit: '', q: '', line: lineSelect.value }, false);
+        currentLookup = {};
+        syncHash(false);
       }
     });
 
     langSelect.addEventListener('change', function () {
-      if (currentUnitId) {
-        openUnitById(currentUnitId, { replace: true, focus: false });
-      } else if (citationInput.value.trim()) {
-        runLookup(citationInput.value, { replace: true });
+      if (currentLookup.unit) {
+        openUnitById(currentLookup.unit, { replace: true, focus: false });
+      } else if (currentLookup.entry) {
+        openCanon(currentLookup.entry, { replace: true, focus: false });
+      } else if (currentLookup.q || currentLookup.canon) {
+        runLookup(currentLookup.q || currentLookup.canon, { replace: true });
       } else {
-        syncHash({ canon: '', unit: '', q: '' }, true);
+        syncHash(true);
       }
     });
 

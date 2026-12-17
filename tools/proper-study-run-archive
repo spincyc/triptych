@@ -107,10 +107,12 @@ REPO_ANCESTOR_OPERATION = (
 )
 ELIDED_HOME_POLICY = "elided-home-path-in-result-strings-v1"
 ELIDED_HOME_PLACEHOLDER = "<elided-home-path>"
+ELIDED_HOME_ROOTS = ("home", "Users")
+ELIDED_HOME_EXAMPLES = ", ".join(f"/{root}/…/..." for root in ELIDED_HOME_ROOTS)
 ELIDED_HOME_OPERATION = (
-    "replace each whole path token whose user directory is already elided (/home/…/..., "
-    "/Users/…/...) with <elided-home-path> in any retained result string, keeping no part "
-    "of the subpath"
+    "replace each whole path token whose user directory is already elided "
+    f"({ELIDED_HOME_EXAMPLES}) with <elided-home-path> in any retained result string, "
+    "keeping no part of the subpath"
 )
 HOME_RELATIVE_POLICY = "home-relative-path-in-result-strings-v1"
 HOME_RELATIVE_PLACEHOLDER = "<home-relative-path>"
@@ -165,15 +167,16 @@ INTERVENTION_HOME_RELATIVE_OPERATION = (
 )
 INTERVENTION_ELIDED_HOME_POLICY = "elided-home-path-in-intervention-text-v1"
 INTERVENTION_ELIDED_HOME_OPERATION = (
-    "replace each whole path token whose user directory is already elided (/home/…/..., "
-    "/Users/…/...) with <elided-home-path> in an intervention's text string, keeping no "
-    "part of the subpath"
+    "replace each whole path token whose user directory is already elided "
+    f"({ELIDED_HOME_EXAMPLES}) with <elided-home-path> in an intervention's text string, "
+    "keeping no part of the subpath"
 )
 # A home-relative token: ~/ and everything up to the next delimiter.
 HOME_RELATIVE_PATH = re.compile(r"(?<![\w./\\~])~/[^\s\"'`<>()[\]{},;|\\]*")
-# A home path whose user segment is already an ellipsis: /home/…/x, /Users/.../x.
+# The username must already be an ellipsis or three periods.
 ELIDED_HOME_PATH = re.compile(
-    r"(?<![\w./\\~])/+(?:home|Users)/(?:\u2026|\.\.\.)(?:/[^\s\"'`<>()[\]{},;|\\]*)?"
+    rf"(?<![\w./\\~])/+(?:{'|'.join(ELIDED_HOME_ROOTS)})/"
+    r"(?:\u2026|\.\.\.)(?:/[^\s\"'`<>()[\]{},;|\\]*)?"
     r"(?=$|[\s\"'`<>()[\]{},;|\\])")
 OPERATION_HANDLE =re.compile(r"\baggregate\s+session\s*[0-9]+\b", re.I)
 HTTP_URL = re.compile(r"https?://[^\s<>\"'`]+", re.I)
@@ -182,11 +185,11 @@ HTTP_URL = re.compile(r"https?://[^\s<>\"'`]+", re.I)
 PLACEHOLDER_PATH = re.compile(r"<[A-Za-z_][A-Za-z0-9_-]*(?: [A-Za-z0-9_-]+)*>/[^\s<>\"'`]*")
 # An HTML/XML closing tag such as </em>, </a>, or </span> quoted in web-review
 # findings is markup, not a POSIX root path; any slash inside the tag (such as
-# </home/user>) still fails the path scan.
+# </tmp/user>) still fails the path scan.
 HTML_CLOSING_TAG = re.compile(r"</[A-Za-z][A-Za-z0-9:-]*>")
 # A bare top-level system directory name such as /home or /tmp, quoted in a
 # hygiene report ("no /home or /tmp string appears"), names no host detail;
-# any subpath (/home/user, /tmp/x, /home/), a longer name (/tmpfoo) or a
+# any subpath (/tmp/x, /tmp/), a longer name (/tmpfoo) or a
 # suffix (/tmp.d) still fails the path scan.
 BARE_SYSTEM_ROOT = re.compile(
     r"(?<![\w./\\*])/(?:bin|boot|dev|etc|home|lib|lib32|lib64|media|mnt|opt|proc"
@@ -205,7 +208,7 @@ URL_LANGUAGE_SEGMENT = re.compile(r"(?<![\w./\\*])/[a-z]{2}/(?![\w/\\*-]|\.[\w/]
 # A word hyphenated across a line break in a quoted transcription, as in
 # "spon-/sam" or "de-/sponsationis", marks the break with "-/" between letters;
 # the fragment after it is one bare word, like a bare system root. A further
-# separator ("x-/home/user"), a dot or digits after it still fail the path scan.
+# separator ("x-/tmp/user"), a dot or digits after it still fail the path scan.
 TRANSCRIPTION_LINE_BREAK = re.compile(r"(?<=[^\W\d_])-/(?=[^\W\d_]+(?![\w/.\\-]))")
 # A numbered citation sub-item joined by a slash to another number or range,
 # such as 16(c)/59-60 in "NUALC 5/16(c)/59-60", is a citation, not a POSIX
@@ -218,7 +221,7 @@ CITATION_SUBITEM_SLASH = re.compile(
 # A transliterated word ending with an apostrophe (such as Hebrew hu') joined
 # directly by slashes to alphabetic gloss words (hu'/autos, hu'/autos/Ipse) is
 # comparative philological prose, not a POSIX root path; single-quoted tokens
-# ('hu'/autos), system root subpaths (hu'/home/user, hu'/tmp/x), digits,
+# ('hu'/autos), system root subpaths (hu'/tmp/x), digits,
 # hyphens, extensions (hu'/autos/file.txt), single-letter segments, and
 # path-prefixed forms still fail the path scan.
 APOSTROPHE_WORD_SLASH = re.compile(
@@ -237,7 +240,7 @@ APOSTROPHE_WORD_SLASH = re.compile(
 # of an image URL, so neither is a root; the system-root guard still holds.
 # An ellipsis before a slash elides a repository path's head, as in
 # "…/pc-s01-first-sunday-of-advent-year-b/main.tex", so it joins them too;
-# an elision that leaves a system root standing ("…/home/user/x") still refuses.
+# an elision that leaves a system root standing ("…/tmp/user/x") still refuses.
 FILESYSTEM_PATH = re.compile(
     r"(?<![\w./\\*\u2026}])(?!/+full/(?:max|full|\^?!?\d*,\d*|pct:[\d.]+)/!?\d+(?:\.\d+)?"
     r"/(?:default|color|gray|bitonal)\.[a-z0-9]+(?=$|[\s\"'`<>()[\]{},;|?&#]))"
@@ -793,7 +796,7 @@ def redact_repository_ancestor_tree(value, pointer: str, ancestors: list[str],
 
 
 def redact_elided_home(value: str) -> tuple[str, int]:
-    """Replace each whole elided-home path token (/home/…/...) outside source URLs."""
+    """Replace each whole elided-home path token outside source URLs."""
     pieces, count, start = [], 0, 0
     for match in HTTP_URL.finditer(value):
         text, changed = ELIDED_HOME_PATH.subn(ELIDED_HOME_PLACEHOLDER,
@@ -1429,7 +1432,7 @@ def main(argv: list[str] | None = None) -> int:
             "records every changed JSON pointer under the intervention policies' own names;\n"
             "residual paths still refuse.\n\n"
             "--redact-elided-home-paths is a ninth opt-in: each whole path token whose\n"
-            "user directory is already elided (/home/…/..., /Users/.../...) in retained\n"
+            f"user directory is already elided ({ELIDED_HOME_EXAMPLES}) in retained\n"
             "result strings becomes <elided-home-path>, keeping no part of the subpath;\n"
             "a named user directory still refuses. Receipt schema 9 records every\n"
             "changed JSON pointer without recording the replaced paths.\n\n"
@@ -1499,7 +1502,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--redact-elided-home-paths", action="store_true",
         help="replace each whole path token whose user directory is already elided "
-        "(/home/…/...) with <elided-home-path> in retained result strings; record per-policy "
+        f"({ELIDED_HOME_EXAMPLES}) with <elided-home-path> in retained result strings; record per-policy "
         "JSON pointers and hashes",
     )
     parser.add_argument(

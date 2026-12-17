@@ -82,7 +82,7 @@ class OutputConfinementTests(unittest.TestCase):
             output, sentinel = self.symlinked_output(room, "propers")
             with self.assertRaisesRegex(ValueError, "propers output path is a symlink"):
                 self.propers.run_structure(
-                    argparse.Namespace(out=str(output), root="not-read")
+                    argparse.Namespace(out=str(output), root="not-read", check=False)
                 )
             self.assertTrue(sentinel.is_file())
 

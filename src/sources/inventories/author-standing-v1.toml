@@ -1227,9 +1227,9 @@ notes = "Distinct from Anselm of Laon, whom the commentary aliases name, and fro
 # `standing` and tools/tests/test_author_standing.py reported four registered
 # liturgical commentaries with no row; these rows give the three persons. The
 # fourth, the Commentary on the Proper Prayers of Advent, is the work of the
-# United States Conference of Catholic Bishops, a body and not a person; this
-# file has no row for an institution, and that case awaits the maintainer's
-# decision. The web pages were fetched whole with curl on 2026-12-10 and read
+# United States Conference of Catholic Bishops. Its corporate attribution
+# was added on 2026-12-17.
+# The web pages were fetched whole with curl on 2026-12-10 and read
 # locally. The two books were fetched the same day from their artifacts'
 # source URLs, matched to the artifacts' SHA-256, and their title pages read
 # on page images.
@@ -1323,3 +1323,62 @@ standing = "ecclesiastical-writer"
 standing_basis = "The Catholic Encyclopedia ('Caius Marius Victorinus', 1912) identifies Caius Marius Victorinus (born in Africa about 300; public teacher of rhetoric in Rome; publicly converted to Christianity before 361 as recounted by St. Augustine; retired under Julian's 362 edict) as a fourth-century Nicene Catholic theologian who wrote anti-Arian treatises (Adversus Arium, De Homoousio Recipiendo), hymns on the Trinity, and Latin commentaries on Galatians, Ephesians, and Philippians."
 basis_sources = ["https://www.newadvent.org/cathen/15414b.htm"]
 confession = "Catholic"
+
+# Published lane authors added 2026-12-17. The Holy See biography and
+# the complete FDLC Christmas booklet were retrieved directly. The booklet
+# matched the registered SHA-256. The bylines were read on pp. 3 and 6.
+# The Wisdom attribution follows the library's work record and its review
+# in commentary/acquisitions/2026-12-03-wisdom-catalogues.json (chavero, hor).
+
+[[persons]]
+id = "john-paul-ii"
+namespaces = ["john-paul-ii"]
+name = "John Paul II"
+names = ["John Paul II", "Pope John Paul II", "Saint John Paul II", "St John Paul II"]
+died = "2 April 2005"
+standing = "saint"
+standing_basis = "The Holy See’s biographical profile records that Pope Francis canonized John Paul II on 27 April 2014."
+basis_sources = ["https://www.vatican.va/content/john-paul-ii/en/biografia/documents/hf_jp-ii_spe_20190722_biografia.html"]
+confession = "Catholic"
+
+[[persons]]
+id = "karen-kane"
+name = "Karen Kane"
+names = ["Karen Kane"]
+died = "not stated in the cited source"
+standing = "ecclesiastical-writer"
+standing_basis = "The Federation of Diocesan Liturgical Commissions credits Karen Kane, Director of Worship for the Archdiocese of Cincinnati, with the reflection on the Collect for the Baptism of the Lord in its 2012–2013 Christmas booklet, p. 6."
+basis_sources = ["artifact.federation-of-diocesan-liturgical-commissions.mystagogical-reflections.2012-2013-collects.collect-mystogogy-christmas"]
+confession = "Catholic"
+
+[[persons]]
+id = "leon-strieder"
+name = "Leon Strieder"
+names = ["Leon Strieder", "Rev. Leon Strieder"]
+died = "not stated in the cited source"
+standing = "ecclesiastical-writer"
+standing_basis = "The Federation of Diocesan Liturgical Commissions credits Rev. Leon Strieder of St. Mary’s Seminary, Houston, and the Diocese of Austin with the reflection on the Holy Family Collect in its 2012–2013 Christmas booklet, p. 3."
+basis_sources = ["artifact.federation-of-diocesan-liturgical-commissions.mystagogical-reflections.2012-2013-collects.collect-mystogogy-christmas"]
+confession = "Catholic"
+
+[[persons]]
+id = "john-of-varzy"
+name = "John of Varzy"
+names = ["John of Varzy"]
+died = "not established by the cited records"
+standing = "ecclesiastical-writer"
+standing_basis = "Aleksander Horowski, Collectanea Franciscana 86 (2016), p. 467, §4, identifies John of Varzy as the Dominican commentator on Wisdom whose text appears in Quaracchi VI."
+basis_sources = ["work.bonaventure.commentarius-in-librum-sapientiae", "https://www.academia.edu/30380913/Opere_autentiche_e_spurie_edite_inedite_e_mal_edite_di_san_Bonaventura_da_Bagnoregio_bilancio_e_prospettive_in_Collectanea_Franciscana_86_2016_461_544"]
+confession = "Catholic"
+
+[[persons.work_attributions]]
+work_id = "work.bonaventure.commentarius-in-librum-sapientiae"
+basis = "Quaracchi VI (1893) printed the commentary under Bonaventure. Monti (1986, p. 390) favored John over William of Alton. Horowski (2016, p. 467, §4) assigns the printed text to John. Bonaventure’s separately attested ten-pecia postil remains unidentified."
+source = "https://www.academia.edu/30380913/Opere_autentiche_e_spurie_edite_inedite_e_mal_edite_di_san_Bonaventura_da_Bagnoregio_bilancio_e_prospettive_in_Collectanea_Franciscana_86_2016_461_544"
+
+# Corporate attribution, 2026-12-17. The conference's page names no
+# individual writer. This entry covers only the identified commentary.
+[[corporate_authors]]
+work_id = "work.united-states-conference-of-catholic-bishops.commentary-on-the-proper-prayers-of-advent"
+name = "United States Conference of Catholic Bishops"
+source = "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/advent/commentary-on-advent-proper-prayers"

@@ -68,7 +68,7 @@ HISTORY_VIEW_HASH_KEYS = {
 RECOGNISED_HASH_KEYS = {
   "catena/catena.js": ["bible", "book", "chapter", "verses", "voice"],
   "history/history.js": sorted({key for keys in HISTORY_VIEW_HASH_KEYS.values() for key in keys}),
-  "law/law.js": ["act", "canon", "line", "par", "unit"],
+  "law/law.js": ["act", "canon", "lang", "line", "par", "q", "station", "unit"],
   "liturgy/day.js": [
     "bible", "date", "form", "mass", "missal", "orations", "ordinary", "ordinary-lang",
     "rubrics", "why",
@@ -90,7 +90,7 @@ WRITTEN_HASH_KEYS = {
   "catena/catena.js": [["book", "chapter", "bible", "voice", "verses"]],
   "history/history.js": [["station", "unit"], ["station", "unit"],
                          ["family", "q", "record"], ["family", "q"]],
-  "law/law.js": [["canon", "par", "line", "act"]],
+  "law/law.js": [],
   "liturgy/liturgy.js": [["missal", "type", "mass", "bible", "orations"]],
   "sources/sources.js": [
     ["edition", "passage", "native"],
@@ -103,6 +103,7 @@ WRITTEN_HASH_KEYS = {
 
 COMPUTED_HASH_WRITERS = {
   "history/history.js": ["timelinePairs(current)", "timelinePairs(state)"],
+  "law/law.js": ["pairs"],
   "liturgy/day.js": ["pairs"],
   "scripture/track.js": ["hashPairs()"],
   # texts.js moved its literal into `const pairs` when the mainline
@@ -115,9 +116,8 @@ COMPUTED_HASH_WRITERS = {
 # Read as input, never written back out. This is the repository's rule about
 # legacy spellings, and the half that matters is the "never written" half.
 LEGACY_INPUT_ONLY_ALIASES = {
-  # `#unit=<id>` is how another page hands the Code a base unit; the Code
-  # answers in citations, so it writes `canon`/`par`/`line` and never `unit`.
-  "law/law.js": ["unit"],
+  # History shares station ids with Law, which calls them acts in its URLs.
+  "law/law.js": ["station"],
   # The Propers reader accepts the candidate spellings of the three semantic
   # selections and strips them from the hash the moment it navigates.
   "liturgy/propers-reader.js": [
@@ -443,11 +443,13 @@ const PROBES = {
         replaceState(state, title, url) { replaced.push(url); }
       }
     }, request.bindings || {});
+    if (request.file === 'law/law.js') bindings.C = require(path.join(BROWSER, 'law/code-model.js'));
     const names = request.extract || [];
     const api = new Function('scope', 'with (scope) {\n' +
       names.map((name) => extractFunction(text, name)).join('\n') +
       '\nreturn { ' + names.join(', ') + ' };\n}')(permissiveScope(bindings));
-    const returned = api[request.call].apply(null, request.args || []);
+    const args = request.hashArgument ? [core.T.readHash()] : request.args || [];
+    const returned = api[request.call].apply(null, args);
     return {
       returned: returned === undefined ? null : JSON.parse(JSON.stringify(returned)),
       hash: core.location.hash,
@@ -546,6 +548,23 @@ def probe(**request) -> dict:
 
 def text_of(relative: str) -> str:
   return (BROWSER / relative).read_text(encoding="utf-8")
+
+
+def read_law_hash(fragment: str) -> dict:
+  return probe(
+    probe="replay", file="law/law.js", extract=["parseHash"], call="parseHash",
+    hash=fragment, hashArgument=True,
+  )["returned"]
+
+
+def write_law_hash(lookup: dict, *, line="", act="", lang="bilingual") -> str:
+  return probe(
+    probe="replay", file="law/law.js", extract=["hashPairs", "syncHash"], call="syncHash",
+    bindings={
+      "currentLookup": lookup, "currentActId": act,
+      "lineSelect": {"value": line}, "langSelect": {"value": lang},
+    },
+  )["hash"]
 
 
 # The receivers a page gives a parsed hash. `T.params` and the several spellings
@@ -747,15 +766,41 @@ class CanonicalHashFormTest(unittest.TestCase):
       "#author=augustinus&language=la&readable=1&find=de%20ciuitate",
     )
 
-  def test_the_code_writes_a_citation_and_the_act_but_never_the_unit(self):
-    answer = probe(
-      probe="replay", file="law/law.js", extract=["writeState"], call="writeState",
-      bindings={
-        "opened": {"canon": "1095", "asked": "2", "line": "latin"},
-        "openedStation": "act-1983",
-      },
-    )
-    self.assertEqual(answer["hash"], "#canon=1095&par=2&line=latin&act=act-1983")
+  def test_the_code_retains_the_cited_paragraph_when_opening_an_act(self):
+    entry = {"canon": "1095", "asked": "2", "line": "latin",
+             "rows": [{"unit": "can-1095-1"}, {"unit": "can-1095-2"}]}
+    fragment = write_law_hash({"entry": entry}, act="act-1983")
+    self.assertEqual(fragment, "#canon=1095&par=2&line=latin&act=act-1983")
+    self.assertEqual(read_law_hash(fragment), {
+      "canon": "1095 §2", "line": "latin", "act": "act-1983", "unit": "",
+      "q": "", "lang": "bilingual",
+    })
+    self.assertEqual(write_law_hash({"entry": entry}), "#canon=1095&par=2&line=latin")
+    self.assertEqual(write_law_hash({}, act="act-1983"), "#act=act-1983")
+
+  def test_the_code_keeps_item_and_classical_citations_intact(self):
+    for entry, citation in (
+      ({"canon": "2319", "asked": "1", "asked_item": "2"}, "c. 2319 §1, 2°"),
+      ({"canon": "D. 1 c. 1"}, "D. 1 c. 1"),
+    ):
+      with self.subTest(citation=citation):
+        fragment = write_law_hash({"entry": entry})
+        self.assertEqual(read_law_hash(fragment)["canon"], citation)
+        self.assertNotIn("unit=", fragment)
+
+  def test_the_code_keeps_an_explicit_unit_permalink_precise(self):
+    entry = {"canon": "1095", "asked": "2", "line": "latin"}
+    fragment = write_law_hash({"entry": entry, "unit": "can-1095-2"}, lang="english")
+    self.assertEqual(fragment, "#canon=1095&unit=can-1095-2&line=latin&lang=english")
+    self.assertEqual(read_law_hash(fragment)["unit"], "can-1095-2")
+
+  def test_the_code_retains_search_text_and_language_with_an_act(self):
+    fragment = write_law_hash({"q": "Mitis Iudex"}, line="latin", act="act-1983", lang="latin")
+    self.assertEqual(fragment, "#q=Mitis%20Iudex&line=latin&act=act-1983&lang=latin")
+    self.assertEqual(read_law_hash(fragment), {
+      "q": "Mitis Iudex", "line": "latin", "act": "act-1983", "lang": "latin",
+      "canon": "", "unit": "",
+    })
 
   def test_the_propers_page_drops_the_orations_key_at_its_default(self):
     base = {
@@ -1006,24 +1051,15 @@ class LegacyAliasTest(unittest.TestCase):
   """Legacy spellings are read and never written. Both halves are asserted."""
 
   def test_the_code_accepts_a_unit_id_as_input(self):
-    answer = probe(
-      probe="replay", file="law/law.js", extract=["fromHash"], call="fromHash",
-      hash="#unit=can-1095-2&line=latin",
-    )
-    self.assertEqual(answer["returned"]["unit"], "can-1095-2")
-    self.assertEqual(answer["returned"]["line"], "latin")
+    wanted = read_law_hash("#unit=can-1095-2&line=latin")
+    self.assertEqual(wanted["unit"], "can-1095-2")
+    self.assertEqual(wanted["line"], "latin")
 
-  def test_the_code_never_writes_a_unit_back_out(self):
-    for opened in (
-      {"canon": "1095", "asked": "2", "line": "latin"},
-      None,
-    ):
-      with self.subTest(opened=opened):
-        answer = probe(
-          probe="replay", file="law/law.js", extract=["writeState"], call="writeState",
-          bindings={"opened": opened, "openedStation": None},
-        )
-        self.assertNotIn("unit=", answer["hash"])
+  def test_the_code_reads_station_but_always_writes_act(self):
+    wanted = read_law_hash("#station=act-1983")
+    self.assertEqual(wanted["act"], "act-1983")
+    self.assertEqual(write_law_hash({}, act=wanted["act"]), "#act=act-1983")
+    self.assertEqual(read_law_hash("#station=old&act=new")["act"], "new")
 
   def test_every_recorded_input_only_alias_is_read_and_none_is_written(self):
     for relative, aliases in sorted(LEGACY_INPUT_ONLY_ALIASES.items()):

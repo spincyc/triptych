@@ -7,6 +7,30 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-17.
 
+## Spanish liturgical calendars and release checks, 17 December 2026
+
+<!-- promised-deliverable: spanish-liturgical-calendars-2026-12-17 -->
+
+Extend the Spanish calendar pages, subscriptions and event content to
+all three liturgical profiles for 2026–2036. Preserve the English feeds
+and the shared precedence rules. Repair the reported regression failures
+and raise the compressed Pages budget from 500 to 600 MB. The Spanish
+meditations must be passages from identified works with citations and
+verbatim checks. No newly composed reflections or translations through
+the English excerpts are admissible.
+
+The security fixture now exercises the writer's symlink refusal. Archive
+redaction examples use the same home roots as the pattern. The author
+registry distinguishes John of Varzy's Wisdom commentary and a corporate
+Advent commentary from personal standing. It covers 18 of 18 liturgical
+commentaries and all 53 published lane authors. Source-reader examples
+and checks now exercise the actual edition and text packs. Focused tests
+covered these changes, with one optional archive replay unavailable.
+The Law reader again preserves paragraph links, including across language
+changes and browser navigation. Its six previously failing URL checks
+passed along with the related tests. Calendar and site verification are
+in progress.
+
 ## Make dependencies and peak memory, 16–17 December 2026
 
 <!-- promised-deliverable: build-graph-performance-2026-12-16 -->

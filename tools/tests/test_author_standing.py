@@ -43,6 +43,13 @@ class TrackedRegistryTests(unittest.TestCase):
         self.assertEqual(registry.for_work("work.remigius-of-auxerre.commentarius-in-genesim")["id"], "haimo-of-auxerre")
         self.assertEqual(registry.for_work("work.remigius-of-auxerre.expositio-super-genesim")["id"], "remigius-of-auxerre")
 
+    def test_the_wisdom_postil_has_its_own_author_in_bonaventures_volume(self) -> None:
+        registry = _standing.Registry(ROOT)
+        postil = registry.for_work("work.bonaventure.commentarius-in-librum-sapientiae")
+        self.assertIs(postil, registry.for_name("John of Varzy"))
+        self.assertEqual(postil["standing"], "ecclesiastical-writer")
+        self.assertEqual(registry.for_work("work.bonaventure.opera-omnia-quaracchi")["id"], "bonaventure")
+
     def test_the_recorded_censures(self) -> None:
         registry = _standing.Registry(ROOT)
         self.assertEqual(registry.by_id["amalarius-of-metz"]["censures"][0]["year"], "838")
@@ -88,6 +95,36 @@ class SandboxRegistryTests(unittest.TestCase):
 
     def test_a_well_formed_row_validates(self) -> None:
         self.assertEqual(self.errors(self.ROW), [])
+
+    def test_a_corporate_credit_covers_only_the_named_work_and_confers_no_standing(self) -> None:
+        for title in ("advent", "lent"):
+            work = self.root / _standing.WORKS_RELATIVE / "conference" / title
+            work.mkdir(parents=True)
+            (work / "work.toml").write_text(
+                f'id = "work.conference.{title}"\nresponsible = "Conference"\n'
+                'work_type = "liturgical-commentary"\n', encoding="utf-8",
+            )
+        credit = """\
+            [[corporate_authors]]
+            work_id = "work.conference.advent"
+            name = "Conference"
+            source = "https://example.org/advent"
+            """
+        self.assertEqual(self.errors(self.ROW + credit), [])
+        report = _standing.report(self.root)
+        self.assertEqual(report["uncovered"]["liturgical_commentaries"], ["work.conference.lent"])
+        self.assertEqual(report["totals"]["persons"], 1)
+        registry = _standing.Registry(self.root)
+        self.assertIsNone(registry.for_name("Conference"))
+        self.assertIsNone(registry.for_work("work.conference.advent"))
+        for invalid in (
+            credit + credit,
+            credit.replace("Conference", "Publisher"),
+            credit.replace("https://", "http://"),
+            credit + 'standing = "saint"\n',
+        ):
+            with self.subTest(invalid=invalid):
+                self.assertTrue(self.errors(self.ROW + invalid))
 
     def test_work_specific_attribution_requires_the_responsible_person(self) -> None:
         owner = "work.rupert-of-deutz.de-divinis-officiis"

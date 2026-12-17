@@ -1753,32 +1753,32 @@ EXAMPLES = {
         Example(
             "tools/source-reader check",
             (
-                "10944 works, 14301 editions, 10917 artifacts, 9612 passages; 4137 readable here.",
-                "  passages the rights records withhold: 5475",
+                "11557 works, 15997 editions, 16609 artifacts, 113743 passages; 105591 readable here.",
+                "  passages the rights records withhold: 8152",
                 "  every one of them listed with its reason: yes",
                 "  the page's own derivation, replayed: src/web/browser/sources/reader-model.js",
             ),
         ),
         Example(
-            "tools/source-reader check --rights licensed",
+            "tools/source-reader check --strict --json",
             (
-                "... 4 more lines",
+                "{\"artifacts\":16609,\"editions\":15997,\"library_errors\":[],\"passages\":113743,\"readable\":105591,\"replayed\":\"src/web/browser/sources/reader-model.js\",\"status\":\"ok\",\"v\":1,\"withheld\":8152,\"works\":11557}",
             ),
-            "the licensed artifacts alone: each readable one must carry its acknowledgement",
+            "require a valid library and report the full rights check in JSON",
         ),
     ),
     "list": (
         Example(
             "tools/source-reader list --author 'Augustine of Hippo'",
             (
-                "Augustine of Hippo       Confessiones                                   1896       la         0/1  edition.augustine-of-hippo.confessiones.1896-knoll-csel-33",
-                "... 43 more lines",
+                "Augustine of Hippo       Adnotationes in Iob                            2026-12-16 es          --  edition.augustine.adnotationes-in-iob.2026-12-16-spanish-bac-augustinus-it",
+                "... 143 more lines",
             ),
         ),
         Example(
             "tools/source-reader list --language grc --sort date",
             (
-                "... 31 more lines",
+                "... 218 more lines",
             ),
             "the Greek editions, earliest first",
         ),
@@ -1794,7 +1794,7 @@ EXAMPLES = {
         Example(
             "tools/source-reader show --edition edition.augustine.de-civitate-dei.dods-1871",
             (
-                "... 54 more lines",
+                "... 78 more lines",
             ),
         ),
     ),
@@ -1802,18 +1802,35 @@ EXAMPLES = {
         Example(
             "tools/source-reader structure --out .scratch/example-sources",
             (
-                "10944 works, 14301 editions, 10917 artifacts, 9612 passages; 4137 readable here.",
-                "  -> .scratch/example-sources/structure/sources (18439 files)",
+                "11557 works, 15997 editions, 16609 artifacts, 113743 passages; 105591 readable here.",
+                "  -> .scratch/example-sources/structure/sources (861 files)",
             ),
             "WRITES. --out here is untracked; the default is the unsealed browser-data working tree",
         ),
         Example(
             "tools/source-reader structure --check --out .scratch/example-sources",
             (
-                "10944 works, 14301 editions, 10917 artifacts, 9612 passages; 4137 readable here.",
-                "  .scratch/example-sources/structure/sources is current (18439 files)",
+                "11557 works, 15997 editions, 16609 artifacts, 113743 passages; 105591 readable here.",
+                "  .scratch/example-sources/structure/sources is current (861 files)",
             ),
             "writes nothing; compares the unsealed working projection with a full source replay",
+        ),
+    ),
+    "index": (
+        Example(
+            "tools/source-reader index --check",
+            (
+                "11557 works, 15997 editions, 16609 artifacts, 113743 passages; 105591 readable here.",
+                "  <repo>/src/index/sources/index.json is current (826 files)",
+            ),
+            "check the tracked discovery index without writing",
+        ),
+        Example(
+            "tools/source-reader index --check --strict --json",
+            (
+                "{\"artifacts\":16609,\"current\":\"<repo>/src/index/sources/index.json\",\"editions\":15997,\"files\":826,\"passages\":113743,\"readable\":105591,\"status\":\"ok\",\"v\":1,\"works\":11557}",
+            ),
+            "require a valid source library and report the check in JSON",
         ),
     ),
 }
@@ -1888,8 +1905,7 @@ def main(argv: list[str] | None = None, *, cached_source_packs: dict[str, Path] 
 
     with_examples(
         sub.add_parser("index", help="write or check the tracked compact discovery index", parents=[shared]),
-        (Example("source-reader index --check --json", (),
-                 "replay discovery metadata without writing; counts follow the current corpus"),),
+        EXAMPLES["index"],
     )
 
     return run_verb_cli(

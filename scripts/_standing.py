@@ -50,7 +50,7 @@ STANDINGS = (
     "non-catholic",
 )
 
-TOP_FIELDS = {"schema", "record_type", "audited_on", "persons"}
+TOP_FIELDS = {"schema", "record_type", "audited_on", "persons", "corporate_authors"}
 PERSON_FIELDS = {
     "id",
     "namespaces",
@@ -260,6 +260,38 @@ def validate(root: Path = ROOT) -> list[str]:
         prior = seen_namespaces.get(work_id.split(".")[1])
         if prior is None or prior == pid:
             errors.append(f"{label} attribution for {work_id} must correct a different registered namespace")
+    # A corporate byline covers one commentary. It cannot supply personal
+    # standing to a contributor, to a lane, or to other works by the publisher.
+    bodies = data.get("corporate_authors", [])
+    if not isinstance(bodies, list):
+        errors.append(f"{where}: corporate_authors must be an array of tables")
+        bodies = []
+    credited = set()
+    for ordinal, row in enumerate(bodies, start=1):
+        label = f"{where}: corporate_authors[{ordinal}]"
+        if not isinstance(row, dict) or set(row) != {"name", "work_id", "source"}:
+            errors.append(f"{label} requires only name, work_id and source")
+            continue
+        name, work_id, source = row["name"], row["work_id"], row["source"]
+        if not isinstance(source, str) or not URL.fullmatch(source):
+            errors.append(f"{label} requires an HTTPS source")
+        if not isinstance(name, str) or not name.strip() or fold(name) in seen_names:
+            errors.append(f"{label} must name a body distinct from any registered person")
+        if not isinstance(work_id, str) or not re.fullmatch(r"work\.[a-z0-9-]+\.[a-z0-9-]+", work_id):
+            errors.append(f"{label} requires a work id")
+            continue
+        if work_id in credited or work_id.split(".")[1] in seen_namespaces or work_id in attributions:
+            errors.append(f"{label} conflicts with a prior attribution for {work_id}")
+        credited.add(work_id)
+        path = works.joinpath(*work_id.split(".")[1:], "work.toml")
+        try:
+            record = tomllib.loads(path.read_text(encoding="utf-8"))
+        except (OSError, tomllib.TOMLDecodeError) as exc:
+            errors.append(f"{label} cannot read {work_id}: {exc}")
+            continue
+        if (record.get("id") != work_id or record.get("work_type") != "liturgical-commentary"
+                or record.get("responsible") != name):
+            errors.append(f"{label} must match the responsible body of a liturgical commentary")
     return sorted(set(errors))
 
 
@@ -299,16 +331,16 @@ class Registry:
         return self.by_name.get(fold(name))
 
 
-def _liturgical_commentary_namespaces(root: Path) -> dict[str, str]:
-    """Namespace -> work id, for every work registered as a liturgical commentary."""
-    found: dict[str, str] = {}
+def _liturgical_commentaries(root: Path) -> list[str]:
+    """Check each work, including multiple commentaries in one namespace."""
+    found = []
     for path in sorted((Path(root) / WORKS_RELATIVE).glob("*/*/work.toml")):
         try:
             data = tomllib.loads(path.read_text(encoding="utf-8"))
         except (OSError, tomllib.TOMLDecodeError):
             continue
         if data.get("work_type") == "liturgical-commentary" and isinstance(data.get("id"), str):
-            found.setdefault(path.parent.parent.name, data["id"])
+            found.append(data["id"])
     return found
 
 
@@ -338,9 +370,11 @@ def report(root: Path = ROOT) -> dict[str, Any]:
     for row in registry.rows:
         if row.get("standing") in counts:
             counts[row["standing"]] += 1
-    commentaries = _liturgical_commentary_namespaces(root)
+    commentaries = _liturgical_commentaries(root)
+    corporate = [] if errors else registry.data.get("corporate_authors", [])
+    credited = {row["work_id"] for row in corporate}
     missing_commentary = sorted(
-        work_id for space, work_id in commentaries.items() if space not in registry.by_namespace
+        work_id for work_id in commentaries if work_id not in credited and not registry.for_work(work_id)
     )
     lanes = _lane_authors(root)
     missing_lane = sorted(name for name in lanes if registry.for_name(name) is None)
@@ -350,6 +384,7 @@ def report(root: Path = ROOT) -> dict[str, Any]:
         "errors": errors,
         "registry": REGISTRY_RELATIVE.as_posix(),
         "audited_on": registry.data.get("audited_on"),
+        "corporate_authors": corporate,
         "totals": {
             "persons": len(registry.rows),
             "by_standing": {k: v for k, v in counts.items() if v},

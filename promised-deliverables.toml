@@ -1,6 +1,40 @@
 schema_version = 1
 
 [[deliverables]]
+id = "spanish-liturgical-calendars-2026-12-17"
+owner = "PROJECT-WORK.md"
+promise = "Complete Spanish iCalendar coverage, repair the known test failures and increase the compressed Pages size limit."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "calendars"
+  criterion = "Supply Spanish links, subscriptions and event content for all 33 liturgical feeds, retaining the dates, celebrations and English files."
+  status = "open"
+  check = "path_exists"
+  evidence = ["tools/calendar-ics", "tools/public-alpha", "scripts/_calendar_ics.py", "tools/tests/test_calendar_ics.py", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "witnesses"
+  criterion = "Use only verbatim Spanish meditations from researched, identified public-domain works, with verifiable citations and no synthesized reflections."
+  status = "open"
+  check = "path_exists"
+  evidence = ["src/sources/calendar-ics/README.md", "scripts/_calendar_ics.py", "tools/tests/test_calendar_ics.py"]
+
+  [[deliverables.requirements]]
+  id = "regressions"
+  criterion = "Reproduce and correct the reported test failures and run the affected suites."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "tools/tests/test_author_standing.py", "tools/tests/test_browser_url_contract.py", "tools/tests/test_security_boundaries.py", "tools/tests/test_tool_registry.py", "tests/tools/source-reader.test"]
+
+  [[deliverables.requirements]]
+  id = "budget"
+  criterion = "Raise the compressed Pages archive budget, enforce the boundary and verify the larger site."
+  status = "open"
+  check = "path_exists"
+  evidence = [".github/scripts/check-pages-artifact-budget.py", "PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "build-graph-performance-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Give derived artifacts one Make producer, discover independent additions with wildcards, reduce memory usage, drive automated development and delivery through Make and publish the isolated performance changes to main."

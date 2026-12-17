@@ -2362,24 +2362,16 @@ defects inflates any list by 82 and reopens a settled disposition; the honest
 reading is that the gate is measuring an accepted gap against an aspirational
 bar, deliberately, and reporting it is the point.
 
-**FP2 — `law` has no dead hash keys.** All five are consumed. `canon` feeds
-`citationInput` and `lookUp` (`law.js:1248-1250`); `par` is appended as ` §N`
-(`:1249`), parsed by the `TYPED` citation grammar at `code-model.js:108-119`,
-becomes `entry.asked` at `:244` and marks the paragraph at `law.js:503-505`;
-`unit` reaches `openUnit` (`:1246`, body from `:515`); `act` reaches
-`openStation` (`:1252-1254`); `line` sets
-`lineSelect` (`:1244`) and is read back by `askedLine()` (`:568-570`) inside
-`lookUp`. What looks like deadness is that `unit` is never *written back*, and
-that is deliberate twice over: `law.js:1219-1220` says an id is what one page
-hands another, and `test_browser_url_contract.py:101-110` pins `unit` under
-`LEGACY_INPUT_ONLY_ALIASES` with an assertion at `:766-775` that the alias must
-still be accepted as input and must never be emitted. A sweep that calls `unit`
-dead is proposing to delete a tested contract. The genuinely weak thing about
-`line` is narrower and different, and is not deadness: `openUnit` never consults
-it and `writeState` overwrites it (`:510`), and `#line=` alone at boot is dropped
-because `:1321-1323` calls `applyHash` only when `unit` or `canon` is present
-while a later `hashchange` (`:1326`) calls it unconditionally — so the two
-arrival routes disagree.
+**FP2 — Law citation links (updated 2026-12-17).** The original audit
+found that all five hash keys were in use. The Law rewrite in `ee6a9009bc`
+added search and language selection and made explicit unit links shareable.
+It also lost the paragraph in older links such as `#canon=1095&par=2`.
+The repaired reader passes the paragraph to the citation parser on initial
+load and on Back or Forward. It retains the resolved citation when an act
+opens or closes. An explicit unit permalink can name a particular unit.
+A typed citation never acquires the first unit of a canon by default.
+`tools/tests/test_browser_url_contract.py` exercises the current parser
+and computed writer, including the input-only `station` alias for `act`.
 
 **FP3 — catena's refusal of a legacy `language=` key is deliberate.** Recorded in
 this document at §12's URL-stability risk ("A generic key-alias facility invites

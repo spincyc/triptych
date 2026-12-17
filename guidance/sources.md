@@ -860,7 +860,11 @@ records the body, the year and the point. When a historical attribution survives
 in a published work identifier, the reviewed author can claim that exact work
 with a `work_attributions` entry. Its `work_id`, `basis`, and scholarly
 `source` document the correction. The work record must name that author.
-Other titles under the historical namespace keep their own attribution. Locus rows, harvest tags and study
+Other titles under the historical namespace keep their own attribution.
+For a liturgical commentary credited to an institution, `corporate_authors`
+records the exact `work_id`, the responsible body's `name` and an HTTPS
+`source`. The entry covers that work alone and grants no personal standing.
+Locus rows, harvest tags and study
 records point to the registry and never restate it; the commentary harvest's
 `role` stays a model's lead data. `commentary-work-index standing` validates the
 registry and `make check-sources` runs it. The check refuses a basis that cites

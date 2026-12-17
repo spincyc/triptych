@@ -26,7 +26,8 @@ trap 'rm -rf "$sandbox"' EXIT INT TERM
 # No withheld record carries text, every refusal states its reason, every
 # licensed text carries its acknowledgement, and the page's own narrowing is
 # replayed against the spine's facet counts.
-summary="$(run_tool check | head -1)"
+run_tool check >"$sandbox/check"
+summary="$(head -1 "$sandbox/check")"
 case "$summary" in
 *" works, "*" editions, "*" artifacts, "*" passages; "*" readable here.") ;;
 *)
@@ -35,11 +36,11 @@ case "$summary" in
 	;;
 esac
 
-run_tool check | grep -q "every one of them listed with its reason: yes" || {
+grep -q "every one of them listed with its reason: yes" "$sandbox/check" || {
 	echo "check does not assert that every withheld passage states a reason" >&2
 	exit 1
 }
-run_tool check | grep -q "the page's own derivation, replayed" || {
+grep -q "the page's own derivation, replayed" "$sandbox/check" || {
 	echo "check does not report the browser model replay" >&2
 	exit 1
 }
@@ -53,37 +54,71 @@ if [ ! -f "$root/index.json" ]; then
 fi
 
 python3 - "$root" "$repo" <<'PY'
-import json, pathlib, sys
+import gzip, json, pathlib, sys
 
 root = pathlib.Path(sys.argv[1])
-sys.path.insert(0, str(pathlib.Path(sys.argv[2]) / "scripts"))
+repo = pathlib.Path(sys.argv[2])
+sys.path.insert(0, str(repo / "scripts"))
+import _gzip_packs, _reviewed_permissions
 from _reader_source_products import _reader
-spine = _reader().read_discovery(root / "index.json")
+reader = _reader()
+spine = reader.read_discovery(root / "index.json")
 assert spine["schema"] == "triptych-source-discovery/v3", spine["schema"]
 assert len(spine["shards"]) > 1, "discovery is not sharded"
 assert spine["advisory"], "the projection states no caution about itself"
+
+def packed(kind, buckets):
+    directory = f"{kind}-packs"
+    assert spine[f"{kind}_packs"] == {
+        "schema": "triptych-hash-packs/v1", "buckets": buckets,
+        "prefix": f"structure/sources/{directory}/", "suffix": ".json.gz",
+    }, kind
+    for path in sorted((root / directory).iterdir()):
+        with gzip.open(path) as stream:
+            pack = json.load(stream)
+        assert pack, path
+        for key, value in pack.items():
+            assert path.name == _gzip_packs.bucket_name(key, buckets) + ".json.gz", key
+            yield key, value
+
+assert not (root / "editions").exists() and not (root / "text").exists()
+editions = {
+    spine["root"] + work["directory"] + edition["file"]: edition["id"]
+    for work in spine["works"] for edition in work["editions"]
+}
+assert len(editions) == spine["counted"]["editions"]
 
 # ---- The rights gate, end to end ----------------------------------------
 #
 # Not that the page hides a withheld text — that the words were never written
 # into the served tree at all. A page bug cannot publish what was never sent.
-readable, withheld = set(), set()
-served_rights = set()
-for path in (root / "editions").rglob("*.json"):
-    payload = json.loads(path.read_text(encoding="utf-8"))
+inventory = json.loads((repo / _reviewed_permissions.INVENTORY).read_bytes())
+grants = {one["artifact_id"]: one["acknowledgement"] for one in inventory["grants"]}
+readable, withheld = {}, set()
+for logical, raw in packed("edition", 256):
+    payload = reader.hydrate_edition_payload(raw)
+    assert editions.pop(logical) == payload["edition"]["id"], logical
+    stem = pathlib.Path(logical).stem.split("-", 1)[0]
+    assert stem.isdigit() or stem == "undated", logical
     for row in payload["passages"]:
+        assert "text" not in row, row["id"]
         if row["readable"]:
-            readable.add(row["id"])
-            served_rights.add(row["rights"])
+            readable[row["id"]] = (logical, payload["edition"]["id"], row["artifact_id"], row["rights"])
             # A served passage names where its text is and how long it runs, so
             # a reader chooses what to open knowing the length of the reading.
-            assert row["text_path"], row["id"]
+            assert row["text_path"] == f'structure/sources/text/{row["id"]}.json', row["id"]
             assert row["words"] > 0, row["id"]
             assert row["storage"] == "tracked", (row["id"], row["storage"])
             # A licence is a permission with a condition. The condition is
             # carried with the text it covers, not left in a page footer.
-            if row["rights"] == "licensed":
+            if row["rights"] in {"licensed", "qualified-public-domain", "permission"}:
                 assert row.get("acknowledgement"), row["id"]
+                assert row["acknowledgement"] == row["rights_basis"], row["id"]
+            if row["rights"] == "permission":
+                assert grants.get(row["artifact_id"]) == row["acknowledgement"], row["id"]
+            else:
+                assert row["rights"] in {"public-domain", "licensed", "project-created",
+                                         "qualified-public-domain"}, row["id"]
         else:
             withheld.add(row["id"])
             # Absence with its reason. Never a blank, never a quiet omission.
@@ -92,13 +127,18 @@ for path in (root / "editions").rglob("*.json"):
             assert "text_path" not in row, row["id"]
             assert "words" not in row, row["id"]
 
-# Nothing outside the recorded distribution bases was ever served.
-assert served_rights <= {"public-domain", "licensed", "project-created"}, served_rights
+assert not editions, list(editions)[:3]
+assert len(readable) + len(withheld) == spine["counted"]["passages"]
 
-texts = root / "text"
-written = {path.stem for path in texts.glob("*.json")} if texts.is_dir() else set()
-assert written & withheld == set(), sorted(written & withheld)[:3]
-assert written == readable, sorted(written ^ readable)[:3]
+# A reading follows its exact edition and controlling artifact in both directions.
+written = set()
+for key, payload in packed("text", 512):
+    assert key == payload["id"] and key not in withheld, key
+    assert payload["text"].strip(), key
+    assert (payload["edition_path"], payload["edition_id"], payload["artifact_id"],
+            payload["rights"]) == readable[key], key
+    written.add(key)
+assert written == readable.keys(), sorted(written ^ readable.keys())[:3]
 
 # A corpus this size must not ship as one file. The spine lists and the payload
 # is fetched when asked for, so the spine carries no prose at all.
@@ -116,28 +156,6 @@ for kind, field in (("authors", "works"), ("categories", "works"),
     for row in spine["facets"][kind]:
         assert row[field] > 0, (kind, row)
 
-# Every edition the spine names has a file where the spine says it is: the page
-# follows what the generator wrote and composes no path of its own.
-for work in spine["works"]:
-    for edition in work["editions"]:
-        where = root.parent.parent / (spine["root"] + work["directory"] + edition["file"])
-        assert where.is_file(), str(where)
-
-# Anything with an inherent order sorts in that order in a listing: an edition
-# file takes its year as a prefix, so a directory listing reads chronologically.
-for path in (root / "editions").rglob("*.json"):
-    stem = path.stem.split("-", 1)[0]
-    assert stem.isdigit() or stem == "undated", path.name
-
-# The route Catena Omnia follows is written by the generator, not composed from
-# the shape of an id.
-known = {e["id"] for w in spine["works"] for e in w["editions"]}
-for path in (texts.glob("*.json") if texts.is_dir() else ()):
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    assert payload["edition_id"] in known, payload["id"]
-    assert payload["edition_path"], payload["id"]
-    assert payload["text"].strip(), payload["id"]
-
 counted = spine["counted"]
 assert counted["works"] == len(spine["works"]), counted
 assert counted["readable"] == len(readable), (counted["readable"], len(readable))
@@ -153,7 +171,7 @@ fi
 
 # The tracked metadata and working projection are what the records produce now.
 run_tool index --check --strict >/dev/null
-run_tool structure --check >/dev/null
+run_tool structure --check --out "$sandbox/data" >/dev/null
 
 # `list` narrows, and narrowing narrows.
 whole="$(run_tool list | wc -l | tr -d ' ')"
