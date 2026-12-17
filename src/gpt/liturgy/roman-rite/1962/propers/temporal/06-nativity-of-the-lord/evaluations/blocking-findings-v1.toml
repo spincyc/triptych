@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "b5f9bc2f53b43326"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 5
+advisory_count = 6
 observation_count = 1
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 1
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "b5f9bc2f53b43326"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -144,6 +156,14 @@ severity = "advisory"
 location = "research/scope.md:34,76 and research/interpretations.md:74, as noted in research/production-review.md:22"
 problem = "The summaries compress two steps into “receiving the Word.” Schuster, The Sacramentary I, p. 370, speaks of receiving the Prince's “word” in the Introit paragraph and calls Christ the eternal Word in the following discussion of the Collect. The revised study at sections/40-heirs.tex:35 correctly distinguishes the comparison with John 1:12–13, but a reader reusing the summaries could ascribe that comparison to Schuster."
 required_result = "In the research summaries distinguish receiving the Prince's word as Schuster's condition for citizenship from the study's comparison with those who receive the Word himself in John 1:12–13. Preserve the distinction already present in sections/40-heirs.tex:35."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Canonical Markdown line 734, first Anagogical summary (sections/30-child.tex:77). Compare sections/10-appointed-text.tex:148,480."
+problem = "The phrase “ask at the third Mass to enjoy his company forever” can leave a reader thinking the third Postcommunion asks for Christ’s companionship. The study rightly joins the two hopes, but the Night prayer asks for companionship (no. 117) and the Day prayer asks for immortality (no. 140), as the preceding exposition explains."
+required_result = "Keep the connection while distinguishing the two petitions. For example, “At Night we pray to live in the company of the Lord we have come to know in his humility. At the third Mass we ask that he whose years will never fail give us immortality.”"
 
 [[observations]]
 stage = "synthesis-review"

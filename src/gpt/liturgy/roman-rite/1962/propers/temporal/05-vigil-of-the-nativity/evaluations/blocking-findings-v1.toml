@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "0768f7f4381a533d"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0768f7f4381a533d"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-003"
@@ -128,3 +140,11 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex:76, first sentence, following the explanation of Psalm 23 (24) at line 68"
 problem = "The description of what we ask in the Secret folds the King’s entry into heaven into the description of the prayer. Missal no. 105 speaks of the Son’s birthday and everlasting gifts. The Ascension comes from Bellarmine’s explanation of the gates, correctly attributed several paragraphs earlier. The inference is sound, but its source is less clear here."
 required_result = "Give the petition and its connection to Bellarmine in separate sentences. For example, “In the Secret we ask for the everlasting gifts of God’s Son. If we picture the gates as Bellarmine does, we can hope to follow our King into heaven.”"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-COLLECT-001"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity.md:338 (src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/30-son-of-david.tex:47)"
+problem = "“The Collect asks us to look at him twice” blurs the distinction the commentary makes at lines 228–230. In the prayer at lines 62–68, we already receive our Redeemer with joy (laeti suscipimus) and ask God to grant that we may see him without fear when he comes to judge (securi videamus). The conversion preserves the source wording."
+required_result = "Keep the present welcome and the petition distinct. “In the Collect we welcome this child with joy as our Redeemer and ask the Father for the grace to see him without fear when he comes to judge us.”"
