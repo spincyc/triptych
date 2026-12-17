@@ -122,8 +122,9 @@ identified further biblical comparisons in Ambrose, Augustine,
 Bellarmine and Jerome. The proposed references passed a joint check
 in an isolated copy of the library with the build changes from
 `aea0550a5c`. The test index had 41 more links across fourteen books
-and the same 93,880 distinct fragments. The integration of those
-references and the new build rules remains pending.
+and the same 93,880 distinct fragments. The live book index matched that count
+after the fifth rebase. The revised references affect seventeen
+commentary passages and six whole-work reviews.
 
 The January 1 study of the U.S. Missal returned to research for the
 precise selection from the Song of Songs in the Simple Gradual and
@@ -132,10 +133,10 @@ the record of the restricted English version of Aquinas on the
 circumcision now identifies its use in comparing the Latin. That
 change requires a further research check.
 
-### Reviewed Christmas manuscripts
+### Christmas manuscripts before the fifth rebase
 
 The three source documents in each row passed independent review
-and the publication schema checks. The linked audits record the
+and the publication schema checks before the fifth rebase. The linked audits record the
 source limits, corrections and delivery estimates. The reader and
 catalog checks follow separately. Print layout remains unverified.
 
@@ -145,12 +146,34 @@ catalog checks follow separately. Print layout remains unverified.
 | 2026-12-25 | Three Christmas Masses in the 1962 Missal | English | [`b5f9bc2f53b43326`](src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
 | 2026-12-25 | U.S. Christmas Mass at Dawn | English | [`594513b0a474d448`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md) |
 
+### Review after the build changes
+
+The revised source-library utility and changes to the commentary
+references for Isaiah, John, Luke and Psalms affect the research
+checks for the three rows above and the U.S. Vigil. The earlier
+manuscripts remain available for comparison. Publication requires
+another review using the combined sources.
+
+The two Spanish handoffs in `3214d1185f` cover the Vigil and all three
+Masses on Christmas Day in the 1962 Missal. Their first research
+registers contain 69 and 77 bindings respectively.
+
 ## Main integration of the January Sunday guides, 16 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
 
 The maintainer will run the push to `origin/main`. The earlier command
 for `9ea1ce67bd` is superseded.
+
+### Fifth integration on `243475ed24`
+
+The eight incoming commits include the shared Make rules, updated
+browser products and the Pages figure binding. The branch retained
+all 45 commits and all 272 files from the ten active Christmas runs.
+The new Make rules derive the proper dependencies from the registry.
+The check covered 91 existing targets and all 112 planned targets in
+a separate test tree. The combined reader indexes, release and Pages
+checks will follow the Christmas reviews.
 
 ### Fourth integration on `58289ae21a`
 

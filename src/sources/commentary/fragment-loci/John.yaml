@@ -3670,7 +3670,14 @@ fragments:
     first_verse: 7
     last_chapter: 1
     last_verse: 9
-  basis: The section explains John’s witness to the light and why the light is called true.
+  additional_extents:
+  - token: Eph
+    first_chapter: 5
+    first_verse: 8
+    last_chapter: 5
+    last_verse: 8
+  basis: Tractate II, §6. John receives light and bears witness to it. Augustine asks why Paul adds “in the Lord” only
+    to the second half of the contrast between darkness and light.
   composition_date_unestablished: The work record has no composed year. The NPNF introduction (lines 83-84 of the retained
     volume) places the delivery of the collection at about A.D. 416 or later and does not date Tractate II.
 - passage_id: passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.2.7
@@ -3700,7 +3707,19 @@ fragments:
     first_verse: 10
     last_chapter: 1
     last_verse: 10
-  basis: The section opens on these words and asks how he who was in the world came into it.
+  additional_extents:
+  - token: John
+    first_chapter: 1
+    first_verse: 5
+    last_chapter: 1
+    last_verse: 5
+  - token: John
+    first_chapter: 5
+    first_verse: 35
+    last_chapter: 5
+    last_verse: 36
+  basis: Tractate II, §8. Augustine identifies the darkness with those unable to see the Word who is already present.
+    The weakness of human sight explains why Christ, whose testimony is greater, lets John serve as a lamp.
   composition_date_unestablished: The work record has no composed year. The NPNF introduction (lines 83-84 of the retained
     volume) places the delivery of the collection at about A.D. 416 or later and does not date Tractate II.
 - passage_id: passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.4.3
@@ -32252,14 +32271,77 @@ fragments:
     estimates usually date Tractates 1–54 to ca. 406–407 and Tractates 55–124 to ca. 419–420 (Sophia Scriptura; CPL 278; PL
     35:1379–1976). Carried on fragments without altering the pinned work.augustine.in-iohannis-evangelium-tractatus record.
     https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/
-  basis: Expounds canonical Clementine Vulgate John 1:6–14 across Tractate 2 (16 sections, 2.1–2.16; PL 35:1387–1395). Augustine
-    recalls that John 1:1-5 was expounded on the previous Sunday and asks those who missed it not to require a repetition.
+  additional_extents:
+  - token: John
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 1
+  - token: Ex
+    first_chapter: 3
+    first_verse: 14
+    last_chapter: 3
+    last_verse: 14
+  - token: Rom
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 22
+  - token: John
+    first_chapter: 1
+    first_verse: 3
+    last_chapter: 1
+    last_verse: 3
+  - token: Eph
+    first_chapter: 5
+    first_verse: 8
+    last_chapter: 5
+    last_verse: 8
+  - token: John
+    first_chapter: 1
+    first_verse: 5
+    last_chapter: 1
+    last_verse: 5
+  - token: John
+    first_chapter: 5
+    first_verse: 35
+    last_chapter: 5
+    last_verse: 36
+  - token: Matt
+    first_chapter: 21
+    first_verse: 23
+    last_chapter: 21
+    last_verse: 27
+  - token: Ps
+    first_chapter: 131
+    first_verse: 17
+    last_chapter: 131
+    last_verse: 18
+  - token: Ps
+    first_chapter: 2
+    first_verse: 7
+    last_chapter: 2
+    last_verse: 8
+  - token: Ps
+    first_chapter: 15
+    first_verse: 5
+    last_chapter: 15
+    last_verse: 5
+  basis: Tractate II, PL 35, cols. 1387–1395. The continuous exposition covers John 1:6–14. After recalling the previous
+    sermon, Augustine returns in §§2–3 to the unchanging Word of John 1:1 and the divine name revealed to Moses. In §4
+    he explains how the philosophers of Romans 1 knew the Creator through his works yet lost what they saw through
+    pride. He compares their knowledge with John 1:3. In §6 Paul’s qualification “in the Lord” explains how John can
+    receive light without being its source. In §§8–9 Augustine identifies the darkness of John 1:5 with those unable to
+    see Christ. He reads John’s lamp in the light of the psalm about the enemies of the Anointed. Asked about John’s
+    baptism, the men who challenge Jesus’ authority disown what they know. In §13 Augustine compares the nations given
+    to the Son in Psalm 2 with the Lord given to them as their portion in Psalm 15.
     https://sophiascriptura.com/p/augustine-tractatus-ioannem/2-1
   english_versions:
   - passage_id: passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.tractate-002
     coverage: whole
-    basis: The Sophia Scriptura Claude English translation of Tractate 2 (2.1–2.16; PL 35:1387–1395) follows all 16 published
-      Latin sections one-to-one and expounds the same canonical locus (John 1:6–14). https://sophiascriptura.com/p/augustine-tractatus-ioannem/2-1
+    basis: Sophia Scriptura’s English by Claude follows the sixteen sections of Tractate II in order. The two texts
+      retain the comparisons with Moses and Paul in §§2–6, the lamp and the dispute over baptism in §§8–9 and both
+      directions of inheritance in §13, through the healing of sight in §16.
 - passage_id: passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.tractate-002
   work_id: work.augustine.in-iohannis-evangelium-tractatus
   work_alias:
@@ -32277,8 +32359,70 @@ fragments:
     estimates usually date Tractates 1–54 to ca. 406–407 and Tractates 55–124 to ca. 419–420 (Sophia Scriptura; CPL 278; PL
     35:1379–1976). Carried on fragments without altering the pinned work.augustine.in-iohannis-evangelium-tractatus record.
     https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/
-  basis: Expounds canonical Clementine Vulgate John 1:6–14 across Tractate 2 (16 sections, 2.1–2.16; PL 35:1387–1395). Augustine
-    recalls that John 1:1-5 was expounded on the previous Sunday and asks those who missed it not to require a repetition.
+  additional_extents:
+  - token: John
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 1
+  - token: Ex
+    first_chapter: 3
+    first_verse: 14
+    last_chapter: 3
+    last_verse: 14
+  - token: Rom
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 22
+  - token: John
+    first_chapter: 1
+    first_verse: 3
+    last_chapter: 1
+    last_verse: 3
+  - token: Eph
+    first_chapter: 5
+    first_verse: 8
+    last_chapter: 5
+    last_verse: 8
+  - token: John
+    first_chapter: 1
+    first_verse: 5
+    last_chapter: 1
+    last_verse: 5
+  - token: John
+    first_chapter: 5
+    first_verse: 35
+    last_chapter: 5
+    last_verse: 36
+  - token: Matt
+    first_chapter: 21
+    first_verse: 23
+    last_chapter: 21
+    last_verse: 27
+  - token: Ps
+    first_chapter: 131
+    first_verse: 17
+    last_chapter: 131
+    last_verse: 18
+  - token: Ps
+    first_chapter: 2
+    first_verse: 7
+    last_chapter: 2
+    last_verse: 8
+  - token: Ps
+    first_chapter: 15
+    first_verse: 5
+    last_chapter: 15
+    last_verse: 5
+  basis: Tractate II, PL 35, cols. 1387–1395. The continuous exposition covers John 1:6–14. After recalling the previous
+    sermon, Augustine returns in §§2–3 to the unchanging Word of John 1:1 and the divine name revealed to Moses. In §4
+    he explains how the philosophers of Romans 1 knew the Creator through his works yet lost what they saw through
+    pride. He compares their knowledge with John 1:3. In §6 Paul’s qualification “in the Lord” explains how John can
+    receive light without being its source. In §§8–9 Augustine identifies the darkness of John 1:5 with those unable to
+    see Christ. He reads John’s lamp in the light of the psalm about the enemies of the Anointed. Asked about John’s
+    baptism, the men who challenge Jesus’ authority disown what they know. In §13 Augustine compares the nations given
+    to the Son in Psalm 2 with the Lord given to them as their portion in Psalm 15.
     https://sophiascriptura.com/p/augustine-tractatus-ioannem/2-1
 - passage_id: passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003
   work_id: work.augustine.in-iohannis-evangelium-tractatus
@@ -60613,8 +60757,13 @@ fragments:
     first_verse: 23
     last_chapter: 21
     last_verse: 27
-  basis: Tractate II, §9. John bears witness as a lamp. The challenge to Jesus’ authority shows how that lamp exposes the
-    questioners when they disown knowledge of John’s baptism.
+  - token: Ps
+    first_chapter: 131
+    first_verse: 17
+    last_chapter: 131
+    last_verse: 18
+  basis: Tractate II, §9. Augustine identifies the lamp of the Anointed and the confusion of his enemies with John and
+    the men who challenge Jesus’ authority. His question about John’s baptism exposes their pretended ignorance.
   composition_date_unestablished: The NPNF I.7 introduction estimates a date for the collection. Neither that estimate nor
     the chronology of the early group in the Sophia Scriptura edition establishes the year of this tractate.
 - passage_id: passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.2.10

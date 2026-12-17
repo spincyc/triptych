@@ -23,26 +23,12 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t05en"
   criterion = "Prepare and independently review the 2026-12-24 English study, comparison and homily for 05-vigil-of-the-nativity."
-  status = "pass"
-  check = "path_exists"
-  evidence = [
-    "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md",
-    "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/publication.toml",
-    "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/blocking-findings-v1.toml",
-    "PROJECT-WORK.md",
-  ]
+  status = "open"
 
   [[deliverables.requirements]]
   id = "t06en"
   criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for 06-nativity-of-the-lord."
-  status = "pass"
-  check = "path_exists"
-  evidence = [
-    "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md",
-    "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/publication.toml",
-    "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/evaluations/blocking-findings-v1.toml",
-    "PROJECT-WORK.md",
-  ]
+  status = "open"
 
   [[deliverables.requirements]]
   id = "t08en"
@@ -62,14 +48,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "p05dawnen"
   criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for pc-s05-nativity-of-the-lord-abc-dawn."
-  status = "pass"
-  check = "path_exists"
-  evidence = [
-    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md",
-    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/publication.toml",
-    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/evaluations/blocking-findings-v1.toml",
-    "PROJECT-WORK.md",
-  ]
+  status = "open"
 
   [[deliverables.requirements]]
   id = "p05dayen"
@@ -148,7 +127,7 @@ state = "candidate"
 
   [[deliverables.requirements]]
   id = "combined-handoff"
-  criterion = "Reconcile the Spanish Scripture, Missal and commentary changes on main with the Sunday and Christmas readers, verify the combined release and provide the maintainer with a fast-forward command."
+  criterion = "Reconcile the Spanish Scripture, Missal, commentary and build changes on main with the Sunday and Christmas readers, verify the combined release and provide the maintainer with a fast-forward command."
   status = "open"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md", "release/browser-products.json", "release/public-alpha.json", "src/index/documents/readers.json"]
