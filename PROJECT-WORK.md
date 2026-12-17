@@ -206,6 +206,22 @@ their English counterparts.
 The maintainer will run the push to `origin/main`. The earlier command
 for `9ea1ce67bd` is superseded.
 
+### Sixth integration on `4cccf4e9d7`
+
+The Spanish Scripture reading plan and its two follow-up commits
+joined all 54 local commits at `7201b036e6`. The resulting tree agreed
+with the independent merge calculation. All 319 files of the thirteen
+active studies retained their checksums. The shared Make rules selected
+the expected source for 93 existing targets and all 112 planned targets.
+
+The reading plan left 0.65 MB in the compressed Pages archive.
+The thirty Sunday readers and their print pages alone used 0.58 MB
+in the earlier local site. The [Sources writer](tools/source-reader)
+at `38d09a77fa` groups texts within each bucket by language and
+passage identifier. The same 98,935 passages in 512 trial packs took
+5,777,235 fewer bytes in the archive. All 23 focused tests passed.
+The combined site still requires its own measurement.
+
 ### Fifth integration on `243475ed24`
 
 The eight incoming commits include the shared Make rules, updated
