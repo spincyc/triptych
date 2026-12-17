@@ -1,0 +1,209 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+calendar = "postconciliar"
+formula = "PC-S07-ABC"
+shared_owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+
+[[elements]]
+key = "entrance"
+name = "Entrance, first option"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no scriptural citation for this text (Entrance, first option)."
+
+[[elements]]
+key = "entrance-light"
+name = "Entrance, second option"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = [{ ref = "Cf. Isaiah 9:2,6", citation = "Isaiah 9:2,6", system = "vulgate", kind = "adaptation" }, { ref = "Cf. Luke 1:33", citation = "Luke 1:33", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gradual-entrance-salve"
+name = "Roman Gradual Entrance, first option"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Psalm 44:2ab,11-12", citation = "Psalm 44:2ab,11-12", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "gradual-entrance-light"
+name = "Roman Gradual Entrance, second option"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Cf. Isaiah 9:2,6", citation = "Isaiah 9:2,6", system = "vulgate", kind = "adaptation" }, { ref = "Cf. Luke 1:33", citation = "Luke 1:33", system = "vulgate", kind = "adaptation" }, { ref = "Psalm 92:1ab", citation = "Psalm 92:1ab", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "simple-entrance"
+name = "Simple Gradual Entrance"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Psalm 45:2-6,8-12", citation = "Psalm 45:2-6,8-12", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no scriptural citation for this text (Collect)."
+
+[[elements]]
+key = "first-reading"
+name = "First reading"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Numbers 6:22-27", citation = "Numbers 6:22-27", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "psalm"
+name = "Responsorial Psalm"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Psalm 67:2-3,5,6,8", citation = "Psalm 67:2-3,5,6,8", system = "hebrew", kind = "appointed" }, { ref = "Psalm 67:2a", citation = "Psalm 67:2a", system = "hebrew", kind = "response" }]
+
+[[elements]]
+key = "gradual-responsory"
+name = "Roman Gradual responsory"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Psalm 44:3bc,5bc", citation = "Psalm 44:3bc,5bc", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "simple-responsory"
+name = "Simple Gradual responsory"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Psalm 44:2b", citation = "Psalm 44:2b", system = "vulgate", kind = "response" }, { ref = "Psalm 44:2ab,3bc,8-15", citation = "Psalm 44:2ab,3bc,8-15", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "second-reading"
+name = "Second reading"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Galatians 4:4-7", citation = "Galatians 4:4-7", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "acclamation"
+name = "Alleluia"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Hebrews 1:1-2a", citation = "Hebrews 1:1-2a", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gradual-marian-alleluia"
+name = "Roman Gradual Alleluia, first option"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Marian invocation Post partum asks for intercession and carries no biblical citation."
+
+[[elements]]
+key = "gradual-prophets-alleluia"
+name = "Roman Gradual Alleluia, second option"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Hebrews 1:1-2a", citation = "Hebrews 1:1-2a", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "simple-alleluia"
+name = "Simple Gradual Alleluia verse"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Song of Songs 1:14", citation = "Song of Songs 1:14", system = "vulgate", kind = "identified-basis" }, { ref = "Song of Songs 4:12", citation = "Song of Songs 4:12", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simple-alleluiatic-psalm"
+name = "Simple Gradual alleluiatic psalm"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Song of Songs 1:14", citation = "Song of Songs 1:14", system = "vulgate", kind = "identified-basis" }, { ref = "Song of Songs 2:11-12,13b,14b", citation = "Song of Songs 2:11-12,13b,14b", system = "vulgate", kind = "identified-basis" }, { ref = "Song of Songs 4:10c-12", citation = "Song of Songs 4:10c-12", system = "vulgate", kind = "identified-basis" }, { ref = "Song of Songs 5:2b", citation = "Song of Songs 5:2b", system = "vulgate", kind = "identified-basis" }, { ref = "Song of Songs 6:3", citation = "Song of Songs 6:3", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Luke 2:16-21", citation = "Luke 2:16-21", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "christmas-intercession"
+name = "Christmas Time example of the Universal Prayer"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no scriptural citation for this text (Christmas Time example of the Universal Prayer)."
+
+[[elements]]
+key = "gradual-offertory"
+name = "Roman Gradual Offertory"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = []
+non_scriptural_reason = "Felix namque es is a Marian address. The Gradual supplies no biblical citation."
+
+[[elements]]
+key = "simple-offertory"
+name = "Simple Gradual Offertory"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Cf. Luke 1:28", citation = "Luke 1:28", system = "vulgate", kind = "adaptation" }, { ref = "Psalm 84:2,11-13", citation = "Psalm 84:2,11-13", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "offerings"
+name = "Prayer over the Offerings"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no scriptural citation for this text (Prayer over the Offerings)."
+
+[[elements]]
+key = "preface"
+name = "Preface I of the Blessed Virgin Mary, motherhood"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no scriptural citation for this text (Preface I of the Blessed Virgin Mary, motherhood)."
+
+[[elements]]
+key = "communicantes"
+name = "Christmas Communicantes"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no scriptural citation for this text (Christmas Communicantes)."
+
+[[elements]]
+key = "communion"
+name = "Communion Antiphon"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = [{ ref = "Hebrews 13:8", citation = "Hebrews 13:8", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "gradual-communion"
+name = "Roman Gradual Communion antiphon"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Cf. Zechariah 9:9", citation = "Zechariah 9:9", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gradual-communion-psalm"
+name = "Roman Gradual Communion psalm"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Psalm 44:2ab,9-14", citation = "Psalm 44:2ab,9-14", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "gradual-communion-canticle"
+name = "Roman Gradual Communion canticle"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Luke 1:46-55", citation = "Luke 1:46-55", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "simple-communion-one"
+name = "Simple Gradual Communion, first option"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Luke 1:46-55", citation = "Luke 1:46-55", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simple-communion-two"
+name = "Simple Gradual Communion, second option"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [{ ref = "Luke 1:46-55", citation = "Luke 1:46-55", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "after-communion"
+name = "Prayer after Communion"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no scriptural citation for this text (Prayer after Communion)."
+
+[[elements]]
+key = "year-blessing"
+name = "Solemn blessing for the beginning of the year"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no scriptural citation for this text (Solemn blessing for the beginning of the year)."
+
+[[elements]]
+key = "marian-blessing"
+name = "General solemn blessing of the Blessed Virgin Mary"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no scriptural citation for this text (General solemn blessing of the Blessed Virgin Mary)."

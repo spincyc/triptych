@@ -196,8 +196,7 @@ classifications remain unchanged. All 309 source-family reviews
 retain their pending status.
 
 The Spanish studies of the U.S. Masses at Night and during the Day
-and of Mary, the Holy Mother of God, await the full section order of
-their English counterparts.
+await the full section order of their English counterparts.
 
 ### The Christmas comparisons in Augustine and Jerome
 
@@ -225,7 +224,28 @@ in the 1962 Missal passed independent review. The U.S. study of
 Mary, the Holy Mother of God, distinguishes the two uses of
 Hebrews before the Gospel. The U.S. verse mentions the ancestors.
 The Roman Gradual recalls the many ways in which God spoke.
-The same distinction is due in the concise comparison.
+The updated comparison preserves both forms and distinguishes
+their stopping point from the reference to the heir in Galatians.
+
+### Mary, the Holy Mother of God
+
+The English study, comparison and homily passed independent prose
+review. The [Spanish research handoff](workflows/handoffs/gpt-nativity-propers-2026-12-16/p07es.md)
+records the order of all three documents and the checksums of nine
+English research files. Three shared indexes of biblical passages
+have changed since the English research review. The remaining
+English checks include a fresh review of those sources.
+
+### The first research run for the U.S. Mass during the Night
+
+Run `58c8a1d13d5ad9e4` ended **BLOCKED** after four consecutive
+rounds of new findings. The last review identified missing Scripture
+references in Bellarmine, Gregory and Augustine. Both forms of the
+[U.S. Gospel during the Day](https://bible.usccb.org/bible/readings/122526-Day.cfm)
+include John 1:11, which Gregory interprets in his Christmas homily.
+The shorter form omits verses 6–8 and 15–18. The first run has
+24 results and 24 corresponding packets. The corrections require
+a fresh run.
 
 ## Main integration of the January Sunday guides, 16 December 2026
 
