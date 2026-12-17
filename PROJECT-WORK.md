@@ -158,6 +158,20 @@ The two Spanish handoffs in `3214d1185f` cover the Vigil and all three
 Masses on Christmas Day in the 1962 Missal. Their first research
 registers contain 69 and 77 bindings respectively.
 
+The Spanish researchers checked all 17 biblical verses of the
+1962 Vigil and all 75 of the three Christmas Masses against the
+Torres Amat edition. The two source registers now cover 73 and 83
+uses respectively. The [commentary register](docs/catena-collection.md)
+at `8bea3c5bb3` adds ten Latin passages from Bellarmine on Psalms 23
+and 79 and three from Augustine on Psalm 92. The book index now
+records 93,893 distinct fragments. The strict source check reproduced
+all 861 files.
+
+The additional [Spanish handoffs](workflows/handoffs/gpt-nativity-propers-2026-12-16/)
+for the 1962 octave day, the U.S. Vigil and the Mass at Dawn each
+identify the relevant English research records and the section order.
+Each Spanish study checks its sources independently.
+
 ## Main integration of the January Sunday guides, 16 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
