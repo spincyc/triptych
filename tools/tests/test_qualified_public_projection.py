@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import sys
 import tempfile
+import tomllib
 import unittest
 from unittest.mock import patch
 
@@ -44,14 +45,17 @@ class QualifiedPublicProjectionTests(unittest.TestCase):
         for scope in Q.SCOPES:
             key = L.LatinKey(*scope["key"])
             cls.private[scope["body_sha256"]] = L._decision(key, bodies[key], records[key]).projection(L.SURFACES)
-        packs_dir = browser_data_root(ROOT) / "structure/propers/mass-packs/roman-1962"
+
+    @staticmethod
+    def mass_payloads():
+        root = browser_data_root(ROOT) / "structure/propers"
+        packs_dir = root / "mass-packs/roman-1962"
         if packs_dir.is_dir():
-            cls.payloads = {}
             for path in sorted(packs_dir.glob("*.json.gz")):
-                cls.payloads.update(_gzip_packs.read_json_or_gz(path))
+                yield from _gzip_packs.read_json_or_gz(path).items()
         else:
-            cls.payloads = {p.stem: json.loads(p.read_text()) for p in
-                            (browser_data_root(ROOT) / 'structure/propers/mass/roman-1962').glob("*.json")}
+            for path in sorted((root / "mass/roman-1962").glob("*.json")):
+                yield path.stem, json.loads(path.read_text())
 
     def test_actual_Common_Damasus_and_all_reference_wrappers_pass_public_gate(self):
         common = damasus = references = private_refusals = 0
@@ -64,8 +68,7 @@ class QualifiedPublicProjectionTests(unittest.TestCase):
             conclusions=authorities,
         )
         with tempfile.TemporaryDirectory() as tmp, patch.object(self.release, "WEB_DATA_ROOT_RELATIVE", Path(tmp)):
-            for key, original in self.payloads.items():
-                payload = copy.deepcopy(original)
+            for key, payload in self.mass_payloads():
                 affected = []
                 for proper in payload["mass"]["propers"]:
                     latin = proper.get("latin") or {}
@@ -129,11 +132,15 @@ class QualifiedPublicProjectionTests(unittest.TestCase):
             "available": False, "withheld": True})
 
     def test_actual_Bonn_and_other_calendar_public_states_are_unchanged(self):
-        bonn = 0
+        expected = []
+        for path in sorted((ROOT / "src/sources/inventories").glob("roman-pre-1955*-proper-target-overrides-v1.toml")):
+            with path.open("rb") as source:
+                expected.extend(row["text_sha256"] for row in tomllib.load(source)["entries"])
+        self.assertTrue(expected)
+        bonn = []
         for calendar in ("roman-pre-1955", "postconciliar"):
             payload = read_json(f"structure/propers/{calendar}.json", ROOT)
             def visit(value):
-                nonlocal bonn
                 if isinstance(value, list):
                     for item in value:
                         visit(item)
@@ -144,11 +151,13 @@ class QualifiedPublicProjectionTests(unittest.TestCase):
                         after = self.mass.public_latin_state(latin, value.get("name") or "Proper")
                         self.assertEqual(json.dumps(after, sort_keys=True), before)
                         if latin.get("target_context"):
-                            bonn += 1
+                            self.assertEqual(calendar, "roman-pre-1955")
+                            bonn.append(latin["text_sha256"])
                     for item in value.values():
                         visit(item)
             visit(payload)
-        self.assertEqual(bonn, 3)
+            del payload
+        self.assertCountEqual(bonn, expected)
 
 
 if __name__ == "__main__":
