@@ -199,6 +199,34 @@ The Spanish studies of the U.S. Masses at Night and during the Day
 and of Mary, the Holy Mother of God, await the full section order of
 their English counterparts.
 
+### The Christmas comparisons in Augustine and Jerome
+
+The [book index](docs/septuagint-index.md) at `22130e087c` includes
+53 more links across thirteen books. The comparison at Psalm 109
+joins the womb before the morning star to the bosom of the Father
+in John 1:18. In Psalm 95 two comparisons occur only in the full
+Latin text of Augustine. The English abridgment omits them.
+The revised entries for Jerome on Isaiah 9 distinguish the three
+parts of his commentary in Latin, English and Spanish.
+
+The revised searches returned the expected entries at all 58 verse
+endpoints. Of the 225 earlier searches, 24 gained matches. None lost
+a passage. Four whole-work reviews cover the same units as before.
+The working projection check reproduced all 861 source files.
+
+The joint check covered 1,265 uses of sources and 1,603 decisions
+in thirteen guides. All 530 local witnesses matched their lengths
+and checksums. The first inventory check caught a change to the
+review record of the 1962 Nativity study. After the refresh,
+`make check-sources` passed with all 329 files unchanged.
+
+The revised English studies of Christmas Day and the octave day
+in the 1962 Missal passed independent review. The U.S. study of
+Mary, the Holy Mother of God, distinguishes the two uses of
+Hebrews before the Gospel. The U.S. verse mentions the ancestors.
+The Roman Gradual recalls the many ways in which God spoke.
+The same distinction is due in the concise comparison.
+
 ## Main integration of the January Sunday guides, 16 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
