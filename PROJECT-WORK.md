@@ -11,11 +11,28 @@ Last reconciled: 2026-12-17.
 
 <!-- promised-deliverable: spanish-liturgical-calendars-main-2026-12-17 -->
 
-Reconcile the Spanish liturgical calendars, regression fixes and Pages
-limit with main and publish them together. The local release check passed
-on the same site inputs. The current base is `4cccf4e9d7`. The two languages
-cover 66 liturgical feeds, of which 33 are new. The reader indexes must
-follow the integrated commits. Delivery and the live checks are pending.
+Main advanced by fast-forward from `4cccf4e9d7` to `bab1941805` with the
+Spanish liturgical calendars, regression fixes and new Pages budget. The
+reviewed sources and release inputs stayed unchanged. The reader and
+corpus indexes were rebuilt from `b8c1a2bfdd` and checked against 211,369
+files and 171,722 records. The outgoing review covered five commits and
+81 paths. The local release check passed on the deployed commit.
+
+The [Pages run](https://github.com/spincyc/triptych/actions/runs/50116769687)
+and [repository hygiene](https://github.com/spincyc/triptych/actions/runs/50116769893)
+passed, including all eight print jobs and print verification. Of 7,671
+published checksums, 7,668 matched the local build. The remaining three
+were SVGs that matched the pinned checksums in `.github/web-figure-digests.json`.
+All 242 calendars matched the local build. The 209 previously published
+feeds retained their checksums.
+
+Direct checks covered 12 live pages and assets and all 33 new Spanish
+downloads. All 15,422 events included the meditation, source credit and
+day link. In Chromium the [Spanish calendar page](https://mystago.gy/es/liturgy/calendars/index.html)
+preserved the selected year when switching languages. Google Calendar
+and calendar app links pointed to the Spanish feeds. All downloads
+remained available without JavaScript. A date from each profile opened
+the shared Missal with Torres Amat and Spanish prayers.
 
 ## Spanish liturgical calendars and release checks, 17 December 2026
 
@@ -66,16 +83,15 @@ replay without a local archive. The source-reader and calendar shell
 tests passed separately. The registry check covered 66 tools. The full
 concurrent shell sweep was stopped under heavy system load.
 
-The local release check passed on `c6347dacba`, with the figure and site
+The local release check passed on `bab1941805`, with the figure and site
 outputs isolated and the same budget check pointed at that site. The
 Pages verifier accepted 7,672 files. The compressed archive measured
-505.13 MB against the new 600 MB limit. The 762.05 MB uncompressed site
+505.14 MB against the new 600 MB limit. The 762.05 MB uncompressed site
 and 11.34 MB largest file also stayed below their hard limits. All three
 measurements still trigger warnings. The largest Spanish liturgical feed
 was 911,833 bytes. All 209 existing calendar files matched the deployed
 checksums and all 242 calendars matched between the two final builds.
-The new liturgical feeds have been verified locally. Deployment is a
-separate operation.
+The deployment and live checks are recorded above.
 
 ## Make dependencies and peak memory, 16–17 December 2026
 

@@ -4,19 +4,19 @@ schema_version = 1
 id = "spanish-liturgical-calendars-main-2026-12-17"
 owner = "PROJECT-WORK.md"
 promise = "Reconcile the Spanish liturgical calendars, regression fixes and Pages budget with main, publish them and verify the deployed site."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "integration"
   criterion = "Preserve the main branch history and the reviewed site inputs, regenerate the indexes from the integrated changes and check the outgoing range."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md", "release/public-alpha.json", "src/index/corpus/index.json", "src/index/documents/readers.json"]
 
   [[deliverables.requirements]]
   id = "delivery"
   criterion = "Fast-forward main, check the Pages workflow and verify the live Spanish hub and feeds against the expected calendar files."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md"]
 
