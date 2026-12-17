@@ -236,6 +236,15 @@ English research files. Three shared indexes of biblical passages
 have changed since the English research review. The remaining
 English checks include a fresh review of those sources.
 
+The readings on the [USCCB Spanish page for 1 January](https://bible.usccb.org/es/bible/lecturas/010127.cfm)
+match the mobile edition. The standard page also identifies the
+Mexican Lectionary edition and notes that the psalm may vary.
+The source library records the comparison and the digest of the
+restricted text. The Latin prayer over the offerings addresses
+God as the one who begins and completes every good work. In the
+petition the faithful ask for joy in the fullness of grace.
+The Spanish account now distinguishes those two parts.
+
 ### The first research run for the U.S. Mass during the Night
 
 Run `58c8a1d13d5ad9e4` ended **BLOCKED** after four consecutive
