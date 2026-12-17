@@ -113,8 +113,36 @@ Individual English passages still require inspection before admission.
 
 The eight revised English registers passed their individual checks
 on 782 source bindings and 1,006 dispositions. The [source corrections](docs/septuagint-index.md)
-are in `aaf070f2b0`. A new review of the shared evidence and the
-manuscripts in both languages remains due.
+are in `aaf070f2b0`.
+
+### Third English research review
+
+Six studies passed research review. The Night and Day reviewers
+identified further biblical comparisons in Ambrose, Augustine,
+Bellarmine and Jerome. The proposed references passed a joint check
+in an isolated copy of the library with the build changes from
+`aea0550a5c`. The test index had 41 more links across fourteen books
+and the same 93,880 distinct fragments. The integration of those
+references and the new build rules remains pending.
+
+The January 1 study of the U.S. Missal returned to research for the
+precise selection from the Song of Songs in the Simple Gradual and
+the petition in the Prayer over the Offerings. In the 1962 study,
+the record of the restricted English version of Aquinas on the
+circumcision now identifies its use in comparing the Latin. That
+change requires a further research check.
+
+### Reviewed Christmas manuscripts
+
+The three source documents in each row passed independent review
+and the publication schema checks. The linked audits record the
+source limits, corrections and delivery estimates. The reader and
+catalog checks follow separately. Print layout remains unverified.
+
+| Date | Celebration | Language | Production record |
+| --- | --- | --- | --- |
+| 2026-12-24 | Vigil of the Nativity in the 1962 Missal | English | [`0768f7f4381a533d`](src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md) |
+| 2026-12-25 | Three Christmas Masses in the 1962 Missal | English | [`b5f9bc2f53b43326`](src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
 
 ## Main integration of the January Sunday guides, 16 December 2026
 

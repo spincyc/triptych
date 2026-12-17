@@ -1,0 +1,151 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"
+provider = "gpt"
+run_id = "b5f9bc2f53b43326"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 1
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "b5f9bc2f53b43326"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "b5f9bc2f53b43326"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "b5f9bc2f53b43326"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "b5f9bc2f53b43326"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 1
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:25–27"
+problem = "Moving from ‘the King’ to ‘a man who tells us what he himself has inherited’ can sound like a change to a private speaker. Augustine's Tractate II.13 introduces the second psalm to show what the coheirs receive together. In his exposition of Psalm 15 (16), §§1 and 5, the King speaks as man and includes the Church in ‘mine.’ The homily gives the shared sense correctly in the next sentences."
+required_result = "Introduce the second psalm by the change in who inherits whom, leaving the speaker open. For example, ‘Then Augustine turns to what we inherit. He quotes another psalm, “The Lord is the portion of mine inheritance.”’"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homily/10-body.tex:45, final sentence"
+problem = "The closing cadence about ‘the very person’ who is hard to ‘pray for today’ closely echoes the Holy Name homily (09-most-holy-name-of-jesus/sections/homily/10-body.tex:37). The invitation here to share intercession without repeating a fault is distinctive and well earned, but the familiar ending loses that detail."
+required_result = "Keep the hope of life together and let the close recall this particular act of charity. For example, ‘You can hope that one day you and the friend who prayed with you will share the joy of heaven with the man you prayed for.’"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-COMMUNION-TIMING"
+severity = "advisory"
+location = "research/interpretations.md:25"
+problem = "“Just as the communicant approaches” assumes a timing for the Night Communion antiphon that varies with the form of celebration. In the 1962 Missal, Ritus servandus X.7, X.9 and XI.1 (p. LXIII, PDF 65), the choir sings during distribution at solemn Mass. At Low Mass the priest reads the antiphon after distribution and purification. The recurrence of Psalm 109:3 holds in either case."
+required_result = "Keep the link with the Gradual without fixing the moment for every communicant. For example, “The Communion antiphon repeats the Gradual’s words about birth before the morning star (116).”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-006"
+severity = "advisory"
+location = "sections/40-heirs.tex:77, last sentence"
+problem = "“He urges Titus's hearers” makes Chrysostom sound like the speaker addressing Titus's congregation. At the opening of Homily VI on Titus 3:8 Chrysostom explains Paul's instruction to Titus. The application to almsgiving is sound."
+required_result = "Keep the speakers distinct. One possible wording is “In the next homily Chrysostom explains that Paul wants Titus to remind his people of God's kindness and urge them to give alms.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-007"
+severity = "advisory"
+location = "research/scope.md:34,76 and research/interpretations.md:74, as noted in research/production-review.md:22"
+problem = "The summaries compress two steps into “receiving the Word.” Schuster, The Sacramentary I, p. 370, speaks of receiving the Prince's “word” in the Introit paragraph and calls Christ the eternal Word in the following discussion of the Collect. The revised study at sections/40-heirs.tex:35 correctly distinguishes the comparison with John 1:12–13, but a reader reusing the summaries could ascribe that comparison to Schuster."
+required_result = "In the research summaries distinguish receiving the Prince's word as Schuster's condition for citizenship from the study's comparison with those who receive the Word himself in John 1:12–13. Preserve the distinction already present in sections/40-heirs.tex:35."
+
+[[observations]]
+stage = "synthesis-review"
+location = "research/chronology-table.tex:5–104"
+note = "No print export was requested or assessed, and the 72 generated rows at the shared 11.5-point baseline already exceed a single letter page’s 9.5-inch text area before wrapping, a constraint for any future print review."
