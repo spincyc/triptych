@@ -38,7 +38,17 @@ with the held Latin text and vocabulary checks in the paired Spanish
 sections. Such matches help locate the text. They do not certify the
 accuracy of a translation.
 
-The source graph, Scripture links and generated indexes are under review.
+Source-library validation and the containment audit passed. The
+commentary audit found no invalid manifests among 171,717 records.
+Catena validation accepted 93,558 fragments. Searches without a result limit
+across all 73 books returned the same set of fragment IDs, including
+every new Spanish passage. The source-family inventory and the
+[collection counts](docs/catena-collection.md) reflect these additions.
+
+The separate coverage check reported nine discrepancies between
+[recorded work extents](src/sources/commentary/work-extents.yaml) and
+held fragments. Running the check against the sources at `b77936f332`
+produced identical diagnostics. Those extents remain unchanged.
 
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 
