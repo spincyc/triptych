@@ -47,7 +47,7 @@ def browser_scripts() -> list[Path]:
 
 
 def browser_pages() -> list[Path]:
-  """Exactly the pages the build publishes: top level of each entrance.
+  """The top level of each entrance and the translated reading plan.
 
   `web_browser_pages` globs non-recursively, so `prototypes/` is excluded here
   for the same reason it is excluded there.
@@ -56,6 +56,7 @@ def browser_pages() -> list[Path]:
   pages: list[Path] = []
   for entrance in module.WEB_BROWSER_ENTRANCES:
     pages.extend(sorted((BROWSER / entrance).glob("*.html")))
+  pages.extend(BROWSER / "es" / route for route in module.READING_PLAN_BROWSER_PAGES)
   return pages
 
 
@@ -94,7 +95,7 @@ class BrowserPagePublishabilityTest(unittest.TestCase):
   def test_the_build_can_dismantle_every_published_browser_page(self):
     self.assertGreaterEqual(len(self.pages), 13, "expected every entrance to keep its pages")
     for page in self.pages:
-      output_relative = f"{page.parent.name}/{page.name}"
+      output_relative = page.relative_to(BROWSER).as_posix()
       with self.subTest(page=page.relative_to(ROOT).as_posix()):
         parts = self.module.browser_page_parts(page, output_relative)
         self.assertTrue(parts["title"], "a published page needs a title")
@@ -132,7 +133,7 @@ class BrowserPagePublishabilityTest(unittest.TestCase):
     stripped — lands on an element that exists.
     """
     for page in self.pages:
-      output_relative = f"{page.parent.name}/{page.name}"
+      output_relative = page.relative_to(BROWSER).as_posix()
       declared = page.read_text(encoding="utf-8").count("<main")
       with self.subTest(page=page.relative_to(ROOT).as_posix(), declared=declared):
         built = self.module.render_browser_page(page, output_relative, False, {})
@@ -190,8 +191,10 @@ class BrowserPagePublishabilityTest(unittest.TestCase):
   def test_a_page_with_a_pdf_link_loads_the_in_place_controller_once(self):
     """A print link generates in place only where the page loads the controller."""
     action = '<p class="print-actions"><a class="native-print-action" href="../../print/gpt/a/b.html?print=1">Generate PDF</a></p>'
+    # The synthetic reader has no publication or language counterpart.
     reader = self.module.wrap_in_layout(
       "README.md", "web/gpt/a/b.html", "page-shell", "Reader", "", action + "<p>Text.</p>", False, {},
+      providers=(),
     )
     self.assertEqual(reader.count('<script src="../../../shared/native-print.js" defer></script>'), 1)
     self.assertEqual(reader.count('<link rel="stylesheet" href="../../../shared/native-print.css">'), 1)
@@ -203,6 +206,7 @@ class BrowserPagePublishabilityTest(unittest.TestCase):
     # A print page already loads the controller beside its own controls.
     printed = self.module.wrap_in_layout(
       "README.md", "print/gpt/a.html", "page-shell", "Print", "", action, False, {},
+      providers=(),
       head_extra='<link rel="stylesheet" href="../../shared/native-print.css">',
       body_extra='<script src="../../shared/native-print.js" defer></script>',
     )

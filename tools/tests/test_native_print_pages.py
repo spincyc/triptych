@@ -15,10 +15,15 @@ import _native_print_artwork as artwork
 from _document_schema import release_record
 
 
-def context(*, wasm=False, archive=False):
-    identity = "publication:gpt/example-synthesis"
-    row = {"id": identity, "output_id": identity, "document": "publication:gpt/example",
-           "edition": "synthesis", "title": "Canonical <edition>"}
+def context(*, wasm=False, archive=False, spanish_plan=False):
+    if spanish_plan:
+        identity = "reading-plan:narrative-spine-landmarks-torres-amat"
+        row = {"id": identity, "output_id": identity, "document": identity,
+               "edition": "main", "title": "Hitos — Torres Amat"}
+    else:
+        identity = "publication:gpt/example-synthesis"
+        row = {"id": identity, "output_id": identity, "document": "publication:gpt/example",
+               "edition": "synthesis", "title": "Canonical <edition>"}
     value = {"documents": {identity: row}, "source_revision": "a" * 40, "endpoint": "", "archives": {}}
     if archive:
         value["archives"][identity] = {"url": "https://github.com/spincyc/triptych-artifacts/releases/download/prints-abcdef0/x.pdf",
@@ -68,6 +73,35 @@ class PrintPageTests(unittest.TestCase):
         self.assertIn("shared/native-print.css", page["head_extra"])
         self.assertNotIn("web-print", body + page["head_extra"] + page["body_extra"])
         self.assertLess(len(body.encode()), 4_000)
+
+    def test_spanish_reading_plan_localizes_print_controls_without_changing_the_selection(self):
+        reader = "es/reading-plans/narrative-spine-landmarks-torres-amat.html"
+        for wasm in (False, True):
+            with self.subTest(wasm=wasm):
+                identity, value = context(wasm=wasm, spanish_plan=True)
+                route = native.print_route(identity, reader)
+                self.assertEqual(route, "print/" + reader)
+                page = native.landing(identity, route, value, label="Volumen del plan de lectura",
+                                      lang="es-US", reader=reader, reader_label="Leer este volumen en línea")
+                body = page["html"]
+                self.assertIn('<article class="native-print-landing" lang="es-US"', body)
+                self.assertIn("el navegador prepara" if wasm else "el servicio prepara", body)
+                self.assertEqual("puede tardar un minuto" in body, wasm)
+                self.assertIn('data-native-print-start>Generar PDF</button>', body)
+                self.assertIn('data-native-print-cancel hidden>Cancelar</button>', body)
+                self.assertIn('data-native-print-download hidden>Descargar PDF</a>', body)
+                self.assertIn('aria-label="Progreso de la generación del PDF"', body)
+                self.assertIn('Mantengan esta pestaña visible', body)
+                self.assertIn('<noscript><p>Se necesita JavaScript', body)
+                self.assertIn(f'href="../../../{reader}">Leer este volumen en línea</a>', body)
+                self.assertNotRegex(body, r"Generate PDF|Download PDF|Keep this tab|PDF generation|is required")
+                manifest = json.loads(body.split("data-native-print-manifest>", 1)[1].split("</script>", 1)[0])
+                self.assertEqual(manifest["id"], identity)
+                self.assertEqual(manifest["document"], identity)
+                self.assertEqual("wasm" in manifest, wasm)
+                if wasm:
+                    self.assertEqual(manifest["wasm"]["runtime"], "../../../native-tex/runtime.json")
+                self.assertLess(len(body.encode()), 4_000)
 
     def test_landing_without_reader_or_compiler_names_the_service_and_offers_no_reading(self):
         identity, value = context()

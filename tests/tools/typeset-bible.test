@@ -249,6 +249,18 @@ if ! grep -q 'Paragraphs.} [0-9]* paragraph breaks' "$dr"; then
 	exit 1
 fi
 
+# Spanish volumes cite the same readings in the language of their own witness.
+run_tool render --volume narrative-spine-landmarks-torres-amat \
+	--out "$sandbox/es" >/dev/null
+es="$sandbox/es/narrative-spine-landmarks-torres-amat.tex"
+for want in 'La historia de la salvación' '48 lecturas' 'Génesis 1, 1-2, 3' \
+	'En el principio crió Dios el cielo y la tierra.' 'Alcance y omisiones' \
+	'Texto de estudio distinto del Leccionario' 'CC0 1.0' 'CC BY 4.0'; do
+	grep -Fq "$want" "$es" || { echo "Spanish volume lacks $want" >&2; exit 1; }
+done
+test "$(grep -c '^\\readingstart{' "$es")" -eq 48
+test "$(grep -c '^\\vn{' "$es")" -eq 1548
+
 # Book identity comes from the book index, never from file position. A verse
 # file holding another book's text is refused rather than filed under the wrong
 # name, which is the defect that once put Ezekiel's text under Sirach.

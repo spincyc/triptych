@@ -329,17 +329,26 @@ def reader_action(route: str, target: str, label: str = "Generate PDF") -> str:
 
 
 def landing(identity: str, route: str, context: dict, *, label: str, reader: str | None = None,
-            reader_label: str = "Read this edition online", lang: str | None = None) -> dict:
+            reader_label: str | None = None, lang: str | None = None) -> dict:
     """One small print page: identity, the native controls and a way back to reading."""
     row = context["documents"].get(identity)
     _need(row is not None, "native print output is not publicly admitted: " + identity)
     _need(isinstance(label, str) and label.strip(), "print page requires its edition label")
     wasm = context.get("native_catalog") is not None
-    note = ("Generate PDF typesets this edition in your browser from its current TeX sources, "
-            "with the edition’s own fonts and page layout. The first run downloads the "
-            "typesetting engine and can take a minute." if wasm else
-            "Generate PDF requests this edition newly typeset from its current TeX sources, "
-            "with the edition’s own fonts and page layout.")
+    if lang == "es-US":
+        note = ("Al elegir «Generar PDF», el navegador prepara esta edición a partir de los archivos "
+                "TeX actuales, con la tipografía y el diseño de página originales. La primera vez, "
+                "la descarga del programa de composición puede tardar un minuto." if wasm else
+                "Al elegir «Generar PDF», el servicio prepara esta edición a partir de los archivos "
+                "TeX actuales, con la tipografía y el diseño de página originales.")
+    else:
+        note = ("Generate PDF typesets this edition in your browser from its current TeX sources, "
+                "with the edition’s own fonts and page layout. The first run downloads the "
+                "typesetting engine and can take a minute." if wasm else
+                "Generate PDF requests this edition newly typeset from its current TeX sources, "
+                "with the edition’s own fonts and page layout.")
+    if reader_label is None:
+        reader_label = "Leer esta edición en línea" if lang == "es-US" else "Read this edition online"
     reading = ('<p class="native-print-landing__reader"><a href="' + _link(route, reader)
                + '">' + html.escape(reader_label) + '</a></p>') if reader else ""
     head, tail = extras(route, wasm=wasm)
@@ -348,7 +357,7 @@ def landing(identity: str, route: str, context: dict, *, label: str, reader: str
             + html.escape(identity, quote=True) + '">'
             + '<header><h1>' + html.escape(row["title"]) + '</h1><p class="native-print-landing__label">'
             + html.escape(label) + '</p></header><p>' + note + '</p>'
-            + controls(identity, route, context) + reading + '</article>')
+            + controls(identity, route, context, lang=lang) + reading + '</article>')
     return {"output_id": identity, "title": row["title"], "html": body, "head_extra": head, "body_extra": tail}
 
 
@@ -443,7 +452,7 @@ def download_name(identity: str, row: dict) -> str:
     return stem + ".pdf"
 
 
-def controls(identity: str, route: str, context: dict) -> str:
+def controls(identity: str, route: str, context: dict, *, lang: str | None = None) -> str:
     """Small, inert selection manifest; the browser never receives a credential."""
     row = context["documents"].get(identity)
     _need(row is not None, "native print output is not publicly admitted: " + identity)
@@ -460,29 +469,40 @@ def controls(identity: str, route: str, context: dict) -> str:
                          "runtime": relative(runtime["href"]),
                          "runtime_sha256": runtime["sha256"], "runtime_bytes": runtime["bytes"]}
     descriptor = json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False).replace("<", "\\u003c")
+    es = lang == "es-US"
+    start = "Generar PDF" if es else "Generate PDF"
+    cancel = "Cancelar" if es else "Cancel"
+    download = "Descargar PDF" if es else "Download PDF"
+    progress = "Progreso de la generación del PDF" if es else "PDF generation progress"
+    hint = "Mantengan esta pestaña visible hasta que termine." if es else "Keep this tab visible until it finishes."
+    noscript = ("Se necesita JavaScript para generar el PDF de esta edición." if es else
+                "JavaScript is required to request a newly typeset PDF.")
     archive = context["archives"].get(identity)
     historical = ""
     if archive:
+        snapshot = html.escape(archive["snapshot"][:7])
+        earlier = (f'Descargar el PDF anterior de TeX</a> — edición impresa conservada ({snapshot}). '
+                   'Puede ser anterior al texto actual.' if es else
+                   f'Download earlier TeX PDF</a> — preserved printed edition ({snapshot}). '
+                   'It may precede the current text.')
         historical = ('<p class="native-print-archive"><a href="' + html.escape(archive["url"], quote=True)
-                      + '">Download earlier TeX PDF</a> — preserved printed edition ('
-                      + html.escape(archive["snapshot"][:7])
-                      + '). It may precede the current text.</p>')
+                      + '">' + earlier + '</p>')
     return ('<section class="native-print-actions" data-native-print="' + html.escape(identity, quote=True)
             + '"><p class="native-print-actions__controls">'
-            + '<button type="button" class="page-action page-action--pdf" data-native-print-start>Generate PDF</button> '
-            + '<button type="button" class="page-action" data-native-print-cancel hidden>Cancel</button> '
-            + '<a class="page-action page-action--pdf native-print-actions__download" data-native-print-download hidden>Download PDF</a></p>'
+            + f'<button type="button" class="page-action page-action--pdf" data-native-print-start>{start}</button> '
+            + f'<button type="button" class="page-action" data-native-print-cancel hidden>{cancel}</button> '
+            + f'<a class="page-action page-action--pdf native-print-actions__download" data-native-print-download hidden>{download}</a></p>'
             + '<div class="native-print-actions__status">'
             + '<div class="native-print-actions__head">'
             + '<p data-native-print-status role="status" aria-live="polite"></p>'
             + '<p class="native-print-progress" data-native-print-progress></p>'
             + '</div>'
-            + '<div class="native-print-bar" data-native-print-bar role="progressbar" aria-label="PDF generation progress" aria-valuemin="0" aria-valuemax="100" hidden>'
+            + f'<div class="native-print-bar" data-native-print-bar role="progressbar" aria-label="{progress}" aria-valuemin="0" aria-valuemax="100" hidden>'
             + '<span class="native-print-bar__fill" data-native-print-fill></span>'
             + '</div>'
-            + '<p class="native-print-hint" data-native-print-hint hidden>Keep this tab visible until it finishes.</p>'
+            + f'<p class="native-print-hint" data-native-print-hint hidden>{hint}</p>'
             + '</div>' + historical
-            + '<noscript><p>JavaScript is required to request a newly typeset PDF.</p></noscript>'
+            + f'<noscript><p>{noscript}</p></noscript>'
             + '<script type="application/json" data-native-print-manifest>' + descriptor + '</script></section>')
 
 

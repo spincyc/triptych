@@ -2,21 +2,22 @@
 
 Builds deterministic, RFC 5545 CRLF, 75-octet-folded yearly 12-month `.ics`
 calendar feeds (2026-2036) for all three cumulative tracks of *The Story of
-Salvation* (`src/sources/reading-plans/narrative-spine.yaml`):
+Salvation* (`src/sources/reading-plans/narrative-spine.yaml`). English feeds
+use Douay-Rheims (Challoner) and Spanish feeds use Torres Amat.
 
 - `landmarks` (48 readings): 4 readings per month (1st, 8th, 15th, 22nd) across
-  all 12 months, with full Douay-Rheims (Challoner) Scripture embedded (< 1 MB).
+  all 12 months, with the full Scripture readings embedded (< 1 MB).
 - `story` (120 readings): 10 readings per month (1st, 4th, 7th, ..., 28th)
-  across all 12 months, with full Douay-Rheims Scripture embedded (< 1 MB).
+  across all 12 months, with the full Scripture readings embedded (< 1 MB).
 - `full-account` (365 readings): daily Jan 1 - Dec 31 (with Feb 29 in leap
   years carrying a dedicated Catch-Up & Reflection Day so readings stay on the
   exact same calendar dates every year):
-    - `full-account-{Y}-q1..q4.ics`: 4 quarterly embedded feeds (< 750 KB each,
+    - `full-account-{Y}-q1..q4.ics`: 4 quarterly embedded feeds (< 1 MB each,
       Google Calendar 1 MB safe)
-    - `full-account-{Y}.ics`: single full-year embedded feed (~2.4 MB, for
+    - `full-account-{Y}.ics`: single full-year embedded feed (for
       Apple Calendar, Outlook, Thunderbird, Fastmail, and desktop clients)
-    - `full-account-links-{Y}.ics`: single full-year links-only feed (~240 KB,
-      Google Calendar 1 MB safe)
+    - `full-account-links-{Y}.ics`: single full-year links-only feed
+      (Google Calendar 1 MB safe)
 
 To guarantee zero text truncation in Google Calendar (which enforces an
 ~8,192-character per-event `DESCRIPTION` limit), every embedded reading whose
@@ -27,7 +28,8 @@ automatically split at clean chapter/paragraph/verse boundaries into same-day
 from __future__ import annotations
 
 import calendar
-from dataclasses import dataclass
+from collections.abc import Iterator
+from dataclasses import dataclass, replace
 from datetime import date, timedelta
 from functools import lru_cache
 import hashlib
@@ -37,10 +39,12 @@ from pathlib import Path
 from typing import Any
 
 import _calendar_ics as cal_ics
+import _site_languages
 
 ROOT = Path(__file__).resolve().parents[1]
 PLAN_PATH = ROOT / "src/sources/reading-plans/narrative-spine.yaml"
 DEFAULT_EDITION = "douay-rheims"
+SPANISH_EDITION = "torres-amat"
 DEFAULT_FIRST_YEAR = cal_ics.DEFAULT_FIRST_YEAR
 DEFAULT_LAST_YEAR = cal_ics.DEFAULT_LAST_YEAR
 SITE_ORIGIN = cal_ics.SITE_ORIGIN
@@ -60,12 +64,25 @@ FEED_RIGHTS_NOTICE = (
     " Reading sequence, headings, and notes: Triptych (CC BY 4.0). "
     "Scripture text: Douay-Rheims Bible, Challoner revision (public domain worldwide)."
 )
+TORRES_AMAT_RIGHTS_LINE = (
+    "Biblia de Félix Torres Amat (1883–1884), de dominio público en Estados Unidos. "
+    "Transcripción de Emendatio (CC0 1.0)."
+)
+SPANISH_FEED_RIGHTS_NOTICE = (
+    " El orden de las lecturas, los títulos y las notas son obra de Triptych (CC BY 4.0). "
+    + TORRES_AMAT_RIGHTS_LINE
+)
 
 TIER_RANK = {"landmarks": 0, "story": 1, "full-account": 2}
 TIER_LABELS = {
     "landmarks": "Landmarks",
     "story": "The Story",
     "full-account": "The Full Account",
+}
+SPANISH_TIER_LABELS = {
+    "landmarks": "Hitos",
+    "story": "La historia",
+    "full-account": "El relato completo",
 }
 TIER_SLUGS = ("landmarks", "story", "full-account")
 
@@ -80,6 +97,12 @@ QUARTER_LABELS: dict[int, str] = {
     2: "Q2 (Apr–Jun)",
     3: "Q3 (Jul–Sep)",
     4: "Q4 (Oct–Dec)",
+}
+SPANISH_QUARTER_LABELS = {
+    1: "T1 (enero–marzo)",
+    2: "T2 (abril–junio)",
+    3: "T3 (julio–septiembre)",
+    4: "T4 (octubre–diciembre)",
 }
 
 
@@ -96,6 +119,27 @@ class FeedSpec:
     google_safe: bool
     title: str
     subtitle: str
+    language: str = "en-US"
+
+    @property
+    def spanish(self) -> bool:
+        return self.language == "es-US"
+
+    @property
+    def edition_id(self) -> str:
+        return SPANISH_EDITION if self.spanish else DEFAULT_EDITION
+
+    @property
+    def plan_name(self) -> str:
+        return "La historia de la salvación" if self.spanish else "The Story of Salvation"
+
+    @property
+    def tier_label(self) -> str:
+        return (SPANISH_TIER_LABELS if self.spanish else TIER_LABELS)[self.tier]
+
+    @property
+    def prefix(self) -> str:
+        return _site_languages.language(self.language).prefix
 
     def filename(self, year: int) -> str:
         if self.quarter is not None:
@@ -105,7 +149,7 @@ class FeedSpec:
         return f"{self.tier}-{year}.ics"
 
     def route(self, year: int) -> str:
-        return f"scripture/calendars/{self.filename(year)}"
+        return f"{self.prefix}scripture/calendars/{self.filename(year)}"
 
 
 PUBLISHED_FEEDS: tuple[FeedSpec, ...] = (
@@ -185,6 +229,39 @@ PUBLISHED_FEEDS: tuple[FeedSpec, ...] = (
 FEEDS_BY_ID: dict[str, FeedSpec] = {f.id: f for f in PUBLISHED_FEEDS}
 
 
+def _spanish_feed(feed: FeedSpec) -> FeedSpec:
+    """Keep the same identifiers, pace and subscription options in both languages."""
+    label = SPANISH_TIER_LABELS[feed.tier]
+    if feed.quarter is not None:
+        title = f"{label} — {SPANISH_QUARTER_LABELS[feed.quarter]}"
+        subtitle = "Lecturas diarias · texto íntegro de Torres Amat · compatible con Google Calendar (< 1 MB)"
+    elif feed.mode == "links":
+        title = f"{label} — Año completo (solo citas y enlaces)"
+        subtitle = "Citas, notas y enlaces a las 365 lecturas diarias en un solo archivo"
+    elif feed.tier == "full-account":
+        title = f"{label} — Año completo (Apple Calendar y Outlook)"
+        subtitle = "Las 365 lecturas diarias con el texto íntegro de Torres Amat en un solo archivo"
+    else:
+        total, pace = (
+            (48, "4 lecturas al mes (días 1, 8, 15 y 22)")
+            if feed.tier == "landmarks" else (120, "10 lecturas al mes (cada tres días, del 1 al 28)")
+        )
+        title = f"{label} ({total} lecturas)"
+        subtitle = f"{pace} · texto íntegro de Torres Amat · un solo archivo"
+    return replace(feed, language="es-US", title=title, subtitle=subtitle)
+
+
+FEEDS_BY_LANGUAGE = {
+    "en-US": FEEDS_BY_ID,
+    "es-US": {f.id: _spanish_feed(f) for f in PUBLISHED_FEEDS},
+}
+ALL_FEEDS = tuple(feed for feeds in FEEDS_BY_LANGUAGE.values() for feed in feeds.values())
+
+
+def feeds_by_id(language: str = "en-US") -> dict[str, FeedSpec]:
+    return FEEDS_BY_LANGUAGE[language]
+
+
 @lru_cache(maxsize=1)
 def _typeset_module():
     path = ROOT / "tools/typeset-bible"
@@ -199,10 +276,11 @@ def _typeset_module():
 
 @lru_cache(maxsize=2)
 def load_resolved_plan(repo_root: str = str(ROOT), edition_id: str = DEFAULT_EDITION) -> dict[str, Any]:
-    """Load and resolve all 365 readings once against the canonical Douay-Rheims witness."""
+    """Resolve all readings against the calendar's witness and matching plan text."""
     root = Path(repo_root)
     tb = _typeset_module()
-    plan = tb.Plan(root / "src/sources/reading-plans/narrative-spine.yaml")
+    plan_path = root / PLAN_PATH.relative_to(ROOT)
+    plan = tb.Plan(plan_path, language="es-US" if edition_id == SPANISH_EDITION else "en-US")
     volume = tb.Volume(plan, "full-account", edition_id, root / "src/sources/works", paragraphs=True)
     if volume.refused:
         raise ReadingPlanIcsError(
@@ -218,7 +296,7 @@ def load_resolved_plan(repo_root: str = str(ROOT), edition_id: str = DEFAULT_EDI
                 "order": int(row["order"]),
                 "tier": str(row["tier"]),
                 "title": str(row["title"]),
-                "book": str(row["book"]),
+                "book": str(row["book_label"]),
                 "cited": str(row["cited"]),
                 "note": str(row["note"] or "").strip(),
                 "period_key": p_key,
@@ -231,6 +309,7 @@ def load_resolved_plan(repo_root: str = str(ROOT), edition_id: str = DEFAULT_EDI
         "edition_id": edition_id,
         "edition_label": volume.edition.label,
         "edition": volume.edition,
+        "bible": volume.bible,
         "paragraphs": volume.paragraphs,
         "readings": readings,
     }
@@ -279,16 +358,23 @@ def schedule_dates(tier: str, count: int, year: int) -> list[date]:
     return [non_leap_days[int(round(i * (len(non_leap_days) - 1) / max(count - 1, 1)))] for i in range(count)]
 
 
-def _reading_url(tier: str, order: int) -> str:
-    # Omit &bible= so subscribers who saved a preferred translation on mystago.gy
-    # land directly in it, while new visitors default to Douay-Rheims.
-    return f"{SITE_ORIGIN}/scripture/track.html#tier={tier}&reading={order}"
+def _reading_url(feed: FeedSpec, order: int | None = None) -> str:
+    # English links honor a saved preference. Spanish links open the same
+    # Torres Amat witness as the calendar, even with an English preference.
+    url = f"{SITE_ORIGIN}/{feed.prefix}scripture/track.html#tier={feed.tier}"
+    if order is not None:
+        url += f"&reading={order}"
+    if feed.spanish:
+        url += f"&bible={feed.edition_id}"
+    return url
 
 
-def _format_verse_span_label(edition, verses: list[tuple[str, int, int, str]]) -> str:
+def _format_verse_span_label(edition, bible, verses: list[tuple[str, int, int, str]]) -> str:
     """Concise citation label for a contiguous chunk of verses (e.g. '1 Kings 1:1–29')."""
     if not verses:
         return ""
+    if edition.id == SPANISH_EDITION:
+        return _typeset_module().carried_reference(edition, verses, bible)
     runs: list[tuple[str, int, int, int, int]] = []
     for token, ch, vn, _ in verses:
         if runs and runs[-1][0] == token and (
@@ -334,7 +420,7 @@ def _format_verses_text(edition, verses: list[tuple[str, int, int, str]], paragr
 
 def _build_description(
     *,
-    tier_label: str,
+    feed: FeedSpec,
     step_num: int,
     total_steps: int,
     period_label: str,
@@ -346,25 +432,35 @@ def _build_description(
     part_total: int | None = None,
     part_span: str | None = None,
 ) -> str:
-    header_bits = [
-        f"Track: {tier_label} (Reading {step_num} of {total_steps})",
-        f"Period: {period_label}",
-        f"Passage: {cited}",
-    ]
+    if feed.spanish:
+        header_bits = [
+            f"Nivel: {feed.tier_label} (lectura {step_num} de {total_steps})",
+            f"Período: {period_label}",
+            f"Pasaje: {cited}",
+        ]
+    else:
+        header_bits = [
+            f"Track: {feed.tier_label} (Reading {step_num} of {total_steps})",
+            f"Period: {period_label}",
+            f"Passage: {cited}",
+        ]
     if part_idx is not None and part_total is not None and part_total > 1:
-        part_line = f"Part {part_idx} of {part_total}"
+        part_line = f"Parte {part_idx} de {part_total}" if feed.spanish else f"Part {part_idx} of {part_total}"
         if part_span:
             part_line += f" ({part_span})"
         header_bits.append(part_line)
 
     sections = ["\n".join(header_bits)]
     if note and (part_idx is None or part_idx == 1):
-        sections.append(f"Note:\n{note}")
+        sections.append(f"Nota:\n{note}" if feed.spanish else f"Note:\n{note}")
     if body_text:
         sections.append(body_text)
-    footer = [f"Read online (all 7 translations & Catena commentary): {url}"]
+    footer = [
+        f"Leer en línea (ocho ediciones y comentarios de Catena Omnia en inglés): {url}" if feed.spanish
+        else f"Read online (all 7 translations & Catena commentary): {url}"
+    ]
     if body_text:
-        footer.append(DOUAY_RIGHTS_LINE)
+        footer.append(TORRES_AMAT_RIGHTS_LINE if feed.spanish else DOUAY_RIGHTS_LINE)
     sections.append("\n".join(footer))
     return "\n\n".join(sections)
 
@@ -372,9 +468,10 @@ def _build_description(
 def _split_verses_into_parts(
     *,
     edition,
+    bible,
     paragraphs: dict,
     verses: list[tuple[str, int, int, str]],
-    tier_label: str,
+    feed: FeedSpec,
     step_num: int,
     total_steps: int,
     period_label: str,
@@ -386,7 +483,7 @@ def _split_verses_into_parts(
     """Split a reading cleanly at chapter/paragraph/verse boundaries so every part <= max_chars."""
     whole_body = _format_verses_text(edition, verses, paragraphs)
     whole_desc = _build_description(
-        tier_label=tier_label,
+        feed=feed,
         step_num=step_num,
         total_steps=total_steps,
         period_label=period_label,
@@ -411,9 +508,9 @@ def _split_verses_into_parts(
             mid = (lo + hi) // 2
             cand_verses = remaining[:mid]
             cand_text = _format_verses_text(edition, cand_verses, paragraphs)
-            cand_span = _format_verse_span_label(edition, cand_verses)
+            cand_span = _format_verse_span_label(edition, bible, cand_verses)
             cand_desc = _build_description(
-                tier_label=tier_label,
+                feed=feed,
                 step_num=step_num,
                 total_steps=total_steps,
                 period_label=period_label,
@@ -455,10 +552,10 @@ def _split_verses_into_parts(
     out: list[tuple[list[tuple[str, int, int, str]], str]] = []
     total_parts = len(chunks)
     for idx, ch_verses in enumerate(chunks, start=1):
-        span_label = _format_verse_span_label(edition, ch_verses)
+        span_label = _format_verse_span_label(edition, bible, ch_verses)
         body = _format_verses_text(edition, ch_verses, paragraphs)
         desc = _build_description(
-            tier_label=tier_label,
+            feed=feed,
             step_num=step_num,
             total_steps=total_steps,
             period_label=period_label,
@@ -480,27 +577,30 @@ def _split_verses_into_parts(
 
 @lru_cache(maxsize=8)
 def _precomputed_embedded_parts(
-    repo_root: str, edition_id: str, tier: str
+    repo_root: str, language: str, tier: str
 ) -> dict[int, list[tuple[str, str]]]:
     """Pre-split and format every reading in `tier` once across all civil years.
 
     Returns `{order: [(span_label, description), ...]}` so generating 11 years
     of calendars never re-splits or re-formats the same Bible verses.
     """
-    resolved = load_resolved_plan(repo_root, edition_id)
+    # Quarter feeds share the full year's passages and split boundaries.
+    feed = feeds_by_id(language)[tier]
+    resolved = load_resolved_plan(repo_root, feed.edition_id)
     edition = resolved["edition"]
+    bible = resolved["bible"]
     paragraphs = resolved["paragraphs"]
     items = tier_readings(resolved, tier)
-    tier_label = TIER_LABELS[tier]
     total_steps = len(items)
     out: dict[int, list[tuple[str, str]]] = {}
     for step_num, reading in enumerate(items, start=1):
-        url = _reading_url(tier, reading["order"])
+        url = _reading_url(feed, reading["order"])
         parts = _split_verses_into_parts(
             edition=edition,
+            bible=bible,
             paragraphs=paragraphs,
             verses=reading["verses"],
-            tier_label=tier_label,
+            feed=feed,
             step_num=step_num,
             total_steps=total_steps,
             period_label=reading["period_label"],
@@ -509,7 +609,7 @@ def _precomputed_embedded_parts(
             url=url,
         )
         out[reading["order"]] = [
-            (_format_verse_span_label(edition, p_verses), desc) for p_verses, desc in parts
+            (_format_verse_span_label(edition, bible, p_verses), desc) for p_verses, desc in parts
         ]
     return out
 
@@ -519,32 +619,41 @@ def build_year_events(
     year: int,
     *,
     repo_root: Path = ROOT,
-    edition_id: str = DEFAULT_EDITION,
 ) -> list[dict[str, Any]]:
     """Build all deterministic VEVENT dicts for one feed and civil year."""
-    resolved = load_resolved_plan(str(repo_root), edition_id)
+    resolved = load_resolved_plan(str(repo_root), feed.edition_id)
     items = tier_readings(resolved, feed.tier)
     dates = schedule_dates(feed.tier, len(items), year)
-    tier_label = TIER_LABELS[feed.tier]
     total_steps = len(items)
     allowed_months = set(QUARTER_MONTHS[feed.quarter]) if feed.quarter is not None else None
     precomputed = (
-        _precomputed_embedded_parts(str(repo_root), edition_id, feed.tier)
+        _precomputed_embedded_parts(str(repo_root), feed.language, feed.tier)
         if feed.mode == "embedded"
         else None
     )
+
+    if feed.spanish:
+        uid_prefix = f"story-of-salvation-es-{feed.id}"
+        categories = f"{feed.plan_name.upper()},{feed.tier_label.upper()}"
+        summary_name = feed.plan_name
+        part_label = "parte"
+    else:
+        uid_prefix = f"story-of-salvation-{feed.id}"
+        categories = f"STORY-OF-SALVATION,{feed.tier.upper()}"
+        summary_name = "Story of Salvation"
+        part_label = "Part"
 
     events: list[dict[str, Any]] = []
     for step_num, (reading, ev_date) in enumerate(zip(items, dates), start=1):
         if allowed_months is not None and ev_date.month not in allowed_months:
             continue
         date_iso = ev_date.isoformat()
-        url = _reading_url(feed.tier, reading["order"])
-        base_summary = f"Story of Salvation ({step_num}/{total_steps}): {reading['title']} — {reading['cited']}"
+        url = _reading_url(feed, reading["order"])
+        base_uid = f"{uid_prefix}-{ev_date.strftime('%Y%m%d')}-r{reading['order']}"
 
-        if feed.mode == "links":
+        if precomputed is None:
             desc = _build_description(
-                tier_label=tier_label,
+                feed=feed,
                 step_num=step_num,
                 total_steps=total_steps,
                 period_label=reading["period_label"],
@@ -553,42 +662,24 @@ def build_year_events(
                 body_text=None,
                 url=url,
             )
-            events.append({
-                "date": date_iso,
-                "uid": f"story-of-salvation-{feed.id}-{ev_date.strftime('%Y%m%d')}-r{reading['order']}@mystago.gy",
-                "summary": base_summary,
-                "categories": f"STORY-OF-SALVATION,{feed.tier.upper()}",
-                "url": url,
-                "description": desc,
-                "order": reading["order"],
-                "step": step_num,
-                "total_steps": total_steps,
-                "period_label": reading["period_label"],
-                "cited": reading["cited"],
-                "title": reading["title"],
-                "part": 1,
-                "parts": 1,
-            })
-            continue
+            parts = [(reading["cited"], desc)]
+        else:
+            parts = precomputed[reading["order"]]
 
-        assert precomputed is not None
-        parts = precomputed[reading["order"]]
         n_parts = len(parts)
         for p_idx, (span_lbl, desc) in enumerate(parts, start=1):
-            if n_parts == 1:
-                summary = base_summary
-                uid = f"story-of-salvation-{feed.id}-{ev_date.strftime('%Y%m%d')}-r{reading['order']}@mystago.gy"
-            else:
-                summary = (
-                    f"Story of Salvation ({step_num}/{total_steps}, Part {p_idx}/{n_parts}): "
-                    f"{reading['title']} — {span_lbl}"
-                )
-                uid = f"story-of-salvation-{feed.id}-{ev_date.strftime('%Y%m%d')}-r{reading['order']}-p{p_idx}@mystago.gy"
+            step = f"{step_num}/{total_steps}"
+            uid = base_uid
+            citation = reading["cited"]
+            if n_parts > 1:
+                step += f", {part_label} {p_idx}/{n_parts}"
+                uid += f"-p{p_idx}"
+                citation = span_lbl
             events.append({
                 "date": date_iso,
-                "uid": uid,
-                "summary": summary,
-                "categories": f"STORY-OF-SALVATION,{feed.tier.upper()}",
+                "uid": f"{uid}@mystago.gy",
+                "summary": f"{summary_name} ({step}): {reading['title']} — {citation}",
+                "categories": categories,
                 "url": url,
                 "description": desc,
                 "order": reading["order"],
@@ -608,27 +699,42 @@ def build_year_events(
         and (allowed_months is None or 2 in allowed_months)
     ):
         leap_date = date(year, 2, 29)
-        leap_url = f"{SITE_ORIGIN}/scripture/track.html#tier=full-account"
-        leap_ev = {
-            "date": leap_date.isoformat(),
-            "uid": f"story-of-salvation-{feed.id}-{year}0229-leap-reflection@mystago.gy",
-            "summary": "Story of Salvation (Leap Day): Catch-Up & Reflection Day",
-            "categories": "STORY-OF-SALVATION,FULL-ACCOUNT,REFLECTION",
-            "url": leap_url,
-            "description": (
+        leap_url = _reading_url(feed)
+        if feed.spanish:
+            leap_title = "Lecturas pendientes y reflexión"
+            leap_summary = f"{feed.plan_name} (29 de febrero): {leap_title}"
+            leap_description = (
+                f"Nivel: {feed.tier_label} (29 de febrero de {year})\n"
+                "Hoy no hay lectura asignada. Así, las 365 lecturas caen en las mismas "
+                "fechas todos los años, incluso en los bisiestos.\n\n"
+                "Pueden ponerse al día con las lecturas pendientes o volver a un pasaje "
+                "que les haya ayudado a orar.\n\n"
+                f"Abrir «{feed.plan_name}»: {leap_url}"
+            )
+        else:
+            leap_title = "Catch-Up & Reflection Day"
+            leap_summary = f"Story of Salvation (Leap Day): {leap_title}"
+            leap_description = (
                 f"Track: The Full Account ({year} Leap Day)\n"
                 "Today is an open catch-up and reflection day so all 365 daily readings stay "
                 "aligned to the same calendar dates in both common and leap years.\n\n"
                 "Use today to catch up on any missed reading from Primeval History, the Patriarchs, "
                 "or Egypt and Exodus, or revisit a favourite passage in prayer.\n\n"
                 f"Open The Story of Salvation: {leap_url}"
-            ),
+            )
+        leap_ev = {
+            "date": leap_date.isoformat(),
+            "uid": f"{uid_prefix}-{year}0229-leap-reflection@mystago.gy",
+            "summary": leap_summary,
+            "categories": categories + (",REFLEXIÓN" if feed.spanish else ",REFLECTION"),
+            "url": leap_url,
+            "description": leap_description,
             "order": 0,
             "step": 0,
             "total_steps": total_steps,
-            "period_label": "Catch-Up & Reflection",
-            "cited": "Leap Day Reflection",
-            "title": "Catch-Up & Reflection Day",
+            "period_label": leap_title if feed.spanish else "Catch-Up & Reflection",
+            "cited": "Reflexión del 29 de febrero" if feed.spanish else "Leap Day Reflection",
+            "title": leap_title,
             "part": 1,
             "parts": 1,
         }
@@ -642,6 +748,34 @@ def build_year_events(
     return events
 
 
+@lru_cache(maxsize=1024)
+def _fold_description(line: str, spanish: bool) -> str:
+    """Keep repeated words intact for compression across long Spanish passages.
+
+    The English feeds retain their published folding. A continuation space
+    counts against the 75-octet limit and disappears on unfolding. Keep the
+    original space in the preceding chunk, including before a long URL.
+    """
+    if not spanish:
+        return cal_ics.fold_ical_line(line)
+    data = line.encode("utf-8")
+    chunks = []
+    start = 0
+    while start < len(data):
+        limit = start + (74 if chunks else 75)
+        if limit >= len(data):
+            chunks.append(data[start:])
+            break
+        end = data.rfind(b" ", start, limit) + 1
+        if end <= start:
+            end = limit
+            while data[end] & 0xC0 == 0x80:
+                end -= 1
+        chunks.append(data[start:end])
+        start = end
+    return b"\r\n ".join(chunks).decode("utf-8")
+
+
 def render_ics_bytes(
     *,
     feed: FeedSpec,
@@ -650,19 +784,23 @@ def render_ics_bytes(
     source_url: str | None = None,
 ) -> bytes:
     """Serialize Story of Salvation events into strict RFC 5545 UTF-8 CRLF bytes."""
-    tier_label = TIER_LABELS[feed.tier]
+    tier_label = feed.tier_label
     if feed.quarter is not None:
-        calname = f"The Story of Salvation — {tier_label} {QUARTER_LABELS[feed.quarter]} ({year})"
+        labels = SPANISH_QUARTER_LABELS if feed.spanish else QUARTER_LABELS
+        tier_label += " " + labels[feed.quarter]
     elif feed.mode == "links":
-        calname = f"The Story of Salvation — {tier_label} Links ({year})"
+        tier_label += " (enlaces)" if feed.spanish else " Links"
+    calname = f"{feed.plan_name} — {tier_label} ({year})"
+    if feed.spanish:
+        product = f"{feed.plan_name} - Plan de lectura//ES"
+        caldesc = f"{feed.title}: {feed.subtitle}.{SPANISH_FEED_RIGHTS_NOTICE}"
     else:
-        calname = f"The Story of Salvation — {tier_label} ({year})"
-
-    caldesc = f"{feed.title}: {feed.subtitle}.{FEED_RIGHTS_NOTICE}"
+        product = "Story of Salvation Reading Plan//EN"
+        caldesc = f"{feed.title}: {feed.subtitle}.{FEED_RIGHTS_NOTICE}"
     lines = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
-        f"PRODID:-//{SITE_NAME}//Story of Salvation Reading Plan//EN",
+        f"PRODID:-//{SITE_NAME}//{product}",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
         "REFRESH-INTERVAL;VALUE=DURATION:P1D",
@@ -691,7 +829,10 @@ def render_ics_bytes(
         ])
 
     lines.append("END:VCALENDAR")
-    folded = [cal_ics.fold_ical_line(line) for line in lines]
+    folded = [
+        _fold_description(line, feed.spanish) if line.startswith("DESCRIPTION:") else cal_ics.fold_ical_line(line)
+        for line in lines
+    ]
     return ("\r\n".join(folded) + "\r\n").encode("utf-8")
 
 
@@ -699,23 +840,14 @@ def site_reading_plan_calendar_routes(
     first_year: int = DEFAULT_FIRST_YEAR,
     last_year: int = DEFAULT_LAST_YEAR,
 ) -> list[str]:
-    """Return every yearly Story of Salvation .ics route published under scripture/calendars/."""
-    routes: list[str] = []
-    for feed in PUBLISHED_FEEDS:
-        for y in range(first_year, last_year + 1):
-            routes.append(feed.route(y))
-    return routes
+    """Return every published yearly .ics route in both site languages."""
+    return [feed.route(y) for feed in ALL_FEEDS for y in range(first_year, last_year + 1)]
 
 
-def build_site_reading_plan_calendar_payloads(
-    repo_root: Path = ROOT,
-    *,
-    first_year: int = DEFAULT_FIRST_YEAR,
-    last_year: int = DEFAULT_LAST_YEAR,
-) -> dict[str, dict[str, Any]]:
-    """Build every published yearly Story of Salvation .ics payload deterministically."""
-    payloads: dict[str, dict[str, Any]] = {}
-    for feed in PUBLISHED_FEEDS:
+def _site_payloads(
+    repo_root: Path, first_year: int, last_year: int,
+) -> Iterator[tuple[str, dict[str, Any]]]:
+    for feed in ALL_FEEDS:
         for y in range(first_year, last_year + 1):
             events = build_year_events(feed, y, repo_root=repo_root)
             rel = feed.route(y)
@@ -725,8 +857,10 @@ def build_site_reading_plan_calendar_payloads(
                 raise ReadingPlanIcsError(
                     f"{rel} is {len(data):,} bytes, exceeding Google Calendar's 1 MB ceiling"
                 )
-            payloads[rel] = {
+            yield rel, {
                 "feed": feed.id,
+                "language": feed.language,
+                "edition_id": feed.edition_id,
                 "tier": feed.tier,
                 "mode": feed.mode,
                 "quarter": feed.quarter,
@@ -739,7 +873,16 @@ def build_site_reading_plan_calendar_payloads(
                 "sha256": hashlib.sha256(data).hexdigest(),
                 "url": source_url,
             }
-    return payloads
+
+
+def build_site_reading_plan_calendar_payloads(
+    repo_root: Path = ROOT,
+    *,
+    first_year: int = DEFAULT_FIRST_YEAR,
+    last_year: int = DEFAULT_LAST_YEAR,
+) -> dict[str, dict[str, Any]]:
+    """Build every published yearly Story of Salvation .ics payload deterministically."""
+    return dict(_site_payloads(repo_root, first_year, last_year))
 
 
 def generate_site_reading_plan_calendars(
@@ -749,32 +892,12 @@ def generate_site_reading_plan_calendars(
     first_year: int = DEFAULT_FIRST_YEAR,
     last_year: int = DEFAULT_LAST_YEAR,
 ) -> dict[str, dict[str, Any]]:
-    """Write all published Story of Salvation yearly .ics feeds into site_dir/scripture/calendars/."""
-    out_dir = site_dir / "scripture" / "calendars"
-    out_dir.mkdir(parents=True, exist_ok=True)
+    """Write each language's feeds under its own scripture/calendars/ directory."""
     manifest: dict[str, dict[str, Any]] = {}
-    for feed in PUBLISHED_FEEDS:
-        for y in range(first_year, last_year + 1):
-            events = build_year_events(feed, y, repo_root=repo_root)
-            rel = feed.route(y)
-            source_url = f"{SITE_ORIGIN}/{rel}"
-            data = render_ics_bytes(feed=feed, year=y, events=events, source_url=source_url)
-            if feed.google_safe and len(data) >= GOOGLE_SAFE_FEED_BYTES:
-                raise ReadingPlanIcsError(
-                    f"{rel} is {len(data):,} bytes, exceeding Google Calendar's 1 MB ceiling"
-                )
-            (site_dir / rel).write_bytes(data)
-            manifest[rel] = {
-                "feed": feed.id,
-                "tier": feed.tier,
-                "mode": feed.mode,
-                "quarter": feed.quarter,
-                "google_safe": feed.google_safe,
-                "year": y,
-                "events": len(events),
-                "split_days": sum(1 for e in events if e["parts"] > 1 and e["part"] == 1),
-                "max_desc_chars": max((len(e["description"]) for e in events), default=0),
-                "bytes": len(data),
-                "url": source_url,
-            }
+    for rel, payload in _site_payloads(repo_root, first_year, last_year):
+        path = site_dir / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        data = payload.pop("bytes")
+        path.write_bytes(data)
+        manifest[rel] = {**payload, "bytes": len(data)}
     return manifest

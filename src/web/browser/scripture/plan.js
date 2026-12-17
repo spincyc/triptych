@@ -21,6 +21,7 @@
 (function () {
   const T = window.Triptych;
   const P = window.ScripturePlan;
+  const es = T.spanish;
 
   const content = document.getElementById('reading');
   const planBody = document.getElementById('plan-body') || content;
@@ -29,7 +30,7 @@
   T.bindPrint({
     root: content,
     host: document.querySelector('.page-header'),
-    label: 'Print plan overview',
+    label: es ? 'Imprimir el resumen del plan' : 'Print plan overview',
     ready: () => printReady
   });
 
@@ -66,6 +67,9 @@
 
   function wrapTable(table) {
     const box = T.el('div', 'table-scroll');
+    box.tabIndex = 0;
+    box.setAttribute('role', 'region');
+    box.setAttribute('aria-label', table.firstChild.textContent);
     box.appendChild(table);
     return box;
   }
@@ -80,12 +84,13 @@
     if (!entry) return null;
 
     const card = T.el('section', 'resume-card');
-    card.setAttribute('aria-label', 'Continue where you left off');
-    card.appendChild(T.el('p', 'resume-label', 'Continue where you left off'));
+    const resume = es ? 'Continuar donde se dejó la lectura' : 'Continue where you left off';
+    card.setAttribute('aria-label', resume);
+    card.appendChild(T.el('p', 'resume-label', resume));
 
     const line = T.el('p', 'resume-title');
     line.appendChild(link(
-      'Reading ' + entry.index + ' of ' + view.count + ' — ' + entry.title,
+      (es ? 'Lectura ' : 'Reading ') + entry.index + (es ? ' de ' : ' of ') + view.count + ' — ' + entry.title,
       trackHref('#tier=' + encodeURIComponent(view.tier) + '&reading=' + encodeURIComponent(entry.key)),
       'resume-link'
     ));
@@ -93,7 +98,7 @@
 
     const bits = [entry.reference, P.trackPhrase(view, { capitalize: true })];
     const done = P.readCount(view);
-    if (done > 0) bits.push(done + ' of ' + view.count + ' marked read');
+    if (done > 0) bits.push(P.progress(done, view.count));
     card.appendChild(T.el('p', 'resume-meta', bits.filter(Boolean).join(' · ')));
     return card;
   }
@@ -104,13 +109,16 @@
   function trackTable(views) {
     const table = T.el('table', 'nesting tracks');
     const caption = T.el('caption', 'nesting-caption',
+      es ? 'Cada nivel incluye todas las lecturas del anterior.' :
       'Each track contains the one above it entire.');
     table.appendChild(caption);
 
     const head = T.el('thead');
     const headRow = T.el('tr');
-    for (const label of
-      ['Track', 'Readings', 'New here', 'Chapters', 'Books', 'A reading a day']) {
+    const columns = es
+      ? ['Nivel', 'Lecturas', 'Nuevas', 'Capítulos', 'Libros', 'Una lectura al día']
+      : ['Track', 'Readings', 'New here', 'Chapters', 'Books', 'A reading a day'];
+    for (const label of columns) {
       const cell = T.el('th', null, label);
       cell.setAttribute('scope', 'col');
       headRow.appendChild(cell);
@@ -145,13 +153,14 @@
   function periodTable(plan, views) {
     const table = T.el('table', 'nesting');
     const caption = T.el('caption', 'nesting-caption',
+      es ? 'Los doce períodos son los mismos en todos los niveles. Varía la cantidad de lecturas de cada período.' :
       'The twelve periods are the same twelve at every depth. Only how closely ' +
       'each is read changes.');
     table.appendChild(caption);
 
     const head = T.el('thead');
     const headRow = T.el('tr');
-    const first = T.el('th', null, 'Period');
+    const first = T.el('th', null, es ? 'Período' : 'Period');
     first.setAttribute('scope', 'col');
     headRow.appendChild(first);
     for (const view of views) {
@@ -177,7 +186,7 @@
     }
 
     const totals = T.el('tr', 'nesting-total');
-    const label = T.el('th', null, 'All periods');
+    const label = T.el('th', null, es ? 'Todos los períodos' : 'All periods');
     label.setAttribute('scope', 'row');
     totals.appendChild(label);
     for (const view of views) totals.appendChild(T.el('td', null, String(view.count)));
@@ -201,36 +210,40 @@
     T.clear(planBody);
 
     const rawLede = plan.plan ? String(plan.plan).trim() : '';
-    const strippedLede = rawLede.replace(/^The Story of Salvation\s*[:—–-]\s*/i, '');
+    const strippedLede = rawLede.replace(
+      /^(?:The Story of Salvation|La historia de la salvación)\s*(?:[:—–-]\s*|$)/i, '');
     lede.textContent = strippedLede
       ? strippedLede.charAt(0).toUpperCase() + strippedLede.slice(1)
-      : 'An abridged reading of the story of salvation, at three depths.';
+      : es ? 'Una lectura abreviada de la historia de la salvación en tres niveles.'
+        : 'An abridged reading of the story of salvation, at three depths.';
 
     const resume = resumeCard(plan);
     if (resume) planBody.appendChild(resume);
 
-    const tracks = section('tracks', 'Three tracks, one story');
+    const tracks = section('tracks', es ? 'Tres niveles, una historia' : 'Three tracks, one story');
     tracks.appendChild(T.el('p', 'plan-lead',
+      es ? 'En los niveles más breves se lee la misma historia en menos sesiones, con el texto bíblico íntegro de cada pasaje.' :
       'The shorter tracks are not summaries of the longer ones: they are the ' +
       'same story told with fewer sittings.'));
     tracks.appendChild(trackTable(views));
     planBody.appendChild(tracks);
 
-    const periods = section('periods', 'The twelve periods');
+    const periods = section('periods', es ? 'Los doce períodos' : 'The twelve periods');
     periods.appendChild(T.el('p', 'plan-lead',
-      'Every track walks all twelve.'));
+      es ? 'Los tres niveles recorren los doce períodos.' : 'Every track walks all twelve.'));
     periods.appendChild(periodTable(plan, views));
     planBody.appendChild(periods);
 
     if (plan.omissions) {
-      const cost = section('omissions', 'What this plan does not read');
+      const cost = section('omissions', es ? 'Qué omite este plan' : 'What this plan does not read');
       cost.appendChild(T.el('p', 'plan-lead',
+        es ? 'Para entender el alcance de esta selección conviene saber desde el principio qué libros y pasajes quedan fuera.' :
         'This account belongs at the front and not in a footnote. An ' +
         'abridgement is defined by what it drops, and a reader owed the story ' +
         'in order is also owed the bill for it.'));
       const fold = T.el('details', 'omissions-fold');
       fold.appendChild(T.el('summary', 'fold-summary',
-        'Read the full account of what this plan omits'));
+        es ? 'Ver todas las omisiones del plan' : 'Read the full account of what this plan omits'));
       const foldBody = T.el('div', 'fold-body');
       foldBody.appendChild(P.prose(plan.omissions));
       fold.appendChild(foldBody);
@@ -238,13 +251,17 @@
       planBody.appendChild(cost);
     }
 
-    const text = section('text', 'Text and numbering');
+    const text = section('text', es ? 'Texto y numeración' : 'Text and numbering');
     const facts = T.el('dl', 'facts');
-    const rows = [
+    const widest = views[views.length - 1];
+    const rows = es ? [
+      ['Canon', plan.canon === 'catholic-73' ? 'Católico, 73 libros' : plan.canon || 'Sin especificar'],
+      ['Referencias', plan.numbering === 'vulgate' ? 'Numeración de la Vulgata' : plan.numbering || 'Sin especificar'],
+      ['Lecturas', widest.count + ' en total, en ' + widest.periods.length + ' períodos']
+    ] : [
       ['Canon', T.titleCase(String(plan.canon || 'unstated'))],
       ['References', T.titleCase(String(plan.numbering || 'unstated')) + ' numbering'],
-      ['Readings', String(views[views.length - 1].count) + ' in all, over ' +
-        views[views.length - 1].periods.length + ' periods']
+      ['Readings', widest.count + ' in all, over ' + widest.periods.length + ' periods']
     ];
     for (const [term, value] of rows) {
       facts.appendChild(T.el('dt', null, term));
@@ -252,6 +269,7 @@
     }
     text.appendChild(facts);
     text.appendChild(T.el('p', 'plan-lead',
+      es ? 'En cada nivel pueden elegir entre todas las traducciones disponibles. Cuando la numeración de la edición elegida difiere de la del plan, se indican ambas referencias. Es el caso de muchos salmos, cuya numeración varía entre la Vulgata y la tradición hebrea.' :
       'A track offers every translation the corpus carries, and states the ' +
       'reference again in that edition\'s own numbering wherever the two ' +
       'differ — the psalter is numbered one way in the Vulgate tradition and ' +
@@ -260,9 +278,10 @@
     planBody.appendChild(text);
 
     content.setAttribute('aria-busy', 'false');
-    document.title = 'The Story of Salvation · Triptych';
+    document.title = es ? 'La historia de la salvación · Triptych' : 'The Story of Salvation · Triptych';
     T.statusLine(
-      'The Story of Salvation, in ' + views.length + ' tracks: ' +
+      (es ? 'La historia de la salvación en ' + views.length + ' niveles. ' :
+        'The Story of Salvation, in ' + views.length + ' tracks: ') +
       views.map((view) => view.label + ', ' + view.count).join('; ') + '.'
     );
   }
@@ -272,7 +291,7 @@
     const loaded = await P.load();
     T.doneBootstrapping();
     if (!loaded.ok) {
-      lede.textContent = 'The reading plan could not be loaded.';
+      lede.textContent = es ? 'No se pudo cargar el plan de lectura.' : 'The reading plan could not be loaded.';
       T.fail(loaded.message, planBody);
       content.setAttribute('aria-busy', 'false');
       return;
@@ -281,7 +300,8 @@
     const problems = P.warnings(loaded.plan);
     if (problems.length) {
       T.showBanner(
-        'The reading plan "' + P.id + '" does not agree with itself: ' +
+        (es ? 'Hay discrepancias en el plan de lectura «' + P.id + '». ' :
+          'The reading plan "' + P.id + '" does not agree with itself: ') +
         problems.join('; ') + '.'
       );
     }

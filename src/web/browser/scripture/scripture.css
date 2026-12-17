@@ -201,7 +201,10 @@
   color: var(--ink-faint);
 }
 
-.rail-label { display: block; }
+.rail-label {
+  display: block;
+  overflow-wrap: anywhere;
+}
 
 .is-earlier > .rail-link { border-top-color: var(--section-pale); }
 
@@ -270,8 +273,10 @@
   color: var(--ink-soft);
 }
 
-/* The three classes of book the plan drops entire arrive indented in the
-   source, and the indent is the author's own emphasis. It is kept. */
+.prose-list { padding-inline-start: 1.4em; }
+.prose-list li + li { margin-top: 0.45rem; }
+
+/* Preserve the source's indented asides. */
 .prose-aside {
   margin: 0 0 0.9rem;
   padding: 0.15rem 0 0.15rem 1rem;
@@ -680,6 +685,7 @@
 }
 
 .reading-action-status {
+  overflow-wrap: anywhere;
   font-family: var(--sans);
   font-size: 0.82rem;
   color: var(--section-ink);

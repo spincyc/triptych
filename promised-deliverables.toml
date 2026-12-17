@@ -35,6 +35,60 @@ state = "complete"
   evidence = ["PROJECT-WORK.md", "release/browser-products.json", "release/public-alpha.json", "src/index/documents/readers.json"]
 
 [[deliverables]]
+id = "spanish-story-of-salvation-main-2026-12-17"
+owner = "PROJECT-WORK.md"
+promise = "Rebase the Spanish Scripture reading plan onto main, reconcile the release records and publish the verified result to main."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "integration"
+  criterion = "Preserve upstream build changes, refresh the browser products, release bindings and reader indexes, and pass the local release checks."
+  status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "release/browser-products.json", "release/public-alpha.json", "src/index/documents/readers.json"]
+
+  [[deliverables.requirements]]
+  id = "delivery"
+  criterion = "Fast-forward main and verify the Pages run and the deployed Spanish reader and calendar feeds."
+  status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "spanish-story-of-salvation-2026-12-16"
+owner = "PROJECT-WORK.md"
+promise = "Provide The Story of Salvation in US Spanish across the reading interface, readings and iCalendar entries."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "spanish-readings"
+  criterion = "Offer Spanish navigation, titles, summaries, notes and Torres Amat texts for the same 48, 120 and 365 readings, including the static track volumes."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/sources/reading-plans/es-US/narrative-spine.yaml",
+    "scripts/_reading_plan_language.py",
+    "src/web/browser/es/scripture/index.html",
+    "src/web/browser/es/scripture/track.html",
+    "tools/tests/test_scripture_browser_fixes.py",
+    "tools/tests/test_print_catalog.py",
+    "workflows/reviews/story-of-salvation-es-US-2026-12-16/cold-review.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "spanish-calendars"
+  criterion = "Publish locally generated Spanish variants of every 2026–2036 feed with the same schedule, Spanish descriptions and reader links, and complete Torres Amat passages in the embedded versions."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "scripts/_reading_plan_ics.py",
+    "tools/reading-plan-ics",
+    "tools/public-alpha",
+    "release/public-alpha/assets/calendar-ics.js",
+    "tools/tests/test_reading_plan_ics.py",
+  ]
+
+[[deliverables]]
 id = "catena-spanish-sources-2026-12-16"
 owner = "src/sources/commentary/README.md"
 promise = "Find, acquire, register and cross-index Spanish versions of all works held in Catena Omnia without changing the reader interfaces."

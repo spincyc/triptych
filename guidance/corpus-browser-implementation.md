@@ -2571,6 +2571,8 @@ modules (`_site_languages`, `_site_chrome`, `_site_parity`) are site sources (`P
 indexed reader or producer reads a chrome page, and `README.md`, `ABOUT.md` and
 `CONTRIBUTING.md`, which `es/` mirrors, are outside it as well.
 
-**Not covered.** Print landing pages (`print/…`), `native-print.js` and the
-browser apps keep English interfaces. A Spanish reader's print page wears
-Spanish chrome, but its print controller's words are English.
+**Scripture.** The reading plan pairs the overview and track HTML with
+their Spanish pages and uses shared scripts, styles and Scripture data.
+The switch pairs levels and periods in the static volumes and pairs
+calendar pages by year. The Spanish volumes have Spanish print controls.
+Other browser apps and print controllers retain their existing languages.

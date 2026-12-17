@@ -61,6 +61,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from _bible_artifacts import select_book_index  # noqa: E402
 from _psalms import NumberingError, PSALMS, convert_range  # noqa: E402
+from _reading_plan_language import load_plan, localized_plan  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -100,10 +101,13 @@ EXAMPLES = {
             (
                 "narrative-spine-landmarks-douay-rheims",
                 "narrative-spine-landmarks-king-james-version",
+                "narrative-spine-landmarks-torres-amat",
                 "narrative-spine-story-douay-rheims",
                 "narrative-spine-story-king-james-version",
+                "narrative-spine-story-torres-amat",
                 "narrative-spine-full-account-douay-rheims",
                 "narrative-spine-full-account-king-james-version",
+                "narrative-spine-full-account-torres-amat",
             ),
             "the volumes of one abridged plan: every tier in every issued edition",
         ),
@@ -172,13 +176,14 @@ DEFAULT_OUT = ROOT / "build" / "bibles"
 # question that tool does not ask: does this edition actually carry the passage.
 PLAN_ROOT = ROOT / "src" / "sources" / "reading-plans"
 
-# The editions a plan volume is issued in. Two, deliberately, and they are the
-# two that stand on opposite sides of the psalter's numbering divide: the
-# Douay-Rheims prints the Vulgate numbering the plans cite in, and the King
-# James prints the Hebrew one, with psalm inscriptions unnumbered on top of
-# that. Setting both is what makes the conversion visible rather than notional.
-# Every id here must be publishable, which `entry` enforces by name.
-PLAN_EDITIONS = ("douay-rheims", "king-james-version")
+# Each edition carries the plan's own prose in its language. The English pair
+# straddles the psalter's numbering divide. A Spanish volume requires both
+# the translated plan and the publishable Torres Amat witness.
+PLAN_EDITIONS = {
+    "douay-rheims": "en-US",
+    "king-james-version": "en-US",
+    "torres-amat": "es-US",
+}
 
 # Where a rendered edition may be written. `build/` and `.scratch/` hold
 # reproducible or transient artifacts; `pdf/`, `web/` and `src/` hold reviewed
@@ -225,6 +230,7 @@ TEX_PUNCTUATION = {
     "\u2013": "--",
     "\u2014": "---",
     "\u2026": r"\ldots{}",
+    "\u202f": r"\,",
 }
 
 # Letters the T1 encoding sets directly. Everything outside this set, the ASCII
@@ -492,9 +498,10 @@ class Edition:
         return {"status": status, "jurisdiction": jurisdiction, "basis": basis}
 
     def name_of(self, token: str) -> str:
-        """This edition's modern name for a book, by its own token.
+        """The citation name in this edition's language, by its own token.
 
-        The modern name and not the printed title, because the reference it
+        In Spanish the index supplies the short name in edition_title. For
+        English use the modern name, because the reference it
         writes stands beside the plan's own citation and the two are meant to be
         compared: `Psalms 22:1-6` against `Psalms 23:1-6` shows the numbering
         moving, where `The Book of Psalms` would put a difference of wording in
@@ -503,7 +510,7 @@ class Edition:
         """
         for book in self.books:
             if book.token == token:
-                return book.name
+                return book.title if self.language == "es" else book.name
         return token
 
     def location(self) -> str:
@@ -542,14 +549,12 @@ class Plan:
     correct and would be a third of the readings short.
     """
 
-    def __init__(self, path: Path) -> None:
-        import yaml
-
+    def __init__(self, path: Path, language: str = "en-US", *, source: dict | None = None) -> None:
         self.id = path.stem
         self.path = path
-        document = yaml.safe_load(path.read_text(encoding="utf-8"))
-        if not isinstance(document, dict):
-            raise ValueError(f"{path}: top level must be a mapping")
+        self.language = language
+        self.source = load_plan(path) if source is None else source
+        document = localized_plan(self.source, language)
         self.document = document
         self.title = str(document.get("title") or self.id)
         self.canon = str(document.get("canon") or "")
@@ -635,11 +640,18 @@ class Plan:
         promises to keep stable.
         """
         label = self.label(tier)
+        if self.language == "es-US":
+            return f"Nivel «{label}»"
         article = "" if label.split(" ", 1)[0].casefold() == "the" else "The "
         return f"{article}{label} track"
 
     def description(self, tier: str) -> str:
         return str((self.tiers[tier] or {}).get("description") or "")
+
+    def for_edition(self, name: str) -> Plan:
+        """Pair the Bible and the plan prose without reloading the source."""
+        language = PLAN_EDITIONS.get(name, self.language)
+        return self if self.language == language else Plan(self.path, language, source=self.source)
 
 
 def plans(root: Path) -> list[Plan]:
@@ -655,10 +667,12 @@ def volume_id(plan: Plan, tier: str, bible: str) -> str:
 
 def volumes(plan: Plan) -> list[tuple[str, str]]:
     """Every (tier, edition) this plan is issued in, in reading-depth order."""
-    return [(tier, bible) for tier in plan.order for bible in PLAN_EDITIONS]
+    languages = {plan.language, *plan.source.get("translations", {})}
+    return [(tier, bible) for tier in plan.order
+            for bible, language in PLAN_EDITIONS.items() if language in languages]
 
 
-def reference(book: str, ranges: list) -> str:
+def reference(book: str, ranges: list, language: str = "en-US") -> str:
     """One passage as a citation reads: `Genesis 1:1-2:3`, `Genesis 3`, `Genesis 13-14`."""
     parts: list[str] = []
     for span in ranges:
@@ -686,7 +700,10 @@ def reference(book: str, ranges: list) -> str:
                 parts.append(f"{first}:{opening}-{last}")
             else:
                 parts.append(f"{first}:{opening}-{last}:{closing}")
-    return f"{book} {'; '.join(parts)}"
+    numbers = "; ".join(parts)
+    if language in {"es", "es-US"}:
+        numbers = numbers.replace(":", ", ").replace("ff.", "ss.")
+    return f"{book} {numbers}"
 
 
 def numbered_span(bible, token: str, span: dict) -> tuple[list[tuple[str, int, int, str]], str]:
@@ -759,6 +776,7 @@ def resolve(plan: Plan, reading: dict, edition: Edition, bible) -> dict[str, obj
     """
     module = indexer()
     book = str(reading.get("book") or "")
+    book_label = reading.get("book_label") or book
     ranges = [span for span in (reading.get("ranges") or []) if isinstance(span, dict)]
     cited_ranges = list(ranges)
     resolved = {
@@ -766,8 +784,9 @@ def resolve(plan: Plan, reading: dict, edition: Edition, bible) -> dict[str, obj
         "tier": str(reading.get("tier")),
         "title": str(reading.get("title") or ""),
         "book": book,
+        "book_label": book_label,
         "note": str(reading.get("note") or "").strip(),
-        "cited": reference(book, ranges),
+        "cited": reference(book_label, ranges, plan.language),
         "here": "",
         "verses": [],
         "refused": "",
@@ -889,7 +908,8 @@ def carried_reference(edition: Edition, verses: list, bible=None) -> str:
             groups[-1][1].append(span)
         else:
             groups.append((token, [span]))
-    return "; ".join(reference(edition.name_of(token), spans) for token, spans in groups)
+    return "; ".join(reference(edition.name_of(token), spans, edition.language)
+                     for token, spans in groups)
 
 
 class Volume:
@@ -898,6 +918,7 @@ class Volume:
     def __init__(
         self, plan: Plan, tier: str, name: str, source_root: Path, paragraphs: bool = True
     ) -> None:
+        plan = plan.for_edition(name)
         self.plan = plan
         self.tier = tier
         self.id = volume_id(plan, tier, name)
@@ -927,6 +948,44 @@ class Volume:
     @property
     def refused(self) -> list[dict[str, object]]:
         return [row for row in self.readings if row["refused"]]
+
+    @property
+    def spanish(self) -> bool:
+        return self.plan.language == "es-US"
+
+    def citation(self, reading: dict) -> str:
+        if not reading["here"]:
+            return reading["cited"]
+        marker = "en esta edición" if self.spanish else "here"
+        return f"{reading['cited']} — {marker} {reading['here']}"
+
+    def spanish_notices(self) -> tuple[str, str]:
+        """Translate the edition and artifact notices for HTML and TeX together.
+
+        Bind these translations to the wording they render. A changed notice
+        must never be silently replaced by an obsolete translation.
+        """
+        edition = self.edition
+        if (edition.id != "torres-amat" or edition.rights["status"] != "public-domain"
+                or edition.rights["jurisdiction"] != "United States"
+                or hashlib.sha256(edition.rights["basis"].encode()).hexdigest()
+                != "286ea73b64d3a79ef6f60298fbd7ef30a7fa734faad219b05b143c1348a52f29"
+                or hashlib.sha256(edition.record["publication"].encode()).hexdigest()
+                != "4d707916993766f87437d85d1f5449e9dbf8d7dfc790fd3ee965c737d8da9ec8"):
+            raise ValueError(f"{edition.id}: review the Spanish edition and rights notices")
+        return (
+            "Montaner y Simón publicó esta edición en Barcelona en cuatro tomos, el primero "
+            "en 1883 y los demás en 1884. La «nueva edición», ilustrada por Gustavo Doré, "
+            "reproduce la segunda edición de Madrid (1832–1835). El ejemplar de la Biblioteca "
+            "de la Universidad de Sevilla (signaturas A I/156–159) se puede consultar "
+            "en Internet Archive (AI156–AI159). Emendatio publicó la transcripción es-torres-amat-1884, "
+            "versión 1.0.0, el 20 de noviembre de 2026.",
+            "La traducción de Félix Torres Amat (fallecido en 1847), publicada por primera vez "
+            "entre 1823 y 1825 e impresa en Barcelona en 1883–1884, es de dominio público "
+            "en todo el mundo por su antigüedad. Emendatio dedicó su transcripción al dominio "
+            "público mediante CC0 1.0. De ella se tomaron solo los versículos con sus referencias. "
+            "Se excluyeron los metadatos, las marcas y los demás añadidos de Emendatio.",
+        )
 
     def counts(self) -> dict[str, object]:
         verses = sum(len(row["verses"]) for row in self.readings)
@@ -1068,6 +1127,11 @@ def pdf_string(text: str) -> str:
     for character in "\\{}#$&%^_~":
         plain = plain.replace(character, " ")
     return " ".join(plain.split())
+
+
+def pdf_unicode(text: str) -> str:
+    """A PDF hex string with the UTF-16BE byte order mark, safe inside TeX."""
+    return "<feff" + text.encode("utf-16-be").hex() + ">"
 
 
 PREAMBLE = r"""% Generated by tools/typeset-bible. Do not edit: edit the tool.
@@ -1257,21 +1321,38 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
     # claiming the edition's total would be a true number about the wrong thing.
     used: dict[tuple[str, int, int], str] = {}
     where = volume.id
-    label = plan.label(volume.tier)
-    lines: list[str] = [PREAMBLE, PLAN_PREAMBLE]
+    spanish = volume.spanish
+    preamble = PLAN_PREAMBLE
+    if spanish:
+        preamble = preamble.replace("This edition does not carry this reading.",
+                                    "Esta edición no contiene la lectura indicada.")
+    lines: list[str] = [PREAMBLE, preamble]
     track = plan.track(volume.tier)
     heading = f"{plan.name}: {track[0].lower()}{track[1:]}"
-    lines.append(
-        "\\pdfinfo{/Title (\\pdfescapestring{%s})"
-        " /Subject (\\pdfescapestring{%s})"
-        " /Creator (\\pdfescapestring{%s})}"
-        % (
-            pdf_string(f"{heading} ({edition.label})"),
-            pdf_string(f"{plan.title}, {track}, in {edition.label}"),
-            pdf_string(generator),
+    if spanish:
+        lines.append(
+            r"\pdfinfo{/Title %s /Subject %s /Creator (\pdfescapestring{%s})}"
+            % (pdf_unicode(f"{heading} — {edition.label}"),
+               pdf_unicode(f"{plan.title}. {track}. {edition.edition}"), pdf_string(generator))
         )
-    )
+        lines.append(r"\pdfcatalog{/Lang (es-US)}")
+        lines.append(r"\frenchspacing")
+    else:
+        lines.append(
+            "\\pdfinfo{/Title (\\pdfescapestring{%s})"
+            " /Subject (\\pdfescapestring{%s})"
+            " /Creator (\\pdfescapestring{%s})}"
+            % (
+                pdf_string(f"{heading} ({edition.label})"),
+                pdf_string(f"{plan.title}, {track}, in {edition.label}"),
+                pdf_string(generator),
+            )
+        )
     lines.append(r"\begin{document}")
+    if spanish:
+        # Some native TeX formats have only English hyphenation patterns.
+        lines.append(r"\ifcsname l@spanish\endcsname\language=\csname l@spanish\endcsname"
+                     r"\else\hyphenpenalty=10000\fi")
 
     counts = volume.counts()
 
@@ -1297,10 +1378,12 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
     lines.append(r"\vspace{0.9em}")
     lines.append(
         r"{\large\itshape %s\par}"
-        % tex("%d readings" % counts["readings"], where)
+        % tex(("%d lecturas" if spanish else "%d readings") % counts["readings"], where)
     )
     lines.append(r"\vspace{3.2em}")
     lines.append(r"{\large %s\par}" % tex(edition.label, where))
+    if spanish:
+        lines.append(r"\vspace{0.6em}{\itshape Texto de estudio distinto del Leccionario.\par}")
     lines.append(r"\end{center}")
     lines.append(r"\vfill")
     lines.append(r"\clearpage")
@@ -1311,23 +1394,30 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
     # defined by what it drops and burying that at the back would be a way of
     # not saying it.
     lines.append(r"\thispagestyle{empty}")
-    lines.append(r"\section*{This track}")
+    lines.append(r"\section*{Este nivel}" if spanish else r"\section*{This track}")
     lines.extend(prose(plan.description(volume.tier), f"{where} tier"))
     lines.append(
-        r"\noindent\textbf{Extent.} %d readings, %d chapters and %d verses of this "
-        r"edition.\par\vspace{0.35em}"
+        (r"\noindent\textbf{Extensión.} %d lecturas, %d capítulos y %d versículos de esta "
+         r"edición.\par\vspace{0.35em}" if spanish else
+         r"\noindent\textbf{Extent.} %d readings, %d chapters and %d verses of this "
+         r"edition.\par\vspace{0.35em}")
         % (counts["readings"], counts["chapters"], counts["verses"])
     )
     if volume.refused:
         lines.append(
-            r"\noindent\textbf{Refused here.} %d of these readings this edition cannot "
-            r"carry. Each is refused in view, at the place it would have stood, and "
-            r"Appendix D indexes them.\par\vspace{0.35em}"
+            (r"\noindent Esta edición carece de %d lecturas. Cada una se señala en su lugar "
+             r"y en el apéndice D.\par\vspace{0.35em}" if spanish else
+             r"\noindent\textbf{Refused here.} %d of these readings this edition cannot "
+             r"carry. Each is refused in view, at the place it would have stood, and "
+             r"Appendix D indexes them.\par\vspace{0.35em}")
             % len(volume.refused)
         )
 
     if plan.omissions:
         lines.append(
+            r"\noindent\textbf{Alcance.} Este plan ofrece una selección de los setenta y tres "
+            r"libros del canon católico. El apéndice E detalla qué pasajes se leen y cuáles se "
+            r"omiten.\par\vspace{0.35em}" if spanish else
             r"\noindent\textbf{Scope.} This is an abridgement of the seventy-three-book "
             r"Catholic canon; a full accounting of what is read and what remains unread "
             r"stands in Appendix E.\par\vspace{0.35em}"
@@ -1356,11 +1446,7 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
             )
             body.append(r"\label{%s}" % anchor)
             cited = str(row["cited"])
-            here = str(row["here"])
-            body.append(
-                r"\citeline{%s}"
-                % tex(cited if not here else f"{cited} \u2014 here {here}", where)
-            )
+            body.append(r"\citeline{%s}" % tex(volume.citation(row), where))
             if row["note"]:
                 for line in prose(str(row["note"]), f"{where} note"):
                     body.append(line)
@@ -1400,7 +1486,7 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
 
     lines.append(r"\clearpage")
     lines.append(r"\twocolumn")
-    lines.append(r"\section*{The readings of this track}")
+    lines.append(r"\section*{Lecturas de este nivel}" if spanish else r"\section*{The readings of this track}")
     lines.extend(contents)
     lines.append(r"\clearpage")
     lines.extend(body)
@@ -1422,8 +1508,137 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
     # The running head is the reading, and there are no readings back here. Left
     # standing it would title the rights notice with whatever reading happened to
     # end the body.
-    lines.append(r"\markright{Appendices}")
-    lines.append(r"\section*{Appendices}")
+    if spanish:
+        lines.extend(spanish_plan_notes(volume, used))
+    else:
+        lines.extend(english_plan_notes(volume, used))
+    if substituted:
+        lines.append(
+            r"\noindent\textbf{Signos que no se pueden imprimir.} A continuación se indican "
+            r"los signos sustituidos y el número de veces que aparecen.\par\vspace{0.25em}" if spanish else
+            r"\noindent\textbf{Characters these fonts cannot set.} They are replaced, "
+            r"not dropped, and every replacement is listed here."
+            r"\par\vspace{0.25em}"
+        )
+        for row in substituted:
+            lines.append(
+                (r"\noindent\hspace{1.2em}%s, sustituido por \texttt{%s} (%d%s)."
+                 r"\par\vspace{0.2em}" if spanish else
+                 r"\noindent\hspace{1.2em}%s, replaced by \texttt{%s}: %d occurrence%s."
+                 r"\par\vspace{0.2em}")
+                % (
+                    row["codepoint"],
+                    tex(str(row["replacement"]), "replacement"),
+                    row["count"],
+                    "" if spanish or row["count"] == 1 else "s",
+                )
+            )
+
+    refused = volume.refused
+    lines.append(r"\subsection*{D. Disponibilidad de las lecturas}" if spanish else
+                 r"\subsection*{D. What this edition cannot carry}")
+    if not refused:
+        lines.append(
+            r"\noindent Esta edición contiene todas las lecturas de este nivel.\par\vspace{0.35em}"
+            if spanish else
+            r"\noindent Every reading of this track resolves in this edition."
+            r"\par\vspace{0.35em}"
+        )
+    else:
+        if spanish:
+            lines.append(
+                r"\noindent En %d de las %d lecturas la división o numeración de los versículos "
+                r"impide identificar el pasaje en esta edición. Cada caso se señala en su lugar "
+                r"sin sustituir el texto.\par\vspace{0.5em}" % (len(refused), counts["readings"])
+            )
+        else:
+            lines.append(
+                r"\noindent %d of the %d readings of this track %s refused here. Each "
+                r"is refused \emph{in view}, in the body of the volume, at the place it "
+                r"would have stood. A refusal names a passage this edition divides or "
+                r"numbers differently, and no substitute text is printed in its place."
+                r"\par\vspace{0.5em}"
+                % (len(refused), counts["readings"], "is" if len(refused) == 1 else "are")
+            )
+        for row in refused:
+            lines.append(
+                r"\noindent\textbf{%s} (%s), %s \pageref{rd:%d} --- %s"
+                r"\par\vspace{0.3em}"
+                % (
+                    tex(str(row["title"]), where),
+                    tex(str(row["cited"]), where),
+                    "página" if spanish else "page",
+                    row["order"],
+                    tex(str(row["refused"]), where),
+                )
+            )
+
+    if plan.omissions:
+        lines.append(r"\subsection*{E. Alcance y omisiones}" if spanish else r"\subsection*{E. Scope and omissions}")
+        lines.extend(prose(plan.omissions, f"{where} omissions"))
+
+    lines.append(r"\subsection*{F. Colofón}" if spanish else r"\subsection*{F. Colophon}")
+    lines.append(
+        r"\noindent Triptych publica la selección y el orden de las lecturas, los títulos, "
+        r"los resúmenes y las notas bajo la licencia Creative Commons Atribución 4.0 "
+        r"(CC BY 4.0). El texto bíblico conserva los derechos indicados en el apéndice B.\par"
+        if spanish else
+        r"\noindent Typeset for Triptych. Project-created content, including the "
+        r"reading sequence, titles, and notes, is licensed under Creative Commons "
+        r"Attribution 4.0 (CC BY 4.0). The scripture text retains its own rights "
+        r"as stated in Appendix B.\par"
+    )
+    lines.append(r"\end{document}")
+    counts["substitutions"] = substituted
+    counts["paragraphs"] = paragraph_counts(used)
+    return "\n".join(lines) + "\n", counts
+
+
+def spanish_plan_notes(volume: Volume, used: dict) -> list[str]:
+    edition = volume.edition
+    publication, basis = volume.spanish_notices()
+    lines = [
+        r"\markright{Apéndices}",
+        r"\section*{Apéndices}",
+        r"\subsection*{A. Edición bíblica}",
+        *prose(edition.edition, volume.id),
+        *prose(publication, volume.id),
+        r"\noindent La transcripción conserva la ortografía de la época. No distingue en "
+        r"cursiva las explicaciones que el traductor incorporó a los versículos.\par",
+        r"\subsection*{B. Derechos}",
+        r"\noindent\textbf{Dominio público en los Estados Unidos.}\par",
+        *prose(basis, volume.id),
+        r"\noindent Este aviso se refiere solo a la edición citada. Los derechos del material "
+        r"propio de Triptych se indican en el colofón.\par",
+        r"\subsection*{C. Selección y numeración}",
+        r"\noindent Cada nivel incluye todas las lecturas del anterior. El texto bíblico "
+        r"procede de la edición indicada en el apéndice A.\par\vspace{0.35em}",
+        r"\noindent\textbf{Numeración.} El plan y la traducción de Torres Amat siguen la "
+        r"numeración de la Vulgata. El salterio galicano cuenta los títulos de los salmos "
+        r"entre los versículos. Cuando hace falta precisar una cita, junto a ella se indica "
+        r"la referencia de esta edición.\par\vspace{0.35em}",
+    ]
+    tally = paragraph_counts(used)
+    if tally["breaks"]:
+        module = paragraphs_module()
+        concurring, positions = module.disagreement()
+        witnesses = " y ".join(str(registry()[key]["label"]) for key in module.witnesses())
+        lines.append(
+            r"\noindent\textbf{Párrafos.} Los %d saltos de párrafo siguen las ediciones "
+            r"de referencia (%s). Para comenzar un párrafo deben coincidir al menos dos de ellas "
+            r"y todas las que contengan el versículo. Coinciden en %d de los %d lugares "
+            r"en que alguna inicia un párrafo.\par\vspace{0.35em}"
+            % (tally["breaks"], tex(witnesses, volume.id), concurring, positions)
+        )
+    else:
+        lines.append(r"\noindent\textbf{Párrafos.} Cada capítulo se lee en un solo párrafo.\par")
+    return lines
+
+
+def english_plan_notes(volume: Volume, used: dict) -> list[str]:
+    plan, edition = volume.plan, volume.edition
+    track, where = plan.track(volume.tier), volume.id
+    lines = [r"\markright{Appendices}", r"\section*{Appendices}"]
     lines.append(
         r"\noindent The apparatus of this volume. It stands at the back so that the "
         r"readings can stand at the front; nothing has been shortened to put it here."
@@ -1486,67 +1701,7 @@ def render_plan_tex(volume: Volume, generator: str) -> tuple[str, dict[str, obje
         )
     )
     lines.extend(paragraph_note(used))
-    if substituted:
-        lines.append(
-            r"\noindent\textbf{Characters these fonts cannot set.} They are replaced, "
-            r"not dropped, and every replacement is listed here."
-            r"\par\vspace{0.25em}"
-        )
-        for row in substituted:
-            lines.append(
-                r"\noindent\hspace{1.2em}%s, replaced by \texttt{%s}: %d occurrence%s."
-                r"\par\vspace{0.2em}"
-                % (
-                    row["codepoint"],
-                    tex(str(row["replacement"]), "replacement"),
-                    row["count"],
-                    "" if row["count"] == 1 else "s",
-                )
-            )
-
-    refused = volume.refused
-    lines.append(r"\subsection*{D. What this edition cannot carry}")
-    if not refused:
-        lines.append(
-            r"\noindent Every reading of this track resolves in this edition."
-            r"\par\vspace{0.35em}"
-        )
-    else:
-        lines.append(
-            r"\noindent %d of the %d readings of this track %s refused here. Each "
-            r"is refused \emph{in view}, in the body of the volume, at the place it "
-            r"would have stood. A refusal names a passage this edition divides or "
-            r"numbers differently, and no substitute text is printed in its place."
-            r"\par\vspace{0.5em}"
-            % (len(refused), counts["readings"], "is" if len(refused) == 1 else "are")
-        )
-        for row in refused:
-            lines.append(
-                r"\noindent\textbf{%s} (%s), page \pageref{rd:%d} --- %s"
-                r"\par\vspace{0.3em}"
-                % (
-                    tex(str(row["title"]), where),
-                    tex(str(row["cited"]), where),
-                    row["order"],
-                    tex(str(row["refused"]), where),
-                )
-            )
-
-    if plan.omissions:
-        lines.append(r"\subsection*{E. Scope and omissions}")
-        lines.extend(prose(plan.omissions, f"{where} omissions"))
-
-    lines.append(r"\subsection*{F. Colophon}")
-    lines.append(
-        r"\noindent Typeset for Triptych. Project-created content, including the "
-        r"reading sequence, titles, and notes, is licensed under Creative Commons "
-        r"Attribution 4.0 (CC BY 4.0). The scripture text retains its own rights "
-        r"as stated in Appendix B.\par"
-    )
-    lines.append(r"\end{document}")
-    counts["substitutions"] = substituted
-    counts["paragraphs"] = paragraph_counts(used)
-    return "\n".join(lines) + "\n", counts
+    return lines
 
 
 def printed_mark(source: str | None) -> str:
@@ -1877,7 +2032,7 @@ def chosen(arguments: argparse.Namespace) -> list[tuple[Plan, str, str]]:
     if not (arguments.plan or arguments.volume):
         return []
     available = [
-        (plan, tier, bible)
+        (plan.for_edition(bible), tier, bible)
         for plan in plans(Path(arguments.plan_root))
         for tier, bible in volumes(plan)
     ]
@@ -1964,6 +2119,7 @@ def run_list(arguments: argparse.Namespace) -> dict[str, object]:
                     "id": volume_id(plan, tier, name),
                     "bible": name,
                     "label": str(registered[name]["label"]),
+                    "language": plan.language,
                     "plan": plan.id,
                     "readings": len(plan.at(tier)),
                     "tier": tier,

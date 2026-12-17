@@ -77,6 +77,8 @@ window.Triptych = (function () {
    * --------------------------------------------------------------------- */
 
   const PARAMS = new URLSearchParams(window.location.search);
+  // Interface language is independent of the selected Bible's language.
+  const SPANISH = typeof document !== 'undefined' && document.documentElement?.lang === 'es-US';
   // Product links belong to the served site, independently of ?data= fixtures.
   // Capture while this shared script is executing, before currentScript clears.
   const SHARED_SCRIPT_SOURCE = typeof document !== 'undefined' &&
@@ -96,10 +98,12 @@ window.Triptych = (function () {
     return target.href;
   }
 
-  // A page sits in its own directory and the data sits in a sibling one, so
-  // that one copy of the corpus serves both pages.
-  const DEFAULT_DATA_ROOT = '../browse';
-  const FIXTURE_DATA_ROOT = '../fixture';
+  // The localized reader sits one level deeper. Follow its link to this
+  // shared script so both languages use the same corpus, also on a subpath.
+  const sharedPath = SHARED_SCRIPT_SOURCE && document.currentScript.getAttribute?.('src');
+  const sitePrefix = typeof sharedPath === 'string' && sharedPath.match(/^((?:\.\.\/)+)shared\//)?.[1] || '../';
+  const DEFAULT_DATA_ROOT = sitePrefix + 'browse';
+  const FIXTURE_DATA_ROOT = sitePrefix + 'fixture';
 
   function configuredDataRoot() {
     if (typeof window !== 'undefined' && typeof window.TRIPTYCH_DATA_BASE_URL === 'string' &&
@@ -441,6 +445,13 @@ window.Triptych = (function () {
 
     const directPath = bibleId + '/chapters/' + book + '/' + chapter + '.json';
     const packPath = bibleId + '/books/' + book + '.json.gz';
+    function missing(path) {
+      return {
+        ok: false,
+        problem: (SPANISH ? 'Falta el texto de esta edición para ' :
+          'This edition has no fragment for ') + book + ' ' + chapter + ' (' + path + ').'
+      };
+    }
     const pending = ensureBiblePackMode().then(function (mode) {
       if (mode === 'book-gzip') {
         return bibleBookPacks.load(packPath).then(function (pack) {
@@ -448,17 +459,12 @@ window.Triptych = (function () {
           const chapterKey = String(chapter);
           if (!chapters || typeof chapters !== 'object' ||
               !Object.prototype.hasOwnProperty.call(chapters, chapterKey)) {
-            return {
-              ok: false,
-              problem:
-                'This edition has no fragment for ' + book + ' ' + chapter +
-                ' (' + packPath + ').'
-            };
+            return missing(packPath);
           }
           const fragment = chapters[chapterKey];
           const verses = fragment && fragment.verses;
           if (!verses || typeof verses !== 'object') {
-            return { ok: false, problem: packPath + ' carries no verses' };
+            return { ok: false, problem: packPath + (SPANISH ? ' no contiene versículos.' : ' carries no verses') };
           }
           return { ok: true, verses: verses };
         });
@@ -466,24 +472,20 @@ window.Triptych = (function () {
       return loadJSON(directPath).then(function (fragment) {
         const verses = fragment && fragment.verses;
         if (!verses || typeof verses !== 'object') {
-          return { ok: false, problem: directPath + ' carries no verses' };
+          return { ok: false, problem: directPath + (SPANISH ? ' no contiene versículos.' : ' carries no verses') };
         }
         return { ok: true, verses: verses };
       });
     }).catch(function (error) {
       if (error instanceof NotFound) {
-        const where = biblePackMode === 'book-gzip' ? packPath : directPath;
-        return {
-          ok: false,
-          problem:
-            'This edition has no fragment for ' + book + ' ' + chapter +
-            ' (' + where + ').'
-        };
+        return missing(biblePackMode === 'book-gzip' ? packPath : directPath);
       }
       // Evict transient network / HTTP 5xx / parse failures so a later retry
       // can recover without forcing a full page reload.
       if (chapterCache.get(key) === pending) chapterCache.delete(key);
-      return { ok: false, transient: true, problem: String(error.message || error) };
+      return { ok: false, transient: true, problem: SPANISH
+        ? 'No se pudo cargar ' + book + ' ' + chapter + '. Vuelvan a intentarlo.'
+        : String(error.message || error) };
     });
 
     chapterCache.set(key, pending);
@@ -595,7 +597,7 @@ window.Triptych = (function () {
   /** A stated reason, in place of the text that could not be shown. */
   function notice(text) {
     const node = el('p', 'notice');
-    node.appendChild(el('strong', null, 'Not shown: '));
+    node.appendChild(el('strong', null, SPANISH ? 'No se muestra. ' : 'Not shown: '));
     node.appendChild(document.createTextNode(text));
     return node;
   }
@@ -810,11 +812,13 @@ window.Triptych = (function () {
   }
 
   function fillBibleSelect(select, bibles) {
+    const languages = { en: 'inglés', la: 'latín', es: 'español' };
     fillSelect(
       select,
       bibles.map((bible) => ({
         value: bible.id,
-        label: bible.language ? bible.label + ' (' + bible.language + ')' : bible.label
+        label: bible.language && !(SPANISH && bible.language === 'es') ? bible.label + ' (' +
+          (SPANISH && languages[bible.language] || bible.language) + ')' : bible.label
       }))
     );
   }
@@ -826,13 +830,22 @@ window.Triptych = (function () {
    * label naming the system alone would describe a numbering it does not print.
    */
   function numberingLabel(bible) {
+    if (SPANISH) {
+      const label = bible.numbering === 'vulgate' ? 'numeración de la Vulgata' :
+        bible.numbering === 'hebrew' ? 'numeración hebrea' : 'numeración ' + bible.numbering;
+      return bible.psalm_titles === 'unnumbered' ? label + ', sin numerar los títulos de los salmos' : label;
+    }
     const label = bible.numbering + ' numbering';
     return bible.psalm_titles === 'unnumbered' ? label + ', psalm titles unnumbered' : label;
   }
 
   function bibleMeta(bible) {
     const meta = [bible.label + ' — ' + numberingLabel(bible)];
-    if (bible.psalter) meta.push(titleCase(bible.psalter) + ' psalter');
+    if (bible.psalter) {
+      const psalters = { gallican: 'galicano', masoretic: 'masorético' };
+      meta.push(SPANISH ? 'Salterio ' + (psalters[bible.psalter] || bible.psalter)
+        : titleCase(bible.psalter) + ' psalter');
+    }
     return meta;
   }
 
@@ -844,14 +857,16 @@ window.Triptych = (function () {
       doneBootstrapping();
       return {
         ok: false,
-        message: 'The translation list could not be loaded: ' + (error.message || error)
+        message: SPANISH ? 'No se pudo cargar la lista de traducciones de la Biblia.'
+          : 'The translation list could not be loaded: ' + (error.message || error)
       };
     }
     doneBootstrapping();
     recordBiblePackMode(file);
     const bibles = (file && file.bibles) || [];
     if (!bibles.length) {
-      return { ok: false, message: 'bibles.json lists no translations.' };
+      return { ok: false, message: SPANISH ? 'La lista de traducciones está vacía.'
+        : 'bibles.json lists no translations.' };
     }
     return { ok: true, bibles: bibles };
   }
@@ -919,7 +934,8 @@ window.Triptych = (function () {
         const book = locus.book || owner;
         if (!book) {
           return {
-            problem: 'the citation names no book, so there is no fragment to fetch'
+            problem: SPANISH ? 'La cita no indica el libro.'
+              : 'the citation names no book, so there is no fragment to fetch'
           };
         }
         resolved.push({
@@ -937,11 +953,12 @@ window.Triptych = (function () {
     });
     if (!offered.length) {
       return {
-        problem: 'the citation carries no loci at all, so there is nothing to fetch'
+        problem: SPANISH ? 'La cita no indica un pasaje que se pueda localizar.'
+          : 'the citation carries no loci at all, so there is nothing to fetch'
       };
     }
     return {
-      problem:
+      problem: SPANISH ? 'La cita no tiene correspondencia en la numeración de esta edición.' :
         'this edition numbers by "' + numbering + '", and the citation carries ' +
         'loci only for ' + offered.map((key) => '"' + key + '"').join(', ') + '.'
     };
@@ -1008,7 +1025,12 @@ window.Triptych = (function () {
 
   // Display labels for deuterocanonical additions that non-Vulgate editions
   // print as separate books when `edition_loci` moves off the owner token.
-  const CROSS_BOOK_NAMES = {
+  const CROSS_BOOK_NAMES = SPANISH ? {
+    Sus: 'Susana',
+    Bel: 'Bel y el dragón',
+    SgThree: 'Cántico de los tres jóvenes',
+    EsthGr: 'Ester griego'
+  } : {
     Sus: 'Susanna',
     Bel: 'Bel and the Dragon',
     SgThree: 'Song of the Three Children',
@@ -1038,6 +1060,8 @@ window.Triptych = (function () {
     const book = bookDisplayName(head.book, bookLabel, ownerToken);
     const from = Number(head.chapter);
     const to = Number(tail.chapter);
+    const separator = SPANISH ? ', ' : ':';
+    const following = SPANISH ? ' ss.' : 'ff.';
 
     if (openStart(head) && openEnd(tail)) {
       return book + ' ' + (from === to ? from : from + '-' + to);
@@ -1045,13 +1069,13 @@ window.Triptych = (function () {
 
     if (from === to) {
       const lo = openStart(head) ? 1 : bound(head.first, 1);
-      if (openEnd(tail)) return book + ' ' + from + ':' + lo + 'ff.';
+      if (openEnd(tail)) return book + ' ' + from + separator + lo + following;
       const hi = bound(tail.last, lo);
-      return book + ' ' + from + ':' + (lo === hi ? String(lo) : lo + '-' + hi);
+      return book + ' ' + from + separator + (lo === hi ? String(lo) : lo + '-' + hi);
     }
 
-    const opening = openStart(head) ? String(from) : from + ':' + bound(head.first, 1);
-    const closing = openEnd(tail) ? to + 'ff.' : to + ':' + bound(tail.last, 1);
+    const opening = openStart(head) ? String(from) : from + separator + bound(head.first, 1);
+    const closing = openEnd(tail) ? to + following : to + separator + bound(tail.last, 1);
     return book + ' ' + opening + '-' + closing;
   }
 
@@ -1067,7 +1091,7 @@ window.Triptych = (function () {
   function formatLoci(loci, options) {
     const book = (options && options.book) || null;
     const ownerToken = (options && options.ownerToken) || null;
-    return lociRuns(loci).map((run) => formatRun(run, book, ownerToken)).join(', ');
+    return lociRuns(loci).map((run) => formatRun(run, book, ownerToken)).join(SPANISH ? '; ' : ', ');
   }
 
   /**
@@ -1183,7 +1207,9 @@ window.Triptych = (function () {
       .sort((a, b) => a - b);
 
     if (!numbers.length) {
-      out.appendChild(notice('this edition has ' + locusRange(locus) + '.'));
+      out.appendChild(notice(SPANISH
+        ? 'Esta edición no contiene los versículos de ' + formatLoci([locus]) + '.'
+        : 'this edition has ' + locusRange(locus) + '.'));
       return out;
     }
 
@@ -1192,7 +1218,7 @@ window.Triptych = (function () {
       if (options.chapterLabel) {
         mark.appendChild(el('span', 'chapter-mark-word', options.chapterLabel + ' '));
       } else {
-        mark.appendChild(el('span', 'chapter-mark-word', language === 'es' ? 'Capítulo ' : 'Chapter '));
+        mark.appendChild(el('span', 'chapter-mark-word', SPANISH || language === 'es' ? 'Capítulo ' : 'Chapter '));
       }
       mark.appendChild(el('span', 'chapter-mark-number', String(locus.chapter)));
       out.appendChild(mark);
@@ -1271,8 +1297,9 @@ window.Triptych = (function () {
       verse.appendChild(marker);
       // The number is repeated for assistive technology, which does not get the
       // typographic cue that a superscript is a verse marker.
-      const label = el('span', 'visually-hidden', (language === 'es' ? 'Versículo ' : 'Verse ') + number + '. ');
-      label.lang = language === 'es' ? 'es' : 'en';
+      const spanishLabel = SPANISH || language === 'es';
+      const label = el('span', 'visually-hidden', (spanishLabel ? 'Versículo ' : 'Verse ') + number + '. ');
+      label.lang = spanishLabel ? 'es' : 'en';
       verse.appendChild(label);
       const rawText = String(fragment.verses[number] || '');
       const psalmTitle = locus && (locus.book === 'Ps' || locus.book === 'Psalm' || locus.book === 'Psalms') && number === 1
@@ -1304,6 +1331,8 @@ window.Triptych = (function () {
     if (gaps.length && gaps.length < to - from + 1) {
       out.appendChild(
         notice(
+          SPANISH ? 'Falta' + (gaps.length > 1 ? 'n los versículos ' : ' el versículo ') +
+            gaps.join(', ') + ' de ' + locus.book + ' ' + locus.chapter + ' en esta edición.' :
           'verse' + (gaps.length > 1 ? 's ' : ' ') + gaps.join(', ') +
           ' of ' + locus.book + ' ' + locus.chapter +
           ' — absent from this edition\'s fragment.'
@@ -1350,6 +1379,10 @@ window.Triptych = (function () {
     const departs = Boolean(
       citation.edition_loci && Array.isArray(citation.edition_loci[bible.id])
     );
+    if (SPANISH) {
+      return formatLoci(picked.loci, formatOpts) +
+        (departs ? ' según esta edición' : ' según la ' + numberingLabel(bible) + ' de esta edición');
+    }
     const recastNumbering = numberingLabel(bible)
       .replace(/\bhebrew\b/i, 'Hebrew')
       .replace(/\bvulgate\b/i, 'Vulgate');
@@ -1373,8 +1406,26 @@ window.Triptych = (function () {
   function psalmNumberingLabel(citation) {
     const numbering = citation && citation.numbering;
     if (!numbering) return null;
+    if (SPANISH) return numberingLabel(citation);
     return String(numbering).charAt(0).toUpperCase() + String(numbering).slice(1) +
       ' numbering';
+  }
+
+  // The projection records precise reasons for a refused conversion in
+  // English. Keep that evidence with the Spanish explanation, in its language.
+  function citationProblem(block, reason, recorded) {
+    if (!SPANISH || !recorded) {
+      block.appendChild(notice(reason));
+      return;
+    }
+    block.appendChild(notice('No se pudo precisar el pasaje exacto en esta edición. ' +
+      'Prueben con otra traducción.'));
+    const details = el('details', 'fold');
+    details.appendChild(el('summary', 'fold-summary', 'Motivo de la dificultad (en inglés)'));
+    const text = el('p', 'fold-body', reason);
+    text.lang = 'en';
+    details.appendChild(text);
+    block.appendChild(details);
   }
 
   /**
@@ -1399,9 +1450,9 @@ window.Triptych = (function () {
       block.appendChild(
         el('p', 'citation-ref',
           citation.ref || (options && options.book) || citation.book ||
-          citation.token || 'Unlabelled citation')
+          citation.token || (SPANISH ? 'Cita sin identificar' : 'Unlabelled citation'))
       );
-      block.appendChild(notice(String(citation.unresolved)));
+      citationProblem(block, String(citation.unresolved), true);
       return block;
     }
 
@@ -1410,7 +1461,7 @@ window.Triptych = (function () {
     const label = citation.ref ||
       (picked.loci ? formatLoci(picked.loci, formatOpts) : null) ||
       (options && options.book) || citation.book || citation.token ||
-      'Unlabelled citation';
+      (SPANISH ? 'Cita sin identificar' : 'Unlabelled citation');
     const recast = recastLoci(citation, bible, sourceNumbering, picked, formatOpts);
     if (showRef) {
       const line = el('p', 'citation-ref', label);
@@ -1425,7 +1476,8 @@ window.Triptych = (function () {
     }
 
     if (!picked.loci) {
-      block.appendChild(notice(picked.problem));
+      citationProblem(block, picked.problem, citation.refused && (
+        citation.refused[bible.id] || citation.refused[lociKey(bible)]));
       return block;
     }
 
@@ -1451,7 +1503,8 @@ window.Triptych = (function () {
     for (const locus of picked.loci) {
       const key = locus.book + '|' + locus.chapter;
       const fragment = fragments.get(key) ||
-        { ok: false, problem: locus.book + ' ' + locus.chapter + ' was not loaded.' };
+        { ok: false, problem: locus.book + ' ' + locus.chapter +
+          (SPANISH ? ' no se pudo cargar.' : ' was not loaded.') };
       const abuts = previous !== null &&
         previous.book === locus.book &&
         previous.chapter === locus.chapter &&
@@ -4460,7 +4513,8 @@ window.Triptych = (function () {
     // A page action (site.css, "Page actions"): at the end of its header,
     // beside the first line under the title.
     const actions = el('div', 'browser-print-actions page-actions');
-    const button = el('button', 'page-action page-action--print', options.label || 'Print this selection');
+    const button = el('button', 'page-action page-action--print',
+      options.label || (SPANISH ? 'Imprimir selección' : 'Print this selection'));
     button.type = 'button';
     const status = el('p', 'browser-print-status');
     status.setAttribute('role', 'status');
@@ -4471,6 +4525,7 @@ window.Triptych = (function () {
     host.appendChild(actions);
     const identity = el('p', 'browser-print-identity');
     const refusal = el('p', 'browser-print-refusal',
+      SPANISH ? 'La selección aún no está lista para imprimir. Usen el botón de impresión de la página para cargar y comprobar la selección completa.' :
       'This selection is not ready to print. Use the page’s Print button to load and check the complete selection.');
     root.parentNode.insertBefore(identity, root);
     root.parentNode.insertBefore(refusal, root);
@@ -4498,7 +4553,7 @@ window.Triptych = (function () {
       document.body.classList.toggle('browser-print-blocked', !ready());
       if (!ready()) return;
       identity.textContent = (options.identity ? options.identity() : document.title) +
-        ' — Flowed browser copy. ' + window.location.href;
+        (SPANISH ? ' — Copia impresa desde el navegador. ' : ' — Flowed browser copy. ') + window.location.href;
       disclosed = Array.from(root.querySelectorAll('details'))
         .filter((details) => !details.closest('[hidden]'))
         .map((details) => [details, details.open]);
@@ -4516,19 +4571,21 @@ window.Triptych = (function () {
       const selected = revision;
       const address = window.location.href;
       button.disabled = true;
-      status.textContent = 'Preparing the complete selection…';
+      status.textContent = SPANISH ? 'Preparando la selección completa…' : 'Preparing the complete selection…';
       try {
         const result = options.prepare ? await options.prepare() : true;
         if (selected !== revision || address !== window.location.href) {
-          throw new Error('The selection changed. Print the current selection again.');
+          throw new Error(SPANISH ? 'La selección cambió. Vuelvan a imprimir la selección actual.'
+            : 'The selection changed. Print the current selection again.');
         }
         prepared = result !== false;
-        if (!prepared || !ready()) throw new Error('The complete selection could not be loaded.');
+        if (!prepared || !ready()) throw new Error(SPANISH ? 'No se pudo cargar la selección completa.'
+          : 'The complete selection could not be loaded.');
         status.textContent = '';
         window.print();
       } catch (error) {
         prepared = false;
-        status.textContent = 'Print unavailable: ' + (error.message || error);
+        status.textContent = (SPANISH ? 'No se puede imprimir. ' : 'Print unavailable: ') + (error.message || error);
       } finally {
         button.disabled = false;
       }
@@ -4546,6 +4603,7 @@ window.Triptych = (function () {
   return {
     // configuration
     params: PARAMS,
+    spanish: SPANISH,
     dataRoot: DATA_ROOT,
     dataPath: dataPath,
     sitePath: sitePath,

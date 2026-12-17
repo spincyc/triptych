@@ -13,6 +13,8 @@
     const nextBtn = toolbar.querySelector("[data-ics-next]");
     const pills = Array.from(toolbar.querySelectorAll("[data-ics-pill]"));
     const status = toolbar.querySelector("[data-ics-status]");
+    const spanish = document.documentElement?.lang === "es-US";
+    const counterparts = document.querySelectorAll('.language-switch a[hreflang]:not([aria-current])');
 
     const years = panels.map(panel => panel.dataset.icsYear).filter(Boolean);
     if (!years.length) return;
@@ -68,9 +70,18 @@
         nextBtn.disabled = showAll || years.indexOf(valid) >= years.length - 1;
       }
       if (status) {
-        status.textContent = showAll
-          ? `Showing all years (${years[0]}–${years[years.length - 1]}).`
-          : `Showing ${valid} calendars.`;
+        if (spanish) {
+          status.textContent = showAll
+            ? `Se muestran todos los años (${firstYear}–${lastYear}).`
+            : `Se muestran los calendarios de ${valid}.`;
+        } else {
+          status.textContent = showAll
+            ? `Showing all years (${firstYear}–${lastYear}).`
+            : `Showing ${valid} calendars.`;
+        }
+      }
+      for (const link of counterparts) {
+        if (!link.querySelector(".planned-tag")) link.hash = "year=" + valid;
       }
       if (updateHash && window.history && typeof window.history.replaceState === "function") {
         const nextHash = "#year=" + encodeURIComponent(valid);

@@ -34,6 +34,7 @@ from _psalms import (  # noqa: E402
     convert_range_whole,
 )
 from _loci import edition_departures, range_to_loci  # noqa: E402
+from _reading_plan_language import load_plan  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,
     examples_live_on_the_verbs,
@@ -118,15 +119,6 @@ def verse_text() -> tuple[dict[str, str], dict[tuple[str, int], tuple[int, int]]
             low, high = bounds.get(here, (verse, verse))
             bounds[here] = (min(low, verse), max(high, verse))
     return tokens, bounds
-
-
-def load_plan(path: Path) -> dict:
-    import yaml
-
-    document = yaml.safe_load(path.read_text(encoding="utf-8"))
-    if not isinstance(document, dict):
-        raise ValueError(f"{path}: top level must be a mapping")
-    return document
 
 
 def readings_of(document: dict) -> list[tuple[dict, dict]]:
@@ -319,6 +311,7 @@ def plan_structure(document: dict, tokens: dict) -> dict:
         "numbering": source,
         "tiers": document.get("tiers"),
         "omissions": document.get("omissions"),
+        "translations": document.get("translations", {}),
         "periods": periods,
     }
 

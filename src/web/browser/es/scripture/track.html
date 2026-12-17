@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lean la historia de la salvación en doce períodos, con la Biblia de Torres Amat u otra de las ocho ediciones disponibles.">
+<title>Lecturas de la historia de la salvación</title>
+<link rel="stylesheet" href="../../shared/browser-core.css">
+<link rel="stylesheet" href="../../scripture/scripture.css">
+</head>
+<body class="track-page">
+<a class="skip-link" href="#reading">Ir a la lectura</a>
+
+<div class="page-header">
+  <h1><span id="track-name">La historia de la salvación</span></h1>
+  <p class="lede" id="track-lede">
+    Cada nivel recorre los doce períodos de la historia de la salvación. Elijan un período o pasen directamente a una lectura.
+  </p>
+</div>
+
+<div id="banner" class="banner" role="status" hidden></div>
+
+<details id="track-chrome" class="track-chrome" open>
+  <summary class="track-chrome-summary">Nivel, lectura, traducción y períodos</summary>
+
+  <form id="controls" class="controls" aria-labelledby="controls-heading">
+    <h2 id="controls-heading" class="visually-hidden">Elijan un nivel, una lectura y una traducción</h2>
+
+    <div class="field field-narrow">
+      <label for="track-select">Nivel</label>
+      <select id="track-select" name="tier" disabled>
+        <option value="">Requiere JavaScript</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="reading-select">Ir a la lectura</label>
+      <select id="reading-select" name="reading" disabled>
+        <option value="">Requiere JavaScript</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="bible-select">Traducción</label>
+      <select id="bible-select" name="bible" disabled>
+        <option value="">Requiere JavaScript</option>
+      </select>
+    </div>
+
+    <div class="field field-steps">
+      <span class="field-legend" id="step-legend">Navegar</span>
+      <div class="steps" role="group" aria-labelledby="step-legend">
+        <button type="button" id="prev-button" disabled>
+          <span aria-hidden="true">←</span> Anterior
+        </button>
+        <button type="button" id="next-button" disabled>
+          Siguiente <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </form>
+
+  <nav id="rail" class="rail" aria-labelledby="rail-heading" hidden>
+    <h2 id="rail-heading" class="rail-heading">Los períodos</h2>
+    <ol id="rail-list" class="rail-list"></ol>
+  </nav>
+</details>
+
+<div id="mobile-bar" class="mobile-reading-bar" hidden>
+  <button type="button" id="mobile-prev" class="mobile-step" disabled aria-label="Lectura anterior">
+    <span aria-hidden="true">←</span> Ant.
+  </button>
+  <span id="mobile-position" class="mobile-position"></span>
+  <button type="button" id="mobile-next" class="mobile-step" disabled aria-label="Lectura siguiente">
+    Sig. <span aria-hidden="true">→</span>
+  </button>
+  <button type="button" id="mobile-options-toggle" class="mobile-options-toggle" aria-expanded="false" aria-controls="track-chrome">
+    Nivel y opciones
+  </button>
+</div>
+
+<main id="reading" class="reading" tabindex="-1" aria-busy="false">
+  <p class="placeholder">Con JavaScript activado pueden elegir un nivel y una lectura.</p>
+  <noscript>
+    <section class="noscript-note" aria-label="Volúmenes de lectura">
+      <p>El lector interactivo necesita JavaScript. Sin él, pueden leer cada nivel en la Biblia de Torres Amat.</p>
+      <ul>
+        <li><a href="../reading-plans/narrative-spine-landmarks-torres-amat.html">Hitos</a></li>
+        <li><a href="../reading-plans/narrative-spine-story-torres-amat.html">La historia</a></li>
+        <li><a href="../reading-plans/narrative-spine-full-account-torres-amat.html">El relato completo</a></li>
+      </ul>
+      <p><a href="./">Volver al plan de lectura</a></p>
+    </section>
+  </noscript>
+</main>
+
+<div class="page-footer" role="region" aria-label="Notas y navegación">
+  <nav class="page-footer-nav" aria-label="Otros lectores">
+    <a href="./">La historia de la salvación</a>
+    <a href="../library/scripture.html">Biblioteca de la Sagrada Escritura</a>
+    <a href="calendars/index.html">Calendarios de lectura (.ics)</a>
+    <a href="../../catena/">Catena Omnia</a>
+    <a href="../../liturgy/day.html#bible=torres-amat&amp;orations=es">Misal de hoy</a>
+    <a href="../../liturgy/">Propios de la Misa</a>
+    <a href="../../liturgy/calendars/index.html">Calendarios litúrgicos (.ics)</a>
+    <a href="../../history/?view=timeline">Historia de los libros eucarísticos</a>
+    <a href="../../law/">El Código, canon por canon</a>
+    <a href="../../texts/">Todos los documentos</a>
+    <a href="../../sources/">Biblioteca de fuentes</a>
+    <a href="../../encyclicals/">Encíclicas pontificias</a>
+  </nav>
+</div>
+
+<script src="../../shared/browser-core.js"></script>
+<script src="../../scripture/plan-model.js"></script>
+<script src="../../scripture/track.js"></script>
+</body>
+</html>

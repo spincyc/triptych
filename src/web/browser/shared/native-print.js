@@ -3,6 +3,40 @@
   'use strict';
   const SCHEMA = 'triptych-native-print/v1';
   const installations = new WeakMap();
+  // Only the Spanish reading-plan readers and their print pages have a
+  // translated print interface. Other editions can also have Spanish chrome.
+  const es = document.documentElement?.lang === 'es-US' && location.pathname.includes('/es/reading-plans/');
+  const generateLabel = es ? 'Generar PDF' : 'Generate PDF';
+  const progressLabel = es ? 'Progreso de la generación del PDF' : 'PDF generation progress';
+  const tabHint = es ? 'Mantengan esta pestaña visible hasta que termine.' : 'Keep this tab visible until it finishes.';
+  const preparing = es ? 'Preparando el PDF…' : 'Preparing PDF…';
+  const saveLabel = es ? 'Guardar PDF' : 'Save PDF';
+  const closeLabel = es ? 'Cerrar' : 'Close';
+
+  // Compiler and service diagnostics can contain arbitrary, untranslated
+  // details. Give readers a recovery action even for an unfamiliar failure.
+  function unavailable(error) {
+    const reason = error && error.message || error;
+    if (!es) return 'PDF unavailable: ' + reason;
+    if (/^This browser cannot unpack/.test(reason)) {
+      return 'Para generar el PDF, usen un navegador que pueda descomprimir archivos gzip.';
+    }
+    if (/^This browser cannot run the native typesetter/.test(reason)) {
+      return 'Para generar el PDF, usen un navegador compatible con WebAssembly y Web Workers.';
+    }
+    if (/^The PDF service is busy/.test(reason)) return 'El servicio está ocupado. Vuelvan a intentarlo en unos minutos.';
+    if (/^The print service has a different text revision/.test(reason)) {
+      return 'El servicio tiene otra versión del texto. Vuelvan a cargar esta página o inténtenlo más tarde.';
+    }
+    if (/^The print page for this edition could not be loaded/.test(reason)) {
+      return 'No se pudo cargar la página de impresión de esta edición.';
+    }
+    if (/failed verification|failed to verify|integrity verification/i.test(reason)) {
+      return 'No se pudo verificar el PDF o sus archivos. Vuelvan a cargar esta página.';
+    }
+    return 'No se pudo generar el PDF. Vuelvan a cargar esta página e inténtenlo de nuevo.';
+  }
+
   const need = (condition, message) => { if (!condition) throw new Error(message); };
   const hex40 = (value) => typeof value === 'string' && /^[0-9a-f]{40}$/.test(value);
   const hex64 = (value) => typeof value === 'string' && /^[0-9a-f]{64}$/.test(value);
@@ -218,7 +252,7 @@
       bar.className = 'native-print-bar';
       bar.setAttribute('data-native-print-bar', '');
       bar.setAttribute('role', 'progressbar');
-      bar.setAttribute('aria-label', 'PDF generation progress');
+      bar.setAttribute('aria-label', progressLabel);
       bar.setAttribute('aria-valuemin', '0');
       bar.setAttribute('aria-valuemax', '100');
       bar.hidden = true;
@@ -235,7 +269,7 @@
       hint = document.createElement('p');
       hint.className = 'native-print-hint';
       hint.setAttribute('data-native-print-hint', '');
-      hint.textContent = 'Keep this tab visible until it finishes.';
+      hint.textContent = tabHint;
       hint.hidden = true;
       bar.after(hint);
     }
@@ -328,7 +362,7 @@
       active = controller;
       progress.textContent = '';
       render('preparing');
-      announce('Preparing the TeX PDF…');
+      announce(es ? preparing : 'Preparing the TeX PDF…');
       focus(cancel);
       try {
         const result = await produce(chosen, {
@@ -341,7 +375,7 @@
         currentURL = address;
         download.href = currentURL;
         download.download = filename;
-        download.setAttribute('aria-label', 'Download PDF — ' + chosen.title);
+        download.setAttribute('aria-label', download.textContent + ' — ' + chosen.title);
         // A service PDF is another origin, where `download` is ignored: open it
         // beside this page rather than in place of it.
         if (!currentURL.startsWith('blob:')) {
@@ -352,7 +386,8 @@
           download.removeAttribute('rel');
         }
         render('ready');
-        announce('The TeX PDF is ready. Use Download PDF to open or save it.');
+        announce(es ? 'El PDF está listo. Elijan «Descargar PDF» para abrirlo o guardarlo.' :
+          'The TeX PDF is ready. Use Download PDF to open or save it.');
         focus(download);
         // A plain link remains visible even where automatic downloads are blocked.
         // No window.print() or HTML-to-PDF renderer participates in this action.
@@ -363,7 +398,7 @@
           active = null;
           discard();
           render('error');
-          announce('PDF unavailable: ' + (error.message || error));
+          announce(unavailable(error));
           focus(start);
         }
         return false;
@@ -371,7 +406,7 @@
     }
 
     const controls = {start: generate, cancel: () => {
-      if (stop('PDF request cancelled.')) focus(start);
+      if (stop(es ? 'Se canceló la solicitud del PDF.' : 'PDF request cancelled.')) focus(start);
     }};
     installations.set(root, controls);
     start.addEventListener('click', generate);
@@ -381,7 +416,8 @@
     // stops an unfinished build; a finished one stays for a back/forward
     // restore, and the browser frees its blob when the document is destroyed.
     window.addEventListener('pagehide', () => {
-      stop('PDF generation stopped when you left this page. Use Generate PDF to start again.');
+      stop(es ? 'Se interrumpió la generación del PDF al salir de esta página. Elijan «Generar PDF» para volver a empezar.' :
+        'PDF generation stopped when you left this page. Use Generate PDF to start again.');
     });
     window.addEventListener('pageshow', (event) => {
       if (event.persisted) render(state === 'preparing' && !active ? 'cancelled' : state);
@@ -468,36 +504,36 @@
      back, so a retry that fetches more fonts keeps its place. A stage this
      table does not know keeps the bar where it is. */
   const STAGES = [
-    [/^Checking the original sources/, 'Checking sources', 0, .1],
-    [/^Downloading original fonts and packages/, 'Downloading fonts', .1, .35],
-    [/^Downloading the typesetter/, 'Downloading typesetter', .35, .45],
-    [/^Starting the typesetter/, 'Starting typesetter', .45, .45],
-    [/^Downloading original font support/, 'Downloading font support', .45, .5],
-    [/^Loading original fonts and sources/, 'Loading sources', .5, .5],
-    [/^Downloading the print format/, 'Downloading print format', .5, .6],
-    [/^Typesetting with the original TeX layout \(pass (\d+)\)/, 'Typesetting', .6, .9],
-    [/^Loading the original fonts selected/, 'Loading fonts', null, null],
-    [/^Embedding the original fonts/, 'Embedding fonts', .95, .95],
-    [/^Waiting for the typesetter/, 'Waiting for typesetter', null, null],
-    [/^Typesetting the original TeX edition/, 'Typesetting', null, null]
+    [/^Checking the original sources/, es ? 'Verificando archivos' : 'Checking sources', 0, .1],
+    [/^Downloading original fonts and packages/, es ? 'Descargando fuentes' : 'Downloading fonts', .1, .35],
+    [/^Downloading the typesetter/, es ? 'Descargando TeX' : 'Downloading typesetter', .35, .45],
+    [/^Starting the typesetter/, es ? 'Iniciando TeX' : 'Starting typesetter', .45, .45],
+    [/^Downloading original font support/, es ? 'Descargando datos de fuentes' : 'Downloading font support', .45, .5],
+    [/^Loading original fonts and sources/, es ? 'Cargando archivos' : 'Loading sources', .5, .5],
+    [/^Downloading the print format/, es ? 'Descargando formato de impresión' : 'Downloading print format', .5, .6],
+    [/^Typesetting with the original TeX layout \(pass (\d+)\)/, es ? 'Componiendo' : 'Typesetting', .6, .9],
+    [/^Loading the original fonts selected/, es ? 'Cargando fuentes' : 'Loading fonts', null, null],
+    [/^Embedding the original fonts/, es ? 'Incorporando fuentes' : 'Embedding fonts', .95, .95],
+    [/^Waiting for the typesetter/, es ? 'Esperando a TeX' : 'Waiting for typesetter', null, null],
+    [/^Typesetting the original TeX edition/, es ? 'Componiendo' : 'Typesetting', null, null]
   ];
 
   function stage(message, detail) {
     const text = String(detail && typeof detail.stage === 'string' ? detail.stage : message || '');
     const bytes = detail && Number.isFinite(detail.loadedBytes) && Number.isFinite(detail.totalBytes) &&
       detail.totalBytes > 0 ? Math.min(1, Math.max(0, detail.loadedBytes / detail.totalBytes)) : null;
-    const amount = bytes === null ? '' : mebibytes(detail.loadedBytes) + ' of ' + mebibytes(detail.totalBytes) + ' MiB';
+    const amount = bytes === null ? '' : mebibytes(detail.loadedBytes) + (es ? ' de ' : ' of ') + mebibytes(detail.totalBytes) + ' MiB';
     for (const [pattern, label, from, to] of STAGES) {
       const match = pattern.exec(text);
       if (!match) continue;
       if (from === null) return {label, share: null, amount};
       if (match[1]) {
         const pass = Number(match[1]);
-        return {label: label + ' · pass ' + pass, share: from + (to - from) * (1 - Math.pow(.6, pass - 1)), amount};
+        return {label: label + (es ? ' · pasada ' : ' · pass ') + pass, share: from + (to - from) * (1 - Math.pow(.6, pass - 1)), amount};
       }
       return {label, share: from + (to - from) * (bytes === null ? 0 : bytes), amount};
     }
-    return {label: text.replace(/\s*Keep this page visible until it finishes\.$/, ''), share: null, amount};
+    return {label: es ? preparing : text.replace(/\s*Keep this page visible until it finishes\.$/, ''), share: null, amount};
   }
 
   function popoverOpen() {
@@ -530,14 +566,14 @@
     close.textContent = '×';
     const bar = make('div', 'bar');
     bar.setAttribute('role', 'progressbar');
-    bar.setAttribute('aria-label', 'PDF generation progress');
+    bar.setAttribute('aria-label', progressLabel);
     bar.setAttribute('aria-valuemin', '0');
     bar.setAttribute('aria-valuemax', '100');
     const fill = make('span', 'fill');
     bar.appendChild(fill);
     // Hidden tabs throttle the compiler's downloads and checks to a crawl.
     const hint = make('p', 'hint');
-    hint.textContent = 'Keep this tab visible until it finishes.';
+    hint.textContent = tabHint;
     head.append(status, amount, action, close);
     root.append(head, bar, hint);
     parts = {root, status, amount, action, close, bar, fill, timer: 0, announce: 0};
@@ -657,25 +693,25 @@
     hidePopover();
     popover();
     parts.root.dataset.state = 'preparing';
-    parts.root.setAttribute('aria-label', 'Generate PDF');
+    parts.root.setAttribute('aria-label', generateLabel);
     parts.status.textContent = '';
     parts.amount.textContent = '';
     parts.action.hidden = true;
     parts.action.removeAttribute('href');
     for (const name of ['download', 'aria-label', 'target', 'rel']) parts.action.removeAttribute(name);
-    parts.close.setAttribute('aria-label', 'Cancel PDF generation');
+    parts.close.setAttribute('aria-label', es ? 'Cancelar la generación del PDF' : 'Cancel PDF generation');
     setShare(job, null);
     showPopover(link);
     place();
     // A live region shown a moment ago may not be heard yet; speak after it is.
     parts.announce = setTimeout(() => {
-      if (inline === job && job.state === 'preparing' && !parts.status.textContent) parts.status.textContent = 'Preparing PDF…';
+      if (inline === job && job.state === 'preparing' && !parts.status.textContent) parts.status.textContent = preparing;
     }, 100);
     const current = () => inline === job && job.state === 'preparing' && !signal.aborted;
     try {
       const {chosen, base} = await linkedSelection(url, signal);
       if (!current()) return;
-      parts.root.setAttribute('aria-label', 'Generate PDF — ' + chosen.title);
+      parts.root.setAttribute('aria-label', generateLabel + ' — ' + chosen.title);
       if (chosen.wasm) await loadCompiler();
       if (!current()) return;
       const result = await produce(chosen, {signal, base, onStatus: (message, detail) => {
@@ -693,13 +729,13 @@
       job.address = pdfAddress(result);
       job.state = 'ready';
       parts.root.dataset.state = 'ready';
-      announce('PDF ready');
+      announce(es ? 'PDF listo' : 'PDF ready');
       parts.amount.textContent = '';
       setShare(job, 1);
       parts.action.href = job.address;
       parts.action.download = chosen.filename || fallbackName(chosen.id);
-      parts.action.textContent = 'Save PDF';
-      parts.action.setAttribute('aria-label', 'Save PDF — ' + chosen.title);
+      parts.action.textContent = saveLabel;
+      parts.action.setAttribute('aria-label', saveLabel + ' — ' + chosen.title);
       // A service PDF is another origin, where `download` is ignored: open it
       // beside this page rather than in place of it.
       if (!job.address.startsWith('blob:')) {
@@ -707,7 +743,7 @@
         parts.action.rel = 'noopener';
       }
       parts.action.hidden = false;
-      parts.close.setAttribute('aria-label', 'Close');
+      parts.close.setAttribute('aria-label', closeLabel);
       place();
       // The visible link stays for a browser that blocks the automatic download.
       parts.action.click();
@@ -716,13 +752,13 @@
       if (!current()) return;
       job.state = 'error';
       parts.root.dataset.state = 'error';
-      announce('PDF unavailable: ' + (error && error.message || error));
+      announce(unavailable(error));
       parts.amount.textContent = '';
       // The print page offers the same request, and any earlier printed edition.
       parts.action.href = url.href;
-      parts.action.textContent = 'Open print page';
+      parts.action.textContent = es ? 'Ir a impresión' : 'Open print page';
       parts.action.hidden = false;
-      parts.close.setAttribute('aria-label', 'Close');
+      parts.close.setAttribute('aria-label', closeLabel);
       place();
     }
   }
@@ -755,7 +791,7 @@
         install(root, JSON.parse(manifest.textContent));
       } catch (error) {
         const status = root.querySelector('[data-native-print-status]');
-        if (status) status.textContent = 'PDF unavailable: ' + error.message;
+        if (status) status.textContent = unavailable(error);
         root.dataset.nativePrintState = 'error';
       }
     }

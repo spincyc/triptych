@@ -72,6 +72,41 @@ passed. The deployed publication manifest and the entire 7,513-entry
 checksum list matched the local build byte for byte, as did direct reads
 of the home page, catalogue, a comparison and a print page.
 
+## La historia de la salvación on main, 17 December 2026
+
+<!-- promised-deliverable: spanish-story-of-salvation-main-2026-12-17 -->
+
+The Spanish edition is to reach main by fast-forward after reconciliation
+and release checks. Its source changes were rebased from `58289ae21a` onto
+`243475ed24`, retaining the new Make targets and site builder. Independent
+builds agreed on 3,198 browser files. All 62 upstream product changes
+survived and only `structure/readings/narrative-spine.json` changed against
+the new base. The 151 reader, language, print and calendar tests passed.
+The release checks and verification of the deployed reader and feeds
+remain open.
+
+## La historia de la salvación, 16 December 2026
+
+<!-- promised-deliverable: spanish-story-of-salvation-2026-12-16 -->
+
+The Spanish edition of *The Story of Salvation* starts from main at
+`58289ae21a`. It shares the English plan's passages, dates and reading
+progress. The Spanish reader opens in Torres Amat. Hitos has 48 readings,
+La historia has 120 and El relato completo has 365. The Spanish source
+supplies all twelve periods, 365 titles and 155 reading notes.
+
+Chromium displayed all 14,248 verses of the longest level in the same
+order and wording as the calendar text. All three static volumes opened
+without JavaScript. The [independent review and print checks](workflows/reviews/story-of-salvation-es-US-2026-12-16/cold-review.md)
+record the Spanish corrections and the extent of visual inspection.
+The calendar check covered eight feeds per language in each year from
+2026 through 2036, including leap days. All 88 English files retained
+their original hashes. Two independent builds reproduced the reading
+plan. Of the 3,198 browser product files, only the shared plan changed.
+The local release records bind the new Spanish sources. This work
+covers the source edition and locally generated outputs. Deployment
+is a separate operation.
+
 ## Spanish commentary sources for Catena Omnia, 16 December 2026
 
 <!-- promised-deliverable: catena-spanish-sources-2026-12-16 -->

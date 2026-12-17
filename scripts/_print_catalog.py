@@ -18,6 +18,7 @@ from pathlib import Path, PurePosixPath
 import re
 import tomllib
 
+import _site_languages
 import _typeset_papal as papal
 from _papal_input_receipt import InputRecords
 
@@ -339,6 +340,7 @@ def _verse_html(edition, verses, paragraphs):
     """Preserve carrier book/chapter/verse labels and registered paragraph marks."""
     lines, opened, paragraph = [], None, []
     printed = _bible_typesetter().paragraphs_module().PRINTED
+    verse_label = "Versículo " if edition.language == "es" else "Verse "
 
     def flush():
         if paragraph:
@@ -356,7 +358,7 @@ def _verse_html(edition, verses, paragraphs):
         paragraph.append(
             '<span class="verse"><sup class="verse-number" aria-hidden="true">'
             + str(verse)
-            + '</sup><span class="visually-hidden">Verse '
+            + '</sup><span class="visually-hidden">' + verse_label
             + str(verse)
             + '. </span> '
             + mark
@@ -405,11 +407,12 @@ def _period_html(volume, period, readings, start_index=1):
         track_num = start_index + offset
         lines += [f'<section id="reading-{reading["order"]}"><h3>' +
                   html.escape(f'{track_num}. {reading["title"]}') + '</h3>',
-                  '<p class="scripture-reference">' + html.escape(reading["cited"]) +
-                  (' — here ' + html.escape(reading["here"]) if reading["here"] else '') + '</p>',
+                  '<p class="scripture-reference">' + html.escape(volume.citation(reading)) + '</p>',
                   _paragraphs(reading["note"])]
         if reading["refused"]:
-            lines.append('<aside class="reading-refusal"><p><strong>This edition does not carry this reading.</strong> ' +
+            notice = ("Esta edición no contiene la lectura indicada." if volume.spanish
+                      else "This edition does not carry this reading.")
+            lines.append('<aside class="reading-refusal"><p><strong>' + notice + '</strong> ' +
                          html.escape(reading["refused"]) + '</p></aside>')
         else:
             _require(reading["verses"], "resolved reading has no canonical verse text")
@@ -422,8 +425,9 @@ def _volume_intro(volume):
     plan = volume.plan
     lines = [_paragraphs(plan.description(volume.tier))]
     if plan.omissions:
+        scope = "Alcance y omisiones" if volume.spanish else "Scope and omissions"
         lines += [
-            '<details class="scope-details"><summary>Scope and omissions</summary>',
+            f'<details class="scope-details"><summary>{scope}</summary>',
             _paragraphs(plan.omissions),
             '</details>',
         ]
@@ -431,6 +435,17 @@ def _volume_intro(volume):
 
 
 def _volume_rights(volume):
+    if volume.spanish:
+        publication, basis = volume.spanish_notices()
+        return "\n".join(['<footer class="source-apparatus"><h2>Edición y derechos</h2>',
+            _paragraphs(volume.edition.edition),
+            _paragraphs(publication),
+            '<p>Dominio público · Estados Unidos</p>',
+            _paragraphs(basis),
+            '<p>La división en párrafos sigue las ediciones de referencia en los lugares donde coinciden.</p>',
+            '<p>Triptych publica la selección y el orden de las lecturas, los títulos, los resúmenes y las '
+            'notas bajo la licencia CC BY 4.0. El texto bíblico conserva sus propios derechos.</p>',
+            '</footer>'])
     rights = volume.edition.rights
     return "\n".join(['<footer class="source-apparatus"><h2>Edition and rights</h2>',
         '<p>' + html.escape(volume.edition.label) + '. ' +
@@ -448,12 +463,20 @@ def _reading_plan_pages(root):
         return {}  # This artifact declares no canonical reading-plan volumes.
     module = _bible_typesetter()
     pages, records = {}, _Records(root)
-    for plan in module.plans(plan_root):
-        for tier, name in module.volumes(plan):
-            volume = module.Volume(plan, tier, name, root / "src/sources/works")
-            title = f"{plan.name}: {plan.track(tier)} ({volume.edition.label})"
+    for canonical in module.plans(plan_root):
+        for tier, name in module.volumes(canonical):
+            volume = module.Volume(canonical, tier, name, root / "src/sources/works")
+            plan = volume.plan
+            spanish = volume.spanish
+            title = (f"{plan.name} · {plan.track(tier)} — {volume.edition.label}" if spanish
+                     else f"{plan.name}: {plan.track(tier)} ({volume.edition.label})")
             paths = _bible_sources(root, module, volume.edition, records)
+            paths.add("scripts/_reading_plan_language.py")
             paths.add(plan.path.relative_to(root).as_posix())
+            if spanish:
+                paths.add((plan.path.parent / plan.language / plan.path.name).relative_to(root).as_posix())
+                paths.update({"scripts/_site_languages.py", _site_languages.RECORD})
+            directory = (_site_languages.language(plan.language, root).prefix if spanish else "") + "reading-plans/"
             header = '<header><h1>' + html.escape(title) + '</h1></header>'
             intro, rights = _volume_intro(volume), _volume_rights(volume)
             periods = []
@@ -461,9 +484,10 @@ def _reading_plan_pages(root):
             for period, readings in volume.periods:
                 periods.append(_period_html(volume, period, readings, start_index=running_index))
                 running_index += len(readings)
-            article = '<article class="source-reader reading-plan" lang="' + html.escape(volume.edition.language) + '">'
+            language = plan.language if spanish else volume.edition.language
+            article = '<article class="source-reader reading-plan" lang="' + html.escape(language) + '">'
             body = "\n".join([article, header, intro, *periods, rights, '</article>'])
-            root_route = f"reading-plans/{volume.id}.html"
+            root_route = f"{directory}{volume.id}.html"
             page = {"title": title, "html": body, "source_paths": sorted(paths),
                     "legacy_pdf": f"pdf/reading-plans/{volume.id}.pdf",
                     "output_id": "reading-plan:" + volume.id}
@@ -474,18 +498,20 @@ def _reading_plan_pages(root):
                 period_entries = list(volume.periods)
                 for idx, ((period, _), content) in enumerate(zip(period_entries, periods)):
                     key = period["key"]
-                    part_route = f"reading-plans/{volume.id}/period-{key}.html"
+                    part_route = f"{directory}{volume.id}/period-{key}.html"
                     part_routes.append(part_route)
                     part_title = f'{period["label"]} — {title}'
+                    all_periods = "Todos los períodos" if spanish else "All periods"
+                    interactive = "Lectura interactiva" if spanish else "Read interactively"
                     nav_links = [
-                        '<a href="../' + volume.id + '.html">All periods</a>',
+                        '<a href="../' + volume.id + f'.html">{all_periods}</a>',
                         '<a href="../../scripture/track.html#tier='
                         + html.escape(tier, quote=True)
                         + '&amp;period='
                         + html.escape(key, quote=True)
                         + '&amp;bible='
                         + html.escape(name, quote=True)
-                        + '">Read interactively</a>',
+                        + f'">{interactive}</a>',
                     ]
                     if idx > 0:
                         prev_p = period_entries[idx - 1][0]
@@ -505,7 +531,8 @@ def _reading_plan_pages(root):
                             + html.escape(str(next_p["label"]))
                             + ' →</a>'
                         )
-                    period_nav = '<nav class="period-nav" aria-label="Period navigation">' + " · ".join(nav_links) + '</nav>'
+                    nav_label = "Navegación entre períodos" if spanish else "Period navigation"
+                    period_nav = f'<nav class="period-nav" aria-label="{nav_label}">' + " · ".join(nav_links) + '</nav>'
                     part_body = "\n".join([
                         article,
                         '<header><h1>' + html.escape(part_title) + '</h1>',
@@ -521,8 +548,9 @@ def _reading_plan_pages(root):
                     pages[part_route] = {"title": part_title, "html": part_body, "source_paths": sorted(paths)}
                     links.append('<li><a href="' + volume.id + '/period-' + key + '.html">' +
                                  html.escape(period["label"]) + '</a></li>')
+                sections = "Secciones del volumen" if spanish else "Volume sections"
                 page.update({"part_routes": part_routes, "html": "\n".join([
-                    article, header, intro, '<nav aria-label="Volume sections"><ol>', *links, '</ol></nav>',
+                    article, header, intro, f'<nav aria-label="{sections}"><ol>', *links, '</ol></nav>',
                     rights, '</article>'])})
             pages[root_route] = page
     return pages

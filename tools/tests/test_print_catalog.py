@@ -188,7 +188,7 @@ class SourceFixture(unittest.TestCase):
             catalog._bible_sources(self.root, module, edition)
 
     def test_bible_printed_paragraph_mark_stays_distinct_from_projection(self):
-        edition = SimpleNamespace(name_of=lambda token: "Genesis")
+        edition = SimpleNamespace(name_of=lambda token: "Genesis", language="en")
         body = catalog._verse_html(edition, [("Gen", 1, 1, "First & verse."),
             ("Gen", 1, 2, "Printed paragraph."), ("Gen", 1, 3, "Projected paragraph.")],
             {("Gen", 1, 2): "printed", ("Gen", 1, 3): "projected"})
@@ -225,7 +225,41 @@ class SourceFixture(unittest.TestCase):
 
 
 class CorpusTests(unittest.TestCase):
-    def test_all_admitted_papal_and_six_full_tracks_without_pdf_reads(self):
+    def _assert_spanish_tracks(self, pages):
+        spanish = {route: page for route, page in pages.items() if route.startswith("es/reading-plans/")}
+        self.assertEqual(sum("output_id" in page for page in spanish.values()), 3)
+        for tier, label, readings, verses in (("landmarks", "Hitos", 48, 1548),
+                                               ("story", "La historia", 120, 4182),
+                                               ("full-account", "El relato completo", 365, 14248)):
+            volume = f"narrative-spine-{tier}-torres-amat"
+            page = spanish[f"es/reading-plans/{volume}.html"]
+            self.assertEqual(page["output_id"], "reading-plan:" + volume)
+            self.assertIn("La historia de la salvación", page["title"])
+            self.assertIn(f"Nivel «{label}»", page["title"])
+            self.assertIn('lang="es-US"', page["html"])
+            self.assertIn("Alcance y omisiones", page["html"])
+            self.assertIn("src/sources/reading-plans/es-US/narrative-spine.yaml", page["source_paths"])
+            parts = page.get("part_routes")
+            if parts:
+                self.assertEqual(len(parts), 12)
+                self.assertIn('aria-label="Secciones del volumen"', page["html"])
+                for route in parts:
+                    part = spanish[route]["html"]
+                    self.assertIn("Todos los períodos", part)
+                    self.assertIn("Lectura interactiva", part)
+                    self.assertIn(f'../../scripture/track.html#tier={tier}&amp;period=', part)
+                    self.assertIn('&amp;bible=torres-amat"', part)
+            body = "\n".join(spanish[route]["html"] for route in parts) if parts else page["html"]
+            self.assertEqual(body.count('<section id="reading-'), readings)
+            self.assertEqual(body.count('class="verse-number"'), verses)
+            self.assertEqual(body.count('class="visually-hidden">Versículo '), verses)
+            self.assertNotIn('class="reading-refusal"', body)
+            for phrase in ("Historia de los orígenes", "La creación y el séptimo día", "Vigilia Pascual",
+                           "Génesis 1, 1-2, 3", "<h4>Génesis 1</h4>", "En el principio crió Dios",
+                           "Juan 6, 22-72", "Edición y derechos", "distinto del Leccionario", "CC0 1.0"):
+                self.assertIn(phrase, body)
+
+    def test_all_admitted_papal_and_reading_tracks_without_pdf_reads(self):
         products = self.enterContext(browser_products.verified_products(
             ROOT, product_ids={"encyclicals"}))
         original_read = Path.read_bytes
@@ -259,6 +293,7 @@ class CorpusTests(unittest.TestCase):
         self.assertEqual(len(papal_pages), 350)
         self.assertEqual(len(plans), 6)
         self.assertEqual(len(parts), 48)
+        self._assert_spanish_tracks(pages)
         released = {row["pdf"]: row for row in json.loads((ROOT / "release/papal-documents.json").read_text())["documents"]}
         for page in papal_pages.values():
             row = released[page["legacy_pdf"]]
@@ -316,7 +351,7 @@ class CorpusTests(unittest.TestCase):
             self.assertTrue(route.endswith(".html"))
             self.assertIn("<h1>", page["html"])
             self.assertTrue(page["title"])
-            if route.startswith("reading-plans/"):
+            if route.startswith(("reading-plans/", "es/reading-plans/")):
                 self.assertLess(len(page["html"].encode("utf-8")), 800_000)
             self.assertTrue(all((ROOT / path).is_file() for path in page["source_paths"]))
 

@@ -699,7 +699,10 @@ and no other guidance restates them:
   `scripts/_document_schema.py`). A catalog never owns another language's
   publication; a Spanish mirror's `Previsto · [en inglés](…)` link is a
   cross-language reference and counts as no one's home.
-- Browser apps (`liturgy/`, `scripture/`, `catena/`, `history/`, `law/`,
+- The Scripture plan, its track reader, static volumes and reading calendars
+  have Spanish counterparts under `es/scripture/` and `es/reading-plans/`.
+  Both languages share the plan's identities and schedule. The Spanish
+  editions use the Torres Amat Bible. Other browser apps (`liturgy/`, `catena/`, `history/`, `law/`,
   `texts/`, `sources/`, `encyclicals/`, the calendars), `docs/`, `LICENSE`
   and `THIRD_PARTY.md` are not mirrored. A mirror lists them under their
   Spanish names with the planned tag and links the English page. Legal texts

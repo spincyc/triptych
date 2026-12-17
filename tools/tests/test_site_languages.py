@@ -641,6 +641,45 @@ class PublisherTest(unittest.TestCase):
         self.assertIn('aria-current="true">Español</a>', spanish)
         self.assertIn("Idioma: ", spanish)
 
+    def test_scripture_switches_preserve_the_level_period_and_page(self):
+        for route in ("scripture/index.html", "scripture/track.html", "scripture/calendars/index.html",
+                      "reading-plans/narrative-spine-landmarks-douay-rheims.html",
+                      "reading-plans/narrative-spine-story-douay-rheims/period-patriarchs.html",
+                      "print/reading-plans/narrative-spine-full-account-douay-rheims.html"):
+            prefix = "print/" if route.startswith("print/") else ""
+            spanish = prefix + "es/" + route.removeprefix(prefix).replace("douay-rheims", "torres-amat")
+            with self.subTest(route=route):
+                self.assertEqual(self.tool.page_language("", spanish), "es-US")
+                for source, target in ((route, spanish), (spanish, route)):
+                    switch = self.switch(source, source)
+                    self.assertNotIn("planned-tag", switch)
+                    self.assertIn('href="' + self.tool.relative_link(source, target) + '"', switch)
+
+    def test_spanish_scripture_pages_share_controls_assets_and_static_fallbacks(self):
+        for name in ("index.html", "track.html"):
+            route = "es/scripture/" + name
+            source = ROOT / "src/web/browser" / route
+            original = (ROOT / "src/web/browser/scripture" / name).read_text()
+            template = source.read_text()
+            self.assertEqual(template.count("</html>"), 1)
+            self.assertEqual(template.count('class="page-footer"'), 1)
+            page = self.tool.render_browser_page(source, route, False, {}, pdf_aliases={},
+                available_data={"browse/structure/readings/narrative-spine.json"})
+            self.assertIn('<html lang="es-US">', page)
+            self.assertIn('href="../../browse/structure/readings/narrative-spine.json"', page)
+            self.assertIn('src="../../scripture/plan-model.js" defer', page)
+            self.assertIn('href="../library/scripture.html"', page)
+            self.assertIn('href="calendars/index.html"', page)
+            self.assertIn("section-gold", page)
+            self.assertEqual(page.count("<main"), 1)
+            self.assertEqual(set(re.findall(r' id="([^"]+)"', original)),
+                             set(re.findall(r' id="([^"]+)"', template)))
+            for tier in ("landmarks", "story", "full-account"):
+                self.assertIn(f'href="../reading-plans/narrative-spine-{tier}-torres-amat.html"', page)
+        self.assertEqual(self.tool.breadcrumb_trail("src/web/browser/es/scripture/track.html",
+                                                    "es/scripture/track.html")[-1],
+                         ("La historia de la salvación", "es/scripture/index.html"))
+
     def test_a_reader_switches_to_its_counterpart_or_is_planned(self):
         english_route = f"web/claude/{EN_LEAF}.html"
         planned = self.switch(f"web/claude/{EN_LEAF}.md", english_route, self.contexts(EN_LEAF))

@@ -4,7 +4,14 @@ set -eu
 repo="$(CDPATH= cd -- "$(dirname -- "$0")/../.." && pwd)"
 "$repo/tools/print-document" --help >/dev/null
 "$repo/tools/print-document" list --family bible --json |
-    python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["status"] == "ok"; assert len(d["documents"]) == 7; assert all(x["id"] != "bible:knox" for x in d["documents"])'
+    python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["status"] == "ok"; assert len(d["documents"]) == 8; assert all(x["id"] != "bible:knox" for x in d["documents"])'
+"$repo/tools/print-document" list --family reading-plan --json |
+    python3 -c 'import json,sys
+plans = json.load(sys.stdin)["documents"]
+assert len(plans) == 9
+spanish = [row for row in plans if row["bible"] == "torres-amat"]
+assert {row["tier"] for row in spanish} == {"landmarks", "story", "full-account"}
+assert all("src/sources/reading-plans/es-US/narrative-spine.yaml" in row["dependencies"] for row in spanish)'
 "$repo/tools/print-document" check --document bible:douay-rheims --json |
     python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["status"] == "valid"; assert d["document"]["validation"]["editions"][0]["verses"] == 35804'
 if "$repo/tools/print-document" check --document bible:knox >/dev/null 2>&1; then

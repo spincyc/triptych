@@ -34,6 +34,18 @@ document = json.load(open(sys.argv[1], encoding="utf-8"))
 readings = [r for period in document["periods"] for r in period["readings"]]
 assert readings, "the plan carries no readings"
 
+spanish = document["translations"]["es-US"]
+assert set(spanish["tiers"]) == set(document["tiers"])
+assert set(spanish["periods"]) == {p["key"] for p in document["periods"]}
+assert set(spanish["readings"]) == {str(r["order"]) for r in readings}
+assert spanish["books"]["Genesis"] == "Génesis"
+assert spanish["books"]["Revelation"] == "Apocalipsis"
+for r in readings:
+    translated = spanish["readings"][str(r["order"])]
+    assert translated["title"] and bool(translated.get("note")) == bool(r.get("note"))
+    assert spanish["books"][r["book"]]
+    assert "torres-amat" not in r.get("refused", {})
+
 # Every reading resolves: the plan is checked against real verse text before it
 # is written, so a refusal here means the check let something through.
 refused = [r for r in readings if r["unresolved"]]
@@ -72,9 +84,29 @@ for reading in readings:
             assert not (same and abuts), (reading["title"], system, loci)
 PY
 
+# Refuse drift in a translation before attempting to load the Bible index.
+mkdir -p "$sandbox/bad/es-US"
+cp "$repo/src/sources/reading-plans/narrative-spine.yaml" "$sandbox/bad/broken.yaml"
+for defect in missing extra duplicate; do
+	source="$repo/src/sources/reading-plans/es-US/narrative-spine.yaml"
+	mirror="$sandbox/bad/es-US/broken.yaml"
+	case "$defect" in
+		missing) sed '/^  1:$/,/^  2:$/ { /    note:/d; }' "$source" > "$mirror" ;;
+		extra) sed '/^  1:$/a\    tier: landmarks' "$source" > "$mirror" ;;
+		duplicate) sed '/^  1:$/a\    title: Duplicado' "$source" > "$mirror" ;;
+	esac
+	status=0
+	run_tool structure --root "$sandbox/bad" --out "$sandbox/never" >"$sandbox/error" 2>&1 || status=$?
+	if [ "$status" -ne 2 ] || [ -e "$sandbox/never" ] || ! grep -Eq 'reading 1 keys|duplicate key' "$sandbox/error"; then
+		echo "did not refuse $defect Spanish prose" >&2
+		cat "$sandbox/error" >&2
+		exit 1
+	fi
+done
+rm "$sandbox/bad/es-US/broken.yaml"
+
 # A plan that addresses text the library does not hold is refused, not written.
-mkdir -p "$sandbox/bad"
-sed 's/^numbering: vulgate$/numbering: klingon/' \
+sed -e 's/^numbering: vulgate$/numbering: klingon/' -e '/^translations:/d' \
 	"$repo/src/sources/reading-plans/narrative-spine.yaml" >"$sandbox/bad/broken.yaml"
 status=0
 run_tool check --root "$sandbox/bad" >/dev/null 2>&1 || status=$?

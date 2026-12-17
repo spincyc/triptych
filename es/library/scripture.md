@@ -2,7 +2,7 @@
 
 [Volver a la biblioteca](../README.md)
 
-Previsto · [La historia de la salvación](../../scripture/) ofrece un único plan de lectura cronológico en tres niveles acumulativos de profundidad (48, 120 o 365 lecturas) en siete traducciones de la Biblia, con Previsto · [calendarios anuales de lectura `.ics` para suscribirse](../../scripture/calendars/index.html) que incluyen el texto completo de la Biblia Douay-Rheims en la entrada de cada día; Previsto · [Catena Omnia](../../catena/) acompaña cada capítulo de la Escritura con comentarios patrísticos y teológicos, empezando por los más antiguos.
+[La historia de la salvación](../scripture/) recorre la Biblia en 48, 120 o 365 lecturas. Pueden leerla en la versión de Torres Amat o elegir otra de las ocho ediciones disponibles. Los [calendarios anuales de lectura (.ics)](../scripture/calendars/index.html) incluyen el texto de Torres Amat en cada fecha. Previsto · [Catena Omnia](../../catena/) acompaña cada capítulo de la Escritura con comentarios patrísticos y teológicos, empezando por los más antiguos.
 Para la historia de las versiones completas, consulten [Historias de las traducciones bíblicas](historical-accounts.md#biblical-translation-histories).
 
 | Publicación | ChatGPT | Claude | Gemini | Enfoque |

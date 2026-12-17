@@ -58,7 +58,10 @@ def _environment() -> dict[str, str]:
 
 def _run(argv: list[str], root: Path, *, log: Path | None = None) -> str:
     try:
+        # pdfTeX can echo raw T1 bytes in box diagnostics. Escape those bytes
+        # in build logs while keeping machine-readable tool output strict.
         result = subprocess.run(argv, cwd=root, env=_environment(), text=True,
+                                errors="backslashreplace" if log is not None else "strict",
                                 stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     except OSError as error:
         raise PrintError(f"cannot run {argv[0]}: {error}") from error
@@ -217,11 +220,15 @@ def _plan_records(root: Path) -> list[dict]:
         for volume in data.get("volumes", []):
             identity = "reading-plan:" + volume["id"]
             bible = _bible_recipe(volume["bible"], root)
+            dependencies = set(bible["dependencies"])
+            dependencies.update((_relative(root, plan), "scripts/_reading_plan_language.py"))
+            if volume["language"] != "en-US":
+                dependencies.add(_relative(root, plan.parent / volume["language"] / plan.name))
             records.append({"id": identity, "family": "reading-plan", "document": volume["id"],
                             "plan": plan.stem, "bible": volume["bible"], "tier": volume["tier"],
                             "title": volume["track"] + " — " + volume["label"],
                             "source_format": "reading-plan-yaml-and-verse-tsv", "formats": ["pdf", "tex"],
-                            "dependencies": sorted(set(bible["dependencies"] + [_relative(root, plan)])),
+                            "dependencies": sorted(dependencies),
                             "recipe": "typeset-bible --volume",
                             "command": ["tools/tpt", "print-document", "build", "--document", identity],
                             "qualifications": ["An abridged selection, preserving its omissions, notes, tier and selected Bible's own rights and font qualifications."]})

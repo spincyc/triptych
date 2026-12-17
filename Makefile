@@ -1888,7 +1888,7 @@ $(BIBLE_BUILD_ROOT)/%.pdf: $(BIBLE_BUILD_ROOT)/%.tex | check-tools
 
 # Tracks of the abridged plan.
 #
-# Six volumes today: three tiers in two editions. Which they are is asked of
+# The volumes for each tier and language are declared by
 # `typeset-bible list --plan`, which reads the tiers from the plan file and the
 # editions from the registered edition table, so neither the count nor the
 # publishable flag is restated here.

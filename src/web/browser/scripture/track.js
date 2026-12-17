@@ -46,6 +46,12 @@
 (function () {
   const T = window.Triptych;
   const P = window.ScripturePlan;
+  const es = T.spanish;
+  const of = es ? ' de ' : ' of ';
+  const inTrack = es ? ' en ' : ' in ';
+  const readingLabel = es ? 'Lectura ' : 'Reading ';
+  const periodLabel = es ? 'Período ' : 'Period ';
+  const beginLabel = es ? 'Empezar por la lectura 1 — ' : 'Begin at reading 1 — ';
 
   const state = {
     bibles: [],
@@ -91,7 +97,7 @@
   const printing = T.bindPrint({
     root: content,
     host: document.querySelector('.page-header'),
-    label: 'Print selected view',
+    label: es ? 'Imprimir la vista actual' : 'Print selected view',
     ready: () => printReady,
     identity: () => document.title + (state.view === 'reading' && currentBible()
       ? ' — ' + currentBible().label : '')
@@ -191,6 +197,18 @@
     return state.bibles.find((bible) => bible.id === state.bibleId) || null;
   }
 
+  function editionForPage(bible) {
+    if (!es) return bible;
+    const labels = {
+      'douay-rheims-american-1899': 'Douay-Rheims (edición estadounidense de 1899)',
+      'clementine-vulgate': 'Vulgata clementina',
+      'world-english-bible-catholic': 'World English Bible, edición católica',
+      'king-james-version': 'King James, con apócrifos',
+      'revised-version-1895': 'Revised Version, con apócrifos'
+    };
+    return { ...bible, label: labels[bible.id] || bible.label };
+  }
+
   function nearestEarlierIn(view, order) {
     const wanted = Number(order);
     if (!Number.isFinite(wanted)) return null;
@@ -242,6 +260,22 @@
     return anchor;
   }
 
+  // Share the precise place, including an invalid citation. Only a language's
+  // default edition follows the switch. An explicitly different one travels.
+  function syncLanguageLinks() {
+    for (const anchor of document.querySelectorAll('.language-switch a[hreflang]')) {
+      const target = new URL(anchor.href, window.location.href);
+      const params = T.readHash();
+      const language = anchor.getAttribute('hreflang');
+      if (params.get('bible') === P.defaultBible) {
+        params.set('bible', language === 'es-US' ? 'torres-amat' : 'douay-rheims');
+      }
+      target.search = window.location.search;
+      target.hash = params.toString();
+      anchor.href = target.href;
+    }
+  }
+
   /* ------------------------------------------------------------------------
    * Controls & mobile bar
    * --------------------------------------------------------------------- */
@@ -255,11 +289,11 @@
   }
 
   function failBoot(message) {
-    trackName.textContent = 'Reading plan unavailable';
-    trackLede.textContent = 'The reading plan could not be loaded.';
-    setSelectUnavailable(trackSelect, 'Unavailable');
-    setSelectUnavailable(readingSelect, 'Unavailable');
-    setSelectUnavailable(bibleSelect, 'Unavailable');
+    trackName.textContent = es ? 'Plan de lectura no disponible' : 'Reading plan unavailable';
+    trackLede.textContent = es ? 'No se pudo cargar el plan de lectura.' : 'The reading plan could not be loaded.';
+    for (const control of [trackSelect, readingSelect, bibleSelect]) {
+      setSelectUnavailable(control, es ? 'No disponible' : 'Unavailable');
+    }
     prevButton.disabled = true;
     nextButton.disabled = true;
     if (rail) rail.hidden = true;
@@ -289,7 +323,8 @@
       group: entry.period.label,
       title: entry.reference
     })));
-    const placeholder = T.el('option', null, '— Orientation / choose a reading —');
+    const placeholder = T.el('option', null,
+      es ? '— Introducción / elegir una lectura —' : '— Orientation / choose a reading —');
     placeholder.value = '';
     readingSelect.insertBefore(placeholder, readingSelect.firstChild);
     readingSelect.value = state.view === 'reading' && state.readingKey
@@ -311,25 +346,24 @@
       const entry = currentEntry();
       mobileBar.hidden = false;
       mobilePosition.textContent = entry
-        ? 'Reading ' + entry.index + ' / ' + view.count
+        ? readingLabel + entry.index + ' / ' + view.count
         : view.label;
       mobilePrev.disabled = prevButton.disabled;
       mobileNext.disabled = nextButton.disabled;
-      mobilePrev.setAttribute('aria-label', prevButton.getAttribute('aria-label') || 'Previous reading');
-      mobileNext.setAttribute('aria-label', nextButton.getAttribute('aria-label') || 'Next reading');
     } else if (state.view === 'period') {
       const period = currentPeriod();
       mobileBar.hidden = false;
       mobilePosition.textContent = period
-        ? 'Period ' + period.index + ' / ' + period.total
+        ? periodLabel + period.index + ' / ' + period.total
         : view.label;
       mobilePrev.disabled = prevButton.disabled;
       mobileNext.disabled = nextButton.disabled;
-      mobilePrev.setAttribute('aria-label', prevButton.getAttribute('aria-label') || 'Previous period');
-      mobileNext.setAttribute('aria-label', nextButton.getAttribute('aria-label') || 'Next period');
     } else {
       mobileBar.hidden = true;
+      return;
     }
+    mobilePrev.setAttribute('aria-label', prevButton.getAttribute('aria-label'));
+    mobileNext.setAttribute('aria-label', nextButton.getAttribute('aria-label'));
   }
 
   function syncControls() {
@@ -360,8 +394,11 @@
 
     prevButton.disabled = at <= 0;
     nextButton.disabled = at < 0 || at >= total - 1;
-    prevButton.setAttribute('aria-label', unit ? 'Previous ' + unit : 'Previous');
-    nextButton.setAttribute('aria-label', unit ? 'Next ' + unit : 'Next');
+    const noun = unit === 'reading' ? 'Lectura' : 'Período';
+    prevButton.setAttribute('aria-label', es ? (unit ? noun + ' anterior' : 'Anterior')
+      : unit ? 'Previous ' + unit : 'Previous');
+    nextButton.setAttribute('aria-label', es ? (unit ? noun + ' siguiente' : 'Siguiente')
+      : unit ? 'Next ' + unit : 'Next');
     syncMobileChrome();
   }
 
@@ -383,13 +420,14 @@
       anchor.appendChild(T.el('span', 'rail-label', period.label));
 
       const done = P.periodReadCount(period);
+      const count = done + (es ? (done === 1 ? ' leída' : ' leídas') : ' read');
       anchor.appendChild(T.el('span', 'visually-hidden',
         ', ' + P.plural(period.readings.length, 'reading') +
-        (done > 0 ? ', ' + done + ' read' : '')));
+        (done > 0 ? ', ' + count : '')));
       anchor.setAttribute('title',
         period.index + '. ' + period.label + ' — ' +
         P.plural(period.readings.length, 'reading') +
-        (done > 0 ? ' (' + done + ' read)' : ''));
+        (done > 0 ? ' (' + count + ')' : ''));
 
       if (here && here.key === period.key) {
         item.classList.add('is-here');
@@ -415,7 +453,7 @@
 
   function crumbs(view, here) {
     const nav = T.el('nav', 'crumbs');
-    nav.setAttribute('aria-label', 'Breadcrumb');
+    nav.setAttribute('aria-label', es ? 'Ruta de navegación' : 'Breadcrumb');
     nav.appendChild(link(P.trackPhrase(view, { capitalize: true }), { view: 'orient' }, 'crumb'));
     if (here) {
       const sep = T.el('span', 'crumb-sep', '›');
@@ -454,7 +492,8 @@
   function renderRefusal(view, refusal) {
     content.appendChild(crumbs(view, null));
     const block = T.el('section', 'refusal-block');
-    block.appendChild(heading('h2', refusal.heading || 'Cited passage not available', 'entry-title'));
+    block.appendChild(heading('h2', refusal.heading ||
+      (es ? 'Pasaje no disponible' : 'Cited passage not available'), 'entry-title'));
     block.appendChild(T.notice(refusal.message));
     if (refusal.actions && refusal.actions.length) {
       const list = T.el('ul', 'refusal-actions');
@@ -467,7 +506,7 @@
     }
     content.appendChild(block);
 
-    document.title = (refusal.heading || 'Not found') + ' — ' +
+    document.title = (refusal.heading || (es ? 'No se encontró' : 'Not found')) + ' — ' +
       P.trackPhrase(view, { capitalize: true }) + ' · Triptych';
     T.statusLine(refusal.message);
   }
@@ -483,7 +522,7 @@
       P.plural(view.books, 'book')
     ];
     const done = P.readCount(view);
-    if (done > 0) parts.push(done + ' of ' + view.count + ' marked read');
+    if (done > 0) parts.push(P.progress(done, view.count));
     return parts.join(' · ');
   }
 
@@ -491,6 +530,15 @@
     const all = P.tiers(state.plan).map((tier) => P.track(state.plan, tier));
     const at = all.findIndex((held) => held.tier === view.tier);
     const wider = all.slice(at + 1);
+    if (es) {
+      const total = all[all.length - 1].count;
+      const description = wider.length
+        ? 'Este nivel incluye ' + view.count + ' de las ' + total + ' lecturas del plan. ' +
+          wider.map((held) => '«' + held.label + '» incluye ' + held.count +
+            ' (' + (held.count - view.count) + ' más).').join(' ')
+        : 'Este nivel incluye las ' + total + ' lecturas del plan.';
+      return description + ' El plan es una selección de la Biblia. Aquí se explica qué queda fuera de los tres niveles.';
+    }
     if (!wider.length) {
       return 'This is the fullest of the plan\'s tracks: nothing the plan holds ' +
         'is kept back from it. The plan itself is still an abridgement, and ' +
@@ -509,14 +557,15 @@
   function pacingTable(view) {
     const table = T.el('table', 'pacing');
     const caption = T.el('caption', 'visually-hidden',
+      es ? 'Duración del nivel «' + view.label + '» según el ritmo de lectura' :
       'How long ' + P.trackPhrase(view) + ' takes at three paces');
     table.appendChild(caption);
 
     const head = T.el('thead');
     const headRow = T.el('tr');
-    const pace = T.el('th', null, 'Pace');
+    const pace = T.el('th', null, es ? 'Ritmo' : 'Pace');
     pace.setAttribute('scope', 'col');
-    const takes = T.el('th', null, 'Finishes in');
+    const takes = T.el('th', null, es ? 'Duración' : 'Finishes in');
     takes.setAttribute('scope', 'col');
     headRow.appendChild(pace);
     headRow.appendChild(takes);
@@ -548,13 +597,14 @@
       item.appendChild(head);
 
       const metaBits = [
-        'Period ' + period.index + ' of ' + period.total,
+        periodLabel + period.index + of + period.total,
         P.plural(period.readings.length, 'reading') +
-          ' (' + period.first + '–' + period.last + ' of ' + view.count + ')',
+          ' (' + period.first + '–' + period.last + of + view.count + ')',
         P.plural(period.chapters, 'chapter')
       ];
       const done = P.periodReadCount(period);
-      if (done > 0) metaBits.push(done + ' of ' + period.readings.length + ' read');
+      if (done > 0) metaBits.push(es ? P.progress(done, period.readings.length)
+        : done + ' of ' + period.readings.length + ' read');
       item.appendChild(T.el('p', 'contents-meta', metaBits.join(' · ')));
 
       if (period.summary) {
@@ -569,9 +619,9 @@
 
   function renderOrientation(view) {
     renderNotice(content);
-    content.appendChild(heading('h2', 'Before you begin'));
+    content.appendChild(heading('h2', es ? 'Antes de empezar' : 'Before you begin'));
 
-    const what = section('What this track is');
+    const what = section(es ? 'Qué incluye este nivel' : 'What this track is');
     what.appendChild(T.el('p', 'figures', figuresLine(view)));
     if (view.description) what.appendChild(P.prose(view.description));
     content.appendChild(what);
@@ -580,7 +630,7 @@
     if (first) {
       const start = T.el('div', 'begin');
       start.appendChild(link(
-        'Begin at reading 1 — ' + first.title,
+        beginLabel + first.title,
         { view: 'reading', reading: first.key },
         'begin-link'
       ));
@@ -596,7 +646,7 @@
       }
       if (resumeEntry && resumeEntry.index > 1) {
         const again = T.el('p', 'begin-again');
-        again.appendChild(document.createTextNode('Or continue at reading '));
+        again.appendChild(document.createTextNode(es ? 'O continuar con la lectura ' : 'Or continue at reading '));
         again.appendChild(link(
           resumeEntry.index + ' — ' + resumeEntry.title,
           { view: 'reading', reading: resumeEntry.key }
@@ -607,44 +657,46 @@
       content.appendChild(start);
     }
 
-    const pace = section('How long it takes');
+    const pace = section(es ? 'Cuánto tiempo lleva' : 'How long it takes');
     pace.appendChild(T.el('p', 'orient-lead',
-      'At one reading a sitting, and counting nothing else.'));
+      es ? 'El cálculo supone una lectura por sesión.' : 'At one reading a sitting, and counting nothing else.'));
     pace.appendChild(pacingTable(view));
     content.appendChild(pace);
 
-    const periods = section('The twelve periods');
+    const periods = section(es ? 'Los doce períodos' : 'The twelve periods');
     periods.appendChild(T.el('p', 'orient-lead',
+      es ? 'Cada período comienza con una introducción y presenta sus lecturas en orden.' :
       'The periods are the spine of the story. Each holds its own readings in ' +
       'sequence, and each opens with an account of the arc it covers.'));
     periods.appendChild(contentsList(view));
     content.appendChild(periods);
 
-    const editions = section('Print & calendar editions');
+    const editions = section(es ? 'Edición para imprimir y calendario' : 'Print & calendar editions');
     const edLinks = T.el('p', 'orient-lead');
-    edLinks.appendChild(document.createTextNode('Read this track as a static print volume: '));
-    const drLink = T.el('a', null, 'Douay-Rheims');
-    drLink.href = P.printVolumeHref(view.tier, 'douay-rheims');
-    drLink.setAttribute('aria-label', view.label + ' track — Douay-Rheims HTML volume');
-    edLinks.appendChild(drLink);
-    edLinks.appendChild(document.createTextNode(' · '));
-    const kjvLink = T.el('a', null, 'King James');
-    kjvLink.href = P.printVolumeHref(view.tier, 'king-james-version');
-    kjvLink.setAttribute('aria-label', view.label + ' track — King James HTML volume');
-    edLinks.appendChild(kjvLink);
-    edLinks.appendChild(document.createTextNode(' · '));
-    const calLink = T.el('a', null, 'Subscribe in Calendar (.ics)');
+    edLinks.appendChild(document.createTextNode(es ? 'Leer este nivel en la Biblia de ' :
+      'Read this track as a static print volume: '));
+    const volumes = es ? [['torres-amat', 'Torres Amat']] :
+      [['douay-rheims', 'Douay-Rheims'], ['king-james-version', 'King James']];
+    for (const [id, name] of volumes) {
+      const volume = T.el('a', null, name);
+      volume.href = P.printVolumeHref(view.tier, id);
+      volume.setAttribute('aria-label', view.label +
+        (es ? ' en la Biblia de ' + name : ' track — ' + name + ' HTML volume'));
+      edLinks.appendChild(volume);
+      edLinks.appendChild(document.createTextNode(' · '));
+    }
+    const calLink = T.el('a', null, es ? 'Suscribirse al calendario (.ics)' : 'Subscribe in Calendar (.ics)');
     calLink.href = 'calendars/index.html';
     edLinks.appendChild(calLink);
     editions.appendChild(edLinks);
     content.appendChild(editions);
 
-    const cost = section('What it leaves out');
+    const cost = section(es ? 'Qué se omite' : 'What it leaves out');
     cost.appendChild(T.el('p', 'orient-lead', nestingLine(view)));
     if (state.plan.omissions) {
       const fold = T.el('details', 'omissions-fold');
       fold.appendChild(T.el('summary', 'fold-summary',
-        'Read the full account of what this plan omits'));
+        es ? 'Ver todas las omisiones del plan' : 'Read the full account of what this plan omits'));
       const foldBody = T.el('div', 'fold-body');
       foldBody.appendChild(P.prose(state.plan.omissions));
       fold.appendChild(foldBody);
@@ -653,10 +705,10 @@
     content.appendChild(cost);
 
     document.title = P.trackPhrase(view, { capitalize: true }) +
-      ' — The Story of Salvation · Triptych';
+      (es ? ' — La historia de la salvación · Triptych' : ' — The Story of Salvation · Triptych');
     T.statusLine(
-      P.trackPhrase(view, { capitalize: true }) + ': ' + figuresLine(view) + ', in ' +
-      view.periods.length + ' periods.'
+      P.trackPhrase(view, { capitalize: true }) + (es ? ' · ' : ': ') + figuresLine(view) +
+      (es ? ' en ' : ', in ') + view.periods.length + (es ? ' períodos.' : ' periods.')
     );
   }
 
@@ -669,7 +721,7 @@
     const label = P.tierLabel(state.plan, entry.tier);
     const badge = T.el('span', 'tier-badge', label);
     badge.setAttribute('title',
-      'First appears in ' + P.trackPhrase(label));
+      (es ? 'Aparece por primera vez en ' : 'First appears in ') + P.trackPhrase(label));
     return badge;
   }
 
@@ -683,7 +735,7 @@
     const badge = tierBadge(view, entry);
     if (badge) head.appendChild(badge);
     if (P.isRead(entry.key)) {
-      head.appendChild(T.el('span', 'read-badge', 'Read'));
+      head.appendChild(T.el('span', 'read-badge', es ? 'Leída' : 'Read'));
     }
     item.appendChild(head);
 
@@ -694,27 +746,26 @@
 
   function periodSteps(view, period) {
     const nav = T.el('nav', 'period-steps');
-    nav.setAttribute('aria-label', 'The periods either side');
+    nav.setAttribute('aria-label', es ? 'Período anterior y siguiente' : 'The periods either side');
 
     const before = view.periods[period.index - 2];
     const after = view.periods[period.index];
 
     const back = T.el('p', 'period-step');
+    back.appendChild(T.el('span', 'period-step-label', es ? 'Anterior' : 'Before'));
     if (before) {
-      back.appendChild(T.el('span', 'period-step-label', 'Before'));
       back.appendChild(link(before.label, { view: 'period', period: before.key }));
     } else {
-      back.appendChild(T.el('span', 'period-step-label', 'Before'));
-      back.appendChild(T.el('span', 'period-step-none', 'The story starts here.'));
+      back.appendChild(T.el('span', 'period-step-none', es ? 'Aquí comienza la historia.' : 'The story starts here.'));
     }
     nav.appendChild(back);
 
     const on = T.el('p', 'period-step period-step-on');
-    on.appendChild(T.el('span', 'period-step-label', 'After'));
+    on.appendChild(T.el('span', 'period-step-label', es ? 'Siguiente' : 'After'));
     if (after) {
       on.appendChild(link(after.label, { view: 'period', period: after.key }));
     } else {
-      on.appendChild(T.el('span', 'period-step-none', 'The story ends here.'));
+      on.appendChild(T.el('span', 'period-step-none', es ? 'Aquí termina la historia.' : 'The story ends here.'));
     }
     nav.appendChild(on);
 
@@ -727,14 +778,15 @@
     content.appendChild(heading('h2', period.label, 'entry-title'));
 
     const metaBits = [
-      'Period ' + period.index + ' of ' + period.total,
+      periodLabel + period.index + of + period.total,
       P.plural(period.readings.length, 'reading') +
-        ' — ' + period.first + '–' + period.last + ' of ' + view.count +
-        ' in ' + P.trackPhrase(view),
+        ' — ' + period.first + '–' + period.last + of + view.count +
+        inTrack + P.trackPhrase(view),
       P.plural(period.chapters, 'chapter')
     ];
     const done = P.periodReadCount(period);
-    if (done > 0) metaBits.push(done + ' of ' + period.readings.length + ' read');
+    if (done > 0) metaBits.push(es ? P.progress(done, period.readings.length)
+      : done + ' of ' + period.readings.length + ' read');
     content.appendChild(T.el('p', 'entry-meta', metaBits.join(' · ')));
 
     if (period.summary) content.appendChild(P.prose(period.summary, 'period-summary'));
@@ -742,6 +794,7 @@
     const badged = period.readings.some((entry) => tierBadge(view, entry));
     if (badged) {
       content.appendChild(T.el('p', 'legend',
+        es ? 'La etiqueta junto al título indica el nivel más breve que incluye esa lectura.' :
         'A badge marks a reading that also belongs to a smaller track: those ' +
         'are the hinges the shorter readings of the plan are built from.'));
     }
@@ -755,8 +808,8 @@
 
     document.title = period.label + ' — ' + P.trackPhrase(view, { capitalize: true }) + ' · Triptych';
     T.statusLine(
-      period.label + ', period ' + period.index + ' of ' + period.total +
-      ', ' + P.plural(period.readings.length, 'reading') + ' in ' +
+      period.label + (es ? ', período ' : ', period ') + period.index + of + period.total +
+      ', ' + P.plural(period.readings.length, 'reading') + inTrack +
       P.trackPhrase(view) + '.'
     );
   }
@@ -793,7 +846,8 @@
     readBtn.type = 'button';
     function syncReadButton(done) {
       readBtn.setAttribute('aria-pressed', String(done));
-      readBtn.textContent = done ? 'Marked read ✓' : 'Mark as read';
+      readBtn.textContent = es ? (done ? 'Leída ✓' : 'Marcar como leída')
+        : done ? 'Marked read ✓' : 'Mark as read';
     }
     syncReadButton(P.isRead(entry.key));
     readBtn.addEventListener('click', () => {
@@ -801,6 +855,8 @@
       syncReadButton(done);
       renderRail(view);
       T.statusLine(
+        es ? 'Lectura ' + entry.index + ' («' + entry.title + '»)' +
+          (done ? ' marcada como leída.' : ' sin marcar.') :
         done
           ? 'Marked reading ' + entry.index + ' (' + entry.title + ') as read.'
           : 'Cleared read mark on reading ' + entry.index + ' (' + entry.title + ').'
@@ -808,7 +864,8 @@
     });
     row.appendChild(readBtn);
 
-    const copyBtn = T.el('button', 'page-action page-action--copy', 'Copy reading link');
+    const copyBtn = T.el('button', 'page-action page-action--copy',
+      es ? 'Copiar enlace a la lectura' : 'Copy reading link');
     copyBtn.type = 'button';
     const copyStatus = T.el('span', 'reading-action-status');
     copyStatus.setAttribute('role', 'status');
@@ -818,7 +875,7 @@
       try {
         if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
           await navigator.clipboard.writeText(targetUrl);
-          copyStatus.textContent = 'Link copied';
+          copyStatus.textContent = es ? 'Enlace copiado' : 'Link copied';
         } else {
           copyStatus.textContent = targetUrl;
         }
@@ -849,26 +906,29 @@
     if (!chapters.length) return null;
 
     const box = T.el('section', 'catena-links');
-    box.setAttribute('aria-label', 'Patristic commentary in Catena Omnia');
+    const title = es ? 'Comentarios patrísticos en Catena Omnia (en inglés)' : 'Patristic commentary in Catena Omnia';
+    box.setAttribute('aria-label', title);
     const line = T.el('p', 'catena-links-body');
-    line.appendChild(T.el('span', 'catena-links-label', 'Patristic commentary in Catena Omnia: '));
+    line.appendChild(T.el('span', 'catena-links-label', title + (es ? ' · ' : ': ')));
     chapters.forEach((item, index) => {
       if (index > 0) line.appendChild(document.createTextNode(' · '));
       const anchor = T.el('a', 'catena-link', (entry.book || item.token) + ' ' + item.chapter);
       anchor.href = P.catenaChapterHref(item.token, item.chapter, bible ? bible.id : null);
+      if (es) anchor.setAttribute('hreflang', 'en-US');
       line.appendChild(anchor);
     });
     box.appendChild(line);
     return box;
   }
 
-  function neighbourSide(label, neighbour, entry) {
+  function neighbourSide(before, neighbour, entry) {
     const box = T.el('div', 'continuity-side');
+    const label = before ? (es ? 'Anterior' : 'Before') : (es ? 'Siguiente' : 'After');
     box.appendChild(T.el('p', 'continuity-label', label));
     if (!neighbour) {
       box.appendChild(T.el('p', 'continuity-none',
-        label === 'Before' ? 'This is where the track begins.'
-          : 'This is where the track ends.'));
+        before ? (es ? 'Aquí comienza este nivel.' : 'This is where the track begins.')
+          : (es ? 'Aquí termina este nivel.' : 'This is where the track ends.')));
       return box;
     }
     const title = T.el('p', 'continuity-title');
@@ -877,16 +937,17 @@
     box.appendChild(T.el('p', 'continuity-ref', neighbour.reference));
     if (neighbour.period.key !== entry.period.key) {
       box.appendChild(T.el('p', 'continuity-cross',
-        (label === 'Before' ? 'Last of ' : 'First of ') + neighbour.period.label));
+        (before ? (es ? 'Última lectura de ' : 'Last of ') : (es ? 'Primera lectura de ' : 'First of ')) +
+        (es ? '«' + neighbour.period.label + '»' : neighbour.period.label)));
     }
     return box;
   }
 
   function continuity(view, entry) {
     const nav = T.el('nav', 'continuity');
-    nav.setAttribute('aria-label', 'What comes before and after this reading');
-    nav.appendChild(neighbourSide('Before', view.readings[entry.index - 2], entry));
-    nav.appendChild(neighbourSide('After', view.readings[entry.index], entry));
+    nav.setAttribute('aria-label', es ? 'Lectura anterior y siguiente' : 'What comes before and after this reading');
+    nav.appendChild(neighbourSide(true, view.readings[entry.index - 2], entry));
+    nav.appendChild(neighbourSide(false, view.readings[entry.index], entry));
     return nav;
   }
 
@@ -897,24 +958,27 @@
     content.appendChild(heading('h2', entry.title, 'entry-title'));
     content.appendChild(T.el('p', 'entry-ref', entry.reference));
 
-    content.appendChild(T.el('p', 'entry-meta', [
-      'Reading ' + entry.indexInPeriod + ' of ' + entry.period.readings.length +
-        ' in ' + entry.period.label,
-      entry.index + ' of ' + view.count + ' in ' + P.trackPhrase(view)
-    ].concat(formatScriptureBibleMeta(bible)).join(' · ')));
+    const position = [
+      readingLabel + entry.indexInPeriod + of + entry.period.readings.length +
+        inTrack + (es ? '«' + entry.period.label + '»' : entry.period.label),
+      entry.index + of + view.count + inTrack + P.trackPhrase(view)
+    ];
+    content.appendChild(T.el('p', 'entry-meta',
+      position.concat(formatScriptureBibleMeta(bible)).join(' · ')));
 
     content.appendChild(progressBar(view, entry));
     content.appendChild(readingActions(view, entry));
 
     if (entry.note) {
       const note = T.el('div', 'reading-note');
-      note.appendChild(T.el('p', 'reading-note-label', 'Why this reading is here'));
+      note.appendChild(T.el('p', 'reading-note-label',
+        es ? 'Nota de lectura' : 'Why this reading is here'));
       note.appendChild(T.el('p', 'reading-note-body', entry.note));
       content.appendChild(note);
     }
 
     const passage = T.el('section', 'proper');
-    passage.setAttribute('aria-label', 'The text of ' + entry.reference);
+    passage.setAttribute('aria-label', (es ? 'Texto de ' : 'The text of ') + entry.reference);
     passage.appendChild(T.renderCitation(
       P.readingCitation(entry.reading),
       bible,
@@ -934,7 +998,7 @@
     }
     if (hasTransient) {
       const retryWrap = T.el('p', 'retry-wrap');
-      const retryBtn = T.el('button', 'page-action', 'Retry loading chapter');
+      const retryBtn = T.el('button', 'page-action', es ? 'Volver a cargar el capítulo' : 'Retry loading chapter');
       retryBtn.type = 'button';
       retryBtn.addEventListener('click', () => {
         render({ moveFocus: false, preserveScroll: true });
@@ -951,9 +1015,9 @@
     content.appendChild(continuity(view, entry));
 
     const foot = T.el('p', 'reading-foot');
-    foot.appendChild(link('What this track leaves out', { view: 'orient' }));
+    foot.appendChild(link(es ? 'Qué omite este nivel' : 'What this track leaves out', { view: 'orient' }));
     foot.appendChild(document.createTextNode(' · '));
-    foot.appendChild(link('All of ' + entry.period.label,
+    foot.appendChild(link(es ? 'Todas las lecturas de «' + entry.period.label + '»' : 'All of ' + entry.period.label,
       { view: 'period', period: entry.period.key }));
     content.appendChild(foot);
 
@@ -970,10 +1034,7 @@
     document.title = entry.title + ' — ' + entry.period.label + ' — ' +
       P.trackPhrase(view, { capitalize: true }) + ' · Triptych';
     T.statusLine(
-      entry.title + ', ' + entry.reference + ', ' + bible.label + '. Reading ' +
-      entry.indexInPeriod + ' of ' + entry.period.readings.length + ' in ' +
-      entry.period.label + ', ' + entry.index + ' of ' + view.count +
-      ' in ' + P.trackPhrase(view) + '.'
+      entry.title + ', ' + entry.reference + ', ' + bible.label + '. ' + position.join(', ') + '.'
     );
   }
 
@@ -985,7 +1046,7 @@
     trackName.textContent = P.trackPhrase(view, { capitalize: true });
     trackLede.textContent = view.description
       ? P.firstSentence(view.description)
-      : P.plural(view.count, 'reading') + ' in ' + view.periods.length + ' periods.';
+      : P.plural(view.count, 'reading') + inTrack + view.periods.length + (es ? ' períodos.' : ' periods.');
     if (planLink) planLink.href = './' + window.location.search;
   }
 
@@ -1081,6 +1142,7 @@
     } else {
       T.writeHash(hashPairs());
     }
+    syncLanguageLinks();
     render(options);
   }
 
@@ -1125,6 +1187,11 @@
     }
   }
 
+  function orientationAction(view) {
+    return es ? 'Ver la introducción al nivel «' + view.label + '»'
+      : 'View ' + P.trackPhrase(view) + ' orientation';
+  }
+
   /**
    * Build a fail-closed refusal when a hash names a reading, period, or
    * translation this plan or track does not carry.
@@ -1136,27 +1203,31 @@
 
     if (found) {
       actions.push({
-        label: 'Open reading ' + found.entry.order + ' (“' + found.entry.title + '”) in ' +
+        label: (es ? 'Abrir la lectura ' + found.entry.order + ' («' + found.entry.title + '») en '
+          : 'Open reading ' + found.entry.order + ' (“' + found.entry.title + '”) in ') +
           P.trackPhrase(found.track),
         over: { tier: found.track.tier, view: 'reading', reading: found.entry.key }
       });
       const nearest = nearestEarlierIn(view, found.entry.order);
       if (nearest) {
         actions.push({
-          label: 'Open nearest earlier reading in ' + P.trackPhrase(view) +
+          label: (es ? 'Abrir la lectura anterior más cercana en ' : 'Open nearest earlier reading in ') + P.trackPhrase(view) +
             ' (' + nearest.index + '. ' + nearest.title + ')',
           over: { tier: view.tier, view: 'reading', reading: nearest.key }
         });
       }
       actions.push({
-        label: 'View ' + P.trackPhrase(view) + ' orientation',
+        label: orientationAction(view),
         over: { tier: view.tier, view: 'orient' }
       });
       state.view = 'refusal';
       state.refusal = {
         kind: 'reading',
-        heading: 'Reading not in ' + P.trackPhrase(view),
-        message: 'Reading ' + found.entry.order + ' (“' + found.entry.title + '”, ' +
+        heading: (es ? 'Lectura no incluida en ' : 'Reading not in ') + P.trackPhrase(view),
+        message: es ? 'La lectura ' + found.entry.order + ' («' + found.entry.title + '», ' +
+          found.entry.reference + ') no figura en ' + P.trackPhrase(view) +
+          '. Aparece en ' + P.trackPhrase(found.track) + '.' :
+          'Reading ' + found.entry.order + ' (“' + found.entry.title + '”, ' +
           found.entry.reference + ') is not in ' + P.trackPhrase(view) +
           '. It appears in ' + P.trackPhrase(found.track) + '.',
         actions: actions
@@ -1164,19 +1235,20 @@
     } else {
       if (first) {
         actions.push({
-          label: 'Begin at reading 1 — ' + first.title,
+          label: beginLabel + first.title,
           over: { tier: view.tier, view: 'reading', reading: first.key }
         });
       }
       actions.push({
-        label: 'View ' + P.trackPhrase(view) + ' orientation',
+        label: orientationAction(view),
         over: { tier: view.tier, view: 'orient' }
       });
       state.view = 'refusal';
       state.refusal = {
         kind: 'reading',
-        heading: 'Reading not found',
-        message: 'This plan has no reading “' + wantedReading + '”.',
+        heading: es ? 'No se encontró la lectura' : 'Reading not found',
+        message: es ? 'Este plan no contiene la lectura «' + wantedReading + '».'
+          : 'This plan has no reading “' + wantedReading + '”.',
         actions: actions
       };
     }
@@ -1188,11 +1260,12 @@
     state.view = 'refusal';
     state.refusal = {
       kind: 'period',
-      heading: 'Period not found',
-      message: 'This plan has no period “' + wantedPeriod + '” in ' + P.trackPhrase(view) + '.',
+      heading: es ? 'No se encontró el período' : 'Period not found',
+      message: (es ? 'No hay un período «' + wantedPeriod + '» en '
+        : 'This plan has no period “' + wantedPeriod + '” in ') + P.trackPhrase(view) + '.',
       actions: [
         {
-          label: 'View ' + P.trackPhrase(view) + ' orientation and all twelve periods',
+          label: orientationAction(view) + (es ? ' y los doce períodos' : ' and all twelve periods'),
           over: { tier: view.tier, view: 'orient' }
         }
       ]
@@ -1205,19 +1278,22 @@
     const actions = [];
     if (entry && fallback) {
       actions.push({
-        label: 'Read ' + entry.title + ' in ' + fallback.label,
+        label: (es ? 'Leer «' + entry.title + '» en ' : 'Read ' + entry.title + ' in ') + fallback.label,
         over: { tier: view.tier, view: 'reading', reading: entry.key, bible: fallback.id }
       });
     }
     actions.push({
-      label: 'View ' + P.trackPhrase(view) + ' orientation',
+      label: orientationAction(view),
       over: { tier: view.tier, view: 'orient', bible: fallback ? fallback.id : null }
     });
     state.view = 'refusal';
     state.refusal = {
       kind: 'bible',
-      heading: 'Translation not available',
-      message: 'This site does not carry a “' + wantedBible + '” translation. Choose one of the ' +
+      heading: es ? 'Traducción no disponible' : 'Translation not available',
+      message: es ? 'Este sitio no ofrece la traducción «' + wantedBible +
+        '». Elijan una de las ' + state.bibles.length + ' traducciones disponibles o continúen con ' +
+        (fallback ? fallback.label : 'la traducción predeterminada') + '.' :
+        'This site does not carry a “' + wantedBible + '” translation. Choose one of the ' +
         state.bibles.length + ' translations offered above, or continue in ' +
         (fallback ? fallback.label : 'the default translation') + '.',
       actions: actions
@@ -1275,7 +1351,10 @@
         if (nearest) {
           key = nearest.key;
           if (state.view === 'reading') {
-            state.notice = instead
+            state.notice = es
+              ? (instead ? unknownTierNotice(instead, view) + ' ' : '') +
+                'Esa lectura no está en ' + P.trackPhrase(view) + '. Se muestra la lectura anterior más cercana.'
+              : instead
               ? 'This plan has no “' + instead + '” track, so ' +
                 P.trackPhrase(view) + ' is shown, and that reading is not in it. ' +
                 'This is the nearest reading before it.'
@@ -1285,7 +1364,7 @@
             const found = hasPrefer ? P.findReadingAcrossTiers(state.plan, prefer) : null;
             if (found) {
               state.noticeActions = [{
-                label: 'Open reading ' + found.entry.order + ' in ' + P.trackPhrase(found.track),
+                label: (es ? 'Abrir la lectura ' : 'Open reading ') + found.entry.order + inTrack + P.trackPhrase(found.track),
                 over: { tier: found.track.tier, view: 'reading', reading: found.entry.key }
               }];
             }
@@ -1296,7 +1375,7 @@
 
     if (!key && view.readings.length) key = view.readings[0].key;
     if (!key) {
-      T.fail('The "' + tier + '" track holds no readings.');
+      T.fail(es ? 'El nivel «' + tier + '» no contiene lecturas.' : 'The "' + tier + '" track holds no readings.');
       return;
     }
 
@@ -1313,6 +1392,22 @@
    * Applying a hash (shared by initial start-up and hashchange)
    * --------------------------------------------------------------------- */
 
+  function unknownTierNotice(insteadOf, view) {
+    return es ? 'Este plan no incluye el nivel «' + insteadOf + '». Se muestra ' + P.trackPhrase(view) + '.'
+      : 'This plan has no “' + insteadOf + '” track, so ' + P.trackPhrase(view) + ' is shown.';
+  }
+
+  function unavailableBibleNotice(id, over) {
+    const label = currentBible().label;
+    state.notice = (state.notice ? state.notice + ' ' : '') +
+      (es ? 'Este sitio no ofrece la traducción «' + id + '». Se seleccionó ' + label + '.'
+        : 'This site does not carry a “' + id + '” translation, so ' + label + ' is selected instead.');
+    state.noticeActions = [{
+      label: es ? 'Usar ' + label + ' en este enlace' : 'Use ' + label + ' in this address',
+      over: { ...over, bible: state.bibleId }
+    }];
+  }
+
   function applyHash(hash, options) {
     const offered = P.tiers(state.plan);
     const wantedBible = hash.get('bible');
@@ -1322,20 +1417,17 @@
         state.bibleId = wantedBible;
       } else {
         unknownBible = wantedBible;
-        if (!state.bibleId) {
-          const saved = P.savedBible();
-          state.bibleId = state.bibles.some((bible) => bible.id === saved)
-            ? saved
-            : state.bibles[0].id;
-        }
       }
-    } else if (!state.bibleId) {
+    }
+    if (!state.bibleId) {
       // Explicit #bible= always wins; when omitted (e.g., .ics links), restore
       // the reader's preferred translation if saved.
       const saved = P.savedBible();
-      state.bibleId = state.bibles.some((bible) => bible.id === saved)
-        ? saved
-        : state.bibles[0].id;
+      state.bibleId = [saved, P.defaultBible].find((id) =>
+        state.bibles.some((bible) => bible.id === id)) || state.bibles[0].id;
+      if (es && !wantedBible && state.bibleId !== saved && state.bibleId !== P.defaultBible) {
+        unknownBible = P.defaultBible;
+      }
     }
     bibleSelect.value = state.bibleId;
 
@@ -1386,8 +1478,7 @@
         state.readingKey = direct.key;
         state.periodKey = direct.period.key;
         if (insteadOf) {
-          state.notice = 'This plan has no “' + insteadOf + '” track, so ' +
-            P.trackPhrase(view) + ' is shown.';
+          state.notice = unknownTierNotice(insteadOf, view);
         }
         commit(Object.assign({}, options, { replace: true }));
         return;
@@ -1413,17 +1504,10 @@
       state.view = 'period';
       state.periodKey = period.key;
       if (insteadOf) {
-        state.notice = 'This plan has no “' + insteadOf + '” track, so ' +
-          P.trackPhrase(view) + ' is shown.';
+        state.notice = unknownTierNotice(insteadOf, view);
       }
       if (unknownBible) {
-        state.notice = (state.notice ? state.notice + ' ' : '') +
-          'This site does not carry a “' + unknownBible + '” translation, so ' +
-          currentBible().label + ' is selected instead.';
-        state.noticeActions = [{
-          label: 'Use ' + currentBible().label + ' in this address',
-          over: { view: 'period', period: period.key, bible: state.bibleId }
-        }];
+        unavailableBibleNotice(unknownBible, { view: 'period', period: period.key });
         commit(Object.assign({}, options, { skipHash: true }));
         return;
       }
@@ -1434,17 +1518,10 @@
     state.view = 'orient';
     state.periodKey = null;
     if (insteadOf) {
-      state.notice = 'This plan has no “' + insteadOf + '” track, so ' +
-        P.trackPhrase(view) + ' is shown.';
+      state.notice = unknownTierNotice(insteadOf, view);
     }
     if (unknownBible) {
-      state.notice = (state.notice ? state.notice + ' ' : '') +
-        'This site does not carry a “' + unknownBible + '” translation, so ' +
-        currentBible().label + ' is selected instead.';
-      state.noticeActions = [{
-        label: 'Use ' + currentBible().label + ' in this address',
-        over: { view: 'orient', bible: state.bibleId }
-      }];
+      unavailableBibleNotice(unknownBible, { view: 'orient' });
       commit(Object.assign({}, options, { skipHash: true }));
       return;
     }
@@ -1456,10 +1533,11 @@
    * --------------------------------------------------------------------- */
 
   async function start() {
-    trackName.textContent = 'Loading…';
-    setSelectUnavailable(trackSelect, 'Loading…');
-    setSelectUnavailable(readingSelect, 'Loading…');
-    setSelectUnavailable(bibleSelect, 'Loading…');
+    syncLanguageLinks();
+    trackName.textContent = es ? 'Cargando…' : 'Loading…';
+    for (const control of [trackSelect, readingSelect, bibleSelect]) {
+      setSelectUnavailable(control, trackName.textContent);
+    }
 
     const arrivalHash = T.readHash();
     // On narrow phones arriving directly at a reading (e.g., from an .ics link),
@@ -1477,7 +1555,7 @@
       failBoot(loaded.message);
       return;
     }
-    state.bibles = loaded.bibles;
+    state.bibles = loaded.bibles.map(editionForPage);
     T.fillBibleSelect(bibleSelect, state.bibles);
 
     if (!plan.ok) {
@@ -1489,7 +1567,8 @@
     const problems = P.warnings(state.plan);
     if (problems.length) {
       T.showBanner(
-        'The reading plan "' + P.id + '" does not agree with itself: ' +
+        (es ? 'Hay discrepancias en el plan de lectura «' + P.id + '». ' :
+          'The reading plan "' + P.id + '" does not agree with itself: ') +
         problems.join('; ') + '.'
       );
     }

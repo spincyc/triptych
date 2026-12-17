@@ -13,6 +13,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
+from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -41,6 +42,14 @@ def _unfold_ics(raw: bytes) -> list[str]:
 
 
 class ReadingPlanIcsTests(unittest.TestCase):
+    def test_spanish_folding_keeps_words_and_round_trips_long_tokens(self) -> None:
+        prose = "DESCRIPTION:" + "La creación y el séptimo día. " * 12
+        folded = rp_ics._fold_description(prose, True)
+        self.assertTrue(all(chunk.endswith(" ") for chunk in folded.split("\r\n")[:-1]))
+        for line in (prose, prose + "https://example.org/" + "áéíóú" * 35):
+            raw = rp_ics._fold_description(line, True).encode("utf-8") + b"\r\n"
+            self.assertEqual(_unfold_ics(raw), [line])
+
     def test_year_pacing_and_leap_day_invariants(self) -> None:
         # Landmarks: 48 readings spread 4/month Jan-Dec
         lm_dates = rp_ics.schedule_dates("landmarks", 48, 2027)
@@ -96,8 +105,57 @@ class ReadingPlanIcsTests(unittest.TestCase):
                 f"{rp_ics.SITE_ORIGIN}/scripture/track.html#tier=full-account&reading={reading['order']}",
             )
 
+    def test_spanish_embedded_and_links_match_the_entire_torres_amat_plan(self) -> None:
+        feeds = rp_ics.feeds_by_id("es-US")
+        plan = rp_ics.load_resolved_plan(str(ROOT), "torres-amat")
+        embedded = rp_ics.build_year_events(feeds["full-account"], 2027)
+        links = rp_ics.build_year_events(feeds["full-account-links"], 2027)
+        by_order: dict[int, list[dict]] = {}
+        for event in embedded:
+            by_order.setdefault(event["order"], []).append(event)
+        self.assertEqual(len(by_order), 365)
+        self.assertEqual(len(links), 365)
+        self.assertIn("Génesis 1, 1-2, 3", links[0]["summary"])
+        self.assertIn("ocho ediciones", links[0]["description"])
+        self.assertIn("Génesis 1\n\n[1] En el principio crió Dios el cielo y la tierra.", embedded[0]["description"])
+        self.assertIn("vigilia pascual", links[0]["description"].casefold())
+        self.assertTrue(any(event["parts"] > 1 for event in embedded))
+        for reading, link in zip(plan["readings"], links, strict=True):
+            order = reading["order"]
+            parts = by_order[order]
+            url = f"{rp_ics.SITE_ORIGIN}/es/scripture/track.html#tier=full-account&reading={order}&bible=torres-amat"
+            self.assertEqual(link["order"], order)
+            self.assertEqual(link["url"], url)
+            self.assertIn(reading["title"], link["summary"])
+            self.assertIn(f"Pasaje: {reading['cited']}", link["description"])
+            self.assertNotRegex(link["description"], r"\[\d+\] ")
+            self.assertNotIn("Emendatio", link["description"])
+            joined = "\n".join(part["description"] for part in parts)
+            if reading["note"]:
+                self.assertIn(f"Nota:\n{reading['note']}", link["description"])
+                self.assertEqual(joined.count(f"Nota:\n{reading['note']}"), 1)
+            # Every verse survives splitting, in its original order and spelling.
+            self.assertEqual(
+                re.findall(r"\[(\d+)\] ", joined),
+                [str(verse) for _, _, verse, _ in reading["verses"]],
+            )
+            for _, _, verse, text in reading["verses"]:
+                self.assertIn(f"[{verse}] {text.strip()}", joined)
+            for index, part in enumerate(parts, start=1):
+                self.assertEqual(part["url"], url)
+                self.assertEqual(part["date"], link["date"])
+                self.assertIn(f"Período: {reading['period_label']}", part["description"])
+                self.assertIn("Biblia de Félix Torres Amat", part["description"])
+                self.assertIn("Emendatio (CC0 1.0)", part["description"])
+                self.assertNotIn("Scripture text:", part["description"])
+                self.assertNotRegex(part["summary"], r"\d:\d")
+                if len(parts) > 1:
+                    self.assertIn(f"Parte {index} de {len(parts)}", part["description"])
+                    self.assertIn(f"parte {index}/{len(parts)}", part["summary"])
+
     def test_all_google_safe_feeds_under_1mb_and_valid_rfc5545(self) -> None:
-        for feed in rp_ics.PUBLISHED_FEEDS:
+        all_uids = set()
+        for feed in rp_ics.ALL_FEEDS:
             for y in (2027, 2028):
                 events = rp_ics.build_year_events(feed, y, repo_root=ROOT)
                 source_url = f"{rp_ics.SITE_ORIGIN}/{feed.route(y)}"
@@ -116,15 +174,58 @@ class ReadingPlanIcsTests(unittest.TestCase):
                 self.assertIn(f"URL:{source_url}", unfolded)
                 self.assertEqual(unfolded.count("BEGIN:VEVENT"), len(events))
                 self.assertEqual(unfolded.count("END:VEVENT"), len(events))
+                self.assertEqual(
+                    [line for line in unfolded if line.startswith("DESCRIPTION:")],
+                    ["DESCRIPTION:" + rp_ics.cal_ics.escape_ical_text(ev["description"]) for ev in events],
+                )
                 uids = [line[4:] for line in unfolded if line.startswith("UID:")]
                 self.assertEqual(len(uids), len(set(uids)), f"duplicate UIDs in {feed.filename(y)}")
+                self.assertTrue(all_uids.isdisjoint(uids))
+                all_uids.update(uids)
+                for event in events:
+                    self.assertLessEqual(len(event["description"]), rp_ics.MAX_EVENT_DESCRIPTION_CHARS)
+                if feed.language == "es-US":
+                    self.assertTrue(any(line.startswith("PRODID:") and line.endswith("//ES") for line in unfolded))
+                    self.assertTrue(any(line.startswith("X-WR-CALNAME:La historia de la salvación") for line in unfolded))
+                    self.assertTrue(any(line.startswith("X-WR-CALDESC:") and "Torres Amat" in line for line in unfolded))
+                    for event in events:
+                        self.assertIn(f"/es/scripture/track.html#tier={feed.tier}", event["url"])
+                        self.assertTrue(event["url"].endswith("&bible=torres-amat"))
+                        self.assertIn(feed.tier_label.upper(), event["categories"])
+                    english = rp_ics.build_year_events(rp_ics.FEEDS_BY_ID[feed.id], y)
+                    self.assertEqual(
+                        [(e["date"], e["order"]) for e in events if e["part"] == 1],
+                        [(e["date"], e["order"]) for e in english if e["part"] == 1],
+                    )
+                    for event in events:
+                        if event["date"] == "2028-02-29":
+                            self.assertIn("Lecturas pendientes y reflexión", event["summary"])
+                            self.assertNotIn("reading=", event["url"])
+
+    def test_site_publishes_the_same_eight_feeds_per_language_and_year(self) -> None:
+        expected = {
+            f"{prefix}scripture/calendars/{feed.filename(y)}"
+            for prefix in ("", "es/") for feed in rp_ics.PUBLISHED_FEEDS for y in range(2026, 2037)
+        }
+        self.assertEqual(len(expected), 176)
+        self.assertCountEqual(rp_ics.site_reading_plan_calendar_routes(), expected)
+        payloads = rp_ics.build_site_reading_plan_calendar_payloads(ROOT, first_year=2028, last_year=2028)
+        self.assertEqual(set(payloads), {route for route in expected if "2028" in route})
+        with tempfile.TemporaryDirectory() as tmp:
+            manifest = rp_ics.generate_site_reading_plan_calendars(Path(tmp), first_year=2028, last_year=2028)
+            self.assertEqual(set(manifest), set(payloads))
+            for route, payload in payloads.items():
+                self.assertEqual((Path(tmp) / route).read_bytes(), payload["bytes"])
+                self.assertEqual(payload["url"], f"{rp_ics.SITE_ORIGIN}/{route}")
+                self.assertEqual(payload["edition_id"], "torres-amat" if route.startswith("es/") else "douay-rheims")
 
     def test_cli_check_day_generate_and_determinism(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             p1 = Path(tmp) / "run1"
             p2 = Path(tmp) / "run2"
             res = subprocess.run(
-                [sys.executable, str(ROOT / "tools/reading-plan-ics"), "day", "--date", "2027-01-01", "--feed", "landmarks", "--json"],
+                [sys.executable, str(ROOT / "tools/tpt"), "reading-plan-ics", "day",
+                 "--date", "2027-01-01", "--feed", "landmarks", "--json"],
                 check=True,
                 capture_output=True,
                 text=True,
@@ -136,7 +237,8 @@ class ReadingPlanIcsTests(unittest.TestCase):
 
             for out in (p1, p2):
                 subprocess.run(
-                    [sys.executable, str(ROOT / "tools/reading-plan-ics"), "generate", "--feed", "landmarks", "--first", "2027", "--last", "2027", "--out", str(out), "--json"],
+                    [sys.executable, str(ROOT / "tools/tpt"), "reading-plan-ics", "generate",
+                     "--feed", "landmarks", "--first", "2027", "--last", "2027", "--out", str(out), "--json"],
                     check=True,
                     capture_output=True,
                     text=True,
@@ -175,9 +277,10 @@ class CalendarHubPageAndYearSelectorTests(unittest.TestCase):
             for p in self.pa._calendar_ics.PUBLISHED_PROFILES
             for y in range(2026, 2037)
         }
+        full, small = b"x" * 2_500_000, b"x" * 500_000
         fake_rp = {
-            f.route(y): {"bytes": b"x" * (2_500_000 if f.id == "full-account" else 500_000), "events": 100}
-            for f in rp_ics.PUBLISHED_FEEDS
+            f.route(y): {"bytes": full if f.id == "full-account" else small, "events": 100}
+            for f in rp_ics.ALL_FEEDS
             for y in range(2026, 2037)
         }
         with mock.patch.object(
@@ -187,6 +290,8 @@ class CalendarHubPageAndYearSelectorTests(unittest.TestCase):
             lit_html = self.pa.render_calendar_ics_page(False, self.auth, fake_lit)
             rp_html = self.pa.render_reading_plan_ics_page(False, self.auth, fake_rp)
             rp_preview = self.pa.render_reading_plan_ics_page(True, self.auth, fake_rp)
+            es_html = self.pa.render_reading_plan_ics_page(False, self.auth, fake_rp, language="es-US")
+            es_preview = self.pa.render_reading_plan_ics_page(True, self.auth, fake_rp, language="es-US")
 
         lit_parser = self.pa.LinkParser()
         lit_parser.feed(lit_html)
@@ -209,9 +314,36 @@ class CalendarHubPageAndYearSelectorTests(unittest.TestCase):
         self.assertEqual(len([u for u in rp_parser.links if u.startswith("webcal://")]), 88)
         self.assertEqual(len([u for u in rp_parser.links if u.startswith("https://calendar.google.com/")]), 77)
 
+        es_parser = self.pa.LinkParser()
+        es_parser.feed(es_html)
+        self.assertEqual(es_parser.duplicate_ids, [])
+        self.assertIn('src="../../../assets/calendar-ics.js" defer', es_html)
+        self.assertIn('data-ics-toolbar hidden', es_html)
+        self.assertEqual(es_html.count('class="ics-year-panel"'), 11)
+        self.assertEqual(es_html.count("Año bisiesto · 29 de febrero para ponerse al día"), 3)
+        for text in ("La historia de la salvación", "Hitos", "El relato completo", "Torres Amat"):
+            self.assertIn(text, es_html)
+        self.assertNotIn("Douay-Rheims", es_html)
+        webcal = rp_ics.SITE_ORIGIN.replace("https://", "webcal://") + "/"
+        routes = {path for path in fake_rp if path.startswith("es/")}
+        self.assertCountEqual(
+            [u for u in es_parser.links if u.endswith(".ics") and not urlsplit(u).scheme],
+            [Path(path).name for path in routes],
+        )
+        self.assertCountEqual(
+            [u for u in es_parser.links if u.startswith("webcal://")],
+            [webcal + path for path in routes],
+        )
+        self.assertCountEqual(
+            [parse_qs(urlsplit(u).query)["cid"][0] for u in es_parser.links if u.startswith("https://calendar.google.com/")],
+            [webcal + feed.route(y) for feed in rp_ics.feeds_by_id("es-US").values()
+             if feed.google_safe for y in range(2026, 2037)],
+        )
+
         # Preview mode omits Google Calendar / webcal links cleanly
-        self.assertNotIn('href="webcal://', rp_preview)
-        self.assertNotIn('href="https://calendar.google.com/', rp_preview)
+        for preview in (rp_preview, es_preview):
+            self.assertNotIn('href="webcal://', preview)
+            self.assertNotIn('href="https://calendar.google.com/', preview)
 
     @unittest.skipIf(shutil.which("node") is None, "node is required for calendar-ics.js replay")
     def test_calendar_ics_js_year_selector_behavior(self) -> None:
@@ -248,6 +380,8 @@ function runCase(opts) {
   }
   const years = ['2026','2027','2028','2029','2030','2031','2032','2033','2034','2035','2036'];
   const panels = years.map(y => mk('SECTION', { icsYear: y }));
+  const counterpart = { hash: '', querySelector: () => null };
+  const planned = { hash: '', querySelector: sel => sel === '.planned-tag' };
   const select = mk('SELECT');
   const prevBtn = mk('BUTTON');
   const nextBtn = mk('BUTTON');
@@ -270,9 +404,11 @@ function runCase(opts) {
     addEventListener(t, fn) { if (!listeners.has(t)) listeners.set(t, []); listeners.get(t).push(fn); }
   };
   const doc = {
+    documentElement: { lang: opts.language || 'en-US' },
     readyState: 'complete',
     querySelector: sel => sel === '[data-ics-toolbar]' ? toolbar : null,
-    querySelectorAll: sel => sel === '.ics-year-panel[data-ics-year]' ? panels : []
+    querySelectorAll: sel => sel === '.ics-year-panel[data-ics-year]' ? panels :
+      sel === '.language-switch a[hreflang]:not([aria-current])' ? [counterpart, planned] : []
   };
   const ctx = vm.createContext({ window: win, document: doc, URLSearchParams, Date, Number, Set, Array });
   vm.runInContext(scriptSrc, ctx, { filename: 'calendar-ics.js' });
@@ -280,6 +416,7 @@ function runCase(opts) {
   const visible = () => panels.filter(p => !p.hidden).map(p => p.dataset.icsYear);
   const init = {
     toolbarHidden: toolbar.hidden,
+    translatedYear: counterpart.hash,
     visible: visible(),
     selectVal: select.value,
     prevDisabled: prevBtn.disabled,
@@ -292,13 +429,15 @@ function runCase(opts) {
   const afterAll = { visibleCount: visible().length, prevDisabled: prevBtn.disabled, nextDisabled: nextBtn.disabled, status: status.textContent };
   select.value = '2030';
   select.dispatch('change');
-  const afterSelect = { visible: visible(), hash: win.location.hash };
+  const afterSelect = { visible: visible(), hash: win.location.hash,
+    translatedYear: counterpart.hash, plannedHash: planned.hash };
   return { init, afterNext, afterAll, afterSelect };
 }
 
 console.log(JSON.stringify({
   defaultRun: runCase({}),
   hashRun: runCase({ hash: '#year=2028' }),
+  spanishRun: runCase({ hash: '#year=2028', language: 'es-US' }),
   queryRun: runCase({ search: '?year=2031' }),
   anchorRun: runCase({ hash: '#year-2035' }),
 }));
@@ -317,6 +456,12 @@ console.log(JSON.stringify({
         self.assertEqual(out["hashRun"]["init"]["visible"], ["2028"])
         self.assertEqual(out["hashRun"]["afterNext"]["visible"], ["2029"])
         self.assertEqual(out["hashRun"]["afterNext"]["hash"], "#year=2029")
+        self.assertEqual(out["spanishRun"]["init"]["status"], "Se muestran los calendarios de 2028.")
+        for case in ("spanishRun", "hashRun"):
+            self.assertEqual(out[case]["init"]["translatedYear"], "year=2028")
+            self.assertEqual(out[case]["afterSelect"]["translatedYear"], "year=2030")
+            self.assertEqual(out[case]["afterSelect"]["plannedHash"], "")
+        self.assertEqual(out["spanishRun"]["afterAll"]["status"], "Se muestran todos los años (2026–2036).")
         self.assertEqual(out["queryRun"]["init"]["visible"], ["2031"])
         self.assertEqual(out["anchorRun"]["init"]["visible"], ["2035"])
         self.assertEqual(out["anchorRun"]["afterNext"]["visible"], ["2036"])

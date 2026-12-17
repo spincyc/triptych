@@ -183,6 +183,11 @@ CALENDAR_ICS_SOURCE_RELATIVE = PurePosixPath("src/sources/calendar-ics/calendar-
 CALENDAR_ICS_PAGE_OUTPUT = "liturgy/calendars/index.html"
 READING_PLAN_ICS_SOURCE_RELATIVE = PurePosixPath("src/sources/reading-plans/narrative-spine.yaml")
 READING_PLAN_ICS_PAGE_OUTPUT = "scripture/calendars/index.html"
+READING_PLAN_ICS_PAGES = {
+    tag: _site_languages.language(tag).prefix + READING_PLAN_ICS_PAGE_OUTPUT
+    for tag in _reading_plan_ics.FEEDS_BY_LANGUAGE
+}
+READING_PLAN_BROWSER_PAGES = ("scripture/index.html", "scripture/track.html")
 CALENDAR_ICS_SCRIPT_ASSET = "assets/calendar-ics.js"
 
 # The browser resolves bibles.json, structure/<kind>/<id>.json and
@@ -476,6 +481,7 @@ FIXED_ARTIFACT_INPUT_PATHS = {
     "tools/reading-plan-ics",
     "scripts/_calendar_ics.py",
     "scripts/_reading_plan_ics.py",
+    "scripts/_reading_plan_language.py",
     "scripts/_calendars.py",
     # `_calendars` names each calendar's book from the designator registry,
     # and the shelf labels below read the same registry.
@@ -550,7 +556,7 @@ def english_source(source_relative: str) -> str:
 
 def page_language(source_relative: str, output_relative: str) -> str:
     """The language tag of the page built from these paths."""
-    chrome = _site_chrome.path_language(output_relative)
+    chrome = _site_chrome.path_language(output_relative.removeprefix("print/"))
     if chrome.prefix:
         return chrome.tag
     match = PUBLICATION_PAGE_RE.fullmatch(output_relative)
@@ -567,6 +573,10 @@ def target_language(destination: str) -> str:
 def language_page(destination: str, tag: str) -> str | None:
     """The built chrome page in language `tag` that stands for `destination`, if any."""
     candidate = _site_languages.language(tag).prefix + _site_chrome.unprefixed(destination)
+    if tag in READING_PLAN_ICS_PAGES and _site_chrome.unprefixed(destination) in (
+        *READING_PLAN_BROWSER_PAGES, READING_PLAN_ICS_PAGE_OUTPUT,
+    ):
+        return candidate
     return candidate if candidate in set(PAGE_MAP.values()) else None
 
 
@@ -640,6 +650,18 @@ def language_counterpart(source_relative: str, output_relative: str, target, tra
     lists the item: the deepest breadcrumb ancestor with a page in that
     language, else that language's home page.
     """
+    reader = _site_chrome.unprefixed(output_relative.removeprefix("print/"))
+    if target.tag in READING_PLAN_ICS_PAGES:
+        if reader in (*READING_PLAN_BROWSER_PAGES, READING_PLAN_ICS_PAGE_OUTPUT):
+            return target.prefix + reader, False
+        if reader.startswith("reading-plans/narrative-spine-"):
+            # The same tier and period are available in the other language's Bible.
+            counterpart = re.sub(
+                r"-(?:douay-rheims|king-james-version|torres-amat)(?=\.html$|/)",
+                "-douay-rheims" if target.default else "-torres-amat", reader,
+            )
+            prefix = "print/" if output_relative.startswith("print/") else ""
+            return prefix + target.prefix + counterpart, False
     match = PUBLICATION_PAGE_RE.fullmatch(output_relative)
     if match and match.group(2) in (providers if providers is not None else _reader_providers()):
         provider, leaf = match.group(2), match.group(3)
@@ -2608,6 +2630,16 @@ def web_browser_pages() -> dict[str, Path]:
             )
         for page in held:
             pages[f"{directory}/{page.name}"] = page
+    if reading_plan_ics_declared():
+        for language in published_languages():
+            if language.default or language.tag not in READING_PLAN_ICS_PAGES:
+                continue
+            for page in READING_PLAN_BROWSER_PAGES:
+                relative = language.prefix + page
+                source = ROOT / WEB_BROWSER_ROOT_RELATIVE / relative
+                if not source.is_file() or source.is_symlink():
+                    raise ReleaseError(f"missing reading-plan browser page: {relative}")
+                pages[relative] = source
     return pages
 
 
@@ -2620,7 +2652,7 @@ def is_unserved_browser_page(relative: str) -> bool:
     postconciliar propers live under `liturgy/roman-rite/` — and those resolve
     elsewhere or not at all, as they always did.
     """
-    parts = PurePosixPath(relative).parts
+    parts = PurePosixPath(_site_chrome.unprefixed(relative)).parts
     return (
         len(parts) == 2
         and parts[0] in WEB_BROWSER_ENTRANCES
@@ -5857,7 +5889,7 @@ def expected_artifact_files(
         expected.add(CALENDAR_ICS_PAGE_OUTPUT)
         expected.update(_calendar_ics.site_calendar_routes())
     if reading_plan_ics_declared():
-        expected.add(READING_PLAN_ICS_PAGE_OUTPUT)
+        expected.update(READING_PLAN_ICS_PAGES.values())
         expected.update(_reading_plan_ics.site_reading_plan_calendar_routes())
     if calendar_ics_declared() or reading_plan_ics_declared():
         expected.add(CALENDAR_ICS_SCRIPT_ASSET)
@@ -6126,7 +6158,7 @@ def source_to_output(
     # has existed, and nothing counted it as a failure because dropping a link
     # is what this function does with a target it cannot place.
     if destination is None and web_data_manifest_path().is_file():
-        if resolved_text in WEB_BROWSER_ENTRANCES:
+        if resolved_text in WEB_BROWSER_ENTRANCES or f"{resolved_text}/index.html" in routes.browser:
             destination = f"{resolved_text}/index.html"
         elif resolved_text in routes.browser:
             destination = resolved_text
@@ -6161,11 +6193,10 @@ def source_to_output(
         elif resolved_text in routes.calendars:
             destination = resolved_text
     if destination is None and reading_plan_ics_declared():
-        if resolved_text in {
-            "scripture/calendars",
-            READING_PLAN_ICS_PAGE_OUTPUT,
-        }:
-            destination = READING_PLAN_ICS_PAGE_OUTPUT
+        if resolved_text in READING_PLAN_ICS_PAGES.values():
+            destination = resolved_text
+        elif f"{resolved_text}/index.html" in READING_PLAN_ICS_PAGES.values():
+            destination = f"{resolved_text}/index.html"
         elif resolved_text in routes.reading_plans:
             destination = resolved_text
     if destination is None and resolved_text in artifact_license_source_paths():
@@ -6508,7 +6539,7 @@ SOURCE_READER_SHELVES = {
 
 
 def source_reader_shelf(relative: str) -> tuple[str, str, str] | None:
-    stripped = relative.removeprefix("print/")
+    stripped = _site_chrome.unprefixed(relative.removeprefix("print/"))
     for prefix, shelf in SOURCE_READER_SHELVES.items():
         if stripped.startswith(prefix):
             if prefix == "bibles/" and not (
@@ -6697,7 +6728,9 @@ def navigation_state(source_relative: str) -> tuple[str, str, str]:
     if source_relative == "ABOUT.md":
         return ("", ' aria-current="page"', "")
     if (
-        source_relative.startswith(("library/", "web/", "print/", "src/web/browser/scripture/", *SOURCE_READER_SHELVES))
+        source_relative.startswith(("library/", "web/", "print/", *SOURCE_READER_SHELVES))
+        or source_reader_shelf(source_relative) is not None
+        or _site_chrome.unprefixed(source_relative.removeprefix("src/web/browser/")) in READING_PLAN_BROWSER_PAGES
         or source_relative in (
             PICTORIAL_MANIFEST_RELATIVE.as_posix(),
             POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix(),
@@ -6810,7 +6843,7 @@ def breadcrumb_trail(source_relative: str, output_relative: str) -> tuple[tuple[
     """
     tag = page_language(source_relative, output_relative)
     role = english_source(source_relative)
-    role_output = _site_chrome.unprefixed(output_relative) if role != source_relative else output_relative
+    role_output = _site_chrome.unprefixed(output_relative)
     trail = []
     for key, destination in english_breadcrumb_keys(role, role_output):
         if tag != default_language_tag():
@@ -7487,7 +7520,8 @@ def browser_page_parts(source_path: Path, output_relative: str) -> dict:
 
     body_class = BROWSER_BODY_CLASS_RE.search(body_attributes)
     classes = ["page-shell", "page-browser", "section-toned"]
-    classes.append(f"section-{BROWSER_SECTION_COLOURS[output_relative.split('/')[0]]}")
+    entrance = _site_chrome.unprefixed(output_relative).split("/")[0]
+    classes.append(f"section-{BROWSER_SECTION_COLOURS[entrance]}")
     if body_class:
         classes.extend(body_class.group(1).split())
     # A page whose lede the script writes after load has no static prose to be
@@ -7568,7 +7602,7 @@ def render_browser_page(
     if available_data:
         preload_tags = [
             f'\n  <link rel="preload" href="{relative_link(output_relative, target)}" as="fetch" crossorigin="anonymous">'
-            for target in BROWSER_PAGE_PRELOADS.get(output_relative, ())
+            for target in BROWSER_PAGE_PRELOADS.get(_site_chrome.unprefixed(output_relative), ())
             if target in available_data
         ]
         if preload_tags:
@@ -7579,13 +7613,17 @@ def render_browser_page(
     if pdf_aliases is None:
         pdf_aliases = publication_routes(()) if re.search(r'''\bhref\s*=\s*["'][^"']*pdf/''', parts["content"]) else {}
     source_relative = source_path.relative_to(ROOT).as_posix()
+    content = rewrite_pdf_hrefs(parts["content"], output_relative, pdf_aliases)
+    tag = page_language(source_relative, output_relative)
+    if tag != default_language_tag():
+        content = mark_cross_language_links(content, output_relative, tag)
     return wrap_in_layout(
         source_relative,
         output_relative,
         parts["page_class"],
         parts["title"],
         breadcrumb(source_relative, output_relative),
-        rewrite_pdf_hrefs(parts["content"], output_relative, pdf_aliases),
+        content,
         preview,
         authorization,
         head_extra=head_extra,
@@ -7800,6 +7838,10 @@ def native_print_pages() -> dict:
                 label = "Papal document" + (" · " + language if language else "") if family == "papal" else "Reading-plan volume"
                 reader = sources[identity]
                 route = print_route(identity, reader)
+                if family == "reading-plan" and page_language("", reader) == "es-US":
+                    landing_lang = "es-US"
+                    label = "Volumen del plan de lectura"
+                    reader_label = "Leer este volumen en línea"
             if route in pages:
                 raise ReleaseError(f"print routes collide: {route}")
             pages[route] = landing(identity, route, context, label=label, reader=reader,
@@ -7975,7 +8017,7 @@ def render_source_print_page(
     actions = ""
     if target is not None:
         from _native_print import reader_action
-        actions = reader_action(relative, target)
+        actions = reader_action(relative, target, site_strings(page_language("", relative))["format_generate_pdf"])
     return render_print_page(relative, page, preview, authorization, actions=actions)
 
 
@@ -8195,23 +8237,26 @@ def calendar_ics_script_source_paths() -> set[str]:
     return {"release/public-alpha/" + CALENDAR_ICS_SCRIPT_ASSET}
 
 
-def _render_ics_year_toolbar(first_y: int, last_y: int) -> list[str]:
+def _render_ics_year_toolbar(first_y: int, last_y: int, *, spanish: bool = False) -> list[str]:
+    year, all_years, all_label = ("Año", "Todos los años", "Todos") if spanish else ("Year", "All years", "All")
+    prev, next_, choose = (("Año anterior", "Año siguiente", "Elegir un año") if spanish
+                           else ("Previous year", "Next year", "Choose a year"))
     options = [f'<option value="{y}">{y}</option>' for y in range(first_y, last_y + 1)]
-    options.append(f'<option value="all">All years ({first_y}–{last_y})</option>')
+    options.append(f'<option value="all">{all_years} ({first_y}–{last_y})</option>')
     pills = [
         f'<button type="button" class="ics-year-pill" data-ics-pill="{y}" aria-pressed="false">{y}</button>'
         for y in range(first_y, last_y + 1)
     ]
-    pills.append('<button type="button" class="ics-year-pill" data-ics-pill="all" aria-pressed="false">All</button>')
+    pills.append(f'<button type="button" class="ics-year-pill" data-ics-pill="all" aria-pressed="false">{all_label}</button>')
     return [
         '<div class="ics-year-bar" data-ics-toolbar hidden>',
         '<div class="ics-year-controls">',
-        '<label class="ics-year-label" for="ics-year-select">Year</label>',
-        '<button type="button" class="ics-step-btn" data-ics-prev aria-label="Previous year">←</button>',
+        f'<label class="ics-year-label" for="ics-year-select">{year}</label>',
+        f'<button type="button" class="ics-step-btn" data-ics-prev aria-label="{prev}">←</button>',
         '<select id="ics-year-select" class="ics-year-select" data-ics-select>' + "".join(options) + "</select>",
-        '<button type="button" class="ics-step-btn" data-ics-next aria-label="Next year">→</button>',
+        f'<button type="button" class="ics-step-btn" data-ics-next aria-label="{next_}">→</button>',
         "</div>",
-        '<div class="ics-year-pills" role="group" aria-label="Choose a year">' + "".join(pills) + "</div>",
+        f'<div class="ics-year-pills" role="group" aria-label="{choose}">' + "".join(pills) + "</div>",
         '<span class="visually-hidden" role="status" aria-live="polite" data-ics-status></span>',
         "</div>",
         "",
@@ -8336,182 +8381,143 @@ def render_reading_plan_ics_page(
     preview: bool,
     authorization: dict,
     payloads: dict[str, dict] | None = None,
+    language: str = "en-US",
 ) -> str:
     if payloads is None:
         payloads = reading_plan_ics_payloads()
-    escape = html.escape
+    feeds = _reading_plan_ics.feeds_by_id(language)
+    output = READING_PLAN_ICS_PAGES[language]
+    es = language == "es-US"
     first_y = _reading_plan_ics.DEFAULT_FIRST_YEAR
     last_y = _reading_plan_ics.DEFAULT_LAST_YEAR
     webcal_origin = SITE_ORIGIN.replace("https://", "webcal://", 1).replace("http://", "webcal://", 1)
-    blocks = [
-        "# The Story of Salvation — Reading Calendars (.ics)",
-        "",
-        "Yearly 12-month iCalendar (`.ics`) feeds for "
-        '<a href="../index.html">The Story of Salvation</a> across all three cumulative depths, '
-        f"covering {first_y}–{last_y}. Every entry embeds the **complete Douay-Rheims (Challoner) "
-        "Scripture text**, reading note, and web reader link directly inside the event (splitting "
-        "longer passages cleanly into same-day *Part 1* / *Part 2* entries so Google Calendar never "
-        "truncates a verse). See also "
-        '<a href="../../liturgy/calendars/index.html">Liturgical Calendars (.ics)</a>.',
-        "",
-        *_render_ics_year_toolbar(first_y, last_y),
-    ]
+    escape = html.escape
 
+    def tr(english, spanish):
+        return spanish if es else english
+
+    def subscription(feed, year, *, compact=False):
+        webcal = f"{webcal_origin}/{feed.route(year)}"
+        name = escape(f"{feed.title}, {year}")
+        app = tr("App", "Aplicación") if compact else tr("Calendar app", "Aplicación de calendario")
+        app_label = tr("Subscribe in calendar app to", "Suscribirse en la aplicación de calendario a")
+        link = f'<a href="{escape(webcal)}" aria-label="{app_label} {name}">{app}</a>'
+        if not feed.google_safe:
+            return link + ' <span class="ics-size">(Apple / Outlook · &gt; 1 MB)</span>'
+        google = "https://calendar.google.com/calendar/r?" + urlencode({"cid": webcal})
+        google_label = tr("Subscribe in Google Calendar to", "Suscribirse en Google Calendar a")
+        return (f'<a href="{escape(google)}" aria-label="{google_label} {name}">'
+                + ("Google" if compact else "Google Calendar") + "</a> · " + link)
+
+    def download(feed, year, short=None):
+        route = feed.route(year)
+        size = _format_ics_size(len(payloads[route]["bytes"]))
+        name = PurePosixPath(route).name
+        label = tr("Download", "Descargar") + f" {feed.title}, {year} (.ics)"
+        return (f'<a href="{escape(name)}" aria-label="{escape(label)}">{escape(short or name)}</a> '
+                f'<span class="ics-size">({size})</span>')
+
+    def annual_row(feed, year):
+        item = payloads[feed.route(year)]
+        count = f'{item["events"]:,} ' + tr("events", "eventos")
+        sub = "" if preview else f'<td class="ics-actions">{subscription(feed, year)}</td>'
+        return ("<tr>"
+                f'<td><span class="ics-title">{escape(feed.title)}</span>'
+                f'<span class="ics-meta">{escape(feed.subtitle)} · {count}</span></td>'
+                f'{sub}<td>{download(feed, year)}</td></tr>')
+
+    plan_name = feeds["landmarks"].plan_name
+    blocks = [
+        f"# {plan_name} — " + tr("Reading Calendars (.ics)", "Calendarios de lectura (.ics)"),
+        "",
+        tr(
+            'Yearly iCalendar (`.ics`) feeds for <a href="../index.html">The Story of Salvation</a> '
+            f'at all three depths, covering {first_y}–{last_y}. Choose the **complete Douay-Rheims '
+            '(Challoner) Scripture text** or a smaller file with citations and links only. Each entry '
+            'links to the reader and includes the reading note when available. Longer passages are '
+            'split into numbered parts on the same day. See also '
+            '<a href="../../liturgy/calendars/index.html">Liturgical Calendars (.ics)</a>.',
+            f'Elijan un año ({first_y}–{last_y}) y un nivel de <a href="../index.html">La historia de la salvación</a>. '
+            'Los calendarios incluyen el **texto íntegro de cada lectura en la Biblia de Torres Amat**, '
+            'la nota cuando la hay y un enlace al lector. Los pasajes largos se dividen en partes numeradas '
+            'para el mismo día. También pueden descargar el calendario diario con solo las citas, notas y enlaces. '
+            'Vean también los <a href="../../../liturgy/calendars/index.html">calendarios litúrgicos en inglés (.ics)</a>.',
+        ),
+        "",
+        *_render_ics_year_toolbar(first_y, last_y, spanish=es),
+    ]
     for year in range(first_y, last_y + 1):
-        is_leap = (year % 4 == 0 and (year % 100 != 0 or year % 400 == 0))
-        leap_badge = ' <span class="ics-badge">Leap year · includes Feb 29 Catch-Up Day</span>' if is_leap else ""
+        leap_badge = ""
+        if year % 4 == 0 and (year % 100 != 0 or year % 400 == 0):
+            leap = tr("Leap year · includes Feb 29 Catch-Up Day",
+                      "Año bisiesto · 29 de febrero para ponerse al día")
+            leap_badge = f' <span class="ics-badge">{leap}</span>'
+        label = tr(f"{plan_name} calendars for {year}", f"Calendarios de {plan_name} para {year}")
         blocks.extend([
             f'<section class="ics-year-panel" id="year-{year}" data-ics-year="{year}">',
             f'<h2 class="ics-year-heading">{year}{leap_badge}</h2>',
-            f'<table class="ics-table" aria-label="The Story of Salvation calendars for {year}">',
-            '<thead><tr><th scope="col">Track &amp; format</th>'
-            + ('<th scope="col">Live subscribe</th>' if not preview else "")
-            + '<th scope="col">Download (.ics)</th></tr></thead><tbody>',
+            f'<table class="ics-table" aria-label="{escape(label)}">',
+            '<thead><tr><th scope="col">' + tr("Track &amp; format", "Nivel y formato") + '</th>'
+            + ('' if preview else '<th scope="col">' + tr("Live subscribe", "Suscripción") + '</th>')
+            + '<th scope="col">' + tr("Download", "Descarga") + ' (.ics)</th></tr></thead><tbody>',
+            annual_row(feeds["landmarks"], year),
+            annual_row(feeds["story"], year),
         ])
 
-        # Landmarks & The Story (single Google-safe embedded files)
-        for feed_id in ("landmarks", "story"):
-            feed = _reading_plan_ics.FEEDS_BY_ID[feed_id]
-            route = feed.route(year)
-            item = payloads[route]
-            name = PurePosixPath(route).name
-            size = _format_ics_size(len(item["bytes"]))
-            sub_cell = ""
+        subscriptions, files = [], []
+        for q in range(1, 5):
+            feed = feeds[f"full-account-q{q}"]
+            quarter = (_reading_plan_ics.SPANISH_QUARTER_LABELS if es else _reading_plan_ics.QUARTER_LABELS)[q]
+            short, months = quarter.split(" ", 1)
+            files.append(f'<span>{download(feed, year, short)}</span>')
             if not preview:
-                webcal_url = f"{webcal_origin}/{route}"
-                gcal_url = "https://calendar.google.com/calendar/r?" + urlencode({"cid": webcal_url})
-                lbl = f"{feed.title}, {year}"
-                sub_cell = (
-                    '<td class="ics-actions">'
-                    f'<a href="{escape(gcal_url, quote=True)}" '
-                    f'aria-label="Subscribe in Google Calendar to {escape(lbl, quote=True)}">Google Calendar</a>'
-                    f' · <a href="{escape(webcal_url, quote=True)}" '
-                    f'aria-label="Subscribe in calendar app to {escape(lbl, quote=True)}">Calendar app</a></td>'
+                subscriptions.append(
+                    f'<span><strong>{short}</strong> {months} · {subscription(feed, year, compact=True)}</span>'
                 )
-            blocks.append(
-                "<tr>"
-                f'<td><span class="ics-title">{escape(feed.title)}</span>'
-                f'<span class="ics-meta">{escape(feed.subtitle)} · {item["events"]:,} events</span></td>'
-                f"{sub_cell}"
-                f'<td><a href="{escape(name, quote=True)}">{escape(name)}</a> '
-                f'<span class="ics-size">({size})</span></td>'
-                "</tr>"
-            )
-
-        # The Full Account — Quarterly Embedded (Q1–Q4, Google Calendar safe < 1 MB each)
-        q_sub_items = []
-        q_file_items = []
-        q_months = {1: "Jan–Mar", 2: "Apr–Jun", 3: "Jul–Sep", 4: "Oct–Dec"}
-        for q in (1, 2, 3, 4):
-            q_feed = _reading_plan_ics.FEEDS_BY_ID[f"full-account-q{q}"]
-            q_route = q_feed.route(year)
-            q_name = PurePosixPath(q_route).name
-            q_size = _format_ics_size(len(payloads[q_route]["bytes"]))
-            q_lbl = f"The Full Account Q{q} ({q_months[q]}), {year}"
-            q_file_items.append(
-                f'<span><a href="{escape(q_name, quote=True)}" aria-label="Download {escape(q_lbl, quote=True)} (.ics)">Q{q}</a> '
-                f'<span class="ics-size">({q_size})</span></span>'
-            )
-            if not preview:
-                q_webcal = f"{webcal_origin}/{q_route}"
-                q_gcal = "https://calendar.google.com/calendar/r?" + urlencode({"cid": q_webcal})
-                q_sub_items.append(
-                    f'<span><strong>Q{q}</strong> ({q_months[q]}): '
-                    f'<a href="{escape(q_gcal, quote=True)}" aria-label="Subscribe in Google Calendar to {escape(q_lbl, quote=True)}">Google</a> · '
-                    f'<a href="{escape(q_webcal, quote=True)}" aria-label="Subscribe in calendar app to {escape(q_lbl, quote=True)}">App</a></span>'
-                )
-        blocks.append(
-            "<tr>"
-            '<td><span class="ics-title">The Full Account — Quarterly Embedded (365 daily)</span>'
-            '<span class="ics-meta">Full Douay-Rheims text split into 4 Google-Calendar-safe feeds (&lt; 1 MB each)</span></td>'
-            + (f'<td><div class="ics-quarters">{"".join(q_sub_items)}</div></td>' if not preview else "")
-            + f'<td><div class="ics-quarter-files">{"".join(q_file_items)}</div></td>'
-            "</tr>"
-        )
-
-        # The Full Account — Full Year Embedded (Apple / Outlook / Desktop, ~2.4 MB)
-        full_feed = _reading_plan_ics.FEEDS_BY_ID["full-account"]
-        full_route = full_feed.route(year)
-        full_item = payloads[full_route]
-        full_name = PurePosixPath(full_route).name
-        full_size = _format_ics_size(len(full_item["bytes"]))
-        full_sub = ""
-        if not preview:
-            full_webcal = f"{webcal_origin}/{full_route}"
-            full_lbl = f"The Full Account Full Year, {year}"
-            full_sub = (
-                '<td class="ics-actions">'
-                f'<a href="{escape(full_webcal, quote=True)}" '
-                f'aria-label="Subscribe in calendar app to {escape(full_lbl, quote=True)}">Calendar app</a> '
-                '<span class="ics-size">(Apple / Outlook · &gt; 1 MB)</span></td>'
-            )
-        blocks.append(
-            "<tr>"
-            '<td><span class="ics-title">The Full Account — Full Year Embedded (365 daily)</span>'
-            f'<span class="ics-meta">Full Douay-Rheims text in one file (~2.4 MB) · {full_item["events"]:,} events</span></td>'
-            f"{full_sub}"
-            f'<td><a href="{escape(full_name, quote=True)}">{escape(full_name)}</a> '
-            f'<span class="ics-size">({full_size})</span></td>'
-            "</tr>"
-        )
-
-        # The Full Account — Links Only (< 270 KB, single Google-safe feed)
-        links_feed = _reading_plan_ics.FEEDS_BY_ID["full-account-links"]
-        links_route = links_feed.route(year)
-        links_item = payloads[links_route]
-        links_name = PurePosixPath(links_route).name
-        links_size = _format_ics_size(len(links_item["bytes"]))
-        links_sub = ""
-        if not preview:
-            links_webcal = f"{webcal_origin}/{links_route}"
-            links_gcal = "https://calendar.google.com/calendar/r?" + urlencode({"cid": links_webcal})
-            links_lbl = f"The Full Account Links, {year}"
-            links_sub = (
-                '<td class="ics-actions">'
-                f'<a href="{escape(links_gcal, quote=True)}" '
-                f'aria-label="Subscribe in Google Calendar to {escape(links_lbl, quote=True)}">Google Calendar</a>'
-                f' · <a href="{escape(links_webcal, quote=True)}" '
-                f'aria-label="Subscribe in calendar app to {escape(links_lbl, quote=True)}">Calendar app</a></td>'
-            )
-        blocks.append(
-            "<tr>"
-            '<td><span class="ics-title">The Full Account — Links Only (365 daily)</span>'
-            f'<span class="ics-meta">Citations, reading notes, and direct web links in one file (&lt; 270 KB) · {links_item["events"]:,} events</span></td>'
-            f"{links_sub}"
-            f'<td><a href="{escape(links_name, quote=True)}">{escape(links_name)}</a> '
-            f'<span class="ics-size">({links_size})</span></td>'
-            "</tr>"
-        )
-
-        blocks.extend(["</tbody></table>", "</section>", ""])
+        title = tr("The Full Account — Quarterly Embedded (365 daily)", "El relato completo — Por trimestres (365 lecturas)")
+        detail = tr("Full Douay-Rheims text split into 4 Google Calendar feeds (under 1 MB each)",
+                    "Texto íntegro de Torres Amat en cuatro archivos de menos de 1 MB cada uno para Google Calendar")
+        blocks.extend([
+            f'<tr><td><span class="ics-title">{title}</span><span class="ics-meta">{detail}</span></td>'
+            + (f'<td><div class="ics-quarters">{"".join(subscriptions)}</div></td>' if not preview else "")
+            + f'<td><div class="ics-quarter-files">{"".join(files)}</div></td></tr>',
+            annual_row(feeds["full-account"], year),
+            annual_row(feeds["full-account-links"], year),
+            "</tbody></table>", "</section>", "",
+        ])
 
     blocks.extend([
-        '<details class="ics-notes"><summary>How to subscribe, translation choice, and rights</summary>',
-        "<p>Select <strong>Google Calendar</strong> to subscribe directly in Google Calendar, "
-        "select <strong>Calendar app</strong> (<code>webcal://</code>) for Apple Calendar, "
-        "Outlook, or Thunderbird, or download any <code>.ics</code> file for offline import. "
-        "Google Calendar enforces a 1 MB per-feed ceiling, so use <strong>Quarterly Embedded "
-        "(Q1–Q4)</strong> or <strong>Links Only</strong> for Google Calendar subscriptions on "
-        "<em>The Full Account</em>. All entries are transparent all-day events and do not block "
-        "free/busy availability; in leap years, February 29 is an open Catch-Up &amp; Reflection "
-        "Day so all 365 readings stay on identical calendar dates every year.</p>",
-        "<p>Embedded text uses the <strong>Douay-Rheims Bible (Challoner revision, 1749–1752)</strong>, "
-        "which carries the complete 73-book Catholic canon in the public domain worldwide with zero "
-        "omitted readings. Every calendar event also links straight to the web reader, which remembers "
-        "your preferred translation across all seven offered editions and links each chapter to "
-        "patristic commentary in Catena Omnia.</p>",
-        '<p>The reading sequence, titles, and notes are licensed under the <a href="../../license.html">Triptych '
-        "licensing statement</a> (CC BY 4.0). The Challoner Douay-Rheims text is in the public domain "
-        'worldwide; see the <a href="../../third-party.html">third-party material notice</a>.</p></details>',
+        '<details class="ics-notes"><summary>'
+        + tr("How to subscribe, translation choice, and rights", "Suscripción, traducción y derechos de uso")
+        + "</summary>",
+        tr(
+            "<p>Select <strong>Google Calendar</strong> to subscribe directly, select <strong>Calendar app</strong> "
+            "for Apple Calendar, Outlook, or Thunderbird, or download a <code>.ics</code> file for offline import. "
+            "For <em>The Full Account</em> in Google Calendar, use all four quarterly files or the links-only file. "
+            "All events leave your time free. In leap years, February 29 is an open day for reflection and catching up.</p>"
+            "<p>Embedded text uses the <strong>Douay-Rheims Bible (Challoner revision, 1749–1752)</strong>. "
+            "The reader offers eight Bible editions and links each chapter to commentary in Catena Omnia.</p>"
+            '<p>The reading sequence, titles, and notes are licensed under the <a href="../../license.html">Triptych '
+            'licensing statement</a> (CC BY 4.0). See the <a href="../../third-party.html">third-party material notice</a> '
+            "for the public-domain Bible text.</p>",
+            "<p>Elijan <strong>Google Calendar</strong> para suscribirse allí o <strong>Aplicación de calendario</strong> "
+            "para abrir Calendario de Apple, Outlook o Thunderbird. También pueden descargar un archivo <code>.ics</code> "
+            "e importarlo. Para seguir <em>El relato completo</em> en Google Calendar, suscríbanse a los cuatro trimestres "
+            "o elijan el archivo de citas y enlaces. Las lecturas dejan libre su horario. En los años bisiestos, "
+            "el 29 de febrero queda libre para meditar o ponerse al día.</p>"
+            f"<p>{_reading_plan_ics.TORRES_AMAT_RIGHTS_LINE} El lector ofrece ocho ediciones de la Biblia "
+            "y enlaces a los comentarios de Catena Omnia.</p>"
+            '<p>El orden de las lecturas, los títulos y las notas se ofrecen bajo la '
+            '<a href="../../../license.html">licencia de Triptych</a> (CC BY 4.0). Consulten también el '
+            '<a href="../../../third-party.html">aviso sobre materiales de terceros</a>. '
+            'Ambos documentos están en inglés.</p>',
+        ),
+        "</details>",
     ])
-    script = relative_link(READING_PLAN_ICS_PAGE_OUTPUT, CALENDAR_ICS_SCRIPT_ASSET)
+    script = relative_link(output, CALENDAR_ICS_SCRIPT_ASSET)
     return render_page(
-        READING_PLAN_ICS_SOURCE_RELATIVE.as_posix(),
-        "\n".join(blocks) + "\n",
-        READING_PLAN_ICS_PAGE_OUTPUT,
-        preview,
-        authorization,
-        body_extra=f'<script src="{script}" defer></script>',
+        READING_PLAN_ICS_SOURCE_RELATIVE.as_posix(), "\n".join(blocks) + "\n", output,
+        preview, authorization, body_extra=f'<script src="{script}" defer></script>',
     )
 
 
@@ -9226,7 +9232,7 @@ def _valid_scripture_track_fragment(
     target: Path, output_resolved: Path, fragment: str, cache: dict[str, object]
 ) -> bool:
     """Validate client-side state fragments targeting scripture/track.html against built data."""
-    if target.relative_to(output_resolved).as_posix() != "scripture/track.html":
+    if _site_chrome.unprefixed(target.relative_to(output_resolved).as_posix()) != "scripture/track.html":
         return False
     try:
         pairs = parse_qsl(unquote(fragment), keep_blank_values=True, strict_parsing=True)
@@ -10165,14 +10171,12 @@ def _verify_snapshot_contents(
             artifact_path = output / route
             if artifact_path.is_file() and sha256(artifact_path) != item["sha256"]:
                 errors.append(f"{route}: generated reading-plan .ics feed does not match canonical inputs")
-        rp_page_path = output / READING_PLAN_ICS_PAGE_OUTPUT
-        expected_rp_page = render_reading_plan_ics_page(preview, expected_authorization, expected_rp_ics)
-        if rp_page_path.is_file() and rp_page_path.read_text(
-            encoding="utf-8", errors="replace"
-        ) != expected_rp_page:
-            errors.append(
-                f"{READING_PLAN_ICS_PAGE_OUTPUT}: generated reading-plan calendar page does not match canonical inputs"
-            )
+        for language, route in READING_PLAN_ICS_PAGES.items():
+            expected_page = render_reading_plan_ics_page(preview, expected_authorization, expected_rp_ics, language)
+            if (output / route).is_file() and (output / route).read_text(
+                encoding="utf-8", errors="replace"
+            ) != expected_page:
+                errors.append(f"{route}: generated reading-plan calendar page does not match canonical inputs")
 
     static_sources = [
         *[
@@ -10898,10 +10902,8 @@ def _build_site_contents(
         rp_ics_payloads = reading_plan_ics_payloads()
         for route, item in rp_ics_payloads.items():
             writer.bytes(route, item["bytes"])
-        writer.text(
-            READING_PLAN_ICS_PAGE_OUTPUT,
-            render_reading_plan_ics_page(preview, authorization, rp_ics_payloads),
-        )
+        for language, route in READING_PLAN_ICS_PAGES.items():
+            writer.text(route, render_reading_plan_ics_page(preview, authorization, rp_ics_payloads, language))
 
     artifact_manifest = artifact_manifest_data(manifest, included, preview)
     writer.text(

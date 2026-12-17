@@ -818,11 +818,22 @@ function makeNode(tag, id) {
   return node;
 }
 
-function flush() {
-  return new Promise((resolve) => setTimeout(resolve, 25));
+async function flush(h) {
+  // A fixed delay can expire while Node is still inflating the paragraph
+  // pack. Wait on the reader's own completion signal after startup runs.
+  const until = Date.now() + 5000;
+  do {
+    await new Promise((resolve) => setTimeout(resolve, 1));
+    if (h.byId.get('reading').getAttribute('aria-busy') !== 'true') return;
+  } while (Date.now() < until);
+  throw new Error('Reader stayed busy at ' + h.location.href);
 }
 
 function createHarness(opts) {
+  const lang = opts.lang || 'en-US';
+  const spanish = lang === 'es-US';
+  const scriptSrc = (spanish ? '../../' : '../') + 'shared/browser-core.js';
+  const pathname = (spanish ? '/es' : '') + '/scripture/' + opts.page + '.html';
   const storageMap = opts.storageMap || new Map();
   const root = makeNode('body');
   const byId = new Map();
@@ -873,14 +884,14 @@ function createHarness(opts) {
   const scrollCalls = [];
   let hashWrites = 0;
   let hashReplaces = 0;
-  const historyStack = [opts.initialUrl || ('/scripture/' + opts.page + '.html' + (opts.search || '') + (opts.hash || ''))];
+  const historyStack = [opts.initialUrl || (pathname + (opts.search || '') + (opts.hash || ''))];
   let historyIndex = 0;
   let currentHash = opts.hash || '';
   let replacedUrl = null;
 
   const location = {
     origin: 'https://example.invalid',
-    pathname: '/scripture/' + opts.page + '.html',
+    pathname,
     search: opts.search || '',
     get hash() { return currentHash; },
     set hash(v) {
@@ -917,12 +928,17 @@ function createHarness(opts) {
     }
   };
 
+  const counterpart = reg('a', 'counterpart');
+  counterpart.href = spanish ? '../../scripture/track.html' : '../es/scripture/track.html';
+  counterpart.setAttribute('hreflang', spanish ? 'en-US' : 'es-US');
   const document = {
     title: '',
     body: root,
+    documentElement: { lang },
+    currentScript: { src: new URL(scriptSrc, location.href).href, getAttribute: () => scriptSrc },
     getElementById(id) { return byId.get(id) || root.querySelector('#' + id); },
     querySelector(sel) { return root.querySelector(sel); },
-    querySelectorAll(sel) { return root.querySelectorAll(sel); },
+    querySelectorAll(sel) { return sel === '.language-switch a[hreflang]' ? [counterpart] : root.querySelectorAll(sel); },
     createElement(tag) { return makeNode(tag); },
     createDocumentFragment() { return makeNode('#fragment'); },
     createTextNode(text) { return { nodeType: 3, textContent: String(text) }; },
@@ -957,7 +973,7 @@ function createHarness(opts) {
   const fetchLog = [];
   async function fetch(url) {
     fetchLog.push(url);
-    const rel = String(url).replace(/^\.\.\/browse\//, '');
+    const rel = String(url).replace(/^(?:\.\.\/)+browse\//, '');
     if (opts.blockAll) {
       return { status: 404, ok: false, async text() { return 'not found'; } };
     }
@@ -978,7 +994,12 @@ function createHarness(opts) {
             async text() { return buf.toString('utf8'); }
           };
         }
-        const body = fs.readFileSync(candidate, 'utf8');
+        let body = fs.readFileSync(candidate, 'utf8');
+        if (opts.partial && rel.includes('narrative-spine')) {
+          const plan = JSON.parse(body);
+          delete plan.translations['es-US'].readings['1'];
+          body = JSON.stringify(plan);
+        }
         return { status: 200, ok: true, async text() { return body; } };
       }
     }
@@ -1016,7 +1037,7 @@ function createHarness(opts) {
   // 1. B2 + B3 + B5 + M10 + S3 + S7 on arrival at #tier=story (no &bible=)
   {
     const h = createHarness({ page: 'track', hash: '#tier=story' });
-    await flush();
+    await flush(h);
     const rs = h.byId.get('reading-select');
     const railFirst = h.byId.get('rail-list').children[0];
     out.story_orient = {
@@ -1035,8 +1056,9 @@ function createHarness(opts) {
     // B5: Select Reading 1 from Orientation -> opens Creation with real paragraphs (S1) and Catena link (S13)!
     rs.value = '1';
     rs.dispatch('change');
-    await flush();
+    await flush(h);
     out.reading_one = {
+      languageLink: h.byId.get('counterpart').href,
       title: (h.document.querySelector('.entry-title') || {}).textContent || '',
       meta: (h.document.querySelector('.entry-meta') || {}).textContent || '',
       passages: h.document.querySelectorAll('.passage').length,
@@ -1048,7 +1070,7 @@ function createHarness(opts) {
     const bs = h.byId.get('bible-select');
     bs.value = 'clementine-vulgate';
     bs.dispatch('change');
-    await flush();
+    await flush(h);
     out.after_toggle_and_bible = {
       readBtnAfter: (h.document.querySelector('.reading-action-read') || {}).getAttribute('aria-pressed'),
       hash: h.location.hash,
@@ -1058,7 +1080,7 @@ function createHarness(opts) {
     h.byId.get('reading')._rectTop = -400;
     h.window.scrollY = 400;
     h.byId.get('next-button').dispatch('click');
-    await flush();
+    await flush(h);
     out.after_step_scroll = {
       title: (h.document.querySelector('.entry-title') || {}).textContent || '',
       scrollCalls: h.getScrollCalls().length
@@ -1066,7 +1088,7 @@ function createHarness(opts) {
 
     // S4: New visit omitting &bible= restores saved clementine-vulgate!
     const h2 = createHarness({ page: 'track', hash: '#tier=landmarks&reading=1', storageMap: h.storageMap });
-    await flush();
+    await flush(h2);
     out.restored_bible = {
       bible: h2.byId.get('bible-select').value,
       hash: h2.location.hash,
@@ -1075,8 +1097,9 @@ function createHarness(opts) {
 
     // S4 + M4 + M7 + M8: plan.js renders resume card, strips redundant lede, does not fetch bibles.json
     const hp = createHarness({ page: 'index', storageMap: h.storageMap });
-    await flush();
+    await flush(hp);
     out.plan_front = {
+      lists: hp.document.querySelectorAll('.omissions-fold ul').map((list) => list.children.length),
       lede: hp.byId.get('plan-lede').textContent,
       title: hp.document.title,
       hasResume: Boolean(hp.document.querySelector('.resume-card')),
@@ -1087,7 +1110,7 @@ function createHarness(opts) {
   // 2. S2: Narrow phone arriving on #reading=1 collapses #track-chrome and reveals #mobile-bar
   {
     const h = createHarness({ page: 'track', hash: '#tier=landmarks&reading=1', narrow: true });
-    await flush();
+    await flush(h);
     out.mobile_arrival = {
       chromeOpen: h.byId.get('track-chrome').open,
       mobileBarHidden: h.byId.get('mobile-bar').hidden,
@@ -1098,7 +1121,7 @@ function createHarness(opts) {
   // 3. S5: Period view uses track-local start numbering
   {
     const h = createHarness({ page: 'track', hash: '#tier=landmarks&period=patriarchs&bible=douay-rheims' });
-    await flush();
+    await flush(h);
     const list = h.document.querySelector('.entry-list');
     out.period_numbering = {
       start: list.start,
@@ -1110,7 +1133,7 @@ function createHarness(opts) {
   // 4. B4: All fail-closed refusal scenarios + preserved legacy TrackTierTests contract
   {
     const h999 = createHarness({ page: 'track', hash: '#tier=landmarks&reading=999&bible=douay-rheims' });
-    await flush();
+    await flush(h999);
     out.refusal_999 = {
       hash: h999.location.hash,
       text: (h999.document.querySelector('.refusal-block') || {}).textContent || '',
@@ -1118,7 +1141,7 @@ function createHarness(opts) {
     };
 
     const habc = createHarness({ page: 'track', hash: '#tier=landmarks&reading=abc' });
-    await flush();
+    await flush(habc);
     out.refusal_abc = {
       hash: habc.location.hash,
       text: (habc.document.querySelector('.refusal-block') || {}).textContent || ''
@@ -1126,9 +1149,9 @@ function createHarness(opts) {
 
     // Same-tier hashchange to out-of-tier reading (reading in full-account, not landmarks)
     const hout = createHarness({ page: 'track', hash: '#tier=landmarks&reading=1&bible=douay-rheims' });
-    await flush();
+    await flush(hout);
     hout.fireHashChange('#tier=landmarks&reading=' + req.fullOnlyOrder + '&bible=douay-rheims');
-    await flush();
+    await flush(hout);
     out.refusal_out_of_tier = {
       hash: hout.location.hash,
       text: (hout.document.querySelector('.refusal-block') || {}).textContent || '',
@@ -1137,14 +1160,14 @@ function createHarness(opts) {
     };
 
     const hper = createHarness({ page: 'track', hash: '#tier=landmarks&period=no-such' });
-    await flush();
+    await flush(hper);
     out.refusal_period = {
       hash: hper.location.hash,
       text: (hper.document.querySelector('.refusal-block') || {}).textContent || ''
     };
 
     const hbib = createHarness({ page: 'track', hash: '#tier=landmarks&reading=1&bible=nabre' });
-    await flush();
+    await flush(hbib);
     out.refusal_bible = {
       hash: hbib.location.hash,
       text: (hbib.document.querySelector('.refusal-block') || {}).textContent || '',
@@ -1153,11 +1176,11 @@ function createHarness(opts) {
 
     // Cold-review regression 2a: track switch out of refusal restores orient & printReady
     const hrec1 = createHarness({ page: 'track', hash: '#tier=landmarks&reading=999&bible=douay-rheims' });
-    await flush();
+    await flush(hrec1);
     const tsRec1 = hrec1.byId.get('track-select');
     tsRec1.value = 'story';
     tsRec1.dispatch('change');
-    await flush();
+    await flush(hrec1);
     const printBtnRec1 = hrec1.document.querySelectorAll('button').find((b) => (b.className || '').includes('print-action'));
     out.recovery_track_switch = {
       hasRefusal: Boolean(hrec1.document.querySelector('.refusal-block')),
@@ -1168,11 +1191,11 @@ function createHarness(opts) {
 
     // Cold-review regression 2b: bible switch after compound invalid-reading + invalid-bible clears refusal
     const hrec2 = createHarness({ page: 'track', hash: '#tier=landmarks&reading=999&bible=nabre' });
-    await flush();
+    await flush(hrec2);
     const bsRec2 = hrec2.byId.get('bible-select');
     bsRec2.value = 'douay-rheims';
     bsRec2.dispatch('change');
-    await flush();
+    await flush(hrec2);
     out.recovery_compound_bible = {
       hasRefusal: Boolean(hrec2.document.querySelector('.refusal-block')),
       bible: bsRec2.value,
@@ -1181,7 +1204,7 @@ function createHarness(opts) {
 
     // Preserved TrackTierTests contract: unknown #tier=narrative&reading=47
     const hnar = createHarness({ page: 'track', hash: '#tier=narrative&reading=47&bible=douay-rheims' });
-    await flush();
+    await flush(hnar);
     out.legacy_narrative = {
       track: hnar.byId.get('track-select').value,
       hash: hnar.location.hash,
@@ -1191,11 +1214,11 @@ function createHarness(opts) {
 
     // Preserved TrackTierTests contract: narrowing full-account reading 47 -> landmarks
     const hnarrow = createHarness({ page: 'track', hash: '#tier=full-account&reading=47&bible=douay-rheims' });
-    await flush();
+    await flush(hnarrow);
     const ts = hnarrow.byId.get('track-select');
     ts.value = 'landmarks';
     ts.dispatch('change');
-    await flush();
+    await flush(hnarrow);
     out.narrowed_47 = {
       track: ts.value,
       notice: (hnarrow.document.querySelector('.diverted') || {}).textContent || ''
@@ -1205,7 +1228,7 @@ function createHarness(opts) {
   // 5. S8: Boot failure replaces Loading text and disables all selects
   {
     const hfail = createHarness({ page: 'track', search: '?plan=no-such-plan' });
-    await flush();
+    await flush(hfail);
     out.boot_failure = {
       h1: hfail.byId.get('track-name').textContent,
       error: (hfail.document.querySelector('.error') || {}).textContent || '',
@@ -1215,6 +1238,72 @@ function createHarness(opts) {
         text: hfail.byId.get(id).textContent
       }))
     };
+  }
+
+  // Same plan identities and Bible files on the nested Spanish route.
+  {
+    const es = { lang: 'es-US', page: 'track' };
+    const h = createHarness({ ...es, hash: '#tier=story&reading=1', narrow: true });
+    await flush(h);
+    const doc = h.document;
+    const bible = h.byId.get('bible-select');
+    out.spanish = {
+      title: doc.title,
+      reference: doc.querySelector('.entry-ref').textContent,
+      note: doc.querySelector('.reading-note-body').textContent,
+      heading: doc.querySelector('.chapter-mark').textContent,
+      languages: doc.querySelectorAll('.passage').map((p) => p.lang),
+      verse: doc.querySelector('.verse').textContent,
+      bible: bible.value,
+      meta: doc.querySelector('.entry-meta').textContent,
+      hash: h.location.hash,
+      counterpart: h.byId.get('counterpart').href,
+      mobile: h.byId.get('mobile-position').textContent,
+      next: h.byId.get('mobile-next').getAttribute('aria-label'),
+      catena: doc.querySelector('.catena-link').href,
+      copy: doc.querySelector('.page-action--copy').textContent,
+      print: doc.querySelector('.page-action--print').textContent,
+      fetches: h.getFetchLog()
+    };
+    doc.querySelector('.reading-action-read').dispatch('click');
+    bible.value = 'clementine-vulgate';
+    bible.dispatch('change');
+    await flush(h);
+    out.spanish.latin = {
+      counterpart: h.byId.get('counterpart').href,
+      meta: doc.querySelector('.entry-meta').textContent,
+      language: doc.querySelector('.passage').lang
+    };
+    h.fireHashChange('#tier=story&period=patriarchs&bible=torres-amat');
+    await flush(h);
+    out.spanish.period = {
+      title: doc.querySelector('.entry-title').textContent,
+      counterpart: h.byId.get('counterpart').href,
+      mobile: h.byId.get('mobile-position').textContent
+    };
+    h.fireHashChange('#tier=story');
+    await flush(h);
+    out.spanish.links = doc.querySelectorAll('a').map((a) => a.href);
+    h.fireHashChange('#tier=story&reading=1&bible=unknown');
+    await flush(h);
+    out.spanish.refusal = doc.querySelector('.refusal-block').textContent;
+    out.spanish.refusedHash = h.location.hash;
+    out.spanish.refusedCounterpart = h.byId.get('counterpart').href;
+    const hp = createHarness({ ...es, page: 'index', storageMap: h.storageMap });
+    await flush(hp);
+    out.spanish.overview = {
+      title: hp.document.title,
+      resume: hp.document.querySelector('.resume-card').textContent,
+      labels: hp.document.querySelectorAll('.track-link').map((a) => a.textContent),
+      paragraphs: hp.document.querySelectorAll('.omissions-fold p').length
+    };
+    const en = createHarness({ page: 'track', hash: '#tier=story&reading=1', storageMap: h.storageMap });
+    await flush(en);
+    out.spanish.englishBible = en.byId.get('bible-select').value;
+    out.spanish.englishRead = en.document.querySelector('.reading-action-read').getAttribute('aria-pressed');
+    const incomplete = createHarness({ ...es, partial: true, hash: '#tier=story&reading=1' });
+    await flush(incomplete);
+    out.spanish.incomplete = incomplete.document.querySelector('.error').textContent;
   }
 
   process.stdout.write(JSON.stringify(out));
@@ -1229,7 +1318,8 @@ function createHarness(opts) {
 class ScriptureTrackAndPlanRuntimeTest(unittest.TestCase):
     """End-to-end headless DOM replay of real track.js and plan.js over real corpus JSON."""
 
-    def test_navigation_back_button_refusals_paragraphs_mobile_and_persistence(self) -> None:
+    @classmethod
+    def setUpClass(cls) -> None:
         plan = load_plan()
         full_only = next(
             r for p in plan["periods"] for r in p["readings"]
@@ -1252,7 +1342,11 @@ class ScriptureTrackAndPlanRuntimeTest(unittest.TestCase):
         )
         if result.returncode != 0:
             raise AssertionError(result.stderr)
-        seen = json.loads(result.stdout)
+        cls.seen = json.loads(result.stdout)
+        cls.full_only = full_only
+
+    def test_navigation_back_button_refusals_paragraphs_mobile_and_persistence(self) -> None:
+        seen, full_only = self.seen, self.full_only
 
         # B2: Arrival at #tier=story canonicalizes with replaceHash (ZERO pushed history entries!)
         self.assertEqual(seen["story_orient"]["hashStats"]["writes"], 0)
@@ -1295,6 +1389,7 @@ class ScriptureTrackAndPlanRuntimeTest(unittest.TestCase):
         self.assertEqual(seen["plan_front"]["title"], "The Story of Salvation · Triptych")
         self.assertTrue(seen["plan_front"]["hasResume"])
         self.assertFalse(seen["plan_front"]["fetchedBibles"])
+        self.assertEqual(seen["plan_front"]["lists"], [5])
 
         # S2: Mobile arrival on #reading=1 collapses chrome & shows compact mobile bar
         self.assertFalse(seen["mobile_arrival"]["chromeOpen"])
@@ -1352,6 +1447,44 @@ class ScriptureTrackAndPlanRuntimeTest(unittest.TestCase):
         for sel in seen["boot_failure"]["selects"]:
             self.assertTrue(sel["disabled"], sel["id"])
             self.assertNotIn("Loading", sel["text"])
+
+    def test_spanish_reader_and_language_switch(self) -> None:
+        es = self.seen["spanish"]
+        self.assertIn("La creación y el séptimo día", es["title"])
+        self.assertEqual(es["reference"], "Génesis 1, 1-2, 3")
+        self.assertIn("Vigilia Pascual", es["note"])
+        self.assertEqual(es["heading"], "Capítulo 1")
+        self.assertEqual(set(es["languages"]), {"es"})
+        self.assertIn("En el principio crió Dios", es["verse"])
+        self.assertEqual(es["bible"], "torres-amat")
+        self.assertIn("numeración de la Vulgata", es["meta"])
+        self.assertEqual(es["hash"], "#tier=story&reading=1&bible=torres-amat")
+        self.assertTrue(self.seen["reading_one"]["languageLink"].endswith("/es/scripture/track.html" + es["hash"]))
+        self.assertTrue(es["counterpart"].endswith("/scripture/track.html#tier=story&reading=1&bible=douay-rheims"))
+        self.assertEqual(es["mobile"], "Lectura 1 / 120")
+        self.assertEqual(es["next"], "Lectura siguiente")
+        self.assertEqual(es["catena"], "../../catena/#book=Gen&chapter=1&bible=torres-amat")
+        self.assertEqual(es["copy"], "Copiar enlace a la lectura")
+        self.assertIn("Imprimir", es["print"])
+        self.assertIn("../../browse/torres-amat/chapters/Gen/1.json", es["fetches"])
+        self.assertIn("bible=clementine-vulgate", es["latin"]["counterpart"])
+        self.assertIn("Vulgata clementina", es["latin"]["meta"])
+        self.assertEqual(es["latin"]["language"], "la")
+        self.assertEqual(es["period"]["title"], "Los patriarcas")
+        self.assertIn("period=patriarchs", es["period"]["counterpart"])
+        self.assertEqual(es["period"]["mobile"], "Período 2 / 12")
+        self.assertIn("../reading-plans/narrative-spine-story-torres-amat.html", es["links"])
+        self.assertIn("calendars/index.html", es["links"])
+        self.assertIn("Traducción no disponible", es["refusal"])
+        self.assertIn("bible=unknown", es["refusedHash"])
+        self.assertTrue(es["refusedCounterpart"].endswith(es["refusedHash"]))
+        self.assertEqual(es["englishBible"], "douay-rheims")
+        self.assertEqual(es["englishRead"], "true")
+        self.assertIn("no está disponible", es["incomplete"].lower())
+        self.assertEqual(es["overview"]["labels"], ["Hitos", "La historia", "El relato completo"])
+        self.assertEqual(es["overview"]["title"], "La historia de la salvación · Triptych")
+        self.assertIn("La creación y el séptimo día", es["overview"]["resume"])
+        self.assertGreater(es["overview"]["paragraphs"], 10)
 
 
 if __name__ == "__main__":

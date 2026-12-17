@@ -31,6 +31,7 @@
 
 window.ScripturePlan = (function () {
   const T = window.Triptych;
+  const es = T.spanish;
 
   const PLAN = T.params.get('plan') || 'narrative-spine';
   const PLAN_PATH = 'structure/readings/' + PLAN + '.json';
@@ -38,6 +39,10 @@ window.ScripturePlan = (function () {
   const TIER_SEQUENCE = ['landmarks', 'story', 'full-account'];
 
   const STORAGE_KEY = 'triptych.scripture.v1';
+  // Reading progress belongs to the plan, the preferred Bible to the UI
+  // language. Keep the original English preference key for returning readers.
+  const BIBLE_KEY = es ? 'bible-es-US' : 'bible';
+  const DEFAULT_BIBLE = es ? 'torres-amat' : 'douay-rheims';
 
   // Exact 73-book Catholic canon order matching `scripts/_canon.py`, used to
   // resolve `structure/paragraphs/<edition>/<NN-book>/<NNN>.json` paths
@@ -170,9 +175,10 @@ window.ScripturePlan = (function () {
   function readingReference(plan, reading) {
     const numbering = (plan && plan.numbering) || 'vulgate';
     const picked = T.lociFor(readingCitation(reading), numbering);
-    if (!picked.loci) return reading.book || reading.token || '';
+    const book = reading.book_label || reading.book || reading.token;
+    if (!picked.loci) return book || '';
     return T.formatLoci(picked.loci, {
-      book: reading.book || reading.token,
+      book: book,
       ownerToken: reading.token || null
     });
   }
@@ -207,7 +213,7 @@ window.ScripturePlan = (function () {
   function tierLabel(plan, tier) {
     const declared = tierBlock(plan, tier).label;
     if (declared) return String(declared);
-    return tier ? T.titleCase(tier) : 'All';
+    return tier ? T.titleCase(tier) : (es ? 'Todos' : 'All');
   }
 
   /**
@@ -221,6 +227,7 @@ window.ScripturePlan = (function () {
       : (viewOrLabel && viewOrLabel.label) || '';
     const label = String(raw).trim();
     const cap = Boolean(options && options.capitalize);
+    if (es) return (cap ? 'Nivel' : 'el nivel') + (label ? ' «' + label + '»' : '');
     if (!label) return cap ? 'The track' : 'the track';
     if (/^the\s+/i.test(label)) {
       const normalized = cap ? 'The ' + label.slice(4) : label;
@@ -258,7 +265,7 @@ window.ScripturePlan = (function () {
 
       const view = {
         key: String(period.key || period.label || periods.length + 1),
-        label: period.label || period.key || 'Period ' + (periods.length + 1),
+        label: period.label || period.key || (es ? 'Período ' : 'Period ') + (periods.length + 1),
         summary: period.summary ? String(period.summary).trim() : '',
         index: periods.length + 1,
         readings: [],
@@ -272,7 +279,7 @@ window.ScripturePlan = (function () {
           title: reading.title || readingReference(plan, reading) ||
             String(reading.order),
           reference: readingReference(plan, reading),
-          book: reading.book || reading.token || '',
+          book: reading.book_label || reading.book || reading.token || '',
           tier: reading.tier,
           note: reading.note ? String(reading.note).trim() : '',
           reading: reading,
@@ -336,7 +343,7 @@ window.ScripturePlan = (function () {
   function printVolumeHref(tier, editionId) {
     return '../reading-plans/' + encodeURIComponent(PLAN) + '-' +
       encodeURIComponent(tier) + '-' +
-      encodeURIComponent(editionId || 'douay-rheims') + '.html';
+      encodeURIComponent(editionId || DEFAULT_BIBLE) + '.html';
   }
 
   function catenaChapterHref(token, chapter, bibleId) {
@@ -345,7 +352,7 @@ window.ScripturePlan = (function () {
       'chapter=' + encodeURIComponent(String(chapter))
     ];
     if (bibleId) parts.push('bible=' + encodeURIComponent(String(bibleId)));
-    return '../catena/#' + parts.join('&');
+    return (es ? '../../catena/#' : '../catena/#') + parts.join('&');
   }
 
   /* ------------------------------------------------------------------------
@@ -380,14 +387,14 @@ window.ScripturePlan = (function () {
   }
 
   function savedBible() {
-    const store = readStore();
-    return typeof store.bible === 'string' && store.bible ? store.bible : null;
+    const saved = readStore()[BIBLE_KEY];
+    return typeof saved === 'string' && saved ? saved : null;
   }
 
   function saveBible(bibleId) {
     if (!bibleId) return;
     const store = readStore();
-    store.bible = String(bibleId);
+    store[BIBLE_KEY] = String(bibleId);
     writeStore(store);
   }
 
@@ -470,6 +477,8 @@ window.ScripturePlan = (function () {
       const computed = track(plan, tier).count;
       if (typeof declared === 'number' && declared !== computed) {
         problems.push(
+          es ? 'El nivel «' + tierLabel(plan, tier) + '» anuncia ' + declared +
+            ' lecturas y contiene ' + computed :
           'the ' + tier + ' tier declares ' + declared + ' readings but holds ' + computed
         );
       }
@@ -484,6 +493,8 @@ window.ScripturePlan = (function () {
     }
     for (const [name, count] of unknown) {
       problems.push(
+        es ? 'Se incluye' + (count === 1 ? '' : 'n') + ' en el nivel más amplio ' +
+          plural(count, 'reading') + ' del nivel desconocido «' + name + '»' :
         count + ' reading' + (count === 1 ? '' : 's') + ' marked at the ' +
         'unrecognised tier "' + name + '", shown at the fullest tier'
       );
@@ -500,18 +511,31 @@ window.ScripturePlan = (function () {
    * --------------------------------------------------------------------- */
 
   function plural(count, word) {
+    if (es) {
+      const words = { reading: 'lectura', chapter: 'capítulo', book: 'libro',
+        day: 'día', week: 'semana', month: 'mes' };
+      return count + ' ' + words[word] + (count === 1 ? '' : word === 'month' ? 'es' : 's');
+    }
     return count + ' ' + word + (count === 1 ? '' : 's');
+  }
+
+  function progress(done, total) {
+    if (es) return done + ' de ' + total + (done === 1 ? ' marcada como leída' : ' marcadas como leídas');
+    return done + ' of ' + total + ' marked read';
   }
 
   function spanOfDays(days) {
     if (days < 14) return plural(days, 'day');
-    if (days < 70) return plural(days, 'day') + ' — about ' +
+    const about = plural(days, 'day') + (es ? ' — unas ' : ' — about ');
+    if (days < 70) return about +
       plural(Math.round(days / 7), 'week');
     // 365 days is a full year; calling a near-year count "12 months" makes
     // the fullest track sound slightly off from its annual framing.
-    if (days < 330) return plural(days, 'day') + ' — about ' +
+    if (days < 330) return plural(days, 'day') + (es ? ' — unos ' : ' — about ') +
       plural(Math.round(days / 30.4), 'month');
     const years = days / 365;
+    if (es) return plural(days, 'day') + (years < 1.1 ? ' — un año aproximadamente'
+      : ' — unos ' + (Math.round(years * 10) / 10) + ' años');
     const rounded = years < 1.1 ? 'about a year'
       : 'about ' + (Math.round(years * 10) / 10) + ' years';
     return plural(days, 'day') + ' — ' + rounded;
@@ -519,9 +543,9 @@ window.ScripturePlan = (function () {
 
   function pacing(count) {
     return [
-      { pace: 'One reading a day', takes: spanOfDays(count) },
-      { pace: 'Three readings a week', takes: spanOfDays(Math.ceil(count / 3) * 7) },
-      { pace: 'One reading a week', takes: spanOfDays(count * 7) }
+      { pace: es ? 'Una lectura al día' : 'One reading a day', takes: spanOfDays(count) },
+      { pace: es ? 'Tres lecturas a la semana' : 'Three readings a week', takes: spanOfDays(Math.ceil(count / 3) * 7) },
+      { pace: es ? 'Una lectura a la semana' : 'One reading a week', takes: spanOfDays(count * 7) }
     ];
   }
 
@@ -529,12 +553,9 @@ window.ScripturePlan = (function () {
    * The plan's own prose
    *
    * `omissions`, the tier descriptions and the period summaries are written as
-   * hard-wrapped paragraphs, and some paragraphs are indented by two spaces —
-   * that is how the omissions account sets off the three classes of book it
-   * drops entirely. Rendering it as one blob loses that structure; rendering it
-   * as raw pre-formatted text loses the wrapping. So: blank lines separate
-   * paragraphs, wrapped lines rejoin, and an indented paragraph is set as an
-   * aside. The words themselves are never altered.
+   * hard-wrapped paragraphs. Blank lines separate paragraphs, wrapped lines
+   * rejoin, and an indented paragraph is set as an aside. The omissions
+   * account uses hyphenated lists immediately after a lead sentence.
    * --------------------------------------------------------------------- */
 
   function prose(text, className) {
@@ -542,17 +563,20 @@ window.ScripturePlan = (function () {
     if (!text) return out;
 
     const blocks = String(text).replace(/\r\n/g, '\n').trim().split(/\n[ \t]*\n/);
+    const joinLines = (part) => part.trim().split('\n').map((line) => line.trim()).join(' ');
     for (const block of blocks) {
-      const lines = block.split('\n').filter((line) => line.trim().length);
-      if (!lines.length) continue;
-      const indented = lines.every((line) => /^ {2,}/.test(line));
-      const body = lines.map((line) => line.trim()).join(' ');
-      const node = T.el(
-        'p',
-        (indented ? 'prose-aside' : 'prose-line') + (className ? ' ' + className : ''),
-        body
-      );
-      out.appendChild(node);
+      const [paragraph, ...items] = block.split(/^[ \t]*-[ \t]+/m);
+      if (paragraph.trim()) {
+        const indented = paragraph.trimEnd().split('\n').every((line) => /^ {2,}/.test(line));
+        out.appendChild(T.el('p',
+          (indented ? 'prose-aside' : 'prose-line') + (className ? ' ' + className : ''),
+          joinLines(paragraph)));
+      }
+      if (items.length) {
+        const list = T.el('ul', 'prose-line prose-list');
+        for (const item of items) list.appendChild(T.el('li', null, joinLines(item)));
+        out.appendChild(list);
+      }
     }
     return out;
   }
@@ -568,6 +592,33 @@ window.ScripturePlan = (function () {
    * Loading
    * --------------------------------------------------------------------- */
 
+  // Like _reading_plan_language.localized_plan, take only editorial fields
+  // from the overlay. No translation can override an order, tier or locus.
+  function spanishPlan(plan) {
+    const text = plan.translations?.['es-US'];
+    if (!text?.title || !text.omissions) return null;
+    const tiers = {};
+    for (const [key, tier] of Object.entries(plan.tiers)) {
+      const copy = text.tiers?.[key];
+      if (!copy?.label || !copy.description) return null;
+      tiers[key] = { ...tier, label: copy.label, description: copy.description };
+    }
+    const periods = [];
+    for (const period of plan.periods) {
+      const copy = text.periods?.[period.key];
+      if (!copy?.label || !copy.summary) return null;
+      const readings = [];
+      for (const reading of period.readings) {
+        const row = text.readings?.[reading.order];
+        const book = text.books?.[reading.book];
+        if (!row?.title || !book || (reading.note && !row.note)) return null;
+        readings.push({ ...reading, title: row.title, note: row.note, book_label: book });
+      }
+      periods.push({ ...period, label: copy.label, summary: copy.summary, readings });
+    }
+    return { ...plan, plan: text.title, omissions: text.omissions, tiers, periods };
+  }
+
   async function load() {
     let file;
     try {
@@ -575,17 +626,23 @@ window.ScripturePlan = (function () {
     } catch (error) {
       return {
         ok: false,
-        message: 'The reading plan "' + PLAN + '" could not be loaded: ' +
+        message: es ? 'No se pudo cargar el plan de lectura «' + PLAN + '».' :
+          'The reading plan "' + PLAN + '" could not be loaded: ' +
           (error.message || error)
       };
     }
     if (!file || !planPeriods(file).length) {
       return {
         ok: false,
-        message: 'The reading plan "' + PLAN + '" lists no periods.'
+        message: es ? 'El plan de lectura «' + PLAN + '» no contiene períodos.'
+          : 'The reading plan "' + PLAN + '" lists no periods.'
       };
     }
     built.clear();
+    if (es) {
+      file = spanishPlan(file);
+      if (!file) return { ok: false, message: 'No está disponible la versión completa del plan en español.' };
+    }
     return { ok: true, plan: file };
   }
 
@@ -600,6 +657,7 @@ window.ScripturePlan = (function () {
    * --------------------------------------------------------------------- */
 
   T.setInlineNotice(
+    es ? 'No se pudo acceder al plan en español. Comprueben la conexión e inténtenlo de nuevo.' :
     'No data root could be reached at "' + T.dataRoot + '", so these pages are ' +
     'showing their built-in fallback: three readings and a diagnostics period, ' +
     'which is not a reading plan. Serve the pages over HTTP with the corpus at ' +
@@ -738,6 +796,7 @@ window.ScripturePlan = (function () {
   return {
     id: PLAN,
     path: PLAN_PATH,
+    defaultBible: DEFAULT_BIBLE,
     TIER_SEQUENCE: TIER_SEQUENCE,
     CANON_TOKENS: CANON_TOKENS,
     tierRank: tierRank,
@@ -769,6 +828,7 @@ window.ScripturePlan = (function () {
     chapterCount: chapterCount,
     pacing: pacing,
     plural: plural,
+    progress: progress,
     prose: prose,
     firstSentence: firstSentence
   };

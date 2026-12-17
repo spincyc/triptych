@@ -23,7 +23,8 @@ before quoting; do not trust a number in prose over a number you measured.
 
 | Concern | Owner | Never |
 | --- | --- | --- |
-| Plan content: readings, tiers, periods, prose | `src/sources/reading-plans/narrative-spine.yaml` | anywhere else |
+| Readings, tiers, periods, English prose | `src/sources/reading-plans/narrative-spine.yaml` | a parallel selection by language |
+| Spanish prose | `src/sources/reading-plans/es-US/narrative-spine.yaml` | copying passages, ranges or counts |
 | Reference validity, tier partition, order continuity | `tools/reading-plan check` | hand-checking |
 | Numbering conversion, browser JSON | `tools/reading-plan structure` | in the browser |
 | Verse-level truth | the tracked Douay-Rheims artifacts | a chapter-length table |
@@ -32,6 +33,13 @@ before quoting; do not trust a number in prose over a number you measured.
 Invoke through `tools/tpt`, never the implementation path directly.
 
 ### Data model
+
+The plan declares its prose translations in `translations`. Each file uses
+the same tier keys, period keys and global reading orders as the English plan.
+`scripts/_reading_plan_language.py` checks every title and note and looks up
+Spanish book names in the selected Torres Amat book index. The browser, print
+volumes and calendars share the same editorial text. References still resolve
+by the plan's canonical book identifiers.
 
 `triptych-reading-plan/v1`. Required top-level keys, enforced by `check`:
 `schema`, `title`, `canon`, `numbering`, `tiers`, `omissions`, `precedents`,
