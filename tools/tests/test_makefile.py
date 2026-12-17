@@ -23,6 +23,8 @@ class MakefileBuildGraphTests(unittest.TestCase):
         self.temporary_directory = tempfile.TemporaryDirectory(prefix="makefile-", dir=scratch)
         self.root = Path(self.temporary_directory.name)
         shutil.copy2(REPOSITORY_ROOT / "Makefile", self.root / "Makefile")
+        (self.root / "make").mkdir()
+        shutil.copy2(REPOSITORY_ROOT / "make/workflows.mk", self.root / "make/workflows.mk")
         shutil.copy2(
             REPOSITORY_ROOT / "requirements-public-alpha.txt",
             self.root / "requirements-public-alpha.txt",
@@ -59,6 +61,7 @@ class MakefileBuildGraphTests(unittest.TestCase):
         scripts = self.root / "scripts"
         scripts.mkdir()
         shutil.copy2(REPOSITORY_ROOT / "scripts/_document_types.py", scripts / "_document_types.py")
+        (scripts / "check_tracked_file_sizes.py").write_text("pass\n")
         library = self.root / "tools"
         library.mkdir(parents=True)
         (self.root / "tools" / "tests").mkdir()
@@ -92,7 +95,8 @@ class CurriculumLiturgicalRightsTests(unittest.TestCase):
                 f"            log.write({module!r} + '\\n')\n",
                 encoding="utf-8",
             )
-        for module in ("test_generated_proper_chronology_freshness", "test_generated_documents_freshness"):
+        for module in ("test_generated_proper_chronology_freshness", "test_generated_documents_freshness",
+                       "test_septuagint", "test_septuagint_crosswalk", "test_site_languages"):
             (self.root / "tools/tests" / f"{module}.py").write_text(
                 "import unittest\n\nclass AssemblyGateTests(unittest.TestCase):\n"
                 "    def test_gate_was_invoked(self):\n        pass\n", encoding="utf-8")
@@ -200,6 +204,10 @@ with open(os.environ["MAKE_TEST_SOURCE_READER_LOG"], "a", encoding="utf-8") as l
             "snapshot-store",
             "document-library",
             "calendar-days",
+            "calendar-ics",
+            "reading-plan-ics",
+            "corpus-index",
+            "index-bible",
             "check-calendar-masses",
             "check-pdf-anchors",
             "mass-propers",
@@ -447,7 +455,8 @@ printf 'test PDF for %s\\n' "$job_name" > "$output_directory/$job_name.pdf"
             "src/sources/inventories/publications-v1.toml"])
         self.assertEqual(self.lines(self.source_family_migration_log), ["check"])
         self.assertEqual(self.lines(self.commentary_work_index_log),
-                         ["containment", "standing", "formulary", "build-corpus --check"])
+                         ["containment", "standing", "formulary", "build-corpus --check", "audit",
+                          "queue --register docs/catena-collection.md --check --plain"])
         self.assertEqual(self.lines(self.source_gate_order_log), ["library", "inventory", "family"])
         self.assertEqual(self.lines(self.harvest_log), ["promote --check --json"])
         self.assertEqual(self.lines(self.commentary_corpus_log),
@@ -463,7 +472,7 @@ printf 'test PDF for %s\\n' "$job_name" > "$output_directory/$job_name.pdf"
         self.run_make("check-research-sources")
         self.assertEqual(self.lines(self.curriculum_rights_log), ["check"] * 5)
         self.assertEqual(self.lines(self.source_library_log),
-                         ["validate", "validate --full-evidence", "validate"])
+                         ["validate", "validate --full-evidence"])
         self.assertEqual(self.lines(self.source_reader_log),
                          ["check", "structure --check"])
         self.assertEqual(
@@ -481,7 +490,7 @@ printf 'test PDF for %s\\n' "$job_name" > "$output_directory/$job_name.pdf"
         )
         self.assertEqual(
             self.lines(self.source_gate_order_log),
-            ["library", "library", "library", "inventory", "family"],
+            ["library", "library", "inventory", "family"],
         )
         self.assertEqual(self.lines(self.harvest_log), ["promote --check --json"])
         self.assertEqual(
@@ -613,11 +622,11 @@ fi
         checker = self.root / "tools/check-proper-components"
         checker.write_text('''#!/bin/sh
 case "$*" in
-    *--list-synthesis*) echo demo-a-synthesis ;;
-    *--list-homily*) echo demo-a-homily ;;
+    *--list-derived*) echo demo-a-synthesis; echo demo-a-homily ;;
 esac
 ''')
         checker.chmod(0o755)
+        (self.root / "src/gpt/demo-a/proper-components.toml").write_text("schema = 2\n")
         for edition in ("synthesis", "homily"):
             (self.root / f"src/gpt/demo-a/{edition}.tex").write_text("Companion fixture.\n")
             self.clear_logs()
@@ -689,6 +698,13 @@ esac
         self.assertEqual(self.lines(self.latex_log), [])
         self.assertEqual(self.lines(self.review_log), ["build/gpt/demo-b.pdf"])
 
+    def test_parallel_review_aliases_install_one_complete_directory(self):
+        self.run_make("-j4", "review-pdfs", "review-all-pdfs", "review-doc", "DOC=demo-b")
+        self.assertEqual(self.lines(self.review_log), ["build/gpt/demo-a.pdf build/gpt/demo-b.pdf"])
+        self.clear_logs()
+        self.run_make("-j4", "review-doc", "review-pdfs", "DOC=demo-a")
+        self.assertEqual(self.lines(self.review_log), ["build/gpt/demo-a.pdf"])
+
     def test_a_failed_review_selects_the_same_pdfs_again(self) -> None:
         self.run_make("pdf")
         self.pdf_review.write_text(self.pdf_review.read_text() + "raise SystemExit(1)\n")
@@ -703,6 +719,82 @@ esac
         self.assertEqual(len(self.lines(self.check_log)), 5)
         self.assertNotIn("resetting jobserver", result.stderr)
         self.assertNotIn("jobserver unavailable", result.stderr)
+
+    def test_combined_document_and_review_share_one_verification_without_explicit_jobs(self):
+        self.run_make("doc", "pdf", "review-all-pdfs", "DOC=demo-a")
+        self.assertEqual(len(self.lines(self.latex_log)), 4)
+        self.assertCountEqual(self.lines(self.check_log), [
+            "--provider gpt",
+            "--provider gpt --document demo-a",
+            "--provider gpt --pdf demo-a build/gpt/demo-a.pdf",
+            "--provider gpt --document demo-b",
+            "--provider gpt --pdf demo-b build/gpt/demo-b.pdf",
+        ])
+
+    def test_edition_registry_selects_one_owner_for_all_new_companions(self):
+        # New locale + two adjacent celebrations with one shared owner each.
+        edition = "liturgy/roman-rite/postconciliar/new-locale/propers"
+        (self.root / "scripts/_proper_chronology_inputs.py").write_text(
+            "from types import SimpleNamespace\n"
+            "from pathlib import Path\n"
+            "ROOT = Path.cwd()\n"
+            "with open('registry.log', 'a') as log: print('called', file=log)\n"
+            "def registered_target(leaf, root):\n"
+            "    code = leaf.split('/')[-1].split('-')[1]\n"
+            "    return SimpleNamespace(owner=f'temporal/shared/formularies/{code}/propers/verified.md')\n"
+        )
+        targets = []
+        for code in ("s01", "s02"):
+            doc = f"{edition}/temporal/pc-{code}-feast-abc-day"
+            owner = self.root / f"src/gpt/{edition}/temporal/shared/formularies/{code}/propers"
+            owner.mkdir(parents=True)
+            (owner / "verified.md").write_text("Owner\n")
+            leaf = self.root / "src/gpt" / doc
+            leaf.mkdir()
+            (leaf / "proper-components.toml").write_text("schema = 2\n")
+            (leaf / "evaluations").mkdir()
+            (leaf / "evaluations/findings.toml").write_text("state='pending'\n")
+            for entry in ("main", "homily", "synthesis"):
+                (leaf / f"{entry}.tex").write_text("Fixture\n")
+                target = f"build/gpt/{doc}" + ("" if entry == "main" else "-" + entry) + ".pdf"
+                targets.append((target, code))
+        self.run_make("help")
+        self.assertFalse((self.root / "registry.log").exists())
+        result = self.run_make("-qp", *(target for target, _ in targets), check=False)
+        self.assertIn(result.returncode, (0, 1), result.stderr)
+        self.assertEqual(self.lines(self.root / "registry.log"), ["called"])
+        for target, code in targets:
+            line = next(row for row in result.stdout.splitlines() if row.startswith(target + ":"))
+            self.assertEqual([path for path in line.split() if path.endswith("/verified.md")],
+                             [f"src/gpt/{edition}/temporal/shared/formularies/{code}/propers/verified.md"])
+            self.assertNotIn("findings.toml", line)
+
+    def test_aggregate_bible_and_track_share_the_selected_render(self):
+        tool = self.root / "tools/typeset-bible"
+        tool.write_text("#!/bin/sh\ncase \"$*\" in\n"
+                        "  'list --format ids') echo 'first second';;\n"
+                        "  'list --plan narrative-spine --format ids') echo 'short long';;\n"
+                        "  *) exit 1;;\nesac\n")
+        tool.chmod(0o755)
+        result = self.run_make("-j4", "-n", "bibles", "bible", "BIBLE=first",
+                               "tracks", "track", "VOLUME=short")
+        for edition in ("first", "second"):
+            self.assertEqual(result.stdout.count(f"render --bible '{edition}'"), 1)
+        for volume in ("short", "long"):
+            self.assertEqual(result.stdout.count(f"render --volume '{volume}'"), 1)
+        self.assertEqual(result.stdout.count("reading-plan check"), 1)
+        tool.write_text("#!/bin/sh\necho incomplete\nexit 1\n")
+        self.assertNotEqual(self.run_make("-n", "bibles", check=False).returncode, 0)
+
+    def test_papal_plan_is_shared_and_standalone_collection_does_not_render(self):
+        for catalog in ("archives", "bullarium-catalog", "acta-catalog"):
+            (self.root / f"{catalog}.json").write_text("{}\n")
+        args = ("-n", "-j4", "PAPAL_MANIFEST_ROOT=.", "PAPAL_BASE_MANIFESTS=")
+        plan = self.run_make(*args, "papal-collection", "papal-pdfs", "papal-plan").stdout
+        for verb in ("plan", "render", 'collect "$@"'):
+            self.assertEqual(plan.count("typeset-papal " + verb), 1)
+        self.assertLess(plan.index("typeset-papal render"), plan.index("typeset-papal collect"))
+        self.assertNotIn("typeset-papal render", self.run_make(*args, "papal-collection").stdout)
 
     def test_research_edits_do_not_build_but_tex_edits_do(self) -> None:
         self.run_make("pdf")

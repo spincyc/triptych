@@ -6,8 +6,10 @@ import importlib.util
 import json
 import os
 from pathlib import Path
+import subprocess
 import sys
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -51,10 +53,11 @@ class RecipeTests(unittest.TestCase):
                 "if __name__ == '__main__':\n"
                 "    (Path(sys.argv[-1]) / 'result.json').write_bytes(b'cold')\n")
             recipe = {"id": "web-editions", "argv": ["tools/web-edition", "products"]}
-            args = root, root, recipe, dict(os.environ)
-            recipes._run(*args, cached_editions={"web-editions/gpt/one.json": "café".encode()})
+            args = root, root, recipe
+            command, stdin = recipes._command(*args, cached_editions={"web-editions/gpt/one.json": "café".encode()})
+            subprocess.run(command, input=stdin, text=True, check=True, capture_output=True)
             self.assertEqual((root / "result.json").read_text(), "café")
-            recipes._run(*args)
+            subprocess.run(recipes._command(*args)[0], check=True)
             self.assertEqual((root / "result.json").read_bytes(), b"cold")
 
     def test_review_records_are_excluded_and_calendar_and_bible_scopes_are_narrow(self):
@@ -97,23 +100,21 @@ class RecipeTests(unittest.TestCase):
         with self.assertRaises(TypeError):
             recipes._recipe("missing", "missing", ["producer.py"], [])
         selected = next(recipe for recipe in recipes.RECIPES if recipe["id"] == "bibles")
-        from types import SimpleNamespace
         with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary:
             out = Path(temporary) / "output"
-            with patch.object(recipes.subprocess, "run", return_value=SimpleNamespace(returncode=0)) as run:
-                recipes._run(ROOT, out, selected, {})
-            command = run.call_args.args[0]
+            command, stdin = recipes._command(ROOT, out, selected)
+            self.assertIsNone(stdin)
             self.assertEqual(command.count("--out"), 1)
             self.assertEqual(command[command.index("--out") + 1], str(out))
             self.assertNotIn("{out}", command)
 
     def test_recipe_cannot_emit_another_family_or_raw_asset_files(self):
         for name in ("structure/documents/corpus.json", "bibles.json/font.woff2"):
-            def wrong(root, out, recipe, environment):
-                target = out / name
+            def wrong(root, state, *_):
+                target = state / "bibles" / name
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_text("{}")
-            with self.subTest(name=name), tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.object(recipes, "_run", side_effect=wrong):
+            with self.subTest(name=name), tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.object(recipes, "_run_graph", side_effect=wrong):
                 out = Path(temporary) / "output"
                 with self.assertRaises(recipes.RecipeError):
                     recipes.generate(ROOT, out, ["bibles"])
@@ -133,7 +134,8 @@ class RecipeTests(unittest.TestCase):
         import threading
         environments = []
         both = threading.Barrier(2, timeout=5)
-        def capture(root, out, recipe, environment):
+        def capture(root, state, selected, order, environment, *_):
+            out = state / "bibles"
             environments.append(environment.copy())
             cache = Path(environment["TRIPTYCH_LIBRARY_CACHE_DIR"])
             cache.mkdir()  # both passes must own a new empty cache
@@ -144,7 +146,7 @@ class RecipeTests(unittest.TestCase):
             "TRIPTYCH_CONTAINMENT_CACHE", "TRIPTYCH_SOURCE_LIBRARY_CACHE",
         )}
         inherited.update(PYTHONPYCACHEPREFIX="old-python-cache", TRIPTYCH_LIBRARY_CACHE_DIR="old-library-cache")
-        with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.dict(os.environ, inherited), patch.object(recipes, "_run", side_effect=capture):
+        with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.dict(os.environ, inherited), patch.object(recipes, "_run_graph", side_effect=capture):
             with ThreadPoolExecutor(max_workers=2) as pool:
                 runs = [pool.submit(recipes.generate, ROOT, Path(temporary) / name, ["bibles"], record_jobs=1)
                         for name in ("first", "second")]
@@ -160,74 +162,89 @@ class RecipeTests(unittest.TestCase):
             self.assertNotEqual(environments[0][key], environments[1][key])
             self.assertNotEqual(environments[0][key], inherited[key])
 
+    def _graph(self, names, body, **options):
+        # Use real Make and processes, including a checkout path with spaces.
+        table = tuple(recipes._recipe(name, f"structure/{name}", ["producer.py", name],
+                                      ["src/sources"], delivery="browser-data") for name in names)
+        with tempfile.TemporaryDirectory(dir=SCRATCH, prefix="test graph ") as temporary, patch.object(recipes, "RECIPES", table):
+            root = Path(temporary)
+            (root / "producer.py").write_text("""
+import os, sys, json, time
+from pathlib import Path
+name = sys.argv[1]
+out = Path(sys.argv[-1]) / "structure" / name
+out.mkdir(parents=True)
+Path(name).touch(exist_ok=False)
+def wait_for(peer):
+    deadline = time.monotonic() + 15
+    while not Path(peer).is_file():
+        if time.monotonic() > deadline:
+            raise RuntimeError("timed out waiting for " + peer)
+        time.sleep(0.01)
+""" + body + """
+jobs = int(sys.argv[sys.argv.index("--jobs") + 1]) if "--jobs" in sys.argv else None
+(out / "index.json").write_text(json.dumps([os.environ.get("PYTHON_CPU_COUNT"), jobs]))
+""")
+            result = recipes.generate(root, root / "data", **options)
+            return {item["id"]: json.loads((root / "data/structure" / item["id"] / "index.json").read_bytes())
+                    for item in result["products"]}
+
     def test_families_run_side_by_side_and_report_the_first_failure_in_recipe_order(self):
-        import threading
-        import time
-        table = tuple(recipes._recipe(name, f"structure/{name}", [f"scripts/{name}.py"], ["src/sources"],
-                                      delivery="browser-data") for name in ("first", "second", "third"))
-        both = threading.Barrier(3, timeout=30)
-        def concurrent(root, out, recipe, environment):
-            both.wait()  # would time out if the families ran one after another
-            (out / "structure" / recipe["id"]).mkdir(parents=True)
-            (out / "structure" / recipe["id"] / "index.json").write_text('{"id": "%s"}' % recipe["id"])
-        with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.object(recipes, "RECIPES", table), \
-             patch.object(recipes, "_run", side_effect=concurrent):
-            result = recipes.generate(ROOT, Path(temporary) / "data")
-            self.assertEqual([item["id"] for item in result["products"]], ["first", "second", "third"])
-        def failing(root, out, recipe, environment):
-            if recipe["id"] == "second":
-                time.sleep(0.5)  # fails last in time, first in recipe order
-                raise recipes.RecipeError("second failed")
-            if recipe["id"] == "third":
-                raise recipes.RecipeError("third failed")
-            (out / "structure/first").mkdir(parents=True)
-            (out / "structure/first/index.json").write_text("{}")
-        with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.object(recipes, "RECIPES", table), \
-             patch.object(recipes, "_run", side_effect=failing):
-            with self.assertRaisesRegex(recipes.RecipeError, "second failed"):
-                recipes.generate(ROOT, Path(temporary) / "data")
+        names = ["first", "second", "third"]
+        # All three must start before any can finish.
+        result = self._graph(names, 'for peer in ("first", "second", "third"): wait_for(peer)', record_jobs=3)
+        self.assertEqual(list(result), names)
+        with self.assertRaisesRegex(recipes.RecipeError, "second failed"):
+            self._graph(names, """
+if name == "second":
+    time.sleep(0.5)
+    sys.exit("second failed")
+if name == "third":
+    sys.exit("third failed")
+""", record_jobs=3)
 
     def test_record_bounds_family_processes_and_assigns_remaining_slots_to_readers(self):
-        import threading
-        # The web family is last in canonical order and must start alongside
-        # siblings, without changing the order in which results are consumed.
         names = ["a", "b", "c", "web-editions"]
-        table = tuple(recipes._recipe(name, f"structure/{name}", [f"scripts/{name}.py"], ["src/sources"],
-                                      delivery="browser-data") for name in names)
-        web = threading.Event()
-        limits = {}
-        def run(root, out, recipe, environment, *, reader_jobs=None):
-            name = recipe["id"]
-            if name == "web-editions":
-                web.set()
-            else:
-                self.assertTrue(web.wait(timeout=5))
-            limits[name] = (environment["PYTHON_CPU_COUNT"], reader_jobs)
-            target = out / "structure" / name / "index.json"
-            target.parent.mkdir(parents=True)
-            target.write_text("{}")
+        with patch.object(recipes.subprocess, "run", wraps=subprocess.run) as run:
+            result = self._graph(names, 'wait_for("web-editions")', record_jobs=5)
+        self.assertIn("-j3", run.call_args.args[0])
+        self.assertEqual(list(result), names)
+        self.assertEqual(result, {"a": ["1", None], "b": ["1", None], "c": ["1", None], "web-editions": ["1", 3]})
 
-        with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.object(recipes, "RECIPES", table), \
-             patch.object(recipes, "ThreadPoolExecutor", wraps=recipes.ThreadPoolExecutor) as pool, \
-             patch.object(recipes, "_run", side_effect=run):
-            report = recipes.generate(ROOT, Path(temporary) / "data", record_jobs=5)
-        self.assertEqual([item["id"] for item in report["products"]], names)
-        pool.assert_called_once_with(max_workers=3)
-        self.assertEqual(limits, {"a": ("1", None), "b": ("1", None), "c": ("1", None), "web-editions": ("1", 3)})
+    def test_heavy_producers_do_not_overlap_or_pull_in_unrequested_work(self):
+        names = ["propers", "sources"]
+        result = self._graph(names, """
+if name == "propers":
+    time.sleep(0.2)
+    assert not Path("sources").exists()
+    Path("finished").touch()
+else:
+    assert Path("finished").is_file()
+""", product_ids=["sources", "propers", "sources"], record_jobs=3)
+        self.assertEqual(list(result), names)
+        result = self._graph(names, 'assert not Path("propers").exists()', product_ids=["sources"])
+        self.assertEqual(list(result), ["sources"])
 
     def test_cold_reader_command_receives_the_explicit_budget(self):
         recipe = next(item for item in recipes.RECIPES if item["id"] == "web-editions")
-        with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.object(recipes.subprocess, "run") as run:
-            run.return_value.returncode = 0
-            recipes._run(ROOT, Path(temporary), recipe, {}, reader_jobs=3)
-        command = run.call_args.args[0]
+        command, stdin = recipes._command(ROOT, SCRATCH, recipe, reader_jobs=3)
         self.assertEqual(command[command.index("--jobs") + 1], "3")
-        self.assertIsNone(run.call_args.kwargs["input"])
+        self.assertIsNone(stdin)
+
+    def test_no_make_syntax_in_family_targets(self):
+        for unsafe in ("../file", "x:y", "a b", "$(info unsafe)", "-f"):
+            with self.subTest(unsafe=unsafe), self.assertRaisesRegex(products.ProductError, "unsafe browser (family|product path)"):
+                self._graph([unsafe], "")
+
+    def test_large_path_hash_matches_the_canonical_json_bytes(self):
+        for count in (0, 1, 4096, 8193):
+            paths = [f'path with spaces/ƒ-"{i}"' for i in range(count)]
+            self.assertEqual(products._paths_hash(paths), products._sha(products._json(paths)))
 
     def test_a_wrong_family_output_cannot_enter_staging(self):
-        def wrong(root, out, recipe, environment):
-            (out / "unowned.json").write_text("{}")
-        with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.object(recipes, "_run", side_effect=wrong):
+        def wrong(root, state, *_):
+            (state / "bibles/unowned.json").write_text("{}")
+        with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary, patch.object(recipes, "_run_graph", side_effect=wrong):
             out = Path(temporary) / "data"
             with self.assertRaisesRegex(recipes.RecipeError, "outside its owned paths"):
                 recipes.generate(ROOT, out, ["bibles"])
@@ -283,7 +300,6 @@ class RecipeTests(unittest.TestCase):
         spec = importlib.util.spec_from_loader(loader.name, loader)
         tool = importlib.util.module_from_spec(spec)
         loader.exec_module(tool)
-        from types import SimpleNamespace
         with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary:
             cache = Path(temporary) / "sealed"
             with patch.dict(os.environ, {"TRIPTYCH_BROWSER_DATA_ROOT": str(cache)}):
@@ -300,7 +316,6 @@ class RecipeTests(unittest.TestCase):
         spec = importlib.util.spec_from_loader(loader.name, loader)
         tool = importlib.util.module_from_spec(spec)
         loader.exec_module(tool)
-        from types import SimpleNamespace
         with tempfile.TemporaryDirectory(dir=SCRATCH) as temporary:
             work = Path(temporary) / "working"
             arguments = SimpleNamespace(provider="claude", sort="leaf", out=str(work), check=False)

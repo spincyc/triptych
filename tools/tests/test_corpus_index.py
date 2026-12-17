@@ -295,6 +295,53 @@ class CorpusIndexTests(unittest.TestCase):
             corpus.refresh(self.root, readers=True, check=True)
             self.assertEqual(builder.call_count, len(readers.ORDER))
 
+    def test_reader_refresh_uses_two_scans_and_exposes_new_membership_to_later_surfaces(self):
+        previous = 'src/index/commentary/fixture.json'
+        replacement = 'src/index/commentary/other.json'
+        with patch.object(readers, 'build_surface', side_effect=self._surface):
+            corpus.refresh(self.root, readers=True)
+
+        def staged(surface, root, index, *, check=False):
+            if surface == 'commentary':
+                return {replacement: b'{"name":"replacement"}'}
+            self.assertEqual(index.paths('src/index/commentary/', '.json'), (replacement,))
+            self.assertEqual(index.read(replacement), b'{"name":"replacement"}')
+            with self.assertRaises(KeyError):
+                index.metadata(previous)
+            return self._surface(surface, root, index, check=check)
+
+        with (patch.object(readers, 'build_surface', side_effect=staged),
+              patch.object(corpus, '_generate', wraps=corpus._generate) as scans):
+            corpus.refresh(self.root, readers=True, full=True)
+            self.assertEqual(scans.call_count, 2)
+            corpus.refresh(self.root, readers=True, check=True)
+
+    def test_reader_refresh_rejects_output_changed_by_a_later_producer(self):
+        def racing(surface, root, index, *, check=False):
+            if surface == 'documents':
+                self.put('src/index/commentary/fixture.json', '{"tampered":true}')
+            return self._surface(surface, root, index, check=check)
+        with (patch.object(readers, 'build_surface', side_effect=racing),
+              self.assertRaisesRegex(corpus.CorpusIndexError, 'stale reader derivation')):
+            corpus.refresh(self.root, readers=True)
+
+    def test_bounded_parallel_batches_equal_incremental_bytes_with_dirty_inputs(self):
+        for number in range(256):
+            self.put(f'scripts/extra_{number:03d}.py', f'value = {number}\n')
+        self.git('add', 'scripts')
+        self.put(self.work, (self.root / self.work).read_text().replace('Never', 'Do not'))
+        self.put('src/added.txt', 'untracked input')
+        incremental, _ = corpus._generate(self.root)
+        with (patch.object(corpus, '_HASH_BATCH', 31),
+              patch.object(corpus, '_parallel_hash_and_parse', wraps=corpus._parallel_hash_and_parse) as batches):
+            fresh, report = corpus._generate(self.root, full=True)
+        self.assertEqual(incremental, fresh)
+        self.assertEqual(report['hashed'], report['files'])
+        self.assertEqual(report['parsed'], report['records'])
+        self.assertGreater(batches.call_count, 1)
+        self.assertTrue(all(len(call.args[1]) <= 31 for call in batches.call_args_list))
+        self.assertNotIn(self.work, [path for call in batches.call_args_list for path in call.args[1]])
+
     def test_parallel_check_replays_content_and_membership_in_worker(self):
         self.put('tools/source-reader', """from pathlib import Path
 import os

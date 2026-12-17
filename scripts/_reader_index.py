@@ -58,43 +58,45 @@ def surface_for(path):
                  if any(_under(path, prefix) for prefix in prefixes)), None)
 
 
-def fingerprints(file_rows):
-    """Canonical inputs for all surfaces, including ones not generated yet."""
-    from _corpus_index import AUTHORITIES
-    sources = {}
-    scopes = {}
-    for surface in ORDER:
-        source = hashlib.sha256()
-        source.update(json.dumps([SCHEMA, surface, COMMON, SURFACES[surface]], separators=(',', ':')).encode())
-        sources[surface] = source
-        scopes[surface] = tuple(prefix + '/' for prefix in (*COMMON, *SURFACES[surface]))
-    for path, row in sorted(file_rows.items()):
+class ReaderBindings:
+    """Accumulate input and output identities in canonical path order."""
+
+    def __init__(self):
+        from _corpus_index import AUTHORITIES
+        self.common = frozenset((*AUTHORITIES, *COMMON))
+        self.sources = {}
+        self.scopes = {}
+        self.outputs = {}
+        self.counts = {}
+        for surface in ORDER:
+            source = hashlib.sha256()
+            source.update(json.dumps([SCHEMA, surface, COMMON, SURFACES[surface]], separators=(',', ':')).encode())
+            self.sources[surface] = source
+            self.scopes[surface] = tuple(prefix + '/' for prefix in (*COMMON, *SURFACES[surface]))
+
+    def add(self, path, sha256, size):
+        encoded = f'{path}\0{sha256}\0{size}\n'.encode()
         if path.startswith('src/index/'):
-            continue
-        encoded = f'{path}\0{row[1]}\0{row[2]}\n'.encode()
-        common = path in AUTHORITIES or '/' not in path
-        for surface, prefixes in scopes.items():
-            if common or path.startswith(prefixes) or path in SURFACES[surface] or path in COMMON:
-                sources[surface].update(encoded)
-    return {surface: source.hexdigest() for surface, source in sources.items()}
+            surface = surface_for(path)
+            if surface is not None:
+                if surface not in self.outputs:
+                    self.outputs[surface] = hashlib.sha256()
+                    self.counts[surface] = 0
+                self.outputs[surface].update(encoded)
+                self.counts[surface] += 1
+            return
+        common = path in self.common or '/' not in path
+        for surface, prefixes in self.scopes.items():
+            if common or path.startswith(prefixes) or path in SURFACES[surface]:
+                self.sources[surface].update(encoded)
 
+    def inputs(self):
+        return {surface: source.hexdigest() for surface, source in self.sources.items()}
 
-def bindings(file_rows, inputs=None):
-    """Bind indexed SHA-256/size rows; callers already checked canonical bytes."""
-    inputs = fingerprints(file_rows) if inputs is None else inputs
-    result = {}
-    outputs = {}
-    for path in sorted(path for path in file_rows if path.startswith('src/index/')):
-        surface = surface_for(path)
-        if surface is not None:
-            outputs.setdefault(surface, []).append(path)
-    for surface, paths in outputs.items():
-        target = hashlib.sha256()
-        for path in paths:
-            row = file_rows[path]
-            target.update(f'{path}\0{row[1]}\0{row[2]}\n'.encode())
-        result[surface] = {'inputs': inputs[surface], 'outputs': target.hexdigest(), 'files': len(paths)}
-    return result
+    def bindings(self, inputs):
+        return {surface: {'inputs': inputs[surface], 'outputs': digest.hexdigest(),
+                          'files': self.counts[surface]}
+                for surface, digest in self.outputs.items()}
 
 
 def _proof(root):
@@ -272,11 +274,12 @@ def _check_worker(group, root, identity):
 
 def _check_all(root, jobs):
     from _corpus_index import CorpusIndex, _refresh_unlocked
-    index = CorpusIndex(root)
+    identity = CorpusIndex(root).identity
     if jobs == 1:
         for group in _check_groups(ORDER):
-            _check_group(group, root, index)
-        report = _refresh_unlocked(root, check=True, expected_identity=index.identity)
+            # Drop the group's verified parse and shard caches on return.
+            _check_worker(group, root, identity)
+        report = _refresh_unlocked(root, check=True, expected_identity=identity)
     else:
         # Submit heaviest surfaces first and overlap the read-only full corpus
         # hash/parse check beside the surface workers, still surfacing any
@@ -293,46 +296,60 @@ def _check_all(root, jobs):
             previous = os.environ.get('PYTHON_CPU_COUNT')
             try:
                 os.environ['PYTHON_CPU_COUNT'] = '1'
-                checks = [pool.submit(_check_worker, group, root, index.identity) for group in scheduled]
+                checks = [pool.submit(_check_worker, group, root, identity) for group in scheduled]
             finally:
                 if previous is None:
                     os.environ.pop('PYTHON_CPU_COUNT', None)
                 else:
                     os.environ['PYTHON_CPU_COUNT'] = previous
-            refresh_future = full_check.submit(_refresh_unlocked, root, check=True, expected_identity=index.identity)
+            refresh_future = full_check.submit(_refresh_unlocked, root, check=True, expected_identity=identity)
             for check in checks:
                 check.result()
             report = refresh_future.result()
     return {**report, 'reader_surfaces': list(ORDER), 'reader_reused': []}
 
 
+def _refresh_surface(surface, root, index, inputs):
+    """Expose only the new reader rows to subsequent producers in this pass."""
+    from _corpus_index import _sha
+    files, existing = _surface_files(surface, root, index, check=False)
+    changed = ReaderBindings()
+    for path in sorted(files):
+        data = files[path]
+        _write(root, path, data)
+        digest = _sha(data)
+        changed.add(path, digest, len(data))
+        index._reader_updates[path] = (path, digest, len(data))
+    for path in existing - set(files):
+        (root / path).unlink()
+        index._reader_updates[path] = None
+    return changed.bindings(inputs)[surface]
+
+
 def maintain(root, *, full=False, check=False, jobs=1):
     """Replay every read-only check, or refresh changed surfaces in dependency order."""
-    from _corpus_index import (CorpusIndex, CorpusIndexError, _generate,
-                               _refresh_unlocked, _json)
+    from _corpus_index import CorpusIndex, _generate, _refresh_unlocked, _json
     if check:
         return _check_all(root, jobs)
     snapshot, _ = _generate(root, full=full, validate_readers=False)
-    index = CorpusIndex(root, _bind=False, _snapshot=snapshot)
+    manifest = json.loads(snapshot['index.json'])
     prior = _proof(root)
-    before = index.manifest['readers']
-    before_inputs = index.manifest['reader_inputs']
-    selected = [surface for surface in ORDER if full or prior.get(surface) != before.get(surface)
-                or surface not in before]
+    expected = manifest['readers']
+    inputs = manifest['reader_inputs']
+    selected = [surface for surface in ORDER if full or prior.get(surface) != expected.get(surface)
+                or surface not in expected]
+    updates = {}
     for surface in selected:
-        files, existing = _surface_files(surface, root, index, check=False)
-        for path, data in files.items():
-            _write(root, path, data)
-        for path in existing - set(files):
-            (root / path).unlink()
-        # Later surfaces may consume metadata just generated by an owner.
-        snapshot, _ = _generate(root, full=full, validate_readers=False)
+        # Only changed addresses cross stages. No parsed publication, calendar
+        # or shard cache should survive its producer.
         index = CorpusIndex(root, _bind=False, _snapshot=snapshot)
-    final_snapshot, _ = _generate(root, full=full, validate_readers=False)
-    final_manifest = json.loads(final_snapshot['index.json'])
-    final = final_manifest['readers']
-    if final_manifest['reader_inputs'] != before_inputs:
-        raise CorpusIndexError('canonical inputs changed during reader derivation; refresh again')
-    _write(root, PROOF, _json({'schema': SCHEMA, 'surfaces': final}))
-    report = _refresh_unlocked(root, full=full)
+        index._reader_updates = updates
+        expected[surface] = _refresh_surface(surface, root, index, inputs)
+        del index
+    # Commit to the producer bytes. A final, independent scan must match both
+    # the original canonical inputs and these exact reader outputs. No need to
+    # rederive the entire corpus between two reader updates.
+    del snapshot, updates
+    _write(root, PROOF, _json({'schema': SCHEMA, 'surfaces': expected}))
+    report = _refresh_unlocked(root, full=full, expected_reader_inputs=inputs)
     return {**report, 'reader_surfaces': selected, 'reader_reused': [name for name in ORDER if name not in selected]}

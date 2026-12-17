@@ -76,9 +76,7 @@ jobs:
       # Changed-path Bloom filters accelerate the edition revision queries, and
       # Git's untracked cache avoids rescanning ~67,000 directories on status.
       - name: Index changed paths in Git history
-        run: |
-          git config core.untrackedCache true
-          git rev-parse HEAD | git commit-graph write --stdin-commits --changed-paths
+        run: make -f make/pages.mk pages-index-history
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -86,13 +84,13 @@ jobs:
           python-version: "3.13"
 
       - name: Install source publication dependencies
-        run: python -m pip install --disable-pip-version-check -r requirements-public-alpha.txt -r requirements-tools.txt
+        run: make -f make/pages.mk pages-dependencies
 
       # Fail each worker before it starts costly preparation. Artifact validation
       # still checks the published page map after assembly.
       - &mirror-check
         name: Check mirrored catalog pages
-        run: python -m unittest tools.tests.test_site_languages.RepositoryParityTest.test_every_mirror_matches_its_english_page
+        run: make -f make/pages.mk pages-check-mirrors
 
       # These are native browser compiler inputs, not generated PDFs. Cached
       # bytes remain untrusted until the committed runtime manifest verifies
@@ -105,15 +103,14 @@ jobs:
           key: triptych-native-tex-v1-${{ hashFiles('src/common/native-tex-runtime.json') }}
 
       - name: Hydrate and verify native TeX runtime assets
-        run: python scripts/_native_tex_assets.py hydrate --fetch
+        run: make -f make/pages.mk pages-runtime
 
       # The descriptor's digest selects candidates cheaply. Browser preparation checks
       # current canonical sources and every selected file before publication.
       # A prefix match supplies candidate family entries only. The source gate
       # verifies current family identities and every byte before any consumer
       # reads them; a miss derives the exact products offline from sources.
-      - &browser-restore
-        name: Restore browser product candidates
+      - name: Restore browser product candidates
         id: browser-cache
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
@@ -124,26 +121,20 @@ jobs:
 
       # This optional public pack contains untrusted candidates, never authority.
       # Only explicit CI bootstrap may fetch it; ordinary builds remain offline.
-      - &browser-bootstrap
-        name: Bootstrap optional browser product candidates
+      - name: Bootstrap optional browser product candidates
         if: steps.browser-cache.outputs.cache-hit != 'true' || env.BROWSER_CACHE_BASELINE != ''
-        run: python scripts/_browser_cache_bootstrap.py --fetch
+        run: make -f make/pages.mk pages-bootstrap-products
 
       # Web readers are converted from canonical TeX at build time (the
       # `web-editions` product family). Install exactly the pinned official
       # converter so a cold family reproduces the committed bytes.
       - name: Install the pinned web-edition converter
-        run: |
-          set -euo pipefail
-          python scripts/_install_web_edition_pandoc.py --fetch --bin-dir "$RUNNER_TEMP/web-edition-toolchain"
-          printf '%s\n' "$RUNNER_TEMP/web-edition-toolchain" >> "$GITHUB_PATH"
+        run: make -f make/pages.mk pages-pandoc
 
       # The source runner's language suite can skip this case without Pandoc.
       # Require it here once the pinned binary is first on PATH.
       - name: Check Spanish notices with the pinned converter
-        run: |
-          test "$(command -v pandoc)" = "$RUNNER_TEMP/web-edition-toolchain/pandoc"
-          python -m unittest tools.tests.test_site_languages.WebEditionNoticeTest.test_pandoc_renders_the_spanish_notices
+        run: make -f make/pages.mk pages-check-notices
 
       # Only the checkout binds a figure's source, compiler, image, SVG size
       # and SHA-256. A restored file is just a candidate for those checks.
@@ -161,8 +152,7 @@ jobs:
       # verifies candidates again and double-compiles every remaining miss.
       - name: Bootstrap optional published web figure candidates
         if: steps.figure-cache.outputs.cache-hit == ''
-        run: |
-          timeout 15s python .github/scripts/bootstrap-web-figures.py .scratch/pages-web-figures || echo "Continuing with available figure candidates"
+        run: make -f make/pages.mk pages-bootstrap-figures
 
       # The writer and verifier authenticate separate source catalogs from
       # the print workers. The verifier prepares its canonical expectations
@@ -173,13 +163,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TRIPTYCH_BROWSER_PRUNE: ${{ (steps.browser-cache.outputs.cache-hit != 'true' || env.BROWSER_CACHE_BASELINE != '') && '1' || '' }}
           TRIPTYCH_WEB_FIGURE_CANDIDATES: .scratch/pages-web-figures
-        run: python .github/scripts/pages-native-reference.py --verify-site
+        run: make -f make/pages.mk pages-verify-site
 
       - name: Retain current web figures
         if: steps.figure-cache.outputs.cache-hit != 'true'
-        run: |
-          rm -rf -- .scratch/pages-web-figures
-          cp -R build/web-figures .scratch/pages-web-figures
+        run: make -f make/pages.mk pages-retain-figures
 
       - name: Save verified browser products
         if: steps.browser-cache.outputs.cache-hit != 'true'
@@ -190,16 +178,7 @@ jobs:
 
       - name: Check Pages artifact budget and identify print bundles
         id: print-site-key
-        run: |
-          set -euo pipefail
-          python .github/scripts/check-pages-artifact-budget.py build/public-alpha/site &
-          budget_pid=$!
-          status=0
-          key="$(python .github/scripts/verify-native-print.py site-key --site build/public-alpha/site --revision "$GITHUB_SHA")" || status=$?
-          wait "$budget_pid" || status=$?
-          (( status == 0 )) || exit "$status"
-          [[ "$key" =~ ^[0-9a-f]{64}$ ]] || exit 1
-          printf 'key=%s\n' "$key" >> "$GITHUB_OUTPUT"
+        run: make -f make/pages.mk -j2 pages-artifact
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
@@ -233,9 +212,7 @@ jobs:
       # Git's untracked cache avoids rescanning ~67,000 directories on status.
       - &source-history
         name: Index changed paths in Git history
-        run: |
-          git config core.untrackedCache true
-          git rev-parse HEAD | git commit-graph write --stdin-commits --changed-paths
+        run: make -f make/pages.mk pages-index-history
 
       - &source-python
         name: Set up Python
@@ -245,14 +222,14 @@ jobs:
 
       - &source-dependencies
         name: Install source preparation dependencies
-        run: python -m pip install --disable-pip-version-check -r requirements-public-alpha.txt -r requirements-tools.txt
+        run: make -f make/pages.mk pages-dependencies
       - *mirror-check
 
       - name: Run canonical source check
         run: make check-corpus-index
 
-  # This runner verifies its consumers' browser product families locally.
-  # Only the site builder needs the web-editions converter.
+  # This worker checks only canonical files. The site builder runs generated
+  # checks against its own prepared products, so each family has one producer.
   source-checks:
     name: Deployment source checks
     runs-on: ubuntu-latest
@@ -260,7 +237,6 @@ jobs:
     permissions:
       contents: read
     env:
-      TRIPTYCH_BROWSER_DATA_ROOT: build/browser-data
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - *source-checkout
@@ -268,12 +244,10 @@ jobs:
       - *source-python
       - *source-dependencies
       - *mirror-check
-      - *browser-restore
-      - *browser-bootstrap
+      - name: Check source revision
+        run: make -f make/pages.mk pages-check-revision
       - name: Run deployment source checks
-        run: |
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          make -j4 pages-source-checks
+        run: make -j4 pages-canonical-checks
 
   # Every admitted print edition (provider publications and companions, Bibles,
   # papal selections, reading-plan volumes) is typeset from the exact source
@@ -313,9 +287,7 @@ jobs:
       # Changed-path Bloom filters accelerate the edition revision queries, and
       # Git's untracked cache avoids rescanning ~67,000 directories on status.
       - name: Index changed paths in Git history
-        run: |
-          git config core.untrackedCache true
-          git rev-parse HEAD | git commit-graph write --stdin-commits --changed-paths
+        run: make -f make/pages.mk pages-index-history
 
       - name: Set up Python
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
@@ -326,25 +298,7 @@ jobs:
       - *mirror-check
 
       - name: Prepare and validate the source partition
-        run: |
-          set -euo pipefail
-          [[ "$TEXLIVE_IMAGE" =~ ^ghcr\.io/[a-z0-9._/-]+@sha256:[0-9a-f]{64}$ ]] || { echo 'TEXLIVE_IMAGE must name an immutable digest' >&2; exit 1; }
-          [[ "$ARCH_SNAPSHOT" =~ ^[0-9]{4}/[0-9]{2}/[0-9]{2}$ ]] || { echo 'ARCH_SNAPSHOT must name a daily archive' >&2; exit 1; }
-          # These gates read canonical sources. Their reference cannot be
-          # uploaded until they pass, even if the same job is retried.
-          (
-            case "$PRINT_SHARD" in
-              2/*) make check-proper-chronology-current ;;
-              3/*) make check-source-graph ;;
-            esac
-          ) &
-          gate_pid=$!
-          status=0
-          python tools/tpt native-print-compile prepare --shard "$PRINT_SHARD" --out "$PRINT_COMPILE_OUT" \
-            --publication-sources --export-reference "$RUNNER_TEMP/native-print-reference" --run-id "$GITHUB_RUN_ID" \
-            --run-attempt "$GITHUB_RUN_ATTEMPT" || status=$?
-          wait "$gate_pid" || status=$?
-          exit "$status"
+        run: make -j2 pages-prepare-print
 
       - name: Share the source-derived native partition with the site builder
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
@@ -358,24 +312,12 @@ jobs:
       # The service image's `toolchain` stage: the pinned TeX Live image plus
       # archive-pinned XeTeX and Latin Babel support, verified by its own font
       # and hyphenation probes. The anonymous base pull needs no token.
-      - name: Build the pinned print toolchain
-        run: |
-          docker build --target toolchain \
-            --build-arg "PRINT_BASE=$TEXLIVE_IMAGE" --build-arg "ARCH_SNAPSHOT=$ARCH_SNAPSHOT" \
-            --tag "triptych-print-compile:$GITHUB_RUN_ID" containers/native-print
-
-      - name: Compile every edition in the partition from its bundle alone
-        run: |
-          set -euo pipefail
-          docker run --rm --network none --user "$(id -u):$(id -g)" \
-            --volume "$GITHUB_WORKSPACE:$GITHUB_WORKSPACE" --workdir "$GITHUB_WORKSPACE" \
-            --tmpfs /tmp --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 \
-            "triptych-print-compile:$GITHUB_RUN_ID" \
-            python tools/tpt native-print-compile compile --out "$PRINT_COMPILE_OUT" --jobs "$(nproc)"
+      - name: Build the pinned toolchain and compile every edition in the partition
+        run: make -f make/pages.mk pages-print-compile
 
       - name: Show the print compile summary
         if: ${{ !cancelled() }}
-        run: cat "$PRINT_COMPILE_OUT/summary.json" || true
+        run: make -f make/pages.mk pages-print-summary
 
       - name: Upload print compile receipts
         if: ${{ !cancelled() }}
@@ -406,6 +348,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /make/pages.mk
             /.github/scripts/verify-native-print.py
             /scripts/_native_print_compile.py
 
@@ -418,7 +361,7 @@ jobs:
       - name: Match all compiled mounts to the verified artifact
         env:
           SITE_KEY: ${{ needs.build.outputs.print-site-key }}
-        run: python .github/scripts/verify-native-print.py join --receipts .scratch/print-shards --shards "$PAGES_PRINT_SHARDS" --revision "$GITHUB_SHA" --site-key "$SITE_KEY"
+        run: make -f make/pages.mk pages-verify-print
 
   # Publishing is this job's only act. Both gates must have passed the join,
   # and the compacted artifact budget has already been verified before upload.

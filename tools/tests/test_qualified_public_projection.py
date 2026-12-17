@@ -1,5 +1,6 @@
 """Qualified Proper publication exposes the carrier, never comparison proofs."""
 import copy
+from functools import partial
 from hashlib import sha256
 from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
@@ -54,6 +55,14 @@ class QualifiedPublicProjectionTests(unittest.TestCase):
 
     def test_actual_Common_Damasus_and_all_reference_wrappers_pass_public_gate(self):
         common = damasus = references = private_refusals = 0
+        # Run all the envelopes as one public scan, exactly as site assembly
+        # does. The authorities and rights index belong to this scan alone.
+        authorities = self.release._ConclusionSources()
+        validate = partial(
+            self.release._validate_liturgical_public_data, logical_relative=None,
+            quarantine_match=self.release._quarantine_matcher(self.release.postconciliar_quarantined_text_hashes()),
+            conclusions=authorities,
+        )
         with tempfile.TemporaryDirectory() as tmp, patch.object(self.release, "WEB_DATA_ROOT_RELATIVE", Path(tmp)):
             for key, original in self.payloads.items():
                 payload = copy.deepcopy(original)
@@ -75,7 +84,7 @@ class QualifiedPublicProjectionTests(unittest.TestCase):
                 if affected:
                     path.write_text(json.dumps(payload))
                     with self.assertRaisesRegex(self.release.ReleaseError, "protected source identity"):
-                        self.release.validate_liturgical_public_data(path)
+                        validate(path)
                     private_refusals += 1
                 before_bodies = [p.get("text") for p in payload["mass"]["propers"]]
                 before_English = [p.get("translations") for p in payload["mass"]["propers"]]
@@ -83,7 +92,8 @@ class QualifiedPublicProjectionTests(unittest.TestCase):
                 self.assertEqual([p.get("text") for p in projected["mass"]["propers"]], before_bodies)
                 self.assertEqual([p.get("translations") for p in projected["mass"]["propers"]], before_English)
                 path.write_text(json.dumps(projected))
-                self.release.validate_liturgical_public_data(path)
+                validate(path)
+        authorities.check_current()
         self.assertEqual((common, references, damasus, private_refusals), (18, 17, 1, 19))
 
     def test_public_envelope_retains_qualification_and_full_private_proof_is_unchanged(self):

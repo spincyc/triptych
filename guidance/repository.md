@@ -321,10 +321,28 @@ The normal lifecycle validates sources and builds the reader site:
 ```sh
 export TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data  # workspace cache
 make                       # source-only public site
-tools/document-schema check
 make check
-make public-site
+make release-check         # includes the site, Pages verification and size check
 ```
+
+Give each output one producing rule. Aliases and checks depend on that rule
+so parallel goals share its result. The root Makefile includes the sorted
+`make/*.mk` fragments before partitioning the deployment gates. A new
+canonical gate can append to `DEPLOYMENT_SOURCE_MEMBERS` in its own fragment.
+A gate that reads browser products also appends to
+`PAGES_GENERATED_SOURCE_GATES`. Use wildcards for independently added
+inputs inside their owner's directory. Keep admission, rights and toolchain
+pins explicit. Run `make check-build-graph` to exercise combined goals.
+
+Repository commands in Actions run as Make targets. Setup and sparse jobs
+can load their fragment directly with `make -f`. Actions controls runner
+credentials, artifact transfers, job dependencies and deployment. Updating
+tracked data remains explicit. For changed producers, run
+`make record-browser-products`, review `make check-release-bindings` and
+refresh the affected bindings with `make refresh-release-bindings`. Commit
+the reviewed inputs before `make refresh-corpus-index` so the Publications
+reader can resolve their history. Commit the generated index separately.
+No build grants publication approval.
 
 Each Pages worker with a full checkout checks mirrored catalog pages before
 expensive preparation. The build job prepares all browser products and runs
@@ -334,16 +352,15 @@ GitHub Pages authorization. Cache retention, artifact size checks, print
 bundle identification and upload follow successful verification.
 
 A dedicated worker checks the full corpus index. The deployment source
-worker runs `make -j4 pages-source-checks`. Its generated checks share a
-verified snapshot of calendar, ordinary, propers, rubrics, encyclicals and
-sources. Only the build job converts web editions. Two print workers check
+worker runs `make -j4 pages-canonical-checks`. Generated checks run with
+the protected writer on the build worker and share its verified browser
+products. Two print workers check
 chronology and the source graph before sharing their native source partitions.
 The writer and verifier independently retrieve every partition from the
 same Actions run. The final print receipt check waits for the verified build,
 all print workers and both source jobs. Locally, `make public-site`
-runs all source gates before building. The standalone command
-`tools/tpt public-alpha verify --deployment-target github-pages` derives
-its expected inputs from the checkout.
+runs all source gates before building. The standalone `make verify-pages`
+derives its expected inputs from the checkout.
 
 `make` and `make all` select the source-only site path. `make pdf` remains an
 explicit developer opt-in for a corpus PDF build; it is not a normal check or

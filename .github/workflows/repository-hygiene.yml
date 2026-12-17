@@ -32,26 +32,24 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      # The check reads the index, not file contents, so no blob but the two
-      # named below needs to arrive. Cone mode stays off on purpose: it is the
-      # mode that can collapse directories into the index as single entries,
-      # and the index is the thing being interrogated. If a tracked
-      # `.gitignore` is ever added outside these patterns the check exits 2
-      # rather than passing, and the fix is to name it here.
+      # The check reads the full index and every tracked ignore rule. Match
+      # nested ignore files as well so a new subtree needs no workflow edit.
+      # Non-cone mode keeps individual entries visible to git ls-files.
       - name: Check out the index and the ignore rules
         uses: actions/checkout@v7
         with:
           persist-credentials: false
           filter: blob:none
           sparse-checkout: |
-            /.gitignore
+            **/.gitignore
+            /make/workflows.mk
             /scripts/check_tracked_ignored_paths.py
           sparse-checkout-cone-mode: false
 
       # Stdlib only, so the runner's own interpreter is enough and no
       # setup-python step is warranted.
       - name: Refuse tracked paths the ignore rules exclude
-        run: python3 scripts/check_tracked_ignored_paths.py
+        run: make -f make/workflows.mk check-tracked-ignored-paths
 
   tracked-file-sizes:
     runs-on: ubuntu-latest
@@ -67,4 +65,4 @@ jobs:
       # Stdlib only; enforces the 45 MB hard ceiling on every tracked file
       # (zero exceptions) so oversized blobs never re-enter Git history.
       - name: Refuse oversized tracked files
-        run: python3 scripts/check_tracked_file_sizes.py
+        run: make -f make/workflows.mk check-tracked-file-sizes

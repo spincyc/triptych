@@ -288,11 +288,7 @@ ORDINARY_ABSENCE_LOCATION_RE = re.compile(r"^\$\.absences\[[0-9]+\]$")
 ORDINARY_LANGUAGE_ABSENCE_LOCATION_RE = re.compile(
     r"^\$\.language_absences\[[0-9]+\]$"
 )
-_PROTECTED_IDENTITY_PATTERNS: dict[str, re.Pattern[str] | None] = {}
-_PROTECTED_IDENTITY_MARKERS: dict[str, tuple[int, tuple[str, ...], frozenset[str] | None]] = {}
 _IDENTITY_TOKEN = re.compile(r"[a-z0-9._-]+")
-# Short enough that every identity has one, long enough to be rare in prose.
-MARKER_LENGTH = 8
 _POSTCONCILIAR_QUARANTINE_HASHES: dict[
     tuple, tuple[tuple[Path, ...], tuple, frozenset[str]]
 ] = {}
@@ -1223,19 +1219,13 @@ def web_edition_record(provider: str, output: str) -> dict:
         raise ReleaseError(f"no web edition for {provider}/{output}")
     row = rows[(provider, output)]
 
-    def derive():
-        record = load_json_file(held_browser_products().files[row["path"]], "web edition")
-        markdown = record.get("markdown") if isinstance(record, dict) else None
-        if (record.get("schema") != WEB_EDITION_SCHEMA or not isinstance(markdown, str)
-                or (record.get("provider"), record.get("output")) != (provider, output)
-                or hashlib.sha256(markdown.encode("utf-8")).hexdigest() != row["markdown_sha256"]):
-            raise ReleaseError(f"web edition does not match its index: {provider}/{output}")
-        return record
-    records = held_source_inventory("web-edition-records", dict)
-    key = (provider, output)
-    if key not in records:
-        records[key] = derive()
-    return records[key]
+    record = load_json_file(held_browser_products().files[row["path"]], "web edition")
+    markdown = record.get("markdown") if isinstance(record, dict) else None
+    if (not isinstance(markdown, str) or record.get("schema") != WEB_EDITION_SCHEMA
+            or (record.get("provider"), record.get("output")) != (provider, output)
+            or hashlib.sha256(markdown.encode("utf-8")).hexdigest() != row["markdown_sha256"]):
+        raise ReleaseError(f"web edition does not match its index: {provider}/{output}")
+    return record
 
 
 def web_edition_key(source_relative: str) -> tuple[str, str] | None:
@@ -1250,12 +1240,10 @@ def source_markdown(source_relative: str) -> str:
     """A page's Markdown: a web reader's from its verified product, else the file."""
     key = web_edition_key(source_relative)
     if key is not None:
-        # The writer may have prefetched this record. After consumption its
-        # verified product remains available, but no page needs its decoded
-        # text to stay resident throughout verification.
-        markdown = web_edition_record(*key)["markdown"]
-        held_source_inventory("web-edition-records", dict).pop(key, None)
-        return markdown
+        prepared = _prefetched_readers()
+        if prepared is not None and source_relative in prepared.sources:
+            return prepared.read(prepared.sources[source_relative])
+        return web_edition_record(*key)["markdown"]
     return (ROOT / source_relative).read_text(encoding="utf-8")
 
 
@@ -2641,182 +2629,81 @@ def is_unserved_browser_page(relative: str) -> bool:
     )
 
 
-def _trie_regex(strings: set[str]) -> str:
-    """Compile a prefix-factored alternation matching the exact same literal set."""
-    root_node: dict[str, dict] = {}
-    for value in strings:
-        node = root_node
-        for char in value:
-            node = node.setdefault(char, {})
-        node[""] = {}
+def protected_source_identity_markers() -> tuple[int, tuple[str, ...], frozenset[str], re.Pattern[str] | None]:
+    """Index restricted artifact IDs and editions with no public artifact.
 
-    def render(node: dict[str, dict]) -> str:
-        # Collapse linear prefix chains before branching so regex depth stays small.
-        prefix = []
-        while len(node) == 1 and "" not in node:
-            char, child = next(iter(node.items()))
-            prefix.append(re.escape(char))
-            node = child
-        has_end = "" in node
-        children = sorted((k, v) for k, v in node.items() if k != "")
-        if not children:
-            return "".join(prefix)
-        branches = [re.escape(k) + render(v) for k, v in children]
-        if len(branches) == 1:
-            tail = branches[0]
-            if has_end:
-                tail = f"(?:{tail})?"
-        else:
-            tail = "(?:" + "|".join(branches) + ")"
-            if has_end:
-                tail += "?"
-        return "".join(prefix) + tail
-
-    return render(root_node)
-
-
-def protected_source_identity_pattern() -> re.Pattern[str] | None:
-    """Compile identities ineligible for every public-alpha liturgy surface.
-
-    The manifest library, not a provider-name heuristic, decides which source
-    identities are protected. Source-study redistribution is deliberately not
-    enough: generic ``licensed`` material may be readable in the Sources
-    browser while remaining unauthorized for the downloadable liturgy JSON,
-    CLI and PDF surfaces assembled here. An edition id is protected only when
-    every one of its artifacts lacks public-liturgy rights; one restricted
-    capture must not poison a sibling public-domain artifact. Exact restricted
-    artifact ids are always protected. Cache per ``ROOT`` because tests repoint
-    the module at fixtures and a release process validates many structure files.
+    A manifest's public-liturgy rights control admission. Redistribution in
+    the Sources browser alone is insufficient. Keep only the facts needed
+    for this decision as each manifest is parsed.
     """
-    cache_key = str(ROOT.resolve())
-    if cache_key in _PROTECTED_IDENTITY_PATTERNS:
-        return _PROTECTED_IDENTITY_PATTERNS[cache_key]
-    works = ROOT / "src/sources/works"
-    records: list[dict] = []
-    if works.is_dir():
-        def scan_subtree(start_dir: str) -> list[dict]:
-            found: list[dict] = []
-            stack = [start_dir]
-            while stack:
-                current = stack.pop()
-                with os.scandir(current) as listing:
-                    for entry in listing:
-                        if entry.is_dir(follow_symlinks=False):
-                            stack.append(entry.path)
-                        elif entry.name == "artifact.toml":
-                            path = Path(entry.path)
-                            try:
-                                record = tomllib.loads(path.read_text(encoding="utf-8"))
-                            except (OSError, UnicodeError, tomllib.TOMLDecodeError) as exc:
-                                label = path.relative_to(ROOT).as_posix()
-                                raise ReleaseError(f"cannot read source artifact manifest {label}: {exc}") from exc
-                            if not isinstance(record, dict):
-                                label = path.relative_to(ROOT).as_posix()
-                                raise ReleaseError(f"source artifact manifest {label} is not a table")
-                            for field in ("id", "edition_id", "rights_status"):
-                                if not isinstance(record.get(field), str) or not record[field]:
-                                    label = path.relative_to(ROOT).as_posix()
-                                    raise ReleaseError(
-                                        f"source artifact manifest {label} has no nonempty {field}"
-                                    )
-                            found.append(record)
-            return found
+    def rights(path: Path) -> tuple[str, str, bool]:
+        try:
+            record = tomllib.loads(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeError, tomllib.TOMLDecodeError) as exc:
+            label = path.relative_to(ROOT).as_posix()
+            raise ReleaseError(f"cannot read source artifact manifest {label}: {exc}") from exc
+        if not isinstance(record, dict):
+            raise ReleaseError(f"source artifact manifest {path.relative_to(ROOT)} is not a table")
+        for field in ("id", "edition_id", "rights_status"):
+            if not isinstance(record.get(field), str) or not record[field]:
+                raise ReleaseError(f"source artifact manifest {path.relative_to(ROOT)} has no nonempty {field}")
+        return record["id"], record["edition_id"], record["rights_status"] in PUBLIC_LITURGICAL_TEXT_RIGHTS
 
-        top_dirs: list[str] = []
-        top_files: list[Path] = []
+    def scan_subtree(start_dir: str):
+        found = []
+        stack = [start_dir]
+        while stack:
+            with os.scandir(stack.pop()) as listing:
+                for entry in listing:
+                    if entry.is_dir(follow_symlinks=False):
+                        stack.append(entry.path)
+                    elif entry.name == "artifact.toml":
+                        found.append(rights(Path(entry.path)))
+        return found
+
+    protected = set()
+    public_editions = set()
+    restricted_editions = set()
+
+    def include(records):
+        for artifact, edition, public in records:
+            if public:
+                public_editions.add(edition)
+            else:
+                protected.add(artifact)
+                restricted_editions.add(edition)
+
+    works = ROOT / "src/sources/works"
+    if works.is_dir():
+        top_dirs = []
         with os.scandir(works) as listing:
             for entry in listing:
                 if entry.is_dir(follow_symlinks=False):
                     top_dirs.append(entry.path)
                 elif entry.name == "artifact.toml":
-                    top_files.append(Path(entry.path))
+                    include([rights(Path(entry.path))])
         top_dirs.sort()
-        for path in sorted(top_files):
-            try:
-                record = tomllib.loads(path.read_text(encoding="utf-8"))
-            except (OSError, UnicodeError, tomllib.TOMLDecodeError) as exc:
-                label = path.relative_to(ROOT).as_posix()
-                raise ReleaseError(f"cannot read source artifact manifest {label}: {exc}") from exc
-            if not isinstance(record, dict):
-                label = path.relative_to(ROOT).as_posix()
-                raise ReleaseError(f"source artifact manifest {label} is not a table")
-            for field in ("id", "edition_id", "rights_status"):
-                if not isinstance(record.get(field), str) or not record[field]:
-                    label = path.relative_to(ROOT).as_posix()
-                    raise ReleaseError(f"source artifact manifest {label} has no nonempty {field}")
-            records.append(record)
         workers = min(8, getattr(os, "process_cpu_count", os.cpu_count)() or 4)
         if workers > 1 and len(top_dirs) >= 8:
-            from concurrent.futures import ThreadPoolExecutor
             with ThreadPoolExecutor(max_workers=workers) as pool:
                 for batch in pool.map(scan_subtree, top_dirs):
-                    records.extend(batch)
+                    include(batch)
         else:
             for directory in top_dirs:
-                records.extend(scan_subtree(directory))
+                include(scan_subtree(directory))
 
-    protected = {
-        record["id"]
-        for record in records
-        if record.get("rights_status") not in PUBLIC_LITURGICAL_TEXT_RIGHTS
-    }
-    by_edition: dict[str, list[dict]] = defaultdict(list)
-    for record in records:
-        by_edition[record["edition_id"]].append(record)
-    protected.update(
-        edition_id
-        for edition_id, artifacts in by_edition.items()
-        if artifacts
-        and all(
-            artifact.get("rights_status") not in PUBLIC_LITURGICAL_TEXT_RIGHTS
-            for artifact in artifacts
-        )
-    )
-    pattern = (
-        re.compile(r"(?<![a-z0-9._-])(?:" + _trie_regex(protected) + r")(?![a-z0-9._-])")
-        if protected
-        else None
-    )
-    _PROTECTED_IDENTITY_PATTERNS[cache_key] = pattern
-    _PROTECTED_IDENTITY_MARKERS[cache_key] = (
-        (
-            min(len(identity) for identity in protected),
-            markers_for(protected),
-            frozenset(protected) if all(_IDENTITY_TOKEN.fullmatch(identity) for identity in protected) else None,
-        )
-        if protected
-        else (0, (), frozenset())
-    )
-    return pattern
-
-
-def protected_source_identity_markers() -> tuple[int, tuple[str, ...], frozenset[str] | None]:
-    """A sound, cheap pre-filter for the pattern above: (minimum, markers).
-
-    Searching the pattern is the most expensive thing `prepare` does --- 132 KB
-    of alternation over 1,146 identities, against every string in every
-    structure file. Both parts of this decide only where a match is
-    *impossible*, so neither can hide a match:
-
-    * `minimum` is the shortest identity. Every alternative in the pattern is a
-      `re.escape`d literal, so a string shorter than that cannot contain one.
-    * `markers` are the distinct leading `MARKER_LENGTH` characters of the
-      identities. If a string contains identity `I`, it contains `I[:n]`, so a
-      string containing no marker contains no identity. Today the 1,146
-      identities yield exactly two markers, `artifact` and `edition.`, and two
-      C-level substring checks cost a fraction of one 132 KB regex search.
-
-    The markers are DERIVED from the identities every time, never written down
-    here. That is the whole safety of it: an identity in some new shape extends
-    the marker set by itself, where a hardcoded `("artifact.", "edition.")`
-    would silently stop matching it and the gate would pass what it cannot see.
-    A positive result still comes from the pattern; these only skip strings the
-    pattern could not have matched.
-    """
-    cache_key = str(ROOT.resolve())
-    if cache_key not in _PROTECTED_IDENTITY_MARKERS:
-        protected_source_identity_pattern()
-    return _PROTECTED_IDENTITY_MARKERS.get(cache_key, (0, (), frozenset()))
+    protected.update(restricted_editions - public_editions)
+    # Every literal contributes its own leading marker. A missing marker
+    # can only rule out a match. With the same alphabet for both boundaries,
+    # a token ID can only match a whole token. Reserve the escaped regex for
+    # unusual IDs, so adding one never compiles the entire source library.
+    unusual = {identity for identity in protected if not _IDENTITY_TOKEN.fullmatch(identity)}
+    pattern = None
+    if unusual:
+        literals = "|".join(re.escape(value) for value in sorted(unusual, reverse=True))
+        pattern = re.compile(r"(?<![a-z0-9._-])(?:" + literals + r")(?![a-z0-9._-])")
+    return (min(map(len, protected), default=0), markers_for(protected),
+            frozenset(protected - unusual), pattern)
 
 
 def _quarantine_canonical(value: object) -> str:
@@ -3261,6 +3148,10 @@ class _ConclusionSources:
         self.owner_model = None
         self.calendars = {}
 
+    @cached_property
+    def protected_identities(self):
+        return protected_source_identity_markers()
+
     def authority_rows(self):
         import _oration_endings
         if self.rows is None:
@@ -3350,8 +3241,9 @@ def _validate_liturgical_public_data(
     from _gzip_packs import gunzip_bytes
     try:
         raw = path.read_bytes()
-        text = gunzip_bytes(raw).decode("utf-8")
-        payload = json.loads(text)
+        source_hash = hashlib.sha256(raw).hexdigest()
+        payload = json.loads(gunzip_bytes(raw).decode("utf-8"))
+        del raw
     except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
         raise ReleaseError(f"cannot read liturgical structure {label}: {exc}") from exc
     reader_metadata = parts[:3] == ("structure", "propers", "reader")
@@ -3363,7 +3255,7 @@ def _validate_liturgical_public_data(
         and parts[:3] in {("structure", "propers", "mass"), ("structure", "propers", "mass-packs")}
         and parts[3] == "postconciliar"
     )
-    if reader_metadata and (len(parts) != 4 or proper_reader_binding != hashlib.sha256(raw).hexdigest()):
+    if reader_metadata and (len(parts) != 4 or proper_reader_binding != source_hash):
         raise ReleaseError(f"{label}: reader metadata requires an exact validated source join")
     if parts[:3] == ("structure", "propers", "search"):
         if len(parts) != 4:
@@ -3593,6 +3485,10 @@ def _validate_liturgical_public_data(
                         raise ReleaseError(f"{label} {_address(trail)}: {error}") from error
                 visit_execution(item, trail + (key,), mass_key, active_calendar)
     visit_execution(payload)
+    # The recursive walkers close over themselves. Break their cycles as
+    # soon as each finishes so a scan never queues decoded packs (or their
+    # source tables) for a later cyclic garbage collection.
+    del visit_execution
     if (isinstance(payload, dict) and payload.get("schema") == "triptych-propers-structure/v1"
             and payload.get("calendar") == "postconciliar"
             and postconciliar_monolith):
@@ -3613,20 +3509,18 @@ def _validate_liturgical_public_data(
         if payload["execution_source_coverage"] != expected_execution_coverage:
             raise ReleaseError(f"{label}: execution source coverage disagrees with the separate source domain")
     visit_quarantined(payload)
+    del visit_quarantined
     if (
         len(parts) < 3
         or parts[0] != "structure"
         or parts[1] not in LITURGICAL_RIGHTS_STRUCTURE_KINDS
     ):
-        return hashlib.sha256(raw).hexdigest()
+        return source_hash
     try:
         bibliography = conclusions.bibliography.metadata(parts, payload)
     except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
         raise ReleaseError(f"{label}: invalid Missal consultation metadata: {exc}") from exc
-    protected_identity = protected_source_identity_pattern()
-    protected_minimum, protected_markers, protected_ids = (
-        protected_source_identity_markers()
-    )
+    protected_minimum, protected_markers, protected_ids, unusual = conclusions.protected_identities
     # The regex uses the same characters for both boundaries. If every
     # protected ID consists of them, a match must occupy one whole token.
     # Unusual IDs retain the original escaped regex and boundary semantics.
@@ -3640,17 +3534,16 @@ def _validate_liturgical_public_data(
             # shortest identity, or holding no identity's leading characters.
             # See protected_source_identity_markers.
             searchable = (
-                protected_identity is not None
+                protected_markers
                 and len(value) >= protected_minimum
                 and any(marker in value for marker in protected_markers)
             )
             if searchable:
-                if protected_ids is None:
-                    match = protected_identity.search(value)
+                identity = next((token for token in _IDENTITY_TOKEN.findall(value)
+                                 if token in protected_ids), None)
+                if identity is None and unusual is not None:
+                    match = unusual.search(value)
                     identity = match.group() if match else None
-                else:
-                    identity = next((token for token in _IDENTITY_TOKEN.findall(value)
-                                     if token in protected_ids), None)
             else:
                 identity = None
             if identity is not None:
@@ -3870,7 +3763,8 @@ def _validate_liturgical_public_data(
             visit(item, f"{location}.{key}")
 
     visit(payload)
-    return hashlib.sha256(raw).hexdigest()
+    del visit
+    return source_hash
 
 
 def valid_proper_listing(value: object) -> bool:
@@ -4041,22 +3935,30 @@ def validate_propers_read_payload_sources(
 
     from _gzip_packs import bucket_name, gunzip_bytes
 
-    def read(path: Path) -> tuple[object, bytes, bytes]:
+    def read(path: Path, *, source_generation=False) -> tuple[object, str]:
         if path.is_symlink() or not path.is_file():
             fail(f"missing or unsafe file {path.relative_to(data_root)}")
         try:
             raw = path.read_bytes()
             relative = path.relative_to(data_root).as_posix()
+            digest = hashlib.sha256(raw).hexdigest()
             if (validated_sources is not None
                     and PurePosixPath(relative).parts[:3] != ("structure", "propers", "reader")
-                    and validated_sources.get(relative) != hashlib.sha256(raw).hexdigest()):
+                    and validated_sources.get(relative) != digest):
                 fail(f"source bytes lack current public validation: {relative}")
+            # Admission binds the transport. Only the monolith's generation
+            # binds the decompressed bytes. Retain the digest in either case.
             plain = gunzip_bytes(raw)
-            return json.loads(plain.decode("utf-8")), raw, plain
+            del raw
+            if source_generation:
+                digest = hashlib.sha256(plain).hexdigest()
+            text = plain.decode("utf-8")
+            del plain
+            return json.loads(text), digest
         except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
             fail(f"invalid JSON at {path.relative_to(data_root)}: {exc}")
 
-    index, _, _ = read(index_path)
+    index, _ = read(index_path)
     if (not isinstance(index, dict) or set(index) != {"default", "missals"}
             or not isinstance(index["missals"], list)):
         fail("index must contain only default and missals")
@@ -4141,7 +4043,7 @@ def _validate_proper_read_calendar(
     }.get(calendar, set()) | {"edition_qualification"}
     monolith_relative = row.get("structure_file") or f"structure/propers/{calendar}.json"
     monolith_path = data_root / monolith_relative
-    monolith, _, monolith_plain = read(monolith_path)
+    monolith, source_sha256 = read(monolith_path, source_generation=True)
     # Source-owned appointment facts are optional generator output. The exact
     # catalog structure comparison below binds their complete value; this
     # transport gate does not redefine or evaluate the source fact contract.
@@ -4156,7 +4058,6 @@ def _validate_proper_read_calendar(
             or monolith.get("schema") != "triptych-propers-structure/v1"
             or not isinstance(monolith.get("masses"), list)):
         fail(f"{monolith_path.relative_to(data_root)}: structure has an invalid schema or Mass list")
-    source_sha256 = hashlib.sha256(monolith_plain).hexdigest()
     generation = source_sha256
     reader_proofs = {}
     if "reader_index" in row or "reader_file" in row:
@@ -4167,7 +4068,7 @@ def _validate_proper_read_calendar(
         if row.get("reader_index") is not True or row.get("reader_file") != allowed_reader:
             fail("reader paths must name the fixed calendar reader index")
         reader_relative = allowed_reader
-        reader, reader_raw, _ = read(data_root / reader_relative)
+        reader, reader_digest = read(data_root / reader_relative)
         expected_reader = dict(monolith, reader_index=True,
                                source_sha256=source_sha256, masses=[])
         if packed_mode:
@@ -4189,8 +4090,9 @@ def _validate_proper_read_calendar(
                                                 separators=(",", ":"), allow_nan=False) + "\n").encode("utf-8")).hexdigest()
         if reader != dict(expected_reader, generation=generation):
             fail("reader index differs from the exact public source projection or generation")
-        reader_proofs[reader_relative] = hashlib.sha256(reader_raw).hexdigest()
-    catalog, _, _ = read(data_root / catalog_relative)
+        reader_proofs[reader_relative] = reader_digest
+        del reader, expected_reader
+    catalog, _ = read(data_root / catalog_relative)
     if not isinstance(catalog, dict) or set(catalog) != {
         "schema", "calendar", "generation", "structure", "masses",
     }:
@@ -4225,7 +4127,7 @@ def _validate_proper_read_calendar(
     if rubric_path.parent.is_symlink():
         fail("symlink in inseparable-oration rubric source")
     if rubric_path.exists() or rubric_path.is_symlink():
-        rubrics, _, _ = read(rubric_path)
+        rubrics, _ = read(rubric_path)
         if not isinstance(rubrics, dict) or rubrics.get("calendar") != calendar:
             fail("inseparable-oration rubric source has an invalid calendar")
         commemoration = rubrics.get("commemoration") or {}
@@ -4263,8 +4165,20 @@ def _validate_proper_read_calendar(
     if not isinstance(descriptors, list) or len(descriptors) != len(masses):
         fail("catalog Mass descriptors do not cover the public source")
     expected_paths = {catalog_relative, *reader_proofs}
-    loaded_packs: dict[str, dict] = {}
-    seen_pack_keys: dict[str, set[str]] = {}
+    def check_envelope(key, mass, envelope):
+        if not isinstance(envelope, dict) or set(envelope) != {
+            "schema", "calendar", "generation", "mass",
+        }:
+            fail(f"Mass {key} envelope has unexpected fields")
+        if (envelope["schema"] != "triptych-propers-read-mass/v1"
+                or envelope["calendar"] != calendar
+                or envelope["generation"] != generation
+                or envelope["mass"] != mass):
+            fail(f"Mass {key} envelope differs from its public source")
+
+    # Group references to the monolith by bucket. The duplicate Mass bodies
+    # in a pack live only until its final envelope has been checked.
+    pack_members = defaultdict(dict)
     seen_keys = set()
     for ordinal, (mass, descriptor) in enumerate(zip(masses, descriptors)):
         common_mass_fields = {
@@ -4323,32 +4237,22 @@ def _validate_proper_read_calendar(
             bucket = bucket_name(key, packed_mass_descriptor["buckets"])
             pack_relative = f"{packed_mass_descriptor['prefix']}{bucket}{packed_mass_descriptor['suffix']}"
             expected_paths.add(pack_relative)
-            pack = loaded_packs.get(pack_relative)
-            if pack is None:
-                pack, _, _ = read(data_root / pack_relative)
-                if not isinstance(pack, dict):
-                    fail(f"Mass pack {pack_relative} must be a JSON object")
-                loaded_packs[pack_relative] = pack
-                seen_pack_keys[pack_relative] = set()
-            seen_pack_keys[pack_relative].add(key)
-            envelope = pack.get(key)
+            pack_members[pack_relative][key] = mass
         else:
             relative = f"{mass_prefix}{key}.json"
             expected_paths.add(relative)
-            envelope, _, _ = read(data_root / relative)
-        if not isinstance(envelope, dict) or set(envelope) != {
-            "schema", "calendar", "generation", "mass",
-        }:
-            fail(f"Mass {key} envelope has unexpected fields")
-        if (envelope["schema"] != "triptych-propers-read-mass/v1"
-                or envelope["calendar"] != calendar
-                or envelope["generation"] != generation
-                or envelope["mass"] != mass):
-            fail(f"Mass {key} envelope differs from its public source")
-    for pack_relative, pack in loaded_packs.items():
-        extra_keys = set(pack) - seen_pack_keys[pack_relative]
+            envelope, _ = read(data_root / relative)
+            check_envelope(key, mass, envelope)
+    for pack_relative, members in pack_members.items():
+        pack, _ = read(data_root / pack_relative)
+        if not isinstance(pack, dict):
+            fail(f"Mass pack {pack_relative} must be a JSON object")
+        for key, mass in members.items():
+            check_envelope(key, mass, pack.get(key))
+        extra_keys = pack.keys() - members.keys()
         if extra_keys:
             fail(f"Mass pack {pack_relative} carries extra Masses: {sorted(extra_keys)!r}")
+        del pack
     return expected_paths, reader_proofs
 
 
@@ -4788,6 +4692,7 @@ def site_source_paths(manifest: dict | None = None) -> set[str]:
     reader_markdown = set(included_document_pages(set(included))) if web_edition_products() is None else set()
     return (
         set(SITE_SOURCE_PATHS)
+        | {path.relative_to(ROOT).as_posix() for path in (ROOT / "make").glob("*.mk")}
         | {path.relative_to(ROOT).as_posix() for path in site_font_files().values()}
         | reader_markdown
         | pictorial_gallery_source_paths()
@@ -7142,28 +7047,63 @@ def reject_internal_reader_labels(source_relative: str, rendered_html: str) -> N
                 )
 
 
+class _ReaderSpool:
+    """One writer's anonymous scratch file, closed with its verified products.
+
+    During source preparation the writer can convert hundreds of Markdown
+    editions before it can route a single page. Keep only their offsets and
+    hashes resident. The verifier opens its own fresh products.
+    """
+
+    def __init__(self, stack: ExitStack):
+        self.file = stack.enter_context(tempfile.TemporaryFile())
+        self.sources = {}
+        self.rendered = {}
+
+    def write(self, text: str) -> tuple[int, int, bytes]:
+        data = text.encode("utf-8")
+        offset = self.file.tell()
+        self.file.write(data)
+        return offset, len(data), hashlib.sha256(data).digest()
+
+    def read(self, entry: tuple[int, int, bytes]) -> str:
+        offset, length, digest = entry
+        self.file.seek(offset)
+        data = self.file.read(length)
+        if hashlib.sha256(data).digest() != digest:
+            raise ReleaseError("prefetched reader bytes changed before assembly")
+        return data.decode("utf-8")
+
+
+def _prefetched_readers() -> _ReaderSpool | None:
+    if _HELD_SOURCE_INVENTORIES:
+        return _HELD_SOURCE_INVENTORIES[-1].get((str(ROOT.resolve()), "prepared-reader-markdown"))
+    return None
+
+
 def prefetch_reader_markdown() -> None:
     """Convert checked reader Markdown while the Pages writer awaits native source."""
     from _native_print import admitted_documents
     rows = web_edition_products()
-    if rows is None or not _HELD_SOURCE_INVENTORIES:
+    if rows is None or not _HELD_SOURCE_INVENTORIES or _prefetched_readers() is not None:
         return
     admitted = admitted_documents(ROOT)
     included = {key for key in rows if "publication:" + "/".join(key) in admitted}
-    prepared = {}
+    prepared = _ReaderSpool(_HELD_SOURCE_INVENTORIES[-1]["exit-stack"])
     for key in sorted(included):
         markdown = web_edition_record(*key)["markdown"]
+        source = "web/" + "/".join(key) + ".md"
+        prepared.sources[source] = prepared.write(markdown)
         # Relative Markdown links require current page/print routes. Leave
         # those editions on the ordinary renderer once the routes are ready.
         targets = (match.group(2).lstrip() for match in MARKDOWN_LINK_RE.finditer(markdown))
         if any(not (target.startswith(("#", "//")) or EXTERNAL_RE.match(target)) for target in targets):
             continue
-        source = "web/" + "/".join(key) + ".md"
         rewritten = rewrite_links(source, publication_reader_path(*key), markdown, included)
         try:
-            prepared[source] = (
+            prepared.rendered[source] = (
                 hashlib.sha256(rewritten.encode("utf-8")).digest(),
-                render_markdown(rewritten, ROOT).encode("utf-8"),
+                prepared.write(render_markdown(rewritten, ROOT)),
             )
         except MarkdownRenderError as exc:
             raise ReleaseError(str(exc)) from exc
@@ -7173,12 +7113,12 @@ def prefetch_reader_markdown() -> None:
 def _page_markdown_html(source_relative: str, markdown_text: str) -> str:
     # Only the pinned Markdown conversion is reusable. Current route links,
     # figure expansion, table semantics and the native reader shell run normally.
-    if source_relative.startswith("web/") and _HELD_SOURCE_INVENTORIES:
-        prepared = _HELD_SOURCE_INVENTORIES[-1].get((str(ROOT.resolve()), "prepared-reader-markdown"))
-        item = prepared.pop(source_relative, None) if prepared else None
+    if source_relative.startswith("web/"):
+        prepared = _prefetched_readers()
+        item = prepared.rendered.get(source_relative) if prepared is not None else None
         if item is not None and item[0] == hashlib.sha256(markdown_text.encode("utf-8")).digest():
             require_locked_markdown_dependency()
-            return item[1].decode("utf-8")
+            return prepared.read(item[1])
     return render_markdown(page_body_markdown(source_relative, markdown_text), ROOT)
 
 

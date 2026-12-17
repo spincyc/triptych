@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import importlib.machinery
 import importlib.util
+import io
 import json
 import os
 import shutil
@@ -469,13 +470,33 @@ class SourceLibraryTests(unittest.TestCase):
             self.assertEqual(SOURCE_LIBRARY.source_fingerprint(cold, PASSAGE_ID),
                              SOURCE_LIBRARY.source_fingerprint(warm, PASSAGE_ID))
 
-            row["data"]["transcription_segments"][0]["text"] += " changed"
-            entry.write_text(json.dumps(held))
+            segment = row["data"]["transcription_segments"][0]
+            original = json.dumps(segment["text"])
+            segment["text"] += " changed"
+            entry.write_text(entry.read_text().replace(original, json.dumps(segment["text"])))
+            self.assertEqual(held, json.loads(entry.read_text()))
             self.assertEqual(cold, SOURCE_LIBRARY.load_library(self.root))
             self.assertNotEqual(held, json.loads(entry.read_text()))
             del row["joined_text_sha256"]
             with self.assertRaises(ValueError):
                 SOURCE_LIBRARY._library_from_json(held)
+
+    def test_cache_stream_refuses_missing_duplicate_and_truncated_records(self) -> None:
+        self.add_valid_vertical_fixture()
+        library = SOURCE_LIBRARY.load_library(self.root)
+        stream = io.StringIO()
+        SOURCE_LIBRARY._write_library_cache(stream, library)
+        lines = stream.getvalue().encode().splitlines(keepends=True)
+        self.assertEqual(len(library.records) + 3, len(lines))
+        self.assertEqual(library, SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(lines))))
+        for damage, damaged in {
+            "missing": lines[:2] + lines[3:],
+            "duplicate": lines[:3] + lines[2:],
+            "truncated": lines[:-2],
+            "missing comma": lines[:2] + [lines[2][1:]] + lines[3:],
+        }.items():
+            with self.subTest(damage=damage), self.assertRaises(ValueError):
+                SOURCE_LIBRARY._read_library_cache(io.BytesIO(b"".join(damaged)))
 
     def test_only_exact_long_joins_are_compacted(self) -> None:
         parts = ["Æternum " * 10, "λόγος" * 8]
@@ -520,7 +541,7 @@ class SourceLibraryTests(unittest.TestCase):
             entry = SOURCE_LIBRARY._library_cache_entry(self.root, True)
             cached = json.loads(entry.read_text())
             cached["errors"] = ["A prior validator rejected an inventory envelope."]
-            entry.write_text(json.dumps(cached))
+            entry.write_text(entry.read_text().replace('"errors":[]', '"errors":' + json.dumps(cached["errors"])))
             self.assertEqual(cached["errors"], SOURCE_LIBRARY.load_library(self.root).errors)
             with patch.object(SOURCE_LIBRARY, "LIBRARY_CACHE_VERSION", "new-ownership"):
                 self.assertNotEqual(entry, SOURCE_LIBRARY._library_cache_entry(self.root, True))

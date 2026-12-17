@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import builtins
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 import copy
 import fcntl
@@ -450,10 +451,12 @@ def _save_dir_cache(root: Path, entries: dict, untracked_bytes: bytes, started_n
 
 def _parse_staged(staged: bytes) -> dict:
     entries = {}
-    for item in staged.split(b'\0'):
-        if not item:
-            continue
-        header, raw_path = item.split(b'\t', 1)
+    # Avoid a second full list of raw paths alongside the parsed inventory.
+    offset = 0
+    while offset < len(staged):
+        end = staged.index(b'\0', offset)
+        header, raw_path = staged[offset:end].split(b'\t', 1)
+        offset = end + 1
         path = raw_path.decode('utf-8')
         if not _covered(path):
             continue
@@ -461,7 +464,7 @@ def _parse_staged(staged: bytes) -> dict:
         mode, oid, stage = header.decode('ascii').split()
         if stage != '0' or mode not in ('100644', '100755'):
             raise CorpusIndexError(f'unmerged or non-regular corpus input: {path}')
-        entries[path] = (mode, oid)
+        entries[path] = (sys.intern(mode), oid)
     return entries
 
 
@@ -473,6 +476,7 @@ def _git_state(root):
         staged, changed = _git_together(
             root, ('ls-files', '--stage', '-z'), ('ls-files', '--modified', '--deleted', '-z'))
         entries = _parse_staged(staged)
+        del staged
         untracked = None
         if len(entries) >= _DIR_CACHE_MIN_ENTRIES:
             untracked = _untracked_via_dir_cache(Path(root), entries)
@@ -487,6 +491,7 @@ def _git_state(root):
             root, ('ls-files', '--stage', '-z'), ('ls-files', '--modified', '--deleted', '-z'),
             ('ls-files', '--others', '--exclude-standard', '-z'))
         entries = _parse_staged(staged)
+        del staged
         if len(entries) >= _DIR_CACHE_MIN_ENTRIES:
             _save_dir_cache(Path(root), entries, untracked, started_ns)
     dirty = set()
@@ -504,27 +509,23 @@ def _git_state(root):
 
 def _blob(data, oid_length=40):
     algorithm = hashlib.sha256 if oid_length == 64 else hashlib.sha1
-    return algorithm(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest()
+    digest = algorithm(b'blob ' + str(len(data)).encode() + b'\0')
+    digest.update(data)
+    return digest.hexdigest()
+
+
+def _bind_path(digest, path, mode, oid):
+    digest.update(f'{mode} {oid}\t{path}\0'.encode())
 
 
 def _binding(entries):
     digest = hashlib.sha256()
-    for path, (mode, oid) in sorted(entries.items()):
-        digest.update(f'{mode} {oid}\t{path}\0'.encode())
+    for path in sorted(entries):
+        _bind_path(digest, path, *entries[path])
     return digest.hexdigest()
 
 
-def _membership(paths, records):
-    """Discovery identity: paths and source graph joins, excluding body hashes."""
-    digest = hashlib.sha256(b'triptych-corpus-membership/v1\0')
-    for path in sorted(paths):
-        digest.update(_json(['path', path]))
-    for identifier, record in sorted(records.items()):
-        digest.update(_json(['record', *record]))
-    return digest.hexdigest()
-
-
-def _current_state(root):
+def _current_state(root, *, derive=False, prior=None):
     entries, dirty = _git_state(root)
     changed = {}
     oid_length = len(next(iter(entries.values()))[1]) if entries else 40
@@ -536,8 +537,19 @@ def _current_state(root):
                 entries.pop(path)
                 continue
             raise
-        entries[path] = (mode, _blob(data, oid_length))
-        changed[path] = data
+        oid = _blob(data, oid_length)
+        entries[path] = (mode, oid)
+        if derive:
+            # Keep only the derived row(s), never a checkout's worth of dirty
+            # file bodies. Parse the exact bytes used for both hashes.
+            row = [path, _sha(data), len(data), mode, oid]
+            if prior is not None:
+                try:
+                    if prior._file_row(path) == row:
+                        continue
+                except KeyError:
+                    pass
+            changed[path] = (row, _source_record(path, data))
     return entries, changed
 
 
@@ -561,6 +573,9 @@ class CorpusIndex:
     def __init__(self, root, *, _bind=True, _snapshot=None):
         self.root = Path(root).absolute()
         self._snapshot = _snapshot
+        # Refresh-only overrides name the hashes/sizes just produced and
+        # deletions. The final scan derives Git identities from disk.
+        self._reader_updates = {}
         raw = _snapshot['index.json'] if _snapshot is not None else _safe_read(self.root, INDEX + '/index.json', ROOT_LIMIT)[0]
         try:
             self.manifest = json.loads(raw)
@@ -622,6 +637,11 @@ class CorpusIndex:
 
     def _file_row(self, relative):
         relative = _relative(os.fspath(relative))
+        if relative in self._reader_updates:
+            row = self._reader_updates[relative]
+            if row is None:
+                raise KeyError(relative)
+            return row
         names = self._groups.get(_group(relative))
         if not names:
             raise KeyError(relative)
@@ -696,6 +716,11 @@ class CorpusIndex:
             for name in names:
                 selected.extend(path for path in self._shard(name)
                                 if path.startswith(prefix) and (suffix is None or path.endswith(suffix)))
+        if self._reader_updates:
+            selected = [path for path in selected if path not in self._reader_updates]
+            selected.extend(path for path, row in self._reader_updates.items()
+                            if row is not None and path.startswith(prefix)
+                            and (suffix is None or path.endswith(suffix)))
         return tuple(sorted(selected))
 
     def _record_row(self, identifier):
@@ -933,6 +958,24 @@ def _safe_read_at(directory: int, leaf: str, relative: str):
         raise CorpusIndexError(f'missing or unsafe corpus input {relative}: {error.strerror}') from error
 
 
+def _source_record(path, data):
+    if not _SOURCE_PATH.fullmatch(path):
+        return None
+    try:
+        value = tomllib.loads(data.decode('utf-8'))
+    except (ValueError, UnicodeError) as error:
+        raise CorpusIndexError(f'invalid source record: {path}') from error
+    identifier, kind = value.get('id'), value.get('record_type')
+    if kind not in KINDS or not isinstance(identifier, str) or not identifier.startswith(kind + '.'):
+        raise CorpusIndexError(f'invalid canonical record identity: {path}')
+    return [identifier, kind, path, _dependencies(value)]
+
+
+def _derive_rows(path, data, mode, oid_length):
+    row = [path, _sha(data), len(data), mode, _blob(data, oid_length)]
+    return row, _source_record(path, data)
+
+
 def _parallel_hash_and_parse(root: Path, paths: list[str], oid_length: int) -> dict[str, tuple[list, list | None]]:
     """Read, hash and parse source records via held dir_fd subtrees in parallel."""
     tree: dict = {}
@@ -946,19 +989,7 @@ def _parallel_hash_and_parse(root: Path, paths: list[str], oid_length: int) -> d
 
     def process_file(directory: int, leaf: str, path: str, out: dict):
         data, mode = _safe_read_at(directory, leaf, path)
-        oid = _blob(data, oid_length)
-        row = [path, _sha(data), len(data), mode, oid]
-        record = None
-        if _SOURCE_PATH.fullmatch(path):
-            try:
-                value = tomllib.loads(data.decode('utf-8'))
-            except (ValueError, UnicodeError) as error:
-                raise CorpusIndexError(f'invalid source record: {path}') from error
-            identifier, kind = value.get('id'), value.get('record_type')
-            if kind not in KINDS or not isinstance(identifier, str) or not identifier.startswith(kind + '.'):
-                raise CorpusIndexError(f'invalid canonical record identity: {path}')
-            record = [identifier, kind, path, _dependencies(value)]
-        out[path] = (row, record)
+        out[path] = _derive_rows(path, data, mode, oid_length)
 
     def walk(directory: int, children: dict, prefix: str, out: dict, allow_parallel: bool):
         subdirs = []
@@ -1001,110 +1032,126 @@ def _parallel_hash_and_parse(root: Path, paths: list[str], oid_length: int) -> d
     return results
 
 
-def _generate(root, *, full=False, validate_readers=True):
-    entries, changed = _current_state(root)
+_HASH_BATCH = 8192
+
+
+def _prior_records(prior):
+    """Move checked rows into one lookup by path, dropping each ID shard."""
+    records = {}
+    for name in prior.manifest['shards']:
+        if name.startswith('records/'):
+            for row in prior._shard(name, record=True).values():
+                if _id_shard(row[0]) != name or row[2] in records:
+                    raise CorpusIndexError(f'invalid prior source record: {row[0]}')
+                records[row[2]] = row
+            del prior._record_cache[name]
+    return records
+
+
+def _generate(root, *, full=False, validate_readers=True, expected_reader_inputs=None):
+    from _reader_index import ReaderBindings, validate_bindings
     prior = None
     if not full and (root / INDEX / 'index.json').exists():
         prior = CorpusIndex(root, _bind=False)
-    shards, groups, by_group, records, file_rows = {}, {}, {}, {}, {}
+    entries, changed = _current_state(root, derive=True, prior=prior)
+    paths = sorted(entries)
+    group_sizes = Counter(map(_group, paths))
+    readers = ReaderBindings()
+    shards, groups, records = {}, {}, {}
+    binding = hashlib.sha256()
+    membership = hashlib.sha256(b'triptych-corpus-membership/v1\0')
     hashed = parsed = reused = 0
     oid_length = len(next(iter(entries.values()))[1]) if entries else 40
-    precomputed = {}
-    if full and _safe_read is _DEFAULT_SAFE_READ and len(entries) >= 256:
-        batch_paths = [path for path in sorted(entries) if path not in changed]
-        precomputed = _parallel_hash_and_parse(root, batch_paths, oid_length)
-    for path, (mode, oid) in sorted(entries.items()):
-        previous = None
-        from_precomputed = False
-        if prior is not None:
-            try:
-                previous = prior._file_row(path)
-            except KeyError:
-                pass
-        if (previous is not None and previous[3:] == [mode, oid]
-                and (path not in changed or _sha(changed[path]) == previous[1])):
-            row = previous
-            reused += 1
-        elif path in precomputed:
-            from_precomputed = True
-            row, pre_record = precomputed.pop(path)
-            entries[path] = (row[3], row[4])
-            hashed += 1
-            if pre_record is not None:
-                parsed += 1
-                if pre_record[0] in records:
-                    raise CorpusIndexError(f'duplicate source record ID: {pre_record[0]}')
-                records[pre_record[0]] = pre_record
-        else:
-            data = changed.get(path)
-            if data is None:
-                data, mode = _safe_read(root, path)
-            hashed += 1
-            oid = _blob(data, oid_length)
-            entries[path] = (mode, oid)
-            row = [path, _sha(data), len(data), mode, oid]
-        file_rows[path] = row
-        by_group.setdefault(_group(path), []).append(row)
-        if _SOURCE_PATH.fullmatch(path) and not from_precomputed:
-            if previous is row:
-                if not hasattr(prior, '_by_path'):
-                    prior._by_path = {prior.record_path(identifier): prior._record_row(identifier)
-                                      for identifier in prior.records()}
-                record = prior._by_path.get(path)
-                if record is None:
-                    raise CorpusIndexError(f'source record absent from prior index: {path}')
-            else:
-                # Parse the exact bytes that produced this row's hash above.
+    parallel = full and _safe_read is _DEFAULT_SAFE_READ and len(entries) >= 256
+    previous_records = None
+    for start in range(0, len(paths), _HASH_BATCH):
+        batch = paths[start:start + _HASH_BATCH]
+        # Keep the parallel directory tree and decoded path shards bounded.
+        # All digests and shard appends follow the same sorted path sequence.
+        precomputed = (_parallel_hash_and_parse(root, [p for p in batch if p not in changed], oid_length)
+                       if parallel else {})
+        for path in batch:
+            previous = None
+            if prior is not None and path not in changed:
                 try:
-                    value = tomllib.loads(data.decode('utf-8'))
-                except (ValueError, UnicodeError) as error:
-                    raise CorpusIndexError(f'invalid source record: {path}') from error
-                identifier, kind = value.get('id'), value.get('record_type')
-                if kind not in KINDS or not isinstance(identifier, str) or not identifier.startswith(kind + '.'):
-                    raise CorpusIndexError(f'invalid canonical record identity: {path}')
-                record = [identifier, kind, path, _dependencies(value)]
-                parsed += 1
-            if record[0] in records:
-                raise CorpusIndexError(f'duplicate source record ID: {record[0]}')
-            records[record[0]] = record
-    del prior, precomputed, changed
-    for group, rows in by_group.items():
-        split = len(rows) > _PATH_SHARD_SPLIT_THRESHOLD
-        for row in rows:
-            name = _path_shard(row[0], split=split)
-            shards.setdefault(name, []).append(row)
-            groups.setdefault(group, set()).add(name)
-    del by_group
-    for identifier, row in sorted(records.items()):
-        shards.setdefault(_id_shard(identifier), []).append(row)
+                    previous = prior._file_row(path)
+                except KeyError:
+                    pass
+            entry = entries.pop(path)
+            if previous is not None and tuple(previous[3:]) == entry:
+                row = previous
+                reused += 1
+                record = None
+                if _SOURCE_PATH.fullmatch(path):
+                    if previous_records is None:
+                        previous_records = _prior_records(prior)
+                    record = previous_records.pop(path, None)
+                    if record is None:
+                        raise CorpusIndexError(f'source record absent from prior index: {path}')
+            else:
+                if path in changed:
+                    row, record = changed.pop(path)
+                elif parallel:
+                    row, record = precomputed.pop(path)
+                else:
+                    row, record = _derive_rows(path, *_safe_read(root, path), oid_length)
+                hashed += 1
+                parsed += record is not None
+            if record is not None:
+                if record[0] in records:
+                    raise CorpusIndexError(f'duplicate source record ID: {record[0]}')
+                records[record[0]] = record
+            group = _group(path)
+            name = _path_shard(path, split=group_sizes[group] > _PATH_SHARD_SPLIT_THRESHOLD)
+            if name not in shards:
+                shards[name] = io.BytesIO()
+                groups.setdefault(group, set()).add(name)
+            shards[name].write(_json(row))
+            readers.add(path, row[1], row[2])
+            _bind_path(binding, path, row[3], row[4])
+            membership.update(_json(['path', path]))
+        if prior is not None:
+            prior._path_cache.clear()
+    file_count = len(paths)
+    del prior, previous_records, paths, entries
+    record_count = len(records)
+    for identifier in sorted(records):
+        row = records.pop(identifier)
+        membership.update(_json(['record', *row]))
+        name = _id_shard(identifier)
+        if name not in shards:
+            shards[name] = io.BytesIO()
+        shards[name].write(_json(row))
     output = {}
-    for name, rows in sorted(shards.items()):
-        data = b''.join(_json(row) for row in rows)
+    for name in sorted(shards):
+        data = shards.pop(name).getvalue()
         if len(data) > SHARD_LIMIT:
             raise CorpusIndexError(f'corpus shard exceeds {SHARD_LIMIT} bytes: {name}')
         output[name] = data
     manifest = {'schema': SCHEMA, 'scopes': list(SCOPES), 'authorities': list(AUTHORITIES),
                 'extra_inputs': list(EXTRA_INPUTS),
-                'binding': _binding(entries), 'membership': _membership(entries, records),
-                'files': len(entries), 'records': len(records),
+                'binding': binding.hexdigest(), 'membership': membership.hexdigest(),
+                'files': file_count, 'records': record_count,
                 'groups': {key: sorted(value) for key, value in sorted(groups.items())},
                 'shards': {name: [_sha(data), len(data)] for name, data in output.items()}}
-    from _reader_index import bindings, fingerprints, validate_bindings
-    manifest['reader_inputs'] = fingerprints(file_rows)
-    manifest['readers'] = bindings(file_rows, manifest['reader_inputs'])
+    manifest['reader_inputs'] = readers.inputs()
+    manifest['readers'] = readers.bindings(manifest['reader_inputs'])
+    if expected_reader_inputs is not None and manifest['reader_inputs'] != expected_reader_inputs:
+        raise CorpusIndexError('canonical inputs changed during reader derivation; refresh again')
     if validate_readers:
         validate_bindings(root, manifest['readers'])
     output['index.json'] = _json(manifest)
-    if len(output['index.json']) > ROOT_LIMIT or sum(map(len, output.values())) > TOTAL_LIMIT:
-        raise CorpusIndexError(f"corpus index exceeds metadata budget: root={len(output['index.json'])}, total={sum(map(len, output.values()))}")
-    return output, {'files': len(entries), 'records': len(records), 'hashed': hashed,
-                    'parsed': parsed, 'reused': reused, 'bytes': sum(map(len, output.values())),
+    total = sum(map(len, output.values()))
+    if len(output['index.json']) > ROOT_LIMIT or total > TOTAL_LIMIT:
+        raise CorpusIndexError(f"corpus index exceeds metadata budget: root={len(output['index.json'])}, total={total}")
+    return output, {'files': file_count, 'records': record_count, 'hashed': hashed,
+                    'parsed': parsed, 'reused': reused, 'bytes': total,
                     'root_bytes': len(output['index.json'])}
 
 
-def _refresh_unlocked(root, *, full=False, check=False, expected_identity=None):
+def _refresh_unlocked(root, *, full=False, check=False, expected_identity=None, expected_reader_inputs=None):
     root = Path(root).absolute()
-    output, report = _generate(root, full=full or check)
+    output, report = _generate(root, full=full or check, expected_reader_inputs=expected_reader_inputs)
     if expected_identity is not None and _sha(output['index.json']) != expected_identity:
         raise CorpusIndexError('canonical corpus changed during reader verification; check again')
     destination = root / INDEX

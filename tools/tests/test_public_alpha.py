@@ -1719,9 +1719,15 @@ class PublicAlphaTest(unittest.TestCase):
         linked = render("linked", "[reader](reader.html)")
         with (self.tool.held_repository_inputs(), mock.patch("_native_print.admitted_documents", return_value=declared),
               mock.patch.object(self.tool, "web_edition_products", return_value=dict.fromkeys(keys)),
-              mock.patch.object(self.tool, "web_edition_record", side_effect=lambda *k: records[k]),
+              mock.patch.object(self.tool, "web_edition_record", side_effect=lambda *k: records[k]) as load,
               mock.patch.object(self.tool, "render_markdown", wraps=self.tool.render_markdown) as convert):
             self.tool.prefetch_reader_markdown()
+            self.tool.prefetch_reader_markdown()
+            spool = self.tool._prefetched_readers()
+            for (provider, name), record in records.items():
+                if "publication:" + provider + "/" + name in declared:
+                    self.assertEqual(self.tool.source_markdown(f"web/{provider}/{name}.md"), record["markdown"])
+            self.assertEqual(load.call_count, len(declared))
             self.assertEqual(convert.call_count, 3)
             self.assertEqual(render("exact", raw), expected)
             self.assertIn(f'../../web-figures/{figure}.svg', expected)
@@ -1732,6 +1738,11 @@ class PublicAlphaTest(unittest.TestCase):
             self.write("requirements-public-alpha.txt", b"Markdown==0.0.0\n")
             with self.assertRaisesRegex(self.tool.ReleaseError, "dependency lock"):
                 render("bad-pin", raw)
+            spool.file.truncate(0)
+            with self.assertRaisesRegex(self.tool.ReleaseError, "prefetched reader bytes"):
+                self.tool.source_markdown("web/gpt/exact.md")
+        self.assertTrue(spool.file.closed)
+        self.assertIsNone(self.tool._prefetched_readers())
 
     def test_long_form_contents_marker_renders_linked_unique_anchors(self) -> None:
         headings = "\n\n".join(
@@ -1943,7 +1954,7 @@ class PublicAlphaTest(unittest.TestCase):
         )
         makefile = (REPOSITORY_ROOT / "Makefile").read_text(encoding="utf-8")
         self.assertIn("public-site: check-deployment-sources", makefile)
-        verify = "run: python .github/scripts/pages-native-reference.py --verify-site"
+        verify = "run: make -f make/pages.mk pages-verify-site"
         self.assertEqual(workflow.count(verify), 1)
         self.assertLess(workflow.index(verify), workflow.index("actions/upload-pages-artifact"))
         self.assertIn("pages-site-members: public-site-artifact deployment-source-gates", makefile)
@@ -2353,6 +2364,15 @@ class PublicAlphaTest(unittest.TestCase):
             self.assertTrue(any("web/gpt/work.md" in error for error in errors), errors)
             with self.assertRaisesRegex(self.tool.ReleaseError, "unsafe or missing candidate site source: web/gpt/work.md"):
                 self.tool.candidate_inventory_data(self.manifest, self.tool.publication_map(self.manifest))
+
+    def test_site_source_graph_tracks_new_make_fragments(self):
+        self.authorize_current_inputs()
+        self.write("make/new-stage.mk", b"new-stage:\n")
+        self.write("make/notes.txt", b"scratch\n")
+        missing, _ = self.tool.site_source_inventory_gaps(
+            self.manifest["authorizations"]["test-authorization"]["site_sources"], self.manifest,
+        )
+        self.assertEqual(missing, ["make/new-stage.mk"])
 
     def test_site_source_graph_keeps_every_copied_browser_and_data_input(self) -> None:
         bible_manifest = {
@@ -2993,14 +3013,56 @@ class PublicAlphaTest(unittest.TestCase):
                 with self.subTest(mass=mass), self.assertRaisesRegex(ValueError, "unregistered"):
                     check(mass)
 
+    def test_rights_index_compiles_only_unusual_ids_and_respects_shared_editions(self):
+        def manifest(name, identity, rights):
+            self.write(f"src/sources/works/test/{name}/artifact.toml", (
+                f'id = "{identity}"\nedition_id = "edition.shared"\nrights_status = "{rights}"\n'
+            ).encode())
+        manifest("one", "artifact.restricted", "licensed")
+        manifest("two", "artifact.public", "public-domain")
+        scan = self.tool._ConclusionSources()
+        with mock.patch.object(self.tool, "protected_source_identity_markers",
+                               wraps=self.tool.protected_source_identity_markers) as inventory:
+            _, _, ids, unusual = scan.protected_identities
+            self.assertEqual(ids, {"artifact.restricted"})
+            self.assertIsNone(unusual)
+            self.assertIs(scan.protected_identities[2], ids)
+            self.assertEqual(inventory.call_count, 1)
+        manifest("three", "artifact.Restricted+new", "licensed")
+        _, _, current_ids, fallback = self.tool._ConclusionSources().protected_identities
+        self.assertEqual(current_ids, ids)
+        self.assertIsNotNone(fallback.search("(artifact.Restricted+new)"))
+        self.assertIsNone(fallback.search("artifact.restricted"))
+
+    def test_validated_packs_release_their_payload_without_a_gc_pass(self):
+        import weakref
+
+        class Payload(dict):
+            pass
+
+        source = "src/web/data/structure/catena/one.json"
+        self.write_json(source, {"text": "Content"})
+        payloads = []
+        decode = json.loads
+
+        def load(text):
+            payload = Payload(decode(text))
+            payloads.append(weakref.ref(payload))
+            return payload
+
+        with mock.patch.object(self.tool.json, "loads", side_effect=load):
+            self.tool._validate_liturgical_public_data(
+                self.root / source, logical_relative="structure/catena/one.json",
+                conclusions=self.tool._ConclusionSources(), quarantine_match=lambda _: None,
+            )
+        self.assertIsNone(payloads[0]())
+
     def test_protected_ids_match_the_decoded_value_and_exact_token_boundaries(self):
         relative = "src/web/data/structure/propers/identities.json"
         manifest = "src/sources/works/test/id/editions/test/artifacts/data/artifact.toml"
         for identity in ("artifact.fixture.secret", "artifact.Fixture+secret"):
             self.write(manifest, (f'id = "{identity}"\nedition_id = "edition.id"\n'
                                   'rights_status = "licensed"\n').encode())
-            self.tool._PROTECTED_IDENTITY_PATTERNS.clear()
-            self.tool._PROTECTED_IDENTITY_MARKERS.clear()
             for text, blocked in ((f"({identity})", True), (identity + ".longer", False),
                                   ("x" + identity, False), (" " + identity + "/", True)):
                 with self.subTest(text=text):

@@ -413,6 +413,17 @@ def _array_hash(rows: list[bytes]) -> str:
     return digest.hexdigest()
 
 
+def _paths_hash(paths: list[str]) -> str:
+    """Identical to SHA-256 over _json(paths), without a corpus-sized string."""
+    digest = hashlib.sha256(b"[")
+    for start in range(0, len(paths), 4096):
+        if start:
+            digest.update(b",")
+        digest.update(_json(paths[start:start + 4096])[1:-1])
+    digest.update(b"]")
+    return digest.hexdigest()
+
+
 def _identity_batch(root: Path, recipes=None, *, capture_files=None) -> dict:
     """One fresh content-hash pass for overlapping family closures per phase."""
     root = _safe_directory(root)
@@ -492,7 +503,7 @@ def _identity_batch(root: Path, recipes=None, *, capture_files=None) -> dict:
             row = _json({"path": name, "excluded": marked[name]}) if name in marked else values[name]
             components[categories[name]].append(row)
         identity = {"schema": INPUT_SCHEMA, **{category: _array_hash(items) for category, items in components.items()},
-                    "membership": _sha(_json(keyed)), "count": len(keyed),
+                    "membership": _paths_hash(keyed), "count": len(keyed),
                     "source_paths": [name for name in keyed if name in members] if marked else keyed}
         identity["sha256"] = _sha(_json({name: value for name, value in identity.items() if name != "source_paths"}))
         result[key] = identity
@@ -977,7 +988,12 @@ def verified_products(root: Path, *, cache_root=None, product_ids=None) -> Itera
         return
     before = _read(root, MANIFEST_RELATIVE)
     manifest = _validate_manifest(_decode(before))
-    current = _current(root, manifest)
+    # Only generator and policy paths survive into the held context. Release
+    # the overlapping family lists before copying or invoking the consumer.
+    paths = _current(root, manifest)[None]["source_paths"]
+    generators = {name for name in paths if _component(name) in {"generator", "lock"}}
+    policies = {name for name in paths if name == "release/public-alpha.json" or name.startswith("release/rights/")}
+    del paths
     selected = _selected(manifest, product_ids)
     expected = {name: value for product in selected for name, value in product["files"].items()}
     with tempfile.TemporaryDirectory(prefix="verified-", dir=_scratch(root)) as temporary:
@@ -1009,9 +1025,9 @@ def verified_products(root: Path, *, cache_root=None, product_ids=None) -> Itera
         if before != _read(root, MANIFEST_RELATIVE):
             raise ProductError("browser product descriptor changed before private snapshot")
         result = VerifiedProducts(snapshot, {name: snapshot / name for name in expected},
-                                  {name for name in current[None]["source_paths"] if _component(name) in {"generator", "lock"}} | {MANIFEST_RELATIVE},
+                                  generators | {MANIFEST_RELATIVE},
                                   products_identity(manifest),
-                                  {name for name in current[None]["source_paths"] if name == "release/public-alpha.json" or name.startswith("release/rights/")},
+                                  policies,
                                   _deliveries(manifest, selected))
         key = _held_key(root, cache_root, product_ids)
         token = _HELD.set({**_HELD.get(), key: result})
@@ -1458,7 +1474,13 @@ def record(root: Path, *, cache_root=None) -> dict:
     identities = _identity_batch(root, recipes)
     inputs = _commitment(identities[None])
     family_inputs = {recipe["id"]: _commitment(identities[recipe["id"]]) for recipe in recipes}
-    identities_digest = _sha(_json({("" if key is None else key): value for key, value in identities.items()}))
+    # Each commitment already hashes content, membership, code, locks and
+    # rights. Bind the extra transient path lists separately instead of
+    # serializing more than a million overlapping paths into one JSON value.
+    def snapshot(batch):
+        return {key: (_commitment(value), _paths_hash(value["source_paths"]))
+                for key, value in batch.items()}
+    before = snapshot(identities)
     del identities
     # Reuse only an exact previous two-build proof, current family identity and
     # complete validated cache. A cache miss always receives two new cold builds.
@@ -1490,9 +1512,7 @@ def record(root: Path, *, cache_root=None) -> dict:
             products = _family_products(outputs, changed, family_inputs)
         else:
             products = []
-        if (identities_digest != _sha(_json({("" if key is None else key): value
-                                             for key, value in _identity_batch(root, recipes).items()}))
-                or recipes != _recipes()):
+        if before != snapshot(_identity_batch(root, recipes)) or recipes != _recipes():
             raise ProductError("canonical inputs changed during independent cold builds; descriptor was not written")
         generated = {product["id"]: product for product in products}
         manifest = {"schema": SCHEMA, "inputs": inputs, "recipes": recipes,

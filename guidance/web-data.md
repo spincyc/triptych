@@ -143,6 +143,18 @@ match the current descriptor. Indexes are regenerated and the entire family
 is verified before sealing. Neither pack reuse nor partial web-reader reuse
 is available to a cold recording pass.
 
+Each build or cold pass gives the private Make graph in
+[`browser-families.mk`](../scripts/browser-families.mk) one request per
+missing family. It discovers requests in a fresh directory. A family runs
+once per pass, and the two largest source-library consumers run in sequence
+when both are needed. The product manager holds the lock, verifies outputs
+and inputs and promotes the result. Only `make record-browser-products`
+updates the descriptor after independent cold builds agree.
+
+The Pages build worker prepares the complete snapshot once for the writer
+and the generated checks. The separate source worker runs canonical checks.
+Locally, `make pages-source-checks` alone selects just the families its gates
+read. When combined with a site build, those gates share the complete set.
 For a check that reads only certain families, use
 `tools/browser-products build --family ID --family ID --run COMMAND …`.
 The child receives the private snapshot in `TRIPTYCH_SELECTED_BROWSER_OUTPUT`.
@@ -211,9 +223,9 @@ A family's input identity covers what its producer can read, and nothing else:
   every module of a package imported by name prefix, and files under
   `scripts/` or `tools/` that a path names (`ROOT / "tools" / "citations"`,
   `sibling("mass-propers")`, a literal such as `"tools/source-library"`);
-- the harness that runs and identifies it: `_browser_products.py`,
-  `_browser_product_recipes.py`, `_browser_product_inputs.py` and what they
-  import;
+- the harness that runs and identifies it, including `browser-families.mk`,
+  `_browser_products.py`, `_browser_product_recipes.py`,
+  `_browser_product_inputs.py` and their imports;
 - the root dependency pins (`requirements*.txt`, lock files), because the
   installed library versions shape the bytes.
 

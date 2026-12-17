@@ -307,7 +307,12 @@ class BrowserCacheBootstrapTests(unittest.TestCase):
                      "Configure Pages", "Upload verified artifact")]
         self.assertEqual(positions, sorted(positions))
         bootstrap_step = steps[names.index("Bootstrap optional browser product candidates")]
-        self.assertEqual(bootstrap_step["run"], "python scripts/_browser_cache_bootstrap.py --fetch")
+        self.assertEqual(bootstrap_step["run"], "make -f make/pages.mk pages-bootstrap-products")
+        from tools.tests.test_example_replay import make_reached
+
+        stages = (ROOT / "make/pages.mk").read_text(encoding="utf-8")
+        commands = make_reached("pages-bootstrap-products", stages)
+        self.assertIn("scripts/_browser_cache_bootstrap.py --fetch", commands["pages-bootstrap-products"])
         cache_miss = "steps.browser-cache.outputs.cache-hit != 'true'"
         self.assertEqual(workflow["env"]["BROWSER_CACHE_BASELINE"],
                          "${{ github.ref != 'refs/heads/main' && inputs.browser_cache_baseline || '' }}")

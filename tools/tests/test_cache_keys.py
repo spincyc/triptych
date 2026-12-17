@@ -23,10 +23,13 @@ a question.
 
 from __future__ import annotations
 
+from datetime import date
+import json
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -117,6 +120,56 @@ class SourceLibraryRecordsKeyTests(unittest.TestCase):
     def test_the_floor_keeps_a_small_tree_out_of_the_cache(self) -> None:
         _proper_latin.SOURCE_LIBRARY_CACHE_FLOOR = 10_000
         self.assertIsNone(self.key())
+
+
+class SourceLibraryStreamTests(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.entry = Path(directory.name) / "source.jsonl"
+        self.records = {
+            f"passage.{i}": {"text": f"Édition {i}\n" + "a" * 2048, "metadata": [i, None, False]}
+            for i in range(32)
+        }
+        self.problems = ("one problem", "another")
+
+    def test_writing_and_reloading_decode_one_record_at_a_time(self):
+        decode = json.loads
+        sizes = []
+
+        def bounded_decode(body):
+            sizes.append(len(body))
+            return decode(body)
+
+        with patch.object(_proper_latin.json, "loads", side_effect=bounded_decode):
+            _proper_latin._write_source_library_cache(self.entry, self.records, self.problems)
+            self.assertEqual(_proper_latin._read_source_library_cache(self.entry),
+                             (self.records, self.problems))
+        self.assertLess(max(sizes), 4096)
+        self.assertGreater(self.entry.stat().st_size, 65536)
+
+    def test_truncated_modified_and_extra_records_cannot_be_used(self):
+        _proper_latin._write_source_library_cache(self.entry, self.records, self.problems)
+        valid = self.entry.read_bytes()
+        for damaged in (valid[:100], valid.rsplit(b"\n", 2)[0] + b"\n", valid + b"[]\n",
+                        valid.replace(b"passage.1", b"passage.0", 1),
+                        valid.replace(b"aaaa", b"aaab", 1)):
+            with self.subTest(length=len(damaged)):
+                self.entry.write_bytes(damaged)
+                with self.assertRaises(ValueError):
+                    _proper_latin._read_source_library_cache(self.entry)
+
+    def test_lossy_or_unrepresentable_record_cannot_replace_valid_cache(self):
+        _proper_latin._write_source_library_cache(self.entry, self.records, self.problems)
+        for value in (date(2026, 12, 16), ("tuple",), {1: "integer key"}):
+            with self.subTest(value=value):
+                with self.assertRaises((ValueError, TypeError)):
+                    _proper_latin._write_source_library_cache(
+                        self.entry, self.records | {"last": {"value": value}}, self.problems,
+                    )
+                self.assertEqual(_proper_latin._read_source_library_cache(self.entry),
+                                 (self.records, self.problems))
+                self.assertEqual(list(self.entry.parent.iterdir()), [self.entry])
 
 
 class CacheWritePathTests(unittest.TestCase):

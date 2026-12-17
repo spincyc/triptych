@@ -15,10 +15,10 @@ path stays keyed by name (guidance/web-data.md, "What a family key covers").
 """
 from __future__ import annotations
 
-from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from pathlib import Path
+import re
 import secrets
 import subprocess
 import sys
@@ -269,8 +269,8 @@ def _files(out: Path) -> set[str]:
     return found
 
 
-def _run(root: Path, out: Path, recipe: dict, environment: dict, *, cached_editions=None,
-         cached_source_packs: dict[str, Path] | None = None, reader_jobs=None) -> None:
+def _command(root: Path, out: Path, recipe: dict, *, cached_editions=None,
+             cached_source_packs: dict[str, Path] | None = None, reader_jobs=None):
     arguments = [value.replace("{root}", str(root)).replace("{out}", str(out)) for value in recipe["argv"]]
     arguments[0] = str(root / arguments[0])
     if reader_jobs is not None:
@@ -327,15 +327,49 @@ raise SystemExit(owner["main"](sys.argv[1:], cached_source_packs=packs))
             "_replay(Path(sys.argv[1]),Path(sys.argv[2]))"
         )
         command = [sys.executable, "-B", "-c", program, str(root), str(out)]
+    return command, stdin
+
+
+def _run_graph(root, state, selected, order, environment, workers, web_reader_jobs,
+               cached_editions, cached_source_packs):
+    for recipe in selected:
+        name = recipe["id"]
+        command, stdin = _command(
+            root, state / name, recipe,
+            cached_editions=cached_editions if name == "web-editions" else None,
+            reader_jobs=web_reader_jobs if name == "web-editions" else None,
+            cached_source_packs=cached_source_packs if name == "sources" else None,
+        )
+        (state / f"{name}.argv").write_text(json.dumps(command), encoding="utf-8")
+        (state / f"{name}.stdin").write_text(stdin or "", encoding="utf-8")
+        del stdin
+    # The manager owns the pass budget. Never inherit command-line variable
+    # overrides, unrelated makefiles, stale jobserver descriptors or -n.
+    env = {**environment, "TRIPTYCH_PYTHON": sys.executable, "TRIPTYCH_ROOT": str(root)}
+    for key in ("MAKEFLAGS", "MAKEFILES", "MFLAGS", "GNUMAKEFLAGS", "MAKELEVEL"):
+        env.pop(key, None)
+    graph = Path(__file__).with_name("browser-families.mk").resolve()
     finished = subprocess.run(
-        command, cwd=root,
-        env=environment, input=stdin, text=True, encoding="utf-8", capture_output=True, check=False,
-    )
-    if finished.returncode:
-        detail = (finished.stderr or finished.stdout).strip()
-        raise RecipeError(f"{recipe['id']} producer exited {finished.returncode}: {detail[-3000:]}")
+        ["make", "-rRk", "--no-print-directory", "-f", str(graph), f"-j{workers}",
+         *(recipe["id"] + ".done" for recipe in order)],
+        cwd=state, env=env, text=True, capture_output=True, check=False)
+    # A failed prerequisite can leave another target unattempted. Report an
+    # actual producer failure first, always in declaration order.
+    for recipe in selected:
+        name = recipe["id"]
+        if (state / f"{name}.done").exists():
+            continue
+        for suffix in ("stderr", "stdout"):
+            path = state / f"{name}.{suffix}"
+            if path.exists() and path.stat().st_size:
+                with path.open("rb") as stream:
+                    stream.seek(max(0, path.stat().st_size - 12000))
+                    detail = stream.read().decode("utf-8", "replace").strip()
+                raise RecipeError(f"{name} producer failed: {detail[-3000:]}")
+    if finished.returncode or any(not (state / (r["id"] + ".done")).exists() for r in selected):
+        raise RecipeError(f"browser family build failed: {finished.stderr[-3000:]}")
     if cached_editions:
-        print(f"web-editions: {finished.stdout.strip()}", file=sys.stderr, flush=True)
+        print(f"web-editions: {(state / 'web-editions.stdout').read_text().strip()}", file=sys.stderr, flush=True)
     if cached_source_packs:
         print(f"sources: reused {len(cached_source_packs)} verified packs", file=sys.stderr, flush=True)
 
@@ -385,6 +419,8 @@ def generate(root: Path, out: Path, product_ids=None, *, environment=None, cache
         }
         selected = [recipe for recipe in RECIPES if recipe["id"] in requested]
         for recipe in selected:
+            if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", recipe["id"]):
+                raise RecipeError("unsafe browser family target")
             (Path(state) / recipe["id"]).mkdir()
         # Each family is its own offline process writing its own staging
         # directory, so they run side by side: most are single-threaded, and
@@ -410,26 +446,18 @@ def generate(root: Path, out: Path, product_ids=None, *, environment=None, cache
             environment["PYTHON_CPU_COUNT"] = "1"
             web_reader_jobs = record_jobs - workers + 1
         else:
-            workers = min(4, len(selected))
+            workers = min(3, len(selected))
             web_reader_jobs = None
             if len(selected) > 1:
                 counter = getattr(os, "process_cpu_count", None) or os.cpu_count
                 available = (counter() if callable(counter) else None) or 4
+                workers = min(workers, available)
                 environment["PYTHON_CPU_COUNT"] = "1"
                 if not cached_editions:
                     web_reader_jobs = max(1, min(4, available - workers + 1))
-        with ThreadPoolExecutor(max_workers=workers) as pool:
-            runs = {}
-            for recipe in order:
-                name = recipe["id"]
-                options = {"cached_editions": cached_editions} if name == "web-editions" and cached_editions else {}
-                if name == "sources" and cached_source_packs:
-                    options["cached_source_packs"] = cached_source_packs
-                if web_reader_jobs is not None and name == "web-editions":
-                    options["reader_jobs"] = web_reader_jobs
-                runs[name] = pool.submit(_run, root, Path(state) / name, recipe, environment, **options)
+        _run_graph(root, Path(state), selected, order, environment, workers,
+                   web_reader_jobs, cached_editions, cached_source_packs)
         for recipe in selected:
-            runs[recipe["id"]].result()
             family_out = Path(state) / recipe["id"]
             emitted = _files(family_out)
             if not emitted or any(not _owned(name, recipe) for name in emitted):

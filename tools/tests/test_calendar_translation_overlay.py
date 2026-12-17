@@ -14,6 +14,7 @@ from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
 from types import SimpleNamespace
+from unittest import mock
 
 import yaml
 
@@ -52,6 +53,67 @@ def load_ordinary():
 
 def record(record_type: str, **data):
     return SimpleNamespace(record_type=record_type, data=data)
+
+
+class CalendarSourceLifetimeTests(unittest.TestCase):
+    def test_publication_checks_reuse_only_the_validated_production_graph(self):
+        checker = load_checker()
+        import _proper_latin
+
+        source = record("artifact", id="artifact.test")
+        source.data["record_type"] = source.record_type
+        root = ROOT / checker.DEFAULT_ROOT
+        for production, errors in ((True, []), (True, ["broken source"]), (False, [])):
+            with self.subTest(production=production, errors=errors):
+                checker = load_checker()
+                library = SimpleNamespace(records={"artifact.test": source}, errors=errors)
+                loader = mock.Mock()
+                loader.load_library.return_value = library
+                checker.sibling = mock.Mock(return_value=loader)
+                previous = {}
+                with _proper_latin.reading_records(previous):
+                    with checker._publication_sources(production):
+                        data, trouble = _proper_latin._source_library_records(root)
+                        self.assertEqual(trouble, [])
+                        if production and not errors:
+                            self.assertIs(data["artifact.test"], source.data)
+                            self.assertIn("artifact.test", checker.source_ids()[0])
+                        else:
+                            self.assertIs(data, previous)
+                    self.assertIs(_proper_latin._source_library_records(root)[0], previous)
+                if production:
+                    loader.load_library.assert_called_once_with(ROOT, check_binding_fingerprints=False)
+                else:
+                    loader.load_library.assert_not_called()
+
+    def test_a_failed_check_drops_its_source_and_witness_caches(self):
+        checker = load_checker()
+        checker._SOURCE_RECORDS = ({}, None)
+        checker._VALIDATED_SOURCES = True
+        checker._WITNESS_LINES["artifact.test"] = 4
+        with mock.patch.object(checker, "_run", side_effect=ValueError("bad calendar")):
+            with self.assertRaisesRegex(ValueError, "bad calendar"):
+                checker.run(checker.DEFAULT_ROOT, None)
+        self.assertIsNone(checker._SOURCE_RECORDS)
+        self.assertFalse(checker._VALIDATED_SOURCES)
+        self.assertFalse(checker._WITNESS_LINES)
+
+    def test_witness_line_counts_cover_chunk_boundaries_and_verify_all_bytes(self):
+        checker = load_checker()
+        source = record("artifact", storage="tracked", path="witness.txt")
+        checker._SOURCE_RECORDS = ({"artifact.test": source}, None)
+        block = b"x" * (1024 * 1024 - 1) + b"\n"
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "witness.txt"
+            source.data["path"] = str(path)
+            for payload, count in ((b"", 1), (block, 1), (block + b"\nend", 3)):
+                checker._WITNESS_LINES.clear()
+                path.write_bytes(payload)
+                source.data["sha256"] = hashlib.sha256(payload).hexdigest()
+                self.assertEqual(checker.witness_line_count("artifact.test"), count)
+            checker._WITNESS_LINES.clear()
+            path.write_bytes(block + b"\nchanged")
+            self.assertIn("bytes do not match", checker.witness_line_count("artifact.test"))
 
 
 class ExactUntranslatedSchemaTests(unittest.TestCase):

@@ -16,6 +16,7 @@ import subprocess
 import sys
 import unicodedata
 from collections.abc import KeysView
+from contextlib import nullcontext
 from importlib.machinery import SourceFileLoader
 from importlib.util import module_from_spec, spec_from_loader
 from pathlib import Path
@@ -86,6 +87,7 @@ from _lasance_publication import (
 from _proper_latin import (
     EXACT_WITNESS_TYPES,
     HELD_UNPUBLISHED_BODY_STATUS,
+    reading_records,
     sidecar_problems as latin_sidecar_problems,
 )
 
@@ -1351,16 +1353,18 @@ def check_translation_list(
             seen.add(key)
 
 
-# Resolved once per process and cached, because loading the source graph costs
-# well over a second and a calendar makes thousands of translation entries.
+# One graph per check. Translation checks can report a missing source even on
+# an invalid graph. Publication checks may reuse only a successful validation.
 _SOURCE_RECORDS: tuple[dict | None, str | None] | None = None
+_VALIDATED_SOURCES = False
 
 
 def source_records() -> tuple[dict | None, str | None]:
     """The source-library records, loaded by their owning implementation."""
 
-    global _SOURCE_RECORDS
+    global _SOURCE_RECORDS, _VALIDATED_SOURCES
     if _SOURCE_RECORDS is None:
+        _VALIDATED_SOURCES = False
         try:
             module = sibling("source-library")
             library = module.load_library(
@@ -1368,6 +1372,7 @@ def source_records() -> tuple[dict | None, str | None]:
                 check_binding_fingerprints=False,
             )
             _SOURCE_RECORDS = (library.records, None)
+            _VALIDATED_SOURCES = not library.errors
         except Exception as error:  # the tool is a sibling script, not an API
             _SOURCE_RECORDS = (
                 None,
@@ -1375,6 +1380,20 @@ def source_records() -> tuple[dict | None, str | None]:
                 f"sources: {error}",
             )
     return _SOURCE_RECORDS
+
+
+def _publication_sources(production_root: bool):
+    """Share the checked manifests with the overlay and Latin validators.
+
+    Both use the same source-library options. Keep the owning loader and its
+    diagnostics for alternate roots and failed validations. Each record's
+    data already contains its id and type, so only the lookup table is new.
+    """
+    if production_root:
+        records, _ = source_records()
+        if records is not None and _VALIDATED_SOURCES:
+            return reading_records({key: record.data for key, record in records.items()})
+    return nullcontext()
 
 
 _WITNESS_LINES: dict[str, int | str] = {}
@@ -1402,14 +1421,23 @@ def witness_line_count(artifact_id: str) -> int | str:
     else:
         path = Path(__file__).resolve().parents[1] / str(data["path"])
         try:
-            payload = path.read_bytes()
+            digest = hashlib.sha256()
+            lines = 0
+            # As before, a file without a final LF has one last line, even
+            # when empty. Only the last chunk decides that count.
+            trailing_line = True
+            with path.open("rb") as handle:
+                while chunk := handle.read(1024 * 1024):
+                    digest.update(chunk)
+                    lines += chunk.count(b"\n")
+                    trailing_line = not chunk.endswith(b"\n")
         except OSError as error:
             answer = f"{artifact_id!r} cannot be read: {error}"
         else:
-            if hashlib.sha256(payload).hexdigest() != data.get("sha256"):
+            if digest.hexdigest() != data.get("sha256"):
                 answer = f"{artifact_id!r} bytes do not match its recorded sha256"
             else:
-                answer = payload.count(b"\n") + (0 if payload.endswith(b"\n") else 1)
+                answer = lines + int(trailing_line)
     _WITNESS_LINES[artifact_id] = answer
     return answer
 
@@ -2932,6 +2960,16 @@ def duplicate_key_problems(root: Path, calendar: str | None) -> list[str]:
 
 
 def run(root: Path, calendar: str | None) -> dict[str, object]:
+    global _SOURCE_RECORDS, _VALIDATED_SOURCES
+    try:
+        return _run(root, calendar)
+    finally:
+        _SOURCE_RECORDS = None
+        _VALIDATED_SOURCES = False
+        _WITNESS_LINES.clear()
+
+
+def _run(root: Path, calendar: str | None) -> dict[str, object]:
     # Discovery is by declared schema, not by extension: a calendar directory
     # may hold a source another tool owns, and reading it as a mass index is how
     # this check first went red for a file that was never its business. The
@@ -2940,11 +2978,12 @@ def run(root: Path, calendar: str | None) -> dict[str, object]:
     paths, companions, problems = partition(root, calendar)
     problems.extend(duplicate_key_problems(root, calendar))
     repository = Path(__file__).resolve().parents[1]
+    production_root = root.resolve() == (repository / DEFAULT_ROOT).resolve()
     problems.extend(
         catalog_problems(
             root,
             repository=repository,
-            required=root.resolve() == (repository / DEFAULT_ROOT).resolve(),
+            required=production_root,
         )
     )
     if not paths:
@@ -2976,27 +3015,19 @@ def run(root: Path, calendar: str | None) -> dict[str, object]:
     # interleaving them landed green and took 243 masses out of the browser's
     # Missal mode.
     problems.extend(order_problems(paths))
-    overlay, witnessed = overlay_problems(paths)
-    problems.extend(overlay)
-    # The calendar index says what was transcribed; it is not a permission
-    # record.  Each direct Latin text is hash-bound in a separate ledger whose
-    # provenance and surface-specific publication decisions cannot collapse
-    # into one blanket assertion about a missal or a Vatican edition.
-    production_root = (
-        root.resolve()
-        == (Path(__file__).resolve().parents[1] / DEFAULT_ROOT).resolve()
-    )
-    problems.extend(
-        latin_sidecar_problems(
-            paths,
-            inventory_root=root.parent / "inventories",
-            required=production_root,
-            # A synthetic fixture with no ledger has no source id to resolve.
-            # Loading the 2,000-record source graph on every one of the shell
-            # gate's fixture invocations would turn a shape check into minutes.
-            registered_source_ids=source_ids()[0] if production_root else None,
+    with _publication_sources(production_root):
+        overlay, witnessed = overlay_problems(paths)
+        problems.extend(overlay)
+        # The calendar index says what was transcribed. Each direct Latin text
+        # remains hash-bound in a separate ledger with its own permissions.
+        problems.extend(
+            latin_sidecar_problems(
+                paths,
+                inventory_root=root.parent / "inventories",
+                required=production_root,
+                registered_source_ids=source_ids()[0] if production_root else None,
+            )
         )
-    )
     # The index names the book; a companion beside it must not name it again.
     # `edition` was hand-typed in both files of both calendar directories, four
     # copies of two strings, and nothing here compared them.

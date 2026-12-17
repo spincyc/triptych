@@ -103,21 +103,27 @@ ARCH_OS_RELEASE ?= /etc/os-release
 SOURCE_ROOT := src/$(PROVIDER)
 BUILD_ROOT := build/$(PROVIDER)
 WEB_BUILD_ROOT := build/web/$(PROVIDER)
-# src/common holds shared sources and document-type templates, never a provider;
-# src/sources, src/index, and src/web hold library/index/browser trees rather
-# than provider publication leaves. Pruning them avoids walking ~64,000 source
-# artifact directories on every Make invocation.
-ALL_MAIN_SOURCES := $(shell find src \( -path 'src/common' -o -path 'src/sources' -o -path 'src/index' -o -path 'src/web' \) -prune -o ! -path 'src/main.tex' -type f -name main.tex -print 2>/dev/null | sort)
-PROVIDERS := $(sort $(foreach path,$(ALL_MAIN_SOURCES),$(word 2,$(subst /, ,$(path)))))
-
-MAIN_SOURCES := $(shell find $(SOURCE_ROOT) -type f -name main.tex 2>/dev/null | sort)
+# Visit only this provider and walk it once. Each leaf and its companions
+# select their own inputs from the same snapshot. Evaluation records can be
+# written while reviewing a PDF and never participate in typesetting.
+RENDER_PATTERNS := %.tex %.sty %.cls %.bib %.bst %.png %.jpg %.jpeg %.pdf %.eps
+PROVIDER_FILES := $(shell find $(SOURCE_ROOT) -type d -name evaluations -prune -o \
+	-type f \( $(foreach p,$(RENDER_PATTERNS),-name '$(subst %,*,$(p))' -o) \
+	-name '*.toml' \) -print 2>/dev/null | LC_ALL=C sort)
+RENDER_SOURCES := $(filter $(RENDER_PATTERNS),$(PROVIDER_FILES))
+COMPANION_SOURCES := $(filter %.tex %.toml %.sty %.bib,$(PROVIDER_FILES))
+MAIN_SOURCES := $(filter %/main.tex,$(RENDER_SOURCES))
 CANONICAL_DOCUMENTS := $(patsubst $(SOURCE_ROOT)/%/main.tex,%,$(MAIN_SOURCES))
-PROPER_SYNTHESIS_DOCUMENTS := $(shell \
-	$(PYTHON) tools/tpt check-proper-components --provider $(PROVIDER) \
-		--phase scope --list-synthesis 2>/dev/null)
-PROPER_HOMILY_DOCUMENTS := $(shell \
-	$(PYTHON) tools/tpt check-proper-components --provider $(PROVIDER) \
-		--phase scope --list-homily 2>/dev/null)
+# Every proper manifest owns a synthesis. A schema-2 leaf also owns a
+# homily. Check the discovered entrypoints against the manifest set once
+# for aggregate builds below. Parsing Make for other tasks must never run
+# two full scope audits or hide all companions on a single invalid record.
+PROPER_LEAVES := $(patsubst $(SOURCE_ROOT)/%/proper-components.toml,%,\
+	$(filter %/proper-components.toml,$(PROVIDER_FILES)))
+proper_editions = $(patsubst $(SOURCE_ROOT)/%/$(1).tex,%-$(1),\
+	$(wildcard $(addprefix $(SOURCE_ROOT)/,$(addsuffix /$(1).tex,$(PROPER_LEAVES)))))
+PROPER_SYNTHESIS_DOCUMENTS := $(call proper_editions,synthesis)
+PROPER_HOMILY_DOCUMENTS := $(call proper_editions,homily)
 PROPER_DERIVED_DOCUMENTS := $(PROPER_SYNTHESIS_DOCUMENTS) $(PROPER_HOMILY_DOCUMENTS)
 DOCUMENTS := $(CANONICAL_DOCUMENTS) $(PROPER_DERIVED_DOCUMENTS)
 SOURCE_METADATA_CHECKS := $(addprefix $(BUILD_ROOT)/.metadata/,$(addsuffix .source-check,$(sort $(DOCUMENTS) $(DOC))))
@@ -168,10 +174,7 @@ PLAN ?= narrative-spine
 
 COMMON_SOURCES := $(shell find src/common -type f 2>/dev/null | sort)
 ECCLESIASTICAL_LATIN_ROOT := $(SOURCE_ROOT)/curriculums/ecclesiastical-latin
-ECCLESIASTICAL_LATIN_SHARED := $(shell find $(ECCLESIASTICAL_LATIN_ROOT)/shared -type f \( \
-	-name '*.tex' -o -name '*.sty' -o -name '*.cls' -o -name '*.bib' -o \
-	-name '*.bst' -o -name '*.png' -o -name '*.jpg' -o -name '*.jpeg' -o \
-	-name '*.pdf' -o -name '*.eps' \) 2>/dev/null | sort)
+ECCLESIASTICAL_LATIN_SHARED := $(filter $(ECCLESIASTICAL_LATIN_ROOT)/shared/%,$(RENDER_SOURCES))
 ECCLESIASTICAL_LATIN_BUILD_PDFS := $(filter \
 	$(BUILD_ROOT)/curriculums/ecclesiastical-latin/%,$(BUILD_PDFS))
 ECCLESIASTICAL_LATIN_DOCUMENTS := $(filter \
@@ -179,10 +182,7 @@ ECCLESIASTICAL_LATIN_DOCUMENTS := $(filter \
 ECCLESIASTICAL_LATIN_METADATA_VERIFICATIONS := $(addprefix \
 	$(BUILD_ROOT)/.metadata/,$(addsuffix .verify,$(ECCLESIASTICAL_LATIN_DOCUMENTS)))
 ALTAR_SERVER_GUIDES_ROOT := $(SOURCE_ROOT)/liturgy/roman-rite/1962/reference/altar-server-guides
-ALTAR_SERVER_GUIDES_SHARED := $(shell find $(ALTAR_SERVER_GUIDES_ROOT)/shared -type f \( \
-	-name '*.tex' -o -name '*.sty' -o -name '*.cls' -o -name '*.bib' -o \
-	-name '*.bst' -o -name '*.png' -o -name '*.jpg' -o -name '*.jpeg' -o \
-	-name '*.pdf' -o -name '*.eps' \) 2>/dev/null | sort)
+ALTAR_SERVER_GUIDES_SHARED := $(filter $(ALTAR_SERVER_GUIDES_ROOT)/shared/%,$(RENDER_SOURCES))
 ALTAR_SERVER_GUIDES_BUILD_PDFS := $(filter \
 	$(BUILD_ROOT)/liturgy/roman-rite/1962/reference/altar-server-guides/%,$(BUILD_PDFS))
 ALTAR_SERVER_GUIDES_DOCUMENTS := $(filter \
@@ -190,27 +190,18 @@ ALTAR_SERVER_GUIDES_DOCUMENTS := $(filter \
 ALTAR_SERVER_GUIDES_METADATA_VERIFICATIONS := $(addprefix \
 	$(BUILD_ROOT)/.metadata/,$(addsuffix .verify,$(ALTAR_SERVER_GUIDES_DOCUMENTS)))
 ROMAN_SANCTUARY_DICTIONARY_ROOT := $(SOURCE_ROOT)/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary
-ROMAN_SANCTUARY_DICTIONARY_SHARED := $(shell find $(ROMAN_SANCTUARY_DICTIONARY_ROOT)/shared -type f \( \
-	-name '*.tex' -o -name '*.sty' -o -name '*.cls' -o -name '*.bib' -o \
-	-name '*.bst' -o -name '*.toml' -o -name '*.png' -o -name '*.jpg' -o \
-	-name '*.jpeg' -o -name '*.pdf' -o -name '*.eps' \) 2>/dev/null | sort)
+ROMAN_SANCTUARY_DICTIONARY_SHARED := $(filter $(ROMAN_SANCTUARY_DICTIONARY_ROOT)/shared/%,$(PROVIDER_FILES))
 ROMAN_SANCTUARY_DICTIONARY_BUILD_PDFS := $(filter \
 	$(BUILD_ROOT)/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/%,$(BUILD_PDFS))
 ROMAN_SANCTUARY_DICTIONARY_GENERATED := \
 	$(BUILD_ROOT)/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/generated
 ROMAN_SANCTUARY_DICTIONARY_GENERATOR := tools/tpt render-sanctuary-dictionary
 POSTCONCILIAR_SANCTUARY_DICTIONARY_ROOT := $(SOURCE_ROOT)/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary
-POSTCONCILIAR_SANCTUARY_DICTIONARY_SHARED := $(shell find $(POSTCONCILIAR_SANCTUARY_DICTIONARY_ROOT)/shared -type f \( \
-	-name '*.tex' -o -name '*.sty' -o -name '*.cls' -o -name '*.bib' -o \
-	-name '*.bst' -o -name '*.toml' -o -name '*.png' -o -name '*.jpg' -o \
-	-name '*.jpeg' -o -name '*.pdf' -o -name '*.eps' \) 2>/dev/null | sort)
+POSTCONCILIAR_SANCTUARY_DICTIONARY_SHARED := $(filter $(POSTCONCILIAR_SANCTUARY_DICTIONARY_ROOT)/shared/%,$(PROVIDER_FILES))
 POSTCONCILIAR_SANCTUARY_DICTIONARY_BUILD_PDFS := $(filter \
 	$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary/%,$(BUILD_PDFS))
 POSTCONCILIAR_ALTAR_SERVER_GUIDES_ROOT := $(SOURCE_ROOT)/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides
-POSTCONCILIAR_ALTAR_SERVER_GUIDES_SHARED := $(shell find $(POSTCONCILIAR_ALTAR_SERVER_GUIDES_ROOT)/shared -type f \( \
-	-name '*.tex' -o -name '*.sty' -o -name '*.cls' -o -name '*.bib' -o \
-	-name '*.bst' -o -name '*.png' -o -name '*.jpg' -o -name '*.jpeg' -o \
-	-name '*.pdf' -o -name '*.eps' \) 2>/dev/null | sort)
+POSTCONCILIAR_ALTAR_SERVER_GUIDES_SHARED := $(filter $(POSTCONCILIAR_ALTAR_SERVER_GUIDES_ROOT)/shared/%,$(RENDER_SOURCES))
 POSTCONCILIAR_ALTAR_SERVER_GUIDES_BUILD_PDFS := $(filter \
 	$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/%,$(BUILD_PDFS))
 POSTCONCILIAR_ALTAR_SERVER_GUIDES_DOCUMENTS := $(filter \
@@ -219,21 +210,16 @@ POSTCONCILIAR_ALTAR_SERVER_GUIDES_METADATA_VERIFICATIONS := $(addprefix \
 	$(BUILD_ROOT)/.metadata/,$(addsuffix .verify,$(POSTCONCILIAR_ALTAR_SERVER_GUIDES_DOCUMENTS)))
 # 1962 proper full-text editions: each imports its study edition's sections and
 # format from the sibling leaf at the same id without the -full-text suffix.
-ROMAN_1962_FULL_TEXT_DOCUMENTS := $(filter \
-	liturgy/roman-rite/1962/propers/%-full-text,$(DOCUMENTS))
+ROMAN_1962_FULL_TEXT_DOCUMENTS := $(filter %-full-text,\
+	$(filter liturgy/roman-rite/1962/propers/%,$(DOCUMENTS)))
 SACRAMENT_ROOT := $(SOURCE_ROOT)/theology/sacraments
 SACRAMENT_COMPANIONS := $(filter theology/sacraments-at-a-glance theology/%/sacraments-at-a-glance,$(DOCUMENTS))
 NOVENA_ROOT := $(SOURCE_ROOT)/devotions/novenas
 NOVENA_SHARED := $(wildcard $(NOVENA_ROOT)/shared/*.tex)
 NOVENA_BUILD_PDFS := $(filter $(BUILD_ROOT)/devotions/novenas/%,$(BUILD_PDFS))
-POSTCONCILIAR_US_ROOT := $(SOURCE_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers
-POSTCONCILIAR_US_FORMAT := $(wildcard $(POSTCONCILIAR_US_ROOT)/shared/exposition-format.tex)
-POSTCONCILIAR_US_REGISTRY := $(wildcard $(POSTCONCILIAR_US_ROOT)/registry/*.md)
-POSTCONCILIAR_US_BUILD_PDFS := $(filter $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/%,$(BUILD_PDFS))
-POSTCONCILIAR_ES_US_ROOT := $(SOURCE_ROOT)/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers
-POSTCONCILIAR_ES_US_FORMAT := $(wildcard $(POSTCONCILIAR_ES_US_ROOT)/shared/exposition-format.tex)
-POSTCONCILIAR_ES_US_REGISTRY := $(wildcard $(POSTCONCILIAR_ES_US_ROOT)/registry/*.md)
-POSTCONCILIAR_ES_US_BUILD_PDFS := $(filter $(BUILD_ROOT)/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/%,$(BUILD_PDFS))
+POSTCONCILIAR_ROOT := liturgy/roman-rite/postconciliar
+POSTCONCILIAR_PROPERS := $(patsubst $(SOURCE_ROOT)/%,%,\
+	$(wildcard $(SOURCE_ROOT)/$(POSTCONCILIAR_ROOT)/*/propers))
 BIOGRAPHY_ROOT := $(SOURCE_ROOT)/biographies
 BIOGRAPHY_SHARED := $(wildcard $(BIOGRAPHY_ROOT)/shared/*.tex)
 BIOGRAPHY_BUILD_PDFS := $(filter $(BUILD_ROOT)/biographies/%,$(BUILD_PDFS))
@@ -246,19 +232,14 @@ PARISH_HISTORY_BUILD_PDFS := $(filter $(BUILD_ROOT)/history/catholic-parish-hist
 TRADITIONAL_INSTITUTE_ROOT := $(SOURCE_ROOT)/history/traditional-priestly-institutes
 TRADITIONAL_INSTITUTE_SHARED := $(TRADITIONAL_INSTITUTE_ROOT)/institution-format.tex
 TRADITIONAL_INSTITUTE_BUILD_PDFS := $(filter $(BUILD_ROOT)/history/traditional-priestly-institutes/%,$(BUILD_PDFS))
-FIRST_NOVENA_ROOT := $(NOVENA_ROOT)/00-ascension-to-pentecost
 CARMEL_NOVENA_ROOT := $(NOVENA_ROOT)/10-our-lady-of-mount-carmel
-FIRST_NOVENA_PRAYERS := $(wildcard $(FIRST_NOVENA_ROOT)/prayers/*.tex)
-CARMEL_NOVENA_PRAYERS := $(wildcard $(CARMEL_NOVENA_ROOT)/prayers/*.tex)
 MARIOLOGY_PRAYER_FORMAT := $(SOURCE_ROOT)/theology/mariology/shared/prayer-reference-format.tex
 ANGELUS_HAIL_MARY := $(CARMEL_NOVENA_ROOT)/prayers/hail-mary.tex
 
 .DEFAULT_GOAL := all
 
-# A top-level invocation without -j has no jobserver for document builds to
-# share. Bootstrap aggregate builds with a bounded recursive Make in that case.
-# If a caller already supplied -j (including an inherited jobserver), keep the
-# complete graph in this Make process so combined goals cannot race one another.
+# Bootstrap one bounded jobserver for aggregate builds only when the caller
+# did not supply -j or an inherited jobserver.
 override _TRIPTYCH_MAKE_PARALLEL_FLAGS := $(filter -j% j% --jobs% --jobserver-auth=% --jobserver-fds=%,$(MAKEFLAGS))
 override _triptych_make_strip_decimal = $(subst 9,,$(subst 8,,$(subst 7,,$(subst 6,,$(subst 5,,$(subst 4,,$(subst 3,,$(subst 2,,$(subst 1,,$(subst 0,,$(1)))))))))))
 override _TRIPTYCH_PDF_JOBS_INVALID = $(strip \
@@ -326,8 +307,27 @@ all: public-site
 # not what a reviewer approved.
 REVIEW_PDFS_LEDGER := $(BUILD_ROOT)/.metadata/review-pdfs.sha256
 
-define _review_changed_pdfs
-@set -eu; \
+# pdf-review replaces one directory, even for a single document. Collect the
+# requested inputs once and install one complete review under its own lock.
+REVIEW_GOALS := review-doc review-altar-server-guides review-all-pdfs review-pdfs review-bible review-track
+review-doc_FILES = $(BUILD_ROOT)/$(DOC).pdf
+review-altar-server-guides_FILES = $(ALTAR_SERVER_GUIDES_BUILD_PDFS)
+review-all-pdfs_FILES = $(BUILD_PDFS)
+review-bible_FILES = $(BIBLE_BUILD_ROOT)/$(BIBLE).pdf
+review-track_FILES = $(READING_BUILD_ROOT)/$(VOLUME).pdf
+review_prereqs = $(patsubst review-%,%,$(filter-out review-pdfs review-all-pdfs,$(1))) \
+	$(if $(filter review-pdfs review-all-pdfs,$(1)),pdf)
+review_files = $(sort $(foreach goal,$(_REVIEW_REQUESTS),$($(goal)_FILES)))
+
+.PHONY: _review-selected
+.SECONDEXPANSION:
+$(REVIEW_GOALS): _review-selected
+$(foreach goal,$(REVIEW_GOALS),$(eval $(goal): _REVIEW_REQUESTS := $(goal) $(filter $(REVIEW_GOALS),$(MAKECMDGOALS))))
+_review-selected: $$(call review_prereqs,$$(_REVIEW_REQUESTS))
+	@set -eu; \
+	if [ -z '$(filter review-pdfs,$(_REVIEW_REQUESTS))' ]; then \
+		exec $(PYTHON) $(PDF_REVIEW_TOOL) $(review_files); \
+	fi; \
 	ledger='$(REVIEW_PDFS_LEDGER)'; \
 	mkdir -p "$${ledger%/*}"; \
 	current="$$ledger.current.$$$$"; \
@@ -338,37 +338,34 @@ define _review_changed_pdfs
 	else \
 		changed=$$(sed 's/^[0-9a-f]*  //' "$$current"); \
 	fi; \
-	if [ -z "$$changed" ]; then \
+	selected=$$(printf '%s\n' $$changed $(review_files) | LC_ALL=C sort -u); \
+	if [ -z "$$selected" ]; then \
 		echo 'review-pdfs: every built PDF is byte-identical to the ones last rastered'; \
 	else \
-		$(PYTHON) $(PDF_REVIEW_TOOL) $$changed; \
+		$(PYTHON) $(PDF_REVIEW_TOOL) $$selected; \
 	fi; \
 	mv -f -- "$$current" "$$ledger"; \
 	trap - 0 1 2 15
-endef
 
-ifeq ($(strip $(_TRIPTYCH_MAKE_PARALLEL_FLAGS)),)
-pdf:
-	+@$(MAKE) --no-print-directory $(_TRIPTYCH_BOUNDED_PDF_JOB_OPTION) _pdf
-
-review-pdfs:
-	+@$(MAKE) --no-print-directory $(_TRIPTYCH_BOUNDED_PDF_JOB_OPTION) pdf
-	$(_review_changed_pdfs)
-
-review-all-pdfs:
-	+@$(MAKE) --no-print-directory $(_TRIPTYCH_BOUNDED_PDF_JOB_OPTION) pdf
-	@$(PYTHON) $(PDF_REVIEW_TOOL) $(BUILD_PDFS)
-else
+# Keep combined goals in one graph. Rendering and verification nodes are
+# shared with direct document requests, including without an explicit -j.
 pdf: _pdf
 
-review-pdfs: pdf
-	$(_review_changed_pdfs)
-
-review-all-pdfs: pdf
-	@$(PYTHON) $(PDF_REVIEW_TOOL) $(BUILD_PDFS)
-endif
-
 _pdf: check-metadata $(BUILD_METADATA_VERIFICATIONS)
+
+# Never drop a declared companion if its entrypoint was deleted. A single
+# authoritative scope pass covers both companion kinds, including old
+# schema-1 proper studies without a homily.
+.PHONY: check-proper-output-set
+_pdf list: check-proper-output-set
+check-proper-output-set:
+ifneq ($(strip $(PROPER_LEAVES)),)
+	@set -eu; \
+		declared=$$($(PYTHON) $(PROPER_COMPONENT_CHECKER) --provider '$(PROVIDER)' --phase scope --list-derived); \
+		test "$$(printf '%s\n' "$$declared" | LC_ALL=C sort)" = \
+		     "$$(printf '%s\n' $(PROPER_DERIVED_DOCUMENTS) | LC_ALL=C sort)" || { \
+			echo "Proper entrypoints disagree with the manifest outputs" >&2; exit 1; }
+endif
 
 list:
 	@printf '%s\n' $(DOCUMENTS)
@@ -494,9 +491,8 @@ check-source-graph:
 check-source-evidence:
 	@$(PYTHON) $(SOURCE_LIBRARY_TOOL) validate --full-evidence
 
-check-document-schemas: | prepare-browser-data
+check-document-schemas: check-tracked-file-sizes | prepare-browser-data
 	@$(PYTHON) $(DOCUMENT_SCHEMA_TOOL) check --include-sources
-	@$(PYTHON) scripts/check_tracked_file_sizes.py
 	@test -z "$$(git ls-files -- ':(icase)*.pdf')" || { printf '%s\n' 'Generated PDFs must remain untracked; keep their canonical sources and shared styles in Git.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- ':(icase)*.zip' ':(icase)*.zip.part-*')" || { printf '%s\n' 'Tracked binary archives must be preserved outside Git and replaced by exact manifests.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- src/web/data)" || { printf '%s\n' 'Generated browser products must live in the validated content cache, not Git.' >&2; exit 1; }
@@ -542,26 +538,36 @@ DEPLOYMENT_SOURCE_MEMBERS := check-document-catalogue check-curriculum-source-ri
 	deployment-calendar-days deployment-propers deployment-calendar-rubrics deployment-calendar-ics deployment-reading-plan-ics check-mass-ordinary \
 	check-site-languages
 
-# The print partitions and corpus runner own the canonical checks; the site
-# writer runs its rights prerequisite. Every other deployment gate belongs to
-# the independently scheduled source runner, including future gate additions.
+# Print partitions and the corpus runner own their canonical checks. The
+# writer checks rights and all consumers of its generated snapshot. Additional
+# source checks default to the independent runner.
 PAGES_CANONICAL_SOURCE_GATES := check-corpus-index check-proper-chronology-current check-source-graph
-PAGES_REMOTE_SOURCE_GATES := $(filter-out $(PAGES_CANONICAL_SOURCE_GATES) check-curriculum-source-rights,$(DEPLOYMENT_SOURCE_MEMBERS))
 PAGES_GENERATED_SOURCE_GATES := check-document-schemas deployment-calendar-days deployment-propers \
 	deployment-calendar-rubrics check-mass-ordinary
-pages-source-checks: pages-source-products $(filter-out $(PAGES_GENERATED_SOURCE_GATES),$(PAGES_REMOTE_SOURCE_GATES))
-ifneq ($(filter pages-source-checks pages-generated-checks,$(MAKECMDGOALS)),)
+# Load extensions after defaults, before partitioning the gate set. A fragment
+# can add a prerequisite with += without touching another owner's rules.
+include $(sort $(wildcard make/*.mk))
+PAGES_REMOTE_SOURCE_GATES := $(filter-out $(PAGES_CANONICAL_SOURCE_GATES) check-curriculum-source-rights,$(DEPLOYMENT_SOURCE_MEMBERS))
+.PHONY: pages-canonical-checks
+pages-canonical-checks: $(filter-out $(PAGES_GENERATED_SOURCE_GATES),$(PAGES_REMOTE_SOURCE_GATES))
+pages-source-checks: pages-source-products pages-canonical-checks
+ifneq ($(filter pages-source-checks pages-generated-checks pages-protected-writer pages-canonical-checks,$(MAKECMDGOALS)),)
 $(PAGES_REMOTE_SOURCE_GATES): private export PYTHON_CPU_COUNT := 1
 endif
 
-# This runner never publishes. Keep its consumers inside a verified snapshot
-# of just the families they read. Call the tool directly so the jobserver
+# A standalone local source check uses a verified snapshot
+# of just the families it reads. Call the tool directly so the jobserver
 # descriptors reach the recursive Make. A dry run must not prepare products.
+ifneq ($(filter-out pages-source-checks pages-source-products pages-canonical-checks,$(MAKECMDGOALS)),)
+# Combined goals share the complete snapshot already needed by the site.
+pages-source-products: $(PAGES_GENERATED_SOURCE_GATES)
+else
 pages-source-products:
 	+@$(if $(findstring n,$(filter-out -%,$(firstword $(MAKEFLAGS)))),echo )$(PYTHON) tools/browser-products build \
 		--family calendar --family ordinary --family propers --family rubrics \
 		--family encyclicals --family sources --run $(MAKE) --no-print-directory \
 		--assume-old=prepare-browser-data pages-generated-checks
+endif
 
 pages-generated-checks: $(PAGES_GENERATED_SOURCE_GATES)
 override _PAGES_CHECK_OUTPUT :=
@@ -574,21 +580,19 @@ endif
 
 # The Actions coordinator waits for this target before independent artifact
 # read-back. A local pages-site invocation still runs its own source checks.
-pages-protected-writer: public-site-artifact
+pages-protected-writer: public-site-artifact $(PAGES_GENERATED_SOURCE_GATES)
 	@$(PYTHON) .github/scripts/pages-native-reference.py --deployment-gates
 
-# Bootstrap bounded concurrency when the caller supplied no jobserver. Keep
-# ordinary liturgical derivation and rights checks in the source publication
-# gate; neither this target nor its prerequisites installs or fetches PDFs.
+# Give a standalone build a bounded jobserver without a second Make graph.
+# In particular, a source gate shared by the writer and check-deployment-sources
+# must run once even when the caller did not pass -j.
 ifeq ($(strip $(_TRIPTYCH_MAKE_PARALLEL_FLAGS)),)
-check-deployment-sources:
-	+@$(MAKE) --no-print-directory $(_TRIPTYCH_BOUNDED_PDF_JOB_OPTION) deployment-source-gates
-pages-site:
-	+@$(MAKE) --no-print-directory $(_TRIPTYCH_BOUNDED_PDF_JOB_OPTION) pages-site-members
-else
+ifneq ($(filter all public-site public-preview pages-site check-deployment-sources release-check pdf review-pdfs review-all-pdfs check-typeset,$(or $(MAKECMDGOALS),all)),)
+MAKEFLAGS += $(_TRIPTYCH_BOUNDED_PDF_JOB_OPTION)
+endif
+endif
 check-deployment-sources: deployment-source-gates
 pages-site: pages-site-members
-endif
 
 # A local pages-site invocation assembles the site beside the source gates;
 # public-site retains its stricter local order, gates before assembly.
@@ -607,7 +611,7 @@ ifneq ($(strip $(PAGES_WRITER_REFERENCE_FD)),)
 public-site-artifact: check-curriculum-source-rights | prepare-browser-data
 	@$(PYTHON) .github/scripts/pages-native-reference.py --build-site '$(WEB_FIGURES_RUNNER)'
 else
-public-site-artifact: check-curriculum-source-rights | prepare-browser-data $(if $(strip $(PAGES_NATIVE_REFERENCE_DIR)),pages-native-reference)
+public-site-artifact: check-curriculum-source-rights web-figures | prepare-browser-data $(if $(strip $(PAGES_NATIVE_REFERENCE_DIR)),pages-native-reference)
 	@set -eu; \
 	if [ -n "$${PAGES_NATIVE_REFERENCE_DIR:-}" ]; then \
 		TRIPTYCH_NATIVE_REFERENCE_SHA256=$$(cat -- "$$PAGES_NATIVE_REFERENCE_DIR.sha256"); \
@@ -615,7 +619,7 @@ public-site-artifact: check-curriculum-source-rights | prepare-browser-data $(if
 		[ "$${#TRIPTYCH_NATIVE_REFERENCE_SHA256}" -eq 64 ] || { echo 'Invalid native reference digest' >&2; exit 1; }; \
 		export TRIPTYCH_NATIVE_REFERENCE_SHA256 TRIPTYCH_NATIVE_REFERENCE_DIR="$$PAGES_NATIVE_REFERENCE_DIR"; \
 	fi; \
-	$(PYTHON) $(PUBLIC_ALPHA_TOOL) build --prepared-products --figure-runner '$(WEB_FIGURES_RUNNER)'
+		$(PYTHON) $(PUBLIC_ALPHA_TOOL) build --prepared-products
 endif
 
 pages-native-reference:
@@ -628,8 +632,7 @@ deployment-source-gates: $(DEPLOYMENT_SOURCE_MEMBERS)
 deployment-source-gates: export _TRIPTYCH_CORPUS_CAPACITY := $(or $(PYTHON_CPU_COUNT),default)
 deployment-source-gates: export PYTHON_CPU_COUNT := 1
 
-# These publication checks must fail when a dependency is unavailable. Ordinary
-# make check has its own optional PyYAML recipes. The mass tables checker
+# Publication checks require every dependency. The mass tables checker
 # reads canonical sources; the other four compare prepared browser products.
 deployment-calendar-masses:
 	@$(PYTHON) tools/tpt check-calendar-masses
@@ -654,15 +657,15 @@ deployment-reading-plan-ics:
 # in a source-only checkout while this lane verifies the complete research set.
 check-research-sources: check-deployment-sources check-source-evidence \
 		check-publication-inventories check-source-reader check-act-history \
-		check-source-containment check-commentator-inventories check-commentary-corpus
-	@$(PYTHON) $(SOURCE_FAMILY_MIGRATION_TOOL) check
+		check-source-containment check-commentator-inventories check-commentary-corpus \
+		check-source-family-migration
 
 # Ordinary source maintenance validates the metadata graph, inventory and
 # reviewed ledgers without requiring optional acquired binary evidence.
 check-sources: check-septuagint check-source-graph check-publication-inventories \
 		check-source-containment check-commentator-inventories check-commentary-corpus \
-		check-catena-accounting check-proper-chronology-current check-generated-documents-current
-	@$(PYTHON) $(SOURCE_FAMILY_MIGRATION_TOOL) check
+		check-catena-accounting check-proper-chronology-current check-generated-documents-current \
+		check-source-family-migration
 
 check-septuagint:
 	@$(PYTHON) tools/tpt index-bible septuagint --check
@@ -865,6 +868,10 @@ help:
 		'make public-preview  Build a private no-index preview with review candidates' \
 		'make public-site  Build the fail-closed, history-free public artifact' \
 		'make pages-site  Run the deployment source gates beside the public artifact build' \
+		'make release-check  Build the site, verify Pages eligibility and enforce the artifact budget' \
+		'make check-build-graph  Test build ownership and deployment ordering' \
+		'make record-browser-products  Reproduce changed families twice and update their descriptor' \
+		'make refresh-corpus-index  Refresh all five reader indexes from committed sources' \
 		'make print-document DOCUMENT=<qualified-id> [PRINT_EDITION=main] [PRINT_OUT=.scratch/print-document]  Build one optional PDF and receipt' \
 		'make verify-public-preview  Recheck the existing private preview artifact' \
 		'make verify-public-site  Recheck the existing public artifact' \
@@ -953,18 +960,33 @@ check-public-alpha: check-curriculum-source-rights | prepare-browser-data
 prepare-public-alpha: check-curriculum-source-rights | prepare-browser-data
 	@$(PYTHON) $(PUBLIC_ALPHA_TOOL) prepare
 
-# Compile figures from the same verified reader products that the site consumes.
-public-preview: check-deployment-sources
-	@$(PYTHON) $(PUBLIC_ALPHA_TOOL) build --preview --prepared-products --figure-runner '$(WEB_FIGURES_RUNNER)'
+# The two local site trees share one SVG directory and one producer.
+# Hosted assembly keeps its own writer and figures in the same held snapshot.
+public-preview: check-deployment-sources web-figures
+	@$(PYTHON) $(PUBLIC_ALPHA_TOOL) build --preview --prepared-products
 
-public-site: check-deployment-sources
-	@$(PYTHON) $(PUBLIC_ALPHA_TOOL) build --prepared-products --figure-runner '$(WEB_FIGURES_RUNNER)'
+public-site: check-deployment-sources public-site-artifact
+# Also propagate strict ordering through aliases added in make/*.mk. Explicit
+# goals cover the case where a parallel Pages goal visits the writer first.
+.SECONDEXPANSION:
+public-site: _SITE_SOURCE_GATE := check-deployment-sources
+public-site-artifact: | $$(if $$(filter all public-site release-check,$$(MAKECMDGOALS)),check-deployment-sources,$$(_SITE_SOURCE_GATE))
+ifneq ($(filter all public-site pages-site pages-site-members public-site-artifact release-check,$(or $(MAKECMDGOALS),all)),)
+verify-public-site check-browser-gate: | public-site-artifact
+endif
+ifneq ($(filter public-preview check-browser-harnesses,$(MAKECMDGOALS)),)
+verify-public-preview: | public-preview
+endif
 
 verify-public-preview: check-curriculum-source-rights | prepare-browser-data
 	@$(PYTHON) $(PUBLIC_ALPHA_TOOL) verify --preview
 
+ifneq ($(filter release-check verify-pages,$(MAKECMDGOALS)),)
+verify-public-site: verify-pages
+else
 verify-public-site: check-curriculum-source-rights | prepare-browser-data
 	@$(PYTHON) $(PUBLIC_ALPHA_TOOL) verify
+endif
 
 # Release bookkeeping; approval text is the operator's act, never invented.
 check-release-bindings: | prepare-browser-data
@@ -1005,15 +1027,11 @@ print-document:
 	@$(PYTHON) $(PRINT_DOCUMENT_TOOL) build --document '$(DOCUMENT)' \
 		--edition '$(PRINT_EDITION)' --out '$(PRINT_OUT)'
 
-doc:
+doc: $(if $(strip $(DOC)),$(BUILD_ROOT)/.metadata/$(DOC).verify)
 	@if [ -z '$(DOC)' ]; then \
 		echo 'doc requires DOC=<document id below src/$(PROVIDER)/>' >&2; \
 		exit 1; \
 	fi
-	@$(MAKE) --no-print-directory '$(BUILD_ROOT)/.metadata/$(DOC).verify'
-
-review-doc: doc
-	@$(PYTHON) $(PDF_REVIEW_TOOL) '$(BUILD_ROOT)/$(DOC).pdf'
 
 # The altar-server profile makes the seven leaves one review unit whenever a
 # shared render source changes. Keep an explicit series lifecycle so a change
@@ -1023,9 +1041,6 @@ altar-server-guides: check-metadata $(ALTAR_SERVER_GUIDES_METADATA_VERIFICATIONS
 		echo 'Expected exactly seven altar-server publications; found $(words $(ALTAR_SERVER_GUIDES_DOCUMENTS))' >&2; \
 		exit 1; \
 	}
-
-review-altar-server-guides: altar-server-guides
-	@$(PYTHON) $(PDF_REVIEW_TOOL) $(ALTAR_SERVER_GUIDES_BUILD_PDFS)
 
 # Cross-provider research staleness (policy in guidance/staleness.md).
 #
@@ -1115,22 +1130,19 @@ check: check-document-schemas check-artifact-delivery check-snapshot-delivery \
 		'`make check-document-content` audits deeper profile/content requirements.' \
 		'`make check-typeset` separately builds and checks optional typeset outputs.'
 
-# The same gates, with the build that produces what they read ordered ahead of
-# them. From a clone that has never been built this is correct without a manual
-# step. Recursion rather than a prerequisite list: every one of them must see a
-# finished build, and prerequisites of one target may run in any order,
-# including alongside the build. The curriculum is a gpt publication, so its
-# build is asked of gpt whatever PROVIDER this invocation names.
-#
-# This target was `check-installed`, which first copied every provider's PDFs
-# into pdf/ and scanned the copies. The copies were never what a reader
-# received, and on 2026-11-04 the maintainer retired the pdf/ tree; the scan
-# now reads the same bytes where the build leaves them.
-check-typeset:
-	+@$(MAKE) --no-print-directory $(_TRIPTYCH_BOUNDED_PDF_JOB_OPTION) PROVIDER=gpt _typeset-tree
-	@$(MAKE) --no-print-directory $(TYPESET_TREE_CHECKS)
-
+# The curriculum belongs to GPT. Share its verification nodes with other
+# GPT goals, recursing only to switch provider. When typesetting was
+# requested, the rights check must read the completed tree.
+.SECONDEXPANSION:
+check-typeset: _typeset-tree $(TYPESET_TREE_CHECKS)
+check-typeset: _TYPESET_DEPENDENCY := _typeset-tree
+$(TYPESET_TREE_CHECKS): $$(if $$(filter check-typeset,$$(MAKECMDGOALS)),_typeset-tree,$$(_TYPESET_DEPENDENCY))
+ifeq ($(PROVIDER),gpt)
 _typeset-tree: check-metadata $(ECCLESIASTICAL_LATIN_METADATA_VERIFICATIONS)
+else
+_typeset-tree:
+	+@$(MAKE) --no-print-directory PROVIDER=gpt _typeset-tree
+endif
 
 check-all: check check-expensive check-research-sources
 
@@ -1164,9 +1176,7 @@ check-browser-gate:
 # xdvipdfmx and poppler, with Latin Babel support. Outside `check` because it
 # typesets the whole print universe (about 12 CPU-minutes).
 NATIVE_PRINT_COMPILE_OUT ?= .scratch/native-print-compile
-check-native-print-compile:
-	@$(PYTHON) tools/tpt native-print-compile prepare --out '$(NATIVE_PRINT_COMPILE_OUT)'
-	@$(PYTHON) tools/tpt native-print-compile compile --out '$(NATIVE_PRINT_COMPILE_OUT)'
+check-native-print-compile: compile-native-print
 
 # The five reader harnesses drive real Chromium over the preview build, and
 # until this target existed nothing ran them: the suite only syntax-checked
@@ -1208,38 +1218,24 @@ check-tool-registry:
 	@if command -v tmt >/dev/null; then tmt check; \
 	else echo "tmt not installed; skipping tool-registry check"; fi
 
-# Replays date computation against the prepared, sealed browser projection and
-# writes nothing. Needs PyYAML, skipped rather than failed without it.
-check-calendar-days: | prepare-browser-data
-	@if $(PYTHON) -c 'import yaml' 2>/dev/null; then \
-		$(PYTHON) tools/tpt calendar-days check; \
-	else echo "PyYAML missing; skipping calendar-day check"; fi
-
-# Needs PyYAML (requirements-tools.txt); skipped rather than failed without it.
-# Two claims. The first is that the sources are valid; the second is that what
-# the browser is served is what those sources produce NOW. `make check` proved
-# tracked web/**/*.md current and proved nothing about src/web/data/structure,
-# so on 2026-08-07 regenerating the propers with unchanged tools rewrote 4,269
-# lines of roman-pre-1955.json that no source change accounted for — the served
-# recension had drifted that far with nothing reporting it. `structure --check`
-# writes nothing; `mass-propers structure` is what fixes a failure.
-check-calendar-masses: | prepare-browser-data
-	@if $(PYTHON) -c 'import yaml' 2>/dev/null; then \
-		$(PYTHON) tools/tpt check-calendar-masses && \
-		$(PYTHON) -m unittest tools.tests.test_lasance_source_printing_1946 -v && \
-		$(PYTHON) tools/tpt mass-propers structure --check; \
-	else echo "PyYAML missing; skipping calendar-mass check"; fi
-
-# Validates the rubrical precedence sources, refuses a stale generated layer,
-# and runs the browser's own derivation over each source's solved cases. Needs
-# PyYAML for the sources and node for the derivation. A missing node is a
-# failure inside the tool and not a skip: the solved cases are the only thing
-# holding assembly-model.js to the tracked tables, and a run that could not
-# exercise them has confirmed nothing to report as a pass.
-check-calendar-rubrics: | prepare-browser-data
-	@if $(PYTHON) -c 'import yaml' 2>/dev/null; then \
-		$(PYTHON) tools/tpt calendar-rubrics check; \
-	else echo "PyYAML missing; skipping calendar-rubric check"; fi
+# Development may omit PyYAML. Probe it once on explicit developer goals.
+# With the dependency installed, development and deployment reach the exact
+# same leaves, including a single replay of the served propers structure.
+# Publication always requests its mandatory leaves directly.
+OPTIONAL_CALENDAR_CHECKS := check-calendar-days check-calendar-masses check-calendar-rubrics check-propers-structure
+ifneq ($(filter check check-all $(OPTIONAL_CALENDAR_CHECKS),$(MAKECMDGOALS)),)
+_CALENDAR_YAML_MISSING := $(shell $(PYTHON) -c 'import yaml' >/dev/null 2>&1 || echo yes)
+endif
+ifeq ($(_CALENDAR_YAML_MISSING),yes)
+$(OPTIONAL_CALENDAR_CHECKS):
+	@echo "PyYAML missing; skipping $@"
+else
+check-calendar-days: deployment-calendar-days
+check-calendar-rubrics: deployment-calendar-rubrics
+check-propers-structure: deployment-propers
+check-calendar-masses: deployment-calendar-masses check-propers-structure
+	@$(PYTHON) -m unittest tools.tests.test_lasance_source_printing_1946 -v
+endif
 
 # The count of both calendars is derived, not typed: one census, written into
 # the one document that carries it, which the others link to. This refuses a
@@ -1250,19 +1246,6 @@ check-propers-census:
 	@if $(PYTHON) -c 'import yaml' 2>/dev/null; then \
 		$(PYTHON) tools/tpt mass-propers census --check; \
 	else echo "PyYAML missing; skipping propers-census check"; fi
-
-# The browser and the day reader read the descriptor's derived propers JSON.
-# `mass-propers structure --check` has
-# always known that, but it lived only in `check-deployment-sources`, which
-# `check` does not reach -- so on 2026-09-03 the seasonal backfill landed 198
-# Latin bodies with `check-calendar-masses`, `check-propers-census` and 175
-# rights tests all passing while every reader still showed the old
-# rights-withheld shape. Nothing reported it. `mass-propers structure` writes
-# the fix; this only refuses the drift.
-check-propers-structure: | prepare-browser-data
-	@if $(PYTHON) -c 'import yaml' 2>/dev/null; then \
-		$(PYTHON) tools/tpt mass-propers structure --check; \
-	else echo "PyYAML missing; skipping propers-structure check"; fi
 
 # The Ordinary of the Mass: validates the two ordo-missae inventories against
 # the artifacts they draw on and against the source library's own rights record,
@@ -1381,19 +1364,15 @@ check-tests:
 # not recompile an unchanged TeX publication. Cross-document sources are
 # declared separately below.
 define REGISTER_DOCUMENT_SOURCES
-$(BUILD_ROOT)/$(1).pdf: $(shell find $(SOURCE_ROOT)/$(1) -type f \( \
-	-name '*.tex' -o -name '*.sty' -o -name '*.cls' -o -name '*.bib' -o \
-	-name '*.bst' -o -name '*.png' -o -name '*.jpg' -o -name '*.jpeg' -o \
-	-name '*.pdf' -o -name '*.eps' \) | sort)
+$(BUILD_ROOT)/$(1).pdf: $(filter $(SOURCE_ROOT)/$(2)/%,$(RENDER_SOURCES))
 endef
-$(foreach document,$(CANONICAL_DOCUMENTS),$(eval $(call REGISTER_DOCUMENT_SOURCES,$(document))))
+$(foreach document,$(CANONICAL_DOCUMENTS),\
+	$(eval $(call REGISTER_DOCUMENT_SOURCES,$(document),$(document))))
 
 # Each provider's Four Last Things series imports its own shared format.
-ifneq ($(filter $(PROVIDER),gpt claude gemini),)
-FOUR_LAST_THINGS_DOCUMENTS := $(addprefix articles/faith/four-last-things-,01-death 02-judgment 03-hell 04-heaven)
+FOUR_LAST_THINGS_DOCUMENTS := $(filter articles/faith/four-last-things-%,$(CANONICAL_DOCUMENTS))
 $(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(FOUR_LAST_THINGS_DOCUMENTS))): \
 	$(SOURCE_ROOT)/articles/faith/four-last-things-shared/format.tex
-endif
 
 # `evaluations/` is pruned because nothing in it is rendered and the engine
 # writes into it while a run is in flight: the standing-findings record an
@@ -1404,21 +1383,11 @@ endif
 # workflow's pagination evidence -- so a record of what a reviewer found
 # invalidated the proof the reviewer had read.
 define REGISTER_PROPER_DERIVED_SOURCES
-$(BUILD_ROOT)/$(1).pdf: $(shell find $(SOURCE_ROOT)/$(patsubst %-homily,%,$(patsubst %-synthesis,%,$(1))) \
-	-type d -name evaluations -prune -o \
-	-type f \( -name '*.tex' -o -name '*.toml' -o -name '*.sty' -o -name '*.bib' \) \
-	-print 2>/dev/null | sort)
+$(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(filter $(1)-synthesis $(1)-homily,$(PROPER_DERIVED_DOCUMENTS)))): \
+	$(filter $(SOURCE_ROOT)/$(1)/%,$(COMPANION_SOURCES))
 endef
-$(foreach document,$(PROPER_DERIVED_DOCUMENTS),\
+$(foreach document,$(PROPER_LEAVES),\
 	$(eval $(call REGISTER_PROPER_DERIVED_SOURCES,$(document))))
-
-$(foreach document,$(PROPER_SYNTHESIS_DOCUMENTS),\
-	$(eval $(BUILD_ROOT)/$(document).pdf: \
-		$(SOURCE_ROOT)/$(patsubst %-synthesis,%,$(document))/synthesis.tex))
-
-$(foreach document,$(PROPER_HOMILY_DOCUMENTS),\
-	$(eval $(BUILD_ROOT)/$(document).pdf: \
-		$(SOURCE_ROOT)/$(patsubst %-homily,%,$(document))/homily.tex))
 
 # Each edition's "Last revised" stamp is derived from git, never tracked
 # (scripts/_edition_revision.py states the rule). The stamp file is written
@@ -1657,14 +1626,7 @@ $(BUILD_ROOT)/%-synthesis.pdf: $(COMMON_SOURCES) $(BUILD_ROOT)/%-synthesis$(EDIT
 	@$(PDF_ANCHOR_CHECKER) '$(BUILD_ROOT)/$*-synthesis'
 	@$(PROPER_COMPONENT_CHECKER) --provider '$(PROVIDER)' --document '$*' \
 		--edition synthesis --aux '$(BUILD_ROOT)/$*-synthesis.aux'
-	@$(METADATA_CHECKER) --provider '$(PROVIDER)' --pdf '$*-synthesis' '$@'
-	@set -eu; \
-		pdf_line=$$($(SHA256) -- '$@'); pdf_hash=$${pdf_line%% *}; \
-		validator_line=$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)'); \
-		validator_hash=$${validator_line%% *}; \
-		printf 'schema=1\nprovider=%s\ndocument=%s\npdf_sha256=%s\nvalidator_sha256=%s\n' \
-			'$(PROVIDER)' '$*-synthesis' "$$pdf_hash" "$$validator_hash" \
-			> '$(BUILD_ROOT)/.metadata/$*-synthesis.ok'
+	@$(call VALIDATE_AND_STAMP,$*-synthesis)
 
 $(BUILD_ROOT)/%-homily.pdf: $(COMMON_SOURCES) $(BUILD_ROOT)/%-homily$(EDITION_REVISION_SUFFIX) $(BUILD_ROOT)/.assembly/%-homily/manifest.json | $(BUILD_ROOT)/.metadata/%-homily.source-check
 	@mkdir -p $(@D) '$(BUILD_ROOT)/.metadata/$(dir $*)'
@@ -1673,14 +1635,7 @@ $(BUILD_ROOT)/%-homily.pdf: $(COMMON_SOURCES) $(BUILD_ROOT)/%-homily$(EDITION_RE
 	@$(PDF_ANCHOR_CHECKER) '$(BUILD_ROOT)/$*-homily'
 	@$(PROPER_COMPONENT_CHECKER) --provider '$(PROVIDER)' --document '$*' \
 		--edition homily --aux '$(BUILD_ROOT)/$*-homily.aux'
-	@$(METADATA_CHECKER) --provider '$(PROVIDER)' --pdf '$*-homily' '$@'
-	@set -eu; \
-		pdf_line=$$($(SHA256) -- '$@'); pdf_hash=$${pdf_line%% *}; \
-		validator_line=$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)'); \
-		validator_hash=$${validator_line%% *}; \
-		printf 'schema=1\nprovider=%s\ndocument=%s\npdf_sha256=%s\nvalidator_sha256=%s\n' \
-			'$(PROVIDER)' '$*-homily' "$$pdf_hash" "$$validator_hash" \
-			> '$(BUILD_ROOT)/.metadata/$*-homily.ok'
+	@$(call VALIDATE_AND_STAMP,$*-homily)
 
 # A proper leaf's research edition keeps the same fixed pages as its synthesis
 # companion, so it gets the same settled-aux check. Without it Claude leaf 54's
@@ -1706,96 +1661,50 @@ $(BUILD_ROOT)/%.pdf: $(SOURCE_ROOT)/%/main.tex $(COMMON_SOURCES) $(BUILD_ROOT)/%
 				--out '$(BUILD_ROOT)/$*.out' \
 				--pdf '$@' ;; \
 	esac
-	@set -eu; \
-		pdf='$@'; \
-		stamp='$(BUILD_ROOT)/.metadata/$*.ok'; \
-		pdf_line=$$($(SHA256) -- "$$pdf"); \
-		pdf_hash=$${pdf_line%% *}; \
-		validator_line=$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)'); \
-		validator_hash=$${validator_line%% *}; \
-		$(METADATA_CHECKER) --provider '$(PROVIDER)' --pdf '$*' "$$pdf"; \
-		pdf_after_line=$$($(SHA256) -- "$$pdf"); \
-		pdf_after_hash=$${pdf_after_line%% *}; \
-		validator_after_line=$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)'); \
-		validator_after_hash=$${validator_after_line%% *}; \
-		if [ "$$pdf_hash" != "$$pdf_after_hash" ] || [ "$$validator_hash" != "$$validator_after_hash" ]; then \
-			echo 'PDF or metadata checker changed during validation: $*' >&2; \
-			exit 1; \
-		fi; \
-		temporary="$$stamp.tmp.$$$$"; \
-		trap 'rm -f -- "$$temporary"' 0 1 2 15; \
-		printf 'schema=1\nprovider=%s\ndocument=%s\npdf_sha256=%s\nvalidator_sha256=%s\n' \
-			'$(PROVIDER)' '$*' "$$pdf_hash" "$$validator_hash" > "$$temporary"; \
-		mv -f -- "$$temporary" "$$stamp"; \
-		trap - 0 1 2 15
+	@$(call VALIDATE_AND_STAMP,$*)
 
-$(BUILD_ROOT)/.metadata/%.ok: $(BUILD_ROOT)/%.pdf $(METADATA_CHECKER_IMPL)
-	@set -eu; \
-		pdf='$<'; \
-		stamp='$@'; \
-		pdf_line=$$($(SHA256) -- "$$pdf"); \
-		pdf_hash=$${pdf_line%% *}; \
-		validator_line=$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)'); \
-		validator_hash=$${validator_line%% *}; \
-		expected=$$(printf 'schema=1\nprovider=%s\ndocument=%s\npdf_sha256=%s\nvalidator_sha256=%s' \
-			'$(PROVIDER)' '$*' "$$pdf_hash" "$$validator_hash"); \
-		if [ -f "$$stamp" ] && [ "$$(cat "$$stamp")" = "$$expected" ]; then \
-			exit 0; \
-		fi; \
-		$(METADATA_CHECKER) --provider '$(PROVIDER)' --pdf '$*' "$$pdf"; \
-		pdf_after_line=$$($(SHA256) -- "$$pdf"); \
-		pdf_after_hash=$${pdf_after_line%% *}; \
-		validator_after_line=$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)'); \
-		validator_after_hash=$${validator_after_line%% *}; \
-		if [ "$$pdf_hash" != "$$pdf_after_hash" ] || [ "$$validator_hash" != "$$validator_after_hash" ]; then \
-			echo 'PDF or metadata checker changed during validation: $*' >&2; \
-			exit 1; \
-		fi; \
-		mkdir -p '$(@D)'; \
-		temporary="$$stamp.tmp.$$$$"; \
-		trap 'rm -f -- "$$temporary"' 0 1 2 15; \
-		printf 'schema=1\nprovider=%s\ndocument=%s\npdf_sha256=%s\nvalidator_sha256=%s\n' \
-			'$(PROVIDER)' '$*' "$$pdf_hash" "$$validator_hash" > "$$temporary"; \
-		mv -f -- "$$temporary" "$$stamp"; \
-		trap - 0 1 2 15
-
-FORCE_METADATA_VERIFICATION:
-
-$(BUILD_ROOT)/.metadata/%.verify: $(BUILD_ROOT)/.metadata/%.ok FORCE_METADATA_VERIFICATION | $(BUILD_ROOT)/.metadata/%.source-check
-	@set -eu; \
-		pdf='$(BUILD_ROOT)/$*.pdf'; \
-		stamp='$<'; \
-		pdf_line=$$($(SHA256) -- "$$pdf"); \
-		pdf_hash=$${pdf_line%% *}; \
-		validator_line=$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)'); \
-		validator_hash=$${validator_line%% *}; \
-		expected=$$(printf 'schema=1\nprovider=%s\ndocument=%s\npdf_sha256=%s\nvalidator_sha256=%s' \
-			'$(PROVIDER)' '$*' "$$pdf_hash" "$$validator_hash"); \
+# A direct PDF build must leave a validated PDF and stamp together. A
+# cached build may need a replacement stamp without retypesetting. Both
+# paths use the same writer. Never accept a PDF or checker that changed
+# without a newer timestamp, or one that changes during validation.
+define VALIDATE_AND_STAMP
+set -eu; \
+	pdf='$(BUILD_ROOT)/$(1).pdf'; \
+	stamp='$(BUILD_ROOT)/.metadata/$(1).ok'; \
+	pdf_line=$$($(SHA256) -- "$$pdf"); \
+	validator_line=$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)'); \
+	expected=$$(printf 'schema=1\nprovider=%s\ndocument=%s\npdf_sha256=%s\nvalidator_sha256=%s' \
+		'$(PROVIDER)' '$(1)' "$${pdf_line%% *}" "$${validator_line%% *}"); \
+	if [ -f "$$stamp" ]; then \
 		actual=$$(cat "$$stamp"); \
-		if [ "$$actual" = "$$expected" ]; then \
-			exit 0; \
-		fi; \
+		if [ "$$actual" = "$$expected" ]; then exit 0; fi; \
 		stamp_schema=; \
 		IFS= read -r stamp_schema < "$$stamp" || :; \
-		if [ "$$stamp_schema" = 'schema=1' ]; then \
-			echo 'Validation stamp does not match current PDF/checker: $*' >&2; \
+		if [ "$$stamp_schema" = 'schema=1' ] && ! [ "$$pdf" -nt "$$stamp" ] \
+				&& ! [ '$(METADATA_CHECKER_IMPL)' -nt "$$stamp" ]; then \
+			echo 'Validation stamp does not match current PDF/checker: $(1)' >&2; \
 			exit 1; \
 		fi; \
-		$(METADATA_CHECKER) --provider '$(PROVIDER)' --pdf '$*' "$$pdf"; \
-		pdf_after_line=$$($(SHA256) -- "$$pdf"); \
-		pdf_after_hash=$${pdf_after_line%% *}; \
-		validator_after_line=$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)'); \
-		validator_after_hash=$${validator_after_line%% *}; \
-		if [ "$$pdf_hash" != "$$pdf_after_hash" ] || [ "$$validator_hash" != "$$validator_after_hash" ]; then \
-			echo 'PDF or metadata checker changed during validation: $*' >&2; \
-			exit 1; \
-		fi; \
-		temporary="$$stamp.tmp.$$$$"; \
-		trap 'rm -f -- "$$temporary"' 0 1 2 15; \
-		printf 'schema=1\nprovider=%s\ndocument=%s\npdf_sha256=%s\nvalidator_sha256=%s\n' \
-			'$(PROVIDER)' '$*' "$$pdf_hash" "$$validator_hash" > "$$temporary"; \
-		mv -f -- "$$temporary" "$$stamp"; \
-		trap - 0 1 2 15
+	fi; \
+	$(METADATA_CHECKER) --provider '$(PROVIDER)' --pdf '$(1)' "$$pdf"; \
+	if [ "$$pdf_line" != "$$($(SHA256) -- "$$pdf")" ] || \
+			[ "$$validator_line" != "$$($(SHA256) -- '$(METADATA_CHECKER_IMPL)')" ]; then \
+		echo 'PDF or metadata checker changed during validation: $(1)' >&2; \
+		exit 1; \
+	fi; \
+	mkdir -p "$${stamp%/*}"; \
+	temporary="$$stamp.tmp.$$$$"; \
+	trap 'rm -f -- "$$temporary"' 0 1 2 15; \
+	printf '%s\n' "$$expected" > "$$temporary"; \
+	mv -f -- "$$temporary" "$$stamp"; \
+	trap - 0 1 2 15
+endef
+
+FORCE_METADATA_VERIFICATION:
+$(BUILD_ROOT)/.metadata/%.ok: $(BUILD_ROOT)/%.pdf $(METADATA_CHECKER_IMPL) FORCE_METADATA_VERIFICATION
+	@$(call VALIDATE_AND_STAMP,$*)
+
+$(BUILD_ROOT)/.metadata/%.verify: $(BUILD_ROOT)/.metadata/%.ok | $(BUILD_ROOT)/.metadata/%.source-check ;
 
 $(ECCLESIASTICAL_LATIN_BUILD_PDFS): \
 	$(ECCLESIASTICAL_LATIN_SHARED) \
@@ -1823,14 +1732,8 @@ $(POSTCONCILIAR_ALTAR_SERVER_GUIDES_BUILD_PDFS): \
 # \input. REGISTER_DOCUMENT_SOURCES sees only the files inside one leaf, so the
 # cross-leaf import is declared here: editing a study-edition section must
 # rebuild both PDFs.
-define REGISTER_ROMAN_1962_FULL_TEXT_SOURCES
-$(BUILD_ROOT)/$(1).pdf: $(shell find $(SOURCE_ROOT)/$(patsubst %-full-text,%,$(1)) -type f \( \
-	-name '*.tex' -o -name '*.sty' -o -name '*.cls' -o -name '*.bib' -o \
-	-name '*.bst' -o -name '*.png' -o -name '*.jpg' -o -name '*.jpeg' -o \
-	-name '*.pdf' -o -name '*.eps' \) 2>/dev/null | sort)
-endef
 $(foreach document,$(ROMAN_1962_FULL_TEXT_DOCUMENTS),\
-	$(eval $(call REGISTER_ROMAN_1962_FULL_TEXT_SOURCES,$(document))))
+	$(eval $(call REGISTER_DOCUMENT_SOURCES,$(document),$(patsubst %-full-text,%,$(document)))))
 # Each companion imports the summaries, tables and glossary in its own language.
 define REGISTER_SACRAMENT_COMPANION
 $(BUILD_ROOT)/$(1).pdf: $(2)/summary-preamble.tex $(2)/sections/14-churches-initiation.tex \
@@ -1841,103 +1744,38 @@ $(foreach document,$(SACRAMENT_COMPANIONS),\
 $(BUILD_ROOT)/liturgy/roman-rite/1962/propers/ritual/m01-nuptial-mass.pdf: \
 	$(SACRAMENT_ROOT)/summary-preamble.tex \
 	$(SACRAMENT_ROOT)/summaries/matrimony.tex
-$(POSTCONCILIAR_US_BUILD_PDFS): $(POSTCONCILIAR_US_FORMAT) $(POSTCONCILIAR_US_REGISTRY)
-$(POSTCONCILIAR_ES_US_BUILD_PDFS): $(POSTCONCILIAR_ES_US_FORMAT) $(POSTCONCILIAR_ES_US_REGISTRY)
-POSTCONCILIAR_ES_US := liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers
-POSTCONCILIAR_ES_US_TEMPORAL := $(POSTCONCILIAR_ES_US)/temporal
-define REGISTER_ES_US_FORMULARY
-$(filter $(BUILD_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/$(1)-year-%,$(BUILD_PDFS)): \
-	$(wildcard $(SOURCE_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/shared/formularies/$(1)/propers/verified.md)
+
+# Discover every edition tree, including new locales. The registered target
+# resolver owns Ordinary Time week arithmetic, cycle suffixes and Mass
+# variants. Never infer the dependency by matching a slug prefix or require
+# a new block of Make rules when another provider adopts a celebration.
+define REGISTER_POSTCONCILIAR_EDITION
+$(filter $(BUILD_ROOT)/$(1)/%,$(BUILD_PDFS)): \
+	$(wildcard $(SOURCE_ROOT)/$(1)/shared/exposition-format.tex $(SOURCE_ROOT)/$(1)/registry/*.md)
 endef
-$(foreach stem,$(notdir $(wildcard $(SOURCE_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/shared/formularies/*)),\
-	$(if $(filter $(BUILD_ROOT)/$(POSTCONCILIAR_ES_US_TEMPORAL)/$(stem)-year-%,$(BUILD_PDFS)),\
-		$(eval $(call REGISTER_ES_US_FORMULARY,$(stem)))))
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s01-first-sunday-of-advent-year-b-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s01-first-sunday-of-advent/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s02-second-sunday-of-advent-year-b-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s03-third-sunday-of-advent-year-b-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s26-most-holy-trinity-year-a.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s26-most-holy-trinity/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s27-most-holy-body-and-blood-of-christ-year-a.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/formularies/pc-s27-most-holy-body-and-blood-of-christ/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s37-eleventh-sunday-in-ordinary-time-year-a.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/11/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s38-twelfth-sunday-in-ordinary-time-year-a.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/12/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s39-thirteenth-sunday-in-ordinary-time-year-a.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/13/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s40-fourteenth-sunday-in-ordinary-time-year-a.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/14/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s41-fifteenth-sunday-in-ordinary-time-year-a.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/15/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s42-sixteenth-sunday-in-ordinary-time-year-a.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/16/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s43-seventeenth-sunday-in-ordinary-time-year-a.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s43-seventeenth-sunday-in-ordinary-time-year-a-synthesis.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/17/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s44-eighteenth-sunday-in-ordinary-time-year-a.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s44-eighteenth-sunday-in-ordinary-time-year-a-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s44-eighteenth-sunday-in-ordinary-time-year-b.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s44-eighteenth-sunday-in-ordinary-time-year-b-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s44-eighteenth-sunday-in-ordinary-time-year-c.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s44-eighteenth-sunday-in-ordinary-time-year-c-synthesis.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/18/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s51-twenty-fifth-sunday-in-ordinary-time-year-a.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s51-twenty-fifth-sunday-in-ordinary-time-year-a-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s51-twenty-fifth-sunday-in-ordinary-time-year-a-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/25/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s52-twenty-sixth-sunday-in-ordinary-time-year-a.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s52-twenty-sixth-sunday-in-ordinary-time-year-a-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s52-twenty-sixth-sunday-in-ordinary-time-year-a-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/26/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s53-twenty-seventh-sunday-in-ordinary-time-year-a.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s53-twenty-seventh-sunday-in-ordinary-time-year-a-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s53-twenty-seventh-sunday-in-ordinary-time-year-a-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/27/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s54-twenty-eighth-sunday-in-ordinary-time-year-a.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s54-twenty-eighth-sunday-in-ordinary-time-year-a-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s54-twenty-eighth-sunday-in-ordinary-time-year-a-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/28/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s55-twenty-ninth-sunday-in-ordinary-time-year-a.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s55-twenty-ninth-sunday-in-ordinary-time-year-a-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s55-twenty-ninth-sunday-in-ordinary-time-year-a-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/29/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s58-thirty-second-sunday-in-ordinary-time-year-a.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s58-thirty-second-sunday-in-ordinary-time-year-a-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s58-thirty-second-sunday-in-ordinary-time-year-a-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/temporal/shared/ordinary-time/weeks/32/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-r07-all-saints-abc-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/general-calendar/shared/formularies/pc-r07-all-saints/propers/verified.md
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-synthesis.pdf \
-$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc-homily.pdf: \
-	$(POSTCONCILIAR_US_ROOT)/general-calendar/shared/formularies/pc-g03-immaculate-conception-of-the-blessed-virgin-mary/propers/verified.md
+$(foreach edition,$(POSTCONCILIAR_PROPERS),$(eval $(call REGISTER_POSTCONCILIAR_EDITION,$(edition))))
+
+POSTCONCILIAR_LEAVES := $(filter $(foreach edition,$(POSTCONCILIAR_PROPERS),\
+	$(edition)/temporal/pc-s% $(edition)/general-calendar/pc-r% $(edition)/general-calendar/pc-g%),\
+	$(CANONICAL_DOCUMENTS))
+ifneq ($(strip $(POSTCONCILIAR_LEAVES)),)
+# Delay this single registry query until the first matching PDF is
+# requested. Even bootstrapping a host without Python must remain possible.
+define formulary_owner
+$(if $(filter undefined,$(origin FORMULARY_EDGES)),\
+	$(eval FORMULARY_EDGES := $(shell PYTHONPATH=scripts $(PYTHON) -B -c \
+		'from _proper_chronology_inputs import ROOT, registered_target; import sys; \
+		print(*(leaf + ":" + registered_target(leaf, ROOT).owner for leaf in sys.argv[1:]))' \
+		$(POSTCONCILIAR_LEAVES))))
+$(or $(patsubst $(1):%,$(SOURCE_ROOT)/$(dir $(patsubst %/,%,$(dir $(1))))%,\
+	$(filter $(1):%,$(FORMULARY_EDGES))),$(error Cannot resolve formulary owner for $(1)))
+endef
+define REGISTER_FORMULARY
+$(filter $(BUILD_ROOT)/$(1).pdf $(BUILD_ROOT)/$(1)-synthesis.pdf $(BUILD_ROOT)/$(1)-homily.pdf,$(BUILD_PDFS)): \
+	$$$$(call formulary_owner,$(1))
+endef
+$(foreach leaf,$(POSTCONCILIAR_LEAVES),$(eval $(call REGISTER_FORMULARY,$(leaf))))
+endif
 $(NOVENA_BUILD_PDFS): $(NOVENA_SHARED)
 ES_BIOGRAPHY_PDFS := $(filter $(BUILD_ROOT)/biographies/es-us/%,$(BIOGRAPHY_BUILD_PDFS))
 $(filter-out $(ES_BIOGRAPHY_PDFS),$(BIOGRAPHY_BUILD_PDFS)): $(BIOGRAPHY_SHARED)
@@ -1945,7 +1783,7 @@ $(ES_BIOGRAPHY_PDFS): $(wildcard $(BIOGRAPHY_ROOT)/es-us/shared/*.tex)
 
 # The Spanish Rosary and novenas read the same historical vocal texts.
 ifeq ($(PROVIDER),gpt)
-ES_FOUR_LAST_THINGS := $(subst articles/faith/,articles/es-us/faith/,$(FOUR_LAST_THINGS_DOCUMENTS))
+ES_FOUR_LAST_THINGS := $(filter articles/es-us/faith/four-last-things-%,$(CANONICAL_DOCUMENTS))
 $(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(ES_FOUR_LAST_THINGS))): \
 	$(SOURCE_ROOT)/articles/es-us/faith/four-last-things-shared/format.tex
 ES_NOVENA_ROOT := $(SOURCE_ROOT)/devotions/es-us/novenas
@@ -1956,13 +1794,6 @@ $(BUILD_ROOT)/theology/es-us/mariology/angelus.pdf: $(ES_AVE_MARIA)
 $(BUILD_ROOT)/theology/es-us/mariology/rosary.pdf: $(ES_AVE_MARIA) \
 	$(addprefix $(ES_NOVENA_ROOT)/shared/,senal-de-la-cruz.tex padre-nuestro.tex gloria.tex)
 $(filter %/10-our-lady-of-mount-carmel.pdf %/10-our-lady-of-mount-carmel-daily-prayer.pdf,$(ES_NOVENA_PDFS)): $(ES_AVE_MARIA)
-$(BUILD_ROOT)/devotions/es-us/novenas/00-ascension-to-pentecost-daily-prayer.pdf: \
-	$(wildcard $(ES_NOVENA_ROOT)/00-ascension-to-pentecost/prayers/*.tex) \
-	$(ES_NOVENA_ROOT)/00-ascension-to-pentecost/generation-metadata.tex
-$(BUILD_ROOT)/devotions/es-us/novenas/10-our-lady-of-mount-carmel-daily-prayer.pdf: \
-	$(wildcard $(ES_NOVENA_ROOT)/10-our-lady-of-mount-carmel/prayers/*.tex) \
-	$(ES_NOVENA_ROOT)/10-our-lady-of-mount-carmel/generation-metadata.tex
-
 # The Spanish edition translates the legends over the original map and
 # reuses the five plates. Supply those six files to isolated print bundles.
 ARK_ARTWORK := $(SOURCE_ROOT)/theology/mariology/ark-of-the-covenant/artwork
@@ -1993,12 +1824,14 @@ $(BUILD_ROOT)/theology/mariology/angelus.pdf: \
 	$(MARIOLOGY_PRAYER_FORMAT) \
 	$(ANGELUS_HAIL_MARY)
 $(BUILD_ROOT)/theology/mariology/regina-coeli.pdf: $(MARIOLOGY_PRAYER_FORMAT)
-$(BUILD_ROOT)/devotions/novenas/00-ascension-to-pentecost-daily-prayer.pdf: \
-	$(FIRST_NOVENA_PRAYERS) \
-	$(FIRST_NOVENA_ROOT)/generation-metadata.tex
-$(BUILD_ROOT)/devotions/novenas/10-our-lady-of-mount-carmel-daily-prayer.pdf: \
-	$(CARMEL_NOVENA_PRAYERS) \
-	$(CARMEL_NOVENA_ROOT)/generation-metadata.tex
+
+# Each daily companion takes its prayers and provenance from its own
+# language's owner. A new novena requires no hand-maintained pair of IDs.
+define REGISTER_DAILY_PRAYER
+$(BUILD_ROOT)/$(1).pdf: $(wildcard $(2)/prayers/*.tex) $(2)/generation-metadata.tex
+endef
+$(foreach document,$(filter %-daily-prayer,$(filter devotions/novenas/% devotions/es-us/novenas/%,$(CANONICAL_DOCUMENTS))),\
+	$(eval $(call REGISTER_DAILY_PRAYER,$(document),$(SOURCE_ROOT)/$(patsubst %-daily-prayer,%,$(document)))))
 
 # Complete-text bible editions.
 #
@@ -2006,23 +1839,25 @@ $(BUILD_ROOT)/devotions/novenas/10-our-lady-of-mount-carmel-daily-prayer.pdf: \
 # publishable flag from the registered edition table, and never of a directory
 # listing: the source library also holds a licensed edition that must not be
 # typeset. A rendered edition is a reproducible artifact and stays in build/.
+# Do not run the source catalogue on unrelated bootstrap and site goals.
+# Register outputs in this Make process so an aggregate, one selection
+# and a review requested together share the same render and compilation.
+# GNU Make 4.4 defers secondary expansion to the reachable graph. On
+# older CI images it would run the tools even before tooling is installed,
+# so only expand explicit requests there.
+define registered_pdfs
+$(if $(filter-out 0,$(.SHELLSTATUS)),$(error Cannot enumerate $(1)))
+$(if $(strip $(3)),$(addprefix $(2)/,$(addsuffix .pdf,$(3))),$(error No publications registered for $(1)))
+endef
+ifneq ($(or $(filter notintermediate,$(.FEATURES)),$(filter bibles,$(MAKECMDGOALS))),)
+bibles: $$(call registered_pdfs,Bibles,$$(BIBLE_BUILD_ROOT),$$(shell $$(PYTHON) $$(BIBLE_TYPESET_TOOL) list --format ids))
+else
 bibles:
-	@set -eu; \
-		editions=$$($(PYTHON) $(BIBLE_TYPESET_TOOL) list --format ids); \
-		[ -n "$$editions" ] || { echo 'No publishable bible edition is registered' >&2; exit 1; }; \
-		for edition in $$editions; do \
-			$(MAKE) --no-print-directory '$(BIBLE_BUILD_ROOT)/'"$$edition"'.pdf'; \
-		done
+	+@$(MAKE) --no-print-directory bibles
+endif
 
-bible:
-	@if [ -z '$(BIBLE)' ]; then \
-		echo 'bible requires BIBLE=<edition id from `tools/tpt typeset-bible list`>' >&2; \
-		exit 1; \
-	fi
-	@$(MAKE) --no-print-directory '$(BIBLE_BUILD_ROOT)/$(BIBLE).pdf'
-
-review-bible: bible
-	@$(PYTHON) $(PDF_REVIEW_TOOL) '$(BIBLE_BUILD_ROOT)/$(BIBLE).pdf'
+bible: $(if $(strip $(BIBLE)),$(BIBLE_BUILD_ROOT)/$(BIBLE).pdf)
+	@test -n '$(strip $(BIBLE))' || { echo 'bible requires BIBLE=<edition id>' >&2; exit 1; }
 
 check-bibles: check-plan-sources
 	@$(PYTHON) $(BIBLE_TYPESET_TOOL) check
@@ -2062,23 +1897,16 @@ $(BIBLE_BUILD_ROOT)/%.pdf: $(BIBLE_BUILD_ROOT)/%.tex | check-tools
 # its account of what it leaves out — around the source library's text, so the
 # plan file is validated before a verse of it is set. Like a whole bible, a
 # set track stays in build/; readers get the plan's print route instead.
-tracks: check-plan-sources
-	@set -eu; \
-		volumes=$$($(PYTHON) $(BIBLE_TYPESET_TOOL) list --plan '$(PLAN)' --format ids); \
-		[ -n "$$volumes" ] || { echo 'No track is declared for plan $(PLAN)' >&2; exit 1; }; \
-		for volume in $$volumes; do \
-			$(MAKE) --no-print-directory '$(READING_BUILD_ROOT)/'"$$volume"'.pdf'; \
-		done
+ifneq ($(or $(filter notintermediate,$(.FEATURES)),$(filter tracks,$(MAKECMDGOALS))),)
+tracks: check-plan-sources $$(call registered_pdfs,$$(PLAN),$$(READING_BUILD_ROOT),\
+	$$(shell $$(PYTHON) $$(BIBLE_TYPESET_TOOL) list --plan '$$(PLAN)' --format ids))
+else
+tracks:
+	+@$(MAKE) --no-print-directory tracks
+endif
 
-track:
-	@if [ -z '$(VOLUME)' ]; then \
-		echo 'track requires VOLUME=<id from `tools/tpt typeset-bible list --plan $(PLAN) --format ids`>' >&2; \
-		exit 1; \
-	fi
-	@$(MAKE) --no-print-directory '$(READING_BUILD_ROOT)/$(VOLUME).pdf'
-
-review-track: track
-	@$(PYTHON) $(PDF_REVIEW_TOOL) '$(READING_BUILD_ROOT)/$(VOLUME).pdf'
+track: $(if $(strip $(VOLUME)),$(READING_BUILD_ROOT)/$(VOLUME).pdf)
+	@test -n '$(strip $(VOLUME))' || { echo 'track requires VOLUME=<reading-plan volume id>' >&2; exit 1; }
 
 # `check-tracks` is retired. It rebuilt every track into pdf/reading-plans and
 # required each to hash to a `"pdf/reading-plans/<volume>.pdf":` binding in
@@ -2116,7 +1944,7 @@ source-projection:
 encyclicals-catalogue:
 	@$(PYTHON) scripts/_encyclicals.py structure $(if $(INDEX),--index '$(INDEX)',)
 
-$(READING_BUILD_ROOT)/%.tex: $(BIBLE_TYPESET_IMPL) FORCE_BIBLE_RENDER
+$(READING_BUILD_ROOT)/%.tex: $(BIBLE_TYPESET_IMPL) FORCE_BIBLE_RENDER | check-plan-sources
 	@$(PYTHON) $(BIBLE_TYPESET_TOOL) render --volume '$*' --out '$(READING_BUILD_ROOT)'
 
 # Both are kept: the TeX is the compiler's input and the diffable record of
@@ -2206,7 +2034,7 @@ PAPAL_MANIFEST_COUNT = $(PYTHON) -c 'import datetime,json,re,sys; \
 	isinstance(d.get("documents"),list) or sys.exit("papal manifest requires a documents array"); \
 	print(len(d["documents"]))'
 
-.PHONY: check-papal check-papal-manifests papal-plan papal-catalog papal-pdfs papal-collection
+.PHONY: check-papal check-papal-manifests papal-plan papal-catalog papal-render papal-pdfs papal-collection FORCE_PAPAL
 
 check-papal: check-papal-manifests
 	@$(PYTHON) tools/tpt papal-documents check --json
@@ -2216,7 +2044,11 @@ check-papal: check-papal-manifests
 	@$(PYTHON) -m unittest discover -s tools/tests -p 'test_bullarium*.py'
 	@$(PYTHON) -m unittest discover -s tools/tests -p 'test_typeset_papal.py'
 
-papal-plan:
+papal-plan: $(PAPAL_CURRENT_MANIFEST)
+
+# The plan checks both inventory membership and the order of corrections,
+# which timestamps alone cannot represent. Its file has one producer.
+$(PAPAL_CURRENT_MANIFEST): FORCE_PAPAL
 	@set -eu; \
 	set --; \
 	for batch in $(PAPAL_BASE_MANIFESTS); do \
@@ -2243,21 +2075,22 @@ check-papal-manifests: papal-plan
 		$(PYTHON) tools/tpt typeset-papal check --manifest '$(PAPAL_CURRENT_MANIFEST)' --json; \
 	fi
 
-papal-catalog:
-	@$(PYTHON) tools/tpt papal-documents export --format json --out '$(PAPAL_OUT)/catalog.json'
-	@$(PYTHON) tools/tpt papal-documents export --format csv --out '$(PAPAL_OUT)/catalog.csv'
-	@$(PYTHON) tools/tpt papal-documents export --format biblatex --out '$(PAPAL_OUT)/papal.bib'
-	@cp -- '$(PAPAL_MANIFEST_ROOT)/archives.json' '$(PAPAL_OUT)/archives.json'
-	@cp -- '$(PAPAL_MANIFEST_ROOT)/bullarium-catalog.json' '$(PAPAL_OUT)/bullarium-catalog.json'
-	@cp -- '$(PAPAL_MANIFEST_ROOT)/acta-catalog.json' '$(PAPAL_OUT)/acta-catalog.json'
-	@set -eu; for series in $(PAPAL_HISTORICAL_SERIES); do \
-		catalog='$(PAPAL_MANIFEST_ROOT)'/"$$series"-catalog.json; \
-		if [ -f "$$catalog" ]; then \
-			cp -- "$$catalog" '$(PAPAL_OUT)'/"$$series"-catalog.json; \
-		fi; \
-	done
+PAPAL_EXPORTS := $(addprefix $(PAPAL_OUT)/,catalog.json catalog.csv papal.bib)
+PAPAL_CATALOGS := $(addprefix $(PAPAL_OUT)/,archives.json bullarium-catalog.json acta-catalog.json \
+	$(notdir $(wildcard $(addprefix $(PAPAL_MANIFEST_ROOT)/,$(addsuffix -catalog.json,$(PAPAL_HISTORICAL_SERIES))))))
+papal-catalog: $(PAPAL_EXPORTS) $(PAPAL_CATALOGS)
 
-papal-pdfs: check-papal-manifests papal-catalog
+$(PAPAL_OUT)/catalog.json: private export_format := json
+$(PAPAL_OUT)/catalog.csv: private export_format := csv
+$(PAPAL_OUT)/papal.bib: private export_format := biblatex
+$(PAPAL_EXPORTS): FORCE_PAPAL
+	@$(PYTHON) tools/tpt papal-documents export --format $(export_format) --out '$@'
+
+$(PAPAL_CATALOGS): $(PAPAL_OUT)/%: $(PAPAL_MANIFEST_ROOT)/%
+	@mkdir -p '$(@D)'
+	@cp -- '$<' '$@'
+
+papal-render: check-papal-manifests papal-catalog
 	@set -eu; count=$$($(PAPAL_MANIFEST_COUNT) '$(PAPAL_CURRENT_MANIFEST)'); \
 	if [ "$$count" -eq 0 ]; then \
 		printf '%s\n' 'current: no readers selected; no PDFs rendered'; \
@@ -2265,10 +2098,12 @@ papal-pdfs: check-papal-manifests papal-catalog
 		$(PYTHON) tools/tpt typeset-papal render --manifest '$(PAPAL_CURRENT_MANIFEST)' \
 			--out '$(PAPAL_CURRENT_BATCH)' --compile --jobs '$(PAPAL_JOBS)' --json; \
 	fi
-	@$(MAKE) --no-print-directory papal-collection
 
-# Collection reads existing outputs only; it never starts a render or installs PDFs.
-papal-collection: papal-plan
+# An explicit collection reads existing receipts. When the caller also
+# requested rendering, the same collector must see that completed batch.
+papal-pdfs: _PAPAL_RENDER := papal-render
+papal-pdfs: papal-collection
+papal-collection: papal-plan $$(if $$(filter papal-pdfs papal-render,$$(MAKECMDGOALS)),papal-render,$$(_PAPAL_RENDER))
 	@set -eu; count=$$($(PAPAL_MANIFEST_COUNT) '$(PAPAL_CURRENT_MANIFEST)'); \
 	if [ "$$count" -eq 0 ]; then \
 		$(PYTHON) tools/tpt typeset-papal collect --empty-plan '$(PAPAL_CURRENT_MANIFEST)' --out '$(PAPAL_COLLECTION_OUT)' --json; \

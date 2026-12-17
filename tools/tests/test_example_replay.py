@@ -371,6 +371,12 @@ MAKE_ASSIGNMENT = re.compile(
 MAKE_WORD = re.compile(r"[_a-z][_a-z0-9-]*")
 
 
+def project_makefile() -> str:
+    """Follow the root file's wildcard include in the static coverage checks."""
+    paths = [ROOT / "Makefile", *sorted((ROOT / "make").glob("*.mk"))]
+    return "\n".join(path.read_text(encoding="utf-8") for path in paths)
+
+
 def make_rules(text: str) -> tuple[dict[str, tuple[str, str]], dict[str, str]]:
     """Every plainly named target with its prerequisites and recipe, and the
     simple variables a prerequisite list or a recursive goal may name."""
@@ -445,13 +451,13 @@ class GateTests(unittest.TestCase):
     """`make check` has to run the replay, or none of the above matters."""
 
     def test_make_check_depends_on_the_replay(self) -> None:
-        text = (ROOT / "Makefile").read_text(encoding="utf-8")
+        text = project_makefile()
         recipe = re.search(r"\ncheck:((?:.*\\\n)*.*)\n", text)
         self.assertIsNotNone(recipe, "no `check` target; did the Makefile change shape?")
         self.assertIn("check-examples", recipe.group(1))
 
     def test_make_check_depends_on_calendar_day_freshness(self) -> None:
-        text = (ROOT / "Makefile").read_text(encoding="utf-8")
+        text = project_makefile()
         recipe = re.search(r"\ncheck:((?:.*\\\n)*.*)\n", text)
         self.assertIsNotNone(recipe, "no `check` target; did the Makefile change shape?")
         prerequisites = recipe.group(1)
@@ -462,16 +468,25 @@ class GateTests(unittest.TestCase):
         )
 
     def test_calendar_day_target_invokes_check_mode(self) -> None:
-        text = (ROOT / "Makefile").read_text(encoding="utf-8")
-        self.assertRegex(
-            text,
-            r"\ncheck-calendar-days: \| prepare-browser-data\n(?:\t.*\\\n)*"
-            r"\t\t\$\(PYTHON\) tools/tpt calendar-days check; \\",
-        )
+        text = project_makefile()
+        day = make_reached("check-calendar-days", text)
+        self.assertIn("prepare-browser-data", day)
+        self.assertIn("tools/tpt calendar-days check", day["deployment-calendar-days"])
+
+    def test_development_and_deployment_share_missal_checks(self) -> None:
+        text = project_makefile()
+        ordinary = make_reached("check", text)
+        deployment = make_reached("check-deployment-sources", text)
+        for command in MISSAL_LAYER_CHECKS[2:]:
+            with self.subTest(command=command):
+                owners = [name for name, recipe in {**ordinary, **deployment}.items() if command in recipe]
+                self.assertEqual(len(owners), 1, owners)
+                self.assertIn(owners[0], ordinary)
+                self.assertIn(owners[0], deployment)
 
     def test_deployment_source_gate_checks_every_generated_missal_layer(self) -> None:
         """Publication authenticates projections; research replays them."""
-        text = (ROOT / "Makefile").read_text(encoding="utf-8")
+        text = project_makefile()
         heading = re.search(r"\ncheck-deployment-sources:([^\n]*)\n", text)
         self.assertIsNotNone(heading, "check-deployment-sources has no target")
         reached = make_reached("check-deployment-sources", text)
@@ -502,7 +517,7 @@ class GateTests(unittest.TestCase):
                 )
 
     def test_check_all_is_source_only_and_research_keeps_full_replay(self) -> None:
-        text = (ROOT / "Makefile").read_text(encoding="utf-8")
+        text = project_makefile()
         reached = make_reached("check-all", text)
         self.assertEqual(
             {"check", "check-examples", "check-expensive", "check-research-sources",
@@ -584,10 +599,14 @@ class GateTests(unittest.TestCase):
         workflow = (ROOT / ".github/workflows/pages.yml").read_text(
             encoding="utf-8"
         )
-        makefile = (ROOT / "Makefile").read_text(encoding="utf-8")
-        installed_locks = set(
-            re.findall(r"-r\s+(requirements-[a-z0-9-]+\.txt)", workflow)
-        )
+        makefile = project_makefile()
+        make_targets = set(re.findall(
+            r"(?m)^\s*run: make (?:-f make/pages\.mk )?(?:-j\d+ )?([a-z][a-z0-9-]*)$",
+            workflow,
+        ))
+        self.assertIn("pages-dependencies", make_targets)
+        installs = "\n".join(make_reached("pages-dependencies", makefile).values())
+        installed_locks = set(re.findall(r"-r\s+(requirements-[a-z0-9-]+\.txt)", installs))
         self.assertTrue(installed_locks, "Pages installs no requirement lock")
 
         distribution_imports = {
@@ -616,15 +635,12 @@ class GateTests(unittest.TestCase):
                 installed_imports.update(distribution_imports[distribution])
 
         coordinator_path = ".github/scripts/pages-native-reference.py"
-        self.assertRegex(workflow, rf"(?m)^\s*run: python {re.escape(coordinator_path)} --verify-site$")
+        self.assertIn("pages-verify-site", make_targets)
+        verification = "\n".join(make_reached("pages-verify-site", makefile).values())
+        self.assertIn(f"{coordinator_path} --verify-site", verification)
         coordinator = (ROOT / coordinator_path).read_text(encoding="utf-8")
-        make_targets = set(re.findall(
-            r"(?m)^[ \t]*(?:run:[ \t]+|[^#\s)]+\)[ \t]+)?make[ \t]+(?:-j\d+[ \t]+)?([a-z][a-z0-9-]*)",
-            workflow,
-        ))
-        distributed = {"pages-source-checks", "check-corpus-index",
+        distributed = {"pages-canonical-checks", "check-corpus-index",
                        "check-proper-chronology-current", "check-source-graph"}
-        self.assertEqual(distributed - make_targets, set())
 
         # The coordinator prebuilds the protected writer's prerequisites and
         # then runs the writer. Follow that Make invocation as well.
@@ -646,9 +662,8 @@ class GateTests(unittest.TestCase):
                 flags=re.MULTILINE,
             )
         )
-        tool_ids = set(
-            re.findall(r"tools/tpt\s+([a-z][a-z0-9-]*)", workflow)
-        )
+        tool_ids = set()
+        scripts = []
         reached_targets = set()
         for target in make_targets:
             reached = make_reached(target, makefile)
@@ -658,16 +673,18 @@ class GateTests(unittest.TestCase):
             )
             for body in reached.values():
                 tool_ids.update(re.findall(r"tools/tpt\s+([a-z][a-z0-9-]*)", body))
+                scripts.extend(re.findall(
+                    r"(?:\bpython3?|\$\(PYTHON\))\s+((?:\.github/)?scripts/[a-zA-Z0-9_-]+\.py)\b", body
+                ))
                 for variable in re.findall(r"\$\(([A-Z_]+_TOOL)\)", body):
                     self.assertIn(variable, tool_variables)
                     tool_ids.add(tool_variables[variable])
 
+        self.assertEqual(distributed - reached_targets, set())
         required = make_reached("deployment-source-gates", makefile).keys() - {"deployment-source-gates"}
         self.assertEqual(required - reached_targets, set(), "Pages omits a deployment source gate")
 
-        # Inspect the Python entrypoints invoked directly by Actions and the
-        # publication tool loaded by the coordinator, as well as the Make tools.
-        scripts = re.findall(r"\bpython3?\s+((?:\.github/)?scripts/[a-zA-Z0-9_-]+\.py)\b", workflow)
+        # The coordinator also imports the publication tool in-process.
         scripts += re.findall(r'runpy\.run_path\("(tools/[a-z0-9-]+)"\)', coordinator)
         self.assertIn("tools/public-alpha", scripts)
         pending = [ROOT / relative for relative in scripts] + [ROOT / "tools/tpt"] + [
@@ -715,7 +732,7 @@ class GateTests(unittest.TestCase):
         )
 
     def test_the_replay_target_exists_and_invokes_the_script(self) -> None:
-        text = (ROOT / "Makefile").read_text(encoding="utf-8")
+        text = project_makefile()
         self.assertRegex(
             text, r"\ncheck-examples:\n\t@?\$\(PYTHON\) scripts/replay_examples\.py"
         )

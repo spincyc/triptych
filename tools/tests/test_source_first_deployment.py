@@ -1,14 +1,42 @@
-"""The optional print workflow selects one identity and verifies its delivery."""
+"""GitHub Actions runs Make stages. Manual printing delivers one selected PDF."""
 from __future__ import annotations
 
 import json
 from pathlib import Path
+import shlex
 import sys
 import unittest
 
 import yaml
 
 from tools.tests.test_pages_publication_selection import DeploymentFixture, ROOT
+
+
+class WorkflowStageTests(unittest.TestCase):
+    def test_every_workflow_run_step_invokes_make(self):
+        folder = ROOT / ".github/workflows"
+        files = sorted((*folder.glob("*.yml"), *folder.glob("*.yaml")))
+        self.assertTrue(files)
+        for path in files:
+            jobs = yaml.safe_load(path.read_text(encoding="utf-8"))["jobs"]
+            for job, spec in jobs.items():
+                sparse = None
+                for step in spec.get("steps", ()):
+                    if step.get("uses", "").startswith("actions/checkout@"):
+                        sparse = step.get("with", {}).get("sparse-checkout")
+                    if "run" not in step:
+                        continue
+                    with self.subTest(workflow=path.name, job=job, step=step.get("name")):
+                        command = step["run"].strip()
+                        self.assertNotRegex(command, r"[;&|`<>$\n\r]")
+                        words = shlex.split(command)
+                        self.assertEqual(words[0], "make")
+                        self.assertGreater(len(words), 1)
+                        makefile = words[words.index("-f") + 1] if "-f" in words else "Makefile"
+                        self.assertTrue((ROOT / makefile).is_file(), makefile)
+                        if sparse:
+                            self.assertTrue(any(Path(makefile).match(pattern.lstrip("/"))
+                                                for pattern in sparse.splitlines()), makefile)
 
 
 class ManualPrintWorkflowTests(DeploymentFixture, unittest.TestCase):
@@ -18,9 +46,12 @@ class ManualPrintWorkflowTests(DeploymentFixture, unittest.TestCase):
         self.steps = {step["name"]: step for step in self.workflow["jobs"]["print"]["steps"]}
         self.env.update(DOCUMENT="publication:gpt/study", PRINT_EDITION="main",
                         PRINT_OUT=".scratch/print-document-ci", PRINT_IMAGE=self.pages()["env"]["TEXLIVE_IMAGE"],
-                        GITHUB_OUTPUT=str(self.root / "toolchain-output"),
+                        GITHUB_REPOSITORY_OWNER="spincyc", GITHUB_OUTPUT=str(self.root / "toolchain-output"),
                         DEPLOYMENT_TEST_SCRIPTS=str(ROOT / "scripts"))
-        self.write(".github/workflows/pages.yml", (ROOT / ".github/workflows/pages.yml").read_text())
+        (self.bin / "make").unlink(missing_ok=True)  # Execute the actual workflow recipes.
+        for path in (".github/workflows/pages.yml", ".github/scripts/texlive-pins.py",
+                     ".github/scripts/check-printed-document.py"):
+            self.write(path, (ROOT / path).read_text())
         self.write("src/gpt/study/generation-metadata.tex", "% source metadata fixture\n")
         self.write("tools/tpt", "import sys\nraise SystemExit(0 if '--phase' in sys.argv else 99)\n")
         # The real print selector and dependency query run; the owning metadata
@@ -34,8 +65,8 @@ from pathlib import Path
 import sys
 
 args = sys.argv[1:]
-if args == ["-"]:
-    os.execv(sys.executable, [sys.executable, "-"])
+if args in ([".github/scripts/texlive-pins.py"], [".github/scripts/check-printed-document.py"]):
+    os.execv(sys.executable, [sys.executable, *args])
 if args[:3] != ["tools/tpt", "print-document", "check"]:
     raise SystemExit("unexpected manual print command: " + repr(args))
 sys.path.insert(0, os.environ["DEPLOYMENT_TEST_SCRIPTS"])
@@ -84,7 +115,8 @@ receipt = {"status": "built", "output_format": "pdf", "document": selection["doc
         return self.shell(self.steps[name]["run"], env=env)
 
     def validate_and_build(self):
-        for name in ("Validate the single document selection", "Read the shared immutable toolchain", "Build the selected PDF"):
+        for name in ("Validate the single document selection", "Read the shared immutable toolchain",
+                     "Build and verify the selected PDF and its receipt"):
             result = self.step(name)
             self.assertEqual(result.returncode, 0, name + ": " + result.stdout + result.stderr)
 
@@ -106,8 +138,6 @@ receipt = {"status": "built", "output_format": "pdf", "document": selection["doc
         source = self.root / "src/gpt/study/main.tex"
         before = source.read_bytes()
         self.validate_and_build()
-        result = self.step("Confirm one PDF and its receipt")
-        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         calls = [json.loads(line) for line in (self.root / "docker.jsonl").read_text().splitlines()]
         self.assertEqual(len(calls), 1)
         self.assertEqual(calls[0].count("publication:gpt/study"), 1)
@@ -120,11 +150,35 @@ receipt = {"status": "built", "output_format": "pdf", "document": selection["doc
                          {".scratch/print-document-ci/*.pdf", ".scratch/print-document-ci/*.print.json"})
         self.assertEqual(upload["if-no-files-found"], "error")
 
+    def test_combined_goals_build_once_with_selection_first(self):
+        result = self.shell("make -j4 -f make/workflows.mk ci-print-verify ci-print-build ci-print-select")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(len((self.root / "docker.jsonl").read_text().splitlines()), 1)
+
+    def test_toolchain_uses_pages_pins_and_rejects_mutable_or_invalid_declarations(self):
+        pages = self.pages()
+        read = "Read the shared immutable toolchain"
+        result = self.step(read)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        pins = dict(line.split("=", 1) for line in Path(self.env["GITHUB_OUTPUT"]).read_text().splitlines())
+        self.assertEqual(pins["image"], pages["env"]["TEXLIVE_IMAGE"])
+        self.assertEqual(pins["base"], pages["env"]["ARCH_IMAGE"])
+        self.assertEqual(pins["snapshot"], pages["env"]["ARCH_SNAPSHOT"])
+        self.assertEqual(pins["packages"].split(), pages["env"]["ARCH_PACKAGES"].split())
+        for key, value in (("TEXLIVE_IMAGE", "ghcr.io/image:latest"), ("ARCH_IMAGE", "arch:latest"),
+                           ("ARCH_SNAPSHOT", "2026/02/29"), ("ARCH_PACKAGES", "python && echo")):
+            with self.subTest(key=key):
+                declaration = self.pages()["env"]
+                declaration[key] = value
+                self.write(".github/workflows/pages.yml", yaml.safe_dump({"env": declaration}))
+                self.assertNotEqual(self.step(read).returncode, 0)
+
     def test_invalid_multiple_and_shell_input_never_reach_container(self):
         for document in ("publication:gpt/../study", "publication:gpt/missing",
                          "publication:gpt/study publication:gpt/held",
                          "publication:gpt/study;touch .scratch/injected",
-                         "publication:gpt/study$(touch .scratch/injected)"):
+                         "publication:gpt/study$(touch .scratch/injected)",
+                         "publication:gpt/study$(shell touch .scratch/injected)"):
             with self.subTest(document=document):
                 result = self.step("Validate the single document selection", env={**self.env, "DOCUMENT": document})
                 self.assertNotEqual(result.returncode, 0)
@@ -186,7 +240,8 @@ receipt = {"status": "built", "output_format": "pdf", "document": selection["doc
                         }[mutation]
                         data[field] = value
                     receipt.write_text(json.dumps(data))
-                result = self.step("Confirm one PDF and its receipt")
+                # Check the tampered receipt without re-running the compiler.
+                result = self.shell("make -f make/workflows.mk -o ci-print-build ci-print-verify")
                 self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
 
 

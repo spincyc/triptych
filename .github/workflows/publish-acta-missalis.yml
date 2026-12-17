@@ -39,29 +39,19 @@ jobs:
     env:
       PYTHONDONTWRITEBYTECODE: "1"
       OUT_REPO: build/acta-missalis.git
+      TARGET_REPO: ${{ inputs.target_repo }}
+      DO_PUBLISH: ${{ inputs.publish }}
       SUMMARY_JSON: build/acta-missalis-summary.json
 
     steps:
-      - name: Guard target repository slug
-        env:
-          TARGET_REPO: ${{ inputs.target_repo }}
-          DO_PUBLISH: ${{ inputs.publish }}
-        run: |
-          set -euo pipefail
-          if [[ "$TARGET_REPO" != "spincyc/acta-missalis" ]]; then
-            echo "Refusing target_repo=$TARGET_REPO: only spincyc/acta-missalis is covered by written replaceability authority." >&2
-            exit 1
-          fi
-          if [[ "$DO_PUBLISH" == "true" && "$GITHUB_REF" != "refs/heads/main" ]]; then
-            echo "Refusing publish=true from non-main ref ($GITHUB_REF)." >&2
-            exit 1
-          fi
-
       - name: Check out canonical sources
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
           fetch-depth: 1
+
+      - name: Guard target repository slug
+        run: make -f make/workflows.mk ci-acta-guard
 
       - name: Set up Python
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
@@ -69,29 +59,11 @@ jobs:
           python-version: "3.13"
 
       - name: Install source dependencies
-        run: python -m pip install --disable-pip-version-check -r requirements-public-alpha.txt -r requirements-tools.txt
+        run: make -f make/pages.mk pages-dependencies
 
-      - name: Build, double-build determinism verify, GC (gc.writeCommitGraph=false) & fsck verify
-        run: |
-          set -euo pipefail
-          mkdir -p build
-          python tools/act-history publish-repo \
-            --out "$OUT_REPO" \
-            --verify-determinism \
-            --verify-gc \
-            --json > "$SUMMARY_JSON"
-          cat "$SUMMARY_JSON"
-
-      - name: Independent post-build Git integrity check
-        run: |
-          set -euo pipefail
-          test "$(git -C "$OUT_REPO" symbolic-ref HEAD)" = "refs/heads/main"
-          test "$(git -C "$OUT_REPO" rev-list --count refs/heads/main)" -ge 20
-          git -C "$OUT_REPO" fsck --strict
-          git -C "$OUT_REPO" cat-file -e main:README.md
-          git -C "$OUT_REPO" cat-file -e main:LICENSE
-          git -C "$OUT_REPO" cat-file -e main:THIRD_PARTY.md
-          git -C "$OUT_REPO" cat-file -e atlas:atlas/manifest.json
+      - name: Build and verify the derived repository
+        id: verified
+        run: make -f make/workflows.mk ci-acta-verify
 
       - name: Upload build and verification summary
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
@@ -101,60 +73,17 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
+      # Transfer exactly the refs that passed determinism, rights and Git
+      # integrity checks. Only this step receives the publication secret.
       - name: Force-replace derived repository spincyc/acta-missalis
         if: ${{ inputs.publish == true && github.ref == 'refs/heads/main' }}
         env:
           ACTA_MISSALIS_PUSH_TOKEN: ${{ secrets.ACTA_MISSALIS_PUSH_TOKEN }}
-          TARGET_REPO: ${{ inputs.target_repo }}
-        run: |
-          set -euo pipefail
-          if [[ -z "$ACTA_MISSALIS_PUSH_TOKEN" ]]; then
-            echo "Missing ACTA_MISSALIS_PUSH_TOKEN secret required for publishing spincyc/acta-missalis." >&2
-            exit 1
-          fi
-          askpass="$RUNNER_TEMP/acta-missalis-askpass.sh"
-          cat > "$askpass" <<'EOF'
-          #!/usr/bin/env bash
-          case "$1" in
-            *Username*) printf '%s\n' "x-access-token" ;;
-            *Password*) printf '%s\n' "$ACTA_MISSALIS_PUSH_TOKEN" ;;
-          esac
-          EOF
-          chmod 700 "$askpass"
-          trap 'rm -f "$askpass"' EXIT
-          GIT_ASKPASS="$askpass" GIT_TERMINAL_PROMPT=0 \
-            python tools/act-history publish-repo \
-              --out "$OUT_REPO" \
-              --push-url "https://github.com/${TARGET_REPO}.git" \
-              --confirm-replace-derived-repo \
-              --json
+          VERIFIED_REFS: ${{ steps.verified.outputs.refs }}
+        run: make -f make/workflows.mk ci-acta-publish
 
       - name: Fetch-back remote integrity verification
         if: ${{ inputs.publish == true && github.ref == 'refs/heads/main' }}
         env:
-          TARGET_REPO: ${{ inputs.target_repo }}
-        run: |
-          set -euo pipefail
-          verify_dir="$RUNNER_TEMP/acta-missalis-fetchback.git"
-          rm -rf "$verify_dir"
-          git -c fetch.writeCommitGraph=false clone --bare "https://github.com/${TARGET_REPO}.git" "$verify_dir"
-          git -C "$verify_dir" config gc.writeCommitGraph false
-          git -C "$verify_dir" fsck --strict
-          git -C "$verify_dir" -c gc.writeCommitGraph=false gc --prune=now
-          test ! -e "$verify_dir/objects/info/commit-graph"
-          test ! -e "$verify_dir/objects/info/commit-graphs"
-          git -C "$verify_dir" fsck --strict
-          test "$(git -C "$verify_dir" symbolic-ref HEAD)" = "refs/heads/main"
-          test "$(git -C "$verify_dir" rev-list --count refs/heads/main)" -ge 20
-          git -C "$verify_dir" cat-file -e atlas:atlas/manifest.json
-          git -C "$verify_dir" rev-list --date-order --max-count=6 --format="%ai %s" refs/heads/main
-          python - "$verify_dir" <<'PY'
-          import subprocess, sys
-          raw = subprocess.check_output(
-              ["git", "-C", sys.argv[1], "rev-list", "--date-order", "--format=%ct", "refs/heads/main"],
-              text=True,
-          ).splitlines()
-          stamps = [int(line) for idx, line in enumerate(raw) if idx % 2 == 1]
-          assert len(stamps) >= 20 and stamps == sorted(stamps, reverse=True), f"bad main date order: {stamps[:5]}"
-          PY
-          rm -rf "$verify_dir"
+          VERIFIED_REFS: ${{ steps.verified.outputs.refs }}
+        run: make -f make/workflows.mk ci-acta-fetchback

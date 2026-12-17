@@ -27,6 +27,7 @@ import copy
 import json
 import os
 import sys
+import tempfile
 import tomllib
 
 import _calendars
@@ -819,7 +820,56 @@ def _source_library_cache_entry(root: Path) -> Path | None:
     if counted < SOURCE_LIBRARY_CACHE_FLOOR:
         return None
     code = code_fingerprint(__file__, TRUSTED_REPOSITORY / "tools/source-library")
-    return SOURCE_LIBRARY_CACHE_DIR / f"{fingerprint}-{code}.json"
+    return SOURCE_LIBRARY_CACHE_DIR / f"{fingerprint}-{code}.jsonl"
+
+
+def _read_source_library_cache(entry: Path) -> tuple[dict, tuple[str, ...]]:
+    """Decode one record at a time. Only admit a complete, matching stream."""
+    records = {}
+    with entry.open("rb") as stream:
+        header = stream.readline()
+        metadata = json.loads(header)
+        if (not isinstance(metadata, dict) or type(metadata.get("count")) is not int
+                or metadata["count"] < 0 or not isinstance(metadata.get("problems"), list)
+                or not all(isinstance(error, str) for error in metadata["problems"])):
+            raise ValueError("invalid source projection header")
+        digest = sha256(header)
+        for _ in range(metadata["count"]):
+            line = stream.readline()
+            digest.update(line)
+            key, record = json.loads(line)
+            if not isinstance(key, str) or key in records or not isinstance(record, dict):
+                raise ValueError("invalid source projection row")
+            records[key] = record
+        if stream.readline() != json.dumps(digest.hexdigest()).encode() + b"\n" or stream.read(1):
+            raise ValueError("incomplete or corrupt source projection")
+    return records, tuple(metadata["problems"])
+
+
+def _write_source_library_cache(entry: Path, records: dict, problems: tuple[str, ...]) -> None:
+    """Prove JSON fidelity for each row without a second library in memory."""
+    entry.parent.mkdir(parents=True, exist_ok=True)
+    aside = tempfile.NamedTemporaryFile(dir=entry.parent, delete=False)
+    try:
+        with aside:
+            digest = sha256()
+
+            def write(value):
+                line = json.dumps(value, separators=(",", ":")).encode() + b"\n"
+                # TOML dates and other lossy values must never be cached.
+                if json.loads(line) != value:
+                    raise ValueError("source projection does not round-trip")
+                digest.update(line)
+                aside.write(line)
+
+            write({"count": len(records), "problems": list(problems)})
+            for key, record in records.items():
+                write([key, record])
+            aside.write(json.dumps(digest.hexdigest()).encode() + b"\n")
+        os.replace(aside.name, entry)
+    finally:
+        Path(aside.name).unlink(missing_ok=True)
+    prune_cache(entry.parent, keep=2, pattern="*.jsonl")
 
 
 def _source_library_records(
@@ -850,12 +900,10 @@ def _source_library_records(
     entry = _source_library_cache_entry(root)
     if entry is not None:
         try:
-            held = json.loads(entry.read_text(encoding="utf-8"))
-            records = held["records"]
-            problems = tuple(held["problems"])
+            records, problems = _read_source_library_cache(entry)
             _SOURCE_LIBRARY_CACHE[root] = (records, problems)
             return records, list(problems)
-        except (OSError, ValueError, KeyError, TypeError):
+        except (OSError, ValueError, KeyError, TypeError, RecursionError):
             pass
 
     try:
@@ -892,23 +940,13 @@ def _source_library_records(
             }
             for record_id, record in library.records.items()
         }
+        del library
     except Exception as error:  # the source tool is a sibling script, not an API
         records = {}
         problems = (f"cannot validate Latin provenance source records: {error}",)
     if entry is not None:
-        # Written only when JSON carries it back unchanged, and compared rather
-        # than assumed: TOML has native dates and JSON has not, and a record
-        # that came back as a string where a date went in would be a source
-        # verdict that resolved successfully and wrongly.
         try:
-            held = {"records": records, "problems": list(problems)}
-            encoded = json.dumps(held)
-            if json.loads(encoded) == held:
-                entry.parent.mkdir(parents=True, exist_ok=True)
-                aside = entry.with_suffix(f".{os.getpid()}.tmp")
-                aside.write_text(encoded, encoding="utf-8")
-                os.replace(aside, entry)
-                prune_cache(entry.parent, keep=2)
+            _write_source_library_cache(entry, records, problems)
         except (OSError, TypeError, ValueError, RecursionError):
             pass
 

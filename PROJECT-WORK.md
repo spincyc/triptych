@@ -7,6 +7,36 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-16.
 
+## Make dependencies and peak memory, 16 December 2026
+
+<!-- promised-deliverable: build-graph-performance-2026-12-16 -->
+
+The maintainer requested a single producing stage for each derived artifact,
+wildcard discovery for independent additions, lower memory use and Make
+targets for automated development, release and deployment. The isolated
+checkout includes the Spanish commentary changes through `58289ae21a`.
+The Christmas studies are outside this change.
+
+The root graph discovers Make fragments, document inputs and companion
+editions. Combined goals share the selected renders, browser preparation,
+figures, source checks and site writer. The 613 PDF prerequisite sets across
+three providers matched the previous graph. Local dry-run startup for
+`make -n help` fell from 6.34 to 0.36 seconds. All five Actions workflows
+delegate repository commands to Make. Fixture tests exercise sparse jobs,
+shared outputs, an independently added gate and failure before publication.
+
+In isolated comparisons on `b77936f332`, calendar validation used 2,043 MiB
+peak RSS, down from 6,574 MiB with matching results. Replaying the library
+cache used 1,503 MiB, down from 2,057 MiB for the same 163,083 records and
+16,178 bindings, at a cost of about three more CPU seconds. A five-reader
+refresh used 340 MiB, down from 478 MiB with all 996 files identical. The
+site rights scan used 58 MiB, down from 196 MiB for the same 15,673 IDs.
+These are per-operation measurements. Concurrent cold proofs still use
+independent processes.
+
+Browser recording, release verification and the requested fast-forward
+to main are pending.
+
 ## Spanish commentary sources for Catena Omnia, 16 December 2026
 
 <!-- promised-deliverable: catena-spanish-sources-2026-12-16 -->

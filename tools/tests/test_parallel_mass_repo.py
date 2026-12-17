@@ -740,6 +740,42 @@ effect_established = true
         with self.assertRaisesRegex(parallel.PublishRepoError, "configured with a remote"):
             self._publish(out_name="owned.git")
 
+    def test_manual_transfer_accepts_only_verified_refs_and_never_rebuilds(self):
+        report = self._publish(verify_determinism=True, verify_gc=True)
+        summary, output = self.root / "summary.json", self.root / "job-output"
+        summary.write_text(json.dumps(report))
+        script = ROOT / ".github/scripts/acta-transfer.py"
+        spec = importlib.util.spec_from_file_location("acta_transfer", script)
+        transfer = importlib.util.module_from_spec(spec)
+        with mock.patch.object(sys, "path", list(sys.path)):
+            spec.loader.exec_module(transfer)
+        repo = self.root / "acta.git"
+        env = dict(TARGET_REPO="spincyc/acta-missalis", OUT_REPO=str(repo),
+                   SUMMARY_JSON=str(summary), GITHUB_OUTPUT=str(output),
+                   GITHUB_EVENT_NAME="workflow_dispatch", GITHUB_REF="refs/heads/main",
+                   DO_PUBLISH="true", ACTA_MISSALIS_PUSH_TOKEN="fixture")
+        with (mock.patch.dict(os.environ, env), mock.patch.object(transfer, "MIN_MAIN_COMMITS", 3),
+              mock.patch.object(parallel, "publish_repo", side_effect=AssertionError("redundant build")),
+              mock.patch.object(parallel, "_push_derived_repo", return_value={}) as push):
+            with mock.patch.object(sys, "argv", [str(script), "verify"]):
+                transfer.main()
+            digest = report["ref_map_sha256"]
+            self.assertEqual(output.read_text(), f"refs={digest}\n")
+            os.environ["VERIFIED_REFS"] = digest
+            with mock.patch.object(sys, "argv", [str(script), "publish", "--confirm-replace-derived-repo"]):
+                for key, value in (("DO_PUBLISH", "false"), ("GITHUB_REF", "refs/heads/other"),
+                                   ("TARGET_REPO", "spincyc/triptych"), ("ACTA_MISSALIS_PUSH_TOKEN", "")):
+                    with mock.patch.dict(os.environ, {key: value}), self.assertRaises(SystemExit):
+                        transfer.main()
+                push.assert_not_called()
+                transfer.main()
+                push.assert_called_once_with(repo, "https://github.com/spincyc/acta-missalis.git",
+                                             confirm_replace=True, dry_run=False)
+                parallel._git(repo, "update-ref", "refs/heads/extra", "refs/heads/main")
+                with self.assertRaisesRegex(parallel.PublishRepoError, "refs differ"):
+                    transfer.main()
+                self.assertEqual(push.call_count, 1)
+
     def test_push_safety_guards_and_mirror_prune(self):
         remote = self.root / "remote-derived.git"
         remote.mkdir()
@@ -863,11 +899,25 @@ class EmitFixesAndGovernanceTests(unittest.TestCase):
         triggers = wf.get("on") if "on" in wf else wf.get(True)
         self.assertEqual(["workflow_dispatch"], list(triggers.keys()))
         self.assertFalse(triggers["workflow_dispatch"]["inputs"]["publish"]["default"])
-        self.assertIn("gc.writeCommitGraph=false", wf_text)
-        self.assertIn("fetch.writeCommitGraph=false", wf_text)
-        self.assertIn("atlas:atlas/manifest.json", wf_text)
-        self.assertNotIn("commit-graph write", wf_text)
-        self.assertNotIn("gc.writeCommitGraph=true", wf_text)
+        steps = wf["jobs"]["build-verify-publish"]["steps"]
+        recipes = (ROOT / "make/workflows.mk").read_text(encoding="utf-8")
+        transfer = (ROOT / ".github/scripts/acta-transfer.py").read_text(encoding="utf-8")
+        calls = [step["run"] for step in steps if "run" in step]
+        self.assertTrue(all(call.startswith("make -f make/") for call in calls))
+        self.assertIn("make -f make/workflows.mk ci-acta-verify", calls)
+        self.assertEqual(recipes.count("tools/act-history publish-repo"), 1)
+        self.assertIn("--verify-determinism --verify-gc", recipes)
+        self.assertIn("fetch.writeCommitGraph=false", transfer)
+        self.assertIn("verify_gc_and_commit_graph", transfer)
+        self.assertIn("atlas:atlas/manifest.json", transfer)
+        self.assertNotIn("commit-graph write", wf_text + transfer + recipes)
+        self.assertNotIn("gc.writeCommitGraph=true", wf_text + transfer + recipes)
+        privileged = [step for step in steps if "ACTA_MISSALIS_PUSH_TOKEN" in step.get("env", {})]
+        self.assertEqual(len(privileged), 1)
+        publish = privileged[0]
+        self.assertEqual(publish["run"], "make -f make/workflows.mk ci-acta-publish")
+        self.assertEqual(publish["env"]["VERIFIED_REFS"], "${{ steps.verified.outputs.refs }}")
+        self.assertEqual(publish["if"], "${{ inputs.publish == true && github.ref == 'refs/heads/main' }}")
 
 
 if __name__ == "__main__":

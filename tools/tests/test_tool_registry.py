@@ -189,9 +189,12 @@ class ToolRegistryTests(unittest.TestCase):
         self.assertEqual(called - known, set())
 
     def test_workflow_invokes_only_registered_ids(self) -> None:
-        workflow = ROOT / ".github" / "workflows" / "pages.yml"
-        called = set(re.findall(r"tools/tpt\s+([a-z][a-z0-9-]*)",
-                                workflow.read_text(encoding="utf-8")))
+        # Actions now runs Make goals. Inspect their recipes, including any
+        # newly added fragment, even on a sparse runner without the root file.
+        fragments = sorted((ROOT / "make").glob("*.mk"))
+        text = "\n".join(path.read_text(encoding="utf-8") for path in fragments)
+        called = set(re.findall(r"tools/tpt\s+([a-z][a-z0-9-]*)", text))
+        self.assertTrue(called, "no tpt invocations found in make/*.mk")
         self.assertEqual(called - set(registry()), set())
 
     def test_unknown_tool_fails_without_a_traceback(self) -> None:
@@ -210,18 +213,8 @@ class ToolRegistryTests(unittest.TestCase):
         entries = registry()
         for name, record in entries.items():
             with self.subTest(tool=name):
-                helped = subprocess.run(
-                    [str(LAUNCHER), name, "--help"],
-                    capture_output=True, text=True, cwd=ROOT,
-                )
-                self.assertEqual(helped.returncode, 0, helped.stderr)
-                section = re.search(
-                    r"positional arguments:\n\s+\{([a-z0-9,\-]+)\}", helped.stdout
-                )
-                if section is None:
-                    continue
                 declared = record["usage"]
-                for verb in section.group(1).split(","):
+                for verb in verbs_of(help_text(name)):
                     self.assertIn(verb, declared, f"{name}: usage omits {verb!r}")
 
     def test_no_tool_hardcodes_an_absolute_path(self) -> None:

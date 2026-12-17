@@ -33,6 +33,7 @@ CODE_TREES = ("scripts", "tools")
 # producer that opened one; a static literal naming them is not evidence.
 NEVER_CODE = ("tools/tests",)
 HARNESS = (
+    "scripts/browser-families.mk",
     "scripts/_browser_products.py",
     "scripts/_browser_product_recipes.py",
     "scripts/_browser_product_inputs.py",

@@ -1,6 +1,38 @@
 schema_version = 1
 
 [[deliverables]]
+id = "build-graph-performance-2026-12-16"
+owner = "PROJECT-WORK.md"
+promise = "Give derived artifacts one Make producer, discover independent additions with wildcards, reduce memory usage, drive automated development and delivery through Make and publish the isolated performance changes to main."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "graph"
+  criterion = "Combined parallel goals share artifact producers. Independent inputs and build rules can be added without editing a common list."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["Makefile", "scripts/browser-families.mk", "tools/tests/test_makefile.py", "tools/tests/test_browser_product_recipes.py"]
+
+  [[deliverables.requirements]]
+  id = "memory"
+  criterion = "Bound large working sets and measure memory use with correctness checks."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "tools/check-calendar-masses", "tools/source-library", "scripts/_corpus_index.py", "scripts/_proper_latin.py", "tools/public-alpha"]
+
+  [[deliverables.requirements]]
+  id = "automation"
+  criterion = "Actions invokes Make for repository commands and preserves independent verification before deployment."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["make/pages.mk", "make/workflows.mk", "make/release.mk", "tools/tests/test_pages_publication_selection.py", "tools/tests/test_source_first_deployment.py"]
+
+  [[deliverables.requirements]]
+  id = "delivery"
+  criterion = "Verify and fast-forward the reviewed performance work alone to main."
+  status = "open"
+
+[[deliverables]]
 id = "catena-spanish-sources-2026-12-16"
 owner = "src/sources/commentary/README.md"
 promise = "Find, acquire, register and cross-index Spanish versions of all works held in Catena Omnia without changing the reader interfaces."

@@ -3527,7 +3527,7 @@ def _preflight_tree(
 
 
 LIBRARY_CACHE_DIR = ROOT / "build" / "source-library"
-LIBRARY_CACHE_VERSION = "6"
+LIBRARY_CACHE_VERSION = "7"
 # A sandbox library is a handful of manifests; the real one is over 22,000
 # files. Below this the load is already cheap and the entry would never be read
 # twice, so the suite's throwaway trees leave nothing behind.
@@ -3603,7 +3603,7 @@ def _cache_record_data(row: dict[str, Any]) -> dict[str, Any]:
     return {**data, "text": text}
 
 
-def _library_as_json(library: Library) -> dict[str, Any]:
+def _library_as_json(library: Library, *, include_records: bool = True) -> dict[str, Any]:
     """The library as plain data: every Path a string, every set a sorted list."""
     return {
         "root": str(library.root),
@@ -3612,7 +3612,7 @@ def _library_as_json(library: Library) -> dict[str, Any]:
         "records": {
             record_id: _cache_record(record)
             for record_id, record in library.records.items()
-        },
+        } if include_records else {},
         "bindings": [
             {
                 "path": str(binding.path),
@@ -3677,6 +3677,15 @@ def _library_roundtrips_json(library: Library) -> bool:
     return True
 
 
+def _restore_record(row: dict[str, Any]) -> Record:
+    return Record(
+        path=Path(row["path"]),
+        record_type=sys.intern(row["record_type"]),
+        record_id=row["record_id"],
+        data=_intern_data(_cache_record_data(row)),
+    )
+
+
 def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Library:
     """Rebuild the library the projection came from."""
     raw_records = held["records"]
@@ -3685,13 +3694,7 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
         # Release each row as we rebuild it, preserving manifest order for
         # passages with the same locus. popitem() would reverse that order.
         for record_id in tuple(raw_records):
-            row = raw_records.pop(record_id)
-            records[record_id] = Record(
-                path=Path(row["path"]),
-                record_type=sys.intern(row["record_type"]),
-                record_id=row["record_id"],
-                data=_intern_data(_cache_record_data(row)),
-            )
+            records[record_id] = _restore_record(raw_records.pop(record_id))
     else:
         for record_id, row in raw_records.items():
             records[record_id] = Record(
@@ -3723,6 +3726,54 @@ def _library_from_json(held: dict[str, Any], *, consume: bool = False) -> Librar
         external_payloads=held["external_payloads"],
         errors=list(held["errors"]),
     )
+
+
+_CACHE_HEADER = '{"records":{\n'
+
+
+def _write_library_cache(handle, library: Library) -> None:
+    """Keep one JSON document, with one record per line in manifest order."""
+    encode = json.JSONEncoder(separators=(",", ":"), allow_nan=False).encode
+    handle.write(_CACHE_HEADER)
+    for index, (key, record) in enumerate(library.records.items()):
+        if index:
+            handle.write(",")
+        handle.write(encode(key) + ":" + encode(_cache_record(record)) + "\n")
+    metadata = _library_as_json(library, include_records=False)
+    del metadata["records"]
+    metadata["record_count"] = len(library.records)
+    handle.write("},\n" + encode(metadata)[1:])
+
+
+def _read_library_cache(handle) -> Library:
+    """Restore each record before reading the next, bounding the parse buffer."""
+    if handle.readline(len(_CACHE_HEADER)) != _CACHE_HEADER.encode("ascii"):
+        raise ValueError("invalid library cache header")
+    records = {}
+    for line in handle:
+        if line == b"},\n":
+            break
+        if records:
+            if not line.startswith(b","):
+                raise ValueError("missing library record separator")
+            line = line[1:]
+        item = json.loads(b"{" + line + b"}")
+        if len(item) != 1:
+            raise ValueError("expected one library record")
+        key, row = item.popitem()
+        if (key in records or key != row["record_id"] or key != row["data"]["id"]
+                or row["record_type"] != row["data"]["record_type"]):
+            raise ValueError("duplicate or mismatched library record")
+        records[key] = _restore_record(row)
+    else:
+        raise ValueError("truncated library cache")
+    metadata = json.loads(b"{" + handle.read())
+    if metadata["record_count"] != len(records) or "records" in metadata:
+        raise ValueError("inconsistent library record count")
+    metadata["records"] = {}
+    library = _library_from_json(metadata, consume=True)
+    library.records = records
+    return library
 
 
 _UNSET_CACHE_ENTRY = object()
@@ -3783,8 +3834,7 @@ def load_library(
     if entry is not None:
         try:
             with entry.open("rb") as handle:
-                held = json.load(handle)
-            return _library_from_json(held, consume=True)
+                return _read_library_cache(handle)
         except (OSError, ValueError, KeyError, TypeError):
             pass
 
@@ -3849,10 +3899,8 @@ def load_library(
                 # Written aside and renamed: these run in parallel, and a
                 # half-written entry read by a sibling is a wrong answer.
                 aside = entry.with_suffix(f".{os.getpid()}.tmp")
-                held = _library_as_json(library)
                 with aside.open("w", encoding="utf-8") as handle:
-                    json.dump(held, handle, separators=(",", ":"), allow_nan=False)
-                del held
+                    _write_library_cache(handle, library)
                 os.replace(aside, entry)
                 aside = None
                 # Four, not two: this cache writes a `-fp` and a `-nofp` variant per
