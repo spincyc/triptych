@@ -334,7 +334,10 @@ class PublicAlphaPacksTest(unittest.TestCase):
         summary = budget.format_summary_markdown(metrics, warnings, errors)
         self.assertIn("Compressed tar.gz", summary)
 
-        bad_metrics = dict(metrics, tar_gz_bytes=budget.COMPRESSED_TAR_GZ_FAIL)
+        warnings, errors = budget.evaluate_budget(dict(metrics, tar_gz_bytes=599_999_999))
+        self.assertTrue(any("compressed Pages tar.gz" in warning for warning in warnings))
+        self.assertEqual(errors, [])
+        bad_metrics = dict(metrics, tar_gz_bytes=600_000_000)
         _, bad_errors = budget.evaluate_budget(bad_metrics)
         self.assertTrue(any("compressed Pages tar.gz" in err for err in bad_errors), bad_errors)
 

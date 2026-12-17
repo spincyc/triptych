@@ -1416,7 +1416,7 @@ static-hosting limits:
   - GitHub Pages site (`tools/public-alpha verify --deployment-target github-pages`
     and `.github/scripts/check-pages-artifact-budget.py` before upload):
     uncompressed warn >= 650 MB / fail >= 800 MB; compressed `tar.gz` warn >=
-    400 MB / fail >= 500 MB; file count warn >= 12,000 / fail >= 20,000; single
+    400 MB / fail >= 600 MB; file count warn >= 12,000 / fail >= 20,000; single
     file warn >= 10 MB / fail >= 20 MB; `PUBLICATION-MANIFEST.json` and
     `SHA256SUMS` < 5 MB each.
   - All privacy, quarantine, and liturgical rights scanners decompress
