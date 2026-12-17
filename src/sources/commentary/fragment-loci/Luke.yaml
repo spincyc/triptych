@@ -19147,11 +19147,6 @@ fragments:
     C-D, read on the page image. Body and boundaries were checked against the registered page image (PL 92 col. 331 C-D, PDF
     p. 170) on 2026-11-19.
 - passage_id: passage.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.41
-  english_versions:
-  - passage_id: passage.ambrose.expositio-evangelii-secundum-lucam.1843-oxford-catena-luke.ambrose-on-luke-2-7-2-41
-    coverage: excerpt
-    basis: English through Thomas Aquinas’s Catena Aurea. Only the last two sentences of II.41, on redemption, creation and
-      being born, are here. Aquinas puts them after material from II.42.
   work_id: work.ambrose.expositio-evangelii-secundum-lucam
   work_alias:
     author: Ambrose of Milan
@@ -19166,9 +19161,24 @@ fragments:
     first_verse: 7
     last_chapter: 2
     last_verse: 7
-  basis: 'Expositio II.41, second half, under Schenkl''s lemma Luke 2:6-7: the antitheses of the infant wrapped in swaddling
-    bands, laid in the manger, without room in the inn. Body and boundaries were checked against the registered page image
-    (CSEL 32/4 p. 63-64, PDF p. 116-117) on 2026-11-19.'
+  additional_extents:
+  - token: 2Cor
+    first_chapter: 8
+    first_verse: 9
+    last_chapter: 8
+    last_verse: 9
+  basis: Expositio II.41, second half. Ambrose compares the infant in the manger with the believer at the altar.
+    He calls Christ’s poverty his own inheritance and explains how the Lord’s voluntary need enriches others
+    (2 Corinthians 8:9, lines 6–8). The body and boundaries were checked against the registered page images
+    (CSEL 32/4, pp. 63–64, PDF pp. 116–117) on 2026-11-19. The Oxford Catena Aurea excerpt
+    (passage.ambrose.expositio-evangelii-secundum-lucam.1843-oxford-catena-luke.ambrose-on-luke-2-7-2-41)
+    places only the final two sentences on creation and redemption after part of II.42. It omits the comparison with Paul.
+  english_versions:
+  - passage_id: passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.2-40
+    coverage: whole
+    basis: In Sophia Scriptura’s English by Claude, line 95 includes all eleven lines of this Latin excerpt within
+      the longer unit II.40–43. Both texts move from the infant’s swaddling and the manger through the exchange
+      of poverty and riches to the closing comparison of redemption and creation.
 - passage_id: passage.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.42
   english_versions:
   - passage_id: passage.ambrose.expositio-evangelii-secundum-lucam.1843-oxford-catena-luke.ambrose-on-luke-2-7-2-42
