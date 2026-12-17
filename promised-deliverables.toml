@@ -33,7 +33,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t08en"
   criterion = "Prepare and independently review the 2027-01-01 English study, comparison and homily for 08-octave-of-nativity."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "p05ven"

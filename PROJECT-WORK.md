@@ -247,6 +247,17 @@ The shorter form omits verses 6–8 and 15–18. The first run has
 24 results and 24 corresponding packets. The corrections require
 a fresh run.
 
+### Reviewed Christmas manuscripts
+
+The three source documents in each row passed independent review
+and the publication schema checks. The linked audits record the
+source limits, corrections and delivery estimates. The reader and
+catalog checks follow separately. Print layout remains unverified.
+
+| Date | Celebration | Language | Production record |
+| --- | --- | --- | --- |
+| 2027-01-01 | octave day in the 1962 Missal | English | [`c1ddcc3d25c79285`](src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/production-review.md) |
+
 ## Main integration of the January Sunday guides, 16 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
