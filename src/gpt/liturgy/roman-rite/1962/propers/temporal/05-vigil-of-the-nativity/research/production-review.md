@@ -145,3 +145,17 @@ The latest independent reviews passed at research iteration 3, study iteration 2
 | Homily | 2,058 | `224588d1f497f7d949e5a7a18b5336e020e4c39b59062fa7e4efe3dbc62b20a2` |
 
 This validation covered the evidence records and their dependencies without repeating the inspection of external witnesses. The earlier web review predates the revised sources. Web conversion and independent review remain due. No print export was requested.
+
+## Source and web installation, iteration 1 · 17 December 2026
+
+The first publication check found that the earlier research and web reviews no longer covered the current inputs. In run `0768f7f4381a533d`, the fresh independent reviews passed at research iteration 3, study iteration 2, synthesis iteration 1, homily iteration 2 and web iteration 1. The five packets and results matched their recorded hashes. Recomputing the review inputs reproduced all five records, including 1,996 distinct files in the four source reviews and the six identities in the preceding table. The advisory `HOM-004` about a cross-reference to 2 Samuel remains open.
+
+The content schema and its validators passed for the three outputs. All three entrypoints and five chronology files matched the live assembly. Each edition drew its revision from `768c348910`. A fresh conversion of the expansive study matched the reviewed Markdown byte for byte, with SHA-256 `95db31161a692206a7785f5dc37bac8855145078af7b7a910812e78e470110f8` as recorded in `web-artifact.json`.
+
+The independent web review compared the complete Markdown and site-rendered HTML with the TeX, the 1962 Missal and the cited commentaries. The reviewer checked both interpretations and their four senses, both tables, all 72 notes and the links. The inspection in `../web-edition.toml` applies to the expansive study alone. Browser layout and print were outside the review.
+
+The three local release records name `alpha` under `perpetual-public-repository-2026`. Their paths identify the study, synthesis and homily in the English Traditional Latin Mass catalog. This installation did not generate a PDF or deploy a site.
+
+Row 05 of `library/traditional-latin-mass.md` links the three readers in that order in the ChatGPT column, with one canonical publication marker. The converter’s fidelity checks passed for all three readers. The synthesis and homily have converter verification only. Recording the inspection and release decisions left the six reviewed identities unchanged.
+
+At this handoff the coordinator still has the shared document and source inventories, browser product checks and scoped release bindings to complete before the terminal publication checks.

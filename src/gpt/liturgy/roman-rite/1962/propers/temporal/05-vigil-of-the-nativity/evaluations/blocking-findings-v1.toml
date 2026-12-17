@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "0768f7f4381a533d"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
-iteration = 2
+stage = "web-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "0768f7f4381a533d"
 workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[advisories]]
@@ -124,11 +124,3 @@ severity = "advisory"
 location = "sections/homily/90-apparatus.tex:11, concerning sections/homily/10-body.tex:3,33"
 problem = "Matthew 1:6 identifies Solomon’s mother through Urias. A reader following the reference to check why the homily calls him “the man David wronged” will find his name there but no account of the wrong. Nathan names it in 2 Samuel 12:9 and announces David’s pardon in verse 13. The homily’s claim is accurate."
 required_result = "Add a cross-reference in the Challoner entry for readers who need the background, such as “For David’s wrong against Urias and his pardon, see 2 Sam 12:9, 13.” Keep the spoken example focused on the injured friend."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-COLLECT-001"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity.md:338 (src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/30-son-of-david.tex:47)"
-problem = "“The Collect asks us to look at him twice” blurs the distinction the commentary makes at lines 228–230. In the prayer at lines 62–68, we already receive our Redeemer with joy (laeti suscipimus) and ask God to grant that we may see him without fear when he comes to judge (securi videamus). The conversion preserves the source wording."
-required_result = "Keep the present welcome and the petition distinct. “In the Collect we welcome this child with joy as our Redeemer and ask the Father for the grace to see him without fear when he comes to judge us.”"

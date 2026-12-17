@@ -216,3 +216,36 @@ Identidades SHA-256 devueltas por `tools/document-schema identities`
 Estas sumas identifican las fuentes de las tres ediciones. La revisión
 de la edición web queda pendiente. No se solicitó una edición impresa
 ni se evaluaron páginas impresas.
+
+## Edición web e instalación local · install-publication 0000
+
+El 17 de diciembre de 2026 se cotejaron los cinco resultados independientes
+de la ejecución `3dda9f073b397a64` con los archivos actuales. La investigación
+y el estudio pasaron en la iteración 0001. La síntesis, la homilía y la
+edición web del estudio pasaron en la 0000. Se conservaron los textos,
+las fuentes y las observaciones de la síntesis y de la homilía.
+
+La revisión web comparó el estudio con el original en TeX, el Misal de 1962,
+siete columnas de Torres Amat y las cinco citas patrísticas. Se comprobaron
+las doce anclas, los cuatro sentidos de cada interpretación, las 19 filas
+de cronología, las 38 notas enlazadas, los créditos y 17 direcciones externas
+distintas. La inspección visual se limitó a muestras en Chromium a 390 y
+1280 píxeles de ancho. La nueva conversión coincidió byte por byte con la
+revisada, registrada en `research/web-artifact.json` con la suma SHA-256
+`49ee0b3db07541257620e244f7d9ae75685dc5d2f9eb76cafc1b4281ad2d5a31`.
+
+La validación de contenido de `publication.toml` y de las tres entradas
+terminó sin errores. Las seis sumas del cuadro anterior se mantuvieron
+al registrar la inspección en `web-edition.toml`. Los tres registros de
+`release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/`
+para `08-octave-of-nativity`, `08-octave-of-nativity-synthesis` y
+`08-octave-of-nativity-homily` indican `alpha` con la autorización
+`perpetual-public-repository-2026`. En la fila 08 de
+`es/library/traditional-latin-mass.md` se comprobaron los tres enlaces de
+ChatGPT en ese orden y un solo identificador para el estudio.
+
+El control de fidelidad de `tools/tpt web-edition check --leaf` pasó
+para las tres ediciones web. La síntesis y la homilía cuentan solo con
+esa comprobación de la conversión. No se generó ni se revisó una edición
+impresa. Quedan para la comprobación conjunta los inventarios, los
+productos del navegador y la actualización de los vínculos de publicación.

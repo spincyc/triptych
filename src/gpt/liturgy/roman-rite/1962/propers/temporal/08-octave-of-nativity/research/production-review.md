@@ -385,3 +385,61 @@ delivery note and four references in the direct web conversion of the
 homily, Markdown SHA-256
 `d99a55b6e820841ebbb65231e7cfbad0bb5f0feaf78db218e3243a4586b47701`.
 Independent review remains separate. No print proof was requested or made.
+
+## Independent reviews and local release records, 17 December 2026
+
+Run `c1ddcc3d25c79285` of `proper-study` version 22 covered the English
+1962 Octave Day Mass for 1 January 2027. The first artifact check found
+that the research records had changed after review. The corrected
+binding and disposition identify New Advent's English *Summa* as a
+comparison text. The Gutenberg translation has a separate admission.
+Research review 3 passed on the corrected records. It covered all twelve
+appointments, nineteen chronology rows and 103 source dispositions.
+
+The independent study review passed at iteration 2. The reviewer checked
+both interpretations and their four senses, including Cyril's distinction
+between Gabriel's announcement and the Son's disclosure of his Father's
+counsel. The concise study passed at iteration 2. Its reviewer located
+the eighth day in the account of Luke 2:21 and distinguished it from
+the disputed place and date of composition. Homily review 1 traced
+the appeal to rejoice in another giver's kindness to the petition for
+cleansing in the Secret. The delivery time remains an estimate.
+
+The artifact checks passed at iteration 1. Independent web review 0
+covered the expansive study alone. The reviewer compared the conversion
+with the TeX, including the twelve pairs of appointed texts, both sets of
+four senses, 93 table cells and 68 notes. The reviewer also tested links
+and table readability in Chromium at widths of 390 and 1,366 pixels.
+
+Two suggestions remain in the [review record](../evaluations/blocking-findings-v1.toml).
+SYN-TITLES-001 concerns the way Thomas groups the titles in Isaiah 9:6.
+WEB-VOICE-001 concerns the abrupt question about the ground in the
+Offertory commentary. Neither blocked review. The reviewed prose stands.
+
+At installation the current review inputs matched all five passing
+results. Research review 3 covers 2,037 files, 16 chronology inputs
+and eight inputs for source admission. The study, synthesis and homily
+reviews cover 19, 16 and 10 files respectively. These comparisons
+checked the evidence records without repeating the inspection of
+external images. The content schema validated all three entrypoints
+in order. The source, evidence, rendering and three output identities
+agreed with those recorded at the second artifact check.
+
+| Checked item | SHA-256 |
+| --- | --- |
+| Content | `f921fa0f03dbcd20b100fafb3d6e86edbfed71f219a1510e2293be9ba8dcb4fc` |
+| Evidence metadata | `ad59e444b6f4815c002bb68c0c4ecb4123983d640b45da78fb8c2e97d997ff4b` |
+| Canonical Markdown | `54bc6eafde4a7da99d0fa28d4b9f4cd5dfc46887d3a3f953438b845ca11d4286` |
+
+The fresh study conversion was byte-identical to the reviewed Markdown.
+The web review inputs still matched after the inspection was recorded.
+Each of the three local alpha records names the standing authorization
+`perpetual-public-repository-2026`. Row 08 of the Traditional Latin Mass
+catalog links the full study, synthesis and homily in that order under
+ChatGPT. The catalog has one publication marker for this study.
+
+All three readers passed the converter's fidelity checks. Only the
+expansive study received an independent web inspection. No print
+edition was requested, exported or inspected. At this handoff the
+joint inventory, browser product and release binding checks and the
+terminal publication gates remain separate from the local checks above.

@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "c1ddcc3d25c79285"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c1ddcc3d25c79285"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "synthesis-review"
 id = "SYN-TITLES-001"
@@ -112,3 +124,11 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex:64–71"
 problem = "“One by one” suggests that Thomas explains each title of Isaiah 9:6 separately in the cited Summa III, question 37, article 2, reply 1. He proceeds prophecy by prophecy, treating the titles of 9:6 together as the way and end of salvation. His separate treatment of the titles occurs in On Isaiah IX, lecture 1 (84968). The paragraph conveys the meaning of the titles accurately."
 required_result = "Describe the distinction Thomas makes in the cited reply. For example, “Thomas asks what the names in Isaiah tell us about our salvation.”"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-VOICE-001"
+severity = "advisory"
+location = "sections/20-commentary.tex:191–199, Offertory, second paragraph (08-octave-of-nativity.md:248)"
+problem = "“Whose is the ground?” gets an immediate answer the preceding paragraph has already given. This isolated question interrupts Augustine’s image of the rain just before the application to Titus."
+required_result = "Let the image lead directly to the teacher’s consolation. For example, “The ground belongs to the one who sends the rain. A teacher like Titus can take comfort in knowing that the hearer too belongs to God.”"
