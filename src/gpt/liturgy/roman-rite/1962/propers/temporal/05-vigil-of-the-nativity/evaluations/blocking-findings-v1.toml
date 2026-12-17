@@ -49,17 +49,17 @@ provider = "gpt"
 run_id = "0768f7f4381a533d"
 workflow = "proper-study"
 workflow_version = 22
-stage = "web-review"
-iteration = 0
+stage = "homily-review"
+iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "0768f7f4381a533d"
 workflow = "proper-study"
@@ -71,7 +71,7 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "0768f7f4381a533d"
 workflow = "proper-study"
@@ -83,6 +83,18 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "0768f7f4381a533d"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
 run_id = "0768f7f4381a533d"
@@ -90,19 +102,7 @@ workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 0
-
-[[stages]]
-stage = "synthesis-review"
-iteration = 0
-disposition = "PASS"
-run_id = "0768f7f4381a533d"
-workflow = "proper-study"
-workflow_version = 22
-standing = 0
-accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -119,27 +119,11 @@ observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-003"
+id = "HOM-004"
 severity = "advisory"
-location = "sections/homily/10-body.tex:5"
-problem = "“The second reason Thomas gives” can sound like a claim about his order. In Lectures on Romans 1, lecture 2 [86167], Thomas gives hope of pardon first and Christ’s royal dignity second. The homily conveys both reasons accurately in reverse order."
-required_result = "Keep the homily’s sequence and say “Thomas gives another reason that concerns all of us.”"
-
-[[advisories]]
-stage = "study-review"
-id = "STU-005"
-severity = "advisory"
-location = "sections/30-son-of-david.tex:65"
-problem = "Schuster compares the heart of humanity under sin to that of a condemned man (The Sacramentary I, p. 360). With only the condemned man named, “it begins to beat” can sound like the story of one prisoner receiving Communion. The connection to our own petition for confidence becomes less clear."
-required_result = "Keep the comparison explicit. For example, “Schuster pictures our hearts beating like the heart of a condemned man. The news of the Saviour’s approaching birth gives us hope, and through the Eucharist our hearts beat with the joy of a son.”"
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-001"
-severity = "advisory"
-location = "sections/concise/10-commentary.tex:76, first sentence, following the explanation of Psalm 23 (24) at line 68"
-problem = "The description of what we ask in the Secret folds the King’s entry into heaven into the description of the prayer. Missal no. 105 speaks of the Son’s birthday and everlasting gifts. The Ascension comes from Bellarmine’s explanation of the gates, correctly attributed several paragraphs earlier. The inference is sound, but its source is less clear here."
-required_result = "Give the petition and its connection to Bellarmine in separate sentences. For example, “In the Secret we ask for the everlasting gifts of God’s Son. If we picture the gates as Bellarmine does, we can hope to follow our King into heaven.”"
+location = "sections/homily/90-apparatus.tex:11, concerning sections/homily/10-body.tex:3,33"
+problem = "Matthew 1:6 identifies Solomon’s mother through Urias. A reader following the reference to check why the homily calls him “the man David wronged” will find his name there but no account of the wrong. Nathan names it in 2 Samuel 12:9 and announces David’s pardon in verse 13. The homily’s claim is accurate."
+required_result = "Add a cross-reference in the Challoner entry for readers who need the background, such as “For David’s wrong against Urias and his pardon, see 2 Sam 12:9, 13.” Keep the spoken example focused on the injured friend."
 
 [[advisories]]
 stage = "web-review"

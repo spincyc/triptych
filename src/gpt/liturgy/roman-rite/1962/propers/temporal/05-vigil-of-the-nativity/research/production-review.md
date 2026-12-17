@@ -84,3 +84,64 @@ The independent reviews passed at iteration 2 for research, 1 for the expansive 
 | Homily | 2,052 | `eba8e8f6cc57b729812a78a372d8931bc1cee9a9c57cdf3947acaaa00b8d795d` |
 
 The evidence identity covers source records and their metadata. This check did not repeat the inspection of external witnesses. Web conversion and review remain separate. No print export was requested.
+
+## Expansive study, authoring pass 2
+
+This revision concerns the English study of Thursday, 24 December 2026. The Mass, its twelve appointed texts including the Sunday alternatives, and the two interpretations retain their scope. The opening has 311 words, the commentary 2,397, the interpretation of the Son of David 2,831, the interpretation of Joseph’s charge 2,180 and the comparison 180. That gives approximately 7,899 substantive words by the count used for the previous passes.
+
+I checked the Vigil and Prefaces in the 1962 Missal, pp. 15–16, 293 and 297. In the Collect the welcome is present and the petition concerns our meeting with the Judge. The revised account distinguishes them (WEB-COLLECT-001). Schuster, *The Sacramentary* I, pp. 357–360, compares the heart of mankind under sin to that of a condemned man. Hope at the approaching birth and joy in the Eucharist belong to those praying the Postcommunion (STU-005).
+
+The first interpretation compares Augustine on the title of Psalm 23 (24) with Bellarmine, *Explanatio in Psalmos*, Vivès, 1874, I, pp. 133–135. The Latin gives Bellarmine’s objection to the Easter explanation without naming its proponents. The call at the gates concerns the Ascension in his account. The change from one man to many in verses 5–6 helps explain why he speaks of Christ together with the Church. The title is absent from the Introit and only verse 7 is sung at the Offertory. The application to the Secret and the Collect is the study’s own.
+
+For Psalm 79 (80) I compared Bellarmine’s Latin explanations 1–2 on p. 35 of volume II with O’Sullivan’s first two paragraphs. The second Latin explanation includes the throne above the cherubim and the three names. The request for deliverance that follows those names lies beyond the Gradual. Augustine, *Expositions on the Psalms*, Psalm LXXX, sections 1–3, also distinguishes the appeal for the Lord to appear from the prayer to stir up his power. In the second interpretation Joseph’s care for Israel in Egypt explains how the whole people can bear his name. The application to Mary’s husband follows from hearing the Gospel after the chant.
+
+The study conversion with Pandoc 3.11 and Python Markdown 3.10.3 preserved the twelve appointed targets in order, both sets of four senses and the revised passages. The Markdown SHA-256 was `37e04ff117202431c88eec8b801456891402448e692fff966233a76d7a83bc1d`. The appointed source files, research inputs and companion texts retained their checksums. This pass included no print export, independent review or acceptance of the web edition.
+
+The entrypoints and generated pages were current. The content schema passed for the three declared outputs. The research component, generation metadata, provenance and web eligibility checks passed. Research preflight confirmed 61 bindings for this study, nine restricted sources without reproduction, 14 references used and 17 generated chronology rows. The library reported five errors in other publications’ files.
+
+## Concise study, authoring pass 1
+
+The revised concise study of the Vigil on Thursday, 24 December 2026 has 3,981 substantive words, 741 in the themes and 3,240 in the commentary. The count includes quotations and treats possessives, contractions and hyphenated words as single words. It excludes numerals, headings, footnotes, the opening tables and directions, the generated chronology and the terminal material.
+
+I checked the appointments and Sunday alternatives in the 1962 Missal, pp. 15–16, 293 and 297. The Collect describes the joy of receiving the Redeemer now and asks that we may see our Judge without fear. In the Postcommunion the priest recalls what we have eaten and drunk and asks for relief. Schuster, *The Sacramentary* I, pp. 357–360, compares the heart of mankind under sin to that of a condemned man. For the wait after Communion I checked Guéranger, *The Liturgical Year* I, p. 542.
+
+Chrysostom on Matthew IV.10–13, Jerome on Matthew 1:19–20 and the report of Thomas’s lectures on Matthew distinguish the explanations of Joseph’s fear. Joseph gives the name that God has chosen. Christ saves his people from sin. Thomas on Romans 1:3 explains how Christ’s descent from David offers hope of pardon to a sinner and speaks of the royal dignity of Christ to the Romans.
+
+I checked Bellarmine’s *Explanatio in Psalmos*, Vivès, 1874, I, pp. 133–135 and II, p. 35, against O’Sullivan’s abridgment and compared Augustine’s *Expositions on the Psalms*, XXIV, sections 1–2 and 7–8, and LXXX, sections 1–3. At the Gradual the singers stop after the three names. Augustine connects the following appeal to the Resurrection. The Introit omits the title that prompts Augustine to think of Easter. Bellarmine raises the difficulty of a Thursday Ascension and suggests two other explanations of the title. The Secret asks for the Son’s everlasting gifts. The hope that we may follow Christ into heaven is an application of Bellarmine’s explanation of the gates.
+
+The six synthesis components occur in the declared order and their references resolve. The generated entrypoint and chronology remained current. The accepted study, appointed sources, research inputs, homily and shared manifests retained their checksums. An author conversion with Pandoc 3.11 and Python Markdown 3.10.3 preserved twelve appointments, four senses, seventeen chronology rows and the revised commentary. The Markdown SHA-256 was `b25d5e9d56112d48a50d5e7ab5f1af5cacbd6f514f17ed2768f9a3e1d4965de5`. This pass included no print export, physical pagination check or independent review.
+
+The content schema check with the owning validators passed for all three outputs. The synthesis component, provenance, generation metadata and web eligibility checks passed. Synthesis preflight verified 61 source bindings, nine restricted sources without reproduction, all ten references in use and both interpretations with all four senses.
+
+## Homily, authoring pass 2
+
+“The Son of David and the Hope of Pardon” is for the adult parish assembly at the Vigil on Thursday, 24 December 2026. The spoken body contains 1,390 words, counting possessives once. At 125 words per minute that is about 11 minutes 7 seconds. I read the text through for sense and cadence. There was no audible rehearsal or timed human delivery.
+
+The argument follows the first interpretation, `son-of-david`. In Romans 1:3 Paul has already spoken of God's Son when he specifies his descent from David “according to the flesh” (Challoner). Chrysostom, *Homilies on Romans* I on 1:3–4, infers a second birth and explains how the Resurrection and the gift of the Spirit reveal the Son. The sequence in Thomas, *Lectures on Romans* 1, lecture 2 [86167], is hope of pardon followed by royal dignity. The homily treats kingship first without numbering Thomas's reasons (HOM-003).
+
+Matthew 1:6 identifies Solomon's mother by naming Urias, the man David wronged. At Mass the Gospel ends at 1:21 with the sins from which Jesus saves his people. Joseph's acts follow in 1:24–25. From the second interpretation, `given-name`, the homily takes Chrysostom's distinction between bearing the child for the world and giving him his name with a father's care (*Homilies on Matthew* IV.10–13, especially 12–13). The promise of forgiveness includes Joseph himself. I checked the Gospel's last sentence and the Communion chant in Lasance and Walsh, *The New Roman Missal*, Christmas Eve, p. 135.
+
+The name of the injured man makes a difference to the invitation. A listener who has betrayed a confidence may long for the friendship back and speak only of his own loss. Because Christ came into that very family to save sinners, the listener can admit the injury to the friend who suffered it and ask his pardon. The example and this comparison are the preacher's. I compared the four Advent invitations. Advent I concerns correcting a story before a third person. The other three concern listening to a dying man, accompanying a friend to confession and praying for the Jewish people.
+
+I checked the Collect and Epistle, Gospel, Communion and Postcommunion in the 1962 Missal, pp. 15–16, nos. 99–100, 103 and 106–107. The joy of welcoming the Redeemer is present. We ask for confidence when we see him as Judge. Augustine, *On the Predestination of the Saints* XV.30–31, relates Christ's birth to our baptism and the gift of faith. In *The City of God* XXII.29 he considers Simeon's words in Luke 2:29–30 alongside Luke 3:6. The chant cites Isaiah 40:5. In the closing paragraphs I separated the petition for relief after receiving the Eucharist from Schuster's comparison of humanity under sin to a condemned man (*The Sacramentary* I, p. 360).
+
+The document type found the entrypoints current. The content schema with its owning validators passed for the three outputs. The homily components, generation record, workflow provenance and web eligibility passed their checks. The approved study and synthesis, research and appointed sources, generated pages and manifests retained their checksums. An author conversion with Pandoc 3.11 and Python Markdown 3.10.3 preserved every spoken word with typographic apostrophes. The Markdown SHA-256 was `5439554b79b745820bd7e2b4f6d0ca4990a6f42000d725cc22dc16cf60731c51`. The homily has no release disposition yet. This pass included no print export or independent review.
+
+The leaf preflight within the schema check validated the common binding record. A second run stopped during the repeated library check. The remaining homily checks passed individually, including all six references in use, nine restricted sources among 61 bindings with none reproduced, and no biblical date claim in the speech.
+
+## Source validation, iteration 1
+
+The content schema, generation metadata, component and content preflight checks passed for the three outputs of `publication.toml`. The three entrypoints and five chronology files matched the live assembly byte for byte. The study, concise study and homily import eight, six and two components respectively, in the declared order. Their references resolve and each imports the shared generation record once. The provenance matches this run. Both studies use the same 17 chronology rows.
+
+The latest independent reviews passed at research iteration 3, study iteration 2, synthesis iteration 1 and homily iteration 2. Each packet and result matched its recorded SHA-256. Recomputing the four sets of source inputs reproduced the values in both the packets and results. All 1,996 distinct files matched their reviewed hashes. The homily advisory `HOM-004` remains in the review record. No blocking finding stands against these four reviews.
+
+| Source identity | Inputs | SHA-256 |
+| --- | ---: | --- |
+| Publication content | 28 | `1ebe251a6c77a5cceb59f3bafa4122ebb0a692fe21e34b2c436c48194acbf48b` |
+| Evidence metadata | 249 | `9a515ea625a047b942cddac6bf1b18adbc6330e17424bb4cc7a3cb5679ff1aff` |
+| Render inputs | 1,842 | `0bf4be57f34e2b0a783df42dfdb4d8816b582253673f6ae89066e6dd6df19f98` |
+| Expansive study | 2,058 | `8cc7d3e4715ac594a19f4ce176ef7e5a4e9bf4be9f73a79ed75632c1f455ca23` |
+| Concise study | 2,058 | `7156e31b2fb19662e6c4b48a3a34f1745dcabb322dcfd9bdf6af0436f07f1fb0` |
+| Homily | 2,058 | `224588d1f497f7d949e5a7a18b5336e020e4c39b59062fa7e4efe3dbc62b20a2` |
+
+This validation covered the evidence records and their dependencies without repeating the inspection of external witnesses. The earlier web review predates the revised sources. Web conversion and independent review remain due. No print export was requested.
