@@ -28,14 +28,31 @@ shared outputs, an independently added gate and failure before publication.
 In isolated comparisons on `b77936f332`, calendar validation used 2,043 MiB
 peak RSS, down from 6,574 MiB with matching results. Replaying the library
 cache used 1,503 MiB, down from 2,057 MiB for the same 163,083 records and
-16,178 bindings, at a cost of about three more CPU seconds. A five-reader
-refresh used 340 MiB, down from 478 MiB with all 996 files identical. The
+16,178 bindings, at a cost of about three more CPU seconds. An incremental
+five-reader refresh used 340 MiB, down from 478 MiB with all 996 files identical. The
 site rights scan used 58 MiB, down from 196 MiB for the same 15,673 IDs.
 These are per-operation measurements. Concurrent cold proofs still use
 independent processes.
 
-Browser recording, release verification and the requested fast-forward
-to main are pending.
+Two independent cold passes agreed on 3,198 files across all 13 browser
+families. Restoring the previous generator fingerprints and 12 edition
+timestamps in memory reproduced the previous file hashes. The scoped
+refresh bound 16 changed or new site inputs and retained the authorization
+terms. The five-reader rebuild from `22edd9f714` indexed 211,344 files and
+171,722 records, with about 4 GiB observed in the main process.
+
+`make check-build-graph` passed 231 tests with one optional audit skipped.
+The four real-data projection tests passed with all 14 Bonn hashes.
+The wider suites still report three unrelated failures on the base inputs.
+One fixture lacks the `check` argument, one flags the archive redaction
+example as an absolute path, and one expects John of Varzy in the author
+registry.
+
+`make -j4 release-check` passed on `bb31bf5268`, including deployment
+source gates, the site build, independent GitHub Pages verification and
+the artifact budget. The 473.48 MB archive has 26.52 MB of headroom.
+The archive, uncompressed site and largest file exceeded warning levels
+and stayed within the hard limits. The fast-forward to main is pending.
 
 ## Spanish commentary sources for Catena Omnia, 16 December 2026
 
