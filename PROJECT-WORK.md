@@ -172,6 +172,33 @@ for the 1962 octave day, the U.S. Vigil and the Mass at Dawn each
 identify the relevant English research records and the section order.
 Each Spanish study checks its sources independently.
 
+### Joint check of eight English and five Spanish source registers
+
+The two sermons of Bernard of Clairvaux on the Circumcision entered
+the commentary index in `5c7dd0084f`. The Spanish text has four
+passages. One paragraph in the 1921 Dublin anthology matches the third
+section of the second sermon. The [containment record](src/sources/inventories/source-containment-v1.toml)
+identifies that paragraph and the material still to be checked.
+
+The Latin text of Augustine on Psalm 88, §§16–17, and its abridged
+English counterpart now include the references to the two mountains
+and to Romans 10:2–3. The 25 English Vigil searches gained one passage.
+The new entry and five earlier passages are accounted for separately
+from the opening section still awaiting collation. The [book index](docs/septuagint-index.md)
+at `14a750e86d` counts 93,899 distinct fragments.
+
+The 13 registers cover 1,251 uses of sources and 1,579 decisions
+on those uses. The local checks matched all 524 witness files by
+length and checksum. The strict projection check and
+`make check-sources` passed on all 319 files of the active guides.
+The source inventory includes 288 publications. The 275 earlier
+classifications remain unchanged. All 309 source-family reviews
+retain their pending status.
+
+The Spanish studies of the U.S. Masses at Night and during the Day
+and of Mary, the Holy Mother of God, await the full section order of
+their English counterparts.
+
 ## Main integration of the January Sunday guides, 16 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
