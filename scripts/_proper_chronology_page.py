@@ -463,6 +463,9 @@ READER_SOURCE_FORMS = (
     # pages for the preface and chronological index.
     (re.compile(r"^SacredBooks\.([1-9][0-9]*)$"), r"Catalogue of the Sacred Books, no. \1"),
     (re.compile(r"^NTChronologicalIndex\.([1-9][0-9]*)$"), r"Chronological Index to the New Testament, p. \1"),
+    (re.compile(r"^GalIntroduction\.([1-9][0-9]*)$"), r"Introduction to Galatians, p. \1"),
+    (re.compile(r"^TitIntroduction\.([1-9][0-9]*)$"), r"Introduction to Titus, p. \1"),
+    (re.compile(r"^HebIntroduction\.([1-9][0-9]*)$"), r"Introduction to Hebrews, p. \1"),
     (re.compile(r"^RomIntroduction\.([1-9][0-9]*)$"), r"Introduction to Romans, p. \1"),
     (re.compile(r",? Project Gutenberg eBook [0-9]+"), ""),
     (re.compile(r" \(eBible\.org [A-Za-z0-9-]+\)"), ""),
@@ -713,10 +716,15 @@ def _row_note(row: wiring.OrientationRow, *, primary: str, names: dict[str, str]
                                      names=names, root=root, reader=reader))
     title = wiring.tex_escape(group.claims[0].title)
     if len(statuses) > 1:
-        # Luke and Maas give the same age at the Finding. Keep the rank
-        # and citation of each witness even when their answers agree.
-        answers = {(claim.precision, claim.date.casefold(), claim.label.casefold())
-                   for claim in group.claims}
+        # The corpus can give two wordings of a relative interval the
+        # same orientation label. Compare that interval within its event,
+        # keeping each witness's rank and original wording in the note.
+        answers = {
+            (claim.subject, claim.precision, claim.display_label.casefold())
+            if claim.precision == "relative" else
+            (claim.subject, claim.precision, claim.date.casefold(), claim.label.casefold())
+            for claim in group.claims
+        }
         word = "sources agree" if reader and len(answers) == 1 else "answers differ"
     note = f"{heading} ({word}). {title}: " + "; ".join(candidates) + "."
     if row.calendar_estimate:

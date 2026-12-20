@@ -163,6 +163,53 @@ class PageTests(unittest.TestCase):
             "The Holy Bible, Douay-Rheims (Challoner revision), Project Gutenberg eBook 1581, Matt. 5:1")
         self.assertEqual(page.source_label("no.such.source"), "no.such.source")
 
+    def test_eighth_day_has_one_interval_and_two_witnesses(self):
+        document = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity"
+        _, projected, _ = page.projection(document, provider="gpt")
+        row = next(row for row in projected.orientation_rows if row.group.claims
+                   and row.group.claims[0].subject == "life-of-christ.circumcision")
+        self.assertEqual(wiring.orientation_date(row, compact=True), "On the eighth day from the Nativity")
+        note = page._row_note(row, primary=row.group.claims[0].profile, names={}, root=ROOT, reader=True)
+        self.assertIn("sources agree", note)
+        self.assertIn("after eight days were accomplished", note)
+        self.assertIn("Luke 2:21", note)
+        self.assertIn("Catholic Encyclopedia", note)
+        self.assertEqual([claim.disposition for claim in row.group.claims], ["preferred", "alternate"])
+
+    def test_malachi_keeps_the_three_possibilities_outside_quotation_marks(self):
+        document = ("liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/"
+                    "propers/temporal/pc-s09-epiphany-of-the-lord-abc-day")
+        _, projected, _ = page.projection(document, provider="gpt")
+        evidence = page.render(projected, document=document, variant=page.EVIDENCE)
+        line = next(line for line in evidence.splitlines() if "The Prophecy of Malachias" in line
+                    and "Malachi introduction" in line)
+        self.assertNotIn("``a few generations", line)
+        self.assertIn("before, during or after", line)
+        self.assertIn("445", line)
+
+    def test_final_editing_of_john_quotes_the_qualified_interval(self):
+        document = "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany"
+        _, projected, _ = page.projection(document, provider="gpt")
+        evidence = page.render(projected, document=document, variant=page.EVIDENCE)
+        self.assertIn("probably dates from between A.D. 90 and 100", evidence)
+
+    def test_haydock_prefaces_catalogue_and_index_have_distinct_loci(self):
+        temporal = "liturgy/roman-rite/1962/propers/temporal/"
+        for proper, letter, page_no, item, indexed in (
+            ("07-sunday-within-octave-of-nativity", "Galatians", 1535, 54, True),
+            ("08-octave-of-nativity", "Titus", 1576, 62, False),
+            ("08-octave-of-nativity", "Hebrews", 1581, 64, True),
+        ):
+            with self.subTest(letter=letter):
+                document = temporal + proper
+                _, projected, _ = page.projection(document, provider="gpt")
+                evidence = page.render(projected, document=document, variant=page.EVIDENCE)
+                line = next(line for line in evidence.splitlines()
+                            if f"Epistle to the {letter}" in line or f"Epistle to {letter}" in line)
+                self.assertIn(f"Introduction to {letter}, p. {page_no}", line)
+                self.assertIn(f"Catalogue of the Sacred Books, no. {item}", line)
+                self.assertEqual("Chronological Index to the New Testament, p. 1660" in line, indexed)
+
     def test_christmas_vigil_cites_each_haydock_date_at_its_own_location(self):
         document = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
         _, projected, _ = page.projection(document, provider="gpt")
