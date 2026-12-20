@@ -282,6 +282,29 @@ research, text and web checks are open again.
 | 2026-12-25 | three Christmas Masses in the 1962 Missal | English | [`b5f9bc2f53b43326`](src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
 | 2026-12-25 | U.S. Christmas Mass at Dawn | English | [`594513b0a474d448`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md) |
 
+### Christmas readings checked against the new calendars
+
+The [commentary register](docs/catena-collection.md) now covers 93,901
+distinct fragments. The latest comparisons include the generations
+in Psalm 88 and the milk and solid food of 1 Corinthians 3 in Augustine’s
+commentary on Psalm 97. Across 460 searches, all 237 targeted lookups
+returned the expected selections. Of the 228 earlier searches, 81 gained
+matches and none lost a work or passage.
+
+The new inspection of the 1962 Vigil found two errors in the references
+to the Haydock edition. Note d at Exodus 16:1 dates the arrival. The
+note printed below Exodus 16:30 belongs to Exodus 17:1 in the facing
+column. The last digit of the year at Exodus 5 and 32 is uncertain
+in the scan. The introduction to Romans allows either A.D. 57 or 58.
+The catalogue gives about 58 and the chronological index places the
+letter under 58. The [composition records](src/sources/chronology/composition.yaml)
+cite each source separately.
+
+The four Vigil tables and both U.S. Holy Family tables were regenerated
+from the revised chronology. The Sunday checks covered the appointment
+references in the new calendars as well as the displayed dates. The
+original production results remain in their archives.
+
 ### Reviewed Christmas manuscripts
 
 The three source documents in each row passed independent review
