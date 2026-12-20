@@ -138,6 +138,25 @@ class SeptuagintNativeFragmentTests(unittest.TestCase):
         earlier = self.cat.lookup("native", key, "14", "4", None)["native_fragments"]
         self.assertTrue(expected.isdisjoint(e["passage_id"] for e in earlier))
 
+    def test_augustine_on_john_24_links_the_two_greek_readings_in_isaiah(self):
+        key = "tlg0527.tlg048.1st1K-grc1"
+        stem = "passage.augustine.in-iohannis-evangelium-tractatus."
+        texts = {
+            stem + "2026-sophia-scriptura-pl35-latin.tractate-024",
+            stem + "2026-sophia-scriptura-claude.tractate-024",
+            stem + "1888-gibb-npnf-tractates-1-37.24.7",
+        }
+        for chapter, verse, ordinal, page in (("9", "6", 181, 116), ("63", "9", 1215, 215)):
+            for query in ((chapter, verse, None), (None, None, ordinal)):
+                with self.subTest(query=query):
+                    entries = self.cat.lookup("native", key, *query)["native_fragments"]
+                    links = {e["passage_id"]: e["print_page"] for e in entries if e["passage_id"] in texts}
+                    self.assertEqual(links, dict.fromkeys(texts, page))
+        # The TEI groups the promise printed at 35:4 with 35:3. The promise is
+        # shared with the Vulgate and supplies no Greek-only clause here.
+        entries = self.cat.lookup("native", key, None, None, 672)["native_fragments"]
+        self.assertTrue(texts.isdisjoint(e["passage_id"] for e in entries))
+
     def test_chapter_and_book_show_only_their_own_native_fragments(self):
         key = "tlg0527.tlg005.1st1K-grc1"
         results = self.cat.lookup("native", key, None, None, None)["native_fragments"]
