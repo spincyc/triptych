@@ -82,45 +82,56 @@ class CanonError(RuntimeError):
     """The canon could not be read from the artifacts that state it."""
 
 
+def _vulgata_book_indexes(work_dir: Path) -> list[Path]:
+    found: list[Path] = []
+    editions_dir = work_dir / "editions"
+    try:
+        edition_entries = os.scandir(editions_dir)
+    except OSError:
+        return found
+    with edition_entries:
+        for edition in edition_entries:
+            if not edition.is_dir(follow_symlinks=True):
+                continue
+            artifacts_dir = os.path.join(edition.path, "artifacts")
+            try:
+                artifact_entries = os.scandir(artifacts_dir)
+            except OSError:
+                continue
+            with artifact_entries:
+                for artifact in artifact_entries:
+                    if artifact.name.startswith("book-index-") and artifact.is_dir(follow_symlinks=True):
+                        candidate = os.path.join(artifact.path, "book-index.tsv")
+                        if os.path.isfile(candidate):
+                            found.append(Path(candidate))
+    return sorted(found)
+
+
 def book_index(root: Path = ROOT) -> list[dict[str, str]]:
     """The canonical edition's book index, read from its one tracked artifact."""
     works = root / "src/sources/works"
     wanted: list[Path] = []
     if works.is_dir():
-        # Match *vulgata-clementina* before descending into editions/artifacts so
-        # ~64,000 unrelated source artifact directories are never scanned.
-        with os.scandir(works) as authors:
-            for author in authors:
-                if not author.is_dir(follow_symlinks=True):
-                    continue
-                author_hit = "vulgata-clementina" in author.name
-                with os.scandir(author.path) as work_entries:
-                    for work in work_entries:
-                        if not work.is_dir(follow_symlinks=True):
-                            continue
-                        work_hit = author_hit or ("vulgata-clementina" in work.name)
-                        if not work_hit:
-                            continue
-                        editions_dir = os.path.join(work.path, "editions")
-                        try:
-                            edition_entries = os.scandir(editions_dir)
-                        except OSError:
-                            continue
-                        with edition_entries:
-                            for edition in edition_entries:
-                                if not edition.is_dir(follow_symlinks=True):
-                                    continue
-                                artifacts_dir = os.path.join(edition.path, "artifacts")
-                                try:
-                                    artifact_entries = os.scandir(artifacts_dir)
-                                except OSError:
-                                    continue
-                                with artifact_entries:
-                                    for artifact in artifact_entries:
-                                        if artifact.name.startswith("book-index-") and artifact.is_dir(follow_symlinks=True):
-                                            candidate = os.path.join(artifact.path, "book-index.tsv")
-                                            if os.path.isfile(candidate):
-                                                wanted.append(Path(candidate))
+        # Probe the canonical work location first so callers do not need to
+        # list hundreds of unrelated author directories under src/sources/works.
+        canonical = works / "catholic-church" / "vulgata-clementina"
+        if canonical.is_dir():
+            wanted = _vulgata_book_indexes(canonical)
+        if not wanted:
+            # Match *vulgata-clementina* before descending into editions/artifacts so
+            # ~64,000 unrelated source artifact directories are never scanned.
+            with os.scandir(works) as authors:
+                for author in authors:
+                    if not author.is_dir(follow_symlinks=True):
+                        continue
+                    author_hit = "vulgata-clementina" in author.name
+                    with os.scandir(author.path) as work_entries:
+                        for work in work_entries:
+                            if not work.is_dir(follow_symlinks=True):
+                                continue
+                            if not (author_hit or ("vulgata-clementina" in work.name)):
+                                continue
+                            wanted.extend(_vulgata_book_indexes(Path(work.path)))
         if not wanted:
             found = sorted(
                 works.glob("*/*/editions/*/artifacts/book-index-*/book-index.tsv")

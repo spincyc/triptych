@@ -573,7 +573,7 @@ def _resolve(root: Path, provider_root: Path, path: Path, argument: str,
     argument = argument.strip()
     if not argument or argument.startswith("/") or ".." in argument.split("/"):
         raise RevisionError(f"{path.relative_to(root)}: unsafe input {argument!r}")
-    for base in (root / "src", provider_root, path.parent):
+    for base in (provider_root, path.parent, root / "src"):
         for suffix in suffixes:
             candidate = base / (argument + suffix)
             exists = assembly.is_file(candidate) if assembly is not None else candidate.is_file()

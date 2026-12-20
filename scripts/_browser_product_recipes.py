@@ -36,7 +36,6 @@ def _is_json_output(name: str) -> bool:
 # Neither act-history nor source-reader reads workflows/ beyond the authority
 # records below (2026-11-04 audit), so new review records stale neither.
 _BROAD = ["src/sources", "src/gpt", "src/claude", "src/gemini", "src/common", "web"]
-_SOURCE = ["src/sources"]
 # The source library preflights and loads every publication's bindings.
 _LIBRARY = ["src/sources", "src/gpt", "src/claude", "src/gemini"]
 # calendar-days and calendar-rubrics read the calendar directory and, through
@@ -46,6 +45,135 @@ _LIBRARY = ["src/sources", "src/gpt", "src/claude", "src/gemini"]
 # which neither tool calls (2026-11-12 audit).
 _CALENDAR = ["src/sources/calendars"]
 _DESIGNATORS = ["src/sources/inventories/missal-designators-v1.toml"]
+# The seven tracked Bible source work trees under src/sources/works/.
+_BIBLE_WORKS = [
+    "src/sources/works/catholic-church/vulgata-clementina",
+    "src/sources/works/church-of-england/king-james-version",
+    "src/sources/works/convocation-of-canterbury/revised-version",
+    "src/sources/works/ebible-org/world-english-bible",
+    "src/sources/works/english-college-of-douay/douay-rheims-bible",
+    "src/sources/works/felix-torres-amat/sagrada-biblia",
+    "src/sources/works/ronald-conte/catholic-public-domain-version",
+]
+# The 29 source work trees referenced by src/sources/inventories/*-ordo-missae-v1.toml.
+_ORDINARY_WORKS = [
+    "src/sources/works/anonymous/antiphonarium-wroclaw-r503",
+    "src/sources/works/anselm-schott/das-vollstandige-romische-messbuch",
+    "src/sources/works/archdiocese-of-milan/missale-ambrosianum",
+    "src/sources/works/catholic-church/breviarium-romanum",
+    "src/sources/works/catholic-church/missale-romanum",
+    "src/sources/works/catholic-church/vulgata-clementina",
+    "src/sources/works/eugene-cummiskey/roman-missal-english-laity",
+    "src/sources/works/francis-xavier-lasance/the-new-roman-missal",
+    "src/sources/works/gaspar-lefebvre/daily-missal-with-vespers",
+    "src/sources/works/holy-see/notitiae",
+    "src/sources/works/international-commission-on-english-in-the-liturgy/music-for-the-roman-missal",
+    "src/sources/works/remigio-vilarino/devocionario-completo",
+    "src/sources/works/triptych/english-completion-20261029-ordinary-chrism",
+    "src/sources/works/triptych/english-completion-20261029-ordinary-joseph",
+    "src/sources/works/triptych/english-completion-20261029-ordinary-joseph-preface-may1",
+    "src/sources/works/triptych/english-completion-20261030-kyrie-sixfold-study-arrangement",
+    "src/sources/works/triptych/ordinary-study-spanish",
+    "src/sources/works/triptych/postconciliar-coldrev-2026-11-25-ordinary-qpd",
+    "src/sources/works/triptych/postconciliar-coldrev-2026-11-25-prefaces",
+    "src/sources/works/triptych/postconciliar-common-communicantes-study-english-20261030",
+    "src/sources/works/triptych/postconciliar-kyrie-greek-study-arrangement",
+    "src/sources/works/triptych/postconciliar-ordinary-ancient-frames-study-english-20261030",
+    "src/sources/works/triptych/postconciliar-ordinary-domine-qui-dixisti-study-english-20261030",
+    "src/sources/works/triptych/postconciliar-ordinary-fraction-perceptio-study-english-20261114",
+    "src/sources/works/triptych/postconciliar-ordinary-lava-me-study-english-20261112",
+    "src/sources/works/triptych/postconciliar-ordinary-peace-invitation-study-english-20261030",
+    "src/sources/works/triptych/postconciliar-ordinary-supplices-study-english-20261030",
+    "src/sources/works/triptych/roman-1962-ordinary-editorial-projection",
+    "src/sources/works/triptych/roman-1962-ordinary-preface-rubrics-study-english-20261114",
+]
+# The 32 work trees read by scriptural_date_location / web-editions / documents:
+# the 7 Bible works plus the works cited in src/sources/chronology/**/*.yaml.
+_CHRONOLOGY_AND_BIBLE_WORKS = sorted({
+    *_BIBLE_WORKS,
+    "src/sources/works/augustine/de-consensu-evangelistarum",
+    "src/sources/works/augustine/enarrationes-in-psalmos",
+    "src/sources/works/catholic-encyclopedia/alphabetical-index",
+    "src/sources/works/catholic-encyclopedia/volume-1",
+    "src/sources/works/catholic-encyclopedia/volume-2",
+    "src/sources/works/catholic-encyclopedia/volume-3",
+    "src/sources/works/catholic-encyclopedia/volume-4",
+    "src/sources/works/catholic-encyclopedia/volume-5",
+    "src/sources/works/catholic-encyclopedia/volume-6",
+    "src/sources/works/catholic-encyclopedia/volume-7",
+    "src/sources/works/catholic-encyclopedia/volume-8",
+    "src/sources/works/catholic-encyclopedia/volume-9",
+    "src/sources/works/catholic-encyclopedia/volume-10",
+    "src/sources/works/catholic-encyclopedia/volume-11",
+    "src/sources/works/catholic-encyclopedia/volume-12",
+    "src/sources/works/catholic-encyclopedia/volume-13",
+    "src/sources/works/catholic-encyclopedia/volume-14",
+    "src/sources/works/catholic-encyclopedia/volume-15",
+    "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas",
+    "src/sources/works/eusebius/ecclesiastical-history",
+    "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary",
+    "src/sources/works/jerome/de-viris-illustribus",
+    "src/sources/works/pontifical-biblical-commission/de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae",
+    "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms",
+    "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition",
+})
+# The 44 source work trees referenced by sanctuary-dictionary source notes.
+_SANCTUARY_WORKS = [
+    "src/sources/works/adrian-fortescue/ceremonies-of-the-roman-rite-described",
+    "src/sources/works/benziger-brothers/catalogue-of-vestments-banners-and-regalia",
+    "src/sources/works/benziger-brothers/church-goods-catalogue",
+    "src/sources/works/catholic-church/caeremoniale-episcoporum",
+    "src/sources/works/catholic-church/codex-iuris-canonici-1917",
+    "src/sources/works/catholic-church/graduale-romanum",
+    "src/sources/works/catholic-church/missale-romanum",
+    "src/sources/works/catholic-church/ordo-hebdomadae-sanctae-instauratus",
+    "src/sources/works/catholic-church/pontificale-romanum",
+    "src/sources/works/catholic-church/rituale-romanum",
+    "src/sources/works/catholic-church/rubricae-breviarii-et-missalis-romani",
+    "src/sources/works/catholic-encyclopedia/volume-3",
+    "src/sources/works/catholic-encyclopedia/volume-4",
+    "src/sources/works/catholic-encyclopedia/volume-9",
+    "src/sources/works/catholic-encyclopedia/volume-13",
+    "src/sources/works/gabriel-chow-hoi-yan/basilicas-historical-and-canonical-development",
+    "src/sources/works/gorham-manufacturing-company/ecclesiastical-department",
+    "src/sources/works/holy-see/acta-apostolicae-sedis",
+    "src/sources/works/immanuel-moses-casanowicz/collections-of-objects-of-religious-ceremonial",
+    "src/sources/works/joseph-braun/die-liturgische-gewandung",
+    "src/sources/works/joseph-braun/handbuch-der-paramentik",
+    "src/sources/works/library-of-congress/roman-catholic-cathedral-of-baltimore-archbishops-throne",
+    "src/sources/works/maximilian775/bishop-watterson-bugia-photograph",
+    "src/sources/works/metropolitan-museum-of-art/censer-464340",
+    "src/sources/works/metropolitan-museum-of-art/chalice-and-paten-463080",
+    "src/sources/works/metropolitan-museum-of-art/chasuble-226962",
+    "src/sources/works/metropolitan-museum-of-art/chasuble-stole-and-maniple-157834",
+    "src/sources/works/metropolitan-museum-of-art/crozier-with-lamb-of-god-471458",
+    "src/sources/works/metropolitan-museum-of-art/crucifix-469881",
+    "src/sources/works/metropolitan-museum-of-art/cruet-467483",
+    "src/sources/works/metropolitan-museum-of-art/faldstool-193332",
+    "src/sources/works/metropolitan-museum-of-art/incense-boat-and-spoon-236950",
+    "src/sources/works/metropolitan-museum-of-art/lavabo-basin-188520",
+    "src/sources/works/metropolitan-museum-of-art/maniple-226963",
+    "src/sources/works/metropolitan-museum-of-art/mitre-227306",
+    "src/sources/works/metropolitan-museum-of-art/pair-of-altar-cruets-200141",
+    "src/sources/works/metropolitan-museum-of-art/stole-226965",
+    "src/sources/works/nikolaus-gihr/the-holy-sacrifice-of-the-mass",
+    "src/sources/works/papal-documents/1918-08-19-papal-benedict-xv-hf-ben-xv-apl-19180819-molis-amplitudine-26509386",
+    "src/sources/works/sailko/pisa-pontifical-sandals-photograph",
+    "src/sources/works/thomas-aquinas/summa-theologiae",
+    "src/sources/works/united-states-patent-office/patent-717186",
+    "src/sources/works/william-durandus/rationale-divinorum-officiorum",
+    "src/sources/works/william-j-hirten-company/hirten-church-goods",
+]
+_PUBLICATION_SOURCES = [
+    "src/gpt",
+    "src/claude",
+    "src/gemini",
+    "src/common",
+    "src/sources/bibles",
+    "src/sources/calendars",
+    "src/sources/chronology",
+    *sorted({*_CHRONOLOGY_AND_BIBLE_WORKS, *_SANCTUARY_WORKS}),
+]
 # Provider review and bookkeeping records: what each publication passed, how
 # its sources were classified, and the source-family migration ledger. They
 # change with nearly every publication, and no producer opens them: no code
@@ -67,24 +195,6 @@ _EVALUATION_ARCHIVES = [
     "src/gpt/**/evaluations",
     "src/claude/**/evaluations",
     "src/gemini/**/evaluations",
-]
-# Browser UI trees never opened by `documents` (which reads only
-# `src/web/browser/texts/catalogue-model.js`). `web-editions` reads nothing
-# under `src/web` at all.
-_DOCUMENTS_UNUSED_WEB = [
-    "src/web/browser/catena",
-    "src/web/browser/encyclicals",
-    "src/web/browser/fixture",
-    "src/web/browser/history",
-    "src/web/browser/law",
-    "src/web/browser/liturgy",
-    "src/web/browser/prototypes",
-    "src/web/browser/scripture",
-    "src/web/browser/shared",
-    "src/web/browser/sources",
-    "src/web/browser/texts/index.html",
-    "src/web/browser/texts/texts.css",
-    "src/web/browser/texts/texts.js",
 ]
 # Reviewed authority records the proper text pipeline reads by fixed path.
 _LATIN_AUTHORITIES = [
@@ -176,23 +286,29 @@ RECIPES = (
     _recipe("act-history", "structure/act-history", ["tools/act-history", "structure"], _BROAD,
             ["guidance/liturgical-text-publication-policy.md"], excludes=_REVIEW_RECORDS, delivery="browser-data"),
     _recipe("calendar", "structure/calendar", ["tools/calendar-days", "structure", "--root", "{root}/src/sources/calendars", "--first", "2020", "--last", "2120"], _CALENDAR, _DESIGNATORS, delivery="browser-data"),
-    _recipe("catena", "structure/catena", ["scripts/_catena.py", "--root", "{root}", "structure"], _SOURCE,
-            ["src/web/browser/catena/catena-model.js"], excludes=_REVIEW_RECORDS, delivery="browser-data"),
-    # Assembly resolves both provider-owned inputs and fallbacks under src/;
+    _recipe("catena", "structure/catena", ["scripts/_catena.py", "--root", "{root}", "structure"],
+            ["src/sources/bibles", "src/sources/commentary", "src/sources/works"],
+            ["src/web/browser/catena/catena-model.js",
+             "src/sources/inventories/author-standing-v1.toml",
+             "src/sources/inventories/noncommercial-permissions-v1.json"], delivery="browser-data"),
+    # Assembly resolves provider-owned inputs, shared common files, and only
+    # the chronology/calendar/Bible sources used by Scriptural Date and Location;
     # its postconciliar projection and language resolution also read the fixed
-    # registry authority and site language table.
+    # registry authority, site language table, and catalogue model.
     _recipe("documents", "structure/documents", ["tools/document-library", "structure"],
-            ["src", "web", "workflows/fragments", "workflows/pipelines", "workflows/schema", "release/publications"],
-            ["guidance/liturgy/postconciliar-propers-registry.md", "release/site-languages.toml"],
-            excludes=[*_REVIEW_RECORDS, *_DOCUMENTS_UNUSED_WEB], delivery="browser-data"),
-    _recipe("ordinary", "structure/ordinary", ["tools/mass-ordinary", "structure", "--root", "{root}/src/sources"], _SOURCE,
+            [*_PUBLICATION_SOURCES, "web", "workflows/fragments", "workflows/pipelines", "workflows/schema", "release/publications"],
+            ["src/web/browser/texts/catalogue-model.js", *_DESIGNATORS,
+             "guidance/liturgy/postconciliar-propers-registry.md", "release/site-languages.toml"],
+            delivery="browser-data"),
+    _recipe("ordinary", "structure/ordinary", ["tools/mass-ordinary", "structure", "--root", "{root}/src/sources"],
+            ["src/sources/calendars", "src/sources/inventories", *_ORDINARY_WORKS],
             excludes=_REVIEW_RECORDS, delivery="browser-data"),
-    _recipe("paragraphs", "structure/paragraphs", ["scripts/_catena.py", "--root", "{root}", "paragraphs"], _SOURCE,
-            excludes=_REVIEW_RECORDS, delivery="browser-data"),
+    _recipe("paragraphs", "structure/paragraphs", ["scripts/_catena.py", "--root", "{root}", "paragraphs"],
+            ["src/sources/bibles/clementine-vulgate", *_BIBLE_WORKS], delivery="browser-data"),
     _recipe("propers", "structure/propers", ["tools/mass-propers", "structure", "--root", "{root}/src/sources/calendars"], _LIBRARY,
             [*_LATIN_AUTHORITIES, *_EXECUTION_AUTHORITIES], excludes=_REVIEW_RECORDS, delivery="browser-data"),
-    _recipe("readings", "structure/readings", ["tools/reading-plan", "structure", "--root", "{root}/src/sources/reading-plans"], _SOURCE,
-            excludes=_REVIEW_RECORDS, delivery="browser-data"),
+    _recipe("readings", "structure/readings", ["tools/reading-plan", "structure", "--root", "{root}/src/sources/reading-plans"],
+            ["src/sources/reading-plans", *_BIBLE_WORKS], delivery="browser-data"),
     _recipe("rubrics", "structure/rubrics", ["tools/calendar-rubrics", "structure", "--root", "{root}/src/sources/calendars"], _CALENDAR, _DESIGNATORS, delivery="browser-data"),
     _recipe("sources", "structure/sources", ["tools/source-reader", "structure", "--strict"], _BROAD,
             _LATIN_AUTHORITIES, excludes=_REVIEW_RECORDS, delivery="browser-data"),
@@ -201,9 +317,9 @@ RECIPES = (
     # browser data; the pinned Pandoc lock lives under src/common.
     # Release records decide each reader's publication status, so they are
     # inputs too (the cold audit found the read).
-    _recipe("web-editions", "web-editions", ["tools/web-edition", "products"], ["src", "release/publications"],
-            ["guidance/liturgy/postconciliar-propers-registry.md", "release/site-languages.toml"],
-            excludes=[*_REVIEW_RECORDS, "src/web"],
+    _recipe("web-editions", "web-editions", ["tools/web-edition", "products"],
+            [*_PUBLICATION_SOURCES, "release/publications"],
+            [*_DESIGNATORS, "guidance/liturgy/postconciliar-propers-registry.md", "release/site-languages.toml"],
             delivery="site-build"),
 )
 

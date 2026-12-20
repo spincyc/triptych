@@ -751,7 +751,25 @@ def _source_note_lookup(root: Path):
         elif kind in {"segment", "passage"} and len(parts) >= 5:
             yield editions / edition / (kind + "s") / ("-".join(parts[4:]) + ".toml")
         elif kind == "artifact" and len(parts) >= 5:
+            if author == "acta-papal-archives" and work in {"aas", "ass"}:
+                series = "acta-apostolicae-sedis" if work == "aas" else "acta-sanctae-sedis"
+                series_editions = works / "holy-see" / series / "editions"
+                yield from sorted(
+                    series_editions.glob(f"*-acta-{work}-{edition}/artifacts/{parts[-1]}/artifact.toml")
+                )
+            elif author == "papal" and len(parts) >= 6:
+                pope, slug, edition_name, art = parts[2], parts[3], parts[4], parts[5]
+                date_match = re.search(r"(?:^|-)(\d{4})(\d{2})(\d{2})(?:-|$)", slug)
+                if date_match is not None:
+                    yyyy, mm, dd = date_match.groups()
+                    digest = hashlib.sha256(f"papal.{pope}.{slug}".encode("utf-8")).hexdigest()[:8]
+                    work_slug = f"{yyyy}-{mm}-{dd}-papal-{pope}-{slug}-{digest}"
+                    yield (
+                        works / "papal-documents" / work_slug / "editions"
+                        / edition_name / "artifacts" / art / "artifact.toml"
+                    )
             yield editions / edition / "artifacts" / parts[-1] / "artifact.toml"
+            yield from sorted(editions.glob(f"*/artifacts/{parts[-1]}/artifact.toml"))
             yield from artifact_directories().get(parts[-1], ())
 
     @functools.cache

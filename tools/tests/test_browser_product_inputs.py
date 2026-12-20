@@ -165,8 +165,9 @@ class RepositoryClosureTests(unittest.TestCase):
             root = Path(directory)
             _write(root, "src/sources/body.tsv", "original body\n")
             _write(root, "src/index/corpus/index.json", '{"binding":"first"}\n')
-            recipe = copy.deepcopy(next(row for row in self.recipes if row["id"] == "documents"))
-            recipe.update(input_trees=["src"], input_files=[])
+            recipe = recipes._recipe("documents", "structure/documents",
+                                     ["tools/document-library", "structure"], ["src"], delivery="browser-data")
+            self.assertIn("src/index", recipe["exclude_paths"])
             with patch.object(products, "family_code", return_value={"documents": set()}):
                 original = products._identity_batch(root, [recipe])["documents"]
                 _write(root, "src/index/corpus/index.json", '{"binding":"second"}\n')

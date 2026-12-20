@@ -103,19 +103,38 @@ class AuthoredDatePageTests(unittest.TestCase):
 
 
 class PrepareInputStateTests(unittest.TestCase):
-    """`prepare` watches exactly what an rglob walk of the source trees sees.
+    """`prepare` watches exactly the narrowed source trees and cited works.
 
     The walk runs once per Assembly, so it is a scandir walk; it must keep the
     rglob semantics: matching suffixes only, symlinked files followed,
-    symlinked directories not descended, and a change to any watched file seen.
+    symlinked directories not descended, and a change to any watched file seen,
+    while ignoring unrelated directories under `src/sources/works/`.
     """
 
     @staticmethod
-    def rglob_state(root: Path) -> set:
+    def rglob_state(root: Path, work_dirs: tuple[str, ...]) -> set:
         found = set()
         for tree, suffixes in date_page._WATCHED:
-            for path in (root / "src/sources" / tree).rglob("*"):
+            base = root / "src/sources" / tree
+            if not base.is_dir():
+                continue
+            for path in base.rglob("*"):
                 if path.suffix in suffixes and path.is_file():
+                    stat = path.stat()
+                    found.add((str(path), stat.st_dev, stat.st_ino, stat.st_size,
+                               stat.st_mtime_ns, stat.st_ctime_ns))
+        for relative in date_page._WATCHED_EXACT:
+            path = root / "src/sources" / relative
+            if path.is_file():
+                stat = path.stat()
+                found.add((str(path), stat.st_dev, stat.st_ino, stat.st_size,
+                           stat.st_mtime_ns, stat.st_ctime_ns))
+        for tree in work_dirs:
+            base = root / "src/sources" / tree
+            if not base.is_dir():
+                continue
+            for path in base.rglob("*"):
+                if path.suffix in (".toml", ".tsv") and path.is_file():
                     stat = path.stat()
                     found.add((str(path), stat.st_dev, stat.st_ino, stat.st_size,
                                stat.st_mtime_ns, stat.st_ctime_ns))
@@ -127,31 +146,40 @@ class PrepareInputStateTests(unittest.TestCase):
         with tempfile.TemporaryDirectory(dir=scratch) as temp:
             root = Path(temp)
             sources = root / "src/sources"
+            cited_dir = "works/author-a/cited-work"
             for name, text in {
-                "chronology/events/a.yaml": "a: 1\n", "chronology/notes.md": "not watched\n",
+                "chronology/events/a.yaml": "source: work.author-a.cited-work\n",
+                "chronology/notes.md": "not watched\n",
                 "calendars/roman-1962/propers.yaml": "x: 1\n", "calendars/x.toml": "not watched\n",
                 "bibles/drb/chapters/gen/1.json": "{}\n", "bibles/drb/index.yaml": "id: drb\n",
-                "works/w/record.toml": "id = 'w'\n", "works/w/verse-text-x/a.tsv": "1\t2\n",
-                "works/w/.hidden.toml": "id = 'h'\n", "elsewhere/ignored.yaml": "n: 1\n",
+                "inventories/missal-designators-v1.toml": "schema = 1\n",
+                f"{cited_dir}/record.toml": "id = 'w'\n",
+                f"{cited_dir}/verse-text-x/a.tsv": "1\t2\n",
+                f"{cited_dir}/.hidden.toml": "id = 'h'\n",
+                "works/unrelated-author/other-work/record.toml": "id = 'u'\n",
+                "elsewhere/ignored.yaml": "n: 1\n",
             }.items():
                 (sources / name).parent.mkdir(parents=True, exist_ok=True)
                 (sources / name).write_text(text)
             outside = root / "outside"
             outside.mkdir()
             (outside / "linked.toml").write_text("id = 'l'\n")
-            (sources / "works/linked-file.toml").symlink_to(outside / "linked.toml")
-            (sources / "works/linked-directory").symlink_to(outside, target_is_directory=True)
+            (sources / cited_dir / "linked-file.toml").symlink_to(outside / "linked.toml")
+            (sources / cited_dir / "linked-directory").symlink_to(outside, target_is_directory=True)
+            work_dirs = (cited_dir,)
             state = date_page._input_state(root)
             self.assertEqual(list(state), sorted(state))
-            self.assertEqual(set(state), self.rglob_state(root))
-            self.assertEqual(len(state), 8)
-            self.assertIn(str(sources / "works/linked-file.toml"), {row[0] for row in state})
-            self.assertNotIn(str(sources / "works/linked-directory/linked.toml"),
+            self.assertEqual(set(state), self.rglob_state(root, work_dirs))
+            self.assertEqual(len(state), 9)
+            self.assertIn(str(sources / cited_dir / "linked-file.toml"), {row[0] for row in state})
+            self.assertNotIn(str(sources / cited_dir / "linked-directory/linked.toml"),
                              {row[0] for row in state})
-            (sources / "works/w/record.toml").write_text("id = 'changed'\n")
+            self.assertNotIn(str(sources / "works/unrelated-author/other-work/record.toml"),
+                             {row[0] for row in state})
+            (sources / cited_dir / "record.toml").write_text("id = 'changed'\n")
             self.assertNotEqual(date_page._input_state(root), state)
-            (sources / "works/w/new.tsv").write_text("new\n")
-            self.assertEqual(set(date_page._input_state(root)), self.rglob_state(root))
+            (sources / cited_dir / "new.tsv").write_text("new\n")
+            self.assertEqual(set(date_page._input_state(root)), self.rglob_state(root, work_dirs))
 
 
 class PreflightExemptionTests(unittest.TestCase):

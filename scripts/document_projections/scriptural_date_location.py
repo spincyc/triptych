@@ -77,18 +77,49 @@ def prepare(root: Path, *, workers: int | None = None) -> None:
 
 _WATCHED = (
     ("chronology", (".yaml", ".toml")), ("calendars", (".yaml",)),
-    ("bibles", (".yaml", ".json")), ("works", (".toml", ".tsv")),
+    ("bibles", (".yaml", ".json")),
 )
+_WATCHED_EXACT = (
+    "inventories/missal-designators-v1.toml",
+)
+# Bible work trees read by _canon, _psalms, _deuterocanon, and _psalter.
+_BIBLE_WORK_DIRS = (
+    "works/catholic-church/vulgata-clementina",
+    "works/church-of-england/king-james-version",
+    "works/convocation-of-canterbury/revised-version",
+    "works/ebible-org/world-english-bible",
+    "works/english-college-of-douay/douay-rheims-bible",
+    "works/felix-torres-amat/sagrada-biblia",
+    "works/ronald-conte/catholic-public-domain-version",
+)
+_CHRONOLOGY_SOURCE_REF = re.compile(
+    r"\b(?:work|edition|artifact|segment|passage)\.([a-z0-9-]+)\.([a-z0-9-]+)(?:\.[a-z0-9._-]+)?"
+)
+
+
+def _watched_work_dirs(root: Path, chronology_files: list[str]) -> list[str]:
+    """Exact work directories under `src/sources/` that date-page caches read."""
+    dirs = set(_BIBLE_WORK_DIRS)
+    for path_str in chronology_files:
+        if not path_str.endswith(".yaml"):
+            continue
+        try:
+            text = Path(path_str).read_text(encoding="utf-8")
+        except (OSError, UnicodeError):
+            continue
+        for match in _CHRONOLOGY_SOURCE_REF.finditer(text):
+            dirs.add(f"works/{match.group(1)}/{match.group(2)}")
+    return sorted(dirs)
 
 
 def _scan_input_state(root: Path, *, workers: int | None = None) -> list[tuple]:
     """The sorted file identity rows of every watched input, in path order.
 
-    Every operation (each new `Assembly`) asks this, so it is a scandir walk
-    over plain strings: the same files `rglob("*")` reaches -- symlinked
-    directories are not descended, symlinked files are followed -- with the
-    same stat fields, at a fifth of the cost of building and sorting ~67,000
-    Path objects.
+    Watches chronology, calendars, bibles, the missal designators table, and
+    only the exact `src/sources/works/<author>/<work>` directories that the
+    Bible tables and chronology corpus reference (rather than walking ~177,000
+    unrelated source-library files). Keeps rglob semantics: matching suffixes
+    only, symlinked files followed, symlinked directories not descended.
     """
     def scan(start: str, suffixes: tuple[str, ...]) -> list[tuple]:
         local: list[tuple] = []
@@ -109,17 +140,20 @@ def _scan_input_state(root: Path, *, workers: int | None = None) -> list[tuple]:
         return local
 
     found: list[tuple] = []
+    chronology_files: list[str] = []
     if workers is None:
         counter = getattr(os, "process_cpu_count", None) or os.cpu_count
         workers = min(8, (counter() if callable(counter) else None) or 4)
     else:
         workers = min(8, max(1, workers))
-    for tree, suffixes in _WATCHED:
+
+    def scan_tree(tree: str, suffixes: tuple[str, ...]) -> list[tuple]:
         base = os.path.join(root, "src", "sources", tree)
         try:
             listing = os.scandir(base)
         except OSError:
-            continue
+            return []
+        local: list[tuple] = []
         subdirs: list[str] = []
         with listing:
             for entry in listing:
@@ -127,16 +161,38 @@ def _scan_input_state(root: Path, *, workers: int | None = None) -> list[tuple]:
                     subdirs.append(entry.path)
                 elif os.path.splitext(entry.name)[1] in suffixes and entry.is_file():
                     st = entry.stat()
-                    found.append((entry.path, st.st_dev, st.st_ino, st.st_size,
+                    local.append((entry.path, st.st_dev, st.st_ino, st.st_size,
                                   st.st_mtime_ns, st.st_ctime_ns))
         if workers > 1 and len(subdirs) >= 8:
             from concurrent.futures import ThreadPoolExecutor
             with ThreadPoolExecutor(max_workers=workers) as pool:
                 for batch in pool.map(lambda d: scan(d, suffixes), subdirs):
-                    found.extend(batch)
+                    local.extend(batch)
         else:
             for d in subdirs:
-                found.extend(scan(d, suffixes))
+                local.extend(scan(d, suffixes))
+        return local
+
+    for tree, suffixes in _WATCHED:
+        rows = scan_tree(tree, suffixes)
+        found.extend(rows)
+        if tree == "chronology":
+            chronology_files = [row[0] for row in rows]
+    for relative in _WATCHED_EXACT:
+        target = os.path.join(root, "src", "sources", relative)
+        if os.path.isfile(target):
+            st = os.stat(target)
+            found.append((target, st.st_dev, st.st_ino, st.st_size,
+                          st.st_mtime_ns, st.st_ctime_ns))
+    work_dirs = _watched_work_dirs(root, chronology_files)
+    if workers > 1 and len(work_dirs) >= 8:
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for batch in pool.map(lambda d: scan_tree(d, (".toml", ".tsv")), work_dirs):
+                found.extend(batch)
+    else:
+        for d in work_dirs:
+            found.extend(scan_tree(d, (".toml", ".tsv")))
     found.sort()
     return found
 

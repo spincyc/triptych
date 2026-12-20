@@ -38,7 +38,12 @@ class RecipeTests(unittest.TestCase):
         recipe = next(recipe for recipe in products._recipes() if recipe["id"] == "web-editions")
         self.assertEqual(recipe["argv"], ["tools/web-edition", "products"])
         self.assertEqual(recipe["output_prefixes"], ["web-editions"])
-        self.assertEqual(recipe["input_trees"], ["src", "release/publications"])
+        self.assertEqual(recipe["input_trees"], [*recipes._PUBLICATION_SOURCES, "release/publications"])
+        self.assertNotIn("src", recipe["input_trees"])
+        self.assertNotIn("src/sources", recipe["input_trees"])
+        self.assertNotIn("src/sources/works", recipe["input_trees"])
+        self.assertNotIn("src/web", recipe["input_trees"])
+        self.assertNotIn("src/index", recipe["input_trees"])
 
     def test_only_build_supplies_authenticated_editions_to_the_child(self):
         with tempfile.TemporaryDirectory(dir=SCRATCH) as directory:
@@ -61,12 +66,24 @@ class RecipeTests(unittest.TestCase):
             self.assertEqual((root / "result.json").read_bytes(), b"cold")
 
     def test_review_records_are_excluded_and_calendar_and_bible_scopes_are_narrow(self):
-        # Audited 2026-11-12: no producer opens these records, and these
-        # families read nothing outside the narrowed trees.
+        # Audited: no producer opens review records, and narrowed families read
+        # only their proved data trees rather than all of src/ or src/sources/.
         actual = {recipe["id"]: recipe for recipe in products._recipes()}
         self.assertEqual(actual["bibles"]["input_trees"], ["src/sources/bibles"])
         self.assertEqual(actual["calendar"]["input_trees"], ["src/sources/calendars"])
         self.assertEqual(actual["rubrics"]["input_trees"], ["src/sources/calendars"])
+        self.assertEqual(actual["readings"]["input_trees"], ["src/sources/reading-plans", *recipes._BIBLE_WORKS])
+        self.assertEqual(actual["paragraphs"]["input_trees"], ["src/sources/bibles/clementine-vulgate", *recipes._BIBLE_WORKS])
+        self.assertEqual(actual["ordinary"]["input_trees"],
+                         ["src/sources/calendars", "src/sources/inventories", *recipes._ORDINARY_WORKS])
+        self.assertEqual(actual["catena"]["input_trees"],
+                         ["src/sources/bibles", "src/sources/commentary", "src/sources/works"])
+        self.assertEqual(actual["documents"]["input_trees"], [
+            *recipes._PUBLICATION_SOURCES, "web", "workflows/fragments", "workflows/pipelines",
+            "workflows/schema", "release/publications",
+        ])
+        self.assertEqual(actual["web-editions"]["input_trees"],
+                         [*recipes._PUBLICATION_SOURCES, "release/publications"])
         self.assertEqual(recipes._REVIEW_RECORDS, [
             "src/sources/inventories/classification-review-v1.toml",
             "src/sources/inventories/claude-classification-review-v1.toml",
@@ -85,16 +102,16 @@ class RecipeTests(unittest.TestCase):
                 holds_gpt = any(tree == "src/gpt" or "src/gpt".startswith(tree + "/") for tree in recipe["input_trees"])
                 holds_claude = any(tree == "src/claude" or "src/claude".startswith(tree + "/") for tree in recipe["input_trees"])
                 holds_gemini = any(tree == "src/gemini" or "src/gemini".startswith(tree + "/") for tree in recipe["input_trees"])
-                extra_web = (["src/web"] if identifier == "web-editions"
-                             else list(recipes._DOCUMENTS_UNUSED_WEB) if identifier == "documents" else [])
                 evals = ([*(["src/gpt/**/evaluations"] if holds_gpt else []),
                           *(["src/claude/**/evaluations"] if holds_claude else []),
                           *(["src/gemini/**/evaluations"] if holds_gemini else [])])
                 self.assertEqual(recipe["exclude_paths"],
-                                 (recipes._REVIEW_RECORDS if holds else []) + extra_web + evals
+                                 (recipes._REVIEW_RECORDS if holds else []) + evals
                                  + (["src/index"] if index else []))
+        # Neither documents nor web-editions declares whole `src` anymore, so
+        # src/index is outside every family's input_trees.
         self.assertEqual({identifier for identifier, recipe in actual.items() if "src/index" in recipe["exclude_paths"]},
-                         {"documents", "web-editions"})
+                         set())
 
     def test_recipe_factory_requires_delivery_and_runner_expands_out_once(self):
         with self.assertRaises(TypeError):

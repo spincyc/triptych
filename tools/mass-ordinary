@@ -729,22 +729,107 @@ def read_toml(path: Path) -> dict:
         raise SourceError(f"{path.name}: cannot parse TOML: {error}") from error
 
 
-def artifact_records(root: Path) -> dict[str, dict]:
-    """Every artifact manifest in the library, by id.
+class _LazyArtifactRecords(dict):
+    """Resolve artifact manifests directly by canonical `<author>/<work>` first.
 
-    Read whole rather than by guessed path: an artifact's id does not encode
-    where it lives, and a lookup that reconstructed the path would silently
-    stop finding a record that moved.
+    Only if a requested artifact id is absent from its canonical work directory
+    (e.g. a moved record or sparse fixture) does it fall back once to scanning
+    all of `works/**/artifact.toml`.
     """
-    held: dict[str, dict] = {}
-    for path in (root / "works").rglob("artifact.toml"):
+
+    def __init__(self, root: Path):
+        super().__init__()
+        self._root = root
+        self._resolved_root = root.resolve()
+        self._scanned_works: set[tuple[str, str]] = set()
+        self._materialized = False
+
+    def _register(self, path: Path) -> None:
         data = read_toml(path)
         identifier = data.get("id")
         if isinstance(identifier, str):
             data["_path"] = path
-            data["_source_root"] = root.resolve()
-            held[identifier] = data
-    return held
+            data["_source_root"] = self._resolved_root
+            super().__setitem__(identifier, data)
+
+    def _scan_work(self, author: str, work: str) -> None:
+        key = (author, work)
+        if key in self._scanned_works:
+            return
+        self._scanned_works.add(key)
+        editions = self._root / "works" / author / work / "editions"
+        if not editions.is_dir():
+            return
+        for edition in sorted(editions.iterdir()):
+            if not edition.is_dir():
+                continue
+            artifacts = edition / "artifacts"
+            if not artifacts.is_dir():
+                continue
+            for artifact in sorted(artifacts.iterdir()):
+                manifest = artifact / "artifact.toml"
+                if manifest.is_file():
+                    self._register(manifest)
+
+    def _materialize(self) -> None:
+        if self._materialized:
+            return
+        self._materialized = True
+        for path in (self._root / "works").rglob("artifact.toml"):
+            self._register(path)
+
+    def _lookup(self, identifier: object):
+        if super().__contains__(identifier):
+            return super().__getitem__(identifier)
+        if isinstance(identifier, str):
+            parts = identifier.split(".")
+            if len(parts) >= 5 and parts[0] == "artifact":
+                self._scan_work(parts[1], parts[2])
+                if super().__contains__(identifier):
+                    return super().__getitem__(identifier)
+        if not self._materialized:
+            self._materialize()
+            if super().__contains__(identifier):
+                return super().__getitem__(identifier)
+        return None
+
+    def get(self, key, default=None):
+        found = self._lookup(key)
+        return default if found is None else found
+
+    def __contains__(self, key):
+        return self._lookup(key) is not None
+
+    def __getitem__(self, key):
+        found = self._lookup(key)
+        if found is None:
+            raise KeyError(key)
+        return found
+
+    def __iter__(self):
+        self._materialize()
+        return super().__iter__()
+
+    def __len__(self):
+        self._materialize()
+        return super().__len__()
+
+    def keys(self):
+        self._materialize()
+        return super().keys()
+
+    def values(self):
+        self._materialize()
+        return super().values()
+
+    def items(self):
+        self._materialize()
+        return super().items()
+
+
+def artifact_records(root: Path) -> dict[str, dict]:
+    """Artifact manifests in the library, resolved directly by work first."""
+    return _LazyArtifactRecords(root)
 
 
 def payload_rows(record: dict) -> list[dict]:
@@ -2552,7 +2637,12 @@ def artifact_inserted(
             # element's: each language either reaches a text or names why not.
             where = section["key"] + "/" + key
             translations = element_texts(
-                entry, witnesses or {}, restricted or {}, library or {}, where, name
+                entry,
+                {} if witnesses is None else witnesses,
+                {} if restricted is None else restricted,
+                {} if library is None else library,
+                where,
+                name,
             )
             absent = absent_pair(entry, {}, absences, key, name)
             for language in FRAME_LANGUAGES:

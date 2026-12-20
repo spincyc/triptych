@@ -444,6 +444,40 @@ def reader_index_files(loaded, works):
             corpus.refresh(self.root, readers=True)
             builder.assert_not_called()
 
+    def test_narrowed_reader_scopes_and_exclusions_avoid_false_invalidation(self):
+        self.put('LICENSE', 'MIT v1\n')
+        self.put('src/sources/inventories/publications-v1.toml', 'v = 1\n')
+        self.put('src/gpt/leaf/evaluations/run.json', '{"v":1}\n')
+        self.put('src/sources/calendars/roman-1962/propers.yaml', 'v: 1\n')
+        self.git('add', 'LICENSE', 'src')
+        with patch.object(readers, 'build_surface', side_effect=self._surface) as builder:
+            corpus.refresh(self.root, readers=True)
+            builder.reset_mock()
+            # Root non-lock file, review record bytes, and evaluation archive bytes stale nothing.
+            self.put('LICENSE', 'MIT v2\n')
+            self.put('src/sources/inventories/publications-v1.toml', 'v = 2\n')
+            self.put('src/gpt/leaf/evaluations/run.json', '{"v":2}\n')
+            corpus.refresh(self.root)
+            result = corpus.refresh(self.root, readers=True)
+            self.assertEqual(result['reader_surfaces'], [])
+            builder.assert_not_called()
+            # Unrelated source work stales commentary/sources/liturgy/history, never documents.
+            self.put(self.work, (self.root / self.work).read_text().replace('Never duplicate', 'Revised'))
+            result = corpus.refresh(self.root, readers=True)
+            self.assertNotIn('documents', result['reader_surfaces'])
+            self.assertIn('commentary', result['reader_surfaces'])
+            # Calendar edit stales documents/liturgy/sources/history, never commentary.
+            builder.reset_mock()
+            self.put('src/sources/calendars/roman-1962/propers.yaml', 'v: 2\n')
+            result = corpus.refresh(self.root, readers=True)
+            self.assertNotIn('commentary', result['reader_surfaces'])
+            self.assertIn('documents', result['reader_surfaces'])
+            # Root dependency lock still stales all five surfaces.
+            builder.reset_mock()
+            self.put('requirements-tools.txt', 'PyYAML==6.0.3\n')
+            result = corpus.refresh(self.root, readers=True)
+            self.assertEqual(set(result['reader_surfaces']), set(readers.ORDER))
+
     def test_catena_model_change_invalidates_discovery_counts(self):
         model = 'src/web/browser/catena/catena-model.js'
         self.put(model, 'module.exports = {chapterTally: () => 1};')

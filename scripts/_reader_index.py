@@ -20,20 +20,40 @@ import os
 from pathlib import Path
 import sys
 
+from _browser_product_inputs import excluded_root
+from _browser_product_recipes import (
+    _DESIGNATORS,
+    _EVALUATION_ARCHIVES,
+    _PUBLICATION_SOURCES,
+    _REVIEW_RECORDS,
+)
+
 PROOF = 'src/index/readers.json'
 SCHEMA = 'triptych-reader-derivations/v1'
-# Source scopes mirror the full producer recipes. Code is deliberately a
+# Source scopes mirror the narrowed producer recipes. Code is deliberately a
 # conservative common scope until narrower closures have independent audits.
 COMMON = ('scripts', 'tools')
 SURFACES = {
-    'commentary': ('src/sources', 'src/web/browser/catena/catena-model.js'),
+    'commentary': ('src/sources/bibles', 'src/sources/commentary', 'src/sources/works',
+                   'src/sources/inventories/author-standing-v1.toml',
+                   'src/sources/inventories/noncommercial-permissions-v1.json',
+                   'src/web/browser/catena/catena-model.js'),
     'sources': ('src/sources', 'src/gpt', 'src/claude', 'src/gemini', 'src/common', 'web'),
     'liturgy': ('src/sources', 'src/gpt', 'src/claude', 'src/gemini'),
     'history': ('src/sources', 'src/gpt', 'src/claude', 'src/gemini', 'src/common', 'web',
                 'guidance/liturgical-text-publication-policy.md'),
-    'documents': ('src', 'web', 'release/publications', 'release/site-languages.toml',
+    'documents': (*_PUBLICATION_SOURCES, 'src/web/browser/texts/catalogue-model.js',
+                  *_DESIGNATORS, 'web', 'release/publications', 'release/site-languages.toml',
                   'workflows/fragments', 'workflows/pipelines', 'workflows/schema',
                   'guidance/liturgy/postconciliar-propers-registry.md'),
+}
+AUTHORITY_SURFACES = frozenset(('sources', 'liturgy', 'history'))
+SURFACE_EXCLUDES = {
+    'commentary': (),
+    'sources': (*_REVIEW_RECORDS, *_EVALUATION_ARCHIVES),
+    'liturgy': (*_REVIEW_RECORDS, *_EVALUATION_ARCHIVES),
+    'history': (*_REVIEW_RECORDS, *_EVALUATION_ARCHIVES),
+    'documents': tuple(_EVALUATION_ARCHIVES),
 }
 ORDER = ('commentary', 'sources', 'liturgy', 'history', 'documents')
 OUTPUTS = {
@@ -53,6 +73,13 @@ def _under(path, prefix):
     return path == prefix or path.startswith(prefix + '/')
 
 
+def _is_root_lock(path):
+    return '/' not in path and (
+        (path.startswith('requirements') and path.endswith('.txt'))
+        or path.endswith(('.lock', '-lock.json'))
+    )
+
+
 def surface_for(path):
     return next((surface for surface, prefixes in OUTPUTS.items()
                  if any(_under(path, prefix) for prefix in prefixes)), None)
@@ -63,16 +90,23 @@ class ReaderBindings:
 
     def __init__(self):
         from _corpus_index import AUTHORITIES
-        self.common = frozenset((*AUTHORITIES, *COMMON))
+        self.authorities = frozenset(AUTHORITIES)
+        self.common = frozenset(COMMON)
         self.sources = {}
         self.scopes = {}
+        self.exact = {}
         self.outputs = {}
         self.counts = {}
+        self._excluded_seen = {surface: set() for surface in ORDER}
         for surface in ORDER:
             source = hashlib.sha256()
-            source.update(json.dumps([SCHEMA, surface, COMMON, SURFACES[surface]], separators=(',', ':')).encode())
+            source.update(json.dumps(
+                [SCHEMA, surface, COMMON, SURFACES[surface], SURFACE_EXCLUDES[surface]],
+                separators=(',', ':'),
+            ).encode())
             self.sources[surface] = source
             self.scopes[surface] = tuple(prefix + '/' for prefix in (*COMMON, *SURFACES[surface]))
+            self.exact[surface] = frozenset(SURFACES[surface])
 
     def add(self, path, sha256, size):
         encoded = f'{path}\0{sha256}\0{size}\n'.encode()
@@ -85,10 +119,24 @@ class ReaderBindings:
                 self.outputs[surface].update(encoded)
                 self.counts[surface] += 1
             return
-        common = path in self.common or '/' not in path
+        common = path in self.common or _is_root_lock(path)
+        is_authority = path in self.authorities
         for surface, prefixes in self.scopes.items():
-            if common or path.startswith(prefixes) or path in SURFACES[surface]:
-                self.sources[surface].update(encoded)
+            if not (common or (is_authority and surface in AUTHORITY_SURFACES)
+                    or path.startswith(prefixes) or path in self.exact[surface]):
+                continue
+            excludes = SURFACE_EXCLUDES[surface]
+            marker = excluded_root(path, excludes) if excludes else None
+            if marker is not None:
+                # Key an excluded review record or evaluation archive by name
+                # and kind only (mirroring `_browser_products`), never bytes.
+                kind = 'directory' if marker != path else 'file'
+                key = (marker, kind)
+                if key not in self._excluded_seen[surface]:
+                    self._excluded_seen[surface].add(key)
+                    self.sources[surface].update(f'{marker}\0excluded:{kind}\n'.encode())
+                continue
+            self.sources[surface].update(encoded)
 
     def inputs(self):
         return {surface: source.hexdigest() for surface, source in self.sources.items()}
