@@ -150,12 +150,12 @@ The locators identify the passage a witness cites or discusses.
 | John (`John`) | 3,999 |
 | Acts (`Acts`) | 2,150 |
 | Romans (`Rom`) | 2,740 |
-| 1 Corinthians (`1Cor`) | 2,577 |
+| 1 Corinthians (`1Cor`) | 2,578 |
 | 2 Corinthians (`2Cor`) | 1,496 |
 | Galatians (`Gal`) | 1,492 |
 | Ephesians (`Eph`) | 1,542 |
 | Philippians (`Phil`) | 662 |
-| Colossians (`Col`) | 605 |
+| Colossians (`Col`) | 606 |
 | 1 Thessalonians (`1Thess`) | 396 |
 | 2 Thessalonians (`2Thess`) | 245 |
 | 1 Timothy (`1Tim`) | 701 |
