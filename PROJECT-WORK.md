@@ -267,6 +267,21 @@ studies also passed. The Spanish U.S. Vigil research now traces
 seven notes to Bellarmine’s Latin and distinguishes the editor’s
 contribution.
 
+### Revised chronology for Christmas
+
+Psalm 2 points to the Passion. Howlett considers the years 29, 30
+and 33 possible. The longer spans refer to the terms of office of
+Pilate and Caiaphas. The [chronology](src/sources/chronology/events.yaml)
+now distinguishes the three proposed years from those terms. The
+generated tables changed in eight studies. The two English studies
+below had passed manuscript review before that correction. Their
+research, text and web checks are open again.
+
+| Date | Celebration | Language | Earlier review |
+| --- | --- | --- | --- |
+| 2026-12-25 | three Christmas Masses in the 1962 Missal | English | [`b5f9bc2f53b43326`](src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass at Dawn | English | [`594513b0a474d448`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md) |
+
 ### Reviewed Christmas manuscripts
 
 The three source documents in each row passed independent review
@@ -277,8 +292,6 @@ catalog checks follow separately. Print layout remains unverified.
 | Date | Celebration | Language | Production record |
 | --- | --- | --- | --- |
 | 2027-01-01 | octave day in the 1962 Missal | English | [`c1ddcc3d25c79285`](src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/production-review.md) |
-| 2026-12-25 | three Christmas Masses in the 1962 Missal | English | [`b5f9bc2f53b43326`](src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
-| 2026-12-25 | U.S. Christmas Mass at Dawn | English | [`594513b0a474d448`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md) |
 | 2026-12-24 | Vigil of the Nativity in the 1962 Missal | English | [`0768f7f4381a533d`](src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md) |
 | 2027-01-01 | octave day in the 1962 Missal | Spanish | [`3dda9f073b397a64`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/production-review.md) |
 
@@ -288,6 +301,16 @@ catalog checks follow separately. Print layout remains unverified.
 
 The maintainer will run the push to `origin/main`. The earlier command
 for `9ea1ce67bd` is superseded.
+
+### Seventh integration on `cf94c89f39`
+
+Six commits on main brought the Spanish liturgical calendars, updated
+source references, reader corrections and a 600 MB Pages archive limit.
+The replay of all 67 local commits matched the independently calculated
+tree. The 443 files of the fourteen Christmas studies retained their
+checksums. All three studies that had completed publication checks kept
+their catalog entries. The Sunday readers still need a fresh comparison
+of their date tables and revision times.
 
 ### Sixth integration on `4cccf4e9d7`
 

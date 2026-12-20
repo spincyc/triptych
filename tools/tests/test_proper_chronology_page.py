@@ -207,6 +207,23 @@ class CompactOrientationTests(unittest.TestCase):
                                       self.claim("61 A.D. to 63 A.D.")),
                          "Proposals span A.D. 61–63")
 
+    def test_psalm_2_keeps_terms_of_office_apart_from_proposed_crucifixion_years(self):
+        document = "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"
+        _, found, _ = page.projection(document, provider="gpt")
+        row, = [r for r in found.orientation_rows if r.passages[0].loci == ("Ps.2.1",)
+                and r.group.relation == "prophetic-referent"]
+        self.assertEqual(row.group.status, "disputed")
+        compact = wiring.orientation_date(row, compact=True)
+        self.assertIn("Proposals span A.D. 29–30; A.D. 33 (the latest year Howlett considers possible)", compact)
+        evidence = page.render(found, document=document, variant=page.EVIDENCE)
+        for term in ("A.D. 18–36 (the high priesthood of Caiaphas according to Maas)",
+                     "A.D. 26–36 (Pilate’s governorship according to Howlett)"):
+            self.assertIn(term, compact)
+            self.assertIn(wiring._date_tex(term), evidence)
+        for year in (29, 30, 33):
+            suffix = " (the latest year Howlett considers possible)" if year == 33 else ""
+            self.assertIn(f"A.D.~{year}{suffix} (``the years 29, 30, and 33 to choose between: {year}''", evidence)
+
     def test_bc_envelopes_keep_chronological_endpoint_order(self):
         self.assertEqual(self.display(self.claim("650 B.C. to 630 B.C."),
                                       self.claim("640 B.C. to 620 B.C.")),
