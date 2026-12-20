@@ -50,11 +50,11 @@ sha256 = "8163e787adc040e2f94c53395c13aaf1e00d76621f838df6c20dc6a13cfc814f"
 
 [[appointment_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md"
-sha256 = "41521d7116c16d4f9b3212dde824878161010dc63d16b752f72550144ef4fa4f"
+sha256 = "7b95ee99564f73fe24b2ef151c6506cd88cb5449581a00f9d6c8c9e7223e0bc3"
 
 [[appointment_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md"
-sha256 = "9cf4ce2b0c80ee401cb5bea0054c9693c79cf4339c550ebfc71d9ea7c34e4e87"
+sha256 = "659beda60798b63edde5cefbb975a6240afff2271ab4027b35bb7e504c78de12"
 
 [[appointment_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/instance/manifest.md"
@@ -3738,7 +3738,7 @@ title = "The Epistle to the Galatians"
 label = "A.D. 49-50"
 date = "49 A.D. to 50 A.D."
 precision = "interval"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
@@ -3756,7 +3756,7 @@ title = "The Epistle to the Galatians"
 label = "about A.D. 53, 54"
 date = "53 A.D. to 54 A.D."
 precision = "interval"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -3771,10 +3771,28 @@ scope = "Gal"
 relation = "composition"
 subject = "composition.epistle-to-the-galatians"
 title = "The Epistle to the Galatians"
+label = "the year of Christ 55"
+date = "55 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
 label = "(1 and 2 Corinthians; Galatians), 56"
 date = "56 A.D."
 precision = "year"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -3789,12 +3807,48 @@ scope = "Gal"
 relation = "composition"
 subject = "composition.epistle-to-the-galatians"
 title = "The Epistle to the Galatians"
-label = "A.D. 57 or 58"
-date = "57 A.D. to 58 A.D."
-precision = "interval"
-disposition = "alternate"
+label = "He writes to the Galatians."
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
 
@@ -3810,11 +3864,65 @@ title = "The Epistle to the Galatians"
 label = "anno Christi 58"
 date = "58 A.D."
 precision = "year"
-disposition = "preferred"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
-sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.prooemium-galatians-ad-58", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+
+[[elements.claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "56"
+date = "about 56 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about twenty-three years after our Lord’s ascension"
+date = "about twenty-three years after the Ascension"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the council of Jerusalem, four years before"
+date = "four years after the council of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
 
 [[elements.claims.reaches]]
 locus = "Gal.3.27"
@@ -3828,7 +3936,7 @@ title = "The Epistle to the Galatians"
 label = "A.D. 49-50"
 date = "49 A.D. to 50 A.D."
 precision = "interval"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
@@ -3846,7 +3954,7 @@ title = "The Epistle to the Galatians"
 label = "about A.D. 53, 54"
 date = "53 A.D. to 54 A.D."
 precision = "interval"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -3861,10 +3969,28 @@ scope = "Gal"
 relation = "composition"
 subject = "composition.epistle-to-the-galatians"
 title = "The Epistle to the Galatians"
+label = "the year of Christ 55"
+date = "55 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
 label = "(1 and 2 Corinthians; Galatians), 56"
 date = "56 A.D."
 precision = "year"
-disposition = "alternate"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -3879,12 +4005,48 @@ scope = "Gal"
 relation = "composition"
 subject = "composition.epistle-to-the-galatians"
 title = "The Epistle to the Galatians"
-label = "A.D. 57 or 58"
-date = "57 A.D. to 58 A.D."
-precision = "interval"
-disposition = "alternate"
+label = "He writes to the Galatians."
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
 
@@ -3900,11 +4062,65 @@ title = "The Epistle to the Galatians"
 label = "anno Christi 58"
 date = "58 A.D."
 precision = "year"
-disposition = "preferred"
+disposition = "disputed"
 answerability = "answerable"
 basis_class = "reported-traditional"
 profile = "catholic-traditional-v1"
-sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.prooemium-galatians-ad-58", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "56"
+date = "about 56 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about twenty-three years after our Lord’s ascension"
+date = "about twenty-three years after the Ascension"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.3.27"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the council of Jerusalem, four years before"
+date = "four years after the council of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology"]
 
 [[elements.publication_claims.reaches]]
 locus = "Gal.3.27"

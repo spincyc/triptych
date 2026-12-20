@@ -459,6 +459,11 @@ def _locus(token_locus: str) -> str:
 # the labels every current leaf prints by
 # `ReaderFormV4Tests.test_every_current_leaf_prints_no_production_vocabulary`.
 READER_SOURCE_FORMS = (
+    # Haydock's paratext uses entry numbers for the catalogue and printed
+    # pages for the preface and chronological index.
+    (re.compile(r"^SacredBooks\.([1-9][0-9]*)$"), r"Catalogue of the Sacred Books, no. \1"),
+    (re.compile(r"^NTChronologicalIndex\.([1-9][0-9]*)$"), r"Chronological Index to the New Testament, p. \1"),
+    (re.compile(r"^RomIntroduction\.([1-9][0-9]*)$"), r"Introduction to Romans, p. \1"),
     (re.compile(r",? Project Gutenberg eBook [0-9]+"), ""),
     (re.compile(r" \(eBible\.org [A-Za-z0-9-]+\)"), ""),
     (re.compile(r",? eBible\.org [A-Za-z0-9-]+"), ""),

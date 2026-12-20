@@ -5023,7 +5023,7 @@ class HaydockEpochArgumentTests(unittest.TestCase):
             self) -> None:
         """The specific contradiction, stated as itself.
 
-        The Psalm 70:1 page is the one place the edition names Usher and it
+        The Psalm 70:1 page names Usher in the list of captivities. It
         prints no Anno Christi, so it is NOT one of the nine pairs and its
         epoch is not checkable from anything this corpus holds. A claim may
         cite it for the attribution; no claim may say what epoch it is on.

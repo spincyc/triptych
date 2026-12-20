@@ -163,6 +163,21 @@ class PageTests(unittest.TestCase):
             "The Holy Bible, Douay-Rheims (Challoner revision), Project Gutenberg eBook 1581, Matt. 5:1")
         self.assertEqual(page.source_label("no.such.source"), "no.such.source")
 
+    def test_christmas_vigil_cites_each_haydock_date_at_its_own_location(self):
+        document = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
+        _, projected, _ = page.projection(document, provider="gpt")
+        evidence = page.render(projected, document=document, variant=page.EVIDENCE)
+        self.assertNotIn("Ex. 16:30", evidence)
+        for label, location in (
+            ("A. M. 2513", "Ex. 16:1"),
+            ("the year fifty-seven or fifty-eight", "Introduction to Romans, p. 1478"),
+            ("He also writes his epistle to the Romans.", "Chronological Index to the New Testament, p. 1660"),
+            ("c.~A.D.~58 (", "Catalogue of the Sacred Books, no. 51"),
+        ):
+            with self.subTest(label=label):
+                self.assertRegex(evidence, re.escape(label) + r"[^()]*Feeney 2014 Memorial Edition, "
+                                 + re.escape(location))
+
 
 class CompactOrientationTests(unittest.TestCase):
     @staticmethod

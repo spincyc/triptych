@@ -50,11 +50,11 @@ sha256 = "8163e787adc040e2f94c53395c13aaf1e00d76621f838df6c20dc6a13cfc814f"
 
 [[appointment_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md"
-sha256 = "3fdd3ffcb06730e26d43eaa12b4327cfa90c8d2cafd3601cd7dd8c7a33d6bbc9"
+sha256 = "0f957ce55e5dcf31a8f9798ff32835664a707fdbc60f1ccaae01695af17ecc7b"
 
 [[appointment_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md"
-sha256 = "f6b5fdeb17039949587730953c0805cb83099e9e322abfa9e249f43b77f9daad"
+sha256 = "77a044d05d77ae307aa02201599ebadd8b84590ff3f42959720e8b2a249b1633"
 
 [[appointment_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/instance/manifest.md"
@@ -134,7 +134,7 @@ sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-0373
 [[elements.claims.reaches]]
 locus = "Luke.2.16"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims]]
 relation = "narrated-event"
@@ -152,7 +152,7 @@ sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-0373
 [[elements.claims.reaches]]
 locus = "Luke.2.16"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.publication_claims]]
 relation = "composition"
@@ -206,7 +206,7 @@ sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-0373
 [[elements.publication_claims.reaches]]
 locus = "Luke.2.16"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.publication_claims]]
 relation = "narrated-event"
@@ -224,7 +224,7 @@ sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-0373
 [[elements.publication_claims.reaches]]
 locus = "Luke.2.16"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements]]
 key = "gradual-entrance"
@@ -1826,10 +1826,96 @@ publication_reason = ""
 relation = "composition"
 subject = "composition.epistle-to-the-hebrews"
 title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.claims.reaches]]
+locus = "Heb.11.11"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.12"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.17"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.18"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.19"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Heb.11.11"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.12"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.17"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.18"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.19"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
 label = "the second half of the year 63 or the beginning of 64"
 date = "63 A.D. to 64 A.D."
 precision = "interval"
-disposition = "preferred"
+disposition = "alternate"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -1865,6 +1951,178 @@ locus = "Heb.11.8"
 inherited = true
 scope = "Heb"
 
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Heb.11.11"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.12"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.17"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.18"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.19"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Heb.11.11"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.12"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.17"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.18"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.19"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.11.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.11"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.12"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.17"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.18"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.19"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.11"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.12"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.17"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.18"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.19"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.8"
+inherited = true
+scope = "Heb"
+
 [[elements.publication_claims]]
 relation = "composition"
 subject = "composition.epistle-to-the-hebrews"
@@ -1872,11 +2130,97 @@ title = "The Epistle to the Hebrews"
 label = "the second half of the year 63 or the beginning of 64"
 date = "63 A.D. to 64 A.D."
 precision = "interval"
-disposition = "preferred"
+disposition = "alternate"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.11"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.12"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.17"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.18"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.19"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.11"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.12"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.17"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.18"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.19"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.11.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
 
 [[elements.publication_claims.reaches]]
 locus = "Heb.11.11"
@@ -2024,10 +2368,56 @@ publication_reason = ""
 relation = "composition"
 subject = "composition.epistle-to-the-hebrews"
 title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
 label = "the second half of the year 63 or the beginning of 64"
 date = "63 A.D. to 64 A.D."
 precision = "interval"
-disposition = "preferred"
+disposition = "alternate"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
@@ -2043,6 +2433,98 @@ locus = "Heb.1.2"
 inherited = true
 scope = "Heb"
 
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
 [[elements.publication_claims]]
 relation = "composition"
 subject = "composition.epistle-to-the-hebrews"
@@ -2050,11 +2532,57 @@ title = "The Epistle to the Hebrews"
 label = "the second half of the year 63 or the beginning of 64"
 date = "63 A.D. to 64 A.D."
 precision = "interval"
-disposition = "preferred"
+disposition = "alternate"
 answerability = "answerable"
 basis_class = "traditional-catholic"
 profile = "catholic-traditional-v1"
 sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology"]
 
 [[elements.publication_claims.reaches]]
 locus = "Heb.1.1"
@@ -4225,7 +4753,7 @@ sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-0373
 [[elements.claims.reaches]]
 locus = "Luke.2.19"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims]]
 relation = "narrated-event"
@@ -4243,7 +4771,7 @@ sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-0373
 [[elements.claims.reaches]]
 locus = "Luke.2.19"
 inherited = false
-scope = "Matt.1.18-25 Luke.2.1-20"
+scope = "Matt.1.25 Luke.2.1-20"
 
 [[elements.claims]]
 relation = "retrospective-event"
