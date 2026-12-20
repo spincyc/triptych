@@ -255,3 +255,9 @@ comparación directa. SHA-256 del Markdown de prueba
 `c8160d647d255e983ccd88c3ca334f57c69e7ae33b1443a155fdca3b5e1294e7`.
 No se generó PDF. Quedan pendientes la validación general de los vínculos
 y la revisión independiente de la homilía.
+
+## Revisión independiente de la edición web del 2026-12-20
+
+La conversión revisada durante la ejecución `5beba0ed28172038` tenía la suma SHA-256 `3915ca48f8963963d62d8ac1ccb36540c1aa0260f1ad22e92010e6368e5db72b`. Esta inspección corresponde al estudio tras la actualización de la cronología.
+
+OpenAI GPT-6, Codex, revisión independiente de la cronología (t09es). Cotejé la versión web íntegra del estudio del Santísimo Nombre de Jesús (SHA-256 5a2f29087dda47d7f707f2bafae1f9d06128aa6104871bca33c6b5617d165e8c) con el original en TeX, el Misal de 1962, la Biblia de Torres Amat y los comentarios citados. Comprobé las dos interpretaciones, los cuatro sentidos de cada una y las 33 notas. Verifiqué los enlaces internos en el HTML generado por el sitio y contrasté las 20 filas de la tabla cronológica con sus fuentes. En una vista local con los estilos del lector, examiné la tabla y el comienzo de sus notas en Chromium a 390 y 1280 píxeles de ancho. La revisión se limitó al estudio web y excluyó la navegación general del sitio y la edición impresa.

@@ -249,3 +249,9 @@ para las tres ediciones web. La síntesis y la homilía cuentan solo con
 esa comprobación de la conversión. No se generó ni se revisó una edición
 impresa. Quedan para la comprobación conjunta los inventarios, los
 productos del navegador y la actualización de los vínculos de publicación.
+
+## Revisión independiente de la edición web del 2026-12-20
+
+La conversión revisada durante la ejecución `3dda9f073b397a64` tenía la suma SHA-256 `49ee0b3db07541257620e244f7d9ae75685dc5d2f9eb76cafc1b4281ad2d5a31`. Esta inspección corresponde al estudio tras la actualización de la cronología. La revisión anterior observó que las dos fuentes concuerdan en el octavo día. El cuadro presenta un solo plazo y la nota conserva los dos testimonios.
+
+OpenAI GPT-6, Codex, revisión independiente de la cronología (t08es). Cotejé la versión web completa del estudio (SHA-256 7926bcb9c5288ad47b250bd3e03024ba118352e8489363e291b51d1d0ec74700) con el original en TeX, el Misal de 1962 y las fuentes bíblicas y patrísticas citadas. Verifiqué los doce textos de la Misa, las dos interpretaciones con sus cuatro sentidos y las 38 notas. Contrasté las 19 filas sobre fechas y lugares con sus fundamentos y las fuentes correspondientes. Así comprobé, entre otras cosas, que el estudio distingue el octavo día en que Jesús recibió su nombre de las fechas propuestas para la redacción del Evangelio de Lucas. Revisé los enlaces, los encabezados y las tablas en una vista local de Chromium a 390 y 1280 píxeles de ancho. La revisión se limita al estudio web y excluye el sitio publicado, los textos complementarios y la edición impresa.

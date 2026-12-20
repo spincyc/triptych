@@ -319,3 +319,9 @@ Una comprobación adicional de las ediciones con `web-edition check --leaf`
 se detuvo por faltar aún la decisión de publicación de este estudio.
 Corresponde repetirla al instalar las tres ediciones tras la revisión
 independiente. No se generó PDF.
+
+## Revisión independiente de la edición web del 2026-12-20
+
+La conversión revisada durante la ejecución `5bc16b425e0d5d33` tenía la suma SHA-256 `87ec46df135d42fcaff2e14ba5109ec31029593fa97c6eda373833487027fc4d`. Esta inspección corresponde al estudio tras la actualización de la cronología.
+
+OpenAI GPT-6, Codex, revisión independiente de la cronología (p10es). Se cotejó el estudio web completo (SHA-256 53c1b18bc7991db22224949073edb231cd3210d787c1433db4c378536dba9cc8) con el original, sus notas y las fuentes litúrgicas, bíblicas y patrísticas. Se comprobó el fundamento de ambas interpretaciones y de los cuatro sentidos en cada una. Las 59 filas de la cronología y sus notas concuerdan con los registros de las fuentes y distinguen la predicación de Juan del bautismo de Jesús. Se conservó el inglés de la cronología, como explica el estudio. Se verificaron los enlaces y se examinó la presentación local en Chromium a 390 y 1280 píxeles de ancho. El cotejo de facsímiles se hizo por muestreo. La revisión se limitó al estudio web y excluyó la edición impresa y los textos complementarios.

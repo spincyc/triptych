@@ -443,3 +443,9 @@ expansive study received an independent web inspection. No print
 edition was requested, exported or inspected. At this handoff the
 joint inventory, browser product and release binding checks and the
 terminal publication gates remain separate from the local checks above.
+
+## Independent web inspection on 2026-12-20
+
+The conversion reviewed in run `c1ddcc3d25c79285` had SHA-256 `54bc6eafde4a7da99d0fa28d4b9f4cd5dfc46887d3a3f953438b845ca11d4286`. This inspection covers the study after the chronology update.
+
+OpenAI GPT-6, Codex, independent chronology review (t08en). I read the full English study and verified its SHA-256 against the conversion receipt (40d875dcd4e4722ea8279772b64c952dd610a318c881914c0df3bb3bde5043c4). I compared the rendered text, both tables and all 68 notes with the assembled study and checked the twelve Latin and English pairs against the verified texts. I traced the dates and places to the chronology records and cited passages, including the distinction between the eighth day in Luke and the disputed date and place of writing. Both interpretations retain their separate arguments and four senses, and the cited commentaries support the distinctions each draws. I checked the headings, references and table layout in a local Chromium preview at widths of 390 and 1440 pixels. The review covered this canonical reader and selected source passages. It excluded the deployed site, print layouts and companion readers.

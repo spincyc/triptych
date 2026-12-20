@@ -159,3 +159,9 @@ The three local release records name `alpha` under `perpetual-public-repository-
 Row 05 of `library/traditional-latin-mass.md` links the three readers in that order in the ChatGPT column, with one canonical publication marker. The converter’s fidelity checks passed for all three readers. The synthesis and homily have converter verification only. Recording the inspection and release decisions left the six reviewed identities unchanged.
 
 At this handoff the coordinator still has the shared document and source inventories, browser product checks and scoped release bindings to complete before the terminal publication checks.
+
+## Independent web inspection on 2026-12-20
+
+The conversion reviewed in run `0768f7f4381a533d` had SHA-256 `95db31161a692206a7785f5dc37bac8855145078af7b7a910812e78e470110f8`. This inspection covers the study after the chronology update. The first inspection of the revised version (`8f031967042c04240ee56ac2d82ba8cd2e3de5db08107243e2217236c59b649f`) found two imprecise Haydock references. The Gradual now cites note d at Exodus 16:1. The introduction, catalogue and chronological index now have distinct references for their dates of Romans.
+
+OpenAI GPT-6, Codex, independent chronology review (t05en). Read the full English study and compared the Markdown and rendered article with the preceding conversion and the canonical TeX. Only the revision time changed, in agreement with the shared chronology update. Checked all 17 date rows and their evidence, the two interpretations and their four senses, all 72 notes and the links. Rechecked the appointed texts and the principal arguments against the Missal, historical English, Scripture and selected commentary passages. Examined both tables and the revision notice in a local Chromium preview at 390 and 1280 pixels. The review covers the canonical study only and uses selected source passages. Markdown SHA-256 7cb513e6cdb0796714f7d0d85938068568cadb28850acba75e425cf20db0665f.
