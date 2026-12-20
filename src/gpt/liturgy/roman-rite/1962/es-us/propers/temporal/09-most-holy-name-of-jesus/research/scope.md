@@ -170,8 +170,8 @@ al recurso clc01 de Corpus Thomisticum devolvió un error 404 y no se usó.
 
 ## Cronología y lugares
 
-Comprobé las diecinueve filas en nueve grupos de la presentación
-`orientation-v4`. Dos grupos son del Introito y otros dos del Gradual. Se
+La presentación `orientation-v4` tiene veinte filas en nueve grupos.
+Dos grupos son del Introito y otros dos del Gradual. Se
 distinguen las dos selecciones de Sal 85. La Epístola, el Aleluya y el
 Evangelio tienen un grupo cada uno. Ninguna fecha común se traslada a todo
 un canto compuesto. Las fórmulas de oración y el eco de Lc 10 carecen de
