@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Inmaculada Concepción (1962)"
+
+[document.main]
+pdftitle = "Inmaculada Concepción de la Santísima Virgen María: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para In Conceptione Immaculata Beatae Mariae Virginis en el Missale Romanum de 1962 (martes 8 de diciembre de 2026)"
+title = "Inmaculada Concepción de la Santísima Virgen María"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{In Conceptione Immaculata Beatae Mariae Virginis})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In Conceptione Immaculata Beatae Mariae Virginis}, I clase (8 de diciembre)"
+occasion-line = "Martes 8 de diciembre de 2026 --- Calendario Romano General universal (con conmemoración de la feria de la II semana de Adviento)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-wisdom" },
+  { component = "lane-bride" },
+  { component = "lane-judith" },
+  { component = "lane-redemption" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Inmaculada Concepción de la Santísima Virgen María: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para In Conceptione Immaculata Beatae Mariae Virginis en el Missale Romanum de 1962 (martes 8 de diciembre de 2026)"
+title = "Inmaculada Concepción de la Santísima Virgen María"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{In Conceptione Immaculata Beatae Mariae Virginis})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In Conceptione Immaculata Beatae Mariae Virginis}, I clase (8 de diciembre)"
+occasion-line = "Martes 8 de diciembre de 2026 --- Calendario Romano General universal (con conmemoración de la feria de la II semana de Adviento)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Inmaculada Concepción de la Santísima Virgen María: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para In Conceptione Immaculata Beatae Mariae Virginis en el Missale Romanum de 1962 (martes 8 de diciembre de 2026)"
+title = "Inmaculada Concepción de la Santísima Virgen María"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{In Conceptione Immaculata Beatae Mariae Virginis})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In Conceptione Immaculata Beatae Mariae Virginis}, I clase (8 de diciembre)"
+occasion-line = "Martes 8 de diciembre de 2026 --- Calendario Romano General universal (con conmemoración de la feria de la II semana de Adviento)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

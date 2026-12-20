@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas proper post-cold-review verification"
+inspection = "Post-remediation site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers. 19918 rendered words. Markdown SHA-256 9b3dac5e2cba4c1b105dc8689c229370c7cd80fcedf947d5f4edbe7251406410."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas proper post-cold-review verification"
+inspection = "Post-remediation site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6780 rendered words. Markdown SHA-256 4257179e6c68fcf8bd7ab3d1ba987cebe82e69f5fc13c97f5feba27d375102d8."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas proper post-cold-review verification"
+inspection = "Post-remediation site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 3041 rendered words. Markdown SHA-256 aa90c0566d288e186145c9ab9ecc618097956b924d40a3dec604b46d52bfec02."

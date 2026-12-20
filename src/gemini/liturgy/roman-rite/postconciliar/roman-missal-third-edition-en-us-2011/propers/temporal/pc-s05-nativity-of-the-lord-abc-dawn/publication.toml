@@ -1,0 +1,65 @@
+evidence_inputs = [
+  "guidance/liturgy/postconciliar-propers-registry.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md",
+]
+
+[document]
+type = "proper-study-v1"
+running-head = "The Nativity of the Lord: Mass at Dawn"
+
+[document.main]
+pdftitle = "The Nativity of the Lord: Mass at Dawn: Expansive Study"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) Solemnity of the Nativity of the Lord: Mass at Dawn"
+title = "The Nativity of the Lord: Mass at Dawn"
+subtitle = "Expansive Liturgical and Exegetical Study"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~15"
+occasion-line = "Friday, December 25, 2026 --- Liturgical Year 2027 (Year B, Weekday Cycle I; Invariant Annual Readings)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-dawn-light-meek-king" },
+  { component = "lane-unmerited-goodness-laver" },
+  { component = "lane-shepherds-haste-mary-heart" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "liturgical-resolution" },
+  { component = "scope-qualifications" },
+  { component = "references" },
+]
+
+[document.synthesis]
+pdftitle = "The Nativity of the Lord: Mass at Dawn: Concise Study"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) Solemnity of the Nativity of the Lord: Mass at Dawn --- Concise Study"
+title = "The Nativity of the Lord: Mass at Dawn"
+subtitle = "Concise Liturgical and Exegetical Study"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~15"
+occasion-line = "Friday, December 25, 2026 --- Liturgical Year 2027 (Year B, Weekday Cycle I; Invariant Annual Readings)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  "\\clearpage",
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "The Nativity of the Lord: Mass at Dawn: Homily"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) Solemnity of the Nativity of the Lord: Mass at Dawn --- Homily"
+title = "The Nativity of the Lord: Mass at Dawn"
+subtitle = "Homily"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~15"
+occasion-line = "Friday, December 25, 2026 --- Liturgical Year 2027 (Year B, Weekday Cycle I; Invariant Annual Readings)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

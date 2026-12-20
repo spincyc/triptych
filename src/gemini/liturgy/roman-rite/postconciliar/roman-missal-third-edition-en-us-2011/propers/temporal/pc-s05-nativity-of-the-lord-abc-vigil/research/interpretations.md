@@ -1,0 +1,38 @@
+# Interpretive Framework and Patristic Lanes — `PC-S05-ABC-VIGIL`
+
+## Overview of the Three Distinct Interpretive Lanes
+
+This study organizes the patristic and Doctoral heritage into **three distinct interpretive lanes**, each anchored in a concrete exegetical question posed by the appointed texts and each carried by five Fathers and Doctors of the Church across all thirteen ordered elements and all four senses of Scripture.
+
+---
+
+### Lane 1: The Royal Genealogy of Sinners and the Unbroken Oath to David (`davidic-genealogy-and-unbroken-oath`)
+
+- **Exegetical knot:** Why does the Vigil Gospel's longer form (`Matt 1:1–25`) begin the threshold of Christmas with forty-two generations naming four irregular or Gentile women (Tamar, Rahab, Ruth, Bathsheba), omitting three wicked kings between Joram and Uzziah, crossing the Babylonian exile, and tracing descent through Joseph rather than Mary—when `Psalm 89 (88):4–5, 27, 29` swears an indestructible Davidic throne and Paul's Antioch speech (`Acts 13:16–17, 22–25`) moves directly from the Exodus to David and Jesus?
+- **Carrying Fathers and Doctors:** St. John Chrysostom (*Homilies on Matthew* II–IV; *Homilies on Acts* XXIX), St. Ambrose of Milan (*Expositio Evangelii secundum Lucam* III.1, 17, 30, 36; *Apologia David altera* §§27, 33), St. Augustine of Hippo (*De consensu evangelistarum* II.2–13; *De civitate Dei* XVII.9; *Enarrationes in Psalmos* Ps 88 Sermo I §§4–5, 26–29), St. Jerome (*Commentariorum in Evangelium Matthaei* I.1), St. Robert Bellarmine (*Commentary on the Book of Psalms*, Ps 88 explanations 3, 26, 28).
+- **Supporting witnesses:** St. Hilary of Poitiers (*In Matthaeum* ch. 1), St. Thomas Aquinas (*Summa Theologiae* III q. 31 aa. 1–3), Eusebius of Caesarea (*Quaestiones ad Stephanum* q. 1 on Joseph's lineage vs. Mary's; q. 4 preserving Julius Africanus's levirate harmonization), Ambrosiaster (*Quaest. Vet. et Nov. Test.* q. 85 — continuous unbroken impiety of the three omitted kings and Joseph's non-descent from their line), Theodoret of Cyrus (*Interpretatio in Psalmos*, Ps 88; 553 Three Chapters censure unrelated here).
+- **Exact patristic controls verified on disk:**
+  - *Four women & sinners:* Jerome (*In Matt.* I.1 / Oxford *Catena Aurea*), Ambrose (*In Luc.* III.30 on Ruth; III.36 on Bathsheba, sinners, and Jechoniah's curse; *Apologia David altera* §27 against Manichees/Valentinians, §33 on David, Bathsheba, Tamar, and Jechoniah), Chrysostom (*Hom. in Matt.* III: Christ came as physician, not judge, espousing fallen human nature *τὴν φύσιν τὴν ἐκπορνεύσασαν* and receiving the faithful Church figured by Ruth), Aquinas (*ST* III q. 31 a. 1).
+  - *Omitted kings (`Matt 1:8`):* Jerome (*In Matt.* I.1: Athaliah and Ahab's house) reported separately from Ambrosiaster (*q.* 85: continuous wickedness with no righteous parent on either side and Joseph not descending from them).
+  - *Matthew vs. Luke & Joseph's line:* Eusebius (*Quaest. ad Steph.* q. 1 on Joseph's lineage vs. Mary's; q. 4 on Julius Africanus's levirate reconciliation), Ambrose (*In Luc.* III.1 on Heli/Jacob levirate and III.36 on Jechoniah's curse), Augustine (*De consensu* II.2–13 on levirate/adoption and counting Jechoniah at the exile hinge), Aquinas (*ST* III q. 31 aa. 2–3).
+- **Explicit treatment of `gospel-long` vs. `gospel-short`:** Demonstrates what is uniquely carried by `Matt 1:1–17` (the royal-covenantal bridge joining `Ps 89` and `Acts 13:22–23` directly to Abraham and David) and how the shorter form (`Matt 1:18–25`) retains the genealogical anchor in the angel's address, *"Joseph, son of David"* (`1:20`).
+
+---
+
+### Lane 2: The Nuptial Mystery of Virgin, Spouse, and Redeemed Sion (`nuptial-mystery-of-sion-and-virgin-spouse`)
+
+- **Exegetical knot:** Why does the Vigil pair Isaiah's wedding oracle over a newly named, inhabited Sion (`Is 62:1–5` — *Hephzibah* / *Voluntas mea in ea* and *Beulah* / *Inhabitata*, "as a young man marries a virgin") with Joseph's silent distress over a betrothed virgin found with child (`Matt 1:18–25`), and how can the Evangelist call Joseph "just" (`Matt 1:19`) when he resolves to dismiss her privately?
+- **Carrying Fathers and Doctors:** St. Jerome (*Commentarii in Isaiam* XVII.62.4–5; *In Matthaeum* I.2), St. Cyril of Alexandria (*Commentarius in Isaiam* V.5.11–13), St. Bernard of Clairvaux (*Homilies on Missus est* II.14–15, III.11; *Sermon on the Circumcision* II; *Sermon on the Holy Name* [Washbourne 1909]), St. Thomas Aquinas (*Summa Theologiae* III q. 28 a. 3; q. 29 aa. 1–2; q. 37 a. 2; *Catena Aurea in Matthaeum* ch. 1), St. Augustine of Hippo (*De consensu evangelistarum* II.2, 14–17; *De nuptiis et concupiscentia* I and *De sancta virginitate* ch. 12 via Aquinas).
+- **Supporting witnesses:** St. John Chrysostom (*Homilies on Matthew* IV on Joseph's merciful righteousness; Homily V on `ἕως` / *until*), St. Ambrose of Milan (*In Lucam* II via Aquinas), Bl. Alfredo Ildefonso Schuster (*The Sacramentary* Vol. 1, trans. Arthur Levelis-Marke, pp. 358–359).
+- **Exact patristic controls verified on disk:**
+  - *Jerome on `Is 62:4–5` (`17-62-4`, `17-62-5`):* Prophet prays for Christ, the light kindled in Sion illuminating the nations; "new name" = *Ecclesia* / *Dominicum* and *Christianus*; Hebrew *Azuba/Semema* vs. *Ephesiba/Bula* applied to Israel deserted in error or the Gentile Church formerly held by idols and now God's delight; v. 5 expounded through `Eph 5:25–32`, `Ps 18`, `Cant 4`, `2 Cor 11`, and `Ps 44:10`.
+  - *Patristic divergence on `Matt 1:19`:* Merciful righteousness rising above the Law's rigor (Chrysostom Hom. IV, Augustine in *Catena Aurea*) vs. reverent awe before a recognized divine mystery (Jerome *In Matt.* I.2, Bernard *Missus est* II.14–15 citing `Lk 5:8` and `Matt 8:8`, Bl. Schuster pp. 358–359).
+  - *Perpetual virginity (`Matt 1:18, 25`):* Jerome (*Contra Helvidium* ch. 5, *In Matt.* I.2) and Aquinas (*ST* III q. 28 a. 3) on *priusquam*, *donec*, and *primogenitus*; Chrysostom (*Hom. in Matt.* V) specifically on `ἕως` (*until*).
+
+---
+
+### Lane 3: From Evening Vigil to Morning Glory — The Beginning of Redemption and the Heavenly Bread (`evening-vigil-to-morning-glory`)
+
+- **Exegetical knot:** Why does an evening Vigil Mass on 24 December open with Moses's promise in the wilderness of Sin (`Ex 16:6–7`, adapted as *Hodie scietis... et mane videbitis*), proclaim *Crastina die delebitur iniquitas terrae*, set John the Baptist's penultimate course (`Acts 13:24–25`) beside the psalm's jubilant people walking "in the light of thy countenance" (`Ps 89:16–17`), name these evening rites the *principium nostrae redemptionis* (*Tanto nos*), and conclude Communion with the Septuagint's promise that "all flesh shall see the salvation of our God" (`Is 40:5`, *Revelabitur gloria Domini*)?
+- **Carrying Fathers and Doctors:** St. Hilary of Poitiers (*Tractatus Mysteriorum* I.38–39), St. Gregory of Nyssa (*De vita Moysis* Book II, PG 44, cols. 367–368), St. Bernard of Clairvaux (*First, Third, and Fifth Sermons for Christmas Eve*; *Fifth Sermon for Advent* §1; *Vigil of the Nativity* I.6 [Washbourne 1909]), St. Ambrose of Milan (*De mysteriis* VIII.44, IX.53), St. Jerome (*Commentarii in Isaiam* XI.40.3).
+- **Supporting witnesses:** St. Cyril of Alexandria (*Commentarius in Isaiam* III.4.19–20), St. Augustine of Hippo (*Enarr. in Ps.* 88 Sermo I §§16–17; *Sermo* 185 §1 & *Sermo* 191 §1, PL 38), St. Robert Bellarmine (*Commentary on the Book of Psalms*, Ps 88 explanations 15–16), Bl. Alfredo Ildefonso Schuster (*The Sacramentary* Vol. 1, pp. 356–358, strictly on shared Vigil station, *Hodie scietis*, and *Crastina die* — never on the refused pre-1970 Collect).

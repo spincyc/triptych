@@ -1,0 +1,104 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+calendar = "postconciliar"
+formula = "PC-S05-ABC-VIGIL"
+shared_owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Entrance Antiphon"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "Exodus 16:6-7", citation = "Exodus 16:6-7", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Roman Missal Collect (incipit Deus, qui nos redemptionis; modern Latin and ICEL English withheld offline); no appointed biblical pericope."
+
+[[elements]]
+key = "first-reading"
+name = "First Reading"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Isaiah 62:1-5", citation = "Isaiah 62:1-5", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Responsorial Psalm"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Psalm 89:4-5, 16-17, 27, 29", citation = "Psalm 89:4-5, 16-17, 27, 29", system = "hebrew", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Second Reading"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Acts 13:16-17, 22-25", citation = "Acts 13:16-17, 22-25", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-acclamation"
+name = "Gospel Acclamation"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed liturgical Vigil Gospel Acclamation (incipit Crastina die delebitur; collated public-domain Latin body from Pustet 1862 p. 15, word-identical with the 2002 Missal); no appointed biblical pericope."
+
+[[elements]]
+key = "gospel-long"
+name = "Gospel (Longer Form)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Matthew 1:1-25", citation = "Matthew 1:1-25", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-short"
+name = "Gospel (Shorter Form)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Matthew 1:18-25", citation = "Matthew 1:18-25", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-the-offerings"
+name = "Prayer over the Offerings"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Roman Missal Prayer over the Offerings (incipit Tanto nos, Domine; collated public-domain Latin body from Feltoe 1896 Sacramentarium Veronense p. 162 with separately witnessed short conclusion); no appointed biblical pericope."
+
+[[elements]]
+key = "prefaces-of-nativity"
+name = "Prefaces I-III of the Nativity of the Lord"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed seasonal Prefaces of the Nativity of the Lord (postconciliar:preface:nativity-1, -2, -3 in missal-expected-targets-v1.toml; modern Latin and ICEL English withheld offline); no appointed biblical pericope."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "Isaiah 40:5", citation = "Isaiah 40:5", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Roman Missal Prayer after Communion (incipit Da nobis, quaesumus, Domine; modern Latin and ICEL English withheld offline); no appointed biblical pericope."
+
+[[elements]]
+key = "solemn-blessing-nativity"
+name = "Optional Solemn Blessing for the Nativity of the Lord"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed optional liturgical Solemn Blessing n. 2 In Nativitate Domini (postconciliar:2002:solemn-blessings:2, artifact p. 371; GIRM 90; modern wording withheld offline); no appointed biblical pericope."

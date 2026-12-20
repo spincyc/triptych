@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/f03-immaculate-conception"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Immaculate Conception post-remediation verification"
+inspection = "Site renderer HTML and Markdown audit against remediated TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20469 rendered words. Markdown SHA-256 e38b4b8503d63b6e872ee9081b15d107b533eeed76ab3f4dad780356059c45f4."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Immaculate Conception post-remediation verification"
+inspection = "Site renderer HTML and Markdown audit against remediated TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5861 rendered words. Markdown SHA-256 3b9a54ec913384d99be6d527d270b71fdd1ce594cba75e325df942e42a1cba40."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Immaculate Conception post-remediation verification"
+inspection = "Site renderer HTML and Markdown audit against remediated TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2360 rendered words. Markdown SHA-256 fce9ab1b815934193f0ff6c15283b339f28bde8a97217f2587182d5c0b0124de."

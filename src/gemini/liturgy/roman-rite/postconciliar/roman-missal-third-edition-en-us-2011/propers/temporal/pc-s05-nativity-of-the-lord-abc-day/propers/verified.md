@@ -1,0 +1,69 @@
+# Target Composition Verification — The Nativity of the Lord: Mass during the Day (`PC-S05-ABC-DAY`)
+
+- **Registry identity:** `PC-S05-ABC-DAY` (parent `PC-S05`, slug `pc-s05-nativity-of-the-lord-abc-day`)
+- **Canonical shared Missal formulary owner:** [`../../shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md`](../../shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md) — **sole owner of Missal formulary collation across the four Nativity forms, witness checksums, 2008 *Notitiae* bounds, rights audit, unextracted GIRM bounds, and the collated public-domain Latin bodies for *Puer natus est nobis*, *Dies sanctificatus*, *Viderunt omnes fines terrae*, and *Praesta, misericors Deus***. This leaf references that owner and does not restate its Missal collation evidence.
+- **Dated occurrence record:** [`instance/manifest.md`](../instance/manifest.md) and [`propers/registry/occurrences-2026.md`](../../../registry/occurrences-2026.md) (Friday, `2026-12-25`, Solemnity of the Lord, Table Part I place 2, Holy Day of Obligation in the United States, Liturgical Year 2026–2027 / Sunday Cycle B / Weekday Cycle I; celebration reading cycle `not applicable` under invariant `ABC` coverage)
+- **Lectionary locator:** *Ordo Lectionum Missae*, *editio typica altera* (1981), **No. 16** (*Ad Missam in die*); *Lectionary for Mass for Use in the Dioceses of the United States of America*, Second Typical Edition (1998/2002), Volume I, **No. 16**
+- **Appointed text completeness:** `rights-limited`
+- **Collation date:** 2026-12-20
+
+---
+
+## 1. Complete Ordered Textual-Unit Inventory (`PC-S05-ABC-DAY`)
+
+Missal-owned units are recorded here by pointer to the shared owner; Lectionary No. 16 reading units (including both longer and shorter Gospel forms) are collated below in §2.
+
+| # | Liturgical Phase | Textual Unit | Owner | Citation / Identifier | Status & Closed Alternatives |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | Introductory Rites | Entrance Antiphon | Shared Missal owner | *Puer natus est nobis* (`Isa 9:5` [Vg. `9:6`] adaptation) | Required unless replaced by permitted U.S. sung option (GIRM 48; `pc-s05-day-entrance-chant`); collated Latin owned by shared owner. |
+| 2 | Introductory Rites | Penitential Act | Order of Mass (shared owner) | *Ordo Missae* nn. 3–6; GIRM 51 | Required Penitential Act (Forms A/B/C; `pc-s05-day-penitential-act`). |
+| 3 | Introductory Rites | *Gloria in excelsis* | Order of Mass (shared owner) | IGMR / GIRM 53 | **Required** on the Solemnity (`pc-s05-day-gloria`). |
+| 4 | Introductory Rites | Collect | Shared Missal owner | *Deus, qui humanae substantiae dignitatem* | Required; modern Latin and ICEL English withheld (`body_status = "removed"` in shared owner); long conclusion under IGMR 54 and Feb. 2021 U.S. emendation. |
+| 5 | Liturgy of the Word | First Reading | Lectionary No. 16 (this leaf) | **Isaiah 52:7–10** | Required; continuous 4-verse pericope (OLM n. 16; pastoral rubric allows taking readings from another Christmas Day Mass under OLM nn. 14–16, `pc-s05-day-pastoral-readings-swap`). |
+| 6 | Liturgy of the Word | Responsorial Psalm | Lectionary No. 16 (this leaf) | **Psalm 98 (Vg. 97):1, 2–3ab, 3cd–4, 5–6** | Required primary psalm; *Graduale* and seasonal common options under GIRM 61 remain open (`pc-s05-day-responsorial-psalm-options`). |
+| 7 | Liturgy of the Word | Second Reading | Lectionary No. 16 (this leaf) | **Hebrews 1:1–6** | Required; continuous 6-verse pericope (OLM n. 16). |
+| 8 | Liturgy of the Word | Sequence | Order of Mass (shared owner) | GIRM 64 | **Not applicable** on Christmas Day (`pc-s05-day-sequence`). |
+| 9 | Liturgy of the Word | Gospel Acclamation | Shared Missal / Lectionary No. 16 | **Alleluia** — *Dies sanctificatus illuxit nobis* | Required (OLM n. 16; GIRM 62); collated public-domain Latin and witness locators owned by shared owner. |
+| 10 | Liturgy of the Word | Gospel (Longer Form) | Lectionary No. 16 (this leaf) | **John 1:1–18** (`gospel-long`) | Appointed primary/longer form (`pc-s05-day-gospel-form`); full Johannine Prologue. |
+| 11 | Liturgy of the Word | Gospel (Shorter Form) | Lectionary No. 16 (this leaf) | **John 1:1–5, 9–14** (`gospel-short`) | Appointed shorter alternative (*brevior*, `pc-s05-day-gospel-form`); omits vv. `6–8` and vv. `15–18`. |
+| 12 | Liturgy of the Word | Homily & Profession of Faith (Creed) | Order of Mass (shared owner) | GIRM 68; *Ordo Missae* | Homily (obligatory on Holy Days of Obligation) and Creed required (Nicene-Constantinopolitan or permitted Apostles' Creed, `pc-s05-day-creed-form`), followed by Universal Prayer. |
+| 13 | Liturgy of the Eucharist | Offertory Chant | Order of Mass (shared owner) | GIRM 74 | Permitted sung options (`pc-s05-day-offertory-chant`). |
+| 14 | Liturgy of the Eucharist | Prayer over the Offerings | Shared Missal owner | *Oblatio tibi sit, Domine* | Required; modern Latin and ICEL English withheld (`body_status = "removed"` in shared owner); short conclusion IGMR 77. |
+| 15 | Liturgy of the Eucharist | Prefaces & Eucharistic Prayer | Shared Missal owner / Order of Mass | **Prefaces of the Nativity I–III** (`postconciliar:preface:nativity-1..3`) + EP I (proper *Communicantes*), EP II, or EP III (EP IV excluded) | Coupled branch (`pc-s05-day-preface-and-ep`); exact Preface and *Communicantes* wording withheld offline (owned by shared owner). |
+| 16 | Communion Rite | Communion Antiphon | Shared Missal owner | *Viderunt omnes fines terrae* (`Ps 98 [Vg. 97]:3`) | Required unless replaced by permitted U.S. sung option (GIRM 87; `pc-s05-day-communion-chant`); collated public-domain Latin and witness locators owned by shared owner. |
+| 17 | Communion Rite | Prayer after Communion | Shared Missal owner | *Praesta, misericors Deus* | Required; collated public-domain Latin and witness locators owned by shared owner; ICEL English withheld. |
+| 18 | Concluding Rites | Final Blessing & Dismissal (Optional Solemn Blessing n. 2) | Shared Missal owner / Order of Mass | *In Nativitate Domini* (`postconciliar:2002:solemn-blessings:2`; GIRM 90) | Ordinary blessing required; optional Nativity Solemn Blessing n. 2 permitted *ad libitum* (`pc-s05-day-solemn-blessing`; locators and withheld status owned by shared owner). |
+
+---
+
+## 2. Lectionary Collation, Boundaries, and Versification Audit (Lectionary No. 16)
+
+### Controlling Lectionary Witnesses
+
+1. **Latin typical edition (*Ordo Lectionum Missae*, 1981):** `artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e` (restricted scan, not retained in Git). As recorded in `src/sources/calendars/postconciliar/propers.yaml` (`nativity` / `day`), Lectionary No. 16 (*Ad Missam in die*) and its Gospel Acclamation comparison (`passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.english-completion-20261029-postconciliar-phase2-acclamations-nativity-day-gospel-acclamation-all-1-olm-comparison`, artifact p. 66) confirm all appointed reading spans, both the longer and shorter forms of the Gospel, and the pastoral note permitting selection of readings from any Christmas Day Mass.
+2. **USCCB *Liturgical Calendar 2027*:** Verified passage `passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.christmas-handbook-pc-christmas-time-2026-2027` (artifact pp. 15–17) confirms Friday, 25 December 2026 as the Nativity of the Lord (Holy Day of Obligation) with four proper Masses, Lectionary Nos. 13–16 (Mass during the Day = No. 16).
+3. **OLM *Praenotanda*:** Verified passages `praenotanda-65-69` and `praenotanda-74-77` govern invariant solemnity readings (`ABC`), optional shorter forms, and non-cyclical treatment.
+
+### Passage-by-Passage Boundary and Versification Audit
+
+| Lectionary / Antiphon Unit | OLM 1981 (n. 16) / Missal Citation | Douay–Rheims (Challoner) Study Locus | Versification & Boundary Notes |
+| :--- | :--- | :--- | :--- |
+| **Entrance Antiphon** (`Puer natus est nobis`) | `Isaiah 9:5` (Hebrew / *Nova Vulgata* versification in Missal) | `Isaias 9:6` (Clementine Vulgate & Douay–Rheims) | **One-verse numbering offset:** Heb. `Is 9:5` = Vg./DR/RV `Is 9:6` (Vg. `9:5` is the preceding verse on burning battle spoils). The Missal antiphon's closing title *magni consilii Angelus* follows the Septuagint (`μεγάλης βουλῆς ἄγγελος`, Brenton `Is 9:5`: *"Messenger of great counsel"*) and Old Latin tradition rather than the Clementine Vulgate's six Hebrew royal titles (*Admirabilis, Consiliarius, Deus, Fortis, Pater futuri saeculi, Princeps pacis*). |
+| **First Reading** | `Isaiah 52:7–10` | `Isaias 52:7–10` | 1:1 verse alignment across MT, Clementine Vulgate, Douay–Rheims, and 1895 Revised Version. Continuous four-verse pericope. At v. `7`, Brenton LXX reads *"as a season of beauty upon the mountains"* (Greek `ὥρα`, *"springtime/season"*), whereas MT/Vulgate/DR reads *"How beautiful upon the mountains are the feet of him that bringeth good tidings."* |
+| **Responsorial Psalm** | `Psalm 98:1, 2–3ab, 3cd–4, 5–6` (Hebrew numbering) | `Psalm 97:1, 2–3ab, 3cd–4, 5–6` (Vulgate numbering) | Verified via tracked `psalm-numbering.tsv`: Hebrew `Ps 98` = Vulgate `Ps 97`, with **zero verse offset** (exact 1:1 alignment across vv. `1–6`; Vulgate v. `1` prefixes the brief title `Psalmus ipsi David.` to *"Cantate Domino canticum novum"*). Whole-verse chronology envelope covers `Ps.97.1` through `Ps.97.6` (`3ab`/`3cd` colon break noted explicitly). |
+| **Second Reading** | `Hebrews 1:1–6` | `Hebrews 1:1–6` | 1:1 alignment across Clementine Vulgate, Douay–Rheims, and 1895 Revised Version. Continuous six-verse opening sentence/period. Key terms audited in Greek/Latin: `πολυμερῶς καὶ πολυτρόπως` (*multifariam multisque modis*, v. 1), `ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ` (*splendor gloriae, et figura substantiae ejus*, v. 3), and the catena of `Ps 2:7`, `2 Sam 7:14`, and `Deut 32:43 LXX / Ps 96 [97]:7` (v. 6). |
+| **Gospel Acclamation** | *Dies sanctificatus illuxit nobis* (composed liturgical verse, OLM n. 16) | Historical English antecedent (Lasance 1945, strictly historical antecedent, never ICEL) | Non-scriptural liturgical composition echoing `Is 9:2`, `Is 60:1–3`, and `Jn 1:9`. Collated public-domain Latin and Missal/OLM witness locators owned by shared formulary owner. |
+| **Gospel (Longer Form)** (`gospel-long`) | `John 1:1–18` | `John 1:1–18` | 1:1 alignment across Clementine Vulgate, Douay–Rheims, Robinson–Pierpont Byzantine Greek (`JOH.csv`), and 1895 Revised Version. Audited textual cruxes: **(a) vv. 3–4 punctuation** (`sine ipso factum est nihil, quod factum est. In ipso vita erat` vs. patristic `quod factum est, in ipso vita erat`); **(b) v. 13** plural `ex sanguinibus` (`ἐξ αἱμάτων`); **(c) v. 14** `ἐσκήνωσεν` (*habitavit* / *"tabernacled"*); **(d) v. 16** Byzantine `Καὶ ἐκ` vs. critical `Ὅτι ἐκ` (Vulgate/DR `Et de`); **(e) v. 18** Byzantine/Vulgate/DR `ὁ μονογενὴς υἱός` (*unigenitus Filius*) vs. Alexandrian/critical `μονογενὴς θεός` (*"only-begotten God"*, attested and expounded by St. Cyril of Alexandria). |
+| **Gospel (Shorter Form)** (`gospel-short`) | `John 1:1–5, 9–14` | `John 1:1–5, 9–14` | Appointed *brevior* option in OLM n. 16. Omits **vv. 6–8** (John the Baptist's mission and witness to the Light) and **vv. 15–18** (John's second witness, *"of his fulness we all have received, and grace for grace"*, the Moses/Law vs. Jesus Christ/grace-and-truth contrast, and the Only-Begotten in the Father's bosom declaring the unseen God). Both forms are analyzed in full throughout this study. |
+| **Communion Antiphon** (`Viderunt omnes fines terrae`) | `Psalm 98:3` (Hebrew numbering) | `Psalm 97:3` (Vulgate numbering) | 1:1 verse alignment. The chant antiphon (Latin witness owned by shared formulary owner) preserves Old Latin / Roman Psalter `omnes fines terrae` (matching Clementine Vulgate `Is 52:10`), whereas Clementine Vulgate `Ps 97:3` reads `omnes termini terrae`. |
+
+---
+
+## 3. Lawful Study-Text Routes and Leaf-Specific Offline Boundaries
+
+- **Scriptural study text:** Public-domain **Douay–Rheims (Challoner)** supplies study English for all readings and biblical antiphon leads, always accompanied by the mandatory non-proclaimed notice. **Clementine Vulgate**, **Brenton Septuagint**, **1895 Revised Version**, and **Robinson–Pierpont Byzantine Greek (`JOH.csv`, with inline Nestle–Aland apparatus markers)** supply textual controls. Protected CCD/NABRE/Grail and ICEL/Missal texts are never reproduced or reconstructed.
+- **Missal-owned prayers, chants, Prefaces I–III, EP I *Communicantes*, Solemn Blessing n. 2, and GIRM bounds:** Governed exclusively by [`../../shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md`](../../shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md).
+- **Leaf-specific Lectionary/Calendar offline boundaries:**
+  1. USCCB Daily Readings HTML for Friday, `2026-12-25` (Lectionary No. 16) is not cached locally in `src/sources/`; exact U.S.-printed Responsorial Psalm refrain wording and pericope titles are therefore uninspected offline and never reconstructed.
+  2. Exact wording of the Nativity Prefaces I–III, the proper Christmas *Communicantes* in Eucharistic Prayer I, Solemn Blessing n. 2 (*In Nativitate Domini*), the two withheld modern Latin orations (*Deus, qui humanae substantiae dignitatem* and *Oblatio tibi sit, Domine*), GIRM 346 (vestment color), and any U.S. Lectionary common Christmas psalm assignments remain unextracted offline.
+  3. Direct inspection of the Christmas rubric for genuflecting at *Et incarnatus est* in the 2002/2008 *Ordo Missae* / 2011 U.S. Missal is not separately extracted in tracked passage records beyond the general Creed reference in `ordo-missae-ritus-initiales-et-liturgia-verbi`, so this study leaves that specific gesture's exact printed rubric unquoted offline.

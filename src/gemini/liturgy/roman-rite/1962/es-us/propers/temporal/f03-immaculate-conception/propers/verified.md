@@ -1,0 +1,75 @@
+# Registro verificado del formulario: Inmaculada Concepción de la Santísima Virgen María (*In Conceptione Immaculata Beatae Mariae Virginis*)
+
+## 1. Procedencia, identidad de la edición y límites de colación
+
+- **Edición litúrgica:** *Missale Romanum ex decreto SS. Concilii Tridentini restitutum, Summorum Pontificum cura recognitum, editio typica* (Ciudad del Vaticano: Typis Polyglottis Vaticanis, 1962; promulgada como típica por el decreto *Novo rubricarum corpore* de la Sagrada Congregación de Ritos, 23 de junio de 1962).
+- **Encabezamiento impreso y rango:** *Die 8 decembris — In Conceptione Immaculata Beatae Mariae Virginis*, I clase (`RG 91`, fila 4: *Festa Immaculatae Conceptionis et Assumptionis B. Mariae Virg.*).
+- **Ubicación en el libro rector:** *Proprium Sanctorum* (*Festa Decembris*), pp. impresas 437–438 (numeral inicial suprimido en p. 437), hojas PDF 518–519 del facsímil CMAA (`src/sources/calendars/roman-1962/propers.yaml`, Colecta n. 1873, Secreta n. 1881, Comunión n. 1882, Poscomunión n. 1883; rúbrica del Prefacio en p. 519 línea 72).
+- **Facsímil rector:** `artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf` (SHA-256 `648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a`, `storage = "remote"`, `rights_status = "unresolved"` — control visual únicamente; no se almacenan ni publican páginas de facsímil).
+- **Ocurrencia fechada verificada:** **Martes 8 de diciembre de 2026** (*Feria III Hebdomadae II Adventus*, año litúrgico 2026–2027). La fiesta de primera clase (`RG 91`, fila 4) prevalece sobre la feria de Adviento de tercera clase (`RG 91`, fila 25), con la conmemoración privilegiada obligatoria de la feria de Adviento (*Et fit commemoratio feriae*, `RG 109 e`, `RG 111 a`), que toma las tres oraciones propias del Segundo Domingo de Adviento (`advent-2`, 1962 pp. 3–4 / PDF pp. 84–85). Las antiguas rúbricas de octava anteriores a 1955 (impresas en Tournai 1889 y Tours Mame 1922) fueron suprimidas antes de 1962 y no rigen.
+- **Estado de colación y límites honestos:**
+  1. **Colacionados directamente a 200/400 dpi sobre el facsímil CMAA 1962:**
+     - **Cuatro propios compuestos del 8 de diciembre (Colecta 1873, Secreta 1881, Comunión 1882, Poscomunión 1883):** Verificados contra Tours Mame 1922 (`immaculate-conception-selected-feast-four-propers-word-collation-2026-10-20`). En la Secreta, 1962 imprime `solemnitate (commemoratione)`; el 8 de diciembre se selecciona `solemnitate`. Se registran las variantes de Tours Mame 1922 (`eumdem`/`ejus`, coma tras `praevisa`, conclusión `Per Dominum nostrum.` en la Secreta frente a `Per Dominum.` en 1962, y `Per Dominum.` en la Poscomunión frente a `Per Dominum nostrum.` en 1962).
+     - **Prefacio de la Santísima Virgen María (`Et te in Conceptione immaculata`):** Colacionado sobre 1962 n. 1083 (p. 294 / PDF p. 375) y Tours Mame 1922 pp. 336–337 (`coldrev-1962-ordinary-praefatio-de-beata-maria-virgine`).
+     - **Tres oraciones de conmemoración de Adviento II (Colecta 12, Secreta 18, Poscomunión 20):** Colacionadas a 200/400 dpi sobre CMAA 1962 PDF pp. 84–85 (`temporal-advent-2-orations`) y corroboradas en Pustet Ratisbona 1862 pp. 4–5.
+  2. **Límite abierto de colación sin red (seis propios bíblicos: Introito, Lección, Gradual, Aleluya, Evangelio, Ofertorio):**
+     - Sus citas de 1962 constan en `propers.yaml`, y sus cuerpos latinos litúrgicos completos se verifican en el antecedente en dominio público **Tournai Desclée 1889** (pp. 443–445, promulgando el formulario *Gaudens gaudebo* del 25 de septiembre de 1863), corroborados por el beato Schuster (*The Sacramentary* vol. 3, pp. 301–304) y Dom Guéranger (*The Liturgical Year* vol. 1, pp. 415–422) y controlados palabra por palabra contra la **Vulgata Clementina**. La colación visual directa a 200/400 dpi sobre CMAA PDF pp. 518–519 para estos seis cuerpos bíblicos permanece como límite abierto en entorno sin red.
+
+## 2. Testigo bíblico en español y regla de oración vocal (es-US)
+
+- **Texto bíblico de estudio en dominio público:** *Sagrada Biblia* traducida de la Vulgata latina al español por **Félix Torres Amat** (Barcelona: Montaner y Simón, 1883–1884; transcripción Emendatio bajo dedicación CC0 1.0), verificado en `src/sources/bibles/torres-amat/chapters/` para los 22 versículos señalados (`Is 61, 10`; `Sal 29 [30], 2`; `Prov 8, 22-35`; `Jdt 13, 23`; `Jdt 15, 10`; `Cant 4, 7`; `Lc 1, 26-28`) más el trasfondo de la Comunión (`Sal 86 [87], 3`; `Lc 1, 49`). Se conserva su texto literalmente (incluyendo sus formas de *vosotros* y su ortografía decimonónica) como *texto bíblico de estudio en dominio público*, distinguiendo aparte toda adaptación litúrgica del Misal respecto de la Vulgata y las glosas explicativas añadidas por el traductor.
+- **Oraciones presidenciales, Comunión compuesta y Prefacio:** Al no existir un misal manual español de 1962 en dominio público registrado en el repositorio, se imprime el texto latino verificado de 1962 acompañado de una exposición descriptiva fiel en español, sin componer textos de oración vocal ni reproducir misales protegidos por derechos de autor.
+
+## 3. Formulario completo en orden litúrgico (martes 8 de diciembre de 2026)
+
+### 1. Introito (`introit`) — Is 61, 10; Sal 29 (30), 2
+- **Latín:** *Gaudens gaudebo in Domino, et exsultabit anima mea in Deo meo: quia induit me vestimentis salutis: et indumento iustitiae circumdedit me, quasi sponsam ornatam monilibus suis. Ps. Exaltabo te, Domine, quoniam suscepisti me: nec delectasti inimicos meos super me. V. Gloria Patri...*
+- **Adaptación frente a la Vulgata:** Omite la cláusula masculina *quasi sponsum decoratum corona, et* («como á esposo adornado con guirnalda, y»), pasando directamente al atavío nupcial de la esposa. Sal 29 (30), 2 coincide con la Vulgata sin el título del v. 1 (*in dedicatione domus David*).
+- **Torres Amat (Is 61, 10 y Sal 29 [30], 2):** «Yo me regocijaré con sumo gozo en el Señor, y el alma mia se llenará de placer en mi Dios; pues él me ha revestido del ropaje de la salud, y me ha cubierto con el manto de la justicia, como á esposo adornado con guirnalda, y como á esposa ataviada con sus joyas.» / «Te glorificaré, oh Señor, por haberte declarado protector mio, no dejando que mis enemigos se gozaran á costa de mí.»
+
+### 2. Colecta (`collect`) — *Oratio* (n. 1873)
+- **Latín (colacionado 1962):** *Deus, qui per immaculatam Virginis Conceptionem dignum Filio tuo habitaculum praeparasti: quaesumus; ut, qui ex morte eiusdem Filii tui praevisa eam ab omni labe praeservasti, nos quoque mundos eius intercessione ad te pervenire concedas. Per eundem Dominum.*
+- **Exposición descriptiva:** La Iglesia se dirige a Dios Padre, confesando que por la Inmaculada Concepción de la Virgen preparó una morada digna para su Hijo, y suplica que quien por la muerte prevista de ese mismo Hijo la preservó de toda mancha nos conceda también a nosotros llegar limpios hasta él por su intercesión.
+- **Conmemoración obligatoria del 8 de diciembre de 2026 (*Feria III Hebdomadae II Adventus*, Colecta de Adviento II, n. 12):** *Excita, Domine, corda nostra ad praeparandas Unigeniti tui vias: ut, per eius adventum, purificatis tibi mentibus servire mereamur: Qui tecum vivit et regnat in unitate.* (Pide a Dios que despierte nuestros corazones para preparar los caminos de su Unigénito, a fin de que por su venida merezcamos servirle con mentes purificadas; cada oración lleva conclusión propia.)
+
+### 3. Lección (`lesson`) — *Lectio libri Sapientiae* (Prov 8, 22-35)
+- **Latín:** *Dominus possedit me in initio viarum suarum, antequam quidquam faceret a principio. Ab aeterno ordinata sum, et ex antiquis antequam terra fieret. Nondum erant abyssi, et ego iam concepta eram: necdum fontes aquarum eruperant: necdum montes gravi mole constiterant: ante colles ego parturiebar: adhuc terram non fecerat, et flumina, et cardines orbis terrae. Quando praeparabat caelos, aderam: quando certa lege, et gyro vallabat abyssos: quando aethera firmabat sursum, et librabat fontes aquarum: quando circumdabat mari terminum suum, et legem ponebat aquis, ne transirent fines suos: quando appendebat fundamenta terrae. Cum eo eram cuncta componens: et delectabar per singulos dies, ludens coram eo omni tempore: ludens in orbe terrarum: et deliciae meae esse cum filiis hominum. Nunc ergo, filii, audite me: Beati, qui custodiunt vias meas. Audite disciplinam, et estote sapientes, et nolite abiicere eam. Beatus homo qui audit me, et qui vigilat ad fores meas quotidie, et observat ad postes ostii mei. Qui me invenerit, inveniet vitam, et hauriet salutem a Domino.*
+- **Nota litúrgica:** El Misal conserva el título tradicional *Lectio libri Sapientiae* sobre Prov 8, 22-35, coincidiendo literalmente con la Vulgata Clementina.
+- **Torres Amat (Prov 8, 22-35):** reproducido literalmente en `sections/02-appointed-text.tex` con sus glosas editoriales señaladas («ó mares», «de todas las cosas», «de mi casa»).
+
+### 4. Gradual (`gradual`) — Jdt 13, 23; 15, 10
+- **Latín:** *Benedicta es tu, Virgo Maria, a Domino Deo excelso, prae omnibus mulieribus super terram. V. Tu gloria Ierusalem, tu laetitia Israel, tu honorificentia populi nostri.*
+- **Adaptación frente a la Vulgata:** Omite los marcos narrativos (*Porro Ozias...* y *Quae cum exisset...*) y sustituye *filia* («hija») por *Virgo Maria*. (Tournai 1889 imprime `honorificantia`; la Vulgata Clementina lee `honorificentia`.)
+- **Torres Amat (Jdt 13, 23 y 15, 10):** «En especial Ozías, cabeza del pueblo de Israél, le dijo: Bendita eres del Señor Dios Altísimo tú, oh hija mia, sobre todas las mujeres de la tierra:» / «Y habiendo salido ella á recibirle, todos á una voz la bendijeron, diciendo: Tú eres la gloria de Jerusalem: tú la alegría de Israél: tú la honra de nuestra nacion.»
+
+### 5. Aleluya (`alleluia`) — Cant 4, 7
+- **Latín:** *Alleluia, alleluia. V. Tota pulchra es, Maria: et macula originalis non est in te. Alleluia.*
+- **Adaptación frente a la Vulgata:** Sustituye *amica mea* («amiga mía») por *Maria* e inserta el adjetivo dogmático *originalis* tras *macula*. El Tracto n. 1877 (Sal 86 [87], 1-2. 3. 5) y la sustitución pascual n. 1878 no están activos el 8 de diciembre.
+- **Torres Amat (Cant 4, 7):** «Toda tú eres hermosa, oh amiga mia, no hay defecto alguno en tí.»
+
+### 6. Evangelio (`gospel`) — *Sequentia sancti Evangelii secundum Lucam* (Lc 1, 26-28)
+- **Latín:** *In illo tempore: Missus est Angelus Gabriel a Deo in civitatem Galilaeae, cui nomen Nazareth, ad Virginem desponsatam viro, cui nomen erat Ioseph, de domo David, et nomen Virginis Maria. Et ingressus Angelus ad eam, dixit: Ave, gratia plena: Dominus tecum: benedicta tu in mulieribus.* Seguido de la rúbrica *Credo.*
+- **Adaptación frente a la Vulgata:** Sustituye *In mense autem sexto* por el íncipit *In illo tempore:* y se detiene al término del v. 28, inmediatamente tras el saludo angélico.
+- **Torres Amat (Lc 1, 26-28):** «Estando ya Elisabeth en su sexto mes, envió Dios al Ángel Gabriel á Nazareth ciudad de Galiléa, Á una Virgen desposada con cierto varon de la casa de David, llamado Joseph, y el nombre de la Virgen era María. Y habiendo entrado el Ángel á donde ella estaba, le dijo: Dios te salve ¡oh llena de gracia! el Señor es contigo: bendita tú eres entre todas las mujeres.»
+
+### 7. Ofertorio (`offertory`) — Lc 1, 28
+- **Latín:** *Ave, Maria, gratia plena: Dominus tecum: benedicta tu in mulieribus, alleluia.*
+- **Adaptación frente a la Vulgata:** Inserta el vocativo *Maria* tras *Ave* y añade *alleluia* al final (conservado el 8 de diciembre; solo se omite en Misas votivas después de Septuagésima).
+
+### 8. Secreta (`secret`) — *Secreta* (n. 1881)
+- **Latín (colacionado 1962, selección festiva del 8 de diciembre):** *Salutarem hostiam, quam in solemnitate immaculatae Conceptionis beatae Virginis Mariae tibi, Domine, offerimus, suscipe et praesta: ut, sicut illam tua gratia praeveniente ab omni labe immunem profitemur; ita eius intercessione a culpis omnibus liberemur. Per Dominum.*
+- **Exposición descriptiva:** El celebrante pide en voz baja al Señor que acepte la víctima salvadora ofrecida en la solemnidad de la Inmaculada Concepción de la bienaventurada Virgen María y conceda que, así como profesamos que ella fue preservada inmune de toda mancha por su gracia preveniente, así también nosotros seamos librados de todas nuestras culpas por su intercesión.
+- **Conmemoración de Adviento II (Secreta n. 18):** *Placare, quaesumus, Domine, humilitatis nostrae precibus et hostiis: et, ubi nulla suppetunt suffragia meritorum, tuis nobis succurre praesidiis. Per Dominum.* (Suplica al Señor que se aplaque con las preces y ofrendas de nuestra humildad y, allí donde no nos asisten méritos propios, acuda en nuestra ayuda con su auxilio.)
+
+### 8b. Prefacio de la Santísima Virgen María (*Praefatio de beata Maria Virgine*, n. 1083)
+- **Latín (con la cláusula del 8 de diciembre `Et te in Conceptione immaculata`):** *Vere dignum et iustum est, aequum et salutare, nos tibi semper et ubique gratias agere: Domine sancte, Pater omnipotens, aeterne Deus: Et te in Conceptione immaculata beatae Mariae semper Virginis collaudare, benedicere et praedicare. Quae et Unigenitum tuum Sancti Spiritus obumbratione concepit: et virginitatis gloria permanente, lumen aeternum mundo effudit, Iesum Christum Dominum nostrum. Per quem maiestatem tuam laudant Angeli, adorant Dominationes, tremunt Potestates. Caeli caelorumque Virtutes, ac beata Seraphim, socia exsultatione concelebrant. Cum quibus et nostras voces ut admitti iubeas deprecamur, supplici confessione dicentes:*
+
+### 9. Comunión (`communion`) — *Communio* (n. 1882)
+- **Latín (colacionado 1962):** *Gloriosa dicta sunt de te, Maria: quia fecit tibi magna qui potens est.*
+- **Naturaleza textual:** Centón litúrgico compuesto sin cita bíblica impresa en el Misal, que funde Sal 86 (87), 3 (*civitas Dei* → *Maria*) con el *Magnificat* de Lc 1, 49 (*mihi* → *tibi*).
+- **Exposición descriptiva:** La antífona proclama que se han dicho cosas gloriosas de María, porque el Poderoso ha hecho obras grandes en ella.
+
+### 10. Poscomunión (`postcommunion`) — *Postcommunio* (n. 1883)
+- **Latín (colacionado 1962):** *Sacramenta quae sumpsimus, Domine Deus noster: illius in nobis culpae vulnera reparent; a qua immaculatam beatae Mariae Conceptionem singulariter praeservasti. Per Dominum nostrum.*
+- **Exposición descriptiva:** La Iglesia ruega al Señor Dios nuestro que los sacramentos que hemos recibido reparen en nosotros las heridas de aquella culpa original de la que él preservó de modo singular la Inmaculada Concepción de santa María.
+- **Conmemoración de Adviento II (Poscomunión n. 20):** *Repleti cibo spiritualis alimoniae, supplices te, Domine, deprecamur: ut, huius participatione mysterii, doceas nos terrena despicere et amare caelestia. Per Dominum.* (Saciados con el alimento espiritual, pide que por la participación en este misterio el Señor nos enseñe a despreciar los bienes terrenos y amar los celestiales.)

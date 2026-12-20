@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas Propers post-cold-review verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 34-page PDF (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20817 rendered words. Markdown SHA-256 0630c03ab4af19a73989ebb4f33d42ea2f26e0c1b90067dadef711066c3c8bba."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas Propers post-cold-review verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 11-page PDF (interpretive-pagination-v1 verified: p. 1 inventory/overview, p. 2 chronology, pp. 3-4 themes, p. 5 commentary start; no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 7032 rendered words. Markdown SHA-256 4f7e83e0015077dfe5751ac66ce58cf4adc857d453d6830b6abc7cf09dde0b15."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas Propers post-cold-review verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 4-page PDF (1500 spoken words; no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2536 rendered words. Markdown SHA-256 d8bfa868566088dd31fd3b93cec46751fecac808a86d482d4765f0a4602ae45e."

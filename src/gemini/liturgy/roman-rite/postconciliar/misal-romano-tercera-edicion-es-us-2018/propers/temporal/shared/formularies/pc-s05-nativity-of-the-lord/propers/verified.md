@@ -37,8 +37,8 @@ Conforme a `src/sources/inventories/liturgical-spanish-us-rights-v1.toml` y `pos
 - **Antífona de la Comunión:** Cita bíblica `Jn 1, 14` (`propers.yaml`); texto de estudio en Torres Amat con aviso.
 
 ### C. Misa de la aurora (`PC-S05-ABC-DAWN`, Leccionario n. 15)
-- **Antífona de entrada (`Is 9, 1. 5; Lc 1, 33`, colacionada/admitida, Pustet 1862 pp. 17–18):** `Lux fulgebit hodie super nos: quia natus est nobis Dominus: et vocabitur Admirabilis, Deus, Princeps pacis, Pater futuri saeculi: cujus regni non erit finis.`
-- **Oración colecta, Oración sobre las ofrendas, Antífona de la Comunión (`Zac 9, 9`), Oración después de la Comunión:** Cuerpos modernos retenidos (`body_status = "removed"`); versículo subyacente `Zac 9, 9` en Torres Amat con aviso de estudio.
+- **Antífona de entrada (`Is 9, 1. 5; Lc 1, 33`, colacionada/admitida, Pustet 1862 pp. 17–18):** `Lux fulgebit hodie super nos: quia natus est nobis Dominus: et vocabitur Admirabilis, Deus, Princeps pacis, Pater futuri saeculi: cujus regni non erit finis.` (En `Notitiae` 44 [2008], p. 370, las *Variationes* registran el ajuste de cita bíblica `Cf. Is 9,1.5`.)
+- **Oración colecta, Oración sobre las ofrendas, Antífona de la Comunión (`Zac 9, 9`), Oración después de la Comunión:** Cuerpos modernos retenidos (`body_status = "removed"`); versículo subyacente `Zac 9, 9` en Torres Amat con aviso de estudio. Para la Antífona de la Comunión (*Exsulta, filia Sion*), `postconciliar-proper-translations-v1.toml` registra la variante *veniet* en la reproducción secundaria de 2002 frente a *venit* en Pustet 1862 p. 19 (con variantes ortográficas *Exulta/Exsulta*, *Jerusalem/Ierusalem*).
 
 ### D. Misa del día (`PC-S05-ABC-DAY`, Leccionario n. 16)
 - **Antífona de entrada (`Is 9, 5`, colacionada/admitida, Pustet 1862 p. 19):** `Puer natus est nobis, et filius datus est nobis: cujus imperium super humerum ejus: et vocabitur nomen ejus, magni consilii Angelus.`

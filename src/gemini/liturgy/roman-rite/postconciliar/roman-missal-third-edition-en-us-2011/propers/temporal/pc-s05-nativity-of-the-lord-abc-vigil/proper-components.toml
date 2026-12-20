@@ -1,0 +1,469 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/10-opening.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/20-appointed-texts.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/30-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+depends_on = ["appointed-text"]
+
+[[components]]
+key = "lane-davidic-genealogy-and-oath"
+kind = "interpretive-lane"
+path = "sections/40-lane-davidic-genealogy.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-nuptial-mystery-of-sion-and-mary"
+kind = "interpretive-lane"
+path = "sections/50-lane-nuptial-mystery.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-evening-vigil-to-morning-glory"
+kind = "interpretive-lane"
+path = "sections/60-lane-evening-to-morning.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/70-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+depends_on = [
+  "lane-davidic-genealogy-and-oath",
+  "lane-nuptial-mystery-of-sion-and-mary",
+  "lane-evening-vigil-to-morning-glory",
+]
+
+[[components]]
+key = "chronology-appendix"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "liturgical-resolution"
+kind = "terminal-apparatus"
+path = "sections/80-liturgical-resolution.tex"
+modes = ["research"]
+
+[[components]]
+key = "scope-qualifications"
+kind = "terminal-apparatus"
+path = "sections/90-scope.tex"
+modes = ["research"]
+
+[[components]]
+key = "references"
+kind = "terminal-apparatus"
+path = "sections/95-references.tex"
+modes = ["research"]
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/synthesis/10-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/synthesis/20-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/synthesis/30-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/synthesis/40-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/synthesis/90-apparatus.tex"
+modes = ["synthesis"]
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/homily/10-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homily/90-note.tex"
+modes = ["homily"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[lanes]]
+key = "davidic-genealogy-and-unbroken-oath"
+authors = [
+  "John Chrysostom",
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "Jerome",
+  "Robert Bellarmine",
+  "Hilary of Poitiers",
+  "Thomas Aquinas",
+  "Eusebius of Caesarea",
+  "Theodoret of Cyrus",
+  "Ambrosiaster",
+]
+carrying_authors = [
+  "John Chrysostom",
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "Jerome",
+  "Robert Bellarmine",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+component_keys = ["lane-davidic-genealogy-and-oath"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "nuptial-mystery-of-sion-and-virgin-spouse"
+authors = [
+  "Jerome",
+  "Cyril of Alexandria",
+  "Bernard of Clairvaux",
+  "Thomas Aquinas",
+  "Augustine of Hippo",
+  "John Chrysostom",
+  "Ambrose of Milan",
+  "Alfredo Ildefonso Schuster",
+]
+carrying_authors = [
+  "Jerome",
+  "Cyril of Alexandria",
+  "Bernard of Clairvaux",
+  "Thomas Aquinas",
+  "Augustine of Hippo",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+component_keys = ["lane-nuptial-mystery-of-sion-and-mary"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "evening-vigil-to-morning-glory"
+authors = [
+  "Hilary of Poitiers",
+  "Gregory of Nyssa",
+  "Bernard of Clairvaux",
+  "Ambrose of Milan",
+  "Jerome",
+  "Cyril of Alexandria",
+  "Augustine of Hippo",
+  "Robert Bellarmine",
+  "Alfredo Ildefonso Schuster",
+]
+carrying_authors = [
+  "Hilary of Poitiers",
+  "Gregory of Nyssa",
+  "Bernard of Clairvaux",
+  "Ambrose of Milan",
+  "Jerome",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel-long",
+  "gospel-short",
+  "prayer-over-the-offerings",
+  "prefaces-of-nativity",
+  "communion-antiphon",
+  "prayer-after-communion",
+  "solemn-blessing-nativity",
+]
+component_keys = ["lane-evening-vigil-to-morning-glory"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]

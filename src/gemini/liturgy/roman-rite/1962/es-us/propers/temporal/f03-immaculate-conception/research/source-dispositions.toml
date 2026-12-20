@@ -1,0 +1,741 @@
+# Disposiciones de fuentes para la Inmaculada Concepción de la Santísima Virgen María (Missale Romanum de 1962, edición es-US).
+# Reconcilia los 60 vínculos de research/source-bindings.toml con sus digestiones exactas binding_sha256.
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/f03-immaculate-conception"
+numbering = "vulgate"
+
+[[sources]]
+id = "b01-cmaa-facsimile-pdf"
+binding_index = 1
+binding_sha256 = "862842fa940bb69e806628924aaa1bb33ca8f2ea9f094335b288a422acc1fadc"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Proprium Sanctorum, Die 8 decembris, pp. 437-438 (PDF pp. 518-519); Adviento II, pp. 3-4 (PDF pp. 84-85)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial del Missale Romanum de 1962 (facsímil remoto); no es comentario bíblico."
+
+[[sources]]
+id = "b02-immaculate-conception-four-propers"
+binding_index = 2
+binding_sha256 = "3fb45379ec4b8869e4a61a5e45b086ad716b72213a7703de550fa5b528596028"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.immaculate-conception-selected-feast-four-propers-word-collation-2026-10-20"
+source_fingerprint = "sha256:2d2687a757e8e15ed0390ca372639a248044283d1fc35d1f018eafc68e219fb7"
+locus = "CMAA 1962 pp. 437-438 (Colecta 1873, Secreta 1881, Comunión 1882, Poscomunión 1883)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Acta oficial de colación visual de los cuatro propios compuestos de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "b03-advent-2-orations"
+binding_index = 3
+binding_sha256 = "8fbdbc37bf15984b38c1293ee9579d6e097723b1644401846b746bee37c3a4d6"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-advent-2-orations"
+source_fingerprint = "sha256:72502bee0c804dbdcf289e404970a0523a61b505c3fb9661d2346b7951cef775"
+locus = "CMAA 1962 pp. 3-4 (oraciones del Segundo Domingo de Adviento para la conmemoración ferial)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Acta oficial de colación visual de las oraciones conmemorativas de Adviento II; no es comentario bíblico."
+
+[[sources]]
+id = "b04-rubricae-generales-missalis"
+binding_index = 4
+binding_sha256 = "2c17057968f5af34173e82e1371f39c32da3b53b32710ddd80aa3defb6783cdc"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+locus = "Rubricae generales Missalis romani nn. 424-432 y 466-510"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rúbricas generales oficiales del Misal de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "b05-aas-52-rg-15"
+binding_index = 5
+binding_sha256 = "0fb4f3adca5a34021419a3545eee257ee12279a22fe9cf2586adc85c45cdd469"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-15"
+source_fingerprint = "sha256:f2d23dea01ef2313547285ec663d0c2cb798587609a9b3cc0a6ec26992939cc8"
+locus = "AAS 52 (1960), p. 598, RG 15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical de precedencia del Codex rubricarum (1960); no es comentario bíblico."
+
+[[sources]]
+id = "b06-aas-52-rg-91-tabella"
+binding_index = 6
+binding_sha256 = "3da572a3aac0df8c9dfa653091d9edb6ee843b4282b884aef5cb0c143a1f7cd1"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+locus = "AAS 52 (1960), pp. 610-612, RG 91 Tabella praecedentiae"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tabla oficial de precedencia litúrgica de 1960; no es comentario bíblico."
+
+[[sources]]
+id = "b07-aas-52-rg-109"
+binding_index = 7
+binding_sha256 = "3f1504a34c0001533f0e37ab19e789a281e95eefc0dfd275be9b31e3ac8f230b"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+locus = "AAS 52 (1960), p. 615, RG 109 e"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical sobre conmemoraciones privilegiadas en Adviento; no es comentario bíblico."
+
+[[sources]]
+id = "b08-aas-52-rg-111-a"
+binding_index = 8
+binding_sha256 = "12de8e637feaf7f35d4889604969ac48a4ba02a33c42db374c6a877fdec1d76f"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-111-a"
+source_fingerprint = "sha256:69435d78b9b5e513062ff3e93539a3e41f383a77fdfc4298ed06719dfeeff32c"
+locus = "AAS 52 (1960), p. 615, RG 111 a"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical sobre la obligatoriedad de la conmemoración ferial en fiestas de I clase; no es comentario bíblico."
+
+[[sources]]
+id = "b09-aas-52-rgmr-507"
+binding_index = 9
+binding_sha256 = "a5e52df5f605633dc974672e22c88181eba3978cd603792c4e1ec339a5ea7672"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+locus = "AAS 52 (1960), pp. 680-681, RGMR 507"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical sobre la despedida Ite, missa est; no es comentario bíblico."
+
+[[sources]]
+id = "b10-projection-collect"
+binding_index = 10
+binding_sha256 = "49c2e07359cfc217253028de6d4dc838ec7c97ef8a05c2efb84990c3a322cfd5"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.immaculate-conception-collect"
+source_fingerprint = "sha256:890d0d56d0cc667fddfdf36dd809f8d88682ec9a2e45a6cd0bc58b0f512196ec"
+locus = "Proyección editorial latina 1962: Colecta (Deus, qui per immaculatam)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo litúrgico directo de la Colecta; no es comentario bíblico."
+
+[[sources]]
+id = "b11-projection-secret"
+binding_index = 11
+binding_sha256 = "348a0890aafcb0c1771a55ea64d4f9817dc629527bb940304527975a32c534c1"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.immaculate-conception-secret"
+source_fingerprint = "sha256:f85bbf74c41ec0fadee8f7ea22f050b259dbb25f9f81115cc306e8e1ff381523"
+locus = "Proyección editorial latina 1962: Secreta (Salutarem hostiam)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo litúrgico directo de la Secreta; no es comentario bíblico."
+
+[[sources]]
+id = "b12-projection-communion"
+binding_index = 12
+binding_sha256 = "0c701ba1689acdf1d09ffa82726820d13455dd1ad6115e441f2208065d61f8b3"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.immaculate-conception-communion"
+source_fingerprint = "sha256:049d5560e1a92c8f5ee3ca7677a1ee782f2b9f7bff6f79835da254e3b6d1a425"
+locus = "Proyección editorial latina 1962: Comunión (Gloriosa dicta sunt)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo litúrgico directo de la antífona de Comunión; no es comentario bíblico."
+
+[[sources]]
+id = "b13-projection-postcommunion"
+binding_index = 13
+binding_sha256 = "425ae5601bf37eb8d984e7551645902f90ce07a4242a385c8bf201c6b5454b6c"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.immaculate-conception-postcommunion"
+source_fingerprint = "sha256:7fa1f23469fa4529a1819ef4ec083ea9874c910520b58e7faa252d972f3bde29"
+locus = "Proyección editorial latina 1962: Poscomunión (Sacramenta quae sumpsimus)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo litúrgico directo de la Poscomunión; no es comentario bíblico."
+
+[[sources]]
+id = "b14-tours-1922-four-propers"
+binding_index = 14
+binding_sha256 = "5745ea3322cf90a98a8f6cf7fc7d28e34a45fc42a8ee13587b1756c836ae3e65"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.immaculate-conception-four-propers-la-checked-18084e74"
+source_fingerprint = "sha256:e3c6620456fe366f80a5d008c9b62ddeb1f255e7c44f5537ccbb911ad5609d0c"
+locus = "Missale Romanum (Tours: Mame, 1922), 8 de diciembre, cuatro propios compuestos"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo impreso histórico en dominio público de los cuatro propios compuestos; no es comentario bíblico."
+
+[[sources]]
+id = "b15-tours-1922-ordinary"
+binding_index = 15
+binding_sha256 = "aa9b72b62bada1571141496f8a390a3f9afcb5d33669d82de726e9a8df1e5913"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-exact-latin"
+source_fingerprint = "sha256:18e51400c37c2f597b3d98fb07fbe8d3ea39660a8e57710a641c3d716a25be75"
+locus = "Missale Romanum (Tours: Mame, 1922), Ordinario de la Misa"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo impreso histórico del Ordinario en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "b16-tours-1922-marian-preface"
+binding_index = 16
+binding_sha256 = "83869ffdcda5deba8b65bb61f98c89127d981cb35ccd6f2c097bb819480e1805"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-beata-maria-virgine"
+source_fingerprint = "sha256:69c714e9aa0f2ee57fec08c3fa13d4c7482ef39c903bb8e4a053833b04c14140"
+locus = "Missale Romanum (Tours: Mame, 1922), Praefatio de beata Maria Virgine"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo impreso histórico del Prefacio mariano; no es comentario bíblico."
+
+[[sources]]
+id = "b17-desclee-1889-missale"
+binding_index = 17
+binding_sha256 = "52f03c4055c975f163352671f7b344f85e44ec299803d1e07a99f5399c00fcd7"
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+locus = "Missale Romanum (Tournai: Desclée, 1889), Die 8 Decembris, formulario Gaudens gaudebo"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Misal impreso anterior a 1931 en dominio público que atestigua los seis propios bíblicos de 1863; no es comentario bíblico."
+
+[[sources]]
+id = "b18-pustet-1862-missale"
+binding_index = 18
+binding_sha256 = "fdd1a427cf02f51fa90f1778df10ea97f7047ee571dc29d66cc11419e214c0ae"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Missale Romanum (Ratisbona: Pustet, 1862), Die 8 Decembris, formulario Salve sancta Parens"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control litúrgico histórico anterior a la reforma de 1863; no es comentario bíblico."
+
+[[sources]]
+id = "b19-vulgate-isaias"
+binding_index = 19
+binding_sha256 = "bb65dce8082efbf6552cb6aa9fd604d1ffa31022f54e7b6544cad59229158fdf"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Vulgata Clementina, Is 61, 10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de la Vulgata Clementina; no es comentario bíblico."
+
+[[sources]]
+id = "b20-vulgate-psalms"
+binding_index = 20
+binding_sha256 = "6fcbf391c20cb0a1e04139948fa3271a5b60ead808b75d2bb2477ffeaf755713"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Vulgata Clementina, Sal 29 (30), 2; Sal 86 (87), 1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de la Vulgata Clementina; no es comentario bíblico."
+
+[[sources]]
+id = "b21-vulgate-proverbs"
+binding_index = 21
+binding_sha256 = "36c13c50c93100f825b7842b8cf3f8b57e2bfa6b2f62d99233aef5318fe5f9b2"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+locus = "Vulgata Clementina, Prov 8, 22-35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de la Vulgata Clementina; no es comentario bíblico."
+
+[[sources]]
+id = "b22-vulgate-judith"
+binding_index = 22
+binding_sha256 = "9828b5a2f9bfee03af6e377ef7c49a2123f91989c37b90076b5e6574d5012a35"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-18-judith-c271f5df"
+source_fingerprint = "sha256:9ed4805df154dede90e044e7cc6813ae6d4236ba3b5392ad34796f8e36bee0bf"
+locus = "Vulgata Clementina, Jdt 13, 23; 15, 10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de la Vulgata Clementina; no es comentario bíblico."
+
+[[sources]]
+id = "b23-vulgate-canticle"
+binding_index = 23
+binding_sha256 = "3e371a43bd0a2997101437e0e60bdccf84bfded179764c59ed02a5cb0208561a"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+locus = "Vulgata Clementina, Cant 4, 7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de la Vulgata Clementina; no es comentario bíblico."
+
+[[sources]]
+id = "b24-vulgate-luke"
+binding_index = 24
+binding_sha256 = "23abf0dee4ee033269eaa019c4b28f41b51a5ee5409d13035ac62dcd44f2c4e8"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Vulgata Clementina, Lc 1, 26-28; 1, 49"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de la Vulgata Clementina; no es comentario bíblico."
+
+[[sources]]
+id = "b25-torres-amat-isaias"
+binding_index = 25
+binding_sha256 = "a9efefbe043ba37286c8dc96f2b4557e5412b77a72d2124446265a3ff479f4f7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Félix Torres Amat (1883-1884), Is 61, 10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "b26-torres-amat-salmos"
+binding_index = 26
+binding_sha256 = "b46996917354e4a8d7ecdabb563aba3c0c4bbb2ccdee69f31913cf7a6be8360e"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Félix Torres Amat (1883-1884), Sal 29 (30), 2; Sal 86 (87), 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "b27-torres-amat-proverbios"
+binding_index = 27
+binding_sha256 = "02afb92f580b6fe1900321b97123982721d17ff3a4c609f69ba81777b2e1f6f9"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-22-proverbios-c3143fbe"
+source_fingerprint = "sha256:015ab32962b713877b0d901b139336c4ed74f0dc3152f97e99aac0fa2cc25e3e"
+locus = "Félix Torres Amat (1883-1884), Prov 8, 22-35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "b28-torres-amat-judit"
+binding_index = 28
+binding_sha256 = "1a25303e7ee3fb38e9f79321473eaedb2e8d84e9d559e35a33180d8787ccca4a"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-18-judit-a628662b"
+source_fingerprint = "sha256:37ab3cfdc3744ef819212a4291322bd98cfd9d0e56e661799e6a3a3074a3a592"
+locus = "Félix Torres Amat (1883-1884), Jdt 13, 23; 15, 10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "b29-torres-amat-cantar"
+binding_index = 29
+binding_sha256 = "f31cafdbdc0031475112546235dfc3d11f90fd4cd06ff2b62f5cb5db6b60d907"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-24-cantar-de-los-cantares-6803996b"
+source_fingerprint = "sha256:603f3341ea451044e8765b71dd21a772038b974b15db3c78a9f37625735705e3"
+locus = "Félix Torres Amat (1883-1884), Cant 4, 7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "b30-torres-amat-lucas"
+binding_index = 30
+binding_sha256 = "a3bdb11ba23a82ed49861ed99b1da93b07835f78d3cfeb995e7d1a2625476eac"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Félix Torres Amat (1883-1884), Lc 1, 26-28; 1, 49"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "b31-torres-amat-scan-collation"
+binding_index = 31
+binding_sha256 = "fdfca9694eb2fc06c9c4e509700f2fccf0b026e1d4f196ebc09c526ea8a5d2f9"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+locus = "Torres Amat (1883-1884), registro de colación facsimilar"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Registro técnico de colación facsimilar de Torres Amat; no es comentario bíblico."
+
+[[sources]]
+id = "b32-torres-amat-scan-corrections"
+binding_index = 32
+binding_sha256 = "93ae62a8769b9411cb07cb911fa9c0f522413e2432b331c4cd69c0b2294bdf61"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+locus = "Torres Amat (1883-1884), registro técnico de correcciones"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Registro técnico de correcciones de Torres Amat; no es comentario bíblico."
+
+[[sources]]
+id = "b33-pius-ix-ineffabilis-deus"
+binding_index = 33
+binding_sha256 = "21dc127728faa322bdb8cd974f49ac8f30bdd246cd36d23bd94c91d5e9012bc2"
+source_id = "artifact.papal-collections.pius-ix-official-documents-1855.1855-murphy-bilingual.historical-ocr-b925ea4c6071"
+source_fingerprint = "sha256:43045fd77cab7fc87d13f3bd0b5c01260a95604df5c285d6490b9f520f598405"
+locus = "Papa Pío IX, Constitución apostólica Ineffabilis Deus (8 de diciembre de 1854), texto latino en Murphy (1855)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Constitución apostólica dogmática y justificación litúrgica oficial; no es comentario bíblico versículo por versículo."
+
+[[sources]]
+id = "leo-ep-31-2-sabiduria"
+binding_index = 34
+binding_sha256 = "260094266f34ca47c52ef183749af16dec87c2bb055651b230ffa38330e29f61"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-djvu-text-581056f8"
+source_fingerprint = "sha256:22f02093b0e788f8008e57ac5d67d01ae970b188f719b76ee1f7688ff45b50b8"
+locus = "San León Magno, Epistola XXXI a Pulqueria Augusta, cap. II (PL 54, col. 792)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Prov", first_chapter = 9, first_verse = 1, last_chapter = 9, last_verse = 1 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exposición patrística latina sobre la Sabiduría que se edifica su morada en la Virgen (PL 54 OCR); diferida en Catena a espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "leo-serm-22-1-semilla"
+binding_index = 34
+binding_sha256 = "260094266f34ca47c52ef183749af16dec87c2bb055651b230ffa38330e29f61"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-djvu-text-581056f8"
+source_fingerprint = "sha256:22f02093b0e788f8008e57ac5d67d01ae970b188f719b76ee1f7688ff45b50b8"
+locus = "San León Magno, Sermo XXII in Nativitate Domini II, cap. I (PL 54, col. 194)"
+relationship = "analogue"
+disposition = "deferred"
+scripture_extents = [{ token = "Gen", first_chapter = 3, first_verse = 15, last_chapter = 3, last_verse = 15 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exposición patrística latina sobre Gn 3, 15 y la derrota del engañador (PL 54 OCR); diferida en Catena a espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "augustine-enarr-ps-86-7"
+binding_index = 35
+binding_sha256 = "74724e281a5606a827b94a3ee26497459527c1f2bc18114f72530ac5598433ce"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "San Agustín de Hipona, Enarrationes in Psalmos, In Psalmum 86 (87), nn. 1-7 (PL 37, cols. 1100-1106)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 86, first_verse = 3, last_chapter = 86, last_verse = 5 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exégesis patrística latina directa de Sal 86 (87), 3-5 sobre la ciudad fundada por el Altísimo y la Madre creada por su Hijo; diferida en Catena a espera de extracción de pasaje."
+
+[[sources]]
+id = "ambrose-in-lucam-2-luke-1-26-28"
+binding_index = 36
+binding_sha256 = "4320e08663f8f5667b897c90b3fb1c5cc602d8cbbc350d1bdffb7129da81d51e"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-normalized-de3e03d6"
+source_fingerprint = "sha256:44093bdcd8fc616a73951302bfd44ab35f5f6669a8dfaab521be205a0e754884"
+locus = "San Ambrosio de Milán, Expositio Evangelii secundum Lucam II, nn. 2-3 y 7-9 (CSEL 32/4, Sophia Scriptura CC BY-SA 4.0)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exégesis patrística latina directa de Lc 1, 26-28 (desposorio protector, Ecclesiae typus, Soli Mariae); diferida en Catena a espera de extracción de pasaje."
+
+[[sources]]
+id = "ambrose-de-mysteriis-7-39"
+binding_index = 37
+binding_sha256 = "5844290288165d89262d80a3fb8d6ff9eea580dadca40047f122ccb772b21da2"
+source_id = "artifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467"
+source_fingerprint = "sha256:09b946511444c45d03b376007be4f45cdbdac0d8f1becf18fb2f4c31fe89f358"
+locus = "San Ambrosio de Milán, De Mysteriis, cap. VII, nn. 39 y 41 (PL 16 / Latin Library)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 7 }, { token = "Cant", first_chapter = 8, first_verse = 6, last_chapter = 8, last_verse = 6 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exposición patrística latina directa de Cant 4, 7 y Cant 8, 6 dirigidos a la Esposa sin mancha; diferida en Catena a espera de extracción de pasaje."
+
+[[sources]]
+id = "ambrose-de-inst-virg-32-84"
+binding_index = 38
+binding_sha256 = "fe1c25826a2a91d228e0547db623a6869ceb8576fb46a1bbea984663790a87f4"
+source_id = "artifact.ambrose.de-institutione-virginis.latin-migne-corpus-corporum-web-2026-11-25.wikisource-complete-34ee2fd6"
+source_fingerprint = "sha256:ab3e6494f515bbcab53d0f54265910096160e37bcc8cecc7c6a643c71355ee8c"
+locus = "San Ambrosio de Milán, De institutione virginis, cap. V, n. 33 y cap. XIII, nn. 81 y 84 (PL 16)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Is", first_chapter = 19, first_verse = 1, last_chapter = 19, last_verse = 1 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exposición patrística latina sobre Eva y María (n. 33) y la nube leve de Is 19, 1 (nn. 81 y 84); diferida en Catena a espera de extracción de pasaje."
+
+[[sources]]
+id = "ambrose-hexameron-1-4-prov-8"
+binding_index = 39
+binding_sha256 = "7e6d4ae21e27a08323f6511ddd32c706a6fe23abee2f69cdce4eb2f8f44a6637"
+source_id = "artifact.ambrose.hexameron.latin-migne-pl-14.hexameron-latin-text-638e695e"
+source_fingerprint = "sha256:e5dbf3c61d9f1cf98bf62924148c1ffa7b4f75d3ef5fc757edb48935e60d5f68"
+locus = "San Ambrosio de Milán, Hexameron I, cap. IV, nn. 12 y 15 (PL 14, cols. 128-130)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Prov", first_chapter = 8, first_verse = 22, last_chapter = 8, last_verse = 22 }, { token = "Prov", first_chapter = 8, first_verse = 27, last_chapter = 8, last_verse = 29 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exposición patrística latina de Prov 8, 22. 27. 29 sobre Cristo como Principio eterno; diferida en Catena a espera de extracción de pasaje."
+
+[[sources]]
+id = "jerome-in-isaiam-17-61-10"
+binding_index = 40
+binding_sha256 = "2aa1ec60c783826afc21b215315a2e2008bf994dca4428dababdc425b7bd409c"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-12-02-wikisource-migne.isaiah-61-10-11-text-a72426ea"
+source_fingerprint = "sha256:8974075f5b6d11a47d3283b5b86b1321a15aba8b399c9a01309378678aa30fb7"
+locus = "San Jerónimo, Commentarii in Isaiam XVII, sobre Is 61, 10-11 (PL 24, Wikisource rev. 229802, CC BY-SA 4.0)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 11 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exégesis patrística latina directa de Is 61, 10 sobre la Iglesia revestida de Cristo; diferida en Catena a espera de extracción de pasaje."
+
+[[sources]]
+id = "jerome-quaest-hebr-gen-3-15"
+binding_index = 41
+binding_sha256 = "a854dd1cb3b863a677d2aad87dd98559d7760d2f4ee0ca19a9629bda0ce2c0df"
+source_id = "passage.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.14"
+source_fingerprint = "sha256:367c3b9c538668b1593f6b9710c4028dad41fc9d929c5dc29d802a56e77ceea1"
+locus = "San Jerónimo, Quaestiones Hebraicae in Genesim 14, sobre Gn 3, 15 (PL 23, col. 943)"
+relationship = "analogue"
+disposition = "admitted"
+passage_ids = ["passage.jerome.quaestiones-hebraicae-in-genesim.latin-vallarsi-migne-pl-23.14"]
+reason = "Pasaje latino verificado y admitido en Catena sobre Gn 3, 15 y su cumplimiento en Rm 16, 20; funciona como análogo escriturístico en esta fiesta."
+
+[[sources]]
+id = "chrysologus-serm-140-143"
+binding_index = 42
+binding_sha256 = "8653b29470dd4b7090198ea856ebe3aad9582e7db65867825383f65565727103"
+source_id = "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-djvu-ocr-098e5136"
+source_fingerprint = "sha256:cf3fe93db1088721e4a0f1b975f3eb4e23db8d5a474062927077878c1fdab2f3"
+locus = "San Pedro Crisólogo, Sermones 140 y 143 (PL 52, cols. 576 y 583-584)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Homilías patrísticas latinas directas sobre Lc 1, 26-28 (embajada nupcial, María dada en prenda al ser formada y plenitud de gracia entera de una vez); diferidas a espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "irenaeus-adv-haer-3-22-5-19"
+binding_index = 43
+binding_sha256 = "cd224960041d465042b8b5a992dedcf6335262b2948821da74ab982d86af4d93"
+source_id = "artifact.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.spanish-6d4d4642"
+source_fingerprint = "sha256:87065e071fc60e8eb1e8b7e6975955bf10682d47523568babbd62253ce711e19"
+locus = "San Ireneo de Lyon, Contra las herejías III, 22, 4 y V, 19, 1 (traducción española Sabbatismus CC BY-SA 4.0)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Recapitulación patrística de Eva y María (nudo de la desobediencia y abogada de la virgen Eva) en traducción española bajo licencia CC BY-SA 4.0; diferida en Catena a espera de extracción de pasaje."
+
+[[sources]]
+id = "gregory-hom-34-9-gabriel"
+binding_index = 44
+binding_sha256 = "98f24cab285bc391f2bd531e8dfa90f9d6cfea0406dfc61e902b89f46797f77f"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.ia-djvu-text-13c0bbad"
+source_fingerprint = "sha256:d6e97546a3f4c28ab085c1a9ee0b1610fa5f9ad5380e1139335c24538542c9c2"
+locus = "San Gregorio Magno, Homiliae in Evangelia II, hom. 34, n. 9 (Migne PL 76, col. 1251)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 26 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exégesis patrística latina directa de Lc 1, 26 (Gabriel como Fortaleza de Dios anunciando al Señor fuerte en la batalla) en PL 76; diferida en Catena a espera de extracción de pasaje."
+
+[[sources]]
+id = "bede-in-princ-gen-3-15"
+binding_index = 45
+binding_sha256 = "2c6331802baa41b0cc443bfc74679f2ac9c076d6a7114fa0942cfebbaf9408ac"
+source_id = "passage.bede.in-principium-genesis.latin-migne-pl-91.1-74"
+source_fingerprint = "sha256:8ef2bc01879ffcb3a00408b2ba448642aa38f47ed3099dbd2fd068413d02aa84"
+locus = "San Beda el Venerable, In principium Genesis I, 74, sobre Gn 3, 15 (PL 91, col. 60)"
+relationship = "analogue"
+disposition = "admitted"
+passage_ids = ["passage.bede.in-principium-genesis.latin-migne-pl-91.1-74"]
+reason = "Pasaje latino verificado contra PL 91 (1850 y 1862) y admitido en Catena sobre Gn 3, 15 (Ipsa conteret caput tuum); funciona como análogo escriturístico en esta fiesta."
+
+[[sources]]
+id = "bede-hom-annuntiationis"
+binding_index = 46
+binding_sha256 = "cfe353b9712ff5e7e9a86945485c6e396c02c0bc5f7ef3177b6db8089c6b781a"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+locus = "San Beda el Venerable, Homilia I in Festo Annuntiationis Beatae Mariae (PL 94, col. 9)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Homilía patrística latina directa sobre Lc 1, 26-28 y la inversión entre la serpiente y el ángel; diferida en espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "bede-in-lucam-1-compilatorio"
+binding_index = 47
+binding_sha256 = "dd834ae440f62fb93d9444982a7ac0f9392ba736237ee2a5715120a268b29f1c"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+locus = "San Beda el Venerable, In Lucae Evangelium Expositio I, sobre Lc 1, 26-28 (PL 92, cols. 315-318)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Comentario latino inspeccionado para distinguir la recepción compilatoria de Ambrosio y Gregorio frente a la homilía original de Beda; diferido a espera de extracción de pasaje."
+
+[[sources]]
+id = "cyril-in-lucam-2-7-greek"
+binding_index = 48
+binding_sha256 = "a56b32f1ed2eb8c174f7d7ab729863762adff9317593db44a74bbe651a3de14d"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
+locus = "San Cirilo de Alejandría, Commentarius in Lucam, sobre Lc 2, 4-7 (PG 72 griego, Sophia Scriptura CC0 1.0)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 7, last_chapter = 2, last_verse = 7 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exposición patrística griega sobre el parto incorrupto de la Virgen y el Primogénito; diferida en Catena a espera de extracción de pasaje."
+
+[[sources]]
+id = "aquinas-st-iii-q27"
+binding_index = 49
+binding_sha256 = "90e3d20244509f1423928e2ed2cfb445a025edac45757bbf49367a221e92c819"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+locus = "Santo Tomás de Aquino, Summa Theologiae III, q. 27, aa. 2 y 5 (latín Leonina)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "checked-passage-extraction"]
+reason = "Exposición escolástica latina sobre la universalidad de la redención (1 Tim 4, 10, objeción a la preservación en la concepción) y la plenitud de gracia de María; diferida por falta de extensión bíblica única y extracción de pasaje."
+
+[[sources]]
+id = "aquinas-st-iii-q30"
+binding_index = 49
+binding_sha256 = "90e3d20244509f1423928e2ed2cfb445a025edac45757bbf49367a221e92c819"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+locus = "Santo Tomás de Aquino, Summa Theologiae III, q. 30, aa. 1 y 4 (latín Leonina)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exposición escolástica latina sobre el matrimonio espiritual de la Encarnación y el triple orden del saludo angélico; diferida a espera de extracción de pasaje."
+
+[[sources]]
+id = "aquinas-super-isaiam-61-10"
+binding_index = 50
+binding_sha256 = "9dfdd6c62c4513e98977d93ea08763ec768fa1a9febae65f9410a21af1e65ea9"
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+locus = "Santo Tomás de Aquino, Expositio super Isaiam ad litteram, cap. 61 sobre Is 61, 10 (Parma 1863, t. 14)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Is", first_chapter = 61, first_verse = 10, last_chapter = 61, last_verse = 10 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exégesis latina directa de Is 61, 10 inspeccionada en OCR de Parma 1863; diferida a espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "lapide-in-lucam-1-26-28"
+binding_index = 51
+binding_sha256 = "97e58ef26c0e2396abf3175fa945f2e98582aa8491fb8619fb2758aa2d0a8823"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.complete-reading-text-b6d0ccbc"
+source_fingerprint = "sha256:6d97da6e4e0670b8ec2369eeec437dcca3cf4cb1cfce28e23b3cd0df49c29c59"
+locus = "Cornelio a Lápide, S.J., Commentarius in Evangelium secundum Lucam I, 26-28 (latín CC0)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 1, first_verse = 26, last_chapter = 1, last_verse = 28 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Comentario latino directo sobre Lc 1, 26-28 (Eva/Ave, kecharitomene frente a Beza, fuente-río-arroyo, Jael y Judit); diferido a espera de extracción de pasaje."
+
+[[sources]]
+id = "lapide-in-proverbia-8-22"
+binding_index = 52
+binding_sha256 = "6a548a60d1ddce9b80526e9bb0726349359b33ccbe27cb93d1c964a112d46db8"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-latin.complete-reading-text-b42f23c4"
+source_fingerprint = "sha256:b1a50130892666e093fd8ce66da89ff25638f476d18de057071faacf60ade9da"
+locus = "Cornelio a Lápide, S.J., Commentarius in Proverbia Salomonis VIII, 22-24 (latín CC0)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Prov", first_chapter = 8, first_verse = 22, last_chapter = 8, last_verse = 24 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Comentario latino directo sobre Prov 8, 22-24 y su aplicación litúrgica a María; diferido a espera de extracción de pasaje."
+
+[[sources]]
+id = "lapide-in-iudith-13-15"
+binding_index = 53
+binding_sha256 = "ea35bd9a211c583d7f47f913c9165ca75ee7d02d379b66f4218c2df1a39bb5c3"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-librum-iudith.lapide-org-latin.complete-reading-text-637bdc6f"
+source_fingerprint = "sha256:702a8f8ca82afd4c4eabbb0faccf63f4a812b519265c7f151f09d297726a56ff"
+locus = "Cornelio a Lápide, S.J., Commentarius in Librum Iudith XIII, 23 y XV, 10 (latín CC0)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Jdt", first_chapter = 13, first_verse = 23, last_chapter = 13, last_verse = 23 }, { token = "Jdt", first_chapter = 15, first_verse = 10, last_chapter = 15, last_verse = 10 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Comentario latino directo sobre Judit como sombra y figura de María; diferido a espera de extracción de pasaje."
+
+[[sources]]
+id = "lapide-in-canticum-4-7"
+binding_index = 54
+binding_sha256 = "8b679a144df8aaed88629dfeff4e7a2359601b10d61519ab21fa05c419d9812c"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-canticum-canticorum.lapide-org-latin.complete-reading-text-1c59a3f4"
+source_fingerprint = "sha256:9b1589bb9de5c96f31b797c75622935ad97cec593e7f63f24d81efeba4a465a0"
+locus = "Cornelio a Lápide, S.J., Commentarius in Canticum Canticorum IV, 7 (latín CC0)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Cant", first_chapter = 4, first_verse = 7, last_chapter = 4, last_verse = 7 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Comentario latino directo sobre Cant 4, 7 en doble sentido eclesial y mariano; diferido a espera de extracción de pasaje."
+
+[[sources]]
+id = "athanasius-contra-arianos-2-prov-8"
+binding_index = 55
+binding_sha256 = "bde3df836f38ad7df422deead6021774ee01e5401429a410f4a3037a820c7536"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+locus = "San Atanasio de Alejandría, Orationes contra Arianos II, 44-45 y 77-78 (edición impresa 1892, consulta analítica)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Prov", first_chapter = 8, first_verse = 22, last_chapter = 8, last_verse = 22 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exégesis patrística de Prov 8, 22 y Prov 9, 1 consultada exclusivamente para exposición analítica en prosa (sin citas bloque mediadas por el inglés); diferida en Catena."
+
+[[sources]]
+id = "bellarmine-psalm-29-2-3"
+binding_index = 56
+binding_sha256 = "f4efb55020995cfeaebc714591940d4e3f51bbdcfa78645bd4084624218e6383"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.osullivan-duffy-1866.psalm-29"
+source_fingerprint = "sha256:505e7fe1d115021ac432e6ea63f329bbe6ef0de63ad34b23e5b77d79dc7c88c1"
+locus = "San Roberto Belarmino, Explanatio in Psalmos, Sal 29 (30), 2-3 (Duffy 1866, consulta analítica)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 29, first_verse = 2, last_chapter = 29, last_verse = 3 }]
+missing_criteria = ["checked-passage-extraction", "canonical-fragment-edge"]
+reason = "Exégesis doctoral de Sal 29 (30), 2-3 consultada analíticamente en la edición impresa de 1866; diferida a espera de extracción de pasaje."
+
+[[sources]]
+id = "schuster-sacramentary-vol3-dec-8"
+binding_index = 57
+binding_sha256 = "cf9df31bb9f5a5b0decced7629cf7e6493b3dbb8a40fc399bf9bfaf376f0406d"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.ia-volume-3-ocr-4d8c8988"
+source_fingerprint = "sha256:04f9c86491a663faa60eb325af91ca9056441e83aadb4608fbb0d8b87136a32f"
+locus = "Beato Ildefonso Schuster, The Sacramentary, vol. 3, 8 de diciembre, pp. 298-305 (1927)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "facsimile-collation-of-raw-ocr", "formulary-locus-registration"]
+reason = "Comentario litúrgico-histórico del formulario del 8 de diciembre consultado analíticamente; diferido a espera de registro por formulario."
+
+[[sources]]
+id = "gueranger-liturgical-year-vol1-dec-8"
+binding_index = 58
+binding_sha256 = "b96b63a6bb6c808f0138cd09fcff0980cd98ced66d342aabef37e431a6ab03bd"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.ia-djvu-text-45b59caa"
+source_fingerprint = "sha256:1d8034d8c49335cfa0b95c6473da3bab76378c97bf83cf22648ab1410635864c"
+locus = "Prosper Guéranger, The Liturgical Year, vol. 1, 8 de diciembre, pp. 393-424 (1870)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = []
+missing_criteria = ["scripture-extent", "facsimile-collation-of-raw-ocr", "formulary-locus-registration"]
+reason = "Comentario litúrgico-espiritual de apoyo consultado analíticamente; diferido a espera de registro por formulario."
+
+[[sources]]
+id = "b59-augustine-quaestiones-control"
+binding_index = 59
+binding_sha256 = "5a49ccb302b3c8cdb2a40fe8763e24cad349d31e1fbf8043eaf892bcb2224231"
+source_id = "artifact.augustine.quaestiones-euangeliorum.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-latin-text"
+source_fingerprint = "sha256:09a10c393684ed493bbf5201cc5e886d0b259ae88f5aa8ea6343618f43ce6a8b"
+locus = "San Agustín de Hipona, Quaestiones euangeliorum II, qq. I-II (PL 35)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control negativo en latín que verifica la omisión de Lc 1, 26-28 entre Q. I (Lc 1, 13. 20) y Q. II (Lc 5, 3-11); no aporta comentario sobre el propio."
+
+[[sources]]
+id = "b60-augustine-de-consensu-control"
+binding_index = 60
+binding_sha256 = "bb91e1387dcb747cdc0c777e49d54f24116d0ff9538bfcdee644c37396594b6a"
+source_id = "artifact.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.complete-normalized-75a194a9"
+source_fingerprint = "sha256:7a4890beddc5a05b0956e097a2ef489773da770733e8ff3c4a09ff0a5c974706"
+locus = "San Agustín de Hipona, De consensu evangelistarum II, 5, 14 y 16 (CSEL 43, Sophia Scriptura CC BY-SA 4.0)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control negativo en latín que verifica la cita armonizadora de Lc 1, 26-28 sin exégesis del saludo angélico; no aporta comentario sobre el propio."
