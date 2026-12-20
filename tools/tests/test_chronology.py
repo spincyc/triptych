@@ -4447,13 +4447,19 @@ class RemediationTests(unittest.TestCase):
     # --- PCC-15: one apparatus, one ruling ---------------------------------
 
     HAYDOCK = "george-leo-haydock"
-    # These four passages contain introductions, an approximate Catalogue
-    # and a New Testament index. None uses the Anno Mundi apparatus.
+    # Each introduction, Catalogue entry and index entry has its own witness.
+    # None uses the Anno Mundi apparatus.
     EPISTLE_APPARATUS = {
         "passage.george-leo-haydock.douay-rheims-with-haydock-commentary."
-        f"2014-loreto-feeney-memorial.{letter}-composition-chronology":
+        f"2014-loreto-feeney-memorial.{letter}-{part}":
             f"composition.epistle-to-{'' if letter == 'titus' else 'the-'}{letter}"
-        for letter in ("romans", "galatians", "titus", "hebrews")
+        for letter, parts in {
+            "romans": ("composition-chronology", "catalogue", "chronological-index"),
+            "galatians": ("introduction", "catalogue", "chronological-index"),
+            "titus": ("introduction", "catalogue"),
+            "hebrews": ("introduction", "catalogue", "chronological-index"),
+        }.items()
+        for part in parts
     }
 
     def test_the_haydock_chronology_is_ruled_one_way_across_the_edition(self) -> None:
@@ -4481,7 +4487,8 @@ class RemediationTests(unittest.TestCase):
                 self.assertIsNone(claim.reporting_exception)
                 # The Catalogue reports Calmet and others. Calmet also
                 # weighs competing proposals in the Galatians preface.
-                if "Catalogue" in claim.basis:
+                if source.endswith("-catalogue"):
+                    self.assertIn("Catalogue", claim.basis)
                     self.assertEqual(claim.date.precision, "approximate-year")
                     self.assertEqual(claim.basis_class, "reported-traditional")
                 elif claim.date.label == "the year of Christ 55":
@@ -6219,7 +6226,8 @@ class StoredDateAgreesWithItsLabelTests(unittest.TestCase):
                 self.assertEqual(claim.date.label, label)
                 self.assertEqual((claim.date.begin.year, claim.date.begin.era), (year, "ad"))
                 self.assertEqual(claim.date.begin, claim.date.end)
-                record = tomllib.loads((folder / f"{letter}-composition-chronology.toml").read_text())
+                part = "composition-chronology" if page == 1560 else "chronological-index"
+                record = tomllib.loads((folder / f"{letter}-{part}.toml").read_text())
                 self.assertIn(record["id"], claim.sources)
                 self.assertIn("verified", record["states"])
                 self.assertTrue(any(a <= page <= b for a, b in record["artifact_page_ranges"]))
@@ -6227,7 +6235,8 @@ class StoredDateAgreesWithItsLabelTests(unittest.TestCase):
                     self.assertIn("A.D. 57 or 58", record["context"])
                     self.assertIn("Witham", claim.basis)
                 else:
-                    self.assertIn(f"A.D. {year}", record["context"].split("chronological index")[1])
+                    self.assertIn(f"A.D. {year}", record["context"])
+                    self.assertIn("Chronological Index", claim.basis)
                     self.assertIn("1660", claim.basis)
                     self.assertIn("heading", claim.note)
 
