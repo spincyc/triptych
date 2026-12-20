@@ -513,27 +513,34 @@ translation from the Hebrew and its notes. The nineteenth-century imprint
 is public domain in the United States. The scans remain with the host.
 The commentary retains its own status outside Triptych's CC BY 4.0 grant.
 
-**Saint Augustine of Hippo, *Enarrationes in Psalmos*, Part 3 (Psalms XXI–XXX,
-Latin Wikisource raw wikitext — CC BY-SA 4.0 carve-out).** Triptych retains the
-unmodified raw Latin wikitext `enarrationes-part-3.wiki` (127,039 bytes,
-`wikisource-part-3-raw-7dc03d0b`, `wgRevisionId` 230392), whose banner credits
-Corpus Corporum (University of Zurich) and Latin Wikisource contributors for
-the transcription of J.-P. Migne's 1841 printing. While Augustine's ancient
-Latin and Migne's 1841 printing are public domain in the United States, this
-retained raw wikitext file is explicitly carved out under [Creative Commons
-Attribution-ShareAlike 4.0
-International](https://creativecommons.org/licenses/by-sa/4.0/) and is not
-offered under Triptych's CC BY 4.0 license; reusers must preserve attribution,
-the license link, and ShareAlike terms where required.
-[Latin Wikisource page](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3)
-· [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3?action=history)
+**Saint Augustine of Hippo, *Enarrationes in Psalmos*, Latin Wikisource.**
+Triptych retains three unmodified raw wikitext files from the transcription
+of J.-P. Migne's 1841 printing by Corpus Corporum (University of Zurich,
+Ph. Roelli, 2013) and Latin Wikisource contributors.
 
-The unaltered Latin excerpts from parts 3 and 5 in the passage records
+* [Part 1, Psalms I–X](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/1)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/1?action=history)
+  · `enarrationes-part-1.wiki` (203,554 bytes, `wikisource-part-1-raw-a8c1d601`,
+  revision 230390).
+* [Part 3, Psalms XXI–XXX](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3?action=history)
+  · `enarrationes-part-3.wiki` (127,039 bytes, `wikisource-part-3-raw-7dc03d0b`,
+  revision 230392).
+* [Part 5, Psalms XLI–L](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/5)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/5?action=history)
+  · `enarrationes-part-5.wiki` (393,520 bytes, `wikisource-part-5-raw`).
+  The text file `enarrationes-part-5.txt` derives from this wikitext.
+
+Augustine's ancient Latin and Migne's 1841 printing are public domain in the
+United States. The digital transcriptions and the derived text remain outside Triptych's
+CC BY 4.0 grant. They retain [Creative Commons Attribution-ShareAlike 4.0
+International](https://creativecommons.org/licenses/by-sa/4.0/). Reusers
+must preserve attribution, the license link and ShareAlike terms where required.
+
+The unaltered Latin excerpts from parts 1, 3 and 5 in the passage records
 also retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 They credit Corpus Corporum, University of Zurich, and the contributors
-to Latin Wikisource. See the histories for
-[part 3](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3?action=history)
-and [part 5](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/5?action=history).
+to Latin Wikisource. See the contributor histories above.
 The same attribution and ShareAlike obligations apply to these excerpts.
 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
