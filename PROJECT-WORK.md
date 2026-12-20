@@ -365,6 +365,38 @@ readers. The Spanish Holy Name research note now agrees with the
 twenty rows in the table and its annotations. The original reviews
 remain on record.
 
+### The title given to the Child in Isaiah
+
+The [Greek references](src/sources/commentary/septuagint-native-fragments.yaml)
+at Isaiah 9:6 and 63:9 lead to three witnesses of
+[Augustine on John, Tractate XXIV, §7](https://www.newadvent.org/fathers/1701024.htm).
+Augustine compares the prophet who is Lord of the prophets with the
+messenger who is Lord of the angels. Gibb’s note cites Isaiah 35:4.
+The Greek of 63:9 supplies the contrast with a messenger or angel.
+The [register for John](src/sources/commentary/fragment-loci/John.yaml)
+keeps both references.
+
+Of 601 Scripture searches, twelve gained results. Fourteen showed changes
+in the references attached to existing results. These counts overlap.
+None lost a work or a passage. The fifteen Septuagint tests passed.
+
+The Spanish studies of the 1962 Vigil and Nativity now compare the
+French of Guéranger and the Italian of Schuster with earlier English
+translations. Schuster’s Italian text gives the daytime formula of
+the Canon in its account of the Mass during the Night. The English
+translation gives the night formula. The Missal governs the study.
+
+The fifteen Christmas studies in preparation have 1,600 source bindings
+and 2,038 decisions. All 586 local witnesses matched the registered
+checksums and lengths. The U.S. study for Dawn distinguishes an
+omission in O’Sullivan’s abridgment of Bellarmine on Psalm 96 from
+what can be read in the Latin facsimile. A transcription of the
+omitted passage remains to be verified.
+
+The joint source check passed for 290 GPT publications and 8,482
+files. The library validated 18,436 bindings. All 2,091 files under
+review retained their checksums during the inventory update.
+
 ### Reviewed Christmas manuscripts
 
 The three source documents in each row passed independent review
