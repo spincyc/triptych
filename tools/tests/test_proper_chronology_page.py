@@ -284,7 +284,14 @@ class CompactOrientationTests(unittest.TestCase):
             self.assertIn(wiring._date_tex(term), evidence)
         for year in (29, 30, 33):
             suffix = " (the latest year Howlett considers possible)" if year == 33 else ""
-            self.assertIn(f"A.D.~{year}{suffix} (``the years 29, 30, and 33 to choose between: {year}''", evidence)
+            self.assertIn(f"A.D.~{year}{suffix} (``the years 29, 30, and 33 to choose between''", evidence)
+
+    def test_zacharias_retains_the_place_and_the_uncertainty_of_the_second_date(self):
+        document = "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"
+        _, found, _ = page.projection(document, provider="gpt")
+        evidence = page.render(found, document=document, variant=page.EVIDENCE)
+        self.assertIn("reign of Darius in Babylon (520 and 522 B.C.). "
+                      "The time of part second is probably toward the end", evidence)
 
     def test_bc_envelopes_keep_chronological_endpoint_order(self):
         self.assertEqual(self.display(self.claim("650 B.C. to 630 B.C."),
