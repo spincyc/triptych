@@ -331,6 +331,40 @@ revision time in this last round. The English U.S. Holy Family review
 identifies the earlier comparison copy separately from the original
 conversion recorded in its archive.
 
+### The census and the shepherds
+
+The [index of Luke](src/sources/commentary/fragment-loci/Luke.yaml)
+now connects nine passages of Ambrose, Bede and Cyril of Alexandria
+with 22 additional book references. The total remains 93,902 distinct
+passages. For example, Cyril explains the decree of Augustus and the
+journey to Bethlehem in Luke 2:1 and 4–5. A search restricted to
+verses 2–3 no longer returns that passage. The 535 searches included
+271 targeted checks, all of which found the expected passages.
+Of 228 earlier searches, 94 gained results. None lost a work or passage.
+
+The shared chronology now quotes Howlett’s three possible years
+for the Crucifixion together and preserves Drum’s qualification of
+the date of the second part of Zacharias. The
+[review list](src/sources/chronology/profile-contract-rereview-manifest.tsv)
+contains 590 cases. The tests check eleven separate witnesses to
+the dates of four epistles in the Haydock edition.
+
+The Missal source checks now consult the packed reader for the
+restricted decree *Postquam Summus Pontifex*. The three orations in
+the ICEL music sample retain their original references and checksums.
+The project translation for the Epiphany uses different wording.
+
+All 406 chronology tests and the twelve Missal source checks passed.
+For the fourteen active Christmas studies, all 1,464 source bindings
+matched their 1,858 decisions. All 580 local witnesses matched their
+registered lengths and checksums.
+
+Commit `f4353d1e58` records independent inspections of fourteen
+regenerated web studies. Only the revision times changed in the
+readers. The Spanish Holy Name research note now agrees with the
+twenty rows in the table and its annotations. The original reviews
+remain on record.
+
 ### Reviewed Christmas manuscripts
 
 The three source documents in each row passed independent review
