@@ -605,6 +605,50 @@ locally cached.
 - Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-c`.
 - Authorized 2026-12-14: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-c`.
 
+On 20 December 2026 the maintainer authorized twenty-six additional Gemini proper
+targets on `feature/triptych/propers` under the three-document contract across
+both the 1962 Roman Missal and the postconciliar Roman Missal in English and
+U.S. Spanish: Spanish Immaculate Conception (`F03` and `PC-G03-ABC`, pairing
+with Gemini's published English studies), the Vigil of the Nativity (`05` and
+`PC-S05-ABC-VIGIL`, EN and ES), the Nativity of the Lord (`06` covering all
+three 1962 Christmas Masses and `PC-S05-ABC-NIGHT`, `PC-S05-ABC-DAWN`, and
+`PC-S05-ABC-DAY`, EN and ES), and the three upcoming post-Christmas and January
+Sundays for Year-B parity with GPT — Sunday within the Octave of the Nativity /
+Holy Family Year B (`07` and `PC-S06-B`, 27 December 2026, EN and ES), Most Holy
+Name of Jesus / Epiphany of the Lord (`09` and `PC-S09-ABC-DAY`, 3 January 2027,
+EN and ES), and Holy Family (First Sunday after the Epiphany) / Baptism of the
+Lord Year B (`11` and `PC-S10-B`, 10 January 2027, EN and ES). Each target is an
+independent Gemini three-document production under its own calendar family and
+language rules, borrowing no prose or interpretations from GPT or Claude and
+never crossing 1962 and postconciliar paths.
+
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/f03-immaculate-conception`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/general-calendar/pc-g03-immaculate-conception-of-the-blessed-virgin-mary-abc`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/11-holy-family`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b`.
+- Authorized 2026-12-20: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
