@@ -346,5 +346,105 @@ class CompileTests(unittest.TestCase):
             figures.compile_figures(tampered, tree.root / "out", root=tree.root)
 
 
+class LocalIncrementalBuildTests(unittest.TestCase):
+    def setUp(self):
+        import _web_figure_build as figure_build
+        self.figure_build = figure_build
+        self.tree = FixtureTree()
+        self.addCleanup(self.tree.cleanup)
+        self.root = self.tree.root
+        self.out = self.root / "build/web-figures"
+        bodies = (
+            BODY,
+            BODY.replace("God first loves", "Second figure"),
+            BODY.replace("God first loves", "Third figure"),
+        )
+        self.records = [
+            figures.extract(body, HEAD, root=self.root, provider="gpt", entrypoint=self.tree.entry)[1][0]
+            for body in bodies
+        ]
+        self.svgs = {r["id"]: f"<svg>{index}</svg>".encode() for index, r in enumerate(self.records)}
+        self.toolchain = {"runner": "host", "pdflatex": "pdfTeX 3.14", "pdftocairo": "pdftocairo 24.0"}
+        self.compiled_ids: list[str] = []
+
+    def _products(self, subset):
+        class _FakeFile:
+            def __init__(self, payload: bytes):
+                self._payload = payload
+
+            def read_bytes(self) -> bytes:
+                return self._payload
+
+        class _FakeProducts:
+            def __init__(self, files):
+                self.files = files
+
+        index = {
+            "schema": "triptych-web-editions/v1",
+            "editions": [{"path": "web-editions/e0.json", "figures": len(subset)}],
+        }
+        edition = {"figures": list(subset)}
+        return _FakeProducts({
+            "web-editions/index.json": _FakeFile(json.dumps(index).encode("utf-8")),
+            "web-editions/e0.json": _FakeFile(json.dumps(edition).encode("utf-8")),
+        })
+
+    def _fake_compile(self, records, out, *, root, runner="host", candidates=None, force=False):
+        out = Path(out)
+        out.mkdir(parents=True, exist_ok=True)
+        for existing in list(out.iterdir()):
+            existing.unlink()
+        manifest = {
+            "schema": figures.SCHEMA,
+            "generator": figures.FIGURE_GENERATOR_VERSION,
+            "figures": {},
+            "toolchain": dict(self.toolchain),
+        }
+        for rec in records:
+            fid = rec["id"]
+            self.compiled_ids.append(fid)
+            svg = self.svgs[fid]
+            (out / f"{fid}.svg").write_bytes(svg)
+            manifest["figures"][fid] = {"sha256": figures._sha(svg), "bytes": len(svg)}
+        (out / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+        return manifest
+
+    def test_adding_one_figure_compiles_only_the_miss_and_reuses_unchanged_svgs(self):
+        with patch.object(self.figure_build, "_host_toolchain", return_value=dict(self.toolchain)), \
+             patch.object(figures, "compile_figures", side_effect=self._fake_compile):
+            self.figure_build.prepare(self.root, self._products(self.records[:2]), self.out, runner="host")
+            self.assertEqual(set(self.compiled_ids), {self.records[0]["id"], self.records[1]["id"]})
+            self.compiled_ids.clear()
+            self.figure_build.prepare(self.root, self._products(self.records), self.out, runner="host")
+            self.assertEqual(self.compiled_ids, [self.records[2]["id"]])
+            self.assertEqual(figures.check(self.out, [r["id"] for r in self.records]), [])
+
+    def test_removing_one_figure_prunes_stale_svg_without_compiling(self):
+        with patch.object(self.figure_build, "_host_toolchain", return_value=dict(self.toolchain)), \
+             patch.object(figures, "compile_figures", side_effect=self._fake_compile):
+            self.figure_build.prepare(self.root, self._products(self.records), self.out, runner="host")
+            self.compiled_ids.clear()
+            self.figure_build.prepare(self.root, self._products(self.records[:2]), self.out, runner="host")
+            self.assertEqual(self.compiled_ids, [])
+            self.assertFalse((self.out / f"{self.records[2]['id']}.svg").exists())
+            self.assertEqual(figures.check(self.out, [r["id"] for r in self.records[:2]]), [])
+
+    def test_toolchain_change_or_force_recompiles_everything(self):
+        with patch.object(self.figure_build, "_host_toolchain", return_value=dict(self.toolchain)), \
+             patch.object(figures, "compile_figures", side_effect=self._fake_compile):
+            self.figure_build.prepare(self.root, self._products(self.records[:2]), self.out, runner="host")
+            self.compiled_ids.clear()
+            self.toolchain["pdflatex"] = "pdfTeX 3.15"
+            with patch.object(self.figure_build, "_host_toolchain", return_value=dict(self.toolchain)):
+                self.figure_build.prepare(self.root, self._products(self.records), self.out, runner="host")
+            self.assertEqual(set(self.compiled_ids), {r["id"] for r in self.records})
+            self.compiled_ids.clear()
+            with patch.object(self.figure_build, "_host_toolchain", return_value=dict(self.toolchain)):
+                self.figure_build.prepare(
+                    self.root, self._products(self.records), self.out, runner="host", force=True
+                )
+            self.assertEqual(set(self.compiled_ids), {r["id"] for r in self.records})
+
+
 if __name__ == "__main__":
     unittest.main()

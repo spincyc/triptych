@@ -195,6 +195,9 @@ ROMAN_SANCTUARY_DICTIONARY_BUILD_PDFS := $(filter \
 	$(BUILD_ROOT)/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/%,$(BUILD_PDFS))
 ROMAN_SANCTUARY_DICTIONARY_GENERATED := \
 	$(BUILD_ROOT)/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/shared/generated
+ROMAN_SANCTUARY_DICTIONARY_ARTWORK_MANIFEST := \
+	$(ROMAN_SANCTUARY_DICTIONARY_ROOT)/research/artwork-manifest.toml
+ROMAN_SANCTUARY_DICTIONARY_STAMP := $(ROMAN_SANCTUARY_DICTIONARY_GENERATED)/.rendered.stamp
 ROMAN_SANCTUARY_DICTIONARY_GENERATOR := tools/tpt render-sanctuary-dictionary
 POSTCONCILIAR_SANCTUARY_DICTIONARY_ROOT := $(SOURCE_ROOT)/liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/roman-sanctuary-dictionary
 POSTCONCILIAR_SANCTUARY_DICTIONARY_SHARED := $(filter $(POSTCONCILIAR_SANCTUARY_DICTIONARY_ROOT)/shared/%,$(PROVIDER_FILES))
@@ -1710,17 +1713,24 @@ $(ECCLESIASTICAL_LATIN_BUILD_PDFS): \
 	$(ECCLESIASTICAL_LATIN_SHARED) \
 	$(CURRICULUM_STRUCTURE_CHECKER_IMPL) | check-curriculum-sources
 $(ALTAR_SERVER_GUIDES_BUILD_PDFS): $(ALTAR_SERVER_GUIDES_SHARED)
-.PHONY: generate-roman-sanctuary-dictionary
-generate-roman-sanctuary-dictionary:
+$(ROMAN_SANCTUARY_DICTIONARY_STAMP): \
+	$(ROMAN_SANCTUARY_DICTIONARY_SHARED) \
+	$(wildcard $(ROMAN_SANCTUARY_DICTIONARY_ARTWORK_MANIFEST)) \
+	tools/render-sanctuary-dictionary
+	@mkdir -p '$(@D)'
 	@$(PYTHON) $(ROMAN_SANCTUARY_DICTIONARY_GENERATOR) \
 		--schema '$(ROMAN_SANCTUARY_DICTIONARY_ROOT)/shared/schema/inventory-schema.toml' \
 		--selections '$(ROMAN_SANCTUARY_DICTIONARY_ROOT)/shared/schema/edition-selections.toml' \
-		--artwork-manifest '$(ROMAN_SANCTUARY_DICTIONARY_ROOT)/research/artwork-manifest.toml' \
+		--artwork-manifest '$(ROMAN_SANCTUARY_DICTIONARY_ARTWORK_MANIFEST)' \
 		--records '$(ROMAN_SANCTUARY_DICTIONARY_ROOT)/shared/objects' \
 		--output '$(ROMAN_SANCTUARY_DICTIONARY_GENERATED)'
+	@touch '$@'
+
+.PHONY: generate-roman-sanctuary-dictionary
+generate-roman-sanctuary-dictionary: $(ROMAN_SANCTUARY_DICTIONARY_STAMP)
 
 $(ROMAN_SANCTUARY_DICTIONARY_BUILD_PDFS): \
-	$(ROMAN_SANCTUARY_DICTIONARY_SHARED) generate-roman-sanctuary-dictionary
+	$(ROMAN_SANCTUARY_DICTIONARY_SHARED) $(ROMAN_SANCTUARY_DICTIONARY_STAMP)
 $(POSTCONCILIAR_SANCTUARY_DICTIONARY_BUILD_PDFS): \
 	$(POSTCONCILIAR_SANCTUARY_DICTIONARY_SHARED)
 $(POSTCONCILIAR_ALTAR_SERVER_GUIDES_BUILD_PDFS): \

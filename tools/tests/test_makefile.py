@@ -1193,5 +1193,52 @@ exit 99
         self.assertIn("Unsupported host OS: ubuntu", result.stderr)
         self.assertFalse(self.pacman_log.exists())
 
+    def test_roman_sanctuary_dictionary_uses_stamp_not_phony_prerequisite(self) -> None:
+        rsd = self.root / "src/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary"
+        (rsd / "shared/schema").mkdir(parents=True)
+        (rsd / "shared/objects").mkdir(parents=True)
+        (rsd / "research").mkdir(parents=True)
+        (rsd / "altar-server").mkdir(parents=True)
+        (rsd / "shared/schema/inventory-schema.toml").write_text("schema = 1\n", encoding="utf-8")
+        (rsd / "shared/schema/edition-selections.toml").write_text("editions = []\n", encoding="utf-8")
+        (rsd / "research/artwork-manifest.toml").write_text("artwork = []\n", encoding="utf-8")
+        (rsd / "shared/objects/obj-altar.toml").write_text("id = 'obj-altar'\n", encoding="utf-8")
+        (rsd / "altar-server/main.tex").write_text("altar-server\n", encoding="utf-8")
+        (rsd / "altar-server/generation-metadata.tex").write_text("metadata\n", encoding="utf-8")
+
+        render_log = self.root / "render-dictionary.log"
+        renderer = self.root / "tools/render-sanctuary-dictionary"
+        renderer.write_text(
+            "#!/usr/bin/env python3\n"
+            "import os, sys\n"
+            "from pathlib import Path\n"
+            "with open(os.environ['MAKE_TEST_RSD_LOG'], 'a', encoding='utf-8') as f:\n"
+            "    f.write('render\\n')\n"
+            "out = Path(sys.argv[sys.argv.index('--output') + 1])\n"
+            "out.mkdir(parents=True, exist_ok=True)\n"
+            "(out / 'ed-altar-server.tex').write_text('% generated\\n', encoding='utf-8')\n",
+            encoding="utf-8",
+        )
+        renderer.chmod(0o755)
+        self.environment["MAKE_TEST_RSD_LOG"] = str(render_log)
+
+        target = "build/gpt/liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/altar-server.pdf"
+        self.run_make(target)
+        self.assertEqual(self.lines(render_log), ["render"])
+        first_latex_count = len(self.lines(self.latex_log))
+        self.assertGreater(first_latex_count, 0)
+
+        # A no-op rebuild must neither re-run render-sanctuary-dictionary nor retypeset the PDF.
+        self.run_make(target)
+        self.assertEqual(self.lines(render_log), ["render"])
+        self.assertEqual(len(self.lines(self.latex_log)), first_latex_count)
+
+        # Editing an object input invalidates the stamp and triggers regeneration + retypeset.
+        time.sleep(0.02)
+        (rsd / "shared/objects/obj-altar.toml").write_text("id = 'obj-altar' # edited\n", encoding="utf-8")
+        self.run_make(target)
+        self.assertEqual(self.lines(render_log), ["render", "render"])
+        self.assertGreater(len(self.lines(self.latex_log)), first_latex_count)
+
 if __name__ == "__main__":
     unittest.main()

@@ -229,18 +229,35 @@ A family's input identity covers what its producer can read, and nothing else:
 - the root dependency pins (`requirements*.txt`, lock files), because the
   installed library versions shape the bytes.
 
-Both halves over-approximate. Code a producer could load counts even when a run
-does not execute it, so `act-history` stales when `tools/public-alpha` changes,
-and most source-text families still declare all of `src/sources` although each
-run reads less of it; `bibles` declares only `src/sources/bibles`, and
-`calendar` and `rubrics` only `src/sources/calendars`. Guidance, tests, docs,
-project records, review records no producer reads, and code outside every
-closure belong to no key. A rights or
+Both halves stay conservative where a narrower closure has not been proved,
+while narrower audited closures keep unrelated edits from staling families.
+Code a producer could load counts even when a run does not execute it; the
+full-library consumers (`act-history`, `propers`, `sources`) still declare all
+of `src/sources` (and serialize in `scripts/browser-families.mk` when built
+together so they do not triple-load the 200k-file library concurrently). The
+narrower families declare only what their producers read: `bibles` declares
+`src/sources/bibles`; `calendar` and `rubrics` declare `src/sources/calendars`
+plus `missal-designators-v1.toml`; `readings` declares `src/sources/reading-plans`
+and the seven Bible work trees; `paragraphs` declares the Clementine Vulgate
+and the seven Bible work trees; `ordinary` declares `src/sources/calendars`,
+`src/sources/inventories` (excluding provider review records), and the 29 work
+trees named by `*-ordo-missae-v1.toml`; `catena` declares `src/sources/bibles`,
+`src/sources/commentary`, `src/sources/works`, and its two standing/permission
+inventories; and `documents` and `web-editions` declare provider trees,
+`src/common`, `src/sources/bibles`, `src/sources/calendars`,
+`src/sources/chronology`, `missal-designators-v1.toml`, and only the Bible,
+chronology, and sanctuary-dictionary work trees they actually open. When a
+caller requests a subset of families (`product_ids`), `_browser_products.py`
+hashes and verifies only those selected families rather than all thirteen, and
+subprocesses launched through `_run_selected` can inherit the parent's
+already-verified snapshot via a nonce-authenticated receipt (`inherited_selected_products`).
+Guidance, tests, docs, project records, review records no producer reads, and
+code outside every closure belong to no key. A rights or
 publication record is an input only of a family that reads it: `documents`
 and `web-editions` read `release/publications/` and the publication language
-table `release/site-languages.toml` (and the tracked discovery index binds
-`release/site-languages.toml` in `SURFACES['documents']` and `HISTORY_PATHS`),
-`act-history` hashes the liturgical-text
+table `release/site-languages.toml` (and the tracked discovery index mirrors
+those narrowed scopes in `scripts/_reader_index.py`, binding `AUTHORITIES` only
+to `sources`, `liturgy`, and `history`), `act-history` hashes the liturgical-text
 publication policy, and `propers` and `sources` read the reviewed authority
 records their recipes name. Publication does not rest on these keys: current
 rights/withheld-text filters, publishable-edition and hold/withdrawal
@@ -264,13 +281,18 @@ provider review and bookkeeping records there (`publications-v1.toml`,
 publication. No code closure names them, and on 2026-11-12 the audit found no
 producer opening them: the source library's tree walk only lists and probes
 them. A provider's run archives and standing findings under a leaf's
-`evaluations/` stay in the key of every family that holds a provider tree
-(`act-history`, `documents`, `propers`, `sources`, `web-editions`). Each of
-them walks into those directories, though none opened a file there: the source
-library's symlink preflight, its `**/research/source-bindings.toml` discovery
-(which would load a bindings file placed in an archive) and its cache
-fingerprint all descend through them. Excluding them first needs those walks
-to stop at `evaluations/`, a change to the library rather than to a recipe.
+`evaluations/` are likewise excluded in every family that holds a provider tree
+(`act-history`, `documents`, `propers`, `sources`, `web-editions`) and in the
+reader-index derivation scopes: the source library's symlink preflight,
+binding discovery, and cache fingerprinting all stop at `evaluations/`, and no
+producer opens or lists files beneath them.
+
+Local `make web-figures` builds (`scripts/_web_figure_build.py`, without
+`--candidates` or `--force`) reuse verified unchanged SVGs in `build/web-figures`
+when the local `manifest.json` schema, generator, and host `pdflatex`/`pdftocairo`
+versions match, double-compiling only missing or changed figures and pruning
+removed ones while leaving `scripts/_web_edition_figures.py` and the digest-pinned
+Pages cache contract untouched.
 
 Every family whose trees contain the thin reader index (`documents` and
 `web-editions`, which declare all of `src`) excludes `src/index`. Full
