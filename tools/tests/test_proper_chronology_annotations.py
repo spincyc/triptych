@@ -1255,6 +1255,28 @@ class ReaderFacingDisplayTests(unittest.TestCase):
                                         "display.reader_name"):
                 chronology.dossier(NINETEENTH)
 
+    def test_multi_form_1962_nativity_produces_distinct_keys_and_three_gospel_rows(self) -> None:
+        nativity = "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"
+        dossier = chronology.dossier(nativity)
+        keys = [element.key for element in dossier.elements]
+        self.assertEqual(len(keys), 33)
+        self.assertEqual(len(keys), len(set(keys)))
+        for prefix in ("night-", "dawn-", "day-"):
+            self.assertIn(prefix + "introit", keys)
+            self.assertIn(prefix + "gospel", keys)
+        self.assertIn("dawn-collect-st-anastasia", keys)
+        self.assertEqual(dossier.element("night-gospel").name, "Gospel (Night Mass)")
+        self.assertEqual(dossier.element("dawn-gospel").name, "Gospel (Dawn Mass)")
+        self.assertEqual(dossier.element("day-gospel").name, "Gospel (Day Mass)")
+        rows = chronology.orientation_rows(dossier, presentation="orientation-v4")
+        gospel_keys = {
+            passage.element_key
+            for row in rows
+            for passage in row.passages
+            if passage.element_key in {"night-gospel", "dawn-gospel", "day-gospel"}
+        }
+        self.assertEqual(gospel_keys, {"night-gospel", "dawn-gospel", "day-gospel"})
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -164,7 +164,10 @@ ORIENTATION_TABLE_RECORD = "research/chronology-table.tex"
 # orientation-v2 only these receive the narrated-event row; v1 gave one to any
 # key beginning `gospel`, which caught the Gospel acclamation. A new key that
 # begins `gospel` must be classified here before v2 will project it.
-GOSPEL_PERICOPE_KEYS = frozenset({"gospel", "gospel-long", "gospel-short"})
+GOSPEL_PERICOPE_KEYS = frozenset({
+    "gospel", "gospel-long", "gospel-short",
+    "night-gospel", "dawn-gospel", "day-gospel",
+})
 NON_PERICOPE_GOSPEL_KEYS = frozenset({"gospel-acclamation"})
 
 # Optional, authored selection of an additional evidence profile to show as a
@@ -691,10 +694,18 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
             f"mass {key}: the calendar cannot resolve this formulary: "
             f"{'; '.join(problems)}"
         )
+    form_ids = {
+        str(form.get("name") or ""): str(form.get("id") or "")
+        for form in (mass.get("forms") or [])
+        if isinstance(form, dict) and form.get("name") and form.get("id")
+    }
     out = []
     for _label, proper, _provenance in entries:
         name = str(proper.get("name") or "")
-        where = f"mass {key} proper {name!r}"
+        form_id = form_ids.get(str(_label or ""), "") if form_ids else ""
+        key_str = f"{form_id}-{element_key(name)}" if form_id else element_key(name)
+        display_name = f"{name} ({form_id.title()} Mass)" if form_id else name
+        where = f"mass {key} proper {display_name!r}"
         refs: list[str] = []
         loci: list[str] = []
         citations: list[Citation] = []
@@ -708,7 +719,7 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
         seen: dict[str, None] = {}
         for locus in loci:
             seen.setdefault(locus, None)
-        out.append((element_key(name), name, tuple(refs), tuple(seen), tuple(citations)))
+        out.append((key_str, display_name, tuple(refs), tuple(seen), tuple(citations)))
     return out
 
 
@@ -1687,7 +1698,7 @@ def _gospel_pericope(key: str, presentation: str) -> bool:
         return key.startswith("gospel")
     if key in GOSPEL_PERICOPE_KEYS:
         return True
-    if key.startswith("gospel") and key not in NON_PERICOPE_GOSPEL_KEYS:
+    if (key.startswith("gospel") or key.endswith("-gospel")) and key not in NON_PERICOPE_GOSPEL_KEYS:
         raise ChronologyWiringError(
             f"{key}: unclassified Gospel element key; name it in GOSPEL_PERICOPE_KEYS "
             "or NON_PERICOPE_GOSPEL_KEYS before projecting orientation rows")
