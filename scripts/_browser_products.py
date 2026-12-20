@@ -12,6 +12,7 @@ from contextlib import contextmanager
 from contextvars import ContextVar
 from dataclasses import dataclass
 import hashlib
+import hmac
 import errno
 import fcntl
 from functools import wraps
@@ -19,6 +20,7 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import re
+import secrets
 import shutil
 import stat
 import subprocess
@@ -521,10 +523,12 @@ def input_identity(root: Path, product=None) -> dict:
     cache path, Git ref or timestamp supplies source identity.
     """
     key = product["id"] if isinstance(product, dict) else product
-    result = _identity_batch(root)
-    if key not in result:
+    if key is None:
+        return _identity_batch(root)[None]
+    selected = [recipe for recipe in _recipes() if recipe["id"] == key]
+    if not selected:
         raise ProductError(f"unknown browser product family: {key}")
-    return result[key]
+    return _identity_batch(root, selected)[key]
 
 
 def _commitment(identity):
@@ -806,11 +810,20 @@ def _compare(actual, expected):
     raise ProductError(f"browser product bytes/membership differ (missing={missing[:4]}, extra={extra[:4]}, changed={changed[:4]}); remove the corrupt exact cache entry and run `browser-products build`, or review inputs and explicitly `browser-products record`")
 
 
-def _current(root, manifest, *, capture_files=None):
-    current = _identity_batch(root, capture_files=capture_files)
-    stale = sorted(product["id"] for product in manifest["products"] if product["inputs"] != _commitment(current[product["id"]]))
-    if stale or manifest["inputs"] != _commitment(current[None]):
-        raise ProductError(f"browser product inputs changed ({', '.join(stale) or 'aggregate'}); review source/rights/code changes and run `browser-products record` explicitly")
+def _current(root, manifest, *, product_ids=None, capture_files=None):
+    if product_ids is None:
+        current = _identity_batch(root, capture_files=capture_files)
+        stale = sorted(product["id"] for product in manifest["products"] if product["inputs"] != _commitment(current[product["id"]]))
+        if stale or manifest["inputs"] != _commitment(current[None]):
+            raise ProductError(f"browser product inputs changed ({', '.join(stale) or 'aggregate'}); review source/rights/code changes and run `browser-products record` explicitly")
+        return current
+    selected = _selected(manifest, product_ids)
+    wanted = {product["id"] for product in selected}
+    selected_recipes = [recipe for recipe in _recipes() if recipe["id"] in wanted]
+    current = _identity_batch(root, selected_recipes, capture_files=capture_files)
+    stale = sorted(product["id"] for product in selected if product["inputs"] != _commitment(current[product["id"]]))
+    if stale:
+        raise ProductError(f"browser product inputs changed ({', '.join(stale)}); review source/rights/code changes and run `browser-products record` explicitly")
     return current
 
 
@@ -923,7 +936,7 @@ def check(root: Path, *, cache_root=None, product_ids=None) -> dict:
     root = _safe_directory(root)
     before = _read(root, MANIFEST_RELATIVE)
     manifest = _validate_manifest(_decode(before))
-    _current(root, manifest)
+    _current(root, manifest, product_ids=product_ids)
     parent = cache_directory(root, cache_root)
     _cache_keys(parent)
     targets = list(_selected(manifest, product_ids))
@@ -943,7 +956,7 @@ def check(root: Path, *, cache_root=None, product_ids=None) -> dict:
         for item in targets:
             target = _cache_entry_data(parent, item["key"], _keys_checked=True)
             _compare(_inventory(target), item["files"])
-    _current(root, manifest)
+    _current(root, manifest, product_ids=product_ids)
     if before != _read(root, MANIFEST_RELATIVE):
         raise ProductError("browser product descriptor changed during check")
     return manifest
@@ -988,13 +1001,13 @@ def verified_products(root: Path, *, cache_root=None, product_ids=None) -> Itera
         return
     before = _read(root, MANIFEST_RELATIVE)
     manifest = _validate_manifest(_decode(before))
+    selected = _selected(manifest, product_ids)
     # Only generator and policy paths survive into the held context. Release
     # the overlapping family lists before copying or invoking the consumer.
-    paths = _current(root, manifest)[None]["source_paths"]
+    paths = _current(root, manifest, product_ids=product_ids)[None]["source_paths"]
     generators = {name for name in paths if _component(name) in {"generator", "lock"}}
     policies = {name for name in paths if name == "release/public-alpha.json" or name.startswith("release/rights/")}
     del paths
-    selected = _selected(manifest, product_ids)
     expected = {name: value for product in selected for name, value in product["files"].items()}
     with tempfile.TemporaryDirectory(prefix="verified-", dir=_scratch(root)) as temporary:
         snapshot = Path(temporary) / "data"
@@ -1034,9 +1047,85 @@ def verified_products(root: Path, *, cache_root=None, product_ids=None) -> Itera
         try:
             yield result
             _compare(_inventory(snapshot), expected)
-            _current(root, manifest)
+            _current(root, manifest, product_ids=product_ids)
             if before != _read(root, MANIFEST_RELATIVE):
                 raise ProductError("browser product descriptor changed during operation")
+        finally:
+            _HELD.reset(token)
+
+
+SELECTED_CONTEXT_SCHEMA = "triptych-selected-browser-context/v1"
+SELECTED_CONTEXT_FILE = "verified-context.json"
+
+
+@contextmanager
+def inherited_selected_products(root: Path, *, cache_root=None, product_ids=None) -> Iterator[VerifiedProducts | None]:
+    """Reuse a parent `_run_selected` verified snapshot without recopying or rescanning.
+
+    Returns None when not running inside `_run_selected` (or for another root).
+    Fails closed when a handoff nonce is present but invalid, forged, or stale.
+    """
+    output_env = os.environ.get("TRIPTYCH_SELECTED_BROWSER_OUTPUT")
+    nonce_env = os.environ.get("TRIPTYCH_SELECTED_BROWSER_NONCE")
+    if not output_env or not nonce_env:
+        yield None
+        return
+    root = _safe_directory(root)
+    scratch = _scratch(root)
+    data_root = _absolute(Path(output_env))
+    if data_root.name != "data" or data_root.parent.parent != scratch:
+        raise ProductError("inherited selected browser snapshot escapes private scratch")
+    data_root = _safe_directory(data_root)
+    receipt_parent = _safe_directory(data_root.parent)
+    receipt_path = receipt_parent / SELECTED_CONTEXT_FILE
+    try:
+        with safe_files._open_directory(Path("/"), receipt_parent.as_posix().lstrip("/")) as dir_fd:
+            fd = os.open(SELECTED_CONTEXT_FILE, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=dir_fd)
+            with os.fdopen(fd, "rb") as stream:
+                st = os.fstat(fd)
+                if not stat.S_ISREG(st.st_mode) or st.st_nlink != 1:
+                    raise ProductError("selected browser context receipt must be a regular single-link file")
+                raw_receipt = stream.read()
+    except (OSError, safe_files.SafeFileError) as error:
+        raise ProductError(f"missing or unsafe selected browser context receipt: {receipt_path}") from error
+    receipt = _decode(raw_receipt)
+    _keys(receipt, {"schema", "nonce", "root", "cache_root", "products_identity", "manifest_sha256",
+                    "product_ids", "source_paths", "projected_source_paths", "delivery_by_path"},
+          "selected browser context")
+    if (receipt["schema"] != SELECTED_CONTEXT_SCHEMA
+            or not isinstance(receipt["nonce"], str)
+            or not hmac.compare_digest(receipt["nonce"], nonce_env)):
+        raise ProductError("invalid selected browser context nonce")
+    if receipt["root"] != str(root) or receipt["cache_root"] != str(cache_directory(root, cache_root)):
+        raise ProductError("selected browser context does not match this repository or cache")
+    with _cache_lock(root, cache_root, exclusive=False):
+        before = _read(root, MANIFEST_RELATIVE)
+        manifest = _validate_manifest(_decode(before))
+        if _sha(before) != receipt["manifest_sha256"] or products_identity(manifest) != receipt["products_identity"]:
+            raise ProductError("browser product descriptor changed after parent selected snapshot")
+        selected = _selected(manifest, product_ids)
+        wanted_ids = {product["id"] for product in selected}
+        held_ids = set(receipt["product_ids"])
+        if not wanted_ids <= held_ids:
+            raise ProductError(f"selected browser context lacks requested families: {sorted(wanted_ids - held_ids)}")
+        expected = {name: value for product in selected for name, value in product["files"].items()}
+        deliveries = _deliveries(manifest, selected)
+        if any(receipt["delivery_by_path"].get(name) != delivery for name, delivery in deliveries.items()):
+            raise ProductError("selected browser context delivery map disagrees with descriptor")
+        result = VerifiedProducts(
+            data_root,
+            {name: data_root / name for name in expected},
+            set(receipt["source_paths"]),
+            receipt["products_identity"],
+            set(receipt["projected_source_paths"]),
+            deliveries,
+        )
+        key = _held_key(root, cache_root, product_ids)
+        token = _HELD.set({**_HELD.get(), key: result})
+        try:
+            yield result
+            if before != _read(root, MANIFEST_RELATIVE):
+                raise ProductError("browser product descriptor changed during selected operation")
         finally:
             _HELD.reset(token)
 
@@ -1337,21 +1426,30 @@ def _build(root: Path, cache_root) -> dict:
             raise ProductError("browser product descriptor changed during build")
         _remember_candidate(root, parent, aggregate)
         return checked
-    _prepare_families(root, cache_root, before, manifest, manifest["products"], stats)
+    if os.path.lexists(parent):
+        _cache_keys(parent)
+    _prepare_families(root, cache_root, before, manifest, manifest["products"], stats, recheck_reuse=False)
     _assemble(root, manifest, cache_root)
-    checked = check(root, cache_root=cache_root)
-    if checked != manifest or before != _read(root, MANIFEST_RELATIVE):
+    # Every existing, reused and generated family plus the aggregate has been
+    # inventory-verified under the exclusive lock; recheck cache membership,
+    # canonical inputs and descriptor once without re-hashing every JSON output.
+    _cache_keys(parent)
+    _current(root, manifest)
+    if before != _read(root, MANIFEST_RELATIVE):
         raise ProductError("browser product descriptor changed during build")
-    return checked
+    _remember_candidate(root, parent, aggregate)
+    return manifest
 
 
-def _prepare_families(root, cache_root, before, manifest, selected, stats):
+def _prepare_families(root, cache_root, before, manifest, selected, stats, *, recheck_reuse=True):
     """Install missing families. The caller verifies the complete result."""
     parent = cache_directory(root, cache_root)
+    product_ids = None if len(selected) == len(manifest["products"]) else [p["id"] for p in selected]
     history_inputs = {}
     needs_history = any(p["id"] == "act-history" and not os.path.lexists(parent / p["key"])
                         for p in selected)
-    _current(root, manifest, capture_files={"act-history": history_inputs} if needs_history else None)
+    _current(root, manifest, product_ids=product_ids,
+             capture_files={"act-history": history_inputs} if needs_history else None)
     missing = []
     for product in selected:
         entry = parent / product["key"]
@@ -1389,13 +1487,13 @@ def _prepare_families(root, cache_root, before, manifest, selected, stats):
             stats["generated_families"] = ids
             expected = {name: value for product in missing for name, value in product["files"].items()}
             _compare(_inventory(out), expected)
-            _current(root, manifest)
+            _current(root, manifest, product_ids=product_ids)
             if before != _read(root, MANIFEST_RELATIVE):
                 raise ProductError("browser product descriptor changed during cold build")
             for product in missing:
                 _install(root, product, cache_root, [(out, product["files"])])
-    if stats["reused_families"] and not missing:
-        _current(root, manifest)
+    if recheck_reuse and stats["reused_families"] and not missing:
+        _current(root, manifest, product_ids=product_ids)
     if before != _read(root, MANIFEST_RELATIVE):
         raise ProductError("browser product descriptor changed during build")
 
@@ -1411,13 +1509,36 @@ def _run_selected(root: Path, cache_root, product_ids, command) -> int:
         selected = _selected(manifest, product_ids)
         parent = cache_directory(root, cache_root)
         if any(not os.path.lexists(parent / product["key"]) for product in selected):
+            if os.path.lexists(parent):
+                _cache_keys(parent)
             _prepare_families(root, cache_root, before, manifest, selected, stats)
-    # The child may independently acquire a verified context. Hold a shared
-    # lock and recheck the descriptor across the lock transition.
+    # The child may independently acquire a verified context or reuse this
+    # authenticated private snapshot under the shared cache lock.
     with verified_products(root, cache_root=cache_root, product_ids=product_ids) as products:
         if products.products_identity != products_identity(manifest) or before != _read(root, MANIFEST_RELATIVE):
             raise ProductError("browser product descriptor changed before selected checks")
+        nonce = secrets.token_hex(32)
+        receipt = {
+            "schema": SELECTED_CONTEXT_SCHEMA,
+            "nonce": nonce,
+            "root": str(root),
+            "cache_root": str(parent),
+            "products_identity": products.products_identity,
+            "manifest_sha256": _sha(before),
+            "product_ids": sorted(set(product_ids)),
+            "source_paths": sorted(products.source_paths),
+            "projected_source_paths": sorted(products.projected_source_paths),
+            "delivery_by_path": products.delivery_by_path,
+        }
+        receipt_fd = os.open(
+            products.data_root.parent / SELECTED_CONTEXT_FILE,
+            os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW,
+            0o600,
+        )
+        with os.fdopen(receipt_fd, "wb") as stream:
+            stream.write(_json(receipt))
         environment = {**os.environ, "TRIPTYCH_SELECTED_BROWSER_OUTPUT": str(products.data_root),
+                       "TRIPTYCH_SELECTED_BROWSER_NONCE": nonce,
                        "TRIPTYCH_BROWSER_DATA_ROOT": str(parent)}
         # Recursive Make needs its inherited jobserver descriptors.
         result = subprocess.run(command, env=environment, close_fds=False, check=False)

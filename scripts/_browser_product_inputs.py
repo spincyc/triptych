@@ -628,7 +628,7 @@ def audit(root: Path, product_ids=None, *, log=None) -> dict:
                 if product_ids is None or recipe["id"] in set(product_ids)]
     if product_ids is not None and {recipe["id"] for recipe in selected} != set(product_ids):
         raise ClosureError(f"unknown browser product families: {sorted(set(product_ids) - {r['id'] for r in selected})}")
-    identities = products._identity_batch(root)
+    identities = products._identity_batch(root, selected)
     scratch = root / ".scratch/browser-product-audit"
     scratch.mkdir(parents=True, exist_ok=True)
     report = {}

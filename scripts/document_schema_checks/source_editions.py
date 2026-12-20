@@ -34,8 +34,15 @@ def _held_browser_products(root):
     _need(module.is_file() and not module.is_symlink(), "browser products require scripts/_browser_products.py")
     _need(descriptor.is_file() and not descriptor.is_symlink(),
           f"browser products require {BROWSER_DESCRIPTOR}; prepare the verified cache first")
-    from _browser_products import ProductError, verified_products
+    from _browser_products import ProductError, inherited_selected_products, verified_products
     try:
+        # When invoked inside `browser-products build --family ... --run`, reuse
+        # the parent's authenticated private snapshot instead of recopying and
+        # rescanning the cache. Standalone checks open their own verified snapshot.
+        with inherited_selected_products(root, product_ids=("encyclicals", "sources")) as inherited:
+            if inherited is not None:
+                yield inherited
+                return
         # The source registry reads papal admissions and every source discovery
         # shard/edition pack. Publication still verifies the complete store.
         with verified_products(root, product_ids=("encyclicals", "sources")) as products:

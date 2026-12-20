@@ -212,18 +212,35 @@ if name == "third":
         self.assertEqual(result, {"a": ["1", None], "b": ["1", None], "c": ["1", None], "web-editions": ["1", 3]})
 
     def test_heavy_producers_do_not_overlap_or_pull_in_unrequested_work(self):
-        names = ["propers", "sources"]
-        result = self._graph(names, """
-if name == "propers":
-    time.sleep(0.2)
+        names = ["act-history", "propers", "sources"]
+        with patch.dict(recipes.ADAPTERS, {}, clear=True):
+            result = self._graph(names, """
+if name == "act-history":
+    time.sleep(0.15)
+    assert not Path("propers").exists()
     assert not Path("sources").exists()
-    Path("finished").touch()
+    Path("act-history.finished").touch()
+elif name == "propers":
+    assert Path("act-history.finished").is_file()
+    time.sleep(0.15)
+    assert not Path("sources").exists()
+    Path("propers.finished").touch()
 else:
-    assert Path("finished").is_file()
-""", product_ids=["sources", "propers", "sources"], record_jobs=3)
-        self.assertEqual(list(result), names)
-        result = self._graph(names, 'assert not Path("propers").exists()', product_ids=["sources"])
-        self.assertEqual(list(result), ["sources"])
+    assert Path("propers.finished").is_file()
+""", product_ids=["sources", "propers", "act-history"], record_jobs=3)
+            self.assertEqual(list(result), names)
+            result = self._graph(names, """
+if name == "act-history":
+    time.sleep(0.15)
+    assert not Path("sources").exists()
+    Path("act-history.finished").touch()
+else:
+    assert Path("act-history.finished").is_file()
+    assert not Path("propers").exists()
+""", product_ids=["sources", "act-history"], record_jobs=3)
+            self.assertEqual(list(result), ["act-history", "sources"])
+            result = self._graph(names, 'assert not Path("propers").exists() and not Path("act-history").exists()', product_ids=["sources"])
+            self.assertEqual(list(result), ["sources"])
 
     def test_cold_reader_command_receives_the_explicit_budget(self):
         recipe = next(item for item in recipes.RECIPES if item["id"] == "web-editions")

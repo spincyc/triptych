@@ -181,15 +181,79 @@ else:
             with self.subTest(mutation=mutation):
                 before = (self.root / products.MANIFEST_RELATIVE).read_bytes()
                 def mutate(*args, env, **kwargs):
-                    path = {"source": self.root / "src/b/input.txt",
+                    path = {"source": self.root / "src/a/input.txt",
                             "snapshot": Path(env["TRIPTYCH_SELECTED_BROWSER_OUTPUT"]) / "structure/a/index.json",
                             "descriptor": self.root / products.MANIFEST_RELATIVE}[mutation]
                     path.write_bytes(path.read_bytes() + b" ")
                     return subprocess.CompletedProcess(args, 0)
                 with patch.object(products.subprocess, "run", side_effect=mutate), self.assertRaises(products.ProductError):
                     products._run_selected(self.root, self.cache, ["a"], ["check"])
-                (self.root / "src/b/input.txt").write_text("one\n")
+                (self.root / "src/a/input.txt").write_text("one\n")
                 (self.root / products.MANIFEST_RELATIVE).write_bytes(before)
+
+    def test_selected_check_and_context_only_hash_selected_family_inputs(self):
+        real = products.safe_files._file_hash_at
+        hashed = []
+        def observe(directory, leaf, name):
+            hashed.append(name)
+            return real(directory, leaf, name)
+        with patch.object(products.safe_files, "_file_hash_at", side_effect=observe):
+            products.check(self.root, cache_root=self.cache, product_ids=["a"])
+            with products.verified_products(self.root, cache_root=self.cache, product_ids=["a"]) as held:
+                self.assertEqual(set(held.files), {"structure/a/index.json"})
+        self.assertIn("src/a/input.txt", hashed)
+        self.assertNotIn("src/b/input.txt", hashed)
+        # An edit to an unrelated family does not block a narrow consumer of `a`,
+        # while a full check or consumer still rejects it.
+        (self.root / "src/b/input.txt").write_text("changed b\n")
+        with products.verified_products(self.root, cache_root=self.cache, product_ids=["a"]) as held:
+            self.assertEqual(set(held.files), {"structure/a/index.json"})
+        with self.assertRaisesRegex(products.ProductError, r"inputs changed \(b\)"):
+            products.check(self.root, cache_root=self.cache)
+
+    def test_build_miss_does_not_repeat_full_check_after_assemble(self):
+        shutil.rmtree(self.cache / self.family("a")["key"])
+        shutil.rmtree(self.cache / products.products_identity(self.manifest))
+        with patch.object(products, "check", side_effect=AssertionError("redundant trailing check")):
+            built = products.build(self.root, cache_root=self.cache)
+        self.assertEqual(built, self.manifest)
+        self.assertEqual(self.generated, [("a",)])
+        products.check(self.root, cache_root=self.cache)
+
+    def test_inherited_selected_products_reuses_parent_snapshot_and_refuses_forged_env(self):
+        child = """
+import json, os, sys
+from pathlib import Path
+from unittest.mock import patch
+sys.path.insert(0, sys.argv[1])
+import _browser_products as p
+root = Path(sys.argv[2])
+recipes = json.loads(sys.argv[3])
+with patch.object(p, "_recipes", return_value=recipes), \
+     patch.object(p, "verified_products", side_effect=AssertionError("unexpected nested snapshot")):
+    with p.inherited_selected_products(root, product_ids=["a"]) as held:
+        assert held is not None
+        assert held.data_root == Path(os.environ["TRIPTYCH_SELECTED_BROWSER_OUTPUT"])
+        assert set(held.files) == {"structure/a/index.json"}
+        assert held.files["structure/a/index.json"].is_file()
+    try:
+        with p.inherited_selected_products(root, product_ids=["b"]):
+            pass
+    except p.ProductError as exc:
+        assert "lacks requested families" in str(exc), str(exc)
+    else:
+        raise AssertionError("unheld family was accepted")
+"""
+        command = [sys.executable, "-B", "-c", child, str(Path(products.__file__).parent), str(self.root), json.dumps(self.recipes)]
+        self.assertEqual(products._run_selected(self.root, self.cache, ["a"], command), 0)
+        with patch.dict(os.environ, {"TRIPTYCH_SELECTED_BROWSER_OUTPUT": str(self.root / ".scratch/other/data"),
+                                     "TRIPTYCH_SELECTED_BROWSER_NONCE": "0" * 64}):
+            with self.assertRaisesRegex(products.ProductError, "escapes private scratch"):
+                with products.inherited_selected_products(self.root, cache_root=self.cache, product_ids=["a"]):
+                    pass
+        with patch.dict(os.environ, {"TRIPTYCH_SELECTED_BROWSER_OUTPUT": "", "TRIPTYCH_SELECTED_BROWSER_NONCE": ""}):
+            with products.inherited_selected_products(self.root, cache_root=self.cache, product_ids=["a"]) as held:
+                self.assertIsNone(held)
 
     def test_selected_build_refuses_unknown_families_and_corrupt_current_entries(self):
         self.payload().write_text("changed")

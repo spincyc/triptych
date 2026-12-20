@@ -29,10 +29,14 @@ def _same_inode(left, right) -> bool:
     return (left.st_dev, left.st_ino) == (right.st_dev, right.st_ino)
 
 
-def _require_entry(parent: int, name: str, descriptor: int) -> None:
+def _require_entry_stat(parent: int, name: str, opened) -> None:
     entry = os.stat(name, dir_fd=parent, follow_symlinks=False)
-    if not _same_inode(entry, os.fstat(descriptor)):
+    if not _same_inode(entry, opened):
         raise SafeFileError(f"input path changed during operation: {name}")
+
+
+def _require_entry(parent: int, name: str, descriptor: int) -> None:
+    _require_entry_stat(parent, name, os.fstat(descriptor))
 
 
 @contextmanager
@@ -94,7 +98,7 @@ def _read_file_at(parent: int, name: str, relative: str) -> bytes:
         while block := os.read(descriptor, 1024 * 1024):
             blocks.append(block)
         after = os.fstat(descriptor)
-        _require_entry(parent, name, descriptor)
+        _require_entry_stat(parent, name, after)
         if _file_stamp(opened) != _file_stamp(after):
             raise SafeFileError(f"input changed while reading: {relative}")
         return b"".join(blocks)
@@ -154,7 +158,7 @@ def _file_hash_at(parent: int, name: str, relative: str) -> tuple[str, int]:
         while block := os.read(descriptor, 1024 * 1024):
             digest.update(block)
         after = os.fstat(descriptor)
-        _require_entry(parent, name, descriptor)
+        _require_entry_stat(parent, name, after)
         if _file_stamp(before) != _file_stamp(after):
             raise SafeFileError(f"input changed while hashing: {relative}")
         return digest.hexdigest(), after.st_size

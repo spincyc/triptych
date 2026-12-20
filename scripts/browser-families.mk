@@ -6,10 +6,15 @@ families := $(basename $(wildcard *.argv))
 stages := $(addsuffix .done,$(families))
 .DELETE_ON_ERROR:
 
-# The two projections that load the full source library must not retain it
-# simultaneously. The order-only edge never pulls in an unrequested family.
+# The three projections that load the full source library must not retain it
+# simultaneously. Order-only edges never pull in an unrequested family.
+ifneq ($(filter act-history.done,$(stages)),)
+propers.done: | act-history.done
+endif
 ifneq ($(filter propers.done,$(stages)),)
 sources.done: | propers.done
+else ifneq ($(filter act-history.done,$(stages)),)
+sources.done: | act-history.done
 endif
 
 # Keep paths, Python source and producer arguments out of Make and the shell.
