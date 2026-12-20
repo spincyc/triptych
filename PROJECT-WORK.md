@@ -305,6 +305,32 @@ from the revised chronology. The Sunday checks covered the appointment
 references in the new calendars as well as the displayed dates. The
 original production results remain in their archives.
 
+### The angels in Psalm 96 and Hebrews 1
+
+Bellarmine connects Psalm 96:7 with Hebrews 1:6 and the worship
+of the angels at Christ’s return. The [book index](docs/septuagint-index.md)
+now counts 93,902 distinct passages. Among 462 searches, all 239
+targeted lookups returned the expected passages. Of the 228 earlier
+searches, 84 gained matches. None lost a work or passage.
+
+The fourteen Christmas studies in progress accounted for 1,455
+bindings and 1,848 decisions. All 576 distinct local witnesses
+matched their registered lengths and checksums. The full source
+library passed with 114,113 passages and 18,291 bindings. The
+861 browser files were current. All 175 focused chronology tests
+passed. The joint source check covered 289 GPT publications and
+left all 1,789 inputs under review unchanged.
+
+The [production records](workflows/reviews/gpt-sunday-propers-2027-01-17/)
+retain the original Sunday reviews. Commit `6143fbdc62` records
+independent inspections of eleven Sunday studies and three Christmas
+studies after the corrections. Compared with the preceding inspection
+copies, twelve studies changed in the date section and revision time.
+The English 1962 Vigil and Spanish 1962 Holy Family changed only in
+revision time in this last round. The English U.S. Holy Family review
+identifies the earlier comparison copy separately from the original
+conversion recorded in its archive.
+
 ### Reviewed Christmas manuscripts
 
 The three source documents in each row passed independent review
@@ -332,8 +358,8 @@ source references, reader corrections and a 600 MB Pages archive limit.
 The replay of all 67 local commits matched the independently calculated
 tree. The 443 files of the fourteen Christmas studies retained their
 checksums. All three studies that had completed publication checks kept
-their catalog entries. The Sunday readers still need a fresh comparison
-of their date tables and revision times.
+their catalog entries. The independent inspections at `6143fbdc62`
+covered the revised Sunday date tables and revision times.
 
 ### Sixth integration on `4cccf4e9d7`
 
