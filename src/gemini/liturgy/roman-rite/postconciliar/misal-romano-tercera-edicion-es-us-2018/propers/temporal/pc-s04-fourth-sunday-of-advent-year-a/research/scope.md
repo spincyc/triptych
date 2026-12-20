@@ -1,0 +1,59 @@
+# Alcance de la investigación y auditoría de fuentes — IV Domingo de Adviento, Año A (`PC-S04-A`)
+
+## 1. Modo de publicación, contexto y límites de propiedad
+
+- **Identidad del objetivo:** `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-a` (`PC-S04` / `PC-S04-A`, *Dominica IV Adventus* / IV Domingo de Adviento, Año A; fecha civil **domingo 21 de diciembre de 2025**; público destinatario de la homilía: asamblea parroquial adulta hispana en los Estados Unidos, tratamiento constante de *ustedes*).
+- **Modo de publicación:** Contrato posconciliar en tres documentos (`appointed_text_completeness = "rights-limited"`, etiqueta canónica `Research PDF`, con estudio conciso `-synthesis` y homilía `-homily`).
+- **Independencia de producción:** Producción nativa independiente en español `es-US` de Google Gemini, redactada directamente en español desde testigos primarios latinos, griegos y españoles verificados, sin tomar prosa de otros proveedores ni de la familia litúrgica de 1962.
+- **Resolución de calendario y precedencia (`2025-12-21`):**
+  - Año litúrgico 2026 (iniciado el I Domingo de Adviento, `2025-11-30`; año civil final `Y = 2026`). Ciclo dominical `2026 mod 3 = 1` → **Año A**; ciclo ferial independiente `Y = 2026` (par) → **Ciclo II** (rige únicamente las ferias del Tiempo Ordinario).
+  - Conforme a **NUALC nn. 5, 14, 59 (Parte I, puesto 2 frente a Parte II, puesto 9 y Parte III, puesto 12) y 60**, el IV Domingo de Adviento prevalece íntegramente sobre la feria privilegiada del 21 de diciembre (OLM n. 197) y sobre la memoria libre de San Pedro Canisio, presbítero y doctor de la Iglesia, omitidas ambas sin traslado ni conmemoración. No se aplica ni cita IGMR n. 355 (que rige únicamente memorias en ferias privilegiadas).
+  - Por caer el 21 de diciembre dentro del tramo del 17 al 24 de diciembre, corresponde el **Prefacio II de Adviento** (`postconciliar:preface:advent-2`), acoplado con las Plegarias Eucarísticas I, II o III (excluida la IV por IGMR n. 365d).
+- **Frontera con el propietario compartido:** La evidencia de ediciones del Misal, localizadores, sumas de comprobación, auditoría de variaciones, régimen de derechos del Misal, cuerpo latino verificado de *Gratiam tuam* y antecedentes sacramentarios pertenecen exclusivamente a `shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md` y no se duplican en esta hoja.
+- **Restricción de derechos de autor:** No se reproduce, reconstruye ni parafrasea de cerca ningún texto español del *Misal Romano, tercera edición* (© 2014 USCCB–CEM; propios de EE. UU. © 2017 USCCB) ni del *Leccionario* mexicano (© 1987 CEM CEPL, 5.ª ed. sept. 2004; página oficial de la USCCB <https://bible.usccb.org/es/bible/lecturas/122125.cfm> no almacenada localmente). Se conserva la advertencia de la USCCB sobre el salterio mexicano. El texto bíblico de estudio en español proviene de la **Sagrada Biblia** de Félix Torres Amat (Barcelona, Montaner y Simón, 1883–1884; transcripción CC0 Emendatio), comprobado contra `scan-collation-f5fb50f1` y `scan-corrections-26102476`.
+
+---
+
+## 2. Controles bíblicos, versificación y aclaraciones editoriales de Torres Amat
+
+Todos los pasajes señalados y sus contextos inmediatos (`Is 45, 7-9`; `Is 7, 1-17`; `Sal 23 (24), 1-10`; `Rm 1, 1-7`; `Mt 1, 18-25`) se verificaron en Torres Amat (1883–1884), Vulgata Clementina (`ebible-latvuc`), concordancia sálmica (`psalm-numbering-ee3c7757`) y texto griego bizantino de Mateo con variantes NA (`ccat-csv-mat-1f31b338`):
+
+| Elemento y cita | Versificación y cortes litúrgicos | Observaciones textuales y aclaraciones editoriales de Torres Amat |
+| :--- | :--- | :--- |
+| **Antífona de entrada** (`Is 45, 8`) | Correspondencia 1:1 Vulgata / Torres Amat. | Vulgata y Torres Amat siguen el hebreo (*Rorate, caeli... creavi eum* / «Yo el Señor le crié»); la Septuaginta diverge, distinción expuesta por san Jerónimo (*In Is.* XIII). |
+| **Primera lectura** (`Is 7, 10-14`) | Correspondencia 1:1; cinco versículos continuos dentro de la crisis siro-efraimita (`7, 1-17`). | Aclaraciones explicativas añadidas por Torres Amat (originalmente en cursiva en 1884): «á tu gusto» y «ó prodigio» (`7, 11`), «ó Dios con nosotros» (`7, 14`). |
+| **Salmo responsorial** (`Sal 23 (24), 1-2. 3-4ab. 5-6`, R/. cf. `7c` y `10b`) | `psalm-numbering-ee3c7757` confirma Sal 23 Vg. = Sal 24 Heb. con desplazamiento 0 en vv. `1–10`. El Leccionario corta el v. 4 en `4ab`, omitiendo `4c` («ni hecho juramentos engañosos á su prójimo»). | El v. 1 de Torres Amat incluye la inscripción antigua («Para el primer dia de la semana: Salmo de David», *Prima sabbati*). Los vv. `7–10` (de donde toma su referencia el estribillo `cf. 7c y 10b`) completan la entrada del Rey de la gloria. |
+| **Segunda lectura** (`Rm 1, 1-7`) | Correspondencia 1:1; saludo continuo de siete versículos. | En `1, 4`, *praedestinatus* (Vulgata) corresponde al griego `ὁρισθέντος` («declarado / constituido»). Torres Amat traslada «Jesu-Christo nuestro Señor» del cierre del v. 4 al v. 3, e intercala las aclaraciones «divina» y «predicar» (`1, 1`), «para ser» y «soberano» (`1, 4`), «la virtud de» (`1, 5`), «contados» y «á ella por» (`1, 6`). |
+| **Aclamación (`Mt 1, 23`) y Evangelio (`Mt 1, 18-24`)** | Correspondencia 1:1; siete versículos continuos. OLM n. 10 termina en v. 24 (dejando `Mt 1, 25` fuera del corte dominical). | Mateo lee «pondrán» (`καλέσουσιν` / `vocabunt`, `1, 23`) frente al singular de Isaías (`vocabitur` / `vocabis`). Variantes griegas en `MAT.csv`: `γέννησις`/`γένεσις` (`1, 18`), `παραδειγματίσαι`/`δειγματίσαι` (`1, 19`), `Διεγερθείς`/`Ἐγερθείς` (`1, 24`). Aclaraciones de Torres Amat: «en tu casa» (`1, 20`), «ó librarle» (`1, 21`), y «ó tocado» (`1, 25`, contexto). |
+| **Antífona de la Comunión** (`Is 7, 14`) | Correspondencia 1:1. | Reitera el oráculo de la primera lectura y de `Mt 1, 23`, anudando la Liturgia de la Palabra con la Comunión eucarística. |
+
+---
+
+## 3. Matriz de recepción patrística, doctoral y litúrgica (búsqueda acotada y resultados negativos)
+
+- **Búsqueda de comentaristas del formulario completo:** `tools/commentary-work-index formulary --calendar postconciliar --mass advent-4` comparó 40 lugares y arrojó **0 coincidencias completas** (0 listadas, 0 estructurales). Por ello, Guillermo Durando (*Rationale* VI, Lyon 1612, p. 168, latín de dominio público) se cita únicamente sobre la antífona de entrada compartida (*Rorate, caeli*), ya que en p. 169 solo consigna el íncipit de *Ecce Virgo concipiet* sin comentario, y no se trasponen lecturas medievales distintas.
+- **Resultados negativos documentados en la búsqueda local:**
+  - *Expositio in Psalmos* de san Juan Crisóstomo (PG 55): históricamente no se conservan exposiciones sobre los Salmos 13–40, por lo que no existe comentario crisostomiano directo a `Sal 23 (24)`.
+  - *Commentarius in Matthaeum* de san Cirilo de Alejandría (PG 72): los fragmentos catenarios conservados localmente comienzan en `Mt 5, 31` y no cubren `Mt 1, 18-24`.
+  - *Tractatus super Psalmos* de san Hilario de Poitiers (CSEL 22): no incluye el Salmo 23 (salta de los salmos 13–14 al 51).
+  - *Sermones* de san León Magno y *Dialogus cum Tryphone* de san Justino Mártir: los artefactos latinos/griegos locales no contienen las homilías de Natividad ni el texto griego de Justino; por política editorial de no usar traducciones inglesas como intermediario, no se citan en bloque ni se enlazan sustitutos en inglés.
+- **Testigos primarios latinos y griegos verificados localmente (todos traducidos directamente al español en `research/renderings.toml`):**
+  - `Is 45, 8`: San Jerónimo (*In Isaiam* XIII, PL 24, Sophia Scriptura CC BY-SA 4.0); San Bernardo (*Super «Missus est»* II, 7, PL 183, dominio público); Guillermo Durando (*Rationale* VI, Lyon 1612, dominio público — solo antífona compartida).
+  - `Is 7, 10-14`: San Jerónimo (*In Isaiam* III, PL 24, Wikisource rev. 229788 CC BY-SA 4.0); San Juan Crisóstomo (*Comm. in Isaiam* VII, 3–7, PG 56, Sophia Scriptura CC0 1.0); San Cirilo de Jerusalén (*Catechesis* XII, 2, 20, 30, 33, PG 33, Sophia Scriptura CC0 1.0); San Cirilo de Alejandría (*Comm. in Isaiam* I, 4–5, PG 70, Sophia Scriptura CC0 1.0); Cornelio a Lápide (*In Isaiam* 7, 10–14, latín CC0 1.0).
+  - `Sal 23 (24), 1-10`: San Agustín (*Enarratio in Psalmum XXIII*, §§1–10, PL 36, Wikisource Parte 3 CC BY-SA 4.0); Teodoreto de Ciro (*Interpretatio in Psalmos* XXIII, 1–7, PG 80, Sophia Scriptura CC0 1.0 — con salvaguarda de censura).
+  - `Rm 1, 1-7`: San Juan Crisóstomo (*Homiliae in Epistolam ad Romanos* I, 1–3, PG 60, Sophia Scriptura CC0 1.0); Ambrosiáster (*Comm. in Romanos* I, 1–7, PL 17, Sophia Scriptura CC BY-SA 4.0); Teodoreto de Ciro (*Interpretatio in Romanos* I, 1–7, PG 82, Sophia Scriptura CC0 1.0 — con salvaguarda de censura); Cornelio a Lápide (*In Romanos* 1, 1–7, latín CC0 1.0).
+  - `Mt 1, 18-24` y `Mt 1, 23`: San Juan Crisóstomo (*Homiliae in Matthaeum* IV, 2, 5–7 y V, 1–3, Field 1, Sophia Scriptura CC0 1.0); San Ambrosio (*Expositio Evangelii secundum Lucam* II, 1–7, CSEL 32/4, Sophia Scriptura CC BY-SA 4.0); San Jerónimo (*In Matthaeum* I, sobre 1, 16–25, PL 26, Sophia Scriptura CC BY-SA 4.0); San Hilario de Poitiers (*Comm. in Matthaeum* I, PL 9, Sophia Scriptura CC BY-SA 4.0); San Pedro Crisólogo (*Sermo CXLV* y *Sermo CXLVI*, PL 52, dominio público); San Agustín (*De consensu evangelistarum* II, 14, CSEL 43, Sophia Scriptura CC BY-SA 4.0; *Sermo 185*, 1 y *Sermo 191*, 1, PL 38, dominio público); San Bernardo (*Super «Missus est»* II, 11–16, PL 183, dominio público); Santo Tomás de Aquino (*Summa Theologiae* III, q. 29, aa. 1–2, ed. Leonina / Corpus Thomisticum, dominio público); Cornelio a Lápide (*In Matthaeum* 1, 18–24, latín CC0 1.0).
+
+---
+
+## 4. Autoridad y salvaguarda de censuras (`author-standing-v1.toml`)
+
+- **Autores portadores elegibles (todos Padres o Doctores sin censura):** San Jerónimo (`father`), San Juan Crisóstomo (`father`), San Cirilo de Jerusalén (`father`), San Cirilo de Alejandría (`father`), San Ambrosio de Milán (`father`), San Agustín de Hipona (`father`), San Hilario de Poitiers (`father`), San Pedro Crisólogo (`father`), San Bernardo de Claraval (`doctor`) y Santo Tomás de Aquino (`doctor`).
+- **Escritores eclesiásticos no portadores (apoyo contextual y exegético):** Ambrosiáster (`ecclesiastical-writer`), Cornelio a Lápide (`ecclesiastical-writer`), Guillermo Durando (`ecclesiastical-writer`, limitado a las antífonas compartidas) y Teodoreto de Ciro (`ecclesiastical-writer`, con salvaguarda conciliar).
+- **Salvaguarda sobre Teodoreto de Ciro:** El **II Concilio de Constantinopla (553, V Concilio Ecuménico, ratificado por el papa Vigilio)** condenó entre los Tres Capítulos los escritos de Teodoreto contra san Cirilo de Alejandría y el Concilio de Éfeso. En este estudio comparece únicamente como testigo no portador en *Interpretatio in Psalmos* XXIII e *Interpretatio in Romanos* I, pasajes exegéticos ortodoxos ajenos a la materia censurada.
+
+---
+
+## 5. Límites documentales abiertos
+
+Permanecen fuera de inspección directa y nunca se reconstruyen ni parafrasean: el ejemplar impreso del *Misal Romano* (EE. UU., 2018); el texto protegido del *Leccionario* mexicano (n. 10) y la página viva de la USCCB del 21 de diciembre de 2025 (<https://bible.usccb.org/es/bible/lecturas/122125.cfm>); el PDF restringido del *Ordo Lectionum Missae* 1981 (verificado mediante `propers.yaml` y los pasajes verificados de sus *Praenotanda*); los textos retenidos y límites de colación del formulario fijo del Misal que gobierna el propietario compartido (`shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md`); y la colación facsímil de los versículos de Torres Amat de este domingo (no incluidos en los 191 versículos de `scan-collation-f5fb50f1`, por lo que fueron contrastados directamente con la Vulgata Clementina).

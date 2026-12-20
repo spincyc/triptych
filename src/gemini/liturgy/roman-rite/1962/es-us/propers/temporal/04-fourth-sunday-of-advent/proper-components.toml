@@ -1,0 +1,512 @@
+schema = 2
+appointed_text_completeness = "complete"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/01-opening.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/02-appointed-text.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/03-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "lane-straightening-the-way"
+kind = "interpretive-lane"
+path = "sections/04-lane-straightening-the-way.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-faithful-stewardship"
+kind = "interpretive-lane"
+path = "sections/05-lane-faithful-stewardship.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-virginal-dew-emmanuel"
+kind = "interpretive-lane"
+path = "sections/06-lane-virginal-dew-emmanuel.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-vacant-sunday-sacrament"
+kind = "interpretive-lane"
+path = "sections/07-lane-vacant-sunday-sacrament.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "comparison"
+kind = "terminal-apparatus"
+path = "sections/08-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = [
+  "lane-straightening-the-way",
+  "lane-faithful-stewardship",
+  "lane-virginal-dew-emmanuel",
+  "lane-vacant-sunday-sacrament",
+]
+references = []
+
+[[components]]
+key = "study-chronology"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "epistle",
+  "gradual",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "study-scope"
+kind = "terminal-apparatus"
+path = "sections/09-scope.tex"
+modes = ["research"]
+element_keys = []
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "study-references"
+kind = "terminal-apparatus"
+path = "sections/10-references.tex"
+modes = ["research"]
+element_keys = []
+depends_on = [
+  "proper-treatment",
+  "lane-straightening-the-way",
+  "lane-faithful-stewardship",
+  "lane-virginal-dew-emmanuel",
+  "lane-vacant-sunday-sacrament",
+  "comparison",
+  "study-scope",
+]
+references = []
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/11-concise-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/12-concise-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory"]
+references = []
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "epistle",
+  "gradual",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/13-concise-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory", "concise-overview"]
+references = []
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/14-concise-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-themes"]
+references = []
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/15-concise-apparatus.tex"
+modes = ["synthesis"]
+element_keys = []
+depends_on = ["concise-commentary"]
+references = []
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/20-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/21-homily-note.tex"
+modes = ["homily"]
+element_keys = []
+depends_on = ["homily-spoken"]
+references = []
+
+[[lanes]]
+key = "straightening-the-way"
+authors = [
+  "Gregory the Great",
+  "Ambrose of Milan",
+  "Jerome",
+  "Cyril of Alexandria",
+  "Thomas Aquinas",
+]
+carrying_authors = [
+  "Gregory the Great",
+  "Ambrose of Milan",
+  "Jerome",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-straightening-the-way"]
+
+[[lanes]]
+key = "faithful-stewardship"
+authors = [
+  "John Chrysostom",
+  "Augustine of Hippo",
+  "Thomas Aquinas",
+  "Prosper of Aquitaine",
+]
+carrying_authors = [
+  "John Chrysostom",
+  "Augustine of Hippo",
+  "Thomas Aquinas",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-faithful-stewardship"]
+
+[[lanes]]
+key = "virginal-dew-emmanuel"
+authors = [
+  "Bernard of Clairvaux",
+  "Jerome",
+  "Thomas Aquinas",
+  "Cyril of Alexandria",
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "Cornelius a Lapide",
+]
+carrying_authors = [
+  "Bernard of Clairvaux",
+  "Jerome",
+  "Thomas Aquinas",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-virginal-dew-emmanuel"]
+
+[[lanes]]
+key = "vacant-sunday-sacrament"
+authors = [
+  "Alfredo Ildefonso Schuster",
+  "Gregory the Great",
+  "Augustine of Hippo",
+  "Prosper of Aquitaine",
+  "Bernold of Constance",
+  "John Beleth",
+  "Prosper Guéranger",
+  "William Durandus",
+]
+carrying_authors = [
+  "Alfredo Ildefonso Schuster",
+  "Gregory the Great",
+  "Augustine of Hippo",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-vacant-sunday-sacrament"]

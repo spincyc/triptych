@@ -1,0 +1,273 @@
+schema = 1
+record_type = "proper-study-renderings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s01-first-sunday-of-advent-year-c"
+language = "es-US"
+
+# --- Textos bíblicos de estudio (Félix Torres Amat, Barcelona, 1883-1884) ----
+
+[[renderings]]
+key = "ta-sal-24-1-3"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 24 (25), 1-3"
+notes = "Texto bíblico de estudio de dominio público (ortografía de 1884, numeración de la Vulgata); cotejado contra facsímil ('agrees'). No sustituye al Misal Romano ni al Leccionario."
+
+[[renderings]]
+key = "ta-jr-33-14-16"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-28-jeremias-65ceb9ac"
+locus = "Jr 33, 14-16"
+notes = "Primera lectura en texto de estudio de dominio público (ortografía de 1884); conserva literalmente la glosa editorial impresa 'el Mesías' en el v. 15, advertida aparte frente al hebreo y la Vulgata."
+
+[[renderings]]
+key = "ta-sal-24-estrofas"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 24 (25), 4bc-5ab. 8-9. 10. 14 (numeración hebrea: Sal 25, 4-5ab. 8-9. 10. 14)"
+notes = "Salmo responsorial en texto de estudio de dominio público (Vulgata/Torres Amat); no es el salterio del Leccionario mexicano ni reproduce un estribillo no verificado sin conexión."
+
+[[renderings]]
+key = "ta-1ts-3-12-4-2"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-59-1-tesalonicenses-a4cec035"
+locus = "1 Ts 3, 12 — 4, 2"
+notes = "Segunda lectura en texto bíblico de estudio de dominio público (ortografía de 1884)."
+
+[[renderings]]
+key = "ta-sal-84-8"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 84 (85), 8"
+notes = "Versículo de la Aclamación antes del Evangelio en texto de estudio de dominio público (cotejado contra facsímil, 'agrees')."
+
+[[renderings]]
+key = "ta-lc-21-25-28-34-36"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+locus = "Lc 21, 25-28. 34-36 (omite vv. 29-33 según OLM n. 3)"
+notes = "Evangelio en texto de estudio de dominio público (ortografía de 1884); las glosas explicativas aplanadas de Torres Amat ('ó esferas celestes', 'fieles discípulos mios', 'ó entendimientos') se señalan expresamente."
+
+[[renderings]]
+key = "ta-sal-84-13"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 84 (85), 13"
+notes = "Antífona de la Comunión en texto de estudio de dominio público (cotejado contra facsímil, 'agrees')."
+
+# --- Traducción española publicada de dominio público ------------------------
+
+[[renderings]]
+key = "agustin-ciudad-20-16"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.de-civitate-dei.2026-12-12-diaz-de-beyral-spanish-wikisource.book-20-text-a30cf0a2"
+locus = "San Agustín de Hipona, La Ciudad de Dios, libro XX, cap. XVI"
+translator = "José Cayetano Díaz de Beyral"
+notes = "Traducción española histórica de dominio público (Wikisource española), citada literalmente con normalización menor de puntuación y mayúsculas del texto digitalizado ('Corruptibles' -> 'corruptibles', '; renovado' -> ', renovado')."
+
+# --- Traducciones propias desde originales latinos y griegos registrados -----
+
+[[renderings]]
+key = "tomas-jr-33-15"
+voice = "own-rendering"
+language = "es"
+locus = "Santo Tomás de Aquino, Expositio in Jeremiam, cap. 33, §4 (Parma t. 14, p. 655)"
+original_source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+original_language = "la"
+original_locus = "In Jeremiam cap. 33, §4 (Parma t. 14, 1863, p. 655)"
+
+[[renderings]]
+key = "lapide-jr-33-15-16"
+voice = "own-rendering"
+language = "es"
+locus = "Cornelio a Lápide, Commentarius in Ieremiam prophetam, 33, 15-16"
+original_source_id = "artifact.cornelius-a-lapide.commentarius-in-ieremiam-prophetam.lapide-org-latin.complete-reading-text-2c11238c"
+original_language = "la"
+original_locus = "In Ieremiam cap. 33, vv. 15-16 (lapide.org, CC0 1.0)"
+
+[[renderings]]
+key = "jeronimo-jr-23-5-6"
+voice = "own-rendering"
+language = "es"
+locus = "San Jerónimo, Commentarii in Ieremiam, lib. IV, cap. 45 sobre el paralelo Jr 23, 5-6 (CSEL 59)"
+original_source_id = "artifact.jerome.commentarii-in-ieremiam.2026-sophia-scriptura-csel59-latin.complete-normalized-b63ebcde"
+original_language = "la"
+original_locus = "Lib. IV, cap. 45 sobre Jr 23, 5-6 (CSEL 59)"
+
+[[renderings]]
+key = "agustin-sal-24-2"
+voice = "own-rendering"
+language = "es"
+locus = "San Agustín de Hipona, Enarratio in Psalmum XXIV, §2 (PL 36)"
+original_source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-raw-7dc03d0b"
+original_language = "la"
+original_locus = "Enarratio in Psalmum XXIV, §2 (Wikisource latina / Corpus Corporum, CC BY-SA 4.0)"
+
+[[renderings]]
+key = "agustin-sal-24-10"
+voice = "own-rendering"
+language = "es"
+locus = "San Agustín de Hipona, Enarratio in Psalmum XXIV, §10 (PL 36)"
+original_source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-raw-7dc03d0b"
+original_language = "la"
+original_locus = "Enarratio in Psalmum XXIV, §10 (Wikisource latina / Corpus Corporum, CC BY-SA 4.0)"
+
+[[renderings]]
+key = "tomas-sal-24-14"
+voice = "own-rendering"
+language = "es"
+locus = "Santo Tomás de Aquino, In Psalmos Davidis Expositio, Sal 24, §10 (Parma t. 14, p. 252)"
+original_source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+original_language = "la"
+original_locus = "In Psalmos Ps. 24, §10 (Parma t. 14, 1863, p. 252)"
+
+[[renderings]]
+key = "atanasio-sal-24-10"
+voice = "own-rendering"
+language = "es"
+locus = "San Atanasio de Alejandría, Expositiones in Psalmos, sobre Sal 24 (25), 10 (PG 27)"
+original_source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+original_language = "grc"
+original_locus = "Expositiones in Psalmos, Sal 24, v. 10 (PG 27)"
+
+[[renderings]]
+key = "crisostomo-1ts-3-12-13"
+voice = "own-rendering"
+language = "es"
+locus = "San Juan Crisóstomo, Homilía IV sobre 1 Tesalonicenses, sobre 1 Ts 3, 12-13 (PG 62)"
+original_source_id = "artifact.john-chrysostom.homilies-on-first-thessalonians.1860-migne-pg62.eleven-homilies-2c29c23e"
+original_language = "grc"
+original_locus = "Homilia IV in Epist. I ad Thessalonicenses, sobre 3, 12-13 (PG 62)"
+
+[[renderings]]
+key = "crisostomo-1ts-4-1"
+voice = "own-rendering"
+language = "es"
+locus = "San Juan Crisóstomo, Homilía V sobre 1 Tesalonicenses, sobre 1 Ts 4, 1 (PG 62)"
+original_source_id = "artifact.john-chrysostom.homilies-on-first-thessalonians.1860-migne-pg62.eleven-homilies-2c29c23e"
+original_language = "grc"
+original_locus = "Homilia V in Epist. I ad Thessalonicenses, sobre 4, 1 (PG 62)"
+
+[[renderings]]
+key = "ambrosiaster-1ts-3-13"
+voice = "own-rendering"
+language = "es"
+locus = "Ambrosiáster, Commentarius in Epistolam ad Thessalonicenses primam, sobre 1 Ts 3, 12-13 (PL 17)"
+original_source_id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-thessalonicenses-primam.2026-sophia-scriptura-pl17-latin.complete-normalized-db31b1f6"
+original_language = "la"
+original_locus = "In I ad Thess. 3, 12-13 (PL 17, Sophia Scriptura, CC BY-SA 4.0)"
+
+[[renderings]]
+key = "agustin-sal-84-1"
+voice = "own-rendering"
+language = "es"
+locus = "San Agustín de Hipona, Enarratio in Psalmum LXXXIV, §1 sobre Sal 84 (85), 8 (PL 37)"
+original_source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+original_language = "la"
+original_locus = "Enarratio in Psalmum LXXXIV, §1 (PL 37 / Wikisource)"
+
+[[renderings]]
+key = "casiodoro-sal-84-8"
+voice = "own-rendering"
+language = "es"
+locus = "Casiodoro, Expositio Psalmorum, sobre Sal 84 (85), 8"
+original_source_id = "artifact.cassiodorus.expositio-psalmorum.2026-11-30-latin-monumenta.cassiodorus-ps84-b6b528d3"
+original_language = "la"
+original_locus = "Expositio Psalmorum, Sal 84, v. 8"
+
+[[renderings]]
+key = "gregorio-hom-1-1"
+voice = "own-rendering"
+language = "es"
+locus = "San Gregorio Magno, Homiliae in Evangelia, hom. 1, §1 sobre Lc 21, 25 (PL 76)"
+original_source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.1.1-opening-checked-text-d5bae2e1"
+original_language = "la"
+original_locus = "Homilia I in Evangelia, §1 (texto cotejado de PL 76 Garnier 1878)"
+
+[[renderings]]
+key = "gregorio-hom-1-3"
+voice = "own-rendering"
+language = "es"
+locus = "San Gregorio Magno, Homiliae in Evangelia, hom. 1, §3 sobre Lc 21, 28 (PL 76)"
+original_source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+original_language = "la"
+original_locus = "Homilia I in Evangelia, §3 (línea 17, Wikisource latina, CC BY-SA 3.0)"
+
+[[renderings]]
+key = "ambrosio-lc-21-26-27"
+voice = "own-rendering"
+language = "es"
+locus = "San Ambrosio de Milán, Expositio Evangelii secundum Lucam, lib. X, sobre Lc 21, 26-27 (CSEL 32.4)"
+original_source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-normalized-de3e03d6"
+original_language = "la"
+original_locus = "Lib. X sobre Lc 21, 26-27 (CSEL 32.4, Sophia Scriptura, CC BY-SA 4.0)"
+
+[[renderings]]
+key = "cirilo-alej-lc-21-28"
+voice = "own-rendering"
+language = "es"
+locus = "San Cirilo de Alejandría, Comentario a Lucas, sobre Lc 21, 28 (PG 72)"
+original_source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+original_language = "grc"
+original_locus = "In Lucam sobre Lc 21, 28 (PG 72, Sophia Scriptura, CC0 1.0)"
+
+[[renderings]]
+key = "cirilo-alej-lc-21-34-36"
+voice = "own-rendering"
+language = "es"
+locus = "San Cirilo de Alejandría, Comentario a Lucas, sobre Lc 21, 34-36 (PG 72)"
+original_source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+original_language = "grc"
+original_locus = "In Lucam sobre Lc 21, 34-36 (PG 72, Sophia Scriptura, CC0 1.0)"
+
+[[renderings]]
+key = "beda-lc-21-33"
+voice = "own-rendering"
+language = "es"
+locus = "San Beda el Venerable, In Lucae Evangelium Expositio, lib. VI, sobre el versículo omitido Lc 21, 33 (PL 92)"
+original_source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.luke-21-checked-cd9a5956"
+original_language = "la"
+original_locus = "Lib. VI sobre Lc 21, 33 (PL 92 / Corpus Corporum)"
+
+[[renderings]]
+key = "leon-sermo-19-1"
+voice = "own-rendering"
+language = "es"
+locus = "San León Magno, Sermo 19, §1 sobre Lc 21, 34 (PL 54)"
+original_source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-19.1-cavete-ne-graventur-checked-text-3c40ef78"
+original_language = "la"
+original_locus = "Sermo XIX, §1 (texto cotejado de PL 54 Garnier 1881)"
+
+[[renderings]]
+key = "cirilo-jer-cat-15-1"
+voice = "own-rendering"
+language = "es"
+locus = "San Cirilo de Jerusalén, Catequesis 15, §1 (PG 33)"
+original_source_id = "artifact.cyril-of-jerusalem.catechetical-lectures.2026-sophia-scriptura-pg33-greek.complete-greek-json-165ed5d1"
+original_language = "grc"
+original_locus = "Catechesis XV, §1 (PG 33, Sophia Scriptura, CC0 1.0)"
+
+[[renderings]]
+key = "bernardo-adventu-5-1"
+voice = "own-rendering"
+language = "es"
+locus = "San Bernardo de Claraval, In Adventu Domini, sermo 5, §1 (PL 183)"
+original_source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-adventu-5.1-checked-text-3ba65d87"
+original_language = "la"
+original_locus = "Sermo V in Adventu Domini, §1 (texto cotejado de PL 183)"
+
+[[renderings]]
+key = "agustin-sal-84-15"
+voice = "own-rendering"
+language = "es"
+locus = "San Agustín de Hipona, Enarratio in Psalmum LXXXIV, §15 sobre Sal 84 (85), 13 (PL 37)"
+original_source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+original_language = "la"
+original_locus = "Enarratio in Psalmum LXXXIV, §15 (PL 37 / Wikisource)"

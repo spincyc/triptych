@@ -15,6 +15,7 @@ Unlisted registry identities remain closed and unadopted in this provider tree.
 | `PC-S01-B` | `pc-s01-first-sunday-of-advent-year-b` | [`pc-s01-first-sunday-of-advent`](../temporal/shared/formularies/pc-s01-first-sunday-of-advent/propers/verified.md) | 2 | Adopted (authorized 2026-11-25) | First Sunday of Advent, Year B; independent Gemini three-document production for Sunday, 29 November 2026. |
 | `PC-S02-B` | `pc-s02-second-sunday-of-advent-year-b` | [`pc-s02-second-sunday-of-advent`](../temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md) | 5 | Adopted (authorized 2026-11-30) | Second Sunday of Advent, Year B; independent Gemini three-document production for Sunday, 6 December 2026. |
 | `PC-S03-B` | `pc-s03-third-sunday-of-advent-year-b` | [`pc-s03-third-sunday-of-advent`](../temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md) | 8 | Adopted (authorized 2026-12-02) | Third Sunday of Advent, Year B; independent Gemini three-document production for Sunday, 13 December 2026. |
+| `PC-S04-B` | `pc-s04-fourth-sunday-of-advent-year-b` | [`pc-s04-fourth-sunday-of-advent`](../temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md) | 11 | Adopted (authorized 2026-12-14) | Fourth Sunday of Advent, Year B; independent Gemini three-document production for Sunday, 20 December 2026. |
 
 ## Adopted Fixed General Calendar Solemnities (`PC-G`)
 
