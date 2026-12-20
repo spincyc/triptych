@@ -19069,16 +19069,6 @@ fragments:
     as figuring Christ's enrolment of his elect. Body and boundaries were checked against the registered page image (PL 76
     col. 1103 D, PDF p. 552) on 2026-11-19.
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-bethlehem
-  english_versions:
-  - passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.christmas-bethlehem
-    coverage: excerpt
-    basis: Christmas, seventh lesson, p. 276. From the birth at Bethlehem through the House of Bread and the birth away from
-      home, Bute renders the same part of Homily VIII §1. The Breviary compresses the closing distinction between nature and
-      power and its quotation of John 1:11.
-  - passage_id: passage.gregory-the-great.homiliae-in-evangelia.1843-oxford-catena-luke.gregory-on-luke-2-7-strange-country
-    coverage: excerpt
-    basis: English through Thomas Aquinas’s Catena Aurea. This preserves the distinction between power and nature in Gregory’s
-      discussion of birth away from home. It is one sentence within the Latin selection.
   work_id: work.gregory-the-great.homiliae-in-evangelia
   work_alias:
     author: Gregory the Great
@@ -19093,9 +19083,22 @@ fragments:
     first_verse: 4
     last_chapter: 2
     last_verse: 7
-  basis: Homily VIII section 1 on Bethlehem (named at Luke 2:4) as house of bread and on the birth away from the parents'
-    house, on the road (Luke 2:6-7). Body and boundaries were checked against the registered page image (PL 76 col. 1104 A-B,
-    PDF p. 552) on 2026-11-19.
+  additional_extents:
+  - token: John
+    first_chapter: 1
+    first_verse: 11
+    last_chapter: 1
+    last_verse: 11
+  basis: 'Homily VIII §1. Gregory explains the name of Bethlehem (Luke 2:4) as the house of bread. The saying about
+    the living bread in John 6 supports his reading of the name (lines 1–3). He sets the birth away from home
+    (Luke 2:6–7) beside “In propria venit” (John 1:11). Gregory understands the words about coming to his own
+    as referring to Christ’s power, the birth in a strange land to the human nature he assumed in time (lines 4–8).
+    Body and boundaries were checked against the registered page image (PL 76 col. 1104 A–B, PDF p. 552)
+    on 2026-11-19. Bute’s seventh Christmas lesson
+    (passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.christmas-bethlehem) contrasts our mortality
+    with eternal generation. The Oxford Catena excerpt
+    (passage.gregory-the-great.homiliae-in-evangelia.1843-oxford-catena-luke.gregory-on-luke-2-7-strange-country)
+    retains the distinction between power and nature. Both excerpts omit John 1:11.'
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-manger
   work_id: work.gregory-the-great.homiliae-in-evangelia
   work_alias:
@@ -19111,8 +19114,22 @@ fragments:
     first_verse: 7
     last_chapter: 2
     last_verse: 7
-  basis: 'Homily VIII section 1 on the manger of Luke 2:7: hay turned to wheat, the faithful fed as holy animals. Body and
-    boundaries were checked against the registered page image (PL 76 col. 1104 B, PDF p. 552) on 2026-11-19.'
+  additional_extents:
+  - token: Is
+    first_chapter: 40
+    first_verse: 6
+    last_chapter: 40
+    last_verse: 6
+  - token: John
+    first_chapter: 12
+    first_verse: 24
+    last_chapter: 12
+    last_verse: 25
+  basis: 'Homily VIII §1. The grass of Isaiah 40:6 is our flesh. Gregory reads the grain that must die in John
+    12:24–25 as Christ himself. By becoming man he turns our hay into wheat (line 1). Hence the manger of Luke 2:7,
+    where he feeds the faithful as holy animals with the wheat of his flesh (line 2). The printed reference gives
+    John 12:24. The quotation ends with “ipsum solum manet” at the opening of Vulgate verse 25. Body and boundaries
+    were checked against the registered page image (PL 76 col. 1104 B, PDF p. 552) on 2026-11-19.'
 - passage_id: passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.7
   english_versions:
   - passage_id: passage.bede.in-lucae-evangelium-expositio.1843-oxford-catena-luke.bede-on-luke-2-7-swaddling
@@ -19414,9 +19431,10 @@ fragments:
     first_verse: 4
     last_chapter: 2
     last_verse: 7
-  basis: Christmas, seventh lesson, p. 276. From the birth at Bethlehem through the House of Bread and the birth away from
-    home, Bute renders the same part of Homily VIII §1. The Breviary compresses the closing distinction between nature and
-    power and its quotation of John 1:11.
+  basis: 'Christmas, seventh lesson, p. 276, lines 43–47. Bute renders Gregory on Bethlehem as the House of Bread
+    and the birth away from home (Homily VIII §1, Luke 2:4–7). John 6:51 supports the interpretation of the name.
+    The lesson contrasts our mortality with Christ’s eternal generation. It omits the explicit distinction between
+    power and nature and the quotation of John 1:11.'
 - passage_id: passage.bede.in-lucae-evangelium-expositio.1843-oxford-catena-luke.bede-on-luke-2-7-swaddling
   work_id: work.bede.in-lucae-evangelium-expositio
   work_alias:
@@ -19554,8 +19572,9 @@ fragments:
     first_verse: 7
     last_chapter: 2
     last_verse: 7
-  basis: English through Thomas Aquinas’s Catena Aurea. This preserves the distinction between power and nature in Gregory’s
-    discussion of birth away from home. It is one sentence within the Latin selection.
+  basis: 'The Oxford Catena Aurea, Luke, p. 68, gives one sentence on the birth in a strange country (Luke 2:7).
+    It preserves Gregory’s distinction between power and nature in Homily VIII §1 and stops before he explains
+    “In propria venit” (John 1:11).'
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.13.1-6-luke-12
   work_id: work.gregory-the-great.homiliae-in-evangelia
   work_alias:
@@ -61319,18 +61338,20 @@ fragments:
     first_verse: 4
     last_chapter: 2
     last_verse: 7
-  basis: Sabbatismus, OEBPS/ch014.xhtml, pair 3. The house of bread and the birth away from home explain Bethlehem and the
-    place of the Nativity. The passage ends with the distinction between power and nature.
-  english_versions:
-  - passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.christmas-bethlehem
-    coverage: excerpt
-    basis: Christmas, seventh lesson, p. 276. From the birth at Bethlehem through the House of Bread and the birth away from
-      home, Bute renders the same part of Homily VIII §1. The Breviary compresses the closing distinction between nature and
-      power and its quotation of John 1:11.
-  - passage_id: passage.gregory-the-great.homiliae-in-evangelia.1843-oxford-catena-luke.gregory-on-luke-2-7-strange-country
-    coverage: excerpt
-    basis: English through Thomas Aquinas’s Catena Aurea. This preserves the distinction between power and nature in Gregory’s
-      discussion of birth away from home. It is one sentence within the Latin selection.
+  additional_extents:
+  - token: John
+    first_chapter: 1
+    first_verse: 11
+    last_chapter: 1
+    last_verse: 11
+  basis: 'Sabbatismus, OEBPS/ch014.xhtml, pair 3, line 78. The saying about the living bread in John 6 supports
+    Gregory’s reading of Bethlehem as the house of bread (Luke 2:4). The Spanish preserves both sides of the
+    comparison. “A lo suyo vino” (John 1:11) describes Christ’s power. His birth away from home (Luke 2:6–7)
+    signifies his coming in our nature in time. Bute’s seventh Christmas lesson
+    (passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.christmas-bethlehem) conveys the contrast
+    between mortality and eternal generation. The Oxford Catena excerpt
+    (passage.gregory-the-great.homiliae-in-evangelia.1843-oxford-catena-luke.gregory-on-luke-2-7-strange-country)
+    preserves the distinction between power and nature. Neither excerpt includes John 1:11.'
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.8.1-manger
   work_id: work.gregory-the-great.homiliae-in-evangelia
   work_alias:
@@ -61345,8 +61366,21 @@ fragments:
     first_verse: 7
     last_chapter: 2
     last_verse: 7
-  basis: Sabbatismus, OEBPS/ch014.xhtml, pair 3. Gregory connects the manger with hay and wheat, ending on the food offered
-    to the faithful before he turns to the shepherds.
+  additional_extents:
+  - token: Is
+    first_chapter: 40
+    first_verse: 6
+    last_chapter: 40
+    last_verse: 6
+  - token: John
+    first_chapter: 12
+    first_verse: 24
+    last_chapter: 12
+    last_verse: 25
+  basis: 'Sabbatismus, OEBPS/ch014.xhtml, pair 3, line 78. The hay in Isaiah 40:6 signifies our flesh. Gregory
+    identifies Christ with the grain that must die (John 12:24–25). In becoming man he turns our hay into wheat
+    and feeds the faithful with his flesh in the manger (Luke 2:7). The Spanish cites John 12:24 and continues
+    through “él solo queda”, the opening of Vulgate verse 25. The passage ends before the shepherds.'
 - passage_id: passage.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.1.1-6
   work_id: work.gregory-the-great.homiliae-in-evangelia
   work_alias:

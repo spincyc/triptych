@@ -1756,8 +1756,16 @@ fragments:
     first_verse: 2
     last_chapter: 88
     last_verse: 2
+  additional_extents:
+  - token: Is
+    first_chapter: 55
+    first_verse: 3
+    last_chapter: 55
+    last_verse: 3
   basis: Complete numbered explanation 1 in O’Sullivan’s abridged translation. Compared its own biblical words with the Clementine
     Psalm, whose first verse is the title. The promise of singing the Lord’s mercies forever belongs to verse 2.
+    In Isaiah 55:3 Bellarmine takes the faithful mercies of David to mean favors promised by God that can never
+    fail. He takes “forever” to qualify the mercies in the Psalm. See Duffy, p. 270 and Vivès II, p. 92 §1.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-2
   work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
   work_alias: *id001
@@ -1784,9 +1792,51 @@ fragments:
     first_verse: 4
     last_chapter: 88
     last_verse: 5
+  additional_extents:
+  - token: Ps
+    first_chapter: 88
+    first_verse: 2
+    last_chapter: 88
+    last_verse: 2
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 2
+    last_chapter: 7
+    last_verse: 2
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 5
+    last_chapter: 7
+    last_verse: 5
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 11
+    last_chapter: 7
+    last_verse: 13
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 16
+    last_chapter: 7
+    last_verse: 16
+  - token: Is
+    first_chapter: 9
+    first_verse: 7
+    last_chapter: 9
+    last_verse: 7
+  - token: Luke
+    first_chapter: 1
+    first_verse: 32
+    last_chapter: 1
+    last_verse: 33
   basis: Complete numbered explanation 3 in O’Sullivan’s abridged translation. Compared its own biblical words with the Clementine
     Psalm, whose first verse is the title. The covenant and sworn promise to David and the perpetual seed and throne belong
     to verses 4–5.
+    Bellarmine identifies the mercy sung in Psalm 88:2 with the sworn promise concerning David’s line. He reads
+    David’s concern for the Ark in 2 Kings 7:2 and the Lord’s question about building a house in 7:5 as David’s
+    desire to build a temple. The house the Lord promises David in 7:11–13 is a dynasty with an enduring throne. In
+    7:16 the house and kingdom stand forever. Bellarmine reads the rule on David’s throne in Isaiah 9:7 and
+    Gabriel’s promise of a reign without end in Luke 1:32–33 as prophecies of the same eternal spiritual kingdom of
+    Christ, since the earthly dynasty ended. Compare Duffy, pp. 270–271 and Vivès II, pp. 93–94 §§4–5.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-26
   work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
   work_alias: *id001
@@ -1799,8 +1849,22 @@ fragments:
     first_verse: 27
     last_chapter: 88
     last_verse: 27
+  additional_extents:
+  - token: Luke
+    first_chapter: 2
+    first_verse: 49
+    last_chapter: 2
+    last_verse: 49
+  - token: Luke
+    first_chapter: 23
+    first_verse: 46
+    last_chapter: 23
+    last_verse: 46
   basis: Complete numbered explanation 26 in O’Sullivan’s abridged translation. Compared its own biblical words with the Clementine
     Psalm, whose first verse is the title. The son’s invocation of his Father belongs to verse 27.
+    Bellarmine identifies the son as Christ, whom David can represent. Jesus speaks of his Father to his parents in
+    Luke 2:49 and entrusts his spirit to the Father in Luke 23:46. Bellarmine takes these as the beginning and close
+    of a life of addressing God as Father. See Duffy, p. 274 and Vivès II, p. 99 §26.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-27
   work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
   work_alias: *id001
@@ -1827,8 +1891,33 @@ fragments:
     first_verse: 29
     last_chapter: 88
     last_verse: 29
+  additional_extents:
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 12
+    last_chapter: 7
+    last_verse: 13
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 16
+    last_chapter: 7
+    last_verse: 16
+  - token: Ps
+    first_chapter: 88
+    first_verse: 28
+    last_chapter: 88
+    last_verse: 28
+  - token: Luke
+    first_chapter: 1
+    first_verse: 33
+    last_chapter: 1
+    last_verse: 33
   basis: Complete numbered explanation 28 in O’Sullivan’s abridged translation. Compared its own biblical words with the Clementine
     Psalm, whose first verse is the title. The lasting mercy and faithful covenant are verse 29.
+    He identifies the covenant with the promise to David of a son and an enduring throne in 2 Kings 7:12–13 and of a
+    lasting kingdom in 7:16. On the reading about Christ, the union of his humanity with the Word ensures that he
+    remains the firstborn above kings of Psalm 88:28. Gabriel’s words in Luke 1:33 express the same promise of a
+    kingdom without end. See Duffy, pp. 274–275 and Vivès II, p. 99 §28.
 - passage_id: passage.ambrose.de-abraham.1845-migne-pl-14.2.58
   work_id: work.ambrose.de-abraham
   work_alias:
@@ -6609,10 +6698,21 @@ fragments:
   extent:
     token: Ps
     first_chapter: 79
-    first_verse: 3
+    first_verse: 2
     last_chapter: 79
     last_verse: 3
-  basis: The section is headed vers. 3 in the printing and expounds that verse.
+  additional_extents:
+  - token: Gen
+    first_chapter: 32
+    first_verse: 24
+    last_chapter: 32
+    last_verse: 29
+  basis: >-
+    Part 8, line 15, § 3. Despite the printed heading “vers. 3,” Augustine explains “Qui sedes super Cherubim, appare” by
+    attributing our wandering to God’s hiddenness. This closes Clementine Ps 79:2 (manifestare). He then explains the
+    tribes from “Coram Ephraem” and the plea for deliverance in v. 3. In Gen 32:24–29 Jacob wrestles and prevails by
+    consent, receives the name Israel and a blessing, yet limps from the blow to his thigh. Augustine reads these
+    together in light of the weakness and power of the Crucified.
   composition_date_unestablished: The work record has no composed year, and the text retained here does not date this exposition.
 - passage_id: passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.79.4
   english_versions:
@@ -8538,9 +8638,27 @@ fragments:
     first_verse: 2
     last_chapter: 79
     last_verse: 3
-  basis: Complete English section 2 of Coxe’s condensed NPNF I.8 Psalm LXXX (Vulgate Psalm 79), lines 39622–39664, directly
-    expounding Vulgate Psalm 79:2–3 (English vv. 1–2) through 'Stir up Thy power, and come Thou, to save us.' Internal ellipses
-    reflect Coxe’s abridgments; no Latin collation is claimed.
+  additional_extents:
+  - token: Gen
+    first_chapter: 32
+    first_verse: 24
+    last_chapter: 32
+    last_verse: 24
+  - token: Gen
+    first_chapter: 32
+    first_verse: 26
+    last_chapter: 32
+    last_verse: 26
+  - token: Gen
+    first_chapter: 32
+    first_verse: 29
+    last_chapter: 32
+    last_verse: 29
+  basis: >-
+    Coxe, NPNF I.8, Psalm LXXX § 2, lines 39622–39664, condenses the exposition of Clementine Ps 79:2–3 (English vv. 1–2)
+    from the shepherd through the plea for salvation. In the comparison with Jacob it retains the wrestling (Gen 32:24),
+    his refusal to release the angel without a blessing (v. 26) and the blessing (v. 29). Coxe omits the injury and the
+    change of name.
 - passage_id: passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-79-coxe-3
   work_id: work.augustine.enarrationes-in-psalmos
   work_alias:
@@ -93388,8 +93506,21 @@ fragments:
     first_verse: 8
     last_chapter: 95
     last_verse: 8
-  basis: Augustine, Psalm XCVI §9, NPNF I.8, p. 473. The contrite heart is the gift one brings into the courts, and those
-    who enter become the house. The CCEL text retains the abridgments and its own note numbering.
+  additional_extents:
+  - token: Ps
+    first_chapter: 50
+    first_verse: 19
+    last_chapter: 50
+    last_verse: 19
+  - token: Ps
+    first_chapter: 95
+    first_verse: 1
+    last_chapter: 95
+    last_verse: 1
+  basis: Augustine, Psalm XCVI §9, NPNF I.8, p. 473. What gift does Psalm 95:8 ask the worshipper to bring into the courts?
+    Augustine takes the sacrifice of Psalm 50:19 (English Psalm 51:17, CCEL note 4434) to be the humble heart. The proud
+    come empty-handed. Those who enter become the house built after the captivity in the title of Psalm 95:1. The CCEL
+    text retains the abridgments and its own note numbering.
   text_date: 405
   text_date_basis: NPNF I.8, p. 470 n. 5, tentatively dates the delivery to 405 during the Donatist conflict. The year is
     conjectural.
@@ -93879,9 +94010,23 @@ fragments:
     first_verse: 2
     last_chapter: 97
     last_verse: 2
+  additional_extents:
+  - token: Ps
+    first_chapter: 97
+    first_verse: 3
+    last_chapter: 97
+    last_verse: 3
+  - token: Eph
+    first_chapter: 3
+    first_verse: 8
+    last_chapter: 3
+    last_verse: 9
   basis: O’Sullivan’s abridged English, Psalm 97, explanation 2, Duffy, pp. 306–307. Bellarmine considers both the Father
     and the Son as revealing salvation before the nations. The corrected selection records the change from the web transcription
     against the printed page.
+    In his preferred reading the justice revealed to the nations is the truth of Psalm 97:3, God’s fidelity to his
+    promise. He identifies the hidden mystery preached to the Gentiles in Ephesians 3:8–9 with this revelation of
+    justice. Compare Vivès II, pp. 160–161 §3.
   composition_date_unestablished: The dedication to Paul V in O’Sullivan’s edition mentions Rome and Capua without dating
     this individual explanation. The work record gives no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-3
@@ -93896,9 +94041,29 @@ fragments:
     first_verse: 3
     last_chapter: 97
     last_verse: 3
+  additional_extents:
+  - token: Ps
+    first_chapter: 97
+    first_verse: 2
+    last_chapter: 97
+    last_verse: 2
+  - token: Gen
+    first_chapter: 8
+    first_verse: 1
+    last_chapter: 8
+    last_verse: 1
+  - token: Luke
+    first_chapter: 1
+    first_verse: 54
+    last_chapter: 1
+    last_verse: 54
   basis: O’Sullivan’s abridged English, Psalm 97, explanation 3, Duffy, p. 307. The promise to Israel and salvation seen to
     the ends of the earth prompt a distinction between faith and mere knowledge. The corrected selection records the change
     from the web transcription against the printed page.
+    He reads the disclosure of salvation and justice in Psalm 97:2 as fulfillment of the promise remembered in verse
+    3. He explains God’s remembrance of Noe in Genesis 8:1 and of his mercy in Luke 1:54 as the same figure of
+    speech. God cannot forget. His action after a delay resembles that of one who remembers. Compare Vivès II, p.
+    161 §§4–5.
   composition_date_unestablished: The dedication to Paul V in O’Sullivan’s edition mentions Rome and Capua without dating
     this individual explanation. The work record gives no composition year.
 - passage_id: passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.26.8
@@ -94580,9 +94745,15 @@ fragments:
     first_verse: 4
     last_chapter: 13
     last_verse: 5
+  - token: John
+    first_chapter: 13
+    first_verse: 12
+    last_chapter: 13
+    last_verse: 15
   basis: NPNF I.8, Psalm XCIII, §3. Augustine contrasts the sword at the thigh in Psalm 44 with the towel at the
     waist. He explains the sword through the Word made flesh and strength through the humility of the Lord washing
-    his disciples’ feet.
+    his disciples’ feet. After the ellipsis, Jesus sits down and explains how his disciples should follow his
+    example (John 13:12–15).
   text_date: 412
   text_date_basis: Augustinus.it, Tavola cronologica, joint row for Psalms 91 and 92, reports Zarb’s proposal of
     Lent 412 at Hippo.
@@ -95169,15 +95340,31 @@ fragments:
     first_verse: 8
     last_chapter: 95
     last_verse: 8
-  basis: The offering at the entrance to the courts is a humble heart. Those who enter become God’s house.
+  additional_extents:
+  - token: Ps
+    first_chapter: 50
+    first_verse: 18
+    last_chapter: 50
+    last_verse: 19
+  - token: Ps
+    first_chapter: 95
+    first_verse: 6
+    last_chapter: 95
+    last_verse: 6
+  - token: Ps
+    first_chapter: 95
+    first_verse: 1
+    last_chapter: 95
+    last_verse: 1
+  basis: Augustine, Enarratio in Psalmum 95, §9 (PL 37, col. 1233). What offering does Psalm 95:8 require? Augustine reads
+    Psalm 50:18–19 as ruling out the proposed animals and naming the contrite heart as the sacrifice. He identifies the
+    confession of Psalm 95:6 as an offering and those who enter as the house built after the captivity in Psalm 95:1.
+    Compare passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-95-coxe-9 (NPNF I.8, Psalm XCVI §9). Coxe’s
+    excerpt retains the contrite heart and the worshippers becoming the house. It keeps the statement about confession
+    but omits the question about animals, Psalm 50:18 and the explicit return to Psalm 95:6.
   text_date: 405
   text_date_basis: The editorial note to Psalm XCVI in NPNF I.8 (CCEL note 4413) suggests 405 during the Donatist conflict.
     The year is conjectural.
-  english_versions:
-  - passage_id: passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-95-coxe-9
-    coverage: excerpt
-    basis: Coxe’s Psalm XCVI §9 retains the contrite heart and the worshippers becoming the house, omitting the intervening
-      question about sacrificial animals.
 - passage_id: passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.32.1
   work_id: work.augustine.enarrationes-in-psalmos
   work_alias:
@@ -96945,8 +97132,16 @@ fragments:
     first_verse: 11
     last_chapter: 95
     last_verse: 12
+  additional_extents:
+  - token: Rom
+    first_chapter: 8
+    first_verse: 21
+    last_chapter: 8
+    last_verse: 22
   basis: O’Sullivan’s abridged English, Psalm 95, explanation 11–12, Duffy, p. 302. Heaven, earth, sea and the fields
     are summoned to rejoice together. Compare Vivès II, pp. 152–153 §§11–13.
+    Bellarmine takes the groaning creature of Romans 8:22 to include the whole creation summoned here. He reads its
+    release from corruption in 8:21 as the glory it will receive at Christ’s second coming.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-95-explanation-13
@@ -96961,9 +97156,22 @@ fragments:
     first_verse: 13
     last_chapter: 95
     last_verse: 13
+  additional_extents:
+  - token: Luke
+    first_chapter: 21
+    first_verse: 25
+    last_chapter: 21
+    last_verse: 26
+  - token: Luke
+    first_chapter: 21
+    first_verse: 28
+    last_chapter: 21
+    last_verse: 28
   basis: O’Sullivan’s abridged English, Psalm 95, explanation 13, Duffy, pp. 302–303. The English takes the repeated
     coming as redemption and judgment. The Latin also allows both occurrences to refer to judgment alone and calls that
     simpler and perhaps more literal. Compare Vivès II, pp. 152–153 §§11–13.
+    He reconciles the distress and fear in Luke 21:25–26 with the command to look up for redemption in Luke 21:28.
+    The same judgment terrifies the wicked and brings joy to the just. The quotations skip verse 27.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-1
@@ -96994,9 +97202,34 @@ fragments:
     first_verse: 6
     last_chapter: 96
     last_verse: 6
+  additional_extents:
+  - token: Ps
+    first_chapter: 18
+    first_verse: 2
+    last_chapter: 18
+    last_verse: 2
+  - token: 1Thess
+    first_chapter: 4
+    first_verse: 16
+    last_chapter: 4
+    last_verse: 16
+  - token: Matt
+    first_chapter: 24
+    first_verse: 31
+    last_chapter: 24
+    last_verse: 31
+  - token: Apoc
+    first_chapter: 1
+    first_verse: 7
+    last_chapter: 1
+    last_verse: 7
   basis: O’Sullivan’s abridged English, Psalm 96, explanation 6, Duffy, p. 304. The heavens proclaim justice through
     the ordered stars or the angels announcing judgment. The abridgment omits a reading concerning the Apostles. Compare
     Vivès II, pp. 156–157 §6.
+    In Psalm 18:2 he sees the same witness of the ordered heavens to God’s rule. In the other reading he takes the
+    archangel’s voice and trumpet in 1 Thessalonians 4:16 (Challoner 4:15) and the angels with a trumpet in Matthew
+    24:31 as heaven announcing the Judge. Every eye seeing him come with the clouds in Apocalypse 1:7 explains why
+    all peoples see his glory without exception.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-11
@@ -97011,8 +97244,16 @@ fragments:
     first_verse: 11
     last_chapter: 96
     last_verse: 11
+  additional_extents:
+  - token: Wis
+    first_chapter: 5
+    first_verse: 6
+    last_chapter: 5
+    last_verse: 6
   basis: O’Sullivan’s abridged English, Psalm 96, explanation 11, Duffy, p. 305. The rising light is explained through
     justice and the ensuing joy of the upright. Compare Vivès II, p. 158 §12.
+    He allows a reading about divine grace but prefers the light of justice. The light of justice and sun of
+    understanding lacking in Wisdom 5:6 mean the ability to discern and choose what is truly good in practice.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-12
@@ -97043,9 +97284,22 @@ fragments:
     first_verse: 4
     last_chapter: 97
     last_verse: 4
+  additional_extents:
+  - token: 1Pet
+    first_chapter: 1
+    first_verse: 8
+    last_chapter: 1
+    last_verse: 8
+  - token: 1Pet
+    first_chapter: 2
+    first_verse: 9
+    last_chapter: 2
+    last_verse: 9
   basis: O’Sullivan’s abridged English, Psalm 97, explanation 4, Duffy, p. 307. Spiritual joy and song are signs of faith.
     The English abridges the discussion of conduct. The corrected selection records the printed reading. Compare Vivès
     II, p. 161 §6.
+    Bellarmine identifies the joy predicted here with the joy of believers in 1 Peter 1:8. He explains the light
+    into which the faithful have come from darkness in 1 Peter 2:9 as knowledge of the true God and Jesus Christ.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-5-6
@@ -97108,8 +97362,27 @@ fragments:
     first_verse: 9
     last_chapter: 97
     last_verse: 9
+  additional_extents:
+  - token: Phil
+    first_chapter: 2
+    first_verse: 7
+    last_chapter: 2
+    last_verse: 7
+  - token: Rom
+    first_chapter: 8
+    first_verse: 21
+    last_chapter: 8
+    last_verse: 22
+  - token: Ps
+    first_chapter: 95
+    first_verse: 13
+    last_chapter: 95
+    last_verse: 13
   basis: O’Sullivan’s abridged English, Psalm 97, explanation 9, Duffy, p. 308. Judging the earth may refer to the Lord’s
     first coming as ruler or his return in judgment. Compare Vivès II, p. 162 §§9–10.
+    He reads the human likeness in Philippians 2:7 as the bodily visibility of the ruler at his first coming. He
+    takes the release of groaning creation in Romans 8:21–22 as the renewal of the elements at his return. For
+    judging the world with justice he expressly refers to the same words in Psalm 95:13.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-109-explanation-1
@@ -97165,8 +97438,22 @@ fragments:
     first_verse: 2
     last_chapter: 109
     last_verse: 2
+  additional_extents:
+  - token: Luke
+    first_chapter: 24
+    first_verse: 46
+    last_chapter: 24
+    last_verse: 47
+  - token: Acts
+    first_chapter: 1
+    first_verse: 8
+    last_chapter: 1
+    last_verse: 8
   basis: O’Sullivan’s abridged English, Psalm 109, explanation 2, Duffy, p. 353. The sceptre goes forth from Sion as
     the kingdom spreads amid opposition. Compare Vivès II, pp. 254–255 §3.
+    He reads the preaching to all nations beginning in Jerusalem after Christ’s death and resurrection in Luke
+    24:46–47 together with the witnesses going from Jerusalem to the ends of the earth in Acts 1:8. Both describe
+    the sending of the sceptre as the spread of Christ’s spiritual kingdom through the Apostles.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-109-explanation-3
@@ -97181,9 +97468,17 @@ fragments:
     first_verse: 3
     last_chapter: 109
     last_verse: 3
+  additional_extents:
+  - token: Ps
+    first_chapter: 109
+    first_verse: 2
+    last_chapter: 109
+    last_verse: 2
   basis: O’Sullivan’s abridged English, Psalm 109, explanation 3, Duffy, pp. 353–354. The manifestation of power on the
     last day rests on generation before all ages. The English omits another application to birth from the Virgin. The
     corrected selection records the printed reading. Compare Vivès II, pp. 255–256 §4.
+    He explains ruling amid enemies in Psalm 109:2 as Christ’s kingdom under siege in this world and contrasts it
+    with the last day when all his enemies will be subject to him.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-109-explanation-4
@@ -97239,8 +97534,16 @@ fragments:
     first_verse: 5
     last_chapter: 109
     last_verse: 5
+  additional_extents:
+  - token: Ps
+    first_chapter: 109
+    first_verse: 1
+    last_chapter: 109
+    last_verse: 1
   basis: O’Sullivan’s abridged English, Psalm 109, explanation 5, Duffy, pp. 354–355. The defeat of hostile kings protects
     the continuance of Christ’s priesthood. Compare Vivès II, pp. 256–257 §6.
+    Bellarmine compares the two speakers. The Son whom the Father invites to sit at his right hand in Psalm 109:1 is
+    the Lord at that right hand when the prophet addresses the Father in verse 5.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-109-explanation-7
@@ -97255,8 +97558,22 @@ fragments:
     first_verse: 7
     last_chapter: 109
     last_verse: 7
+  additional_extents:
+  - token: Phil
+    first_chapter: 2
+    first_verse: 8
+    last_chapter: 2
+    last_verse: 9
+  - token: Ps
+    first_chapter: 68
+    first_verse: 2
+    last_chapter: 68
+    last_verse: 3
   basis: O’Sullivan’s abridged English, Psalm 109, explanation 7, Duffy, p. 355. Drinking of the torrent explains the
     humiliation that precedes exaltation. Compare Vivès II, p. 257 §8.
+    He reads the obedience unto death and consequent exaltation in Philippians 2:8–9 as drinking from the torrent
+    and then lifting the head. In Psalm 68:2–3 he hears Christ lament the waters and deep mire as the sufferings of
+    his Passion.
   composition_date_unestablished: The dedication to Paul V mentions Rome and Capua without dating this individual explanation.
     The work record supplies no composition year.
 - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-117-explanation-22-23
@@ -97498,8 +97815,21 @@ fragments:
     first_verse: 9
     last_chapter: 95
     last_verse: 9
-  basis: Augustine, NPNF I.8, Psalm XCVI §10, p. 473. Worship in the holy court means worship in the Catholic Church. The
-    closing call to the whole earth opens Latin §11.
+  additional_extents:
+  - token: Matt
+    first_chapter: 24
+    first_verse: 23
+    last_chapter: 24
+    last_verse: 24
+  - token: Matt
+    first_chapter: 24
+    first_verse: 2
+    last_chapter: 24
+    last_verse: 2
+  basis: Augustine, NPNF I.8, Psalm XCVI §10, p. 473. The holy court of Psalm 95:9 is the Catholic Church. Augustine identifies
+    those who confine Christ to one place with the false prophets of Matthew 24:23–24. He answers their claims of “here”
+    or “there” by applying the falling stones of Matthew 24:2 to their whitewashed wall. The closing call to the whole
+    earth opens Latin §11.
   text_date: 405
   text_date_basis: NPNF I.8 note 4413, CCEL LF 48212–48213, tentatively suggests 405. Row 95 gives Zarb’s 22 December 412
     and La Bonnardière’s tentative 6 April 407. See the Augustinus.it Tavola cronologica, artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d.
@@ -97516,8 +97846,21 @@ fragments:
     first_verse: 9
     last_chapter: 95
     last_verse: 10
-  basis: Augustine, NPNF I.8, Psalm XCVI §11, pp. 473–474. The earth moves before the Lord who reigns from the wood of the
-    Cross and makes the world firm.
+  additional_extents:
+  - token: Matt
+    first_chapter: 24
+    first_verse: 23
+    last_chapter: 24
+    last_verse: 23
+  - token: Ps
+    first_chapter: 95
+    first_verse: 8
+    last_chapter: 95
+    last_verse: 8
+  basis: Augustine, NPNF I.8, Psalm XCVI §11, pp. 473–474. The earth moves before the Lord who reigns from the wood of
+    the Cross and makes the world firm. Can the cry of “here” or “there” in Matthew 24:23 be true if Psalm 95:9–10 bears
+    witness to a house built throughout the world? Augustine returns to Psalm 95:8 and asks why the proud could bring
+    an animal to the courts yet cannot bring the humble heart God asks of them.
   text_date: 405
   text_date_basis: NPNF I.8 note 4413, CCEL LF 48212–48213, tentatively suggests 405. Row 95 gives Zarb’s 22 December 412
     and La Bonnardière’s tentative 6 April 407. See the Augustinus.it Tavola cronologica, artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d.
@@ -97534,8 +97877,20 @@ fragments:
     first_verse: 11
     last_chapter: 95
     last_verse: 11
-  basis: Augustine, NPNF I.8, Psalm XCVI §12, p. 474. The heavens preach, the earth listens and the sea rises against the
-    growing Church.
+  additional_extents:
+  - token: Ps
+    first_chapter: 18
+    first_verse: 2
+    last_chapter: 18
+    last_verse: 2
+  - token: Ps
+    first_chapter: 95
+    first_verse: 5
+    last_chapter: 95
+    last_verse: 5
+  basis: Augustine, NPNF I.8, Psalm XCVI §12, p. 474. Who are the heavens called to rejoice in Psalm 95:11? He identifies
+    the heavens that declare God’s glory in Psalm 18:2 and those the Lord made in Psalm 95:5 as the preachers. The earth
+    is their audience and the stirred sea is the world rising against the growing Church.
   text_date: 405
   text_date_basis: NPNF I.8 note 4413, CCEL LF 48212–48213, tentatively suggests 405. Row 95 gives Zarb’s 22 December 412
     and La Bonnardière’s tentative 6 April 407. See the Augustinus.it Tavola cronologica, artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d.
@@ -97552,8 +97907,16 @@ fragments:
     first_verse: 12
     last_chapter: 95
     last_verse: 12
-  basis: Augustine, NPNF I.8, Psalm XCVI §13, p. 474. The plains are the meek and the trees the Gentiles brought into the
-    building of the house.
+  additional_extents:
+  - token: Rom
+    first_chapter: 11
+    first_verse: 24
+    last_chapter: 11
+    last_verse: 24
+  basis: Augustine, NPNF I.8, Psalm XCVI §13, p. 474. The plains of Psalm 95:12 are the meek and the trees are the Gentiles.
+    He explains their joy by identifying them with those cut from the wild olive and grafted into the good olive in Romans
+    11:24. They now bear olives and furnish timber for the house. CCEL note 4443 points to Romans 11:17, where the branches
+    broken off are distinct from the wild olive grafted in.
   text_date: 405
   text_date_basis: NPNF I.8 note 4413, CCEL LF 48212–48213, tentatively suggests 405. Row 95 gives Zarb’s 22 December 412
     and La Bonnardière’s tentative 6 April 407. See the Augustinus.it Tavola cronologica, artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d.
@@ -98137,8 +98500,20 @@ fragments:
     first_verse: 11
     last_chapter: 95
     last_verse: 11
-  basis: Augustine, Enarratio in Psalmum 95, §12 (PL 37, col. 1234). Preachers and hearers are heaven and earth. Opposition
-    to the Church stirs the sea.
+  additional_extents:
+  - token: Ps
+    first_chapter: 18
+    first_verse: 2
+    last_chapter: 18
+    last_verse: 2
+  - token: Ps
+    first_chapter: 95
+    first_verse: 5
+    last_chapter: 95
+    last_verse: 5
+  basis: Augustine, Enarratio in Psalmum 95, §12 (PL 37, col. 1234). He identifies the rejoicing heavens of Psalm 95:11
+    with those that declare God’s glory in Psalm 18:2 and those the Lord made in Psalm 95:5. These heavens are the preachers
+    and the earth their hearers. Opposition to the Church stirs the sea.
   text_date: 405
   text_date_basis: NPNF I.8 note 4413, CCEL LF 48212–48213, tentatively suggests 405. Row 95 gives Zarb’s 22 December 412
     and La Bonnardière’s tentative 6 April 407. See the Augustinus.it Tavola cronologica, artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d.
@@ -98160,8 +98535,16 @@ fragments:
     first_verse: 12
     last_chapter: 95
     last_verse: 12
-  basis: Augustine, Enarratio in Psalmum 95, §13 (PL 37, cols. 1234–1235). The gentle are fields and Gentiles are trees set
-    in the house. The heading anticipates v. 13 but this paragraph treats the words of v. 12.
+  additional_extents:
+  - token: Rom
+    first_chapter: 11
+    first_verse: 24
+    last_chapter: 11
+    last_verse: 24
+  basis: Augustine, Enarratio in Psalmum 95, §13 (PL 37, cols. 1234–1235). The heading anticipates verse 13, but the fields
+    and trees belong to Psalm 95:12. The fields are the gentle. Augustine identifies the rejoicing trees with the Gentiles
+    cut from the wild olive and grafted into the olive tree. They now bear fruit. The same people undergo both actions
+    in Romans 11:24. The printed reference gives Romans 11:17, where other branches are broken off.
   text_date: 405
   text_date_basis: NPNF I.8 note 4413, CCEL LF 48212–48213, tentatively suggests 405. Row 95 gives Zarb’s 22 December 412
     and La Bonnardière’s tentative 6 April 407. See the Augustinus.it Tavola cronologica, artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d.
@@ -98169,7 +98552,8 @@ fragments:
   english_versions:
   - passage_id: passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-95-coxe-13
     coverage: whole
-    basis: NPNF I.8, English Psalm XCVI §13. Both the plains and the trees are interpreted through the concluding olive image.
+    basis: NPNF I.8, English Psalm XCVI §13. Both texts identify the fields with the meek and the trees with the Gentiles.
+      The English retains the grafting and the final image of fruit. It has “the good olive” where the Latin reads “in oliva”.
 - passage_id: passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.95.14
   work_id: work.augustine.enarrationes-in-psalmos
   work_alias:
@@ -102954,6 +103338,47 @@ fragments:
   text_date: 412
   text_date_basis: The Augustinus.it Tavola cronologica (artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d,
     row 91–92) reports Zarb’s proposal of Lent 412 at Hippo. The date is provisional.
+- passage_id: passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.92.3
+  work_id: work.augustine.enarrationes-in-psalmos
+  work_alias:
+    author: Augustine of Hippo
+    work: Enarrationes in Psalmos
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 92
+    first_verse: 1
+    last_chapter: 92
+    last_verse: 1
+  additional_extents:
+  - token: Ps
+    first_chapter: 44
+    first_verse: 4
+    last_chapter: 44
+    last_verse: 4
+  - token: John
+    first_chapter: 13
+    first_verse: 4
+    last_chapter: 13
+    last_verse: 10
+  - token: John
+    first_chapter: 13
+    first_verse: 12
+    last_chapter: 13
+    last_verse: 15
+  basis: Augustine, Enarratio in Psalmum 92, §3 (PL 37, cols. 1183–1184). Augustine contrasts the sword at the
+    thigh with the towel tied in front. The thigh signifies the flesh that the Word assumed. Peter’s protest and
+    the Lord’s answer show why the disciples must imitate the humility of their Master. The example of service
+    in John 13:12–15 explains the act and the exchange with Peter in vv. 4–10. The comparison with Psalm 44 concerns
+    the sword in v. 4.
+  text_date: 412
+  text_date_basis: The Augustinus.it Tavola cronologica (artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d,
+    row 91–92) reports Zarb’s proposal of Lent 412 at Hippo. The date is provisional.
+  english_versions:
+  - passage_id: passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-92-coxe-3
+    coverage: excerpt
+    basis: Oxford–Coxe, NPNF I.8, Psalm XCIII, §3 (CCEL lines 46630–46662), retains the sword, the towel and the
+      command to imitate the Master. The ellipsis omits Peter’s protest and the discussion of cleansing.
 - passage_id: passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.92.5
   work_id: work.augustine.enarrationes-in-psalmos
   work_alias:
