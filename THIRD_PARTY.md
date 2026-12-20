@@ -544,6 +544,19 @@ to Latin Wikisource. See the contributor histories above.
 The same attribution and ShareAlike obligations apply to these excerpts.
 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
+**Saint Augustine of Hippo, *Expositions on the Psalms*, Oxford translation.**
+A. Cleveland Coxe abridged the Oxford translation for *Nicene and
+Post-Nicene Fathers*, first series, volume VIII (1888). The preface
+on page x and the Oxford volumes identify the translators of these
+selections in the January studies.
+
+* T. Scratton translated Psalm LXVI (Vulgate 65), §§1–3, 8 and 19.
+  See the [Oxford volume III advertisement](https://www.fisheaters.com/srpdf/augustine-expositionpsalms3.pdf#page=14)
+  (1849).
+* H. M. Wilkins translated Psalm CVII (Vulgate 106), §6.
+  See the [Oxford volume V advertisement](https://www.fisheaters.com/srpdf/augustine-expositionpsalms5.pdf#page=12)
+  (1853).
+
 ## Liturgical and Scriptural Texts
 
 Scripture, Missal formularies, Orders of Mass, rubrics, chants, and texts from
