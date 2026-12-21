@@ -70,7 +70,7 @@ Según la [USCCB](https://www.usccb.org/es/prayer-and-worship/liturgical-year-an
 | Oración colecta | P. 106, *Deus, qui humánæ*. La creación y la restauración del hombre conducen a pedir una participación en la vida divina del Hijo que comparte nuestra humanidad. |
 | Oración sobre las ofrendas | P. 106, *Oblátio tibi*. En la ofrenda se reconoce el sacrificio que nos reconcilia con Dios y lleva el culto a su plenitud. |
 | Antífona de la Comunión | Pp. 106–107, *Vidérunt omnes*, cf. Sal 97 (98), 3. La salvación de Dios llega a la vista de toda la tierra. |
-| Oración después de la Comunión | P. 107, *Præsta, miséricors Deus*. Se pide la inmortalidad al Salvador que nos hace nacer a la vida divina. La indicación de la bendición solemne cierra el formulario antes de la fiesta de la Sagrada Familia. |
+| Oración después de la Comunión | P. 107, *Præsta, miséricors Deus*. La Iglesia pide al Padre que el Salvador nos conceda la inmortalidad. La conclusión en tercera persona remite al Hijo, de quien recibimos la vida divina ([IGMR, n. 89](https://www.usccb.org/es/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2)). La indicación de la bendición solemne cierra el formulario antes de la fiesta de la Sagrada Familia. |
 
 ## Alcance del cotejo
 
