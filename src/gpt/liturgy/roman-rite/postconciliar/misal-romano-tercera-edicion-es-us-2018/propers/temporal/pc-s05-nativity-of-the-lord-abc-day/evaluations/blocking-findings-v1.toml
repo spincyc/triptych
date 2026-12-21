@@ -1,0 +1,130 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day"
+provider = "gpt"
+run_id = "9aa73eff76e06af8"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "9aa73eff76e06af8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "9aa73eff76e06af8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "9aa73eff76e06af8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "9aa73eff76e06af8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-ENCARNACION-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:7, 27"
+problem = "Al oír «Al nacer de María empieza a vivir entre nosotros como hombre», se puede entender que la vida humana del Hijo comienza en el parto. La línea 27 sitúa expresamente la Encarnación en el seno de María, como enseña el Catecismo de la Iglesia Católica, 466 y 504, pero esa precisión llega varios minutos después."
+required_result = "En la línea 7 se puede decir «El Hijo se hizo hombre en el seno de María y vino a vivir entre nosotros» o «El niño que nació de María es el Hijo que vive desde siempre junto al Padre». Conservar en la línea 27 el vínculo con el gesto del Credo."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-WLC-PS2"
+severity = "advisory"
+location = "research/scope.md:26"
+problem = "La referencia a Sal 2, 11-12 da las líneas 485-497 del XML del Westminster Leningrad Codex. Esas líneas contienen únicamente el v. 12 y confirman la ubicación de la bienaventuranza. El v. 11 ocupa las líneas 478-484."
+required_result = "Para citar ambos versículos, indicar «Sal 2, 11-12, líneas 478-497», como en la ficha wlc-salmo-2 de research/source-dispositions.toml. Si se conserva el intervalo 485-497, precisar «Sal 2, 12»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-SAL2-CURSIVA"
+severity = "advisory"
+location = "sections/10-texts.tex:22 (entrada del Gradual Simple, Sal 2, 1)"
+problem = "Torres Amat imprime «tanto» en cursiva (AI158, hoja 0015, columna 3). La cita lo deja en redonda y pierde la distinción entre las palabras del salmo y la explicación del traductor anunciada en la línea 3. Ninguna de las dos interpretaciones depende del adverbio."
+required_result = "Restituir la cursiva solo en «tanto» en el v. 1, de modo que se lea «se han embravecido \\textit{tanto} las naciones»."
