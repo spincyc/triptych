@@ -196,7 +196,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "p07es"
   criterion = "Prepare and independently review the 2027-01-01 Spanish study, comparison and homily for pc-s07-mary-holy-mother-of-god-abc."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "readers"

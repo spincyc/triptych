@@ -1,0 +1,130 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+provider = "gpt"
+run_id = "cc1c15c4b4221bce"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "cc1c15c4b4221bce"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "cc1c15c4b4221bce"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "cc1c15c4b4221bce"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "cc1c15c4b4221bce"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-ORAL-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:37-39"
+problem = "Después de las dos intenciones de Navidad aparecen dos personas que piden pan para la misma familia. Al oír «la primera de esas dos súplicas» y «la segunda», es fácil pensar en lo que pide cada persona y perder de vista que la Iglesia pide una gracia también para quien tiene pan."
+required_result = "Nombrar de nuevo las dos intenciones en las dos frases del ejemplo. «Cuando la Iglesia pide por los que pasan hambre, pide por la familia que se ha quedado sin pan. Cuando pide por las familias de la parroquia, pide también por la que tiene pan para compartir»."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-ORT-001"
+severity = "advisory"
+location = "sections/homily-90-notes.tex:4"
+problem = "El recuento es correcto, pero «1.489» separa los millares con un punto, que en los Estados Unidos suele indicar decimales. La Ortografía de la RAE, apartado 4.1.1.3 del apéndice del Diccionario del estudiante, excluye ese uso del punto."
+required_result = "Escribir juntas las cuatro cifras. Se puede abreviar además la indicación del tiempo para evitar repetir que es un cálculo. «La homilía tiene 1489 palabras. A un ritmo de 130 a 140 palabras por minuto, se estima que durará entre diez minutos y medio y once minutos y medio»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-BEN-001"
+severity = "advisory"
+location = "sections/20-treatment.tex:71"
+problem = "Al describir la bendición de principio de año, «llega hasta la paz eterna» deja en segundo plano lo que la última súplica pide para el presente. En el Misal, bendiciones solemnes I, 3, la paz se refiere a nuestros días y obras, y la meta es la vida eterna. El estudio desarrolla después la esperanza de la paz eterna al comentar a san Agustín."
+required_result = "Distinguir los dos tiempos de la súplica con una descripción como «En la bendición de principio de año pedimos la paz para nuestra vida diaria y, al término de ella, la vida eterna»."

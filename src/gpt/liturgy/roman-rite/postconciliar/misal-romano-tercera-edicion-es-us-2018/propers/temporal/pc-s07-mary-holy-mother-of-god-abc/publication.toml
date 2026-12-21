@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Solemnidad de Santa María, Madre de Dios'
+source-line = 'Misal Romano, tercera edición (Estados Unidos, 2018) · Leccionario, n.º 18 según los obispos de los Estados Unidos'
+running-head = 'Santa María, Madre de Dios'
+
+[document.main]
+pdftitle = 'Santa María, Madre de Dios. Estudio de la Misa del 1 de enero'
+pdfsubject = 'El nombre de Jesús y la oración de los hijos de Dios en la Misa del 1 de enero'
+subtitle = 'Día octavo de la Natividad del Señor · Sollemnitas Sanctæ Dei Genetricis Mariæ'
+occasion-line = 'Estudio completo · Viernes 1 de enero de 2027 · Años A, B y C'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'lawgiver' },
+  { component = 'children' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Santa María, Madre de Dios. Síntesis de la Misa del 1 de enero'
+pdfsubject = 'La obediencia de Jesús y la adopción de los hijos de Dios'
+subtitle = 'El hijo de María y los herederos de Abrahán'
+occasion-line = 'Síntesis · Viernes 1 de enero de 2027 · Día octavo de Navidad · Años A, B y C'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Santa María, Madre de Dios. Homilía del 1 de enero'
+pdfsubject = 'El nacimiento del Hijo de María y la oración de los hijos de Dios'
+subtitle = 'Por qué podemos llamar Padre a Dios'
+occasion-line = 'Homilía · Viernes 1 de enero de 2027 · Día octavo de Navidad'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
