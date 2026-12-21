@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Vigilia de la Natividad (1962)"
+
+[document.main]
+pdftitle = "La Vigilia de la Natividad del Señor: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para In vigilia Nativitatis Domini en el Missale Romanum de 1962 (jueves 24 de diciembre de 2026)"
+title = "La Vigilia de la Natividad del Señor"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{In vigilia Nativitatis Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In vigilia Nativitatis Domini}, I clase (\\textit{Statio ad S. Mariam maiorem})"
+occasion-line = "Jueves 24 de diciembre de 2026 --- Calendario Romano General universal"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-just-joseph-and-virginal-espousal" },
+  { component = "lane-son-of-david-and-power-of-resurrection" },
+  { component = "lane-manna-from-heaven-and-eternal-morning" },
+  { component = "lane-stational-proeorte-and-eucharistic-breath" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "La Vigilia de la Natividad del Señor: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para In vigilia Nativitatis Domini en el Missale Romanum de 1962 (jueves 24 de diciembre de 2026)"
+title = "La Vigilia de la Natividad del Señor"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{In vigilia Nativitatis Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In vigilia Nativitatis Domini}, I clase (\\textit{Statio ad S. Mariam maiorem})"
+occasion-line = "Jueves 24 de diciembre de 2026 --- Calendario Romano General universal"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "La Vigilia de la Natividad del Señor: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para In vigilia Nativitatis Domini en el Missale Romanum de 1962 (jueves 24 de diciembre de 2026)"
+title = "La Vigilia de la Natividad del Señor"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{In vigilia Nativitatis Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In vigilia Nativitatis Domini}, I clase (\\textit{Statio ad S. Mariam maiorem})"
+occasion-line = "Jueves 24 de diciembre de 2026 --- Calendario Romano General universal"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

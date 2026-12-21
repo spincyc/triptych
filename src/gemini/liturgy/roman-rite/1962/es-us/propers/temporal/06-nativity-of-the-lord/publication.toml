@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "La Natividad del Señor (1962)"
+
+[document.main]
+pdftitle = "La Natividad del Señor: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para las tres Misas de In Nativitate Domini en el Missale Romanum de 1962 (viernes 25 de diciembre de 2026)"
+title = "La Natividad del Señor"
+subtitle = "Estudio amplio de las tres Misas de Navidad (\\textit{In Nativitate Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In Nativitate Domini}, I clase con octava de II clase (\\textit{Ad S.~Mariam Maiorem ad Praesepe}, \\textit{Ad S.~Anastasiam}, \\textit{Ad S.~Mariam Maiorem})"
+occasion-line = "Viernes 25 de diciembre de 2026 --- Calendario Romano General universal"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-eternal-generation-and-logos" },
+  { component = "lane-manger-bread-and-sacred-exchange" },
+  { component = "lane-grace-regeneration-and-shepherds-watch" },
+  { component = "lane-three-stations-and-threefold-nativity" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "La Natividad del Señor: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para las tres Misas de In Nativitate Domini en el Missale Romanum de 1962 (viernes 25 de diciembre de 2026)"
+title = "La Natividad del Señor"
+subtitle = "Estudio comparativo conciso de las tres Misas de Navidad (\\textit{In Nativitate Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In Nativitate Domini}, I clase con octava de II clase (Misas de Medianoche, de la Aurora y del Día)"
+occasion-line = "Viernes 25 de diciembre de 2026 --- Calendario Romano General universal"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "La Natividad del Señor: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para In Nativitate Domini en el Missale Romanum de 1962 (viernes 25 de diciembre de 2026)"
+title = "La Natividad del Señor"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{In Nativitate Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In Nativitate Domini}, I clase con octava de II clase (Misas de Medianoche, de la Aurora y del Día)"
+occasion-line = "Viernes 25 de diciembre de 2026 --- Calendario Romano General universal"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

@@ -1,0 +1,552 @@
+# Vínculos de fuentes para La Natividad del Señor (Missale Romanum de 1962, tres Misas, edición es-US).
+# Todos los source_id, loci y source_fingerprint verificados mecánicamente contra src/sources/ el 2026-12-20.
+# Todas las citas en bloque de Padres, Doctores y Durando proceden directamente del latín o del griego;
+# ningún misal inglés ni traducción NPNF ha sido vinculado como sustituto.
+# Los testigos OCR, DjVu, texto automático o transcripción digital no colacionados se registran honestamente
+# en estado ["cataloged", "acquired", "inspected"] sin inflar el estado "verified".
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord"
+
+# --- Controles oficiales del Misal de 1962, rúbricas de 1960 y derecho canónico ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+role = "official-control"
+states = ["cataloged", "acquired"]
+loci = ["Proprium de tempore, In Nativitate Domini, pp. 17-22 (PDF pp. 98-103, unidades 108-140); Praefatio de Nativitate n. 1073 p. 284; Communicantes n. 1093 p. 304"]
+context = "Edición típica vaticana de 1962 (facsímil CMAA, almacenamiento remoto). Controlada a través de las actas registradas de colación visual sobre las tres Misas de Navidad, las tres oraciones de santa Anastasia, el Aleluya Dies sanctificatus, el Prefacio de la Natividad y el Communicantes propio."
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.decretum-sacrae-rituum-congregationis-1962"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Decreto de promulgación de la Sagrada Congregación de Ritos (23 de junio de 1962) que establece la edición típica del Missale Romanum de 1962."
+source_fingerprint = "sha256:125d85129b65f130e17f9d828cda40d212cd3d6465b5feec351424c97e7d04bf"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.decretum-generale-rubricarum-1960"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Decreto general del Codex rubricarum (26 de julio de 1960) que regula rango, estaciones, omisión del Último Evangelio en la Misa del Día y disciplina de la Octava."
+source_fingerprint = "sha256:4b6a97031aa2a700476fda14083b4753d552aecffdba12e05845a1180047fd8e"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-octavae"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Rubricae generales nn. 63-70: establece la Natividad del Señor como única octava de segunda clase del calendario universal de 1962."
+source_fingerprint = "sha256:125d6ed584b64d3216451b7e67c505f0b7e3002b0b724514a8317c9083207732"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Rubricae generales Missalis romani nn. 424-432 y 466-510: Gloria Patri, Gloria, Credo, Prefacio de la Natividad (484), Último Evangelio en Medianoche y Aurora (509) y omisión total en la Misa del Día (510 b)."
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 91 Tabella praecedentiae (AAS 52, pp. 610-612): Natividad del Señor como fiesta de primera clase (fila 1)."
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 507 (AAS 52, pp. 680-681): despedida Ite, missa est en las tres Misas de Navidad."
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-variationes-proprio-de-tempore-christmas"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960), Variationes in Proprio de Tempore, cap. IV, n. 21 (AAS 52, p. 709): ornamentos rojos, Te Deum, Gloria y Alleluia en los Santos Inocentes (28 de diciembre) bajo 1962."
+source_fingerprint = "sha256:79d06f388d0258e2f1564df7086dadc40e291863d3104df9a5f0c13bd7632728"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.advent-primer-20261119-advent-christmas-stations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Acta de colación visual de las tres cabeceras estacionales del día de Navidad en la edición típica de 1962 (Santa María la Mayor ad Praesepe, Santa Anastasia y Santa María la Mayor)."
+source_fingerprint = "sha256:9507fce3b0e7a1a1674561f6bbbb04a5d71e560d795e7f76b772dd60c1b6cd2b"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-nine-principal-orations-word-collation-2026-10-20"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Acta de colación visual palabra por palabra de las nueve oraciones principales (Colecta, Secreta y Poscomunión) de las tres Misas de Navidad en 1962."
+source_fingerprint = "sha256:e005c14e9394f85b8b5897acc80ed6cf967baae7fb6758150b5d8fbe8d0865d3"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-dawn-anastasia-collect"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Acta de colación visual de la Colecta conmemorativa obligatoria de santa Anastasia en la Misa de la Aurora (p. 19, n. 120)."
+source_fingerprint = "sha256:28da9c693e323d06cd0d997a8fd201f5546dcf4d2cdbeb01a11a729a3484652e"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-dawn-anastasia-secret"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Acta de colación visual de la Secreta conmemorativa obligatoria de santa Anastasia en la Misa de la Aurora (p. 20, n. 127)."
+source_fingerprint = "sha256:f47f44d48ef05afa31e4f69be5d695cf1fa31706b03fc7fe0ebd55be864b1f4b"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-dawn-anastasia-postcommunion"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Acta de colación visual de la Poscomunión conmemorativa obligatoria de santa Anastasia en la Misa de la Aurora (p. 20, n. 130)."
+source_fingerprint = "sha256:53000042152424cb8002e5308f2c5c11141d878f122eb113aa2459ffaef17c5d"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.phase5-latin22-nativitate-domini-octave-alleluia"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Acta de colación visual del verso compuesto del Aleluya de la Misa del Día (Dies sanctificatus, p. 21, unidad 135)."
+source_fingerprint = "sha256:fe3e289796e4c917fdb65c38a750a2834dfcf9debbf236115d6277ea40f99fe5"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.triptych.roman-1962-ordinary-editorial-projection.qualified-transcription-2026-11-14.ordinary-1962-rubrics-latin-20261114"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Rúbricas del Ordo Missae de 1962 para Prefacio propio, Communicantes y Último Evangelio"]
+context = "Transcripción verificada de las rúbricas latinas del Ordinario de la Misa de 1962."
+source_fingerprint = "sha256:819683de8314fa3572260569a80b9e21d6c59f1b484714f507bb2059e285f049"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.triptych.roman-1962-ordinary-editorial-projection.editorial-projection-2026-10-19.proper-communicantes-four-heads-20261026-1e80c25b"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1962 n. 1093, p. 304 (PDF p. 385); Mame 1922 p. 329 (Infra Actionem; Canon común p. 341)"]
+context = "Verifica el texto latino exacto del Communicantes de Navidad distinguiendo noctem sacratissimam en Medianoche y diem sacratissimum en Aurora y Día."
+source_fingerprint = "sha256:d13911bd8aa56c42134f789524cdde893e32967f72790e705a55c069b7198498"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.christmas-nine-orations-00f947d9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Nueve oraciones principales de las tres Misas de Navidad proyectadas desde Mame 1922 sobre 1962"]
+context = "Proyección latina verificada en dominio público de las nueve oraciones principales de Navidad."
+source_fingerprint = "sha256:78e6d9d1872990bb3b8d0f3df055816f7825178f551386a0419134a5e26ced5b"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["In Nativitate Domini, las tres Misas, pp. 16-20"]
+context = "Texto OCR en dominio público del Misal Romano de Ratisbona (Pustet, 1862) inspeccionado para corroborar cantos, Epístolas, Evangelios y cabeceras estacionales de las tres Misas de Navidad (sin colación facsimilar directa de 1962 sobre los textos bíblicos)."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.advent-primer-20261119-christmas-stations"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo histórico verificado en dominio público (Ratisbona, 1862) para los títulos y estaciones romanas de las tres Misas de Navidad."
+source_fingerprint = "sha256:02fd07d9326007f177d0c517eac491e0e251add66c023fc8d7e21d3d20d08088"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.christmas-nine-orations-la-checked-825c69f4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Tours: Mame, 1922, pp. 19-24 (PDF pp. 133-138): nueve oraciones principales de Navidad"]
+context = "Testigo histórico verificado en dominio público (Tours, 1922) que confirma la identidad latina palabra por palabra de las nueve oraciones principales."
+source_fingerprint = "sha256:89f3c4c0c23ea5f66e33c3062ab14c370dfa3a0b2a898d432510bfc6169be6ea"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-nativitate"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo histórico verificado en dominio público (Tours, 1922, p. 329 para el Prefacio de Navidad y cabeceras propias de Infra Actionem; Canon común en p. 341)."
+source_fingerprint = "sha256:842583adc816d6058b4e80e27f3d8269e49a3c71961aa22f292d171de50f3f2f"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-806-paragraph-1"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex Iuris Canonici de 1917, c. 806 § 1: facultad universal concedida a todo sacerdote de celebrar tres Misas el día de Navidad."
+source_fingerprint = "sha256:7dec427052ef4b3ed3d94a8a6b17fee0e4371293ad6dd3ebb3fd6962a18912c9"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-1247-paragraphs-1-3"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex Iuris Canonici de 1917, c. 1247 § 1: la Natividad de Nuestro Señor Jesucristo entre las fiestas universales de precepto."
+source_fingerprint = "sha256:279531e77240f30ed7541f38348f157c8654f0e5dc8398b1b8d3bebed2d7c717"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.canon-1252-paragraph-4"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex Iuris Canonici de 1917, c. 1252 § 4: cesación de la ley de abstinencia del viernes en las fiestas de precepto fuera de la Cuaresma."
+source_fingerprint = "sha256:18a54206ee3e97b4aa0220a52164f9afa4baacfd7352798088f63b5075f4c33e"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25.canon-1251"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex Iuris Canonici de 1983, c. 1251: cesación vigente de la abstinencia del viernes cuando coincide una solemnidad (norma citada sin reproducción literal)."
+source_fingerprint = "sha256:d325f9ff34d6ff32911a579a17c962e654e895031733930eb42de2252a6cf3d5"
+verified_on = "2026-12-20"
+
+# --- Control bíblico latino (Vulgata Clementina) ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.2.1", "Ps.2.7", "Ps.88.12", "Ps.88.15", "Ps.92.1-2", "Ps.95.11", "Ps.95.13", "Ps.97.1-4", "Ps.109.1", "Ps.109.3", "Ps.117.23", "Ps.117.26-27"]
+context = "Control bíblico latino de la Vulgata Clementina para todos los salmos de las tres Misas de Navidad, contrastando las formas del Salterio Romano."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Is.9.2", "Is.9.6"]
+context = "Control bíblico latino de la Vulgata Clementina para las profecías de Is 9, 2 y 9, 6 en los Introitos de la Aurora y del Día."
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-43-zacharias-3d50ff55"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Zach.9.9"]
+context = "Control bíblico latino de la Vulgata Clementina para la Comunión de la Aurora (Zac 9, 9)."
+source_fingerprint = "sha256:317eacc0a3a14629a4c9306dd37708c6765d5679cae5cb1fd2769e0d867c30cc"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Luke.1.33", "Luke.2.1-14", "Luke.2.15-20"]
+context = "Control bíblico latino de la Vulgata Clementina para Lc 1, 33 y los Evangelios de Medianoche y de la Aurora."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["John.1.1-14"]
+context = "Control bíblico latino de la Vulgata Clementina para el Evangelio del Día y Último Evangelio de Medianoche y Aurora (Jn 1, 1-14)."
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-63-titus-83aa7065"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Tit.2.11-15", "Tit.3.4-7"]
+context = "Control bíblico latino de la Vulgata Clementina para las Epístolas de Medianoche y de la Aurora."
+source_fingerprint = "sha256:4434d1e24e43571b069936a7fced03afa045cd8a94182a5e992d0268cfcb2ac7"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Heb.1.1-12"]
+context = "Control bíblico latino de la Vulgata Clementina para la Epístola del Día (Heb 1, 1-12)."
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+verified_on = "2026-12-20"
+
+# --- Texto bíblico de estudio en español (Félix Torres Amat, 1883-1884, Emendatio CC0 1.0, sin colación facsimilar sobre perícopas navideñas) ---
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Ps.2.1", "Ps.2.7", "Ps.88.12", "Ps.88.15", "Ps.92.1-2", "Ps.95.11", "Ps.95.13", "Ps.97.1-4", "Ps.109.1", "Ps.109.3", "Ps.117.23", "Ps.117.26-27"]
+context = "Texto bíblico de estudio en dominio público (Félix Torres Amat, 1883-1884, transcripción digital Emendatio CC0 1.0, sin colación facsimilar sobre las perícopas navideñas) para los siete salmos de Navidad."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Is.9.2", "Is.9.6"]
+context = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884, transcripción digital Emendatio CC0 1.0, sin colación facsimilar sobre las perícopas navideñas) para Is 9, 2 y 9, 6."
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-43-zacarias-3366f110"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Zach.9.9"]
+context = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884, transcripción digital Emendatio CC0 1.0, sin colación facsimilar sobre las perícopas navideñas) para Zac 9, 9."
+source_fingerprint = "sha256:78b1576b06d04c56ccc8dcab487060d1fe8aae86e4c0353fa4799a6f7785a7a9"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Luke.1.33", "Luke.2.1-14", "Luke.2.15-20"]
+context = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884, transcripción digital Emendatio CC0 1.0, sin colación facsimilar sobre las perícopas navideñas) para Lc 1, 33 y los Evangelios de Medianoche y de la Aurora."
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["John.1.1-14"]
+context = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884, transcripción digital Emendatio CC0 1.0, sin colación facsimilar sobre las perícopas navideñas) para el Evangelio del Día (Jn 1, 1-14)."
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-63-tito-f049bef5"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Tit.2.11-15", "Tit.3.4-7"]
+context = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884, transcripción digital Emendatio CC0 1.0, sin colación facsimilar sobre las perícopas navideñas) para las Epístolas de Medianoche y de la Aurora."
+source_fingerprint = "sha256:8d28ff4508d8cf0b3c6d0829deb5bf312911c136cf17ca29199e05c5b744a77f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Heb.1.1-12"]
+context = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884, transcripción digital Emendatio CC0 1.0, sin colación facsimilar sobre las perícopas navideñas) para la Epístola del Día (Heb 1, 1-12)."
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+
+# --- Testigos originales directos en latín y griego (Padres, Doctores y Durando) ---
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2.1-50"]
+context = "Testigo latino (CSEL 22 vía Sophia Scriptura, CC BY-SA 4.0) para la traducción propia directa de san Hilario de Poitiers sobre Sal 2, 7 (Ego hodie genui te) y Hch 13, 33."
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-normalized-de3e03d6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2.36", "2.50", "2.53", "2.54", "2.55"]
+context = "Testigo latino (CSEL 32/4 vía Sophia Scriptura, CC BY-SA 4.0) para la traducción propia directa de san Ambrosio sobre Lc 2, 1-20 (pastores vigilantes como sacerdotes, prisa sin pereza y memoria meditativa de María)."
+source_fingerprint = "sha256:44093bdcd8fc616a73951302bfd44ab35f5f6669a8dfaab521be205a0e754884"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-titus.1860-pg62-migne-reading-room.complete-greek-homilies-3d29f0d8"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["San Juan Crisóstomo, Homilia V in Epistolam ad Titum, nn. 1-3 (PG 62, París 1860)"]
+context = "Testigo griego en dominio público (PG 62, 1860) para la traducción propia directa de san Juan Crisóstomo sobre Tit 2, 11-15 y Tit 3, 4-7 (gracia pedagoga y casa ruinosa derribada hasta los cimientos y reconstruida desde lo alto)."
+source_fingerprint = "sha256:b580f71121913ae131549beb0f007e8614ba4a4c59c3d0d25fb7d115ea87172e"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.complete-discourses-e39141b2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["San Juan Crisóstomo, Homiliae I-III in Epistolam ad Hebraeos (PG 63, París 1862)"]
+context = "Testigo griego en dominio público (PG 63, 1862) para las traducciones propias directas sobre Heb 1, 1-12 (coeternidad contra Arrio, distinción contra Sabelio y Heb 1, 4 según la carne)."
+source_fingerprint = "sha256:a64c30d93aeeadf2ca43a9bb2e503e33777ddcb7f06f20a569c2ade075e627c9"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-normalized-f4947432"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2", "11"]
+context = "Testigo griego (PG 59 vía Sophia Scriptura, CC0 1.0) para la traducción propia directa de san Juan Crisóstomo sobre Jn 1, 1 y 1, 14 (Encarnación sin mutación de la esencia divina)."
+source_fingerprint = "sha256:1507868dba127b794a6514f0003f8bade5b565092aa495ed08a9a0c04d18fbcc"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.complete-normalized-e8138258"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["San Juan Crisóstomo, Expositio in Psalmos, sobre Sal 109 (110) y Sal 117 (118) (PG 55)"]
+context = "Testigo griego (PG 55 vía Sophia Scriptura, CC0 1.0) consultado directamente sobre Sal 109 (110) y la piedra angular de Sal 117 (118), 23."
+source_fingerprint = "sha256:01ec2806edff913eea2961c3318146a366a7d63e0ffa0c95882fd032597c46bd"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["San Jerónimo, Commentarii in Isaiam, lib. III, sobre Is 9, 2 y 9, 6 (PL 24, cols. 128-130 y 132-134)"]
+context = "Testigo latino (PL 24 vía Sophia Scriptura, CC BY-SA 4.0) para la traducción propia directa sobre la gran luz de Is 9, 2 y la comparación entre los seis nombres hebreos y Magni consilii angelus de los Setenta."
+source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-zachariam.2026-sophia-scriptura-pl25-latin.complete-normalized-37233f2a"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2.9.9"]
+context = "Testigo latino (PL 25, cols. 1553-1556; corpus University of Leipzig / Open Greek and Latin vía Sophia Scriptura, CC BY-SA 4.0) para la traducción propia directa sobre Zac 9, 9."
+source_fingerprint = "sha256:7054f83c1497b20249d838a00b59731ec1e72cc96f76dae872ef1981fe5bc21e"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1.1", "1.8", "2.2", "2.4", "2.16"]
+context = "Testigo latino (PL 35 vía Sophia Scriptura, CC BY-SA 4.0) para las traducciones propias directas de san Agustín sobre el Verbo permanente (I, 8) y el madero de la Cruz (II, 2)."
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["88.12"]
+context = "Transcripción electrónica latina en dominio público (PL 37, Corpus Corporum de la University of Zurich vía Wikisource latina, sin colación facsimilar de columna) consultada para san Agustín sobre Sal 88 (89), 12 y 15."
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["92.1-4", "95.11-13", "97.1-4"]
+context = "Transcripción electrónica latina en dominio público (PL 37, Corpus Corporum de la University of Zurich vía Wikisource latina, sin colación facsimilar de columna) para la traducción propia directa de san Agustín sobre Sal 97 (98), nn. 1 y 3, y los salmos navideños 92 (93) y 95 (96)."
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-11-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["109.16"]
+context = "Transcripción electrónica latina en dominio público (PL 37, Corpus Corporum de la University of Zurich vía Wikisource latina, sin colación facsimilar de columna) para la traducción propia directa de san Agustín sobre Ex utero ante luciferum (In Ps. 109 [110], n. 16: aeternitas non habet quando)."
+source_fingerprint = "sha256:c063ad0fa767d407db9e1e6b8d6fbbb55d21402170f50787e8fad39966618c9d"
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.185.1-checked-text-c5c00bfd"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["185.1"]
+context = "Testigo latino verificado (PL 38, col. 997) para la traducción propia directa del Sermo 185, n. 1 de san Agustín (Veritas de terra orta est; Expergiscere, homo)."
+source_fingerprint = "sha256:9c816e0bafe7f8f1e0cc9982c54e2543640dad06ce9deaa6f5dd0172125b76f1"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-191.1845-migne-pl38.191.1-checked-text-29aef2f4"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["191.1"]
+context = "Testigo latino verificado (PL 38, col. 1009) para la traducción propia directa del Sermo 191, n. 1 de san Agustín (Homo factus, hominis factor)."
+source_fingerprint = "sha256:87a3edf098389cedfec45a92431106c8eff8eb3f29d00ae57682bc40e6609725"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["San Cirilo de Alejandría, Commentarius in Lucam, sobre Lc 2, 1-8 (PG 72 griego)"]
+context = "Testigo griego (PG 72 vía Sophia Scriptura, CC0 1.0) para la traducción propia directa de san Cirilo sobre el pesebre convertido en mesa del Pan bajado del cielo."
+source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-djvu-text-581056f8"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["column-190", "column-192", "column-193", "column-196", "column-218", "column-219", "column-220"]
+context = "Texto DjVu OCR latino en dominio público (Migne PL 54, París: Garnier, 1881; sin colación facsimilar de imagen) inspeccionado para las traducciones propias directas de los Sermones XXI, XXII y XXVII de san León Magno."
+source_fingerprint = "sha256:22f02093b0e788f8008e57ac5d67d01ae970b188f719b76ee1f7688ff45b50b8"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["8.1-2"]
+context = "Testigo latino (Wikisource latina, colaborador Mizardellorsa, CC BY-SA 3.0) para las traducciones propias directas de la Homilia VIII de san Gregorio Magno (tres Misas, Belén Casa del Pan, Lot/Josué frente a Ap 22, 9)."
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.7"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Pasaje latino verificado (PL 92, col. 331 C-D) para la traducción propia directa de san Beda el Venerable sobre Lc 2, 7 (pañales viles, Pan de los Ángeles en el pesebre y nacimiento en el camino)."
+source_fingerprint = "sha256:54dc60578688db130f3dfdb695b9315d0e413b2040d444884da3b59e9d9179aa"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["III.35.2.corpus", "III.35.5.corpus", "III.35.7.corpus", "III.35.7.reply-1", "III.35.8.corpus", "III.36.3.corpus"]
+context = "Testigo latino en dominio público (edición Leonina / Corpus Thomisticum) para la traducción propia directa de santo Tomás sobre las dos natividades de Cristo, Belén Casa del Pan y los pastores."
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Guillermo Durando, Rationale divinorum officiorum, lib. VI, cap. XIII, nn. 17-24 (Lyon, 1612, pp. 176-177)"]
+context = "Texto DjVu OCR latino en dominio público (Lyon, 1612; sin colación facsimilar de imagen) inspeccionado para la traducción propia directa sobre las tres edades salvíficas y el cruce cristológico de Lc 2 y Jn 1."
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+
+# --- Cuatro ediciones impresas inglesas en dominio público (expuestas exclusivamente en comentario español, sin citas textuales) ---
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["III.1.1.corpus", "III.1.2.corpus", "III.83.2.reply-2"]
+context = "Edición inglesa en dominio público de la Tertia Pars consultada exclusivamente para el comentario de ST III q. 1 aa. 1-2 y q. 83 a. 2 ad 2 (triple natividad y doble correspondencia de los Evangelios navideños; sin citas textuales traducidas del inglés)."
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["San Roberto Belarmino, Explanatio in Psalmos (trad. O'Sullivan, 1866): Sal 2, 88 (89), 92 (93), 95 (96), 97 (98), 109 (110) y 117 (118)"]
+context = "Edición inglesa histórica en dominio público (O'Sullivan, 1866) consultada exclusivamente para el comentario sobre la exposición pascual de los salmos navideños 92 (93), 97 (98) y 117 (118) (sin citas textuales traducidas del inglés)."
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Beato Alfredo Ildefonso Schuster, The Sacramentary, vol. 1 (Londres, 1924), pp. 361-377 (tres Misas de Navidad y santa Anastasia)"]
+context = "Texto automático OCR en dominio público (Londres, 1924; sin colación facsimilar de imagen) consultado exclusivamente para el comentario sobre las estaciones romanas, santa Anastasia y el Aleluya Dies sanctificatus (sin citas textuales traducidas del inglés)."
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-christmas-vol-1-checked-318dc354"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["vol-ii-p-127", "vol-ii-p-141", "vol-ii-p-143", "vol-ii-p-144"]
+context = "Edición impresa verificada en dominio público (Dublín: Duffy, 1868) consultada exclusivamente para el comentario sobre el papa Honorio III (elegido en 1216) y los tres santuarios de la noche de Navidad (sin citas textuales traducidas del inglés)."
+source_fingerprint = "sha256:ba11a28b30610f1f86d1e34a8cf078e0a045bf076061168fdf0a1978b932fa04"
+verified_on = "2026-12-20"

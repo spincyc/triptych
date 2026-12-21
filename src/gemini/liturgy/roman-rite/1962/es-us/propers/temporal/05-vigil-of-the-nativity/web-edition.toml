@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Vigil of the Nativity post-remediation verification"
+inspection = "HTML and Markdown output audited directly against remediated TeX sources and compiled PDFs without headless Chromium viewport capture. All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22613 rendered words. Markdown SHA-256 d0170ff0f437e3602fae4666a8a3df514860df3e16aaf46df5b161b79d5fbe6d."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Vigil of the Nativity post-remediation verification"
+inspection = "HTML and Markdown output audited directly against remediated TeX sources and compiled PDFs without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6069 rendered words. Markdown SHA-256 a0be505f4d700c2f57099997f6ee4b32ad1c172445529a142e3269885248ab32."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Vigil of the Nativity post-remediation verification"
+inspection = "HTML and Markdown output audited directly against remediated TeX sources and compiled PDFs without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2155 rendered words. Markdown SHA-256 cac4ea0b9ded62982bd4551bfe38849bd5f2c5635567c8557ba14fa129076d15."

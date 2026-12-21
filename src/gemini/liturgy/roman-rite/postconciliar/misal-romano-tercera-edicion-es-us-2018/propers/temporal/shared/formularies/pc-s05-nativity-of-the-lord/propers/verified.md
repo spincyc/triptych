@@ -48,10 +48,10 @@ Conforme a `src/sources/inventories/liturgical-spanish-us-rights-v1.toml` y `pos
 - **Oración después de la Comunión (colacionada/admitida, Feltoe 1896 *Sacramentarium Veronense* p. 164):** `Praesta misericors Ds̄ ut natus hodie Salvator mundi sicut Divinae nobis generationis est Auctor ita et inmortalitatis sit ipse Largitor per.` (Conclusión breve, IGMR 89.)
 
 ### E. Controles del Ordinario comunes a los cuatro formularios
-- **Gloria:** Obligatorio (IGMR 53). **Credo:** Obligatorio (IGMR 68). **Secuencia:** No aplicable (GIRM 64).
+- **Gloria:** Obligatorio (IGMR 53). **Credo:** Obligatorio (IGMR 68). **Secuencia:** No aplicable (IGMR 64).
 - **Prefacios:** Tres Prefacios de la Natividad del Señor (`postconciliar:preface:nativity-1..3`, artefacto pp. 311–346); texto exacto retenido.
-- **Plegaria Eucarística:** Plegaria I (Canon Romano con *Communicantes* propio de Navidad), II o III; Plegaria IV excluida (GIRM 365(d)).
-- **Bendición solemne facultativa:** *In Nativitate Domini* (`postconciliar:2002:solemn-blessings:2`, artefacto p. 371; GIRM 90); texto retenido.
+- **Plegaria Eucarística:** Plegaria I (Canon Romano con *Communicantes* propio de Navidad), II o III; Plegaria IV excluida (IGMR 365 d).
+- **Bendición solemne facultativa:** *In Nativitate Domini* (`postconciliar:2002:solemn-blessings:2`, artefacto p. 371; IGMR 90); texto retenido.
 
 ---
 

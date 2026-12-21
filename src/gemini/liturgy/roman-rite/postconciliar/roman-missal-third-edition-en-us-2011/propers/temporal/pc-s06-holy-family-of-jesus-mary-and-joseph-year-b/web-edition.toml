@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas Propers post-cold-review verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 41-page PDF (0 undefined references, 0 overfull >15pt). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22656 rendered words. Markdown SHA-256 a3f203b512e3005950e25e43f4a5dc2cd62efdce14471cd1c709205d6686eedf."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas Propers post-cold-review verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 11-page PDF (0 undefined references, 0 overfull >15pt; p. 1 inventory/overview/4 senses verified in synthesis.aux, dual-path 23-row shared chronology table spans pp. 2-3 as an open upstream shared-template print-export boundary, themes pp. 4-5 with max 107 rendered words per paragraph, commentary start p. 6). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6043 rendered words. Markdown SHA-256 a663b367c518abebc05cbbc4a1853e1487a18e2d70dd67123a1ab41443b93af8."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas Propers post-cold-review verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 4-page PDF (1522 spoken words, 0 undefined references, 0 overfull >15pt). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2481 rendered words. Markdown SHA-256 d82b9851781d375161bf065367c0e7cf100f859eacb505cbc60bb20efa12c696."

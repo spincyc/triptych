@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, Sunday within the Octave of the Nativity post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 42-page PDF (without headless Chromium viewport capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 26493 rendered words. Markdown SHA-256 493427260e98e6edf61a5a1b7e9ffe79f12105577fc36de95aac6086f1274049."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Sunday within the Octave of the Nativity post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6008 rendered words. Markdown SHA-256 4aa40f3299d1aa3685ea453015486aba4ac6fcb6e1363090cee556531e88f4c6."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Sunday within the Octave of the Nativity post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 4-page PDF (without headless Chromium viewport capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2912 rendered words. Markdown SHA-256 cd001b11f055495a462ecbf3bb86036c44ba2f1c72ff569893b144a6b16dd852."

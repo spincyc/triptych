@@ -1,0 +1,65 @@
+evidence_inputs = [
+  "guidance/liturgy/postconciliar-propers-registry.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md",
+]
+
+[document]
+type = "proper-study-v1"
+running-head = "The Holy Family of Jesus, Mary, and Joseph (Year B)"
+
+[document.main]
+pdftitle = "The Holy Family of Jesus, Mary, and Joseph (Year B): Expansive Study"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) The Holy Family of Jesus, Mary, and Joseph (Year B)"
+title = "The Holy Family of Jesus, Mary, and Joseph"
+subtitle = "Expansive Liturgical and Exegetical Study (Year B)"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~17"
+occasion-line = "Sunday, December 27, 2026 --- Liturgical Year 2027 (Year B / Weekday I)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-lawgiver-under-law" },
+  { component = "lane-children-of-promise" },
+  { component = "lane-household-and-altar" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "liturgical-resolution" },
+  { component = "scope-qualifications" },
+  { component = "references" },
+]
+
+[document.synthesis]
+pdftitle = "The Holy Family of Jesus, Mary, and Joseph (Year B): Concise Study"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) The Holy Family of Jesus, Mary, and Joseph (Year B) --- Concise Study"
+title = "The Holy Family of Jesus, Mary, and Joseph"
+subtitle = "Concise Liturgical and Exegetical Study (Year B)"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~17"
+occasion-line = "Sunday, December 27, 2026 --- Liturgical Year 2027 (Year B / Weekday I)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  "\\clearpage",
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "The Holy Family of Jesus, Mary, and Joseph (Year B): Homily"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) The Holy Family of Jesus, Mary, and Joseph (Year B) --- Homily"
+title = "The Holy Family of Jesus, Mary, and Joseph"
+subtitle = "Homily (Year B)"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~17"
+occasion-line = "Sunday, December 27, 2026 --- Liturgical Year 2027 (Year B / Weekday I)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

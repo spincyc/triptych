@@ -1,0 +1,98 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn"
+calendar = "postconciliar"
+formula = "PC-S05-ABC-DAWN"
+shared_owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Entrance Antiphon"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "Cf. Isaiah 9:2, 6", citation = "Isaiah 9:2, 6", system = "vulgate", kind = "adaptation" },
+  { ref = "Cf. Luke 1:33", citation = "Luke 1:33", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración colecta compuesta del Misal Romano para la Misa de la aurora (íncipit Da, quaesumus, omnipotens Deus; redacciones latina moderna y española retenidas); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "first-reading"
+name = "First Reading"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Isaiah 62:11-12", citation = "Isaiah 62:11-12", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Responsorial Psalm"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Psalm 97:1, 6, 11-12", citation = "Psalm 97:1, 6, 11-12", system = "hebrew", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Second Reading"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Titus 3:4-7", citation = "Titus 3:4-7", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-acclamation"
+name = "Gospel Acclamation"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Luke 2:14", citation = "Luke 2:14", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Luke 2:15-20", citation = "Luke 2:15-20", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-the-offerings"
+name = "Prayer over the Offerings"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración sobre las ofrendas compuesta del Misal Romano para la Misa de la aurora (íncipit Munera nostra, quaesumus, Domine; redacciones latina moderna y española retenidas); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "preface-of-the-nativity"
+name = "Preface of the Nativity of the Lord (I-III)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Prefacios propios compuestos de la Natividad del Señor I-III (postconciliar:preface:nativity-1, -2, -3 en Ordo Missae 2002 pp. 311-346; textos retenidos); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "Zechariah 9:9", citation = "Zechariah 9:9", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración después de la Comunión compuesta del Misal Romano para la Misa de la aurora (íncipit Da nobis, Domine, Filii tui nativitatem; redacciones latina moderna y española retenidas); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "solemn-blessing-nativity"
+name = "Optional Solemn Blessing for the Nativity of the Lord"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Bendición solemne facultativa compuesta n. 2 (In Nativitate Domini; postconciliar:2002:solemn-blessings:2, Ordo Missae 2002 p. 371; IGMR 90; texto retenido); sin perícopa bíblica señalada."
