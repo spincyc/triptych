@@ -1,5 +1,5 @@
 {
- "generation_commit": "fe3c44c27856bda543e3fc79a0910fffca2911fa",
+ "generation_commit": "45b88f07134b7480311b26f9be42bd7996314cf7",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -7079,6 +7079,356 @@
    "source_format": "latex",
    "title": "Natural and Positive, Divine and Human Law"
   },
+  "gemini/articles/es-us/canon-law/natural-positive-divine-human-law": {
+   "canonical": "articles/es-us/canon-law/natural-positive-divine-human-law",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/canon-law/natural-positive-divine-human-law"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/canon-law/natural-positive-divine-human-law",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 23 fragment links resolved. Zero raw TeX macros, zero empty table headers. 18599 rendered words. Markdown SHA-256 9cc280a43eaeab51d7025ef22dfb74f1615de491593f7086f21eab712ad0a9c6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/generation-metadata.tex",
+    "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law",
+    "src/common"
+   ],
+   "document": "articles/es-us/canon-law/natural-positive-divine-human-law",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/canon-law/natural-positive-divine-human-law",
+   "kind": "article-canon-law",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Ley natural y positiva, divina y humana"
+  },
+  "gemini/articles/es-us/faith/four-last-things-01-death": {
+   "canonical": "articles/es-us/faith/four-last-things-01-death",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/four-last-things-01-death"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-01-death",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 53 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23632 rendered words. Markdown SHA-256 56efa31d8ea3907405c5b9f9663f19a7a7402c85584cba1a2ea3811dc27a5231.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/four-last-things-01-death/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/four-last-things-01-death/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/four-last-things-01-death",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-01-death",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/four-last-things-01-death/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/four-last-things-01-death",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos, I: En tus manos"
+  },
+  "gemini/articles/es-us/faith/four-last-things-02-judgment": {
+   "canonical": "articles/es-us/faith/four-last-things-02-judgment",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/four-last-things-02-judgment"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-02-judgment",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 107 fragment links resolved. Zero raw TeX macros, zero empty table headers. 18230 rendered words. Markdown SHA-256 ec3ef9c706cbbdf3b0ff7f9b17111f0792da1075052f8e110f33bb5481ecc614.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/four-last-things-02-judgment/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/four-last-things-02-judgment/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/four-last-things-02-judgment",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-02-judgment",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/four-last-things-02-judgment/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/four-last-things-02-judgment",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos, II: Se abrieron los libros"
+  },
+  "gemini/articles/es-us/faith/four-last-things-03-hell": {
+   "canonical": "articles/es-us/faith/four-last-things-03-hell",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/four-last-things-03-hell"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-03-hell",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 127 fragment links resolved. Zero raw TeX macros, zero empty table headers. 17980 rendered words. Markdown SHA-256 ae80ed4439924aa8128bd863eb60644af025b47eb741f0b80d32f95816dc3481.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/four-last-things-03-hell/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/four-last-things-03-hell/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/four-last-things-03-hell",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-03-hell",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/four-last-things-03-hell/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/four-last-things-03-hell",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos, III: Apártense de mí"
+  },
+  "gemini/articles/es-us/faith/four-last-things-04-heaven": {
+   "canonical": "articles/es-us/faith/four-last-things-04-heaven",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/four-last-things-04-heaven"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/four-last-things-04-heaven",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 151 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22452 rendered words. Markdown SHA-256 c99bd80b157a2452e1eac0d428dccbbe0e3cf53b40c8148f32797c2c8efb4321.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/four-last-things-04-heaven/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/four-last-things-04-heaven/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/four-last-things-04-heaven",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/four-last-things-04-heaven",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/four-last-things-04-heaven/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/four-last-things-04-heaven",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los novísimos, IV: Vengan, benditos"
+  },
+  "gemini/articles/es-us/faith/that-great-and-terrible-commerce": {
+   "canonical": "articles/es-us/faith/that-great-and-terrible-commerce",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/that-great-and-terrible-commerce"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/that-great-and-terrible-commerce",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 102 fragment links resolved. Zero raw TeX macros, zero empty table headers. 18068 rendered words. Markdown SHA-256 f308917e797395f60aed22146fb1b36beeb4b7e148ec951a714f6eb216a2cc4f.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/that-great-and-terrible-commerce",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/that-great-and-terrible-commerce",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Ese grande y terrible comercio"
+  },
+  "gemini/articles/es-us/scripture/john-6-bread-from-heaven": {
+   "canonical": "articles/es-us/scripture/john-6-bread-from-heaven",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/scripture/john-6-bread-from-heaven"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/scripture/john-6-bread-from-heaven",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 20 fragment links resolved. Zero raw TeX macros, zero empty table headers. 17716 rendered words. Markdown SHA-256 ef103fd24d45d33028652d9eae2bc7ddb134c2c540dcfd028536d3d3a891d558.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/generation-metadata.tex",
+    "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven",
+    "src/common"
+   ],
+   "document": "articles/es-us/scripture/john-6-bread-from-heaven",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/scripture/john-6-bread-from-heaven",
+   "kind": "article-scripture",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El pan del cielo: Juan 6, Belén y el pesebre"
+  },
   "gemini/articles/faith/against-the-instrumentalists": {
    "canonical": "articles/faith/against-the-instrumentalists",
    "command": [
@@ -8253,6 +8603,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Catholic Exorcism: History, Discipline, and Pastoral Practice"
+  },
+  "gemini/history/es-us/catholic-exorcism/01-history-and-current-practice": {
+   "canonical": "history/es-us/catholic-exorcism/01-history-and-current-practice",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/history/es-us/catholic-exorcism/01-history-and-current-practice"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "history/es-us/catholic-exorcism/01-history-and-current-practice",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 16177 rendered words. Markdown SHA-256 18339927620b5856e47da775510ee0004bac99e355eb071766c9172171d433bd.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/generation-metadata.tex",
+    "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice",
+    "src/common"
+   ],
+   "document": "history/es-us/catholic-exorcism/01-history-and-current-practice",
+   "edition": "main",
+   "entrypoint": "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/history/es-us/catholic-exorcism/01-history-and-current-practice",
+   "kind": "history-account",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El exorcismo católico: historia, disciplina y práctica pastoral"
   },
   "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent": {
    "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent",
@@ -10113,6 +10513,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Inmaculada Concepción de la Santísima Virgen María: estudio conciso del Misal Romano de 1962"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass": {
+   "canonical": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 10 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22338 rendered words. Markdown SHA-256 a29b4a1fe3a0249b1410cf33c392b6faa04a558002257ce451e216138f801db9.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
+   "kind": "assembly-reference",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cómo se compone la Misa: El Misal Romano de 1962 y el Código de Rúbricas de 1960"
   },
   "gemini/liturgy/roman-rite/1962/es-us/seasons/advent": {
    "canonical": "liturgy/roman-rite/1962/es-us/seasons/advent",
@@ -12088,6 +12538,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Keeping Christmas: A Companion to the 1962 Roman Rite"
+  },
+  "gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice": {
+   "canonical": "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 2 verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 8 fragment links resolved. Zero raw TeX macros, zero empty table headers. 16160 rendered words. Markdown SHA-256 98ab908cb3e527bc038735000080e30a4b09edaaa13683bc03ced79acd97b828.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice",
+   "kind": "mass-comparison",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Dos misales, un solo sacrificio: comparación de los Misales Romanos de 1962 y posconciliar"
   },
   "gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice": {
    "canonical": "liturgy/roman-rite/comparative/two-missals-one-sacrifice",
@@ -18373,6 +18873,306 @@
    "source_format": "latex",
    "title": "The City of Unseen Spirits: Catholic Angelology in Scripture, the Fathers, the Celestial Hierarchy, and St. Thomas Aquinas"
   },
+  "gemini/theology/es-us/angelology": {
+   "canonical": "theology/es-us/angelology",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/angelology"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/angelology",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 40 fragment links resolved. Zero raw TeX macros, zero empty table headers. 47319 rendered words. Markdown SHA-256 362068c880304068bb7ff9ee75defa640ed13179871cd8521c0155abe0563d72.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/angelology/generation-metadata.tex",
+    "src/gemini/theology/es-us/angelology/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/angelology",
+    "src/common"
+   ],
+   "document": "theology/es-us/angelology",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/angelology/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/angelology",
+   "kind": "angelology",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La ciudad de los espíritus invisibles: Angelología católica en la Sagrada Escritura, los Padres, la Jerarquía celeste y santo Tomás de Aquino"
+  },
+  "gemini/theology/es-us/heresies/heresies-in-catholic-history": {
+   "canonical": "theology/es-us/heresies/heresies-in-catholic-history",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/heresies/heresies-in-catholic-history"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/heresies/heresies-in-catholic-history",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 94 fragment links resolved. Zero raw TeX macros, zero empty table headers. 42614 rendered words. Markdown SHA-256 3ad071a40f782eecbc950fd5b95f9914ffade8c4d2a66b050cd831d978ad4821.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/generation-metadata.tex",
+    "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/heresies/heresies-in-catholic-history",
+    "src/common"
+   ],
+   "document": "theology/es-us/heresies/heresies-in-catholic-history",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/heresies/heresies-in-catholic-history",
+   "kind": "heresies",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Las herejías en la historia católica: un estudio documental exhaustivo"
+  },
+  "gemini/theology/es-us/mariology/ark-of-the-covenant": {
+   "canonical": "theology/es-us/mariology/ark-of-the-covenant",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/mariology/ark-of-the-covenant"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/ark-of-the-covenant",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers. 27552 rendered words. Markdown SHA-256 63e013d56905ccdbc196dc954090622886a13e28f3406b270eb6ba146ff2f3c1.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/mariology/ark-of-the-covenant/generation-metadata.tex",
+    "src/gemini/theology/es-us/mariology/ark-of-the-covenant/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/mariology/ark-of-the-covenant",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/ark-of-the-covenant",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/mariology/ark-of-the-covenant/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/mariology/ark-of-the-covenant",
+   "kind": "marian-monograph",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La morada del Dios vivo: el Arca de la Alianza y la Madre del Señor"
+  },
+  "gemini/theology/es-us/mariology/guadalupe": {
+   "canonical": "theology/es-us/mariology/guadalupe",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/mariology/guadalupe"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/guadalupe",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 9 fragment links resolved. Zero raw TeX macros, zero empty table headers. 16153 rendered words. Markdown SHA-256 509ded0d4611a8ec2c00494aec0df083a8f2f80f8081c202a17e7428ad08eafa.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/mariology/guadalupe/generation-metadata.tex",
+    "src/gemini/theology/es-us/mariology/guadalupe/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/mariology/guadalupe",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/guadalupe",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/mariology/guadalupe/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/mariology/guadalupe",
+   "kind": "marian-apparition",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Guadalupe: tradición, imagen y recepción eclesial"
+  },
+  "gemini/theology/es-us/mariology/immaculate-conception": {
+   "canonical": "theology/es-us/mariology/immaculate-conception",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/mariology/immaculate-conception"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/immaculate-conception",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 10 fragment links resolved. Zero raw TeX macros, zero empty table headers. 20423 rendered words. Markdown SHA-256 2e52acf707a84034e73ef4771104b6f50f03b90d4dc2be578dc44eb3a8f079a7.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/mariology/immaculate-conception/generation-metadata.tex",
+    "src/gemini/theology/es-us/mariology/immaculate-conception/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/mariology/immaculate-conception",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/immaculate-conception",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/mariology/immaculate-conception/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/mariology/immaculate-conception",
+   "kind": "marian-monograph",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Inmaculada Concepción de la Bienaventurada Virgen María: Dogma, historia, liturgia y devoción"
+  },
+  "gemini/theology/es-us/mariology/rosary": {
+   "canonical": "theology/es-us/mariology/rosary",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/mariology/rosary"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "theology/es-us/mariology/rosary",
+    "eligibility": "eligible",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 17569 rendered words. Markdown SHA-256 b743d854c8569df68990f3f68fa4c0d5b7c68232bbb9eca23e5b501484b7559b.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/mariology/rosary/generation-metadata.tex",
+    "src/gemini/theology/es-us/mariology/rosary/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/mariology/rosary",
+    "src/common"
+   ],
+   "document": "theology/es-us/mariology/rosary",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/mariology/rosary/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/mariology/rosary",
+   "kind": "marian-rosary",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El Santo Rosario: el Evangelio contemplado con María"
+  },
   "gemini/theology/es-us/sacraments": {
    "canonical": "theology/es-us/sacraments",
    "command": [
@@ -18426,6 +19226,60 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Los siete sacramentos"
+  },
+  "gemini/theology/es-us/virtues": {
+   "canonical": "theology/es-us/virtues",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/theology/es-us/virtues"
+   ],
+   "declaration": {
+    "basis": "wide-matrix",
+    "blocking_constructs": [
+     "landscape"
+    ],
+    "contents": true,
+    "document": "theology/es-us/virtues",
+    "eligibility": "conditional",
+    "inspected": "2026-12-14",
+    "inspected_by": "Gemini, Antigravity Wave 2 Phase 1B verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 30 fragment links resolved. Zero raw TeX macros, zero empty table headers. 33632 rendered words. Markdown SHA-256 6e614948040e5e1c6ccf50a2398134243f534f0ae6da67eb1690fe76d066c929.",
+    "rationale": "El apéndice B dispone el cuadro sinóptico de las cincuenta y una entradas taxonómicas de las virtudes en una tabla apaisada de cinco columnas; el lector web lo presenta como tabla ancha desplazable.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-14",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/theology/es-us/virtues/generation-metadata.tex",
+    "src/gemini/theology/es-us/virtues/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/theology/es-us/virtues",
+    "src/common"
+   ],
+   "document": "theology/es-us/virtues",
+   "edition": "main",
+   "entrypoint": "src/gemini/theology/es-us/virtues/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/theology/es-us/virtues",
+   "kind": "virtues",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Las virtudes: obra de referencia aristotélica, agustiniana y tomista"
   },
   "gemini/theology/heresies/heresies-in-catholic-history": {
    "canonical": "theology/heresies/heresies-in-catholic-history",
