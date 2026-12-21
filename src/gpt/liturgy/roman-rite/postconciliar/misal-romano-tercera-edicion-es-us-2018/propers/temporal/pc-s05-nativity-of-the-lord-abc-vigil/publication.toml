@@ -1,0 +1,60 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Natividad del Señor'
+source-line = 'Misal Romano, tercera edición (Estados Unidos, 2018) · Leccionario, n.º 13 · Años A, B y C'
+running-head = 'Natividad del Señor · Misa vespertina de la vigilia'
+
+[document.main]
+source-line = 'Misal Romano, tercera edición (Estados Unidos, 2018) · Leccionario, n.º 13 en la página de los obispos de los Estados Unidos · Años A, B y C'
+pdftitle = 'Natividad del Señor. Misa vespertina de la vigilia'
+pdfsubject = 'El nombre que José da al niño y la confianza ante el Juez en la Misa del 24 de diciembre de 2026'
+subtitle = 'Misa vespertina de la vigilia · In Nativitate Domini, ad Missam in Vigilia'
+occasion-line = 'Estudio completo · Jueves 24 de diciembre de 2026 por la tarde'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'joseph-names-the-son' },
+  { component = 'confidence-before-the-judge' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+source-line = 'Misal Romano, tercera edición (Estados Unidos, 2018) · Años A, B y C'
+pdftitle = 'Natividad del Señor. Misa vespertina de la vigilia. Síntesis'
+pdfsubject = 'Por qué José llama Jesús al niño y cómo podemos esperar con confianza su venida como Juez'
+subtitle = 'Misa vespertina de la vigilia'
+occasion-line = 'Síntesis · Jueves 24 de diciembre de 2026 por la tarde'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+source-line = 'Misal Romano, tercera edición (Estados Unidos, 2018) · Años A, B y C'
+pdftitle = 'Natividad del Señor. Homilía para la Misa vespertina de la vigilia'
+pdfsubject = 'La mansedumbre de José y la confianza con que esperamos a Jesús, nuestro Juez'
+subtitle = 'Misa vespertina de la vigilia'
+occasion-line = 'Homilía · Jueves 24 de diciembre de 2026 por la tarde'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

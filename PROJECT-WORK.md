@@ -531,6 +531,7 @@ catalog checks follow separately. Print layout remains unverified.
 | 2026-12-25 | three Christmas Masses in the 1962 Missal | Spanish | [`5de924b849afe130`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
 | 2027-01-01 | U.S. solemnity of Mary, the Holy Mother of God | English | [`686e9a44c6af7129`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md) |
 | 2026-12-25 | U.S. Christmas Mass at Dawn | Spanish | [`87e018ae94747c80`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md) |
+| 2026-12-24 | U.S. Christmas Vigil | Spanish | [`096358d3677a1b27`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/production-review.md) |
 
 ## Main integration of the January Sunday guides, 16 December 2026
 
