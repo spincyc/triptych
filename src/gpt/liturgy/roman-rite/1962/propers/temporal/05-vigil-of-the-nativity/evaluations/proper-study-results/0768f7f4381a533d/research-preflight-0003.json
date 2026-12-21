@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-projection-current",
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "problem": "command exited 2: source-reader: the source library does not validate: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/source-bindings.toml: bindings[93] locus does not match work.augustine.enarrationes-in-psalmos: Salmo XXXIII, serm\u00f3n II, \u00a719 (locus_pattern '[1-9][0-9]{0,2}\\.(?:[1-9][0-9]?(?:-[1-9][0-9]?)?)(?:,[1-9][0-9]?(?:-[1-9][0-9]?)?)*')",
+      "required_result": "The strict working source-library projection must reflect the registered records. Generate it after source registration; aggregate browser products wait until publication declarations and release records exist.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 3,
+  "stage": "research-preflight"
+}

@@ -1,0 +1,26 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Revised src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/ (acquisitions.md, chronology-annotations.tex, chronology-table.tex, interpretations.md, review-dependencies.toml, scope.md, source-bindings.toml, source-dispositions.toml). The existing appointment inputs and regenerated chronology.toml are unchanged. The coordinator integrated the shared orientation descriptions and the Psalm 39:2\u20133 edge, plus the Bede Latin transcription, verified passage and 1John 4:16 edge staged under .scratch/jan-set/p28en/research-0001/registration/. The Latin paragraph (passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-john-115) and the Historical Christian Faith machine English version have distinct admissions. Augustine VIII.14 also closes with adoption, which Bede uses to explain believing in v. 16a. Both witnesses are compared without assuming independence. Theodoret 1.9 and Bede, Thirty Questions on Kings 2, reuse existing Greek and Latin admissions. The 1 Samuel wording now distinguishes the first run from the three visits.\nReceipts for the five added bindings are in .scratch/jan-set/p28en/research-0001/receipts.json. Bede scan at .scratch/jan-set/p28en/research-review-0000/bede.pdf, p. 51. Earlier receipts and searches remain under .scratch/jan-set/p28en/research-0000/ (receipts.json, discover.json, extended.json, formulary.json). Viv\u00e8s I scan at .scratch/jan-set/p09/research-0000/bell1.pdf. Original limits on current authenticated altar books and the U.S. printed substitution note remain.\nRan proper-chronology record and annotations for orientation-v4 with --write and --check. All 25 elements and 30 orientation rows checked, including eight unresolved Psalm occasions and unchanged date alternatives. Checked the 49 payload hashes and sizes, binding loci and fingerprints against 136 records, 65 disposition rows against binding-digests, 54 distinct admitted IDs, new passages against their texts and edges, the shared Psalm extent, dependencies and local links. The next registration stage owns the full source-dispositions command and the coordinator owns global checks.",
+  "stage": "research",
+  "summary": "Regenerated the chronology, corrected the identities and actions in John and 1 Samuel, and reconciled Augustine\u2019s readings of Psalms 39 and 65. Compared Theodoret and Bede with the other commentators and recorded the Greek, Latin and English evidence separately."
+}

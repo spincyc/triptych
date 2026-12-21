@@ -1,0 +1,219 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "commemoration-collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "commemoration-secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion",
+        "commemoration-postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Jerome",
+            "Cornelius a Lapide",
+            "Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "heir"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "heir",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "John of Varzy",
+            "Cornelius a Lapide",
+            "Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "commemoration-collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "commemoration-secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion",
+            "commemoration-postcommunion"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/homily.tex": "baf33f326e95088042d2b5c3d1cf40be9e4e139e4668e89be7b213e44b06a49c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/research/interpretations.md": "d278a2347a77bdcb7ed9abb2aeafca271f96530f32bda03a68d597b14990edc8",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/research/renderings.toml": "aa1761d30876d6e5a3e9c4f813572e640ca4c88e68b18cbd0cb07d0303692a3c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/research/scope.md": "4ca55ebf64d937e7ce33f1d459599e00b7488f3be5bcd4427eababf8660b5611",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/research/source-bindings.toml": "fa09084770320722cd0abf14f24bdb9dcee471acd0c0e04ab9ffa796c3f729ee",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/sections/homily/10-body.tex": "2e09987b3c3ff678cfff755dc43d51f902b60a3114b7e50f1821d3330c0added",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/sections/homily/90-apparatus.tex": "c2e0ff6bbc156ad0844be4323a7b32c4f17e67f5d4d91f7c4e33375b1de0c7e2"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "6c0bcfa4ec843976",
+            "2ec9582349588d378fb4a57553eb9f4e6d7f0fb7",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS para \u00abLa libertad con que sirve Ana\u00bb y su nota de predicaci\u00f3n tras cotejar los 13 archivos, las dos interpretaciones del estudio, el Misal de 1962 (pp. 22-23), Lc 2, 22-40 y G\u00e1l 3-4 en la Vulgata, las dos per\u00edcopas en Torres Amat, Cirilo sobre Lc 2, 22-24 y 34-35, Cris\u00f3stomo sobre G\u00e1latas IV, 1 y Tom\u00e1s IV, lecci\u00f3n 3. En la l\u00ednea 29 el tutor puede mandar que se lleve un mensaje, pero la alegr\u00eda de Ana nace de haber encontrado al Redentor, y la Poscomuni\u00f3n permite al padre distinguir esa alegr\u00eda del af\u00e1n de tener raz\u00f3n en el ejemplo de las l\u00edneas 31-39, comprensible en una sola escucha de las 1410 palabras (10 min 27 s estimados a 135 palabras por minuto, sin ensayo cronometrado)."
+}

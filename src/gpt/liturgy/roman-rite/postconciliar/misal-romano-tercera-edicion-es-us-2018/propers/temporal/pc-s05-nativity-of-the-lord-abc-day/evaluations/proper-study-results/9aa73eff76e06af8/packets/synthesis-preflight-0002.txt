@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 9aa73eff76e06af8
+COMMIT: 48cfac58836495a5bad583478ae73f7d342d460c
+STAGE: synthesis-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dayes.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-SAL2-CURSIVA","location":"sections/10-texts.tex:22, entrada del Gradual Simple, Sal 2, 1, Markdown 79","problem":"El impreso de Torres Amat (AI158, hoja 0015, col. 3) distingue \u00abtanto\u00bb en cursiva. El original del estudio y la p\u00e1gina web lo dejan en redonda, pese al aviso sobre las aclaraciones del traductor. Se confirma la observaci\u00f3n STU-SAL2-CURSIVA. El argumento de las dos interpretaciones no depende del adverbio.","required_result":"Restituir la cursiva solo en \u00abtanto\u00bb para que se lea \u00abse han embravecido *tanto* las naciones\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Second Sunday in Ordinary Time'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'Second Sunday in Ordinary Time, Year B'
+
+[document.main]
+pdftitle = 'Second Sunday in Ordinary Time, Year B. Bringing a brother to the Lamb of God'
+pdfsubject = 'Study of the United States Mass for 17 January 2027'
+subtitle = 'Bringing a brother to the Lamb of God'
+occasion-line = '17 January 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'witness' },
+  { component = 'belonging' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Second Sunday in Ordinary Time, Year B. Concise study'
+pdfsubject = 'Andrew and Simon in the United States Mass for 17 January 2027'
+subtitle = 'What one brother can give another'
+occasion-line = 'Concise study --- 17 January 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Second Sunday in Ordinary Time, Year B. When Eli called Samuel'
+pdfsubject = 'A parish homily on Samuel, Andrew and Simon for 17 January 2027'
+subtitle = 'When Eli called Samuel'
+occasion-line = 'Homily --- 17 January 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

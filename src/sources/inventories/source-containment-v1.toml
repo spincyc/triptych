@@ -862,6 +862,14 @@ whole = true
 locator = "Marietti 1929, II, printed 230–258 (PDF 238–266); Dessain 1858, III, printed 116–154 (Oxford PDF 119–157, some cropped columns)."
 basis = "Marietti’s separate prologue and fourteen lectiones close before Titus on PDF p.267. The complete Oxford Dessain publication file was independently hashed and shows cropped words on its right columns, including the prologue and closing leaf. artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807."
 
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Epistolam ad Titum lectura"
+work_id = "work.thomas-aquinas.super-titum"
+whole = true
+locator = "Marietti II, Turin 1929, pp. 259–280, PDF pp. 267–288."
+basis = "The separate title and prologue begin on PDF p. 267. The commentary closes with Deo gratias on PDF p. 288 before the title of Philemon on p. 289. See segment.thomas-aquinas.super-titum.1929-marietti-volume-2.titus-pages."
+
 [[containers]]
 id = "work.bonaventure.opera-omnia-quaracchi"
 manifest_sha256 = "62ca04e422222a4c4a6cc436b8a0f9fb3d3ce70a4de9adf107d6a515500008b2"
@@ -66146,7 +66154,7 @@ id = "work.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1"
 manifest_sha256 = "3919a077c8f03dd713bb9f313a2b2143285c112bbaa059fc4c2743086cff9e6e"
 status = "partial"
 basis = "Work description, which transcribes the volume's contents (artifact PDF pages 19-22, read in the text layer and checked on the images for the Advent and Virgin Mother entries); Advent and Missus est passages verified on the page images on 2026-11-18."
-unresolved = "The six Christmas Eve sermons, five Christmas Day sermons, Holy Innocents, Circumcision and Octave sermons and the Hymn to the Name of Jesus are not joined to library work records; the volume's second and third volumes are not registered."
+unresolved = "The six Christmas Eve sermons, five Christmas Day sermons, Holy Innocents, the rest of the Circumcision sermons, the Octave sermon and the Hymn to the Name of Jesus still lack links to the works they contain. Volumes two and three remain unregistered."
 
 [[containers.constituents]]
 author = "Bernard of Clairvaux"
@@ -66171,6 +66179,14 @@ work_id = "work.bernard-of-clairvaux.sermones-in-psalmum-qui-habitat"
 whole = true
 locator = "Sermons on Psalm XC, Author's Preface and seventeen sermons"
 basis = "Work description (contents, read in the text layer only)."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones de tempore"
+work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
+scripture = ["Luke 2:21"]
+locator = "Second Sermon for the Feast of the Circumcision, one paragraph on pp. 431–432 (PDF 453–454), from Very properly, therefore through angelic or human."
+basis = "The heading on p. 430 gives Luke 2:21. The paragraph preserved in passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.christmas-handbooks-bernard-circumcision-2-name-jesus agrees with In Circumcisione Domini II.3 in the bilingual Sabbatismus edition, OEBPS/ch132.xhtml. The English edition does not number the paragraph."
 
 [[containers]]
 id = "work.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas"
@@ -69208,6 +69224,419 @@ locator = "Howell (1908); the registered segment is ch. CLI, sections 199-200"
 extent_unresolved = "The description names the Second Life as printed in the volume without saying whether whole, and only one chapter is registered."
 basis = "segment segment.thomas-of-celano.vita-secunda-sancti-francisci.english-howell-1908.christmas-handbooks-b-christmas-chapter: Ch. CLI, sections 199-200 (Christmas the feast of feasts), in the checked transcription of the Howell volume."
 
+[[identities]]
+author = "Bede"
+title = "Expositio Actuum Apostolorum"
+work_id = "work.bede.expositio-actuum-apostolorum"
+reason = "The index lists the exposition under both Bede and Bede the Venerable. The work record uses the latter. Both PL 92 entries and the new record locate the Expositio at cols. 937–996, distinct from the Retractatio."
+
+[[containers]]
+id = "work.archdiocese-of-boston.guidelines-advent-christmas-2024"
+manifest_sha256 = "ac4ac58b3b2b6d58bea4e1b589cead97c4f2cc6bd487c6a41533fdc9628fd194"
+status = "partial"
+basis = "Boston’s six-page guidelines (PDF 716130a8) set out a separately headed selection from the Book of Blessings on p. 5."
+unresolved = "Other quotations in the seasonal directions, including material from the Lectionary for Masses with Children, have not been inventoried."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "De benedictionibus"
+work_id = "work.catholic-church.de-benedictionibus"
+locator = "p. 5, Blessing of a Christmas Manger or Nativity Scene, nos. 1541–1544"
+basis = "The heading credits the Book of Blessings and the four numbered paragraphs precede Christmas Practices. This is the introductory material, not the complete rite."
+
+[[containers]]
+id = "work.centro-catolico-de-comunicaciones.la-santa-misa-2026-12"
+manifest_sha256 = "9b29dc8cd084dad24be76e0c5957a80069babb3380abd51ea6513fec36798d01"
+status = "partial"
+basis = "La Santa Misa, año XVI, núm. 208 (PDF d8daccd7). The directory on p. 2 assigns the historical sketch and the monitions to different writers."
+unresolved = "Other monitions, commentary and the liturgical texts throughout the December issue have not been inventoried individually."
+
+[[containers.constituents]]
+author = "Sonia Gabriela Ceja Ramírez"
+title = "Parroquia Jesús Maestro"
+locator = "p. 3, Nuestra portada"
+basis = "The directory credits the semblanza histórica to Ceja Ramírez. The history of the parish occupies p. 3 before the Ordinario de la Misa."
+
+[[containers.constituents]]
+author = "Salvador López Rojas"
+title = "Misa de Noche Buena — Moniciones"
+locator = "pp. 120–121, Entrada through Despedida"
+basis = "The directory credits López Rojas with the monitions. The Christmas section labels this set Moniciones and ends it before the entrance antiphon."
+
+[[containers]]
+id = "work.diocese-of-cleveland.diocesan-memorandum-2026-11"
+manifest_sha256 = "f58eed2660a2cb57e5a64095bbb3601f2fbe6e5b865d87229cbec3840d81782f"
+status = "partial"
+basis = "The November memorandum (HTML 626e1e64, line 436) identifies itself as vol. 60, no. 11, protocol C-35/2026. It gathers notices from several diocesan offices."
+unresolved = "The other notices, including those of the foundation and seminaries, have not been inventoried individually."
+
+[[containers.constituents]]
+author = "Diocese of Cleveland, Office for Worship"
+title = "December 2026 Liturgical Calendar"
+locator = "HTML line 436, Office of the Bishop, Office for Worship"
+basis = "The calendar heading stands within the Office for Worship notices. The Nativity entry distinguishes Masses on 24 and 25 December."
+
+[[containers]]
+id = "work.diocese-of-davenport.liturgical-calendar-2022"
+manifest_sha256 = "ee626c003a432c44fb6489740e1a9754fb8a76a6741df7c26d356360d819a00d"
+status = "partial"
+basis = "The eleven-page LiturgyNotes calendar (PDF e2cdce62) reproduces a precedence table and credits a separate table to Dubuque."
+unresolved = "The remaining calendar material and the authorship of the separate chart on p. 9 have not been established as individual works."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Normae universales de anno liturgico et de calendario"
+work_id = "work.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario"
+locator = "p. 7, Table of Liturgical Days, entries 1–11"
+basis = "The notice on p. 5 identifies the reproduction on p. 7. It stops at item 11, short of the end of the table in the English General Norms, pp. 15–16 (PDF fb8496d8)."
+
+[[containers.constituents]]
+author = "Archdiocese of Dubuque Worship Office"
+title = "Norms on the Obligation to Attend Mass on Holy Days and on the Celebration of Ritual Masses and Masses for the Dead"
+locator = "p. 8"
+basis = "The heading and courtesy credit identify this table. No claim is made for the adjacent chart."
+
+[[containers]]
+id = "work.diocese-of-erie.office-for-divine-worship-newsletter-2025-12"
+manifest_sha256 = "8a1502783ef1c3bef090df6a3f6c677a6be5d98d7568060bda94ab14b3efb8ac"
+status = "partial"
+basis = "The December 2025 masthead and contents identify vol. III, issue 1 (PDF 2d31eb0d). Six newsletter pages precede a separately titled diocesan calendar with its own pagination."
+unresolved = "Other notices, the prayer on p. 1 and individual liturgical materials within the appended calendar have not been catalogued separately."
+
+[[containers.constituents]]
+author = "Leo XIV"
+title = "Dilexi te of the Holy Father Leo XIV on Love for the Poor"
+work_id = "work.papal.leo-xiv.20251004-dilexi-te"
+locator = "newsletter pp. 1–2, excerpts labelled DT 40 and 41"
+basis = "The first page identifies the exhortation and describes the selection as excerpts. Its continuation ends before the notice about the Nativity scene."
+
+[[containers.constituents]]
+author = "Diocese of Erie, Office for Divine Worship"
+title = "December 2025 Liturgical Calendar"
+locator = "newsletter pp. 3–4"
+basis = "The contents on p. 1 give the two pages. The continuation on p. 4 includes the directions for the four Christmas Masses."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Ordo lectionum Missae"
+work_id = "work.catholic-church.ordo-lectionum-missae"
+locator = "newsletter p. 4, quotation from Lectionary for Mass no. 13"
+basis = "The December calendar expressly identifies the quoted part of the rubric by book and number. It does not reproduce the readings."
+
+[[containers.constituents]]
+author = "Diocese of Erie, Office for Divine Worship"
+title = "The Liturgical Year 2026"
+locator = "PDF pp. 7–27, separate pagination ending at 21"
+basis = "The title and issuing office appear on PDF p. 7. The appended calendar continues through the patronal feast list on PDF p. 27."
+
+[[containers]]
+id = "work.diocese-of-evansville.worship-notes-november-december-2024"
+manifest_sha256 = "9ebd95e0a7d620df694c64716752afae79c32fa05b4778fd6bfb73d9edc16dd3"
+status = "partial"
+basis = "The Office of Worship identifies the two texts printed on pp. 6–7 of the November–December notes (PDF 5c21c13a) in a notice on p. 5."
+unresolved = "The remaining articles and extracts on pp. 1–5 have not been inventoried individually."
+
+[[containers.constituents]]
+author = "United States Conference of Catholic Bishops"
+title = "The Nativity of our Lord Jesus Christ from the Roman Martyrology"
+work_id = "work.united-states-conference-of-catholic-bishops.christmas-proclamation"
+locator = "p. 6, English proclamation"
+basis = "From the date through the closing line the proclamation agrees with the USCCB English page (HTML 2adbc8b3, line 557) after removal of case, spacing and punctuation. This identifies the text only, without the entire web introduction."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Missale Romanum"
+work_id = "work.catholic-church.missale-romanum"
+locator = "p. 7, The Announcement of Easter and the Movable Feasts, for Epiphany 2025"
+basis = "Page 5 identifies the Missal appendix for the two chants. Page 7 prints the dated announcement in words without the music. No identification with a particular year’s USCCB web example is assumed."
+
+[[containers]]
+id = "work.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2013-08-09"
+manifest_sha256 = "8d6001b8d9290a5ca32ee7d9f1268f66645b8b4804a516be9c6ad93b1bc30ebd"
+status = "partial"
+basis = "Volume XLIX, August–September 2013 (PDF 573a153d). The article on printed p. 33 introduces a Spanish translation of a decree."
+unresolved = "Other articles and texts, including those for Saint Marianne Cope, have not been inventoried individually."
+
+[[containers.constituents]]
+author = "United States Conference of Catholic Bishops, Secretariat of Divine Worship"
+title = "Holy See Confirms Spanish-Language Leccionario for the United States"
+locator = "printed p. 33, PDF p. 5"
+basis = "The masthead identifies the Secretariat. The article begins at the top of p. 33 and the following page opens with a separate meeting report."
+
+[[containers.constituents]]
+author = "Congregation for Divine Worship and the Discipline of the Sacraments"
+title = "Confirmation of the Spanish Leccionario for the United States, Prot. n. 69/10/L"
+locator = "printed p. 33, PDF p. 5, Spanish translation"
+basis = "The article introduces the translation. The decree gives the issuing body, protocol, date of 12 June 2013 and signatures. The attached Leccionario itself is not printed here."
+
+[[containers]]
+id = "work.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2017-09"
+manifest_sha256 = "ecd44fb84fb99141df888f362f35fe2d340a507cc5ae6a945b5d45b34e406bd9"
+status = "partial"
+basis = "Volume LIII, September 2017 (PDF 4fedb081). The implementation notice on printed p. 34 introduces a reprint of the U.S. decree."
+unresolved = "Other contents include a separate subcommittee meeting report and an article on healing. The remaining items have not been inventoried."
+
+[[containers.constituents]]
+author = "United States Conference of Catholic Bishops, Secretariat of Divine Worship"
+title = "Misal Romano, Tercera Edición Implementation Set for Advent 2018, First Use at Pentecost"
+locator = "printed p. 34, PDF p. 2"
+basis = "The masthead identifies the Secretariat. The heading at the top of p. 34 introduces the dates and the reprint before the September meeting report."
+
+[[containers.constituents]]
+author = "United States Conference of Catholic Bishops"
+title = "Decreto de publicación del Misal Romano, Tercera Edición"
+locator = "printed p. 34, PDF p. 2, between the implementation notice and the September meeting report"
+basis = "The Spanish decree names the Conference, bears the date 14 September 2017 and ends with the names of Cardinal DiNardo and Msgr. Bransfield."
+
+[[containers]]
+id = "work.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2018-01-02"
+manifest_sha256 = "fe3e95eceda5a1abfa6d944b0233f961790ccdaec7a34af865c8e57b1d281487"
+status = "partial"
+basis = "Volume LIV, January–February 2018 (PDF e0451452). The opening article describes the U.S. Spanish Missal."
+unresolved = "Other articles and decrees, beginning with the publishers’ notice on p. 3, have not been inventoried individually."
+
+[[containers.constituents]]
+author = "United States Conference of Catholic Bishops, Secretariat of Divine Worship"
+title = "Introducing the Misal Romano, Tercera Edición for the United States"
+locator = "printed pp. 1–3, PDF pp. 1–3"
+basis = "The masthead and title appear on p. 1. The discussion of appendices ends on p. 3 before Three Publishers to Produce U.S. Misal Romano, Tercera Edición."
+
+[[containers]]
+id = "work.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2018-11-12"
+manifest_sha256 = "90d6462b11929c58894b2efb6f0bea774c3a9ac1918a9b3ad169bbde3e147439"
+status = "partial"
+basis = "Volume LIV, November–December 2018 (PDF dcc1f6b9). The history of the Spanish liturgy in the United States distinguishes the Leccionario and Misal Romano on printed p. 47."
+unresolved = "Other articles, decrees and the historical timeline have not been inventoried individually."
+
+[[containers.constituents]]
+author = "United States Conference of Catholic Bishops, Secretariat of Divine Worship"
+title = "From Liturgical Apostolate to Divine Worship: La Liturgia Hispana en los Estados Unidos"
+locator = "printed pp. 46–48, PDF pp. 6–8"
+basis = "The masthead identifies the Secretariat. The title opens p. 46 and the concluding paragraph on p. 48 precedes the timeline for 1980–1990."
+
+[[containers]]
+id = "work.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2024-03-04"
+manifest_sha256 = "2ecb6abfb47a90266d184ba8e2d5370174970c8bd0cb644367364ef83b9be0a9"
+status = "partial"
+basis = "Volume LX, March–April 2024 (PDF 5fcb5488). Printed p. 10 reports the March meeting of the Spanish subcommittee."
+unresolved = "Other articles and decrees, including the promulgations on p. 11, have not been inventoried individually."
+
+[[containers.constituents]]
+author = "United States Conference of Catholic Bishops, Secretariat of Divine Worship"
+title = "March 2024 Meeting of the Subcommittee on Divine Worship in Spanish"
+locator = "printed p. 10, PDF p. 2"
+basis = "The masthead identifies the Secretariat. The heading follows the initiation rites notice. The report records the meeting of 5 March and closes with the next meeting dates."
+
+[[containers]]
+id = "work.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2025-03"
+manifest_sha256 = "34c18dd7c7a3f93a0f1af957c8ca1428d430019bf40cb2e815fb0790eb6d8283"
+status = "partial"
+basis = "Volume LXI, March 2025 (PDF ff5c0247). The Spanish subcommittee report and the introduction to a papal letter share printed p. 11."
+unresolved = "The opening discussion of the supplement to the Liturgy of the Hours and its component material have not been inventoried separately."
+
+[[containers.constituents]]
+author = "United States Conference of Catholic Bishops, Secretariat of Divine Worship"
+title = "March 2025 Meeting of the Subcommittee on Divine Worship in Spanish"
+locator = "printed p. 11, PDF p. 3"
+basis = "The masthead identifies the Secretariat. The report names the 26 March meeting in Houston and closes before the article on Pope Francis."
+
+[[containers.constituents]]
+author = "Pope Francis"
+title = "Letter to participants in the course for those responsible for episcopal liturgical celebrations, 26 February 2025"
+locator = "printed pp. 11–12, PDF pp. 3–4, English reprint"
+basis = "The introduction on p. 11 identifies the author, occasion and date. The text continues on p. 12 through the request for prayers above the Vatican copyright notice."
+
+[[containers]]
+id = "artifact.catholic-church.institutio-generalis-missalis-romani.2026-12-16-english-vatican-web-us-2003.girm-html-ba34062b"
+manifest_sha256 = "17c492fdbb44a6bd3b5efb73df28dfec05267f90086cb45f4c992dc5fe24c61f"
+status = "resolved"
+basis = "The Vatican HTML for the U.S. English General Instruction names two preliminary decrees in its contents at line 42. The decrees and numbered instruction are present in the same response."
+
+[[containers.constituents]]
+author = "Congregation for Divine Worship and the Discipline of the Sacraments"
+title = "Decree of Confirmation of the English General Instruction of the Roman Missal for the United States, Prot. N. 2235/02/L"
+locator = "HTML lines 157–166"
+basis = "The issuing body, title and protocol precede the text. The date of 17 March 2003 and the names of Cardinal Arinze and Archbishop Tamburrino close it."
+
+[[containers.constituents]]
+author = "United States Conference of Catholic Bishops"
+title = "Decree of Publication of the General Instruction of the Roman Missal for the United States, 19 March 2003"
+locator = "HTML lines 169–176"
+basis = "The Conference heading and title precede the decree. The date and names of Bishop Gregory and Msgr. Fay stand before the preamble."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Institutio Generalis Missalis Romani"
+work_id = "work.catholic-church.institutio-generalis-missalis-romani"
+locator = "HTML lines 178–1189, preamble through no. 399"
+basis = "Line 154 identifies the U.S. text. The preamble begins after the decrees and the final numbered paragraph precedes the notes."
+
+[[containers]]
+id = "artifact.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario.2026-12-16-english-liturgy-office.liturgy-office-pdf-fb8496d8"
+manifest_sha256 = "fdc835a34c30d02c9aaac23b2360b59fe13798e3c07e476d142423616f76fd2c"
+status = "resolved"
+basis = "The Liturgy Office PDF places Paul VI’s apostolic letter before the English General Norms. The two works have distinct headings and the norms end on the last PDF page."
+
+[[containers.constituents]]
+author = "Pope Paul VI"
+title = "Mysterii Paschalis"
+work_id = "work.paul-vi.mysterii-paschalis"
+locator = "PDF pp. 1–3"
+basis = "The title identifies the letter approving the General Norms and the new General Roman Calendar. Paul VI’s subscription and the date 14 February 1969 appear on p. 3."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Normae universales de anno liturgico et de calendario"
+work_id = "work.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario"
+locator = "PDF pp. 5–16, General Norms, nos. 1–61"
+basis = "The heading and first paragraph appear on p. 5. The table of precedence on pp. 15–16 is followed by nos. 60 and 61."
+
+[[containers]]
+id = "artifact.holy-see.notitiae.2014-volume-50-numbers-579-580.official-pdf-f9eb29a4"
+manifest_sha256 = "50e009d4275c9671b0c021d1a5622132bbcc88d240ed1d680811fab46390fd6f"
+status = "partial"
+basis = "Notitiae 50 (2014), nos. 579–580. The contents on PDF p. 2 and the multilingual notice on PDF p. 6 distinguish the letter, presentation and Directory. These entries apply to this issue alone."
+unresolved = "The notice on Cardinal Sarah, personnel and memorial notices, volume index and cover material have not been inventoried separately."
+
+[[containers.constituents]]
+author = "Congregation for Divine Worship and the Discipline of the Sacraments"
+title = "Lettera alle Conferenze dei Vescovi"
+locator = "printed pp. 517–519, PDF pp. 7–9, Italian, English and Spanish"
+basis = "The contents give this title. All three versions bear Prot. N. 531/14, the date 17 November 2014 and the names of Arthur Roche and Corrado Maggioni. The letter describes the transmission of the Directory."
+
+[[containers.constituents]]
+author = "Arthur Roche"
+title = "Presentazione del “Direttorio Omiletico”"
+locator = "printed pp. 520–522, PDF pp. 10–12"
+basis = "The contents attribute the presentation to the Archbishop Secretary. The Italian heading on PDF p. 10 and signature on p. 12 identify the text and author."
+
+[[containers.constituents]]
+author = "Congregation for Divine Worship and the Discipline of the Sacraments"
+title = "Homiletic Directory"
+work_id = "work.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.homiletic-directory"
+whole = true
+locator = "printed pp. 523–634, PDF pp. 13–124, including no. 110 on printed p. 586"
+basis = "The issue states on PDF p. 6 that it prints the complete English text and identifies English as the original language, also specified in the letter on PDF p. 8. The segment notitiae-579-580 matches the contents and runs from the title through Appendix II. The next section begins on PDF p. 125."
+
+[[containers.constituents]]
+author = "Congregation for Divine Worship and the Discipline of the Sacraments"
+title = "Decree of approval of the Homiletic Directory, 29 June 2014, Prot. N. 531/14"
+locator = "printed pp. 525–526, PDF pp. 15–16, English"
+basis = "The decree within the Directory bears the same protocol as the November letter. Its title, June date and signatures of Cardinal Cañizares Llovera and Archbishop Roche distinguish the two acts."
+
+[[containers]]
+id = "artifact.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.homiletic-directory.2014-spanish-iglesia-cl.iglesia-cl-pdf-7743e884"
+manifest_sha256 = "62386fad7d8bbcb566cd138715812ec214cc1ca19f24257af00be180f7250174"
+status = "resolved"
+basis = "The Spanish PDF distributed by Iglesia.cl includes the decree and Directory together. The title page, decree, contents and terminal appendix identify the works. The translator and relationship to the Castilian text sent to bishops remain undetermined."
+
+[[containers.constituents]]
+author = "Congregation for Divine Worship and the Discipline of the Sacraments"
+title = "Homiletic Directory"
+work_id = "work.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.homiletic-directory"
+locator = "Directorio homilético, PDF pp. 1–112, no. 110 at printed pp. 58–59"
+basis = "The Spanish title and year appear on PDF p. 1. The introduction begins on PDF p. 6 and Appendix II closes on PDF p. 112."
+
+[[containers.constituents]]
+author = "Congregation for Divine Worship and the Discipline of the Sacraments"
+title = "Decree of approval of the Homiletic Directory, 29 June 2014, Prot. N. 531/14"
+locator = "PDF pp. 3–4, Spanish"
+basis = "The heading and protocol open the decree. The date and names of Cardinal Cañizares Llovera and Archbishop Roche immediately precede the contents."
+
+[[containers]]
+id = "work.diocese-of-davenport.liturgical-calendar-2027"
+manifest_sha256 = "72d439c3d68f33e10c6f4122a5bf8918636844da7f1470bf16ecea4e30ca1c35"
+status = "partial"
+basis = "The 2027 LiturgyNotes calendar (PDF d9980e64) reproduces a precedence table and credits a separate table to Dubuque. The reference on p. 2 to Homiletic Directory no. 110 is a summary."
+unresolved = "The authorship of the chart on p. 7 and the extent of the USCCB material on special observances on pp. 8–9 have not been established."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Normae universales de anno liturgico et de calendario"
+work_id = "work.catholic-church.normae-universales-de-anno-liturgico-et-de-calendario"
+locator = "p. 5, Table of Liturgical Days, entries 1–11"
+basis = "The note on p. 4 points to p. 7 in error. The table is headed on p. 5 and stops at item 11. Page 7 has a different chart headed Masses Permitted."
+
+[[containers.constituents]]
+author = "Archdiocese of Dubuque Worship Office"
+title = "Norms on the Obligation to Attend Mass on Holy Days and on the Celebration of Ritual Masses and Masses for the Dead"
+locator = "p. 6"
+basis = "The heading and courtesy credit name the Dubuque office on the page between the two other tables."
+
+[[containers]]
+id = "work.federation-of-diocesan-liturgical-commissions.advent-christmas-preparation-aid-2026-2027"
+manifest_sha256 = "8b5e2d8a097715a0e44f26e17c0563c1355fe0bc6650ba794499988153cec59d"
+status = "partial"
+basis = "The Spanish Year B aid (PDF c23b4a43) gives its contents and credits on p. 2. Rita A. Thiron prepared the aid for the Federation and Lorena Needham translated it. The credits distinguish the sources of the readings, ritual extracts and proclamations."
+unresolved = "The precise distribution of excerpts among the volumes of the Mexican Leccionario and the individual borrowings from the Ritual de la Penitencia have not been settled. Music recommendations and antiphons are not inventoried individually."
+
+[[containers.constituents]]
+author = "Federation of Diocesan Liturgical Commissions"
+title = "Un servicio de penitencia para el Adviento 2026"
+locator = "pp. 3–14, outline through the concluding rite, with readings and aids on pp. 15–23"
+basis = "The heading on p. 3 identifies a service with individual confession and absolution. The concluding rite on p. 14 precedes the separate readings."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Ordo lectionum Missae"
+work_id = "work.catholic-church.ordo-lectionum-missae"
+locator = "pp. 15–18, Spanish readings for the penitential service"
+basis = "The credits name the Mexican Leccionario. The text block begins with Zephaniah on p. 15 and runs through Matthew on p. 18. The separate Christmas list on p. 27 gives citations only."
+
+[[containers.constituents]]
+author = "Federation of Diocesan Liturgical Commissions"
+title = "Calendario consultivo del año litúrgico para la temporada de Adviento y Navidad"
+locator = "pp. 24–25"
+basis = "The dated table begins under its own heading. It gives 10 January for the Baptism of the Lord, differing from the reading list on p. 27."
+
+[[containers.constituents]]
+author = "Federation of Diocesan Liturgical Commissions"
+title = "Leccionario — Año B"
+locator = "pp. 26–27, Advent and Christmas reading index"
+basis = "The heading and volume references identify the index. Page 27 lists the four Christmas Masses and 1 January with page references to volume I. The list supplies no rubrics from that volume."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Missale Romanum"
+work_id = "work.catholic-church.missale-romanum"
+locator = "pp. 29–30, Spanish Nativity and 2027 movable feast announcements"
+basis = "The p. 2 credits and the two headings identify the source as Misal Romano, tercera edición, Appendix II. Page 29 has a defective year count for the founding of Rome when compared with the USCCB Spanish presentation (HTML 3e836399, lines 591–592)."
+
+[[containers]]
+id = "artifact.catholic-church.ordo-lectionum-missae.1998-us-english-volume-1-catholic-book-publishing.publisher-sample-cc966bd4"
+manifest_sha256 = "df3e4af717ef6b24d472f80510337d7be81a2061a84613adfcbb6826e33dd1b1"
+status = "partial"
+basis = "The publisher’s 17-page sample contains nonconsecutive pages. The contents list four decrees but only printed p. 8 of the preliminary decrees appears in the sample."
+unresolved = "Individual readings and the sequence extracts on printed p. 1159 have not been inventoried separately. The contents establish no holding of omitted pages."
+
+[[containers.constituents]]
+author = "Sacred Congregation for the Sacraments and Divine Worship"
+title = "Decree Regarding the Second Typical Edition, Prot. CD 240/81"
+locator = "printed p. 8, PDF p. 3, opening through numbered item 5"
+basis = "The heading and protocol identify the decree. The next PDF page jumps to an Advent reading, leaving the remainder of the decree outside the sample."
+
+[[containers.constituents]]
+author = "Catholic Church"
+title = "Ordo lectionum Missae"
+work_id = "work.catholic-church.ordo-lectionum-missae"
+locator = "Volume I, selected pages including printed p. 97, PDF p. 6, no. 13"
+basis = "The title page and Christmas Vigil heading identify the selection. The sample gives the opening rubrics and first reading at no. 13 and jumps next to printed p. 141."
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-36"
+manifest_sha256 = "e8605b973cec837d8fef046b3492d1b32ef39325f90a758b881daa581ac7751c"
+status = "partial"
+basis = "The series title and the title and contents of Augustine’s Opera omnia IV, pars prior, on PDF pp. 2 and 4–5 of artifact.jacques-paul-migne.patrologia-latina-volume-36.1845-paris.gallica-lille-pdf-1cb097bb identify the printing and commentary."
+unresolved = "The introductory material preceding the expositions has not been inventoried separately."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Enarrationes in Psalmos"
+work_id = "work.augustine.enarrationes-in-psalmos"
+scripture = ["Psalms 1-79"]
+locator = "PDF pp. 35–515"
+basis = "The opening heading and Psalm I are on PDF p. 35. Psalm LXXIX begins at col. 1021 on p. 512 and the first part closes at col. 1028 on p. 515. These are the bounds of the printed part. Intervening leaves have not all been inspected."
+
 [[containers]]
 id = "work.john-chrysostom.ciudad-nueva-homilias-tesalonicenses"
 manifest_sha256 = "a306c81b2da64ec0d1a47ac764fce8e32f1461c1dd3293af11d1f213bf996a46"
@@ -69610,3 +70039,18 @@ work_id = "work.bernard-of-clairvaux.sermones-in-psalmum-qui-habitat"
 whole = true
 locator = "OEBPS/ch231.xhtml–ch356.xhtml, lines 231–356 of the Spanish text"
 basis = "The preface and the seventeen numbered sermons follow the Lenten series and end immediately before Palm Sunday. The edition labels the psalm 91."
+
+[[containers]]
+id = "work.angelo-mai.nova-patrum-bibliotheca-volume-2"
+manifest_sha256 = "c2804a9412adf3ca5461b4456b2d3e6a9d2ffaefab2e99960c2e775792d5888d"
+status = "partial"
+basis = "The title (Rome 1844, PDF 9) identifies the commentary on Luke under Cyril’s name, sixteen further works attributed to him and ten works of other Fathers."
+unresolved = "The other twenty-six works and the remainder of the commentary have not been mapped here."
+
+[[containers.constituents]]
+author = "Cyril of Alexandria"
+title = "Commentary on the Gospel of Saint Luke"
+work_id = "work.cyril-of-alexandria.commentary-on-luke"
+locator = "Mai II, pp. 120–125 and 128–133 (PDF 138–143 and 146–151). The two lemmata for Luke 2:7 on pp. 122–124 concern the firstborn and the manger. Under Luke 2:22 the extracts return to the naming of Jesus on p. 129."
+extent_unresolved = "Only the indicated pages were checked. The catena excerpts do not establish the original extent of the homilies."
+basis = "The segments segment.cyril-of-alexandria.commentary-on-luke.mai-rome-1844.luke-2-pages-120-125 and segment.cyril-of-alexandria.commentary-on-luke.mai-rome-1844.luke-2-pages-128-133 give the Greek alongside Mai’s Latin."

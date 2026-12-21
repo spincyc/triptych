@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "En research/interpretations.md y research/scope.md se precisa por qu\u00e9 a los sirvientes los habr\u00edan tenido por locos. La mayor\u00eda a\u00fan ve\u00eda en Jes\u00fas a un hombre cualquiera. Se distingue su testimonio del juicio sobre la calidad del vino, que tambi\u00e9n pod\u00edan corroborar el maestresala y el esposo. V\u00e9anse PG 59, homil\u00eda 22, \u00a7\u00a72-3, l\u00edneas 56-57 del testigo griego, y la entrada crisostomo-juan-22 de research/source-dispositions.toml.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Se cotejaron las im\u00e1genes de Viv\u00e8s, 1874, I, p. 419a, y II, pp. 235b-236a y 470a, con los p\u00e1rrafos de O\u2019Sullivan en la transcripci\u00f3n de eCatholic2000, l\u00edneas 2327, 3813 y 5165. En research/source-bindings.toml la vinculaci\u00f3n 45 identifica el texto ingl\u00e9s para la comparaci\u00f3n. Se incorporaron sus tres pasajes ya admitidos a research/source-dispositions.toml y se delimitaron las diferencias en research/scope.md. La traducci\u00f3n espa\u00f1ola propia sigue el lat\u00edn de Viv\u00e8s, II, p. 236a.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Tambi\u00e9n se corrigi\u00f3 RES-003 en propers/verified.md seg\u00fan la p. 293 del Misal (PDF 374), que imprime omnipotens aeterne Deus sin coma intermedia. Se revisaron las pp. 43-45, el pasaje de Jn 2 en Torres Amat, IV, col. 132, y el testigo griego registrado. Recibos actualizados en .scratch/jan-set/t13es/research-0001/receipts.json y metadatos en .scratch/jan-set/t13es/research-0001/records.json. Se conservan los originales en las rutas de los recibos, incluidos los archivos de .scratch/jan-set/t13es/research-0000/bytes/. El texto ingl\u00e9s corresponde a artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1. Las diferencias se confirmaron en los tres lugares. No se requieren cambios en las fichas comunes. Se comprobaron las huellas de las 45 vinculaciones, los 41 recibos, las 13 claves de citas, las 53 entradas y los tres p\u00e1rrafos ingleses completos. Pasaron handoff --handoff-check, binding-digests, leafcheck.py, proper-chronology record --check y annotations --presentation orientation-v4 --check. El registro de fuentes se encargar\u00e1 de la validaci\u00f3n \u00edntegra de source-dispositions.",
+  "stage": "research",
+  "summary": "Se corrigi\u00f3 la explicaci\u00f3n del testimonio de los sirvientes seg\u00fan el griego de la homil\u00eda 22 sobre Juan y se ajust\u00f3 la puntuaci\u00f3n del Prefacio al n. 1082 del Misal de 1962. Se documentaron las tres diferencias entre el lat\u00edn de Belarmino y la versi\u00f3n abreviada de O\u2019Sullivan mediante el cotejo directo de ambas ediciones."
+}

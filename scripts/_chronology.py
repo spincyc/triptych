@@ -1489,6 +1489,7 @@ class OrientationContext(NamedTuple):
     sources: tuple[str, ...]
     basis: str
     whole_passage: bool = False
+    dated_occasion: bool = False
 
     def evidence(self) -> tuple:
         return self.scope, self.label, self.sources, self.basis
@@ -2026,7 +2027,10 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
         where = f"orientation context {index + 1}"
         if not isinstance(raw, dict):
             raise ChronologyError(f"{where}: expected a mapping")
-        _keys(raw, {"scope", "label", "sources", "basis", "whole_passage"}, where)
+        _keys(raw, {"scope", "label", "sources", "basis", "whole_passage", "dated_occasion"}, where)
+        dated_occasion = raw.get("dated_occasion", False)
+        if not isinstance(dated_occasion, bool):
+            raise ChronologyError(f"{where}: dated_occasion must be a boolean")
         whole_passage = raw.get("whole_passage", False)
         if not isinstance(whole_passage, bool):
             raise ChronologyError(f"{where}: whole_passage must be a boolean")
@@ -2035,7 +2039,7 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
             _text(raw, "label", where, required=True),
             _sources(raw, where, required=True),
             _text(raw, "basis", where, required=True),
-            whole_passage)
+            whole_passage, dated_occasion)
         if len(context.label) > 100 or re.search(r"[0-9]|[\\{}]", context.label):
             raise ChronologyError(f"{where}: label must be concise plain prose without dates")
         verses = set()
@@ -2046,15 +2050,14 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
         for previous, previous_whole in scopes:
             if verses.isdisjoint(previous):
                 continue
-            # Strictly nested whole-passage captions have a unique narrowest
-            # match. Equal or crossing scopes remain ambiguous.
-            if whole_passage and previous_whole and (verses < previous or previous < verses):
-                continue
-            short, broad = (verses, previous) if whole_passage else (previous, verses)
-            if whole_passage == previous_whole or not short < broad:
+            # A whole-appointment caption may include a narrower per-verse
+            # description, as when an acclamation joins John 1:17 and 41.
+            # The narrowest applicable caption wins. Two ordinary descriptions
+            # must still be disjoint, and equal or crossing scopes are ambiguous.
+            if not (whole_passage or previous_whole) or not (verses < previous or previous < verses):
                 raise ChronologyError(f"{where}: overlapping orientation descriptions")
         scopes.append((verses, whole_passage))
-        contexts.append((not whole_passage, len(verses), context))
+        contexts.append((len(verses), not whole_passage, context))
     return tuple(item[2] for item in sorted(contexts, key=lambda item: item[:2]))
 
 

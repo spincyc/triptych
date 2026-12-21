@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/propers/verified.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-GRADUAL-001",
+      "note": "Graduale Romanum (Solesmes, 1979), p. 57, places the announcement about those coming from Sheba (Is 60, 6b) before the prophet\u2019s exhortation to Jerusalem (Is 60, 1). The revision removes the alleged reply and compiler motive. It identifies the clause about the arrival of the light omitted in the chant and present in the first reading, USCCB n. 20, lines 26\u201328.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Rechecked .scratch/jan-set/p28en/resolve-context-0000/gr.pdf and .scratch/jan-set/p09/research-0000/rd0 against the hashes in .scratch/jan-set/p09/research-0000/receipt-table and compared the latter with the USCCB Spanish page for January 3, 2027. The page image is .scratch/jan-set/p09/research-0002/gr57.png. Both witnesses are already bound and have dispositions. No new shared evidence or registration changes are needed. Full source-dispositions validation belongs to registration. Both proper-chronology record --check and annotations --presentation orientation-v4 --check passed. The only change in research/chronology.toml and research/chronology-annotations.tex is the appointment dependency hash. The two Isaiah appointments remain distinct and research/chronology-table.tex is byte-identical. Logs are in .scratch/jan-set/p09/research-0002/. The comparison concerns the Spanish readings published by the USCCB. The printed Mexican Leccionario and the local chant choice remain unverified.",
+  "stage": "research",
+  "summary": "Corrected the description of the Epiphany gradual in propers/verified.md and research/scope.md after inspecting the score. Refreshed the chronology record and sealed annotations."
+}

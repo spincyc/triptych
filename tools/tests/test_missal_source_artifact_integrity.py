@@ -4,15 +4,16 @@
 from __future__ import annotations
 
 import collections
-import json
+import hashlib
+import runpy
+import sys
 import tomllib
 import unittest
 from pathlib import Path
 
-
-import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import read_json
+import _gzip_packs
 
 ROOT = Path(__file__).resolve().parents[2]
 INVENTORIES = ROOT / "src" / "sources" / "inventories"
@@ -84,7 +85,9 @@ PSP_PASSAGE_IDS = {
     for number in ("2", "3", "40")
 }
 PSP_PROJECTION = (
-    browser_data_root(ROOT) / 'structure/sources/editions/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/2021-2021-english-press-office-bulletin.json'
+    "structure/sources/editions/congregation-for-divine-worship-and-the-discipline-"
+    "of-the-sacraments/decree-implementing-canon-838-2021/"
+    "2021-2021-english-press-office-bulletin.json"
 )
 
 
@@ -148,7 +151,11 @@ class ExactSourceEdgeTests(unittest.TestCase):
             PSP_PASSAGE_IDS["40"], rights["the_icel_translation"]["source_ids"]
         )
 
-        projection = json.loads(PSP_PROJECTION.read_text(encoding="utf-8"))
+        packs = read_json("structure/sources/index.json")["edition_packs"]
+        bucket = _gzip_packs.bucket_name(PSP_PROJECTION, packs["buckets"])
+        packed = read_json(packs["prefix"] + bucket + packs["suffix"])
+        reader = runpy.run_path(str(ROOT / "tools" / "source-reader"))
+        projection = reader["hydrate_edition_payload"](packed[PSP_PROJECTION])
         self.assertEqual(projection["edition"]["id"], artifact["edition_id"])
         self.assertEqual(
             {row["id"] for row in projection["passages"]},
@@ -159,6 +166,8 @@ class ExactSourceEdgeTests(unittest.TestCase):
             self.assertEqual(row["rights"], "restricted")
             self.assertEqual(row["storage"], "restricted")
             self.assertEqual(row["withheld"], "rights")
+            self.assertNotIn("text_path", row)
+            self.assertNotIn("text", row)
 
     def test_ellc_rights_page_is_not_claimed_as_the_text_parent(self) -> None:
         artifact = load_toml(ELLC_ARTIFACT)
@@ -209,34 +218,48 @@ class ExactSourceEdgeTests(unittest.TestCase):
         self.assertIn("across artifact pp. 2-3 and again on artifact p. 6", notes)
 
         translations = load_toml(POSTCONCILIAR_TRANSLATIONS)
-        rows = [
+        # The official examples remain quarantined even where a separate
+        # project translation now supplies the English prayer.
+        examples = [
             row
-            for row in translations["untranslated"]
-            if row["mass"] == "epiphany"
-            and row["form_id"] == "day"
-            and row["proper"] == "Prayer over the Offerings"
-            and row["cycle"] == "all"
-            and row["occurrence"] == 1
-            and row["lang"] == "en"
-            and row["extent"] == "body"
+            for row in translations["english_quarantine"]["baseline"]
+            if row["source_provenance"].get("witness_artifact_id") == artifact["id"]
         ]
-        self.assertEqual(len(rows), 1)
-        row = rows[0]
-        self.assertEqual(row["availability"], "unavailable")
-        self.assertEqual(row["reason"]["kind"], "rights-withheld")
-        self.assertEqual(row["witness"], "icel-music-2010")
-        self.assertEqual(row["witness_artifact_id"], artifact["id"])
-        self.assertEqual(row["verified_artifact_page"], 2)
+        self.assertCountEqual(
+            [(row["mass"], row["form_id"], row["proper"],
+              row["source_provenance"]["verified_artifact_page"]) for row in examples],
+            [("advent-1", "main", "Collect", 2),
+             ("advent-1", "main", "Prayer over the Offerings", 6),
+             ("epiphany", "day", "Prayer over the Offerings", 2)],
+        )
+        for row in examples:
+            self.assertEqual((row["cycle"], row["occurrence"]), ("all", 1))
+            self.assertEqual((row["lang"], row["extent"]), ("en", "body"))
+            self.assertEqual(row["source_provenance"]["witness"], "icel-music-2010")
+            self.assertNotIn("text", row)
+            self.assertNotIn("text", row["source_provenance"])
+        epiphany, = (row for row in examples if row["mass"] == "epiphany")
         self.assertIn(
             "Prayer over the Offerings (The Epiphany of the Lord, "
             "The Mass during the Day)",
-            row["verified_heading"],
+            epiphany["source_provenance"]["verified_heading"],
         )
         self.assertEqual(
-            row["quarantined_text_sha256"],
+            epiphany["quarantined_text_sha256"],
             ["410fcea9a4b127bcddfdefffea3e598154e3bf67514481ae3b3fa14a3714e22e"],
         )
-        self.assertNotIn("text", row)
+        key = ("mass", "form_id", "proper", "cycle", "occurrence")
+        entry, = (
+            row for row in translations["entries"]
+            if all(row[field] == epiphany[field] for field in key)
+        )
+        english, = (item for item in entry["translations"] if item["lang"] == "en")
+        self.assertEqual(english["rights"], "project-created")
+        self.assertTrue(english["text"].strip())
+        self.assertNotIn(
+            hashlib.sha256(english["text"].encode()).hexdigest(),
+            epiphany["quarantined_text_sha256"],
+        )
 
         rights = load_toml(ICEL_RIGHTS_INVENTORY)
         reasoning = rights["as_of_when"]["reasoning"]

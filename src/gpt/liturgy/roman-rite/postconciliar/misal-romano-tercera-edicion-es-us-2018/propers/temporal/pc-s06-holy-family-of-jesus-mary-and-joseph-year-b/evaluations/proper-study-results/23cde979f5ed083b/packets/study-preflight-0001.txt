@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 23cde979f5ed083b
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-27","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/p06.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-BELARMINO-006","location":"sections/40-peace-at-home.tex:13","problem":"La frase sobre \u00ablas buenas obras que puede dejar quien nunca se cas\u00f3\u00bb deja impreciso el modo en que Belarmino entiende la fecundidad espiritual. En Viv\u00e8s II, p. 366, habla de personas a las que se conduce a la fe o a la conversi\u00f3n con el ejemplo y la palabra, y por las que se reza. Su ejemplo de Abrah\u00e1n se entiende mejor si se nombra a esos hijos.","required_result":"Recuperar ese paso de la explicaci\u00f3n. Por ejemplo, \u00abBelarmino llama padres a quienes con su palabra o su ejemplo ayudan a otros a creer. Y los compara con madres cuando interceden por ellos\u00bb.","severity":"advisory"},{"id":"STU-SIMEON-007","location":"sections/20-texts.tex:162-167","problem":"La cita de Lc 2, 30-31 es fiel, pero termina en \u00abpara que, expuesto \u00e1 la vista de todos los pueblos,\u00bb sin verbo principal para esa subordinada. Al leer en voz alta se espera la continuaci\u00f3n y ya se pasa a Ana. El v. 32, del que depende la explicaci\u00f3n de Cirilo en sections/10-treatment.tex:71, completa el sentido.","required_result":"Sin ampliar la cita registrada ni alterar su texto, indicar en prosa qu\u00e9 se espera en el vers\u00edculo siguiente. Por ejemplo, \u00abEn el v. 32 Sime\u00f3n termina de decir para qu\u00e9 ha venido el Salvador. Ser\u00e1 luz para las naciones y gloria de Israel\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

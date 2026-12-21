@@ -1,0 +1,310 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-FLP-001",
+      "location": "sections/concise/10-commentary.tex:28",
+      "problem": "\u00abEn Filipos hab\u00eda cristianos a quienes les costaba ceder el primer puesto a otro\u00bb convierte en un dato sobre aquella comunidad el temor que, seg\u00fan sections/30-obedience.tex:31, \u00abpod\u00edan sentir los filipenses\u00bb. En la homil\u00eda VII sobre Filipenses (PG 62, col. 228), Cris\u00f3stomo habla de muchos hombres en general (\u03c0\u03bf\u03bb\u03bb\u03bf\u1f76 \u03c4\u1ff6\u03bd \u1f00\u03bd\u03b8\u03c1\u03ce\u03c0\u03c9\u03bd) que temen perder su dignidad al humillarse. Flp 2, 1-7 exhorta a los filipenses a la humildad. Ninguno de esos pasajes identifica a miembros de la comunidad que tuvieran esa dificultad. Adem\u00e1s, al omitir el temor de perder la dignidad se entiende peor por qu\u00e9 Cris\u00f3stomo compara al rey con el usurpador.",
+      "repair_target": "synthesis",
+      "required_result": "Distinguir la exhortaci\u00f3n de Pablo del temor que explica Cris\u00f3stomo. Las dos primeras frases pueden decir \u00abPablo pide a los filipenses que cada uno tenga a los dem\u00e1s por superiores a \u00e9l. San Juan Cris\u00f3stomo advierte que muchos temen perder su dignidad si ceden el primer puesto\u00bb. Conservar el ejemplo del Hijo y la comparaci\u00f3n de la p\u00farpura.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "obedience"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "obedience",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "worship"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "worship",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/generated/scriptural-date-location-page.tex": "6af77997fa2d8c9e80aa753d8e0c02ea05323120a688ad2b79c50d9bed51ad89",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/chronology-annotations.tex": "0448cbb17e9de6287577c42e0b89c8049146776ce546b424433a1acd38f7fe60",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/chronology-table.tex": "d83b9a1fce7332c1404c771d098b5b19670c39e2e5b045cb62fc55e83209cb77",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/chronology.toml": "ff2c69023d238a4bd4955f35088911326aa9187cb04d3caaeacdec66c8d15f54",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/interpretations.md": "c2d8363532061f9bc34b903c254a69d07110f3a305325443e4c89218b1af8dee",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/scope.md": "c8ac4f9d060215931fd0f5d9ce9e2dc89d49cd2c927344cba2a792be6b5dd4f9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/source-bindings.toml": "8c16997308939158087b287f3569282a6b20af5dc509007b2a3582b48d63b30c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/concise/01-inventory.tex": "83f7efdb27e03ed31e784f46ccab2442b5301db85d645a77a35972572e8aed27",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/concise/02-overview.tex": "bb9552348735885b6e9ba0d8567289e4e2d8b731a056601f8e5699967cdef6a3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/concise/04-themes.tex": "45c1bde27382dc181dac08bfe357acea99b6e519b5e58d9178f2c2659ab8937e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/concise/10-commentary.tex": "810922987d357f001a648018090ec64b7c3e18c14501184e0a42ba716048b0ef",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/sections/concise/90-apparatus.tex": "6b52f3268c47c85687659c2969cc4adf291a795839f76e302be119efc8044088",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/synthesis.tex": "04a5675890d12539ee72642f4d5f83ff56ab1b89eefac1b927c67d091efd3640"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "5beba0ed28172038",
+            "2ec9582349588d378fb4a57553eb9f4e6d7f0fb7",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis espa\u00f1ola del Sant\u00edsimo Nombre de Jes\u00fas explica en 3 517 palabras la obediencia del Hijo cuya gloria se manifiesta al resucitar y la diferencia entre reconocer su autoridad y adorarlo por amor, pero requiere corregir una afirmaci\u00f3n hist\u00f3rica a\u00f1adida al abreviar. Cotej\u00e9 el estudio, el Misal de 1962, Torres Amat, las cinco citas griegas y latinas y los pasajes de Cirilo, Cris\u00f3stomo, Agust\u00edn, Tom\u00e1s, Belarmino y Schuster, y comprob\u00e9 en la tabla que Hch 4, 8-12 sit\u00faa a Pedro ante el consejo en Jerusal\u00e9n y fecha la composici\u00f3n del libro hacia el a\u00f1o 64 (revisi\u00f3n de fuentes sin paginaci\u00f3n impresa)."
+}

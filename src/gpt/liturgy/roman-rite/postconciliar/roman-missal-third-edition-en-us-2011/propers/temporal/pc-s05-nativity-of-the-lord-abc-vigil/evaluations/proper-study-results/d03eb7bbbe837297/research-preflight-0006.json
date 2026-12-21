@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "research-records",
+      "id": "GATE-RESEARCH-RECORDS",
+      "problem": "command exited 1: proper-study: Command '('<home>/git/worktrees/codex/triptych/propers/.scratch/propers-venv/bin/python3', '<repo>/tools/check-content-preflight', '--root', '<repo>', '--provider', 'gpt', '--document', 'liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil', '--check', 'bindings-valid')' timed out after 240 seconds",
+      "required_result": "Research must bind exact used witnesses and reconcile every binding with a validated fragment admission or an explicit durable disposition before cold evidence review.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 6,
+  "stage": "research-preflight"
+}

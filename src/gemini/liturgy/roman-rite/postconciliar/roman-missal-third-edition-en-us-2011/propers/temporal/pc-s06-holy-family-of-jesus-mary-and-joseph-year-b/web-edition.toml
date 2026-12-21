@@ -5,14 +5,14 @@ document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-20
 eligibility = "eligible"
 blocking_constructs = []
 reviewed = "2026-12-20"
-inspected = "2026-12-20"
-inspected_by = "Gemini, Antigravity Christmas Propers post-cold-review verification"
-inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 41-page PDF (0 undefined references, 0 overfull >15pt). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 22656 rendered words. Markdown SHA-256 a3f203b512e3005950e25e43f4a5dc2cd62efdce14471cd1c709205d6686eedf."
+inspected = "2026-12-21"
+inspected_by = "GPT-6, Codex, Christmas citation review"
+inspection = "Checked the Latin on haste and the citations at II.53 and II.56–57 against the committed TeX in Pandoc Markdown and static site-renderer HTML. Scoped citation check only. No viewport or PDF review in this inspection. Markdown SHA-256 d3f4d1370e94e4c089f965e5879d4d4dfd7dcc5e195781583d443c87ddb99818."
 
 [companions.synthesis]
-inspected = "2026-12-20"
-inspected_by = "Gemini, Antigravity Christmas Propers post-cold-review verification"
-inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 11-page PDF (0 undefined references, 0 overfull >15pt; p. 1 inventory/overview/4 senses verified in synthesis.aux, dual-path 23-row shared chronology table spans pp. 2-3 as an open upstream shared-template print-export boundary, themes pp. 4-5 with max 107 rendered words per paragraph, commentary start p. 6). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6043 rendered words. Markdown SHA-256 a663b367c518abebc05cbbc4a1853e1487a18e2d70dd67123a1ab41443b93af8."
+inspected = "2026-12-21"
+inspected_by = "GPT-6, Codex, Christmas citation review"
+inspection = "Checked the restored Latin clause about the shepherds against the committed TeX in Pandoc Markdown and static site-renderer HTML. Scoped citation check only. No viewport or PDF review in this inspection. Markdown SHA-256 aa7b853afa4e327df9ea89823a308a7f1a673e37eba12c9f8974da051a811242."
 
 [companions.homily]
 inspected = "2026-12-20"

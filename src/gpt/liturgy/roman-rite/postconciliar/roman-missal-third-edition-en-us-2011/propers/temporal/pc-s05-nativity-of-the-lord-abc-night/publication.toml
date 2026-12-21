@@ -1,0 +1,64 @@
+evidence_inputs = [
+  "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md",
+  "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md",
+  "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md",
+  "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2026.md",
+]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'The Nativity of the Lord'
+running-head = 'The Nativity of the Lord, Mass during the Night'
+source-line = 'Mass during the Night --- Roman Missal, Third Edition, United States'
+
+[document.main]
+pdftitle = 'The Nativity of the Lord, Mass during the Night'
+pdfsubject = 'The sign for the shepherds and the coming of the Judge in the U.S. Roman Missal, Third Edition'
+subtitle = 'The sign for the shepherds and the coming of the Judge'
+occasion-line = '25 December 2026 --- Lectionary no. 14, Years A, B and C'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'child-and-witnesses' },
+  { component = 'grace-while-we-wait' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'The Nativity of the Lord, Mass during the Night --- Concise Study'
+pdfsubject = 'Recognizing the Savior in the manger and awaiting his coming in glory'
+subtitle = 'The child in the manger and the Judge we await'
+occasion-line = '25 December 2026 --- Concise study of Lectionary no. 14, Years A, B and C'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Homily for the Nativity of the Lord, Mass during the Night'
+pdfsubject = 'How the shepherds would recognize the Savior by the signs of his mother’s care'
+subtitle = 'The sign of his mother’s care'
+occasion-line = 'Homily --- 25 December 2026, Lectionary no. 14'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

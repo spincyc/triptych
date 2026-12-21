@@ -1,0 +1,261 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-FORGIVENESS-001",
+      "location": "sections/homily-10-spoken.tex:57, final sentence",
+      "problem": "The phrase \u201cthe Lord who forgave you\u201d assumes that the listener has already received forgiveness for the lie. The example has described possible sorrow and a possible apology to the brother. Both studies make the sequence clearer with \u201cOnce forgiven\u201d (sections/40-confidence-before-the-judge.tex:45 and sections/synthesis-05-commentary.tex:106).",
+      "required_result": "Keep the link between pardon and perseverance explicit, for instance \u201cOnce the Lord has forgiven you, you can put his grace to work each time you set the story straight.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 3,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel-long",
+        "gospel-short",
+        "nativity-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface-light",
+        "preface-restoration",
+        "preface-exchange",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "simple-communion",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "John Paul II",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joseph-names-the-son"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "joseph-names-the-son",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Joseph names the Son of David"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "confidence-before-the-judge"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "confidence-before-the-judge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why sinners can long for the Judge to come"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/homily.tex": "181a0a4289546883832d246863bc2c80d7428004d155c0512a3681f7559b6c30",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md": "6c008125b90d927ec38bab969a974688775ed31a2043f5f8106afe12adb50379",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homily-10-spoken.tex": "46e719e63b9f75aca906f33c7e129ba32b4e5b587435490ed16a5b80c28888b4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homily-90-notes.tex": "27ef84a40f2915a91072b96e9491958208c83232dc64fc0cfbe17b93da185f86"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "d03eb7bbbe837297",
+            "29c24a392273a35d9a1f3ce8b1aa2caee4148395",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The U.S. Christmas Vigil homily and notes pass a continuous reading against both studies, both Gospel lengths in Lectionary no. 13, Missal p. 171, Simple Gradual pp. 68\u201369 and the cited passages of Chrysostom, Augustine and Jerome. At lines 23\u201331 Matthew 1:21 gives even the false accuser reason to welcome the Judge, and line 55 shows why the people who believed the lie need to hear the truth from its teller (1,403 words, an estimated 11 minutes 42 seconds at 120 words per minute, without timed delivery)."
+}

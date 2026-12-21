@@ -13,6 +13,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from tools.tests.test_source_reader_structure import reader
+import _gzip_packs as packs
 
 
 class SourcePackTests(unittest.TestCase):
@@ -40,6 +41,28 @@ class SourcePackTests(unittest.TestCase):
         args = argparse.Namespace(**{"out": out, "strict": True, "check": False, **options})
         reader.run_structure(args)
         return {path.relative_to(out).as_posix(): path.read_bytes() for path in sorted(out.rglob("*-packs/*.json.gz"))}
+
+    def test_text_pack_groups_languages_without_changing_lookup(self):
+        first = dict(self.passage, id="passage.z")
+        second = dict(self.passage, id="passage.y")
+        english = dict(self.edition, id="edition.en", language="en", file="en.json",
+                       passages=[first, second])
+        self.work["editions"].append(english)
+        self.work["languages"].append("en")
+        expected = {p["id"]: reader.text_payload(self.work, edition, p)
+                    for edition in self.work["editions"] for p in edition["passages"]}
+        with patch.object(reader, "TEXT_PACK_BUCKETS", 1):
+            name = "structure/sources/text-packs/00.json.gz"
+            body = self.build("first")[name]
+            actual = packs.loads_json_or_gz(body)
+            self.assertEqual(actual, expected)
+            self.assertEqual(list(actual), ["passage.y", "passage.z", "passage.test"])
+            path = self.root / "first" / name
+            path.write_bytes(packs.gzip_bytes(packs.canonical_json_bytes(expected)))
+            with self.assertRaisesRegex(reader.ReaderError, "drifted.*text-packs"):
+                self.build("first", check=True)
+            english["passages"].reverse()
+            self.assertEqual(self.build("second")[name], body)
 
     def test_strict_structure_emits_deterministic_packs_and_check_passes(self):
         first = self.build("first")

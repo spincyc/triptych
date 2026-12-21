@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 096358d3677a1b27
+COMMIT: 89248b21a9cc9626ae20e433d30e2e6889ebde9c
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-24","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05ves.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-004","location":"sections/50-comparison.tex:7, en relaci\u00f3n con sections/40-confidence-before-the-judge.tex:43-45","problem":"En el cierre, \u00abSan Agust\u00edn nos deja una pregunta\u00bb puede hacer pasar la pregunta concreta sobre la acogida del ofensor por una formulaci\u00f3n del santo. En el Sal 95 (96), n.\u00ba 14, Agust\u00edn se pregunta si amamos m\u00e1s nuestros pecados que a Cristo. En el n.\u00ba 15 exhorta a perdonar y compartir. La aplicaci\u00f3n al encuentro con el ofensor surge de la meditaci\u00f3n del estudio.","required_result":"Conservar el examen de conciencia y dejar clara su procedencia. Una posibilidad es \u00abSan Agust\u00edn nos exhorta a perdonar las ofensas. \u00bfQu\u00e9 acogida encuentra en nosotros quien nos ha ofendido?\u00bb. Otra es \u00abAl meditar lo que dice san Agust\u00edn, podemos preguntarnos c\u00f3mo recibimos a quien necesita nuestro perd\u00f3n\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

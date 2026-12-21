@@ -1,6 +1,396 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-nativity-propers-2026-12-16"
+owner = "PROJECT-WORK.md"
+promise = "Prepare English and Spanish studies, comparisons and homilies for the Vigil, Nativity and octave day in both Missals, including Mary, Mother of God, and verify the Holy Family sets."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "scope"
+  criterion = "Identify the two editions, both languages, the dates and all eight formularies or groups of formularies."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+
+  [[deliverables.requirements]]
+  id = "holy-family"
+  criterion = "Verify the twelve Holy Family reader and print routes for 27 December and 10 January in both languages."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "library/traditional-latin-mass.md", "es/library/traditional-latin-mass.md", "library/novus-ordo-liturgy.md", "es/library/novus-ordo-liturgy.md"]
+
+  [[deliverables.requirements]]
+  id = "t05en"
+  criterion = "Prepare and independently review the 2026-12-24 English study, comparison and homily for 05-vigil-of-the-nativity."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t06en"
+  criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for 06-nativity-of-the-lord."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t08en"
+  criterion = "Prepare and independently review the 2027-01-01 English study, comparison and homily for 08-octave-of-nativity."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p05ven"
+  criterion = "Prepare and independently review the 2026-12-24 English study, comparison and homily for pc-s05-nativity-of-the-lord-abc-vigil."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p05nen"
+  criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for pc-s05-nativity-of-the-lord-abc-night."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p05dawnen"
+  criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for pc-s05-nativity-of-the-lord-abc-dawn."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p05dayen"
+  criterion = "Prepare and independently review the 2026-12-25 English study, comparison and homily for pc-s05-nativity-of-the-lord-abc-day."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p07en"
+  criterion = "Prepare and independently review the 2027-01-01 English study, comparison and homily for pc-s07-mary-holy-mother-of-god-abc."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t05es"
+  criterion = "Prepare and independently review the 2026-12-24 Spanish study, comparison and homily for 05-vigil-of-the-nativity."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t06es"
+  criterion = "Prepare and independently review the 2026-12-25 Spanish study, comparison and homily for 06-nativity-of-the-lord."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t08es"
+  criterion = "Prepare and independently review the 2027-01-01 Spanish study, comparison and homily for 08-octave-of-nativity."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p05ves"
+  criterion = "Prepare and independently review the 2026-12-24 Spanish study, comparison and homily for pc-s05-nativity-of-the-lord-abc-vigil."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p05nes"
+  criterion = "Prepare and independently review the 2026-12-25 Spanish study, comparison and homily for pc-s05-nativity-of-the-lord-abc-night."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p05dawnes"
+  criterion = "Prepare and independently review the 2026-12-25 Spanish study, comparison and homily for pc-s05-nativity-of-the-lord-abc-dawn."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p05dayes"
+  criterion = "Prepare and independently review the 2026-12-25 Spanish study, comparison and homily for pc-s05-nativity-of-the-lord-abc-day."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p07es"
+  criterion = "Prepare and independently review the 2027-01-01 Spanish study, comparison and homily for pc-s07-mary-holy-mother-of-god-abc."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "readers"
+  criterion = "Check the four catalogs, all forty-eight new reader and print routes, the indexes and local Pages build, and reconcile the sources and release inputs."
+  status = "open"
+
+[[deliverables]]
+id = "gpt-sunday-propers-main-2026-12-16"
+owner = "PROJECT-WORK.md"
+promise = "Rebase the ten Sunday guides onto current main, reconcile the shared records and push the combined work to origin/main."
+state = "candidate"
+
+  [[deliverables.requirements]]
+  id = "integration"
+  criterion = "Preserve the accepted guides and the upstream publications, then verify the combined catalogs, releases, readers, indexes and site."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/gpt-sunday-propers-2027-01-17/CYCLES.md", "src/index/documents/readers.json", "make/browser-data.mk", "release/public-alpha.json"]
+
+  [[deliverables.requirements]]
+  id = "handoff"
+  criterion = "Rebase onto the performance changes, reconcile the release and reader indexes, and prepare the verified revision for a maintainer push."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "src/index/documents/readers.json"]
+
+  [[deliverables.requirements]]
+  id = "combined-handoff"
+  criterion = "Reconcile the Spanish Scripture, Missal, commentary and build changes on main with the Sunday and Christmas readers, verify the combined release and provide the maintainer with a fast-forward command."
+  status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "src/index/documents/readers.json"]
+
+  [[deliverables.requirements]]
+  id = "publication"
+  criterion = "Fast-forward origin/main and verify the resulting Pages workflow and the affected public routes."
+  status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
+id = "gpt-sunday-propers-2027-01-17"
+owner = "PROJECT-WORK.md"
+promise = "Rebase from main, add Spanish propers in both Missals for 27 December, 3 and 10 January, and prepare both languages for 17 January 2027."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "base"
+  criterion = "Reconcile the local feature branch with main and record the scope of the ten new editions."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+
+  [[deliverables.requirements]]
+  id = "t07"
+  criterion = "Prepare and independently review the 2026-12-27 Spanish study, comparison and homily for 07-sunday-within-octave-of-nativity."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/evaluations/proper-study-results/6c0bcfa4ec843976/record.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p06"
+  criterion = "Prepare and independently review the 2026-12-27 Spanish study, comparison and homily for pc-s06-holy-family-of-jesus-mary-and-joseph-year-b."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/23cde979f5ed083b/record.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t09"
+  criterion = "Prepare and independently review the 2027-01-03 Spanish study, comparison and homily for 09-most-holy-name-of-jesus."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/evaluations/proper-study-results/5beba0ed28172038/record.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p09"
+  criterion = "Prepare and independently review the 2027-01-03 Spanish study, comparison and homily for pc-s09-epiphany-of-the-lord-abc-day."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/evaluations/proper-study-results/41c872a84bb611bf/record.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t11"
+  criterion = "Prepare and independently review the 2027-01-10 Spanish study, comparison and homily for 11-holy-family."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/evaluations/proper-study-results/4a899585adce0c68/record.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p10"
+  criterion = "Prepare and independently review the 2027-01-10 Spanish study, comparison and homily for pc-s10-baptism-of-the-lord-year-b."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/evaluations/proper-study-results/5bc16b425e0d5d33/record.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t13en"
+  criterion = "Prepare and independently review the 2027-01-17 English study, comparison and homily for 13-second-after-epiphany."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/evaluations/proper-study-results/1067aac19785b8df/record.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p28en"
+  criterion = "Prepare and independently review the 2027-01-17 English study, comparison and homily for pc-s28-second-sunday-in-ordinary-time-year-b."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/e87e22a7fa68bd5f/record.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t13es"
+  criterion = "Prepare and independently review the 2027-01-17 Spanish study, comparison and homily for 13-second-after-epiphany."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/evaluations/proper-study-results/9dee3214bf585e68/record.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p28es"
+  criterion = "Prepare and independently review the 2027-01-17 Spanish study, comparison and homily for pc-s28-second-sunday-in-ordinary-time-year-b."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/69088fb97af94c44/record.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "readers"
+  criterion = "Check all thirty web conversions, catalogue links, release records and current corpus indexes locally."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-sunday-propers-2027-01-17/CYCLES.md",
+    "es/library/traditional-latin-mass.md",
+    "es/library/novus-ordo-liturgy.md",
+    "library/traditional-latin-mass.md",
+    "library/novus-ordo-liturgy.md",
+    "make/browser-data.mk",
+    "release/public-alpha.json",
+    "src/index/documents/readers.json",
+  ]
+
+[[deliverables]]
 id = "spanish-liturgical-calendars-main-2026-12-17"
 owner = "PROJECT-WORK.md"
 promise = "Reconcile the Spanish liturgical calendars, regression fixes and Pages budget with main, publish them and verify the deployed site."

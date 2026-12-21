@@ -1,0 +1,21 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "research-records",
+      "id": "GATE-RESEARCH-RECORDS",
+      "problem": "command exited -9: ",
+      "required_result": "Research must bind exact used witnesses and reconcile every binding with a validated fragment admission or an explicit durable disposition before cold evidence review.",
+      "severity": "blocking"
+    },
+    {
+      "check": "source-projection-current",
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "problem": "command timed out after 1800s: tools/tpt source-reader structure --strict --check",
+      "required_result": "The strict working source-library projection must reflect the registered records. Generate it after source registration; aggregate browser products wait until publication declarations and release records exist.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 2,
+  "stage": "research-preflight"
+}

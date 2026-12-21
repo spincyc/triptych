@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: cc1c15c4b4221bce
+COMMIT: 4163809ff7e96272544e602ab204aca635d3a87d
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-01","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p07es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/synthesis-05-commentary.tex:80","problem":"Las dos \u00faltimas frases anuncian y enumeran de nuevo las pruebas de la adopci\u00f3n que el p\u00e1rrafo acaba de explicar. El lector ya ha reconocido ambas en el bautismo y en la oraci\u00f3n.","required_result":"Presentar las dos pruebas al principio y explicar cada una una sola vez. Por ejemplo, \u00abSan Juan Cris\u00f3stomo reconoce dos pruebas de nuestra adopci\u00f3n. En el bautismo nos revestimos de Cristo (Gal 3, 27). Al llamar Padre a Dios, reconocemos en nuestra oraci\u00f3n al Esp\u00edritu que recibimos\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

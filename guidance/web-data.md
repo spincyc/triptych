@@ -8,8 +8,8 @@ remain tracked sources; the generated browser products formerly under
 
 The thin metadata under `src/index/` is a deliberate exception to that output
 storage rule. It supplies discovery and addresses without copying complete
-reading bodies. Ordinary terminal reading uses it as described below; the
-complete site retains its sealed browser-product contract.
+reading bodies. Ordinary terminal reading uses it as described below.
+The complete site uses all thirteen [Make families](#generated-browser-data-and-the-makefile-dag).
 
 Print pages and native TeX source bundles are a separate bounded projection of
 admitted outputs, described [below](#native-print-pages-and-source-bundles).
@@ -77,7 +77,7 @@ source's natural unit.
 
 This explicitly supersedes the former whole-corpus warm check before ordinary
 Lectern reading. It does not relax complete source audits, index rederivation,
-rights checks, browser-product recording or site publication. Full index
+rights checks, browser data generation or site publication. Full index
 checks independently rederive the metadata and hash canonical inputs; explicit
 CI and publication checks retain their full scopes. Startup acceptance is not
 a report that the entire corpus passed those audits.
@@ -127,9 +127,9 @@ families a consumer target depends on (`web-figures` depends only on
 in the same Make invocation, Make orders `sources` after `propers` so the two
 largest `source-library` consumers do not peak memory simultaneously.
 
-Each family runs once in an isolated process (`PYTHONDONTWRITEBYTECODE=1`)
-against an empty staging directory and atomically swaps its owned prefix into
-`$(BROWSER_DATA_DIR)` so removed sources leave no orphan files. Local
+Each family runs in an isolated process (`PYTHONDONTWRITEBYTECODE=1`).
+The twelve JSON families write to empty staging directories and replace
+their own output prefixes under `$(BROWSER_DATA_DIR)` on success. Local
 fingerprints under `$(BROWSER_DATA_DIR)/.stamps/` skip unchanged families using
 Git index blob OIDs plus working-tree diffs (never tracked in Git); for
 `web-editions`, `tools/web-edition products --incremental` converts only
@@ -366,7 +366,7 @@ in the edition payload, and passage text is fetched only when opened. Browser
 and terminal use the same `sources/reader-model.js` finder. Explicit full
 validators expand all shards and verify complete membership. The tracked
 `src/index/sources/` projection uses the same discovery shape for indexed
-terminal reading; it does not replace the publication product's descriptor.
+terminal reading. Site assembly uses the full Make-built Sources projection.
 
 ## The paragraph layer
 
@@ -1023,16 +1023,16 @@ which `guidance/editorial.md` forbids in an apparatus a reader cannot argue with
 
 ## Assembling the site
 
-`scripts/_browser_product_recipes.py` owns the thirteen offline producer families
+`scripts/_browser_data.py` declares the thirteen offline producer families
 and their exact logical output prefixes. Twelve — `bibles`, `encyclicals`, `act-history`,
 `calendar`, `catena`, `documents`, `ordinary`, `paragraphs`, `propers`, `readings`,
 `rubrics`, and `sources` — have `browser-data` delivery and are copied into the
-published `data/` tree. The thirteenth, `web-editions`, has `site-build` delivery:
+published `browse/` tree. The thirteenth, `web-editions`, has `site-build` delivery:
 every web reader's Markdown, converted from canonical TeX
 ([web editions](web-editions.md#pipeline)), is read while the site is assembled
 and never published as a file of its own. Each output path has one producer. A
-new directory or family requires a recorded recipe and complete descriptor
-membership; it cannot enter publication merely because a directory walk finds it.
+new output prefix needs an owning family and a delivery mode. Register new
+families in both `scripts/_browser_data.py` and `make/browser-data.mk`.
 
 For a workspace:
 
@@ -1137,18 +1137,13 @@ edition that owns them, at `src/sources/bibles/<edition>/chapters/`, because
 that is where `index-bible` checks them for staleness and orphans. Copying them
 into the data root as well would put the same verse text in the tree twice.
 
-So the deploy copies, for each edition named in `bibles.json` and no other:
+For each edition offered in `bibles.json`, `tools/public-alpha build` packs
+these chapters by book under `browse/<edition>/books/` as described in
+[packed transport](#packed-jsongz-transport-data-origin-seam-and-artifact-budgets).
+The manifest controls admission. An edition absent from it stays out of
+the site even when its chapter fragments exist in the source tree.
 
-    src/sources/bibles/<edition>/chapters/  ->  <site>/<edition>/chapters/
-
-Driving the copy from `bibles.json` rather than from the directory listing is
-what keeps a licensed edition out of the site: an unpublishable edition is
-absent from the manifest, so it is never copied, even if its fragments were
-sitting in the tree. A deploy that walked `src/sources/bibles/` instead would
-publish whatever it found.
-
-`tools/public-alpha build` performs that assembly, into `data/` inside the
-artifact, so the browser reaches the whole root through one `?data=` setting.
+The browser reaches the whole `browse/` tree through one `?data=` setting.
 `tools/public-alpha verify` re-derives the same map and refuses the artifact if
 it carries an edition the served `bibles.json` does not offer, or if a chapter
 the structure files cite has no fragment beside it in the edition's own
@@ -1253,7 +1248,9 @@ static-hosting limits:
   - `sources`: 512 hash buckets `structure/sources/text-packs/<000..511>.json.gz`,
     256 hash buckets `structure/sources/edition-packs/<000..255>.json.gz` (with
     repeated artifact metadata folded onto `artifacts[]`), and gzipped
-    `catalogue/*.json.gz` shards.
+    `catalogue/*.json.gz` shards. Within each text bucket, the writer orders
+    entries by language and then passage ID so gzip can reuse nearby phrases.
+    Readers still look up each passage by its ID.
   - `catena`: per-book `structure/catena/books/<NN-book>.json.gz` and 128
     textless apparatus buckets `structure/catena/apparatus-packs/<000..127>.json.gz`;
     canonical passage `text` is read from `sources`'s shared `text-packs` and

@@ -10368,6 +10368,29 @@ fragments:
   no_harvest_alias: Checked src/sources/commentary/work-aliases.yaml under author 'Eucherius of Lyon' (and alternate titles
     'Instructiones ad Salonium', 'Instructionum libri duo', 'Instructions'); work-aliases.yaml contains no harvest group
     for Eucherius of Lyon.
+- passage_id: passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-john-115
+  work_id: work.bede.super-epistolas-catholicas-expositio
+  work_alias:
+    author: Bede the Venerable
+    work: In epistolas septem catholicas
+  numbering: vulgate
+  extent:
+    token: 1John
+    first_chapter: 4
+    first_verse: 16
+    last_chapter: 4
+    last_verse: 16
+  basis: >-
+    PL 93, col. 110D, scan p. 51. Bede explains only the opening clause of 1 John 4:16 in this paragraph.
+    He recalls the Son’s mission and explains the Father’s love by adoption into the Son’s family.
+    A separate lemma begins at Deus charitas est.
+  composition_date_unestablished: The PL 93 printing and its corresponding modern English version supply no year for this commentary.
+  english_versions:
+  - passage_id: passage.bede.super-epistolas-catholicas-expositio.hcf-chatgpt-pl93.first-john-115
+    coverage: whole
+    basis: >-
+      Checked the whole Latin paragraph against Historical Christian Faith’s English paragraph 115, normalized line 847.
+      Both start with knowing and believing the love God has in us and conclude with the adopted brothers sharing eternal life.
 - passage_id: passage.augustine.epistula-167.2026-sabbatismus-es.section-15
   work_id: work.augustine.epistula-167
   numbering: vulgate

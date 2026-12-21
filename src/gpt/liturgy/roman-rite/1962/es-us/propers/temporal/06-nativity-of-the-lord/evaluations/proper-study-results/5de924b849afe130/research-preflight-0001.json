@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-projection-current",
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "problem": "command exited 2: source-reader: the source library does not validate: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml: bindings[82] references unknown source id: artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2027-01-01.lectionary-18-standard-text-835e65b1",
+      "required_result": "The strict working source-library projection must reflect the registered records. Generate it after source registration; aggregate browser products wait until publication declarations and release records exist.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "stage": "research-preflight"
+}

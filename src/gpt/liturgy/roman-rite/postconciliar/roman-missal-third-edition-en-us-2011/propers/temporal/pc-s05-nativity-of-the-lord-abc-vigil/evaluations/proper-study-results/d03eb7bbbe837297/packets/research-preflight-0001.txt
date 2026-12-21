@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: d03eb7bbbe837297
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05ven.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-004","location":"research/scope.md:59 and research/interpretations.md:15\u201317","problem":"The comparison of names given in consequence of events leaves out a direct witness already checked at the appointed passage. In the registered Latin text of Jerome\u2019s Isaiah XVII, line 520, he explains the new names of Is 62 by events and gives the example of the name concerning the spoils in Is 8. Chrysostom uses the same example in Matthew V.3, lines 3478\u20133504, before discussing Jerusalem in Is 1:26.","required_result":"Add Jerome\u2019s reasoning on Is 62 to the comparison if useful for drafting. Keep his direct treatment of Zion distinct from Chrysostom\u2019s example from Is 1:26 and the editor\u2019s application to the Vigil.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

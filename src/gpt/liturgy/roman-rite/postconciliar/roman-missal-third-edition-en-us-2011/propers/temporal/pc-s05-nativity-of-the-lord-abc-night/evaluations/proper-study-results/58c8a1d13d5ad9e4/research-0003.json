@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-AMBROSE-SHEPHERDS-EXTENT",
+      "note": "Both 2-50 records retain Luke 2:8\u201319 and add Psalm 148:1\u20132 and Mark 1:13, specifying the closing clauses. The staged whole translation link and both bases reflect II.52, line 106. Binding 123 identifies the checked English counterpart.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-BELLARMINE-COMPARISONS",
+      "note": "Staged Psalm 15:5 and Deuteronomy 32:9 for Psalm 2 \u00a78 and Philippians 2:9\u201311, 1 Corinthians 15:25, Hebrews 1:13\u201314 and Acts 2:33\u201336 for Psalm 109 \u00a71. The latter four occur in the rejected line 3907 and deferred Duffy pp. 352\u2013353 and are included in both candidate records. Supporting citations remain outside the ranges.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Updated research/scope.md, research/source-bindings.toml, research/source-dispositions.toml, research/review-dependencies.toml and research/witnesses.md in the Night leaf. Binding 28 gives the eight Challoner checks. No new retrieval was needed. The full receipts and payload locations are in .scratch/nativity/workers/p05nen/58c8a1d13d5ad9e4/research-0003/receipts.tsv. The Duffy page images are duffy-362.png and duffy-363.png there. Focused checks in verify.log and admissions.log covered 123 bindings, 142 dispositions, 66 dependency paths, 124 file hashes, 89 admitted passages and 525 transcription segments. Shared changes are staged only in .scratch/nativity/workers/p05nen/58c8a1d13d5ad9e4/research-0003/src/sources/commentary/fragment-loci/Luke.yaml and .scratch/nativity/workers/p05nen/58c8a1d13d5ad9e4/research-0003/src/sources/commentary/fragment-loci/Ps.yaml, also available as Luke.patch and Ps.patch in the scratch root. Staged projections passed 57 Catena model queries, including adjacent verses and incidental references. The coordinator must integrate these changes, refresh indexes and run the full source and Catena gates before acceptance. No live shared library change or independent review is claimed.",
+  "stage": "research",
+  "summary": "Reconciled Ambrose\u2019s two and Bellarmine\u2019s six direct comparisons in the Night research, preserving the appointments and the separate witness judgments. Staged the shared Catena changes for integration and tested the corrected verse ranges in isolation."
+}

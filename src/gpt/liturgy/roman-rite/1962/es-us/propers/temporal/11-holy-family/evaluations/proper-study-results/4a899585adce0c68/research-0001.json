@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Compared Mame 502, 3 and 1 with the complete formula on 349 (PDF 463) at 200 and 400 dpi. Updated the collation and binding without changing the 1962 text or the single audible conclusion at the Preface.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Checked Ambrose II.55\u201357 at line 85. Section 56 comments on the Presentation. Sections 55 and 57 are analogues on Luke 2:21 and 2:23. Canonical extents are unchanged.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Checked Viv\u00e8s II, 56\u201358 (PDF 59\u201361), under Bellarmini explanatio. Distinguished the literal heavenly dwellings of explanation 1 from the editorial comparison to the temple and the unresolved pilgrimage. Included explanation 5 for the Gradual and kept O\u2019Sullivan an unread lead.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Updated propers/verified.md and research/{scope.md,interpretations.md,source-bindings.toml,source-dispositions.toml}. The coordinator integrated the checked transcription and three passages of Psalm 83 from .scratch/jan-set/t11/research-0001/registration with .scratch/jan-set/t11/research-0001/Ps.yaml. The 1874-paris-vives passage suffixes are psalm-83-title, psalm-83-explanation-1 and psalm-83-explanation-5. All 71 binding records passed focused source-library locus and fingerprint validation. Checked 88 dispositions against binding-digests, 33 admissions by count, the three new passages against their lines and Scripture edges, and all 61 delivery sizes and hashes. See .scratch/jan-set/t11/research-0001/verify.log, .scratch/jan-set/t11/research-0001/receipt-index.json and .scratch/jan-set/t11/research-0001/digests.json. Bellarmine PDFs and headers are at .scratch/jan-set/p09/research-0000/bell1.pdf and bell.pdf with corresponding .headers files. Mame is at .scratch/jan-set/t11/resolve-context-0000/mame.pdf. The six previous deferrals remain. Registration owns the complete source-dispositions check and the coordinator owns global checks.",
+  "stage": "research",
+  "summary": "Verified the full conclusion in Mame, corrected the use of Ambrose on the Offertory and added Bellarmine\u2019s Latin interpretation of Psalm 83 (84). Repaired both advisories on Chrysostom\u2019s ligaments and plural address in Spanish."
+}

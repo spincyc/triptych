@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 5322c7da3b09c29f
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: study-preflight
+ITERATION: 5
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dayen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-TITLE-001","location":"Canonical Markdown lines 1\u201311 and the opening of the rendered reader, compared with main.tex lines 6\u201315.","problem":"The opening displays the full title twice. The PDF subject about the inheritance of the children of God appears as a subtitle before the second title and the study\u2019s own subtitle about the heirs of the only Son. The repeated heading and two competing subtitles delay the edition and date.","required_result":"Where the metadata title duplicates the proper title, render the proper title once as the main heading, followed immediately by \u201cThe messenger whom angels worship and the heirs of the only Son\u201d, the edition and the date in source order. Retain the PDF subject in metadata.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

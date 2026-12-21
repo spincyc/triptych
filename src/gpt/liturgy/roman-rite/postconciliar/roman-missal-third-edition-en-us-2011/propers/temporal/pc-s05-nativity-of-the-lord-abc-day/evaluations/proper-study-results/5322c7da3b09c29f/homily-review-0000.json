@@ -1,0 +1,325 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex:19, first sentence",
+      "problem": "\u201cSaint John tells us how easy it is to miss the very thing the whole world was to see\u201d puts the preacher\u2019s comparison with Isaiah 52:10 into John\u2019s account. John 1:10\u201311 reports the world\u2019s failure to recognize its maker. The sentences that follow make that point accurately.",
+      "required_result": "Let the preacher draw the comparison and give John the account of what happened. One possible transition is \u201cEven when God shows us his mercy, we can fail to recognize him. Saint John tells us that the Word came among people who owed their very existence to him.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "vigil-first",
+            "night-first",
+            "dawn-first",
+            "psalm",
+            "vigil-psalm",
+            "night-psalm",
+            "dawn-psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "vigil-second",
+            "night-second",
+            "dawn-second",
+            "acclamation",
+            "vigil-acclamation",
+            "night-acclamation",
+            "dawn-acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "vigil-gospel-long",
+            "vigil-gospel-short",
+            "night-gospel",
+            "dawn-gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-i",
+            "preface-ii",
+            "preface-iii",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance-psalm",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "vigil-first",
+        "night-first",
+        "dawn-first",
+        "psalm",
+        "vigil-psalm",
+        "night-psalm",
+        "dawn-psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "vigil-second",
+        "night-second",
+        "dawn-second",
+        "acclamation",
+        "vigil-acclamation",
+        "night-acclamation",
+        "dawn-acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel-long",
+        "gospel-short",
+        "vigil-gospel-long",
+        "vigil-gospel-short",
+        "night-gospel",
+        "dawn-gospel",
+        "christmas-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface-i",
+        "preface-ii",
+        "preface-iii",
+        "communicantes",
+        "communion",
+        "gradual-communion-psalm",
+        "simple-communion-psalm",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "the-messenger-and-the-angels"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "vigil-first",
+            "night-first",
+            "dawn-first",
+            "psalm",
+            "vigil-psalm",
+            "night-psalm",
+            "dawn-psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "vigil-second",
+            "night-second",
+            "dawn-second",
+            "acclamation",
+            "vigil-acclamation",
+            "night-acclamation",
+            "dawn-acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "vigil-gospel-long",
+            "vigil-gospel-short",
+            "night-gospel",
+            "dawn-gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-i",
+            "preface-ii",
+            "preface-iii",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "the-messenger-and-the-angels",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The messenger whom the angels worship"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Jerome",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "the-heirs-and-the-son"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "vigil-first",
+            "night-first",
+            "dawn-first",
+            "psalm",
+            "vigil-psalm",
+            "night-psalm",
+            "dawn-psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "vigil-second",
+            "night-second",
+            "dawn-second",
+            "acclamation",
+            "vigil-acclamation",
+            "night-acclamation",
+            "dawn-acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "vigil-gospel-long",
+            "vigil-gospel-short",
+            "night-gospel",
+            "dawn-gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-i",
+            "preface-ii",
+            "preface-iii",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "the-heirs-and-the-son",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The only Son seeks other heirs"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/homily.tex": "eb84cacfc09f8d0c7591c8c358bccf85f7fbe647461250b25d60ec361b81db0a",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md": "acff680652d312982366377e50e1fba365cbf591289fe1eae196636afb666b86",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/homily-10-spoken.tex": "195172213d9c07888537b7a83d3c82f90f021214ea2c840ce2e26dceb4181615",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/homily-90-notes.tex": "eb4c9efd5724d1c26f3ad8bac457b7b9019bfef0899a51a5ea37ebdfd5958348"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "5322c7da3b09c29f",
+            "29c24a392273a35d9a1f3ce8b1aa2caee4148395",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The Christmas Day homily passes for either Gospel form in U.S. Lectionary 16 after comparison with the second study interpretation, the U.S. Missal (p. 175 and Order of Mass 18\u201319), Augustine on John II.13\u201315, Cyril on Luke 2:7 (sermon I) and Aquinas on John I, lecture 6. At lines 37\u201343 the heir of Hebrews 1:2 and the children of John 1:12\u201314 give the injured listener a reason to desire both repayment and the offender\u2019s eternal happiness, within a speech of 1,343 words estimated at 11 minutes 12 seconds at 120 words per minute without a timed delivery."
+}

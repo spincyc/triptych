@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-BEDE-PARALLELS",
+      "note": "Retained both deferrals. Recorded the Psalm 2:7 reading at Acts 13:33, the contrast with v. 34, Psalm 118:165\u2013166, John 1:1, 14 and the pastoral and Marian pairings. Distinguished the Night Entrance and Communion from the Vigil and Dawn cuts.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-JEROME-ISAIAH-EXTENTS",
+      "note": "Checked PL 24 lines 104\u2013106 and English lines 191\u2013202. Supplied matching extents and grounds for each pair, including Matthew 4:15\u201316, John 2:11 and Psalm 67:28, Matthew 26:39, then Isaiah 7:14\u201316, 8:3\u20134 and Psalm 71:7. All three whole translations retain the comparisons.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-AUGUSTINE-PSALM-EXTENTS",
+      "note": "Checked five Latin and NPNF pairs and both deferred New Advent selections. Restored Acts 2:3, Psalm 95:1, John 1:18 and the other direct readings. The patch retains excerpt links at 97 \u00a71 and 109 \u00a716. At 95 \u00a7\u00a72\u20133 the abridgment omits entire readings of Matthew 24:2 and John 10:1\u20132, so the bases preserve the respective English IDs in place of links.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-BELLARMINE-PRIESTHOOD",
+      "note": "Compared digital line 3913 with Duffy p. 354. Supplied Genesis 6:7, 1 Kings 15:11 and Hebrews 7:3, 23\u201324 for Psalm 109 explanation 4 and the deferred scan. The ten comparisons keep explanation 1 and explanation 4 distinct and preserve the earlier textual rejections.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": "Updated scope.md, interpretations.md, source-bindings.toml, source-dispositions.toml, review-dependencies.toml and witnesses.md under src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research. Existing retrieval receipts and byte locations are in .scratch/nativity/control/inputs/p05nen/receipts.tsv and .scratch/nativity/control/witness/p05nen.tsv. No new retrieval. Bindings 124\u2013126 reuse registered artifacts, with hash and size checks in .scratch/nativity/workers/p05nen/58c8a1d13d5ad9e4/research-0004/pins.json. The results of 38 uncapped searches and the Nativity formulary comparison are in .scratch/nativity/workers/p05nen/58c8a1d13d5ad9e4/research-0004/discover.json and .scratch/nativity/workers/p05nen/58c8a1d13d5ad9e4/research-0004/form.json. None of 40 loci gave a structural or listed match. The source-dispositions check passed against the frozen shared tree. The final local checks cover 126 bindings, 145 dispositions, 133 dependencies, and the 17 proposed entries and six retained English links in isolation. The coordinator must integrate .scratch/nativity/workers/p05nen/58c8a1d13d5ad9e4/research-0004/shared.patch in Is.yaml and Ps.yaml, reconcile overlapping proposals and reindex before review. The shared source files remain untouched by this worker. Deferred witnesses still require the collation and rights checks in their rows.",
+  "stage": "research",
+  "summary": "I revised the Night research on Bede, Jerome, Augustine and Bellarmine, distinguishing interpreted parallels from supporting quotations and tightening three deferred patristic selections. I supplied the coordinator with a separate patch for 17 shared entries, including the grounds for two translation link removals."
+}

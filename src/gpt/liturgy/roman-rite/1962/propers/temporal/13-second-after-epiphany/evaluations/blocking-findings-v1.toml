@@ -1,0 +1,150 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany"
+provider = "gpt"
+run_id = "1067aac19785b8df"
+workflow = "proper-study"
+workflow_version = 22
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "1067aac19785b8df"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "1067aac19785b8df"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "PASS"
+run_id = "1067aac19785b8df"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "1067aac19785b8df"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "1067aac19785b8df"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:33 and sections/homily/90-apparatus.tex:11"
+problem = "The invitation to go on in Psalm 65 (66) correctly leads to the cry and the hearing in verses 17 and 19. The detail ‘in his trouble’ appears earlier, in verse 14, outside the note’s range of 16–20."
+required_result = "Keep the invitation to read on and say ‘If you go on in the psalm, you learn that this man cried out to God and God heard him.’ Alternatively, mention his trouble as part of the earlier context and add verse 14 to the reference."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-JOHN-FINAL-EDITING-QUOTE"
+severity = "advisory"
+location = "research/chronology-annotations.tex:38,48,88,94 (critical.gospel-of-john.final-editing, src/sources/chronology/composition.yaml:3368)"
+problem = "The inherited source label printed in quotation marks in the evidence notes omits “dates from” without an ellipsis. The USCCB introduction to John in the 15 December reader text says “probably dates from between A.D. 90 and 100.” The proposed range and uncertainty remain accurate."
+required_result = "At the next shared chronology update, compare the 1 December witness, restore the exact wording or mark the omission in the shared label, and regenerate the affected annotations."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-001"
+severity = "advisory"
+location = "sections/40-joy-of-another.tex:21"
+problem = "“Thomas finds two things” can sound like a complete enumeration. In Super Ioannem 2, lecture 1 [87435], on John 2:3, Thomas treats mercy and reverence as the paragraph says, then expressly adds Mary's diligence in speaking while the supply is failing. The two points developed here are accurate."
+required_result = "Avoid implying a total by opening with “Thomas sees both mercy and reverence in Mary's words.” Alternatively, include the third observation that she speaks before the need becomes extreme."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/40-joy-of-another.tex:51, canonical Markdown line 429"
+problem = "The last sentence, “We have just considered how hard it can be to listen to the good news of a friend,” briefly narrates the discussion and repeats the point of the preceding visit."
+required_result = "Keep Bellarmine’s point about imitation and state the difficulty in the visitor’s own terms. For example, replace the last two sentences with “Can I stay to hear the whole story when my friend has been given the work I wanted?”"

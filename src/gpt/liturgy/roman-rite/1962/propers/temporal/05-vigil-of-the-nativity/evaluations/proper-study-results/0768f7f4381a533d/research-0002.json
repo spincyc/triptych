@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-LAPIDE-EXODUS-16-EXTENT",
+      "note": "The paired units headed 6 treat Ex 16:6 through 7a at Latin lines 1751\u20131752 and English 1754\u20131755. The verse 7 search found both at 16:6\u20137 and both comments on murmuring at 16:7. Binding 29 remains current and 58 records the English comparison.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-AUGUSTINE-PREDESTINATION-CREDIT",
+      "note": "NPNF I.5 lines 57\u201373, 227\u2013237, 5556\u20135563 and 48403\u201348411 establish Wallis, Warfield and the proposed 428 or 429. The checked passage at 49901\u201349952 explains Rom 1:3\u20134. The English edition lacks a translator field. The exact constituent, passage and hold are in review-dependencies.toml.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Updated research/scope.md, interpretations.md, review-dependencies.toml, source-bindings.toml and source-register-notes.md. Registry identity and both chronology checks passed. Verified the four Exodus texts, the held Augustine passage and digest, and affected source fingerprints and binding digests. All 63 complete files at their registered extent are in .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0002/bytes/ with sizes, SHA-256, URLs and paths in .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0002/receipts.tsv. Retain through registration. Earlier receipts are in .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0001/receipts.tsv and the Latin page receipt is in .scratch/nativity/t05/work/spanish-checks.tsv. Search outputs are .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0002/discover.json and .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0002/formulary.json. Source-registration owns the following source-dispositions.toml updates using .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0002/bindings.json. Retain lapide-6 and lapide-7 at 29 with the corrected shared edges and clarify 7a in the reason. At 58 admit passage.cornelius-a-lapide.commentarius-in-exodum.lapide-org-claude.chapter-16-verse-6 and chapter-16-verse-7 separately. Replace the local digest, reason and Scripture extent of augustine-predestination-head at 36. Keep the English deferred for the constituent translator field pending review of four earlier bindings. The work date remains unknown in the catalog despite the edition\u2019s proposal. The passage is held, not admitted. At 59 defer the Augustinus.it Latin for its restricted rights and lack of a reusable Latin excerpt. Both witnesses explain Rom 1:3\u20134 in XV.31 with \u00a730 as context. The quotation begins at 1:1 and stops within 1:4. Heb 12:2 supplies a title. No shared or disposition edits, admission, or repinning of earlier studies in research.",
+  "stage": "research",
+  "summary": "Verified that a Vulgate search for Exodus 16:7 returns both of a Lapide\u2019s comments in Latin and English. Checked Augustine\u2019s argument against the Latin and the credited Wallis translation, distinguishing the quotation from the exposition of Romans 1:3\u20134 and identifying the remaining Catena hold."
+}

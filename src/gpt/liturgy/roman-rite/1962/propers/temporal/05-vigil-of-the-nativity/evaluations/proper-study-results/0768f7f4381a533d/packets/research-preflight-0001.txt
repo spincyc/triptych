@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 0768f7f4381a533d
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"research/scope.md:16, Romans 1:1\u20136 search count","problem":"The uncapped Vulgate search on the sealed index yields 16 eligible works and 14 fragments without a joined lead for Romans, where the search account reports 12 such fragments. The two newly registered Summa replies in src/sources/commentary/fragment-loci/Rom.yaml:41254\u201341281 have no harvest alias. Both are already accounted for under thomas-summa-union in the dispositions. The original search figure is plausible for an earlier index.","required_result":"Identify 12 as the pre-registration count if that was the search state, or record the repeat search with 14 and identify the two added replies. Keep the existing dispositions.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "Reconciled the English evidence with the changed commentary links, including the Matthew index as a controlling dependency. The next independent review must cover the revised records after source registration.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": "Updated research/scope.md, research/interpretations.md, research/witnesses.md, research/source-bindings.toml, research/review-dependencies.toml. Receipts with exact byte locations, SHA-256, sizes, dates, rights and source metadata are in .scratch/nativity/workers/p07en/686e9a44c6af7129/research-0004/verified.tsv. The new witnesses and their source files are already held under src/sources. Existing national and chant captures remain at .scratch/nativity/control/witness/p07en.tsv and its referenced locations. See .scratch/nativity/workers/p07en/686e9a44c6af7129/research-0004/verified.log, discover.json, formulary.json, digests and gr53.png, gr401.png, gr402.png, gs337.png, gs338.png in that worker directory. All 146 binding fingerprints and 114 available artifact files checked. Nine earlier ancestor deliveries have no local payload in this set. The chronology record and orientation-v4 annotations and table passed currency checks. Source registration must reconcile 144\u2013146. The two Sophia Scriptura homily-03 passages have existing Matthew 1:1\u201316 edges including Psalm 44:11\u201312. Compare 3.4, Greek LF 13 and English LF 38. The third witness is the Prevost and Riddle homily-3 segment, III.5, LF 2073\u20132108, notes 129\u2013130 at 2393\u20132396. The registered III.1 opening does not cover this argument on Matthew 1:5, Ruth and Psalm 44. Keep the OCR and English editorial limits in witnesses.md. The printed national Lectionary and Supplement and the exact U.S. seasonal response division remain open as recorded. Independent review is pending.",
+  "stage": "research",
+  "summary": "Rechecked the changed Isaiah, Matthew and Psalm records, repeated all 22 uncapped passage searches and the formulary comparison, and distinguished Chrysostom\u2019s use of Psalm 44:11\u201312 in one homily from Bellarmine\u2019s later reading. Updated the research records and bindings for independent review without changing the appointments or chronology."
+}

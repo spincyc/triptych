@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'The Nativity of the Lord at Dawn'
+source-line = 'Roman Missal, Third Edition --- United States'
+running-head = 'Christmas at Dawn'
+
+[document.main]
+pdftitle = 'The Nativity of the Lord, Mass at Dawn'
+pdfsubject = 'The shepherds at Bethlehem and the life of the baptized in the U.S. Mass at Dawn'
+subtitle = 'What the shepherds saw and how the baptized live'
+occasion-line = 'Friday, 25 December 2026 --- Lectionary 15'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'seeing-the-word' },
+  { component = 'mercy-and-works' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'The Nativity of the Lord, Mass at Dawn --- A Concise Study'
+pdfsubject = 'The shepherds as witnesses and the mercy of God in the U.S. readings for Christmas at Dawn'
+subtitle = 'What we can tell our neighbor'
+occasion-line = 'A concise study for Friday, 25 December 2026'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'The Nativity of the Lord, Mass at Dawn --- A Homily'
+pdfsubject = 'What the shepherds could tell Mary and how the baptized can speak for a neighbor'
+subtitle = 'What the shepherds could tell Mary'
+occasion-line = 'A homily for Friday, 25 December 2026 --- Lectionary 15'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

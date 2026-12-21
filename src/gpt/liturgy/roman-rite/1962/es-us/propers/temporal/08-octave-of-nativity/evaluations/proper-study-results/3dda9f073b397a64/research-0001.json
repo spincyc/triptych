@@ -1,0 +1,21 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Modifiqu\u00e9 tambi\u00e9n src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/source-dispositions.toml, \u00fanicamente los criterios pendientes de belarmino-duffy. El t\u00edtulo y las notas de la edici\u00f3n ya identifican a John O\u2019Sullivan. Para admitir el fragmento faltan su nombre en el campo de traductores y la transcripci\u00f3n cotejada de las dos columnas.",
+    "Volv\u00ed a leer en el facs\u00edmil las explicaciones 11\u201314 del Sal 88 (89), p. 272, y 1\u20134 del Sal 97 (98), pp. 306\u2013307. Las im\u00e1genes de los folios 282, 316 y 317 del PDF est\u00e1n en .scratch/nativity/workers/t08es/3dda9f073b397a64/research-0001/duffy-282.png, duffy-316.png y duffy-317.png. El v\u00ednculo 80 conserva el mismo testigo y los mismos l\u00edmites. No se incorpor\u00f3 ninguna cita del ingl\u00e9s.",
+    "Conservar hasta que termine el registro de fuentes los archivos indicados en .scratch/nativity/workers/t08es/3dda9f073b397a64/research-0001/receipts.tsv, que re\u00fane las 84 entregas de esta investigaci\u00f3n, sus rutas, fechas, procedencia, derechos, tama\u00f1os y sumas. Comprob\u00e9 los 709666803 bytes mediante el tama\u00f1o y SHA-256 de cada archivo. La consulta de las fuentes restringidas sigue siendo privada.",
+    "Los 96 v\u00ednculos conservan sus huellas y sus decisiones. Se mantienen 21 admisiones con 32 pasajes distintos, once aplazamientos, un rechazo y 63 consultas ajenas a la selecci\u00f3n de comentarios. Se verificaron las relaciones y las transcripciones registradas en .scratch/nativity/workers/t08es/3dda9f073b397a64/research-0001/audit.log y los res\u00famenes de los v\u00ednculos en .scratch/nativity/workers/t08es/3dda9f073b397a64/research-0001/digests.json.",
+    "Contrast\u00e9 las once consultas sin l\u00edmite originales con .scratch/nativity/control/r8/es/after.json. Las \u00fanicas adiciones a los fragmentos sin pista de obra corresponden a Bernardo en Is 9, 6 y Lc 2, 21, ya recogidas en las decisiones. No cambiaron la cronolog\u00eda, las interpretaciones ni las fuentes compartidas.",
+    "Pasaron el control de las trece opciones de cita y la comprobaci\u00f3n de las cuarenta dependencias declaradas. Frente al inventario de la revisi\u00f3n anterior cambiaron los dos registros corregidos y tres \u00edndices compartidos, Is.yaml, Matt.yaml y Ps.yaml en src/sources/commentary/fragment-loci/. No modifiqu\u00e9 esos \u00edndices. El archivo .scratch/nativity/control/r8/es/t08es-deltas.json no registra cambios en las consultas de esta edici\u00f3n. Corresponden a las etapas siguientes la comprobaci\u00f3n general y el nuevo examen independiente."
+  ],
+  "stage": "research",
+  "summary": "Correg\u00ed RES-001 en el alcance y la decisi\u00f3n sobre Belarmino. La explicaci\u00f3n 4 del Sal 97 (98) se apoya en el facs\u00edmil de Duffy, p. 307, columna derecha, y las dos versiones de eCatholic2000 quedan como pistas sin consultar."
+}

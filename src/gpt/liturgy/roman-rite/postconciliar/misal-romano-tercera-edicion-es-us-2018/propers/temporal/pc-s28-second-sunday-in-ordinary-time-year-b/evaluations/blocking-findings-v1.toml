@@ -1,0 +1,142 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b"
+provider = "gpt"
+run_id = "69088fb97af94c44"
+workflow = "proper-study"
+workflow_version = 22
+stage = "web-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "69088fb97af94c44"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "69088fb97af94c44"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "69088fb97af94c44"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "69088fb97af94c44"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 1
+disposition = "PASS"
+run_id = "69088fb97af94c44"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-90-notes.tex:4"
+problem = "En «1.401 palabras» el punto separa los millares de una cifra de cuatro dígitos. La RAE indica que se escriba sin punto (Ortografía, apartado 4.1.1.3 del Diccionario del estudiante). El recuento es correcto."
+required_result = "Escribir «Las 1401 palabras del texto hablado corresponden a unos diez u once minutos» o «El texto hablado tiene 1401 palabras y dura unos diez u once minutos», conservando la indicación del ritmo."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-ES-JN-038"
+severity = "advisory"
+location = "sections/30-witness.tex:37"
+problem = "Al oír «De saber lo que deseaban se habría podido pasar directamente a invitarlos», el lector puede entender «si Jesús hubiera sabido lo que deseaban». En la homilía XVIII sobre Juan, al comentar Jn 1, 38, el Crisóstomo parte de que Jesús ya conocía sus corazones. La frase siguiente sí explica que les facilitó hablar."
+required_result = "Conviene expresar directamente las dos ideas. «Jesús ya sabía lo que aquellos dos buscaban. Al hacerles la pregunta, les dio confianza para hablar con él»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-ATR-001"
+severity = "advisory"
+location = "sections/synthesis-05-commentary.tex:83"
+problem = "El ejemplo del hombre que roba dinero queda entre dos explicaciones de santo Tomás. En el comentario a 1 Cor 6, lección 3 [86252], Tomás menciona la avaricia y la gula. La escena de las manos y el dinero es una ilustración del estudio. Al perderse el «por ejemplo» de sections/40-belonging.tex:15, un lector podría tomarla por una ilustración del propio santo."
+required_result = "Señalar de quién procede el ejemplo con una breve transición, como «Pensemos en quien roba dinero. Se sirve de las manos, pero lo que busca es el dinero». Volver al argumento con «Santo Tomás plantea entonces la dificultad de la gula, en la que también se busca el placer del cuerpo»."

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 594513b0a474d448
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 6
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dawnen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-FORMULARY-COUNTS","location":"research/scope.md:9","problem":"The wording counts the ten Dawn elements among the 40 commentary loci. The formulary query compared 40 commentary loci with 43 Mass elements across the four forms. Elements 23\u201332 belong to Dawn.","required_result":"Distinguish the two counts and keep the finding that neither comparison returned a match.","severity":"advisory"},{"id":"RES-PS88-HEADING","location":"research/scope.md:144","problem":"Binding 73, printed page 429, confirms the heading and \u00a7\u00a71\u20132. The cited lines 43925\u201343944 of binding 34 begin with \u00a71 and omit the heading.","required_result":"Include line 43923 for the heading of Psalm LXXXIX and retain lines 43925\u201343944 for \u00a7\u00a71\u20132.","severity":"advisory"},{"id":"RES-BEDE-COMPARISON-EXTENTS","location":"research/source-dispositions.toml:494,1437\u20131447","problem":"The admission for Bede on Luke 2:19 correctly identifies the lemma, but the canonical entry in src/sources/commentary/fragment-loci/Luke.yaml at lines 60174\u201360189 and the parallel web record give only that verse. In PL 92, 335D\u2013336A (binding 68, line 6), Bede directly pairs Gabriel\u2019s words in Luke 1:31 with Isaiah 7:14 as an example of Mary\u2019s comparison. The interpretation accurately describes this at research/interpretations.md:23. The omission affects discovery from the compared passages.","required_result":"Keep Luke 2:19 as the main address and record the direct comparison of Luke 1:31 and Isaiah 7:14 in additional_extents with its basis under guidance/catena.md \u00a73. Check the following tower and manger comparisons at Micah 4:8 and Isaiah 1:3 by the same rule. Align the rejected web witness\u2019s candidate addresses without creating another fragment.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

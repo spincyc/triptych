@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "Santísimo Nombre de Jesús"
+running-head = "Santísimo Nombre de Jesús"
+
+[document.main]
+pdftitle = "Santísimo Nombre de Jesús — El nombre del Niño y la alegría de los discípulos"
+pdfsubject = "Estudio de la Misa del Santísimo Nombre de Jesús en el Misal Romano de 1962, domingo 3 de enero de 2027"
+subtitle = "Sanctissimi Nominis Iesu"
+source-line = "Missale Romanum (1962) · Estudio completo"
+occasion-line = "Domingo 3 de enero de 2027 · Fiesta de segunda clase"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "obedience" },
+  { component = "worship" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Santísimo Nombre de Jesús — La obediencia de Jesús y el gozo de adorarlo"
+pdfsubject = "Síntesis de las interpretaciones de la Misa del Santísimo Nombre de Jesús en el Misal Romano de 1962, domingo 3 de enero de 2027"
+subtitle = "La obediencia de Jesús y el gozo de adorarlo"
+source-line = "Misal Romano de 1962 · Síntesis"
+occasion-line = "Domingo 3 de enero de 2027 · Fiesta de segunda clase"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Santísimo Nombre de Jesús — La alegría de alabar a Dios con quien nos ofendió"
+pdfsubject = "Homilía para una asamblea parroquial hispana de adultos en los Estados Unidos en la fiesta del Santísimo Nombre de Jesús, Misal Romano de 1962, domingo 3 de enero de 2027"
+subtitle = "La alegría de alabar a Dios con quien nos ofendió"
+source-line = "Misal Romano de 1962 · Homilía"
+occasion-line = "Domingo 3 de enero de 2027 · Fiesta de segunda clase"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]

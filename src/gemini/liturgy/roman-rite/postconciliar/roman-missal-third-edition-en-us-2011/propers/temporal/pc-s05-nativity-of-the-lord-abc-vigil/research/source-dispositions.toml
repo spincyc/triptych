@@ -939,40 +939,43 @@ passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1921-dubl
 reason = "Verified Catena passage on the Holy Name of Jesus saving his people from their sins."
 
 [[sources]]
-id = "admitted-catena-aurea-matt-1-18"
+id = "deferred-catena-aurea-matt-1-18"
 binding_index = 82
-binding_sha256 = "e261f5bee5bdcf352803b5a5a18cbaf2b378f4dc1a677552742ee09e2ffc260b"
+binding_sha256 = "099966af403eb47097c692641193ba4dc19d639b65474f8d1ac9c6030d015b58"
 source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.jerome-on-matthew-1-18"
 source_fingerprint = "sha256:8372682cf50bc066deb21793913785610fbd2696b54271375489a192588f51c9"
 locus = "Catena Aurea in Matthaeum 1:18 (Oxford 1842, trans. Mark Pattison)"
 relationship = "direct-exegesis"
-disposition = "admitted"
-passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.jerome-on-matthew-1-18"]
-reason = "Verified Catena passage preserving Jerome's and Ignatius's four reasons for Mary's espousal."
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 18 }]
+missing_criteria = ["no-verified-catena-passage-record"]
+reason = "The CCEL text at lines 238–239 matches the inspected passage. Admission awaits comparison with the Oxford printing and Jerome’s Latin."
 
 [[sources]]
-id = "admitted-catena-aurea-matt-1-19"
+id = "deferred-catena-aurea-matt-1-19"
 binding_index = 83
-binding_sha256 = "6156482779b843cd5fbcf1cebea58cf9d3228fbcb7e9a8c774fdec4774c75639"
+binding_sha256 = "dcf74f5ef1afa07244d78aeb4198b990ab1986265cf1c8ea485d864e9c241d0b"
 source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.jerome-on-matthew-1-19"
 source_fingerprint = "sha256:397e8b1f6a623013158e1dd56d7aed7ea6b24765814c9e94566f4b2b3e4da5df"
 locus = "Catena Aurea in Matthaeum 1:19 (Oxford 1842, trans. Mark Pattison)"
 relationship = "direct-exegesis"
-disposition = "admitted"
-passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.jerome-on-matthew-1-19"]
-reason = "Verified Catena passage preserving Jerome's question on Joseph's righteousness and reverent silence."
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 19, last_chapter = 1, last_verse = 19 }]
+missing_criteria = ["no-verified-catena-passage-record"]
+reason = "The CCEL text at lines 277 and 280 matches the inspected passage. Admission awaits comparison with the Oxford printing and Jerome’s Latin."
 
 [[sources]]
-id = "admitted-catena-aurea-matt-1-21"
+id = "deferred-catena-aurea-matt-1-21"
 binding_index = 84
-binding_sha256 = "b45e289c54d7023256f494281ae38e60c8a96a08605315ed1d589d159899b7a4"
+binding_sha256 = "b1852cea6886daed909521bcdfd0c88fd9987eea25d1ff9768b6d633a4ef0f96"
 source_id = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.jerome-on-matthew-1-21"
 source_fingerprint = "sha256:5e7b48d8b3976e90d3f650273ea2768535ebb6f8358e0729f4dde47b99dc05aa"
 locus = "Catena Aurea in Matthaeum 1:21 (Oxford 1842, trans. Mark Pattison)"
 relationship = "direct-exegesis"
-disposition = "admitted"
-passage_ids = ["passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.jerome-on-matthew-1-21"]
-reason = "Verified Catena passage on the saving meaning of the name Jesus."
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 1, first_verse = 21, last_chapter = 1, last_verse = 21 }]
+missing_criteria = ["no-verified-catena-passage-record"]
+reason = "The CCEL text at line 321 matches the inspected passage. Admission awaits comparison with the Oxford printing and Jerome’s Latin."
 
 [[sources]]
 id = "admitted-eusebius-stephanum-1"
@@ -1337,13 +1340,13 @@ reason = "Cataloged uninspected restricted/remote lead cited by research/chronol
 [[sources]]
 id = "chronology-source-14"
 binding_index = 115
-binding_sha256 = "b07bb18161cdb929ec25abec5c0a1e36bb00f178cce4cb6cd35ff0db0d7da602"
+binding_sha256 = "43f9b8fd8bfd29fd6f55baacef8086287dc0151f9218ada371f1517c66b8c06c"
 source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.exodus-16-manna-chronology"
-source_fingerprint = "sha256:9aa57a71625b595edd5cda13d85f9fb8e02280e32b005c2486cce99b796a266f"
-locus = "Chronology corpus record (passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.exodus-16-manna-chronology)"
+source_fingerprint = "sha256:035b55d86c4f5f1d3773a6d544dbde0b42d7ce625b6fa7d89fcfa7b1dc4b024d"
+locus = "Ex.16.1"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Verified chronology reference witness cited in generated research/chronology.toml; chronology control, not biblical commentary."
+reason = "The unsigned note supplies the alternate year in the chronology table for the entrance antiphon."
 
 [[sources]]
 id = "chronology-source-15"

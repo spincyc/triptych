@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: c1ddcc3d25c79285
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-01","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-GUE-001","location":"sections/concise/10-commentary.tex:294\u2013302","problem":"\u2018Circumcision of the heart at Communion\u2019 blurs the distinction between the two adjacent texts. Gu\u00e9ranger, Christmas I, pp. 424\u2013425, speaks of the Savior's visit at the Communion antiphon and draws the spiritual circumcision comparison from the Postcommunion. The next sentence identifies the prayer, so the application remains intelligible.","required_result":"Tie the comparison to the prayer in the first sentence, for example, \u2018Gu\u00e9ranger sees in the Postcommunion a prayer for the circumcision of the heart. We ask that the Communion we have received heal our hearts of sin.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

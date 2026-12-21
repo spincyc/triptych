@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 58c8a1d13d5ad9e4
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05nen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-009","location":"research/chronology-annotations.tex:461, from src/sources/chronology/orientation.yaml:1081","problem":"The Titus row distinguishes Crete from Paul\u2019s proposed locations, but placing \u201cPrat suggests Macedonia or Corinth\u201d under Writing leaves the reader to infer which act he locates. [Prat\u2019s account of the last journeys](https://www.newadvent.org/cathen/11567b.htm) favors Corinth for sending the letters. The underlying evidence and research/scope.md:123 preserve that distinction.","required_result":"In the shared setting label, specify the act and preference in a short sentence such as \u201cPrat favors Corinth over Macedonia for dispatch.\u201d Keep the separate references to the journey toward Nicopolis and Titus\u2019s work in Crete when regenerating the row.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

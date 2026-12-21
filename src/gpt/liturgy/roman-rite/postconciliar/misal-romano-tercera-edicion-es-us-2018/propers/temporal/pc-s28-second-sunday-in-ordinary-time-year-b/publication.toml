@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'II Domingo del Tiempo Ordinario'
+source-line = 'Misal Romano, tercera edición para los Estados Unidos. Leccionario, n.º 65'
+running-head = 'II Domingo del Tiempo Ordinario, ciclo B'
+
+[document.main]
+pdftitle = 'II Domingo del Tiempo Ordinario, ciclo B. El discípulo y el Cordero'
+pdfsubject = 'El testimonio de quienes guían a otros y la pertenencia a Cristo en la Misa del 17 de enero de 2027'
+subtitle = 'Dominica II per annum'
+occasion-line = 'Ciclo B. 17 de enero de 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'witness' },
+  { component = 'belonging' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'II Domingo del Tiempo Ordinario, ciclo B. Síntesis'
+pdfsubject = 'El testimonio de Andrés y la pertenencia al Cordero en la Misa del 17 de enero de 2027'
+subtitle = 'Andrés lleva a su hermano al Cordero'
+occasion-line = 'Síntesis. Ciclo B. 17 de enero de 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'II Domingo del Tiempo Ordinario, ciclo B. El precio que pagó el Cordero'
+pdfsubject = 'Homilía sobre los miembros de Cristo y la fidelidad para el 17 de enero de 2027'
+subtitle = 'El precio que pagó el Cordero'
+occasion-line = 'Homilía. Ciclo B. 17 de enero de 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

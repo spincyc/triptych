@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "restricted-not-reproduced",
+      "id": "GATE-RESTRICTED-NOT-REPRODUCED",
+      "problem": "command exited 1: check-content-preflight error: restricted-not-reproduced (research edition): a set passage is attributed to artifact.thomas-aquinas.super-romanos.2026-12-16-corpus-thomisticum.chapter-1-lectures-1-4-578bbdb5, whose artifact is registered restricted and may not be reproduced: Santo Tom\u00e1s de Aquino, Comentario a Romanos, I, lecci\u00f3n 3 \u00b7 traducci\u00f3n propia del lat\u00edn",
+      "required_result": "This edition must pass the owning restricted-not-reproduced check.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "study-preflight"
+}

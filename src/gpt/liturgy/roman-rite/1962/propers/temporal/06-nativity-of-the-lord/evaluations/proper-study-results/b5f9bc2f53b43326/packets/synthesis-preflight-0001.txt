@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: b5f9bc2f53b43326
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-REF-001","location":"sections/concise/90-apparatus.tex:15 and sections/concise/04-themes.tex:10","problem":"The Ambrose entry lists II.39\u201340 and 53\u201354, omitting II.41, the exact passage cited in the themes section on the manger, altar and inheritance. The local note is correct. The Latin of II.41, line 95 of the registered text, contains all three images.","required_result":"Extend the Ambrose entry to II.39\u201341 and 53\u201354.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

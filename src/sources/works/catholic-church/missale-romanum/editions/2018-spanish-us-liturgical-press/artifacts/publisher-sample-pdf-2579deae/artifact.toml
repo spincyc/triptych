@@ -1,0 +1,35 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.catholic-church.missale-romanum.2018-spanish-us-liturgical-press.publisher-sample-pdf-2579deae"
+edition_id = "edition.catholic-church.missale-romanum.2018-spanish-us-liturgical-press"
+artifact_type = "publisher-issued-sample-pdf"
+media_type = "application/pdf"
+storage = "restricted"
+rights_status = "restricted"
+rights_basis = "The Spanish translation and United States adaptations are subject to src/sources/inventories/liturgical-spanish-us-rights-v1.toml. No redistribution grant for this PDF, its layout or its artwork was established. Metadata and locators only."
+rights_jurisdiction = "United States"
+source_url = "https://litpress.org/Products/GetSample/4473/9780814644737"
+provenance = """
+A public web search for ‘site:litpress.org "misal romano" pdf 4473’ led to
+https://litpress.org/Products/4473/Misal-Romano-Tercera-edicin. The publisher's
+product page (103017 bytes, SHA-256 5b8ed4d3f6eed4e00ae5e52cb352e22ac12b03487e9f0061492d0fee98128848)
+identifies the altar edition and links the sample under “SEE INSIDE”.
+https://litpress.org/LP/MisalRomano/Index labels the same PDF “SEE A SAMPLE”.
+The full HTTPS response returned HTTP 200. The chapel ISBN route
+https://litpress.org/Products/GetSample/4428/9780814644287 returned identical
+bytes. Both were hashed. All four PDF pages were read as images.
+"""
+retrieved = "2026-12-16"
+sha256 = "2579deae1a1d73b588e920dad2992986241baa89c2466a2686411d901c11e14c"
+byte_size = 625365
+page_count = 4
+indexable = false
+notes = """
+The sample has no completeness statement. PDF p. 1 is a plate. PDF pp. 2–4
+are printed pp. 663–665 of Eucharistic Prayer I. The proper commemorations
+on p. 665 follow no. 86 on p. 664. The first is for the Nativity of the
+Lord and its octave, with night and day forms. This leaf does not assign
+the forms to particular Masses. The sample includes no Proper of Time.
+The PDF was produced in March 2018. Its correspondence to a particular
+subsequent impression remains unverified.
+"""

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 594513b0a474d448
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dawnen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/synthesis-04-themes.tex:8","problem":"The opening sentence can leave a reader expecting to hear the people\u2019s earlier darkness in the Entrance antiphon. The U.S. Missal, p. 174, speaks of light shining on us today. The people walking in darkness belong to Isaiah 9:1, the passage behind the antiphon.","required_result":"Mark the change of speaker before introducing the darkness. For example, \u2018In the Entrance antiphon we sing of the light of Christ\u2019s birth shining on us today. Isaiah describes the people who saw that light. They had walked in darkness under an oppressor\u2019s rod.\u2019","severity":"advisory"},{"id":"SYN-003","location":"sections/synthesis-04-themes.tex:4 and sections/synthesis-05-commentary.tex:100","problem":"The last sentence repeats the opening claim about a neighbor discovering divine kindness through the trouble we take to defend him. The preceding lines have already concluded both arguments through the petitions of the solemn blessing.","required_result":"Keep the opening comparison and let the closing request for life in the company of heaven conclude the commentary, or reserve the application to the falsely accused neighbor for the developed discussion.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

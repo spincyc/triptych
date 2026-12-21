@@ -1,0 +1,219 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/90-apparatus.tex:44-48, research/production-review.md:149-150",
+      "problem": "Los dos lugares remiten a II, 55 de san Ambrosio y dan las p\u00e1ginas 71-73 de CSEL 32, 4. Sophia Scriptura sit\u00faa el apartado 55 entero en la p\u00e1gina 71. El intervalo abarca tambi\u00e9n los apartados 56 y 57. El n\u00famero de apartado permite localizar sin dificultad la explicaci\u00f3n de Isa\u00edas.",
+      "required_result": "En la nota basta indicar \u00abtomo 32, 4, p. 71\u00bb. Si se desea conservar la extensi\u00f3n del cotejo en el registro, se puede precisar \u00abII, 55 (CSEL 32, 4, p. 71), en el contexto de los apartados 55-57 (pp. 71-73)\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede",
+            "Thomas Aquinas",
+            "Jerome",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "a-people-for-himself"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "a-people-for-himself",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/homily.tex": "f801b247dee7c05e7d2208c3afadf7e1c1e1ae7ea17660c1d8b9caf20b61b542",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/interpretations.md": "0334f9ec22d56838b76b3501959b4cb8f2219839c742d458f88a54b600722c87",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/renderings.toml": "c241a853443a61d4d3d3bf55dae8541836e72e4502756411a7f57bf77c9ffe5f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/scope.md": "e70eba7c6f2cb3f95717c7cc2eda79971c58a4d11c1b11bdb69572aff28734a7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/source-bindings.toml": "d2e8d89f9ff26fd2b3f54416f0d53b35b95c2ad57a4741827262e282f7c1b938",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/sections/homily/10-body.tex": "8ad44b7e254eeb0ffa90d3bb5d3b0da7f351380e6987fef5df599a3bf193f32f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/sections/homily/90-apparatus.tex": "7dd89cd1c762dcad4b68e05a06cdfda2ad24e9bcaa87bcc9b79c99a9559d0dbb"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "3dda9f073b397a64",
+            "a552c8381bb35cc66a575b2d45a5e30fd5acb943",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo la homil\u00eda en espa\u00f1ol para la Octava de la Natividad y su nota tras cotejarlas con el estudio, el Misal de 1962, Torres Amat, la Vulgata y el lat\u00edn de san Ambrosio y san Beda (1436 palabras, unos 10 minutos y 38 segundos a 135 por minuto, sin ensayo cronometrado). A la luz de Lc 2, 21 y Tit 2, 14, el ejemplo de san Beda aclara qu\u00e9 purificaci\u00f3n pide en la Secreta y la Poscomuni\u00f3n quien dio la limosna y ahora, al rendir cuentas, se siente tentado a revelar las penas ajenas para ganarse elogios."
+}

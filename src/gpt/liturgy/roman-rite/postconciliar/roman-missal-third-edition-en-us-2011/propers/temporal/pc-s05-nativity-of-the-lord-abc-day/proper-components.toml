@@ -1,0 +1,187 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+path = "sections/00-opening.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "study-map"
+path = "sections/01-map.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/context.md"]
+
+[[components]]
+key = "texts"
+path = "sections/10-texts.tex"
+kind = "appointed-text"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/source-bindings.toml", "research/chronology-inputs.toml"]
+
+[[components]]
+key = "treatment"
+path = "sections/20-commentary.tex"
+kind = "proper-treatment"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/scope.md", "research/source-bindings.toml"]
+
+[[components]]
+key = "the-messenger-and-the-angels"
+path = "sections/30-the-messenger-and-the-angels.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "the-heirs-and-the-son"
+path = "sections/40-the-heirs-and-the-son.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "comparison"
+path = "sections/50-comparison.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "chronology"
+path = "generated/scriptural-date-location.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "apparatus"
+path = "sections/90-apparatus.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = []
+depends_on = []
+references = ["research/scope.md", "research/review-dependencies.toml"]
+
+[[components]]
+key = "concise-inventory"
+path = "sections/synthesis-01-inventory.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+path = "sections/synthesis-02-overview.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-chronology"
+path = "generated/scriptural-date-location-page.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "concise-themes"
+path = "sections/synthesis-04-themes.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-commentary"
+path = "sections/synthesis-05-commentary.tex"
+kind = "integrated-commentary"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "concise-apparatus"
+path = "sections/synthesis-90-apparatus.tex"
+kind = "terminal-apparatus"
+modes = ["synthesis"]
+element_keys = []
+depends_on = []
+references = []
+
+[[components]]
+key = "spoken"
+path = "sections/homily-10-spoken.tex"
+kind = "homily"
+modes = ["homily"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "homily-notes"
+path = "sections/homily-90-notes.tex"
+kind = "terminal-apparatus"
+modes = ["homily"]
+element_keys = []
+depends_on = []
+references = []
+
+[[lanes]]
+key = "the-messenger-and-the-angels"
+title = "The messenger whom the angels worship"
+authors = ["Jerome", "John Chrysostom", "Thomas Aquinas", "Augustine of Hippo", "Robert Bellarmine", "Bede"]
+carrying_authors = ["Jerome", "John Chrysostom"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["the-messenger-and-the-angels"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+
+[[lanes]]
+key = "the-heirs-and-the-son"
+title = "The only Son seeks other heirs"
+authors = ["Augustine of Hippo", "Thomas Aquinas", "Cyril of Alexandria", "John Chrysostom", "Robert Bellarmine", "Jerome", "Ambrose of Milan"]
+carrying_authors = ["Augustine of Hippo", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["the-heirs-and-the-son"]
+element_keys = ["entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "vigil-first", "night-first", "dawn-first", "psalm", "vigil-psalm", "night-psalm", "dawn-psalm", "gradual-responsory", "simple-responsory", "second-reading", "vigil-second", "night-second", "dawn-second", "acclamation", "vigil-acclamation", "night-acclamation", "dawn-acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel-long", "gospel-short", "vigil-gospel-long", "vigil-gospel-short", "night-gospel", "dawn-gospel", "christmas-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface-i", "preface-ii", "preface-iii", "communicantes", "communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "nativity-blessing"]
+senses = ["literal", "allegorical", "moral", "anagogical"]

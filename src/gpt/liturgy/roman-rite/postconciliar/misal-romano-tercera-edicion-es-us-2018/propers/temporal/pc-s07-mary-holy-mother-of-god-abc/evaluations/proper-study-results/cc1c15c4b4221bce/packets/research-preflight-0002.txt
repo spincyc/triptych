@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: cc1c15c4b4221bce
+COMMIT: 4163809ff7e96272544e602ab204aca635d3a87d
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-01","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p07es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-006","location":"research/interpretations.md:1,71.","problem":"El t\u00edtulo \u00abDos lecturas\u00bb y la recapitulaci\u00f3n \u00abLa primera lectura\u00bb usan el mismo nombre para las interpretaciones y para las lecturas de la Misa. En este expediente interno se entiende el sentido por el contexto, pero el t\u00e9rmino podr\u00eda pasar ambiguamente a la exposici\u00f3n.","required_result":"Usar \u00abDos interpretaciones del d\u00eda octavo de Navidad\u00bb en el t\u00edtulo y \u00abLa primera interpretaci\u00f3n explica por qu\u00e9 la sujeci\u00f3n voluntaria de este ni\u00f1o tiene poder para librar a otros\u00bb en la comparaci\u00f3n final.","severity":"advisory"},{"id":"RES-007","location":"research/interpretations.md:11,45,47 y research/source-dispositions.toml:648.","problem":"Al resumir argumentos se presenta como pregunta del autor una pregunta que organiza la explicaci\u00f3n del estudio. Ambrosio II, 53 explica qu\u00e9 ven los pastores y en II, 55 s\u00ed pregunta qui\u00e9n es el ni\u00f1o. En II, 27 explica c\u00f3mo se engrandece a Dios. Cris\u00f3stomo IV, 1 afirma la promesa a Abrah\u00e1n y pregunta de d\u00f3nde consta la filiaci\u00f3n. Agust\u00edn 30 explica la p\u00e9rdida en Ad\u00e1n y Tom\u00e1s [87767] formula una posible objeci\u00f3n sobre los g\u00e1latas. Las conclusiones atribuidas tienen respaldo.","required_result":"Presentar como propias del estudio las preguntas que este deduce. Por ejemplo, \u00ab\u00bfC\u00f3mo se puede ver una palabra? Ambrosio explica que al ver la carne del Se\u00f1or se ve al Verbo, que es el Hijo\u00bb. Para Gal 4, 5, \u00abCris\u00f3stomo remite a la promesa hecha a Abrah\u00e1n. Agust\u00edn recuerda lo perdido en Ad\u00e1n\u00bb. En los otros res\u00famenes bastan \u00abTom\u00e1s considera la objeci\u00f3n\u00bb y \u00abAmbrosio explica en qu\u00e9 sentido puede el hombre engrandecer a Dios\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

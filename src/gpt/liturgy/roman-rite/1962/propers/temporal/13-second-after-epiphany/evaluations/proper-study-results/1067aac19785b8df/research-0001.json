@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Verified the shared descriptions against the biblical passages and the Corinthian proposal against Prat. Both projections preserve Cana\u2019s undated wedding, four undated psalm settings, separate Communion use, dates of writing and final editing, and the disputed alternatives.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Inspected Duffy pp. 264\u2013270. Binding 26 separately records the Holy Name arrangement and the two reflections on p. 265 and p. 267, each deferred for transcription and separate author and translator attribution.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "The changed files in research/ are scope.md, review-dependencies.toml, source-bindings.toml, source-dispositions.toml, chronology-annotations.tex and chronology-table.tex. The regenerated chronology.toml was already current. Added the Douay greeting in Romans 1:1\u20137. Also resolved RES-003 by checking p. 257, recording John 2:3\u20135 and 6\u201311 separately, and distinguishing the broader DjVu reach on pp. 256\u2013259 and 263\u2013270. The four Gu\u00e9ranger commentary rows remain deferred for constituent-author-identity, translation-voice and verified-transcription. No new shared source IDs. Reused .scratch/jan-set/t13en/research-0000/receipts.json and gu.pdf, plus .scratch/jan-set/t13en/source-registration-0000/records.json for the full register. Page renders, original files and binding-digests.json are in .scratch/jan-set/t13en/research-0001/. Both chronology checks passed. Standalone projected previews show all fourteen rows on one concise page with fuller evidence in the expansive section. These are not completed editions. Verified 35 artifact hashes and lengths, 42 bindings, 63 disposition entries, dependencies, ancestry and Scripture extents with focused checks including .scratch/jan-set/t13en/source-registration-0000/evidence.py. Registration owns the full source-dispositions check.",
+  "stage": "research",
+  "summary": "Regenerated and checked both chronology presentations for the Second Sunday after the Epiphany. Separated Gu\u00e9ranger\u2019s commentary on Acts 4:12, Luke 2:21 and John 2:3\u20135 from his liturgical arrangement and corrected the scan and locator ranges."
+}

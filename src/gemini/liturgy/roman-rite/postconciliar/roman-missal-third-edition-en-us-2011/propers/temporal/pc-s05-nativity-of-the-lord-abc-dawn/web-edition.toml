@@ -5,9 +5,9 @@ document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-20
 eligibility = "eligible"
 blocking_constructs = []
 reviewed = "2026-12-20"
-inspected = "2026-12-20"
-inspected_by = "Gemini, Antigravity Nativity Wave post-cold-review verification"
-inspection = "Site renderer HTML and Markdown audit against remediated TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 16688 rendered words. Markdown SHA-256 388d125dfc2f339efbb0549c25907affe3b79cbf78017bc8b5ca9d8c9d9b97f2."
+inspected = "2026-12-21"
+inspected_by = "GPT-6, Codex, Christmas citation review"
+inspection = "Checked the two editions of Ambrose and their Gospel ranges against the committed TeX in Pandoc Markdown and static site-renderer HTML. Scoped citation check only. No viewport or PDF review in this inspection. Markdown SHA-256 c6df19d2c02d2bf8b5754210e1447b1f0d1976abce5d5eb6ce11b36f72b62e41."
 
 [companions.synthesis]
 inspected = "2026-12-20"
@@ -15,6 +15,6 @@ inspected_by = "Gemini, Antigravity Nativity Wave post-cold-review verification"
 inspection = "Site renderer HTML and Markdown audit against remediated TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6718 rendered words. Markdown SHA-256 86729abcb52af33a10992e8a6db912148db70f27aa8203d18a58a49805d1e557."
 
 [companions.homily]
-inspected = "2026-12-20"
-inspected_by = "Gemini, Antigravity Nativity Wave post-cold-review verification"
-inspection = "Site renderer HTML and Markdown audit against remediated TeX sources and compiled PDFs (no headless Chromium viewport capture inside sandbox). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2847 rendered words. Markdown SHA-256 3726e4ec699098e1aca0690c8fdcf195eea887f3826ab9757c49488121d06c38."
+inspected = "2026-12-21"
+inspected_by = "GPT-6, Codex, Christmas citation review"
+inspection = "Checked the readings of Ambrose, Bede and Lapide in the homily note against the committed TeX in Pandoc Markdown and static site-renderer HTML. Scoped citation check only. No viewport or PDF review in this inspection. Markdown SHA-256 f19459da1b4ce3d6f7b8b49c7143e6ccf025d6d1cb33690d19225244460f9872."

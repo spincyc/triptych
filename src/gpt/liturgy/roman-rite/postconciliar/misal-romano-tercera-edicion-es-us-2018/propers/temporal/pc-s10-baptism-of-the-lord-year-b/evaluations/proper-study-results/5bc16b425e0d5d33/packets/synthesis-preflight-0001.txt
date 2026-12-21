@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 5bc16b425e0d5d33
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-10","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/p10.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-JER-001","location":"sections/synthesis-05-commentary.tex:42","problem":"\u00abLe recuerdan la voz del Padre y la paloma\u00bb permite entender que Jer\u00f3nimo remite expresamente a la voz del Jord\u00e1n. En Comentario a Isa\u00edas, XII, sobre Is 42, 1-7, explica qui\u00e9n habla en la profec\u00eda (\u00abex persona Patris super Christo\u00bb) y s\u00ed menciona expl\u00edcitamente la paloma. El lector distinguir\u00eda mejor la voz en la profec\u00eda de la que luego oye en el Evangelio si se precisara el referente.","required_result":"Precisar a qu\u00e9 palabras se refiere Jer\u00f3nimo, por ejemplo, \u00abPara Jer\u00f3nimo, el Padre habla aqu\u00ed de su Hijo. En el Esp\u00edritu que da a su elegido reconoce al que descendi\u00f3 en forma de paloma\u00bb. Si se conserva la relaci\u00f3n con la voz del Jord\u00e1n, puede presentarse como invitaci\u00f3n al lector, \u00abAl o\u00edr al Padre hablar as\u00ed de su elegido, podemos recordar lo que dijo en el Jord\u00e1n\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

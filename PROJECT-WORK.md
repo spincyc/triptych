@@ -7,6 +7,886 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-21.
 
+## The Nativity and its octave day in both Missals
+
+<!-- promised-deliverable: gpt-nativity-propers-2026-12-16 -->
+
+The [production plan](guidance/liturgy/propers-production-plan.md) opens sixteen GPT studies.
+Each has a concise comparison and a homily. The two U.S. languages
+have separate source checks, manuscripts and reviews. The request
+covers preparation on the feature branch.
+
+| Date | 1962 Missal | U.S. postconciliar Missal |
+| --- | --- | --- |
+| 24 December 2026 | Vigil of the Nativity | Vigil Mass in the evening |
+| 25 December 2026 | One study of the Masses at Night, Dawn and Day | Separate studies for Night, Dawn and Day |
+| 1 January 2027 | Octave Day of the Nativity | Mary, the Holy Mother of God |
+
+The Holy Family falls on 27 December in the U.S. Missal and 10 January
+in the 1962 Missal. The [Sunday set](#sunday-propers-through-17-january-2027-in-english-and-spanish)
+covers both dates in both languages. All twelve Holy Family readers
+and their print routes passed the local catalog and page checks.
+
+### Sources and chronology
+
+The [Christmas reading questions](workflows/handoffs/gpt-nativity-propers-2026-12-16/)
+and the appointment records distinguish the evening Vigil from the Masses
+on 25 December. The two U.S. editions have separate registers and shared
+Missal records for Christmas and 1 January. All ten dated entries and the
+thirty corresponding build dependencies were checked.
+
+The source library at `37755ed8f0` includes 129 new commentary passages
+linked to Psalms, Luke and Titus. The two Spanish altar Missal samples
+identified in `744fe16a3d` establish the index entries and the proper
+insertion in the Roman Canon. Neither contains the pages of the Proper
+of Time for these feasts. The printed Mexican Lectionary remains unchecked.
+The [rights inventory](src/sources/inventories/liturgical-spanish-us-rights-v1.toml)
+continues to govern the use of those texts.
+
+The 1962 Christmas chronology distinguishes the readings of all three
+Masses and the three prayers for St. Anastasia at Dawn. The chronology
+corpus, existing guides and focused tests passed. Two additional source
+tests in `test_missal_source_artifact_integrity.py` fail with the same
+inputs on `4780cabf62`. One expects the former individual file for
+*Postquam Summus Pontifex*. The other expects the Epiphany prayer in
+the table of untranslated orations.
+
+The eight English research packets passed their first checks. The
+shared chronology keeps the appointed limits of the longer and shorter
+Gospels and prints their common dates once. The same rule covers the
+Holy Family. Psalm headings identify the traditional author separately
+from the occasion and the time of composition. The Spanish introduction
+explains that the generated table and its evidence notes are in English.
+
+The eight English source handoffs account for 695 bindings. All eight
+passed the individual admission checks. The source library and its 861
+browser files passed validation. The [commentary register](docs/catena-collection.md)
+includes another 71 passages registered in `8c10ba1b66` and the link
+from Augustine’s Sermon 191 to John 1. The [book index](docs/septuagint-index.md)
+now counts 87,103 distinct fragments. The chronology test run covered
+330 cases, and the index check covered 20.
+
+The joint source checks passed, including the source inventories for
+283 publications. The first eight independent English research reviews
+returned 29 blocking findings. They include the extent of passages in
+Ambrose, Cyril and Chrysostom, the distinction between Vulgate and Hebrew
+verse numbering in Psalm 2, and the different readings of Isaiah 9 in
+the study Bible and the U.S. Lectionary. The revised research files
+and registers for all eight studies await independent review.
+
+The [commentary register](docs/catena-collection.md) and biblical book
+index at `257bb3eccc` include two more passages, Augustine on seeing
+God’s salvation and Cyril’s replies to the objection about the manger.
+The revised Scripture references for 26 passages include the end of
+Ambrose’s treatment of Mary at Luke 2:19 and the division within Titus
+3:8 in Chrysostom. Nine whole-work reviews retain the same units.
+The book index counts 87,105 distinct passages.
+
+The chronology at `4b9a144926` distinguishes Joseph’s dream from the
+birth, the visit of the shepherds from the announcement, and the
+verses in the Vulgate from their Hebrew counterparts. It retains the
+dispute on Romans and Galatians and distinguishes the introductions,
+Catalogue and chronological index in Haydock. The reruns passed all
+273 corpus tests, 45 projection tests and 56 workflow tests. The 18
+freshness checks passed with the earlier review files unchanged.
+
+The revised English research set has 748 bindings and 966 dispositions.
+All eight individual admission checks passed. The source library and
+861 generated source files passed validation. The two Missal test
+failures above recurred on the same inputs from `b77936f332`.
+
+### Second English research review
+
+Four reviews returned the research for correction. Four found it
+adequate for drafting and identified a further point to check.
+All eight studies depend on the same commentary index. The revised
+references in fourteen passages affect twenty-four biblical books.
+The book totals gained 81 links, including the two witnesses to
+Origen’s use of Job 14:5. Psalm 2:7 at Dawn required the full Latin
+of Bellarmine. The English abridgment omits his judgment on Acts 13:33.
+
+The [credits for Bede on Acts](https://www.sermonindex.net/books/early-church-fathers-writings-volume-96/15)
+identify the modern English translation and its license. The separate
+download agreed with chapters 2–4 of volume 96 across 32,525 words
+after setting aside verse labels, punctuation and capitalization.
+Individual English passages still require inspection before admission.
+
+The eight revised English registers passed their individual checks
+on 782 source bindings and 1,006 dispositions. The [source corrections](docs/septuagint-index.md)
+are in `aaf070f2b0`.
+
+### Third English research review
+
+Six studies passed research review. The Night and Day reviewers
+identified further biblical comparisons in Ambrose, Augustine,
+Bellarmine and Jerome. The proposed references passed a joint check
+in an isolated copy of the library with the build changes from
+`aea0550a5c`. The test index had 41 more links across fourteen books
+and the same 93,880 distinct fragments. The live book index matched that count
+after the fifth rebase. The revised references affect seventeen
+commentary passages and six whole-work reviews.
+
+The January 1 study of the U.S. Missal returned to research for the
+precise selection from the Song of Songs in the Simple Gradual and
+the petition in the Prayer over the Offerings. In the 1962 study,
+the record of the restricted English version of Aquinas on the
+circumcision now identifies its use in comparing the Latin. That
+change requires a further research check.
+
+### Christmas manuscripts before the fifth rebase
+
+The three source documents in each row passed independent review
+and the publication schema checks before the fifth rebase. The linked audits record the
+source limits, corrections and delivery estimates. The reader and
+catalog checks follow separately. Print layout remains unverified.
+
+| Date | Celebration | Language | Production record |
+| --- | --- | --- | --- |
+| 2026-12-24 | Vigil of the Nativity in the 1962 Missal | English | [`0768f7f4381a533d`](src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md) |
+| 2026-12-25 | Three Christmas Masses in the 1962 Missal | English | [`b5f9bc2f53b43326`](src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass at Dawn | English | [`594513b0a474d448`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md) |
+
+### Review after the build changes
+
+The revised source-library utility and changes to the commentary
+references for Isaiah, John, Luke and Psalms affect the research
+checks for the three rows above and the U.S. Vigil. The earlier
+manuscripts remain available for comparison. Publication requires
+another review using the combined sources.
+
+The two Spanish handoffs in `3214d1185f` cover the Vigil and all three
+Masses on Christmas Day in the 1962 Missal. Their first research
+registers contain 69 and 77 bindings respectively.
+
+The Spanish researchers checked all 17 biblical verses of the
+1962 Vigil and all 75 of the three Christmas Masses against the
+Torres Amat edition. The two source registers now cover 73 and 83
+uses respectively. The [commentary register](docs/catena-collection.md)
+at `8bea3c5bb3` adds ten Latin passages from Bellarmine on Psalms 23
+and 79 and three from Augustine on Psalm 92. The book index now
+records 93,893 distinct fragments. The strict source check reproduced
+all 861 files.
+
+The additional [Spanish handoffs](workflows/handoffs/gpt-nativity-propers-2026-12-16/)
+for the 1962 octave day, the U.S. Vigil and the Mass at Dawn each
+identify the relevant English research records and the section order.
+Each Spanish study checks its sources independently.
+
+### Joint check of eight English and five Spanish source registers
+
+The two sermons of Bernard of Clairvaux on the Circumcision entered
+the commentary index in `5c7dd0084f`. The Spanish text has four
+passages. One paragraph in the 1921 Dublin anthology matches the third
+section of the second sermon. The [containment record](src/sources/inventories/source-containment-v1.toml)
+identifies that paragraph and the material still to be checked.
+
+The Latin text of Augustine on Psalm 88, §§16–17, and its abridged
+English counterpart now include the references to the two mountains
+and to Romans 10:2–3. The 25 English Vigil searches gained one passage.
+The new entry and five earlier passages are accounted for separately
+from the opening section still awaiting collation. The [book index](docs/septuagint-index.md)
+at `14a750e86d` counts 93,899 distinct fragments.
+
+The 13 registers cover 1,251 uses of sources and 1,579 decisions
+on those uses. The local checks matched all 524 witness files by
+length and checksum. The strict projection check and
+`make check-sources` passed on all 319 files of the active guides.
+The source inventory includes 288 publications. The 275 earlier
+classifications remain unchanged. All 309 source-family reviews
+retain their pending status.
+
+The Spanish studies of the U.S. Masses at Night and during the Day
+await the full section order of their English counterparts.
+
+### The Christmas comparisons in Augustine and Jerome
+
+The [book index](docs/septuagint-index.md) at `22130e087c` includes
+53 more links across thirteen books. The comparison at Psalm 109
+joins the womb before the morning star to the bosom of the Father
+in John 1:18. In Psalm 95 two comparisons occur only in the full
+Latin text of Augustine. The English abridgment omits them.
+The revised entries for Jerome on Isaiah 9 distinguish the three
+parts of his commentary in Latin, English and Spanish.
+
+The revised searches returned the expected entries at all 58 verse
+endpoints. Of the 225 earlier searches, 24 gained matches. None lost
+a passage. Four whole-work reviews cover the same units as before.
+The working projection check reproduced all 861 source files.
+
+The joint check covered 1,265 uses of sources and 1,603 decisions
+in thirteen guides. All 530 local witnesses matched their lengths
+and checksums. The first inventory check caught a change to the
+review record of the 1962 Nativity study. After the refresh,
+`make check-sources` passed with all 329 files unchanged.
+
+The revised English studies of Christmas Day and the octave day
+in the 1962 Missal passed independent review. The U.S. study of
+Mary, the Holy Mother of God, distinguishes the two uses of
+Hebrews before the Gospel. The U.S. verse mentions the ancestors.
+The Roman Gradual recalls the many ways in which God spoke.
+The updated comparison preserves both forms and distinguishes
+their stopping point from the reference to the heir in Galatians.
+
+### Mary, the Holy Mother of God
+
+The English study, comparison and homily passed independent prose
+review. The [Spanish research handoff](workflows/handoffs/gpt-nativity-propers-2026-12-16/p07es.md)
+records the order of all three documents and the checksums of nine
+English research files. Three shared indexes of biblical passages
+have changed since the English research review. The remaining
+English checks include a fresh review of those sources.
+
+The readings on the [USCCB Spanish page for 1 January](https://bible.usccb.org/es/bible/lecturas/010127.cfm)
+match the mobile edition. The standard page also identifies the
+Mexican Lectionary edition and notes that the psalm may vary.
+The source library records the comparison and the digest of the
+restricted text. The Latin prayer over the offerings addresses
+God as the one who begins and completes every good work. In the
+petition the faithful ask for joy in the fullness of grace.
+The Spanish account now distinguishes those two parts.
+
+### The first research run for the U.S. Mass during the Night
+
+Run `58c8a1d13d5ad9e4` ended **BLOCKED** after four consecutive
+rounds of new findings. The last review identified missing Scripture
+references in Bellarmine, Gregory and Augustine. Both forms of the
+[U.S. Gospel during the Day](https://bible.usccb.org/bible/readings/122526-Day.cfm)
+include John 1:11, which Gregory interprets in his Christmas homily.
+The shorter form omits verses 6–8 and 15–18. The first run has
+24 results and 24 corresponding packets. The corrections require
+a fresh run.
+
+### Source checks for fourteen studies
+
+The source inventory covers 289 GPT documents, including the first
+fourteen Christmas studies in progress. The 404 files of these studies
+retained their checksums throughout `make check-sources`. The English
+Dawn homily and both English Vigil comparisons passed independent
+review. The web reviews of the English 1962 Christmas and octave
+studies also passed. The Spanish U.S. Vigil research now traces
+seven notes to Bellarmine’s Latin and distinguishes the editor’s
+contribution.
+
+### Revised chronology for Christmas
+
+Psalm 2 points to the Passion. Howlett considers the years 29, 30
+and 33 possible. The longer spans refer to the terms of office of
+Pilate and Caiaphas. The [chronology](src/sources/chronology/events.yaml)
+now distinguishes the three proposed years from those terms. The
+generated tables changed in eight studies. The two English studies
+below had passed manuscript review before that correction. Their
+research, text and web checks are open again.
+
+| Date | Celebration | Language | Earlier review |
+| --- | --- | --- | --- |
+| 2026-12-25 | three Christmas Masses in the 1962 Missal | English | [`b5f9bc2f53b43326`](src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass at Dawn | English | [`594513b0a474d448`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md) |
+
+### Christmas readings checked against the new calendars
+
+The [commentary register](docs/catena-collection.md) now covers 93,901
+distinct fragments. The latest comparisons include the generations
+in Psalm 88 and the milk and solid food of 1 Corinthians 3 in Augustine’s
+commentary on Psalm 97. Across 460 searches, all 237 targeted lookups
+returned the expected selections. Of the 228 earlier searches, 81 gained
+matches and none lost a work or passage.
+
+The new inspection of the 1962 Vigil found two errors in the references
+to the Haydock edition. Note d at Exodus 16:1 dates the arrival. The
+note printed below Exodus 16:30 belongs to Exodus 17:1 in the facing
+column. The last digit of the year at Exodus 5 and 32 is uncertain
+in the scan. The introduction to Romans allows either A.D. 57 or 58.
+The catalogue gives about 58 and the chronological index places the
+letter under 58. The [composition records](src/sources/chronology/composition.yaml)
+cite each source separately.
+
+The four Vigil tables and both U.S. Holy Family tables were regenerated
+from the revised chronology. The Sunday checks covered the appointment
+references in the new calendars as well as the displayed dates. The
+original production results remain in their archives.
+
+### The angels in Psalm 96 and Hebrews 1
+
+Bellarmine connects Psalm 96:7 with Hebrews 1:6 and the worship
+of the angels at Christ’s return. The [book index](docs/septuagint-index.md)
+now counts 93,902 distinct passages. Among 462 searches, all 239
+targeted lookups returned the expected passages. Of the 228 earlier
+searches, 84 gained matches. None lost a work or passage.
+
+The fourteen Christmas studies in progress accounted for 1,455
+bindings and 1,848 decisions. All 576 distinct local witnesses
+matched their registered lengths and checksums. The full source
+library passed with 114,113 passages and 18,291 bindings. The
+861 browser files were current. All 175 focused chronology tests
+passed. The joint source check covered 289 GPT publications and
+left all 1,789 inputs under review unchanged.
+
+The [production records](workflows/reviews/gpt-sunday-propers-2027-01-17/)
+retain the original Sunday reviews. Commit `6143fbdc62` records
+independent inspections of eleven Sunday studies and three Christmas
+studies after the corrections. Compared with the preceding inspection
+copies, twelve studies changed in the date section and revision time.
+The English 1962 Vigil and Spanish 1962 Holy Family changed only in
+revision time in this last round. The English U.S. Holy Family review
+identifies the earlier comparison copy separately from the original
+conversion recorded in its archive.
+
+### The census and the shepherds
+
+The [index of Luke](src/sources/commentary/fragment-loci/Luke.yaml)
+now connects nine passages of Ambrose, Bede and Cyril of Alexandria
+with 22 additional book references. The total remains 93,902 distinct
+passages. For example, Cyril explains the decree of Augustus and the
+journey to Bethlehem in Luke 2:1 and 4–5. A search restricted to
+verses 2–3 no longer returns that passage. The 535 searches included
+271 targeted checks, all of which found the expected passages.
+Of 228 earlier searches, 94 gained results. None lost a work or passage.
+
+The shared chronology now quotes Howlett’s three possible years
+for the Crucifixion together and preserves Drum’s qualification of
+the date of the second part of Zacharias. The
+[review list](src/sources/chronology/profile-contract-rereview-manifest.tsv)
+contains 590 cases. The tests check eleven separate witnesses to
+the dates of four epistles in the Haydock edition.
+
+The Missal source checks now consult the packed reader for the
+restricted decree *Postquam Summus Pontifex*. The three orations in
+the ICEL music sample retain their original references and checksums.
+The project translation for the Epiphany uses different wording.
+
+All 406 chronology tests and the twelve Missal source checks passed.
+For the fourteen active Christmas studies, all 1,464 source bindings
+matched their 1,858 decisions. All 580 local witnesses matched their
+registered lengths and checksums.
+
+Commit `f4353d1e58` records independent inspections of fourteen
+regenerated web studies. Only the revision times changed in the
+readers. The Spanish Holy Name research note now agrees with the
+twenty rows in the table and its annotations. The original reviews
+remain on record.
+
+### The title given to the Child in Isaiah
+
+The [Greek references](src/sources/commentary/septuagint-native-fragments.yaml)
+at Isaiah 9:6 and 63:9 lead to three witnesses of
+[Augustine on John, Tractate XXIV, §7](https://www.newadvent.org/fathers/1701024.htm).
+Augustine compares the prophet who is Lord of the prophets with the
+messenger who is Lord of the angels. Gibb’s note cites Isaiah 35:4.
+The Greek of 63:9 supplies the contrast with a messenger or angel.
+The [register for John](src/sources/commentary/fragment-loci/John.yaml)
+keeps both references.
+
+Of 601 Scripture searches, twelve gained results. Fourteen showed changes
+in the references attached to existing results. These counts overlap.
+None lost a work or a passage. The fifteen Septuagint tests passed.
+
+The Spanish studies of the 1962 Vigil and Nativity now compare the
+French of Guéranger and the Italian of Schuster with earlier English
+translations. Schuster’s Italian text gives the daytime formula of
+the Canon in its account of the Mass during the Night. The English
+translation gives the night formula. The Missal governs the study.
+
+The fifteen Christmas studies in preparation have 1,600 source bindings
+and 2,038 decisions. All 586 local witnesses matched the registered
+checksums and lengths. The U.S. study for Dawn distinguishes an
+omission in O’Sullivan’s abridgment of Bellarmine on Psalm 96 from
+what can be read in the Latin facsimile. A transcription of the
+omitted passage remains to be verified.
+
+The joint source check passed for 290 GPT publications and 8,482
+files. The library validated 18,436 bindings. All 2,091 files under
+review retained their checksums during the inventory update.
+
+### Cyril on the firstborn and the naming of Jesus
+
+Payne Smith identifies a change of source in the margin of
+[Part I, p. 7](https://archive.org/download/commentaryluke01cyriuoft/commentaryluke01cyriuoft.pdf#page=31).
+The start of Sermon I comes from Syriac MS 12,154. At Luke 2:4 he
+turns to the Greek excerpts published by Angelo Mai. The two
+explanations of Luke 2:7 on pp. 9–11 follow that notice. Compare
+[Mai II, pp. 122–124](https://upload.wikimedia.org/wikipedia/commons/0/00/Nova_Patrum_bibliotheca_Vol._2.pdf#page=140).
+Sermon II begins with the notice of Syriac MS 12,165 on p. 12.
+
+The [Luke register](src/sources/commentary/fragment-loci/Luke.yaml)
+distinguishes Payne Smith’s marginal reference to Isaiah 41:4 on
+p. 11 from the wording of the Greek quotation, which follows
+Isaiah 44:6. It also records eight comparisons from the passages
+on the firstborn, the circumcision and the presentation. At
+Galatians 4 the two Sophia Scriptura records retain vv. 4–5.
+The quotation begins in v. 3, but the explanation concerns the way
+the Lawgiver redeems those under the law. Payne Smith’s longer
+treatment also develops the contrast with slavery.
+
+In [Mai II, pp. 128–133](https://upload.wikimedia.org/wikipedia/commons/0/00/Nova_Patrum_bibliotheca_Vol._2.pdf#page=146)
+the headings for Luke 2:10 and 2:22 follow one another on p. 128.
+The extract under the second heading returns to the naming of Jesus
+on p. 129. This explains why the passage bears on January 1 even
+though that day’s Gospel ends at verse 21. Later, in the discussion
+of the offering of the birds, the margin on p. 133 identifies Psalms
+24:16 and 33:16. The [page record](src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/1844-mai-rome/segments/luke-2-pages-128-133.toml)
+locates the Greek excerpts and Mai’s Latin. The editor’s note on
+p. 129 reports a reading of Aubert that has not been checked in
+Aubert’s edition.
+
+The [first group of sermons](https://www.tertullian.org/fathers/cyril_on_luke_01_sermons_01_11.htm)
+credits Roger Pearse with the transcription in 2006.
+[His preface](https://www.tertullian.org/fathers/cyril_on_luke_00_eintro.htm)
+describes the decision to modernize later sermons. The older catalog
+description attributes a comparison with the King James Version to
+that preface. The preface does not substantiate this detail. The studies
+use the credit on the actual text. The existing record for the dated
+web edition and the earlier reviews that cite it retain their original
+checksums.
+
+The [Spanish commentary on Titus](src/sources/commentary/fragment-loci/Tit.yaml)
+now locates Jerome’s comparison of the people Christ claims in Titus
+2:14 with Psalm 134:4 and the petition for bread in Matthew 6:11.
+The Latin and English records already included those verses.
+
+The [U.S. Christmas formulary in Spanish](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md)
+now identifies the Father as the one addressed in the Prayer after
+Communion at the Mass during the Day. The Son grants the immortality
+for which the Church prays.
+
+### Joint source review on 21 December
+
+The sixteen Christmas studies account for 1,757 bindings and 2,225
+decisions on the use of sources. The review checked 602 distinct
+files against their sizes and hashes. The individual studies identify
+earlier deliveries for which only the catalog descriptions were
+available. The source inventory, the strict reader comparison and
+the 70 tests in `make check-sources` passed. All thirteen open studies
+passed research preflight with the revised catalog. The three earlier
+acceptances retain their separate reviews.
+
+An older [catalog note on Ambrose II.41](src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/1902-csel-32-4-schenkl/passages/ambrose-expositio-lucae-2.41.toml)
+confuses the two Johns. In [II.30 and II.41](https://sophiascriptura.com/fathers/ambrose-expositio-lucam/read/),
+Ambrose contrasts Luke’s silence about the infancy of John the Baptist
+with his description of Christ’s infancy. The comparison with the
+Evangelist John occurs in II.40. The error is in the description of
+the opening, outside the Latin excerpt about the manger. The studies
+use the excerpt. Correcting the shared note would also require checking
+the ten existing publications that bind the passage directly.
+
+We compared 666 searches in Vulgate numbering and 18 in Hebrew numbering
+before and after the catalog update. Twenty searches gained passages,
+52 returned additional addresses on existing results and 70 reported
+changes to the available editions. The counts overlap. No work or
+passage disappeared. The two indexes still refer to 93,902 distinct
+fragments and now include eleven additional links to books of Scripture.
+
+The [English Octave review](src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/production-review.md)
+records the corrected credit, independent checks and new reader hash.
+The English 1962 Vigil and the Spanish Octave retain the same evidence
+and conclusions after review. The first Spanish Night dossier preserves
+the research and six manuscript divisions of the replacement English run
+at the time of pairing. The new checks on the origin of the firstborn
+passage and on the tribute imposed by the oppressor apply to both
+languages.
+
+### Spanish sources for the Mass during the Night and the octave day
+
+The sixteen additional references in the Spanish study of Christmas
+Night document the chronology of the readings. Across all sixteen
+studies we checked 1,773 source bindings and 2,241 decisions on the
+use of sources. All 605 distinct witness files matched their lengths
+and checksums. The updated inventory covers 291 publications and
+8,580 files. The strict source reader check and all 70 tests in
+`make check-sources` passed.
+
+Each of the eight Spanish studies started from a dated selection of
+English sources. All 66 checksums in the eight dossiers match the
+English files at the commits that supplied them, and all eight initial
+scope checks passed. Subsequent English revisions changed 35 of
+those files. The dossiers preserve the starting points. To seed a
+new study, regenerate its comparison from the current English files
+with the handoff command in the dossier.
+
+The Spanish collation for Mary, the Holy Mother of God, follows
+[Luke 2:20–21](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0075.jp2/full/max/0/default.jpg)
+in Torres Amat, volume IV, column 83. The italic addition in
+verse 20 has *Angel*. Verse 21 has *Ángel* in roman type.
+The print also has a comma after *visto* in verse 20. The other
+three studies that include this verse use the punctuation of
+the Emendatio transcription there.
+
+### Reviewed Christmas manuscripts
+
+The three source documents in each row passed independent review
+and the publication schema checks. The linked audits record the
+source limits, corrections and delivery estimates. The reader and
+catalog checks follow separately. Print layout remains unverified.
+
+| Date | Celebration | Language | Production record |
+| --- | --- | --- | --- |
+| 2027-01-01 | octave day in the 1962 Missal | English | [`c1ddcc3d25c79285`](src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/production-review.md) |
+| 2026-12-24 | Vigil of the Nativity in the 1962 Missal | English | [`0768f7f4381a533d`](src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md) |
+| 2027-01-01 | octave day in the 1962 Missal | Spanish | [`3dda9f073b397a64`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/production-review.md) |
+| 2026-12-24 | U.S. Christmas Vigil | English | [`d03eb7bbbe837297`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass during the Night | English | [`f9b466bc3c371000`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/production-review.md) |
+| 2026-12-25 | three Christmas Masses in the 1962 Missal | English | [`b5f9bc2f53b43326`](src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass at Dawn | English | [`594513b0a474d448`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md) |
+| 2026-12-24 | Vigil of the Nativity in the 1962 Missal | Spanish | [`f35c8bfe060f40e3`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass during the Day | English | [`5322c7da3b09c29f`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/production-review.md) |
+| 2026-12-25 | three Christmas Masses in the 1962 Missal | Spanish | [`5de924b849afe130`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/production-review.md) |
+| 2027-01-01 | U.S. solemnity of Mary, the Holy Mother of God | English | [`686e9a44c6af7129`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass at Dawn | Spanish | [`87e018ae94747c80`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md) |
+| 2026-12-24 | U.S. Christmas Vigil | Spanish | [`096358d3677a1b27`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass during the Day | Spanish | [`9aa73eff76e06af8`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/production-review.md) |
+| 2027-01-01 | U.S. solemnity of Mary, the Holy Mother of God | Spanish | [`cc1c15c4b4221bce`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass during the Night | Spanish | [`7cd53dd85a493f5b`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/production-review.md) |
+
+### Christmas readers and release records
+
+The four catalogs link each study, its concise comparison and its
+homily. The U.S. Christmas entries share one heading for Years A, B
+and C. The links distinguish the evening Vigil, Night, Dawn and Day.
+The 1962 entries lead to one Vigil study and one study of all three
+Christmas Masses in each language. The calendar test at `3649855754`
+checks the full guide in each provider’s column, including guides
+that open directly in the reader.
+
+The sixteen Christmas studies and the sixteen Sunday studies passed
+the conversion checks on all 96 readers. The browser build reproduced
+the exact Markdown inspected for the thirteen new studies awaiting
+publication checks and the fourteen previous studies reviewed again.
+The browser record at `2a7b5e9768` covered 3,276 files in thirteen
+products, including 652 web editions. It added 78 readers to the set
+on main at the time and removed none.
+
+The [release manifest](release/public-alpha.json) now binds 39,339
+site inputs. Of 1,940 newly required files, 381 were already on main
+with the same contents. Another 42 files had new checksums. Only the
+digest of the site sources changed in the [authorization record](release/rights/public-alpha-2026-07-15.md).
+
+### Acceptance before the Gemini integration
+
+All sixteen Christmas runs reached **ACCEPTED**. The
+[review history](workflows/reviews/gpt-nativity-propers-2026-12-16/CYCLES.md)
+links each study to its record. It also explains the first English
+Night run, which stopped during research. The seventeen archives
+preserve 1,041 packets, 1,041 results and two interventions. A second
+export of each run matched the first byte for byte.
+
+The release check ran out of time in the Spanish U.S. Vigil and both
+U.S. studies of the Mass during the Day. Separate checks of those
+installations showed that the reviewed inputs, decisions and conversions
+were intact. Each subsequent check ran with its own verified copy of
+the products from `2a7b5e9768`. All three reported zero stale bindings.
+
+The checks cover the source texts and readers. In the
+[Spanish 1962 Christmas comparison](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/production-review.md)
+the author’s typesetting check placed the chronology on pages 2–4 of
+thirteen. That layout needs work before a print release.
+
+## Main integration of the January Sunday guides, 16 December 2026
+
+<!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
+
+The maintainer will run the push to `origin/main`. The earlier command
+for `9ea1ce67bd` is superseded.
+
+### Ninth integration with `18517df4e8`
+
+The eight incoming commits add seventeen Spanish Gemini editions
+and replace the tracked browser descriptor with [Make targets](make/browser-data.mk).
+The [evidence policy](guidance/promised-deliverables.md#historical-browser-product-evidence-after-makefile-dag-browser-data)
+preserves the earlier Sunday checks. The combined release, reader
+indexes, four catalogs and local Pages build still require verification
+before publication. The push, deployment and public route
+checks remain open.
+
+### Eighth integration on `a18282af72`
+
+The sixteen commits on main added 38 Gemini propers studies, including
+Advent and Christmas, and changed the build tools. The rebase replayed
+117 local commits. Their dates of authorship and commit messages match
+the saved branch. The combined tree at `9a8919651e` matched the separate
+trial merge. All GPT manuscript and review files retained their hashes.
+
+Both approaches to the three Christmas Masses in the 1962 Missal give
+the same 33 keys. The combined version retains the form identifiers from
+the calendar and the names used in the studies, such as *Night Gospel*.
+It checks the order of the three Masses and the separate commemoration
+of St. Anastasia. The two U.S. catalogs link the Vigil, Night, Dawn and
+Day Masses in the GPT and Gemini columns. The new calendar test checks
+all 48 links there, including the two companions to each study.
+
+The check of the 32 GPT and 38 Gemini studies converted all 210 readers.
+The source check found twelve references to earlier descriptions of
+passages in six incoming studies. The revised bindings and dispositions
+cover the English and Spanish U.S. Vigil, Dawn and Holy Family studies.
+The Gemini inventory check verified the twelve changed file hashes and
+all twelve links from the dispositions to their bindings.
+
+The Vigil chronology draws on the unsigned note d at Exodus 16:1 in
+Haydock, printed page 90. The four Augustine passages in the Spanish
+Holy Family study retain the same text in the new whole-book records.
+Ambrose on Luke II.50–54 and II.55–57 cover Luke 2:8–19 and 2:21–23.
+
+The maintainer authorized a separate correction of the affected
+citations on 21 December. The two Holy Family studies now locate
+the shepherds' haste at II.53, with *enim* in the Latin, and the
+opening of the womb at II.56. The Dawn bibliography distinguishes the
+limits of the CSEL and Migne passages. The Spanish commentary separates
+Ambrose's example of the wild beasts from the study's application to
+the manger. The English homily note attributes the comparison with
+Gabriel's announcement to Cornelius a Lapide. Earlier inspection and
+print records describe their original editions.
+
+In the English Vigil, the incoming decisions at entries 82–84 treated
+three excerpts from Jerome in the Oxford *Catena* as verified. The text
+matches the CCEL transcription at lines 238–239, 277 and 280, and 321.
+The library records for Matthew 1:18, 19 and 21 describe inspection only.
+The revised decisions defer admission pending comparison with the printed
+edition and the Latin. The Vigil reader is unchanged.
+
+### Seventh integration on `cf94c89f39`
+
+Six commits on main brought the Spanish liturgical calendars, updated
+source references, reader corrections and a 600 MB Pages archive limit.
+The replay of all 67 local commits matched the independently calculated
+tree. The 443 files of the fourteen Christmas studies retained their
+checksums. All three studies that had completed publication checks kept
+their catalog entries. The independent inspections at `6143fbdc62`
+covered the revised Sunday date tables and revision times.
+
+### Sixth integration on `4cccf4e9d7`
+
+The Spanish Scripture reading plan and its two follow-up commits
+joined all 54 local commits at `7201b036e6`. The resulting tree agreed
+with the independent merge calculation. All 319 files of the thirteen
+active studies retained their checksums. The shared Make rules selected
+the expected source for 93 existing targets and all 112 planned targets.
+
+The reading plan left 0.65 MB in the compressed Pages archive.
+The thirty Sunday readers and their print pages alone used 0.58 MB
+in the earlier local site. The [Sources writer](tools/source-reader)
+at `38d09a77fa` groups texts within each bucket by language and
+passage identifier. The same 98,935 passages in 512 trial packs took
+5,777,235 fewer bytes in the archive. All 23 focused tests passed.
+The combined site still requires its own measurement.
+
+### Fifth integration on `243475ed24`
+
+The eight incoming commits include the shared Make rules, updated
+browser products and the Pages figure binding. The branch retained
+all 45 commits and all 272 files from the ten active Christmas runs.
+The new Make rules derive the proper dependencies from the registry.
+The check covered 91 existing targets and all 112 planned targets in
+a separate test tree. The combined reader indexes, release and Pages
+checks will follow the Christmas reviews.
+
+### Fourth integration on `58289ae21a`
+
+The [Spanish commentary register](src/sources/commentary/acquisitions/2026-12-16-spanish.json)
+and 6,775 Spanish passages arrived during the second English review.
+The combined index counts 93,880 passage identifiers. The fourth
+rebase accounted for all forty local commits and preserved all
+thirty Sunday publication records and all ten review archives.
+The revised Sunday inventory has 275 publications with the same
+review states. The working file checksums for all eight Christmas
+studies matched after the rebase.
+
+The two retrievals of *La ciudad de Dios* yielded identical Spanish
+texts of books XVI and XVIII. The 15 December records own those texts.
+Two book segments in the edition of 16 December supply its 21 passages.
+The exact lines and excerpts matched. Four selections have identifiers
+in both dated editions. Those identifiers keep the Sunday references
+and the Spanish concordance intact.
+
+The Spanish Christmas research will use the sixteen matching sources
+already in the new catalog. The release inputs and reader indexes
+still await the combined publication checks and a new push command.
+
+### Third integration on `b77936f332`
+
+Five further commits on main added Spanish Scripture, Missal sources
+and a language display change. The rebase preserved the canonical Sunday
+and Christmas inputs, all thirty Sunday publication records, the four
+catalogs and the review archives. The combined source inventory accounts
+for all 275 publications at the Sunday checkpoint. The five upstream
+commits and the Sunday work agree on every shared publication entry.
+
+The branch retains the incoming release and reader indexes pending
+regeneration. The next check covers the Sunday and Christmas readers
+together, followed by a new handoff for the maintainer. The earlier
+verification below records what was tested at each previous revision.
+
+### Second integration on `4780cabf62`
+
+The second rebase
+incorporated the eight performance commits and the eighteen commits
+for Spanish Waves 6–8 and the two lives of Escrivá through `4780cabf62`. The four Sunday catalogs,
+the ten studies and their companions, and the review archives remain
+byte-identical to the first integration. The Makefile retains the new
+Pages and Spanish print rules alongside the Sunday formularies. The
+web converter preserves both the Spanish history labels and opening
+omission marks.
+
+Both browser builds agreed. The 574 readers from the first integration
+and all 29 newly added readers on main retain their exact bytes. The
+combined reader index has 603 entries. The Holy Family guides for
+27 December in the U.S. Missal and 10 January in the 1962 Missal are
+available in both languages.
+
+The release at `a7c95cc745` retains the upstream authorization terms
+and binds 36,485 input paths. The binding check found no stale entries.
+The index at `fbbb06551f` passed with 202,358 files and 162,985 records.
+The source checks passed. The first local build and verifier saw
+different commits while the rebase finished. At a single revision
+(`56e9c3ba4b`), the Pages build, independent verification and
+artifact size check passed. The four catalogs link to all thirty new
+readers. Each has a working local route and a print page.
+
+The fast-forward and the subsequent Pages run and live checks remain
+pending. The checkpoint table below connects the original reviews to
+both rebases.
+
+### First integration on `f344b44c41`
+
+The follow-up request covers rebasing the ten reviewed guides, reconciling
+the shared records and pushing the combined work to `origin/main`.
+The first fetch found eighteen commits through `f344b44c41`, including
+the Gemini canon study and the eighteen Spanish publications of Waves
+4A and 5. The earlier checkpoints below identify the original local
+history through `767613a42d`.
+
+The rebase preserved the ten manuscripts, their companions, their
+review archives and the original author dates. Both Spanish liturgy
+catalogs retain the upstream calendar guides. The combined catalog
+lists 271 works, 418 documents and 614 outputs.
+
+All ten studies passed the publication checks again. The source
+inventory now covers 246 GPT publications and 7,386 files. The source
+checks passed. At `d9fe7ace2b` the release inventory gained 605 entries
+and updated 17. The terms stayed the same. The independent check found
+no stale bindings among the 35,702 site inputs.
+
+The browser builds agreed on 3,198 files in thirteen products. All
+thirty new readers matched the reviewed versions byte for byte.
+Of the 544 earlier readers, 351 kept identical bytes and 192 changed
+only in revision time and checksum. The Spanish Claude study for the
+Second Sunday of Advent also regained the opening omission mark in
+[Isaiah](src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b/sections/05-textos.tex).
+Reversing just those differences reproduced all 544 previous checksums.
+The reader index at `d5beb85d2b` preserves all 544 entries and adds
+thirty. The corpus check counted 201,598 files and 162,919 records.
+
+The 160 conversion tests passed. The prose suite had one failure on
+both the base and the rebased sources when an ancestor directory was
+named `propers`. The hygiene check skips any absolute path containing
+that name. All twelve tests passed in a neutral directory on both
+revisions. A separate check applied the same two hygiene rules directly
+to the 195 public TeX files of the new guides and found no violations.
+
+The Pages source checks passed. The local build produced 21 figures.
+Independent verification for GitHub Pages and the size check passed.
+The 11.34 MB native TeX file and 458.37 MB compressed archive raised
+size warnings. All 574 readers have a manifest entry and an HTML route.
+The four catalogs link to all thirty new readers. Their print routes,
+language labels, headings and internal links passed inspection.
+
+The first push attempt lacked Git credentials. The second integration
+above supersedes that local revision.
+
+### Reviewed checkpoints
+
+| Checkpoint | Original | First rebase | Second rebase |
+| --- | --- | --- | --- |
+| Research scope | `c4e81621bd` | `70a771b768` | `d68b6eea20` |
+| Spanish research paths | `bd277f878e` | `e9a5b71eab` | `9a7e6e9d2f` |
+| Samuel and Psalm 19 | `0ac959cef8` | `877a090c9a` | `5b7704322d` |
+| Sunday sources | `6f19fba662` | `1876c2a2e3` | `0cfe61bce0` |
+| Gospel readings | `2ec9582349` | `dd21efc95d` | `bf28879046` |
+| 1962, 17 January, English | `6099cc8983` | `91985e4d13` | `228d701152` |
+| 1962, 10 January, Spanish | `2b2c0dde11` | `b40c740965` | `a65218a162` |
+| U.S. formularies | `c600e4e85b` | `eb5c6a677b` | `09879b5594` |
+| U.S., 17 January, English | `1872ec4dfb` | `a3e7dafcf6` | `b3a4857d1c` |
+| U.S., 27 December, Spanish | `8cd80601f8` | `9595534664` | `23a22a62ee` |
+| Spanish handoffs for 17 January | `c33979424e` | `f647121a0a` | `109df48f00` |
+| 1962, 27 December and 3 January, Spanish | `8134c479cf` | `4f1869f0da` | `92f7148cd6` |
+| 1962, 17 January, Spanish | `ddb0d61a14` | `a7a8ce930d` | `12809edea1` |
+| U.S., 3 January, Spanish | `8a790c1d89` | `2769965ff3` | `29227fb16d` |
+| U.S., 17 January, Spanish | `88762cdccf` | `4316506c8f` | `be91be3ffa` |
+| Opening ellipsis | `59a06de233` | `7e6e6f62f0` | `2f69ca9a36` |
+| U.S., 10 January, Spanish | `751433c01a` | `c0cb3fbb03` | `66e337262f` |
+| Catalogs | `41026ad224` | `f25aa4a296` | `da4165be0b` |
+| Accepted records | `5530bb358a` | `cf0fcab108` | `728e3e2be5` |
+| Release | `853fc25bdf` | `d9fe7ace2b` | `a7c95cc745` |
+| Index | `2367bbcd95` | `d5beb85d2b` | `fbbb06551f` |
+| Local verification | `767613a42d` | `5bdc60519a` | `2e88ec4026` |
+
+## Sunday propers through 17 January 2027 in English and Spanish
+
+<!-- promised-deliverable: gpt-sunday-propers-2027-01-17 -->
+
+**Complete locally on 16 December.** The branch
+`feature/triptych/propers` rebased cleanly onto `006d0520f7`. The ten
+GPT studies in the [production plan](guidance/liturgy/propers-production-plan.md)
+each have a comparison and a parish homily. The eight Spanish editions
+were researched and written independently using the
+[research handoffs](workflows/handoffs/gpt-sunday-propers-2027-01-17/).
+
+| Sunday | 1962 Missal | U.S. postconciliar Missal | New editions |
+| --- | --- | --- | --- |
+| 27 December 2026 | Sunday within the Octave of the Nativity | Holy Family, B | Spanish |
+| 3 January 2027 | Most Holy Name of Jesus | Epiphany, Mass during the Day | Spanish |
+| 10 January 2027 | Holy Family | Baptism of the Lord, B | Spanish |
+| 17 January 2027 | Second Sunday after the Epiphany | Second Sunday in Ordinary Time, B | English and Spanish |
+
+**Research revised on 15 December.** The ten research inventories record
+658 uses of 402 sources. They draw on 252 distinct passages in the Catena.
+The [collection register](docs/catena-collection.md) and
+[Septuagint index](docs/septuagint-index.md) include 119 new commentary
+passages. The two U.S. editions use their own Week II formularies for
+17 January. Both languages distinguish the English abridgment of Bellarmine
+on Psalm 39 from his Latin commentary in the 1874 Vivès edition.
+
+The ten local checks, library and inventory validation, strict source
+reader replay and `make check-sources` passed.
+The 1962 guides for 27 December and 3 January returned to research
+after the rights check. Their first runs stopped because four Spanish
+translations of Augustine had the wrong role. The new bindings limit
+them to consultation. Fresh checks of both guides found no restricted
+text in the studies. The Spanish Baptism study returned to research
+for the order of the chants and the optional Communion psalm.
+
+### Reviewed sources and readers
+
+Each row identifies a study, its comparison and its parish homily.
+The web review covers the study. The two companions have separate
+conversion checks.
+
+| Sunday | Missal | Language | Production record | Web review |
+| --- | --- | --- | --- | --- |
+| 2026-12-27 | 1962 | es-US | [`6c0bcfa4ec843976`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity/evaluations/proper-study-results/6c0bcfa4ec843976/record.md) | Passed |
+| 2026-12-27 | U.S. | es-US | [`23cde979f5ed083b`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/23cde979f5ed083b/record.md) | Passed |
+| 2027-01-03 | 1962 | es-US | [`5beba0ed28172038`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/evaluations/proper-study-results/5beba0ed28172038/record.md) | Passed |
+| 2027-01-03 | U.S. | es-US | [`41c872a84bb611bf`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/evaluations/proper-study-results/41c872a84bb611bf/record.md) | Passed |
+| 2027-01-10 | 1962 | es-US | [`4a899585adce0c68`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/evaluations/proper-study-results/4a899585adce0c68/record.md) | Passed |
+| 2027-01-10 | U.S. | es-US | [`5bc16b425e0d5d33`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/evaluations/proper-study-results/5bc16b425e0d5d33/record.md) | Passed |
+| 2027-01-17 | 1962 | en-US | [`1067aac19785b8df`](src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/evaluations/proper-study-results/1067aac19785b8df/record.md) | Passed |
+| 2027-01-17 | U.S. | en-US | [`e87e22a7fa68bd5f`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/e87e22a7fa68bd5f/record.md) | Passed |
+| 2027-01-17 | 1962 | es-US | [`9dee3214bf585e68`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/evaluations/proper-study-results/9dee3214bf585e68/record.md) | Passed |
+| 2027-01-17 | U.S. | es-US | [`69088fb97af94c44`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/evaluations/proper-study-results/69088fb97af94c44/record.md) | Passed |
+
+All thirty documents passed independent source review. The ten web
+studies passed inspection. The [review notes](workflows/reviews/gpt-sunday-propers-2027-01-17/CYCLES.md)
+cover the findings, the separate companion checks and the limits of
+the evidence. The six earlier English guides and their release records
+remain unchanged.
+
+All ten runs reached **ACCEPTED** on their first publication check.
+Each link above leads to the corresponding archive. All thirty readers
+passed at 390 and 1280 pixels in Chromium. The [source inventory](src/sources/inventories/publications-v1.toml),
+browser products and
+[release bindings](release/public-alpha.json) passed at the local
+release checkpoint `853fc25bdf`. The [reader index](src/index/documents/readers.json)
+at `2367bbcd95` retains all 525 preceding entries and adds thirty.
+`make check-corpus-index` passed. No print copies were made. The
+branch remains local, with no push or deployment for this work.
+
 ## Make-driven browser-data DAG and Gemini Spanish Wave 2 reconciled onto main, 21 December 2026
 
 Rebased and reconciled `feature/triptych/spanish` onto `origin/main` (`a18282af72`,
@@ -4399,8 +5279,8 @@ renamed series.
 
 The selected GPT print export comprises 32 pages. Source validation and
 the catalog regression suite passed. The browser recorder compared two
-independent builds and recorded the 13 families in
-[the product descriptor](release/browser-products.json).
+independent builds and recorded the 13 families in the former
+`release/browser-products.json` descriptor.
 
 ## GPT Last Sunday after Pentecost — 22 November 2026
 

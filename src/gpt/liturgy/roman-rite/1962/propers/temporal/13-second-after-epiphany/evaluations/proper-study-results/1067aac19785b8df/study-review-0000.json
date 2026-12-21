@@ -1,0 +1,352 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/40-joy-of-another.tex:21",
+      "problem": "\u201cThomas finds two things\u201d can sound like a complete enumeration. In Super Ioannem 2, lecture 1 [87435], on John 2:3, Thomas treats mercy and reverence as the paragraph says, then expressly adds Mary's diligence in speaking while the supply is failing. The two points developed here are accurate.",
+      "required_result": "Avoid implying a total by opening with \u201cThomas sees both mercy and reverence in Mary's words.\u201d Alternatively, include the third observation that she speaks before the need becomes extreme.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "known-by-his-works",
+          "kind": "interpretive-lane",
+          "path": "sections/30-known-by-his-works.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-of-another",
+          "kind": "interpretive-lane",
+          "path": "sections/40-joy-of-another.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "known-by-his-works"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "known-by-his-works",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joy-of-another"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "joy-of-another",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/generated/scriptural-date-location.tex": "9c23bc7db00147e9847f70bf0c2e44c534e76528425513cb7f3d33332e9663f5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/main.tex": "02af59a91fa2b78225e083e7f9aba3c426446420fc41c95d2c5d7ea23bf72e5b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/propers/verified.md": "919b271308c86fdefdad1184fedb76d27ed65043f544baa919c96d9d2439270b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/chronology-annotations.tex": "bc6eed31ffbe6927e4f2ff78a5d48d282b9336fd5cadd1f254001af02db7ff4e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/chronology-table.tex": "f70672c46e062219bbc679d2618edaf8e451d6b22bfa8d05ff78337620f8d6ec",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/chronology.toml": "5a3dfd38294d938290534b754dd5f99945b1d6c2410909813207f178ed4716b7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/context.md": "73725508b8c31f599a5c7169d86aac123538de6012177e535c9d6a6861f9728a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/interpretations.md": "7ea88b6103a4d6fa37813691837f7d3995bbb9b8f6cec91b860e86fa03bc82b7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/scope.md": "86e78a7c3e7fc74f6de1b467a65f514d516a082dc5f2f91c5db61afd3b677dbf",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/research/source-bindings.toml": "c9477e6604ce0db85750f1a711a7ffdc6a9deacee9e941b252c784dd41c474a1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/00-opening.tex": "4c150ba878738004ef045544fa2b9c00170e30c07bec826098124ef4fb531110",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/10-appointed-text.tex": "fb935b9fef47cbe96eca80fb8f59954c9b4742aef8ffbfad8024724231de26e0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/20-commentary.tex": "6eca0511a27e0bd7c6c93c3e8ca3e9f0a2647531227f4ef0477e5a22d1880975",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/30-known-by-his-works.tex": "023c0b7db741265e98b409c20fd8273be24a57a9295a2d80828fc07a4908293b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/40-joy-of-another.tex": "b89df213608bc44f276fbc4492f031b26740e769b4ec65f14418af1d8ddb4a74",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/50-comparison.tex": "ac2624808856a747d76e5dd72ea1b8cf1121ee89453594f2ba9354d1f0b96ad6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/sections/90-apparatus.tex": "7b4fbd3bcbcd91c0d62d2510d49253abd408cf182b0c53beebcba5daba6e57e4"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "1067aac19785b8df",
+            "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The English study of the Second Sunday after the Epiphany passes with one advisory after verification of the 20 sealed files, all eleven appointments and both interpretations against the missals, Scripture and four commentators. In this source review alone, the account of Christ\u2019s hour preserves the difference between awareness of need at Cana and his Passion (Chrysostom, John 22.1 and Augustine, Tractate 8.9), and the sentence about what the visitor regrets explains how cheerful giving accords with shared tears (Chrysostom, Romans 21.1\u20132 and 22.1)."
+}

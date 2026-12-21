@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.de-civitate-dei.2026-12-15-diaz-de-beyral-spanish-wikisource.book-18-text-d805dad0"
+edition_id = "edition.augustine.de-civitate-dei.2026-12-15-diaz-de-beyral-spanish-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Díaz de Beyral’s Spanish translation was published by 1893, as documented for the Madrid printing in edition.augustine.de-civitate-dei.2026-12-12-diaz-de-beyral-spanish-wikisource. It is public domain in the United States by publication date. Only the historical translation remains after removing the wiki templates, links and markup."
+provenance = "Derived locally from the hashed parent response by deterministic text extraction."
+derived_from = "artifact.augustine.de-civitate-dei.2026-12-15-diaz-de-beyral-spanish-wikisource.book-18-wikitext-55dff8ea"
+transformation = "Decode UTF-8. Remove the encabezado template including its links, retain the text of t2 and t3 headings, strip poem and small tags, trim trailing spaces on each line, reduce runs of three or more line feeds to two, trim blank lines at both ends and append one line feed."
+path = "src/sources/works/augustine/de-civitate-dei/editions/2026-12-15-diaz-de-beyral-spanish-wikisource/artifacts/book-18-text-d805dad0/libro-xviii.txt"
+encoding = "utf-8"
+retrieved = "2026-12-15"
+sha256 = "d805dad003291cf7c70d6bab6853717b50f530f95d7688ff918d323b206ad04d"
+byte_size = 198536
+indexable = true
+notes = "Book XVIII, table of contents and 54 headed chapters. The page gives no abridgment notice. No printed copy was collated. The normalized transcription has 514 lines. Typographical errors have been left as found."

@@ -1,0 +1,150 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night"
+provider = "gpt"
+run_id = "7cd53dd85a493f5b"
+workflow = "proper-study"
+workflow_version = 22
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "7cd53dd85a493f5b"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "7cd53dd85a493f5b"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "7cd53dd85a493f5b"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "7cd53dd85a493f5b"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "7cd53dd85a493f5b"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-COLECTA-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:47 y sections/homily-90-notes.tex:6,17"
+problem = "La frase «hemos pedido al Padre la alegría de ver en el cielo a quien conocemos ya por la fe» condensa la petición y su interpretación. La colecta del Misal latino, p. 104, pasa de los misterios de la luz conocidos en la tierra al gozo del cielo. La distinción entre fe y visión la explica Schuster, Liber sacramentorum, II, p. 156, como reconoce el estudio en sections/20-treatment.tex:25. La nota solo remite aquí a la oración."
+required_result = "Separar en la predicación la petición y su explicación. Por ejemplo, «En la oración colecta hemos pedido al Padre que nos conceda el gozo del cielo. Allí veremos a quien ya conocemos por la fe». Si se conserva esa explicación, añadir en las referencias «Beato Alfredo Ildefonso Schuster, Liber sacramentorum, II, Marietti, 1933, p. 156, sobre la colecta de la primera Misa de Navidad»."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-AGUSTIN-001"
+severity = "advisory"
+location = "sections/homily-90-notes.tex:19"
+problem = "«Un códice navarro» puede sugerir que el manuscrito procede de Navarra. En la Patrología latina, tomo 38, la nota b de la col. 997 al sermón 185 dice «Navarricus codex» y la lista de códices de la col. 22 identifica la sigla n con el Colegio de Navarra de París. La distinción de las atribuciones a Máximo y a Agustín es correcta."
+required_result = "Identificar el colegio o dejar sin precisar la procedencia. Por ejemplo, «Según los editores benedictinos, el códice del Colegio de Navarra de París atribuye el sermón a Máximo y los demás a Agustín» o «Los editores benedictinos señalan que un manuscrito lo atribuye a Máximo y los demás a Agustín»."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-INTERPRETACIONES-001"
+severity = "advisory"
+location = "research/interpretations.md:1, 3, 73"
+problem = "Al pasar de Isaías a «la primera lectura del conjunto» y «la segunda», se puede entender que se sigue hablando de las lecturas bíblicas de la Misa. Las dos preguntas y sus argumentos se distinguen bien en el resto de estas notas internas."
+required_result = "Al redactar, llamar a las dos propuestas «interpretaciones». El título puede ser «Dos interpretaciones de la Misa de medianoche». En el pasaje sobre Isaías, «La primera interpretación pregunta quién es el niño que recibe el gobierno. La segunda pregunta qué cambia para los gobernados»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "«La Misa de medianoche», tabla de sections/01-map.tex:5–22 (Markdown, líneas 27–44), src/web/browser/shared/publication-reader.css:412–428"
+problem = "En pantallas de 390 y 320 px, la columna «Lo que dice» queda por completo fuera de la vista inicial. La tabla mide 560 px y solo se ven 311 y 241 px, respectivamente. Las flechas del teclado permiten leer la tercera columna, pero junto a los encabezados nada indica que hay más contenido a la derecha."
+required_result = "En el lector web compartido, indicar desde el encabezado que se puede desplazar la tabla hacia la derecha y dar a la zona desplazable el nombre accesible «La Misa de medianoche». Verificar a 390 y 320 px que la señal desaparezca al llegar al extremo derecho y que las tres columnas sigan accesibles con el teclado."

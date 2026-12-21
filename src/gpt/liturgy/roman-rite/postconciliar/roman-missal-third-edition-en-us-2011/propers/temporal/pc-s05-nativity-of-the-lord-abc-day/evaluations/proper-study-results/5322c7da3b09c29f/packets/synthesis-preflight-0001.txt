@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 5322c7da3b09c29f
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dayen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-EXE-001","location":"sections/synthesis-04-themes.tex:13\u201316","problem":"\u201cHe also sees\u201d retains both images but makes it harder to hear that Jerome offers two explanations of the shoulder. His paired alternatives in On Isaiah III, on 9:6, p. 146, are explicit in sections/30-the-messenger-and-the-angels.tex:38\u201341.","required_result":"Give the reader the choice of readings directly. For example, \u201cSt. Jerome offers two explanations of the child\u2019s shoulder. Christ carried his own cross, or the shoulder signifies the strength of the arm God shows the nations at the end of the first reading.\u201d","severity":"advisory"},{"id":"SYN-VOI-001","location":"sections/synthesis-04-themes.tex:60\u201365","problem":"\u201cThen comes a surprise\u201d tells the listener how to respond just where the change from the servants welcoming the heir to the world refusing its maker can do the work.","required_result":"Let John\u2019s account follow the image of the household directly. For example, \u201cIn both forms of the Gospel the Word comes to the world he made, and his own people refuse him. To those who welcome him he offers a place in his Father\u2019s family.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

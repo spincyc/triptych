@@ -1,0 +1,492 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/synthesis-05-commentary.tex:22",
+      "problem": "\u00abAmbrosio piensa en un pintor que aviva los colores de un retrato\u00bb atribuye al santo el ejemplo que el estudio extenso introduce con \u00abcomo cuando\u00bb en sections/40-children.tex:59. En la Exposici\u00f3n del Evangelio seg\u00fan san Lucas, II, 27, Ambrosio identifica a Cristo como imagen de Dios y habla del color luminoso de las buenas obras (\u00absplendido bonorum colore factorum\u00bb) con que el alma expresa en s\u00ed esa imagen. La escena de un pintor que retoca un retrato es una elaboraci\u00f3n del estudio.",
+      "repair_target": "synthesis",
+      "required_result": "Distinguir la explicaci\u00f3n de Ambrosio del ejemplo propio y conservar la referencia a II, 26-27. Puede decirse \u00abSan Ambrosio recuerda que Cristo es la imagen de Dios. Cuando obramos con justicia, esa imagen resplandece en nosotros\u00bb. Si se conserva la comparaci\u00f3n, introducirla en voz propia, por ejemplo \u00abPodemos imaginar a un pintor que aviva los colores de un retrato\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/synthesis-05-commentary.tex:80",
+      "problem": "Las dos \u00faltimas frases anuncian y enumeran de nuevo las pruebas de la adopci\u00f3n que el p\u00e1rrafo acaba de explicar. El lector ya ha reconocido ambas en el bautismo y en la oraci\u00f3n.",
+      "required_result": "Presentar las dos pruebas al principio y explicar cada una una sola vez. Por ejemplo, \u00abSan Juan Cris\u00f3stomo reconoce dos pruebas de nuestra adopci\u00f3n. En el bautismo nos revestimos de Cristo (Gal 3, 27). Al llamar Padre a Dios, reconocemos en nuestra oraci\u00f3n al Esp\u00edritu que recibimos\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": [
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+      "element_keys": [
+        "entrance",
+        "entrance-light",
+        "gradual-entrance-salve",
+        "gradual-entrance-light",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-marian-alleluia",
+        "gradual-prophets-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel",
+        "christmas-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "gradual-communion-psalm",
+        "gradual-communion-canticle",
+        "simple-communion-one",
+        "simple-communion-two",
+        "after-communion",
+        "year-blessing",
+        "marian-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cornelius a Lapide",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Cyril of Alexandria",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "lawgiver"
+          ],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "lawgiver",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ],
+          "title": "El que dio la Ley se deja circuncidar"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "children"
+          ],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "children",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ],
+          "title": "El Esp\u00edritu del Hijo nos mueve a llamar Padre a Dios"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location-page.tex": "4fb2e784a54bde806e5ca47df82e89cf4e0fcfc20d07ae098df60679e752323a",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-annotations.tex": "cf9e511583d822cda229d070958918bd973e660bdb56609e1451e432bd44edc7",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-table.tex": "fa435067557acdb74253f9a5be6d04de68682b07c4030640e9bbabd6ffe6c120",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/context.md": "970ad1d78551139518c4530cf3359762a8c4d968c19d972c17ec2e5ab44d313b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md": "c05365504ea4bf39b357b93ac83f3681dfa8dac0154695ecad9cac892685bb72",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/renderings.toml": "f03dd9c9bf0361cec4b9513581e5d9282c61f4b55c4c86ad6d74eeb7b33443f2",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md": "9fb75418bb041d34dfd299c3feb25be8b858f4d2ff5ae37987d417eb5b3ef8b9",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml": "6e9b4113cb98a1e62cc6e46e9a340e31de573ae91442a8b62e4aba604537713b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis-01-inventory.tex": "efd20d3a4efde630894d9a85c4e98b77fb54294df87e232c7a366c75d962dbe1",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis-02-overview.tex": "d677fa6bae21245499888c5177f3f3ed6627357a0d5c8e652aed076808943bfb",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis-04-themes.tex": "e4f7b01660a936496994a94688e9f84ee8999a9d3300e305bc72895689f927d8",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis-05-commentary.tex": "fdff1fabbc3db61ce00b4334c013bc16861f426664d6392a7eb2621aa3e1570b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis-90-apparatus.tex": "aadd1cadbc4bd623bd92ab5b9655d616607925a36a23abf8714f449e6287d6bb",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex": "9419aa2c679f995d6698e8554e1afac6c483851876f1bd2e868b571b9a4b36a6"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "cc1c15c4b4221bce",
+            "4163809ff7e96272544e602ab204aca635d3a87d",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Al cotejar la s\u00edntesis de Santa Mar\u00eda, Madre de Dios (3367 palabras, fuente y HTML, sin paginaci\u00f3n impresa), con el estudio extenso, los libros lit\u00fargicos y las fuentes de las cinco citas, comprob\u00e9 que explica c\u00f3mo el Hijo obedece la Ley y c\u00f3mo su Esp\u00edritu nos mueve a llamar Padre a Dios, pero requiere corregir una atribuci\u00f3n a san Ambrosio. La consulta de Lc 2, 16-21 en la tabla permiti\u00f3 distinguir la visita de los pastores en Bel\u00e9n (vv. 16-20, entre el 7 y el 3 a. C. aproximadamente) de la circuncisi\u00f3n y la imposici\u00f3n del nombre de Jes\u00fas (v. 21, al octavo d\u00eda, sin lugar indicado)."
+}

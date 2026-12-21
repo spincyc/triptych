@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "La Sagrada Familia de Jesús, María y José"
+running-head = "La Sagrada Familia"
+
+[document.main]
+pdftitle = "La Sagrada Familia de Jesús, María y José en el Misal Romano de 1962"
+pdfsubject = "La Misa del primer domingo después de la Epifanía, 10 de enero de 2027"
+subtitle = "Sanctae Familiae Iesu, Mariae, Ioseph"
+source-line = "Missale Romanum (1962) · Primer domingo después de la Epifanía"
+occasion-line = "10 de enero de 2027 · Fiesta de segunda clase · Blanco"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "fathers-business" },
+  { component = "bond-of-peace" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "La Sagrada Familia de Jesús, María y José — La casa del Padre y la paz del hogar"
+pdfsubject = "Síntesis de los propios del primer domingo después de la Epifanía en el Misal Romano de 1962, 10 de enero de 2027"
+subtitle = "La casa del Padre y la paz del hogar"
+source-line = "Misal Romano de 1962 · Primer domingo después de la Epifanía"
+occasion-line = "10 de enero de 2027 · Fiesta de segunda clase · Síntesis"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "La Sagrada Familia de Jesús, María y José — Lo que aprendemos de aquellos a quienes cuidamos"
+pdfsubject = "Homilía para el primer domingo después de la Epifanía en el Misal Romano de 1962, 10 de enero de 2027"
+subtitle = "Lo que aprendemos de aquellos a quienes cuidamos"
+source-line = "Misal Romano de 1962 · Primer domingo después de la Epifanía"
+occasion-line = "10 de enero de 2027 · Homilía"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: e87e22a7fa68bd5f
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-17","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"research/interpretations.md:9,24 and research/source-bindings.toml:122","problem":"\u2018Three runs\u2019 presents a detail as explicit throughout 1 Samuel 3. Both the national reading and Challoner specify running in v. 5. In vv. 6 and 8 Samuel rises and goes to Eli.","required_result":"Use \u2018Why does Samuel go to Eli three times?\u2019 and \u2018three visits\u2019 in the argument and binding. Retain the first run where the narrative specifies it.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

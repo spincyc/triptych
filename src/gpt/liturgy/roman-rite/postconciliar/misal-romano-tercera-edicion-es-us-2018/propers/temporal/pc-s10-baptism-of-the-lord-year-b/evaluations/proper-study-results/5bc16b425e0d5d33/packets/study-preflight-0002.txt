@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 5bc16b425e0d5d33
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-10","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/p10.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-VOZ-SALMO-001","location":"sections/20-treatment.tex:19","problem":"La frase \u00abAl salmo que acompa\u00f1a la ant\u00edfona se le plantea una dificultad\u00bb atribuye al salmo la perplejidad del oyente y suena forzada al leerse en voz alta.","required_result":"Plantear la pregunta desde la experiencia de quien escucha. Dos posibilidades son \u00abAl escuchar el salmo que acompa\u00f1a la ant\u00edfona, podemos preguntarnos en qu\u00e9 lengua hablan los cielos para que todos los entiendan\u00bb y \u00abEl salmista dice que los cielos proclaman la gloria de Dios. \u00bfC\u00f3mo pueden entenderlos pueblos que hablan lenguas tan distintas?\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

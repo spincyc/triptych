@@ -1,0 +1,14 @@
+{
+  "disposition": "BLOCKED",
+  "finding_dispositions": [
+    {
+      "id": "GATE-RESTRICTED-NOT-REPRODUCED",
+      "note": "research/source-bindings.toml lines 536 and 552 declare translation-control for BAC Psalm 85 and 105 witnesses ending 07aa26a0 and 78e54766. The gate rejects these declarations regardless of printed text. The records agustin-85-bac and agustin-105-bac in research/source-dispositions.toml reject redistribution. Preserve both restrictions and record the actual comparison role upstream.",
+      "outcome": "not-repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Confirmed the reviewed binding and disposition hashes against the run seal and both BAC downloads against their registered hashes. Checked Augustine on Psalm 85, sections 7\u20138, and Psalm 105, section 37, against the Spanish discussion. None of the 18 block quotations uses either BAC edition. Recounted 7,365 substantive words. Main manifest roles, generated assembly, study components, provenance and web conversion passed. The probe contains all 11 appointed anchors and differs from the preceding probe only in its generated timestamp. Only the unsealed research/production-review.md was updated in the leaf. The sealed evidence, prose and shared sources remain unchanged. See .scratch/jan-set/t09/author-study-0001/checks.log and build/tpt-runs/4f0f6bcccdad6535/artifacts/author-study-0001/web-probe.",
+  "stage": "author-study",
+  "summary": "The rights check rejects two sealed research bindings for restricted Spanish translations of Augustine consulted only for comparison. The author cannot correct those roles through study edits. Research and source registration must correct bindings 67 and 69, renew the corresponding disposition hashes and repeat research review."
+}

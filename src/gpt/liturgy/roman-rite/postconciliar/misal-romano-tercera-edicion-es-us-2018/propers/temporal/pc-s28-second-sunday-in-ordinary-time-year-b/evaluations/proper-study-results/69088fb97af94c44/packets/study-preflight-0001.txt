@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 69088fb97af94c44
+COMMIT: bd277f878ee6ed47ba60c5b2042dea2227d03f31
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-17","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/p28es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-ANDRES-001","location":"sections/00-opening.tex:3","problem":"\u00abA partir de ese momento nadie nos dice qu\u00e9 hizo Andr\u00e9s\u00bb se entiende en el contexto de la escena, pero deja abierta una afirmaci\u00f3n sobre el resto del Evangelio. Juan vuelve a contar acciones de Andr\u00e9s en Jn 6, 8-9 y 12, 22.","required_result":"Ce\u00f1ir la observaci\u00f3n al \u00faltimo vers\u00edculo del pasaje. Por ejemplo, \u00abEn lo que queda de la escena ya no se habla de Andr\u00e9s. San Juan nos cuenta c\u00f3mo mir\u00f3 Jes\u00fas a Sim\u00f3n y qu\u00e9 nombre le anunci\u00f3\u00bb.","severity":"advisory"},{"id":"STU-EUCARISTIA-001","location":"sections/40-belonging.tex:71","problem":"La distinci\u00f3n entre el don presente y la gloria es exacta. La imagen del viajero corresponde m\u00e1s directamente a la primera objeci\u00f3n y su respuesta en Suma teol\u00f3gica III, 79, 2. La nota y las fuentes del estudio se\u00f1alan solo las respuestas principales de los art\u00edculos 1 y 2. En el cuerpo del segundo art\u00edculo, Tom\u00e1s precisa que tanto el alimento espiritual como la unidad son ya nuestros y solo ser\u00e1n perfectos en la gloria. Esa precisi\u00f3n permite contestar de modo m\u00e1s directo la pregunta del apartado.","required_result":"Aprovechar el argumento exacto de las dos respuestas principales ya citadas. Por ejemplo, \u00abLa Eucarist\u00eda sostiene nuestra vida espiritual como el alimento sostiene el cuerpo. Santo Tom\u00e1s explica que ya gozamos de la unidad que significa el pan, aunque solo en la gloria ser\u00e1 perfecta\u00bb. Se puede enlazar esa distinci\u00f3n con la petici\u00f3n de caridad y la casa de san Agust\u00edn.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,212 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:11, second sentence",
+      "problem": "On one hearing, \u201chave yet to come together as husband and wife\u201d can readily sound like a consummation still to come. The homily has already called Joseph Mary's husband, so the added \u201cas husband and wife\u201d invites this sense of \u201ccome together.\u201d The sentence does not explicitly assert a later union, but introduces a misleading expectation about Mary's virginity. Jerome, Commentary on Matthew I on 1:18, expressly rules out drawing that inference from the Gospel's \u201cbefore.\u201d Chrysostom, Homilies on Matthew IV.12, distinguishes Joseph's fatherly care from begetting while preserving Mary's virginity.",
+      "repair_target": "homily",
+      "required_result": "State Joseph's predicament without suggesting a future consummation or deciding why he considered a separation. For example, \u201cMary, his wife, is expecting a child, and Joseph knows he did not beget him.\u201d Keep the angel's explanation to Joseph distinct from what Matthew has already told us. Update the word count and estimate in the note and audit after editing.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-body.tex:5 and sections/homily/90-apparatus.tex:12",
+      "problem": "\u201cThe Romans \u2026 would appreciate the honor of belonging to a royal family\u201d leaves it unclear whose honor Thomas means. The reference calls the point \u201cDavid's kingship.\u201d In Lectures on Romans 1, lecture 2 [86167], the royal dignity commended to the Romans is Christ's (dignitatem regiam Christi). The explanation of hope for sinners that follows is sound.",
+      "required_result": "Make the subject explicit in the speech, for example, \u201cThomas thought the Romans, who ruled so many nations, would recognize Christ's royal dignity when they heard David's name.\u201d Describe the passage in the note as \u201cChrist's kingship and the hope of pardon.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "common-preface",
+        "trinity-preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "son-of-david"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "given-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "given-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/homily.tex": "ec47f2f78043611ddcb8e1b3663a505a87ae6b5d1a9402c3909759e3b579cd04",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/context.md": "fb4145464f104b9d33059f7ca1dafd3ab8317cc70d72268c78ca2303a8052294",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "26d82d543a15906ca61d0eb3b3a84b241f486f1f525dd07e7f8b820a7a93af20",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "baef0417844472b1c08346e9a20d609c9851085e5daf1ab792ac258ce7d1d662",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/source-bindings.toml": "8f7a7f7624cab67a9028c5c77bb8cc2dde635fc560b5a960906a70645d4bf4ff",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/10-body.tex": "65f10233300044fbeab0e1522a6ea71f8d8fc385162cb4ca4da488cfb8527f96",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/90-apparatus.tex": "a57d3bcf96fc6cf2f820796ba0e0404244cc617b8c57914e5f0c5e8c6bc57bc6"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "0768f7f4381a533d",
+            "29c24a392273a35d9a1f3ce8b1aa2caee4148395",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Review against the study, the 1962 Missal (nos. 99\u2013100, 103, 106\u2013107), Challoner, Lasance and Walsh, Aquinas, Chrysostom, Augustine and Schuster calls for one clarification about Mary and Joseph in the Vigil homily (1,367 words, an estimated 10 minutes 56 seconds at 125 words per minute, no timed delivery). At lines 29\u201333, \u201cThe sorrow he has heard about so far is yours\u201d connects Matthew's remembrance of Urias and the promise of pardon in Jesus' name to admitting the harm directly to the injured friend, a distinct invitation from those of Advent I\u2013IV."
+}

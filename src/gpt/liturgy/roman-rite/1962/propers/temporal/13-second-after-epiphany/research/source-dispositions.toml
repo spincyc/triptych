@@ -1,0 +1,740 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "missal-1962-typical"
+binding_index = 1
+binding_sha256 = "2375e809585a09c24646610742fb973a2395103143e7e6446e81f6b6abe012d0"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Kalendarium January (PDF 47), RG 12,17–18,77,91,95,109,111,127, RGMR 427–428,434,466–471,475,477–478,480–482,485,494,500–505,509, nos. 1,8,295–306,308,1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Governing calendar, precedence, text, rubrics and Preface of the Trinity."
+
+[[sources]]
+id = "benziger-sunday-ocr"
+binding_index = 2
+binding_sha256 = "bd4d03c991080f77e85a47a359cf742149bae1ec46315a72117fdef8bb302ec4"
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
+source_fingerprint = "sha256:5c2d162e9079b438862a80692742bb1e85a16c60e9730040aeef4a0275a32144"
+locus = "physical lines 24444–24645"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Locates the Mass. Its reference at the Offertory disagrees with the controlling page."
+
+[[sources]]
+id = "vatican-orations"
+binding_index = 3
+binding_sha256 = "2229541445567e21e52404663b3d3f7d2257502332e42135c1ae9770086205e7"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-epiphany-2-orations"
+source_fingerprint = "sha256:07bb7b324d7a61282e1707308102900ccba56554c30bb413f99b61caf8acdbea"
+locus = "Collect at printed p. 44, no. 297; artifact PDF p. 125; Secret at printed p. 45, no. 303; artifact PDF p. 126; Postcommunion at printed p. 45, no. 305; artifact PDF p. 126"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The three petitions as printed in the governing Missal."
+
+[[sources]]
+id = "vatican-epistle"
+binding_index = 4
+binding_sha256 = "5f1b7847c78e9b82b4035a129d6d9566768cbb9e9106399d18a2b9b1efaf21a8"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.primary-epiphany-2-epistle-word-collation-2026-10-20"
+source_fingerprint = "sha256:c51681feebeb0809aa05f84cbb438e0616200e5b4d352483a47a0cc733fbec22"
+locus = "No. 298, printed p. 44, left column, PDF 125. Romans 12:6–16 through humilibus consentientes."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The collation fixes the Epistle’s endpoint within Romans 12:16."
+
+[[sources]]
+id = "pustet-pages"
+binding_index = 5
+binding_sha256 = "64c7b1d61bc23a623d4ba76ca27f79bfacb27228bbd63817550a41e59affe20f"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 1–2, 37–39, 251–252 (PDF 87–88, 123–125, 337–338)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The earlier edition witnesses the inherited Latin texts and common formulas."
+
+[[sources]]
+id = "pustet-ocr"
+binding_index = 6
+binding_sha256 = "7643484f6861444444625821bf0f3cb815fc352c0dd8a921fca031211fe45c1b"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "lines 17406–17599"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical finding aid for the appointed texts, checked on the pages."
+
+[[sources]]
+id = "lasance-walsh-pages"
+binding_index = 7
+binding_sha256 = "3d47011f06db6b43328e46b9c249592e9a1dd1043af16f7ec7d62227ecd5431c"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "pp. 103, 186–189, 772–774, 819"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The hand missal supplies historical English wording, including frames and formulas."
+
+[[sources]]
+id = "lasance-collect"
+binding_index = 8
+binding_sha256 = "a3099695e25518a18055969d07606fb97aeee0f540998c0cf9c754bd9efd4b3e"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-epiphany-2--main--collect--all--1"
+source_fingerprint = "sha256:d4a4ed915c6930952c9caea627a94e84b32f1d9f14916339137716b2dae91bf5"
+locus = "Lasance/Walsh revised-1945: Second Sunday after the Epiphany, Collect. Own source section and full continuation inspected.; printed p. 186; PDF p. 187"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The historical English Collect with its short cue."
+
+[[sources]]
+id = "lasance-secret"
+binding_index = 9
+binding_sha256 = "714fd4b8f57dde86e66aa52bc047b08eb963db94f9d93cab06cc4143bb0a6b42"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-epiphany-2--main--secret--all--1"
+source_fingerprint = "sha256:7ef05c1e161dc5c03616f4a43fe84ac69c847f27c00b9cf27e81644c8f0a93ff"
+locus = "Lasance/Walsh revised-1945: Second Sunday after the Epiphany, Secret. Above the Third Sunday heading; running head anticipates Third Sunday.; printed p. 189; PDF p. 190"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The printed English petition over the offerings."
+
+[[sources]]
+id = "lasance-postcommunion"
+binding_index = 10
+binding_sha256 = "9b349a8f2c4f726683a6da70e4a99c0319f90269f2c3e5966241592482c07690"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-epiphany-2--main--postcommunion--all--1"
+source_fingerprint = "sha256:8346718c8475acece4a5a3084e9970d3c2ab5dc12eab817bb1e0f431cbb02d0f"
+locus = "Lasance/Walsh revised-1945: Second Sunday after the Epiphany, Postcommunion. Above the Third Sunday heading; running head anticipates Third Sunday.; printed p. 189; PDF p. 190"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The translated prayer follows Communion above the next Sunday’s heading."
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 11
+binding_sha256 = "27d5e56aefdbe856ed62a3eeab598820ac9b3f6fcd844744a9f7374c67da199b"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.65.1-20, Ps.106.1-43, Ps.148.1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text and chapter context for the chants."
+
+[[sources]]
+id = "clementine-romans"
+binding_index = 12
+binding_sha256 = "d873199333ddbedb9c765a9f529180bf2de985aec0806f0632c985f13b6ebd77"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Rom.12.1-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text and chapter context for the Epistle."
+
+[[sources]]
+id = "clementine-john"
+binding_index = 13
+binding_sha256 = "1cc8bab122c437da4b1bcb4dadc1fbd86d78216a47d4bdbe4cecf01a5d074e2f"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+locus = "John.2.1-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text and chapter context for the Gospel and Communion."
+
+[[sources]]
+id = "challoner-psalms"
+binding_index = 14
+binding_sha256 = "d31a61b2036255f95700e4ad411651c15f7e825d2a6d8aa00e809e31b46cf38d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.65.1-20, Ps.106.1-43, Ps.148.1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text and chapter context for the chants."
+
+[[sources]]
+id = "challoner-romans"
+binding_index = 15
+binding_sha256 = "d8f1d56a66937548572139a3bf9ea5b522686b8cf7b5058d4dbebb3ba3389885"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+locus = "Rom.1.1-7, Rom.12.1-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Paul’s greeting identifies the recipients in Rome. Chapter 12 gives the Epistle and its context."
+
+[[sources]]
+id = "challoner-john"
+binding_index = 16
+binding_sha256 = "0f62344bd6aae27f4d9c579e5dd90bdd0b8c4487822c6a43a74f3095c6e8fcfb"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+locus = "John.2.1-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text and chapter context for the Gospel and Communion."
+
+[[sources]]
+id = "coxe-65-1"
+binding_index = 17
+binding_sha256 = "705f91a0560e1d2ca90e941433b254ada7158bd3f0cfa6f6efa059926cf65899"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm LXVI, §1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The resurrection title and the hope of the members in their Head."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-65.1"]
+
+[[sources]]
+id = "coxe-65-2-3"
+binding_index = 17
+binding_sha256 = "705f91a0560e1d2ca90e941433b254ada7158bd3f0cfa6f6efa059926cf65899"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm LXVI, §§2–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The call to every land, the sound of rejoicing and the deeds that give glory to God."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-65.2-3"]
+
+[[sources]]
+id = "coxe-65-8"
+binding_index = 17
+binding_sha256 = "705f91a0560e1d2ca90e941433b254ada7158bd3f0cfa6f6efa059926cf65899"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm LXVI, §8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Most High and the invitation to behold God’s works."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-65.8"]
+
+[[sources]]
+id = "coxe-65-19"
+binding_index = 17
+binding_sha256 = "705f91a0560e1d2ca90e941433b254ada7158bd3f0cfa6f6efa059926cf65899"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm LXVI, §19"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Fear opens the ears. Calling on God is already a gift."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-65.19"]
+
+[[sources]]
+id = "coxe-106-6"
+binding_index = 17
+binding_sha256 = "705f91a0560e1d2ca90e941433b254ada7158bd3f0cfa6f6efa059926cf65899"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm CVII, §6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The sick lose their taste for good things and recover their delight through the word."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-106.6"]
+
+[[sources]]
+id = "coxe-148-4-5"
+binding_index = 17
+binding_sha256 = "705f91a0560e1d2ca90e941433b254ada7158bd3f0cfa6f6efa059926cf65899"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm CXLVIII, §§4–5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Heavenly praise and creation by the Word."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-148.4-5"]
+
+[[sources]]
+id = "coxe-148-6"
+binding_index = 17
+binding_sha256 = "705f91a0560e1d2ca90e941433b254ada7158bd3f0cfa6f6efa059926cf65899"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm CXLVIII, §6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine describes the heavenly city in which no one needs relief."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-148.6"]
+
+[[sources]]
+id = "osullivan-65-explanation-1-2"
+binding_index = 18
+binding_sha256 = "d5ba4a1ca852a6ee0341224f666378f95f8309d0c11b7f550a5f471920da6392"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 65, explanation 1–2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Jubilation and the glory due to God."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-65-explanation-1-2"]
+
+[[sources]]
+id = "osullivan-65-explanation-4-5"
+binding_index = 18
+binding_sha256 = "d5ba4a1ca852a6ee0341224f666378f95f8309d0c11b7f550a5f471920da6392"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 65, explanation 4–5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "All lands are called to see the works of God."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-65-explanation-4-5"]
+
+[[sources]]
+id = "osullivan-65-explanation-6"
+binding_index = 18
+binding_sha256 = "d5ba4a1ca852a6ee0341224f666378f95f8309d0c11b7f550a5f471920da6392"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 65, explanation 6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The passage through the sea and across the Jordan."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-65-explanation-6"]
+
+[[sources]]
+id = "osullivan-65-explanation-16"
+binding_index = 18
+binding_sha256 = "d5ba4a1ca852a6ee0341224f666378f95f8309d0c11b7f550a5f471920da6392"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 65, explanation 16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The example of benefits received by one soul."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-65-explanation-16"]
+
+[[sources]]
+id = "osullivan-106-explanation-1-3"
+binding_index = 18
+binding_sha256 = "d5ba4a1ca852a6ee0341224f666378f95f8309d0c11b7f550a5f471920da6392"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 106, explanation 1–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The speaker invites those who have received mercy to give thanks."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-106-explanation-1-3"]
+
+[[sources]]
+id = "osullivan-106-explanation-17-22"
+binding_index = 18
+binding_sha256 = "d5ba4a1ca852a6ee0341224f666378f95f8309d0c11b7f550a5f471920da6392"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 106, explanation 17–22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Illness, a healing command and loss of spiritual appetite."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-106-explanation-17-22"]
+
+[[sources]]
+id = "osullivan-148-explanation-1-2"
+binding_index = 18
+binding_sha256 = "d5ba4a1ca852a6ee0341224f666378f95f8309d0c11b7f550a5f471920da6392"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 148, explanation 1–2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Why the angels are summoned to an act they already perform."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-148-explanation-1-2"]
+
+[[sources]]
+id = "osullivan-148-explanation-3-4"
+binding_index = 18
+binding_sha256 = "d5ba4a1ca852a6ee0341224f666378f95f8309d0c11b7f550a5f471920da6392"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 148, explanation 3–4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "How the lights of the sky praise their maker."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-148-explanation-3-4"]
+
+[[sources]]
+id = "augustine-john-8"
+binding_index = 19
+binding_sha256 = "31741b643e076f52f50f02877672776b0692202efefb3e9b3d29fb422c2de990"
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-008"
+source_fingerprint = "sha256:b7dd4551f2bbda7a7df0174081cc4f49796191266f69e9654752cf78b7feefc1"
+locus = "PL 35, Tractate 8, §§1–6, 8–9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The annual vintage, the Bridegroom, real maternity and the Passion."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-008"]
+
+[[sources]]
+id = "augustine-john-9"
+binding_index = 20
+binding_sha256 = "d38be2b5020972ec082488270fc6d74dba450ca59dca8b63bbd2919bcb5a85ce"
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-009"
+source_fingerprint = "sha256:1bf9530cf23cd72f086773df96417593648476d0cb7ce6cf7f261a65030cd247"
+locus = "PL 35, Tractate 9, §§1–5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Water becoming wine as the opening of prophetic Scripture at Emmaus."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-009"]
+
+[[sources]]
+id = "chrysostom-john-22"
+binding_index = 21
+binding_sha256 = "8ecffb6a7d0b1b08d631f9ba09951ed86af98dbd5cb70c4a01a89dfe79e3487d"
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-22"
+source_fingerprint = "sha256:c9de30da44161b298619ec0214c9b695ea2f6d2f78deafee17e6aa965b9e8ce1"
+locus = "PG 59, Homily 22, §§1–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The hour, servants and sober steward as distinct witnesses, the vine and the quality of the wine."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-22"]
+
+[[sources]]
+id = "chrysostom-john-23"
+binding_index = 22
+binding_sha256 = "b0ab3a60a255caeabbe942910a94986ebfa15f1569aab7e8a0ea193cb4da1125"
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-23"
+source_fingerprint = "sha256:8ee292fad4a1cf3e9936db18b24ca0e03234fc1e0c51f154c512ca52f0a89670"
+locus = "PG 59, Homily 23, §§1–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Disciples who were already attentive, later recollection and the temple."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-23"]
+
+[[sources]]
+id = "chrysostom-romans-21"
+binding_index = 23
+binding_sha256 = "4096451b7629d065492e34d235fde9769595761aa01bde1f8b73ce7e51fc9ba7"
+source_id = "passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-21"
+source_fingerprint = "sha256:494387b9ad96e894ae31da286e640e2a16562024cbdcbc78a045d5cb4d8c32cf"
+locus = "PG 60, Homily 21, §§1–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Cheerful aid and hospitality before knowing the guests."
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-21"]
+
+[[sources]]
+id = "chrysostom-romans-22"
+binding_index = 24
+binding_sha256 = "1bbea774c6f2ad888b31aec2b46048d77425ec5c068a13b523d533af5a491da6"
+source_id = "passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-22"
+source_fingerprint = "sha256:e8e3ede356533676fa01c32db9ad1a786f47602610606ec7666a31f57f32edcb"
+locus = "PG 60, Homily 22, §§1–2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Solidarity without envy, weeping and the humble guest."
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-22"]
+
+[[sources]]
+id = "thomas-romans-12-2"
+binding_index = 25
+binding_sha256 = "1403db0b20d59734f37c3e723490b39c76381d7845684672280d28107fb8ada0"
+source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
+source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
+locus = "Super Romanos 12, lect. 2 [86220], the body and the differing gifts through hospitality."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Corpus Thomisticum reserves rights in this electronic presentation. The present Latin delivery supports the study’s analysis, but no distributable independent edition has been collated at this lecture."
+missing_criteria = ["redistributable-controller", "verified-transcription"]
+scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 4, last_chapter = 12, last_verse = 13 }]
+
+[[sources]]
+id = "thomas-romans-12-3"
+binding_index = 25
+binding_sha256 = "1403db0b20d59734f37c3e723490b39c76381d7845684672280d28107fb8ada0"
+source_id = "artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878"
+source_fingerprint = "sha256:45760102c36687e07084712fb8d9f29daf6e5f10f078af15c4bc4f123374a57d"
+locus = "Super Romanos 12, lect. 3 [86221], blessing persecutors through the treatment of vengeance. The study uses vv. 14–16."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Corpus Thomisticum reserves rights in this electronic presentation. The present Latin delivery supports the study’s analysis, but no distributable independent edition has been collated at this lecture."
+missing_criteria = ["redistributable-controller", "verified-transcription"]
+scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 14, last_chapter = 12, last_verse = 21 }]
+
+[[sources]]
+id = "gueranger-cana-hour"
+binding_index = 26
+binding_sha256 = "4b877ed8f50ef084f30e8821a775012f9f718684de5204529e87f94bea0158b7"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Christmas II, Duffy 1868, p. 257 (PDF 271), from Mary’s notice of the shortage through her direction to the servants. Guéranger relates the hour to the Passion."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The paragraph needs a checked transcription from p. 257. The shared series credit includes continuators and its languages include English. The excerpt must identify Guéranger as author and Shepherd as translator from French."
+missing_criteria = ["constituent-author-identity", "translation-voice", "verified-transcription"]
+scripture_extents = [{ token = "John", first_chapter = 2, first_verse = 3, last_chapter = 2, last_verse = 5 }]
+
+[[sources]]
+id = "gueranger-cana"
+binding_index = 26
+binding_sha256 = "4b877ed8f50ef084f30e8821a775012f9f718684de5204529e87f94bea0158b7"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "The Liturgical Year, Christmas II, Duffy 1868, pp. 257–259 (PDF 271–273), from the six stone jars through the disciples’ faith. The sentence on drawing the wine begins at the foot of p. 257."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The French author’s text in Shepherd’s translation is public domain. The shared work lists English among the original languages and gives joint responsibility to Guéranger and continuators. A checked transcription spanning the page turn must identify Guéranger and credit Shepherd’s translation separately."
+missing_criteria = ["constituent-author-identity", "translation-voice", "verified-transcription"]
+scripture_extents = [{ token = "John", first_chapter = 2, first_verse = 6, last_chapter = 2, last_verse = 11 }]
+
+[[sources]]
+id = "gueranger-holy-name"
+binding_index = 26
+binding_sha256 = "4b877ed8f50ef084f30e8821a775012f9f718684de5204529e87f94bea0158b7"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Christmas II, pp. 264–270 (PDF 278–284), order of the Holy Name Mass, Sunday commemorations on pp. 264, 268 and 269 and last Gospel on pp. 269–270."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This use concerns only the earlier arrangement, the three Sunday prayers and the place of John 2. The reflections following the Holy Name readings have separate entries."
+
+[[sources]]
+id = "gueranger-holy-name-acts"
+binding_index = 26
+binding_sha256 = "4b877ed8f50ef084f30e8821a775012f9f718684de5204529e87f94bea0158b7"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Christmas II, Duffy 1868, p. 265 (PDF 279), first paragraph after the Epistle on pp. 264–265. Guéranger explains the unique saving Name through the meaning of Jesus and the union of the two natures revealed at Cana."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "No checked transcription isolates this paragraph from Peter’s speech and the transition to the Gradual. The shared work credit includes continuators and cannot alone identify Guéranger’s French commentary in Shepherd’s English translation."
+missing_criteria = ["constituent-author-identity", "translation-voice", "verified-transcription"]
+scripture_extents = [{ token = "Acts", first_chapter = 4, first_verse = 12, last_chapter = 4, last_verse = 12 }]
+
+[[sources]]
+id = "gueranger-holy-name-luke"
+binding_index = 26
+binding_sha256 = "4b877ed8f50ef084f30e8821a775012f9f718684de5204529e87f94bea0158b7"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Christmas II, Duffy 1868, p. 267 (PDF 281), first paragraph following the Gospel on p. 266. Guéranger connects the naming at circumcision with the first shedding of blood and the cost of redemption."
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The paragraph before the Offertory needs a verified transcription. The series record alone cannot distinguish Guéranger from his continuators or identify Shepherd’s English as translation from French."
+missing_criteria = ["constituent-author-identity", "translation-voice", "verified-transcription"]
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+
+[[sources]]
+id = "gueranger-djvu"
+binding_index = 27
+binding_sha256 = "dc3b2d65eebc1d5020794bce3413e6271d17757ebd35d1c9a1e63e3ec9b7da67"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-djvu-text-9996de6d"
+source_fingerprint = "sha256:e36ea495e4314c86beee45f0cec38a335f90d8508a424bfa57d0527d7c5a4b7f"
+locus = "Christmas II, DjVu lines 18570–18711 (pp. 256–259) and 18880–19480 (pp. 263–270)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The OCR locates the reflections and the Sunday commemorations. It extends to pp. 256 and 263 outside the image checks on pp. 257–259 and 264–270."
+
+[[sources]]
+id = "encyclopedia-paul"
+binding_index = 28
+binding_sha256 = "a4ec96503b641f235992340053ade760a8aaadb19b9ea53da69b1590ee0f6742"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "St. Paul, lines 45,123"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical dating and place of the letter to Rome."
+
+[[sources]]
+id = "encyclopedia-ephesians"
+binding_index = 29
+binding_sha256 = "5ec6e5468b30143115722e2d51b30144e0e69854df138027eee680fe4b53694c"
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae-article-text"
+source_fingerprint = "sha256:1f1fff0c74949e159b7c41798a891333e64322a070bdbc6ded225800858f1456"
+locus = "Epistle to the Ephesians, line 69"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "An alternative date for Romans mentioned in the article on Ephesians."
+
+[[sources]]
+id = "encyclopedia-new-testament"
+binding_index = 30
+binding_sha256 = "3c5270b2e60a09430b4c8126dbaa02f2cebd986e8fafe428b65c2af3dbe56755"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The New Testament, line 35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A proposed period for the composition of the Fourth Gospel."
+
+[[sources]]
+id = "encyclopedia-john"
+binding_index = 31
+binding_sha256 = "ee054108f2eebfca0132ca7a2d1c3f0b713cee24afa9bdfddced010b71e97106"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c-article-text"
+source_fingerprint = "sha256:2d7748398f07ac0668c1cedf99f2140fdcbbeee432e46056d379c5b1e6d4dcfb"
+locus = "Gospel of St. John, lines 55,95,107,109"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The historical article gives a date and a tradition about place of writing."
+
+[[sources]]
+id = "usccb-psalms-html"
+binding_index = 32
+binding_sha256 = "7613a40206ce3e10cd62fb2e4f5c0d3473b81f1cd7e43e47dd4399c480b7efb1"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-13-usccb-web.psalms-introduction-eff6920a"
+source_fingerprint = "sha256:98b60061e2a932cbd0a71ac849f2b1bea77b56e57b8d2e5af595798135c87361"
+locus = "The Book of Psalms, first two paragraphs, HTML lines 914–916"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Book introduction on successive collections, titles and the limits of dating."
+
+[[sources]]
+id = "icrsp-january-ordo"
+binding_index = 33
+binding_sha256 = "a71fce78afc27ce28f0f70d3fb02457af57714ebbafa5e5387dc8de18044d785"
+source_id = "passage.icrsp-france.ordo.2026-12-15-web.2027-01-17"
+source_fingerprint = "sha256:9efa0cce4314fd57f7c0ec170b9d9b3f959efd89b8a904a185c968701196cc1b"
+locus = "Entries of 17 and 24 January 2027, French provincial Ordo."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A provincial calendar confirms the two successive Sundays and gives a local direction for the Pope."
+
+[[sources]]
+id = "thomas-john-2-1"
+binding_index = 34
+binding_sha256 = "4e22eab8d7e62cc3dfd39ed31ac8349a23f542398cae2bda8a0a6d966b3ff62e"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-15-corpus-thomisticum.chapter-2-f0cb0f77"
+source_fingerprint = "sha256:f1ec404a7b2bcca0a5c95d4020d884ce75106cb3fbaa4a893eb1babf27a7d716"
+locus = "Super Ioannem 2, lect. 1 [87435], from the marriage to the disciples’ belief."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Corpus Thomisticum reserves rights in this electronic presentation. The present Latin delivery supports the study’s analysis, but no distributable independent edition has been collated at this lecture."
+missing_criteria = ["redistributable-controller", "verified-transcription"]
+scripture_extents = [{ token = "John", first_chapter = 2, first_verse = 1, last_chapter = 2, last_verse = 11 }]
+
+[[sources]]
+id = "usccb-john-extract"
+binding_index = 35
+binding_sha256 = "7d386039c5f3302290bb390776941ff97a3badbd408341a408ef61290a03cdb1"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-15-usccb-web.john-reader-0e5b04e1"
+source_fingerprint = "sha256:8b57cd26ac51a903c977cba735e7ec7d3571f9623ac054c7ae4f62cd8b942862"
+locus = "John, introduction, L80"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The publisher’s introduction on final editing and alternative locations, as delivered in the limited extract."
+
+[[sources]]
+id = "usccb-psalms-extract"
+binding_index = 36
+binding_sha256 = "595a46cf10df8478d6bfb71c4285060f87ba934c9b95601d11c3fdc29dcc879e"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-15-usccb-web.psalms-reader-63262eba"
+source_fingerprint = "sha256:db94290091cc28c22a3f50df244d8598020ef66c96e087d3e726c48aa0ca3cc4"
+locus = "Psalms, introduction, paragraphs 1–2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A reader extract of the introductory paragraphs also checked in the complete HTML."
+
+[[sources]]
+id = "migne-65-1"
+binding_index = 37
+binding_sha256 = "80552154922c9916f3ab6b926b3597727955e9137dd4e77ceead9e50918c1072"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-7-latin-text"
+source_fingerprint = "sha256:7289d79f8428d23775869d315a8ae28bd3ef0462eb7dff0a8cf2185380c6c43c"
+locus = "65.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin exposition fixes the section divisions and supplies the fuller reasoning abridged by Coxe."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.65.1"]
+
+[[sources]]
+id = "migne-65-2-4"
+binding_index = 37
+binding_sha256 = "80552154922c9916f3ab6b926b3597727955e9137dd4e77ceead9e50918c1072"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-7-latin-text"
+source_fingerprint = "sha256:7289d79f8428d23775869d315a8ae28bd3ef0462eb7dff0a8cf2185380c6c43c"
+locus = "65.2-4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin exposition fixes the section divisions and supplies the fuller reasoning abridged by Coxe."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.65.2-4"]
+
+[[sources]]
+id = "migne-65-9-10"
+binding_index = 37
+binding_sha256 = "80552154922c9916f3ab6b926b3597727955e9137dd4e77ceead9e50918c1072"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-7-latin-text"
+source_fingerprint = "sha256:7289d79f8428d23775869d315a8ae28bd3ef0462eb7dff0a8cf2185380c6c43c"
+locus = "65.9-10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin exposition fixes the section divisions and supplies the fuller reasoning abridged by Coxe."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.65.9-10"]
+
+[[sources]]
+id = "migne-65-21"
+binding_index = 37
+binding_sha256 = "80552154922c9916f3ab6b926b3597727955e9137dd4e77ceead9e50918c1072"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-7-latin-text"
+source_fingerprint = "sha256:7289d79f8428d23775869d315a8ae28bd3ef0462eb7dff0a8cf2185380c6c43c"
+locus = "65.21"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin exposition fixes the section divisions and supplies the fuller reasoning abridged by Coxe."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.65.21"]
+
+[[sources]]
+id = "migne-106-11"
+binding_index = 38
+binding_sha256 = "cba63637a16d2db5f091121a530e0e2798871fee3ff83e5d213163642bc2d567"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-11-latin-text"
+source_fingerprint = "sha256:c063ad0fa767d407db9e1e6b8d6fbbb55d21402170f50787e8fad39966618c9d"
+locus = "106.11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin exposition fixes the section divisions and supplies the fuller reasoning abridged by Coxe."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.106.11"]
+
+[[sources]]
+id = "augustinus-psalm-148"
+binding_index = 39
+binding_sha256 = "1ffc8012a7c987c0aac0c9cca8627d398f79cae3049fd22713e2d6950d22b05f"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-15-latin-augustinus-it.esposizione-salmo-206-edfbddcf"
+source_fingerprint = "sha256:368c0eedcb76ffb435837748870c6fa17c1164157d9b50c9ccb66e0a3b13eed0"
+locus = "In Psalmum 148 enarratio §§4–8, lines 33–39. The heading belongs to the opening verse in this address system."
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Latin title and the commentary on praise are available in the dated web edition. Its modern editorial presentation lacks a distribution grant. A separately established text is needed, especially for §4, which Coxe omits."
+missing_criteria = ["redistributable-controller", "verified-transcription"]
+scripture_extents = [{ token = "Ps", first_chapter = 148, first_verse = 1, last_chapter = 148, last_verse = 6 }]
+
+[[sources]]
+id = "augustinus-chronology"
+binding_index = 40
+binding_sha256 = "e8b61dcd8b59a18d72c49e1138103d43cc461357bc22aa58faf701bfbeb8236f"
+source_id = "artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d"
+source_fingerprint = "sha256:5c0f18d8472e66612ff885b073884ed87a9fcae9ff0eb187b18ffb60427bdaa2"
+locus = "Tavola cronologica, rows 65, 106, 148 and note 1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table reports dates proposed by Zarb for three expositions. It supplies no date for the biblical texts."
+
+[[sources]]
+id = "oxford-title-and-provenance"
+binding_index = 41
+binding_sha256 = "69dbde96f56cf5afd601444b56b92668fd2760bdbee308c54c95115a5864b8e9"
+source_id = "artifact.augustine.enarrationes-in-psalmos.1857-oxford-vi.ia-facsimile-pdf-c7fac64b"
+source_fingerprint = "sha256:e14d17d4a711efd223bcce3319c1adceb707f6ee484c4700d90c5aec080666c6"
+locus = "Oxford VI, series and volume titles, Advertisement and pp. 419–420, Psalm CXLVIII §4 (PDF 7, 11, 13–14, 433–434)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The series title credits the translators collectively. The images control the transcription registered separately at this same locus."
+
+[[sources]]
+id = "oxford-148-4"
+binding_index = 42
+binding_sha256 = "f811b5ade9196710a4912517a6a4023c910111aca648ce65d5aaa97e26bfa079"
+source_id = "artifact.augustine.enarrationes-in-psalmos.1857-oxford-vi.psalm-148-4-de2b7973"
+source_fingerprint = "sha256:d5a1c003090220d690d7f10627b107a2566df326c88fb1390f28795154884878"
+locus = "Oxford VI, Psalm CXLVIII §4 (pp. 419–420)."
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine reports a title that names Haggai and Zechariah. The promise of Jerusalem’s restoration points toward the heavenly city."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1857-oxford-vi.148.4"]

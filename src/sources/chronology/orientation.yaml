@@ -128,6 +128,10 @@ contexts:
     label: Israel asks God to gather his people from among the nations
     sources: [bible:douay-rheims:Ps.105.45, bible:douay-rheims:Ps.105.46, bible:douay-rheims:Ps.105.47, bible:douay-rheims:Ps.105.48]
     basis: After recalling the covenant and the captives, the people pray to be gathered so that they may thank God for his holy name.
+  - scope: {book: Ps, chapter: 117, first: 23, last: 23}
+    label: The people marvel that the Lord made the rejected stone the cornerstone
+    sources: [bible:douay-rheims:Ps.117.22, bible:douay-rheims:Ps.117.23]
+    basis: The preceding verse identifies the reversal that the singers call the Lord’s doing.
   - scope: {book: Ps, chapter: 117, first: 26, last: 27}
     label: The people bless the one who comes in the Lord’s name and rejoice in his light
     sources: [bible:douay-rheims:Ps.117.26, bible:douay-rheims:Ps.117.27]
@@ -177,10 +181,35 @@ contexts:
     label: The Lord announces his coming to the Temple
     sources: [bible:douay-rheims:Mal.3.1, bible:douay-rheims:Mal.3.2, bible:douay-rheims:Mal.3.3]
     basis: A messenger prepares the way. The announcement that the Lord will come to his Temple leads to the purification of the sons of Levi.
+  - scope: {book: Matt, chapter: 1, first: 1, last: 15}
+    label: Matthew traces the line of Jesus from Abraham through David and the exile
+    sources: [bible:douay-rheims:Matt.1.1, bible:douay-rheims:Matt.1.6, bible:douay-rheims:Matt.1.11, bible:douay-rheims:Matt.1.12, bible:douay-rheims:Matt.1.15]
+    basis: The genealogy introduces Jesus as son of David and son of Abraham. It carries the line through the exile in Babylon down to Jacob.
+  - scope: {book: Matt, chapter: 1, first: 17, last: 17}
+    label: Matthew counts three groups of fourteen generations from Abraham to Christ
+    sources: [bible:douay-rheims:Matt.1.17]
+    basis: The reckoning takes David and the Babylonian exile as its two dividing points.
   - scope: {book: Matt, chapter: 1, first: 16, last: 16}
     label: Matthew’s genealogy reaches Joseph, Mary and Jesus
     sources: [bible:douay-rheims:Matt.1.16, bible:douay-rheims:Matt.1.17]
     basis: The genealogy names Joseph as Mary’s husband and Mary as the mother of Jesus before summing up the generations.
+  - scope: {book: Matt, chapter: 1, first: 18, last: 21}
+    label: An angel tells Joseph in a dream to take Mary as his wife. Matthew names no place
+    sources: [bible:douay-rheims:Matt.1.18, bible:douay-rheims:Matt.1.19, bible:douay-rheims:Matt.1.20, bible:douay-rheims:Matt.1.21]
+    basis: Joseph considers what to do. In his sleep he hears how Mary has conceived and what he is to call her son. The angel speaks of the birth as still to come.
+  - scope: {book: Matt, chapter: 1, first: 22, last: 23}
+    label: Matthew recalls the prophecy of Emmanuel
+    sources: [bible:douay-rheims:Matt.1.22, bible:douay-rheims:Matt.1.23]
+    basis: Matthew quotes the promise and explains the name as God with us.
+  - scope: {book: Matt, chapter: 1, first: 24, last: 24}
+    label: Joseph wakes and takes Mary as his wife
+    sources: [bible:douay-rheims:Matt.1.24]
+    basis: Joseph obeys the angel on waking. The verse gives no place.
+  - scope: {book: Matt, chapter: 1, first: 25, last: 25}
+    dated_occasion: true
+    label: Mary gives birth in Bethlehem and Joseph names the child Jesus
+    sources: [bible:douay-rheims:Matt.1.25, bible:douay-rheims:Matt.2.1]
+    basis: Matthew reports the birth and naming together. The next verse identifies Bethlehem in Juda as the place of the birth.
   - scope: {book: Matt, chapter: 2, first: 2, last: 2}
     whole_passage: true
     label: In Jerusalem the Magi say they have seen the king’s star
@@ -202,6 +231,40 @@ contexts:
     label: At the Transfiguration the voice from the cloud tells the disciples to listen to Jesus
     sources: [bible:douay-rheims:Mark.9.1, bible:douay-rheims:Mark.9.6, bible:clementine-vulgate:Mark.9.6]
     basis: Jesus takes Peter, James and John up a high mountain. The voice from the cloud names the beloved Son and commands the three to hear him.
+  - scope: {book: Luke, chapter: 2, first: 1, last: 14}
+    dated_occasion: true
+    label: Mary gives birth in Bethlehem and an angel brings the good news to shepherds nearby
+    sources: [bible:douay-rheims:Luke.2.4, bible:douay-rheims:Luke.2.6, bible:douay-rheims:Luke.2.7, bible:douay-rheims:Luke.2.8, bible:douay-rheims:Luke.2.10, bible:douay-rheims:Luke.2.11]
+    basis: Joseph travels from Nazareth to Bethlehem for the enrollment. Luke places the shepherds in the same region when the angel tells them the child is born.
+  - scope: {book: Luke, chapter: 2, first: 10, last: 11}
+    whole_passage: true
+    dated_occasion: true
+    label: An angel tells the shepherds that the Saviour has been born in Bethlehem
+    sources: [bible:douay-rheims:Luke.2.4, bible:douay-rheims:Luke.2.8, bible:douay-rheims:Luke.2.9, bible:douay-rheims:Luke.2.10, bible:douay-rheims:Luke.2.11]
+    basis: The angel names the city of David, which Luke has identified as Bethlehem.
+  - scope: {book: Luke, chapter: 2, first: 14, last: 14}
+    whole_passage: true
+    dated_occasion: true
+    label: Near Bethlehem the heavenly host praises God and proclaims peace on earth
+    sources: [bible:douay-rheims:Luke.2.4, bible:douay-rheims:Luke.2.8, bible:douay-rheims:Luke.2.13, bible:douay-rheims:Luke.2.14, bible:douay-rheims:Luke.2.15]
+    basis: The host joins the angel in the fields where the shepherds are watching. After the praise the shepherds set out for Bethlehem.
+  - scope: {book: Luke, chapter: 2, first: 15, last: 20}
+    dated_occasion: true
+    label: The shepherds find the child in Bethlehem and return praising God
+    sources: [bible:douay-rheims:Luke.2.15, bible:douay-rheims:Luke.2.16, bible:douay-rheims:Luke.2.20]
+    basis: The shepherds set out for Bethlehem in verse fifteen. The account of their visit identifies the child in the manger and ends with their return.
+  - scope: {book: Luke, chapter: 2, first: 16, last: 16}
+    whole_passage: true
+    dated_occasion: true
+    label: The shepherds find Mary, Joseph and the child in Bethlehem
+    sources: [bible:douay-rheims:Luke.2.15, bible:douay-rheims:Luke.2.16]
+    basis: The shepherds set out for Bethlehem and find the child lying in the manger.
+  - scope: {book: Luke, chapter: 2, first: 19, last: 19}
+    whole_passage: true
+    dated_occasion: true
+    label: In Bethlehem Mary ponders the shepherds’ words
+    sources: [bible:douay-rheims:Luke.2.15, bible:douay-rheims:Luke.2.16, bible:douay-rheims:Luke.2.17, bible:douay-rheims:Luke.2.18, bible:douay-rheims:Luke.2.19, bible:douay-rheims:Luke.2.20]
+    basis: Luke places Mary’s recollection between the shepherds’ arrival in Bethlehem and their return.
   - scope: {book: Luke, chapter: 2, first: 39, last: 40}
     label: The family returns to Nazareth, where the child grows strong
     sources: [bible:douay-rheims:Luke.2.39, bible:douay-rheims:Luke.2.40]
@@ -389,9 +452,9 @@ contexts:
       The psalm places the manifestation in Zion and summons heaven and earth
       to witness the judgment of God's people. It gives no dated occasion.
   - scope: {book: Ps, chapter: 79, first: 3, last: 3}
-    label: Israel asks the enthroned Shepherd to come to its rescue
+    label: Israel asks the Shepherd to shine forth before Ephraim, Benjamin and Manasses and to save Israel
     sources: [bible:douay-rheims:Ps.79.2, bible:douay-rheims:Ps.79.3, bible:douay-rheims:Ps.79.4]
-    basis: The names Ephraim, Benjamin and Manasses belong to the biblical verse. The Gradual selects only the petition for the Lord to rouse his strength and come.
+    basis: The first words complete the call for the Shepherd to shine forth before the three tribes. The verse then asks him to come and save. The Gradual for the Vigil of the Nativity ends with the names. The Gradual for the Third Sunday of Advent takes the petition.
   - scope: {book: Ps, chapter: 79, first: 2, last: 2}
     label: Israel calls on Joseph’s Shepherd. The psalm recalls the vine brought from Egypt
     sources:
@@ -658,10 +721,378 @@ contexts:
       the firstfruits of the Spirit and still await bodily redemption.
 
 # Places qualify the named date relation; they never supply a date.
+  - scope: {book: Ps, chapter: 19, first: 2, last: 8}
+    whole_passage: true
+    label: The people pray for the Lord’s anointed and trust in his name
+    sources:
+      - bible:douay-rheims:Ps.19.2
+      - bible:douay-rheims:Ps.19.3
+      - bible:douay-rheims:Ps.19.4
+      - bible:douay-rheims:Ps.19.5
+      - bible:douay-rheims:Ps.19.6
+      - bible:douay-rheims:Ps.19.7
+      - bible:douay-rheims:Ps.19.8
+    basis: The prayer asks for help from Sion. Those who pray rejoice in the victory God gives his anointed and call upon his name when others trust in chariots and horses.
+  - scope: {book: Ps, chapter: 22, first: 5, last: 5}
+    whole_passage: true
+    label: The Lord prepares a table for the singer in the sight of his enemies
+    sources:
+      - bible:douay-rheims:Ps.22.1
+      - bible:douay-rheims:Ps.22.5
+    basis: The singer addresses the Lord as his host. The anointing and the cup accompany the meal.
+  - scope: [{book: Ps, chapter: 39, first: 2, last: 2}, {book: Ps, chapter: 39, first: 4, last: 4}, {book: Ps, chapter: 39, first: 7, last: 10}, {book: Ps, chapter: 39, first: 17, last: 17}]
+    whole_passage: true
+    label: The singer comes to do God’s will and proclaims his justice
+    sources:
+      - bible:douay-rheims:Ps.39.2
+      - bible:douay-rheims:Ps.39.4
+      - bible:douay-rheims:Ps.39.7
+      - bible:douay-rheims:Ps.39.8
+      - bible:douay-rheims:Ps.39.9
+      - bible:douay-rheims:Ps.39.10
+      - bible:douay-rheims:Ps.39.17
+    basis: The Lord hears the singer and gives him a new song. The singer treasures the law of God in his heart, speaks of God’s justice before the assembly and asks that all who seek him may rejoice.
+  - scope: {book: Ps, chapter: 65, first: 4, last: 4}
+    whole_passage: true
+    label: The singer calls on all the earth to worship God
+    sources:
+      - bible:douay-rheims:Ps.65.4
+    basis: The singer asks the whole earth to adore the Lord and sing to his name.
+  - scope: [{book: Ps, chapter: 65, first: 1, last: 2}, {book: Ps, chapter: 65, first: 4, last: 4}, {book: Ps, chapter: 65, first: 16, last: 16}]
+    whole_passage: true
+    label: The singer calls on all the earth to praise God’s name
+    sources:
+      - bible:douay-rheims:Ps.65.1
+      - bible:douay-rheims:Ps.65.2
+      - bible:douay-rheims:Ps.65.4
+      - bible:douay-rheims:Ps.65.16
+    basis: The invitation to the whole earth to sing is repeated as a prayer to God. Those who fear him are invited to hear what he has done for the singer.
+  - scope: [{book: Ps, chapter: 65, first: 1, last: 2}, {book: Ps, chapter: 65, first: 16, last: 16}]
+    whole_passage: true
+    label: The singer invites all who fear God to hear what God has done for him
+    sources:
+      - bible:douay-rheims:Ps.65.1
+      - bible:douay-rheims:Ps.65.2
+      - bible:douay-rheims:Ps.65.16
+    basis: Praise begins with an appeal to the whole earth. The singer then offers his own testimony.
+  - scope: {book: Ps, chapter: 106, first: 20, last: 21}
+    whole_passage: true
+    label: The Lord sends his word and heals the sick
+    sources:
+      - bible:douay-rheims:Ps.106.18
+      - bible:douay-rheims:Ps.106.19
+      - bible:douay-rheims:Ps.106.20
+      - bible:douay-rheims:Ps.106.21
+    basis: Those who were close to death cried out for help. The singer tells of the word that healed them and calls for praise of God’s mercy.
+  - scope: {book: Ps, chapter: 148, first: 2, last: 2}
+    whole_passage: true
+    label: The singer calls on the angels and the heavenly hosts to praise the Lord
+    sources:
+      - bible:douay-rheims:Ps.148.1
+      - bible:douay-rheims:Ps.148.2
+    basis: The summons to praise from the heavens addresses the angels and all the Lord’s hosts.
+  - scope: {book: John, chapter: 1, first: 41, last: 42}
+    whole_passage: true
+    label: Andrew brings his brother Simon to Jesus
+    sources:
+      - bible:douay-rheims:John.1.40
+      - bible:douay-rheims:John.1.41
+      - bible:douay-rheims:John.1.42
+    basis: Having told Simon he has found the Messiah, Andrew brings him to Jesus.
+  - scope: {book: John, chapter: 1, first: 35, last: 42}
+    whole_passage: true
+    label: Two disciples follow Jesus, likely beyond the Jordan, and Andrew brings Simon to him
+    sources:
+      - bible:douay-rheims:John.1.28
+      - bible:douay-rheims:John.1.43
+      - bible:douay-rheims:John.1.35
+      - bible:douay-rheims:John.1.36
+      - bible:douay-rheims:John.1.37
+      - bible:douay-rheims:John.1.38
+      - bible:douay-rheims:John.1.39
+      - bible:douay-rheims:John.1.40
+      - bible:douay-rheims:John.1.41
+      - bible:douay-rheims:John.1.42
+    basis: The Baptist points out Jesus. Andrew and another disciple stay with him. Andrew brings Simon to Jesus. The earlier scene at Bethania beyond the Jordan and the departure for Galilee the following day suggest the region but leave the lodging unnamed.
+  - scope: {book: John, chapter: 2, first: 1, last: 11}
+    whole_passage: true
+    label: Jesus changes water into wine at a wedding in Cana of Galilee
+    sources:
+      - bible:douay-rheims:John.2.1
+      - bible:douay-rheims:John.2.2
+      - bible:douay-rheims:John.2.3
+      - bible:douay-rheims:John.2.4
+      - bible:douay-rheims:John.2.5
+      - bible:douay-rheims:John.2.6
+      - bible:douay-rheims:John.2.7
+      - bible:douay-rheims:John.2.8
+      - bible:douay-rheims:John.2.9
+      - bible:douay-rheims:John.2.10
+      - bible:douay-rheims:John.2.11
+    basis: The account names Cana at the beginning and the end. The steward tastes the wine and the disciples believe in Jesus.
+  - scope: {book: John, chapter: 2, first: 7, last: 11}
+    whole_passage: true
+    label: At Cana in Galilee the steward tastes the water made wine
+    sources:
+      - bible:douay-rheims:John.2.7
+      - bible:douay-rheims:John.2.8
+      - bible:douay-rheims:John.2.9
+      - bible:douay-rheims:John.2.10
+      - bible:douay-rheims:John.2.11
+    basis: The servants bring the steward what they have drawn from the jars. The sign at Cana reveals the glory of Jesus to his disciples.
+  - scope: {book: Rom, chapter: 12, first: 6, last: 16}
+    whole_passage: true
+    label: Writing probably from Corinth, Paul asks the Christians in Rome to love sincerely
+    sources:
+      - bible:douay-rheims:Rom.1.7
+      - artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text
+      - bible:douay-rheims:Rom.12.6
+      - bible:douay-rheims:Rom.12.7
+      - bible:douay-rheims:Rom.12.8
+      - bible:douay-rheims:Rom.12.9
+      - bible:douay-rheims:Rom.12.10
+      - bible:douay-rheims:Rom.12.11
+      - bible:douay-rheims:Rom.12.12
+      - bible:douay-rheims:Rom.12.13
+      - bible:douay-rheims:Rom.12.14
+      - bible:douay-rheims:Rom.12.15
+      - bible:douay-rheims:Rom.12.16
+    basis: Paul addresses the Christians of Rome. From the gifts given to each he turns to the love all must practice, even toward persecutors. Prat places the writing in Corinth on the third mission.
+  - scope: [{book: 1Cor, chapter: 6, first: 13, last: 15}, {book: 1Cor, chapter: 6, first: 17, last: 20}]
+    whole_passage: true
+    label: Writing from Ephesus, Paul urges the church in Corinth to glorify God in the body
+    sources:
+      - bible:douay-rheims:1Cor.1.2
+      - bible:douay-rheims:1Cor.16.8
+      - bible:douay-rheims:1Cor.6.13
+      - bible:douay-rheims:1Cor.6.14
+      - bible:douay-rheims:1Cor.6.15
+      - bible:douay-rheims:1Cor.6.17
+      - bible:douay-rheims:1Cor.6.18
+      - bible:douay-rheims:1Cor.6.19
+      - bible:douay-rheims:1Cor.6.20
+    basis: The greeting names the church of Corinth. Paul intends to stay in Ephesus until Pentecost. He speaks of the resurrection of the body and calls the members of Christ the temple of the Holy Spirit.
+  - scope: {book: 1John, chapter: 4, first: 16, last: 16}
+    whole_passage: true
+    label: John speaks of the love God has for us
+    sources:
+      - bible:douay-rheims:1John.4.16
+    basis: The verse begins with the love that the writer and his hearers have come to know and believe.
+  - scope: [{book: John, chapter: 1, first: 17, last: 17}, {book: John, chapter: 1, first: 35, last: 42}]
+    whole_passage: true
+    label: Andrew announces the Messiah through whom grace and truth came
+    sources:
+      - bible:douay-rheims:John.1.17
+      - bible:douay-rheims:John.1.35
+      - bible:douay-rheims:John.1.36
+      - bible:douay-rheims:John.1.37
+      - bible:douay-rheims:John.1.38
+      - bible:douay-rheims:John.1.39
+      - bible:douay-rheims:John.1.40
+      - bible:douay-rheims:John.1.41
+      - bible:douay-rheims:John.1.42
+    basis: The acclamation joins Andrew’s words to Simon with the identification of Jesus Christ in the prologue. The full scene tells how Andrew came to meet Jesus.
+  - scope: {book: Ex, chapter: 16, first: 6, last: 7}
+    dated_occasion: true
+    label: Moses and Aaron promise Israel a sign that evening and the sight of God’s glory in the morning
+    sources: [bible:douay-rheims:Ex.16.1, bible:douay-rheims:Ex.16.6, bible:douay-rheims:Ex.16.7, bible:douay-rheims:Ex.16.12, bible:douay-rheims:Ex.16.13]
+    basis: The brothers announce what the people will know and see in the desert of Sin. The Lord promises flesh and bread. Quails come that evening.
+  - scope: {book: Num, chapter: 6, first: 22, last: 27}
+    dated_occasion: true
+    label: The Lord teaches Moses how Aaron and his sons are to bless Israel
+    sources: [bible:douay-rheims:Num.6.22, bible:douay-rheims:Num.6.23, bible:douay-rheims:Num.6.24, bible:douay-rheims:Num.6.25, bible:douay-rheims:Num.6.26, bible:douay-rheims:Num.6.27]
+    basis: The speech to Moses gives the priests the words to use and ends with the Lord’s promise to bless Israel.
+  - scope: {book: Ps, chapter: 2, first: 1, last: 7}
+    label: The nations rage against the king whom the Lord calls his son
+    sources: [bible:douay-rheims:Ps.2.1, bible:douay-rheims:Ps.2.2, bible:douay-rheims:Ps.2.6, bible:douay-rheims:Ps.2.7]
+    basis: The king appointed over Sion answers the uproar of the nations by declaring what the Lord has spoken to him.
+  - scope: {book: Ps, chapter: 2, first: 8, last: 8}
+    label: The Lord promises the nations to his son as an inheritance
+    sources: [bible:douay-rheims:Ps.2.7, bible:douay-rheims:Ps.2.8]
+    basis: The king repeats the words of the Lord, who has just called him his son.
+  - scope: {book: Ps, chapter: 2, first: 9, last: 13}
+    label: The kings of the earth are warned to serve the Lord in fear
+    sources: [bible:douay-rheims:Ps.2.9, bible:douay-rheims:Ps.2.10, bible:douay-rheims:Ps.2.11, bible:douay-rheims:Ps.2.13]
+    basis: The psalm moves from the image of the iron rod to a warning for rulers and the blessedness of those who trust in the Lord.
+  - scope: {book: Ps, chapter: 23, first: 1, last: 1}
+    whole_passage: true
+    label: The earth and all who dwell in it belong to the Lord
+    sources: [bible:douay-rheims:Ps.23.1]
+    basis: The opening line affirms the Lord’s ownership of the world.
+  - scope: {book: Ps, chapter: 23, first: 1, last: 6}
+    label: The psalm asks who may climb the mountain of the Lord to seek his face
+    sources: [bible:douay-rheims:Ps.23.1, bible:douay-rheims:Ps.23.2, bible:douay-rheims:Ps.23.3, bible:douay-rheims:Ps.23.4, bible:douay-rheims:Ps.23.5, bible:douay-rheims:Ps.23.6]
+    basis: The Lord who made the earth blesses those who approach him with clean hands and pure hearts.
+  - scope: {book: Ps, chapter: 23, first: 7, last: 8}
+    label: The gates are called to open for the King of glory
+    sources: [bible:douay-rheims:Ps.23.7, bible:douay-rheims:Ps.23.8]
+    basis: The call to open the gates leads immediately to the question about the entering king and the answer naming the Lord.
+  - scope: {book: Ps, chapter: 66, first: 2, last: 8}
+    label: The people ask God’s blessing so that all nations may know his salvation
+    sources: [bible:douay-rheims:Ps.66.2, bible:douay-rheims:Ps.66.3, bible:douay-rheims:Ps.66.5, bible:douay-rheims:Ps.66.6, bible:douay-rheims:Ps.66.8]
+    basis: The prayer for mercy and blessing opens into a summons for all peoples to rejoice in God’s justice.
+  - scope: {book: Ps, chapter: 96, first: 1, last: 12}
+    label: The earth rejoices in the Lord’s reign and the just receive light
+    sources: [bible:douay-rheims:Ps.96.1, bible:douay-rheims:Ps.96.6, bible:douay-rheims:Ps.96.11, bible:douay-rheims:Ps.96.12]
+    basis: The opening summons to the earth gives way to the call to the just. The heading speaks of the restoration of David’s land without naming an event.
+  - scope: {book: Ps, chapter: 97, first: 1, last: 1}
+    whole_passage: true
+    label: The psalmist calls for a new song to the Lord
+    sources: [bible:douay-rheims:Ps.97.1]
+    basis: The call opens a verse about the wonders of God’s holy arm.
+  - scope: {book: Ps, chapter: 97, first: 3, last: 3}
+    whole_passage: true
+    label: The ends of the earth have seen God’s salvation
+    sources: [bible:douay-rheims:Ps.97.3]
+    basis: The verse recalls God’s mercy to Israel and the salvation seen all over the earth.
+  - scope: {book: Ps, chapter: 97, first: 1, last: 9}
+    label: The psalmist calls the earth to sing of the Lord’s saving deeds
+    sources: [bible:douay-rheims:Ps.97.1, bible:douay-rheims:Ps.97.2, bible:douay-rheims:Ps.97.3, bible:douay-rheims:Ps.97.4, bible:douay-rheims:Ps.97.6, bible:douay-rheims:Ps.97.8, bible:douay-rheims:Ps.97.9]
+    basis: A new song celebrates the salvation the Lord made known to all nations. Even the rivers and mountains join the praise.
+  - scope: {book: Ps, chapter: 109, first: 1, last: 3}
+    label: The Lord seats the king at his right hand and speaks of his begetting
+    sources: [bible:douay-rheims:Ps.109.1, bible:douay-rheims:Ps.109.3]
+    basis: The Latin tradition reflected in the Douay text places the begetting before the morning star. The psalm gives no date for its performance.
+  - scope: {book: Ps, chapter: 109, first: 4, last: 7}
+    label: The Lord declares a priest for ever in the order of Melchisedech
+    sources: [bible:douay-rheims:Ps.109.4, bible:douay-rheims:Ps.109.5, bible:douay-rheims:Ps.109.7]
+    basis: An oath of perpetual priesthood is followed by images of judgment and victory.
+  - scope: {book: Is, chapter: 9, first: 6, last: 6}
+    whole_passage: true
+    label: A son is given to us and the government rests on his shoulder
+    sources: [bible:douay-rheims:Is.9.6]
+    basis: The birth of the child is announced before the enumeration of his titles.
+  - scope: {book: Is, chapter: 9, first: 2, last: 7}
+    label: Light rises on a people in darkness and a son is given to them
+    sources: [bible:douay-rheims:Is.9.2, bible:douay-rheims:Is.9.6]
+    basis: The oracle passes from darkness to light and from deliverance to the gift of a child who bears the government on his shoulder.
+  - scope: {book: Is, chapter: 52, first: 7, last: 10}
+    label: The herald brings peace to Sion and Jerusalem rejoices at her redemption
+    sources: [bible:douay-rheims:Is.52.7, bible:douay-rheims:Is.52.8, bible:douay-rheims:Is.52.9, bible:douay-rheims:Is.52.10]
+    basis: The herald’s approach, the watchmen and the call to Jerusalem lead to the sight of salvation at the ends of the earth.
+  - scope: {book: Is, chapter: 62, first: 1, last: 5}
+    label: Jerusalem receives a new name and God rejoices over her as a bridegroom
+    sources: [bible:douay-rheims:Is.62.1, bible:douay-rheims:Is.62.2, bible:douay-rheims:Is.62.4, bible:douay-rheims:Is.62.5]
+    basis: The address to Sion promises a new name in place of abandonment and ends with the comparison to a bridegroom’s joy.
+  - scope: {book: Is, chapter: 62, first: 11, last: 12}
+    label: The daughter of Sion hears that her Saviour is coming
+    sources: [bible:douay-rheims:Is.62.11, bible:douay-rheims:Is.62.12]
+    basis: The proclamation to the ends of the earth names the redeemed people and the city once forsaken.
+  - scope: {book: Zach, chapter: 9, first: 9, last: 9}
+    label: Jerusalem is called to rejoice at the coming of her king
+    sources: [bible:douay-rheims:Zach.9.9]
+    basis: The verse names both Sion and Jerusalem as the hearer of the summons to joy.
+  - scope: {book: John, chapter: 1, first: 1, last: 5}
+    label: John speaks of the eternal Word through whom all things came to be
+    sources: [bible:douay-rheims:John.1.1, bible:douay-rheims:John.1.2, bible:douay-rheims:John.1.3, bible:douay-rheims:John.1.4, bible:douay-rheims:John.1.5]
+    basis: The prologue distinguishes the Word who already was from what came to be through him. It then speaks of life and light.
+  - scope: {book: John, chapter: 1, first: 9, last: 14}
+    label: The true light comes into the world and the Word takes flesh
+    sources: [bible:douay-rheims:John.1.9, bible:douay-rheims:John.1.10, bible:douay-rheims:John.1.11, bible:douay-rheims:John.1.12, bible:douay-rheims:John.1.13, bible:douay-rheims:John.1.14]
+    basis: Those who receive the light become children of God. The speaker testifies to the glory of the Word dwelling among us.
+  - scope: {book: John, chapter: 1, first: 15, last: 16}
+    label: John bears witness to Christ and the evangelist speaks of the grace received
+    sources: [bible:douay-rheims:John.1.15, bible:douay-rheims:John.1.16]
+    basis: The Baptist’s testimony leads to the first-person plural declaration of what all have received.
+  - scope: {book: John, chapter: 1, first: 17, last: 17}
+    label: John contrasts the law given through Moses with grace and truth through Jesus Christ
+    sources: [bible:douay-rheims:John.1.17]
+    basis: The evangelist names the two mediators without assigning a single historical date to the contrast.
+  - scope: {book: John, chapter: 1, first: 18, last: 18}
+    label: The only begotten Son makes the Father known
+    sources: [bible:douay-rheims:John.1.18]
+    basis: The final verse of the prologue contrasts human inability to see God with the Son’s disclosure.
+  - scope: [{book: Acts, chapter: 13, first: 16, last: 17}, {book: Acts, chapter: 13, first: 22, last: 25}]
+    dated_occasion: true
+    label: At Antioch in Pisidia Paul proclaims Jesus as the promised descendant of David
+    sources: [bible:douay-rheims:Acts.13.14, bible:douay-rheims:Acts.13.16, bible:douay-rheims:Acts.13.17, bible:douay-rheims:Acts.13.22, bible:douay-rheims:Acts.13.23, bible:douay-rheims:Acts.13.24, bible:douay-rheims:Acts.13.25]
+    basis: The synagogue is at Antioch in Pisidia. Paul recalls Israel’s history and the preaching of John before Jesus came.
+  - scope: {book: Rom, chapter: 1, first: 1, last: 6}
+    label: Paul opens his letter to Rome with the Gospel of God’s Son, a descendant of David
+    sources: [bible:douay-rheims:Rom.1.1, bible:douay-rheims:Rom.1.2, bible:douay-rheims:Rom.1.3, bible:douay-rheims:Rom.1.4, bible:douay-rheims:Rom.1.5, bible:douay-rheims:Rom.1.6, bible:douay-rheims:Rom.1.7]
+    basis: Paul describes the call to be an apostle and the call of his hearers. The following verse identifies their city.
+  - scope: {book: Tit, chapter: 2, first: 11, last: 15}
+    label: The grace of God teaches Christians how to live as they await Christ
+    sources: [bible:douay-rheims:Tit.2.11, bible:douay-rheims:Tit.2.12, bible:douay-rheims:Tit.2.13, bible:douay-rheims:Tit.2.14, bible:douay-rheims:Tit.2.15]
+    basis: The passage links the appearance of grace to daily conduct and the hope of Christ’s coming. It ends by urging Titus to teach these things.
+  - scope: {book: Tit, chapter: 3, first: 4, last: 7}
+    label: The letter recalls how God saves by mercy and renews us through the Holy Ghost
+    sources: [bible:douay-rheims:Tit.3.4, bible:douay-rheims:Tit.3.5, bible:douay-rheims:Tit.3.6, bible:douay-rheims:Tit.3.7]
+    basis: The passage moves from the appearance of divine kindness through washing and renewal to the hope of inheriting eternal life.
+  - scope: {book: Ps, chapter: 44, first: 10, last: 16}
+    label: The king’s bride is called to leave her father’s house
+    sources: [bible:douay-rheims:Ps.44.10, bible:douay-rheims:Ps.44.11, bible:douay-rheims:Ps.44.12, bible:douay-rheims:Ps.44.14, bible:douay-rheims:Ps.44.15, bible:douay-rheims:Ps.44.16]
+    basis: The queen stands beside the king. The singer addresses the daughter and describes the procession to the king.
+  - scope: {book: Ps, chapter: 45, first: 2, last: 12}
+    label: The people trust God to protect his city when the earth shakes
+    sources: [bible:douay-rheims:Ps.45.2, bible:douay-rheims:Ps.45.3, bible:douay-rheims:Ps.45.5, bible:douay-rheims:Ps.45.6, bible:douay-rheims:Ps.45.7, bible:douay-rheims:Ps.45.8, bible:douay-rheims:Ps.45.10, bible:douay-rheims:Ps.45.12]
+    basis: God is named as refuge and protector. His presence sustains the city amid the shaking of the earth and the end of wars.
+  - scope: {book: Heb, chapter: 1, first: 3, last: 6}
+    label: Hebrews sets the Son above the angels who are commanded to adore him
+    sources: [bible:douay-rheims:Heb.1.3, bible:douay-rheims:Heb.1.4, bible:douay-rheims:Heb.1.5, bible:douay-rheims:Heb.1.6]
+    basis: The description of the Son at God’s right hand leads to testimonies to his sonship and the angels’ worship.
+  - scope: {book: Heb, chapter: 1, first: 7, last: 12}
+    label: Hebrews contrasts the service of the angels with the Son’s eternal reign
+    sources: [bible:douay-rheims:Heb.1.7, bible:douay-rheims:Heb.1.8, bible:douay-rheims:Heb.1.9, bible:douay-rheims:Heb.1.10, bible:douay-rheims:Heb.1.11, bible:douay-rheims:Heb.1.12]
+    basis: The address to the Son speaks of his throne and the permanence of his years.
+  - scope: {book: Heb, chapter: 13, first: 8, last: 8}
+    label: Jesus Christ remains the same yesterday, today and for ever
+    sources: [bible:douay-rheims:Heb.13.7, bible:douay-rheims:Heb.13.8, bible:douay-rheims:Heb.13.9]
+    basis: Between a call to imitate the faith of past leaders and a warning against strange doctrines, Hebrews declares the constancy of Christ.
+  - scope: {book: Cant, chapter: 1, first: 14, last: 14}
+    label: The lover praises his beloved and compares her eyes to doves
+    sources: [bible:douay-rheims:Cant.1.14]
+    basis: The speaker addresses his beloved directly.
+  - scope: {book: Cant, chapter: 2, first: 11, last: 14}
+    label: With winter past, the lover calls his beloved to come and let him hear her voice
+    sources: [bible:douay-rheims:Cant.2.11, bible:douay-rheims:Cant.2.12, bible:douay-rheims:Cant.2.13, bible:douay-rheims:Cant.2.14]
+    basis: Flowers, birdsong and the scent of vines accompany the invitation.
+  - scope: {book: Cant, chapter: 4, first: 10, last: 12}
+    label: The bridegroom praises the fragrance of his bride and calls her an enclosed garden
+    sources: [bible:douay-rheims:Cant.4.10, bible:douay-rheims:Cant.4.11, bible:douay-rheims:Cant.4.12]
+    basis: After comparing the scent of the ointments with spices and that of the garments with incense, he speaks of a garden and a sealed fountain.
+  - scope: {book: Cant, chapter: 4, first: 12, last: 12}
+    whole_passage: true
+    label: The bridegroom calls his bride an enclosed garden and a sealed fountain
+    sources: [bible:douay-rheims:Cant.4.12]
+    basis: Both images describe the bride in the same address.
+  - scope: {book: Cant, chapter: 5, first: 2, last: 2}
+    label: The beloved knocks and asks his bride to open to him
+    sources: [bible:douay-rheims:Cant.5.2]
+    basis: The bride hears the voice of her beloved at the door.
+  - scope: {book: Cant, chapter: 6, first: 3, last: 3}
+    label: The lover compares the beauty of his beloved to Jerusalem
+    sources: [bible:douay-rheims:Cant.6.3]
+    basis: Jerusalem supplies a comparison. The verse leaves the place of the conversation unnamed.
+
 settings:
+  composition.epistle-to-the-romans:
+    relation: composition
+    label: probably Corinth or nearby Cenchreae, for the Christians in Rome
+    sources: [passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-15-corinth-writing-site, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-romanos-argumentum, bible:douay-rheims:Rom.1.7]
+    basis: The note on Romans in the Haydock edition and a Lapide’s introduction propose Corinth. A Lapide gives Cenchreae near Corinth in the general list. The greeting names the recipients.
+  composition.epistle-to-the-galatians:
+    relation: composition
+    label: Ephesus, Rome, another Greek city or Antioch proposed. The place is uncertain
+    sources: [artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398, passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-composition-chronology, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum]
+    basis: Challoner gives Ephesus and Calmet favors it. A Lapide gives the Roman tradition and the counterproposal of Ephesus or another city in Greece. He leaves the place in doubt. Aherne also reports the Antioch proposal.
+  composition.epistle-to-titus:
+    relation: composition
+    label: possibly on the way to Nicopolis or nearby. Prat favors Corinth over Macedonia for dispatch. Titus had remained in Crete
+    sources: [passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.titus-composition-chronology, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo, passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.argumentum, bible:douay-rheims:Tit.1.5, bible:douay-rheims:Tit.3.12, artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8]
+    basis: The letter names Crete as the place of Titus’s charge and Nicopolis as Paul’s plan for the winter. Challoner places the writing on a journey to Nicopolis, which he locates in Macedonia.
+      A Lapide’s list gives Greece. His introduction proposes Nicopolis in Epirus or its
+      vicinity. Prat also locates Nicopolis in Epirus and proposes Macedonia or, more
+      probably, Corinth for the dispatch of the letters. Titus 1:5 names Crete as the
+      scene of Titus’s work. Titus 3:12 speaks of a plan to spend the winter in Nicopolis.
+  composition.epistle-to-the-hebrews:
+    relation: composition
+    label: Italy, possibly Rome as Fonck proposes
+    sources: [passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-composition-chronology, passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo, artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92]
+    basis: Witham gives Rome or Italy. A Lapide’s list gives Rome. Fonck proposes Italy on the evidence of Hebrews 13:24 and Rome on the evidence of the inscription at the end of the Codex Alexandrinus.
   life-of-christ.circumcision:
     relation: narrated-event
-    label: the child is named Jesus before the journey to Jerusalem
+    label: the child is named Jesus before the journey to Jerusalem. Luke leaves the place unnamed
     sources: [bible:douay-rheims:Luke.2.21, bible:douay-rheims:Luke.2.22]
     basis: Luke joins the naming to the circumcision without naming a place. He introduces the journey to Jerusalem in the next verse.
   life-of-christ.presentation:
@@ -814,6 +1245,15 @@ settings:
     basis: Daniel 1 sets the Judaean captives at Babylon, and 7:1 locates the vision in
       the reign of Baltasar king of Babylon. These are narrative settings; no independently
       established writing location is claimed.
+  composition.gospel-of-luke:
+    relation: composition
+    label: Achaia according to an ancient preface. The place is uncertain
+    sources:
+    - artifact.catholic-encyclopedia.volume-9.new-york-1910.newadvent-09420a-9b79d2a9
+    - bible:douay-rheims:Luke.1.3
+    basis: The Catholic Encyclopedia article on Luke reports the Prefatio vel
+      Argumentum Lucæ tradition that he wrote in Achaia. The evangelist names
+      Theophilus as his addressee and gives no place of writing in his prologue.
   composition.gospel-of-john:
     relation: composition
     label: Ephesus traditionally

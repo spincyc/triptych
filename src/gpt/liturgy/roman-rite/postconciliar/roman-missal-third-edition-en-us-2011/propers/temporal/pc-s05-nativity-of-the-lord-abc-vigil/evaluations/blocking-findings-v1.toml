@@ -1,0 +1,134 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+provider = "gpt"
+run_id = "d03eb7bbbe837297"
+workflow = "proper-study"
+workflow_version = 22
+stage = "web-review"
+iteration = 2
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 3
+disposition = "PASS"
+run_id = "d03eb7bbbe837297"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 5
+disposition = "PASS"
+run_id = "d03eb7bbbe837297"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "PASS"
+run_id = "d03eb7bbbe837297"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 4
+disposition = "PASS"
+run_id = "d03eb7bbbe837297"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 2
+disposition = "PASS"
+run_id = "d03eb7bbbe837297"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-FORGIVENESS-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:57, final sentence"
+problem = "The phrase “the Lord who forgave you” assumes that the listener has already received forgiveness for the lie. The example has described possible sorrow and a possible apology to the brother. Both studies make the sequence clearer with “Once forgiven” (sections/40-confidence-before-the-judge.tex:45 and sections/synthesis-05-commentary.tex:106)."
+required_result = "Keep the link between pardon and perseverance explicit, for instance “Once the Lord has forgiven you, you can put his grace to work each time you set the story straight.”"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-ADDITIONAL-CHECKS"
+severity = "advisory"
+location = "research/production-review.md:21,151,167 and sections/synthesis-05-commentary.tex:24,56 against research/source-bindings.toml:231,551 and research/source-dispositions.toml:1241,1414"
+problem = "The production audit records checks beyond the passages listed for two registered editions. I verified Mary’s words and David’s restraint in Prevost’s Matthew III §§1 and 9, NPNF I.10 lines 1943–1952 and 2232–2264. Binding 29 lists only §5 for that homily. Binding 69 omits the check of Duffy p. 270 (PDF 280) on the duration of the mercies in Psalm 88. The full Greek homily and O’Sullivan’s explanation 1 already support the claims, and the narrower English admission remains accurate."
+required_result = "Distinguish the later comparisons from the originally registered selections in the audit. Cross-reference the additional English loci and Duffy p. 270 to the existing witnesses and their dispositions, keeping the limits of the admitted §5 excerpt and the nine corrected paragraphs explicit."

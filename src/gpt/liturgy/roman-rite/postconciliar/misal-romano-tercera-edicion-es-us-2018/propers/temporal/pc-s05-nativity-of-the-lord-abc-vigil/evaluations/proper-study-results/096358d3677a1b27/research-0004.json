@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/review-dependencies.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-005",
+      "note": "Conserv\u00e9 la correcci\u00f3n de c96d8f227b y la huella actual cf766716bc22 en los dos archivos de cronolog\u00eda ya regenerados. Frente a research-review-0003 solo difieren esos dos archivos y la ficha com\u00fan. La aprobaci\u00f3n anterior no cubre el cambio. Corresponde revisar de nuevo la investigaci\u00f3n sobre estas dependencias y comprobar la vigencia de esa aprobaci\u00f3n antes de renovar la del estudio.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": "En el Misal latino de 2002, PDF 104 y 107, y en la IGMR estadounidense en espa\u00f1ol, n.\u00ba 89, comprob\u00e9 que ambas oraciones se dirigen al Padre y mencionan al Hijo al final. La vigilia pide la renovaci\u00f3n de los comulgantes. En el d\u00eda se pide que el Salvador conceda la inmortalidad. Ambas fuentes ya est\u00e1n registradas. Cotej\u00e9 los tama\u00f1os y las huellas de los 124 archivos de .scratch/nativity/control/witness/p05ves.tsv, que indica la ubicaci\u00f3n de cada testimonio. No hubo adquisiciones nuevas. La comparaci\u00f3n con la lista actual de dependencias de proper-study-v5, en .scratch/nativity/workers/p05ves/096358d3677a1b27/research-0004/basis.json, incluye los 65 elementos declarados y los siete antecedentes de la cronolog\u00eda. Con la huella anterior, sustituida solo en memoria, se reproducen exactamente las dos huellas anteriores de la cronolog\u00eda. Pasaron los controles de proper-chronology para el registro y las anotaciones con la tabla orientation-v4. Siguen pendientes el cotejo integral del Misal de altar estadounidense y el alcance nacional en espa\u00f1ol de la elecci\u00f3n de otras series de lecturas. La \u00fanica escritura fue en el directorio de trabajo de este encargo.",
+  "stage": "research",
+  "summary": "Comprob\u00e9 la correcci\u00f3n de la oraci\u00f3n de la Misa del d\u00eda y las referencias de la cronolog\u00eda de la vigilia. Los 2074 archivos quedan identificados para una nueva revisi\u00f3n independiente, sin necesidad de modificar los registros."
+}

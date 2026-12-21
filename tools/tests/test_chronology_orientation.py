@@ -295,13 +295,18 @@ class OrientationV2Tests(unittest.TestCase):
 
     def test_each_psalm_citation_names_its_numbering(self):
         found = chronology.dossier(PC55, provider="claude")
-        cells = {chronology.orientation_passage(row) for row in self.rows(found, chronology.ORIENTATION_V2)}
-        self.assertIn("Communion Antiphon (first): Cf. Psalm 32:18\N{EN DASH}19 "
-                      "(Vulgate numbering; Hebrew 33)", cells)
-        self.assertIn("Responsorial Psalm: Psalm 96:1, 3, 4\N{EN DASH}5, 7\N{EN DASH}8, "
-                      "9\N{EN DASH}10a, 10c, Psalm 96:7b (Hebrew numbering; Vulgate 95)", cells)
-        self.assertTrue(any(cell.startswith("Entrance Antiphon: Cf. Psalm 16:6, 8 "
-                                            "(Vulgate numbering; Hebrew 17); ") for cell in cells))
+        # V2 joins appointments with common evidence in one cell. Check
+        # each complete label, including its own numbering, at its boundary.
+        rows = self.rows(found, chronology.ORIENTATION_V2)
+        cells = {f"; {chronology.orientation_passage(row)}; " for row in rows}
+        for label in (
+            "Communion Antiphon (first): Cf. Psalm 32:18–19 (Vulgate numbering; Hebrew 33)",
+            "Responsorial Psalm: Psalm 96:1, 3, 4–5, 7–8, 9–10a, 10c, Psalm 96:7b "
+            "(Hebrew numbering; Vulgate 95)",
+            "Entrance Antiphon: Cf. Psalm 16:6, 8 (Vulgate numbering; Hebrew 17)",
+        ):
+            with self.subTest(label=label):
+                self.assertTrue(any(f"; {label}; " in cell for cell in cells), cells)
         self.assertNotIn("numbering", "".join(chronology.orientation_passage(row)
                          for row in self.rows(found, chronology.ORIENTATION_V1)))
 

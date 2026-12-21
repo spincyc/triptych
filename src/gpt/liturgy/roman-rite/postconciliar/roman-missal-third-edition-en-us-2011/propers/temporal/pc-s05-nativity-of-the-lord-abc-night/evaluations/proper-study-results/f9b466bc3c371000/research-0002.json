@@ -1,0 +1,18 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Updated the six research records scope.md, review-dependencies.toml, source-bindings.toml, source-dispositions.toml, witnesses.md and interpretations.md. Repeated all 75 uncapped Vulgate queries and the 40-locus formulary search. Verified 131 fingerprints, 154 dispositions, 204 candidate extents and the Scripture links of all 102 admitted passages. The v5 dependency routines resolved 196 declared paths and included all three PL 37 records and both Cyril JSON artifacts in the targeted check. The workflow will generate the full review seal. Verified the PL 37 scan by size and digest and checked the Latin excerpts against their digital text. The seven scan collations belong to the earlier passage records. No fresh PL or PG image collation was made. Section keys 2.1, 2.4 and 2.5 each cite PG 72, col. 483 in the Greek JSON at lines 46\u201357. The 132 measured receipts are in all-receipts.tsv beside this result, with the retained files in the adjacent bytes directory.",
+  "stage": "research",
+  "summary": "Added the PL 37 work, edition and facsimile records to the review dependencies and distinguished earlier collation from this verification. Recorded the Greek and English JSON section labels and citations for Cyril while preserving the normalized Greek as the source of the admitted passage."
+}

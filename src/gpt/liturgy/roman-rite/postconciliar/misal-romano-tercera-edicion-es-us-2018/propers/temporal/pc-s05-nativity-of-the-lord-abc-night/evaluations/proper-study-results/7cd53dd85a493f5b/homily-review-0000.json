@@ -1,0 +1,297 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-COLECTA-001",
+      "location": "sections/homily-10-spoken.tex:47 y sections/homily-90-notes.tex:6,17",
+      "problem": "La frase \u00abhemos pedido al Padre la alegr\u00eda de ver en el cielo a quien conocemos ya por la fe\u00bb condensa la petici\u00f3n y su interpretaci\u00f3n. La colecta del Misal latino, p. 104, pasa de los misterios de la luz conocidos en la tierra al gozo del cielo. La distinci\u00f3n entre fe y visi\u00f3n la explica Schuster, Liber sacramentorum, II, p. 156, como reconoce el estudio en sections/20-treatment.tex:25. La nota solo remite aqu\u00ed a la oraci\u00f3n.",
+      "required_result": "Separar en la predicaci\u00f3n la petici\u00f3n y su explicaci\u00f3n. Por ejemplo, \u00abEn la oraci\u00f3n colecta hemos pedido al Padre que nos conceda el gozo del cielo. All\u00ed veremos a quien ya conocemos por la fe\u00bb. Si se conserva esa explicaci\u00f3n, a\u00f1adir en las referencias \u00abBeato Alfredo Ildefonso Schuster, Liber sacramentorum, II, Marietti, 1933, p. 156, sobre la colecta de la primera Misa de Navidad\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-AGUSTIN-001",
+      "location": "sections/homily-90-notes.tex:19",
+      "problem": "\u00abUn c\u00f3dice navarro\u00bb puede sugerir que el manuscrito procede de Navarra. En la Patrolog\u00eda latina, tomo 38, la nota b de la col. 997 al serm\u00f3n 185 dice \u00abNavarricus codex\u00bb y la lista de c\u00f3dices de la col. 22 identifica la sigla n con el Colegio de Navarra de Par\u00eds. La distinci\u00f3n de las atribuciones a M\u00e1ximo y a Agust\u00edn es correcta.",
+      "required_result": "Identificar el colegio o dejar sin precisar la procedencia. Por ejemplo, \u00abSeg\u00fan los editores benedictinos, el c\u00f3dice del Colegio de Navarra de Par\u00eds atribuye el serm\u00f3n a M\u00e1ximo y los dem\u00e1s a Agust\u00edn\u00bb o \u00abLos editores benedictinos se\u00f1alan que un manuscrito lo atribuye a M\u00e1ximo y los dem\u00e1s a Agust\u00edn\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "martyrology",
+            "entrance",
+            "entrance-rejoice",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "seasonal-response",
+            "seasonal-psalm",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+      "element_keys": [
+        "martyrology",
+        "entrance",
+        "entrance-rejoice",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "seasonal-response",
+        "seasonal-psalm",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel",
+        "christmas-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface-light",
+        "preface-restoration",
+        "preface-exchange",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "simple-communion",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "child-and-witnesses"
+          ],
+          "element_keys": [
+            "martyrology",
+            "entrance",
+            "entrance-rejoice",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "seasonal-response",
+            "seasonal-psalm",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "child-and-witnesses",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Los pa\u00f1ales y la voz del \u00e1ngel"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Robert Bellarmine",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "grace-while-we-wait"
+          ],
+          "element_keys": [
+            "martyrology",
+            "entrance",
+            "entrance-rejoice",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "seasonal-response",
+            "seasonal-psalm",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "grace-while-we-wait",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "La gracia nos ense\u00f1a a esperar al Juez"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/homily.tex": "79d7f2b238eb10d79639be99c0e8950dde1198bacc697edf66049847f640bc82",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md": "5eb9983edc72b047478fde84f3a08acdcffccae026ca29eb9f69d4366235e521",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/renderings.toml": "e96371ed8d9e58e7efab54264876bd08495872ee05f0e98f9bd48f6c39394770",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/homily-10-spoken.tex": "53413517289790337ea6b4b1f66e2713f2519bd05f0a6ae8a9ddfae90b7869eb",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/homily-90-notes.tex": "161f33f8a1b62fb8d4ba8ff33756e71a03c4af721ec0277a2819a8d617edc9e2"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "7cd53dd85a493f5b",
+            "fbcd7e54b0439078c0d81f56deab598b818d65f8",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo la homil\u00eda de la Misa de medianoche del 25 de diciembre de 2026 y su nota con dos precisiones menores tras cotejarlas con el estudio, la ficha espa\u00f1ola 14 de la USCCB, Torres Amat, el Misal latino y los pasajes de Agust\u00edn, Ambrosio, Tom\u00e1s de Aquino y Schuster. Al explicar c\u00f3mo los cuidados de Mar\u00eda en Lc 2, 7 se vuelven se\u00f1al en el v. 12, la l\u00ednea 13 prepara la invitaci\u00f3n de la l\u00ednea 35 a pedir ayuda para ir a Misa, y Tt 2, 11-14 permite reconocer lo que el amigo que ayuda todav\u00eda espera de Cristo (1430 palabras, de 10 min 13 s a 11 min a 140 y 130 palabras por minuto respectivamente, sin cronometraje humano ni cotejo del Leccionario mexicano impreso)."
+}

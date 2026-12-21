@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-text-22082723"
+edition_id = "edition.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The medieval Latin and the 1903 Leonine printing are public domain in the United States. The extraction excludes modern navigation, markup, electronic paragraph numbers and reference labels."
+provenance = "Derived locally from the hashed parent response by deterministic text extraction."
+derived_from = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-html-ce2b4b3c"
+transformation = "Decode ISO-8859-1. Take each titled P element in order, remove the opening A with its reference span, strip remaining markup, decode entities and fold whitespace. Prefix each line with a bracketed part, question, article where present and division derived from the title (prooemium, objection-n, sed-contra, corpus, reply-n or reply for a collective response). End each paragraph with a line feed."
+path = "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/artifacts/sth4040-text-22082723/source.txt"
+encoding = "utf-8"
+retrieved = "2026-12-15"
+sha256 = "22082723b1cc66d891e9d7004ded5b433080d23a0bb4cd235d433ca80bda13dc"
+byte_size = 128984
+indexable = true
+notes = "Tertia pars qq. 40–45, 216 lines with editorial locators. No collation with the printed edition."

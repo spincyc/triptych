@@ -1,0 +1,593 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "research/source-bindings.toml:782-786 (98), research/source-dispositions.toml:1456-1562, sections/90-apparatus.tex:67, sections/20-treatment.tex:31,49,53,69, sections/30-joseph-names-the-son.tex:75, sections/40-confidence-before-the-judge.tex:41,55",
+      "problem": "Las siete notas y la bibliograf\u00eda remiten al lector exclusivamente a la traducci\u00f3n inglesa abreviada de O\u2019Sullivan de 1866. El estudio se limita a exponer los argumentos de Belarmino, pero la regla de las referencias en espa\u00f1ol tambi\u00e9n rige para esos argumentos. Falta en la investigaci\u00f3n del estudio el original latino disponible. En la Explanatio in Psalmos, Par\u00eds, Viv\u00e8s, 1874, comprob\u00e9 el asombro de los \u00e1ngeles ante la humanidad del Rey en Sal 23 (24), nn. 7-8, y el parentesco de las tribus en Sal 79 (80), nn. 1-2. Ambos pasajes est\u00e1n en el cat\u00e1logo, en 1874-paris-vives, psalm-23-e7ad6d61 y psalm-79-9219104b.",
+      "repair_target": "research",
+      "required_result": "Comprobar y registrar en lat\u00edn o en una edici\u00f3n espa\u00f1ola los argumentos que se conserven sobre los Sal 2, 23 (24), 79 (80), 88 (89), 95 (96) y 97 (98). Distinguir el comentario de Belarmino de la traducci\u00f3n y las notas de Crampon en Viv\u00e8s. Sustentar las referencias de la publicaci\u00f3n con esos pasajes y dejar el cotejo ingl\u00e9s en la investigaci\u00f3n. Dos notas posibles son \u00abSan Roberto Belarmino, Comentario a los salmos, Sal 23 (24), nn. 7-8, Viv\u00e8s, t. I, pp. 133-135\u00bb y \u00abSan Roberto Belarmino, Comentario a los salmos, Sal 79 (80), nn. 1-2, Viv\u00e8s, t. II, pp. 34-35\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/10-texts.tex:17, sections/30-joseph-names-the-son.tex:37, sections/40-confidence-before-the-judge.tex:31",
+      "problem": "Las dos interpretaciones presentan la salida de Egipto y el \u00e1nimo que se da a los abatidos como si se oyeran en la entrada. El Misal latino (PDF, p. 103) y el Gradual Romano (p. 38) dan la misma ant\u00edfona. El ep\u00edgrafe del Gradual a\u00f1ade la referencia a Is 35, 4. La ant\u00edfona anuncia la salvaci\u00f3n que esperamos y la gloria de la ma\u00f1ana, sin nombrar a Egipto ni a los abatidos. En el responsorio (pp. 38-39), el salmista pide al Pastor que se manifieste ante Efra\u00edn, Benjam\u00edn y Manas\u00e9s. El texto termina all\u00ed. \u00abO\u00edmos a las tribus pedir\u00bb cambia la voz y anticipa la aflicci\u00f3n que explica el resto del salmo. La distinci\u00f3n ya se hace bien en sections/20-treatment.tex:9,15,23,53.",
+      "repair_target": "study",
+      "required_result": "Distinguir la referencia b\u00edblica, la letra del canto y lo que esta nos permite recordar. Para la primera interpretaci\u00f3n, \u00abLa ant\u00edfona de entrada puede recordarnos la salida de Egipto de la que hablan Mois\u00e9s y Aar\u00f3n. Junto al \u00c9xodo, el Gradual Romano cita la promesa que Isa\u00edas dirige a los abatidos. El vers\u00edculo del salmo proclama que toda la tierra es del Se\u00f1or\u00bb. Para la segunda, \u00abEn Isa\u00edas, los abatidos reciben la promesa de que Dios los salvar\u00e1. Si cantamos el responsorio del Gradual Romano, pedimos al Pastor que se manifieste ante Efra\u00edn, Benjam\u00edn y Manas\u00e9s. M\u00e1s adelante en el salmo sabemos lo que sufre Israel\u00bb. Precisar en la presentaci\u00f3n inicial que la segunda referencia la a\u00f1ade el ep\u00edgrafe.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/20-treatment.tex:69, sections/30-joseph-names-the-son.tex:67, sections/40-confidence-before-the-judge.tex:35. V\u00e9anse sections/10-texts.tex:106 y sections/90-apparatus.tex:28.",
+      "problem": "\u00abSi se elige el salmo aleluy\u00e1tico, se oye\u00bb, \u00aben la otra opci\u00f3n [\u2026] se oye\u00bb y \u00abcuando se canta [\u2026] se oye\u00bb dan por seguro que la asamblea escuchar\u00e1 determinados versos. El Gradual Simple, n.\u00ba 20 y pp. 66-67, permite escoger cinco de los seis. El recuerdo de la fidelidad a Israel ocupa el cuarto y la invitaci\u00f3n a toda la tierra, el sexto. Cada uno puede faltar aunque se cante ese salmo. La salvedad del ap\u00e9ndice es correcta, pero en ambas interpretaciones la conclusi\u00f3n depende de palabras que se dan por o\u00eddas.",
+      "repair_target": "study",
+      "required_result": "Exponer el conjunto de los versos propuestos o indicar cu\u00e1ndo se oyen las palabras decisivas. Por ejemplo, \u00abEl cuarto verso del salmo aleluy\u00e1tico recuerda que Dios ha sido fiel a Israel\u00bb y \u00abSi se canta el sexto verso, invitamos a toda la tierra a aclamar al Se\u00f1or que ha obrado en favor de su pueblo\u00bb. En el comentario com\u00fan basta con referirse a los seis versos que ofrece el libro.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/50-comparison.tex:7, en relaci\u00f3n con sections/40-confidence-before-the-judge.tex:43-45",
+      "problem": "En el cierre, \u00abSan Agust\u00edn nos deja una pregunta\u00bb puede hacer pasar la pregunta concreta sobre la acogida del ofensor por una formulaci\u00f3n del santo. En el Sal 95 (96), n.\u00ba 14, Agust\u00edn se pregunta si amamos m\u00e1s nuestros pecados que a Cristo. En el n.\u00ba 15 exhorta a perdonar y compartir. La aplicaci\u00f3n al encuentro con el ofensor surge de la meditaci\u00f3n del estudio.",
+      "required_result": "Conservar el examen de conciencia y dejar clara su procedencia. Una posibilidad es \u00abSan Agust\u00edn nos exhorta a perdonar las ofensas. \u00bfQu\u00e9 acogida encuentra en nosotros quien nos ha ofendido?\u00bb. Otra es \u00abAl meditar lo que dice san Agust\u00edn, podemos preguntarnos c\u00f3mo recibimos a quien necesita nuestro perd\u00f3n\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": [
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-texts.tex",
+          "references": [
+            "research/source-bindings.toml",
+            "propers/verified.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "joseph-names-the-son",
+          "kind": "interpretive-lane",
+          "path": "sections/30-joseph-names-the-son.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "confidence-before-the-judge",
+          "kind": "interpretive-lane",
+          "path": "sections/40-confidence-before-the-judge.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "instance/manifest.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel-long",
+        "gospel-short",
+        "nativity-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface-light",
+        "preface-restoration",
+        "preface-exchange",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "simple-communion",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "John Paul II",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joseph-names-the-son"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "joseph-names-the-son",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Jos\u00e9 da nombre al Hijo que nace para todos"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "confidence-before-the-judge"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "confidence-before-the-judge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El pecador puede esperar con confianza al Juez"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generated/scriptural-date-location.tex": "6f6c69d6ed9ba874d225a852b64776bfd8539a8f2810952934bc1d8414f95953",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/instance/manifest.md": "d155fe7d248bf8826ed267ad831dbe8d5ce0c5c32507b10de0f39765beb644b0",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/main.tex": "7d30c39bae89944d0b599b43c67d02a90ff3a719d1efce55b830879ae6cf2a19",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md": "3dec040012d24a931b42e5ae5dc77e24988f29670beecd3eaf80707a3b606b57",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-annotations.tex": "f4b6626f3af4aec0b552c7c80c99a70d09eab77b5b387af41eb55764bf0ddbf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-table.tex": "263ddbb8043bc6272ed8fa91bcd8746f09c548fd1065770887d4ff9d8d90a6d2",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/context.md": "2cec62014de505ca864f02acb4c1618964ba18983abe47b2cae16c728f2ed9f8",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md": "0b8ed0021c705784492f54c5440666efdba84510176efed66a848076fb07291a",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/renderings.toml": "71d1fe864c5095577e928f03c49b06c1d4e835f0b51f593fda71cecd0a43574c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md": "ebbad03c47fe550e9536e1d6ece7cf93be6cfae35332d768bb64de3d9cccbbdd",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-bindings.toml": "89d3ca2e1c779a65c04bd94ee1da66262775d655c977d6ed883743dc22859e7f",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/00-opening.tex": "a370309f273f9a4b6dc8a63d35824888f88980d82a7867fffb5cae653b0748bb",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/01-map.tex": "c4f449529d8e4773c644193f06c3dc84763c972fc199448953786bd74d98620e",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/10-texts.tex": "30838cd8630e40d803cf37a19776e70ecc3cbb928d4d7d437b9ec3efbfb09b2a",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/20-treatment.tex": "46e10fc9c9804fe273ce74739a2836aabacfe8216d9c9cb467f6160cb1eeaf13",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/30-joseph-names-the-son.tex": "ea9b0d93e98727b9cc3c2e7a4d693185587354c55c0c0077fb532b8c0c30ebf3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/40-confidence-before-the-judge.tex": "f769965845d875ff4fc04b902e2bd2f615e8372ba16dd6d1bf49f2c24a10b2e6",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/50-comparison.tex": "a2feee765198600a5345f3c3a7129d596b80b56acb904d807bee84ff54078525",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/90-apparatus.tex": "87667430ed976924ed1b0b14ecfa2b5a0c514ecc2a392333653c39b9a3ce171d"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "096358d3677a1b27",
+            "89248b21a9cc9626ae20e433d30e2e6889ebde9c",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Tras cotejar ambas interpretaciones de la Misa vespertina de la vigilia de la Natividad del Se\u00f1or con las lecturas de la USCCB, Torres Amat, el Misal latino, los Graduales y los comentarios, pido corregir las referencias a Belarmino y precisar qu\u00e9 se oye en los cantos del estudio extenso en espa\u00f1ol. La homil\u00eda IV de san Juan Cris\u00f3stomo sobre Mt 1, 21 confirma la explicaci\u00f3n del pronombre omitido, que deja abierto para qui\u00e9n nace el ni\u00f1o aunque Jos\u00e9 reciba el encargo de nombrarlo (revisi\u00f3n de textos y fuentes, sin evaluar la impresi\u00f3n ni las fechas generadas)."
+}

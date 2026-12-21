@@ -102,16 +102,21 @@ matching the registered PDF's SHA-256; that section is not yet a registered
 passage].
 """
 not_held = """
-No copy of the altar book is held or registered: no publisher preview, no
-printing and no digital edition. Publisher-specific and printing-specific
-collation of the Spanish is therefore impossible here, and none is claimed.
-The missal acquisition audit row `misal-romano-spanish-us-2018` records the
-book and leaves its retrievability unresolved.
+No complete Spanish altar book is held or registered. On 2026-12-16 the
+publisher previews listed below were checked against their page images.
+Catholic Book Publishing supplies the title, index and selected leaves,
+including the ordinary gesture at the Creed. Liturgical Press supplies the
+Roman Canon through the commemorations for Christmas and its octave and
+other solemnities. Neither preview includes the Christmas or January 1
+formularies. The acquisition audit row `misal-romano-spanish-us-2018`
+records the limits. The previews confer no new publication rights.
 """
 source_ids = [
   "passage.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.decree-implementing-canon-838-2021.english-press-office-bulletin-2021-10-22.40",
   "passage.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books.2025-first-printing.publication-scope-and-rightsholder-terms",
   "artifact.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books.2025-first-printing.usccb-pdf-daab2999",
+  "artifact.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing.publisher-sample-pdf-778fcaf4",
+  "artifact.catholic-church.missale-romanum.2018-spanish-us-liturgical-press.publisher-sample-pdf-2579deae",
 ]
 
 [[the_misal_romano.unregistered_sources]]

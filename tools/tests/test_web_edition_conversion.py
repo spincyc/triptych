@@ -432,6 +432,19 @@ class WebEditionConversionTests(unittest.TestCase):
         )
         self.assertIn(r"\[*a body-defined clause*\] ends", markdown)
 
+    def test_spanish_witness_keeps_the_cut_at_the_start_of_a_verse(self) -> None:
+        # Check both positions in the rendered quotation. The second omission
+        # survives even when pandoc takes the first as an argument of \par.
+        markdown = self.convert(
+            r"\begin{spanishwitness}{1 Cor 6, 13c-15a}{segunda}" "\n"
+            r"[\dots] el cuerpo \emph{empero} [\dots]" "\n"
+            r"\end{spanishwitness}"
+        )
+        self.assertEqual(
+            quotation_texts(DRIVER.render_markdown(markdown, ROOT)),
+            ["1 Cor 6, 13c-15a […] el cuerpo empero […]"],
+        )
+
     def test_a_middle_dot_separator_survives_and_keeps_its_spacing(self) -> None:
         # Pandoc drops \textperiodcentered silently. Braced, the space after it
         # is the author's; bare, TeX gobbles it, which is the Catalan geminate.

@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'The Nativity of the Lord, Mass during the Day'
+source-line = 'Roman Missal, Third Edition --- United States'
+running-head = 'Christmas during the Day'
+
+[document.main]
+pdftitle = 'The Nativity of the Lord, Mass during the Day'
+pdfsubject = 'The messenger whom angels worship and the inheritance of the children of God at Christmas'
+subtitle = 'The messenger whom angels worship and the heirs of the only Son'
+occasion-line = 'Friday, 25 December 2026 --- Lectionary 16'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'the-messenger-and-the-angels' },
+  { component = 'the-heirs-and-the-son' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'The Nativity of the Lord, Mass during the Day — Concise Study'
+pdfsubject = 'The angels who worship the Firstborn and the children who inherit with him'
+subtitle = 'The Firstborn and his brothers and sisters'
+occasion-line = 'Concise study --- Friday, 25 December 2026 --- Lectionary 16'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'The Nativity of the Lord, Mass during the Day — Homily'
+pdfsubject = 'The only Son and the inheritance he shares with the children of God'
+subtitle = 'What the children of God inherit'
+occasion-line = 'Homily --- Friday, 25 December 2026 --- Lectionary 16'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

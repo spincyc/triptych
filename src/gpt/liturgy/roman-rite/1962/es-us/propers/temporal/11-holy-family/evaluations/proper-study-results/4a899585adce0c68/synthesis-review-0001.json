@@ -1,0 +1,305 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas",
+            "Cornelius a Lapide",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "fathers-business"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "fathers-business",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cornelius a Lapide",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "bond-of-peace"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "bond-of-peace",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/generated/scriptural-date-location-page.tex": "3374107868170213ae25ce127f5621e1fe9cf592c53fd45129c4899452284e0d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/chronology-annotations.tex": "ff541e43bf4cab480a8cc976826eff209a41498547056213841c5a978f926fe0",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/chronology-table.tex": "ac182be01a35eaf34d4371e13d881569e7761789dbf7b68635a2cf32a9615105",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/chronology.toml": "773119abffbf2f2590b264fb951c715830d7ae929306349858534ee13be13849",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/interpretations.md": "a741aa6f251cc27353e9e35ec417fd264e0f35a30adbf4607ec45887084b12cb",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/renderings.toml": "79005bb86e19419371f5c72bf337666c11c17a275180b614e333d34854d2c2d4",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/scope.md": "fd5dfee2e33845eae74e39bd248624fad285b129375528f50508331367f19655",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/source-bindings.toml": "6207b7dcf766cd30b5a6047687d700be0fbf0832dcbfaf3cd3e0c3d8ab0067e2",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/sections/concise/01-inventory.tex": "5622ec32524ff1214f2b9f1e6717d26bd3fc90a7508f0dd9e8131d8a030e4b15",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/sections/concise/02-overview.tex": "cf55dd412c6e572f79670e833abda1482f8c7e116c540eb15aa3fc5fa68a9541",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/sections/concise/04-themes.tex": "39c2bb52d1bcfc65e0fe46958ad69b9f3c25e3f6f0f9fd867733228a8fc6ddf5",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/sections/concise/10-commentary.tex": "75124eb4675f080ce9ea05ee34db7c9789f9c1ac6f08b2204cf4b37d952075f1",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/sections/concise/90-apparatus.tex": "cd866fe6bf8267c2e12570da1375b6c1bcb893551dd862b23c4f9e2273415bed",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/synthesis.tex": "7b44c88f17a3cc0a4eb6712f887a051e7ef597efdb47313532ca3462e2e34429"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "4a899585adce0c68",
+            "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis de la Sagrada Familia (3 300 palabras de exposici\u00f3n) distingue en Lc 2, 51 la obediencia filial de Jes\u00fas y el cuidado mutuo que contin\u00faa aun sin entenderse, y conserva la diferencia entre Ambrosio y L\u00e1pide sobre la reprensi\u00f3n a Mar\u00eda. Aprobada la fuente, sin examen de paginaci\u00f3n, tras cotejar el estudio extenso, el Misal de 1962, Torres Amat, los comentarios latinos y griegos y el resumen de Schuster (I, pp. 406-407, Lc 2, 41-52), y localizar en la tabla del Ofertorio (Lc 2, 22) la Presentaci\u00f3n en el templo de Jerusal\u00e9n cuarenta d\u00edas despu\u00e9s del nacimiento, separada de la fecha de redacci\u00f3n."
+}

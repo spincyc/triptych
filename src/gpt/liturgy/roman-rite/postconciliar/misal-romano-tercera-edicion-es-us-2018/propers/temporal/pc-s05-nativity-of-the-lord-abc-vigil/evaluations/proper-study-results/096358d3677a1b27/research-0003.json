@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "Actualic\u00e9 el alcance y las dependencias de la investigaci\u00f3n para una revisi\u00f3n independiente de las fuentes actuales. La tabla y el ap\u00e9ndice conservan la incertidumbre del \u00faltimo d\u00edgito en Ex 5 y 32 y las nueve afirmaciones discutidas sobre la Crucifixi\u00f3n correspondientes a Sal 2, 1.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Se modificaron research/scope.md y research/review-dependencies.toml. Se comprobaron las 44 consultas en .scratch/nativity/control/r11/after.json con after.invoked, requests.json y p05ves-deltas.json. Cambiaron nueve consultas de la vigilia y seis de comparaci\u00f3n. En .scratch/nativity/workers/p05ves/096358d3677a1b27/research-0003/ est\u00e1n formulary.json (40 lugares sin coincidencias), chronology-receipts.tsv (Haydock, Howlett y Maas) y los cotejos del registro y de las anotaciones de orientaci\u00f3n v4. Las im\u00e1genes de Haydock corresponden a las p\u00e1ginas 105, 118, 119, 139 y 776 del PDF registrado en .scratch/nativity/control/witness/p05ves.tsv. Se comprobaron el tama\u00f1o y la huella de las 106 entregas enumeradas en .scratch/nativity/workers/p05ves/096358d3677a1b27/research-0002/receipts.tsv, con los archivos en files/ junto a ese registro. Se validaron las 24 fichas de citas. El control source-dispositions en modo source pas\u00f3 con 124 decisiones y 49 pasajes admitidos (check-dispositions.txt). Las nuevas referencias del \u00edndice sin cotejo directo se mantienen como pistas. Siguen pendientes el cotejo \u00edntegro del libro de altar y el alcance nacional de la opci\u00f3n de otras series en espa\u00f1ol. Corresponde una nueva revisi\u00f3n independiente.",
+  "stage": "research",
+  "summary": "Actualic\u00e9 los resultados de la b\u00fasqueda sin l\u00edmite de la vigilia y de las series comparadas, y cotej\u00e9 las remisiones de Agust\u00edn en el Sal 88 (89). Correg\u00ed la referencia de Haydock a Ex 16, 1 y distingu\u00ed en Howlett y Maas los periodos de Pilato y de Caif\u00e1s de las fechas propuestas para la Crucifixi\u00f3n."
+}

@@ -1503,7 +1503,10 @@ current component/locus and assertion to its one passage group.
 
 The passage display abbreviates book names from canonical tokens and names
 each Psalm's own numbering and its counterpart explicitly (`Vg.` / `Heb.`),
-with a legend. The corpus's `orientation.yaml` owns short subject labels,
+with a legend. In v4 a matching psalm number is repeated for the other
+system. For example, `Ps. 2:13 (Vg.; Heb. 2)` identifies the Vulgate verse
+and the corresponding Hebrew psalm without implying identical verse
+divisions. The corpus's `orientation.yaml` owns short subject labels,
 sourced descriptions of particular passages, and geographic settings keyed
 to one temporal subject and relation. A description must cover every verse
 in the row. A narrower `whole_passage: true` description can sit within an
@@ -1516,7 +1519,12 @@ covering the appointment takes precedence, regardless of file order.
 For instance, the Holy Name Alleluia takes Psalm 144:21 alone. The Fourth
 Sunday of Advent takes both 18 and 21. Equal or crossing scopes remain
 ambiguous and the loader rejects them.
-A description appears with the undated occasion or narrated event. Where
+A description appears with the undated occasion or narrated event. Use
+`dated_occasion: true` to distinguish episodes within a dated narrative or historical setting.
+For example, Luke’s account of the birth and his account of the shepherds’
+visit share the proposed years for the Nativity. Each has its own action
+and place in the passage description. The event retains its title, dates
+and any setting specific to that relation. Where
 the group has only a textual date, its opening row can carry the description.
 For example, Romans 15 identifies the people in Rome whom Paul asks to
 welcome one another. The date on that row belongs to the letter.
@@ -2126,29 +2134,74 @@ For Proper 55 its complete plain-text output is:
 
 ```console
 $ ./tools/tpt proper-chronology annotations --document liturgy/roman-rite/1962/propers/temporal/55-fifteenth-after-pentecost --provider gpt --profile catholic-comprehensive-v1 --format text --plain
-introit
-  Traditional attribution -- disputed: David (reign in the usual chronology), B.C. 1055-1015.
-  Historical setting -- Occasion date unresolved.
-  Composition: Before c. 165 B.C.
-epistle
-  Composition: Preferred: A.D. 58; alternatives: A.D. 49-50, c. A.D. 53-54, A.D. 56, A.D. 57-58.
-gradual
-  Historical setting -- Occasion date unresolved.
-  Composition: Before c. 165 B.C.
-alleluia
-  Traditional attribution -- disputed: David (reign in the usual chronology), B.C. 1055-1015.
-  Historical setting -- Occasion date unresolved.
-  Composition: Before c. 165 B.C.
-gospel
-  Event: The raising of the widow's son at Naim, A.D. 27 (derived).
-  Composition -- disputed: c. A.D. 70; Before the end of the Roman imprisonment, when the Acts was finished.
-offertory
-  Traditional attribution -- disputed: David (reign in the usual chronology), B.C. 1055-1015.
-  Historical setting -- Occasion date unresolved.
-  Composition: Before c. 165 B.C.
-communion
-  Event: The Bread of Life discourse at Capharnaum, A.D. 28 (derived).
-  Composition -- disputed: c. A.D. 90-100; A.D. 96-100.
+row-e3354f50c20b9eae
+  Offertory: Ps. 39:2-4 (Vg.; Heb. 40)
+  Traditional attribution: David's reign in the usual chronology; Hebron, then Jerusalem
+  c. 1055-1015 B.C. (usual chronology; Corbett also reports dates 30-50 years later)
+row-a20f93fbcedc6129
+  Offertory: Ps. 39:2-4 (Vg.; Heb. 40)
+  Historical setting
+  Occasion date unresolved
+row-9cbdb648dbb1fa0a
+  Offertory: Ps. 39:2-4 (Vg.; Heb. 40)
+  Composition: Psalms
+  Before c. 165 B.C.
+row-d1f2ae1c4a38f8b8
+  Introit: Ps. 85:1-3 (Vg.; Heb. 86), Ps. 85:4 (Vg.; Heb. 86)
+  Traditional attribution: David's reign in the usual chronology; Hebron, then Jerusalem
+  c. 1055-1015 B.C. (usual chronology; Corbett also reports dates 30-50 years later)
+row-b70e74b8415fb61f
+  Introit: Ps. 85:1-3 (Vg.; Heb. 86), Ps. 85:4 (Vg.; Heb. 86)
+  Historical setting
+  Occasion date unresolved
+row-b50c84dfd3d6ffd1
+  Introit: Ps. 85:1-3 (Vg.; Heb. 86), Ps. 85:4 (Vg.; Heb. 86)
+  Composition: Psalms
+  Before c. 165 B.C.
+row-62ac1a9c924db98d
+  Gradual: Ps. 91:2-3 (Vg.; Heb. 92)
+  Historical setting
+  Occasion date unresolved
+row-a6568ca22a4d96c3
+  Gradual: Ps. 91:2-3 (Vg.; Heb. 92)
+  Composition: Psalms
+  Before c. 165 B.C.
+row-7ac588732aa971f7
+  Alleluia: Ps. 94:3 (Vg.; Heb. 95)
+  Traditional attribution: David's reign in the usual chronology; Hebron, then Jerusalem
+  c. 1055-1015 B.C. (usual chronology; Corbett also reports dates 30-50 years later)
+row-0e30103c894494f5
+  Alleluia: Ps. 94:3 (Vg.; Heb. 95)
+  Historical setting
+  Occasion date unresolved
+row-ffada1eca9c6b49a
+  Alleluia: Ps. 94:3 (Vg.; Heb. 95)
+  Composition: Psalms
+  Before c. 165 B.C.
+row-2e2e18552b6ca266
+  Gospel: Luke 7:11-16
+  Narrated event: The raising of the widow's son at Naim
+  A.D. 27 (derived)
+row-4cf0e38658626361
+  Gospel: Luke 7:11-16
+  Composition: Luke; Achaia according to an ancient preface. The place is uncertain
+  Disputed: c. A.D. 70; Before Acts and the end of Paul's Roman imprisonment
+row-dd010acd9c7be9c5
+  Communion: John 6:52
+  Narrated event: The Bread of Life discourse at Capharnaum
+  A.D. 28 (derived)
+row-342694e4e65b2328
+  Communion: John 6:52
+  Composition: John; Ephesus traditionally
+  Proposals span c. A.D. 90-100
+row-ef5b00431af4d27f
+  Communion: John 6:52
+  Final formation: John
+  A.D. 90-100 (probable date)
+row-9723a3f039f88291
+  Epistle: Gal. 5:25-6:10
+  Composition: The Epistle to the Galatians; Ephesus, Rome, another Greek city or Antioch proposed. The place is uncertain
+  Proposals span c. A.D. 49-58; About 23 years after the Ascension; Four years after the council of Jerusalem
 ```
 
 The strict distinct-content gate proves that every textual locus the tracked

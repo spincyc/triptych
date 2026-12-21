@@ -46,6 +46,7 @@ tools/tpt index-bible septuagint
 tools/tpt index-bible septuagint --coverage
 tools/tpt index-bible septuagint --native "Fragments of Enoch" --ordinal 1
 tools/tpt index-bible septuagint --native Joshua --ordinal 572
+tools/tpt index-bible septuagint --native Job --chapter 14 --verse 5
 tools/tpt index-bible septuagint --native "Fragments of Enoch" --notes 791
 tools/tpt index-bible septuagint --canonical Gen --chapter 1 --verse 1
 tools/tpt index-bible septuagint --brenton EpJer --chapter 1 --verse 2 --json
@@ -72,6 +73,12 @@ use the independently reviewed Scripture extents of held fragments. Use
 and evidence for individual correspondences.
 [Swete’s Greek digital edition](https://github.com/OpenGreekAndLatin/First1KGreek/tree/ed91552c52530c8f5a3ddf2dd767e899372a804c)
 and [Brenton’s English edition](https://ebible.org/eng-Brenton/).
+
+In Homily XIV on Luke, Origen asks why even infants receive baptism.
+He appeals to the life of a single day in Job. [Swete, volume II, p. 544](https://archive.org/download/oldtestamentingr02swetuoft/oldtestamentingr02swetuoft.pdf#page=562)
+prints the phrase at the start of Job 14:5. The Clementine Vulgate
+speaks of the short span of human life there. The Greek lookup above
+finds both Jerome’s Latin version of the homily and its English translation.
 
 For Esdras A, Augustine discusses the three young men and the victory of
 truth in *The City of God* XVIII.36. George Wilson’s translation is available

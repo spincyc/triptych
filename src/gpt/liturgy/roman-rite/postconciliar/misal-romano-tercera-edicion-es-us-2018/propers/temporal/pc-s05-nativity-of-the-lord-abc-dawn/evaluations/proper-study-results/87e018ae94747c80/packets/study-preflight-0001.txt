@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 87e018ae94747c80
+COMMIT: 42e6fe442b7fe726e939d730aef3d729851dc883
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dawnes.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/40-mercy-and-works.tex:11","problem":"\u00abConservar el sujeto de un vers\u00edculo al siguiente\u00bb da una indicaci\u00f3n gramatical equivocada para seguir Tit 3, 3-6. Permanece el grupo designado por la primera persona del plural. Los que antes se odiaban reciben ahora la salvaci\u00f3n y el Esp\u00edritu. El que salva y derrama el Esp\u00edritu es Dios.","required_result":"Se puede prescindir de la primera oraci\u00f3n y aclarar el cambio en la siguiente. \u00abLos que antes nos odi\u00e1bamos unos a otros somos los mismos a quienes Dios salv\u00f3 por su misericordia. Sobre nosotros derram\u00f3 su Esp\u00edritu por Jesucristo\u00bb.","severity":"advisory"},{"id":"STU-004","location":"sections/40-mercy-and-works.tex:15,41,51","problem":"El p\u00e1rrafo sobre la esperanza explica bien las dos posibilidades de Tit 3, 7, pero deja sin aprovechar la precisi\u00f3n con que Cris\u00f3stomo termina el argumento en la homil\u00eda V, 4. Al hablar de los bienes prometidos a\u00f1ade \u1f10\u03c0\u03b9\u03bc\u03b5\u03af\u03bd\u03b1\u03c3\u03b9 \u03c4\u1fc7 \u03c7\u03ac\u03c1\u03b9\u03c4\u03b9, referido a quienes perseveran en la gracia. Esa precisi\u00f3n ayudar\u00eda a volver a la pregunta inicial sobre la recompensa de Is 62 y las obras del bautizado.","required_result":"Al pasar de la esperanza del heredero a la gracia que ense\u00f1a, se podr\u00eda a\u00f1adir \u00abCris\u00f3stomo habla aqu\u00ed de quienes perseveran en la gracia. De la misma misericordia que nos alcanz\u00f3 cuando viv\u00edamos en el odio recibimos la ayuda para seguir haciendo el bien\u00bb. Volver as\u00ed al juicio de las obras sin confundir la recompensa con el origen del perd\u00f3n.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

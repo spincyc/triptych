@@ -471,21 +471,91 @@ domain in the United States by publication date, and Augustine's Latin is
 ancient. The text is an uncollated web transcription (not a facsimile) and is
 excluded from Triptych's CC BY 4.0 grant.
 
-**Saint Augustine of Hippo, *Enarrationes in Psalmos*, Part 3 (Psalms XXI–XXX,
-Latin Wikisource raw wikitext — CC BY-SA 4.0 carve-out).** Triptych retains the
-unmodified raw Latin wikitext `enarrationes-part-3.wiki` (127,039 bytes,
-`wikisource-part-3-raw-7dc03d0b`, `wgRevisionId` 230392), whose banner credits
-Corpus Corporum (University of Zurich) and Latin Wikisource contributors for
-the transcription of J.-P. Migne's 1841 printing. While Augustine's ancient
-Latin and Migne's 1841 printing are public domain in the United States, this
-retained raw wikitext file is explicitly carved out under [Creative Commons
-Attribution-ShareAlike 4.0
-International](https://creativecommons.org/licenses/by-sa/4.0/) and is not
-offered under Triptych's CC BY 4.0 license; reusers must preserve attribution,
-the license link, and ShareAlike terms where required.
-[Latin Wikisource page](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3)
-· [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3?action=history)
+The same historical translation supplies the plain text of
+[Book XVI](https://es.wikisource.org/wiki/La_ciudad_de_Dios/XVI)
+(`libro-xvi.txt`, 148,712 bytes, `book-16-text-216bea2e`) and
+[Book XVIII](https://es.wikisource.org/wiki/La_ciudad_de_Dios/XVIII)
+(`libro-xviii.txt`, 198,536 bytes, `book-18-text-d805dad0`).
+The Spanish Wikisource markup remains at the source. These public-domain
+transcriptions have not been collated with a printed copy.
+
+**Saint Thomas Aquinas, *Summa theologiae*, III, qq. 2–15 and 40–45.**
+The files `sth4002-text-189880a5/source.txt` and
+`sth4040-text-22082723/source.txt` contain the historical Latin with
+Triptych locators. The medieval text and the Leonine printing of 1903 are
+in the public domain in the United States. Modern markup, navigation,
+electronic numbering and reference labels remain with Corpus Thomisticum.
+The [first delivery](https://www.corpusthomisticum.org/sth4002.html)
+and the [second delivery](https://www.corpusthomisticum.org/sth4040.html)
+remain online. Triptych's CC BY 4.0 grant excludes the underlying texts.
+
+**Saint Augustine of Hippo, *Expositions on the Book of Psalms*, Oxford,
+1857.** The checked English text of Psalm 148, §4, comes from
+[volume VI, pp. 419–420](https://archive.org/download/expositionsonboo06auguuoft/expositionsonboo06auguuoft.pdf).
+The nineteenth-century translation is in the public domain in the United
+States and remains outside Triptych's CC BY 4.0 grant. The scan stays
+with Internet Archive.
+
+**Saint Bede, *Super epistolas catholicas expositio*, PL 93.**
+The Latin paragraph on 1 John 4:16a was transcribed from
+[column 110D of Migne's edition](https://www.documentacatholicaomnia.eu/02m/0627-0735,_Beda_Venerabilis,_Super_Epistolas_Catholicas_Expositio,_MLT.pdf#page=51).
+The nineteenth-century text is in the public domain in the United States
+and remains outside Triptych's CC BY 4.0 grant. The scan stays with
+Documenta Catholica Omnia. The corresponding English paragraph in
+Historical Christian Faith is a separate machine translation.
+
+**Saint Robert Bellarmine, *Explanatio in Psalmos*, Paris, Vivès, 1874.**
+The Latin extracts from [volume I](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T22-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
+(pp. 110, 130, 133–135, 204, 260, 416–417 and 419) and [volume II](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T23-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
+(pp. 34–35, 56–58, 235–236 and 470) reproduce the historical commentary, checked
+against the page images. Augustin Crampon supplied the accompanying
+translation from the Hebrew and its notes. The nineteenth-century imprint
+is public domain in the United States. The scans remain with the host.
+The commentary retains its own status outside Triptych's CC BY 4.0 grant.
+
+**Saint Augustine of Hippo, *Enarrationes in Psalmos*, Latin Wikisource.**
+Triptych retains three unmodified raw wikitext files from the transcription
+of J.-P. Migne's 1841 printing by Corpus Corporum (University of Zurich,
+Ph. Roelli, 2013) and Latin Wikisource contributors.
+
+* [Part 1, Psalms I–X](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/1)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/1?action=history)
+  · `enarrationes-part-1.wiki` (203,554 bytes, `wikisource-part-1-raw-a8c1d601`,
+  revision 230390).
+* [Part 3, Psalms XXI–XXX](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/3?action=history)
+  · `enarrationes-part-3.wiki` (127,039 bytes, `wikisource-part-3-raw-7dc03d0b`,
+  revision 230392).
+* [Part 5, Psalms XLI–L](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/5)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/5?action=history)
+  · `enarrationes-part-5.wiki` (393,520 bytes, `wikisource-part-5-raw`).
+  The text file `enarrationes-part-5.txt` derives from this wikitext.
+
+Augustine's ancient Latin and Migne's 1841 printing are public domain in the
+United States. The digital transcriptions and the derived text remain outside Triptych's
+CC BY 4.0 grant. They retain [Creative Commons Attribution-ShareAlike 4.0
+International](https://creativecommons.org/licenses/by-sa/4.0/). Reusers
+must preserve attribution, the license link and ShareAlike terms where required.
+
+The unaltered Latin excerpts from parts 1, 3 and 5 in the passage records
+also retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+They credit Corpus Corporum, University of Zurich, and the contributors
+to Latin Wikisource. See the contributor histories above.
+The same attribution and ShareAlike obligations apply to these excerpts.
 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+**Saint Augustine of Hippo, *Expositions on the Psalms*, Oxford translation.**
+A. Cleveland Coxe abridged the Oxford translation for *Nicene and
+Post-Nicene Fathers*, first series, volume VIII (1888). The preface
+on page x and the Oxford volumes identify the translators of these
+selections in the January studies.
+
+* T. Scratton translated Psalm LXVI (Vulgate 65), §§1–3, 8 and 19.
+  See the [Oxford volume III advertisement](https://www.fisheaters.com/srpdf/augustine-expositionpsalms3.pdf#page=14)
+  (1849).
+* H. M. Wilkins translated Psalm CVII (Vulgate 106), §6.
+  See the [Oxford volume V advertisement](https://www.fisheaters.com/srpdf/augustine-expositionpsalms5.pdf#page=12)
+  (1853).
 
 ## Liturgical and Scriptural Texts
 
@@ -1837,6 +1907,8 @@ Rufinus of Aquileia’s *De benedictionibus patriarcharum* uses the [Digital Div
 Alcuin’s *Interrogationes et responsiones in Genesin* follows the [1851 Migne print](https://archive.org/download/bim_early-english-books-1641-1700_1851_100/bim_early-english-books-1641-1700_1851_100.pdf#page=260), compared with the [1863 print](https://archive.org/download/patrologiaecur100mign/patrologiaecur100mign.pdf#page=262). The published English selections were drafted by Claude for Wroot Press’s *Bereshit / In Principio*. Most individual pages credit approval by Wilson Pruitt. [Questions 36–37](https://bereshit.wrootpress.com/witnesses/alcuin-int-36-37/) are marked “awaiting Wilson”. The [publisher’s colophon](https://bereshit.wrootpress.com/colophon/) licenses this English under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The texts are split at their published question labels.
 
 Ambrose of Milan’s *De paradiso* uses [Jouve’s Leipzig TEI](https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0022/stoa042/stoa0022.stoa042.opp-lat1.xml), collated against Schenkl’s [1896 fascicle](https://archive.org/download/corpusscriptoru00wissgoog/corpusscriptoru00wissgoog.pdf) and [1897 bound edition](https://archive.org/download/csel-32-1/AMBROSIUS%20CSEL%2032%2C%201%20%281897%29.pdf). The adapted Latin and its collation carry [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [John J. Savage’s original 1961 English](https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf) is in the US public domain under the edition-specific nonrenewal finding. [Historical Christian Faith](https://github.com/HistoricalChristianFaith/Writings-Database) publishes a revised Savage transcription and preserves a distinct earlier Migne Latin text and ChatGPT translation. [Sophia Scriptura](https://sophiascriptura.com/fathers/ambrose-paradiso/) credits Claude (Anthropic, claude-opus-5-5) and releases its English under CC0. [Sabbatismus](https://www.sabbatismus.com/en/san-ambrosio-de-milan/de-paradiso/) publishes a bilingual edition by Inversiones San Juan Diego with its translation and alignment under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Triptych extracted its two texts and preserved their separate section and editorial boundaries.
+
+Bede the Venerable, *Commentary on Acts*. SermonIndex prepared this modern AI-assisted English translation from Migne, PL 92. The full download is unchanged. The translation is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) as specified in the [credits for this work](https://www.sermonindex.net/books/early-church-fathers-writings-volume-96/15). [Reading edition](https://www.sermonindex.net/books/early-church-fathers-writings-volume-96/2) · [Download](https://www.sermonindex.net/fathers/downloads/the-venerable-bede-commentary-on-acts-english.txt)
 
 Bede the Venerable, *Commentary on Mark*. Modern AI-assisted English prepared by SermonIndex from Migne, PL 92. The complete download is reproduced unchanged. Reader passages remove the publisher’s section labels and normalize paragraph breaks. The source and these English extracts are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Publisher edition](https://www.sermonindex.net/books/early-church-fathers-writings-volume-95/2) · [Specific work credit and licence](https://www.sermonindex.net/books/early-church-fathers-writings-volume-95/27) · [Download](https://www.sermonindex.net/fathers/downloads/the-venerable-bede-commentary-on-mark-english.txt)
 

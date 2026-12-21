@@ -165,9 +165,9 @@ PAGE_TEXT = {
             "calendario. Un intervalo de propuestas resume la extensión de las fechas "
             "numéricas que dan las fuentes, con los vacíos entre propuestas. Las "
             "ocasiones y los acontecimientos sin fecha se distinguen de las fechas de "
-            "composición. Las alternativas completas y su fundamento siguen a la tabla. "
-            "La tabla y su fundamento proceden del corpus cronológico del proyecto y "
-            "se presentan, por ahora, en inglés."
+            "composición. Las notas que siguen a la tabla exponen las distintas "
+            "propuestas y su fundamento. Por ahora, tanto la tabla como las notas "
+            "se presentan en inglés."
         ),
         "evidence-intro": (
             "Para cada pasaje, tal como lo nombra la tabla: qué se fecha, cómo se "
@@ -459,6 +459,14 @@ def _locus(token_locus: str) -> str:
 # the labels every current leaf prints by
 # `ReaderFormV4Tests.test_every_current_leaf_prints_no_production_vocabulary`.
 READER_SOURCE_FORMS = (
+    # Haydock's paratext uses entry numbers for the catalogue and printed
+    # pages for the preface and chronological index.
+    (re.compile(r"^SacredBooks\.([1-9][0-9]*)$"), r"Catalogue of the Sacred Books, no. \1"),
+    (re.compile(r"^NTChronologicalIndex\.([1-9][0-9]*)$"), r"Chronological Index to the New Testament, p. \1"),
+    (re.compile(r"^GalIntroduction\.([1-9][0-9]*)$"), r"Introduction to Galatians, p. \1"),
+    (re.compile(r"^TitIntroduction\.([1-9][0-9]*)$"), r"Introduction to Titus, p. \1"),
+    (re.compile(r"^HebIntroduction\.([1-9][0-9]*)$"), r"Introduction to Hebrews, p. \1"),
+    (re.compile(r"^RomIntroduction\.([1-9][0-9]*)$"), r"Introduction to Romans, p. \1"),
     (re.compile(r",? Project Gutenberg eBook [0-9]+"), ""),
     (re.compile(r" \(eBible\.org [A-Za-z0-9-]+\)"), ""),
     (re.compile(r",? eBible\.org [A-Za-z0-9-]+"), ""),
@@ -708,10 +716,15 @@ def _row_note(row: wiring.OrientationRow, *, primary: str, names: dict[str, str]
                                      names=names, root=root, reader=reader))
     title = wiring.tex_escape(group.claims[0].title)
     if len(statuses) > 1:
-        # Luke and Maas give the same age at the Finding. Keep the rank
-        # and citation of each witness even when their answers agree.
-        answers = {(claim.precision, claim.date.casefold(), claim.label.casefold())
-                   for claim in group.claims}
+        # The corpus can give two wordings of a relative interval the
+        # same orientation label. Compare that interval within its event,
+        # keeping each witness's rank and original wording in the note.
+        answers = {
+            (claim.subject, claim.precision, claim.display_label.casefold())
+            if claim.precision == "relative" else
+            (claim.subject, claim.precision, claim.date.casefold(), claim.label.casefold())
+            for claim in group.claims
+        }
         word = "sources agree" if reader and len(answers) == 1 else "answers differ"
     note = f"{heading} ({word}). {title}: " + "; ".join(candidates) + "."
     if row.calendar_estimate:

@@ -1,0 +1,392 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/40-a-people-for-himself.tex:3\u201317, 205\u2013210, 267\u2013270",
+      "problem": "In the Exposition of Psalm 97 \u00a71, Augustine takes bodily recovery from God for granted. Those who harmed no one while ill actually attack the innocent when they recover. The opening adds a prayer, changes the attack into an ability, implies a prior history and makes Augustine question whether God healed the man. More importantly, it drops his answer to what healing for God means. Faith in Christ renews a person inwardly and the mortal body will be healed fully at the end. The later return to bodily glory through Thomas and Bede leaves the part played by faith in Augustine\u2019s example unexplained. The imagined almsgiver is then assigned to the Secret, whose petition for cleansing names no such giver.",
+      "repair_target": "study",
+      "required_result": "Restore Augustine\u2019s example and his answer before drawing the connection with Titus. For example, \u201cAugustine describes people who harmed no one while they were sick. As soon as their strength returns, they attack the innocent. God has healed their bodies. Who has been healed for God? Augustine answers that faith in Christ makes us new within. Even our mortal flesh will be healed in the end.\u201d Keep the neighbor\u2019s imagined relief as an application. At the Secret try \u201cWhen we ask God to cleanse us by these mysteries, we can ask him to free us even from the desire to be praised for helping our neighbor.\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/30-the-name.tex:23\u201338 and sections/50-comparison.tex:10\u201316",
+      "problem": "Cyril, Commentary on Isaiah I.5.22, cites both the condition in John 15:14 and the reason in verse 15. The study explains the disclosure well, but \u201ctells his friends that they are friends\u201d and \u201ccan still give them orders\u201d lose the force of the condition. This matters when the comparison describes the man who injures his neighbor as a friend on the strength of what he knows. The command immediately preceding these verses is to love one another (John 15:12). The comparison needs to show the conflict between the act and the friendship Christ describes.",
+      "repair_target": "study",
+      "required_result": "Distinguish the two statements without announcing their significance or repeating the conclusion. For example, \u201cJesus tells the disciples they are his friends if they do what he commands. He also tells them why he calls them friends. He has shared with them what he heard from his Father.\u201d In the comparison try \u201cA man may hear the Son\u2019s words and still use his strength to harm a neighbor. How can he obey the command to love that neighbor now?\u201d Connect this question to the existing example of reconciliation.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/90-apparatus.tex:107\u2013114 and sections/40-a-people-for-himself.tex:106\u2013112, 140\u2013146",
+      "problem": "The study quotes the Oxford translation of Chrysostom on Titus verbatim and singles out the translator\u2019s choice of \u201cdefrauder\u201d. The references identify an editor and a reviser but omit the translator responsible for those words. The translation preface in Nicene and Post-Nicene Fathers, first series, XIII, credits James Tweed. The quotation rule in guidance/editorial.md requires a published translation to be cited with translator and locus.",
+      "repair_target": "study",
+      "required_result": "Credit James Tweed as the translator of the Titus homilies in the reference used by both quotations. Keep the existing homily and verse locators. Distinguish the two English volumes, for example \u201cOn Titus, translated by James Tweed, edited by Philip Schaff, vol. XIII\u201d and \u201cOn Hebrews, translated by T. Keble, revised by Frederic Gardiner, vol. XIV\u201d, as identified in their respective prefaces.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/20-commentary.tex:26\u201331",
+      "problem": "For listeners, \u201cpeace as the end of his reign\u201d can suggest that the reign comes to an end. Isaiah 9:7 expressly promises unending peace on David\u2019s throne.",
+      "required_result": "Make the promise unambiguous, for example \u201cIsaiah promises peace without end on David\u2019s throne. Whose counsel does the child reveal in the title we sing?\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "the-name",
+          "kind": "interpretive-lane",
+          "path": "sections/30-the-name.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "a-people-for-himself",
+          "kind": "interpretive-lane",
+          "path": "sections/40-a-people-for-himself.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster",
+            "Robert Bellarmine",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "a-people-for-himself"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "a-people-for-himself",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/generated/scriptural-date-location.tex": "70603fa0ec5965dd37d2787954b418ff10ff03ee21a00ef8c197bf3820a3ae73",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/main.tex": "51a3d66f610e7a92799d12ea9a66efd2ebbcffc1a678773c555d2a666c7be6d9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/propers/verified.md": "390ee67037bd1a4bba6d19f1a741754f1ed928900ef6b6423a1dd5102634c6e2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/chronology-annotations.tex": "84d5d4784fa011bdffe59993ae4cae909b4ed89987dee8dd83d3b6a594b51ccb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/chronology-table.tex": "86127e26ced3c58c6010127a82349824e3ce6740f9834507329987f6335967e8",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/chronology.toml": "e354ecc866b45f4154f05132e020096cc5ec1cfc4b33ad24ca2684453508814c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/interpretations.md": "1153cd0243e28a7ea703cf112811986197f8edcff9fc91b8543329a8a058f87c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/scope.md": "7bff147f5efcd80d7904e3758303d402679c2472423e33c2ad2fa036089fa32c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/source-bindings.toml": "f0b6d9f90ba09592835ad12dd40919b9ac681dde59cfd07918ef8e35e32c882d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/00-opening.tex": "4fac9d59a70f9d3324e095c4981d846559ef9baa1dcfe44ebe5ba90f35548b76",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/10-appointed-text.tex": "9fd7eff6c8632c78c7b747aef6c954fd2b4db742b19ecdf184f6780424c68051",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/20-commentary.tex": "0c2a6658bd5fcf26945ce7201d238855c45373500d66490c9ba83c284fba7294",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/30-the-name.tex": "8fd33ab1a3af0f432fc61a29e07927d74f4302a5187c240e5a3c50d55698bc05",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/40-a-people-for-himself.tex": "32bd19c2934f7a737ce6fc525b32cbb52f368a9f962e84834971d6f2a8262647",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/50-comparison.tex": "b31c04a2d9415e5fc522aa1cd2cc7d292a901f4039f6aa5bfe883ca5c0435f53",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/90-apparatus.tex": "9eb40a5995e2136f93c2d8206edf1fe10beb06a6269796478309a3b0ee4863d4"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "c1ddcc3d25c79285",
+            "29c24a392273a35d9a1f3ce8b1aa2caee4148395",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "I checked the English Octave of the Nativity study against the authorization, 1962 Missal, Lasance and Walsh, Scripture and cited commentaries across all twelve texts and both four-sense readings, excluding the generated chronology and print layout. The first reading (sections/30-the-name.tex, lines 140\u2013162) correctly explains from Aquinas (Summa III, question 37, article 2, replies 1\u20132) how the prophetic titles describe salvation and why a previously borne name can be new in its saving scope, but the use of Augustine, the conclusion about friendship and the translation credits require revision."
+}

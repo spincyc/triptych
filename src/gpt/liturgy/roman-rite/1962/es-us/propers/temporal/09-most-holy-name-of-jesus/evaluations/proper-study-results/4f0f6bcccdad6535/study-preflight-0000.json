@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "restricted-not-reproduced",
+      "id": "GATE-RESTRICTED-NOT-REPRODUCED",
+      "problem": "command exited 1: check-content-preflight error: restricted-not-reproduced (research edition): artifact.augustine.enarrationes-in-psalmos.2026-12-15-spanish-bac-augustinus-it.esposizione-salmo-104-07aa26a0 is bound as translation-control, so the guide's published English is its words, but its artifact is registered restricted: those bytes may not be reproduced here at all\ncheck-content-preflight error: restricted-not-reproduced (research edition): artifact.augustine.enarrationes-in-psalmos.2026-12-15-spanish-bac-",
+      "required_result": "This edition must pass the owning restricted-not-reproduced check.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "study-preflight"
+}

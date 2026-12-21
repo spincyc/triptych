@@ -1,0 +1,333 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "src/sources/inventories/liturgical-terms-es-us-v1.toml:49-52, 88-95 y sections/homily-90-notes.tex:15",
+      "note": "La nota emplea \u00abInstrucci\u00f3n General del Misal Romano\u00bb conforme al inventario, pero la portada espa\u00f1ola de la USCCB (captura del 22 de abril de 2026, l\u00ednea 534), el encabezado del cap\u00edtulo II (l\u00ednea 536) y el \u00edndice del Misal de Catholic Book Publishing (muestra, p. 2, remisi\u00f3n a 21*) dicen \u00abInstituci\u00f3n\u00bb, sin que var\u00ede lo indicado en el n.\u00ba 89 sobre el Am\u00e9n del pueblo."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "vigil-first",
+            "night-first",
+            "dawn-first",
+            "psalm",
+            "vigil-psalm",
+            "night-psalm",
+            "dawn-psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "vigil-second",
+            "night-second",
+            "dawn-second",
+            "acclamation",
+            "vigil-acclamation",
+            "night-acclamation",
+            "dawn-acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "vigil-gospel-long",
+            "vigil-gospel-short",
+            "night-gospel",
+            "dawn-gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-i",
+            "preface-ii",
+            "preface-iii",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance-psalm",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "vigil-first",
+        "night-first",
+        "dawn-first",
+        "psalm",
+        "vigil-psalm",
+        "night-psalm",
+        "dawn-psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "vigil-second",
+        "night-second",
+        "dawn-second",
+        "acclamation",
+        "vigil-acclamation",
+        "night-acclamation",
+        "dawn-acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel-long",
+        "gospel-short",
+        "vigil-gospel-long",
+        "vigil-gospel-short",
+        "night-gospel",
+        "dawn-gospel",
+        "christmas-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface-i",
+        "preface-ii",
+        "preface-iii",
+        "communicantes",
+        "communion",
+        "gradual-communion-psalm",
+        "simple-communion-psalm",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "the-messenger-and-the-angels"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "vigil-first",
+            "night-first",
+            "dawn-first",
+            "psalm",
+            "vigil-psalm",
+            "night-psalm",
+            "dawn-psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "vigil-second",
+            "night-second",
+            "dawn-second",
+            "acclamation",
+            "vigil-acclamation",
+            "night-acclamation",
+            "dawn-acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "vigil-gospel-long",
+            "vigil-gospel-short",
+            "night-gospel",
+            "dawn-gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-i",
+            "preface-ii",
+            "preface-iii",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "the-messenger-and-the-angels",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El mensajero a quien adoran los \u00e1ngeles"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Jerome",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "the-heirs-and-the-son"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "vigil-first",
+            "night-first",
+            "dawn-first",
+            "psalm",
+            "vigil-psalm",
+            "night-psalm",
+            "dawn-psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "vigil-second",
+            "night-second",
+            "dawn-second",
+            "acclamation",
+            "vigil-acclamation",
+            "night-acclamation",
+            "dawn-acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "vigil-gospel-long",
+            "vigil-gospel-short",
+            "night-gospel",
+            "dawn-gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-i",
+            "preface-ii",
+            "preface-iii",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "the-heirs-and-the-son",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Hijo \u00fanico quiere compartir su herencia"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/homily.tex": "ef2c2bc7f4d07dd2b34759675f122f874db61d79857d6078769243fa46bda31c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md": "9962aec58c524da59845e96b1684268f94354d8c1662756015629bc35153d690",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/homily-10-spoken.tex": "c731650c32c0881a62a252f07a4a0b1352f605b1d91f439206d4aa2371b81ac8",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/homily-90-notes.tex": "54c6cd78c0b66ff5510eede4187d8c066e2d6403052634731e0dc43ea5d3bcfc"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "9aa73eff76e06af8",
+            "48cfac58836495a5bad583478ae73f7d342d460c",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo \u00abLos hermanos del Hijo \u00fanico\u00bb tras cotejar ambas formas de Jn 1, Is 52 y Heb 1 (USCCB, n.\u00ba 16), Torres Amat, Agust\u00edn (II, 13-15), Tom\u00e1s (1, lecci\u00f3n 6), el Misal latino (pp. 106-107) y la IGMR (89 y 137). La adopci\u00f3n por gracia explica por qu\u00e9 pedir para el antiguo socio la vida eterna aun saldada la deuda (l\u00edneas 25 y 39-47) en una predicaci\u00f3n de 1461 palabras (10 min 26 s a 11 min 14 s estimados, sin ensayo humano ni cotejo \u00edntegro de los libros lit\u00fargicos en espa\u00f1ol)."
+}

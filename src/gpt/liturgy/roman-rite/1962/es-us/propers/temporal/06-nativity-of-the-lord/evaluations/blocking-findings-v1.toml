@@ -1,0 +1,142 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord"
+provider = "gpt"
+run_id = "5de924b849afe130"
+workflow = "proper-study"
+workflow_version = 22
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5de924b849afe130"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "5de924b849afe130"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "5de924b849afe130"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "5de924b849afe130"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5de924b849afe130"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-LC-TIEMPO-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:8-11"
+problem = "«Estaba a punto de dar a luz» sitúa la inminencia del parto durante el viaje. En Lc 2, 5-6, María acompaña a José encinta y le llega la hora cuando ya están en Belén. Lucas deja abierto cuánto tiempo llevaban allí (Misal, p. 18, n. 113, y Torres Amat, IV, col. 83)."
+required_result = "Conservar la secuencia de Lucas sin precisar el intervalo. Para el viaje bastaría «Lo acompañaba María, su esposa, que estaba embarazada». Para el nacimiento, «Mientras estaban en Belén, María dio a luz a Jesús y lo envolvió en pañales»."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-AMBROSE-II-41"
+severity = "advisory"
+location = "research/source-dispositions.toml:861 (B70), linked to src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/1902-csel-32-4-schenkl/passages/ambrose-expositio-lucae-2.41.toml:9"
+problem = "The shared passage’s context says that II, 41 opens by asking why John omitted Christ’s infancy. In B61, line 84, Ambrose says that Luke passes over the infancy of Elizabeth’s son. Line 95 resumes that point with «Iohannis infantiam … Christi uero infantiam». The comparison of the two evangelists belongs to II, 40, line 94. The Spanish study uses that comparison correctly and quotes the later sentence on poverty accurately."
+required_result = "Correct the last sentence of the shared context to say that Ambrose asks why Luke passes over John the Baptist’s infancy while describing Christ’s. Preserve the Latin excerpt and the Spanish rendering of the sentence on poverty."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/10-appointed-text.tex, líneas 3-7 y 592. Estudio web, líneas 85 y 407-411, Evangelio de la Misa del día (#proper-day-gospel)."
+problem = "La introducción indica que la cursiva latina corresponde a lo que se dice en la Misa. En la página web «(Hic genuflectitur)» queda en la misma cursiva que las palabras del Evangelio. Los paréntesis del Misal (p. 21, n.º 136) y la indicación en español inmediatamente anterior permiten reconocer el gesto."
+required_result = "Conservar en redonda «(Hic genuflectitur)» dentro del pasaje en cursiva, por ejemplo con \\textnormal{(Hic genuflectitur)} en el original. Comprobar que «Et Verbum caro factum est» sigue en cursiva tras la conversión."

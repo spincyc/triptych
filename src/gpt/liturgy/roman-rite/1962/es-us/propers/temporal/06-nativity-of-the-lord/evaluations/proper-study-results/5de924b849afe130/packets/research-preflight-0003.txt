@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 5de924b849afe130
+COMMIT: 5474cd3a1131487daedbcf3fc297d4b1ae587781
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/t06es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/scope.md:163\u2013165 (B50, Enarraci\u00f3n sobre el Sal 95, \u00a7 14, l\u00ednea 124)","problem":"Se atribuye a Agust\u00edn la pregunta de si amamos m\u00e1s las posesiones que al que viene. Antes pone el ejemplo de quien compra una finca. La pregunta final dice \u00aban peccata nostra plus amamus?\u00bb y tiene por objeto nuestros pecados.","required_result":"Separar el ejemplo de la pregunta. Puede decirse \u00abAgust\u00edn distingue la venida de Cristo en la predicaci\u00f3n de los ap\u00f3stoles de su venida para juzgar. Con el ejemplo de quien compra una finca advierte contra el apego a los bienes y luego pregunta si amamos nuestros pecados m\u00e1s que a Cristo\u00bb.","severity":"advisory"},{"id":"RES-004","location":"src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/source-bindings.toml:11 y research/source-dispositions.toml:12 (B1)","problem":"La referencia sit\u00faa RGMR 515 b y e en XXXV, p\u00e1gina 33 del PDF de la edici\u00f3n t\u00edpica. Esa p\u00e1gina acaba en el n.\u00ba 514. El n.\u00ba 515 encabeza la columna izquierda de XXXVI, p\u00e1gina 34 del PDF. La regla del tono solemne est\u00e1 bien identificada.","required_result":"Situar RGMR 515 b y e junto con 517\u2013519 en XXXVI, p\u00e1gina 34 del PDF, en ambos registros. Actualizar el resumen SHA-256 de la entrada B1 despu\u00e9s del cotejo.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,222 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-COL-001",
+      "location": "sections/homily/10-body.tex:128\u2013132",
+      "problem": "Las dos primeras frases repiten la misma idea sobre la alegr\u00eda de esperar la fiesta. La aplicaci\u00f3n a la Navidad se entiende, pero se pierde un detalle de la Colecta (Misal de 1962, p. 15, n.\u00ba 99) que da al oyente un motivo para confiar ante el juicio. Esperamos nuestra redenci\u00f3n y recibimos ya como Redentor al que vendr\u00e1 como juez. Las l\u00edneas 134\u2013137 recobran ese motivo al hablar del perd\u00f3n.",
+      "required_result": "Se puede precisar la primera frase con \u00abEn la Colecta hemos reconocido que el Padre nos alegra cada a\u00f1o con la espera de nuestra redenci\u00f3n\u00bb. En lugar de repetir la cercan\u00eda de la fiesta, se puede continuar con \u00abHoy recibimos como Redentor al mismo Hijo que vendr\u00e1 a juzgarnos. Le hemos pedido al Padre que ese d\u00eda podamos mirarlo con la conciencia en paz\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "common-preface",
+        "trinity-preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "son-of-david"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "given-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "given-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/homily.tex": "20f2554cc118f9329f1b091e0c6a56dd148e022c9096e4edd4c2a597506c8314",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/context.md": "14d9a3004641f016c9de838ad4560a128880908fd4527f2ea1e789f006906236",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "a51e0b652e4cd740eb1990c951a81094f881dc1c6d0cf809c7220abf61113618",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/renderings.toml": "490022c9184d745ce5ce8018da19811ae021a219a6bfafc631ca58bd5b76c209",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "1668ae82b6eb2bafd8744e67aa0125181a43cfdd54968bbd4107a7ebb04dcb8b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/source-bindings.toml": "0f4765e0d7e848c294631bd338c7b22516d4b807e3aa6b15499bd01c5e9aea3f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/homily/10-body.tex": "87140bec090389c08700b4cd0b2e5e631f5ed3011b565667e926f6773e7132b6",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/homily/90-apparatus.tex": "6d0b1edaa8d695292bb8f948646ef947faec05e014c9f4b4209e289a6827a44f"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "f35c8bfe060f40e3",
+            "5474cd3a1131487daedbcf3fc297d4b1ae587781",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo con una sugerencia la homil\u00eda en espa\u00f1ol de la Vigilia de la Natividad del Se\u00f1or y su nota final tras cotejarlas con los estudios en espa\u00f1ol, el Misal de 1962 (pp. 15\u201316), Torres Amat (IV, hojas 0014 y 0185) y santo Tom\u00e1s (Mateo I, lecciones 4\u20135 y Romanos I, lecciones 2\u20134). En el cuerpo de 1460 palabras (10 min 26 s a 11 min 14 s estimados, sin cronometraje humano ni revisi\u00f3n de la edici\u00f3n impresa), Jos\u00e9 pasa de callar a cuidar al ni\u00f1o d\u00e1ndole el nombre elegido por Dios (l\u00edneas 40\u201349), y el encargo de Pablo de darlo a conocer (89\u201398) ayuda a entender por qu\u00e9, al pedir comida para una familia, hay que decir solo lo necesario para socorrerla (114\u2013121)."
+}

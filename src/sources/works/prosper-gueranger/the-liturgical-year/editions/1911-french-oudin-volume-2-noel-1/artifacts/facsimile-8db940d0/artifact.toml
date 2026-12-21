@@ -1,0 +1,17 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-2.facsimile-8db940d0"
+edition_id = "edition.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-2"
+artifact_type = "facsimile-pdf"
+media_type = "application/pdf"
+storage = "remote"
+rights_status = "permission"
+rights_basis = "The issuer of this 2020 delivery states on PDF p. 21, « Ce PDF peut être distribué librement. » This concerns the PDF as supplied. No permission for separate use of modern additions, OCR or adaptations is inferred. Metadata and references only."
+source_url = "https://canadienfrancais.org/wp-content/uploads/editions/pdf/domGueranger-AnneeLiturgique-T2-canadienfrancais.org.pdf"
+provenance = """Public web search on 2026-12-20 for « "Guéranger" "L’année liturgique" Noël tome II site:liberius.net » returned no matching volume there in the joint results. The companion query « "L’année liturgique" "L’avent" Guéranger pdf tome I » led to the same series at Canadien français. Using T2 in place of T1 returned this whole PDF via curl over HTTPS, HTTP 200. Measured with sha256sum and pdfinfo. The embedded OCR served for navigation. The title, issuer’s statements, table and printed pp. 8–9, 21–23, 34–35, 230–231, 258–260 and 281–282 were checked on images rendered locally with pdftoppm against the corresponding selections held in English."""
+retrieved = "2026-12-20"
+sha256 = "8db940d03d186137a8bc9effea68621e33fa93dc79d339127a48844f20a72b1b"
+byte_size = 19352573
+page_count = 611
+indexable = false
+notes = "Whole 611-page download including the printed table on PDF pp. 608–609 and issuer’s 2020 notice on PDF p. 611. PDF p. 21 states « La suite du livre est en qualité visuelle diminuée. Le livre est toutefois complet. » Only selected pages were collated. The insert changes the offset. Printed pp. 8–9 are PDF pp. 16–17, pp. 21–23 are PDF pp. 30–32 and the three Masses begin on PDF pp. 239, 267 and 290. Reopening these images requires obtaining the 19,352,573-byte remote PDF and verifying its digest."

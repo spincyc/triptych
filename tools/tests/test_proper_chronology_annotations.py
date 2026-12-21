@@ -104,6 +104,46 @@ class AnnotationProjectionTests(unittest.TestCase):
         self.assertIn("(1 and 2 Corinthians; Galatians), 56",
                       {claim["label"] for claim in projected})
 
+    def test_nativity_keeps_the_three_masses_distinct_in_both_languages(self) -> None:
+        expected = {
+            "night-gospel": ("Luke 2:1-14",),
+            "dawn-gospel": ("Luke 2:15-20",),
+            "day-gospel": ("John 1:1-14",),
+        }
+        for locale in ("", "es-us/"):
+            with self.subTest(locale=locale):
+                document = f"liturgy/roman-rite/1962/{locale}propers/temporal/06-nativity-of-the-lord"
+                dossier = chronology.dossier(document, provider="gpt")
+                keys = [e.key for e in dossier.elements]
+                self.assertEqual(len(set(keys)), 33)
+                self.assertEqual([k.split("-")[0] for k in keys],
+                                 ["night"] * 10 + ["dawn"] * 13 + ["day"] * 10)
+                self.assertEqual([k for k in keys if k.endswith("-st-anastasia")],
+                                 ["dawn-collect-st-anastasia", "dawn-secret-st-anastasia",
+                                  "dawn-postcommunion-st-anastasia"])
+                self.assertEqual({k: dossier.element(k).refs for k in expected}, expected)
+                rows = chronology.orientation_rows(dossier, chronology.ORIENTATION_V4)
+                events = {p.element_key for row in rows if row.group.relation == "narrated-event"
+                          for p in row.passages}
+                self.assertTrue(expected.keys() <= events)
+
+    def test_nativity_rejects_wrong_order_and_unidentified_forms(self) -> None:
+        from unittest import mock
+
+        document = f"{COLLECTION}/temporal/06-nativity-of-the-lord"
+        key, mass = chronology.mass_of(document)
+        forms = mass["forms"]
+        for invalid in (forms[::-1], forms[:-1], [*forms, forms[-1]]):
+            with self.subTest(count=len(invalid)), mock.patch.object(
+                chronology, "mass_of", return_value=(key, dict(mass, forms=invalid))
+            ):
+                with self.assertRaisesRegex(chronology.ChronologyWiringError, "night, dawn and day"):
+                    chronology.appointed(document)
+        with mock.patch.object(chronology._calendars, "resolve_propers",
+                               return_value=([("Unknown", {"name": "Gospel"}, None)], [])):
+            with self.assertRaisesRegex(chronology.ChronologyWiringError, "unknown form"):
+                chronology.appointed(document)
+
     def test_gospel_has_a_narrated_event_group(self) -> None:
         payload = self.payload()
         gospel = next(
@@ -764,11 +804,18 @@ class AnnotationProjectionTests(unittest.TestCase):
                 ),
                 1,
             )
+            key = f"triptychchronologyannotation@{element['key']}\\endcsname"
+            cell = rendered.split(key, 1)[1].split("\n}", 1)[0]
             for group in element["groups"]:
+                # Equal dates can have different sources. Each raw reading
+                # stays in this cell, while the visible date appears once.
+                shown = set()
                 for claim in group["claims"]:
                     raw = chronology.tex_escape(claim["label"])
-                    display = chronology.tex_escape(claim["display_label"])
-                    self.assertIn(f"{{{raw}}}{{{display}}}", rendered)
+                    value = claim["display_label"]
+                    display = "" if value.casefold() in shown else chronology.tex_escape(value)
+                    self.assertIn(f"{{{raw}}}{{{display}}}", cell)
+                    shown.add(value.casefold())
 
         # These are the exact compact forms that replace Proper 55's widest
         # copied source labels; all alternatives remain present above.
@@ -894,7 +941,7 @@ class AnnotationProjectionTests(unittest.TestCase):
                         "Composition", r"\textbf{Composition}", 1) + "}",
                 )
 
-        # The corpus's own mixed groups, as the 1962 leaves print them.
+        # The disputed Epistle and the preferred setting retain different headings.
         fifteenth = chronology.annotations(legacy_dossier(FIFTEENTH))
         sixteenth = chronology.annotations(chronology.dossier(SIXTEENTH))
         epistle = next(e for e in fifteenth.elements if e.key == "epistle")
@@ -903,8 +950,9 @@ class AnnotationProjectionTests(unittest.TestCase):
                        if g.relation == "superscription-setting")
         self.assertEqual(
             chronology._group_display(epistle.groups[0]),
-            "Composition: Preferred: A.D. 58; alternatives: A.D. 49–50, "
-            "c. A.D. 53–54, A.D. 56, A.D. 57–58.",
+            "Composition -- disputed: A.D. 49–50; c. A.D. 53–54; A.D. 55; A.D. 56; "
+            "A.D. 57; A.D. 58; c. A.D. 56; About twenty-three years after our "
+            "Lord’s ascension; The council of Jerusalem, four years before.",
         )
         self.assertEqual(
             chronology._group_display(setting),
@@ -1257,7 +1305,7 @@ class ReaderFacingDisplayTests(unittest.TestCase):
 
     def test_multi_form_1962_nativity_produces_distinct_keys_and_three_gospel_rows(self) -> None:
         nativity = "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"
-        dossier = chronology.dossier(nativity)
+        dossier = chronology.dossier(nativity, provider="gemini")
         keys = [element.key for element in dossier.elements]
         self.assertEqual(len(keys), 33)
         self.assertEqual(len(keys), len(set(keys)))
@@ -1265,9 +1313,9 @@ class ReaderFacingDisplayTests(unittest.TestCase):
             self.assertIn(prefix + "introit", keys)
             self.assertIn(prefix + "gospel", keys)
         self.assertIn("dawn-collect-st-anastasia", keys)
-        self.assertEqual(dossier.element("night-gospel").name, "Gospel (Night Mass)")
-        self.assertEqual(dossier.element("dawn-gospel").name, "Gospel (Dawn Mass)")
-        self.assertEqual(dossier.element("day-gospel").name, "Gospel (Day Mass)")
+        self.assertEqual(dossier.element("night-gospel").name, "Night Gospel")
+        self.assertEqual(dossier.element("dawn-gospel").name, "Dawn Gospel")
+        self.assertEqual(dossier.element("day-gospel").name, "Day Gospel")
         rows = chronology.orientation_rows(dossier, presentation="orientation-v4")
         gospel_keys = {
             passage.element_key

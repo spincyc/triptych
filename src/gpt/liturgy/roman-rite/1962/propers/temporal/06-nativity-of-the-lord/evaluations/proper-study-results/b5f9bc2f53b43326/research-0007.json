@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-CYRIL-001",
+      "note": "On p. 7 Payne Smith moves from Syriac MS 12,154 to \u201cFrom Mai.\u201d at Lk 2:4. Mai II, pp. 122\u2013124 supplies both lemmata on English pp. 9\u201311, confirmed by p. 10 note e. MS 12,165 enters with Sermon II on p. 12. The 1858 Syriac printing moves from the census to the shepherds on pp. *4\u2013*5. Pearse omits the marginal change of source. Bindings 28, 56, 72\u201373 and 79\u201381 distinguish this transcription, the parallel fragments and the print controls.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 7,
+  "notes": "Updated research/scope.md, research/interpretations.md, research/source-bindings.toml and research/source-dispositions.toml. Existing review dependencies still apply. The revised Vulgate index yielded the same 943 distinct passages over 22 searches. The formulary search returned no match. Both firstborn comparisons use Is 44:6, despite the later margin\u2019s 41:4. See also Ps 88:28. Checked all 81 binding fingerprints and the associated digests across 136 dispositions, the nine Cyril passage links, the registered Lk 2:7 text against lines 105\u2013115 and all 31 dependency paths. Full source-disposition validation belongs to source registration. Existing receipts and facsimiles reused with matching sizes and hashes. No new acquisition. The three print receipts are src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/english-payne-smith-oxford-1859/artifacts/toronto-part-1-pdf-5b98f5a2/artifact.toml, src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/1858-syriac-payne-smith-oxford/artifacts/commons-pdf-90a0fcc6/artifact.toml, src/sources/works/angelo-mai/nova-patrum-bibliotheca-volume-2/editions/1844-rome/artifacts/commons-pdf-77cc0243/artifact.toml. No manuscript collation or determination of the original sermon boundaries. For authoring, correct sections/90-apparatus.tex lines 9 and 28, sections/concise/90-apparatus.tex line 21 and sections/homily/90-apparatus.tex line 14 where applicable. Credit R. Payne Smith as translator and Roger Pearse as transcriber (2006). The broad Syriac claim in research/production-review.md line 158 is superseded. For no. 140 in sections/00-opening.tex line 63 and sections/concise/01-inventory.tex line 31, the prayer addresses the Father and asks that his Son give us immortality (RG 115c and the 1962 Missal p. 22). No manuscript changes in research.",
+  "stage": "research",
+  "summary": "Traced both Lk 2:7 extracts to Mai\u2019s Greek, verified the printed change of source and corrected the account of Payne Smith\u2019s translation and Pearse\u2019s transcription. Bound the three printed witnesses and reconciled the registered passages, biblical comparisons and authoring evidence."
+}

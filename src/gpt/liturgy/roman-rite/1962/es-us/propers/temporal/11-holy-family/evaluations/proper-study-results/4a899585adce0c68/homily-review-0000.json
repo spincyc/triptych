@@ -1,0 +1,196 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas",
+            "Cornelius a Lapide",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Alfredo Ildefonso Schuster",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "fathers-business"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "fathers-business",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Cornelius a Lapide",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "bond-of-peace"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "bond-of-peace",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/homily.tex": "191556c0edb8dbeeb34cbba7de1e6a4482cd7cbc69bd6f7108d20783d92253eb",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/interpretations.md": "a741aa6f251cc27353e9e35ec417fd264e0f35a30adbf4607ec45887084b12cb",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/renderings.toml": "79005bb86e19419371f5c72bf337666c11c17a275180b614e333d34854d2c2d4",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/scope.md": "fd5dfee2e33845eae74e39bd248624fad285b129375528f50508331367f19655",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/research/source-bindings.toml": "6207b7dcf766cd30b5a6047687d700be0fbf0832dcbfaf3cd3e0c3d8ab0067e2",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/sections/homily/10-body.tex": "7b19efb38bc4a8f6a32d1936ba95ad9b9b4ec936d8e572759a668ab271da5537",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/sections/homily/90-apparatus.tex": "d335f9be8fb6e1e4ecfa7ee46511824a382be7c63e60a15f398fbccc3bbc5228"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "4a899585adce0c68",
+            "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS para \u00abLo que aprendemos de aquellos a quienes cuidamos\u00bb, tras cotejar las dos interpretaciones, el Misal de 1962 (pp. 39-40), Torres Amat (Lc 2, 51 en la imagen AI159, hoja 0075) y san Ambrosio (II, 63 y 65-66), con 1402 palabras y una duraci\u00f3n estimada de 10 min 23 s a 135 palabras por minuto, sin ensayo cronometrado. En las l\u00edneas 19-21, Mar\u00eda aprende del Hijo a quien cuida y Pablo pide a los fieles que se ense\u00f1en unos a otros (Col 3, 16), lo que explica la invitaci\u00f3n de la l\u00ednea 37 a preguntarle a quien acompa\u00f1amos a qui\u00e9n le gustar\u00eda visitar."
+}

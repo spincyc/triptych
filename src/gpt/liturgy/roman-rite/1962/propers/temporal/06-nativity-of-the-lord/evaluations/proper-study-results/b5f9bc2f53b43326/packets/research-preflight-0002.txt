@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: b5f9bc2f53b43326
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/interpretations.md:70","problem":"\u201cLuke\u2019s sign for the shepherds is a child for whom there is no room in the inn\u201d can blur two details that the Gospel gives separately. The narrator explains the lack of room in Luke 2:7. The angel tells the shepherds in 2:12 how to recognize the child by the swaddling clothes and manger. The collation preserves both details.","required_result":"Distinguish what the shepherds hear from the circumstance Ambrose interprets. For example, \u201cThe angel tells the shepherds to look for a child wrapped in swaddling clothes and laid in a manger. Luke has already told us why Mary laid him there. There was no room for them in the inn.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

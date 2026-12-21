@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 5bc16b425e0d5d33
+COMMIT: c4e81621bdf576e35ed365f398c829b81a8ac9e0
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-10","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/p10.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-CLARIDAD-001","location":"sections/20-treatment.tex:35","problem":"\u00abAl mencionar a Dar\u00edo recoge una opini\u00f3n ajena\u00bb introduce al personaje sin decir qui\u00e9n es ni qu\u00e9 opini\u00f3n refiere Tom\u00e1s. El lector pierde el sentido de esa precisi\u00f3n.","required_result":"Dar el dato o prescindir del inciso. \u00abOtros, cuenta santo Tom\u00e1s, reconoc\u00edan en el Siervo a Dar\u00edo, rey de los persas, elegido para liberar a los jud\u00edos. Tom\u00e1s ve en el elegido a Cristo, cabeza de la Iglesia\u00bb (Comentario a Isa\u00edas, cap. 42, sobre los vv. 1\u20134).","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

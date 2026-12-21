@@ -449,6 +449,78 @@ bindings:
       - bible:clementine-vulgate:Ps.18.1
   - relation: traditional-attribution
     event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 19}]
+    note: >-
+      The Douay title "A psalm for David" and the Clementine "Psalmus David"
+      name David. Neither specifies the occasion of the prayer for the king
+      or dates its composition.
+    sources:
+      - bible:douay-rheims:Ps.19.1
+      - bible:clementine-vulgate:Ps.19.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 2, first: 1, last: 7}
+      - {book: Ps, chapter: 2, first: 9, last: 13}
+    note: >-
+      The Christ the King binding already covers verse eight.
+      The psalm opens without a name in the Douay and Clementine texts. The
+      prayer in Acts expressly names David as the speaker of its first two
+      verses. This received attribution rests on that quotation. It
+      identifies neither an occasion of the whole psalm nor the year of
+      writing.
+    sources:
+      - bible:douay-rheims:Ps.2.1
+      - bible:clementine-vulgate:Ps.2.1
+      - bible:douay-rheims:Ps.2.2
+      - bible:clementine-vulgate:Ps.2.2
+      - bible:douay-rheims:Acts.4.25
+      - bible:clementine-vulgate:Acts.4.25
+      - bible:douay-rheims:Acts.4.26
+      - bible:clementine-vulgate:Acts.4.26
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 23}]
+    note: >-
+      The Douay heading "On the first day of the week, a psalm for David"
+      and the Clementine "Prima sabbati. Psalmus David" name David. The day
+      of the week identifies no particular week or event.
+    sources:
+      - bible:douay-rheims:Ps.23.1
+      - bible:clementine-vulgate:Ps.23.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 66}]
+    note: >-
+      The titles "a psalm of a canticle for David" in the Douay and "Psalmus
+      cantici David" in the Clementine name David without specifying the
+      occasion or year of composition.
+    sources:
+      - bible:douay-rheims:Ps.66.1
+      - bible:clementine-vulgate:Ps.66.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 96}]
+    note: >-
+      The Douay heading "For the same David, when his land was restored
+      again to him" and the Clementine "Huic David, quando terra ejus
+      restituta est" name David and report a restoration. Neither identifies
+      which restoration or supplies a year for the occasion or the writing.
+    sources:
+      - bible:douay-rheims:Ps.96.1
+      - bible:clementine-vulgate:Ps.96.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 109}]
+    note: >-
+      The Douay title "A psalm for David" and the Clementine "Psalmus David"
+      name David. The era belongs to the figure named in the heading. It
+      does not date the writing or the events to which the psalm is applied.
+    sources:
+      - bible:douay-rheims:Ps.109.1
+      - bible:clementine-vulgate:Ps.109.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
     scope:
       - {book: Ps, chapter: 26, first: 4, last: 5}
       - {book: Ps, chapter: 26, first: 7, last: 9}
@@ -484,7 +556,9 @@ bindings:
     event: israel.monarchy.david-traditional-era
     scope:
       - {book: Ps, chapter: 95, first: 1, last: 4}
+      - {book: Ps, chapter: 95, first: 5, last: 5}
       - {book: Ps, chapter: 95, first: 6, last: 10}
+      - {book: Ps, chapter: 95, first: 11, last: 11}
       - {book: Ps, chapter: 95, first: 12, last: 13}
     note: >-
       The Douay title begins "A canticle for David himself." Its later
@@ -658,9 +732,13 @@ bindings:
   - relation: narrated-event
     event: life-of-christ.nativity
     scope:
-      - {book: Matt, chapter: 1, first: 18, last: 25}
+      - {book: Matt, chapter: 1, first: 25, last: 25}
       - {book: Luke, chapter: 2, first: 1, last: 20}
     note: >-
+      In Matt 1:18-24 the angel speaks of the birth in the future. Joseph
+      takes Mary as his wife. Verse 25 first reports the birth itself. A
+      reading ending at the angel's message cannot date Joseph's dream by
+      the year proposed for the birth.
       St Matthew's notice of the birth — "he knew her not till she brought forth
       her first born son: and he called his name Jesus" — and St Luke's fuller
       narrative from the decree of Caesar Augustus to the shepherds' return. NO
@@ -674,6 +752,9 @@ bindings:
       encyclopedia states that "Concerning the date of Christ's birth the Gospels
       give no help".
     sources:
+      - "bible:douay-rheims:Matt.1.20"
+      - "bible:douay-rheims:Matt.1.21"
+      - "bible:douay-rheims:Matt.1.24"
       - "bible:douay-rheims:Matt.1.25"
       - "bible:douay-rheims:Luke.2.7"
 

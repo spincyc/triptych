@@ -1,0 +1,205 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:36\u201337",
+      "problem": "\u201cAt Communion we shall sing\u201d anticipates a sung celebration. The audience is an adult parish assembly with no musical setting specified (research/context.md:30\u201331, 51\u201352). At Low Mass the priest says the Communion antiphon aloud (1962 Missal, p. XXXV, General Rubrics of the Roman Missal 511 i).",
+      "required_result": "Use wording that works at either celebration, such as \u201cIn the Communion antiphon the psalmist speaks of the salvation that all the ends of the earth have seen.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster",
+            "Robert Bellarmine",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "a-people-for-himself"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "a-people-for-himself",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/homily.tex": "068e19335fb2dab1800dc727d8dfff0d880175a6cf702de87f842dd3ccdf4ce2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/interpretations.md": "1153cd0243e28a7ea703cf112811986197f8edcff9fc91b8543329a8a058f87c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/scope.md": "7bff147f5efcd80d7904e3758303d402679c2472423e33c2ad2fa036089fa32c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/source-bindings.toml": "f0b6d9f90ba09592835ad12dd40919b9ac681dde59cfd07918ef8e35e32c882d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/homily/10-body.tex": "49c54b47edf0092a23cfc935d0b6b96fd51c6676095e11e79233316f478c9325",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/homily/90-apparatus.tex": "2ffe7d379762fce2bb421b21019d2b922e3ba1d2c25d824b824c216865ef39e9"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "c1ddcc3d25c79285",
+            "29c24a392273a35d9a1f3ce8b1aa2caee4148395",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The Octave Day homily and source note pass with one advisory after comparison with the study, the 1962 Missal, the cited Scripture, Aquinas on circumcision and Titus, and Bede on Luke 2:21. Lines 86\u201393 show why the Secret asks for cleansing even after God accepts our gifts (the silent giver still longs for praise), and Bede\u2019s eighth day leads from inward renewal to bodily resurrection in a speech of 1,352 words (estimated 11 minutes 16 seconds at 120 words per minute, no timed delivery or print review)."
+}

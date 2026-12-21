@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.enarrationes-in-psalmos.1857-oxford-vi.psalm-148-4-de2b7973"
+edition_id = "edition.augustine.enarrationes-in-psalmos.1857-oxford-vi"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The excerpt reproduces only the English translation printed in 1857. Its United States term has expired and the faithful transcription adds no independent authorship."
+rights_jurisdiction = "United States"
+provenance = "Derived locally from the exact Internet Archive PDF. Compared the OCR against printed pp. 419–420 (PDF 433–434) on 15 December 2026."
+retrieved = "2026-12-15"
+sha256 = "de2b7973bc3cb761750e2f8f57d76c9a402b3681306e61a94422822242472cd3"
+byte_size = 2712
+path = "src/sources/works/augustine/enarrationes-in-psalmos/editions/1857-oxford-vi/artifacts/psalm-148-4-de2b7973/text.txt"
+derived_from = "artifact.augustine.enarrationes-in-psalmos.1857-oxford-vi.ia-facsimile-pdf-c7fac64b"
+transformation = "Poppler pdftotext -layout on the complete volume. Extract Psalm CXLVIII §4, drop marginal references, headings, signature and page numbers. Correct OCR at groaneth, as a citizen, comfort to the, done in, While we, country, swallowed, strife, life and punctuation after destroyed against the page images. Collapse whitespace and discard italics, keeping one UTF-8 line for each page. Both forms of the prophet’s name stand as printed."
+encoding = "utf-8"
+indexable = true
+notes = "Only §4, starting on printed p. 419 and concluding on p. 420."

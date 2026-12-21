@@ -163,11 +163,13 @@ ORIENTATION_TABLE_RECORD = "research/chronology-table.tex"
 # The element keys that carry a Gospel pericope, in any appointed form. Under
 # orientation-v2 only these receive the narrated-event row; v1 gave one to any
 # key beginning `gospel`, which caught the Gospel acclamation. A new key that
-# begins `gospel` must be classified here before v2 will project it.
-GOSPEL_PERICOPE_KEYS = frozenset({
-    "gospel", "gospel-long", "gospel-short",
-    "night-gospel", "dawn-gospel", "day-gospel",
-})
+# begins with `gospel` or ends in `-gospel` must be classified here.
+NATIVITY_FORMS = ("night", "dawn", "day")
+NATIVITY_GOSPELS = frozenset(f"{form}-gospel" for form in NATIVITY_FORMS)
+GOSPEL_FORM_PAIRS = (("gospel-long", "gospel-short"), ("vigil-gospel-long", "vigil-gospel-short"),
+                     ("day-gospel-long", "day-gospel-short"))
+GOSPEL_PERICOPE_KEYS = (frozenset({"gospel"}) | NATIVITY_GOSPELS
+                        | frozenset(key for pair in GOSPEL_FORM_PAIRS for key in pair))
 NON_PERICOPE_GOSPEL_KEYS = frozenset({"gospel-acclamation"})
 
 # Optional, authored selection of an additional evidence profile to show as a
@@ -694,18 +696,28 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
             f"mass {key}: the calendar cannot resolve this formulary: "
             f"{'; '.join(problems)}"
         )
+    # Calendar form ids distinguish repeated slots, even when their verses
+    # agree. The Christmas leaf names its three Masses in missal order.
+    forms = mass.get("forms") or []
     form_ids = {
-        str(form.get("name") or ""): str(form.get("id") or "")
-        for form in (mass.get("forms") or [])
+        str(form["name"]): str(form["id"])
+        for form in forms
         if isinstance(form, dict) and form.get("name") and form.get("id")
     }
+    nativity = key == "nativitate-domini-octave"
+    if nativity and (len(form_ids) != len(forms) or tuple(form_ids.values()) != NATIVITY_FORMS):
+        raise ChronologyWiringError(f"mass {key}: expected night, dawn and day in order")
     out = []
-    for _label, proper, _provenance in entries:
+    for label, proper, _provenance in entries:
         name = str(proper.get("name") or "")
-        form_id = form_ids.get(str(_label or ""), "") if form_ids else ""
-        key_str = f"{form_id}-{element_key(name)}" if form_id else element_key(name)
-        display_name = f"{name} ({form_id.title()} Mass)" if form_id else name
-        where = f"mass {key} proper {display_name!r}"
+        form_id = form_ids.get(label)
+        slot = element_key(name)
+        if nativity and not form_id:
+            raise ChronologyWiringError(f"mass {key}: unknown form {label!r}")
+        if form_id:
+            slot = f"{form_id}-{slot}"
+            name = f"{form_id.title()} {name}" if nativity else f"{name} ({form_id.title()} Mass)"
+        where = f"mass {key} proper {name!r}"
         refs: list[str] = []
         loci: list[str] = []
         citations: list[Citation] = []
@@ -719,7 +731,7 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
         seen: dict[str, None] = {}
         for locus in loci:
             seen.setdefault(locus, None)
-        out.append((key_str, display_name, tuple(refs), tuple(seen), tuple(citations)))
+        out.append((slot, name, tuple(refs), tuple(seen), tuple(citations)))
     return out
 
 
@@ -1544,7 +1556,8 @@ def annotations(found: Dossier, *, presentation: str | None = None) -> Annotatio
 
         # Gospel dossiers promise both the episode and the text's composition.
         # `composition-only` otherwise makes the first one disappear silently.
-        if element.key == "gospel" and "narrated-event" not in by_relation:
+        if ((element.key == "gospel" or element.key in NATIVITY_GOSPELS)
+                and "narrated-event" not in by_relation):
             has_locus_specific_event = any(
                 claim.relation == "narrated-event"
                 for claim in element.claims
@@ -1720,10 +1733,16 @@ def _orientation_contexts_by_locus(found: Dossier) -> tuple[dict, dict]:
             for item in found.orientation_contexts:
                 covered = [locus for locus, point in members
                            if _chronology._scope_covers(item.scope, point.token, point.chapter, point.verse)]
-                if item.whole_passage and len(covered) != len(members):
-                    continue
-                for locus in covered:
-                    contexts.setdefault((element.key, locus), item)
+                # The loader orders nested contexts by size. Prefer a
+                # description of the entire appointment to any fallbacks
+                # collected for just some of its verses.
+                if len(covered) == len(members):
+                    for locus in covered:
+                        contexts[element.key, locus] = item
+                    break
+                if not item.whole_passage:
+                    for locus in covered:
+                        contexts.setdefault((element.key, locus), item)
     return contexts, passage_keys
 
 
@@ -1783,6 +1802,24 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
                     run += 1
                 partitions[element.key, locus] = (signature, run)
                 previous = signature
+
+    if selected == ORIENTATION_V4:
+        # Only a strictly nested reading can share its parent's answers.
+        # Reuse a long-form partition at the same locus when the complete
+        # evidence (including comparisons and episode) agrees. Its run
+        # number still separates equal answers on opposite sides of a
+        # different one. Both appointment keys retain their exact reaches.
+        for long_key, short_key in GOSPEL_FORM_PAIRS:
+            longer, shorter = found.element(long_key), found.element(short_key)
+            if not longer or not shorter or not set(shorter.loci) < set(longer.loci):
+                continue
+            if (shorter.status, shorter.reason) != (longer.status, longer.reason):
+                continue
+            for locus in shorter.loci:
+                parent = partitions[long_key, locus]
+                child = partitions[short_key, locus]
+                if parent[0][1:] == child[0][1:]:
+                    partitions[short_key, locus] = parent
 
     def add(element: Element, loci: tuple[str, ...], group: AnnotationGroup) -> None:
         if shared:
@@ -1900,6 +1937,12 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
         estimate = (found.orientation_calendar_estimates.get((
             group.claims[0].subject, group.relation, group.claims[0].profile))
             if shared and group.claims and not group.anchor_context else None)
+        if (selected == ORIENTATION_V4 and len(passages) == 2
+                and passages[0].loci == passages[1].loci):
+            # Avoid repeating a shared reference while keeping both labels.
+            first, second = (text.removeprefix(p.name + ": ") for text, p in zip(displays, passages))
+            if first == second:
+                displays = [f"{passages[0].name} and {passages[1].name}: {first}"]
         rows.append(OrientationRow(row_key, tuple(passages), group,
                                    "; ".join(dict.fromkeys(displays)),
                                    "", setting.sources if setting else (),
@@ -1920,17 +1963,19 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             start = index == 0 or row.passages != ordered[index - 1].passages
             end = index == len(ordered) - 1 or row.passages != ordered[index + 1].passages
             row = row._replace(passage_start=start, passage_end=end)
-            # Put the passage description with its undated occasion, or beside
-            # the opening textual date if only writing or attribution is dated.
+            # A shared passage has the same context in each appointed form.
             occasion = row.group.relation in {"historical-setting", "narrated-event"}
             textual = row.group.relation in {"composition", "final-formation", "traditional-attribution"}
-            if (occasion and not row.group.claims) or (start and textual and row.passages not in undated_occasions):
-                # V3 partitions retain one element and one context per passage.
-                passage = row.passages[0]
-                context = contexts.get((passage.element_key, passage.loci[0]))
-                if context:
-                    row = row._replace(context_label=context.label, context_sources=tuple(
-                        dict.fromkeys(context.sources + row.context_sources)))
+            # An event can span several episodes, each with its own caption.
+            # Keep its claims, setting and date when adding the description.
+            passage = row.passages[0]
+            context = contexts.get((passage.element_key, passage.loci[0]))
+            if context and (
+                (occasion and (not row.group.claims or (start and context.dated_occasion)))
+                or (start and textual and row.passages not in undated_occasions)
+            ):
+                row = row._replace(context_label=context.label, context_sources=tuple(
+                    dict.fromkeys(context.sources + row.context_sources)))
             ordered[index] = row
     if selected == ORIENTATION_V4:
         ordered = [_reader_row(row) for row in ordered]
@@ -2099,7 +2144,7 @@ def _spell_psalm_pieces(pieces: list[tuple[tuple, tuple]]) -> str:
     return "; ".join(blocks)
 
 
-def psalm_numbering_note(citation: Citation) -> str:
+def psalm_numbering_note(citation: Citation, *, explicit_chapters: bool = False) -> str:
     """Name a psalm citation's numbering and the other system's psalm.
 
     Vulgate and Hebrew psalm numbers differ across most of the psalter, and a
@@ -2133,7 +2178,10 @@ def psalm_numbering_note(citation: Citation) -> str:
                       for (first, last), pieces in pairs)
     named, named_other = SYSTEM_NAMES[source], SYSTEM_NAMES[other]
     if same_verses and all(len(targets) == 1 for targets in mapping.values()):
-        if all(targets == {chapter} for chapter, targets in mapping.items()):
+        # The concordance can agree on the psalm number while a printed
+        # witness divides its verses differently (notably the end of Ps 2).
+        # The current reader names the counterpart chapter even in this case.
+        if not explicit_chapters and all(targets == {chapter} for chapter, targets in mapping.items()):
             return f"({named} and {named_other} numbering agree)"
         chapters = ", ".join(str(next(iter(mapping[chapter]))) for chapter in mapping)
         return f"({named} numbering; {named_other} {chapters})"
@@ -2188,9 +2236,9 @@ def _citation_display_v3(citation: Citation) -> str:
     return re.sub(r"(?<=[0-9])([a-z]*)-(?=[0-9])", lambda match: match[1] + "\N{EN DASH}", text)
 
 
-def _short_numbering_note(citation: Citation) -> str:
+def _short_numbering_note(citation: Citation, *, explicit_chapters: bool = False) -> str:
     """A psalm citation's numbering note in the table's short form: "(Heb.; Vg. 97)"."""
-    note = psalm_numbering_note(citation)
+    note = psalm_numbering_note(citation, explicit_chapters=explicit_chapters)
     if note:
         note = note.replace("Vulgate", "Vg.").replace("Hebrew", "Heb.")
         note = note.replace(" numbering", "").replace(" and ", "/").replace(" agree", "")
@@ -2276,7 +2324,7 @@ def _passage_display_v4(name: str, citations: tuple[Citation, ...], calendar: st
     "2 Kings 7:1–5". A 1962 table keeps the Douay names throughout.
     """
     citations = tuple(_book_by_name(citation) for citation in citations)
-    notes = [_short_numbering_note(citation) for citation in citations]
+    notes = [_short_numbering_note(citation, explicit_chapters=True) for citation in citations]
     items = []
     for index, citation in enumerate(citations):
         text = _citation_display_v3(citation)

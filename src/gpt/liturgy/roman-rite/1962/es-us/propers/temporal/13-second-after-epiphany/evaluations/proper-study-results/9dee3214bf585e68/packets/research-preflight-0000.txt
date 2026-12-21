@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 9dee3214bf585e68
+COMMIT: bd277f878ee6ed47ba60c5b2042dea2227d03f31
+STAGE: research-preflight
+ITERATION: 0
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-17","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-sunday-propers-2027-01-17/t13es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

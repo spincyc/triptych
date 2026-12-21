@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "public-alpha",
+      "id": "GATE-PUBLIC-ALPHA",
+      "problem": "command exited 1: Public-alpha policy check failed:\n- es/library/traditional-latin-mass.md: table 5, row 5, column 3 links a publication in library/traditional-latin-mass.md but holds neither a es-US edition nor a fallback link with the planned tag 'Previsto'",
+      "required_result": "Every publication record and catalog link must satisfy the public release contract.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "stage": "publication-gates"
+}

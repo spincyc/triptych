@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 0768f7f4381a533d
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-002","location":"sections/homily/10-body.tex:5 and sections/homily/90-apparatus.tex:12","problem":"\u201cThe Romans \u2026 would appreciate the honor of belonging to a royal family\u201d leaves it unclear whose honor Thomas means. The reference calls the point \u201cDavid's kingship.\u201d In Lectures on Romans 1, lecture 2 [86167], the royal dignity commended to the Romans is Christ's (dignitatem regiam Christi). The explanation of hope for sinners that follows is sound.","required_result":"Make the subject explicit in the speech, for example, \u201cThomas thought the Romans, who ruled so many nations, would recognize Christ's royal dignity when they heard David's name.\u201d Describe the passage in the note as \u201cChrist's kingship and the hope of pardon.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

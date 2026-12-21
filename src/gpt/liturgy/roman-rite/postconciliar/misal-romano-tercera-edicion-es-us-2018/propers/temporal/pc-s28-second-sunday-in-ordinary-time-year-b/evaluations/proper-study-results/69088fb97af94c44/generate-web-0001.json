@@ -1,0 +1,14 @@
+{
+  "artifact_path": "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "note": "The only change in Markdown and rendered HTML was the opening omission before el cuerpo empero. The second mark follows nuestra cabeza? in 1 Cor 6, 15a. All eleven marks and the text and italics of all 21 quotations match the TeX. Both interpretations, eight sense labels and definitions, 25 element targets, 70 internal links, 35 notes and terminal notices are intact.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "generate-web",
+  "summary": "All three edition revisions reported uncommitted false at 88762cdccf. Using the committed shim correction 59a06de233, I compared a fresh conversion with the previous bytes before replacing the canonical reader and regenerating research/web-artifact.json with SHA-256 119173aa9c4ab05cb370976546e3dbb22a1a9e80e96f16c88cacd7c8e0525ca9."
+}

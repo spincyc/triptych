@@ -358,6 +358,7 @@ events:
           called JESUS." Scripture's own statement of sequence is this profile's
           first authority, and it fixes an interval from the Nativity, never a
           year.
+        orientation_label: "On the eighth day from the Nativity"
         sources: [bible:douay-rheims:Luke.2.21]
         note: >-
           Preferred over the encyclopedia's restatement because it is the
@@ -376,6 +377,7 @@ events:
           The Catholic Encyclopedia's "Feast of the Circumcision" (Tierney, vol.
           3, New York 1908) states that Our Lord, "though not bound by the law,
           was circumcised on the eighth day (Luke 2:21)".
+        orientation_label: "On the eighth day from the Nativity"
         sources: [artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03779a-e10c093b]
         note: >-
           The article's 1 January is a feast day and asserts no year; the
@@ -1043,9 +1045,8 @@ events:
       30, and 33 to choose between for the death of Jesus Christ. We cannot be
       certain in our choice", and the same article closes by affirming that "the
       time has not yet come to fix an authoritative chronology of the Bible."
-      Its two chronology articles, both bearing nihil obstat and imprimatur and
-      neither citing the other, agree on A.D. 29 for the year and contradict
-      each other head-on on the day of the month. Two further data recorded here
+      Maas directs the reader to Howlett’s article for the absolute chronology.
+      Both articles allow A.D. 29, but they disagree on the day of the month. Two further data recorded here
       carry no date structure of their own: that Our Lord died on a Friday,
       which "Biblical Chronology" calls clearly laid down in the Gospels and
       "Chronology of the Life of Jesus Christ" calls near-unanimous among the
@@ -1128,7 +1129,7 @@ events:
         date:
           precision: year
           from: {year: 29, era: ad}
-          label: "the years 29, 30, and 33 to choose between: 29"
+          label: "the years 29, 30, and 33 to choose between"
       - profile: catholic-traditional-v1
         disposition: disputed
         basis_class: traditional-catholic
@@ -1155,7 +1156,7 @@ events:
         date:
           precision: year
           from: {year: 30, era: ad}
-          label: "the years 29, 30, and 33 to choose between: 30"
+          label: "the years 29, 30, and 33 to choose between"
       - profile: catholic-traditional-v1
         disposition: disputed
         basis_class: traditional-catholic
@@ -1182,10 +1183,12 @@ events:
         date:
           precision: year
           from: {year: 33, era: ad}
-          label: "the years 29, 30, and 33 to choose between: 33"
+          label: "the years 29, 30, and 33 to choose between"
+        orientation_qualification: "the latest year Howlett considers possible"
       - profile: catholic-traditional-v1
         disposition: disputed
         basis_class: traditional-catholic
+        orientation_qualification: "Pilate’s governorship according to Howlett"
         basis: >-
           The same article fixes the outer bracket from the governorship: "It is
           clear that the Crucifixion took place under Pontius Pilate, and hence
@@ -1204,6 +1207,7 @@ events:
       - profile: catholic-traditional-v1
         disposition: disputed
         basis_class: traditional-catholic
+        orientation_qualification: "the high priesthood of Caiaphas according to Maas"
         basis: >-
           The Catholic Encyclopedia's "Chronology of the Life of Jesus Christ"
           states the same kind of bracket from the high priesthood: "According
@@ -3530,9 +3534,8 @@ events:
           the Exodus took place in the year 1490 B.C." Ussher's own Exodus year
           is not 1490, and this corpus prints it elsewhere: the Haydock
           edition's Anno Christi at Exodus 3 and at Exodus 5 is 1491. Both
-          halves of that datum are used here and neither is dropped: the SAME
-          1491 standing on two pages five Anno Mundi years apart is exactly what
-          makes A. M. 2518 + A. C. 1491 at Exodus 5 sum to 4009 where the other
+          readings are retained. The tentative reading at Exodus 5 gives
+          A. M. 2518 + A. C. 1491, a sum of 4009 where the other
           eight pairs sum to 4004, and the notes on
           israel.exodus.moses-before-pharao and the 1 and 2 Kings markers name
           that outlier rather than passing over it. So the lift
@@ -3667,48 +3670,30 @@ events:
           - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology
         note: >-
           Recorded in the era printed and not converted; the Anno Christi
-          figure on the same line is preserved in the label only. The edition
-          contradicts itself about that equivalence: it prints A.M. 2513 beside
-          A.C. 1491 here and A.M. 2518 beside the same A.C. 1491 at Exodus 5,
-          and the records preserve the discrepancy rather than harmonising it.
+          figure on the same line is preserved in the label only. The reading
+          here is A.M. 2513 beside A.C. 1491. The recorded reading at Exodus 5
+          is A.M. 2518 beside the same A.C. 1491.
           The Psalm 70 record is named here only for the apparatus's Usher
           attribution; it dates the captivities, not the burning bush.
-          CHECKED 2026-09-01, because the lift here was queried on the ground that
-          the passage record disclaims an attribution: it says "the scan does not
-          identify its individual author, so it is attributed to this edition
-          rather than personally to Haydock, Calmet, or another commentator". It
-          does not disclaim the Usher identification, and the two are different
-          questions. What the record refuses is a PERSONAL attribution among the
-          edition's own commentators, which is precisely why the apparatus is not
-          a named traditional commentator's own reckoning; the lift does not rest
-          on that, and does not need it. The lift's own requirement is that the
-          claim's source of record be the ranked Catholic work that printed the
-          figure and that the printing be recorded as that work's testimony, and
-          both hold: the edition is the source of record, Usher is named nowhere
-          in any assertion, and the profile grants the exception in the words
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony, recorded as such." The Usher identification rests
-          on what the edition itself prints. This corpus records NINE Anno Mundi
-          and Anno Christi pairs from this apparatus, and EIGHT of them sum to
-          4004: 2513 + 1491 at Exodus 3, and 2944 + 1060, 2945 + 1059, 2946 +
-          1058, 2947 + 1057, 2979 + 1025, 2980 + 1024 and 2981 + 1023 in 1 and 2
-          Kings. The NINTH does not. A. M. 2518 + A. C. 1491, at Exodus 5, sums
-          to 4009, and it is named here rather than dropped from a list: until
-          2026-09-02 this note asserted the epoch held across EVERY pair the
-          corpus records and then listed seven, which the corpus's own Exodus 5
-          claim falsified - and the wording carried "2513 + 1491 here" onto the
-          very page whose printed pair is 2518 + 1491. What the outlier shows is
-          one Anno Christi repeated rather than a second epoch: its 1491 is the
-          same 1491 the edition prints at Exodus 3 beside an Anno Mundi five
-          years earlier, no other pair anywhere in the apparatus sums to 4009,
-          and israel.exodus.burning-bush and israel.exodus.moses-before-pharao
-          each record the contradiction rather than harmonising it. So the
-          identification rests on eight pairs of nine with the ninth accounted
-          for, and on the one place where the edition names its chronologist,
-          the note at Psalm 70:1 ending "3416 Usher". That is a weaker premise
-          than the one this note used to state, and it is still the only epoch
-          the apparatus exhibits anywhere. The lift stands on that, and not on a
-          universal.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2513, era: am}
@@ -3721,9 +3706,9 @@ events:
         basis_class: reported-excluded
         reporting_exception: ussher-reported-by-a-ranked-catholic-source
         basis: >-
-          At the transition into Exodus 5 the Haydock Douay-Rheims prints "A.
-          M. 2518, A. C. 1491" in the same uninitialled chronological
-          apparatus. The reckoning is the edition's printing of an
+          At Exodus 5:1 the recorded reading of note b in the Haydock
+          Douay-Rheims is "A. M. 2518, A. C. 1491". The final digit of
+          2518 is uncertain in the scan. The reckoning is the edition's printing of an
           Usher-attributed chronology, named as Usher's where the same edition
           dates the captivities at Psalm 70, and not a computation of Haydock's
           own.
@@ -3731,47 +3716,29 @@ events:
           - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.exodus-5-pharao-chronology
           - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology
         note: >-
-          This is the only one of the edition's four Exodus chronology pages
-          that prints an Anno Christi equivalent beside A.M. 2518, and it is
-          the same A.C. 1491 the edition prints beside A.M. 2513 at Exodus 3.
+          This note gives the same A.C. 1491 the edition prints beside
+          A.M. 2513 at Exodus 3.
           The equivalence is not to be propagated to the pages that do not
           print it, and no conversion of the Anno Mundi figure is made here.
-          CHECKED 2026-09-01, because the lift here was queried on the ground that
-          the passage record disclaims an attribution: it says "the scan does not
-          identify its individual author, so it is attributed to this edition
-          rather than personally to Haydock, Calmet, or another commentator". It
-          does not disclaim the Usher identification, and the two are different
-          questions. What the record refuses is a PERSONAL attribution among the
-          edition's own commentators, which is precisely why the apparatus is not
-          a named traditional commentator's own reckoning; the lift does not rest
-          on that, and does not need it. The lift's own requirement is that the
-          claim's source of record be the ranked Catholic work that printed the
-          figure and that the printing be recorded as that work's testimony, and
-          both hold: the edition is the source of record, Usher is named nowhere
-          in any assertion, and the profile grants the exception in the words
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony, recorded as such." The Usher identification rests
-          on what the edition itself prints. This corpus records NINE Anno Mundi
-          and Anno Christi pairs from this apparatus, and EIGHT of them sum to
-          4004: 2513 + 1491 at Exodus 3, and 2944 + 1060, 2945 + 1059, 2946 +
-          1058, 2947 + 1057, 2979 + 1025, 2980 + 1024 and 2981 + 1023 in 1 and 2
-          Kings. The NINTH does not. A. M. 2518 + A. C. 1491, at Exodus 5, sums
-          to 4009, and it is named here rather than dropped from a list: until
-          2026-09-02 this note asserted the epoch held across EVERY pair the
-          corpus records and then listed seven, which the corpus's own Exodus 5
-          claim falsified - and the wording carried "2513 + 1491 here" onto the
-          very page whose printed pair is 2518 + 1491. What the outlier shows is
-          one Anno Christi repeated rather than a second epoch: its 1491 is the
-          same 1491 the edition prints at Exodus 3 beside an Anno Mundi five
-          years earlier, no other pair anywhere in the apparatus sums to 4009,
-          and israel.exodus.burning-bush and israel.exodus.moses-before-pharao
-          each record the contradiction rather than harmonising it. So the
-          identification rests on eight pairs of nine with the ninth accounted
-          for, and on the one place where the edition names its chronologist,
-          the note at Psalm 70:1 ending "3416 Usher". That is a weaker premise
-          than the one this note used to state, and it is still the only epoch
-          the apparatus exhibits anywhere. The lift stands on that, and not on a
-          universal.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2518, era: am}
@@ -3822,59 +3789,39 @@ events:
         disposition: alternate
         basis_class: reported-excluded
         reporting_exception: ussher-reported-by-a-ranked-catholic-source
-        orientation_qualification: "Haydock edition reporting Ussher, inconsistent with its figures at Exodus 5 and 32"
+        orientation_qualification: "Haydock edition reporting Ussher, last digit uncertain at Exodus 5 and 32"
         basis: >-
-          After Exodus 16:30 the Haydock Douay-Rheims prints "A. M. 2513" in
-          its uninitialled chronological apparatus - the edition's printing of
-          the Usher-attributed reckoning it names as Usher's at Psalm 70,
-          rather than Haydock's own computation.
+          The Haydock Douay-Rheims prints "A. M. 2513" in note d at Exodus 16:1
+          (p. 90). The unsigned apparatus follows the reckoning attributed to
+          Usher at Psalm 70. The date is the edition’s testimony.
         sources:
           - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.exodus-16-manna-chronology
           - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology
         note: >-
-          Kept as an alternate under Scripture's own rank-1 dating because the
-          edition's numerals run backwards against Scripture's sequence here:
-          this page prints the same A.M. 2513 as the burning bush, years
-          earlier, while Exodus 5 and Exodus 32 carry A.M. 2518, though Exodus
-          16:1 puts the manna one month after the departure. The passage record
-          also warns that OCR derivatives of this page misread the numeral; the
-          page image reads 2513.
-          CHECKED 2026-09-01, because the lift here was queried on the ground that
-          the passage record disclaims an attribution: it says "the scan does not
-          identify its individual author, so it is attributed to this edition
-          rather than personally to Haydock, Calmet, or another commentator". It
-          does not disclaim the Usher identification, and the two are different
-          questions. What the record refuses is a PERSONAL attribution among the
-          edition's own commentators, which is precisely why the apparatus is not
-          a named traditional commentator's own reckoning; the lift does not rest
-          on that, and does not need it. The lift's own requirement is that the
-          claim's source of record be the ranked Catholic work that printed the
-          figure and that the printing be recorded as that work's testimony, and
-          both hold: the edition is the source of record, Usher is named nowhere
-          in any assertion, and the profile grants the exception in the words
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony, recorded as such." The Usher identification rests
-          on what the edition itself prints. This corpus records NINE Anno Mundi
-          and Anno Christi pairs from this apparatus, and EIGHT of them sum to
-          4004: 2513 + 1491 at Exodus 3, and 2944 + 1060, 2945 + 1059, 2946 +
-          1058, 2947 + 1057, 2979 + 1025, 2980 + 1024 and 2981 + 1023 in 1 and 2
-          Kings. The NINTH does not. A. M. 2518 + A. C. 1491, at Exodus 5, sums
-          to 4009, and it is named here rather than dropped from a list: until
-          2026-09-02 this note asserted the epoch held across EVERY pair the
-          corpus records and then listed seven, which the corpus's own Exodus 5
-          claim falsified - and the wording carried "2513 + 1491 here" onto the
-          very page whose printed pair is 2518 + 1491. What the outlier shows is
-          one Anno Christi repeated rather than a second epoch: its 1491 is the
-          same 1491 the edition prints at Exodus 3 beside an Anno Mundi five
-          years earlier, no other pair anywhere in the apparatus sums to 4009,
-          and israel.exodus.burning-bush and israel.exodus.moses-before-pharao
-          each record the contradiction rather than harmonising it. So the
-          identification rests on eight pairs of nine with the ninth accounted
-          for, and on the one place where the edition names its chronologist,
-          the note at Psalm 70:1 ending "3416 Usher". That is a weaker premise
-          than the one this note used to state, and it is still the only epoch
-          the apparatus exhibits anywhere. The lift stands on that, and not on a
-          universal.
+          Scripture's own dating takes precedence. Exodus 16:1 places the
+          arrival a month after the departure. This alternate year agrees
+          with the figure at the burning bush. The recorded readings of
+          A.M. 2518 at Exodus 5 and 32 are uncertain. Note c on p. 91
+          repeats the year below Exodus 16:30. Its call belongs to Exodus 17:1.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2513, era: am}
@@ -3931,10 +3878,10 @@ events:
         basis_class: reported-excluded
         reporting_exception: ussher-reported-by-a-ranked-catholic-source
         basis: >-
-          At the opening of Exodus 32 the Haydock Douay-Rheims prints "A. M.
-          2518" in its uninitialled chronological apparatus - the edition's
-          printing of the reckoning it attributes to Usher where it dates the
-          captivities at Psalm 70, not Haydock's own computation.
+          The recorded reading of the Haydock Douay-Rheims at Exodus 32:1,
+          note d, is "A. M. 2518". The last digit is uncertain in the scan.
+          This is testimony from the edition's unsigned apparatus, attributed
+          to Usher by comparison with the list of captivities at Psalm 70.
         sources:
           - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.exodus-32-golden-calf-chronology
           - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology
@@ -3942,42 +3889,25 @@ events:
           This page prints no Anno Christi date. The A.C. 1491 that stands
           beside A.M. 2518 at Exodus 5 is adjacent chronology and not wording
           on the golden-calf page, and must not be attached to this event.
-          CHECKED 2026-09-01, because the lift here was queried on the ground that
-          the passage record disclaims an attribution: it says "the scan does not
-          identify its individual author, so it is attributed to this edition
-          rather than personally to Haydock, Calmet, or another commentator". It
-          does not disclaim the Usher identification, and the two are different
-          questions. What the record refuses is a PERSONAL attribution among the
-          edition's own commentators, which is precisely why the apparatus is not
-          a named traditional commentator's own reckoning; the lift does not rest
-          on that, and does not need it. The lift's own requirement is that the
-          claim's source of record be the ranked Catholic work that printed the
-          figure and that the printing be recorded as that work's testimony, and
-          both hold: the edition is the source of record, Usher is named nowhere
-          in any assertion, and the profile grants the exception in the words
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony, recorded as such." The Usher identification rests
-          on what the edition itself prints. This corpus records NINE Anno Mundi
-          and Anno Christi pairs from this apparatus, and EIGHT of them sum to
-          4004: 2513 + 1491 at Exodus 3, and 2944 + 1060, 2945 + 1059, 2946 +
-          1058, 2947 + 1057, 2979 + 1025, 2980 + 1024 and 2981 + 1023 in 1 and 2
-          Kings. The NINTH does not. A. M. 2518 + A. C. 1491, at Exodus 5, sums
-          to 4009, and it is named here rather than dropped from a list: until
-          2026-09-02 this note asserted the epoch held across EVERY pair the
-          corpus records and then listed seven, which the corpus's own Exodus 5
-          claim falsified - and the wording carried "2513 + 1491 here" onto the
-          very page whose printed pair is 2518 + 1491. What the outlier shows is
-          one Anno Christi repeated rather than a second epoch: its 1491 is the
-          same 1491 the edition prints at Exodus 3 beside an Anno Mundi five
-          years earlier, no other pair anywhere in the apparatus sums to 4009,
-          and israel.exodus.burning-bush and israel.exodus.moses-before-pharao
-          each record the contradiction rather than harmonising it. So the
-          identification rests on eight pairs of nine with the ninth accounted
-          for, and on the one place where the edition names its chronologist,
-          the note at Psalm 70:1 ending "3416 Usher". That is a weaker premise
-          than the one this note used to state, and it is still the only epoch
-          the apparatus exhibits anywhere. The lift stands on that, and not on a
-          universal.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2518, era: am}
@@ -4733,44 +4663,25 @@ events:
           beside the Achis verse. The A.C. 1060 in the label is the edition's
           own printed equivalent; this corpus records the Anno Mundi figure as
           printed and converts nothing.
-          RULED 2026-09-01, and the ground is the family and not this page. This
-          edition's marginal chronology in the historical books and its
-          chronology at Exodus 3, 5, 16 and 32 are ONE apparatus: uninitialled in
-          both places, continuous across chapter heads in both, and on one epoch with one
-          accounted-for exception. This corpus records NINE Anno Mundi and Anno
-          Christi pairs from this apparatus. EIGHT sum to 4004: 2944 + 1060 at
-          1 Kings 20, 2945 + 1059 at 1 Kings 23, 2946 + 1058 at 1 Kings 24,
-          2947 + 1057 at 1 Kings 25, 2979 + 1025 and 2980 + 1024 at 2 Kings 15,
-          2981 + 1023 at 2 Kings 16 and 18, and 2513 + 1491 at Exodus 3. The
-          NINTH, A. M. 2518 + A. C. 1491 at Exodus 5, sums to 4009. Until
-          2026-09-02 this note said the sum was the same for EVERY pair the
-          corpus records and then listed seven of the nine; that universal was
-          false, and the claim that falsified it is this corpus's own. What the
-          outlier shows is one Anno Christi repeated across two pages rather
-          than a second epoch: its 1491 is the same 1491 the edition prints at
-          Exodus 3 beside an Anno Mundi five years earlier, no other pair
-          anywhere in the apparatus sums to 4009, and
-          israel.exodus.burning-bush and israel.exodus.moses-before-pharao each
-          record the contradiction rather than harmonising it. That arithmetic
-          is over the edition's OWN printed pairs and is not a conversion: no
-          figure this corpus holds is converted, and the Anno Mundi year is
-          recorded here exactly as printed. The one place this edition names the
-          author of its chronology is the note at Psalm 70:1, which prints no
-          Anno Christi and so is not one of the nine, and which ends "3416
-          Usher". So the apparatus these markers belong to is an
-          Usher-attributed reckoning, and the claims on
-          israel.exodus.burning-bush, israel.exodus.moses-before-pharao,
-          israel.wilderness.manna and israel.wilderness.golden-calf already said
-          exactly that of the very same apparatus while these seven said the
-          opposite - `traditional-catholic`, asserting the edition reached the
-          year on its own traditional grounds, which their own notes denied in
-          the sentence about the uninitialled markers. One apparatus is now ruled
-          one way. `reported-excluded` under the profile's one narrow lift, which
-          is named for Ussher and granted in the profile's own words because
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony", so the claim stays answerable at the rank of the
-          reporting edition and never higher, and this note says whose
-          computation is being reported. Nothing this claim answers changes.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2944, era: am}
@@ -4803,44 +4714,25 @@ events:
           page's own equivalence is A.C. 1059. The superscription of Psalm 56,
           "when he fled from Saul into the cave", points at 1 Kings 24, which
           opens under the following marker.
-          RULED 2026-09-01, and the ground is the family and not this page. This
-          edition's marginal chronology in the historical books and its
-          chronology at Exodus 3, 5, 16 and 32 are ONE apparatus: uninitialled in
-          both places, continuous across chapter heads in both, and on one epoch with one
-          accounted-for exception. This corpus records NINE Anno Mundi and Anno
-          Christi pairs from this apparatus. EIGHT sum to 4004: 2944 + 1060 at
-          1 Kings 20, 2945 + 1059 at 1 Kings 23, 2946 + 1058 at 1 Kings 24,
-          2947 + 1057 at 1 Kings 25, 2979 + 1025 and 2980 + 1024 at 2 Kings 15,
-          2981 + 1023 at 2 Kings 16 and 18, and 2513 + 1491 at Exodus 3. The
-          NINTH, A. M. 2518 + A. C. 1491 at Exodus 5, sums to 4009. Until
-          2026-09-02 this note said the sum was the same for EVERY pair the
-          corpus records and then listed seven of the nine; that universal was
-          false, and the claim that falsified it is this corpus's own. What the
-          outlier shows is one Anno Christi repeated across two pages rather
-          than a second epoch: its 1491 is the same 1491 the edition prints at
-          Exodus 3 beside an Anno Mundi five years earlier, no other pair
-          anywhere in the apparatus sums to 4009, and
-          israel.exodus.burning-bush and israel.exodus.moses-before-pharao each
-          record the contradiction rather than harmonising it. That arithmetic
-          is over the edition's OWN printed pairs and is not a conversion: no
-          figure this corpus holds is converted, and the Anno Mundi year is
-          recorded here exactly as printed. The one place this edition names the
-          author of its chronology is the note at Psalm 70:1, which prints no
-          Anno Christi and so is not one of the nine, and which ends "3416
-          Usher". So the apparatus these markers belong to is an
-          Usher-attributed reckoning, and the claims on
-          israel.exodus.burning-bush, israel.exodus.moses-before-pharao,
-          israel.wilderness.manna and israel.wilderness.golden-calf already said
-          exactly that of the very same apparatus while these seven said the
-          opposite - `traditional-catholic`, asserting the edition reached the
-          year on its own traditional grounds, which their own notes denied in
-          the sentence about the uninitialled markers. One apparatus is now ruled
-          one way. `reported-excluded` under the profile's one narrow lift, which
-          is named for Ussher and granted in the profile's own words because
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony", so the claim stays answerable at the rank of the
-          reporting edition and never higher, and this note says whose
-          computation is being reported. Nothing this claim answers changes.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2945, era: am}
@@ -4870,44 +4762,25 @@ events:
           markers, A.M. 2945 and A.M. 2947. The two Maon episodes must not be
           merged into one dated event. The marker is the edition's own
           uninitialled apparatus.
-          RULED 2026-09-01, and the ground is the family and not this page. This
-          edition's marginal chronology in the historical books and its
-          chronology at Exodus 3, 5, 16 and 32 are ONE apparatus: uninitialled in
-          both places, continuous across chapter heads in both, and on one epoch with one
-          accounted-for exception. This corpus records NINE Anno Mundi and Anno
-          Christi pairs from this apparatus. EIGHT sum to 4004: 2944 + 1060 at
-          1 Kings 20, 2945 + 1059 at 1 Kings 23, 2946 + 1058 at 1 Kings 24,
-          2947 + 1057 at 1 Kings 25, 2979 + 1025 and 2980 + 1024 at 2 Kings 15,
-          2981 + 1023 at 2 Kings 16 and 18, and 2513 + 1491 at Exodus 3. The
-          NINTH, A. M. 2518 + A. C. 1491 at Exodus 5, sums to 4009. Until
-          2026-09-02 this note said the sum was the same for EVERY pair the
-          corpus records and then listed seven of the nine; that universal was
-          false, and the claim that falsified it is this corpus's own. What the
-          outlier shows is one Anno Christi repeated across two pages rather
-          than a second epoch: its 1491 is the same 1491 the edition prints at
-          Exodus 3 beside an Anno Mundi five years earlier, no other pair
-          anywhere in the apparatus sums to 4009, and
-          israel.exodus.burning-bush and israel.exodus.moses-before-pharao each
-          record the contradiction rather than harmonising it. That arithmetic
-          is over the edition's OWN printed pairs and is not a conversion: no
-          figure this corpus holds is converted, and the Anno Mundi year is
-          recorded here exactly as printed. The one place this edition names the
-          author of its chronology is the note at Psalm 70:1, which prints no
-          Anno Christi and so is not one of the nine, and which ends "3416
-          Usher". So the apparatus these markers belong to is an
-          Usher-attributed reckoning, and the claims on
-          israel.exodus.burning-bush, israel.exodus.moses-before-pharao,
-          israel.wilderness.manna and israel.wilderness.golden-calf already said
-          exactly that of the very same apparatus while these seven said the
-          opposite - `traditional-catholic`, asserting the edition reached the
-          year on its own traditional grounds, which their own notes denied in
-          the sentence about the uninitialled markers. One apparatus is now ruled
-          one way. `reported-excluded` under the profile's one narrow lift, which
-          is named for Ussher and granted in the profile's own words because
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony", so the claim stays answerable at the rank of the
-          reporting edition and never higher, and this note says whose
-          computation is being reported. Nothing this claim answers changes.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2947, era: am}
@@ -4976,44 +4849,25 @@ events:
           marker is the edition's own uninitialled apparatus, not a named
           commentator's reckoning, and the A.C. figure is the edition's own
           equivalent, not a conversion made here.
-          RULED 2026-09-01, and the ground is the family and not this page. This
-          edition's marginal chronology in the historical books and its
-          chronology at Exodus 3, 5, 16 and 32 are ONE apparatus: uninitialled in
-          both places, continuous across chapter heads in both, and on one epoch with one
-          accounted-for exception. This corpus records NINE Anno Mundi and Anno
-          Christi pairs from this apparatus. EIGHT sum to 4004: 2944 + 1060 at
-          1 Kings 20, 2945 + 1059 at 1 Kings 23, 2946 + 1058 at 1 Kings 24,
-          2947 + 1057 at 1 Kings 25, 2979 + 1025 and 2980 + 1024 at 2 Kings 15,
-          2981 + 1023 at 2 Kings 16 and 18, and 2513 + 1491 at Exodus 3. The
-          NINTH, A. M. 2518 + A. C. 1491 at Exodus 5, sums to 4009. Until
-          2026-09-02 this note said the sum was the same for EVERY pair the
-          corpus records and then listed seven of the nine; that universal was
-          false, and the claim that falsified it is this corpus's own. What the
-          outlier shows is one Anno Christi repeated across two pages rather
-          than a second epoch: its 1491 is the same 1491 the edition prints at
-          Exodus 3 beside an Anno Mundi five years earlier, no other pair
-          anywhere in the apparatus sums to 4009, and
-          israel.exodus.burning-bush and israel.exodus.moses-before-pharao each
-          record the contradiction rather than harmonising it. That arithmetic
-          is over the edition's OWN printed pairs and is not a conversion: no
-          figure this corpus holds is converted, and the Anno Mundi year is
-          recorded here exactly as printed. The one place this edition names the
-          author of its chronology is the note at Psalm 70:1, which prints no
-          Anno Christi and so is not one of the nine, and which ends "3416
-          Usher". So the apparatus these markers belong to is an
-          Usher-attributed reckoning, and the claims on
-          israel.exodus.burning-bush, israel.exodus.moses-before-pharao,
-          israel.wilderness.manna and israel.wilderness.golden-calf already said
-          exactly that of the very same apparatus while these seven said the
-          opposite - `traditional-catholic`, asserting the edition reached the
-          year on its own traditional grounds, which their own notes denied in
-          the sentence about the uninitialled markers. One apparatus is now ruled
-          one way. `reported-excluded` under the profile's one narrow lift, which
-          is named for Ussher and granted in the profile's own words because
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony", so the claim stays answerable at the rank of the
-          reporting edition and never higher, and this note says whose
-          computation is being reported. Nothing this claim answers changes.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2979, era: am}
@@ -5083,44 +4937,25 @@ events:
           attributed to any named commentator. It does not erase the A.M. 2979 /
           A.C. 1025 marker at the head of the chapter, and the Anno Mundi figure
           is recorded as printed and not converted.
-          RULED 2026-09-01, and the ground is the family and not this page. This
-          edition's marginal chronology in the historical books and its
-          chronology at Exodus 3, 5, 16 and 32 are ONE apparatus: uninitialled in
-          both places, continuous across chapter heads in both, and on one epoch with one
-          accounted-for exception. This corpus records NINE Anno Mundi and Anno
-          Christi pairs from this apparatus. EIGHT sum to 4004: 2944 + 1060 at
-          1 Kings 20, 2945 + 1059 at 1 Kings 23, 2946 + 1058 at 1 Kings 24,
-          2947 + 1057 at 1 Kings 25, 2979 + 1025 and 2980 + 1024 at 2 Kings 15,
-          2981 + 1023 at 2 Kings 16 and 18, and 2513 + 1491 at Exodus 3. The
-          NINTH, A. M. 2518 + A. C. 1491 at Exodus 5, sums to 4009. Until
-          2026-09-02 this note said the sum was the same for EVERY pair the
-          corpus records and then listed seven of the nine; that universal was
-          false, and the claim that falsified it is this corpus's own. What the
-          outlier shows is one Anno Christi repeated across two pages rather
-          than a second epoch: its 1491 is the same 1491 the edition prints at
-          Exodus 3 beside an Anno Mundi five years earlier, no other pair
-          anywhere in the apparatus sums to 4009, and
-          israel.exodus.burning-bush and israel.exodus.moses-before-pharao each
-          record the contradiction rather than harmonising it. That arithmetic
-          is over the edition's OWN printed pairs and is not a conversion: no
-          figure this corpus holds is converted, and the Anno Mundi year is
-          recorded here exactly as printed. The one place this edition names the
-          author of its chronology is the note at Psalm 70:1, which prints no
-          Anno Christi and so is not one of the nine, and which ends "3416
-          Usher". So the apparatus these markers belong to is an
-          Usher-attributed reckoning, and the claims on
-          israel.exodus.burning-bush, israel.exodus.moses-before-pharao,
-          israel.wilderness.manna and israel.wilderness.golden-calf already said
-          exactly that of the very same apparatus while these seven said the
-          opposite - `traditional-catholic`, asserting the edition reached the
-          year on its own traditional grounds, which their own notes denied in
-          the sentence about the uninitialled markers. One apparatus is now ruled
-          one way. `reported-excluded` under the profile's one narrow lift, which
-          is named for Ussher and granted in the profile's own words because
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony", so the claim stays answerable at the rank of the
-          reporting edition and never higher, and this note says whose
-          computation is being reported. Nothing this claim answers changes.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2980, era: am}
@@ -5152,44 +4987,25 @@ events:
           erase the A.M. 2979 / A.C. 1025 marker at the opening of 2 Kings 15.
           The A.C. figure is the edition's own; this corpus converts no Anno
           Mundi figure.
-          RULED 2026-09-01, and the ground is the family and not this page. This
-          edition's marginal chronology in the historical books and its
-          chronology at Exodus 3, 5, 16 and 32 are ONE apparatus: uninitialled in
-          both places, continuous across chapter heads in both, and on one epoch with one
-          accounted-for exception. This corpus records NINE Anno Mundi and Anno
-          Christi pairs from this apparatus. EIGHT sum to 4004: 2944 + 1060 at
-          1 Kings 20, 2945 + 1059 at 1 Kings 23, 2946 + 1058 at 1 Kings 24,
-          2947 + 1057 at 1 Kings 25, 2979 + 1025 and 2980 + 1024 at 2 Kings 15,
-          2981 + 1023 at 2 Kings 16 and 18, and 2513 + 1491 at Exodus 3. The
-          NINTH, A. M. 2518 + A. C. 1491 at Exodus 5, sums to 4009. Until
-          2026-09-02 this note said the sum was the same for EVERY pair the
-          corpus records and then listed seven of the nine; that universal was
-          false, and the claim that falsified it is this corpus's own. What the
-          outlier shows is one Anno Christi repeated across two pages rather
-          than a second epoch: its 1491 is the same 1491 the edition prints at
-          Exodus 3 beside an Anno Mundi five years earlier, no other pair
-          anywhere in the apparatus sums to 4009, and
-          israel.exodus.burning-bush and israel.exodus.moses-before-pharao each
-          record the contradiction rather than harmonising it. That arithmetic
-          is over the edition's OWN printed pairs and is not a conversion: no
-          figure this corpus holds is converted, and the Anno Mundi year is
-          recorded here exactly as printed. The one place this edition names the
-          author of its chronology is the note at Psalm 70:1, which prints no
-          Anno Christi and so is not one of the nine, and which ends "3416
-          Usher". So the apparatus these markers belong to is an
-          Usher-attributed reckoning, and the claims on
-          israel.exodus.burning-bush, israel.exodus.moses-before-pharao,
-          israel.wilderness.manna and israel.wilderness.golden-calf already said
-          exactly that of the very same apparatus while these seven said the
-          opposite - `traditional-catholic`, asserting the edition reached the
-          year on its own traditional grounds, which their own notes denied in
-          the sentence about the uninitialled markers. One apparatus is now ruled
-          one way. `reported-excluded` under the profile's one narrow lift, which
-          is named for Ussher and granted in the profile's own words because
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony", so the claim stays answerable at the rank of the
-          reporting edition and never higher, and this note says whose
-          computation is being reported. Nothing this claim answers changes.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2981, era: am}
@@ -5538,9 +5354,8 @@ events:
           the Exodus took place in the year 1490 B.C." Ussher's own Exodus year
           is not 1490, and this corpus prints it elsewhere: the Haydock
           edition's Anno Christi at Exodus 3 and at Exodus 5 is 1491. Both
-          halves of that datum are used here and neither is dropped: the SAME
-          1491 standing on two pages five Anno Mundi years apart is exactly what
-          makes A. M. 2518 + A. C. 1491 at Exodus 5 sum to 4009 where the other
+          readings are retained. The tentative reading at Exodus 5 gives
+          A. M. 2518 + A. C. 1491, a sum of 4009 where the other
           eight pairs sum to 4004, and the notes on
           israel.exodus.moses-before-pharao and the 1 and 2 Kings markers name
           that outlier rather than passing over it. So the lift
@@ -8238,11 +8053,9 @@ events:
         note: >-
           Scripture states no length for the journey and no year for it, so
           nothing but the sequence is recorded. The Haydock edition's
-          uninitialled apparatus prints A. M. 2513 at the head of Exodus 3 and
-          A. M. 2518 at the transition into Exodus 5, five years apart across
-          the chapters this event stands between; that discrepancy is already
-          recorded at the two events themselves and is not resolved by putting
-          this journey in either year.
+          uninitialled apparatus is read as A. M. 2513 at the head of Exodus 3
+          and tentatively as A. M. 2518 at the transition into Exodus 5.
+          Neither entry dates this journey.
         date:
           precision: relative
           relative:
@@ -10819,6 +10632,7 @@ events:
       - profile: catholic-traditional-v1
         disposition: preferred
         basis_class: scripture
+        orientation_label: "While Samuel served under Heli"
         basis: >-
           The Douay-Rheims text of 1 Kings (1 Samuel) 3:1-2 sets the call inside
           Heli's tenure and at the end of it: "Now the child Samuel ministered
@@ -11758,44 +11572,25 @@ events:
           event was "not thereby bound" to Ps 141, which then belonged to
           another lane's range - was written while that lane was still running,
           and was left standing after it landed.
-          RULED 2026-09-01, and the ground is the family and not this page. This
-          edition's marginal chronology in the historical books and its
-          chronology at Exodus 3, 5, 16 and 32 are ONE apparatus: uninitialled in
-          both places, continuous across chapter heads in both, and on one epoch with one
-          accounted-for exception. This corpus records NINE Anno Mundi and Anno
-          Christi pairs from this apparatus. EIGHT sum to 4004: 2944 + 1060 at
-          1 Kings 20, 2945 + 1059 at 1 Kings 23, 2946 + 1058 at 1 Kings 24,
-          2947 + 1057 at 1 Kings 25, 2979 + 1025 and 2980 + 1024 at 2 Kings 15,
-          2981 + 1023 at 2 Kings 16 and 18, and 2513 + 1491 at Exodus 3. The
-          NINTH, A. M. 2518 + A. C. 1491 at Exodus 5, sums to 4009. Until
-          2026-09-02 this note said the sum was the same for EVERY pair the
-          corpus records and then listed seven of the nine; that universal was
-          false, and the claim that falsified it is this corpus's own. What the
-          outlier shows is one Anno Christi repeated across two pages rather
-          than a second epoch: its 1491 is the same 1491 the edition prints at
-          Exodus 3 beside an Anno Mundi five years earlier, no other pair
-          anywhere in the apparatus sums to 4009, and
-          israel.exodus.burning-bush and israel.exodus.moses-before-pharao each
-          record the contradiction rather than harmonising it. That arithmetic
-          is over the edition's OWN printed pairs and is not a conversion: no
-          figure this corpus holds is converted, and the Anno Mundi year is
-          recorded here exactly as printed. The one place this edition names the
-          author of its chronology is the note at Psalm 70:1, which prints no
-          Anno Christi and so is not one of the nine, and which ends "3416
-          Usher". So the apparatus these markers belong to is an
-          Usher-attributed reckoning, and the claims on
-          israel.exodus.burning-bush, israel.exodus.moses-before-pharao,
-          israel.wilderness.manna and israel.wilderness.golden-calf already said
-          exactly that of the very same apparatus while these seven said the
-          opposite - `traditional-catholic`, asserting the edition reached the
-          year on its own traditional grounds, which their own notes denied in
-          the sentence about the uninitialled markers. One apparatus is now ruled
-          one way. `reported-excluded` under the profile's one narrow lift, which
-          is named for Ussher and granted in the profile's own words because
-          "Haydock prints Usher's Anno Mundi figures and that printing is
-          Haydock's testimony", so the claim stays answerable at the rank of the
-          reporting edition and never higher, and this note says whose
-          computation is being reported. Nothing this claim answers changes.
+          The edition is the source of record. The unsigned dates are its
+          testimony and no assertion names Usher alone as its source. The
+          reporting exception depends on identifying the common apparatus,
+          whose markers recur at the heads of chapters in Exodus and Kings.
+          This corpus records nine Anno Mundi and Anno Christi pairs from this apparatus.
+          Eight sum to 4004. They are 2513 + 1491 at Exodus 3, 2944 + 1060,
+          2945 + 1059, 2946 + 1058 and 2947 + 1057 at 1 Kings 20, 23, 24
+          and 25, and 2979 + 1025, 2980 + 1024 and 2981 + 1023 at 2 Kings
+          15, 16 and 18. The ninth, recorded as 2518 + 1491 at Exodus 5,
+          sums to 4009. The last digit of the first number is uncertain.
+          A 3 can resemble an 8 in this scan. The apparent discrepancy
+          remains in the data. No year is calculated from the sum.
+          The list of captivity dates in the note at Psalm 70:1 ends
+          "3416 Usher". That list gives no Anno Christi equivalent and
+          contributes no pair. The attribution there and the eight
+          consistent pairs support the inference that these unsigned
+          dates belong to the same Usher reckoning. Under the profile's
+          reporting exception the claim stands at the rank of the
+          edition that reports it.
         date:
           precision: year
           from: {year: 2946, era: am}

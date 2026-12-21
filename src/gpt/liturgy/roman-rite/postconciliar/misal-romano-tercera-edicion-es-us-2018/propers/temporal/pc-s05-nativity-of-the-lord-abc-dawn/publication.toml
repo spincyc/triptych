@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = "Natividad del Señor · Misa de la aurora"
+source-line = "Misal Romano, tercera edición para las diócesis de los Estados Unidos · Leccionario, n.º 15"
+running-head = "Natividad del Señor · Aurora"
+
+[document.main]
+pdftitle = "Natividad del Señor · Misa de la aurora"
+pdfsubject = "Estudio de los propios de la Misa del 25 de diciembre de 2026"
+subtitle = "In Nativitate Domini · Ad Missam in aurora"
+occasion-line = "Viernes 25 de diciembre de 2026 · Años A, B y C"
+front = "toc"
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'seeing-the-word' },
+  { component = 'mercy-and-works' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = "Natividad del Señor · Misa de la aurora · Síntesis"
+pdfsubject = "Los propios del 25 de diciembre de 2026 en la tradición de los Padres"
+subtitle = "La fe de los pastores y las obras de los bautizados"
+occasion-line = "Síntesis · 25 de diciembre de 2026 · Años A, B y C"
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = "Natividad del Señor · Misa de la aurora · Homilía"
+pdfsubject = "Homilía para la Misa de la aurora del 25 de diciembre de 2026"
+subtitle = "La alabanza de los pastores y la misericordia que recibimos"
+occasion-line = "Homilía · 25 de diciembre de 2026"
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

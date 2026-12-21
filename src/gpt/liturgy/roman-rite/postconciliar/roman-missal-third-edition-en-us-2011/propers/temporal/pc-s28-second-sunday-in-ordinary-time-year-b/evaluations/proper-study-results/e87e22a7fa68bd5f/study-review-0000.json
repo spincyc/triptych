@@ -1,0 +1,569 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-treatment.tex:51, sections/30-witness.tex:37, sections/40-belonging.tex:11, sections/01-map.tex:13",
+      "problem": "The study repeatedly puts the verse before the Gospel on the lips of everyone at Mass, most explicitly when it says that we sing Andrew\u2019s announcement together. The U.S. General Instruction of the Roman Missal 62 distinguishes the Alleluia, sung by everyone, from its verse, sung by a cantor or the choir. This matters particularly to an interpretation about how one person\u2019s testimony reaches another.",
+      "repair_target": "study",
+      "required_result": "Distinguish the two voices for both the Johannine and Psalm 148 options. For example, in the treatment, \u2018Before we hear how Andrew found Jesus, the cantor or choir can sing his announcement to Simon.\u2019 In the first interpretation, \u2018We sing Alleluia together. In the verse we hear Andrew tell his brother that he has found the Messiah.\u2019 Keep the shared profession and the alternative verse without assigning either verse to the congregation.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/40-belonging.tex:73, compared with sections/10-texts.tex:212",
+      "problem": "\u2018The priest asks the Spirit of love for concord\u2019 makes the Spirit the addressee. The Prayer after Communion on U.S. Missal p. 462 and the Latin prayer for Sunday II address the Lord and ask him to give the Spirit of his love and unite those he has fed. The study\u2019s own initial account gets this right.",
+      "repair_target": "study",
+      "required_result": "Keep the Lord as the one addressed and the Spirit as the gift, for example, \u2018After Communion the priest asks the Lord to give us his Spirit and bring peace among those who have received the one bread.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/40-belonging.tex:7\u20139",
+      "problem": "\u2018Only Jesus has never known sin\u2019 reads as an unrestricted doctrinal assertion in the study\u2019s voice. Augustine, Tractates on John VII.5, contrasts the Lamb with John and the disciples who need cleansing and concludes that only this Lamb\u2019s blood redeems. The unqualified statement about everyone else obscures the Church\u2019s confession that Mary was preserved from original sin and remained free of personal sin by her Son\u2019s grace (Catechism of the Catholic Church 491\u2013493).",
+      "repair_target": "study",
+      "required_result": "Keep Augustine\u2019s comparison within its subjects and put the exclusivity on Christ\u2019s power to redeem. For example, \u2018John needs the mercy he announces. Jesus is the spotless Lamb whose blood alone can redeem us.\u2019 No Marian digression or new research is needed.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/30-witness.tex:45",
+      "problem": "The example of someone continuing a secret affair ends by asserting the Lord\u2019s present indwelling in that individual. Paul\u2019s appeal to the Corinthians in 1 Corinthians 6:18\u201320 establishes the obligation. It does not establish the state of grace of someone persisting in adultery. Aquinas on that passage, lecture 3, connects the Spirit\u2019s indwelling with charity, which mortal sin destroys (Catechism of the Catholic Church 1855\u20131861).",
+      "repair_target": "study",
+      "required_result": "Keep the moral demand without judging the person\u2019s interior state. The purchase in verse 20 gives the reason directly, for example, \u2018Even if the betrayal remains hidden from his wife, he must answer to the Lord who bought him at so great a price.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/30-witness.tex:29, final sentence of the footnote",
+      "problem": "\u2018Aquinas reports both explanations\u2019 assigns Chrysostom\u2019s inference from the late hour to Thomas as well. Chrysostom, Homilies on John XVIII.3, sees the disciples\u2019 eagerness in their refusal to wait for a public hearing. Aquinas, Commentary on John I, lecture 15 [87433], at \u2018Tempus autem determinatur\u2019, praises Christ\u2019s readiness to teach late and the disciples\u2019 temperance after the usual meal hour. He then gives Augustine\u2019s explanation from the Decalogue.",
+      "repair_target": "study",
+      "required_result": "Keep the explanation in the paragraph with Chrysostom. Either end the note after Augustine\u2019s explanation or tell the reader what Thomas actually adds, for example, \u2018Thomas also recalls Augustine\u2019s explanation. He notices that Jesus was willing to teach so late and that the disciples were still sober and ready to listen.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/90-apparatus.tex:55,57, for the verbatim quotations in sections/30-witness.tex:27 and sections/40-belonging.tex:15,59",
+      "problem": "The references give only \u2018Oxford translation\u2019 for the two quotations from Chrysostom on John and \u2018abridged Oxford versions\u2019 for Augustine on Psalm XL. The editorial quotation rule requires the translator when identifiable. The bound Nicene and Post-Nicene Fathers I.14, preface lines 463\u2013467 and note at 495\u2013496, credits G. T. Stupart for the volume containing homilies XVIII\u2013XIX. I.8, lines 80\u201386 and 326\u2013340, names A. Cleveland Coxe as the abridger and distinguishes the Oxford translators, including J. E. Tweed for the portion containing Psalm XL.",
+      "repair_target": "study",
+      "required_result": "Supply the translation credits in the two reference entries, distinguishing Stupart\u2019s translation from the editorial work and identifying the quoted Psalm XL in Coxe\u2019s abridgment of the Oxford translations. Do not assign the entire Psalter to Tweed. If the translator of a particular quotation cannot be established securely, give the point in indirect speech with its precise citation.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-007",
+      "location": "sections/10-texts.tex:195\u2013197",
+      "problem": "The general Communion chant is said to end with rejoicing in God\u2019s name. In the Roman Gradual p. 359 the rejoicing is at the start, in God\u2019s salvation. The closing verb is \u2018magnificabimur\u2019, corresponding to Challoner\u2019s \u2018we shall be exalted\u2019 immediately below.",
+      "required_result": "Identify the end by the exaltation in God\u2019s name or simply omit the redundant description, retaining the distinction between the Gradual\u2019s verse numbering and Challoner\u2019s.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-008",
+      "location": "sections/20-treatment.tex:7",
+      "problem": "The paragraph says Bellarmine reads the Vulgate title. In the cited O\u2019Sullivan abridgment on Psalm 65, explanations 1\u20132 and 4\u20136, he speaks of resurrection joy and the crossings, without expressly discussing the title. The title itself is present in the Clementine text and Challoner at verse 1.",
+      "required_result": "Attribute the heading to the psalm and the interpretation to Bellarmine, for example, \u2018The Vulgate calls this a song of the resurrection. Bellarmine hears in the opening invitation the joy of all who hope to rise.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-texts.tex",
+          "references": [
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "witness",
+          "kind": "interpretive-lane",
+          "path": "sections/30-witness.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "belonging",
+          "kind": "interpretive-lane",
+          "path": "sections/40-belonging.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory",
+        "offerings",
+        "sunday-i",
+        "sunday-ii",
+        "sunday-iii",
+        "sunday-iv",
+        "sunday-v",
+        "sunday-vi",
+        "sunday-vii",
+        "sunday-viii",
+        "communion-psalm",
+        "communion-john",
+        "gradual-communion",
+        "gradual-communion-general",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "John Cassian",
+            "Theodoret of Cyrus",
+            "Cornelius a Lapide",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "witness"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How a disciple learns to answer for himself"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "component_keys": [
+            "belonging"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "belonging",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why our bodies belong to the Lamb"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/generated/scriptural-date-location.tex": "21cfe24d8b5440bd7bead7084a0704d8b85d19c9bb3b457821d9c078b87a07b5",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/main.tex": "d9ec2fcb83b08f6035349a02d09fd8e582a3618d4c72a735d99fff7d78c5a8ac",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/chronology-annotations.tex": "bb2a82070d78ea9b7bb070f484e08dc1e7387669eeb273e325ba12f85e95f1ab",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/chronology-table.tex": "6489145e6ea4943f4653a076eed37ea9a836d438e127fdf4b91b5afb82b31102",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/interpretations.md": "8c5ceb0810e840c9f9d7ada9fc0c28f512e5fd52d88268a4872ef7daa3174405",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/scope.md": "82e835a692522d7110318820746516c49e8b0d3a9ccf7a42c65b6653a76cc25b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/research/source-bindings.toml": "59cc0954cafc8dcce55be4e0e1867f370670f30e51b22242d4b9e4e48da6b519",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/00-opening.tex": "97520c4af3b29b3c94d282660265c33ccc51d0352269991db4c923c85ef26969",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/01-map.tex": "7f7651d7af9ed8f86cfeb80a5ea08d5a597fdc4648bce9e001cca9ba5267f4f4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/10-texts.tex": "ff5f1f10c1fd1d49148283f03ec0ceffa25a7071cbed4368e008f5759e15266e",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/20-treatment.tex": "0cb09a8a3e408b4c2129f24bbb7744de73221eba19b49fd9fe72d76af3140565",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/30-witness.tex": "069a2acdffe9c9a11c184cda83150c50d13b57b270f97be975babec77ff6fd37",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/40-belonging.tex": "f6253e289cdd2b2715c1794fe5661782d9fc3d3374a1c7b1c5a8742f75fdb2de",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/50-comparison.tex": "63c34b5791e6b60264a46094457ca5e0967f822350d245a9a19f9a784d6de8db",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/sections/90-apparatus.tex": "4339b61b66f7b84e177887828aa304d749d33eab1b5d357ef3e767d59f5004f7"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "e87e22a7fa68bd5f",
+            "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The rights-limited English study of the Second Sunday in Ordinary Time, Year B, 17 January 2027, has two distinct, substantial interpretations with four senses each, about 8,840 words of exposition and all 25 appointments. All 19 sealed files matched, the 57 verse excerpts agree with Challoner, and comparison with the U.S. readings, Missal, Gradual and commentaries confirmed the decisive inferences at 30-witness.tex:33 (Chrysostom, John XIX.1 distinguishes bringing Simon from declaring his assent) and 40-belonging.tex:41\u201345 (Aquinas, First Corinthians 6, lecture 3 uses gluttony to test the account by pleasure and distinguishes sinning with the body from sinning against it), but the study needs corrections in liturgical roles, doctrine and attribution before acceptance, with no judgment here on generated chronology, HTML or print."
+}

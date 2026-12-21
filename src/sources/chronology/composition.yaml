@@ -458,12 +458,11 @@ units:
     title: The Epistle to the Romans
     scope: {book: Rom}
     note: >-
-      The Catholic Encyclopedia's own Romans article says "The time of
-      composition is thus exactly determined" and then prints no year at all;
-      it places the writing "at the end of the third missionary journey", at
-      Corinth, "shortly before Paul's departure for Macedonia". The two years
-      below come from two other articles of the same encyclopedia and disagree
-      with each other.
+      Witham's introduction in the received Haydock apparatus allows two years.
+      Its reference to the collection grounds the interval in Paul's own account.
+      The dates he offers remain separate disputed claims. The same edition’s
+      index and approximate date in its Catalogue support the later proposal. A
+      Lapide reports Baronius. The two encyclopedia articles differ by a year.
     dates:
       - profile: catholic-traditional-v1
         disposition: disputed
@@ -499,6 +498,85 @@ units:
           precision: year
           from: {year: 58, era: ad}
           label: "the Epistle to the Romans (58)"
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: traditional-catholic
+        basis: >-
+          In the Haydock edition, printed p. 1478, Witham places the writing “in
+          the year fifty-seven or fifty-eight”, before Paul had visited Rome,
+          while he was preparing to take the alms of Macedonia and Achaia to
+          Jerusalem. Romans 15:25–26 gives the occasion. The year comes from
+          Witham.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-composition-chronology
+          - bible:douay-rheims:Rom.15.25
+          - bible:douay-rheims:Rom.15.26
+        date:
+          precision: year
+          from: {year: 57, era: ad}
+          label: "the year fifty-seven or fifty-eight"
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: traditional-catholic
+        basis: >-
+          In the Haydock edition, printed p. 1478, Witham places the writing “in
+          the year fifty-seven or fifty-eight”, before Paul had visited Rome,
+          while he was preparing to take the alms of Macedonia and Achaia to
+          Jerusalem. Romans 15:25–26 gives the occasion. The year comes from
+          Witham.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-composition-chronology
+          - bible:douay-rheims:Rom.15.25
+          - bible:douay-rheims:Rom.15.26
+        date:
+          precision: year
+          from: {year: 58, era: ad}
+          label: "the year fifty-seven or fifty-eight"
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: reported-traditional
+        basis: >-
+          The Catalogue of the Sacred Books in the Haydock edition, item 51, gives
+          58 for Romans in its A.C. column. The editorial paragraph following the
+          first quotation from Trent attributes the estimates to Calmet and others
+          and introduces them as “about the following years”.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-catalogue
+        date:
+          precision: approximate-year
+          from: {year: 58, era: ad}
+          label: "58"
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: traditional-catholic
+        basis: >-
+          The Historical and Chronological Index to the New Testament in the
+          Haydock edition, printed p. 1660, gives “He also writes his epistle to
+          the Romans. See pref.” under the year 58.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-chronological-index
+        note: >-
+          The year is printed as the marginal heading at this entry.
+          The body text does not repeat the year.
+        date:
+          precision: year
+          from: {year: 58, era: ad}
+          label: "He also writes his epistle to the Romans."
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: reported-traditional
+        basis: >-
+          The seventh entry in a Lapide’s list, printed p. 15, places Romans at
+          Cenchreae near Corinth “anno Christi 58”. At the close he credits
+          Baronius. The introduction to Romans also names Baronius and the same
+          year, giving Corinth.
+        sources:
+          - passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo
+          - passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-romanos-argumentum
+        date:
+          precision: year
+          from: {year: 58, era: ad}
+          label: "anno Christi 58"
 
   - id: composition.first-epistle-to-the-corinthians
     title: The First Epistle to the Corinthians
@@ -581,15 +659,14 @@ units:
     title: The Epistle to the Galatians
     scope: {book: Gal}
     note: >-
-      A Lapide's 1614 proemium reproduces Baronius's chronology and places
-      Galatians in A.D. 58. Under the profile's authority hierarchy, that
-      rank-5 witness is preferred to the four rank-6 Catholic Encyclopedia
-      dates retained below as alternatives. The preference reports the
-      hierarchy; it does not suppress a Lapide's separate Argumentum, where he
-      says the epistle's time and place cannot be determined with certainty.
+      The received apparatus itself differs. Calmet favors Ephesus in A.D. 55. The
+      same edition’s Catalogue gives about A.D. 56 and its index prints 56.
+      Challoner’s relative date stays relative. The disagreement at the highest
+      rank speaking here leaves the date unsettled. Keep Baronius as reported by a
+      Lapide, his separate caution and the estimates in the encyclopedia.
     dates:
       - profile: catholic-traditional-v1
-        disposition: preferred
+        disposition: disputed
         basis_class: reported-traditional
         basis: >-
           Cornelius a Lapide's general proemium orders the Pauline epistles and
@@ -599,21 +676,20 @@ units:
           Baronius's chronology as reproduced by a Lapide, not an independently
           calculated date.
         sources:
-          - passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.prooemium-galatians-ad-58
+          - passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo
           - passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum
         note: >-
           The proemial series supplies the year but no place. A Lapide's later
           Argumentum preserves competing place traditions and explicitly says
           that neither the epistle nor other evidence permits a certain
-          determination of its time or place. Preference here is only the
-          profile's rank-5-over-rank-6 source rule; it does not turn the year
-          into a certainty a Lapide claims independently.
+          determination of its time or place. Printed p. 15, PDF p. 31,
+          carries the list. Printed p. 457 carries the separate discussion.
         date:
           precision: year
           from: {year: 58, era: ad}
           label: "anno Christi 58"
       - profile: catholic-traditional-v1
-        disposition: alternate
+        disposition: disputed
         basis_class: reported-traditional
         basis: >-
           Aherne's article "Epistle to the Galatians" in the Catholic
@@ -638,8 +714,9 @@ units:
           the first of three, attributes it to two named men, and declines to be
           convinced by it. The class is now `reported-traditional`, which is
           what a ranked work reporting another chronology is; the value stays
-          answerable as an `alternate` beneath the higher-rank
-          a-Lapide/Baronius claim.
+          answerable among the disputed dates. Haydock’s received apparatus
+          contains competing accounts at a higher rank than either this
+          report or a Lapide’s list.
           WHY RAMSAY IS ANSWERED WITH HERE AND REFUSED ELSEWHERE, because this
           corpus refuses him twice and must say what the difference is. The
           basis test this profile runs is a DISCLOSURE test: it asks what the
@@ -665,8 +742,7 @@ units:
           NOT `rejected-by-source`. "Not quite convincing" is said of Weber's
           arguments and is a decline, not the source's rejection of the dating;
           the article prints it as opinion (1) of three in a section it does not
-          close, which is why it cannot displace the higher-ranked preferred
-          claim. Contrast
+          close. The disagreement remains open. Contrast
           event:apostolic-age.exile-of-saint-john-to-patmos#1, which is
           `rejected-by-source` on "appears exceedingly improbable".
         date:
@@ -675,7 +751,7 @@ units:
           to: {year: 50, era: ad}
           label: "A.D. 49-50"
       - profile: catholic-traditional-v1
-        disposition: alternate
+        disposition: disputed
         basis_class: traditional-catholic
         basis: >-
           The same article, second opinion: "Cornel and the majority of the
@@ -692,19 +768,29 @@ units:
           to: {year: 54, era: ad}
           label: "about A.D. 53, 54"
       - profile: catholic-traditional-v1
-        disposition: alternate
-        basis_class: traditional-catholic
+        disposition: disputed
+        basis_class: reported-traditional
         basis: >-
           The same article, third opinion: "Those who defend the
           North-Galatian theory place it as late as A.D. 57 or 58."
         sources: [artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398]
         date:
-          precision: interval
+          precision: year
           from: {year: 57, era: ad}
-          to: {year: 58, era: ad}
           label: "A.D. 57 or 58"
       - profile: catholic-traditional-v1
-        disposition: alternate
+        disposition: disputed
+        basis_class: reported-traditional
+        basis: >-
+          The same article, third opinion: "Those who defend the
+          North-Galatian theory place it as late as A.D. 57 or 58."
+        sources: [artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398]
+        date:
+          precision: year
+          from: {year: 58, era: ad}
+          label: "A.D. 57 or 58"
+      - profile: catholic-traditional-v1
+        disposition: disputed
         basis_class: traditional-catholic
         basis: >-
           Prat's article "St. Paul" in the same encyclopedia (vol. 11, 1911)
@@ -716,6 +802,90 @@ units:
           precision: year
           from: {year: 56, era: ad}
           label: "(1 and 2 Corinthians; Galatians), 56"
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: traditional-catholic
+        basis: >-
+          Challoner in the introduction to Galatians in the Haydock edition,
+          printed p. 1535, places the writing at Ephesus “about twenty-three years
+          after our Lord’s ascension”.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction
+        orientation_label: About 23 years after the Ascension
+        date:
+          precision: relative
+          relative:
+            of: life-of-christ.ascension
+            statement: about twenty-three years after the Ascension
+          label: "about twenty-three years after our Lord’s ascension"
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: reported-traditional
+        basis: >-
+          On the same page Calmet prefers the account which places the writing at
+          Ephesus “in the year of Christ 55”. He weighs it against the Roman
+          subscription and questions the identification of the marks Paul bore
+          with imprisonment. He names Gregory the Great, Estius and Usher among
+          its proponents.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction
+        note: >-
+          Calmet judges this “the more probable opinion” and names Gregory the
+          Great and Estius in its support. The date rests on that Catholic
+          judgment. Usher is another adherent Calmet lists.
+        date:
+          precision: year
+          from: {year: 55, era: ad}
+          label: "the year of Christ 55"
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: traditional-catholic
+        basis: >-
+          In the introduction to Galatians on printed p. 1535, Calmet refers to
+          “the council of Jerusalem, four years before” when explaining the
+          conflict addressed in the letter.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction
+        note: >-
+          The interval is preserved independently of the years proposed for the
+          council. Calmet gives a calendar date elsewhere in the introduction.
+        orientation_label: "Four years after the council of Jerusalem"
+        date:
+          precision: relative
+          relative:
+            of: apostolic-age.council-of-jerusalem
+            statement: four years after the council of Jerusalem
+          label: "the council of Jerusalem, four years before"
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: reported-traditional
+        basis: >-
+          The Catalogue of the Sacred Books in the Haydock edition, item 54, gives
+          56 for Galatians in its A.C. column. The editorial paragraph following
+          the first quotation from Trent attributes the estimates to Calmet and
+          others and introduces them as “about the following years”.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-catalogue
+        date:
+          precision: approximate-year
+          from: {year: 56, era: ad}
+          label: "56"
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: traditional-catholic
+        basis: >-
+          The Historical and Chronological Index to the New Testament in the
+          Haydock edition, printed p. 1660, gives “He writes to the Galatians. See
+          pref.” under the year 56.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-chronological-index
+        note: >-
+          The year is printed as the marginal heading at this entry.
+          The body text does not repeat the year.
+        date:
+          precision: year
+          from: {year: 56, era: ad}
+          label: "He writes to the Galatians."
 
   - id: composition.epistle-to-the-ephesians
     title: The Epistle to the Ephesians
@@ -990,9 +1160,16 @@ units:
   - id: composition.epistle-to-titus
     title: The Epistle to Titus
     scope: {book: Tit}
+    note: >-
+      Challoner’s introduction gives an approximate interval from the Ascension
+      and the circumstances of the journey. Give his account precedence over the
+      same edition’s approximate year in a summary list. Retain both as stated.
+      The Ascension is itself dated relative to the Resurrection. Challoner’s
+      interval gives no independent calendar year. The other accounts are
+      a Lapide’s report of Baronius and Prat’s later reconstruction.
     dates:
       - profile: catholic-traditional-v1
-        disposition: preferred
+        disposition: alternate
         basis_class: traditional-catholic
         basis: >-
           Prat's article "St. Paul" in the Catholic Encyclopedia (vol. 11,
@@ -1000,14 +1177,63 @@ units:
           arrest: "(1 Timothy; Titus), second arrest, 66".
         sources: [artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8]
         note: >-
-          The clause states no year for Titus apart from 1 Timothy, and the
-          encyclopedia's article on the Epistles to Timothy and Titus prints no
-          composition year at all; this is a reconstruction, not an attested
-          date.
+          Prat’s table pairs the letters with the second arrest. In his
+          discussion of the last years he places them shortly after leaving
+          Ephesus, before a winter and the following spring’s arrest. He
+          considers Macedonia and prefers Corinth. The date belongs to the
+          summary table, which supplies no separate year for the letter.
         date:
           precision: year
           from: {year: 66, era: ad}
           label: "(1 Timothy; Titus), second arrest, 66"
+        orientation_qualification: Prat’s reconstruction
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: traditional-catholic
+        basis: >-
+          In the Haydock edition, printed p. 1576, Challoner places the writing on
+          a journey to Nicopolis, “about thirty-three years after our Lord’s
+          ascension”.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.titus-introduction
+        note: >-
+          Challoner describes the journey and gives the interval in the
+          introduction to this letter. The Catalogue in the same edition gives
+          only a summary estimate. The interval takes precedence and remains
+          relative to the Ascension.
+        date:
+          precision: relative
+          relative:
+            of: life-of-christ.ascension
+            statement: about thirty-three years after the Ascension
+          label: "about thirty-three years after our Lord’s ascension"
+      - profile: catholic-traditional-v1
+        disposition: alternate
+        basis_class: reported-traditional
+        basis: >-
+          The Catalogue of the Sacred Books in the Haydock edition, item 62, gives
+          64 for Titus in its A.C. column. The editorial paragraph following the
+          first quotation from Trent attributes the estimates to Calmet and others
+          and introduces them as “about the following years”.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.titus-catalogue
+        date:
+          precision: approximate-year
+          from: {year: 64, era: ad}
+          label: "64"
+      - profile: catholic-traditional-v1
+        disposition: alternate
+        basis_class: reported-traditional
+        basis: >-
+          The eighth entry of a Lapide’s chronological list, printed p. 15, gives
+          “è Græcia scripta est anno Christi 58” for Titus. The list ends with the
+          attribution to Baronius.
+        sources:
+          - passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo
+        date:
+          precision: year
+          from: {year: 58, era: ad}
+          label: "anno Christi 58"
 
   - id: composition.second-epistle-to-timothy
     title: The Second Epistle to Timothy
@@ -1038,9 +1264,15 @@ units:
   - id: composition.epistle-to-the-hebrews
     title: The Epistle to the Hebrews
     scope: {book: Heb}
+    note: >-
+      Witham and the Catalogue in the received apparatus both propose about A.D.
+      63. This agreement takes precedence over the dates reported by a Lapide and
+      Fonck. The index places the letter at Paul’s release under its heading for
+      62. It does not repeat that figure at the entry. These accounts presuppose
+      Pauline authorship, a separate question on which the witnesses differ.
     dates:
       - profile: catholic-traditional-v1
-        disposition: preferred
+        disposition: alternate
         basis_class: traditional-catholic
         basis: >-
           Fonck's article "Epistle to the Hebrews" in the Catholic Encyclopedia
@@ -1063,6 +1295,70 @@ units:
           from: {year: 63, era: ad}
           to: {year: 64, era: ad}
           label: "the second half of the year 63 or the beginning of 64"
+      - profile: catholic-traditional-v1
+        disposition: preferred
+        basis_class: traditional-catholic
+        basis: >-
+          Witham in the Haydock edition, printed p. 1581, assigns the letter to
+          Paul and says he wrote it “about the year 63, and either at Rome or in
+          Italy”. The introduction records the competing accounts of authorship
+          before giving this estimate.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction
+        note: >-
+          Witham’s introduction dates the letter explicitly and agrees with the
+          Catalogue in the same edition. Their estimate takes precedence over the
+          index, which places the entry in a group under 62 without dating the
+          letter separately.
+        date:
+          precision: approximate-year
+          from: {year: 63, era: ad}
+          label: "about the year 63"
+      - profile: catholic-traditional-v1
+        disposition: alternate
+        basis_class: reported-traditional
+        basis: >-
+          The Catalogue of the Sacred Books in the Haydock edition, item 64, gives
+          63 for Hebrews in its A.C. column. The editorial paragraph following the
+          first quotation from Trent attributes the estimates to Calmet and others
+          and introduces them as “about the following years”.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue
+        date:
+          precision: approximate-year
+          from: {year: 63, era: ad}
+          label: "63"
+      - profile: catholic-traditional-v1
+        disposition: alternate
+        basis_class: traditional-catholic
+        basis: >-
+          The Historical and Chronological Index to the New Testament in the
+          Haydock edition, printed p. 1660, says “S. Paul being set at liberty,
+          writes to the Hebrews.” The entry belongs to the group headed 62 and
+          precedes the next printed year 66. It has no repeated year beside it.
+        sources:
+          - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index
+        note: >-
+          The printed marginal heading gives 62. No year is repeated
+          beside the line on Hebrews or in its text. The dating by release
+          differs from the chronology a Lapide reports.
+        date:
+          precision: year
+          from: {year: 62, era: ad}
+          label: "S. Paul being set at liberty, writes to the Hebrews."
+      - profile: catholic-traditional-v1
+        disposition: alternate
+        basis_class: reported-traditional
+        basis: >-
+          A Lapide’s fourteenth entry, printed p. 15, places Hebrews at Rome “anno
+          Christi 60”. He attributes the list to Baronius and places the last six
+          letters of that list in the first Roman captivity.
+        sources:
+          - passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo
+        date:
+          precision: year
+          from: {year: 60, era: ad}
+          label: "anno Christi 60"
 
   - id: composition.epistle-of-st-james
     title: The Epistle of St James
@@ -2317,7 +2613,7 @@ units:
           precision: range
           from: {year: 522, era: bc}
           to: {year: 485, era: bc}
-          label: "the second and fourth years of the reign of Darius (520 and 522 B.C.) ... toward the end of the reign of Darius or the beginning of that of Xerxes (485 B.C.)"
+          label: "The time of part first is the second and fourth years of the reign of Darius in Babylon (520 and 522 B.C.). The time of part second is probably toward the end of the reign of Darius or the beginning of that of Xerxes (485 B.C.)"
 
   - id: composition.book-of-malachias
     title: The Prophecy of Malachias
@@ -2373,8 +2669,9 @@ units:
         disposition: preferred
         basis_class: catholic-critical
         basis: >-
-          The New American Bible, Revised Edition introduction places the book
-          a few generations after the Babylonian exile. It leaves open whether
+          The introduction to Malachi in the New American Bible, Revised
+          Edition places the community described by the prophet a few
+          generations after the Babylonian exile. It leaves open whether
           it was written before Nehemiah's first return to Jerusalem in 445
           B.C., during Nehemiah's presence there, or later.
         sources:
@@ -2390,9 +2687,8 @@ units:
             direction: after
             anchor: israel.exile.seventy-years
             statement: a few generations after the Babylonian exile
-          label: >-
-            a few generations after the Babylonian exile; possibly before,
-            during, or after Nehemiah's first return in 445 B.C.
+          label: a few generations after the Babylonian exile
+        orientation_qualification: writing possibly before, during or after Nehemiah’s stay beginning in 445 B.C.
 
   - id: composition.first-book-of-machabees
     title: The First Book of Machabees
@@ -3360,12 +3656,13 @@ units:
         disposition: preferred
         basis_class: catholic-critical
         basis: The NABRE introduction dates the probable final arrangement. It distinguishes the Johannine evangelist’s work from the editing of the text in its received form.
-        sources: [artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-01-usccb-web.john-introduction-130f5e98]
+        sources: [artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2]
         date:
           precision: interval
           from: {year: 90, era: ad}
           to: {year: 100, era: ad}
-          label: "probably between A.D. 90 and 100"
+          label: "probably dates from between A.D. 90 and 100"
+        orientation_qualification: probable date
 
   - id: critical.third-isaiah-oracles
     title: Oracles in Isaiah 56–66

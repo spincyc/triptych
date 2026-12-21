@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: b5f9bc2f53b43326
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-004","location":"sections/30-child.tex:17","problem":"The reader learns how two editions shorten Chrysostom\u2019s preceding sentence without learning what the longer reading says or why it matters. In Homilies on Hebrews II on Heb 1:5, the printed text first explains the whole citation by \u2018from [the time] that God is\u2019 and immediately associates \u2018To-day\u2019 with the flesh. Note 2763 gives the alternative. The main argument about the title Son remains secure.","required_result":"Briefly give the longer reading\u2019s apparent tension with the following sentence before explaining the shorter form, or move the textual detail into the note. Keep Chrysostom\u2019s tentative wording and the distinction between the disputed sentence and his argument about the Son.","severity":"advisory"},{"id":"STU-005","location":"sections/20-commentary.tex:7","problem":"\u2018Who says the first words of the Mass?\u2019 is too broad for the opening of the Introit. The 1962 Order includes the prayers at the foot of the altar before the celebrant reads the Introit, as the order in Rubricae generales 511 a\u2013b illustrates for a read Mass.","required_result":"Ask \u2018Whose voice do we hear at the beginning of the Introit?\u2019 This also leads directly to the distinction between the Son speaking and the Father\u2019s words he reports.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

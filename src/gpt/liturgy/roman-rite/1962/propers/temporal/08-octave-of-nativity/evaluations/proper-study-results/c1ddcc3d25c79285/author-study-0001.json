@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-RESTRICTED-NOT-REPRODUCED",
+      "note": "The coordinator corrected the comparison-only New Advent binding to textual-control and updated the thomas-english digest and reason. I reproduced the original failure and verified that restricted-not-reproduced now passes on all 100 bindings, including eight restricted sources. The study text is unchanged.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "author-study",
+  "summary": "I verified the study's paraphrases of Aquinas against the Latin and Gutenberg witnesses and confirmed that the study checks and web conversion pass after driver intervention 0000. The correction to binding 12 and its deferred disposition postdates research review 2 and requires independent research review."
+}

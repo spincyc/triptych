@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Natividad del Señor'
+source-line = 'Misal Romano, tercera edición (Estados Unidos, 2018) · Leccionario, n.º 16 según los obispos de los Estados Unidos · Años A, B y C'
+running-head = 'Natividad del Señor · Misa del día'
+
+[document.main]
+pdftitle = 'Natividad del Señor. Misa del día'
+pdfsubject = 'Por qué los ángeles adoran al mensajero y cómo el Hijo único nos hace herederos con él'
+subtitle = 'Misa del día · In Nativitate Domini, ad Missam in die'
+occasion-line = 'Estudio completo · Viernes 25 de diciembre de 2026'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'the-messenger-and-the-angels' },
+  { component = 'the-heirs-and-the-son' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Natividad del Señor. Misa del día. Síntesis'
+pdfsubject = 'El mensajero a quien adoran los ángeles y la herencia que comparte el Hijo único'
+subtitle = 'Misa del día · El Hijo y sus hermanos'
+occasion-line = 'Síntesis · Viernes 25 de diciembre de 2026'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Natividad del Señor. Misa del día. Los hermanos del Hijo único'
+pdfsubject = 'Homilía sobre el nacimiento de los hijos de Dios y la herencia que comparten con Cristo'
+subtitle = 'Misa del día · Los hermanos del Hijo único'
+occasion-line = 'Homilía · Viernes 25 de diciembre de 2026'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

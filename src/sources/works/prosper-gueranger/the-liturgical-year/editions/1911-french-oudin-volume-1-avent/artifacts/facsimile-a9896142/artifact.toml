@@ -1,0 +1,17 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-1.facsimile-a9896142"
+edition_id = "edition.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-1"
+artifact_type = "facsimile-pdf"
+media_type = "application/pdf"
+storage = "remote"
+rights_status = "permission"
+rights_basis = "The issuer of this 2020 delivery states on PDF p. 21, « Ce PDF peut être distribué librement. » This concerns the PDF as supplied. No permission for separate use of modern additions, OCR or adaptations is inferred. Metadata and references only."
+source_url = "https://canadienfrancais.org/wp-content/uploads/editions/pdf/domGueranger-AnneeLiturgique-T1-canadienfrancais.org.pdf"
+provenance = """The existing work record identifies The Liturgical Year and L'Année liturgique. Public web search on 2026-12-20 for « "L’année liturgique" "L’avent" Guéranger pdf tome I » located this PDF and a separate 1858 Wikisource edition. The same returned results for the joint search with « "Guéranger" "L'année liturgique" Avent site:archive.org tome premier » and « "Guéranger" "L’année liturgique" Noël tome II site:liberius.net » gave no matching facsimile on those two domains. The listed source URL returned the whole PDF via curl over HTTPS, HTTP 200. Measured with sha256sum and pdfinfo. The embedded OCR served for navigation. The title, issuer’s statements, table ending, Vigil heading and printed pp. 599–607 were read on images rendered locally with pdftoppm."""
+retrieved = "2026-12-20"
+sha256 = "a98961422b1553e0a08480e77d38c2dde56ee1ca1ae0871b0b2da59c2398944d"
+byte_size = 20133527
+page_count = 649
+indexable = false
+notes = "Whole 649-page download, including the end of the printed table on PDF p. 647 and issuer’s 2020 notice on PDF p. 649. PDF p. 21 states « La suite du livre est en qualité visuelle diminuée. Le livre est toutefois complet. » Only selected pages were collated. Printed pp. 599–607 correspond to PDF pp. 632–640. The Mass begins after the passage attributed to Bernard and ends before the introduction to the Greek hymn. The prayer conclusions on pp. 601 and 604 extend beyond the abbreviated forms in Shepherd. Reopening these images requires obtaining the 20,133,527-byte remote PDF and verifying its digest."

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 686e9a44c6af7129
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-01","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-006","location":"research/interpretations.md:15,21","problem":"Two small sequence details drift from the witnesses. Cyril, Sermon III, Payne Smith LF 147, compares Adam\u2019s disobedience with Christ\u2019s obedience before the half-shekel. Thomas III.37.2 ad 3 [48485] couples Abraham\u2019s new name with the command to circumcise and then describes the custom of naming children on the day of circumcision.","required_result":"Put Cyril\u2019s Adam comparison before the tribute example or remove \u2018then\u2019. For Thomas, say that God gave Abraham his new name and the command of circumcision together, and explain the custom that follows.","severity":"advisory"},{"id":"RES-007","location":"research/interpretations.md:62","problem":"The sentence about I1 makes the poor guest sound like the subject of intention four. The Missal, Appendix V, example 4, pp. 1465\u20131466, asks for the families of the congregation to learn to welcome Christ in the poor. The third intention prays directly for those who suffer.","required_result":"Let the change in whom the Church prays for advance the reading. The assembly prays for those who suffer and then asks for its own families to learn hospitality.","severity":"advisory"},{"id":"RES-008","location":"research/scope.md:69, src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/editions/antwerp-1614/passages/prooemium-galatians-ad-58.toml:12","problem":"The shared passage note gives printed p. 19. In the registered Antwerp PDF 6a83dd45, physical pages 30\u201332 show printed pp. 14\u201316. PDF p. 31 is printed p. 15, with the sixth entry for Galatians and the concluding attribution to Baronius. The date, attribution and physical PDF locator are correct.","required_result":"Use printed p. 15, PDF p. 31, for this locus in any citation. A local clarification suffices pending coordination of the shared register correction.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

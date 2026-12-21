@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: f35c8bfe060f40e3
+COMMIT: 5474cd3a1131487daedbcf3fc297d4b1ae587781
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-24","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/t05es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-TXT-001","location":"sections/30-son-of-david.tex:22\u201325, cotejado con sections/10-appointed-text.tex:65,79\u201380","problem":"Al emparejar \u00abqui factus est\u00bb con \u00abque le naci\u00f3\u00bb en Rm 1, 3 se deja fuera precisamente el dativo latino que corresponde a \u00able\u00bb. La Ep\u00edstola completa est\u00e1 bien transcrita.","required_result":"Ampliar la cita en una palabra. \u00abDe \u00e9l dice enseguida qui factus est ei, \u201cque le naci\u00f3\u201d, y precisa de qu\u00e9 estirpe naci\u00f3 seg\u00fan la carne\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

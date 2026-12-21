@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/publication.toml",
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": [
+    "Content validation with tools/document-schema check --phase content --run-gates passed for one GPT publication and three outputs with zero errors. Generation metadata, proper components and content preflight passed. The document type refresh check returned current.",
+    "The complete 1962 English Nativity study covers 12 appointments at Night, 15 at Dawn including the three commemorations of St Anastasia, and 12 in the Day. All 39 anchors match the manifest in order. Both interpretations include all four senses. The three entrypoints select 8, 6 and 2 components in order and share the run provenance and 14 contribution declarations.",
+    "Both studies import the same orientation-v4 table and annotations. All 72 row identifiers resolve in order for 20 scriptural appointments spanning 75 distinct verses. The Dawn Gospel separates the Nativity at Bethlehem from the disputed composition of Luke. The homily for the Mass in the Day contains 1,363 spoken words before its terminal note.",
+    "Current source-mode review inputs exactly match the accepted research 0006 (2,109 files, 16 chronology and 8 source admission computation inputs), study 0004 (21 files), synthesis 0003 (17 files) and homily 0002 (10 files). The comparison includes the corrected John index, Augustine, Swete and Schuster records and the 131 dispositions covering all 78 bindings. SYN-AUG-001 remains advisory.",
+    "Source identities from tools/document-schema identities cover the declared files and evidence metadata. No external witness bytes were independently verified here. Web review and print export were outside this validation. No publication files changed.",
+    "Content SHA-256 0459d761ca4148281c3001e597a0049e420b4d27ce2943e3e89f75779d1d6373 (29 inputs)",
+    "Evidence SHA-256 70d7865b9229a3df2ca02425a160a0150a6fd2324e9fd208364b09319b8973aa (273 inputs)",
+    "Render SHA-256 a07d059fac60cce91e180dd5b6ca918f75b0897d421519d76897873260f19cb1 (1896 inputs)",
+    "gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord (main.tex) output SHA-256 2b9fb25d95648298ca1f0a82777817aaf31f1c293e92bc6f039e3e02b02d8802",
+    "gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-synthesis (synthesis.tex) output SHA-256 db5f9a43254b3863fa1c7e997ff3886a0831e39cefd1756dd079f2e1a9a10584",
+    "gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-homily (homily.tex) output SHA-256 fb6aa347372558a4a12485ab6f897f53b9260990bf821e70c078d06b0c9091ff"
+  ],
+  "stage": "build-artifacts",
+  "summary": "The 1962 Nativity study, concise study and homily passed content validation and all owning checks. Their generated files are current and all four upstream reviews match the corrected inputs."
+}

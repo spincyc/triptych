@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 096358d3677a1b27
+COMMIT: 89248b21a9cc9626ae20e433d30e2e6889ebde9c
+STAGE: research-preflight
+ITERATION: 6
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-24","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05ves.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-006","location":"publication.toml:20, main.tex:14, sections/90-apparatus.tex:5","problem":"El t\u00edtulo presenta las siglas inglesas USCCB antes de que el lector pueda saber a qu\u00e9 instituci\u00f3n corresponden. La explicaci\u00f3n de las siglas llega en el ap\u00e9ndice.","required_result":"En la l\u00ednea de fuentes de [document.main] puede decirse \u00abMisal Romano, tercera edici\u00f3n (Estados Unidos, 2018) \u00b7 Leccionario, n.\u00ba 13 en la p\u00e1gina de los obispos de los Estados Unidos \u00b7 A\u00f1os A, B y C\u00bb. As\u00ed la primera aparici\u00f3n de las siglas ir\u00e1 acompa\u00f1ada del nombre completo en el ap\u00e9ndice. Regenerar main.tex desde la declaraci\u00f3n.","severity":"advisory"},{"id":"STU-007","location":"sections/10-texts.tex:214","problem":"Al o\u00edr \u00abpedimos al Padre que nos renueve la celebraci\u00f3n\u00bb, se puede entender que la celebraci\u00f3n es lo que el Padre renueva. La oraci\u00f3n pide que se renueven quienes han comulgado, como se explica bien en sections/20-treatment.tex:101 y sections/40-confidence-before-the-judge.tex:75.","required_result":"Aclarar qui\u00e9n recibe el beneficio con una descripci\u00f3n como \u00abDespu\u00e9s de comulgar pedimos al Padre que la celebraci\u00f3n del nacimiento de su Hijo nos d\u00e9 nuevas fuerzas\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

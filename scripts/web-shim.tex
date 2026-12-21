@@ -146,7 +146,8 @@
 % environment lets the converter's Lua filter italicize every paragraph while
 % keeping \textnormal{...} rubric labels upright via <span class="nodecor">.
 \newenvironment{latinproper}{\begin{quote}\begin{triptychitalicblock}}{\end{triptychitalicblock}\end{quote}}
-\newenvironment{spanishwitness}[2]{\begin{quote}\textsc{#1}\par}{\end{quote}}
+% End Pandoc's optional-argument lookahead before a witness beginning [\dots].
+\newenvironment{spanishwitness}[2]{\begin{quote}\textsc{#1}\par{}}{\end{quote}}
 
 % ------------------------------------------------------------- box-shaped macros
 \newcommand{\witnesslimit}[1]{\begin{studyframe}#1\end{studyframe}}

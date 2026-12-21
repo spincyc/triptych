@@ -1,0 +1,112 @@
+{
+  "awaiting_result_for": null,
+  "current_stage": "BLOCKED",
+  "disposition": "BLOCKED",
+  "escalations": [],
+  "iteration": 13,
+  "packet_hash": "5917ba1aeaead7ff11712a20dd0c3d82299e4ea4d7d60e563b39137013be0788",
+  "packet_path": "build/tpt-runs/845f8b6d2d76bff6/packets/author-study-0001.txt",
+  "packets_emitted": 13,
+  "repo_commit": "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+  "results_received": 13,
+  "run_id": "845f8b6d2d76bff6",
+  "stage_failures": {
+    "research-preflight": 0,
+    "research-review": 0,
+    "scope-gate": 0,
+    "study-preflight": 1
+  },
+  "stage_iterations": {
+    "author-study": 2,
+    "research": 2,
+    "research-preflight": 2,
+    "research-review": 2,
+    "resolve-context": 1,
+    "scope-gate": 1,
+    "source-registration": 2,
+    "study-preflight": 1
+  },
+  "stage_novel": {
+    "research-preflight": 0,
+    "research-review": 0,
+    "scope-gate": 0,
+    "study-preflight": 0
+  },
+  "stage_repeats": {
+    "research-preflight": 0,
+    "research-review": 0,
+    "scope-gate": 0,
+    "study-preflight": 1
+  },
+  "standing_findings": [],
+  "transitions": [
+    {
+      "disposition": "PASS",
+      "from": "scope-gate",
+      "to": "resolve-context"
+    },
+    {
+      "disposition": "PASS",
+      "from": "resolve-context",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "research-review",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-review",
+      "to": "author-study"
+    },
+    {
+      "disposition": "PASS",
+      "from": "author-study",
+      "to": "study-preflight"
+    },
+    {
+      "disposition": "FAIL",
+      "from": "study-preflight",
+      "to": "author-study"
+    },
+    {
+      "disposition": "BLOCKED",
+      "from": "author-study",
+      "to": "BLOCKED"
+    }
+  ],
+  "workflow_digest": "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+  "workflow_id": "proper-study",
+  "workflow_version": 22
+}

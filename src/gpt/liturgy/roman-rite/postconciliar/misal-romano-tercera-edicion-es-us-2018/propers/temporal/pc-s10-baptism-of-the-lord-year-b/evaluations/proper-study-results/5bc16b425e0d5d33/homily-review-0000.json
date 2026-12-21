@@ -1,0 +1,284 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-MC-001",
+      "location": "sections/homily-10-spoken.tex:3",
+      "problem": "Al o\u00edr \u00abPoco antes de lo que acabamos de o\u00edr en el Evangelio, san Marcos nos ha dicho\u00bb, se puede entender que la asamblea acaba de escuchar tambi\u00e9n lo que hac\u00eda la gente que acud\u00eda a Juan. El dato procede de Mc 1, 5 y la proclamaci\u00f3n empieza en el v. 7.",
+      "required_result": "Situar el antecedente en el libro con una indicaci\u00f3n breve. Puede decirse \u00abUnos vers\u00edculos antes del pasaje que acabamos de o\u00edr, san Marcos cuenta que de Jerusal\u00e9n y de toda Judea acud\u00eda la gente a Juan\u00bb o \u00abAl comienzo de su Evangelio, san Marcos cuenta qui\u00e9nes iban a ver a Juan. Ven\u00edan de Jerusal\u00e9n y de toda Judea\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect-adoption",
+        "collect-transformation",
+        "first-reading",
+        "first-reading-b",
+        "psalm",
+        "psalm-b",
+        "gradual-blessing",
+        "gradual-anointing",
+        "simple-response",
+        "second-reading",
+        "second-reading-b",
+        "acclamation",
+        "acclamation-b",
+        "gradual-alleluia",
+        "gradual-david",
+        "simple-alleluia",
+        "simple-alleluiatic",
+        "gospel",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communion",
+        "gradual-communion",
+        "gradual-communion-psalm",
+        "simple-communion",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome"
+          ],
+          "component_keys": [
+            "witness"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "La paloma se\u00f1ala a Jes\u00fas"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "adoption"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect-adoption",
+            "collect-transformation",
+            "first-reading",
+            "first-reading-b",
+            "psalm",
+            "psalm-b",
+            "gradual-blessing",
+            "gradual-anointing",
+            "simple-response",
+            "second-reading",
+            "second-reading-b",
+            "acclamation",
+            "acclamation-b",
+            "gradual-alleluia",
+            "gradual-david",
+            "simple-alleluia",
+            "simple-alleluiatic",
+            "gospel",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion"
+          ],
+          "key": "adoption",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Hijo nos abre el cielo"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/homily.tex": "168bfb3ce4a67063966ebd2e5ca236f1d945d752a72152242d4f4dacd04aabda",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/interpretations.md": "84fddb427ef6caa6fb5c19a7f45aa34727d6b8dcb505e042303cf32c4ecac11e",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/research/renderings.toml": "05f345306cfd3b106fcf1447f8b3a79016ae2745476b25673d08fab08a3faf2e",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/sections/homily-10-spoken.tex": "bb4dc469f259b8d7343a695b322dfff43dbb8a6ae246d1e9ed2794a53f4a3d66",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/sections/homily-90-notes.tex": "eb218d7ec6762e5ad694bab99801b191fbaac37657a37bf123f788bf10a0fac7"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "5bc16b425e0d5d33",
+            "c4e81621bdf576e35ed365f398c829b81a8ac9e0",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS para la homil\u00eda del Bautismo del Se\u00f1or del 10 de enero de 2027 y su nota, cotejadas con las dos interpretaciones, el Leccionario n.\u00ba 21 de la USCCB en espa\u00f1ol, Torres Amat (AI159, hojas 0050, 0345 y 0348), el Misal latino (pp. 120-121 del PDF), Beda sobre Mc 1 y 1 Jn 5, 8, Tom\u00e1s de Aquino (Suma III, 39 y comentario a Is 55) y Agust\u00edn (tratado X, 1-4). En las l\u00edneas 19-25 se entiende por qu\u00e9 el cielo abierto antes de la cruz anuncia lo que recibe cada bautizado y en las l\u00edneas 33-47 por qu\u00e9 el amor al Hijo llega hasta la persona de quien nos alejamos, con una invitaci\u00f3n concreta a relevar a quien cuida de un enfermo. Las 1417 palabras a 130-140 por minuto dan unos 10 min 7 s a 10 min 54 s seg\u00fan el texto, sin cronometraje humano ni cotejo del libro de altar estadounidense en espa\u00f1ol."
+}

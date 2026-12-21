@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "restricted-not-reproduced",
+      "id": "GATE-RESTRICTED-NOT-REPRODUCED",
+      "problem": "command exited 1: check-content-preflight error: restricted-not-reproduced (research edition): a set passage is attributed to artifact.thomas-aquinas.super-romanos.2026-11-22-corpus-thomisticum.chapters-12-16-1c3db878, whose artifact is registered restricted and may not be reproduced: San Juan Cris\u00f3stomo, Homil\u00eda 22 sobre Romanos, n. 1. Traducci\u00f3n propia del griego\ncheck-content-preflight error: restricted-not-reproduced (research edition): a set passage is attributed to artifact.thomas-aquinas.super-romanos.2026",
+      "required_result": "This edition must pass the owning restricted-not-reproduced check.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "study-preflight"
+}

@@ -1281,6 +1281,15 @@ def _as_bytes(body: str | bytes) -> bytes:
     return bytes(body) if isinstance(body, (bytes, bytearray)) else body.encode("utf-8")
 
 
+def _text_pack_json(mapping: dict) -> bytes:
+    """Group similar prose within gzip's window. Passage IDs still own lookup."""
+    ordered = sorted(mapping.items(), key=lambda pair: (pair[1]["language"] or "", pair[0]))
+    canonical = _gzip_packs.canonical_json_bytes
+    entries = (canonical(key).removesuffix(b"\n") + b":" + canonical(row).removesuffix(b"\n")
+               for key, row in ordered)
+    return b"{" + b",".join(entries) + b"}\n"
+
+
 def _pack_bytes(mapping: dict) -> bytes:
     """Serialize one deterministic gzipped pack from current canonical sources."""
     return _gzip_packs.gzip_bytes(_gzip_packs.canonical_json_bytes(mapping))
@@ -1321,9 +1330,10 @@ def _structure_files(root: Path, works: list[dict], counted: dict):
         })
     for bucket in sorted(texts):
         name = f"{TEXT_PACKS_DIRECTORY}/{bucket}.json.gz"
-        yield name, _pack_bytes({
+        raw = _text_pack_json({
             identifier: text_payload(*row) for identifier, row in texts.pop(bucket).items()
         })
+        yield name, _gzip_packs.gzip_bytes(raw)
 
 
 def run_structure(arguments: argparse.Namespace) -> dict:
