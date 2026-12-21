@@ -484,6 +484,32 @@ at the time of pairing. The new checks on the origin of the firstborn
 passage and on the tribute imposed by the oppressor apply to both
 languages.
 
+### Spanish sources for the Mass during the Night and the octave day
+
+The sixteen additional references in the Spanish study of Christmas
+Night document the chronology of the readings. Across all sixteen
+studies we checked 1,773 source bindings and 2,241 decisions on the
+use of sources. All 605 distinct witness files matched their lengths
+and checksums. The updated inventory covers 291 publications and
+8,580 files. The strict source reader check and all 70 tests in
+`make check-sources` passed.
+
+Each of the eight Spanish studies started from a dated selection of
+English sources. All 66 checksums in the eight dossiers match the
+English files at the commits that supplied them, and all eight initial
+scope checks passed. Subsequent English revisions changed 35 of
+those files. The dossiers preserve the starting points. To seed a
+new study, regenerate its comparison from the current English files
+with the handoff command in the dossier.
+
+The Spanish collation for Mary, the Holy Mother of God, follows
+[Luke 2:20–21](https://iiif.archive.org/image/iiif/3/AI159%2fAI159_jp2.zip%2fAI159_jp2%2fAI159_0075.jp2/full/max/0/default.jpg)
+in Torres Amat, volume IV, column 83. The italic addition in
+verse 20 has *Angel*. Verse 21 has *Ángel* in roman type.
+The print also has a comma after *visto* in verse 20. The other
+three studies that include this verse use the punctuation of
+the Emendatio transcription there.
+
 ### Reviewed Christmas manuscripts
 
 The three source documents in each row passed independent review
