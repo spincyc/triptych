@@ -455,3 +455,28 @@ OpenAI GPT-6, Codex, independent chronology review (t08en). I read the full Engl
 The review in run `c1ddcc3d25c79285` remains on record. Compared with the preceding conversion (`40d875dcd4e4722ea8279772b64c952dd610a318c881914c0df3bb3bde5043c4`), only the UTC revision timestamp changed, from `2026-12-20T18:36:12Z` to `2026-12-20T20:08:52Z`.
 
 OpenAI GPT-6, Codex, independent web inspection (t08en). I read the complete English study of the Octave Day of the Nativity of the Lord and verified that its Markdown SHA-256 97a538de179eeb085f637be0b836356b1dd39b1cecb73dff2ef2cd0616af4b1d matches the conversion receipt. I compared the article produced by the site’s Markdown renderer with all eight canonical TeX components, including both tables, twelve Latin and English text pairs, both interpretations and their four senses, and all 68 notes. I checked the contents, reference targets, revision and rights notice, consulted Missal images, and traced the scriptural dates, places and selected interpretive claims to the cited editions. I found no discrepancies. This review covered Markdown and rendered article HTML. It did not test browser layout, print output or the companion editions, or independently collate every work in the bibliography.
+
+## Review of the transcription credit · 2026-12-21
+
+The credit at the end of Sermons I–XI (line 403 of the registered text) gives
+Roger Pearse’s name and the year 2006. Robert Payne Smith’s Oxford title
+page identifies the English translator. Pearse’s 2008 preface describes his
+decision to modernize the remaining sermons. The general description of the web
+edition cannot establish modernization of Sermon III. The study and synthesis
+now credit the transcription. Binding 65 records the credit separately from the
+continuation whose attribution remains unresolved. The selection for binding
+38 still ends before the paragraph with note 23.
+
+Four independent readers checked the research, study, synthesis and homily
+respectively. The research check covered all 100 binding fingerprints and 104
+dispositions. The two studies retain the same interpretation and textual limits.
+The homily and its references needed no change. The credit has no effect on
+the assigned texts or the difference between the eighth day and the later
+presentation in the Temple. This supplement preserves the original workflow
+history. No new print proof or timed delivery was made.
+
+The previous web inspection covered SHA-256 `97a538de179eeb085f637be0b836356b1dd39b1cecb73dff2ef2cd0616af4b1d`.
+The corrected study and synthesis were converted again. The homily was
+reconverted from the same source.
+
+I read the complete English web study for the Octave Day of the Nativity, verified its SHA-256 378d0ba9e811b12a98143b3c743ed571607b772eda0c7898c55c1912d73fe8d6 against the conversion receipt and compared the article rendered from that Markdown with all eight parts of the canonical study. The bilingual Mass texts, both interpretations and their four senses, the comparison, the date and place material, the qualifications, the references and all 68 notes agree with the source. I checked heading order and link targets in the rendered HTML and tested the cited liturgical, scriptural, historical and interpretive claims against selected passages in scans and transcriptions. Those checks sampled the underlying editions. The review covered Markdown and HTML structure and did not assess browser layout, the PDF or the companion editions.
