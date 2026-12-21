@@ -5,7 +5,47 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-17.
+Last reconciled: 2026-12-20.
+
+## Gemini Advent, Immaculate Conception, Christmas, and upcoming Sunday propers plus build-graph fixes, 20 December 2026
+
+Rebased `feature/triptych/propers` onto `origin/main` (`cf94c89f39`), ported the
+12 Gemini Advent leaves (36 outputs) from `origin/feature/triptych/spanish`,
+authored 26 new three-document Gemini proper studies (78 outputs) across EN/ES
+1962 and Postconciliar Roman Rites (Immaculate Conception ES 1962/PC; Christmas
+Vigil EN/ES 1962/PC; Christmas Day EN/ES 1962 3-Mass and PC Night/Dawn/Day;
+Sunday 27 December 2026, Sunday 3 January 2027, and Sunday 10 January 2027 in
+EN/ES 1962/PC), and resolved discovered Makefile/DAG, coarseness, performance,
+and batch-isolation defects. All 26 new leaves underwent independent
+blind-reader cold review (`research/cold-review.md`) and full remediation
+(`research/production-review.md`).
+
+Build-graph and performance work eliminated redundant browser-product checks,
+narrowed coarse input scopes across browser-product families, reader indexes,
+and document projections (`readings` -99.0%, `paragraphs` -98.3%, `ordinary`
+-95.5%, `documents` -85.0%), added incremental local `web-figures` reuse and a
+`.rendered.stamp` for the Roman Sanctuary Dictionary, added `cache: "pip"` to
+workflows, and isolated per-family external artifact delivery identities in
+`scripts/_browser_products.py` so single-family holds match full-batch
+identities across all 13 families (`126/126` unit tests and `236/236`
+`check-build-graph` tests pass, 1 optional audit skipped).
+
+Wired all four reader catalogs (`library/{traditional-latin-mass,novus-ordo-liturgy}.md`
+and `es/library/{traditional-latin-mass,novus-ordo-liturgy}.md`), added all 78
+alpha release records under `release/publications/gemini/`, refreshed Gemini
+source inventories (`123` publications, `3,870` source-surface files, `12`
+owners), recorded reproducible two-cold-build browser products (`13` products,
+`3,312` files, `+114` Gemini web editions), refreshed `release/public-alpha.json`
+and `release/rights/public-alpha-2026-07-15.md`, and rebuilt `src/index/`
+(`213,021` files, `171,722` records, `119,708,335` metadata bytes). Local
+`make -j4 release-check` passed on `5fb799b04c` (all 18 deployment source gates,
+`web-figures` 21/21 current, `public-site`, `verify-pages` `8,206` files, and
+artifact budget: `779.05 MB` uncompressed / `800 MB` limit, `512.96 MB`
+compressed / `600 MB` limit with `87.04 MB` headroom, `11.34 MB` largest file /
+`20 MB` limit; warnings only). All `114/114` new Gemini proper editions compiled
+cleanly from their served native-print bundles (`tools/tpt native-print-compile`,
+all settling in 2 passes, 0 failures). Committed locally on
+`feature/triptych/propers`; not pushed or deployed.
 
 ## Spanish liturgical calendars on main, 17 December 2026
 
