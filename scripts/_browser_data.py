@@ -11,6 +11,7 @@ import argparse
 from contextlib import contextmanager
 from contextvars import ContextVar
 from dataclasses import dataclass
+from functools import lru_cache
 import hashlib
 import json
 import os
@@ -41,6 +42,34 @@ _REVIEW_RECORDS = (
     "src/sources/inventories/publications-v1.toml",
     "src/sources/inventories/source-family-migration-v1.toml",
 )
+
+_EVALUATION_ARCHIVES = (
+    "src/gpt/**/evaluations",
+    "src/claude/**/evaluations",
+    "src/gemini/**/evaluations",
+)
+
+
+@lru_cache(maxsize=None)
+def _exclusion_pattern(excludes: tuple[str, ...]) -> re.Pattern[str] | None:
+    if not excludes:
+        return None
+
+    def _pattern(path: str) -> str:
+        parts = path.split("/")
+        return "".join(
+            "(?:[^/]+/)*?" if part == "**" else re.escape(part) + ("/" if i < len(parts) - 1 else "")
+            for i, part in enumerate(parts)
+        )
+
+    return re.compile("(" + "|".join(_pattern(p) for p in excludes) + ")(?:/|$)")
+
+
+def excluded_root(name: str, excludes) -> str | None:
+    """Return the declared exclusion root at or above `name`, or None."""
+    pattern = _exclusion_pattern(tuple(excludes))
+    found = pattern.match(name) if pattern is not None else None
+    return found.group(1) if found else None
 
 _BROAD = ("src/sources", "src/gpt", "src/claude", "src/gemini", "src/common", "web")
 _LIBRARY = ("src/sources", "src/gpt", "src/claude", "src/gemini")

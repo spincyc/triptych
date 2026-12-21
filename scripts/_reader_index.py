@@ -20,12 +20,12 @@ import os
 from pathlib import Path
 import sys
 
-from _browser_product_inputs import excluded_root
-from _browser_product_recipes import (
+from _browser_data import (
     _DESIGNATORS,
     _EVALUATION_ARCHIVES,
     _PUBLICATION_SOURCES,
     _REVIEW_RECORDS,
+    excluded_root,
 )
 
 PROOF = 'src/index/readers.json'
@@ -129,7 +129,7 @@ class ReaderBindings:
             marker = excluded_root(path, excludes) if excludes else None
             if marker is not None:
                 # Key an excluded review record or evaluation archive by name
-                # and kind only (mirroring `_browser_products`), never bytes.
+                # and kind only (mirroring `_browser_data`), never bytes.
                 kind = 'directory' if marker != path else 'file'
                 key = (marker, kind)
                 if key not in self._excluded_seen[surface]:

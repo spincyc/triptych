@@ -1,7 +1,7 @@
 """Cold act-history replay: the `act-history` browser-product family producer.
 
-`_browser_product_recipes` runs `_replay` for the `act-history` family (see
-`_browser_product_inputs.ADAPTERS`). It builds into an explicit aggregate data
+`_browser_data` runs `_replay` for the `act-history` family (see
+`_browser_data.FAMILIES`). It builds into an explicit aggregate data
 root whose act-history subtree is absent or empty, with parse and graph caches
 first populated inside this replay and no source bytecode, so no old
 projection, descriptor or stat-keyed cache can seed the result. The
