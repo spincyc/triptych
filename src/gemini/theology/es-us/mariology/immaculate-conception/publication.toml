@@ -1,0 +1,35 @@
+render_inputs = ["src/gemini/theology/mariology/immaculate-conception/artwork/*.png"]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "artwork-audit"
+source = "research/artwork-audit.md"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'La Inmaculada Concepción de la Bienaventurada Virgen María: Dogma, historia, liturgia y devoción'
+pdfsubject = '''El dogma definido de la Inmaculada Concepción (Ineffabilis Deus, 1854), la Sagrada Escritura y la tipología, los testimonios patrísticos, el debate escolástico y la redención preservativa, el camino magisterial y Lourdes, la liturgia de 1962 y posconciliar del 8 de diciembre, la disciplina canónica para 2026 y la preparación devocional'''
+title = 'La Inmaculada Concepción de la Bienaventurada Virgen María'
+subtitle = 'Dogma, historia, liturgia y devoción'
+kind-line = 'Monografía dogmática, histórica y litúrgica\\Del Protoevangelio a la Solemnidad del 8 de diciembre'
+note = 'Referencia de estudio católico; no es un libro litúrgico oficial, un catecismo ni un dictamen canónico. El alcance, los límites documentales y las notas de vigencia figuran en el apéndice final.'
+emergencystretch = '2.5em'
+body = [
+  'sections/01-el-dogma-definido',
+  'sections/02-escritura-y-tipologia',
+  'sections/03-testimonio-patristico',
+  'sections/04-debate-escolastico-y-redencion-preservativa',
+  'sections/05-camino-magisterial-y-lourdes',
+  'sections/06-liturgia-y-disciplina',
+  'sections/07-devocion-y-preparacion-para-la-fiesta',
+  { source = 'sections/08-sintesis-dogmatica-y-liturgica', roles = ['synopsis'] },
+]
+appendix = [
+  { source = 'sections/90-alcance-y-delimitaciones', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

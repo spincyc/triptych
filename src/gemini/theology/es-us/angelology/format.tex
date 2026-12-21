@@ -1,0 +1,33 @@
+% Preámbulo local para src/gemini/theology/es-us/angelology/
+% La estructura compartida, tipografía y colofón de derechos viven en
+% common/preamble.tex, common/language-es-us.tex y theology-reference-v1.
+
+\usepackage{ragged2e}
+\usepackage{titlesec}
+
+\widowpenalty=10000
+\clubpenalty=10000
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{\thesubsubsection}{0.5em}{}
+
+\newcommand{\ST}[1]{\emph{ST}~#1}
+\newcommand{\CH}[1]{\emph{CH}~#1}
+\newcommand{\gk}[1]{\textit{#1}}
+
+\newcommand{\angeldossier}[4]{%
+\Needspace{9\baselineskip}%
+\begin{studyframe}
+\textbf{Suma:} #1\par
+\textbf{Grado:} #2\par
+\textbf{Autoridades:} #3\par
+\textbf{Opinión contraria:} #4
+\end{studyframe}}
+
+\newcommand{\angeldossiersettled}[3]{%
+\Needspace{8\baselineskip}%
+\begin{studyframe}
+\textbf{Suma:} #1\par
+\textbf{Grado:} #2\par
+\textbf{Autoridades:} #3
+\end{studyframe}}

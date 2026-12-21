@@ -1,0 +1,683 @@
+schema = 2
+record_type = "bindings"
+document = "theology/es-us/mariology/rosary"
+
+# --- Sagrada Escritura: Biblia de Félix Torres Amat (Barcelona, 1883-1884) y control latino ---
+
+[[bindings]]
+source_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+loci = ["Gn.3.18", "Gn.22.6", "Ex.13.2", "Ex.13.12", "Ex.40.32-33", "Lv.12.2-8", "2Sam.6.9", "2Sam.6.11", "1Re.2.19", "Sal.15.9", "Sal.21.2", "Sal.44.10", "Sal.131.8", "Is.53.5", "Miq.5.2", "Mt.3.13-17", "Mt.6.9-13", "Mt.17.1-8", "Mt.27.27-30", "Mt.28.1-7", "Mt.28.19", "Mc.1.14-15", "Mc.15.21", "Lc.1.26-56", "Lc.2.1-52", "Lc.9.23", "Lc.9.28-36", "Lc.22.19-20", "Lc.22.41-44", "Lc.23.26-43", "Lc.23.53", "Lc.24.50-53", "Jn.2.1-11", "Jn.6.51", "Jn.8.12", "Jn.19.1-30", "Jn.20.19-23", "Hch.1.9-14", "Hch.2.1-4", "Rom.6.4", "1Cor.15.14", "Flp.2.8", "Flp.3.20", "1Tim.2.5-6", "Heb.7.25", "Heb.12.2", "Ap.11.19-12.1"]
+claim_keys = ["scripture-control", "twenty-mysteries", "vocal-prayers"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Edición española en dominio público (Félix Torres Amat, Barcelona: Montaner y Simón, 1883-1884) que rige todas las citas bíblicas literales de estudio; los diecinueve libros inspeccionados y el par de colación fotográfica del 14 de diciembre de 2026 se vinculan por separado."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+loci = ["Mc.1.14-15", "Sal.15.9"]
+claim_keys = ["scripture-control", "proclamation-of-kingdom", "vocal-prayer"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Registro de colación fotográfica del 14 de diciembre de 2026 contra las imágenes impresas de 1883-1884 en Internet Archive; confirma concordancia exacta de Mc 1, 14-15 y Sal 15 (16), 9."
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+loci = ["Sal.79.15", "Is.40.10", "Mc.13.4"]
+claim_keys = ["scripture-control"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Tabla complementaria de erratas detectadas al colacionar Torres Amat (1883-1884) contra las hojas impresas; verificada para comprobar que ninguno de los versículos del Rosario figura entre las tres divergencias registradas."
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-01-genesis-52830a88"
+loci = ["Gn.3.18", "Gn.22.6"]
+claim_keys = ["sorrowful-mysteries", "crowning-with-thorns", "carrying-of-cross"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Génesis en Torres Amat (1883-1884) para las espinas y abrojos de la caída (Gn 3, 18) e Isaac cargando la leña del holocausto (Gn 22, 6)."
+source_fingerprint = "sha256:708818f1b72c2182e1044126b26d04ffed6e645d0b6065a1c419941b48b6c763"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-02-exodo-b5997fb6"
+loci = ["Ex.13.2", "Ex.13.12", "Ex.40.32-33"]
+claim_keys = ["joyful-mysteries", "annunciation", "presentation", "transfiguration"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Éxodo en Torres Amat (1883-1884) para la consagración del primogénito (Ex 13, 2. 12) y la nube de gloria sobre el Tabernáculo (Ex 40, 32-33 Vulgata / 40, 34-35 moderno)."
+source_fingerprint = "sha256:5e343679d7f30d30e4cc37eaaea4abef26f3056149b7f413b550a25fa327f3e7"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-03-levitico-e1dc6f49"
+loci = ["Lv.12.2-8"]
+claim_keys = ["presentation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Levítico en Torres Amat (1883-1884) para el rito de purificación y la ofrenda de los pobres de dos tórtolas o dos pichones (Lv 12, 8)."
+source_fingerprint = "sha256:46529566d59d8939048b313357a2c567acc83891aa0e2a8a45d8cd4f87b04744"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-10-2-samuel-733e5d3f"
+loci = ["2Sam.6.9", "2Sam.6.11"]
+claim_keys = ["visitation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Segundo libro de Samuel en Torres Amat (1883-1884) para el asombro de David ante el Arca del Señor y su permanencia de tres meses en casa de Obededom."
+source_fingerprint = "sha256:c06187f3b4bc9396fe6d564fc1180cddfcf83e4698d7888a9910c947a5f6097b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-11-1-reyes-35655957"
+loci = ["1Re.2.19"]
+claim_keys = ["coronation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Primer libro de los Reyes en Torres Amat (1883-1884) para el trono de la reina madre (Gebirah) a la derecha del rey Salomón."
+source_fingerprint = "sha256:9679e04903eb3fc664dbd79ce072d9195d587df163da81abd09ed4dc8c99adac"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Sal.15.9", "Sal.21.2", "Sal.44.10", "Sal.131.8"]
+claim_keys = ["vocal-prayer", "crucifixion", "assumption", "coronation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Salmos en Torres Amat (1883-1884, numeración de la Vulgata) para el gozo de la lengua (Sal 15 [16], 9), el salmo de la Cruz (Sal 21 [22], 2), la reina a la diestra (Sal 44 [45], 10) y el Arca de santidad (Sal 131 [132], 8)."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = ["Is.53.5"]
+claim_keys = ["scourging"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Isaías en Torres Amat (1883-1884) para el Siervo doliente llagado por nuestras iniquidades y cuyas heridas nos curan (Is 53, 5)."
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-38-miqueas-c28b4ade"
+loci = ["Miq.5.2"]
+claim_keys = ["nativity"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Miqueas en Torres Amat (1883-1884) para la profecía de Belén de Efrata como cuna del dominador de Israel."
+source_fingerprint = "sha256:8744bb026ae2b14e87290b636fd2264d5a5b79c9f91b9bbbf2350aea7a716a4c"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Mt.3.14-17", "Mt.5.3-12", "Mt.6.9-13", "Mt.11.28-29", "Mt.16.21", "Mt.17.1-8", "Mt.26.26-28", "Mt.27.27-30", "Mt.28.1-7", "Mt.28.19"]
+claim_keys = ["vocal-prayers", "luminous-mysteries", "sorrowful-mysteries", "glorious-mysteries"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Evangelio según san Mateo en Torres Amat (1883-1884) para el Bautismo en el Jordán, el Padre nuestro (texto bíblico de estudio), la invitación a los agobiados, la Transfiguración, la coronación de espinas, la Resurrección y el mandato bautismal trinitario."
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
+loci = ["Mc.1.14-15", "Mc.15.21"]
+claim_keys = ["proclamation-of-kingdom", "carrying-of-cross"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Evangelio según san Marcos en Torres Amat (1883-1884) para la predicación del Reino de Dios (Mc 1, 14-15) y Simón de Cirene, padre de Alejandro y de Rufo (Mc 15, 21)."
+source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Lc.1.26-56", "Lc.2.1-52", "Lc.9.23", "Lc.9.28-36", "Lc.11.2-4", "Lc.22.19-20", "Lc.22.41-44", "Lc.23.26-43", "Lc.23.53", "Lc.24.50-53"]
+claim_keys = ["joyful-mysteries", "luminous-mysteries", "sorrowful-mysteries", "glorious-mysteries", "hail-mary"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Evangelio según san Lucas en Torres Amat (1883-1884) para los cinco Misterios Gozosos, la raíz bíblica del Avemaría (Lc 1, 28. 42), la Transfiguración, la institución de la Eucaristía, la agonía en el huerto, el camino del Calvario, la sepultura y la Ascensión."
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["Jn.2.1-11", "Jn.6.51", "Jn.8.12", "Jn.18.37-38", "Jn.19.1-5", "Jn.19.17-30", "Jn.20.19-23"]
+claim_keys = ["wedding-at-cana", "luminous-mysteries", "scourging", "crucifixion", "resurrection"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Evangelio según san Juan en Torres Amat (1883-1884) para las bodas de Caná, el Pan de vida, la Luz del mundo, la flagelación, la Cruz, María y el discípulo amado en el Calvario y la aparición de la tarde de Pascua."
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Hch.1.9-14", "Hch.2.1-4"]
+claim_keys = ["ascension", "pentecost"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Hechos de los Apóstoles en Torres Amat (1883-1884) para la Ascensión, la perseverancia unánime de María y los Apóstoles en oración y la venida del Espíritu Santo."
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+loci = ["Rom.6.4"]
+claim_keys = ["resurrection"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Carta a los Romanos en Torres Amat (1883-1884) para caminar en vida nueva por la Resurrección de Cristo."
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.15.14"]
+claim_keys = ["resurrection"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Primera carta a los Corintios en Torres Amat (1883-1884) para la Resurrección como fundamento de la predicación y de la fe."
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-57-filipenses-0c281109"
+loci = ["Flp.2.8", "Flp.3.20"]
+claim_keys = ["sorrowful-mysteries", "glorious-mysteries"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Carta a los Filipenses en Torres Amat (1883-1884) para la obediencia de Cristo hasta la muerte de cruz y la ciudadanía cristiana en el cielo."
+source_fingerprint = "sha256:46f7992880c3819910e97b2aa300fbecdafb4d2deb3fb140413984e88bb67eb5"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-61-1-timoteo-89760517"
+loci = ["1Tim.2.5-6"]
+claim_keys = ["unique-mediation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Primera carta a Timoteo en Torres Amat (1883-1884) sobre el único Mediador entre Dios y los hombres, Jesucristo hombre."
+source_fingerprint = "sha256:c7580df7da20eead9e66cd7650ee23f15716b9373c0838cf1df16d14b74f36bf"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.7.25", "Heb.12.2"]
+claim_keys = ["scourging", "ascension"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Carta a los Hebreos en Torres Amat (1883-1884) sobre Cristo siempre vivo para interceder (Heb 7, 25) y sufriendo la cruz por el gozo preparado (Heb 12, 2)."
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Ap.11.19-12.1"]
+claim_keys = ["assumption", "coronation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Apocalipsis en Torres Amat (1883-1884) sobre el templo celestial con el Arca de su testamento y la mujer vestida del sol y coronada de doce estrellas."
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"
+
+[[bindings]]
+source_id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
+loci = ["Lc.1.28", "Lc.1.35", "Lc.1.39", "Lc.1.42", "Lc.2.7", "Lc.2.19", "Mt.6.9-13", "Sal.15.9", "Sal.21.2", "Sal.44.10", "Sal.131.8"]
+claim_keys = ["scripture-control"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Control latino de la Vulgata Clementina (eBible latVUC) para la terminología latina evangélica y la numeración de los salmos."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Lc.1.28", "Lc.1.35", "Lc.1.39", "Lc.1.42", "Lc.2.7", "Lc.2.19"]
+claim_keys = ["hail-mary", "annunciation", "visitation", "nativity"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Testigo latino de san Lucas en la Vulgata Clementina para gratia plena, obumbrabit tibi, cum festinatione, benedicta tu inter mulieres y reclinavit eum in praesepio."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = ["Mt.6.9-13"]
+claim_keys = ["vocal-prayers"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Testigo latino de Mt 6, 9-13 en la Vulgata Clementina cotejado con el Pater noster litúrgico (supersubstantialem frente a quotidianum)."
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+
+# --- Oraciones vocales recibidas (latín colacionado) y libros litúrgicos ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.ia-djvu-text-3a2a496d"
+loci = ["Psalterium, pp. 1-2 (Pater noster, Ave Maria, Symbolum Apostolorum, Domine labia mea aperies, Deus in adjutorium, Gloria Patri)"]
+claim_keys = ["received-prayers", "rosary-order"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Breviarium Romanum, Pars Hiemalis (Ratisbona: Pustet, 1888), pp. 1-2, testigo litúrgico latino primario para Pater noster, Ave Maria, Symbolum Apostolorum, Gloria Patri y los versículos de apertura del Oficio Divino."
+source_fingerprint = "sha256:9a7f0f1c2f8fce50f4bdf1111e28f9e91d2bea0cb5581004cc2591a2e36fc5eb"
+
+[[bindings]]
+source_id = "artifact.third-plenary-council-of-baltimore.manual-of-prayers.new-york-catholic-publication-society-1889.ia-djvu-text-eada18d4"
+loci = ["p. 33 (Signum Crucis, latín)", "pp. 33-36 (corroboración latina de Pater noster, Ave Maria, Credo, Gloria Patri)", "pp. 79-80 (Salve Regina y V/R Ora pro nobis, latín)", "p. 372 (ritmo dominical de quince decenas)", "p. 386 (conclusión larga latina de colecta)"]
+claim_keys = ["received-prayers", "rosary-order", "rosary-collect"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Manual of Prayers (1889), consultado exclusivamente en su columna latina en dominio público para Signum Crucis, Salve Regina, Ora pro nobis, expansión latina larga de la colecta y corroboración de las demás oraciones vocales recibidas."
+source_fingerprint = "sha256:5726eed82c1500fd11d547b542af5f89e3153777b5cd26d1da8c9d6209cf5c48"
+
+[[bindings]]
+source_id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.gap-marian-orations-94a91c93"
+loci = ["líneas 107-108 y 115-118 (Colecta del Santísimo Rosario Deus, cujus Unigenitus y conclusión larga romana)"]
+claim_keys = ["received-prayers", "rosary-collect"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Colecta latina colacionada de la fiesta del Santísimo Rosario (7 de octubre; Missale Romanum 1962 p. 677 n. 3788 cotejada con Mame 1922 p. 731) junto con la conclusión larga romana."
+source_fingerprint = "sha256:9578284ff087a0a1b7d355073c5c653945a1bf3906e7692733322f0ef38339df"
+
+[[bindings]]
+source_id = "edition.holy-see.raccolta.english-st-john-1910"
+loci = ["Nos. 260-261, pp. 238-239 (indulgencias históricas anteriores a 1967)"]
+claim_keys = ["superseded-indulgences"]
+role = "reception"
+states = ["cataloged"]
+context = "Testigo histórico catalogado (solo expuesto en prosa, sin cita textual) para las antiguas concesiones numéricas en días, años y cuarentenas anteriores a 1967."
+
+# --- Padres de la Iglesia y Escolásticos (testigos originales en latín y griego) ---
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.19-checked-text-fa4b8d74"
+loci = ["2.19"]
+claim_keys = ["visitation"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino verificado (CSEL 32/4) de san Ambrosio sobre Lc 1, 39: nescit tarda molimina sancti Spiritus gratia."
+source_fingerprint = "sha256:d8c0f64ae64e00d2d64d3453b10524ef890ad869669602b938764c9aab8bc7ef"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.26-checked-text-c65747b6"
+loci = ["2.26"]
+claim_keys = ["visitation"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino verificado (CSEL 32/4) de san Ambrosio sobre el Magnificat: Sit in singulis Mariae anima, ut magnificet Dominum."
+source_fingerprint = "sha256:9964a0eb610e5f664483db884572468d6b424dc4a36705322572059e28e6fdba"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.8.1-bethlehem-checked-text-3f9b22a4"
+loci = ["8.1"]
+claim_keys = ["nativity"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino verificado (Migne PL 76) de san Gregorio Magno sobre Belén como domus panis (casa del pan)."
+source_fingerprint = "sha256:7c1df577bd538c2962971ce23d75526a9512ca0be7ba9f65fff054f14f643aff"
+
+[[bindings]]
+source_id = "artifact.catholic-church.breviarium-romanum.pustet-ratisbon-pars-hiemalis-1888.advent-primer-20261119-christmas-matins-checked-6b9fc0b3"
+loci = ["p. 184, Lectio VI (San León Magno, Sermo 1 de Nativitate Domini = Sermón 21)"]
+claim_keys = ["nativity"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino verificado en los Maitines de Navidad del Breviario romano (Pustet, 1888, p. 184) para el Sermón 21 de san León Magno (Agnosce, o Christiane, dignitatem tuam)."
+source_fingerprint = "sha256:04de590bbc607a19f945d89d66c4bcb59f37f014cb47c152ea3ff1400f66ef56"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+loci = ["PG 72 sobre Lc 2, 7 (pesebre y Theotokos) y Lc 2, 34-35 (la espada de Simeón)"]
+claim_keys = ["nativity", "presentation"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto griego verificado (Migne PG 72 / Sophia Scriptura, CC0 1.0) de san Cirilo de Alejandría sobre el Verbo reclinado en el pesebre, la confesión de Theotokos y la espada de dolor anunciada por Simeón."
+source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+loci = ["82"]
+claim_keys = ["eucharist"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto griego verificado (ed. Field / Sophia Scriptura, CC0 1.0) de san Juan Crisóstomo sobre la identidad entre la mesa eucarística y el Cenáculo."
+source_fingerprint = "sha256:8bc780a9df75aebe4cd482b68ee65481949d9a3b9948a6854eca7139e0a340f0"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-acts.2026-sophia-scriptura-pg60-greek.complete-normalized-89238f7c"
+loci = ["Homilia 4 sobre Hch 2, 1-4 (PG 60)"]
+claim_keys = ["pentecost"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto griego verificado (Migne PG 60 / Sophia Scriptura, CC0 1.0) de san Juan Crisóstomo contrastando la paloma en el Jordán y las lenguas de fuego asentadas con firmeza en Pentecostés."
+source_fingerprint = "sha256:c50f899d7d047267b763af1ca127cb9cb1eb251760dc4c3445bc8e0057c3401b"
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+loci = ["8.9", "119.1", "119.2"]
+claim_keys = ["wedding-at-cana", "crucifixion"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino verificado (Migne PL 35 / Sophia Scriptura, CC BY-SA 4.0) de san Agustín enlazando la hora anunciada en Caná con la hora cumplida al pie de la Cruz."
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+
+[[bindings]]
+source_id = "segment.bede.explanatio-apocalypsis.1862-migne-pl93.complete-pl93"
+loci = ["Liber II sobre Ap 11, 19-12, 1 (PL 93, cols. 165-166)"]
+claim_keys = ["assumption"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Testigo latino de san Beda el Venerable (PL 93) para la interpretación cristológica del Arca de la Alianza y la interpretación eclesiológica de la Mujer vestida del sol; expuesto fielmente en prosa."
+source_fingerprint = "sha256:0bf03da5ae218a45df99edd54691bd9cab2ef953caad835c45d6c53fa4ed6e23"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.missus-est-checked-reading-f7f676ce"
+loci = ["column-83"]
+claim_keys = ["annunciation"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Lectura latina verificada de san Bernardo de Claraval (PL 183) para la súplica a María antes del fiat en la Anunciación (Exspectat angelus responsum... Responde verbum, et suscipe Verbum)."
+source_fingerprint = "sha256:2a00713618a1072476ac84c652aef403e1026bc8c885a2cf1d00defc6e66a354"
+
+[[bindings]]
+source_id = "segment.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.checked-reading"
+loci = ["Homilia IV, 8"]
+claim_keys = ["annunciation"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Segmento latino verificado de las Homilías Super Missus est de san Bernardo de Claraval en PL 183."
+source_fingerprint = "sha256:b646b71b9987eeb32f2cf43318bbb84821b90abbdc0ccd48a7bdb39fc39bcfd9"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+loci = ["III.30.1.corpus", "III.39.1.corpus"]
+claim_keys = ["annunciation", "baptism"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino (Corpus Thomisticum) de la Summa theologiae de santo Tomás sobre el consentimiento de la Virgen en la Anunciación y la conveniencia del Bautismo de Cristo en el Jordán."
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+
+[[bindings]]
+source_id = "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03"
+loci = ["II-II.83.12.corpus", "II-II.83.13.corpus"]
+claim_keys = ["vocal-prayer", "attention-in-prayer"]
+role = "reception"
+states = ["cataloged"]
+context = "Edición latina leonina de Corpus Thomisticum catalogada como control para la doctrina de santo Tomás sobre la oración vocal y los tres grados de atención (expuesta en prosa)."
+
+[[bindings]]
+source_id = "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-web-tertia-53-59-2026-07-25"
+loci = ["III.53.1.corpus", "III.57.1.corpus"]
+claim_keys = ["resurrection", "ascension"]
+role = "reception"
+states = ["cataloged"]
+context = "Edición latina de Corpus Thomisticum catalogada para la doctrina de santo Tomás sobre la Resurrección y la Ascensión de Cristo (expuesta en prosa)."
+
+[[bindings]]
+source_id = "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-web-tertia-73-80-2026-07-27"
+loci = ["III.73.4.corpus"]
+claim_keys = ["eucharist"]
+role = "reception"
+states = ["cataloged"]
+context = "Edición latina de Corpus Thomisticum catalogada para la triple significación temporal de la Eucaristía en santo Tomás (expuesta en prosa)."
+
+[[bindings]]
+source_id = "edition.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006"
+loci = ["III.26.1.corpus", "III.26.2.corpus", "III.45.1.corpus", "III.46.4.corpus"]
+claim_keys = ["unique-mediation", "transfiguration", "crucifixion"]
+role = "reception"
+states = ["cataloged"]
+context = "Edición completa catalogada de la Tercera Parte de la Summa theologiae (Project Gutenberg, dominio público; expuesta únicamente en prosa, sin cita textual) para las cuestiones de la Tercera Parte ausentes de los paquetes latinos parciales catalogados en el repositorio: mediación perfecta de Cristo (III, q. 26, aa. 1-2), conveniencia de la Transfiguración (III, q. 45, a. 1) y conveniencia de la muerte de cruz (III, q. 46, a. 4)."
+
+[[bindings]]
+source_id = "edition.irenaeus.adversus-haereses.bibliaclerus-es"
+loci = ["3.22.4", "5.19.1"]
+claim_keys = ["annunciation", "salve-regina"]
+role = "reception"
+states = ["cataloged"]
+context = "Edición española catalogada de san Ireneo de Lyon (expuesta en prosa para el paralelismo Eva-María y el título de abogada)."
+
+[[bindings]]
+source_id = "edition.cyprian.de-dominica-oratione.english-wallis-anf5-newadvent-web-2026-07-27"
+loci = ["3"]
+claim_keys = ["lords-prayer"]
+role = "reception"
+states = ["cataloged"]
+context = "Edición inglesa catalogada de san Cipriano sobre la oración del Señor (expuesta únicamente en prosa, nunca citada en spanishwitness)."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.ccel-web-2026-09-28.ccel-text-7bb1db6e"
+loci = ["San León Magno, Sermones 51 (Transfiguración), 74, 2 (Ascensión) y 77 (Pentecostés)"]
+claim_keys = ["transfiguration", "ascension", "pentecost"]
+role = "reception"
+states = ["cataloged"]
+context = "Testigo en lengua inglesa catalogado únicamente como respaldo de exposición en prosa para los Sermones 51, 74 y 77 de san León Magno (nunca citado en spanishwitness; el Sermón 21 se cita desde el latín verificado de Pustet 1888)."
+
+[[bindings]]
+source_id = "edition.john-of-damascus.de-fide-orthodoxa.1898-edinburgh-npnf-ccel"
+loci = ["IV.14"]
+claim_keys = ["coronation"]
+role = "reception"
+states = ["cataloged"]
+context = "Testigo en lengua inglesa catalogado de san Juan Damasceno sobre la dignidad de la Madre de Dios (expuesto únicamente en prosa, nunca citado en spanishwitness)."
+
+# --- Concilios, Catecismos y Magisterio pontificio (latín y español de la Santa Sede) ---
+
+[[bindings]]
+source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-13-decretum-1-5"
+loci = ["sessio-13-decretum-1-5"]
+claim_keys = ["eucharist"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Pasaje latino verificado (Tauchnitz, 1887) del Concilio de Trento sobre la presencia verdadera, real y sustancial de Cristo en la Eucaristía."
+source_fingerprint = "sha256:79031e553d56973c2101084ec2ef771623580ddee8b7e4c1201e81041a30766d"
+
+[[bindings]]
+source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-22-decretum-2"
+loci = ["sessio-22-decretum-2"]
+claim_keys = ["eucharist"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Pasaje latino verificado en imagen de página (Tauchnitz, 1887, p. 118) del Concilio de Trento sobre la identidad entre la víctima de la Cruz y el sacrificio incruento de la Misa."
+source_fingerprint = "sha256:ec6f86c23a9a2edf9293304c379f557da745fcdc8e0dc6469060a0efb2b88482"
+
+[[bindings]]
+source_id = "edition.council-of-trent.catechismus-romanus.donovan-baltimore-lucas-brothers"
+loci = ["Parte I, artículo V (Resurrección de Cristo)"]
+claim_keys = ["resurrection"]
+role = "official-control"
+states = ["cataloged"]
+context = "Catecismo Romano (testigo inglés catalogado; expuesto únicamente en prosa, sin cita textual) sobre la Resurrección de Cristo por su propio poder divino."
+
+[[bindings]]
+source_id = "segment.pius-v.consueverunt-romani-pontifices.1862-turin-bullarium-volume-07-latin.source-ocr"
+loci = ["Bullarium Romanum vol. 7, n. CXXXIX, pp. 774-776 (líneas 95872-96130)"]
+claim_keys = ["rosary-history", "dominic-tradition", "superseded-indulgences"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Segmento latino verificado de la bula Consueverunt Romani Pontifices de san Pío V (17 de septiembre de 1569), con la definición clásica del Salterio mariano de 150 avemarías y el matiz ut pie creditur sobre santo Domingo."
+source_fingerprint = "sha256:46cc10f90ebff1af2ecb05048efbbb668e8b8f070ba41a7cd557032ac67a1a84"
+
+[[bindings]]
+source_id = "edition.papal.leo-xiii.hf-l-xiii-enc-01091883-supremi-apostolatus-officio.2026-10-26-vatican-es"
+loci = ["Encíclica Supremi apostolatus officio (1 de septiembre de 1883)"]
+claim_keys = ["rosary-history", "october-devotion"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición española oficial de la Santa Sede de la primera encíclica de León XIII sobre el Santo Rosario y la consagración del mes de octubre."
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-22091891-octobri-mense.2026-10-26-vatican-la.latin-text-9bc3ddfb8ecb"
+loci = ["ASS 24 (1891-1892), Octobri mense (Getsemaní, prolixius orabat)"]
+claim_keys = ["rosary-history", "agony-in-garden"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino oficial de la Santa Sede de Octobri mense (22 de septiembre de 1891) sobre la oración prolongada de Cristo en Getsemaní por su Iglesia."
+source_fingerprint = "sha256:4a78da641e08a0fe4b720fe213f2bd390746ebc8b39031f88f7199c8ba3745fe"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-08091892-magnae-dei-matris.2026-10-26-vatican-la.latin-text-56c1578e043c"
+loci = ["ASS 25 (1892-1893), Magnae Dei Matris"]
+claim_keys = ["rosary-history", "proclamation-of-kingdom"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino oficial de la Santa Sede de Magnae Dei Matris (8 de septiembre de 1892) sobre el Rosario como escuela de fe y el ministerio misericordioso de Cristo en Galilea."
+source_fingerprint = "sha256:54f7123a70f48f7a119b020341bd582ece78595b8024d512f4e88a23895f0164"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-08091893-laetitiae-sanctae.2026-10-26-vatican-la.latin-text-938e0d2ba7ea"
+loci = ["ASS 26 (1893-1894), Laetitiae sanctae (Nazaret, fortaleza cristiana y muerte como tránsito)"]
+claim_keys = ["finding-in-temple", "scourging", "glorious-mysteries"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino oficial de la Santa Sede de Laetitiae sanctae (8 de septiembre de 1893) sobre el taller de Nazaret, la fortaleza ante el sufrimiento y la esperanza en los Misterios Gloriosos."
+source_fingerprint = "sha256:0f535fe874061bb239f94f9771c6f59cda5a6520c9ed8ff78bffa877b1f9466d"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-20091896-fidentem-piumque-animum.2026-10-26-vatican-la.latin-text-7687b83e2b63"
+loci = ["ASS 29 (1896-1897), Fidentem piumque animum (mediación única de Cristo, Rosario en familia y Hch 1, 14)"]
+claim_keys = ["unique-mediation", "family-rosary", "pentecost"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino oficial de la Santa Sede de Fidentem piumque animum (20 de septiembre de 1896) sobre la mediación perfecta de Cristo (citando ST III, q. 26), la oración familiar en voces alternadas y María en el Cenáculo."
+source_fingerprint = "sha256:829d8ce633bdad610d895ca29b8690c28d31b96efdca26dcde317bf6ac5dc173"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-12091897-augustissimae-virginis-mariae.2026-10-26-vatican-la.latin-text-5e333a3a87ba"
+loci = ["ASS 30 (1897-1898), Augustissimae Virginis Mariae"]
+claim_keys = ["rosary-history"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino oficial de la Santa Sede de Augustissimae Virginis Mariae (12 de septiembre de 1897) sobre la Cofradía del Santo Rosario."
+source_fingerprint = "sha256:cdc5b36812fb8d0e2d0e2b983eb17728acdb01ab569f8a6a66cb33748e12223f"
+
+[[bindings]]
+source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-05091898-diuturni-temporis.2026-10-26-vatican-la.latin-text-30301120e377"
+loci = ["ASS 31 (1898-1899), Diuturni temporis"]
+claim_keys = ["rosary-history"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino oficial de la Santa Sede de Diuturni temporis (5 de septiembre de 1898) que recapitula el magisterio de León XIII sobre el Rosario."
+source_fingerprint = "sha256:b2c9c0553d7108c32c3ba34af287dc8aaebba359f76499833d7b8d6f9229fee4"
+
+# --- Magisterio moderno (ediciones oficiales en español/latín y actos catalogados expuestos sin cita literal) ---
+
+[[bindings]]
+source_id = "edition.diocese-of-leiria.carta-pastoral-fatima-1930.dcf-selecao-2013"
+loci = ["Doc. 133, Carta Pastoral A Divina Providência (13 de octubre de 1930)"]
+claim_keys = ["fatima-prayer", "rosary-history"]
+role = "official-control"
+states = ["cataloged"]
+context = "Acto diocesano en portugués de mons. José Alves Correia da Silva declarando dignas de fe las visiones de Fátima y autorizando el culto de Nuestra Señora de Fátima."
+
+[[bindings]]
+source_id = "edition.papal.pius-xii.hf-p-xii-apc-19501101-munificentissimus-deus.2026-10-26-vatican-la"
+loci = ["§ 44 (definición dogmática de la Asunción, 1 de noviembre de 1950)"]
+claim_keys = ["assumption"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución apostólica Munificentissimus Deus de Pío XII (edición latina oficial de la Santa Sede), resumida fielmente sin reproducción literal."
+
+[[bindings]]
+source_id = "edition.papal.pius-xii.hf-p-xii-enc-15091951-ingruentium-malorum.2026-10-26-vatican-es"
+loci = ["Encíclica Ingruentium malorum (15 de septiembre de 1951)"]
+claim_keys = ["rosary-history"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición española oficial de la Santa Sede de Ingruentium malorum sobre el rezo familiar del Rosario; expuesta en prosa."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.sacrosanctum-concilium.latin-vatican-web-2026-07-23"
+loci = ["13"]
+claim_keys = ["liturgy-boundary"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución Sacrosanctum Concilium del Concilio Vaticano II (edición latina oficial) sobre la armonización de los ejercicios piadosos con la Sagrada Liturgia."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.lumen-gentium.latin-vatican-web-2026-07-23"
+loci = ["52-69", "59", "60-62"]
+claim_keys = ["unique-mediation", "coronation"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución dogmática Lumen gentium del Concilio Vaticano II (edición latina oficial) sobre la realeza de María y su intercesión materna enteramente subordinada a la mediación única de Cristo."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.dei-verbum.latin-vatican-web-2026-07-23"
+loci = ["4", "11-12"]
+claim_keys = ["public-revelation", "scripture-tradition"]
+role = "official-control"
+states = ["cataloged"]
+context = "Constitución dogmática Dei Verbum del Concilio Vaticano II (edición latina oficial) sobre la plenitud de la Revelación pública en Cristo y la lectura católica de la Escritura."
+
+[[bindings]]
+source_id = "edition.papal.paul-vi.hf-p-vi-apc-01011967-indulgentiarum-doctrina.2026-10-26-vatican-es"
+loci = ["Constitución apostólica Indulgentiarum doctrina (1 de enero de 1967)"]
+claim_keys = ["current-indulgences", "superseded-indulgences"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición española oficial de la Santa Sede de Indulgentiarum doctrina de san Pablo VI, que reformó la disciplina universal de las indulgencias y suprimió el cómputo en días y años."
+
+[[bindings]]
+source_id = "edition.papal.paul-vi.hf-p-vi-exh-19740202-marialis-cultus.2026-10-26-vatican-es"
+loci = ["§§ 42-55"]
+claim_keys = ["rosary-history", "liturgy-boundary", "attentive-prayer"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición española oficial de la Santa Sede de la exhortación apostólica Marialis cultus de san Pablo VI sobre el carácter evangélico, el ritmo reposado y la distinción del Rosario respecto de la Misa."
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.2026-12-12-spanish-vatican-web"
+loci = ["65-67", "970"]
+claim_keys = ["public-revelation", "unique-mediation"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición española oficial de la Santa Sede del Catecismo de la Iglesia Católica sobre la revelación privada (65-67) y la mediación única de Cristo (970); resumida sin reproducción textual."
+
+[[bindings]]
+source_id = "edition.apostolic-penitentiary.enchiridion-indulgentiarum.latin-vatican-web-2026-12-09"
+loci = ["Normae 20 y 22; Concessio 17 § 1 (Rosarium mariale)"]
+claim_keys = ["current-indulgences"]
+role = "official-control"
+states = ["cataloged"]
+context = "Cuarta edición típica latina del Enchiridion Indulgentiarum (16 de julio de 1999), verificada al 14 de diciembre de 2026 como norma universal vigente para la indulgencia del Santo Rosario."
+
+[[bindings]]
+source_id = "edition.john-paul-ii.rosarium-virginis-mariae.english-vatican-web-2026-07-25"
+loci = ["19-21", "29-35", "38"]
+claim_keys = ["luminous-mysteries", "fatima-prayer", "cycles-and-rhythm"]
+role = "official-control"
+states = ["cataloged"]
+context = "Carta apostólica Rosarium Virginis Mariae de san Juan Pablo II (16 de octubre de 2002; edición inglesa catalogada, expuesta limpiamente en prosa sin cita textual) sobre la propuesta libre de los Misterios Luminosos, el ritmo semanal y la jaculatoria opcional."
+
+[[bindings]]
+source_id = "edition.holy-see.mater-populi-fidelis.english-vatican-web-2026-11-30"
+loci = ["1-80"]
+claim_keys = ["unique-mediation"]
+role = "official-control"
+states = ["cataloged"]
+context = "Nota doctrinal del Dicasterio para la Doctrina de la Fe sobre algunos títulos marianos relativos a la cooperación de María en la obra de la salvación (edición inglesa catalogada, expuesta limpiamente en prosa sin cita textual)."

@@ -1,0 +1,789 @@
+schema = 2
+record_type = "bindings"
+document = "theology/es-us/virtues"
+
+# --- Ediciones de control bibliográfico (español y latín) ---
+
+[[bindings]]
+source_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+loci = ["Sal.14.4", "Sal.48.21", "Prov.13.12", "Cant.2.4", "Sab.8.7", "Is.11.2-3", "Mt.5.3-10", "Mt.10.16", "Mt.11.29", "Mt.22.21", "Lc.9.59-60", "Jn.15.15", "Rom.5.5", "Rom.8.24", "1Cor.9.27", "1Cor.13.13", "Gal.5.6", "Gal.5.22-23", "Ef.2.19", "Flp.4.5", "Heb.11.1", "Sant.2.10", "2Pe.1.5-7", "1Jn.4.16"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Texto bíblico español de estudio en dominio público (Torres Amat, Barcelona, 1883-1884; Emendatio CC0 1.0; no es el texto proclamado en la Misa) que rige todas las citas bíblicas literales; los 18 libros inspeccionados y el par de colación de facsímiles se vinculan por separado."
+
+[[bindings]]
+source_id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
+loci = ["Ps.14.4", "Ps.48.21", "Cant.2.4", "Wis.8.7", "Isa.11.2-3", "Gal.5.22-23", "Heb.11.1"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Control latino de la Vulgata Clementina (dominio público) cotejado con Torres Amat para la terminología de las virtudes, los siete dones, los doce frutos y la doble numeración de los salmos."
+
+[[bindings]]
+source_id = "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03"
+loci = ["I-II.55.4.corpus", "I-II.61.2.corpus", "I-II.62.1.corpus", "II-II.4.1.corpus", "II-II.17.1.corpus", "II-II.23.1.corpus", "II-II.47.8.corpus", "II-II.58.1.corpus", "II-II.81.5.corpus", "II-II.123.6.corpus", "II-II.141.4.corpus", "III.85.1.corpus"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Edición latina leonina de los tratados sobre hábitos y virtudes en el Corpus Thomisticum (I-II qq. 55-70; II-II qq. 1-33, 47-78, 81, 101-120, 123-142, 146-169; III qq. 84-90); los dieciocho archivos textuales inspeccionados se vinculan por separado."
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.latin-typical-1997"
+loci = ["1803-1845"]
+role = "context"
+states = ["cataloged"]
+context = "Edición típica latina del Catecismo de la Iglesia Católica (1997; obra protegida; citada en referencia doctrinal sin reproducción literal)."
+
+# --- Torres Amat: colación de facsímiles (2026-12-14) y 18 libros inspeccionados ---
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Registro de colación de la transcripción de Torres Amat contra los facsímiles de 1883-1884 (191 versículos cotejados; verificadas las tres filas divergentes Ps.79.15, Is.40.10 y Mark.13.4 sin afectación a los pasajes citados aquí)."
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Tabla de tres correcciones respecto de los facsímiles de Torres Amat (Sal 79, 15; Is 40, 10; Mc 13, 4); se verificó que ninguna afecta los pasajes citados en este tratado."
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Sal.14.4", "Sal.48.21"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para Sal 14 (15), 4 sobre magnanimidad y humildad y Sal 48 (49), 21 sobre la degradación de la intemperancia."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-22-proverbios-c3143fbe"
+loci = ["Prov.13.12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para Prov 13, 12 sobre la esperanza diferida y la longanimidad."
+source_fingerprint = "sha256:015ab32962b713877b0d901b139336c4ed74f0dc3152f97e99aac0fa2cc25e3e"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-24-cantar-de-los-cantares-6803996b"
+loci = ["Cant.2.4"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para Cant 2, 4 sobre el orden del amor."
+source_fingerprint = "sha256:603f3341ea451044e8765b71dd21a772038b974b15db3c78a9f37625735705e3"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-25-sabiduria-f85a0e31"
+loci = ["Sab.8.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para Sab 8, 7 que enumera las cuatro virtudes cardinales."
+source_fingerprint = "sha256:463464caaca04bff5e4d31bbf025277d468e675d6e6ffe69a05d71e5a16cc64b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = ["Is.11.2-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para Is 11, 2-3 sobre los siete dones del Espíritu Santo."
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Mt.5.3-10", "Mt.5.48", "Mt.10.16", "Mt.11.29", "Mt.22.21", "Mt.22.37-39"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para las Bienaventuranzas, la prudencia, la mansedumbre y humildad, la justicia y el doble precepto de la caridad."
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Lc.9.59-60", "Lc.15.21"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para Lc 9, 59-60 (comentado por san Ambrosio sobre la primacía de la religión sobre los vínculos familiares) y Lc 15, 21 (confesión del hijo pródigo)."
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["Jn.15.13", "Jn.15.15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para el amor del martirio y la caridad como amistad con Cristo."
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+loci = ["Rom.5.5", "Rom.8.24"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la caridad derramada en los corazones (Rom 5, 5) y la esperanza teologal (Rom 8, 24)."
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.2.9", "1Cor.9.27", "1Cor.13.13"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la bienaventuranza sobrenatural, la templanza infusa y las tres virtudes teologales."
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-54-2-corintios-86d847a2"
+loci = ["2Cor.7.10", "2Cor.12.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la tristeza según Dios en la penitencia y la veracidad sin jactancia."
+source_fingerprint = "sha256:9181b25933425e3049b94bd5397726ed272127a52612bcb201fec4849639c695"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-55-galatas-9efc7ee8"
+loci = ["Gal.5.6", "Gal.5.22-23"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la fe que obra por la caridad y los doce frutos del Espíritu."
+source_fingerprint = "sha256:27a97077ce42593d9680d9d1edaddd13fc10a504897525429c01e8133cf88363"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-56-efesios-4442f9e2"
+loci = ["Ef.2.19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la ciudadanía de los santos como medida de las virtudes infusas."
+source_fingerprint = "sha256:e535817aa0da47898ff00412d809a6a73c0fd831c252fdf1190b56ea439ac9fe"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-57-filipenses-0c281109"
+loci = ["Flp.4.5", "Flp.4.8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la modestia y toda virtud loable."
+source_fingerprint = "sha256:46f7992880c3819910e97b2aa300fbecdafb4d2deb3fb140413984e88bb67eb5"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.11.1", "Heb.11.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la definición y necesidad de la fe."
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-66-santiago-375be859"
+loci = ["Sant.2.10", "Sant.2.26"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la conexión de los preceptos y la fe viva frente a la fe muerta."
+source_fingerprint = "sha256:10fcdf4bef42430b490723d6d7946048df2cdc6e766582069f8d7f3c3dd7d66b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-68-2-pedro-360c9eb2"
+loci = ["2Pe.1.5-7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la cadena ascendente de las virtudes cristianas."
+source_fingerprint = "sha256:b62017c28643f681bf0ad62e36acde4308924e299f4fd8d75b9b767e44c60d7e"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-69-1-juan-682dcae7"
+loci = ["1Jn.4.8", "1Jn.4.16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Inspeccionado en disco para la confesión joánica «Dios es caridad»."
+source_fingerprint = "sha256:da87e3f481fe3cfd1d9c3fe32deb65db1541744051f94bf3dd0d3be39c0862ef"
+
+# --- Vulgata Clementina (latín, control textual) ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.14.4", "Ps.48.21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Control latino de la Vulgata Clementina para Sal 14 (15), 4 y Sal 48 (49), 21."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+loci = ["Cant.2.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Control latino de la Vulgata Clementina para Cant 2, 4 (ordinavit in me caritatem)."
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-25-wisdom-bfeace21"
+loci = ["Wis.8.7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Control latino de la Vulgata Clementina para Sab 8, 7 (sobrietatem et prudentiam et iustitiam et virtutem)."
+source_fingerprint = "sha256:01e5e218108eb21d6687c5b3827acc8fba2a63a49e0bbd1a444d9b75f0926653"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.11.2-3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Control latino de la Vulgata Clementina para Is 11, 2-3 (los siete dones del Espíritu Santo)."
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-55-galatians-000c0a2a"
+loci = ["Gal.5.6", "Gal.5.22-23"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Control latino de la Vulgata Clementina para Gál 5, 6 y los doce frutos en 5, 22-23."
+source_fingerprint = "sha256:d677aa095affc31965ecdb46671bfe93f29d1fad8e9648ac1346f560d0ccaae5"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+loci = ["Heb.11.1"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Control latino de la Vulgata Clementina para Heb 11, 1 (sperandarum substantia rerum)."
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+
+# --- Santo Tomás de Aquino: Summa theologiae (latín, Corpus Thomisticum) ---
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth2055-text-6892da5d"
+loci = [
+  "I-II.55.3.corpus",
+  "I-II.55.4.corpus",
+  "I-II.56.3.corpus",
+  "I-II.57.2.corpus",
+  "I-II.57.3.corpus",
+  "I-II.57.4.corpus",
+  "I-II.57.5.corpus",
+  "I-II.57.6.corpus",
+  "I-II.58.1.corpus",
+  "I-II.58.4.corpus",
+  "I-II.58.5.corpus",
+  "I-II.59.1.corpus",
+  "I-II.60.5.corpus",
+  "I-II.61.2.corpus",
+  "I-II.61.3.corpus",
+  "I-II.61.5.corpus",
+  "I-II.62.1.corpus",
+  "I-II.62.3.corpus",
+  "I-II.62.4.corpus",
+  "I-II.63.1.corpus",
+  "I-II.63.3.corpus",
+  "I-II.63.4.corpus",
+  "I-II.64.2.corpus",
+  "I-II.64.3.corpus",
+  "I-II.64.4.corpus",
+  "I-II.65.1.corpus",
+  "I-II.65.2.corpus",
+  "I-II.65.4.corpus",
+  "I-II.66.4.corpus",
+  "I-II.66.5.corpus",
+  "I-II.67.1.corpus",
+  "I-II.67.3.corpus",
+  "I-II.67.4.corpus",
+  "I-II.67.6.corpus",
+  "I-II.68.1.corpus",
+  "I-II.68.2.corpus",
+  "I-II.68.4.corpus",
+  "I-II.69.1.corpus",
+  "I-II.70.1.corpus",
+  "I-II.70.3.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino (Corpus Thomisticum) de ST I-II, qq. 55-70 sobre la esencia de la virtud, las virtudes intelectuales, cardinales, teologales, el término medio, la conexión, los dones, las bienaventuranzas y los frutos."
+source_fingerprint = "sha256:96d995ca208c4c20c5add6012ff2be907e132bd43af894f8d9d7e2f08be50e64"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3001-text-6b983435"
+loci = [
+  "II-II.1.1.corpus",
+  "II-II.1.4.corpus",
+  "II-II.1.5.corpus",
+  "II-II.2.1.corpus",
+  "II-II.2.2.corpus",
+  "II-II.3.1.corpus",
+  "II-II.4.1.corpus",
+  "II-II.4.3.corpus",
+  "II-II.4.4.corpus",
+  "II-II.4.5.corpus",
+  "II-II.5.2.corpus",
+  "II-II.6.1.corpus",
+  "II-II.8.1.corpus",
+  "II-II.9.1.corpus",
+  "II-II.10.1.corpus",
+  "II-II.11.1.corpus",
+  "II-II.12.1.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 1-16 sobre la fe, los dones de entendimiento y ciencia, y los vicios opuestos."
+source_fingerprint = "sha256:9a9a90783e88266399f227f4add10bb45a9cf122f0919d11c984d597362fe562"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3017-text-56b44f37"
+loci = [
+  "II-II.17.1.corpus",
+  "II-II.17.2.corpus",
+  "II-II.17.5.corpus",
+  "II-II.18.1.corpus",
+  "II-II.18.2.corpus",
+  "II-II.18.4.corpus",
+  "II-II.19.2.corpus",
+  "II-II.20.1.corpus",
+  "II-II.21.1.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 17-22 sobre la esperanza, el don de temor, la desesperación y la presunción."
+source_fingerprint = "sha256:d2987493d6751da52497c8df40ca82288113e388a0debc2e6c76b2d202eee60f"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3023-text-c0985dc7"
+loci = [
+  "II-II.23.1.corpus",
+  "II-II.23.4.corpus",
+  "II-II.23.7.corpus",
+  "II-II.23.8.corpus",
+  "II-II.24.4.corpus",
+  "II-II.24.6.corpus",
+  "II-II.24.7.corpus",
+  "II-II.24.12.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 23-24 sobre la caridad como amistad con Dios y forma de todas las virtudes."
+source_fingerprint = "sha256:e84defd25fc5fc205225ca7939082ec71f2dc05eff9dc633d03840e4ef9046a9"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3027-text-f3dcf1f3"
+loci = [
+  "II-II.27.6.corpus",
+  "II-II.28.4.corpus",
+  "II-II.29.4.corpus",
+  "II-II.30.1.corpus",
+  "II-II.30.3.corpus",
+  "II-II.30.4.corpus",
+  "II-II.30.4.reply-3",
+  "II-II.31.1.corpus",
+  "II-II.32.1.corpus",
+  "II-II.33.1.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 27-33 sobre los actos y efectos de la caridad y la misericordia como virtud moral."
+source_fingerprint = "sha256:c688ff7f1795234e7edc86749f5a3a1208b0d78d7a59c8c38a7dc0f9eadefaed"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3047-text-a6e848cc"
+loci = [
+  "II-II.47.2.corpus",
+  "II-II.47.4.corpus",
+  "II-II.47.8.corpus",
+  "II-II.47.11.corpus",
+  "II-II.48.1.corpus",
+  "II-II.49.1.corpus",
+  "II-II.49.2.corpus",
+  "II-II.49.3.corpus",
+  "II-II.49.4.corpus",
+  "II-II.49.5.corpus",
+  "II-II.49.6.corpus",
+  "II-II.49.7.corpus",
+  "II-II.49.8.corpus",
+  "II-II.50.1.corpus",
+  "II-II.50.2.corpus",
+  "II-II.50.3.corpus",
+  "II-II.50.4.corpus",
+  "II-II.51.1.corpus",
+  "II-II.51.2.corpus",
+  "II-II.51.3.corpus",
+  "II-II.51.4.corpus",
+  "II-II.52.1.corpus",
+  "II-II.53.1.corpus",
+  "II-II.55.1.corpus",
+  "II-II.55.3.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 47-56 sobre la prudencia, sus partes integrales, subjetivas y potenciales, el don de consejo y sus vicios."
+source_fingerprint = "sha256:83ee4396ec045bc307fd9782066f8b1f26119e0fd2c12011b4e64f6e0cf92b31"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3057-text-539ca9dd"
+loci = [
+  "II-II.57.1.corpus",
+  "II-II.58.1.corpus",
+  "II-II.58.5.corpus",
+  "II-II.58.6.corpus",
+  "II-II.58.7.corpus",
+  "II-II.58.10.corpus",
+  "II-II.58.12.corpus",
+  "II-II.59.1.corpus",
+  "II-II.59.3.corpus",
+  "II-II.60.1.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 57-60 sobre el derecho, la justicia general y particular, el medio real y la injusticia."
+source_fingerprint = "sha256:2f39413f70bba5f6068375731f603a0c1fe1e92b52a2f34f0d979912c22c1476"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3061-text-15bd750a"
+loci = [
+  "II-II.61.1.corpus",
+  "II-II.61.2.corpus",
+  "II-II.62.1.corpus",
+  "II-II.63.1.corpus",
+  "II-II.66.1.corpus",
+  "II-II.78.1.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 61-78 sobre la justicia conmutativa y distributiva, la restitución y la acepción de personas."
+source_fingerprint = "sha256:2916885935a13336f616e333bb866b15a8dd46d7187f9b6b710616309ffcf509"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3081-text-b2f8fcc4"
+loci = [
+  "II-II.81.1.corpus",
+  "II-II.81.2.corpus",
+  "II-II.81.5.corpus",
+  "II-II.81.6.corpus",
+  "II-II.81.8.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, q. 81 sobre la virtud de la religión como virtud moral preeminente."
+source_fingerprint = "sha256:504571d37b76727eb55961060527c2642ebf6dd637607d0dc61845590dc81ae3"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3101-text-d0f662b6"
+loci = [
+  "II-II.101.1.corpus",
+  "II-II.101.3.corpus",
+  "II-II.101.4.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, q. 101 sobre la piedad filial y patria y su subordinación a la religión."
+source_fingerprint = "sha256:a2f9e33aca971433e5c7e256e86aba31fcddb686b31a11acff5a18d087f798d3"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3102-text-063d049f"
+loci = [
+  "II-II.102.1.corpus",
+  "II-II.102.2.corpus",
+  "II-II.103.3.corpus",
+  "II-II.104.1.corpus",
+  "II-II.104.2.corpus",
+  "II-II.104.5.corpus",
+  "II-II.105.1.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 102-105 sobre la observancia, la dulía, la obediencia y la desobediencia."
+source_fingerprint = "sha256:d663fd682f72c2f7d5084c96ab1df9ae8f0a7257f2f659cc8fd4caf103e7921b"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3106-text-ac175ab8"
+loci = [
+  "II-II.106.1.corpus",
+  "II-II.106.6.corpus",
+  "II-II.107.1.corpus",
+  "II-II.107.2.corpus",
+  "II-II.108.1.corpus",
+  "II-II.108.2.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 106-108 sobre la gratitud, la ingratitud y la vindicación."
+source_fingerprint = "sha256:f88a3f52615a8da85058599805d0d55bfa23f422229dcc68b7e62df758b88afa"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3109-text-92a3ea18"
+loci = [
+  "II-II.109.2.corpus",
+  "II-II.109.3.corpus",
+  "II-II.110.1.corpus",
+  "II-II.112.1.corpus",
+  "II-II.113.1.corpus",
+  "II-II.114.1.corpus",
+  "II-II.115.1.corpus",
+  "II-II.116.1.corpus",
+  "II-II.117.2.corpus",
+  "II-II.118.1.corpus",
+  "II-II.119.1.corpus",
+  "II-II.120.1.corpus",
+  "II-II.120.2.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 109-120 sobre veracidad, afabilidad, liberalidad y epiqueya."
+source_fingerprint = "sha256:d0059d256128af1e464fcf59e9f12b5b5b280335c5937a2d479dac7e46ce65d5"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3123-text-01ed4140"
+loci = [
+  "II-II.123.1.corpus",
+  "II-II.123.5.corpus",
+  "II-II.123.6.corpus",
+  "II-II.124.2.corpus",
+  "II-II.124.3.corpus",
+  "II-II.124.5.corpus",
+  "II-II.128.1.corpus",
+  "II-II.129.1.corpus",
+  "II-II.129.2.corpus",
+  "II-II.129.3.reply-4",
+  "II-II.130.1.corpus",
+  "II-II.133.1.corpus",
+  "II-II.134.1.corpus",
+  "II-II.135.1.corpus",
+  "II-II.136.1.corpus",
+  "II-II.136.4.corpus",
+  "II-II.136.5.corpus",
+  "II-II.137.1.corpus",
+  "II-II.137.2.corpus",
+  "II-II.137.4.corpus",
+  "II-II.138.1.corpus",
+  "II-II.138.2.corpus",
+  "II-II.139.1.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 123-140 sobre la fortaleza, el martirio, la magnanimidad, la magnificencia, la paciencia, la perseverancia y el don de fortaleza."
+source_fingerprint = "sha256:b6bdeaa68a890430be625c8ba644a0eef372a48f5a0988bde54a6aba9be51c73"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3141-text-91c9cfef"
+loci = [
+  "II-II.141.1.corpus",
+  "II-II.141.4.corpus",
+  "II-II.141.6.corpus",
+  "II-II.142.1.corpus",
+  "II-II.142.4.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 141-142 sobre la templanza, la insensibilidad y la intemperancia."
+source_fingerprint = "sha256:dc1123a28aff4b20a285deed9232bb90145d894a5eafde92513d2dbe644dd109"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
+loci = [
+  "II-II.146.1.corpus",
+  "II-II.147.1.corpus",
+  "II-II.148.1.corpus",
+  "II-II.149.1.corpus",
+  "II-II.150.1.corpus",
+  "II-II.151.1.corpus",
+  "II-II.152.1.corpus",
+  "II-II.152.3.corpus",
+  "II-II.152.4.corpus",
+  "II-II.153.1.corpus",
+  "II-II.154.11.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 146-154 sobre abstinencia, sobriedad, castidad, virginidad y lujuria."
+source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3155-text-14fcfbf8"
+loci = [
+  "II-II.155.1.corpus",
+  "II-II.155.3.corpus",
+  "II-II.156.1.corpus",
+  "II-II.157.1.corpus",
+  "II-II.157.2.corpus",
+  "II-II.158.1.corpus",
+  "II-II.158.8.corpus",
+  "II-II.159.1.corpus",
+  "II-II.159.2.corpus",
+  "II-II.160.1.corpus",
+  "II-II.160.2.corpus",
+  "II-II.161.1.corpus",
+  "II-II.161.2.corpus",
+  "II-II.161.2.reply-2",
+  "II-II.161.5.corpus",
+  "II-II.161.6.corpus",
+  "II-II.162.1.corpus",
+  "II-II.166.1.corpus",
+  "II-II.166.2.corpus",
+  "II-II.167.1.corpus",
+  "II-II.168.1.corpus",
+  "II-II.168.2.corpus",
+  "II-II.168.3.corpus",
+  "II-II.168.4.corpus",
+  "II-II.169.1.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST II-II, qq. 155-169 sobre continencia, clemencia, mansedumbre, modestia, humildad, estudiosidad, eutrapelia y modestia en el porte exterior."
+source_fingerprint = "sha256:723d50925f3efa6d5a87c57a42cf054341ab92cd32de3d63683e7201b8760bcc"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth4084-text-98b85191"
+loci = [
+  "III.84.1.corpus",
+  "III.85.1.corpus",
+  "III.85.2.corpus",
+  "III.85.3.corpus",
+  "III.85.3.reply-2",
+  "III.85.4.corpus",
+  "III.89.1.corpus",
+  "III.90.2.corpus"
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino leonino de ST III, qq. 84-90 sobre la penitencia como virtud moral, la recuperación de las virtudes y el límite respecto del sacramento."
+source_fingerprint = "sha256:407fa3b49dad10c293cebe8e2f2acf881760f126fadd369b7adf53bf7ccecc37"
+
+# --- Aristóteles: Ética a Nicómaco (griego, Bywater 1894; registros verificados de biblioteca) ---
+
+[[bindings]]
+source_id = "passage.aristotle.ethica-nicomachea.greek-bywater-1894-perseus-web-2026-07-27.vii-7-1150a9-1150b28"
+loci = ["VII.7, 1150a9–1150b28"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-07-27"
+context = "Se apoya en el registro verificado previo de la biblioteca sobre el TEI remoto de Perseus (Bywater 1894, sin copia local retenida) para el léxico griego enkrateia, karteria y malakia."
+source_fingerprint = "sha256:b62bdce6b7ec594646b487a1a1abe98be426e127ffe2568a7f900ca6646d8fd0"
+
+[[bindings]]
+source_id = "passage.aristotle.ethica-nicomachea.greek-bywater-1894-perseus-web-2026-07-27.vii-9-1151b17-1152a6"
+loci = ["VII.9, 1151b17–1152a6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-07-27"
+context = "Se apoya en el registro verificado previo de la biblioteca sobre el TEI remoto de Perseus (Bywater 1894, sin copia local retenida) para los obstinados (ischyrognomones) y el límite racional de la continencia."
+source_fingerprint = "sha256:432921a26f580dc71783954117f79e0a282a06808d1f2f53799042eb3a5d232b"
+
+# --- San Agustín de Hipona (testigos latinos directos: CSEL 40, CSEL 44, PL 34, PL 35) ---
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-1-tei"
+loci = ["5.12-15", "9.5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Edición latina crítica de Emanuel Hoffmann (CSEL 40/1, Viena, 1899; TEI Universidad de Leipzig, CC BY-SA 4.0) para De civitate Dei V, 12-15 y IX, 5."
+source_fingerprint = "sha256:a2bb5ceb6cd8bd6948a84c369f38dae8a20e8e1b4d3a784ef29b542a74dea615"
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+loci = ["15.22", "19.4", "19.10", "19.25"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Edición latina crítica de Emanuel Hoffmann (CSEL 40/2, Viena, 1900; TEI Universidad de Leipzig, CC BY-SA 4.0) para De civitate Dei XV, 22 y XIX, 4, 10 y 25."
+source_fingerprint = "sha256:c8c46915ec1d5dd7bf34a4332481bd214a4c8c42aadf62da985ec3fd29224b9a"
+
+[[bindings]]
+source_id = "segment.augustine.epistula-167.2014-leipzig-goldbacher.complete-letter"
+loci = ["Epistula 167, §§4-11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino crítico de Alois Goldbacher (CSEL 44, ed. Universidad de Leipzig, CC BY-SA 4.0) sobre Sant 2, 10, la conexión de las virtudes y el ejemplo de Catilina."
+source_fingerprint = "sha256:e186536b520ab8c1512afd9c4f0312e57e9e83e1aca4127fb465966de854ad09"
+
+[[bindings]]
+source_id = "artifact.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.complete-126-sections-949b2e83"
+loci = ["Tractatus VII, §8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino de Migne PL 35 (Open Greek and Latin / Sophia Scriptura, CC BY-SA 4.0) para el Tratado VII, §8 sobre la raíz de la caridad."
+source_fingerprint = "sha256:ab5e1fffb13c979e46920c39228580a1e630b81fb48a33f05e7b27e70df7d8ef"
+
+[[bindings]]
+source_id = "artifact.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-pl34-latin.complete-normalized-e1ea800c"
+loci = ["Lib. I, cap. 4, §§11-12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino de Migne PL 34 (Sophia Scriptura, CC BY-SA 4.0) sobre la correspondencia de los siete dones con las Bienaventuranzas."
+source_fingerprint = "sha256:afe2df89793cb355f02d1cb72b57861b4d7f2ff06302e48c15251c8437171b84"
+
+# --- Concilios ecuménicos: Trento (registros verificados de biblioteca sobre facsímiles) y Vaticano I (latín) ---
+
+[[bindings]]
+source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-6-decretum-10"
+loci = ["sessio-6-decretum-10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-08-21"
+context = "Se apoya en el registro verificado previo de la biblioteca sobre facsímil impreso (Tauchnitz, 1887, p. 30; sin imagen retenida localmente) para Trento Sesión VI, cap. 10 y su cita literal de la colecta del aumento de las virtudes."
+source_fingerprint = "sha256:97142f3b4d2cd4c34268f71c2efee8924db9ddf0c577d82d39355d4d37a5515a"
+
+[[bindings]]
+source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-6-decretum-16"
+loci = ["sessio-6-decretum-16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-08-21"
+context = "Se apoya en el registro verificado previo de la biblioteca sobre facsímil impreso (Tauchnitz, 1887, p. 34; sin imagen retenida localmente) para Trento Sesión VI, cap. 16 sobre gracia, mérito y perseverancia."
+source_fingerprint = "sha256:42c43372ed24ae44dcbb9fb3a49e44467458067e7fd6c8722c0060b61a3e5467"
+
+[[bindings]]
+source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-6-canon-32"
+loci = ["sessio-6-canon-32"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-08-21"
+context = "Se apoya en el registro verificado previo de la biblioteca sobre facsímil impreso (Tauchnitz, 1887, p. 38; sin imagen retenida localmente) para Trento Sesión VI, canon 32 sobre el mérito de las buenas obras en gracia."
+source_fingerprint = "sha256:e4bbc8fbb886bbd049acb905c45e40b4628ff8b3059c3af747a7b45a415926c1"
+
+[[bindings]]
+source_id = "artifact.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.historical-latin-text-1577b504"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino histórico del Concilio Vaticano I, constitución dogmática Dei Filius, cap. III (De fide)."
+source_fingerprint = "sha256:cadfa054445c5ceb7764e430f82ff9e357466ad837f0e874307239e34f4651e4"

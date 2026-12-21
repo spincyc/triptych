@@ -1,0 +1,511 @@
+schema = 2
+record_type = "bindings"
+document = "theology/es-us/mariology/guadalupe"
+
+# --- Sagrada Escritura: Biblia de Félix Torres Amat (1883-1884) y colación contra escaneos ---
+
+[[bindings]]
+source_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+loci = ["2Cr.7.16", "Jdt.13.23-25", "Sal.147.9", "Cant.2.11-12", "Cant.6.9", "Eclo.24.23-31", "Eclo.50.8", "Zac.2.10-13", "Lc.1.26-55", "Jn.2.5", "Jn.19.26-27", "Hch.17.23", "Gal.4.4-5", "1Tim.2.5-6", "Ap.11.19-12.10"]
+claim_keys = ["scripture-spanish-study-text", "versification-control"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Edición de dominio público en español de Félix Torres Amat (Barcelona: Montaner y Simón, 1883-1884; transcripción de Emendatio bajo CC0 1.0) que rige todas las citas bíblicas textuales de este estudio."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+claim_keys = ["scripture-spanish-study-text", "scan-collation-control"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Registro de colación contra escaneos actualizado al 2026-12-14 (191 versículos del ciclo de Adviento B colacionados en scan-collation.tsv) para la edición de Torres Amat (1883-1884); los versículos guadalupanos se apoyan en la transcripción CC0 v1.0.0 de Emendatio sin colación específica contra escaneos, mientras este control verifica las tres divergencias registradas."
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+loci = ["Ps.79.15", "Is.40.10", "Mark.13.4"]
+claim_keys = ["scripture-spanish-study-text", "scan-collation-control"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Tabla de correcciones contra escaneos del ciclo de Adviento B actualizada al 2026-12-14 (scan-corrections.tsv: Sal 79,15; Is 40,10; Mc 13,4); confirma que las tres discrepancias registradas no afectan ningún versículo citado aquí, si bien los pasajes guadalupanos descansan en la transcripción CC0 v1.0.0 de Emendatio sin colación dedicada contra escaneos."
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-14-2-cronicas-d25656f7"
+loci = ["2Par.7.16"]
+claim_keys = ["liturgy-historical", "sanctuary-scripture"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, 2 Crónicas (2 Paralipómenos) 7, 16: ofertorio de la Misa propia histórica del 12 de diciembre."
+source_fingerprint = "sha256:4d188daf3bd6dc731235eb05f8458e0e59868cde43d63af6d2535e1e5499eb6f"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-18-judit-a628662b"
+loci = ["Jdt.13.23-25"]
+claim_keys = ["liturgy-postconciliar", "us-lectionary-690a"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Judit 13, 23-25 (13, 18-19 en los Setenta): cántico responsorial de la Fiesta en los Estados Unidos."
+source_fingerprint = "sha256:37ab3cfdc3744ef819212a4291322bd98cfd9d0e56e661799e6a3a3074a3a592"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Ps.147.9"]
+claim_keys = ["non-fecit-taliter", "benedict-xiv-1754", "liturgy-historical"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Salmo 147 (147B), 9 (hebreo 147, 20): divisa de Benedicto XIV en 1754 y antífona de Comunión de la Misa histórica."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-24-cantar-de-los-cantares-6803996b"
+loci = ["Cant.2.11-12", "Cant.6.9"]
+claim_keys = ["liturgy-historical", "floral-typology"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Cantar de los Cantares 2, 11-12 (aleluya y símbolo floral del Tepeyac) y 6, 9 (hebreo 6, 10; gradual histórico)."
+source_fingerprint = "sha256:603f3341ea451044e8765b71dd21a772038b974b15db3c78a9f37625735705e3"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-26-eclesiastico-76f3e51f"
+loci = ["Ecclus.24.23-31", "Ecclus.50.8"]
+claim_keys = ["liturgy-historical", "floral-typology"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Eclesiástico 24, 23-31 (epístola histórica) y 50, 8 (versículo del gradual sobre la flor de la rosa)."
+source_fingerprint = "sha256:fcf54d9648cbf1917d71f0f319e2b56ab494c583196a1f03e0733880ac568ace"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-43-zacarias-3366f110"
+loci = ["Zach.2.10-13"]
+claim_keys = ["liturgy-postconciliar", "us-lectionary-690a", "advent-resonance"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Zacarías 2, 10-13 (hebreo 2, 14-17): primera lectura opcional de la Fiesta en Estados Unidos."
+source_fingerprint = "sha256:78b1576b06d04c56ccc8dcab487060d1fe8aae86e4c0353fa4799a6f7785a7a9"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Luke.1.26-55"]
+claim_keys = ["visitation-gospel", "liturgy-historical", "liturgy-postconciliar", "inculturated-theology"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Lucas 1, 26-55: Anunciación, Visitación y Magnificat asignados el 12 de diciembre."
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["John.2.5", "John.19.26-27"]
+claim_keys = ["marian-cooperation", "christocentric-mediation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Juan 2, 5 (Caná) y 19, 26-27 (Calvario), fundamento bíblico de la intercesión materna ordenada a Cristo."
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Acts.17.23"]
+claim_keys = ["inculturated-theology", "nahuatl-divine-names"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Hechos de los Apóstoles 17, 23 («AL DIOS NO CONOCIDO»), analogía apostólica para los títulos divinos nahuas."
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-55-galatas-9efc7ee8"
+loci = ["Gal.4.4-5"]
+claim_keys = ["incarnation", "christocentric-mediation"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Gálatas 4, 4-5: el Hijo enviado en la plenitud de los tiempos, formado de una mujer."
+source_fingerprint = "sha256:27a97077ce42593d9680d9d1edaddd13fc10a504897525429c01e8133cf88363"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-61-1-timoteo-89760517"
+loci = ["1Tim.2.5-6"]
+claim_keys = ["christocentric-mediation", "doctrinal-guardrails"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, 1 Timoteo 2, 5-6: Jesucristo como único Mediador entre Dios y los hombres."
+source_fingerprint = "sha256:c7580df7da20eead9e66cd7650ee23f15716b9373c0838cf1df16d14b74f36bf"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+loci = ["Apoc.11.19-12.6", "Apoc.12.10"]
+claim_keys = ["apocalypse-12-iconography", "sacred-image-theology", "us-lectionary-690a"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Torres Amat, Apocalipsis 11, 19-12, 6. 10: el Arca en el cielo, la Mujer vestida del sol, la luna bajo sus pies y las doce estrellas."
+source_fingerprint = "sha256:85778944240f5b3648306de48c97773e58f060d0f8357cd5e1edf274fb048ec4"
+
+# --- Control bíblico latino: Vulgata Clementina ---
+
+[[bindings]]
+source_id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
+loci = ["2Par.7.16", "Jdt.13.23-25", "Ps.147.9", "Cant.2.11-12", "Cant.6.9", "Ecclus.24.23-31", "Ecclus.50.8", "Zach.2.10-13", "Luke.1.26-55", "1Tim.2.5-6", "Apoc.11.19", "Apoc.12.1-10"]
+claim_keys = ["versification-control", "liturgy-historical"]
+role = "textual-control"
+states = ["cataloged"]
+context = "Control latino de la Vulgata Clementina cotejado con Torres Amat para los textos litúrgicos y las correspondencias de numeración."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-14-2-paralipomenon-3215c20c"
+loci = ["2Par.7.16"]
+claim_keys = ["liturgy-historical", "sanctuary-scripture"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, 2 Paralipómenos 7, 16 (Elegi enim, et sanctificavi locum istum)."
+source_fingerprint = "sha256:3797809559e9a4bd63ccacd9c470498e83bac1a95fdd38632ecdd5dde1ae03c9"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-18-judith-c271f5df"
+loci = ["Jdt.13.23-25"]
+claim_keys = ["liturgy-postconciliar", "versification-control"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Judit 13, 23-25 (Benedicta es tu, filia, a Domino Deo excelso)."
+source_fingerprint = "sha256:9ed4805df154dede90e044e7cc6813ae6d4236ba3b5392ad34796f8e36bee0bf"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.147.9"]
+claim_keys = ["non-fecit-taliter", "versification-control"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Salmo 147, 9 (Non fecit taliter omni nationi, et judicia sua non manifestavit eis)."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+loci = ["Cant.2.11-12", "Cant.6.9"]
+claim_keys = ["liturgy-historical", "versification-control"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Cantar 2, 11-12 (Flores apparuerunt in terra nostra) y 6, 9 (Quae est ista)."
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+loci = ["Ecclus.24.23-31", "Ecclus.50.8"]
+claim_keys = ["liturgy-historical"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Eclesiástico 24, 23-31 y 50, 8 (quasi flos rosarum in diebus vernis)."
+source_fingerprint = "sha256:4684fa2aecac39a227241c498dc62c7533a1d2a760a7e2040f6ce6383ffa848e"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-43-zacharias-3d50ff55"
+loci = ["Zach.2.10-13"]
+claim_keys = ["liturgy-postconciliar", "versification-control"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Zacarías 2, 10-13 (Lauda et laetare, filia Sion)."
+source_fingerprint = "sha256:317eacc0a3a14629a4c9306dd37708c6765d5679cae5cb1fd2769e0d867c30cc"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.26-55"]
+claim_keys = ["visitation-gospel"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Lucas 1, 26-55 (Anunciación, Visitación y Magnificat)."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+loci = ["John.2.5", "John.19.26-27"]
+claim_keys = ["marian-cooperation"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Juan 2, 5 y 19, 26-27."
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+loci = ["Acts.17.23"]
+claim_keys = ["inculturated-theology"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Hechos 17, 23 (Ignoto Deo)."
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-55-galatians-000c0a2a"
+loci = ["Gal.4.4-5"]
+claim_keys = ["incarnation"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Gálatas 4, 4-5 (factum ex muliere)."
+source_fingerprint = "sha256:d677aa095affc31965ecdb46671bfe93f29d1fad8e9648ac1346f560d0ccaae5"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-61-1-timothy-29f12dfa"
+loci = ["1Tim.2.5-6"]
+claim_keys = ["christocentric-mediation"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, 1 Timoteo 2, 5-6 (Unus enim Deus, unus et mediator Dei et hominum homo Christus Jesus)."
+source_fingerprint = "sha256:c2c3e3ebae8df57b422225638c610e2cace440b8a39a71cf03309e98d2f729c9"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+loci = ["Apoc.11.19", "Apoc.12.1-6", "Apoc.12.10"]
+claim_keys = ["apocalypse-12-iconography", "us-lectionary-690a"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Vulgata Clementina, Apocalipsis 11, 19-12, 6. 10 (mulier amicta sole, et luna sub pedibus ejus)."
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"
+
+# --- Actas pontificias y curiales en latín (dominio público: ASS, AAS, vatican-la, Notitiae) ---
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.025.historical-text-0cd99634"
+loci = ["SCR Mexicana, 15 de julio de 1892, ASS 25 pp. 116-117 (líneas 4867-4888)"]
+claim_keys = ["ecclesial-reception", "juan-diego-status-1892", "canonical-status"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Rescripto latino de la Sagrada Congregación de Ritos del 15 de julio de 1892 en ASS 25 que autoriza estatuas de Zumárraga y Juan Diego en la iglesia con tal que no se coloquen sobre el altar."
+source_fingerprint = "sha256:914925f9361bc3d8f4944d3876ff5a0a65c4ddbf95fc3127564def79ae0ffceb"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.032.historical-text-c2a09d45"
+loci = ["Concilio Plenario de la América Latina, Postulatum XII y rescripto de León XIII del 1 de enero de 1900, ASS 32 pp. 555-556 (líneas 22205-22227)", "Oración de consagración, ASS 32 p. 699 (líneas 27922-27940)"]
+claim_keys = ["ecclesial-reception", "leo-xiii", "latin-america-extension"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Actas latinas de ASS 32 con la concesión perpetua de León XIII (1 ene. 1900) que extiende la Misa y el Oficio propios de primera clase a toda América Latina y la oración conciliar de consagración."
+source_fingerprint = "sha256:43346bd2c84acffa67a544c8542ac047095b406e34adcf857d8b909108feda29"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.036.historical-text-2e2ac41b"
+loci = ["SCR Ordinis Carmelitarum Excalceatorum, 26 de marzo de 1904, ASS 36 pp. 625-626 (líneas 25770-25820)"]
+claim_keys = ["ecclesial-reception", "latin-america-extension"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Rescripto latino de la SCR del 26 de marzo de 1904 en ASS 36 confirmando la extensión de primera clase de 1900 y precisando su alcance respecto a regulares con calendario propio."
+source_fingerprint = "sha256:adf724e7112e7de971924cd5d098acbf3aef143388277e865c3cc34045014df5"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.002.historical-text-270bc227"
+loci = ["Carta de san Pío X al episcopado mexicano, AAS 2 pp. 98-99 (líneas 4204-4223)", "Gratiae quae, AAS 2 pp. 569-570 (líneas 25250-25270)", "Sesión de la SCR del 16 de agosto de 1910, AAS 2 p. 651 (líneas 28813-28814)"]
+claim_keys = ["ecclesial-reception", "pius-x", "patroness-latin-america"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Actas latinas e italianas de AAS 2 (1910) con la exhortación de san Pío X a los obispos mexicanos, Gratiae quae y la deliberación de la SCR sobre el patronazgo de América Latina."
+source_fingerprint = "sha256:0c83bf2dc8d0e1a4dd27ff1664d27018a5a2bf3992db1f21428e6ae4919a8978"
+
+[[bindings]]
+source_id = "artifact.papal.pius-x.hf-p-x-apl-19100616-gratiae-quae.2026-10-26-vatican-la.latin-text-9a6be4f6fced"
+loci = ["Gratiae quae (16 de junio de 1910), texto latino completo"]
+claim_keys = ["ecclesial-reception", "benedict-xiv-1754", "pius-x", "indulgence-history"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino oficial de la carta apostólica Gratiae quae de san Pío X (16 jun. 1910, AAS 2, pp. 569-570), base directa de la cita traducida al español sobre el voto de 1737 y la confirmación de Benedicto XIV en 1754."
+source_fingerprint = "sha256:74b0c79e5b1ac085d25e4d331bcaddaa231ea94bd508e9c8607fb0a2938add77"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.004.historical-text-e0104108"
+loci = ["San Pío X, Cum sit Nobis, 7 de septiembre de 1912, AAS 4 pp. 641-642 (líneas 26992-27031)"]
+claim_keys = ["ecclesial-reception", "pius-x", "indulgence-history"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Carta apostólica Cum sit Nobis en AAS 4 (1912) que documenta el régimen histórico pre-1967 de indulgencia parcial (300 días) y las dos jaculatorias guadalupanas en español."
+source_fingerprint = "sha256:a358eb61335b6cf1c14a1bbd6ad41a667a89c9185a283b0bb4bb528ce4bd5e41"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.009.i.historical-text-1935f4e2"
+loci = ["Benedicto XV, Exploratum vobis est, 15 de junio de 1917, AAS 9-I pp. 376-377 (líneas 16172-16194)"]
+claim_keys = ["ecclesial-reception", "benedict-xv"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Carta latina de Benedicto XV al episcopado mexicano en AAS 9-I (1917) anunciando la celebración de la Misa pontificia el 12 de diciembre por el pueblo mexicano."
+source_fingerprint = "sha256:143ffd3d3b6b90e50bad90ae848533c69fb5147cd19835df1ed60559c88fb27c"
+
+[[bindings]]
+source_id = "artifact.papal.pius-xi.hf-p-xi-enc-18111926-iniquis-afflictisque.2026-10-26-vatican-la.latin-text-ff8e940d1ac5"
+loci = ["Iniquis afflictisque (18 de noviembre de 1926), invocación final"]
+claim_keys = ["ecclesial-reception", "pius-xi"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-14"
+context = "Texto latino oficial de la encíclica Iniquis afflictisque de Pío XI (AAS 18, p. 477), traducido directamente al español por este estudio sin mediación inglesa."
+source_fingerprint = "sha256:8c3dbf13de3db88314af66c0afffaaf33f4b1b103fd7e141caff6c2c5e6b9a62"
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.018.historical-text-da4909a7"
+loci = ["Pío XI, Iniquis afflictisque, AAS 18 p. 477 (líneas 20545-20560)"]
+claim_keys = ["ecclesial-reception", "pius-xi"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Testigo impreso en AAS 18 (1926) que corrobora la invocación guadalupana conclusiva de Iniquis afflictisque."
+source_fingerprint = "sha256:d25a673cea137028f96c5c1ffd5f48a7a37d81437786bd7e67aa032013a80a28"
+
+[[bindings]]
+source_id = "passage.holy-see.variationes-et-additiones-missalis-romani-2008.latin-notitiae-503-504.calendarium-romanum-generale"
+claim_keys = ["liturgy-postconciliar", "general-roman-calendar", "juan-diego-memorial"]
+role = "official-control"
+states = ["cataloged", "acquired"]
+context = "Registro catalogado y adquirido de Notitiae 44 (2008, p. 369; se apoya en la inspección central del 2026-07-23 sobre el PDF restringido no retenido) que acredita la inscripción en el Calendario Romano General de san Juan Diego Cuauhtlatoatzin (9 dic.) y Nuestra Señora de Guadalupe (12 dic., Memoria libre)."
+source_fingerprint = "sha256:9cfe66d7a9677c0d36bfe19256e54865e1e89529ef9218bc62238d446fd5f22b"
+
+[[bindings]]
+source_id = "segment.holy-see.variationes-et-additiones-missalis-romani-2008.latin-notitiae-503-504.notitiae-pages-368-387"
+loci = ["Notitiae 44, núms. 503-504 (2008), pp. 369 y 387"]
+claim_keys = ["liturgy-postconciliar", "rights-control"]
+role = "official-control"
+states = ["cataloged", "acquired"]
+context = "Segmento catalogado y adquirido de Notitiae 44 (2008; se apoya en la inspección central del 2026-07-23 sobre el PDF restringido no retenido) que acredita la oración colecta propia en el Supplementum (p. 387), expuesta sin reproducción textual."
+source_fingerprint = "sha256:395f4b1fe8b9422dc93be2ca7eaa0930af88620c5ce8a8735d20a625ddeaae7e"
+
+# --- Fuentes originales en náhuatl y español (ediciones catalogadas) ---
+
+[[bindings]]
+source_id = "edition.luis-laso-de-la-vega.huei-tlamahuicoltica.mexico-juan-ruiz-1649"
+loci = ["licences", "heading of the Nican mopohua", "heading of the Nican motecpana", "structure of the tract"]
+claim_keys = ["documentary-strata", "nican-mopohua", "inculturated-theology", "received-narrative"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Primera edición impresa en náhuatl del Huei tlamahuiçoltica (México: Juan Ruiz, enero de 1649), testimonio impreso más antiguo de fecha segura del Nican mopohua y del Nican motecpana."
+
+[[bindings]]
+source_id = "edition.joaquin-garcia-icazbalceta.carta-origen-imagen-guadalupe.mexico-1896"
+loci = ["§ 1-140"]
+claim_keys = ["silence-debate", "documentary-strata", "informacion-1556"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Primera edición impresa (México, 1896) de la Carta redactada en octubre de 1883 por Joaquín García Icazbalceta para el arzobispo Labastida, articulando el argumento histórico del silencio."
+
+[[bindings]]
+source_id = "edition.edmundo-ogorman.destierro-de-sombras.unam-iih-digital-2019"
+loci = ["parte I, cap. 1", "parte II, cap. 1", "apéndice VII"]
+claim_keys = ["silence-debate", "informacion-1556", "valeriano-authorship"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición digital de acceso abierto de la UNAM-IIH (2019) de Destierro de sombras de Edmundo O'Gorman sobre la Información de 1556 y la hipótesis del origen cultual en 1555-1556."
+
+# --- Magisterio moderno en español y latín de la Santa Sede (expuesto sin reproducción textual) ---
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.2026-12-12-spanish-vatican-web"
+loci = ["65-67", "970"]
+claim_keys = ["public-revelation", "private-revelation", "christocentric-mediation", "canonical-status"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición oficial en español de la Santa Sede del Catecismo de la Iglesia Católica (§§ 65-67 sobre Revelación pública y revelaciones privadas; § 970 sobre la mediación única de Cristo); expuesta sin reproducción textual."
+
+[[bindings]]
+source_id = "edition.papal.john-paul-ii.hf-jp-ii-exh-22011999-ecclesia-in-america.2026-10-26-vatican-es"
+loci = ["11"]
+claim_keys = ["ecclesial-reception", "inculturated-theology", "continental-feast"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición oficial en español de la Santa Sede (vatican-es) de Ecclesia in America (22 ene. 1999, § 11) sobre Nuestra Señora de Guadalupe como Patrona de toda América y modelo de evangelización inculturada."
+
+[[bindings]]
+source_id = "edition.papal.paul-vi.hf-p-vi-apc-01011967-indulgentiarum-doctrina.2026-10-26-vatican-es"
+claim_keys = ["indulgence-history", "liturgical-devotion"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición oficial en español de la Santa Sede (vatican-es) de Indulgentiarum Doctrina (1 ene. 1967) sobre la reforma de la disciplina de indulgencias respecto al régimen anterior de días y años."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.lumen-gentium.latin-vatican-web-2026-07-23"
+loci = ["56", "60-62"]
+claim_keys = ["christocentric-mediation", "marian-cooperation", "doctrinal-guardrails"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición oficial latina del Concilio Vaticano II, Lumen gentium §§ 56 y 60-62 sobre la cooperación materna subordinada de María ordenada a la mediación única de Cristo."
+
+[[bindings]]
+source_id = "passage.second-vatican-council.lumen-gentium.latin-aas-57-1965.1-69"
+loci = ["1-69"]
+claim_keys = ["christocentric-mediation", "marian-cooperation", "doctrinal-guardrails"]
+role = "official-control"
+states = ["cataloged", "acquired"]
+context = "Registro catalogado y adquirido del testigo oficial latino de Lumen gentium en AAS 57 (1965, §§ 1-69), sobre el archivo restringido sin carga retenida localmente; expuesto doctrinalmente sin reproducción textual."
+source_fingerprint = "sha256:dd2b2cf9dc892cd3c5c74b835942f274f4344ab2aeee1ba6f451e540b9a46056"
+
+[[bindings]]
+source_id = "edition.second-vatican-council.dei-verbum.latin-vatican-web-2026-07-23"
+loci = ["2-4"]
+claim_keys = ["public-revelation", "doctrinal-guardrails"]
+role = "official-control"
+states = ["cataloged"]
+context = "Edición oficial latina del Concilio Vaticano II, Dei Verbum §§ 2-4 sobre la plenitud y el cierre de la Revelación pública en Jesucristo."
+
+[[bindings]]
+source_id = "passage.second-vatican-council.dei-verbum.latin-aas-58-1966.1-26"
+loci = ["1-26"]
+claim_keys = ["public-revelation", "doctrinal-guardrails"]
+role = "official-control"
+states = ["cataloged", "acquired"]
+context = "Registro catalogado y adquirido del testigo oficial latino de Dei Verbum en AAS 58 (1966, §§ 1-26), sobre el archivo restringido sin carga retenida localmente; expuesto doctrinalmente sin reproducción textual."
+source_fingerprint = "sha256:cb2234b944843bbf81fbca07c1ea3f5ed734aa6e37d35ba30faadaf9318cb6df"
+
+# --- Controles dicasteriales y de calendario vigentes (no citados en spanishwitness) ---
+
+[[bindings]]
+source_id = "edition.holy-see.cdf-norms-apparitions-1978.english-vatican-web-2026-07-25"
+claim_keys = ["canonical-status", "apparition-norms-1978"]
+role = "official-control"
+states = ["cataloged"]
+context = "Normas de la CDF del 25 de febrero de 1978 (sustituidas íntegramente el 19 de mayo de 2024); control procedimental histórico expuesto en prosa sin reproducción textual."
+
+[[bindings]]
+source_id = "edition.holy-see.norms-supernatural-phenomena-2024.english-vatican-web-2026-07-25"
+loci = ["presentation", "art. 27"]
+claim_keys = ["canonical-status", "apparition-norms-2024", "six-conclusions"]
+role = "official-control"
+states = ["cataloged"]
+context = "Normas del DDF del 17 de mayo de 2024 (en vigor desde el 19 de mayo de 2024) con las seis clases de conclusión; control procedimental vigente expuesto en prosa sin reproducción textual."
+
+[[bindings]]
+source_id = "artifact.holy-see.mater-populi-fidelis.english-vatican-web-2026-11-30.html-8326475d"
+claim_keys = ["christocentric-mediation", "doctrinal-guardrails"]
+role = "official-control"
+states = ["cataloged", "acquired"]
+context = "Nota doctrinal Mater Populi Fidelis del DDF (aprobada el 7 oct. 2025; publicada el 4 nov. 2025) sobre la mediación única de Cristo y los títulos marianos; expuesta en prosa sin reproducción textual."
+source_fingerprint = "sha256:1e3dd68e364427455c8df1e7d51f9758bdacad0fa8226fdf5df8e41840461ca9"
+
+[[bindings]]
+source_id = "artifact.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.directory-on-popular-piety-2001.2026-09-29-official-english-web.complete-html-a9d30018"
+claim_keys = ["popular-piety", "liturgical-devotion"]
+role = "official-control"
+states = ["cataloged", "acquired"]
+context = "Directorio sobre la piedad popular y la liturgia de la CCDDS (17 dic. 2001) sobre santuarios marianos, peregrinaciones y piedad popular ordenada a la liturgia; expuesto en prosa sin reproducción textual."
+source_fingerprint = "sha256:b0b16764929817221c0125192171a05a6606e8938e21ed4cc47d328e37c763bb"
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.principal-celebrations-and-cycles"
+claim_keys = ["liturgy-postconciliar", "calendar-2026"]
+role = "currentness-control"
+states = ["cataloged", "acquired"]
+context = "Registro catalogado y adquirido del calendario litúrgico de la USCCB para 2026 (pp. 7-8: fecha ancla del Primer Domingo de Adviento de 2026 y límites de los ciclos litúrgicos), que junto con el cómputo calendario independiente confirma el sábado 12 de diciembre de 2026 en la segunda semana de Adviento."
+source_fingerprint = "sha256:de37a5abe41f8ce4d266781ea631cd79b904bd3e1fcc59281dd8d96ff64952ed"

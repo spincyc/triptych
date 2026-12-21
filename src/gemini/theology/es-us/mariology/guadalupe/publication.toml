@@ -1,0 +1,46 @@
+render_inputs = ["src/gemini/theology/mariology/guadalupe/artwork/*.png"]
+
+[[structure]]
+role = "scope"
+source = "research/scope.md"
+
+[[structure]]
+role = "source-audit"
+source = "research/source-audit.md"
+
+[[structure]]
+role = "corpus-status"
+source = "research/corpus-status.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "artwork-audit"
+source = "research/artwork-audit.md"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'Guadalupe: tradición, imagen y recepción eclesial'
+pdfsubject = '''El Tepeyac en 1531 y la evangelización de la Nueva España, san Juan Diego Cuauhtlatoatzin y fray Juan de Zumárraga, los estratos documentales de los siglos XVI y XVII, la teología inculturada náhuatl del Nican mopohua, la iconografía bíblica y la historia material de la tilma, la recepción pontificia y litúrgica desde Benedicto XIV hasta las normas del Dicasterio para la Doctrina de la Fe de 2024, y la liturgia del 12 de diciembre'''
+title = 'Guadalupe: tradición, imagen y recepción eclesial'
+subtitle = 'Historia, estratos documentales, teología inculturada, sagrada imagen y estatuto canónico'
+kind-line = 'Estudio mariológico, histórico y canónico\\Del Tepeyac (1531) a la fiesta del 12 de diciembre'
+note = 'Referencia de estudio católico; no es un libro litúrgico oficial, una edición crítica ni un decreto canónico. El alcance, los límites probatorios y el estatuto canónico figuran en el apéndice final.'
+emergencystretch = '2.5em'
+body = [
+  'sections/01-tepeyac-1531-evangelizacion-nueva-espana',
+  'sections/02-estratos-documentales-y-critica-historica',
+  'sections/03-teologia-inculturada-del-nican-mopohua',
+  'sections/04-la-sagrada-imagen-iconografia-y-examen-material',
+  'sections/05-recepcion-eclesial-actos-pontificios-y-estatuto-canonico',
+  'sections/06-liturgia-y-devocion-del-12-de-diciembre',
+  { source = 'sections/07-sinopsis-del-expediente', roles = ['synopsis'] },
+]
+appendix = [
+  { source = 'sections/90-alcance-y-delimitaciones', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]

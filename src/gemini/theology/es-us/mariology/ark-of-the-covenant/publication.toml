@@ -1,0 +1,38 @@
+render_inputs = ["src/gemini/theology/mariology/ark-of-the-covenant/artwork/*.png"]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "artwork-audit"
+source = "research/artwork-audit.md"
+
+[document]
+type = 'theology-reference-v1'
+
+[document.main]
+pdftitle = 'La morada del Dios vivo: el Arca de la Alianza y la Madre del Señor'
+pdfsubject = '''El Arca de la Alianza en la Sagrada Escritura, su cumplimiento en la Nueva Alianza en la Santísima Virgen María, la recepción patrística y litúrgica, los cuatro dogmas marianos, san José y el matrimonio virginal, y la vida interior'''
+title = 'La morada del Dios vivo'
+subtitle = 'El Arca de la Alianza y la Madre del Señor'
+kind-line = 'Monografía bíblica, patrística y dogmática\\De la nube del Sinaí a la Virgen cubierta por la sombra'
+note = 'Referencia de estudio; no es un catecismo oficial, un libro litúrgico ni un dictamen magisterial. El alcance, las fuentes y las delimitaciones figuran en el apéndice final.'
+emergencystretch = '2.5em'
+body = [
+  'sections/01-la-morada-preparada',
+  'sections/02-la-nube-el-desierto-y-el-jordan',
+  'sections/03-cautiverio-ocultamiento-y-sion',
+  'sections/04-la-casa-de-cedro-y-la-promesa-oculta',
+  'sections/05-atlas-del-recorrido-del-arca',
+  'sections/06-la-virgen-cubierta-por-la-sombra-y-la-montana',
+  'sections/07-los-padres-la-liturgia-y-la-tradicion-viva',
+  'sections/08-los-cuatro-dogmas-marianos',
+  'sections/09-san-jose-y-el-matrimonio-virginal',
+  'sections/10-la-morada-interior',
+  { source = 'sections/11-sinopsis-dogmatica-y-tipologica', roles = ['synopsis'] },
+]
+appendix = [
+  { source = 'sections/90-alcance-y-delimitaciones', roles = ['scope-appendix'] },
+  { source = 'sections/99-referencias', roles = ['references'] },
+]
