@@ -233,7 +233,7 @@ state = "complete"
 id = "gpt-sunday-propers-main-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Rebase the ten Sunday guides onto current main, reconcile the shared records and push the combined work to origin/main."
-state = "candidate"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "integration"
@@ -259,7 +259,7 @@ state = "candidate"
   [[deliverables.requirements]]
   id = "publication"
   criterion = "Fast-forward origin/main and verify the resulting Pages workflow and the affected public routes."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md"]
 

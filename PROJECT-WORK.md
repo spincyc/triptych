@@ -633,7 +633,21 @@ check. Wide tables scroll within the page on phones. Some Spanish
 footnote links still have English tooltips. All 103 print routes
 opened locally. These checks do not approve a new print edition.
 
-The push, deployment and public route checks remain open.
+### Publication on 21 December 2026
+
+The push advanced main from `18517df4e8` to
+[`0f9200da6f`](https://github.com/spincyc/triptych/commit/0f9200da6fb257fd76d4c383f61428e62cf629e3)
+by fast-forward. [Repository hygiene](https://github.com/spincyc/triptych/actions/runs/50892782922)
+passed. All thirteen [Pages jobs](https://github.com/spincyc/triptych/actions/runs/50892782950)
+passed, including eight print builds, print verification and deployment.
+
+On [the public site](https://mystago.gy/), all four catalogs linked
+to the expected readers. The 96 GPT readers, seven corrected Gemini
+readers and their 103 print pages matched the local titles, languages
+and page text. The publication records agreed on all 103 source
+content digests. Each print bundle passed its transport and content
+hash checks. The live bundles report the deployed revision, while
+the local build used `4ca8d01376`. Their print inputs agree.
 
 ### Eighth integration on `a18282af72`
 
