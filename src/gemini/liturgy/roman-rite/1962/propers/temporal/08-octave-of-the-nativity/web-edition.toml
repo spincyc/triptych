@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 38-page PDF (without headless Chromium viewport capture). All 72 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 23016 rendered words. Markdown SHA-256 b763dc33b46b91ade355cb1271cb1393ae5b2039375bd3727e0de067da60c249."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 18 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 6133 rendered words. Markdown SHA-256 70d97768ca86be15287c69c7ebb3d126e89a3063ea06b7b1e4d6a985f84f90d4."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 5-page PDF (without headless Chromium viewport capture). All 3 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 3047 rendered words (1608 spoken words). Markdown SHA-256 100978d062a1947d327a8000017e2cd6fd8deb5fe639128d6913dda8d6a720d2."

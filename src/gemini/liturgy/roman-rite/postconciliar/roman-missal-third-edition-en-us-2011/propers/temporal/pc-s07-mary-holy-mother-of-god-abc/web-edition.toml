@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 36-page PDF (0.00pt max overfull; no headless browser viewport capture available). All 2 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 21502 rendered words. Markdown SHA-256 035ed272b73d6e9aa18389315e82734be4e4c25d2227a47f9a7fadc608e832e3."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 10-page PDF (0.00pt max overfull; interpretive-pagination-v1 verified: p. 1 inventory/overview, p. 2 chronology, pp. 3-4 themes, p. 5 commentary start; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 5782 rendered words. Markdown SHA-256 17b994687aa4262b610638de7438ca1b9bb5d74c82f4680722742a0ce58841e1."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 5-page PDF (0.00pt max overfull; 1599 spoken words; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 2303 rendered words. Markdown SHA-256 4b4d9c596efed1b17f50bf1d1808602b555840031d5f3392da8e0e8be34c96c3."

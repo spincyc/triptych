@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Commemoration of the Baptism of the Lord (1962)"
+
+[document.main]
+pdftitle = "Commemoration of the Baptism of the Lord: 1962 Roman Missal Study"
+pdfsubject = "Expansive source-first proper study for In Commemoratione Baptismatis Domini Nostri Iesu Christi in the 1962 Missale Romanum (Wednesday, 13 January 2027)"
+title = "Commemoration of the Baptism of the Lord"
+subtitle = "Expansive Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{In Commemoratione Baptismatis Domini Nostri Iesu Christi}, II classis"
+occasion-line = "Wednesday, 13 January 2027 --- Universal General Roman Calendar (Epiphany Preface; Common \\textit{Communicantes})"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-lamb-of-god-second-adam-and-abiding-spirit" },
+  { component = "lane-one-baptizer-dove-of-unity-and-daily-altar" },
+  { component = "lane-universal-kingdom-from-jordan-to-ends-of-earth" },
+  { component = "lane-two-heralds-star-and-baptist-threefold-epiphany" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Commemoration of the Baptism of the Lord: 1962 Roman Missal Concise Study"
+pdfsubject = "Concise comparative proper study for In Commemoratione Baptismatis Domini Nostri Iesu Christi in the 1962 Missale Romanum (Wednesday, 13 January 2027)"
+title = "Commemoration of the Baptism of the Lord"
+subtitle = "Concise Comparative Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{In Commemoratione Baptismatis Domini Nostri Iesu Christi}, II classis"
+occasion-line = "Wednesday, 13 January 2027 --- Universal General Roman Calendar (Epiphany Preface; Common \\textit{Communicantes})"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Commemoration of the Baptism of the Lord: Homily (1962 Roman Missal)"
+pdfsubject = "Spoken homily and source note for In Commemoratione Baptismatis Domini Nostri Iesu Christi in the 1962 Missale Romanum (Wednesday, 13 January 2027)"
+title = "Commemoration of the Baptism of the Lord"
+subtitle = "Homily for an Adult Parish Assembly"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{In Commemoratione Baptismatis Domini Nostri Iesu Christi}, II classis"
+occasion-line = "Wednesday, 13 January 2027 --- Universal General Roman Calendar (Epiphany Preface; Common \\textit{Communicantes})"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

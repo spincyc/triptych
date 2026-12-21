@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, Antigravity Epiphany Vigil cold-review remediation verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 33-page PDF (no headless browser viewport capture available). All 1 fragment link resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 19091 rendered words. Markdown SHA-256 94530b31504f697752d141e82f367efb87cd7dae36e595111452423b68014217."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, Antigravity Epiphany Vigil cold-review remediation verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 10-page PDF (interpretive-pagination-v1 verified: p. 1 inventory/overview, p. 2 chronology, pp. 3-4 themes, p. 5 commentary start; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 5590 rendered words. Markdown SHA-256 8a9c3d8758e07bdf6848deae0d9d5e371586d4de065d90d98d25bc214a3a3d12."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, Antigravity Epiphany Vigil cold-review remediation verification"
+inspection = "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 4-page PDF (1581 spoken words; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 2193 rendered words. Markdown SHA-256 44feb3e6ccca1d09332355417c72d64946304e3e96cf7e8d08fc91a799cc11d8."

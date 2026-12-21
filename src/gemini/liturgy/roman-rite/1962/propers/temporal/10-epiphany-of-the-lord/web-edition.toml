@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, The Epiphany of the Lord post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 38-page PDF (without headless Chromium viewport capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23159 rendered words. Markdown SHA-256 fffb4c03a726da3475916538680d4b6fcbc0d9492f84ff54ae2a97775930db11."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, The Epiphany of the Lord post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5976 rendered words. Markdown SHA-256 b934c61bdb1a5cf0e736f567839ffd1d019f644d9fc8dde5bd4d17fede6cf760."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, The Epiphany of the Lord post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 4-page PDF (without headless Chromium viewport capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2896 rendered words. Markdown SHA-256 76e8a32f52e0d82478a57d6685feaf59c9ba0d3a149ffcec32ed83724ec5bb87."

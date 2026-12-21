@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 39-page PDF with zero overfull boxes (without headless Chromium viewport capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23810 rendered words. Markdown SHA-256 32579b0c31cecbabf09ac426e3080e6255439e64a07d5e87911722a804bb03b6."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts with zero overfull boxes (without headless Chromium viewport capture). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5949 rendered words. Markdown SHA-256 2e443f80ac57ab5b60528a73c12f2e5323c81094c261ae7d620d0bec87711711."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 5-page PDF with zero overfull boxes (without headless Chromium viewport capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2866 rendered words (1595 spoken homily words). Markdown SHA-256 15684b63aac0613e08968199b4fc474124d4808e346295c9a3828b90b977ceff."
