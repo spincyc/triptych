@@ -1,5 +1,5 @@
 {
- "generation_commit": "124e086f04e4ef2c0530e28387a7fb11a267ec89",
+ "generation_commit": "feb47a2179aa07632c5035297fdba29f25a4aafc",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -7129,6 +7129,106 @@
    "source_format": "latex",
    "title": "Ley natural y positiva, divina y humana"
   },
+  "gemini/articles/es-us/faith/against-the-instrumentalists": {
+   "canonical": "articles/es-us/faith/against-the-instrumentalists",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/against-the-instrumentalists"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/against-the-instrumentalists",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Wave 3 es-US verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 20-page PDF (0 overfull hbox; no headless Chromium viewport capture inside sandbox). All 87 fragment links resolved. Zero raw TeX macros, zero empty table headers. 12189 rendered words. Markdown SHA-256 95c56a48d7b7ec1e257d3ae165dcc908beaf857caa401991c2a7646d26115fad.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/against-the-instrumentalists/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/against-the-instrumentalists/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/against-the-instrumentalists",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/against-the-instrumentalists",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/against-the-instrumentalists/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/against-the-instrumentalists",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Contra los instrumentalistas"
+  },
+  "gemini/articles/es-us/faith/at-the-end-of-every-why": {
+   "canonical": "articles/es-us/faith/at-the-end-of-every-why",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/at-the-end-of-every-why"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/at-the-end-of-every-why",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Wave 3 es-US verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 26-page PDF (0 overfull hbox; no headless Chromium viewport capture inside sandbox). All 143 fragment links resolved. Zero raw TeX macros, zero empty table headers. 18368 rendered words. Markdown SHA-256 7734d48ffd30fc978bc9118a2e6ba1ed5f5a33eb76ce2eb7100c80abd951795d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/at-the-end-of-every-why/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/at-the-end-of-every-why/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/at-the-end-of-every-why",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/at-the-end-of-every-why",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/at-the-end-of-every-why/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/at-the-end-of-every-why",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Al término de todo porqué"
+  },
   "gemini/articles/es-us/faith/four-last-things-01-death": {
    "canonical": "articles/es-us/faith/four-last-things-01-death",
    "command": [
@@ -7329,6 +7429,106 @@
    "source_format": "latex",
    "title": "Los novísimos, IV: Vengan, benditos"
   },
+  "gemini/articles/es-us/faith/in-defense-of-the-particular": {
+   "canonical": "articles/es-us/faith/in-defense-of-the-particular",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/in-defense-of-the-particular"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/in-defense-of-the-particular",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Wave 3 es-US verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 24-page PDF (0 overfull hbox; no headless Chromium viewport capture inside sandbox). All 84 fragment links resolved. Zero raw TeX macros, zero empty table headers. 16325 rendered words. Markdown SHA-256 59bd06718a74cb8cf4773e00b1ccf3889998f41b7af84762993d700f29b70191.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/in-defense-of-the-particular/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/in-defense-of-the-particular/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/in-defense-of-the-particular",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/in-defense-of-the-particular",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/in-defense-of-the-particular/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/in-defense-of-the-particular",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "En defensa de lo particular"
+  },
+  "gemini/articles/es-us/faith/ontological-vertigo": {
+   "canonical": "articles/es-us/faith/ontological-vertigo",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/ontological-vertigo"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/ontological-vertigo",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Wave 3 es-US verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 31-page PDF (0 overfull hbox; no headless Chromium viewport capture inside sandbox). All 164 fragment links resolved. Zero raw TeX macros, zero empty table headers. 21298 rendered words. Markdown SHA-256 82aacba064db31c5f2b510092985613b354ef1ad3b69d5aed7f571742a63bb53.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/ontological-vertigo/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/ontological-vertigo/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/ontological-vertigo",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/ontological-vertigo",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/ontological-vertigo/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/ontological-vertigo",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Vértigo ontológico"
+  },
   "gemini/articles/es-us/faith/that-great-and-terrible-commerce": {
    "canonical": "articles/es-us/faith/that-great-and-terrible-commerce",
    "command": [
@@ -7379,6 +7579,156 @@
    "source_format": "latex",
    "title": "Ese grande y terrible comercio"
   },
+  "gemini/articles/es-us/faith/the-due-return": {
+   "canonical": "articles/es-us/faith/the-due-return",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/faith/the-due-return"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/faith/the-due-return",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Wave 3 es-US verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 33-page PDF (0 overfull hbox; no headless Chromium viewport capture inside sandbox). All 137 fragment links resolved. Zero raw TeX macros, zero empty table headers. 21333 rendered words. Markdown SHA-256 1f8c3aafcb2490f2543ba3a495a57510234acf1931d2d0dab42fc13eb683f24a.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/faith/the-due-return/generation-metadata.tex",
+    "src/gemini/articles/es-us/faith/the-due-return/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/faith/the-due-return",
+    "src/common"
+   ],
+   "document": "articles/es-us/faith/the-due-return",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/faith/the-due-return/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/faith/the-due-return",
+   "kind": "article-faith",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "El retorno debido"
+  },
+  "gemini/articles/es-us/scripture/abraham-and-the-daylight-stars": {
+   "canonical": "articles/es-us/scripture/abraham-and-the-daylight-stars",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/scripture/abraham-and-the-daylight-stars"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/scripture/abraham-and-the-daylight-stars",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Wave 3 es-US verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 22-page PDF (0 overfull hbox; no headless Chromium viewport capture inside sandbox). All 56 fragment links resolved. Zero raw TeX macros, zero empty table headers. 13753 rendered words. Markdown SHA-256 32ce08882a6499c85a923fd004e7cc7d489dc4ff02e2def7351d13fb8bd35eef.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/generation-metadata.tex",
+    "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars",
+    "src/common"
+   ],
+   "document": "articles/es-us/scripture/abraham-and-the-daylight-stars",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/scripture/abraham-and-the-daylight-stars",
+   "kind": "article-scripture",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Abraham y las estrellas a plena luz del día"
+  },
+  "gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs": {
+   "canonical": "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Wave 3 es-US verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 25-page PDF (0 overfull hbox; Plates I & II on PDF pp. 5 and 14 visually inspected at 150 DPI via pdftoppm; no headless Chromium viewport capture inside sandbox). All 105 fragment links resolved. Zero raw TeX macros, zero empty table headers. 15756 rendered words. Markdown SHA-256 07f1e8a103c76568f763c6f89b6f35dac7b4d8c3b755106ae40b36a7bb080e2d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/generation-metadata.tex",
+    "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+    "src/common"
+   ],
+   "document": "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs",
+   "kind": "article-scripture",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Cleofás, Emaús y los dos José"
+  },
   "gemini/articles/es-us/scripture/john-6-bread-from-heaven": {
    "canonical": "articles/es-us/scripture/john-6-bread-from-heaven",
    "command": [
@@ -7428,6 +7778,56 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "El pan del cielo: Juan 6, Belén y el pesebre"
+  },
+  "gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb": {
+   "canonical": "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "contents": true,
+    "document": "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Wave 3 es-US verification",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 26-page PDF (0 overfull hbox; no headless Chromium viewport capture inside sandbox). All 56 fragment links resolved. Zero raw TeX macros, zero empty table headers. 16901 rendered words. Markdown SHA-256 9a28fee4579000b6cc42c4eeb0bfb9b441aac1292a93dca3bf80227752984a3c.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/generation-metadata.tex",
+    "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/main.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+    "src/common"
+   ],
+   "document": "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+   "edition": "main",
+   "entrypoint": "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb",
+   "kind": "article-scripture",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Los lienzos en el sepulcro vacío: Juan 20, 3-10 y Lucas 24, 12"
   },
   "gemini/articles/faith/against-the-instrumentalists": {
    "canonical": "articles/faith/against-the-instrumentalists",
