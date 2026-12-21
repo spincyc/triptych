@@ -1144,3 +1144,76 @@ role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "The English heading gives the opening lemma. Editorial note 2730 reports the alternative reading behind the English of §3. Neither belongs to the text of the sermon."
 source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-03"
+loci = ["3"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Homily III, Sophia Scriptura 3.4, Greek LF 13, from the question about Ruth and Rahab to the warning against pride of birth. While explaining Matthew 1:5 he applies Psalm 44:11–12 to the Church through Ruth. The OCR does not support a verbatim citation."
+source_fingerprint = "sha256:08863677e6b68152eb3546d19d9142d15a53c1b6fdcc60797ecaa9243938074e"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-03"
+loci = ["3"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Homily III, Sophia Scriptura 3.4, English LF 38. The translation credited to Claude preserves the comparison of Ruth and the Church and the limits of the quotation. Checked against the Greek and the separate historical English translation."
+source_fingerprint = "sha256:0eab80ce062d93ecf6d64ee90826e0e637957a4e3eeeac02535b200e7e4f8bfb"
+
+[[bindings]]
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.homily-3"
+loci = ["3.5"]
+notes = "CCEL LF 2073–2108 and notes 129–130 at LF 2393–2396. Compare the heading at 1889–1894 and §6 at 2110–2115."
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Prevost’s English revised by Riddle places the Ruth comparison in §5. His note on the time of the bride’s change and the reference to Psalm 45 in English numbering distinguish the translator’s choices from Chrysostom’s exposition of Matthew 1:5."
+source_fingerprint = "sha256:4a3065b0f2ff5117a5da9376a3ecef4b27cd0de25f57d4333e7e456c4c1d2e43"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-00-eintro-90bed031"
+loci = ["Roger Pearse, Preface to the online edition, 4 April 2008, HTML 44–78, 90–91"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Pearse explains how he transcribed the translation and later chose to modernize the remaining sermons. He gives no numbered boundary."
+source_fingerprint = "sha256:bd94e138c5163bb3fc4935bbbb2b38305a901b82dda3104d23ac42841a2f34e9"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd"
+loci = ["Sermons I–XI, HTML 158–203, 480–481"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Transcription credit, source notices and comparison with print for Sermons II and III. The error at HTML 196 survives in the normalized text at LF 147."
+source_fingerprint = "sha256:12e5a795cc3be47aea942addf50858e5ec7e60c5cf57a0d7b513a34dedef95da"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-oxford-1859.toronto-part-1-pdf-5b98f5a2"
+loci = ["R. Payne Smith, Part I, Oxford 1859, title and pp. 12–21 (PDF 5, 36–45)"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Page images checked against the transcription for the source notices, selected arguments, wording of the question about ransom and notes i, l, q, u, v and y. The page 20 reading differs from the web text just after the tribute."
+source_fingerprint = "sha256:358e3eafb4d63bf6be0febc0afe193a539be53ce1372927a27007b2a692d5b00"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.syriac-payne-smith-oxford-1858.commons-pdf-90a0fcc6"
+loci = ["R. Payne Smith, Oxford 1858, title and Latin preface vi, especially lines 11–14 (PDF 5, 10)"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "The editor lists Homily II among the sermons in 12,165. This is a check on the printed attribution, without manuscript collation."
+source_fingerprint = "sha256:3c6d605753faa0d7911fb4843f856a3a10e4add3213fc5809ab4140419f70486"
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-2-luke-2-8-11"
+loci = ["Sermon II, on Luke 2:8–11"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Payne Smith, p. 13, LF 125. The shepherds hear from angels before telling others in Luke 2:17–18. Cyril sees their preaching as a figure of the ministry of pastors."
+source_fingerprint = "sha256:aa3077bd9d4fc9fca0860431f2df9961a674890a53c3c0ea7158abd8170634ad"
+
+[[bindings]]
+source_id = "segment.cyril-of-alexandria.commentary-on-luke.mai-rome-1844.luke-2-pages-128-133"
+loci = ["Mai, Novae Patrum Bibliothecae II (Rome, 1844), extracts on Luke 2 under v. 22, pp. 128–130 through the crossing of the Jordan and the cleansing of souls. Compare p. 129 n. 1 and p. 132 in the surrounding pp. 128–133 (PDF 146–151)."]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "The Greek catena text with Mai’s Latin returns to Luke 2:21. On p. 129 the discussion of obedience leads directly to circumcision and naming. Compare Payne Smith, Sermon III, pp. 18–21, especially p. 19 n. u. Neither the heading nor the attribution of the collection establishes the original sermon boundaries."
+source_fingerprint = "sha256:8865478ab87a338bcd6d4f8ca1f08916025d9ea518f9d65a6366ee35562bba2a"

@@ -107,7 +107,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "p07en"
   criterion = "Prepare and independently review the 2027-01-01 English study, comparison and homily for pc-s07-mary-holy-mother-of-god-abc."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/publication.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "t05es"
@@ -124,7 +131,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "t06es"
   criterion = "Prepare and independently review the 2026-12-25 Spanish study, comparison and homily for 06-nativity-of-the-lord."
-  status = "open"
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/publication.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/evaluations/blocking-findings-v1.toml",
+    "PROJECT-WORK.md",
+  ]
 
   [[deliverables.requirements]]
   id = "t08es"

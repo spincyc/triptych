@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Solemnity of Mary, the Holy Mother of God'
+source-line = 'Roman Missal, Third Edition --- United States, Years A, B and C'
+running-head = 'Mary, the Holy Mother of God'
+
+[document.main]
+pdftitle = 'Mary, the Holy Mother of God, on the Octave Day of the Nativity of the Lord'
+pdfsubject = 'The name of Jesus and the adoption of the children of God at Mass on 1 January 2027'
+subtitle = 'The name of Jesus and the prayer of the children of God'
+occasion-line = 'The Octave Day of the Nativity of the Lord --- Friday, 1 January 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'lawgiver' },
+  { component = 'children' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'A Concise Study of the Solemnity of Mary, the Holy Mother of God'
+pdfsubject = 'The Son under the law and the prayer of the heirs in the Mass of 1 January 2027'
+subtitle = 'The Son of Mary and the heirs of Abraham'
+occasion-line = 'The Octave Day of the Nativity of the Lord --- Friday, 1 January 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Homily for the Solemnity of Mary, the Holy Mother of God'
+pdfsubject = 'The prayer of the children of God in Galatians and the silence of Mary at Bethlehem'
+subtitle = 'When you can hardly begin to pray'
+occasion-line = 'Homily for the Octave Day of the Nativity of the Lord --- Friday, 1 January 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

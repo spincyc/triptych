@@ -1,0 +1,4350 @@
+# Generated. Do not edit.
+#
+# What the Scripture chronology corpus answers about this proper's appointed
+# loci, written by `tools/tpt proper-chronology record` and held
+# against the corpus by `check-content-preflight`. Every chronology claim
+# here is the corpus's, carried so that the guide's prose can be regenerated
+# without re-researching the fact: `guidance/scripture-chronology.md` §14.
+#
+# `formulary` is `appointed` when the reviewed edition input appoints this identity a Mass
+# formulary, and `no-calendar-formulary` when it does not — a ritual Mass,
+# appointed by a rite rather than by a day, which the calendar sources here do
+# not encode. In that state the record lists no element, `formulary_reason`
+# says why, and no date may be supplied from anywhere else to fill the gap.
+#
+# `label` is the source's own words and the only value a manually authored
+# guide may display. `date` is the normalized form, for comparison and never
+# for a manual page. The sole permitted display exception is the deterministic
+# `tools/tpt proper-chronology annotations` projection: it may render its
+# concise `display_label` because the same generated contract retains the raw
+# `label` and claim `profile`. No manual consumer may mint or edit one. An
+# element's `claims` are the full audit union of assertions resolved at any of
+# its appointed loci; each claim's nested `reaches` records every locus, corpus
+# scope, and inheritance route by which it was returned. `publication_claims`
+# is the exact across-all-loci intersection that the generated one-cell
+# annotation may display. `status` and `reason` summarize the audit answer;
+# `publication_status` and `publication_reason` describe that safe
+# intersection. An element with no `status` cites no Scripture; one whose
+# publication status is
+# `undated-in-tradition` or `research-pending` has no date to print, and the
+# guide states that absence rather than filling it. `nonuniform` means its loci
+# have chronology but share no one assertion an element-wide Date cell could
+# truthfully print.
+
+
+schema = 2
+record_type = "proper-chronology"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+calendar = "postconciliar"
+mass = "PC-S07-ABC"
+system = "vulgate"
+profile = "catholic-comprehensive-v1"
+formulary = "appointed"
+formulary_reason = ""
+generated_by = "tools/tpt proper-chronology record"
+appointment_notes = ["entrance: The Missal gives no scriptural citation for this text (Entrance, first option).", "entrance-light: Cf. Isaiah 9:2,6; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "entrance-light: Cf. Luke 1:33; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "gradual-entrance-salve: Psalm 44:2ab,11-12; appointed; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "gradual-entrance-light: Cf. Isaiah 9:2,6; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "gradual-entrance-light: Cf. Luke 1:33; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "gradual-entrance-light: Psalm 92:1ab; appointed; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "simple-entrance: Psalm 45:2-6,8-12; identified-basis; vulgate numbering; canonical verse queries, not appointed wording.", "collect: The Missal gives no scriptural citation for this text (Collect).", "first-reading: Numbers 6:22-27; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "psalm: Psalm 67:2-3,5,6,8; appointed; hebrew numbering; canonical verse queries, not appointed wording.", "psalm: Psalm 67:2a; response; hebrew numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "gradual-responsory: Psalm 44:3bc,5bc; adaptation; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "simple-responsory: Psalm 44:2b; response; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "simple-responsory: Psalm 44:2ab,3bc,8-15; identified-basis; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "second-reading: Galatians 4:4-7; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "acclamation: Hebrews 1:1-2a; adaptation; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "gradual-marian-alleluia: The Marian invocation Post partum asks for intercession and carries no biblical citation.", "gradual-prophets-alleluia: Hebrews 1:1-2a; adaptation; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "simple-alleluia: Song of Songs 1:14; identified-basis; vulgate numbering; canonical verse queries, not appointed wording.", "simple-alleluia: Song of Songs 4:12; identified-basis; vulgate numbering; canonical verse queries, not appointed wording.", "simple-alleluiatic-psalm: Song of Songs 1:14; identified-basis; vulgate numbering; canonical verse queries, not appointed wording.", "simple-alleluiatic-psalm: Song of Songs 2:11-12,13b,14b; identified-basis; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "simple-alleluiatic-psalm: Song of Songs 4:10c-12; identified-basis; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "simple-alleluiatic-psalm: Song of Songs 5:2b; identified-basis; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "simple-alleluiatic-psalm: Song of Songs 6:3; identified-basis; vulgate numbering; canonical verse queries, not appointed wording.", "gospel: Luke 2:16-21; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "christmas-intercession: The Missal gives no scriptural citation for this text (Christmas Time example of the Universal Prayer).", "gradual-offertory: Felix namque es is a Marian address. The Gradual supplies no biblical citation.", "simple-offertory: Cf. Luke 1:28; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "simple-offertory: Psalm 84:2,11-13; identified-basis; vulgate numbering; canonical verse queries, not appointed wording.", "offerings: The Missal gives no scriptural citation for this text (Prayer over the Offerings).", "preface: The Missal gives no scriptural citation for this text (Preface I of the Blessed Virgin Mary, motherhood).", "communicantes: The Missal gives no scriptural citation for this text (Christmas Communicantes).", "communion: Hebrews 13:8; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "gradual-communion: Cf. Zechariah 9:9; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "gradual-communion-psalm: Psalm 44:2ab,9-14; appointed; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "gradual-communion-canticle: Luke 1:46-55; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "simple-communion-one: Luke 1:46-55; identified-basis; vulgate numbering; canonical verse queries, not appointed wording.", "simple-communion-two: Luke 1:46-55; identified-basis; vulgate numbering; canonical verse queries, not appointed wording.", "after-communion: The Missal gives no scriptural citation for this text (Prayer after Communion).", "year-blessing: The Missal gives no scriptural citation for this text (Solemn blessing for the beginning of the year).", "marian-blessing: The Missal gives no scriptural citation for this text (General solemn blessing of the Blessed Virgin Mary)."]
+
+[[appointment_dependencies]]
+path = "guidance/liturgy/postconciliar-propers-registry.md"
+sha256 = "8163e787adc040e2f94c53395c13aaf1e00d76621f838df6c20dc6a13cfc814f"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md"
+sha256 = "0f957ce55e5dcf31a8f9798ff32835664a707fdbc60f1ccaae01695af17ecc7b"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md"
+sha256 = "77a044d05d77ae307aa02201599ebadd8b84590ff3f42959720e8b2a249b1633"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/instance/manifest.md"
+sha256 = "dc3b841e8f5ebad1ed5aafa070f4181e5032929344d720f49351e80332ce01ad"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+sha256 = "456152572bfe62f1a29d8fe6ea994648a07fafb599882fab9b682abd4a020d6e"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-inputs.toml"
+sha256 = "acaaa8406bf9554be24f81b976762e14b5e32811bb207c30b34e0d76a931faf3"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+sha256 = "94b3a2aecaf6857b8b1717580195ebadb9c193eac3cb4d8b99f2fb440f150c09"
+
+[[elements]]
+key = "entrance"
+name = "Entrance, first option"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "entrance-light"
+name = "Entrance, second option"
+refs = ["Cf. Isaiah 9:2,6", "Cf. Luke 1:33"]
+loci = ["Is.9.2", "Is.9.6", "Luke.1.33"]
+status = "dated"
+reason = ""
+publication_status = "nonuniform"
+publication_reason = "No single chronology assertion applies across every appointed locus (Is.9.2=attribution-only, Is.9.6=attribution-only, Luke.1.33=dated); the element-wide Date cell must not print a locus-specific claim."
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.33"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.33"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.annunciation"
+title = "Gabriel visits Mary at Nazareth"
+label = "In Elizabeth’s sixth month"
+date = "In Elizabeth’s sixth month, before the Visitation"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.24", "bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.27", "bible:douay-rheims:Luke.1.35", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.38"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.33"
+inherited = false
+scope = "Luke.1.26-38"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.prophets.isaias-traditional-era"
+title = "Isaias (ministry in Souvay's traditional account)"
+label = "no prophecies appear to be later than 701 B.C."
+date = "740 B.C.-701 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Is.9.2"
+inherited = true
+scope = "Is"
+
+[[elements.claims.reaches]]
+locus = "Is.9.6"
+inherited = true
+scope = "Is"
+
+[[elements]]
+key = "gradual-entrance-salve"
+name = "Roman Gradual Entrance, first option"
+refs = ["Psalm 44:2ab,11-12"]
+loci = ["Ps.44.2", "Ps.44.11", "Ps.44.12"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.claims.reaches]]
+locus = "Ps.44.11"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.12"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.11"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.12"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements]]
+key = "gradual-entrance-light"
+name = "Roman Gradual Entrance, second option"
+refs = ["Cf. Isaiah 9:2,6", "Cf. Luke 1:33", "Psalm 92:1ab"]
+loci = ["Is.9.2", "Is.9.6", "Luke.1.33", "Ps.92.1"]
+status = "dated"
+reason = ""
+publication_status = "nonuniform"
+publication_reason = "No single chronology assertion applies across every appointed locus (Is.9.2=attribution-only, Is.9.6=attribution-only, Luke.1.33=dated, Ps.92.1=composition-only); the element-wide Date cell must not print a locus-specific claim."
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.33"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.33"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.92.1"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.annunciation"
+title = "Gabriel visits Mary at Nazareth"
+label = "In Elizabeth’s sixth month"
+date = "In Elizabeth’s sixth month, before the Visitation"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.24", "bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.27", "bible:douay-rheims:Luke.1.35", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.38"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.33"
+inherited = false
+scope = "Luke.1.26-38"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Ps.92.1"
+inherited = false
+scope = "Ps.92.1-2"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.prophets.isaias-traditional-era"
+title = "Isaias (ministry in Souvay's traditional account)"
+label = "no prophecies appear to be later than 701 B.C."
+date = "740 B.C.-701 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Is.9.2"
+inherited = true
+scope = "Is"
+
+[[elements.claims.reaches]]
+locus = "Is.9.6"
+inherited = true
+scope = "Is"
+
+[[elements]]
+key = "simple-entrance"
+name = "Simple Gradual Entrance"
+refs = ["Psalm 45:2-6,8-12"]
+loci = ["Ps.45.2", "Ps.45.3", "Ps.45.4", "Ps.45.5", "Ps.45.6", "Ps.45.8", "Ps.45.9", "Ps.45.10", "Ps.45.11", "Ps.45.12"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.claims.reaches]]
+locus = "Ps.45.10"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.45.11"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.45.12"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.45.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.45.3"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.45.4"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.45.5"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.45.6"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.45.8"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.45.9"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.10"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.11"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.12"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.3"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.4"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.5"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.6"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.8"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.45.9"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements]]
+key = "collect"
+name = "Collect"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "first-reading"
+name = "First reading"
+refs = ["Numbers 6:22-27"]
+loci = ["Num.6.22", "Num.6.23", "Num.6.24", "Num.6.25", "Num.6.26", "Num.6.27"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "historical-setting"
+subject = "israel.wilderness.encampment-at-sinai"
+title = "The encampment of Israel in the desert of Sinai"
+label = "from the third month of the departure until the second year, the second month, the twentieth day of the month"
+date = "from the third month of the departure of Israel out of the land of Egypt until the second year, in the second month, the twentieth day of the month"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "derived"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Ex.19.1", "bible:douay-rheims:Num.1.1", "bible:douay-rheims:Num.9.1", "bible:douay-rheims:Num.10.11"]
+
+[[elements.claims.reaches]]
+locus = "Num.6.22"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.claims.reaches]]
+locus = "Num.6.23"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.claims.reaches]]
+locus = "Num.6.24"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.claims.reaches]]
+locus = "Num.6.25"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.claims.reaches]]
+locus = "Num.6.26"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.claims.reaches]]
+locus = "Num.6.27"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.publication_claims]]
+relation = "historical-setting"
+subject = "israel.wilderness.encampment-at-sinai"
+title = "The encampment of Israel in the desert of Sinai"
+label = "from the third month of the departure until the second year, the second month, the twentieth day of the month"
+date = "from the third month of the departure of Israel out of the land of Egypt until the second year, in the second month, the twentieth day of the month"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "derived"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Ex.19.1", "bible:douay-rheims:Num.1.1", "bible:douay-rheims:Num.9.1", "bible:douay-rheims:Num.10.11"]
+
+[[elements.publication_claims.reaches]]
+locus = "Num.6.22"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.publication_claims.reaches]]
+locus = "Num.6.23"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.publication_claims.reaches]]
+locus = "Num.6.24"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.publication_claims.reaches]]
+locus = "Num.6.25"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.publication_claims.reaches]]
+locus = "Num.6.26"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements.publication_claims.reaches]]
+locus = "Num.6.27"
+inherited = true
+scope = "Num.1 Num.2 Num.3 Num.4 Num.5 Num.6 Num.7 Num.8 Num.9 Num.10.1-10"
+
+[[elements]]
+key = "psalm"
+name = "Responsorial Psalm"
+refs = ["Psalm 67:2-3,5,6,8", "Psalm 67:2a"]
+loci = ["Ps.66.2", "Ps.66.3", "Ps.66.5", "Ps.66.6", "Ps.66.8"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.66.2"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.66.3"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.66.5"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.66.6"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.66.8"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Ps.66.2"
+inherited = true
+scope = "Ps.66"
+
+[[elements.claims.reaches]]
+locus = "Ps.66.3"
+inherited = true
+scope = "Ps.66"
+
+[[elements.claims.reaches]]
+locus = "Ps.66.5"
+inherited = true
+scope = "Ps.66"
+
+[[elements.claims.reaches]]
+locus = "Ps.66.6"
+inherited = true
+scope = "Ps.66"
+
+[[elements.claims.reaches]]
+locus = "Ps.66.8"
+inherited = true
+scope = "Ps.66"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.2"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.3"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.5"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.6"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.8"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.2"
+inherited = true
+scope = "Ps.66"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.3"
+inherited = true
+scope = "Ps.66"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.5"
+inherited = true
+scope = "Ps.66"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.6"
+inherited = true
+scope = "Ps.66"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.66.8"
+inherited = true
+scope = "Ps.66"
+
+[[elements]]
+key = "gradual-responsory"
+name = "Roman Gradual responsory"
+refs = ["Psalm 44:3bc,5bc"]
+loci = ["Ps.44.3", "Ps.44.5"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.claims.reaches]]
+locus = "Ps.44.3"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.5"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.3"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.5"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements]]
+key = "simple-responsory"
+name = "Simple Gradual responsory"
+refs = ["Psalm 44:2b", "Psalm 44:2ab,3bc,8-15"]
+loci = ["Ps.44.2", "Ps.44.3", "Ps.44.8", "Ps.44.9", "Ps.44.10", "Ps.44.11", "Ps.44.12", "Ps.44.13", "Ps.44.14", "Ps.44.15"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.claims.reaches]]
+locus = "Ps.44.10"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.11"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.12"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.13"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.14"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.15"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.3"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.8"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.9"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.10"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.11"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.12"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.13"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.14"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.15"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.3"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.8"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.9"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements]]
+key = "second-reading"
+name = "Second reading"
+refs = ["Galatians 4:4-7"]
+loci = ["Gal.4.4", "Gal.4.5", "Gal.4.6", "Gal.4.7"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 49-50"
+date = "49 A.D. to 50 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about A.D. 53, 54"
+date = "53 A.D. to 54 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the year of Christ 55"
+date = "55 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "(1 and 2 Corinthians; Galatians), 56"
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "He writes to the Galatians."
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "anno Christi 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "56"
+date = "about 56 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about twenty-three years after our Lord’s ascension"
+date = "about twenty-three years after the Ascension"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the council of Jerusalem, four years before"
+date = "four years after the council of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 49-50"
+date = "49 A.D. to 50 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about A.D. 53, 54"
+date = "53 A.D. to 54 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the year of Christ 55"
+date = "55 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "(1 and 2 Corinthians; Galatians), 56"
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "He writes to the Galatians."
+date = "56 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-chronological-index"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "A.D. 57 or 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-6.new-york-1909.newadvent-06336a-508d2398"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "anno Christi 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-galatas-argumentum"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "56"
+date = "about 56 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "about twenty-three years after our Lord’s ascension"
+date = "about twenty-three years after the Ascension"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-galatians"
+title = "The Epistle to the Galatians"
+label = "the council of Jerusalem, four years before"
+date = "four years after the council of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.galatians-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.4"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.5"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.6"
+inherited = true
+scope = "Gal"
+
+[[elements.publication_claims.reaches]]
+locus = "Gal.4.7"
+inherited = true
+scope = "Gal"
+
+[[elements]]
+key = "acclamation"
+name = "Alleluia"
+refs = ["Hebrews 1:1-2a"]
+loci = ["Heb.1.1", "Heb.1.2"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "the second half of the year 63 or the beginning of 64"
+date = "63 A.D. to 64 A.D."
+precision = "interval"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "the second half of the year 63 or the beginning of 64"
+date = "63 A.D. to 64 A.D."
+precision = "interval"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements]]
+key = "gradual-marian-alleluia"
+name = "Roman Gradual Alleluia, first option"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "gradual-prophets-alleluia"
+name = "Roman Gradual Alleluia, second option"
+refs = ["Hebrews 1:1-2a"]
+loci = ["Heb.1.1", "Heb.1.2"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "the second half of the year 63 or the beginning of 64"
+date = "63 A.D. to 64 A.D."
+precision = "interval"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "the second half of the year 63 or the beginning of 64"
+date = "63 A.D. to 64 A.D."
+precision = "interval"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.1"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.1.2"
+inherited = true
+scope = "Heb"
+
+[[elements]]
+key = "simple-alleluia"
+name = "Simple Gradual Alleluia verse"
+refs = ["Song of Songs 1:14", "Song of Songs 4:12"]
+loci = ["Cant.1.14", "Cant.4.12"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.canticle-of-canticles.final-formation"
+title = "The final formation of the Canticle of Canticles"
+label = "after the Babylonian exile ended in 538 B.C."
+date = "after the Babylonian exile ended in 538 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.song-of-songs-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Cant.1.14"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.4.12"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.canticle-of-canticles.final-formation"
+title = "The final formation of the Canticle of Canticles"
+label = "after the Babylonian exile ended in 538 B.C."
+date = "after the Babylonian exile ended in 538 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.song-of-songs-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.1.14"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.4.12"
+inherited = true
+scope = "Cant"
+
+[[elements]]
+key = "simple-alleluiatic-psalm"
+name = "Simple Gradual alleluiatic psalm"
+refs = ["Song of Songs 1:14", "Song of Songs 2:11-12,13b,14b", "Song of Songs 4:10c-12", "Song of Songs 5:2b", "Song of Songs 6:3"]
+loci = ["Cant.1.14", "Cant.2.11", "Cant.2.12", "Cant.2.13", "Cant.2.14", "Cant.4.10", "Cant.4.11", "Cant.4.12", "Cant.5.2", "Cant.6.3"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.canticle-of-canticles.final-formation"
+title = "The final formation of the Canticle of Canticles"
+label = "after the Babylonian exile ended in 538 B.C."
+date = "after the Babylonian exile ended in 538 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.song-of-songs-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Cant.1.14"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.2.11"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.2.12"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.2.13"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.2.14"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.4.10"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.4.11"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.4.12"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.5.2"
+inherited = true
+scope = "Cant"
+
+[[elements.claims.reaches]]
+locus = "Cant.6.3"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.canticle-of-canticles.final-formation"
+title = "The final formation of the Canticle of Canticles"
+label = "after the Babylonian exile ended in 538 B.C."
+date = "after the Babylonian exile ended in 538 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.song-of-songs-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.1.14"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.2.11"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.2.12"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.2.13"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.2.14"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.4.10"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.4.11"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.4.12"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.5.2"
+inherited = true
+scope = "Cant"
+
+[[elements.publication_claims.reaches]]
+locus = "Cant.6.3"
+inherited = true
+scope = "Cant"
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+refs = ["Luke 2:16-21"]
+loci = ["Luke.2.16", "Luke.2.17", "Luke.2.18", "Luke.2.19", "Luke.2.20", "Luke.2.21"]
+status = "dated"
+reason = ""
+publication_status = "composition-only"
+publication_reason = "Only assertions supported at every appointed locus are carried; locus-specific assertions were omitted (Luke.2.16=dated, Luke.2.17=dated, Luke.2.18=dated, Luke.2.19=dated, Luke.2.20=dated, Luke.2.21=dated)."
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.16"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.17"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.18"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.19"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.20"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.21"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.16"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.17"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.18"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.19"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.20"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.21"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.circumcision"
+title = "The Circumcision of Our Lord"
+label = "after eight days were accomplished"
+date = "after eight days from the Nativity"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.2.21"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.21"
+inherited = false
+scope = "Luke.2.21"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.circumcision"
+title = "The Circumcision of Our Lord"
+label = "on the eighth day"
+date = "on the eighth day from the Nativity"
+precision = "relative"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03779a-e10c093b"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.21"
+inherited = false
+scope = "Luke.2.21"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.16"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.17"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.18"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.19"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.20"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.16"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.17"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.18"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.19"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.20"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.16"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.17"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.18"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.19"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.20"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.21"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.16"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.17"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.18"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.19"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.20"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.21"
+inherited = true
+scope = "Luke"
+
+[[elements]]
+key = "christmas-intercession"
+name = "Christmas Time example of the Universal Prayer"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "gradual-offertory"
+name = "Roman Gradual Offertory"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "simple-offertory"
+name = "Simple Gradual Offertory"
+refs = ["Cf. Luke 1:28", "Psalm 84:2,11-13"]
+loci = ["Luke.1.28", "Ps.84.2", "Ps.84.11", "Ps.84.12", "Ps.84.13"]
+status = "dated"
+reason = ""
+publication_status = "nonuniform"
+publication_reason = "No single chronology assertion applies across every appointed locus (Luke.1.28=dated, Ps.84.2=composition-only, Ps.84.11=composition-only, Ps.84.12=composition-only, Ps.84.13=composition-only); the element-wide Date cell must not print a locus-specific claim."
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.28"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.claims.reaches]]
+locus = "Ps.84.11"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.84.12"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.84.13"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.84.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.annunciation"
+title = "Gabriel visits Mary at Nazareth"
+label = "In Elizabeth’s sixth month"
+date = "In Elizabeth’s sixth month, before the Visitation"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.24", "bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.27", "bible:douay-rheims:Luke.1.35", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.38"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.28"
+inherited = false
+scope = "Luke.1.26-38"
+
+[[elements]]
+key = "offerings"
+name = "Prayer over the Offerings"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "preface"
+name = "Preface I of the Blessed Virgin Mary, motherhood"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "communicantes"
+name = "Christmas Communicantes"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "communion"
+name = "Communion Antiphon"
+refs = ["Hebrews 13:8"]
+loci = ["Heb.13.8"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "the second half of the year 63 or the beginning of 64"
+date = "63 A.D. to 64 A.D."
+precision = "interval"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "the second half of the year 63 or the beginning of 64"
+date = "63 A.D. to 64 A.D."
+precision = "interval"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.13.8"
+inherited = true
+scope = "Heb"
+
+[[elements]]
+key = "gradual-communion"
+name = "Roman Gradual Communion antiphon"
+refs = ["Cf. Zechariah 9:9"]
+loci = ["Zach.9.9"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.book-of-zacharias"
+title = "The Prophecy of Zacharias"
+label = "The time of part first is the second and fourth years of the reign of Darius in Babylon (520 and 522 B.C.). The time of part second is probably toward the end of the reign of Darius or the beginning of that of Xerxes (485 B.C.)"
+date = "522 B.C.-485 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-15.new-york-1912.newadvent-15741b-434202d2"]
+
+[[elements.claims.reaches]]
+locus = "Zach.9.9"
+inherited = true
+scope = "Zach"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.book-of-zacharias"
+title = "The Prophecy of Zacharias"
+label = "The time of part first is the second and fourth years of the reign of Darius in Babylon (520 and 522 B.C.). The time of part second is probably toward the end of the reign of Darius or the beginning of that of Xerxes (485 B.C.)"
+date = "522 B.C.-485 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-15.new-york-1912.newadvent-15741b-434202d2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Zach.9.9"
+inherited = true
+scope = "Zach"
+
+[[elements]]
+key = "gradual-communion-psalm"
+name = "Roman Gradual Communion psalm"
+refs = ["Psalm 44:2ab,9-14"]
+loci = ["Ps.44.2", "Ps.44.9", "Ps.44.10", "Ps.44.11", "Ps.44.12", "Ps.44.13", "Ps.44.14"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.claims.reaches]]
+locus = "Ps.44.10"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.11"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.12"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.13"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.14"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.44.9"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.10"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.11"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.12"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.13"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.14"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.44.9"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements]]
+key = "gradual-communion-canticle"
+name = "Roman Gradual Communion canticle"
+refs = ["Luke 1:46-55"]
+loci = ["Luke.1.46", "Luke.1.47", "Luke.1.48", "Luke.1.49", "Luke.1.50", "Luke.1.51", "Luke.1.52", "Luke.1.53", "Luke.1.54", "Luke.1.55"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.visitation"
+title = "Mary visits Elizabeth"
+label = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+date = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.39", "bible:douay-rheims:Luke.1.41", "bible:douay-rheims:Luke.1.46", "bible:douay-rheims:Luke.1.56", "bible:douay-rheims:Luke.1.57"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.51"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.52"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.55"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.visitation"
+title = "Mary visits Elizabeth"
+label = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+date = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.39", "bible:douay-rheims:Luke.1.41", "bible:douay-rheims:Luke.1.46", "bible:douay-rheims:Luke.1.56", "bible:douay-rheims:Luke.1.57"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.51"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.52"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.55"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements]]
+key = "simple-communion-one"
+name = "Simple Gradual Communion, first option"
+refs = ["Luke 1:46-55"]
+loci = ["Luke.1.46", "Luke.1.47", "Luke.1.48", "Luke.1.49", "Luke.1.50", "Luke.1.51", "Luke.1.52", "Luke.1.53", "Luke.1.54", "Luke.1.55"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.visitation"
+title = "Mary visits Elizabeth"
+label = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+date = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.39", "bible:douay-rheims:Luke.1.41", "bible:douay-rheims:Luke.1.46", "bible:douay-rheims:Luke.1.56", "bible:douay-rheims:Luke.1.57"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.51"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.52"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.55"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.visitation"
+title = "Mary visits Elizabeth"
+label = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+date = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.39", "bible:douay-rheims:Luke.1.41", "bible:douay-rheims:Luke.1.46", "bible:douay-rheims:Luke.1.56", "bible:douay-rheims:Luke.1.57"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.51"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.52"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.55"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements]]
+key = "simple-communion-two"
+name = "Simple Gradual Communion, second option"
+refs = ["Luke 1:46-55"]
+loci = ["Luke.1.46", "Luke.1.47", "Luke.1.48", "Luke.1.49", "Luke.1.50", "Luke.1.51", "Luke.1.52", "Luke.1.53", "Luke.1.54", "Luke.1.55"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.visitation"
+title = "Mary visits Elizabeth"
+label = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+date = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.39", "bible:douay-rheims:Luke.1.41", "bible:douay-rheims:Luke.1.46", "bible:douay-rheims:Luke.1.56", "bible:douay-rheims:Luke.1.57"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.46"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.47"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.48"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.49"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.50"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.51"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.52"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.53"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.54"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.claims.reaches]]
+locus = "Luke.1.55"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.51"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.52"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.55"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.visitation"
+title = "Mary visits Elizabeth"
+label = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+date = "Before Jesus’ birth, during Elizabeth’s pregnancy"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.39", "bible:douay-rheims:Luke.1.41", "bible:douay-rheims:Luke.1.46", "bible:douay-rheims:Luke.1.56", "bible:douay-rheims:Luke.1.57"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.46"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.47"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.48"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.49"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.50"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.51"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.52"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.53"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.54"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.1.55"
+inherited = false
+scope = "Luke.1.39-56"
+
+[[elements]]
+key = "after-communion"
+name = "Prayer after Communion"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "year-blessing"
+name = "Solemn blessing for the beginning of the year"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "marian-blessing"
+name = "General solemn blessing of the Blessed Virgin Mary"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
