@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: f9b466bc3c371000
+COMMIT: 0aab38d2e0e0b7effcca3aa52568e93b7a56f031
+STAGE: study-preflight
+ITERATION: 0
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05nen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

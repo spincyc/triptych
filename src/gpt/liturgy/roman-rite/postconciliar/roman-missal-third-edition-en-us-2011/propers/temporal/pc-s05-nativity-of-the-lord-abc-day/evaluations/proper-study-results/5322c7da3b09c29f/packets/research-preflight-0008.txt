@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 5322c7da3b09c29f
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 8
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dayen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-DISCOVERY-JOHN-001","location":"research/scope.md:9","problem":"The sentence on the two forms of John credits all 369 and 289 passage records to the seventeen work headings. The uncapped search returns those totals, but many records appear independently under fragments_without_lead. The next sentence about Hebrews correctly separates these categories. The distinction affects the account of discovery only.","required_result":"Attribute the totals to the two searches. For John 1:1\u201318, the seventeen headings account for 180 passages and another 189 appear independently. For John 1:1\u20135, 9\u201314, the corresponding counts are 140 and 149.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

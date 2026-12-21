@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: b5f9bc2f53b43326
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 7
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-007","location":"research/scope.md:37,111 and research/interpretations.md:76","problem":"The research summaries still attribute \u201creceiving the Word\u201d to Schuster\u2019s account of citizenship. In The Sacramentary I, p. 370, on the Dawn Introit, he says \u201cwhoever receives his word.\u201d The comparison with receiving the Word himself in Jn 1:12\u201313 belongs to the study, which makes the distinction clear at sections/40-heirs.tex:35\u201337.","required_result":"In the scope summaries write \u201cSchuster connects citizenship with receiving Christ\u2019s word.\u201d In the Dawn discussion write \u201cThose who receive Christ\u2019s word become citizens of his kingdom, whatever their birth.\u201d Keep the comparison with John in the study\u2019s own voice.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/chronology.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-006",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": "En la comparaci\u00f3n inicial con los 2115 archivos de la revisi\u00f3n anterior solo difer\u00eda el formulario com\u00fan, que se conserva en research/review-dependencies.toml y en research/chronology-inputs.toml. El Misal latino de 2002, pp. 105\u2013107 del archivo, y la IGMR, n.\u00ba 89, distinguen las dos oraciones. La de la aurora pide conocer con fe y amar con mayor fervor el misterio del nacimiento del Hijo. La posibilidad de elegir las lecturas del n.\u00ba 16 no traslada a la aurora la oraci\u00f3n del d\u00eda. El cotejo de la ficha 15 de la USCCB en espa\u00f1ol confirm\u00f3 los pasajes y la respuesta del salmo. Las dos interpretaciones conservan su fundamento. Se actualizaron research/chronology.toml y research/chronology-annotations.tex con la huella cf766716bc22c1a6357bc3fbfd757ae701fe01e33f6096e490b3d1d79459132c. Los dos controles de proper-chronology pasaron y research/chronology-table.tex qued\u00f3 id\u00e9ntico, con 129 filas en 51 grupos para el inventario de 43 partes. Las 41 consultas sin l\u00edmite coinciden con research/consultas.tsv. No hubo coincidencias del formulario en los 40 lugares comparados. Se comprobaron el tama\u00f1o y la huella de los 98 testimonios de research/testigos.tsv y la correspondencia de los 139 dict\u00e1menes con sus v\u00ednculos. Los archivos se localizan en .scratch/nativity/control/witness/p05dawnes.tsv y los comprobantes previos en .scratch/nativity/control/inputs/p05dawnes/receipts.tsv. No se incorporaron fuentes nuevas. Siguen pendientes el cotejo de los vol\u00famenes impresos y la extensi\u00f3n nacional en espa\u00f1ol de la opci\u00f3n local del n.\u00ba 13. Corresponden ahora la comprobaci\u00f3n del registro de fuentes y una revisi\u00f3n independiente con los archivos vigentes antes de revisar el estudio.",
+  "stage": "research",
+  "summary": "Se comprob\u00f3 que la correcci\u00f3n c96d8f227b afecta a la oraci\u00f3n despu\u00e9s de la Comuni\u00f3n de la Misa del d\u00eda y que la Misa de la aurora conserva su oraci\u00f3n propia. Al regenerar y comprobar la cronolog\u00eda solo cambi\u00f3 la huella del formulario com\u00fan en los dos registros que la consignan."
+}

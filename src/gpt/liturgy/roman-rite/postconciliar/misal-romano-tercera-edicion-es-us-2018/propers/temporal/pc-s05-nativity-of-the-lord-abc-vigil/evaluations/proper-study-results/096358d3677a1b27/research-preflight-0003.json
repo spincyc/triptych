@@ -1,0 +1,21 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "research-records",
+      "id": "GATE-RESEARCH-RECORDS",
+      "problem": "command exited 1: proper-study: Command '('<home>/git/worktrees/codex/triptych/propers/.scratch/propers-venv/bin/python3', '<repo>/tools/check-content-preflight', '--root', '<repo>', '--provider', 'gpt', '--document', 'liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil', '--check', 'bindings-valid')' timed out after 240 seconds",
+      "required_result": "Research must bind exact used witnesses and reconcile every binding with a validated fragment admission or an explicit durable disposition before cold evidence review.",
+      "severity": "blocking"
+    },
+    {
+      "check": "source-projection-current",
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "problem": "command exited 2: source-reader: the source library does not validate: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/source-bindings.toml: bindings[46] locus does not match work.thomas-aquinas.super-hebraeos: Super Hebraeos 1, lecciones 2-3, n\u00fams. 87929-87930 (locus_pattern '(?:pr|[1-9][0-9]?)(?:\\.l[1-9][0-9]?)?')",
+      "required_result": "The strict working source-library projection must reflect the registered records. Generate it after source registration; aggregate browser products wait until publication declarations and release records exist.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 3,
+  "stage": "research-preflight"
+}

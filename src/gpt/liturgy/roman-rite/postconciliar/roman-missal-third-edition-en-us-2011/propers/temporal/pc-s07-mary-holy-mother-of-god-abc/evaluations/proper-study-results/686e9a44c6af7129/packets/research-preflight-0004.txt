@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 686e9a44c6af7129
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-01","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"research/scope.md:40, research/interpretations.md:29, research/source-bindings.toml:670\u2013674","problem":"The notes place Ambrose\u2019s explanation of the unique greeting and the author of grace at On Luke II.8. In the checked Migne text II.8 concerns Mary\u2019s apprehension and II.9 gives that explanation. The captured excerpt includes both paragraphs and sections/20-treatment.tex:85 already cites the correct span.","required_result":"Align the research references with the study by identifying II.8\u20139 for the whole sequence and II.9 for the explanation about the author of grace. Make the paragraph boundary clear in the binding context.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

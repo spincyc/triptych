@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 7cd53dd85a493f5b
+COMMIT: fbcd7e54b0439078c0d81f56deab598b818d65f8
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05nes.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"research/interpretations.md:16 (Ambrosio [39], Sobre Lucas II, 42\u201343, LF 96\u201397)","problem":"\u00abNinguno a\u00f1ade animales al relato\u00bb deja impreciso el alcance de la afirmaci\u00f3n. Ambrosio s\u00ed introduce el buey y el asno de Is 1, 3 en su explicaci\u00f3n del pesebre y ve en el asno una figura de los gentiles. La distinci\u00f3n decisiva es entre lo que narra Lucas y lo que el comentarista lee a la luz de Isa\u00edas.","required_result":"Precisar el sujeto de la observaci\u00f3n. Por ejemplo, \u00abLucas no menciona un buey ni un asno junto al pesebre. Ambrosio los recuerda al leer Is 1, 3 y reconoce en el asno una figura de los gentiles\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

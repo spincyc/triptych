@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/production-review.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-RELEASE-BINDINGS",
+      "note": "La ejecuci\u00f3n inicial super\u00f3 los 1800 segundos. En la comprobaci\u00f3n conjunta de la coordinaci\u00f3n se validaron los 13 productos del navegador y se encontraron cero v\u00ednculos de autorizaci\u00f3n desactualizados. Verifiqu\u00e9 directamente las huellas de 38 archivos de la obra, los tres registros y el cat\u00e1logo en release/public-alpha.json. No hizo falta modificar la publicaci\u00f3n.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Las entradas main.tex, synthesis.tex y homily.tex de src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day conservan las identidades de contenido, pruebas y presentaci\u00f3n de la revisi\u00f3n web. El registro web-edition.toml acredita la inspecci\u00f3n del estudio en web-review-0001, SHA-256 8205c55575d1d0beb3f86390667f171423aa3ddd6e308be2b16d285f5af77ce9. El conversor verific\u00f3 tambi\u00e9n la s\u00edntesis y la homil\u00eda. En es/library/novus-ordo-liturgy.md hay un marcador y tres enlaces bajo A\u00f1os A, B y C. Las rutas web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day y release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day llevan los sufijos de edici\u00f3n vac\u00edo, -synthesis y -homily y las extensiones .html y .json, respectivamente. Las tres decisiones son alpha bajo perpetual-public-repository-2026. No se gener\u00f3 una edici\u00f3n impresa. La coordinaci\u00f3n repetir\u00e1 la comprobaci\u00f3n final del conjunto.",
+  "stage": "install-publication",
+  "summary": "En 2a7b5e9768 comprob\u00e9 las 42 huellas de la autorizaci\u00f3n que corresponden a la Misa del d\u00eda en espa\u00f1ol, sus tres registros de publicaci\u00f3n y el cat\u00e1logo. Las tres conversiones coinciden con las huellas de la auditor\u00eda y el estudio completo coincide byte por byte con la versi\u00f3n inspeccionada."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 5de924b849afe130
+COMMIT: 5474cd3a1131487daedbcf3fc297d4b1ae587781
+STAGE: research-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/t06es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-ORIGINALES-LITURGICOS","location":"research/scope.md:80-92,365-370","problem":"La afirmaci\u00f3n sobre los vol\u00famenes de Oudin solo describe las existencias locales del 17 de diciembre. Hay un ejemplar franc\u00e9s de Navidad, Le Temps de No\u00ebl, I, 18.\u00aa ed., Oudin, 1911, pp. 230-231, 258-260 y 281-282 (PDF 239-240, 267-269 y 290-291). Tambi\u00e9n existe el Liber sacramentorum italiano de Schuster, II, Marietti, 1933, pp. 156-168. Los registros B71 y B72, ambos ingleses, solo permiten documentar la consulta interna para esta edici\u00f3n.","required_result":"Acotar expresamente la b\u00fasqueda anterior a la biblioteca disponible entonces. Para las remisiones al lector, cotejar y registrar las p\u00e1ginas francesas e italianas que se utilicen con sus derechos, o mantener estos comentarios como antecedentes internos. Conservar el registro de los ejemplares ingleses examinados.","severity":"advisory"},{"id":"RES-CIRILO-PASTORES","location":"research/scope.md:136,271-277","problem":"La fila de Lc 2, 15-20 solo menciona el anuncio de B69 como antecedente. En 2.7.2, l\u00ednea 16, Cirilo tambi\u00e9n explica la prisa de los pastores por llegar a Bel\u00e9n y su anuncio a los dem\u00e1s. La extensi\u00f3n admitida de ese fragmento ya alcanza Lc 2, 15-18.","required_result":"Precisar en la fila de la pieza 124 que B69 interpreta la carrera de los pastores y su testimonio en Lc 2, 15-18 como figura del ministerio de los pastores de la Iglesia. No extender esta explicaci\u00f3n a los vv. 19-20.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

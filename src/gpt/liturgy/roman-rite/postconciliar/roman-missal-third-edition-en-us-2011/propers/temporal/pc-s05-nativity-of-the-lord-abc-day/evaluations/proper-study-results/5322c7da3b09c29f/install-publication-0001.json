@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/production-review.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-RELEASE-BINDINGS",
+      "note": "The earlier check timed out after 1,800 seconds. The coordinated check for 2a7b5e9768 found zero stale bindings and verified 13 browser products. I matched 46 scoped SHA-256 values to release/public-alpha.json, including the catalog and browser descriptor. No tracked repair was needed. The coordinator will rerun the terminal gate.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "The three entrypoints main.tex, synthesis.tex and homily.tex under src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day match the publication.toml declaration. The fourth Mass in library/novus-ordo-liturgy.md links web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day.html, web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day-synthesis.html and web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day-homily.html in order. The matching JSON records under release/publications/gpt/ use perpetual-public-repository-2026. All three reader products match release/browser-products.json and the audit. The full study matches research/web-artifact.json and the inspection in web-edition.toml at SHA-256 fc19ba9170477c3e3b5b99f7ab2b094f072f3b2346c16489b43d4b65713c67f3. The companions have converter checks only. No print export.",
+  "stage": "install-publication",
+  "summary": "Verified all 33 reader content inputs and the three alpha release records for the U.S. English Mass during the Day against the site authorization. All three readers passed conversion, and the reviewed source, evidence and output identities still match."
+}

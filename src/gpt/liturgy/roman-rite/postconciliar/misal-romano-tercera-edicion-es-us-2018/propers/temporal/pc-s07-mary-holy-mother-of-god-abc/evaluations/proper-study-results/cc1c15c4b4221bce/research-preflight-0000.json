@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "research-records",
+      "id": "GATE-RESEARCH-RECORDS",
+      "problem": "command exited 1: proper-study: Command '('<home>/git/worktrees/codex/triptych/propers/.scratch/propers-venv/bin/python3', '<repo>/tools/check-content-preflight', '--root', '<repo>', '--provider', 'gpt', '--document', 'liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc', '--check', 'bindings-valid')' timed out after 240 seconds",
+      "required_result": "Research must bind exact used witnesses and reconcile every binding with a validated fragment admission or an explicit durable disposition before cold evidence review.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "research-preflight"
+}

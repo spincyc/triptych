@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 594513b0a474d448
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: study-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dawnen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-POSTCOMMUNION-OBJECT","location":"sections/10-treatment.tex:117 and sections/30-seeing-the-word.tex:71","problem":"The two descriptions of the petition pair understanding the birth with loving \u201chim\u201d more. In the Prayer after Communion both knowing and loving concern the depths of the mystery of the Nativity (U.S. Missal, p. 174, and the Latin huius arcana mysterii). The map at sections/01-map.tex:18 preserves this connection. Love for the Son is a fitting personal response, though the repeated wording can make it sound like the direct object of the petition.","required_result":"Make the common object clear in the treatment and distinguish any personal application in the reading. For example, \u201cThey ask to know and love the mystery of his birth more deeply.\u201d The reading could then say, \u201cAs we come to love the mystery Mary pondered, we can grow in love for her Son.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

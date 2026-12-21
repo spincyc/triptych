@@ -1,0 +1,306 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-ORAL-001",
+      "location": "sections/homily-10-spoken.tex:37-39",
+      "problem": "Despu\u00e9s de las dos intenciones de Navidad aparecen dos personas que piden pan para la misma familia. Al o\u00edr \u00abla primera de esas dos s\u00faplicas\u00bb y \u00abla segunda\u00bb, es f\u00e1cil pensar en lo que pide cada persona y perder de vista que la Iglesia pide una gracia tambi\u00e9n para quien tiene pan.",
+      "required_result": "Nombrar de nuevo las dos intenciones en las dos frases del ejemplo. \u00abCuando la Iglesia pide por los que pasan hambre, pide por la familia que se ha quedado sin pan. Cuando pide por las familias de la parroquia, pide tambi\u00e9n por la que tiene pan para compartir\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-ORT-001",
+      "location": "sections/homily-90-notes.tex:4",
+      "problem": "El recuento es correcto, pero \u00ab1.489\u00bb separa los millares con un punto, que en los Estados Unidos suele indicar decimales. La Ortograf\u00eda de la RAE, apartado 4.1.1.3 del ap\u00e9ndice del Diccionario del estudiante, excluye ese uso del punto.",
+      "required_result": "Escribir juntas las cuatro cifras. Se puede abreviar adem\u00e1s la indicaci\u00f3n del tiempo para evitar repetir que es un c\u00e1lculo. \u00abLa homil\u00eda tiene 1489 palabras. A un ritmo de 130 a 140 palabras por minuto, se estima que durar\u00e1 entre diez minutos y medio y once minutos y medio\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+      "element_keys": [
+        "entrance",
+        "entrance-light",
+        "gradual-entrance-salve",
+        "gradual-entrance-light",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-marian-alleluia",
+        "gradual-prophets-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel",
+        "christmas-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "gradual-communion-psalm",
+        "gradual-communion-canticle",
+        "simple-communion-one",
+        "simple-communion-two",
+        "after-communion",
+        "year-blessing",
+        "marian-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cornelius a Lapide",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Cyril of Alexandria",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "lawgiver"
+          ],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "lawgiver",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ],
+          "title": "El que dio la Ley se deja circuncidar"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "children"
+          ],
+          "element_keys": [
+            "entrance",
+            "entrance-light",
+            "gradual-entrance-salve",
+            "gradual-entrance-light",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-marian-alleluia",
+            "gradual-prophets-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "gradual-communion-canticle",
+            "simple-communion-one",
+            "simple-communion-two",
+            "after-communion",
+            "year-blessing",
+            "marian-blessing"
+          ],
+          "key": "children",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ],
+          "title": "El Esp\u00edritu del Hijo nos mueve a llamar Padre a Dios"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex": "53d78a8b70fe555b993667ca9a8c7dd7a8ba08a4d5c390a8586b05fc53311324",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md": "c05365504ea4bf39b357b93ac83f3681dfa8dac0154695ecad9cac892685bb72",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md": "9fb75418bb041d34dfd299c3feb25be8b858f4d2ff5ae37987d417eb5b3ef8b9",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily-10-spoken.tex": "661ff4a30e9fda1f2444cb0f50e715541b60390191dd7bd1449aedff21a66a40",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily-90-notes.tex": "335c92aa86b0fdee4cc73a3af4b1033f61a7bbb47d48018d3428bc4f7426707c"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "cc1c15c4b4221bce",
+            "4163809ff7e96272544e602ab204aca635d3a87d",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo la homil\u00eda \u00abPor qu\u00e9 podemos llamar Padre a Dios\u00bb y su nota tras cotejarlas con el estudio, la USCCB, Torres Amat, el Misal latino y los cuatro comentaristas citados (1489 palabras, duraci\u00f3n estimada de 10 min 38 s a 11 min 27 s, sin ensayo cronometrado ni cotejo \u00edntegro de los libros impresos en espa\u00f1ol). Las l\u00edneas 31 y 33 explican por qu\u00e9 el deseo de Dios puede ser ya clamor en quien apenas habla (Gal 4, 6 y santo Tom\u00e1s, lecci\u00f3n 3), y las dos intenciones de Navidad motivan la invitaci\u00f3n a compartir la mesa (ap\u00e9ndice V, 4, peticiones tercera y cuarta)."
+}

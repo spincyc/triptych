@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 9aa73eff76e06af8
+COMMIT: 48cfac58836495a5bad583478ae73f7d342d460c
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dayes.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-BELARMINO-HOY","location":"sections/30-the-messenger-and-the-angels.tex:55","problem":"La diferencia entre Cris\u00f3stomo y Belarmino acerca de \u00abhoy\u00bb est\u00e1 bien localizada, pero del segundo se da solo la conclusi\u00f3n. En la Explicaci\u00f3n de los salmos, I, Sal 2, apartado 7, p. 16, Belarmino razona precisamente a partir de los \u00e1ngeles de Heb 1, 5. Esa raz\u00f3n permite entender por qu\u00e9 aplica el vers\u00edculo de otro modo en los Hechos.","required_result":"Dar la raz\u00f3n de Belarmino en una frase, por ejemplo, \u00abTambi\u00e9n los \u00e1ngeles reciben el nombre de hijos de Dios. Para Belarmino, lo que distingue al Hijo de esos servidores en Hebreos es que el Padre lo engendra desde toda la eternidad\u00bb. Mantener la interpretaci\u00f3n propia de Cris\u00f3stomo y el contexto distinto de Hch 13, 33.","severity":"advisory"},{"id":"STU-JUAN-PADRE","location":"sections/20-commentary.tex:45","problem":"\u00abExplica a qui\u00e9n debemos conocer al Padre\u00bb obliga a reconstruir al o\u00eddo el sentido de \u00abdebemos\u00bb y la funci\u00f3n de los dos complementos personales en una frase sobre qui\u00e9n revela a qui\u00e9n.","required_result":"Explicitar el sujeto y la acci\u00f3n de Jn 1, 18. Una posibilidad es \u00abAl final del pr\u00f3logo, despu\u00e9s de nombrar a Mois\u00e9s y a Jesucristo, Juan dice que el Hijo nos ha dado a conocer al Padre\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

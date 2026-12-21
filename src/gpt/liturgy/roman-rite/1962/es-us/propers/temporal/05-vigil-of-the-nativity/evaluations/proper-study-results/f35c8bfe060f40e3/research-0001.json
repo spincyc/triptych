@@ -1,0 +1,22 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Updated research/scope.md, research/source-bindings.toml, research/source-dispositions.toml and research/receipts.md. Coordinator must integrate .scratch/nativity/workers/t05es/f35c8bfe060f40e3/research-0001/changes.patch in src/sources/commentary/fragment-loci/Ps.yaml and Matt.yaml before registration. The patch passed git apply --check and focused Catena link and canonical range checks. All nine affected transcriptions match their artifacts per .scratch/nativity/workers/t05es/f35c8bfe060f40e3/research-0001/passages.tsv. Linked English rows serve only the shared library. Checks of witness files and registered controls are in .scratch/nativity/workers/t05es/f35c8bfe060f40e3/research-0001/checked.tsv, with original receipts in .scratch/nativity/workers/t05es/f35c8bfe060f40e3/research-0000/receipts.tsv and .scratch/nativity/workers/t05es/f35c8bfe060f40e3/research-0000/checked.tsv and prior searches in .scratch/nativity/workers/t05es/f35c8bfe060f40e3/research-0000/discover.json and .scratch/nativity/workers/t05es/f35c8bfe060f40e3/research-0000/formulary.txt. No new downloads. Verified the six PL locators, 84 binding digests across 116 dispositions, Spanish rendering records and evidence declarations. Existing rights restrictions and deferral grounds stand. Spanish Homily V remains a lemma check. The initial dossier differs from the current English records only in four hashes, with identical architecture, leads and claims. Full shared validation and source registration remain with the coordinator.",
+  "stage": "research",
+  "summary": "Se corrigieron los l\u00edmites del Sal 79, las comparaciones b\u00edblicas de los comentarios a Mateo y las columnas de Jer\u00f3nimo, sin extender el Gradual ni el Evangelio. Tambi\u00e9n se separaron las oraciones en las seis fichas de Schuster."
+}

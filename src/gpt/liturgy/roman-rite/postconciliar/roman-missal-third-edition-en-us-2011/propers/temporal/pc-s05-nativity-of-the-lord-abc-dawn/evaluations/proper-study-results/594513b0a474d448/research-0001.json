@@ -1,0 +1,35 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Both Homily V witnesses reach Titus 3:8a. Homily VI starts at 3:8b in Greek unit 6 and NPNF line 47472. I verified the shared verse ranges and recorded the assurance of future benefits conditional on perseverance, outside Dawn 3:4\u20137.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "The Ambrose fragment and both shared passage records now stop at Luke 2:19. I checked II.55 opening at 2:21 and retained Bede, PL 92, 336A\u2013C, for the two readings of v. 20 within the full Gospel.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "The second argument distinguishes the redeemed people from the city sought out in Isaiah 62:12. The move from a restored home to the inheritance in Titus is marked as interpretation.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "The chant joins Vulgate 2:11 to 13b, the blessing at the end of Hebrew 2:12. I verified the Hebrew XML, both Psalters and the score, kept the query and checked that the regenerated row limits the Hebrew number to the psalm.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "The regenerated rows distinguish Joseph\u2019s undated dream and waking, the birth and naming, the angel and host near Bethlehem, the visit in Bethlehem and Paul\u2019s address at Antioch in Pisidia. The broader event dates and separate writing rows remain.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "In src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn I updated propers/verified.md, research/context.md, research/scope.md, research/interpretations.md, research/witnesses.md, research/source-bindings.toml, research/review-dependencies.toml, research/chronology.toml, research/chronology-annotations.tex, research/chronology-table.tex. I also named the travelers in the Night Gospel for advisory RES-006. Both proper-chronology checks passed, as did local source-library checks of the 84 bindings, their fingerprints and loci. The uncapped discovery and formulary outputs are in .scratch/nativity/workers/p05dawnen/594513b0a474d448/research-0001/discover.json, context.json and formulary.json.\n\nSource registration should retain .scratch/nativity/workers/p05dawnen/594513b0a474d448/research-0001/receipts.tsv and .scratch/nativity/workers/p05dawnen/594513b0a474d448/research-0001/receipts/ with the 83 checked artifacts for 84 bindings. Segment 54 uses 53. See .scratch/nativity/workers/p05dawnen/594513b0a474d448/research-0001/ancestors.tsv for the new derivative parents and .scratch/nativity/workers/p05dawnen/594513b0a474d448/research-0000/receipts.tsv and .scratch/nativity/workers/p05dawnen/594513b0a474d448/source-registration-0000/receipts-registration.tsv for earlier evidence. The direct objects were measured independently. The two remote USFM parents are metadata references only. No new permission to redistribute protected material was established.\n\nSource registration owns research/source-dispositions.toml. Refresh binding hashes from .scratch/nativity/workers/p05dawnen/594513b0a474d448/research-0001/digests.json for 9, 13, 18, 20, 22, 26\u201328, 33, 58, 61, 62, 68 and 73 and add dispositions for 76\u201384. Keep the Chrysostom V and VI IDs with the clause division above. Ambrose II.55 is an opening boundary check only. See scope.md for II.40 on John, Jerome\u2019s separate Isaiah 62 columns and the limits of Thomas III q. 36. The first replies and sed contra at 33 provide context for the bodies. Bindings 76\u201379 and 83 are biblical controls, 82 and 84 print controls on the cited expositions. Check 80 against the Greek Cyril passage ending luke-02-07-08, and 81 against the four Payne Smith records ending sermon-2-luke-2-8-11, sermon-2-luke-2-12-13-objection, sermon-2-luke-2-12-14 and sermon-2-luke-2-14. Distinguish the last two. Notes 9, 11 and 15 qualify the translation and attribution. The modernized English and Greek catena were checked, with no Syriac manuscript.\n\nFor the author\u2019s inventory, the Simple Gradual p. 64 ends musical verse 6 with Vulgate 2:13b, the closing words of Hebrew 2:12. Retain the comparison on p. 65 and the distinction between the U.S. joy clause and the negative in Challoner. U.S. volume I and the altar printing remain unverified in full, and actual local choices remain unknown.",
+  "stage": "research",
+  "summary": "Corrected the Dawn survey, both interpretive arguments and the chant and reading comparisons after verifying the revised source extents. Regenerated and checked the chronology and prepared 84 verified bindings for source registration."
+}

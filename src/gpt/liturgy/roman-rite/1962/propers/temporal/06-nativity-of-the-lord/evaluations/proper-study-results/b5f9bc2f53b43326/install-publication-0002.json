@@ -1,0 +1,13 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md",
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": [
+    "The complete source-mode inputs match research review 7, study review 5, synthesis review 4, homily review 3 and web review 3. SYN-AUG-001 remains advisory.",
+    "The publication manifest at src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/publication.toml passed the content checks with all owning gates. The three entrypoints main.tex, synthesis.tex and homily.tex all derive their revision from faaeb722f546451384197badb4802754ee331afb.",
+    "The inspected reader identified by src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/web-edition.toml and src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/web-artifact.json is web/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord.html. The fresh Markdown matches its reviewed SHA-256 2272260c91cc7aedb10c8b09656eec34bb43e596fea43fd6e37edf77cf8884ff. Companion readers web/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-synthesis.html and web/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-homily.html have converter verification only.",
+    "I validated release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord.json, release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-synthesis.json and release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-homily.json. The coordinator owns the marker and row 06 in library/traditional-latin-mass.md, aggregate inventories, mandatory web-edition check --leaf, browser product checks, release refresh and terminal gates. This result covers local installation only. No print or deployment was performed."
+  ],
+  "stage": "install-publication",
+  "summary": "I confirmed the current source and evidence reviews, recorded the canonical web inspection and added three alpha decisions for the English 1962 Nativity. The full study reproduced the inspected bytes, both companions passed conversion checks and the proposed catalog row matched the preview."
+}

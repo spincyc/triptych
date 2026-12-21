@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 7cd53dd85a493f5b
+COMMIT: fbcd7e54b0439078c0d81f56deab598b818d65f8
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05nes.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-MADIAN-001","location":"sections/20-treatment.tex:33, en relaci\u00f3n con sections/40-grace-while-we-wait.tex:13","problem":"\u00abLa victoria de Madi\u00e1n, que recuerda la de Gede\u00f3n\u00bb suena a dos victorias y hasta permite tomar a Madi\u00e1n por el vencedor. M\u00e1s adelante se entiende bien el episodio \u00fanico de Jue 7 que evocan Jer\u00f3nimo y Tom\u00e1s al comentar Is 9, 4 de la Vulgata.","required_result":"Nombrar desde el principio al vencedor y al vencido. \u00abIsa\u00edas recuerda la victoria que Dios concedi\u00f3 a Gede\u00f3n y a sus pocos hombres sobre los madianitas. En la proclamaci\u00f3n espa\u00f1ola se pasa enseguida al nacimiento del ni\u00f1o\u00bb.","severity":"advisory"},{"id":"STU-TITO-001","location":"sections/40-grace-while-we-wait.tex:15","problem":"Tras \u00abde un pecado a otro\u00bb, \u00abel primero\u00bb parece designar el primer pecado de cualquier serie. Al o\u00edr \u00abtambi\u00e9n a los que hemos a\u00f1adido\u00bb cuesta saber a qu\u00e9 los a\u00f1adimos. En el Comentario a Tito, II, lecci\u00f3n 3, sobre Tt 2, 14, Tom\u00e1s habla del primer hombre y distingue el pecado original de los pecados personales.","required_result":"Hacer expl\u00edcitos ambos referentes. \u00abSanto Tom\u00e1s recuerda que el pecado de Ad\u00e1n lo dej\u00f3 esclavo del pecado e inclinado a pecar de nuevo. Por su pasi\u00f3n, Cristo nos libra del pecado original y tambi\u00e9n de los pecados que hemos cometido por propia voluntad\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

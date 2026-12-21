@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 3dda9f073b397a64
+COMMIT: a552c8381bb35cc66a575b2d45a5e30fd5acb943
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-01","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/t08es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/90-apparatus.tex:25-28, research/production-review.md:27-28","problem":"La frase sobre la denominaci\u00f3n anterior puede llevar a buscar a ambos comentaristas bajo un t\u00edtulo id\u00e9ntico. El t\u00edtulo de Gu\u00e9ranger incluye la Circuncisi\u00f3n. Schuster encabeza el comentario \u00abOctave du Seigneur\u00bb, como recoge research/scope.md:186-187. Los dos comentan la circuncisi\u00f3n del ni\u00f1o.","required_result":"Distinguir el nombre hist\u00f3rico de la fiesta del t\u00edtulo de cada comentario. En el ap\u00e9ndice bastar\u00eda \u00abGu\u00e9ranger y Schuster comentan la Misa del 1 de enero y se detienen en la circuncisi\u00f3n de Jes\u00fas\u00bb. En la nota de revisi\u00f3n se puede precisar \u00abGu\u00e9ranger menciona la Circuncisi\u00f3n y la Octava de Navidad en el t\u00edtulo. Schuster titula su comentario Octava del Se\u00f1or\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-projection-current",
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "problem": "command exited 2: source-reader: the source library does not validate: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/source-bindings.toml: bindings[47] locus does not match work.thomas-aquinas.super-evangelium-ioannis-lectura: 1.10 (locus_pattern '2[01]\\.[1-9]|1[0-9]\\.[1-9]|[1-9]\\.[1-9]')",
+      "required_result": "The strict working source-library projection must reflect the registered records. Generate it after source registration; aggregate browser products wait until publication declarations and release records exist.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 8,
+  "stage": "research-preflight"
+}

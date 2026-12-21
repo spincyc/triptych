@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: f9b466bc3c371000
+COMMIT: 0aab38d2e0e0b7effcca3aa52568e93b7a56f031
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05nen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-JEROME-TRIBUTE","location":"sections/40-grace-while-we-wait.tex:13","problem":"The word \u201ccreditor\u201d can suggest an outstanding debt. Jerome on Isaiah III, 9:2\u20134, describes a tyrant forcing the nations to pay him tribute in sins. The account of a fresh demand after someone has given way is the study\u2019s application.","required_result":"Keep Jerome\u2019s image of forced tribute and signal the turn to a present temptation. For example, \u201cJerome pictures the devil ruling the nations and forcing them to pay him tribute in sins.\u201d Then ask what happens when a familiar temptation returns.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-HEBREWS-I-EXTENT",
+      "note": "Both PG 63, normalized line 2, and Gardiner, NPNF I.14, lines 35051\u201335360, explain Hebrews 1:1\u20134 and interpret Luke 16:9 as a call to almsgiving. The study uses the opening for the Alleluia, which ends at Hebrews 1:2a.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-TITUS-TIMOTHY-EXTENTS",
+      "note": "Jerome on Titus 2:15 distinguishes the sequence in 2 Timothy 4:2 and the command in 1 Timothy 4:12, labeled first IV.14 and then IV.12. PG 62 and NPNF I.13 also compare 2 Timothy 4:2 with Titus. The notes preserve the differences in wording and the Mass\u2019s endpoint at exhortare.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-LUKE-COMPARISONS",
+      "note": "I traced the full Latin text of Origen XIV through the doxology, including Colossians, Job, Zechariah, 1 Corinthians and Psalm 21. I checked Job 14:4\u20135 in Swete II, p. 544, and the digital Greek. Only the two Catena excerpts before Dehinc sequitur serve as attribution checks. I checked Bede in PL 92, 336C\u2013340D, including the renamings, Moses and Joshua, and all three examples of intention in Matthew 6. Luke 2:21 remains the only Gospel verse.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-ENCYCLOPEDIA-RIGHTS",
+      "note": "I checked the historical article extracts in bindings 74\u201376 against the Catholic Encyclopedia rights inventory and distinguished each extract from the New Advent delivery. I added the inventory to review-dependencies.toml and verified its SHA-256 in the regenerated research seal.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "I updated src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research in six files, chronology-annotations.tex, scope.md, interpretations.md, source-bindings.toml, source-dispositions.toml, review-dependencies.toml. I used the revised shared Scripture and commentary records as read-only evidence. No new downloads or shared edits.\n\nFor registration use .scratch/nativity/workers/t08en/c1ddcc3d25c79285/research-0002/receipts.tsv. I verified sizes and SHA-256 for 101 of 109 artifacts. Eight ancestors have provenance records only. The earlier registers are .scratch/nativity/workers/t08en/c1ddcc3d25c79285/research-0001/receipts.tsv and .scratch/nativity/control/inputs/t08en/receipts.tsv. Additional facsimiles are under .scratch/nativity/t08/evidence/ and the Toronto copy of Swete II is at .scratch/nativity/nte_luke_check/swete2.pdf. Bindings 99 and 100 distinguish the print and digital Greek.\n\nScoped verification covered 100 bindings, 103 dispositions, 263 dependency records, 46 admitted passages and 209 Scripture extents. Both canonical chronology checks passed for all 19 existing rows. Evidence in .scratch/nativity/workers/t08en/c1ddcc3d25c79285/research-0002 includes check.log, digests.json, admission-extents.json, discover.json, form.json, chronology-check.log and seal.json. The v5 source-mode research seal includes the rights inventory, native Greek register, translation absences, revised Scripture links and Swete records. The full seal check passed before the coordinator\u2019s two final corrections. Use the workflow\u2019s new seal against the integrated tree for registration. After the changes, I reran the scoped validation against the current bindings, dispositions and shared Scripture links.\n\nI checked Prat\u2019s lines 45 and 145. The preference for Corinth over Macedonia concerns the dispatch of the letters. Prat places their composition shortly after Paul left Ephesus without settling where he wrote them. The regenerated annotations differ only in this Titus label. The chronology record and table remain byte-identical. I checked the two additional Matthew comparisons in Bellarmine\u2019s English abridgment on Psalm 88, explanation 14, against electronic line 3151 and Duffy p. 272 (PDF 282, duffy.png in the same scratch directory). Matthew 5:20 and 6:1 receive a common gloss. The subsequent 6:33 is a supporting citation. This account concerns O\u2019Sullivan\u2019s wording only.\n\nThe PG readings come from digital transcriptions. I did not collate every word against print. I used Origen in Jerome\u2019s Latin and have no Greek original for that homily. The two Epiphanius excerpts and the Athanasius attribution in the Catena still lack verified independent identifications.",
+  "stage": "research",
+  "summary": "I reconciled the Scripture coverage of Chrysostom, Jerome, Origen, Bede and the English Bellarmine with the witnesses while keeping the Mass readings distinct. I verified the rights inventory and Greek reference in the local seal, then regenerated the chronology to distinguish dispatch of the letter to Titus from its composition."
+}

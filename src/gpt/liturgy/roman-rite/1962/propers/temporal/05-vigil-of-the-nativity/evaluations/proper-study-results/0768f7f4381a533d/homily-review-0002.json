@@ -1,0 +1,204 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-004",
+      "location": "sections/homily/90-apparatus.tex:11, concerning sections/homily/10-body.tex:3,33",
+      "problem": "Matthew 1:6 identifies Solomon\u2019s mother through Urias. A reader following the reference to check why the homily calls him \u201cthe man David wronged\u201d will find his name there but no account of the wrong. Nathan names it in 2 Samuel 12:9 and announces David\u2019s pardon in verse 13. The homily\u2019s claim is accurate.",
+      "required_result": "Add a cross-reference in the Challoner entry for readers who need the background, such as \u201cFor David\u2019s wrong against Urias and his pardon, see 2 Sam 12:9, 13.\u201d Keep the spoken example focused on the injured friend.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "common-preface",
+        "trinity-preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "son-of-david"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "given-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "given-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/homily.tex": "ec47f2f78043611ddcb8e1b3663a505a87ae6b5d1a9402c3909759e3b579cd04",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/context.md": "fb4145464f104b9d33059f7ca1dafd3ab8317cc70d72268c78ca2303a8052294",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "9a5ebee9d1cf71d6d4cb69b34210e627ccfbf413e7ee925aa57bd724709fdd05",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "bfc50dd8e7d5b99f03fded3ecc37ae895d9ac3f8f529eaf8a7cc224d88e8f935",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/source-bindings.toml": "2fa05dec555af2d4a42b2f2076d9aacb2f03add3308060271f1c43d57099e195",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/10-body.tex": "d94f5c788e3924f5fd746eca7ade9d22902f428c6618e0b65f2ed91b2e996c0c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/homily/90-apparatus.tex": "5ee139ba5b3f9384e982a32b1bf2e6d42b409b657c1f594f7deab9182644e425"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "0768f7f4381a533d",
+            "29c24a392273a35d9a1f3ce8b1aa2caee4148395",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "\u201cThe Son of David and the Hope of Pardon\u201d passes the continuous reading test (1,390 words, an estimated 11 minutes 7 seconds at 125 words per minute, no timed delivery) and agrees with both interpretations, the 1962 Missal (nos. 99\u2013100, 103, 106\u2013107), Challoner, Lasance and Walsh (p. 135), Aquinas, Chrysostom, Augustine and Schuster (p. 360). At line 33, \u201cWhen Matthew speaks of David he remembers Urias\u201d connects the angel\u2019s promise of forgiveness to the courage to acknowledge a betrayal directly to the injured friend, an invitation distinct from the four Advent homilies."
+}

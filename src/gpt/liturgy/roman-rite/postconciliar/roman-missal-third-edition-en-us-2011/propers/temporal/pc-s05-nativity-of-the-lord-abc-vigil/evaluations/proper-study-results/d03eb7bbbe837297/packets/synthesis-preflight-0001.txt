@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: d03eb7bbbe837297
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05ven.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-PSALM-001","location":"sections/synthesis-05-commentary.tex:60","problem":"\u201cDavid address his descendant as Lord\u201d blurs who speaks to whom in Psalm 109:1. In the second stanza of the Simple Gradual, p. 65, David calls the descendant \u201cmy Lord\u201d while reporting the Father\u2019s invitation to him. The next sentence does correctly identify the Father as speaker.","required_result":"Make David\u2019s role clear in the first sentence with \u201cwe can hear David call his descendant \u2018my Lord.\u2019\u201d","severity":"advisory"},{"id":"SYN-PREFACE-001","location":"sections/synthesis-90-apparatus.tex:7","problem":"\u201cIV has a fixed Preface\u201d leaves a parish reader to infer whether IV is available with its own Preface. The opening inventory lists the three Nativity Prefaces correctly. The Vigil rubric in the U.S. Missal, p. 171, and General Instruction 365d explain the consequence of that requirement.","required_result":"State the consequence in place of the fragmentary reference to IV. For example, \u201cEucharistic Prayer IV cannot be used here because its Preface is fixed.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

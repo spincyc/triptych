@@ -1,0 +1,389 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 3,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david",
+          "kind": "interpretive-lane",
+          "path": "sections/30-son-of-david.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "given-name",
+          "kind": "interpretive-lane",
+          "path": "sections/40-given-name.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "common-preface",
+        "trinity-preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "son-of-david"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "given-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "given-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/generated/scriptural-date-location.tex": "f327ed32711b9f273753c7327e00dfe11103e12d680539d2e633a191f1a68136",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/main.tex": "dc861e1d8db87fc0e60e9a27969dc5b57e01752fa9e307acddab1329b115d4af",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/propers/verified.md": "ededc68ddbc26e831e9d0f45e82c0135b5cee749292736745a51bb937d0320e1",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/chronology-annotations.tex": "a1a3b5815329449dbe085b1fcdfbdb8227918c5fe76539a3d3b7573f9376f01e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/chronology-table.tex": "92546a96aa4a98290b4a64ae216fde3861919e39535ede8ff914f450a4096182",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/chronology.toml": "9efd1b145cfc9cdf8c520a3d6cdb42d2a43d8bec0056445e05daf122853557e2",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/context.md": "14d9a3004641f016c9de838ad4560a128880908fd4527f2ea1e789f006906236",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "a51e0b652e4cd740eb1990c951a81094f881dc1c6d0cf809c7220abf61113618",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/renderings.toml": "490022c9184d745ce5ce8018da19811ae021a219a6bfafc631ca58bd5b76c209",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "88cec7a7f05d27cf3473c3800714f4f7f85169c3969e4f74da162bde3007ce16",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/source-bindings.toml": "0f4765e0d7e848c294631bd338c7b22516d4b807e3aa6b15499bd01c5e9aea3f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/00-opening.tex": "724b485ca37e830173bb3f332e53272b0767b00e56084feb4e0111b9d66bbbc9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/10-appointed-text.tex": "e027d4b497d69d5cf75cf7861ee92c5d1161e615034f6ff8a49290e84c3329af",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/20-commentary.tex": "1aeab96cced9723a6a01228261a1a58be738fca76a61b3cc958f0f9905753f9f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/30-son-of-david.tex": "4e207df4488f5a51468683bbac704f78116cb54eb363b54d18f2a46d5c1cc58d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/40-given-name.tex": "f76dc39341234aeb589740f65f8cf9136d3cbffc3076cf2e0b5480ca02b62d94",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/50-comparison.tex": "1c51b0071085198946b06facd0eb26f592aa12e40c11552d7dd9df5a5e4dba25",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/90-apparatus.tex": "a4ea5b772a292ee4e3b4927e6a12dab3567b5860c41c6688e880059d1a1844de"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "f35c8bfe060f40e3",
+            "5474cd3a1131487daedbcf3fc297d4b1ae587781",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Apruebo el estudio completo en espa\u00f1ol de la Vigilia de la Natividad tras cotejar los doce textos del Misal de 1962, los pasajes de Torres Amat, la bendici\u00f3n de Jacob en san Agust\u00edn (Sal 79 (80), \u00a7 3) y la primera homil\u00eda de san Juan Cris\u00f3stomo sobre Romanos (pp. 14\u201322). Las dos interpretaciones desarrollan los cuatro sentidos y explican c\u00f3mo la Pascua manifiesta la filiaci\u00f3n eterna de Jes\u00fas (Rm 1, 3-4 y santo Tom\u00e1s, lecci\u00f3n 3) y por qu\u00e9 Jos\u00e9 da el nombre y Jes\u00fas salva (Mt 1, 21 y san Agust\u00edn, Serm\u00f3n 51, 7, 10), sin entrar aqu\u00ed en la presentaci\u00f3n web ni en la impresa."
+}

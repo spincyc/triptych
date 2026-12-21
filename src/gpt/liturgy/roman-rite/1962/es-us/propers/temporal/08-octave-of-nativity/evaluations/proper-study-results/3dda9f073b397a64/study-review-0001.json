@@ -1,0 +1,380 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "the-name",
+          "kind": "interpretive-lane",
+          "path": "sections/30-the-name.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "a-people-for-himself",
+          "kind": "interpretive-lane",
+          "path": "sections/40-a-people-for-himself.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede",
+            "Thomas Aquinas",
+            "Jerome",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "a-people-for-himself"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "a-people-for-himself",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/generated/scriptural-date-location.tex": "aea8c188d7536535cd9e774485a07981d204b0f8d6cfb9457e631bd0cf156e15",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/main.tex": "9c9ceed47838e76ac8e9bb3248ffc504e4bc32f957a5754423b21a8d5064c567",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/propers/verified.md": "589f0d8eea10e6864b1dedd6a97db94752690cd841a687695029fd9c255df04b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/chronology-annotations.tex": "eb581c912fbd070a059eff77bed9ef47f7a332e79ab9967fc368c09e5da13456",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/chronology-table.tex": "86127e26ced3c58c6010127a82349824e3ce6740f9834507329987f6335967e8",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/chronology.toml": "6f6e998b2ba9388fb49a9ec9a1d143a9cc6ee73dd82e87b16bef4f6fea27f689",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/interpretations.md": "0334f9ec22d56838b76b3501959b4cb8f2219839c742d458f88a54b600722c87",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/renderings.toml": "c241a853443a61d4d3d3bf55dae8541836e72e4502756411a7f57bf77c9ffe5f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/scope.md": "e70eba7c6f2cb3f95717c7cc2eda79971c58a4d11c1b11bdb69572aff28734a7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/source-bindings.toml": "d2e8d89f9ff26fd2b3f54416f0d53b35b95c2ad57a4741827262e282f7c1b938",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/sections/00-opening.tex": "80b879cf7d31bdd21039ffebd9a265fe6e0950924cef1ce37f4ab13be7a0677f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/sections/10-appointed-text.tex": "8daa61c9a4943191232f36215c0e784c604fe43f120a0fb526005443d304d0bf",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/sections/20-commentary.tex": "43fce9ce69d2359e9fd9f6511b53939953933cc11b27ee09ea83c4e1629728a2",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/sections/30-the-name.tex": "11d9e2559ba2155bc70d272bad812b59f353021b76c0bd209936538159ac01ad",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/sections/40-a-people-for-himself.tex": "3570a125017ba5c5698c7b82879de499367b2e5f186d6e6ed05b2a47740eefe8",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/sections/50-comparison.tex": "4cf54b91a172e0c7a64dadc68a43a83f444cee7e7c212c7ee7da4fdf8be9f31a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/sections/90-apparatus.tex": "31a5e7d0f8675cbe69e3e03784fc1cab39773f59b13c8732113943b88affc650"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "3dda9f073b397a64",
+            "a552c8381bb35cc66a575b2d45a5e30fd5acb943",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Apruebo el estudio en espa\u00f1ol de la Octava de la Natividad del Se\u00f1or del 1 de enero de 2027 tras cotejar las doce partes de la Misa con el Misal de 1962, las trece citas en bloque con sus fuentes, incluidas las siete im\u00e1genes de Torres Amat, y las correcciones de STU-001 a STU-005, sin evaluar la edici\u00f3n web, la impresi\u00f3n ni las fechas del ap\u00e9ndice generado. El estudio explica c\u00f3mo los t\u00edtulos de Isa\u00edas indican el camino y la meta de la salvaci\u00f3n expresada en el nombre de Jes\u00fas (sections/30-the-name.tex, l\u00edneas 152-181, santo Tom\u00e1s, Suma teol\u00f3gica, III, cuesti\u00f3n 37, art\u00edculo 2, objeci\u00f3n y respuesta primeras) y muestra por qu\u00e9 aun quien da limosna puede necesitar que Cristo purifique su intenci\u00f3n (sections/40-a-people-for-himself.tex, l\u00edneas 184-215, san Beda, Comentario al Evangelio de Lucas, I, sobre Lc 2, 21, cols. 336-340)."
+}

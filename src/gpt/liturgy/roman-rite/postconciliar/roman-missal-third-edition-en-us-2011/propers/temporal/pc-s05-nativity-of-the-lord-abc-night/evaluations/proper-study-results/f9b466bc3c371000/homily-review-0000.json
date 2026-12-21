@@ -1,0 +1,310 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "research/source-bindings.toml:512 (binding 64), research/source-dispositions.toml:771\u2013780, research/scope.md:89\u201395,101,200 and research/witnesses.md:12",
+      "problem": "The local record attributes both explanations of Luke 2:7 to Syriac. Payne Smith, Oxford 1859, I, preface xvii\u2013xviii and p. 7, starts Sermon I with Syriac MS 12,154 but prints \u2018From Mai\u2019 at Luke 2:4. The firstborn and manger on pp. 9\u201311 correspond to the Greek excerpts in Mai, Novae Patrum Bibliothecae II (Rome, 1844), pp. 122\u2013124. The Syriac notice for MS 12,165 opens Sermon II on p. 12. Pearse\u2019s web text omits the switch to Mai. Its footer credits transcription in 2006, and his 4 April 2008 preface describes modernization of later sermons. The leaf conflicts with its own admitted passage sermon-1-luke-2-7 and gives the Greek material the appearance of independent Syriac support.",
+      "repair_target": "research",
+      "required_result": "Distinguish the Greek excerpts attributed to Cyril in Sermon I on Luke 2:7 from the Syriac base of Sermon II throughout the local research, binding and disposition. Credit Pearse for transcription here and keep any limits on collation precise. Include the print and editorial evidence used to establish the distinction in the local bindings, dispositions and witness record. Preserve the Syriac credit for the objection on p. 13 and Payne Smith\u2019s qualification on p. 14, note l (web note 11).",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/30-child-and-witnesses.tex:29\u201331,57 and sections/90-apparatus.tex:51,61",
+      "problem": "The expansive study credits Payne Smith\u2019s English only to Syriac and treats Greek fragments separately. Readers thus cannot tell that both firstborn and manger here come through his translation of Mai\u2019s Greek excerpts. His p. 7 margin changes source at Luke 2:4, and the manger occupies p. 11 alone. The citation on line 57 reaches into Sermon II on p. 12. The actual quotation on line 19 does come from the Syriac-based Sermon II, p. 13.",
+      "repair_target": "study",
+      "required_result": "Identify the Greek catena excerpts attributed to Cyril behind the two Luke 2:7 explanations and distinguish them from the Syriac of Sermon II in the notes and references. Retain the accurate credit for the quotation, credit Roger Pearse\u2019s transcription and cite p. 11 for the manger.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/synthesis-05-commentary.tex:72 and sections/synthesis-90-apparatus.tex:32",
+      "problem": "The concise study likewise identifies Payne Smith as translating from Syriac for a passage that combines the two Greek excerpts on Luke 2:7. Its reference to Sermon I, pp. 9\u201312, crosses into the different source explicitly identified at the head of Sermon II.",
+      "repair_target": "synthesis",
+      "required_result": "Cite Sermon I, pp. 9\u201311, for this combination and identify Payne Smith\u2019s source there as Mai\u2019s Greek excerpts attributed to Cyril. Keep the Syriac credit for Sermon II and distinguish Pearse\u2019s transcription from the separately consulted Greek text in Sophia Scriptura.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-004",
+      "location": "research/interpretations.md:49, research/source-bindings.toml:243 (binding 30) and research/source-dispositions.toml:335",
+      "problem": "The second interpretation calls the oppressor a creditor and the supporting records say the tribute was owed. In Jerome, In Isaiam III.9.2, PL 24:127c\u2013129d, the tyrant strikes his subjects and forces them to pay sins as if they were tribute. The decisive verb is compellebat in the bound Latin at line 105. Compare the clearer reading \u2018peccata sibi quasi quoddam tributum reddere compellebat\u2019 in Latin Wikisource, book III, revision 229788, line 85. Jerome gives the devil no claim on a debt. The two studies already describe coercion accurately.",
+      "repair_target": "research",
+      "required_result": "Align the interpretation, binding and disposition with the Latin and with sections/40-grace-while-we-wait.tex:13 and sections/synthesis-05-commentary.tex:26. Identify the devil forcing the nations to render sins as tribute and Christ freeing them to serve him. Keep the contrast with Titus without imputing a debt to Jerome.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homily-10-spoken.tex:41, last sentence",
+      "problem": "The listener addressed as \u2018you\u2019 is deciding whether to call for help. In \u2018leave someone you love in another person\u2019s care\u2019 the same pronoun suddenly belongs to the caregiver. The next paragraph clarifies the invitation, but the change is easy to miss on one hearing.",
+      "required_result": "Keep the listener in the same place until the invitation on line 43. For example, \u2018Before that person can sleep, they need to trust someone else to hear you and come.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "martyrology",
+            "entrance",
+            "entrance-rejoice",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "seasonal-response",
+            "seasonal-psalm",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+      "element_keys": [
+        "martyrology",
+        "entrance",
+        "entrance-rejoice",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "seasonal-response",
+        "seasonal-psalm",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel",
+        "christmas-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface-light",
+        "preface-restoration",
+        "preface-exchange",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "simple-communion",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "child-and-witnesses"
+          ],
+          "element_keys": [
+            "martyrology",
+            "entrance",
+            "entrance-rejoice",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "seasonal-response",
+            "seasonal-psalm",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "child-and-witnesses",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How the shepherds can recognize the Son of God"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Robert Bellarmine",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "grace-while-we-wait"
+          ],
+          "element_keys": [
+            "martyrology",
+            "entrance",
+            "entrance-rejoice",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "seasonal-response",
+            "seasonal-psalm",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "grace-while-we-wait",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the redeemed can rejoice before their Judge"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/homily.tex": "c65f0dedbb09631128943785fd3a2f5f55ee1c5d47826aa1e57b285984a8d75c",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md": "602f8ba20ec06153e0a0e918eb1c931e62f24921ce4ed80e5fc15616dd56484b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/homily-10-spoken.tex": "89830126a2a2e33e6bea3e915bb8586e3b309e7dc5c8a06f89d72eda12d0b4cf",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/homily-90-notes.tex": "9e09032018b49bd9e44f0e36387bbbddc0185a6c76f243dfa29c2f11d6a19e55"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "f9b466bc3c371000",
+            "0aab38d2e0e0b7effcca3aa52568e93b7a56f031",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The Night homily\u2019s invitation follows from Luke 2:7 and 12 and the prayer over the gifts, especially at line 39 where the person needing care can recognize a likeness to Jesus (1,320 words, an estimated 11 minutes at 120 wpm without timed delivery). I checked U.S. no. 14, Missal pp. 172\u2013173, Challoner, Thomas III.36.4, Augustine 191.1, Ambrose II.40\u201341, both interpretations and the four Year B Advent invitations, and found that the research on Jerome and Cyril and both studies\u2019 translation credits for Cyril need correction."
+}

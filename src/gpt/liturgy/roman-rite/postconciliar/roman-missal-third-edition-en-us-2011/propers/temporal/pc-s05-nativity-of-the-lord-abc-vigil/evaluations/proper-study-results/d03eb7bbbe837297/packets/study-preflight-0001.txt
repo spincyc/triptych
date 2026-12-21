@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: d03eb7bbbe837297
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05ven.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/20-treatment.tex:69","problem":"\u201cThat birth of the Virgin\u201d can sound like a commemoration of Mary\u2019s own nativity. The special Communicantes remembers the night she bore the Savior.","required_result":"Give Mary the active verb, as in \u201cIn the Roman Canon the priest remembers the night Mary bore our Savior. After Mary he names Joseph first among the saints.\u201d","severity":"advisory"},{"id":"STU-004","location":"sections/30-joseph-names-the-son.tex:63","problem":"The sequence from \u201cThe Alleluia announces a reign\u201d through the three Prefaces and the Canon briefly reads like a closing inventory. The unqualified Alleluia also blurs the distinction from the two Simple Gradual choices in Psalm 97, neither of which announces the reign in the verses sung before the Gospel.","required_result":"Make Augustine\u2019s contrast between believing now and seeing after the resurrection carry the paragraph. Identify the Lectionary and Roman Gradual when speaking of the reign, and relate the hope of seeing the King to the mortality he shared in Mary\u2019s household. The next paragraph can then explain what the nations already see in the Simple Gradual.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

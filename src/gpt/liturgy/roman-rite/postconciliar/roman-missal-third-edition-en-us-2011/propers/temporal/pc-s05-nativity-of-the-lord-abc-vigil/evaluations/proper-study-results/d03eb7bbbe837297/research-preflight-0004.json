@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-projection-current",
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "problem": "command exited 2: source-reader: <repo>/.scratch/browser-data-work/structure/sources has drifted from the sources at text-packs/000.json.gz, text-packs/001.json.gz, text-packs/002.json.gz (and 509 more); regenerate the working projection, review it, then record browser products explicitly",
+      "required_result": "The strict working source-library projection must reflect the registered records. Generate it after source registration; aggregate browser products wait until publication declarations and release records exist.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 4,
+  "stage": "research-preflight"
+}

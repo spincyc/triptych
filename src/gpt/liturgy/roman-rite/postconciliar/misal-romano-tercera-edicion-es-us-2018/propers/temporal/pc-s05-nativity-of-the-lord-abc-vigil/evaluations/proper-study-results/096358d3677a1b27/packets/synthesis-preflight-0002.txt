@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 096358d3677a1b27
+COMMIT: 89248b21a9cc9626ae20e433d30e2e6889ebde9c
+STAGE: synthesis-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-24","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05ves.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-EMM-001","location":"sections/synthesis-05-commentary.tex:54","problem":"\u00abAl Cris\u00f3stomo le bastaba\u00bb puede dar a entender que se desentiende de la causa de la salvaci\u00f3n. Al explicar Mt 1, 23 en la homil\u00eda V aclara c\u00f3mo se cumple la profec\u00eda, y en la IV, sobre Mt 1, 21, ya atribuye a Dios solo el poder de perdonar. La propia s\u00edntesis recupera esto en la l\u00ednea 60.","required_result":"Precisar el alcance de la comparaci\u00f3n con dos frases sencillas. \u00abAl comentar el plural de Mt 1, 23, el Cris\u00f3stomo explica c\u00f3mo reconoceremos a Emmanuel por sus obras. Santo Tom\u00e1s nos muestra que ese nombre indica la causa de nuestra salvaci\u00f3n\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 686e9a44c6af7129
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-01","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-009","location":"research/scope.md:70, research/source-bindings.toml:223,279, research/source-dispositions.toml:309,386","problem":"The comparison of the Davidic titles is accurate, but neither Psalm binding lists Psalm 66:1 and the Clementine binding also omits Psalm 92:1. I verified both titles at lines 1003 and 1551 of the registered Clementine Psalms. Challoner has the title at 1003 and begins with the reign at 1551. Both witnesses are sealed, so the gap concerns lookup alone.","required_result":"Include Ps.66.1 in bindings 28 and 35 and Ps.92.1 in binding 35. Add the corresponding verse lines to challoner-ps and clementine-ps, update the two binding digests and retain the distinction between these contextual headings and the appointed words.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

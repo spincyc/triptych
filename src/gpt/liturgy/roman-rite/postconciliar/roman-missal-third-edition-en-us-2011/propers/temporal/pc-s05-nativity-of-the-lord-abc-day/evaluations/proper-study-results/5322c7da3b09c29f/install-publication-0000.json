@@ -1,0 +1,8 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/production-review.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": "The source entrypoints main.tex, synthesis.tex and homily.tex belong to src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/publication.toml. The inspection in web-edition.toml matches research/web-artifact.json and the canonical reader SHA-256 fc19ba9170477c3e3b5b99f7ab2b094f072f3b2346c16489b43d4b65713c67f3. The three readers use web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day with .html, -synthesis.html and -homily.html in that order. Their corresponding records under release/publications/gpt/ use .json. The companions have conversion checks only. RES-CYRIL-PEARSE-001 and WEB-TITLE-001 remain advisory. No print export. Shared library/novus-ordo-liturgy.md integration, inventory checks, web-edition check --leaf, browser products and scoped release bindings belong to the coordinated checkpoint before submission.",
+  "stage": "install-publication",
+  "summary": "Recomputed all five review inputs for the U.S. English Mass during the Day, confirmed the full reader byte for byte and verified both companion conversions. Recorded the canonical inspection and three alpha decisions, and matched the proposed fourth set of links to the shared Nativity catalog preview."
+}

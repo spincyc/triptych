@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 87e018ae94747c80
+COMMIT: 42e6fe442b7fe726e939d730aef3d729851dc883
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dawnes.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-GS-HEMISTIQUIOS","location":"research/renderings.toml:43,147,155","problem":"Los campos locus de tres citas del Gradual Simple indican vers\u00edculos enteros donde el estudio transcribe solo una parte. En particular, la entrada termina en el monte santo y omite la cl\u00e1usula sobre predicar la Ley en Sal 2, 6. El inventario y los r\u00f3tulos de las citas ya distinguen los cortes.","required_result":"Precisar los tres campos seg\u00fan sus r\u00f3tulos en sections/20-texts.tex, con \u00abSal 2, 1. 6a. 8-11. 13b\u00bb, \u00abSal 109 (110), final de 3\u00bb y \u00abSal 109 (110), 3a. 1a. 2. 4-5. 7\u00bb. Mantener las consultas de vers\u00edculos enteros para la cronolog\u00eda.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

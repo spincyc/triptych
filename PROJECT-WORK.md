@@ -559,6 +559,26 @@ site inputs. Of 1,940 newly required files, 381 were already on main
 with the same contents. Another 42 files had new checksums. Only the
 digest of the site sources changed in the [authorization record](release/rights/public-alpha-2026-07-15.md).
 
+### Acceptance before the Gemini integration
+
+All sixteen Christmas runs reached **ACCEPTED**. The
+[review history](workflows/reviews/gpt-nativity-propers-2026-12-16/CYCLES.md)
+links each study to its record. It also explains the first English
+Night run, which stopped during research. The seventeen archives
+preserve 1,041 packets, 1,041 results and two interventions. A second
+export of each run matched the first byte for byte.
+
+The release check ran out of time in the Spanish U.S. Vigil and both
+U.S. studies of the Mass during the Day. Separate checks of those
+installations showed that the reviewed inputs, decisions and conversions
+were intact. Each subsequent check ran with its own verified copy of
+the products from `2a7b5e9768`. All three reported zero stale bindings.
+
+The checks cover the source texts and readers. In the
+[Spanish 1962 Christmas comparison](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/production-review.md)
+the author’s typesetting check placed the chronology on pages 2–4 of
+thirteen. That layout needs work before a print release.
+
 ## Main integration of the January Sunday guides, 16 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->

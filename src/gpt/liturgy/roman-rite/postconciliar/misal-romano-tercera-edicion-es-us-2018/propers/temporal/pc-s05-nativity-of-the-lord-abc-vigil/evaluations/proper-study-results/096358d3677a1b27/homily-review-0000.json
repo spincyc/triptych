@@ -1,0 +1,278 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-LOC-001",
+      "location": "homily.tex, l\u00ednea 16 (publication.toml, l\u00ednea 16 y [document.homily]), y sections/homily-90-notes.tex, l\u00edneas 10 y 14",
+      "problem": "La primera referencia sit\u00faa correctamente el n.\u00ba 13 en la p\u00e1gina de la USCCB. Al leer \u00abLeccionario, n.\u00ba 13\u00bb en la portada y \u00abLeccionario mexicano\u00bb en la nota, queda la duda de si ese n\u00famero sirve tambi\u00e9n para buscar la Misa en el volumen mexicano impreso. El cotejo de research/context.md, l\u00ednea 15, no llega a esa numeraci\u00f3n.",
+      "required_result": "Se puede precisar la procedencia en la l\u00ednea de la portada propia de la homil\u00eda con \u00abLecturas de la vigilia, n.\u00ba 13 de la USCCB\u00bb o aclararla en la nota con \u00abEl n.\u00ba 13 identifica la vigilia en la p\u00e1gina de los obispos de los Estados Unidos\u00bb. Conservar el enlace y los l\u00edmites de ambas formas de Mateo.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-VOZ-001",
+      "location": "sections/homily-10-spoken.tex, l\u00edneas 35-39, en particular la 37. Comp\u00e1rese la l\u00ednea 35 de la homil\u00eda de la Sagrada Familia del ciclo B en esta misma serie.",
+      "problem": "La invitaci\u00f3n a rectificar est\u00e1 bien fundada en el silencio de Jos\u00e9 y en la escena de la persona a quien ya apenas saludan. Sin embargo, \u00abBasta con reconocer la propia falta, sin volver a contar\u2026\u00bb repite casi literalmente la f\u00f3rmula \u00abBasta hablar de lo que uno hizo mal, sin volver a contar\u2026\u00bb de la homil\u00eda para la Sagrada Familia del 27 de diciembre. En la vigilia conviene que se oiga con m\u00e1s claridad qu\u00e9 debe retirar el que propag\u00f3 la sospecha.",
+      "required_result": "Conservar la invitaci\u00f3n y dar a las dos \u00faltimas frases de la l\u00ednea 37 palabras propias del caso. Por ejemplo, \u00abD\u00edganle que se equivocaron al dar por hecho lo que era solo una sospecha. P\u00eddanle que no la repita\u00bb. Tambi\u00e9n se puede terminar en \u00abse equivocaron al afirmar lo que no sab\u00edan\u00bb y pasar al motivo de la l\u00ednea 39.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel-long",
+        "gospel-short",
+        "nativity-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface-light",
+        "preface-restoration",
+        "preface-exchange",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "simple-communion",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "John Paul II",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joseph-names-the-son"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "joseph-names-the-son",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Jos\u00e9 da nombre al Hijo que nace para todos"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "confidence-before-the-judge"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "confidence-before-the-judge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El pecador puede esperar con confianza al Juez"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/homily.tex": "2441edf833e280998cf7cfb6f5b450f1594aa381c169ad98fed3d90b9e657391",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md": "e4c361956048da37ad03af9ad50d54930ae027f81627c363f0c15b052d1d0c6d",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homily-10-spoken.tex": "32c8780d5dd84773788aa5125cf490707e3e645f5169391f90bf1e2ad06c1944",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homily-90-notes.tex": "a6736fbbc7c3156f67ab2e22ce0f7e7ab1058332017065c8c11e72a11d1ad207"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "096358d3677a1b27",
+            "89248b21a9cc9626ae20e433d30e2e6889ebde9c",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo con dos sugerencias la homil\u00eda y la nota de la vigilia tras cotejar ambas interpretaciones, la USCCB, Torres Amat en facs\u00edmil, las tres oraciones latinas (pp. 103-104), Jer\u00f3nimo sobre Mt 1, 19-20, Cris\u00f3stomo IV y Tom\u00e1s III, 37, 2. En ambas formas de Mateo, Jos\u00e9 protege a Mar\u00eda antes del sue\u00f1o y la l\u00ednea 35 muestra por qu\u00e9 quien ya divulg\u00f3 una sospecha debe hablar para reparar el da\u00f1o (1414 palabras, de 10 min 06 s a 10 min 53 s a 130-140 por minuto, sin ensayo cronometrado ni cotejo \u00edntegro de los libros lit\u00fargicos impresos en espa\u00f1ol)."
+}

@@ -1,0 +1,439 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-NAME-001",
+      "location": "sections/synthesis-05-commentary.tex:46",
+      "problem": "\u201cJoseph alone has received a command about the name\u201d extends the singular address in Matthew\u2019s dream scene to a claim of exclusive receipt. In Luke 1:30\u201331 the angel tells Mary \u201cthou shalt call his name Jesus.\u201d Thomas, Summa III, q. 37, a. 2, body, cited at line 52, expressly recalls both recipients. Chrysostom, Homilies on Matthew V.3, compares Joseph\u2019s naming of Jesus with the many who will recognize Emmanuel. The expansive study keeps that distinction at sections/30-joseph-names-the-son.tex:21,39. The broader claim could lead readers to ground Joseph\u2019s fatherhood in the exclusion of Mary.",
+      "repair_target": "synthesis",
+      "required_result": "Keep the command specific to Matthew\u2019s scene and retain the distinction between giving the name and recognizing God\u2019s presence. For example, \u201cIn the dream the angel tells Joseph to name the child Jesus.\u201d The next sentence already explains what the many will recognize.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-PSALM-001",
+      "location": "sections/synthesis-05-commentary.tex:60",
+      "problem": "\u201cDavid address his descendant as Lord\u201d blurs who speaks to whom in Psalm 109:1. In the second stanza of the Simple Gradual, p. 65, David calls the descendant \u201cmy Lord\u201d while reporting the Father\u2019s invitation to him. The next sentence does correctly identify the Father as speaker.",
+      "required_result": "Make David\u2019s role clear in the first sentence with \u201cwe can hear David call his descendant \u2018my Lord.\u2019\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-PREFACE-001",
+      "location": "sections/synthesis-90-apparatus.tex:7",
+      "problem": "\u201cIV has a fixed Preface\u201d leaves a parish reader to infer whether IV is available with its own Preface. The opening inventory lists the three Nativity Prefaces correctly. The Vigil rubric in the U.S. Missal, p. 171, and General Instruction 365d explain the consequence of that requirement.",
+      "required_result": "State the consequence in place of the fragmentary reference to IV. For example, \u201cEucharistic Prayer IV cannot be used here because its Preface is fixed.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "sections/synthesis-05-commentary.tex:20\u201356,72\u201386",
+      "note": "The concise text itself explains how Joseph exercises paternal authority by naming the child and how rescue from one\u2019s own sins makes it possible to hope for a just judgment. The comparison of Augustine and Chrysostom on marriage and the example of repairing a false accusation develop these answers beyond the thematic opening."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel-long",
+        "gospel-short",
+        "nativity-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface-light",
+        "preface-restoration",
+        "preface-exchange",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "simple-communion",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "John Paul II",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joseph-names-the-son"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "joseph-names-the-son",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Joseph names the Son of David"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "confidence-before-the-judge"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel-long",
+            "gospel-short",
+            "nativity-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface-light",
+            "preface-restoration",
+            "preface-exchange",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "confidence-before-the-judge",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why sinners can long for the Judge to come"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generated/scriptural-date-location-page.tex": "f577f3ea0fc05c10b345d91234a8b63659c4f67994b300710718dd50fc8d299f",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-annotations.tex": "09295e671a644ddb9ef365248f21758986d76599b69281b1515c807db79055c8",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-table.tex": "d0a6a85ee97cc99b5653110908f9214dbd5ad59db11d3c2088b522e3710dffbb",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md": "16cc772963697a19d9627d1e3a02018d1f0db67dd74e617e3400b88041131411",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/synthesis-01-inventory.tex": "6369ee88a58d191a0df24ee5daa2b5e3636bf662546e3e8db2e5fa0a079a8d8f",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/synthesis-02-overview.tex": "98c28c39a217c0c8b4ff56db6d213d22225e939b7f508e2eddc802aa43ab583d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/synthesis-04-themes.tex": "f9d87b3219bd6e6990e277d4d03a051f1883d82b3c70ea9732458c3f46942c18",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/synthesis-05-commentary.tex": "57660af8ce46860e6aaa48ba3155439aed43e7c154d6ce646aa7159a0241e49c",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/synthesis-90-apparatus.tex": "284fdf506ffa4ab12a7e4346f10a5b491bfdef74f6227f0fc3679f9ad8dbd287",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/synthesis.tex": "c6c55938af20ebdb920c2afa53e533b38b0fa5f9b99a182bc5a4f575c31fdbfa"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "d03eb7bbbe837297",
+            "29c24a392273a35d9a1f3ce8b1aa2caee4148395",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Source and HTML review of the Nativity Vigil concise study against the expansive study, U.S. liturgical books, both Graduals, Scripture and cited commentators requires one correction to the account of Joseph\u2019s command. Without assessing print pagination, I used the generated table to find Paul\u2019s proclamation at Antioch in Pisidia in Acts 13:16\u201317, 22\u201325 and could readily distinguish the event in A.D. 45\u201349 from the writing of Acts around A.D. 64."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 096358d3677a1b27
+COMMIT: 89248b21a9cc9626ae20e433d30e2e6889ebde9c
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-24","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05ves.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-RUB-001","location":"sections/synthesis-90-apparatus.tex:5","problem":"\u00abSin canto se recitan las ant\u00edfonas del Misal en la entrada y la Comuni\u00f3n\u00bb da la regla general y deja fuera la posibilidad que la IGMR de los Estados Unidos, n.\u00ba 48, concede al sacerdote para la entrada. La tabla del estudio extenso distingue bien este caso de la Comuni\u00f3n (sections/90-apparatus.tex:10,23).","required_result":"Precisar la opci\u00f3n en una frase breve, por ejemplo, \u00abSin canto se recitan las ant\u00edfonas del Misal en la entrada y la Comuni\u00f3n. El sacerdote puede adaptar la de entrada como monici\u00f3n inicial\u00bb.","severity":"advisory"},{"id":"SYN-SCOPE-001","location":"sections/synthesis-04-themes.tex:27,29 y sections/synthesis-90-apparatus.tex:3,13-14","problem":"La nota identifica el origen latino de los comienzos de las oraciones. No aclara que el contenido explicado, incluidos el ejemplo de oraci\u00f3n universal y los prefacios, procede asimismo del Misal latino. Las dos muestras espa\u00f1olas citadas en las referencias no contienen el propio completo de la vigilia, seg\u00fan propers/verified.md:3 y sections/90-apparatus.tex:38.","required_result":"Abreviar la precisi\u00f3n del estudio extenso, por ejemplo, \u00abLas dos muestras del Misal estadounidense en espa\u00f1ol no incluyen todo el propio de la vigilia. Los comienzos y las explicaciones de las oraciones se basan en el Misal latino de 2002 y las enmiendas de 2008\u00bb. En los temas bastar\u00eda \u00abEl ejemplo de oraci\u00f3n universal para Navidad del Misal latino propone pedir por los que sufren hambre\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,395 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-commentary.tex:49,79 and sections/30-son-of-david.tex:45,51 and sections/40-given-name.tex:15,49",
+      "problem": "The study repeatedly gives its own framing to the commentator. The strongest instance concerns the opening scene of Joseph still asleep. Gu\u00e9ranger, The Liturgical Year I, pp. 540\u2013541, explains why the Gospel suits Christmas Eve by pointing to the angel\u2019s explanation of the name. The observation about where the reading stops before Joseph wakes belongs to the study. At p. 542 Gu\u00e9ranger describes the Church strengthened by Communion. The question about what sustains her is supplied here. Similarly, in Homilies on Matthew IV.13 Chrysostom asks why the angel speaks of \u2018His people\u2019 without expressly adding the Gentiles. He states that God alone can forgive sins. \u2018He asks who could forgive sins\u2019 displaces his actual question. The same question-and-answer device is put into Schuster\u2019s exhortation on p. 357 and Chrysostom\u2019s explanations of \u2018fear not\u2019 in Matthew IV.10\u201312 and of Paul\u2019s freedom from flattery in Romans I on verses 5\u20136.",
+      "repair_target": "study",
+      "required_result": "Keep the observation about the end of the Gospel in the study\u2019s own voice. For example, \u2018Gu\u00e9ranger finds this Gospel especially fitting for Christmas Eve because the angel tells Joseph why Mary\u2019s son will be called Jesus. At Mass we hear that promise and leave Joseph still asleep.\u2019 Give the commentators\u2019 reasoning directly where the study supplies the question. For example, \u2018For Gu\u00e9ranger, the Eucharist strengthens the Church as she waits for the angels to invite her to the crib.\u2019 In the first interpretation, \u2018Chrysostom asks why the angel speaks of \u201cHis people\u201d without mentioning the Gentiles. He understands the words to include all who draw near to Christ and learn from him. To call Israel this child\u2019s people and to promise that he will forgive sins is to speak of him as God.\u2019 Preserve the force of Schuster\u2019s counsel and Chrysostom\u2019s explanations of Joseph\u2019s fear and Paul\u2019s order of address in the remaining instances.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/30-son-of-david.tex:23",
+      "problem": "The direct quotation from Augustine, On the Predestination of the Saints XV.30, changes a comma into a question mark and silently loses the purpose clause of the third question. The surrounding argument retains the sense, but the Wallis translation actually asks \u2018What did He ask, that He should attain to this unspeakable excellence?\u2019",
+      "required_result": "Restore the third question in full or end the direct quotation after \u2018What did He believe?\u2019 and let the ensuing paragraph explain why even prayer could earn no prior claim.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/30-son-of-david.tex:55\u201357,67",
+      "problem": "The first interpretation reaches the Introit\u2019s promise only indirectly. The question about seeing the Lord leads to the Gradual, then Hilary\u2019s account of the morning manna begins without telling the reader why the morning matters here. The literal distillation alludes to a saving visit. The reader has to supply the link between the two chants and the move back to Exodus.",
+      "required_result": "Make the existing connection audible where Hilary enters. For example, \u2018In the Introit and again in the Gradual we sing that in the morning we shall see the Lord\u2019s glory. What Israel found in the morning was bread.\u2019 Keep Hilary\u2019s interpretation of the manna distinct from the study\u2019s application to these chants.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/40-given-name.tex:67",
+      "problem": "\u2018The last prayer of the Mass\u2019 overstates the place of the Postcommunion. It is the last prayer proper to the Vigil. The priest still prays the Placeat before the blessing in the 1962 Order of Mass, no. 1137, p. 325, and the general rubrics of the Missal, no. 508.",
+      "required_result": "Call the prayer the Postcommunion here. For example, \u2018In the Postcommunion we say that we are fed and given drink. We ask even for the relief of drawing breath again.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david",
+          "kind": "interpretive-lane",
+          "path": "sections/30-son-of-david.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "given-name",
+          "kind": "interpretive-lane",
+          "path": "sections/40-given-name.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "common-preface",
+        "trinity-preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "son-of-david"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "given-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "common-preface",
+            "trinity-preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "given-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generated/scriptural-date-location.tex": "806551d393bd0d4a510c45f9229762917e44707a3b65f1773b4dc21522dca8a7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/main.tex": "9d4ec7cf8b818a8aa4caaf6f21e141d0e3aa4244a5f1e3638fe04d5abc76e963",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/propers/verified.md": "e37170c5080c5bb433d1943367ddade336ac8956102bda0b4dc714d768c40aef",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/chronology-annotations.tex": "c4659bfca8f75cc643678dec57a970a7bc8a8de8c3d9a0012cf0936acf5f9d8f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/chronology-table.tex": "a85d6c2382255b6d33cf6731329e70c4a8a544d725cd050860599c14253ccfde",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/chronology.toml": "1584a1df15bf2a22c6e99b66306a64415829f8e561a09db1e580fbfbaaba79f6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/context.md": "fb4145464f104b9d33059f7ca1dafd3ab8317cc70d72268c78ca2303a8052294",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "26d82d543a15906ca61d0eb3b3a84b241f486f1f525dd07e7f8b820a7a93af20",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "baef0417844472b1c08346e9a20d609c9851085e5daf1ab792ac258ce7d1d662",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/source-bindings.toml": "8f7a7f7624cab67a9028c5c77bb8cc2dde635fc560b5a960906a70645d4bf4ff",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/00-opening.tex": "c786a71a19a51384fd11e71889f459633e13523559b5fbff12ff56e125b06b79",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/10-appointed-text.tex": "9ddc3df7c148c5d1fe705d1c43f00f4b9320fea4d44c1ac79b0706a9c3df1a4c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/20-commentary.tex": "05e70623467e9cf2755cf3fc9942fe7569b700da283ba9786cce78ea19881d9f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/30-son-of-david.tex": "0ff89488ec6d62be80c1bd9aab570d23b4574dfd487b3cfb8df122b7709a4dda",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/40-given-name.tex": "c3f586ccbba5e9c2020c0479d0a6ef9a8578007212c922785054885755a036b5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/50-comparison.tex": "3e4e432a9d4e69135066643f987fe91112026241e5a3a99d09dae5e6232e4106",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/sections/90-apparatus.tex": "6cafb3581d583749ea2fa7a54915ec1ab32d109deff048b260a034717349a351"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "0768f7f4381a533d",
+            "29c24a392273a35d9a1f3ce8b1aa2caee4148395",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The authorized full English study of the 1962 Vigil of the Nativity needs changes to attribution after comparison with the Missal images, historical English, Scripture and cited commentaries, with generated chronology and print layout outside this review. Both interpretations sustain their four senses, and sections/30-son-of-david.tex:33\u201341 explains from Aquinas, Summa III, q. 24, a. 1, replies 2\u20133, why predestination concerns the Son in his assumed humanity and why his beatitude cannot depend on our discovery of his sonship."
+}

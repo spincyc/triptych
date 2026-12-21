@@ -1,0 +1,314 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-TITLES-001",
+      "location": "sections/concise/10-commentary.tex:64\u201371",
+      "problem": "\u201cOne by one\u201d suggests that Thomas explains each title of Isaiah 9:6 separately in the cited Summa III, question 37, article 2, reply 1. He proceeds prophecy by prophecy, treating the titles of 9:6 together as the way and end of salvation. His separate treatment of the titles occurs in On Isaiah IX, lecture 1 (84968). The paragraph conveys the meaning of the titles accurately.",
+      "required_result": "Describe the distinction Thomas makes in the cited reply. For example, \u201cThomas asks what the names in Isaiah tell us about our salvation.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Prosper Gu\u00e9ranger",
+            "Alfredo Ildefonso Schuster",
+            "Robert Bellarmine",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Jerome",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "a-people-for-himself"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "a-people-for-himself",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/generated/scriptural-date-location-page.tex": "11ab72c05c3af131e6c8777e5fee50cfc0f09580f1672aa7e887d0758187dea7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/chronology-annotations.tex": "84d5d4784fa011bdffe59993ae4cae909b4ed89987dee8dd83d3b6a594b51ccb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/chronology-table.tex": "86127e26ced3c58c6010127a82349824e3ce6740f9834507329987f6335967e8",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/chronology.toml": "e354ecc866b45f4154f05132e020096cc5ec1cfc4b33ad24ca2684453508814c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/interpretations.md": "1153cd0243e28a7ea703cf112811986197f8edcff9fc91b8543329a8a058f87c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/scope.md": "7bff147f5efcd80d7904e3758303d402679c2472423e33c2ad2fa036089fa32c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/source-bindings.toml": "f0b6d9f90ba09592835ad12dd40919b9ac681dde59cfd07918ef8e35e32c882d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/concise/01-inventory.tex": "0f26ee6c5847df16350394bcd3b27d5e5ed5b3899daf02dfba5417c8cb8b4070",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/concise/02-overview.tex": "2f357ec1322e3f42be4473b8f3173904ecefe2359695b3defde7af58675e6e90",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/concise/04-themes.tex": "dde1d0c4dcd9035ca853c6eff3225b36208815589e84485c2cb9939f82a6120d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/concise/10-commentary.tex": "cf0ca8d348982e3b027be610891540ea48fd4715ffd296921ead01b1123afeb4",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/sections/concise/90-apparatus.tex": "fa53f8e75e4e35b4a1787ce5259dbb90d06a1713453fc54cf360cf95beb66201",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/synthesis.tex": "1572aa6efa43fbea5f1807034b7691b731876e568dbd7429fc1e6437f1376b68"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "c1ddcc3d25c79285",
+            "29c24a392273a35d9a1f3ce8b1aa2caee4148395",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "PASS with one advisory for the Octave Day concise study (synthesis.tex) after checking all twelve appointments in the 1962 Missal and comparing the two accounts of obedience in the expansive study, Cyril\u2019s Sermon III and Bede\u2019s On Luke I, column 339. In this source review without print pagination, the Luke 2:21 table clearly distinguishes the naming and circumcision on the eighth day, at an unnamed place before the journey to Jerusalem, from the disputed date and place of composition."
+}

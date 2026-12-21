@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "Reconciled current source coverage, revised both readings where the Psalm evidence bears on them, and verified the chronology record and orientation-v4 annotations. Fresh independent review of the current evidence follows source registration.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Updated src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/scope.md, interpretations.md, source-bindings.toml and source-register-notes.md. The 39 declared external dependencies still resolve and cover all six shards with adopted passages. The chronology record, annotations and table remain current. Evidence and receipts are in .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0003/receipts.tsv and .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0003/bytes/ (67 complete registered files, including the Viv\u00e8s scans and transcriptions). Retain until registration finishes. Search results in .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0003/formulary.json, .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0003/Ex 16:6-7.json and .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0003/holdings.json. The logs audit.log, newpins.log, edges.log and chron.log there record the uncapped searches, 61 matching fingerprints, Scripture edges and chronology checks. The ancillary 1866 English scan in witness.tsv was checked by hash only and is outside the 67-file handoff. Dispositions for bindings 1\u201359 still match their digests. All 32 previously admitted passages remain indexed, including the four contextual passages outside these search ranges. Use .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0003/bindings.json and .scratch/nativity/workers/t05en/0768f7f4381a533d/research-0003/edges.tsv for new bindings 60\u201361. Binding 60 covers the Viv\u00e8s Psalm 23 title, explanations 1, 6, 7, 8 and 9\u201310. Binding 61 covers the Psalm 79 title and explanations 1, 2 and 3. Only Psalm 23:1 after the title, 23:7 and Psalm 79:2\u20133 through Manasse are appointed. The rest supplies context or defines an omission. The newly indexed Augustine material on Psalm 92 concerns neither of these psalms. The Isaiah and Luke edges remain distinct. No John passage was used. Additional Spanish leads were not evaluated for this English study. Source registration owns the new dispositions and an independent reviewer must examine the updated research.",
+  "stage": "research",
+  "summary": "Repaired STALE-RESEARCH-REVIEW by repeating the formulary and passage searches against the rebased library, checking every existing binding and admitted Scripture reference, and collating ten Latin Bellarmine passages with both Viv\u00e8s scans. The research now distinguishes the omitted title of Psalm 23 and the different Latin and English divisions at the end of the Gradual."
+}

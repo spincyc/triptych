@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Changed interpretations.md, review-dependencies.toml, scope.md, source-bindings.toml, source-dispositions.toml, witnesses.md in src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research. Bindings 36 and 129 distinguish the Greek and Claude English from the separate Syriac tradition. For registration, retain .scratch/nativity/workers/p05nen/f9b466bc3c371000/research-0001/all-receipts.tsv and .scratch/nativity/workers/p05nen/f9b466bc3c371000/research-0001/bytes/ (131 objects checked by size and SHA-256). The original 59-query search and formulary report are .scratch/nativity/workers/p05nen/f9b466bc3c371000/research-0000/discover.json and .scratch/nativity/workers/p05nen/f9b466bc3c371000/research-0000/formulary.json. The completed .scratch/nativity/control/r14/after.json covers 53 of those queries, including all affected ones, plus individual boundary checks. See .scratch/nativity/workers/p05nen/f9b466bc3c371000/research-0001/counts.log and .scratch/nativity/workers/p05nen/f9b466bc3c371000/research-0001/verified.log. Verified 129 fingerprints, 152 dispositions and binding digests, 204 candidate extents and 193 dependencies. The 43 deferrals and one rejection stand. The two Gradual Entrance records preserve Howlett\u2019s alternatives. No Zacharias date occurs here. No fresh collation of Migne or complete U.S. altar books. Registration still needs the integrated source and Catena validation.",
+  "stage": "research",
+  "summary": "Reconciled Cyril\u2019s Greek census fragment and its English translation with their three native sections and verified that both appear for Micah 5:2 and neither appears for Luke 2:2\u20133. Updated the discovery counts, checked Howlett\u2019s three disputed dates and corrected the three Aquinas heading and text locators in both ledgers."
+}

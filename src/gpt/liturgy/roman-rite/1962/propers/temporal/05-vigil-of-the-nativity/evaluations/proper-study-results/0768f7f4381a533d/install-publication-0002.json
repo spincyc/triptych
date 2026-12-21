@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-PUBLIC-ALPHA",
+      "note": "Table 5, row 05, column 3 of es/library/traditional-latin-mass.md now pairs Previsto with an en ingl\u00e9s link to the canonical GPT Vigil reader. scripts/_site_parity.py found no errors in this mirror. Row 05 of library/traditional-latin-mass.md retains one canonical marker and links the study, synthesis and homily in order.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "The owner src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/publication.toml and main.tex, synthesis.tex and homily.tex passed content schema and assembly checks. Review packets and results for research 3, study 2, synthesis 1, homily 2 and web 1 matched their hashes, including 1,996 distinct source inputs. The existing web-edition.toml inspection and research/web-artifact.json cover build/web/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity.md at SHA-256 95db31161a692206a7785f5dc37bac8855145078af7b7a910812e78e470110f8. All three readers passed conversion and matched their individual browser product records. Companions have converter verification only. The three alpha records under release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/ are 05-vigil-of-the-nativity.json, 05-vigil-of-the-nativity-synthesis.json and 05-vigil-of-the-nativity-homily.json under perpetual-public-repository-2026. The existing inspection and audit were preserved. Shared inventories, aggregate browser products, release bindings and global policy checks remain with the coordinator. No print export or deployment.",
+  "stage": "install-publication",
+  "summary": "The coordinator\u2019s Spanish fallback for the English Vigil passes the rendered catalog comparison, resolving GATE-PUBLIC-ALPHA. I verified the three release records and readers, matched the current inputs to the five recorded reviews and reproduced the reviewed study byte for byte."
+}

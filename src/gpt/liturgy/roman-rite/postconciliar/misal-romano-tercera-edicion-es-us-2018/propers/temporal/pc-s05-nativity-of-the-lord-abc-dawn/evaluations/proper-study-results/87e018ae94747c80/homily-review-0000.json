@@ -1,0 +1,345 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex:25",
+      "problem": "Al explicar \u00ablo que acabamos de o\u00edr\u00bb, la homil\u00eda sit\u00faa en la carta un momento en que Pablo \u00abda gracias por la salvaci\u00f3n\u00bb. En Tit 3, 3 Pablo se cuenta entre quienes se odiaban y en 3, 4-7 anuncia que Dios los salv\u00f3 por misericordia. En esos vers\u00edculos Pablo no da gracias. Es san Juan Cris\u00f3stomo quien, al comentarlo, exhorta a dar gracias y a orar por los dem\u00e1s (Homil\u00edas sobre Tito, V, 3 y 5). La atribuci\u00f3n confunde lo que dice el ap\u00f3stol con la respuesta que propone Cris\u00f3stomo.",
+      "repair_target": "homily",
+      "required_result": "Hacer o\u00edr que el \u00abnosotros\u00bb de los que se odiaban sigue siendo el de los salvados. Una formulaci\u00f3n posible ser\u00eda \u00abCuando Pablo cuenta c\u00f3mo nos salv\u00f3 Dios, sigue hablando de las mismas personas. Sobre aquellos que se odiaban derram\u00f3 Dios su Esp\u00edritu Santo por medio de Jesucristo\u00bb. La acci\u00f3n de gracias puede quedar en boca de la asamblea, como ya sucede en las l\u00edneas 31 y 47. Actualizar el recuento y la estimaci\u00f3n de duraci\u00f3n tras la revisi\u00f3n, conservando el recuento anterior en el registro de producci\u00f3n.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily-10-spoken.tex:47",
+      "problem": "Despu\u00e9s de \u00abA ese mismo Jes\u00fas, resucitado\u00bb, al o\u00edr \u00able pediremos al Se\u00f1or\u00bb y \u00absu nacimiento\u00bb se puede entender que la oraci\u00f3n despu\u00e9s de la Comuni\u00f3n se dirige a Jes\u00fas. En la oraci\u00f3n de la aurora se habla al Padre del nacimiento de su Hijo (Missale Romanum, 2002, p. 106 del archivo, \u00abF\u00edlii tui nativit\u00e1tem\u00bb).",
+      "required_result": "Nombrar al Padre y al Hijo al explicar la oraci\u00f3n. Por ejemplo, \u00abDespu\u00e9s de comulgar le pediremos al Padre que nos ayude a conocer con fe plena el misterio del nacimiento de su Hijo y a amarlo con m\u00e1s fervor\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily-10-spoken.tex:23",
+      "problem": "\u00abY al darles la raz\u00f3n\u00bb se oye f\u00e1cilmente en el sentido de que Pablo reconoce que sus oyentes tienen raz\u00f3n. En Tit 3, 2-3 est\u00e1 explicando por qu\u00e9 deben tratar a todos con mansedumbre.",
+      "required_result": "Expresar directamente la relaci\u00f3n entre el consejo y el recuerdo de la propia vida. Bastar\u00eda \u00abPara explicar por qu\u00e9, san Pablo empieza a hablar de s\u00ed mismo\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "vigil-first-reading",
+            "night-first-reading",
+            "day-first-reading",
+            "psalm",
+            "vigil-psalm",
+            "night-psalm",
+            "day-psalm",
+            "seasonal-response",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "vigil-second-reading",
+            "night-second-reading",
+            "day-second-reading",
+            "acclamation",
+            "vigil-acclamation",
+            "night-acclamation",
+            "day-acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "vigil-gospel-long",
+            "vigil-gospel-short",
+            "night-gospel",
+            "day-gospel-long",
+            "day-gospel-short",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance-psalm",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "vigil-first-reading",
+        "night-first-reading",
+        "day-first-reading",
+        "psalm",
+        "vigil-psalm",
+        "night-psalm",
+        "day-psalm",
+        "seasonal-response",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "vigil-second-reading",
+        "night-second-reading",
+        "day-second-reading",
+        "acclamation",
+        "vigil-acclamation",
+        "night-acclamation",
+        "day-acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel",
+        "vigil-gospel-long",
+        "vigil-gospel-short",
+        "night-gospel",
+        "day-gospel-long",
+        "day-gospel-short",
+        "christmas-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communicantes",
+        "communion",
+        "gradual-communion-psalm",
+        "simple-communion",
+        "after-communion",
+        "nativity-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Jerome",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede"
+          ],
+          "component_keys": [
+            "seeing-the-word"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "vigil-first-reading",
+            "night-first-reading",
+            "day-first-reading",
+            "psalm",
+            "vigil-psalm",
+            "night-psalm",
+            "day-psalm",
+            "seasonal-response",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "vigil-second-reading",
+            "night-second-reading",
+            "day-second-reading",
+            "acclamation",
+            "vigil-acclamation",
+            "night-acclamation",
+            "day-acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "vigil-gospel-long",
+            "vigil-gospel-short",
+            "night-gospel",
+            "day-gospel-long",
+            "day-gospel-short",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "seeing-the-word",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Los pastores reconocen al Verbo en el ni\u00f1o"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "mercy-and-works"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "vigil-first-reading",
+            "night-first-reading",
+            "day-first-reading",
+            "psalm",
+            "vigil-psalm",
+            "night-psalm",
+            "day-psalm",
+            "seasonal-response",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "vigil-second-reading",
+            "night-second-reading",
+            "day-second-reading",
+            "acclamation",
+            "vigil-acclamation",
+            "night-acclamation",
+            "day-acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "vigil-gospel-long",
+            "vigil-gospel-short",
+            "night-gospel",
+            "day-gospel-long",
+            "day-gospel-short",
+            "christmas-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion-psalm",
+            "simple-communion",
+            "after-communion",
+            "nativity-blessing"
+          ],
+          "key": "mercy-and-works",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "La misericordia que recibimos nos ense\u00f1a a obrar"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/homily.tex": "0bcb55f458f2c6f8685a27a14ec13c5c17e519453b06cd6d23b7cdb3acbf9bbd",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/interpretations.md": "032fd2cc7e3219d5d1a8fedf0cd5628aae80ca738b1bd4918ccb0f681d858bef",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/homily-10-spoken.tex": "8bb36babbf41a132fe9b50ad4a372835b1711e1e4294dbd15e4b39f6a301d357",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/homily-90-notes.tex": "4e492de2e601851f028afeecb15591233055191c347e11e213da47d1807258b2"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "87e018ae94747c80",
+            "42e6fe442b7fe726e939d730aef3d729851dc883",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "La homil\u00eda de la aurora enlaza la alabanza que los pastores aprendieron de los \u00e1ngeles con la petici\u00f3n de que se convierta quien nos ofendi\u00f3, pero requiere corregir lo que atribuye a Pablo al explicar qui\u00e9nes recibieron la misericordia de Dios (l\u00ednea 25). Contrast\u00e9 la predicaci\u00f3n y su nota con las dos interpretaciones del estudio, las lecturas de la USCCB, los facs\u00edmiles de Torres Amat, las oraciones del Misal latino y los textos de Beda, Cris\u00f3stomo y Tom\u00e1s, y cont\u00e9 1451 palabras (de 10 min 22 s a 11 min 10 s a 130-140 palabras por minuto, sin ensayo cronometrado)."
+}

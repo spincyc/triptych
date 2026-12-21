@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 594513b0a474d448
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dawnen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/40-mercy-and-works.tex:39\u201341","problem":"\u201cChrysostom closes his fifth homily ... with the opening words of verse 8\u201d mislocates the end of the homily. The assurance is the last phrase of Titus he expounds in V. A substantial exhortation follows it, including the very relatives and physician cited in the next paragraph, before his concluding prayer.","required_result":"Specify that the exposition in V reaches Titus 3:8a. Connect the example of the sick person to the ensuing exhortation and retain the correct opening of VI at 3:8b.","severity":"advisory"},{"id":"STU-006","location":"sections/40-mercy-and-works.tex:35, compare sections/10-treatment.tex:51 and sections/20-texts.tex:293","problem":"\u201cIn the Roman Gradual after Isaiah the builders have already passed judgment on the stone\u201d can leave a reader expecting to hear the builders in the chant. The Roman Gradual gives Psalm 117:26a, 27a and 23. The builders belong to verse 22 in the surrounding psalm. The common treatment makes the distinction correctly.","required_result":"Signal the one-verse step back to the builders so a reader can hear why the Lord\u2019s deed prompts wonder in the sung verse. For example, \u201cIn the verse just before the words of wonder we sing after Isaiah, the builders have rejected the stone the Lord chose.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,21 @@
+{
+  "bootstrap_version": 1,
+  "instructions": "EXECUTION POLICY: PROGRAM GATE\n\nThis stage is run by tpt. Do not start any subagent for it.\n\n1. This stage is a program gate. No AI worker runs it.\n2. Run: tools/tpt proper-study liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day advance 9aa73eff76e06af8 --run-gate\n3. Follow the next packet tpt emits.\n4. Stop only at ACCEPTED or BLOCKED.",
+  "iteration": 0,
+  "normalized_args": {
+    "audience": "asamblea parroquial hispana de adultos en los Estados Unidos",
+    "date": "2026-12-25",
+    "language": "es-US",
+    "proper": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day",
+    "provider": "gpt",
+    "research_handoff": "workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dayes.md"
+  },
+  "packet_hash": "bd70a2ab25b942d0bb4adf703187e97599bab84beae5e8983fa1108b5e52f41f",
+  "packet_path": "build/tpt-runs/9aa73eff76e06af8/packets/scope-gate-0000.txt",
+  "repo_commit": "48cfac58836495a5bad583478ae73f7d342d460c",
+  "run_id": "9aa73eff76e06af8",
+  "stage": "scope-gate",
+  "workflow_digest": "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+  "workflow_id": "proper-study",
+  "workflow_version": 22
+}

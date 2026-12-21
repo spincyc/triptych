@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "Reconciled current sources and commentary links, reran the searches and chronology checks and completed the external dependency list. A new independent research review is still required.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Changed research/scope.md, research/review-dependencies.toml, research/chronology-annotations.tex, research/source-bindings.toml, research/source-dispositions.toml and research/witnesses.md beneath src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night. Chronology record and table remain current. The two interpretations retain their arguments and no. 14 remains the governing set. The Night Titus reading ends at 2:14. In Homily V the Galatians citation on New Advent HTML line 111 points to 4:4 although the Greek and both study Bibles identify 4:3. Binding 122 uses the existing Clementine Galatians artifact. For the Day alternative, Chrysostom on Hebrews I.1\u20133 reaches 1:4, while III.1 takes up 1:6 through the opening of 1:8. The New Advent revisions remain deferred. The four historical article texts and their host deliveries retain distinct rights. See .scratch/nativity/workers/p05nen/58c8a1d13d5ad9e4/research-0002/receipts.tsv for verified exact files, with 122 file hashes rechecked and all binding payloads represented. The same directory holds discover.json for 41 uncapped queries, formulary.json for 40 comparisons without a match, chron.log, digests.json and verify.log. Focused checks covered 122 fingerprints, 141 dispositions, 88 distinct verified admissions present in the live index, deferred verse bounds and 58 declared dependencies. Source registration should run its full handoff gate before the new independent review. Restricted sources remain inspection-only, and no new facsimile collation of PG 62, PL 38 or NPNF is claimed. No complete current U.S. altar Lectionary or parish selections were established. Preserve the printed seasonal refrain qualification and the distinction of Psalm 2:13b Vulgate from the end of Hebrew 2:12.",
+  "stage": "research",
+  "summary": "Rechecked the Night study against the changed commentary index, corrected the deferred New Advent ranges and recorded the rights of the four Catholic Encyclopedia extracts. Regenerated the Titus chronology to distinguish Prat\u2019s proposed place of dispatch from the place of writing."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: cc1c15c4b4221bce
+COMMIT: 4163809ff7e96272544e602ab204aca635d3a87d
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-01","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p07es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-VOZ-001","location":"sections/40-children.tex:5, primeras tres frases","problem":"Al leer en voz alta \u00abel que oye la voz puede saber de qui\u00e9n es hijo el que llama\u00bb hay que reconstruir a qui\u00e9n corresponde cada acci\u00f3n. Enseguida, \u00abvamos a o\u00edr su voz\u00bb admite como antecedente a Pablo o a los g\u00e1latas precisamente donde importa distinguir qui\u00e9n clama.","required_result":"Abrir con la pregunta y nombrar a quienes esperamos o\u00edr. Por ejemplo, \u00abCuando llamamos Padre a Dios, \u00bfde qui\u00e9n es la voz que se oye?\u00bb. A continuaci\u00f3n, \u00abPablo les asegura a los g\u00e1latas que son hijos. Cuando esperamos o\u00edr la oraci\u00f3n de esos hijos, el Ap\u00f3stol nos dice que el Esp\u00edritu clama en sus corazones\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

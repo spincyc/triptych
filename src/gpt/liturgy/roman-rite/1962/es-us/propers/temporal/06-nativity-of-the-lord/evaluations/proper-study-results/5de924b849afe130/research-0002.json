@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-SCHUSTER-097",
+      "note": "B71, I, p. 376, y B94, II, p. 167, coinciden con T, p. 21, n.\u00ba 134, en el Sal 97. El orden 3b-4a y 2 se toma de T. Se corrigieron el alcance y la decisi\u00f3n schuster-dia. Quedan pendientes la delimitaci\u00f3n de las glosas y la historia del texto.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-COTEJO-MISAS",
+      "note": "Se cotejaron los encabezamientos y las piezas de las tres Misas en B71-72 y B94-95, con los l\u00edmites de los extractos ingleses. Tom\u00e1s (B75, V, p. 746) compara los Introitos y se\u00f1ala la inversi\u00f3n de los Evangelios de noche y d\u00eda. El estudio confronta los tres Evangelios con los nacimientos de Gu\u00e9ranger. Se distinguen el Prefacio y el Canon en Schuster y las lecturas y oraciones impresas en el franc\u00e9s de Gu\u00e9ranger.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-AGUSTIN-JN-XXIV",
+      "note": "La admisi\u00f3n de B60 conserva Jn 6, 1-14 como pasaje principal y reconoce en XXIV, 7 la ex\u00e9gesis del t\u00edtulo de Is 9, 6 seg\u00fan los Setenta. Se cotejaron Dt 18, 18, Is 63, 9 e Is 35, 4 en las versiones pertinentes. La aplicaci\u00f3n al Introito es del estudio. La consulta actualizada devuelve tambi\u00e9n las dos entradas de Sophia Scriptura para el tratado XXIV.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Actualic\u00e9 en src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research los archivos scope.md, interpretations.md, source-bindings.toml, source-dispositions.toml y review-dependencies.toml. La fila 124 y las interpretaciones reflejan la carrera y el testimonio en Cirilo, 2.7.2, l\u00ednea 16 (B69), para Lc 2, 15-18. Se conserva el l\u00edmite de los vv. 19-20. La b\u00fasqueda anterior de Gu\u00e9ranger se limitaba a los fondos del 17 de diciembre. La edici\u00f3n de Marietti sigue sin derechos resueltos y el permiso de Oudin concierne al PDF entero. Se remite a los originales por p\u00e1gina, sin reproducir sus p\u00e1rrafos. La edici\u00f3n inglesa de Gibb sirve solo de control interno de la ex\u00e9gesis y de las notas 4 y 5.\nComprob\u00e9 las diecis\u00e9is consultas sin l\u00edmite. Is 9, 2. 6 arroja 12 obras, 54 fragmentos asociados y 37 sin ficha para ese pasaje. El coordinador integr\u00f3 las extensiones de src/sources/commentary/fragment-loci/John.yaml y los registros de src/sources/commentary/septuagint-native-fragments.yaml. El ordinal 672 de B97 re\u00fane Is 35, 3-4 bajo 35, 3. No hay divisi\u00f3n propia para el v. 4. El texto de Agust\u00edn no coincide \u00edntegramente con ninguna de las dos formas prof\u00e9ticas cotejadas.\nSe comprobaron las huellas de las 100 entradas, las 120 decisiones locales y los siete ejemplares nuevos B94-100. Se mantienen 39 aplazamientos. La validaci\u00f3n general de la Catena corresponde al coordinador. Las referencias de recuperaci\u00f3n, fechas, tama\u00f1os y SHA-256 figuran en src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/scope.md, secci\u00f3n \u00abRegistro de los ejemplares\u00bb. Los identificadores y lugares de las siete entradas constan al final de src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/source-bindings.toml. Los cuatro PDF de consulta externa se identifican por artifact.ildefonso-schuster.the-sacramentary.1933-marietti-volume-2-italian.facsimile-9f16b6b5, artifact.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-2.facsimile-8db940d0, artifact.swete.old-testament-in-greek.cambridge-vol-3-1905.toronto-pdf-149fac27, artifact.nicene-and-post-nicene-fathers.series-1-volume-7.new-york-1888.ia-facsimile-pdf-5d162561. B96, B97 y B100 tienen texto registrado en la biblioteca.",
+  "stage": "research",
+  "summary": "Cotej\u00e9 las tres Misas en las ediciones italiana y francesa de los comentaristas y precis\u00e9 el alcance de las versiones inglesas. Verifiqu\u00e9 los pasajes de Agust\u00edn y Cirilo y la consulta actualizada de Is 9."
+}

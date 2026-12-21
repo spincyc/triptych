@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 0768f7f4381a533d
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-002","location":"sections/30-son-of-david.tex:23","problem":"The direct quotation from Augustine, On the Predestination of the Saints XV.30, changes a comma into a question mark and silently loses the purpose clause of the third question. The surrounding argument retains the sense, but the Wallis translation actually asks \u2018What did He ask, that He should attain to this unspeakable excellence?\u2019","required_result":"Restore the third question in full or end the direct quotation after \u2018What did He believe?\u2019 and let the ensuing paragraph explain why even prayer could earn no prior claim.","severity":"advisory"},{"id":"STU-003","location":"sections/30-son-of-david.tex:55\u201357,67","problem":"The first interpretation reaches the Introit\u2019s promise only indirectly. The question about seeing the Lord leads to the Gradual, then Hilary\u2019s account of the morning manna begins without telling the reader why the morning matters here. The literal distillation alludes to a saving visit. The reader has to supply the link between the two chants and the move back to Exodus.","required_result":"Make the existing connection audible where Hilary enters. For example, \u2018In the Introit and again in the Gradual we sing that in the morning we shall see the Lord\u2019s glory. What Israel found in the morning was bread.\u2019 Keep Hilary\u2019s interpretation of the manna distinct from the study\u2019s application to these chants.","severity":"advisory"},{"id":"STU-004","location":"sections/40-given-name.tex:67","problem":"\u2018The last prayer of the Mass\u2019 overstates the place of the Postcommunion. It is the last prayer proper to the Vigil. The priest still prays the Placeat before the blessing in the 1962 Order of Mass, no. 1137, p. 325, and the general rubrics of the Missal, no. 508.","required_result":"Call the prayer the Postcommunion here. For example, \u2018In the Postcommunion we say that we are fed and given drink. We ask even for the relief of drawing breath again.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

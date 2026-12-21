@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "note": "Los testigos 103\u2013106 y la secci\u00f3n \u00abSan Roberto Belarmino en el original latino\u00bb de scope.md sustentan las referencias a los Sal 2, 23 (24), 79 (80), 88 (89), 95 (96) y 97 (98). Se precisan las diferencias de numeraci\u00f3n y de argumento respecto de la edici\u00f3n abreviada.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Actualic\u00e9 scope.md, interpretations.md, witnesses.md, source-bindings.toml y source-dispositions.toml en src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research. Hay 106 recibos en .scratch/nativity/workers/p05ves/096358d3677a1b27/research-0002/receipts.tsv y 104 archivos distintos en .scratch/nativity/workers/p05ves/096358d3677a1b27/research-0002/files/<sha256>. En ese directorio de trabajo, bytes.log y receipts-verified.log documentan el cotejo de archivos. local-verify.log registra 106 vinculaciones, 124 decisiones y 49 pasajes con sus referencias b\u00edblicas. Se comprobaron las b\u00fasquedas sin l\u00edmite (discover.json y formulary.json), la cronolog\u00eda (chrono.json y annot.log) y las 24 citas en espa\u00f1ol (quotes.log). El control de fuentes se limit\u00f3 a esta hoja. Corresponde al registro de fuentes comprobar el cat\u00e1logo completo. Los Sal 23 y 79 reutilizan diez pasajes. En los Sal 2, 88, 95, 97 y 109 se verificaron los argumentos en imagen y se difiri\u00f3 la incorporaci\u00f3n de los extractos al cat\u00e1logo de comentarios hasta cotejar una transcripci\u00f3n por l\u00edneas. No hubo cambios en las fuentes comunes ni en los documentos de publicaci\u00f3n. Al revisar el estudio, sustituir la entrada de O\u2019Sullivan y las siete notas por Belarmino, Comentario a los salmos (Explanatio in Psalmos), Par\u00eds, Viv\u00e8s, 1874. Tomo I, Sal 2, n.\u00ba 7, p. 16, y Sal 23, nn. 7\u20138, p. 135. Tomo II, Sal 79, nn. 1\u20132, pp. 34\u201335, Sal 88, nn. 1\u20135 y 37\u201338, pp. 92\u201394 y 101, Sal 95, nn. 11\u201313, pp. 152\u2013153, y Sal 97, n.\u00ba 4, p. 161, y n.\u00ba 9, p. 162. Se precisaron las diferencias entre el canto y su contexto y el car\u00e1cter editorial de la pregunta sobre el perd\u00f3n. Se mantienen los l\u00edmites de acceso al Misal en espa\u00f1ol y a la r\u00fabrica mexicana.",
+  "stage": "research",
+  "summary": "Cotej\u00e9 en las im\u00e1genes del comentario latino de Belarmino los argumentos de las siete notas de la vigilia y la comparaci\u00f3n sobre el Sal 109. Registr\u00e9 los dos tomos de Viv\u00e8s y diez extractos verificados, distingu\u00ed la contribuci\u00f3n de Crampon y reserv\u00e9 la abreviaci\u00f3n inglesa para el cotejo interno."
+}

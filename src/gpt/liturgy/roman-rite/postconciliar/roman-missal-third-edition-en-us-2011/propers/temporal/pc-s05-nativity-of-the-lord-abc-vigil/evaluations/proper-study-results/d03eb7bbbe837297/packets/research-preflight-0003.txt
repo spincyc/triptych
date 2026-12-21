@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: d03eb7bbbe837297
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05ven.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-001","location":"research/scope.md:58\u201359 and research/source-dispositions.toml:800\u2013831","problem":"The accurately described opening samples miss two useful explanations farther along the same lines of Eusebius\u2019s Greek Commentary on Isaiah (PG 24 digital text). At 35-1, line 117, God\u2019s continuing presence gives courage to the persecuted. At 62-1, line 196, Eusebius distinguishes the young man\u2019s chaste companionship with the virgin from the Lord\u2019s joy in his bride, the Church. Other witnesses already support the arguments on both verses.","required_result":"If extending these samples, check the closing clauses of 35-1 and the discussion of verse 5 in 62-1, then update the scope and disposition entries together. Attribute the explicit comparison with Mary and Joseph to Aquinas, Super Isaiam 62 [85022].","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

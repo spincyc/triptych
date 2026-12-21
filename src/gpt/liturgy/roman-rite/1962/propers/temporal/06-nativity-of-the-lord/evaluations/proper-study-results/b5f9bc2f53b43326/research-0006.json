@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-008",
+      "note": "Dawn 118 and Day 131 share the same two added Sophia Scriptura records alongside Gibb. The retained John.yaml dependency has SHA-256 345e6d4b60b8e7294f8b3d4fa944272955bd3c057f14124b987493d73a16d9b2. Gibb p. 160 notes 4\u20135 cite Is 9:6 LXX and 35:4. Greek Is 63:9 parallels the exclusion of an envoy or angel. Neither Greek parallel gives Augustine\u2019s entire second saying in his form.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 6,
+  "notes": "Changed research/scope.md, research/interpretations.md, research/source-bindings.toml and research/source-dispositions.toml. The 1962 Missal pp. 19\u201320 distinguishes the two uses of Is 9:6. Schuster I pp. 370, 376 and Italian II pp. 161, 167 distinguish Christ\u2019s word from the eternal Word and agree on Ps 97 (98). The comparison to John is the study\u2019s. The three new bindings reuse registered sources. Clementine Deut 18:15\u201319 is in src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/verse-text-05-deuteronomy-d8a18f11/05-deuteronomy.tsv. Swete III and the restricted Italian Schuster are listed in .scratch/nativity/control/r15/additional.tsv with scans at .scratch/nativity/control/r15/john24/sweteIII.pdf and .scratch/nativity/control/r15/schuster/volume.pdf and Italian receipt in .scratch/nativity/control/r15/schuster/receipt. Existing receipts and files are indexed in .scratch/nativity/control/witness/t06en.tsv and .scratch/nativity/control/inputs/t06en/receipts.tsv. No new network retrieval. Local checks and search results are in .scratch/nativity/workers/t06en/b5f9bc2f53b43326/research-0006/verify.py, discovery.json, formulary.json, fingerprints.json and binding-digests.json. All 78 witness hashes, binding fingerprints, 131 disposition links and three XXIV admissions checked. Both Italian excerpts remain deferred for rights and extent. No claim about Augustine\u2019s exemplar. Source registration should run its full gates, followed by fresh independent research and downstream reviews.",
+  "stage": "research",
+  "summary": "Rechecked the two Isaiah Introits and all 22 uncapped searches against the current John index. The research now records 943 distinct passage matches, distinguishes Augustine\u2019s saying from the biblical parallels and editorial notes, and corrects Schuster\u2019s account of citizenship in all three summaries."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 87e018ae94747c80
+COMMIT: 42e6fe442b7fe726e939d730aef3d729851dc883
+STAGE: research-preflight
+ITERATION: 5
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dawnes.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-007","location":"sections/40-mercy-and-works.tex:35","problem":"Al retomar el caso de las dos personas despu\u00e9s de la imagen de la casa, \u00abpuede esperar tambi\u00e9n por \u00e9l\u00bb puede o\u00edrse como si se tratara de aguardar a alguien. \u00abEn el primero\u00bb obliga a reconstruir qui\u00e9n ha dejado de ofender y qu\u00e9 espera para el otro.","required_result":"Nombrar lo que se espera y distinguir a los dos hombres en esas frases. Por ejemplo, \u00abQuien ha dejado de insultar al pr\u00f3jimo puede esperar que Dios libre tambi\u00e9n al otro del odio. En su propia vida ha visto c\u00f3mo Dios arranc\u00f3 de ra\u00edz aquella enemistad\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

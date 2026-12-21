@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 7cd53dd85a493f5b
+COMMIT: fbcd7e54b0439078c0d81f56deab598b818d65f8
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05nes.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/synthesis-05-commentary.tex:114, en relaci\u00f3n con sections/synthesis-01-inventory.tex:10-11 y 20","problem":"\u00abSe vuelve a o\u00edr\u00bb supone que ya se cant\u00f3 el anuncio de la generaci\u00f3n antes del lucero. Si despu\u00e9s de Isa\u00edas se canta el Sal 95 (96) y en la Comuni\u00f3n el Sal 109 (110) del Gradual Romano, la menci\u00f3n del lucero se oye por primera vez.","required_result":"Hacer depender la repetici\u00f3n de la elecci\u00f3n anterior o prescindir de \u00abvuelve\u00bb. Por ejemplo, \u00abSi se canta en la Comuni\u00f3n el Sal 109 (110) del Gradual Romano, o\u00edmos que el Hijo fue engendrado antes del lucero\u00bb.","severity":"advisory"},{"id":"SYN-003","location":"sections/synthesis-90-apparatus.tex:11, en relaci\u00f3n con sections/90-apparatus.tex:21","problem":"La regla abreviada para las dos ant\u00edfonas deja fuera la posibilidad de que el sacerdote adapte la de entrada como monici\u00f3n inicial, que el estudio completo s\u00ed recoge de la IGMR para los Estados Unidos, nn. 48 y 87.","required_result":"Precisar la opci\u00f3n propia de la entrada. Por ejemplo, \u00abSi no hay canto de entrada o de Comuni\u00f3n, se recita la ant\u00edfona del Misal. El sacerdote puede adaptar la de entrada como monici\u00f3n inicial\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

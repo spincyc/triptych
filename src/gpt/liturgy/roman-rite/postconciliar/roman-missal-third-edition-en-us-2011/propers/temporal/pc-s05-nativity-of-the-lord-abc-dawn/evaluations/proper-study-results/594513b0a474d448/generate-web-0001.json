@@ -1,0 +1,15 @@
+{
+  "artifact_path": "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-WEB-REVIEW",
+      "note": "The current inputs produced the same Markdown SHA-256 79c2360074b985dc5b6f92f2d10a0e6919902e2906d44b5481e703badf95a1c9. The previous review stands in the record and independent review of the current inputs remains required.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Four of the 2,195 file hashes from research review 2 have changed in src/sources/commentary/fragment-loci/ (Is.yaml, John.yaml, Luke.yaml and Ps.yaml). Research review needs revalidation. All file hashes from the accepted study, synthesis and homily reviews still match.",
+  "stage": "generate-web",
+  "summary": "All three revisions were committed at 3bf2bc9af8. I regenerated and recorded the canonical study for fresh review, verifying both interpretations and their four senses, 43 appointment anchors, 18 branch keys, 37 quotations, 75 notes, 31 source links, 129 chronology rows and the terminal notices."
+}

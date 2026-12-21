@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-EXTENTS-001",
+      "note": "Staged Matthew 21:23\u201327 and Psalms 2:7\u20138 and 15:5 for PL 35 II, Romans 10:15 for PL 24 XIV.52.7, and the parallel comparisons. Checked Mark 13:17, 26\u201327 and Matthew 1:1, 22:42\u201346 on the Psalms, and John 1:1, 14 and Psalm 2:7 in Bede. Preserved existing statuses and kept admitted extents on the canonical edges. Coxe\u2019s two incomplete parallels remain identified in the Latin bases. Integration belongs to the coordinator.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Changed research/scope.md, research/source-bindings.toml, research/source-dispositions.toml and research/review-dependencies.toml. No new retrievals. See .scratch/nativity/workers/p05dayen/5322c7da3b09c29f/research-0003/receipts.tsv for 128 checked payloads, including 119 in .scratch/nativity/workers/p05dayen/5322c7da3b09c29f/research-0001/receipts/ and nine in src/sources/. See .scratch/nativity/workers/p05dayen/5322c7da3b09c29f/research-0003/registration.md and .scratch/nativity/workers/p05dayen/5322c7da3b09c29f/research-0003/digests.json for 149 bindings, 166 dispositions and 87 dependencies. Discovery used the live catalog. The full Catena validator and the Day source-disposition check with the Day source ancestry loaded passed against the staged shards. For central integration use .scratch/nativity/workers/p05dayen/5322c7da3b09c29f/research-0003/John.patch, .scratch/nativity/workers/p05dayen/5322c7da3b09c29f/research-0003/Is.patch and .scratch/nativity/workers/p05dayen/5322c7da3b09c29f/research-0003/Ps.patch. Mirrored files are under .scratch/nativity/workers/p05dayen/5322c7da3b09c29f/research-0003/src/sources/commentary/fragment-loci/. The shared catalog and indexes were not written by this worker. Check discovery again after integration. Appointments, chronology and the two interpretations stand.",
+  "stage": "research",
+  "summary": "Reconciled RES-EXTENTS-001 across Augustine, Jerome and Bede. Seven deferred witnesses now identify the passages they interpret, and three staged Catena patches record separated passages and translation limits on thirteen admitted fragments."
+}

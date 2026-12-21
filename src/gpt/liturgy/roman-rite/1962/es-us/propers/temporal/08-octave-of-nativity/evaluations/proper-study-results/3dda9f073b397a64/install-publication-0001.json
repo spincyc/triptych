@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/production-review.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-PUBLIC-ALPHA",
+      "note": "The Spanish catalog now shows Previsto beside the English Vigil link in table 5, row 5, column 3. It resolves to the same GPT publication as the English catalog, and scripts/_site_parity.py reports no mirror errors for the pair.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Checked the three entrypoints under src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity against publication.toml, their three release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity*.json decisions, 38 local bindings and the three reader products. The study at build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity.md matches research/web-artifact.json and web-edition.toml at SHA-256 49ee0b3db07541257620e244f7d9ae75685dc5d2f9eb76cafc1b4281ad2d5a31. Companion web readers have converter verification only. No leaf changes or print export. The coordinator owns the shared binding refresh and aggregate checks.",
+  "stage": "install-publication",
+  "summary": "Verified the coordinator\u2019s row 05 repair against both catalogs and confirmed row 08 has one canonical marker and three ordered Spanish readers with valid alpha records. All five review records match current inputs, the full study converts byte for byte to the inspected Markdown, and all three readers pass fidelity checks."
+}

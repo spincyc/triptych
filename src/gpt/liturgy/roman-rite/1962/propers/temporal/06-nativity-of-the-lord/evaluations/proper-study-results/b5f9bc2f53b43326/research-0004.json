@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": "Research changes are in src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/scope.md, interpretations.md and source-bindings.toml. Both chronology commands reported current output. The 22 uncapped Vulgate queries in .scratch/nativity/control/r11/after.json cover every distinct appointed address plus Luke 1:33. The current formulary comparison is in .scratch/nativity/workers/t06en/b5f9bc2f53b43326/research-0004/formulary.json. It listed no match among 40 loci. No new materials were fetched. The 70 measured sources are indexed at .scratch/nativity/workers/t06en/b5f9bc2f53b43326/research-0004/receipts.tsv with copies in .scratch/nativity/workers/t06en/b5f9bc2f53b43326/research-0004/bytes/. The source-registration worker should independently reconcile the proposed record in .scratch/nativity/workers/t06en/b5f9bc2f53b43326/research-0004/proposed-dispositions.toml, including changed uses at 24, 25, 31, 33, 61 and 62, new bindings 64\u201370, and the Latin Bellarmine Psalm 95 deferral at 61. All 99 proposed passage IDs resolve to registered edges, and I matched their transcription segments to the bound bytes. Existing source-dispositions.toml is intentionally left for that worker, who must run the official check on the reconciled records. The two Matthew homily versions for the unappointed Luke parallel remain unexamined. This repair preserves earlier collation records and adds the specified comparisons. Fresh independent review remains required. The bindings-valid preflight passed for all 70 bindings in this leaf. It separately reported 32 errors in other publications during concurrent work.",
+  "stage": "research",
+  "summary": "Rechecked the three 1962 Christmas Masses against the revised commentary index and chronology, including Chrysostom\u2019s comparison of Hebrews 1:6 and John 1:10 and the distinction between proposed Crucifixion years and terms of office. Updated the evidence, interpretation and exact source bindings for new independent review."
+}

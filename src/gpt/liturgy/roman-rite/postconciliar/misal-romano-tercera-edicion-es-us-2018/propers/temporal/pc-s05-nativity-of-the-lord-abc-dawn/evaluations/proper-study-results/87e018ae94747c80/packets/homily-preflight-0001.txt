@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 87e018ae94747c80
+COMMIT: 42e6fe442b7fe726e939d730aef3d729851dc883
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05dawnes.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-002","location":"sections/homily-10-spoken.tex:47","problem":"Despu\u00e9s de \u00abA ese mismo Jes\u00fas, resucitado\u00bb, al o\u00edr \u00able pediremos al Se\u00f1or\u00bb y \u00absu nacimiento\u00bb se puede entender que la oraci\u00f3n despu\u00e9s de la Comuni\u00f3n se dirige a Jes\u00fas. En la oraci\u00f3n de la aurora se habla al Padre del nacimiento de su Hijo (Missale Romanum, 2002, p. 106 del archivo, \u00abF\u00edlii tui nativit\u00e1tem\u00bb).","required_result":"Nombrar al Padre y al Hijo al explicar la oraci\u00f3n. Por ejemplo, \u00abDespu\u00e9s de comulgar le pediremos al Padre que nos ayude a conocer con fe plena el misterio del nacimiento de su Hijo y a amarlo con m\u00e1s fervor\u00bb.","severity":"advisory"},{"id":"HOM-003","location":"sections/homily-10-spoken.tex:23","problem":"\u00abY al darles la raz\u00f3n\u00bb se oye f\u00e1cilmente en el sentido de que Pablo reconoce que sus oyentes tienen raz\u00f3n. En Tit 3, 2-3 est\u00e1 explicando por qu\u00e9 deben tratar a todos con mansedumbre.","required_result":"Expresar directamente la relaci\u00f3n entre el consejo y el recuerdo de la propia vida. Bastar\u00eda \u00abPara explicar por qu\u00e9, san Pablo empieza a hablar de s\u00ed mismo\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

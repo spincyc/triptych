@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/publication.toml",
+  "disposition": "PASS",
+  "iteration": 3,
+  "notes": [
+    "tools/document-schema check --phase content --run-gates returned zero errors for one publication and three outputs. The generation metadata, proper component and content preflight checks passed.",
+    "The three entrypoints match current template assembly and select 8, 6 and 2 components in order. I checked their references, the shared run provenance and 19 model contributions. The homily contains 1,414 spoken words before the source note.",
+    "All 39 appointments match the anchors in order, with 12 at Night, 15 at Dawn and 12 in the Day. The two studies share 72 orientation-v4 rows with matching annotations for 20 scriptural appointments across 75 distinct verses. All 83 source bindings appear among the 138 dispositions.",
+    "I verified the packet and result hashes and compared fresh source-mode inputs with the accepted research 0007, study 0005, synthesis 0004 and homily 0003 reviews. The complete records match, including 2,122 research files, 16 chronology and 8 source admission computation inputs, and 21, 17 and 10 files in the respective edition reviews. SYN-AUG-001 remains advisory.",
+    "The source identities cover metadata and evidence ancestry. I did not recheck external witness bytes or perform web or print review. No print export was requested.",
+    "Content SHA-256 971f614622a97892a6c25f5ada7402e10a7df8adedd3dfc65ebe33c440fcd411 (29 inputs)",
+    "Evidence SHA-256 cf4d1db1e8f1036e23a87d676be1c306ce3a88df57ea1d1f371693572887ccb6 (284 inputs)",
+    "Render SHA-256 cc1fd0c3037edee0733ad86949451ef56babd270e01eee2296ece74a82f0a7bc (1896 inputs)",
+    "gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord (main.tex) output SHA-256 2818e8aa0b0437ac5100d923b7dac9385fc0c5608db52e5edf1114664d020be7",
+    "gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-synthesis (synthesis.tex) output SHA-256 af60033e0aea3c1ca9543d01e70879f74d82973be119292394f6a0ba5246429f",
+    "gpt/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-homily (homily.tex) output SHA-256 a22e3a755cbae1fd0d5cd0e28a0ec4f5aa6cf74ad33b1f3555f6074068819d3f"
+  ],
+  "stage": "build-artifacts",
+  "summary": "The 1962 Nativity study, concise study and homily passed the content gates under one publication manifest. All four upstream reviews match the current inputs."
+}

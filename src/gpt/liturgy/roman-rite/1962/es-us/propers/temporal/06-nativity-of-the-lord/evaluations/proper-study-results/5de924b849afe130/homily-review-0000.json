@@ -1,0 +1,325 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-LC-TIEMPO-001",
+      "location": "sections/homily/10-body.tex:8-11",
+      "problem": "\u00abEstaba a punto de dar a luz\u00bb sit\u00faa la inminencia del parto durante el viaje. En Lc 2, 5-6, Mar\u00eda acompa\u00f1a a Jos\u00e9 encinta y le llega la hora cuando ya est\u00e1n en Bel\u00e9n. Lucas deja abierto cu\u00e1nto tiempo llevaban all\u00ed (Misal, p. 18, n. 113, y Torres Amat, IV, col. 83).",
+      "required_result": "Conservar la secuencia de Lucas sin precisar el intervalo. Para el viaje bastar\u00eda \u00abLo acompa\u00f1aba Mar\u00eda, su esposa, que estaba embarazada\u00bb. Para el nacimiento, \u00abMientras estaban en Bel\u00e9n, Mar\u00eda dio a luz a Jes\u00fas y lo envolvi\u00f3 en pa\u00f1ales\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "night-introit",
+            "night-collect",
+            "night-epistle",
+            "night-gradual",
+            "night-alleluia",
+            "night-gospel",
+            "night-offertory",
+            "night-secret",
+            "night-preface",
+            "night-communicantes",
+            "night-communion",
+            "night-postcommunion",
+            "dawn-introit",
+            "dawn-collect",
+            "dawn-collect-st-anastasia",
+            "dawn-epistle",
+            "dawn-gradual",
+            "dawn-alleluia",
+            "dawn-gospel",
+            "dawn-offertory",
+            "dawn-secret",
+            "dawn-secret-st-anastasia",
+            "dawn-preface",
+            "dawn-communicantes",
+            "dawn-communion",
+            "dawn-postcommunion",
+            "dawn-postcommunion-st-anastasia",
+            "day-introit",
+            "day-collect",
+            "day-epistle",
+            "day-gradual",
+            "day-alleluia",
+            "day-gospel",
+            "day-offertory",
+            "day-secret",
+            "day-preface",
+            "day-communicantes",
+            "day-communion",
+            "day-postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord",
+      "element_keys": [
+        "night-introit",
+        "night-collect",
+        "night-epistle",
+        "night-gradual",
+        "night-alleluia",
+        "night-gospel",
+        "night-offertory",
+        "night-secret",
+        "night-preface",
+        "night-communicantes",
+        "night-communion",
+        "night-postcommunion",
+        "dawn-introit",
+        "dawn-collect",
+        "dawn-collect-st-anastasia",
+        "dawn-epistle",
+        "dawn-gradual",
+        "dawn-alleluia",
+        "dawn-gospel",
+        "dawn-offertory",
+        "dawn-secret",
+        "dawn-secret-st-anastasia",
+        "dawn-preface",
+        "dawn-communicantes",
+        "dawn-communion",
+        "dawn-postcommunion",
+        "dawn-postcommunion-st-anastasia",
+        "day-introit",
+        "day-collect",
+        "day-epistle",
+        "day-gradual",
+        "day-alleluia",
+        "day-gospel",
+        "day-offertory",
+        "day-secret",
+        "day-preface",
+        "day-communicantes",
+        "day-communion",
+        "day-postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Prosper Gu\u00e9ranger",
+            "Jerome",
+            "Ildefonso Schuster",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "the-child-the-angels-adore"
+          ],
+          "element_keys": [
+            "night-introit",
+            "night-collect",
+            "night-epistle",
+            "night-gradual",
+            "night-alleluia",
+            "night-gospel",
+            "night-offertory",
+            "night-secret",
+            "night-preface",
+            "night-communicantes",
+            "night-communion",
+            "night-postcommunion",
+            "dawn-introit",
+            "dawn-collect",
+            "dawn-collect-st-anastasia",
+            "dawn-epistle",
+            "dawn-gradual",
+            "dawn-alleluia",
+            "dawn-gospel",
+            "dawn-offertory",
+            "dawn-secret",
+            "dawn-secret-st-anastasia",
+            "dawn-preface",
+            "dawn-communicantes",
+            "dawn-communion",
+            "dawn-postcommunion",
+            "dawn-postcommunion-st-anastasia",
+            "day-introit",
+            "day-collect",
+            "day-epistle",
+            "day-gradual",
+            "day-alleluia",
+            "day-gospel",
+            "day-offertory",
+            "day-secret",
+            "day-preface",
+            "day-communicantes",
+            "day-communion",
+            "day-postcommunion"
+          ],
+          "key": "the-child-the-angels-adore",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Thomas Aquinas",
+            "Ildefonso Schuster",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "a-household-of-heirs"
+          ],
+          "element_keys": [
+            "night-introit",
+            "night-collect",
+            "night-epistle",
+            "night-gradual",
+            "night-alleluia",
+            "night-gospel",
+            "night-offertory",
+            "night-secret",
+            "night-preface",
+            "night-communicantes",
+            "night-communion",
+            "night-postcommunion",
+            "dawn-introit",
+            "dawn-collect",
+            "dawn-collect-st-anastasia",
+            "dawn-epistle",
+            "dawn-gradual",
+            "dawn-alleluia",
+            "dawn-gospel",
+            "dawn-offertory",
+            "dawn-secret",
+            "dawn-secret-st-anastasia",
+            "dawn-preface",
+            "dawn-communicantes",
+            "dawn-communion",
+            "dawn-postcommunion",
+            "dawn-postcommunion-st-anastasia",
+            "day-introit",
+            "day-collect",
+            "day-epistle",
+            "day-gradual",
+            "day-alleluia",
+            "day-gospel",
+            "day-offertory",
+            "day-secret",
+            "day-preface",
+            "day-communicantes",
+            "day-communion",
+            "day-postcommunion"
+          ],
+          "key": "a-household-of-heirs",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/homily.tex": "68f1b4071af397f242ac52f2f922343078dfa72c604442f4b1342d2fc6793ffd",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/interpretations.md": "afd16d69b3057c0bb6acd232e3e1c5f19adb19c7dcbdef89e82bf9db4fb3e996",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/renderings.toml": "8cfbaa91376079e6f567e72c2d722f5d8833fb0c7da0a019fe516c7f9cec408c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/scope.md": "06f16e9ba8c110d7350c3b9a9c5e6c0644aff0ba6996c5ce973a670ea8700e1d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/research/source-bindings.toml": "d3b930c1fc65d5b659f9531cca6daa73a465df7aebffd354c7d8b2ddd5ca6c4a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/sections/homily/10-body.tex": "c056693667d583c920bfbbf4bf8bcbee33effb888fbadc5fb33d45ac81ee87ed",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/sections/homily/90-apparatus.tex": "60a83fca36fde91bb9a79f78c9e54d9ab8b87f8b35266da4722e1b09fa1b07d3"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "5de924b849afe130",
+            "5474cd3a1131487daedbcf3fc297d4b1ae587781",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo con una observaci\u00f3n menor la homil\u00eda de la Misa del d\u00eda de Navidad y su nota (1461 palabras, duraci\u00f3n estimada sin ensayo cronometrado) tras cotejarlas con el estudio, el Misal de 1962 (pp. XIX y 17-22), Torres Amat (IV) y san Agust\u00edn (Tratados sobre san Juan, II, 13 y 15). La iniciativa del Hijo que nos hace coherederos da sentido a la invitaci\u00f3n a llevar al vecino a Misa pese al disgusto (l\u00edneas 54-76 y 94-119, Tit 3, 13-14)."
+}

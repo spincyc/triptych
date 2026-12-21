@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 58c8a1d13d5ad9e4
+COMMIT: 29c24a392273a35d9a1f3ce8b1aa2caee4148395
+STAGE: research-preflight
+ITERATION: 5
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night","provider":"gpt","research_handoff":"workflows/handoffs/gpt-nativity-propers-2026-12-16/p05nen.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-PATRISTIC-CANDIDATE-BOUNDARIES","location":"research/source-dispositions.toml:859\u2013896 (bindings 69\u201371), research/scope.md:47, 103","problem":"The candidate boundaries are ambiguous where a whole chapter or paragraph serves as locator for a smaller selection. Gregory, Oration 38.1 line 53, assigns trembling to sin and joy to hope in the language of Psalm 2:11, while the row lists only Psalm 95. Irenaeus, IV.33.11 line 77, joins the prophetess of Isaiah 8:3 to the child\u2019s titles in the very sentence selected for Isaiah 9:6 and 7:14. Justin, Dialogue 76 line 95, also expounds Daniel 7:13\u201314, Isaiah 53:8 and Genesis 49:11 before reaching the title in Isaiah 9:6. Justin\u2019s missing criteria already contemplate a smaller extract.","required_result":"Distinguish the specific candidate from its surrounding context in each native locator. Include the relevant directly explained passages if the whole unit is intended, or identify the precise portion proposed for later collation. In particular, account for Isaiah 8:3 in Irenaeus\u2019s combined wording and check Gregory\u2019s echo against the wording of Psalm 2:11. Preserve the deferrals.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
