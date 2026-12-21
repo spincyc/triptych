@@ -417,6 +417,17 @@ The quotation begins in v. 3, but the explanation concerns the way
 the Lawgiver redeems those under the law. Payne Smith’s longer
 treatment also develops the contrast with slavery.
 
+In [Mai II, pp. 128–133](https://upload.wikimedia.org/wikipedia/commons/0/00/Nova_Patrum_bibliotheca_Vol._2.pdf#page=146)
+the headings for Luke 2:10 and 2:22 follow one another on p. 128.
+The extract under the second heading returns to the naming of Jesus
+on p. 129. This explains why the passage bears on January 1 even
+though that day’s Gospel ends at verse 21. Later, in the discussion
+of the offering of the birds, the margin on p. 133 identifies Psalms
+24:16 and 33:16. The [page record](src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/1844-mai-rome/segments/luke-2-pages-128-133.toml)
+locates the Greek excerpts and Mai’s Latin. The editor’s note on
+p. 129 reports a reading of Aubert that has not been checked in
+Aubert’s edition.
+
 The [first group of sermons](https://www.tertullian.org/fathers/cyril_on_luke_01_sermons_01_11.htm)
 credits Roger Pearse with the transcription in 2006.
 [His preface](https://www.tertullian.org/fathers/cyril_on_luke_00_eintro.htm)
