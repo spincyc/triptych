@@ -1,0 +1,71 @@
+# Manifiesto de instancia litúrgica — El Bautismo del Señor (Año B) (`PC-S10-B`)
+
+## 1. Identidad y anclajes de registro
+
+- **Proveedor:** `gemini` (producción nativa directa en español `es-US` en tres documentos complementarios; `generation-metadata.tex` declara honestamente el registro canónico `unknown` propio de una autoría directa sin invocación automática de plantilla de flujo; guarda la arquitectura de componentes, claves de elementos e interpretaciones de su contraparte en inglés y se redacta nativamente en español sin leer ni traducir la prosa inglesa de dicha contraparte ni tomar nada de otros proveedores ni de la familia litúrgica de 1962)
+- **Registro estable:** [`guidance/liturgy/postconciliar-propers-registry.md`](../../../../../../../../../../guidance/liturgy/postconciliar-propers-registry.md)
+- **Registro de la edición-región:** [`propers/registry/`](../../../registry/README.md) ([`formula-dispositions.md`](../../../registry/formula-dispositions.md), [`occurrences-2027.md`](../../../registry/occurrences-2027.md))
+- **ID permanente padre:** `PC-S10`
+- **Clave permanente de fórmula:** `PC-S10-B`
+- **Slug completo de publicación:** `pc-s10-baptism-of-the-lord-year-b`
+- **Familia de calendario:** `temporal` (Rito romano posconciliar, Fiesta del Señor que clausura el Tiempo de Navidad)
+- **Propietario canónico compartido del formulario del Misal:** [`../../shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md`](../../shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md) — único propietario de la colación del Misal para El Bautismo del Señor, del régimen de derechos, del aviso de pistas sin colación para las antífonas de entrada y de la Comunión, y del cuerpo latino colacionado de dominio público para la Oración colecta alternativa (`occurrence = 2`, *Deus, cuius Unigenitus in substantia nostrae carnis apparuit*, Mame 1922 p. 51). Esta hoja referencia a dicho propietario y no duplica sus cuadros de colación del Misal.
+- **Integridad del texto señalado:** `rights-limited` (etiqueta canónica en PDF: `Research PDF`)
+- **Idioma y público destinatario:** Español para hispanos católicos de los Estados Unidos (`es-US`, tratamiento de *ustedes*; asamblea parroquial adulta hispana para la homilía)
+
+## 2. Ediciones rectoras, idioma, territorio y calendarios
+
+- **Misal latino típico:** *Missale Romanum*, *editio typica tertia* (2002), *reimpressio emendata* (2008) — verificación y colación del propio a cargo del propietario compartido del formulario.
+- **Misal vernáculo rector:** *Misal Romano, tercera edición* para las diócesis de los Estados Unidos de América (© 2014 USCCB–CEM; textos propios y adaptaciones de EE. UU. © 2017 USCCB; confirmado el 1 de julio de 2016, Prot. n. 170/14; obligatorio desde el 2 de diciembre de 2018; designador `roman-missal-es-us-2018`). No se posee ejemplar del libro de altar y no se reproduce ni parafrasea su texto español (`src/sources/inventories/liturgical-spanish-us-rights-v1.toml`).
+- **Leccionario rector:** *Ordo Lectionum Missae*, *editio typica altera* (1981), **n. 21** (*In Baptismate Domini*, artefacto pp. 69–70, pp. impresas 15–16, con doble serie preevangélica en el Año B: serie común principal admitida en A/B/C y serie facultativa *ad libitum* propia del Año B, ante el Evangelio invariable del Año B `Mc 1, 7–11`). No existe un *Leccionario* propio en español para los Estados Unidos; las directrices vigentes de la USCCB permiten emplear cualquier *Leccionario* en español aprobado por una conferencia episcopal y confirmado por la Sede Apostólica (habitualmente los *Leccionarios* I–III de la Comisión Episcopal de Pastoral Litúrgica de la Conferencia del Episcopado Mexicano, © 1987, 5.ª ed. 2004, que la USCCB difunde en línea con permiso bajo **Leccionario n. 21**, <https://bible.usccb.org/es/bible/lecturas/011027.cfm>, con el aviso explícito de que **por motivos de permisos de impresión** los salmos responsoriales publicados corresponden al *Leccionario* de México y una parroquia puede proclamar otro texto aprobado). **Límite fuera de línea explícito:** la página en español `bible.usccb.org/es/bible/lecturas/011027.cfm` correspondiente al domingo `2027-01-10` no está almacenada localmente; las citas de OLM n. 21 están verificadas localmente en `propers.yaml` y corroboradas estructuralmente en EE. UU. por el registro de metadatos de la página inglesa `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-14-page-for-2027-01-10.lectionary-21-bf48bc75` (metadatos solamente; contenido restringido no retenido ni citado).
+- **Idioma y territorio aprobados:** Español (`es-US`), diócesis de los Estados Unidos de América.
+- **Calendarios rectores:** Calendario Romano General y Calendario Propio para las diócesis de los Estados Unidos de América (USCCB *Liturgical Calendar* 2027, `christmas-handbook-pc-christmas-time-2026-2027`, pp. 15–17; título litúrgico español: «El Bautismo del Señor»).
+- **Fecha de referencia:** `2026-12-21`.
+
+## 3. Ocurrencia fechada, ciclo y resolución de precedencia
+
+- **Fecha civil resuelta:** Domingo 10 de enero de 2027 (`2027-01-10`)
+- **Año litúrgico:** 2026–2027 (I Domingo de Adviento `2026-11-29` al sábado `2027-11-27`; año civil final `Y = 2027`)
+- **Tiempo litúrgico y grado:** Cierre del Tiempo de Navidad (*Tempus Nativitatis*); **Fiesta del Señor** — Tabla de los días litúrgicos, **Parte II, n. 5** (NUALC nn. 33, 38, 59). Al haber caído la Epifanía trasladada en EE. UU. el domingo 3 de enero de 2027, El Bautismo del Señor se celebra el domingo siguiente, 10 de enero de 2027 (y la Semana I del Tiempo Ordinario comienza el lunes 11 de enero de 2027). No coincide con ninguna celebración competidora. Rige el precepto dominical (CIC 1983 c. 1247).
+- **Ciclos del año litúrgico:** Ciclo dominical `2027 mod 3 = 2` → **Año B**; ciclo ferial independiente `Y = 2027` (impar) → **Año I** (OLM *Praenotanda* nn. 65, 69).
+- **Resultado literal del ayudante de cálculo de calendario (`tools/tpt calendar-days day --calendar postconciliar --date 2027-01-10 --format json`):**
+  ```json
+  {"advisory":"Computed, not celebrated. Every date here is derived from the arithmetic in guidance/liturgy/calendar-computation.md and is a finding aid only. The competent General, territorial, diocesan, religious, parish and church calendar, the approved books and the competent annual Ordo control an actual celebration. Verify against a dated official witness before relying on any date, and never cite this file as an occurrence witness.","date":"2027-01-10","days":[{"appointed":"baptism-of-the-lord","calendar":"postconciliar","candidates":[{"key":"baptism-of-the-lord","name":"The Baptism of the Lord","origin":"temporal","rule":"the Sunday after 6 January","section":"seasonal"}],"commemorations":[],"ferial_formulary":[],"lectionary":{"note":"The cycle turns at the First Sunday of Advent and nowhere else. The weekday numeral is resolved independently of the Sunday letter and governs the Ordinary Time ferial course alone.","sunday":"B","weekday":"I"},"ranked":true,"season":"christmas","unresolved":[],"week":null,"year":2027}],"status":"ok","v":1}
+  ```
+- **Confirmación oficial de ocurrencia (`2027-01-10`):** Confirmada por el pasaje verificado `passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.christmas-handbook-pc-christmas-time-2026-2027` (domingo 10 de enero de 2027, Leccionario n. 21, Año B) y por el control estructural de metadatos `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-14-page-for-2027-01-10.lectionary-21-bf48bc75` (véase [`occurrences-2027.md`](../../../registry/occurrences-2027.md)).
+
+## 4. Inventario ordenado de los 16 elementos propios
+
+Claves canónicas ordenadas (en paridad exacta con la contraparte, `proper-components.toml` y `research/chronology-inputs.toml`):
+
+| # | Clave de elemento | Unidad textual | Propietario y disposición |
+| :-: | :--- | :--- | :--- |
+| 1 | `entrance-antiphon` | Antífona de entrada | Propietario compartido — pista sin colación *Baptizato Domino* (`Mt 3, 16–17`; no leída directamente sobre el Misal; IGMR 48). |
+| 2 | `collect-primary` | Oración colecta (principal) | Propietario compartido — *Omnipotens sempiterne Deus, qui Christum* (`occurrence = 1`; retenida; conclusión larga IGMR 54). |
+| 3 | `collect-alternative` | Oración colecta alternativa | Propietario compartido — *Deus, cuius Unigenitus in substantia nostrae carnis apparuit* (`occurrence = 2`, bajo *Vel*; cuerpo latino colacionado de dominio público en Mame 1922 p. 51 [`cujus`, `Qui tecum.`], contrastado con el *Hadrianum* Wilson 1915 pp. 17–18 [`presta`/`agnouimus`, `per eundem.`, aparato O `qui tecum uiuit`]; IGMR 54). |
+| 4 | `first-reading-common` | Primera lectura (serie común) | Hoja — `Is 42, 1–4. 6–7` (omite el v. 5; OLM n. 21 común a los años A/B/C). |
+| 5 | `first-reading-year-b` | Primera lectura (opción Año B) | Hoja — `Is 55, 1–11` (OLM n. 21 *ad libitum* en el Año B). |
+| 6 | `responsorial-psalm-common` | Salmo responsorial (serie común) | Hoja — `Sal 29 (Vg. 28), 1a. 2. 3ac–4. 3b. 9b–10` (estrofas verificadas en `propers.yaml`; el estribillo proclamado se consulta en el *Leccionario* parroquial bajo la nota de la USCCB sobre permisos de impresión; IGMR 61). |
+| 7 | `responsorial-psalm-year-b` | Salmo responsorial (opción Año B) | Hoja — cántico `Is 12, 2–3. 4bcd. 5–6` (OLM n. 21 *ad libitum* en el Año B; el estribillo proclamado se consulta en el *Leccionario* parroquial bajo la nota de la USCCB sobre permisos de impresión; IGMR 61). |
+| 8 | `second-reading-common` | Segunda lectura (serie común) | Hoja — `Hch 10, 34–38` (OLM n. 21 común a los años A/B/C). |
+| 9 | `second-reading-year-b` | Segunda lectura (opción Año B) | Hoja — `1 Jn 5, 1–9` (OLM n. 21 *ad libitum* en el Año B). |
+| 10 | `acclamation-common` | Aclamación antes del Evangelio (serie común) | Hoja — `Cf. Mc 9, 6` (Vulgata / OLM 1981 = griego `Mc 9, 7`; IGMR 62). |
+| 11 | `acclamation-year-b` | Aclamación antes del Evangelio (opción Año B) | Hoja — `Cf. Jn 1, 29` (OLM n. 21 *ad libitum* en el Año B; IGMR 62). |
+| 12 | `gospel` | Evangelio (Año B) | Hoja — `Mc 1, 7–11` (invariable y siempre empleado en el Año B). |
+| 13 | `prayer-over-the-offerings` | Oración sobre las ofrendas | Propietario compartido — *Suscipe munera, Domine* (retenida; conclusión breve IGMR 77). |
+| 14 | `preface-baptism-of-the-lord` | Prefacio propio | Propietario compartido — Prefacio propio del Bautismo del Señor (`b-3`; retenido; acoplado con Plegarias Eucarísticas I–III; IV excluida por IGMR 365 d). |
+| 15 | `communion-antiphon` | Antífona de la Comunión | Propietario compartido — pista sin colación *Ecce de quo dicebat Ioannes* (`Jn 1, 32. 34`; no leída directamente sobre el Misal; IGMR 87). |
+| 16 | `prayer-after-communion` | Oración después de la Comunión | Propietario compartido — *Sacro munere satiati* (retenida; conclusión breve IGMR 89). |
+
+## 5. Cuadro de variantes litúrgicas (domingo 10 de enero de 2027)
+
+Identificadores semánticos estables sincronizados 1 a 1 con `propers/verified.md` y `sections/80-resolucion-liturgica.tex`:
+
+| ID de variante | Autoridad y condición | Estado | Elementos afectados | Resolución |
+| :--- | :--- | :--- | :--- | :--- |
+| `br-entrance-communion-chants` | IGMR 48, 61, 74, 87; opciones musicales aprobadas | `permitted` | `entrance-antiphon`, `responsorial-psalm-common`, `responsorial-psalm-year-b`, canto de la presentación de las ofrendas, `communion-antiphon` | Canto del *Graduale*, himno aprobado o recitación de las antífonas del Misal (*Baptizato Domino* / *Ecce de quo dicebat Ioannes*, pistas sin colación directa sobre el Misal); opciones del salmo responsorial bajo IGMR 61 con la nota de la USCCB sobre permisos de impresión del *Leccionario* mexicano. |
+| `br-opening-sprinkling` | IGMR 51 (acto penitencial o aspersión dominical); IGMR 53 (*Gloria*) | `permitted` / `required` | Ritos iniciales | Elección abierta entre las formas A, B o C del acto penitencial o el rito dominical de bendición y aspersión del agua; sigue obligatoriamente el himno *Gloria* por ser fiesta del Señor. |
+| `br-collect-vel` | Rúbrica *Vel* del *Misal Romano*; IGMR 54 | `appointed alternative` | `collect-primary`, `collect-alternative` | El celebrante elige entre la Oración colecta principal (*Omnipotens sempiterne Deus, qui Christum*, retenida) y la Oración colecta alternativa (*Deus, cuius Unigenitus in substantia nostrae carnis apparuit*, Mame 1922 p. 51), ambas con conclusión trinitaria larga. |
+| `br-pre-gospel-path` | OLM (1981) n. 21; Leccionario n. 21; IGMR 61–62, 64 | `appointed alternative` (antes del Evangelio fijo) | `first-reading-*`, `responsorial-psalm-*`, `second-reading-*`, `acclamation-*`, `gospel` | Elección abierta entre la serie común (`Is 42, 1–4. 6–7`; `Sal 29 [Vg. 28], 1a. 2. 3ac–4. 3b. 9b–10`; `Hch 10, 34–38`; `Cf. Mc 9, 6 [9, 7]`) y la serie facultativa del Año B (`Is 55, 1–11`; `Is 12, 2–3. 4bcd. 5–6`; `1 Jn 5, 1–9`; `Cf. Jn 1, 29`); no hay secuencia (IGMR 64); el Evangelio `Mc 1, 7–11` es invariable en el Año B. |
+| `br-preface-ep-coupling` | Prefacio propio (`b-3`); IGMR 364, 365 a–d; IGMR 77, 89 | `required` (elección acoplada) | `prayer-over-the-offerings`, `preface-baptism-of-the-lord`, Plegaria Eucarística, `prayer-after-communion` | El Prefacio propio del Bautismo del Señor se acopla a la Plegaria Eucarística I (sin *Communicantes* propio), II o III; la Plegaria Eucarística IV queda excluida (IGMR 365 d). *Suscipe munera, Domine* (IGMR 77) y *Sacro munere satiati* (IGMR 89) llevan conclusión breve. |
+| `br-monday-transfer-inactive` | NUALC nn. 33, 38, 59 (Tabla Parte II, n. 5); OLM n. 21; IGMR 68, 90 | `not applicable` el 10 ene. 2027 (ocurrencia dominical) | Número de lecturas, Credo, Ritos de conclusión | Al caer la Epifanía trasladada el domingo 3 de enero de 2027, El Bautismo del Señor se celebra el domingo 10 de enero: son obligatorias las dos lecturas anteriores al Evangelio y el Credo (IGMR 68), la bendición final es ordinaria (IGMR 90) y el Tiempo Ordinario comienza el lunes 11 de enero. La rúbrica de OLM n. 21 para el traslado al lunes (una sola lectura antes del Evangelio y omisión del Credo bajo IGMR 68 cuando la Epifanía cae el 7 o el 8 de enero) no rige en 2027. |

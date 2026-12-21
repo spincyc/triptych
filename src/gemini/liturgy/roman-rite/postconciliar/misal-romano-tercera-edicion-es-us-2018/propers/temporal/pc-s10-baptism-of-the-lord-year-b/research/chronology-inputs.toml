@@ -1,0 +1,129 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b"
+calendar = "postconciliar"
+formula = "PC-S10-B"
+shared_owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Antífona de entrada"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "Matthew 3:16-17", citation = "Matthew 3:16-17", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect-primary"
+name = "Oración colecta (principal)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración colecta principal compuesta del Misal Romano (íncipit Omnipotens sempiterne Deus, qui Christum; régimen de derechos y colación en el propietario compartido); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "collect-alternative"
+name = "Oración colecta alternativa"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración colecta histórica alternativa del Misal Romano (íncipit Deus, cuius Unigenitus in substantia nostrae carnis apparuit; cuerpo latino colacionado de dominio público en Mame 1922 p. 51 en el propietario compartido); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "first-reading-common"
+name = "Primera lectura (serie común)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/propers/verified.md"
+citations = [
+  { ref = "Isaiah 42:1-4, 6-7", citation = "Isaiah 42:1-4, 6-7", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "first-reading-year-b"
+name = "Primera lectura (opción del Año B)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/propers/verified.md"
+citations = [
+  { ref = "Isaiah 55:1-11", citation = "Isaiah 55:1-11", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm-common"
+name = "Salmo responsorial (serie común)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/propers/verified.md"
+citations = [
+  { ref = "Psalm 29:1a, 2, 3ac-4, 3b, 9b-10", citation = "Psalm 29:1a, 2, 3ac-4, 3b, 9b-10", system = "hebrew", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm-year-b"
+name = "Salmo responsorial (cántico opcional del Año B)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/propers/verified.md"
+citations = [
+  { ref = "Isaiah 12:2-3, 4bcd, 5-6", citation = "Isaiah 12:2-3, 4bcd, 5-6", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading-common"
+name = "Segunda lectura (serie común)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/propers/verified.md"
+citations = [
+  { ref = "Acts 10:34-38", citation = "Acts 10:34-38", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading-year-b"
+name = "Segunda lectura (opción del Año B)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/propers/verified.md"
+citations = [
+  { ref = "1 John 5:1-9", citation = "1 John 5:1-9", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation-common"
+name = "Aclamación antes del Evangelio (serie común)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/propers/verified.md"
+citations = [
+  { ref = "Mark 9:6", citation = "Mark 9:6", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "acclamation-year-b"
+name = "Aclamación antes del Evangelio (opción del Año B)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/propers/verified.md"
+citations = [
+  { ref = "John 1:29", citation = "John 1:29", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Evangelio (Año B)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/propers/verified.md"
+citations = [
+  { ref = "Mark 1:7-11", citation = "Mark 1:7-11", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-the-offerings"
+name = "Oración sobre las ofrendas"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración sobre las ofrendas compuesta del Misal Romano (íncipit Suscipe munera, Domine; derechos y colación en el propietario compartido); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "preface-baptism-of-the-lord"
+name = "Prefacio propio del Bautismo del Señor"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Prefacio propio del Bautismo del Señor (b-3; derechos y acoplamiento con las Plegarias Eucarísticas I-III en el propietario compartido); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Antífona de la Comunión"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "John 1:32, 34", citation = "John 1:32, 34", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Oración después de la Comunión"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración después de la Comunión compuesta del Misal Romano (íncipit Sacro munere satiati; derechos y colación en el propietario compartido); sin perícopa bíblica señalada."

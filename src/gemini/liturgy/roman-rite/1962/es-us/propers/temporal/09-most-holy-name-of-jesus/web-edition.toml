@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Most Holy Name of Jesus post-cold-review remediation"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled PDF without headless Chromium viewport capture. All 11 fragment links resolved (0 broken), 10 proper anchors verified. Zero raw TeX macros, zero empty table headers. 21494 rendered words. Markdown SHA-256 6bbc68ce1078047b73947432393a68374a533d3a82d9cbe9891bbd26018643d4."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Most Holy Name of Jesus post-cold-review remediation"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled PDF without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 4946 rendered words. Markdown SHA-256 4d2e2e76a2779557d73813d08553494723aed31baba496baf2c0b899bf417b90."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Most Holy Name of Jesus post-cold-review remediation"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled PDF without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2174 rendered words. Markdown SHA-256 3f9abb00ffa171f47f62c55892b12efa7dd117d4a26d73acccf29f0db32b64c6."

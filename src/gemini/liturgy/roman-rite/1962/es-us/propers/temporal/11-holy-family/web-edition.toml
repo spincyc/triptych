@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Holy Family post-remediation verification"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled PDFs (without headless Chromium viewport capture). All 11 fragment links resolved (all 10 proper-* anchors and 4 lane-* anchors verified in rendered HTML). Zero raw TeX macros, zero empty table headers. 22703 rendered words. Markdown SHA-256 d4bad12845f5e5327ebf6835d2c0d97635675ce790772f36743343e9a46c0855."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Holy Family post-remediation verification"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled PDFs (without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6109 rendered words. Markdown SHA-256 f5c9918bfd35496a4bb03385cab6f24efcd0c44cf48fa22742d8d4757fe5cddc."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, 1962 es-US Holy Family post-remediation verification"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled PDFs (without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2271 rendered words. Markdown SHA-256 d997643ea141e0b36d2d4e833e144e809dd0c04fbb8ccc21a55b6d5ad76ed124."

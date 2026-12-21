@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Santísimo Nombre de Jesús (1962)"
+
+[document.main]
+pdftitle = "El Santísimo Nombre de Jesús: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para Sanctissimi Nominis Iesu en el Missale Romanum de 1962 (domingo 3 de enero de 2027)"
+title = "El Santísimo Nombre de Jesús"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{Sanctissimi Nominis Iesu})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Sanctissimi Nominis Iesu}, II clase"
+occasion-line = "Domingo 3 de enero de 2027 --- Calendario Romano General universal"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-circumcision-name-and-saving-blood" },
+  { component = "lane-exalted-name-and-universal-confession" },
+  { component = "lane-covenant-gathering-and-paternal-name" },
+  { component = "lane-eucharistic-invocation-and-predestined-names" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "El Santísimo Nombre de Jesús: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para Sanctissimi Nominis Iesu en el Missale Romanum de 1962 (domingo 3 de enero de 2027)"
+title = "El Santísimo Nombre de Jesús"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{Sanctissimi Nominis Iesu})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Sanctissimi Nominis Iesu}, II clase"
+occasion-line = "Domingo 3 de enero de 2027 --- Calendario Romano General universal"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "El Santísimo Nombre de Jesús: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para Sanctissimi Nominis Iesu en el Missale Romanum de 1962 (domingo 3 de enero de 2027)"
+title = "El Santísimo Nombre de Jesús"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{Sanctissimi Nominis Iesu})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Sanctissimi Nominis Iesu}, II clase"
+occasion-line = "Domingo 3 de enero de 2027 --- Calendario Romano General universal"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]
