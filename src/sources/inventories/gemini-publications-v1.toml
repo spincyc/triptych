@@ -1,11 +1,16 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "gemini"
-audited_on = "2026-12-20"
+audited_on = "2026-12-21"
 discovery_rule = "src/gemini/**/main.tex"
-publication_count = 123
-source_surface_file_count = 3870
-snapshot = "sha256:5a16c42163fd71dc1df93000e50a6aeb67a8d935efd875b37d50619e1d00a610"
+publication_count = 140
+source_surface_file_count = 4246
+snapshot = "sha256:e834bd97caa37842aaf52abf40b43dd3cc45a7a8fb388fa803ee973e3a324427"
+
+[[owners]]
+id = "owner.articles.es-us.faith.four-last-things"
+kind = "shared-render-owner"
+roots = ["src/gemini/articles/es-us/faith/four-last-things-shared"]
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -26,6 +31,11 @@ roots = ["src/gemini/devotions/novenas/shared"]
 id = "owner.history.biblical-translations"
 kind = "shared-render-owner"
 roots = ["src/gemini/history/biblical-translations"]
+
+[[owners]]
+id = "owner.history.es-us.catholic-exorcism"
+kind = "shared-render-owner"
+roots = ["src/gemini/history/es-us/catholic-exorcism"]
 
 [[owners]]
 id = "owner.liturgy.roman-rite.1962.altar-server-guides"
@@ -76,6 +86,95 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "classical", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "articles/canon-law/natural-positive-divine-human-law"
+relationship = "local"
+
+[[documents]]
+id = "articles/es-us/canon-law/natural-positive-divine-human-law"
+main = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "classical", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/canon-law/natural-positive-divine-human-law"
+relationship = "local"
+
+[[documents]]
+id = "articles/es-us/faith/four-last-things-01-death"
+main = "src/gemini/articles/es-us/faith/four-last-things-01-death/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/four-last-things-01-death"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.articles.es-us.faith.four-last-things"
+relationship = "render-import"
+
+[[documents]]
+id = "articles/es-us/faith/four-last-things-02-judgment"
+main = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/four-last-things-02-judgment"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.articles.es-us.faith.four-last-things"
+relationship = "render-import"
+
+[[documents]]
+id = "articles/es-us/faith/four-last-things-03-hell"
+main = "src/gemini/articles/es-us/faith/four-last-things-03-hell/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/four-last-things-03-hell"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.articles.es-us.faith.four-last-things"
+relationship = "render-import"
+
+[[documents]]
+id = "articles/es-us/faith/four-last-things-04-heaven"
+main = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/four-last-things-04-heaven"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.articles.es-us.faith.four-last-things"
+relationship = "render-import"
+
+[[documents]]
+id = "articles/es-us/faith/that-great-and-terrible-commerce"
+main = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/that-great-and-terrible-commerce"
+relationship = "local"
+
+[[documents]]
+id = "articles/es-us/scripture/john-6-bread-from-heaven"
+main = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/scripture/john-6-bread-from-heaven"
 relationship = "local"
 
 [[documents]]
@@ -393,6 +492,20 @@ id = "history/catholic-exorcism/01-history-and-current-practice"
 relationship = "local"
 
 [[documents]]
+id = "history/es-us/catholic-exorcism/01-history-and-current-practice"
+main = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "history/es-us/catholic-exorcism/01-history-and-current-practice"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.history.es-us.catholic-exorcism"
+relationship = "render-import"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
 main = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/main.tex"
 publication_kind = "canonical"
@@ -500,6 +613,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/es-us/propers/temporal/f03-immaculate-conception"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"
+main = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"
 relationship = "local"
 
 [[documents]]
@@ -847,6 +971,17 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/seasons/christmas"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
+main = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"
 relationship = "local"
 
 [[documents]]
@@ -1518,6 +1653,72 @@ id = "theology/angelology"
 relationship = "local"
 
 [[documents]]
+id = "theology/es-us/angelology"
+main = "src/gemini/theology/es-us/angelology/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["classical", "historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "theology/es-us/angelology"
+relationship = "local"
+
+[[documents]]
+id = "theology/es-us/heresies/heresies-in-catholic-history"
+main = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "theology/es-us/heresies/heresies-in-catholic-history"
+relationship = "local"
+
+[[documents]]
+id = "theology/es-us/mariology/ark-of-the-covenant"
+main = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "theology/es-us/mariology/ark-of-the-covenant"
+relationship = "local"
+
+[[documents]]
+id = "theology/es-us/mariology/guadalupe"
+main = "src/gemini/theology/es-us/mariology/guadalupe/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "prayer-devotional", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "theology/es-us/mariology/guadalupe"
+relationship = "local"
+
+[[documents]]
+id = "theology/es-us/mariology/immaculate-conception"
+main = "src/gemini/theology/es-us/mariology/immaculate-conception/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "theology/es-us/mariology/immaculate-conception"
+relationship = "local"
+
+[[documents]]
+id = "theology/es-us/mariology/rosary"
+main = "src/gemini/theology/es-us/mariology/rosary/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "theology/es-us/mariology/rosary"
+relationship = "local"
+
+[[documents]]
 id = "theology/es-us/sacraments"
 main = "src/gemini/theology/es-us/sacraments/main.tex"
 publication_kind = "canonical"
@@ -1538,6 +1739,17 @@ source_categories = ["canon-law", "institutional-current", "magisterial", "patri
 [[documents.record_owners]]
 id = "theology/es-us/sacraments"
 relationship = "derived-source-owner"
+
+[[documents]]
+id = "theology/es-us/virtues"
+main = "src/gemini/theology/es-us/virtues/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["classical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "theology/es-us/virtues"
+relationship = "local"
 
 [[documents]]
 id = "theology/heresies/heresies-in-catholic-history"
@@ -1722,6 +1934,876 @@ path = "src/gemini/articles/canon-law/natural-positive-divine-human-law/web-edit
 sha256 = "ad838664de111970688b4f3ecc52643b3d75de79b2d0f15d2ad013650386ea2c"
 kind = "rendered-content"
 owners = ["articles/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/format.tex"
+sha256 = "3f86525627e60a6852a9f913f5b9df16493f3081c22f3f2950750794a498f8c4"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/main.tex"
+sha256 = "d9d7db9ac4f2caa83eb0e8150d01685fd8dffde409a23030dc5352bea7f8391b"
+kind = "publication-main"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/publication.toml"
+sha256 = "1ac58a9f4d08ecf6dfcb59f5d228b8acc6acdb482605f1e5e9d3b7d06d111bf8"
+kind = "publication-contract"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/research/cold-review.md"
+sha256 = "d8dd95e97a7644b08638e772d4cfdbb399caea49d9d826dfee1d65821a012085"
+kind = "research-record"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/research/renderings.toml"
+sha256 = "c1b588afcee7bbe8acca277a8183f37becf8d3d9fc1b85b71b48a88f1a7571b6"
+kind = "research-record"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/research/scope.md"
+sha256 = "9848d5de8131dde8ac7ee22ff8576cca391a5815b6e46c9443e4268232f94f37"
+kind = "research-scope"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/research/source-audit.md"
+sha256 = "54a14c21263d9849911ee2141a94d0b8f2354e016f70bd16fd7d71c5e8f7f693"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/research/source-bindings.toml"
+sha256 = "cb45c3f284f26aae289d1c89ee474e27c46abb4e61a1b63b0c8f4521444a76d0"
+kind = "source-binding"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/sections/01-cuatro-normas-una-conciencia.tex"
+sha256 = "c69d6fbbf31e9d1100b3d61203ff8ed7b6b3f68ac69b9742361e249a9131bc1e"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/sections/02-naturaleza-convencion-y-ley-en-el-corazon.tex"
+sha256 = "07b8fd5728889e32192bf069199c135a25e33646046e6ff7bb31520a1d4cc830"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/sections/03-la-sintesis-tomista.tex"
+sha256 = "3eb122b26d28029b5e7a4622912327b425309f68035da2d39831356a14572a83"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/sections/04-dos-potestades-conciencia-y-magisterio.tex"
+sha256 = "3554216ebb325e69b9e3d6d00e01fa7ea0689cf445203cf527c95ae6693e4777"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/sections/05-derecho-canonico-vigente-latino-y-oriental.tex"
+sha256 = "cda741f2ed4e40be661cc7d6376c43f29aebc488a923ee9dd82204bec92f7c30"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/sections/06-obligaciones-concurrentes-y-casos-dificiles.tex"
+sha256 = "455edf01b72e7df4586e1d8895a5d2e6ad57b65e96cd44b31a1fa72c895595c7"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/sections/85-apendice-canones.tex"
+sha256 = "63ec8720c3bb1bdbce42204ff71be5c9edb575c889fb92ebe2207a8dcd264365"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/sections/90-alcance-metodo-y-vigencia.tex"
+sha256 = "708b7d3e262b857d541d1bd21dc6d29ce968109795c2b5af23168480a255f4af"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/sections/99-referencias.tex"
+sha256 = "ed425165554cf2f9980d46e587a54ded66b8ee63c0e02606a7c7a15fee306670"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/canon-law/natural-positive-divine-human-law/web-edition.toml"
+sha256 = "f2b76e18f4b9e05555940f834b415da2f991e994e8252c22192887a42da5b1eb"
+kind = "rendered-content"
+owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/format.tex"
+sha256 = "d3d6b50b7e250913c27b813b5a6b343ec012866f81a2b20d32888048b649644e"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/main.tex"
+sha256 = "0310ffbc8b5ab6d84d77fe53177998d083645c4765d6930c6edd7bce020c293f"
+kind = "publication-main"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/publication.toml"
+sha256 = "6dbd0f1c6d6e39336ffeb595d4afc237e83405a948ac800d67f6301d69a4ba8b"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/research/cold-review.md"
+sha256 = "f0403e7cd82b23ef0d397b6f6813c8dd5a70194ad81e5b661b4258e5a05bbbda"
+kind = "research-record"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/research/renderings.toml"
+sha256 = "cc44088da5b1e61fc6d55d04b73d665ab303261d537bc5b21aab84047cf7efcd"
+kind = "research-record"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/research/scope.md"
+sha256 = "ce378cc660fd568f39304eb030101950ab07ab8c76a254ec32a4348deee16f9c"
+kind = "research-scope"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/research/source-audit.md"
+sha256 = "dc1f9254fb50d653184fa515acdf4fe2dec5c0c3526ea616facf51dd02b5e982"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/research/source-bindings.toml"
+sha256 = "ee0c47c8259dbd113ec045b37c527becfd0c3e72dd47f622781d6704955d9007"
+kind = "source-binding"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/01-estipendio-del-pecado.tex"
+sha256 = "d61edfd8120cee148d85231e5d9616c16695d7c8329fce3609daa9288620a935"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/02-alma-y-cuerpo.tex"
+sha256 = "7d66b9a924648e96211cf7e7a49e6f4e7dc87c293d7f4a923c0a69d4b6021103"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/03-cristo-entra-en-la-muerte.tex"
+sha256 = "b31d91366a99ce4ea6ab0c42e43e3ee505a600401c255b42311e3fb5a028ae74"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/04-bautismo-y-prueba.tex"
+sha256 = "63ac5488296ff00c35de1c794713340ac348986842298ebf17e8bdc0310cc6f9"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/05-padres-peste-y-duelo.tex"
+sha256 = "db91617342b814a898161adf7eefdccc7a1259d0223d358b888153757157ca9c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/06-martires-y-santos.tex"
+sha256 = "a48b2c608be8362a641db5105a5fc2e35d3ccaf8c4eb69c5895a9d383ebdf5ed"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/07-ars-moriendi.tex"
+sha256 = "039b32224bf48b3b602161cb6417b5ca487101175aa7dbf87ea478cdbc9df09c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/08-iglesia-junto-al-lecho.tex"
+sha256 = "f6174bca307fad1a25e03ddf5e412e528b122190f2f05ed547c303a3aad05cdc"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/09-duelo-sepultura-y-sufragios.tex"
+sha256 = "046fffaa9fbac2a9bba932544565abbf011951c463a103d86ad8041a24ccdf99"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/10-completas-y-examen.tex"
+sha256 = "f703253b5d6fdd7fa7f8ceb11501106667ecf1762f4014761be372c220718c34"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/85-ensenanza-graduada.tex"
+sha256 = "248e0d3dbc91f09d20fc51ce72aa96d54bec4b7697dea455b6fa55f1897ed52b"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/90-alcance.tex"
+sha256 = "98efef3a2e1dd4f7ffbb7dc30ecb40bec63055fea50bf4583c220bf92a37d749"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/sections/95-referencias.tex"
+sha256 = "2b3ed2f078796a49a6ef76e2ffdf603ce1b9495d0d0bf4daf05d19636c4b2cc4"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-01-death/web-edition.toml"
+sha256 = "15fe0998044a76892595c6b28fcbdf9aede3328ffebf65e3ecbd903e8c9a2957"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-01-death"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/format.tex"
+sha256 = "1219cf63136c15724c3e3e47e6620725a3a0cee162435ec9358b0bc5d1484712"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/main.tex"
+sha256 = "fb1f01deaddc91838e625d184fbdd8db79d6e0a0b86616b8ea2487f99aa0ed31"
+kind = "publication-main"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/publication.toml"
+sha256 = "372143a9378f834cba825185dcea909d51961e20eda44ee4c8d8f3134d682bf1"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/research/cold-review.md"
+sha256 = "b099603952528c68759ddab259886215fe01dbb0fbd3983c5f8dbc525c0be2f6"
+kind = "research-record"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/research/renderings.toml"
+sha256 = "f2559e235e24ab7589291dd57f7c307b72094320c83a4e28fb0725b4412bec6b"
+kind = "research-record"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/research/scope.md"
+sha256 = "5c7d32b64c529f4a243b7840896b39897a13e68bfb93f1f3f2189c0af61aad10"
+kind = "research-scope"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/research/source-audit.md"
+sha256 = "127309367d2f77c101380891d0ff62a517291692135462de7070cc59f81412f8"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/research/source-bindings.toml"
+sha256 = "e933834888016e9189de3265c05a6ea0f33a61cfd5c7185830119dc662b50005"
+kind = "source-binding"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/01-christ-the-judge.tex"
+sha256 = "f6d427a550d16c334fa0948efc5d8873c4a72ec605ea643ee9c890c9d76ee989"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/02-particular-judgment.tex"
+sha256 = "4211ce4b44a43222098864a99095226033a69202c2482744eadd6d94a42eb6bd"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/03-two-judgments.tex"
+sha256 = "eb991a080cb8fbb25b9ee5e76e6e07fc5baa6d395efc8a7089a8950695b8765e"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/04-return-and-general-judgment.tex"
+sha256 = "ce4f99e326c68eff6ad4115f438d295335c53b26aa62ce0c392a29c68bbc03cb"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/05-purgatory-confession.tex"
+sha256 = "58ab6ae2917d2a7edca4ed9259f5de7a5ea78c56c83672b5b0b74af19dd88925"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/06-guilt-and-temporal-punishment.tex"
+sha256 = "839d5a2c3992240fa85e7a2bf495f7c8f2a7ca2e6247b05db2a0913603ff5d40"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/07-fire-that-cleanses.tex"
+sha256 = "39ba38495139db49f712fc7279ada02b9a3f64b2eb100fe097ebac62783b0e0a"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/08-indulgences-and-suffrages.tex"
+sha256 = "a9252c9ab083842e331869856ed3b0c5ab5d16dd04128bcd566b257841ad44d6"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/09-justice-and-mercy.tex"
+sha256 = "7b04395b487e62bde3e4b8dbe62436f9e5b064c9e142b675a34741fc82c15e84"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/10-liturgy-examination-prayer.tex"
+sha256 = "4b8c67e6a45ccc089428a62430b914837ee0a6eb148cde57829201c4f8fc7b02"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/85-graded-teaching.tex"
+sha256 = "1efb1dcc9129c0c48b1d6bd26b026d081edeefbcddc17f6905571c4c199cf262"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/90-scope.tex"
+sha256 = "063c1fff68a96c6311d3910ba28fc74b32aec98fbe7c65e8954bcc57df838d3c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/sections/95-references.tex"
+sha256 = "b5f9c034703b973d6c2e2f8fff3cbec58f640dae2c7c18183a18305cb6832d3e"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-02-judgment/web-edition.toml"
+sha256 = "e4ab392f49c7862dee30823053c6a6439612d3698e1a444484ce83401d956c61"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-02-judgment"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/format.tex"
+sha256 = "ede0867149c61f63c5aef4055feffe80eb1d16e9f1123d75e0341cdd06f3e373"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/main.tex"
+sha256 = "8fff77108373eabb8abe89e1733dab0dc1980ab0542d3e8bc84190e9c1ffea5f"
+kind = "publication-main"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/publication.toml"
+sha256 = "f5f994092bf2b97c920d77e239594a354e0f64767b158171bf6be2151219a897"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/research/cold-review.md"
+sha256 = "bd5d3aef6b6eb0e8907ad377a6bd62c1e369c518a01e20e00b172ba9e494b9e6"
+kind = "research-record"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/research/renderings.toml"
+sha256 = "5fe68a9e6a540bb9438d413c34840c12a71a7c63bd59f2b005ae4531eee1d9dd"
+kind = "research-record"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/research/scope.md"
+sha256 = "034f1187a51dec16aaa290527411e514790358a9f14d88523a264fd8ee457033"
+kind = "research-scope"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/research/source-audit.md"
+sha256 = "8049e7efb1956625783fa64231d4f31d944942e0af03427e3b8a48d2f8512d8d"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/research/source-bindings.toml"
+sha256 = "961e115b871ea62b42a0be2656e8ef556f37973eaad8fdc4f39b7677d557097b"
+kind = "source-binding"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/01-closing-year.tex"
+sha256 = "8416e6ab278abb5e2db4fb6c1d400ae4acb949ed81d7971e68f9943d98d42040"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/02-confession-of-the-church.tex"
+sha256 = "06d9c16fddac40913f665abdf51d206067e4d1348c681ec9602117c0b54c1a82"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/03-pain-of-loss.tex"
+sha256 = "45174a91d08afca8a6ec71ee57456c89ac6c6a63950a96873b56b5c24ac9fc34"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/04-unquenchable-fire.tex"
+sha256 = "b5c9262efdea95934b556e1dc45871d96500ea6e4dc87c0b5318b1ddbadc595b"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/05-worm-darkness-obstinacy.tex"
+sha256 = "6d411750bd557a58fd5288b5053ac80fc8f8e3fdbef8253f40a3b655ead99b00"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/06-eternity-and-risen-body.tex"
+sha256 = "d7ee7c50ef0cc4030ef17fad7a6ff34f5ae121a3f2be9d407af5cc971ba84756"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/07-narrow-gate.tex"
+sha256 = "236ec8a41926dc7f37a7a5a10d8263a6fe819497dc4ffb11355b9150ffb59989"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/08-martyrs-and-saints.tex"
+sha256 = "ac6c8f0a7b2382817b83034542cfcdb446092c356c1ef96f698d7e0216feee6d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/09-holy-fear-and-grace.tex"
+sha256 = "999e7c58b66c3e09bcc5cfe534240a80d3113a7ae3d382a62e1c2d5add3ad5ca"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/10-liturgy-examination-prayer.tex"
+sha256 = "ad5010f5637941281ecb0c66c97d32d8103b53bd7e7c9934b30f65d76ec2f73f"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/85-graded-teaching.tex"
+sha256 = "3ee595e0b9b9bc159594f94a2f6bac2e40e7797924da69469526298a1b901fdd"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/90-scope.tex"
+sha256 = "b712c2da753c533f9ee827be2eb5e83a300245844a5af64a5e62d4470fb4637d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/sections/95-references.tex"
+sha256 = "dcd36ac96f2edff45faee841d38fb55b576d41ad1f43b15782c265a5d98c1a15"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-03-hell/web-edition.toml"
+sha256 = "7e7135262c550780749ff804ea2cfa2c1bda55ff0bb44ffc401fc8cfb3f590ef"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-03-hell"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/format.tex"
+sha256 = "3c19c6f2edd6e1e90113b5ff918660cb0c7a6f08d39063a3fadbee74b216bc74"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/main.tex"
+sha256 = "0a8de1a78fb9d6231238b1ad05d48fb94f04a7795deb7f7f4a55f62833c96274"
+kind = "publication-main"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/publication.toml"
+sha256 = "1a2cefb7d332b873a28ae55b651232aa600eafb0418ea4cd3fc00d48190f241c"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/research/cold-review.md"
+sha256 = "9072534fc391d212b8ea70dd1f89387a391edff5944454d4458de1740b372106"
+kind = "research-record"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/research/renderings.toml"
+sha256 = "34c89eb0a046a240c452ad19eea21ba2469f3402bb7b62f3eec6b3b093c7d4e1"
+kind = "research-record"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/research/scope.md"
+sha256 = "5261aa76efe361f8cebdc10a179b0adb6e68b5476da5fb5b9dc85cc07dd5c00a"
+kind = "research-scope"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/research/source-audit.md"
+sha256 = "c89f0564cc94a231d98bbf4f0cec663da939ed25172135ff89825f03da1f99db"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/research/source-bindings.toml"
+sha256 = "4fda1ba47de8b948d66e591179050fc1e04ea356bb76659c978f30ae5a9fee21"
+kind = "source-binding"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/01-corazon-inquieto-y-reino.tex"
+sha256 = "3647a8c0143c38fdd56a4fc87554c34a037c832ff7ba2c7b5c72a43b3c1b73d9"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/02-confesion-de-la-iglesia.tex"
+sha256 = "b3ff9f8c04e507cb2c4ad0992ca3f8a8d115e1fec6f226746d40d78b1bc57a6c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/03-luz-de-gloria-y-trinidad.tex"
+sha256 = "d45d21faa5d83a987240c6a879f636ded8a68a356029722a88232ed281e85b71"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/04-muchas-moradas.tex"
+sha256 = "ed8745adae8552eef00d2717829d04a5a8f67d8ca2f52450869d20a72b377302"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/05-resurreccion-del-cuerpo.tex"
+sha256 = "fd4639e4ea2ee0439bad80deb63d5ef6a574b423f6c5426fba33ea1dd471e2a3"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/06-dotes-cuerpo-glorificado.tex"
+sha256 = "1353e7af91526fb4583a3f683ce07a6b6794b63289e2fab473c4f1a7d0927aac"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/07-comunion-maria-angeles.tex"
+sha256 = "2376dcd1c53a2b71b66b077e15b3f599d2ada164539806e90b8564265669a9e2"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/08-cielos-nuevos-tierra-nueva.tex"
+sha256 = "206b0eb3c6791d64f1d360dc38c3cad4258718f98c9dd3ad4d439315cefd6503"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/09-esperanza-que-transforma.tex"
+sha256 = "2158edccec4f5eb5ed91cca7df68f73f886140f7180151375cda623a66f64b68"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/10-liturgia-examen-oracion.tex"
+sha256 = "7296e5d3fa279794c71417f1a27af231c3248eb0b44f4ebde63cc16f6abcb579"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/85-ensenanza-graduada.tex"
+sha256 = "8c704377adb94d0d0e0e17d122dd8858871f6ac057c36099a4346cbbb96bead0"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/90-alcance.tex"
+sha256 = "5057860a79ce003dd932ae69f6ae3c11a6649f78bdf788e67210f8205f9fb3bd"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/sections/95-referencias.tex"
+sha256 = "61b17453e79abae896165e18a5eddcf8ee51fcfd7ec6790781acc815f52dd8db"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-04-heaven/web-edition.toml"
+sha256 = "13bf537d6e9002f9b3cb7907de8ec205a9c9bee98c32bee4d0e696b260694070"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/four-last-things-04-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/four-last-things-shared/format.tex"
+sha256 = "e6e3bdcc12203ba86746f059cc614ef7f03d822a28a4666996de33ba4d1dfecb"
+kind = "rendered-content"
+owners = ["owner.articles.es-us.faith.four-last-things"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/format.tex"
+sha256 = "49392d346b94ff1fa64b1d0718ea051ff39a995fb44a0a128134a2997a7b3e9d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/main.tex"
+sha256 = "7bda14746657007411550d9b90a4c6b69ce13fbd27a8820c781f68648725a020"
+kind = "publication-main"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/publication.toml"
+sha256 = "cefe21b46a320a9e50d86acbbdd1ed2b3f9010e280cc50d6f5d685d279ce5d58"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/research/cold-review.md"
+sha256 = "15eec1ff0e1402e3486de776822710b4636afc9010b2fb2fec6000155bf15bbe"
+kind = "research-record"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/research/renderings.toml"
+sha256 = "245c9009ae6f7409df65685eecd09d1100eb368daeec203779b38e747d748f1e"
+kind = "research-record"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/research/scope.md"
+sha256 = "bedb3659ad229521940ebaeffddd71ab72b920c2fc7cbf33e819e2a80981dc7b"
+kind = "research-scope"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/research/source-audit.md"
+sha256 = "641b5409badbe4597cd31759a5888c645b6aa0717ec426df653b1a614fcd0739"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/research/source-bindings.toml"
+sha256 = "347afcff4e01d0e397ac95c6cab967b9abda13df87f3b938e83a9fd968b5bb2b"
+kind = "source-binding"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/01-por-que-comercio-por-que-terrible.tex"
+sha256 = "48f7645efbd937617fb880576bc49ca2e4bdef18b41afc118a2f043765ca00ef"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/02-el-admirable-intercambio.tex"
+sha256 = "0bca70173fdc041bd3b06635d8835a7e199eac78700d46a5b4fad3d0d235dd22"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/03-el-terrible-precio.tex"
+sha256 = "acac880543ac8f9ef0cb149361de8480c59ef7e1b4c0099fd93f7ad8ade034f4"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/04-el-altar-y-el-sacrificio.tex"
+sha256 = "ed8f4070ab4d218259f805531d3278f074bae741602b8c146f49bb67a01c6841"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/05-la-terrible-mediacion.tex"
+sha256 = "6a80ff49c87d63378cf0f23923c0a8d178d488e72939ba209f8267ae631b7b3e"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/06-los-comercios-falsificados.tex"
+sha256 = "40a29194521f86d4b84ea3ca5db9516a5cd3a0c9b1663fae8a88d90daf9a96d1"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/07-vivir-el-intercambio.tex"
+sha256 = "13741c76096909b0f036970e64a21189639f8d4caea8663748ffa9d59310154c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/85-sinopsis-del-intercambio.tex"
+sha256 = "fd19ed04de89d29a6f30b63ad91f0c9a676b71c1a3fdba1535fe2749e379fedf"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/90-alcance-metodo-delimitaciones.tex"
+sha256 = "a12b1acc634c64c013e005d3a43c50ade8aaee8e93dc56e913e1c72a689ae4d5"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/sections/99-referencias.tex"
+sha256 = "4e0c644c24a081b1eeb30fe9db7ed03ae5ce5deea441c49a78e2b07df0407eab"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/web-edition.toml"
+sha256 = "9fd867cbd9d7db95a77ee720293fa45f03ebbb3f7a7e499a9833aa9dde240c0c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/format.tex"
+sha256 = "e70c3e79f56c4a74ae784078cdb9457cf3752384085b41d9c21acaadcf11cde4"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/main.tex"
+sha256 = "7d55d4217ba414999eeda9a46f008ecd7c52862be57e8bb323aefebcd0a8be5e"
+kind = "publication-main"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/publication.toml"
+sha256 = "93e10235a4e1b0030226fc8ffdce5ab4d757b9a26d867918ec965978086ae5c2"
+kind = "publication-contract"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/research/cold-review.md"
+sha256 = "9c7ef24a5594f0ee26ef0a2bec338f5c1f41588a2fa4e124fd6570c66d73f80c"
+kind = "research-record"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/research/renderings.toml"
+sha256 = "835f8a2352fd61d9c46b5a6784d691cb0939283b82db6173c8f8e53802131c58"
+kind = "research-record"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/research/scope.md"
+sha256 = "3fc66a8b3c491e5f336046755531600edf0c1d11686b9143f1275ffc3c77c8dc"
+kind = "research-scope"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/research/source-audit.md"
+sha256 = "fe5c16319f664eec4bc28f4dfa4714872dfc872230be4b725cb17680cf729ea9"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/research/source-bindings.toml"
+sha256 = "bbe39061e8dcb8cfc3e9a875d3ccb055c42cb9fd2f494af2568505f953f99de6"
+kind = "source-binding"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/01-de-cafarnaun-a-belen.tex"
+sha256 = "cffa4f450ec9f40878c01cd4fbe41905dcb8822b02941b6c756d55b889c0a2dd"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/02-mana-sabiduria-y-carne.tex"
+sha256 = "e912b553f89f1ad01e435eb5f27cf9071a7941b10a44c621c50218907ae56c22"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/03-belen-pesebre-y-panales.tex"
+sha256 = "1ef685ca95e1b0ae6e0ec93667864681f93fc618e5e46bcdb049b05b40627dd8"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/04-testimonio-patristico-antiguo.tex"
+sha256 = "a2aa7e801436558ed59c48ce290cc70c35856fa3c53b2bba2af2d66ca585092a"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/05-como-belen-encontro-juan-6.tex"
+sha256 = "40fd7775d08c7955023771b9e6be680499e2343913824632cfb7bfb303749f2d"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/06-fe-figura-y-carne-verdadera.tex"
+sha256 = "cc87c23a58ef34737e7565f9d8567baa36603391e66152f6602c38b392c84ebb"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/07-cosecha-liturgica.tex"
+sha256 = "1194917b623df50e9663d1ab703a8cf43bb97c8da229655dbba95a8d7b4e1371"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/80-registro-lexico-y-testimonios.tex"
+sha256 = "37f0f555da308565daa08e76ab38ef62dbdde1ecb593a356d670d46698bbe35f"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/90-alcance-y-delimitaciones.tex"
+sha256 = "bb5f2f083f99770e5ab86ffe351584f00ffee02c5d5f8c55de74aa37156c08e7"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/sections/95-referencias.tex"
+sha256 = "fd992e200bec7b08b9eba06008a0693191914adab12999cee1b03de05a89420e"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/web-edition.toml"
+sha256 = "58bfcfa50b831f83ee1e244246532bbee5183cc34adbe5e9bfd638b674332572"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
 
 [[files]]
 path = "src/gemini/articles/faith/against-the-instrumentalists/main.tex"
@@ -4712,6 +5794,138 @@ kind = "rendered-content"
 owners = ["history/catholic-exorcism/01-history-and-current-practice"]
 
 [[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/format.tex"
+sha256 = "fe6d0a57f01b27f882de33da9caa14bd13a4322cf23781822b1e5c909b5f661a"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/main.tex"
+sha256 = "120415fe792e2f214f843eb30bdb583240c783b7debb7c35aaa4a0ca76c9eed2"
+kind = "publication-main"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/publication.toml"
+sha256 = "c07750c0c1b45c4fd2acd587a0ca262bc597bf6dc7bb1386711770a9b14ffec5"
+kind = "publication-contract"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/research/cold-review.md"
+sha256 = "dba08a7109c025195b5c6f91568b2eaa24335ebcac242e22257f24aa6205ab55"
+kind = "research-record"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/research/evidence-map.md"
+sha256 = "0d0c949bff920d0f0bac097f27798bc5c6cc31e610ca6b39e70811bba92e65e8"
+kind = "research-record"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/research/renderings.toml"
+sha256 = "d24116c299523b0173395b70918df4613fa81b463c44e3a6c1c0a2030cbfea83"
+kind = "research-record"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/research/scope.md"
+sha256 = "bad10cc0510a1a21d438cb37f1f3dc66b65e9b89f2b4c44fe408bc71aab9cd9a"
+kind = "research-scope"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/research/source-audit.md"
+sha256 = "378eded6d617d36e0118f3ab06ad74c159bf2a0d3e00be96c886a434e8625b59"
+kind = "legacy-source-audit"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/research/source-bindings.toml"
+sha256 = "a6ccbe67ae21ab0e7ec29ee83da643bede9b86b53b67eb3b7a5da04eb44beb94"
+kind = "source-binding"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/00-cuestion-historica.tex"
+sha256 = "1592b2124ded50404f294bb0c13ef0200da4d93cf2725e782a36e8f6ff03065a"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/10-mundo-antiguo-y-escritura.tex"
+sha256 = "130cfe22d5253e1a671ecab946cd461482d971074db063f269e4ab41a9382763"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/100-referencias.tex"
+sha256 = "44c0ae35a72ef40f4306a4205d1be79531da6f343f8f376eea55f2359be601d6"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/20-iglesia-patristica-e-iniciacion.tex"
+sha256 = "3c03cd0ec48ba9b21e2b5a9bc59dbb16750aaeb0eb24dc7baf8a5ee238e91e20"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/30-discernimiento-monastico-y-teologia.tex"
+sha256 = "09c01966858c523ecbda442ec70ab00c284384a3a85c28d2cfb3c34be0befe87"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/40-occidente-medieval-y-tradiciones-orientales.tex"
+sha256 = "f7741d367284fb7d6c4244289456f910d835d21ea666508624ed5131cfe05c40"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/50-rituale-1614-y-loudun.tex"
+sha256 = "7146ca92aac7684e2f476ff19a169401dd5105abd016df4222291957b5685550"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/60-codificacion-moderna-y-reforma.tex"
+sha256 = "2d52aef23a8f46128858b0de2c58888f70e22dfe669d25ae3e2724cdf77425fb"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/70-discernimiento-medicina-y-salvaguarda.tex"
+sha256 = "f4edd5443f7f8f77dcbd75d0c10ea0e17068730d03517c6e52fa61d7beb645cb"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/80-alcance-y-metodo.tex"
+sha256 = "3dc1a7ea3f6d25bffa98559e2800b5e4873e80a65daff211d27f012bbc10b8b1"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/sections/90-cronologia.tex"
+sha256 = "c4d8bb6acad46d9928204520f59d7e3313a1f669baff0fbc1ace1e966145e9bd"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/01-history-and-current-practice/web-edition.toml"
+sha256 = "e897a77cc8c45ff1b97cde3ec8550843f28d3e5453565051adf7cf17092bf6df"
+kind = "rendered-content"
+owners = ["history/es-us/catholic-exorcism/01-history-and-current-practice"]
+
+[[files]]
+path = "src/gemini/history/es-us/catholic-exorcism/account-format.tex"
+sha256 = "4395ed6fa8fd90dece3459481cea17127e6b5dd24987f5666cbaff4732b57c26"
+kind = "rendered-content"
+owners = ["owner.history.es-us.catholic-exorcism"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent/generated/scriptural-date-location-page.tex"
 sha256 = "eb02476d7c644393f64b6ed28bee809fda45a7b1442b7a4f80b0fee7f20e89a1"
 kind = "rendered-content"
@@ -7026,6 +8240,132 @@ path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/f03-immaculate
 sha256 = "4df3947aeb98f5d27ccd9a9997803492761bd8547c8bbc96243c58463249ae84"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/f03-immaculate-conception"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/format.tex"
+sha256 = "3707df7cccd2fe62601a78315d4fe13463e5d0eb0bbec24478a4b44bebc2182a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/main.tex"
+sha256 = "c4e2093bb243404c056a91a8c241aed1586b6f52c0aafe06a95123b0e0265d60"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/publication.toml"
+sha256 = "60698e113726dff89fbd5cb5941f7af837f77d6981eb9fd1fae0eda32855bc41"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/research/cold-review.md"
+sha256 = "1d92350bcceaf1bc15d98c1491700f593cfe44c3a2cdddb01d6dbbce88e3767d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/research/edition-manifest.md"
+sha256 = "baf84adae7a017ca4132847a05bc8170712547d5142401a9f7608f04a9e547bf"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/research/rubric-index.md"
+sha256 = "794f46c53edef92f5dda98209f10ab54ca1c9c9d8bc355e78292504c3aca1fda"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/research/scope.md"
+sha256 = "43bd898c47cb9138c0c96d7a5384bf4841ffe9845c257760e05d2a17484fa004"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/research/source-audit.md"
+sha256 = "1f4080424f9bd7d94ab275ed58fcac95e54c4eee2e6171a90145b911678dd7e4"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/research/source-bindings.toml"
+sha256 = "312109683d689439575024b153d876505e8d3675e598b0e867152c5080e594c6"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/research/worked-cases.md"
+sha256 = "c5a3fbee6cbe64ac5e729a61fbd2450c740d1b66a5055a2c0afc7acfc5ee572e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/01-las-cinco-decisiones.tex"
+sha256 = "9adc0d61a09106a62bcf0e86eaa265eb7b691c1e5335016164f83ff5b88960b4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/02-identificar-el-dia.tex"
+sha256 = "9f6b54244950d435d853c9416ff2d91756b480d3e670d85e6ac9bedb4cbdae37"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/03-precedencia.tex"
+sha256 = "82d0e20c6a31fae72d70cb6e2fb35cf59937a6951f109d46f59c023537d1b4a1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/04-impedimentos-y-conmemoraciones.tex"
+sha256 = "2b74bc074e81a15863e283b31c143cf774530d134cc81e67ddbb592585145616"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/05-categorias-de-misa.tex"
+sha256 = "dbba77c0569ebb3884a342db81a8d5c6689c86ee86e581af8500c498f984b618"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/06-mapa-de-composicion.tex"
+sha256 = "fa21f23bbdb62351c1bb8fa30bc3cbfe96684b8505df600bd7613e0cba2525b3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/07-casos-resueltos.tex"
+sha256 = "7272b2c6a99437bfc49e3aafdb8d188de6440c2548034e8b24520a5033d6c9bb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/08-lista-de-verificacion.tex"
+sha256 = "2f424147a77ffba17352e130256c96622f98b0fb809ba1c6e7e641fdafd9cd61"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/90-alcance-y-precisiones.tex"
+sha256 = "7eb8a893e182e3da0da9250bc3e08b3b188766a7633c80abb65b041cf2dc1a0c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/sections/99-referencias.tex"
+sha256 = "5a99f5c390411aad78f5bfbe7756d60e8a5ebe667fed6b1a337f1a7a9954890c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass/web-edition.toml"
+sha256 = "76b67e345dcfe5041cb2b985596ea333e14f408dde7c4f115facc08f0553aa0e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/reference/assembling-the-mass"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/es-us/seasons/advent/format.tex"
@@ -12594,6 +13934,120 @@ path = "src/gemini/liturgy/roman-rite/1962/seasons/christmas/web-edition.toml"
 sha256 = "7caa54ef52b2922dda311b1fdd33c658aeb5042190262906ee5c126604fd8aca"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/seasons/christmas"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/format.tex"
+sha256 = "9f23a3d326d58d3349cef076b9f6233e663ffabc004ba01ecb0f23b47060ff09"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/main.tex"
+sha256 = "4d84bd4ded2e1d4db08d713c93a42ab1bdbb13cf5096746da4f62774dd87ad5e"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/publication.toml"
+sha256 = "0198e7637a428a8f5ce1ae27a1be5f4355ca4aefd37f6befcc06d5a5b5fc449c"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/research/cold-review.md"
+sha256 = "c877b23b14de5073f8891a9e4e674168967c6753ab984ecc42d3ba15d4039ed7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/research/edition-manifest.md"
+sha256 = "600b790381f96c6deca8905b0825344f02eebf34a2e514b406b54b0c581a5f59"
+kind = "research-record"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/research/renderings.toml"
+sha256 = "7f9174110a107f252fb2ebf7c419e9930c2275407dfb52a84a397e63049238f1"
+kind = "research-record"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/research/scope.md"
+sha256 = "09014cc0a87d117db43530bacc3f0a4d699d7b17e82f1264c5393abea7fc0c37"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/research/sequence-inventory.md"
+sha256 = "87f32a25af45a9b635cafbaac006fea45b4feff97dd77783eee86cb040ed03c8"
+kind = "research-record"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/research/source-audit.md"
+sha256 = "088ff878b00543f630e67d059b12c1c9821ffb05dc65c0a03eac11535bb4aa38"
+kind = "legacy-source-audit"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/research/source-bindings.toml"
+sha256 = "7ca3ba4075e4f2da1dd43b76503cce6d66a90c84bd66d98799343753ed42e855"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/sections/01-un-solo-sacrificio.tex"
+sha256 = "c81cd550dc26efb3526b10d7e3b60c130c1160fae18775dbeb5029272080d570"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/sections/02-recorrido-historico.tex"
+sha256 = "ad2f9cff7ab0bb80cce669d2beac383d90a863babf152d56d6fe70fa6d594b22"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/sections/03-orden-de-la-misa-comparado.tex"
+sha256 = "aa8d9a8a245dc7b00798de956a13c3bfbfdc1ec2e15b7ea54472dbd2a0264eed"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/sections/04-leccionario-calendario-postura-lengua.tex"
+sha256 = "aa46d0f6a7da67c4ebacf7fef8019014a85d24894d7a8ecd0d29891728254768"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/sections/05-validez-y-disciplina-canonica.tex"
+sha256 = "0be8c9e60fa314227ebf67dd46943be8e39597f285545f19561feaed047b4958"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/sections/06-sintesis.tex"
+sha256 = "0e29fb4480d99fc580ca37e28bdc4c296ff6e340a032c9ef15615569acafb071"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/sections/90-alcance-y-precisiones.tex"
+sha256 = "8105dc80da24520e0cd88bb06aca8468d51a10ab64e1cc24b657ed65e3cd45d0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/sections/99-referencias.tex"
+sha256 = "5a1481f8887db6505c34bfd031b038111a137e77ba8c48c81d1586da8766ab39"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice/web-edition.toml"
+sha256 = "b3c14c529fe37296572b587d5c3e90175d5756fd3d180437dabec5cfa4f6172c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/comparative/es-us/two-missals-one-sacrifice"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/comparative/two-missals-one-sacrifice/format.tex"
@@ -23624,6 +25078,870 @@ kind = "rendered-content"
 owners = ["theology/angelology"]
 
 [[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/01-orders-and-orderings.tex"
+sha256 = "4de9411af5919eef825789acaaad097c0c7bcb536cf33b5d8d6f1ef43ecc5b8a"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/02-pre-christian-continuities.tex"
+sha256 = "20dbd5271ab84d658d0ffa23f51cee27f25648f8829e0587b411f17edb7036c5"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/03-article-census.tex"
+sha256 = "36ab472b2d93135d4f9978212267108408f2611e276222d2cf2423374692e12a"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/04-aquinas-parallels.tex"
+sha256 = "e909a5019c2d5d047c55fd7dcb048a19b678eb1343efe63b2dfe2c12d01a237e"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/05-dionysian-concordance.tex"
+sha256 = "95566c522e0d779c7d8ac1b3eaba926f7c1194ab6ffb5015443563c0748089aa"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/06-magisterial-chronology.tex"
+sha256 = "e0b108268aeb9f2940e6fbc77564d087f9e62ad152c3b69bcc477e6124dbdcae"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/07-calendar-scripture-names.tex"
+sha256 = "f6b0e458bb41d12715bce54e6cdc7d9800932dd4ab8b234d50d88c4ae4d19b44"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/08-demons-and-first-sin.tex"
+sha256 = "3b253e705cb49eca39d2c5c77220d45bba4032fdb7ac30f86f0ceeda131217d7"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/09-terminology-and-witnesses.tex"
+sha256 = "0efff7d4005cbd9fbb7152fddb690dc5e13b239e77c45449419f67bdba30936d"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/90-scope.tex"
+sha256 = "1ddc0b32b8f9127999eac2039226cd38ea457b204c0b573c456a63c464d7e34f"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/appendices/99-references.tex"
+sha256 = "46dae04bec00dd19a442954796e7463ef919eeb7c5e84d6d65f3f525ed5a55a0"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/format.tex"
+sha256 = "2561124d26a0e0a49f5e4073595a9f3c3f4df88ebddeac6343102fb22be9a90a"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/main.tex"
+sha256 = "95354bc5634aa2a75a2c3284ff1d79c21130fc309f918995f49c431e7b08bd0f"
+kind = "publication-main"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/publication.toml"
+sha256 = "99b47fc7c09675cdc9d22d65ac9bc27b6477b2397c150e512dab0d3827b31de5"
+kind = "publication-contract"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/research/cold-review.md"
+sha256 = "a8fe7bca23e4c4d8b98eb77a77f0b1e44b96ca056f00a0f28e8a908fec96c123"
+kind = "research-record"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/research/order-inventory.md"
+sha256 = "ac24ebb1293c34d79c3c9852dc643716a5602ec3c8d771e5bfd3346f85b6788d"
+kind = "research-record"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/research/question-inventory.md"
+sha256 = "7df63070cc8e03d4454e307432bea91dd48dd569892380aeef8432599968ef87"
+kind = "research-record"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/research/renderings.toml"
+sha256 = "1353898042efdd9bd8a90c1be92aa6958ce05779e5b367d2bfc9caa011e13540"
+kind = "research-record"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/research/scope.md"
+sha256 = "a96893ab22278562dcbb105df1488996aaf7c600ef6402ccf4f87a49d638e685"
+kind = "research-scope"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/research/source-audit.md"
+sha256 = "51aa737abb34f86ad811eb054d89921dbf242dbb94336296ddb603003b13493b"
+kind = "legacy-source-audit"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/research/source-bindings.toml"
+sha256 = "12357cf581dda13e5d6bdf1435f07b1c42950d3f2bc98b138379667c9e19d7ce"
+kind = "source-binding"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/research/terminology-audit.md"
+sha256 = "b055ef5c1acb1711def8fe7bd9a6196f8a0675443e8d6664c633c8ab39eb028f"
+kind = "research-record"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/01-scripture-and-faith.tex"
+sha256 = "ef14456f482d2b854877e0d2152b0f2699e5c63d80273d95fc6b001414c47506"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/02-pre-christian-continuities.tex"
+sha256 = "c0784c732f27c9a262596bb38920cce917e5741d0a7e75a1e275785eae4023dd"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/03-patristic-witness.tex"
+sha256 = "3ec796a3e771108d08b050ac9f1dab75b7b6389800e560b7cadb55df0cc122f9"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/04-celestial-hierarchy.tex"
+sha256 = "302bc88f694086826e0a99770e13ded7c967563778ec06448384b535056906b2"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/05-st-nature-qq50-53.tex"
+sha256 = "6eac125789933fab2cf317a6a58c0605414b983c51a9d378150fb8e0a893ae73"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/06-st-knowledge-qq54-58.tex"
+sha256 = "b2dd010428cc7fe5132788b81e717871361064acc0b4d959f05dc221b8541e59"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/07-st-will-grace-qq59-62.tex"
+sha256 = "76d203d8f4aa0f4adc237a556693cde79552843c613ab594027da94a547d1ddc"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/08-st-fall-qq63-64.tex"
+sha256 = "a54964f86c10a262b505da1040a620c77036f0222a49daf0cec25da5a46af1e0"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/09-st-hierarchy-qq106-109.tex"
+sha256 = "c3b379fedd328ce888104ae0521ab3f638895492acd27801c62cd09efe5180a6"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/10-st-ministry-qq110-114.tex"
+sha256 = "b0a2d3f8dac5a3415af376dbe2c1d63be04d518ff077f5e1c6602be971371256"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/11-christ-mary-angels.tex"
+sha256 = "1ca23776832a980c392ca3462de636950dd9a77ede6e8cc363e9e8af517ad12a"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/12-schools-and-byzantine.tex"
+sha256 = "98ced4047e7867a6fe4236d80456e38344b79e8a5f7c11420dac829cbe66a349"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/sections/13-liturgy-devotion-saints.tex"
+sha256 = "69f6dd044c121d258188a6fe1b1514bd785c6676a35714b480baa380ce5a8714"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/angelology/web-edition.toml"
+sha256 = "9041cc489f418b23af3451f1ba5df82793e3ece15cf670d28a50e4b181e52701"
+kind = "rendered-content"
+owners = ["theology/es-us/angelology"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/appendices/01-response-timeline.tex"
+sha256 = "b5a194d082f56395862e99a24d9b8f523a349cef7aa88ed80b01698fc574cc84"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/appendices/02-census-accounting.tex"
+sha256 = "2a75b2f31c05de7ca6b3497d742e5560e4796a394b43f3cb24ff4f75f63dd63a"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/appendices/90-scope.tex"
+sha256 = "0eeaf65bd5b5fc023352bd24e1e69d481b8915fb57fad86a5cce76283fc99dfb"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/appendices/99-references.tex"
+sha256 = "f9553f5addcd71912913f1ec057632812d89bd0c3617f0a0ea6ed029498a0793"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/format.tex"
+sha256 = "d5a29b94dbc323674451ed34bd716bf1575ee13ce58f5adb3938198b8f9a3964"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/main.tex"
+sha256 = "09202a5f5c692366903a9d4afe9b48b8ace10ff49d61d713671842199df0e1fc"
+kind = "publication-main"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/publication.toml"
+sha256 = "91d9ae9cd5c3b95d27d679b4f4552e85842721b306e274301fe5717d94778432"
+kind = "publication-contract"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/research/cold-review.md"
+sha256 = "3d65296eea401aa2ce047902eb24c6be5137db6561cf14f7cdf76b792862b6b6"
+kind = "research-record"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/research/corpus-inventory.md"
+sha256 = "600650b678973aca2032120e46ff5819da9c910a32d9da842b383923bac30d73"
+kind = "research-record"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/research/renderings.toml"
+sha256 = "e1df1ff0a89fede0526d686a8a3f5515a0dbe28a1471e55d7b1bff5d0b5c9d91"
+kind = "research-record"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/research/scope.md"
+sha256 = "b25ce6ba6bccfb8461a0a1bea68f09ee0d57e189ac4927df14a23f8c64de1d64"
+kind = "research-scope"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/research/source-audit.md"
+sha256 = "a2c4ce8b7f9fffb2d6c69c063eed96cd7192cd6450af02b580481fc65c1be35c"
+kind = "legacy-source-audit"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/research/source-bindings.toml"
+sha256 = "8ef1001af0c0e170b22402797cc11873f2fd63c76015d6bb0bf8b0474343db2e"
+kind = "source-binding"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/research/timeline-audit.md"
+sha256 = "768c983f85c122a5604de22cc9122afce76f36eff99f7496cf537b789bccd079"
+kind = "research-record"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/01-apostolic-boundary.tex"
+sha256 = "a3851451c9a76b2263cc5a9e0e91fddf791036f70b32ddd41d1740e27d735553"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/02-second-third-centuries.tex"
+sha256 = "8f52455cae44cd664df7f310b3fd009a03ffc93dad700a8c22b9b2fde7c9eb2a"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/03-trinitarian-christological-councils.tex"
+sha256 = "8039593b5ca64203961a1b9ccec6a3c933f21d94f18973a79f2a5be2d0cbeb4c"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/04-grace-church-sacraments-patristic.tex"
+sha256 = "55fa28751ba0170cc2b71d51f247821a736822b1dfb18c82f7a5a82367dad0a0"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/05-byzantine-carolingian-controversies.tex"
+sha256 = "fbf2c675cdd94ed15a1cc8d18d0e42000f59b0249e983bf6ad2323567cd0f8b3"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/06-high-medieval-controversies.tex"
+sha256 = "d078fbcc63a5dbb2d9ded4567aa0317953306afcf18ec3f04e8fe3f8a65b0dff"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/07-late-medieval-reform-conciliarism.tex"
+sha256 = "bb872d9006beca8be1a5b23c6e1153596ef3c5ac0848a75a099c08458a0096e2"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/08-reformation-trent.tex"
+sha256 = "f80d1508bb42731eaacabe2d9f8ecc38403a5becf3bf4d0a62aaa45d90101bda"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/09-post-reformation-controversies.tex"
+sha256 = "c64d2baf90fb0154e678c8ab378491b9ffb0757f98336e3ce80c17385a1f37e5"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/sections/10-modern-contemporary-and-synthesis.tex"
+sha256 = "3e98d013785702a8fc330b5c01cf5a78c19b82024fbf8c6561a123fc7721a2d6"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/heresies/heresies-in-catholic-history/web-edition.toml"
+sha256 = "83fad54f54dbed3ddc67769f3f2b3cc9f79e6327bbfd64197eb1ad8866c2b782"
+kind = "rendered-content"
+owners = ["theology/es-us/heresies/heresies-in-catholic-history"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/format.tex"
+sha256 = "33ca69f9c5f3254004c755ab55e251eb99f437c86d137204cdef113421d6c31a"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/main.tex"
+sha256 = "9d4026e27b8d70407d94eeac9a9575666cbc92b60e3d6012eb08db891166e5c5"
+kind = "publication-main"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/publication.toml"
+sha256 = "407d862c6084edace3eeb2562f4720b098dcdd2941243aeff6c16e0d61194076"
+kind = "publication-contract"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/research/artwork-audit.md"
+sha256 = "fef25e60f12748678027a305f362d24fca204eda98cf72ab2a82bcfbac3bdfbc"
+kind = "research-record"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/research/cold-review.md"
+sha256 = "83be62dc85408c1e1a31e4e78de73cef705557768dff9a92f306ca7921bd947e"
+kind = "research-record"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/research/renderings.toml"
+sha256 = "d3fb4af7a37dc043535a7272f4ebb78cfbbdc969e31c09a7195b5e85c6532703"
+kind = "research-record"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/research/scope.md"
+sha256 = "b5cc92b6fb888e118e529e8c1aadf941f37b33b6e5929728e7e28a284a2c933e"
+kind = "research-scope"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/research/source-audit.md"
+sha256 = "4c03ba97d2ba11eebd97148c7cbccda66a672605ac6269761bbad80f134be6df"
+kind = "legacy-source-audit"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/research/source-bindings.toml"
+sha256 = "3b42cfe88a575d69691f7a6b7d5f622b17296f3ce2e79f0784a580c4cc5bfd1b"
+kind = "source-binding"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/01-la-morada-preparada.tex"
+sha256 = "58e133fd514691c3ad844e28b2af2038f301299a6d97bf46993090bce5a79eba"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/02-la-nube-el-desierto-y-el-jordan.tex"
+sha256 = "a67798405d7fe875c8b59e304d40c068dfebdb7db0e058dafd5ca80e784bbdf4"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/03-cautiverio-ocultamiento-y-sion.tex"
+sha256 = "e0e9034bdf42246149f417ef7f8c111135061da7a1c2e5a2e20a6f9c01553f59"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/04-la-casa-de-cedro-y-la-promesa-oculta.tex"
+sha256 = "0bc7ad56221f207de1a0b75f45bd496772b31df0765db874905fa0d94bc97e80"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/05-atlas-del-recorrido-del-arca.tex"
+sha256 = "7a2c886c99f27294b3ab1df1822445ea2967197de96fdba85cee584ac401b4a7"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/06-la-virgen-cubierta-por-la-sombra-y-la-montana.tex"
+sha256 = "6a60324ebc0f3a76e0dbb686ddcdf4c11b14d27bb8f7117771eac64e575b013d"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/07-los-padres-la-liturgia-y-la-tradicion-viva.tex"
+sha256 = "bed471dca3f3ccb407ae02d2ff97db9ff5e477573116638f4720a1a65e4028bb"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/08-los-cuatro-dogmas-marianos.tex"
+sha256 = "72223c141a483361f35f93cfd3e68f9b32da35c006b849ebf962cd56e316a8c0"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/09-san-jose-y-el-matrimonio-virginal.tex"
+sha256 = "2a3f9f8b2decbe42dba2c92ee202d244861b8ee218fc733c790997efa38bfc94"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/10-la-morada-interior.tex"
+sha256 = "231df1558d83d4302702c25a76e8009625d699222f5215e165c82df446e41a16"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/11-sinopsis-dogmatica-y-tipologica.tex"
+sha256 = "ef47a61d54f3a59a7d5fb1df882538e5ba4f438a0a0241f61245109c1cc2776b"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/90-alcance-y-delimitaciones.tex"
+sha256 = "3a7ef99dc12d0ea86c6bc01d811f604d8e6eaea67eac8624da0243ae74e5b130"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/sections/99-referencias.tex"
+sha256 = "59b20b24e46f1077935cf17c9706604d7cc67a06f4b1a00f563d735ecd2ee5fd"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/ark-of-the-covenant/web-edition.toml"
+sha256 = "80c80abd3d8f8fa7fe73e6525b6a34121604d154f928bd5d22460d0f9d37d93a"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/ark-of-the-covenant"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/format.tex"
+sha256 = "dca00b6248b4682a89808f8b19c529909fb484be2ef4644a3100356d21a9c70d"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/main.tex"
+sha256 = "47e615512d36ce68bca8bf8cea84d0a5d2e89e5e29510f5b43fe9763a6c0b4c9"
+kind = "publication-main"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/publication.toml"
+sha256 = "12e79faeb9090a0c6498a9021a487df8c9cb1bb8a57aff0ccbd790d266395417"
+kind = "publication-contract"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/research/artwork-audit.md"
+sha256 = "b0e158c6676278a2f67787c115ac47ab353621e04f5eda30fbc7067bea9ed052"
+kind = "research-record"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/research/cold-review.md"
+sha256 = "0d38c7dc9a83badd87af631cdc3f6ae7be006f8d38764f2a1ea933a48e72c991"
+kind = "research-record"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/research/corpus-status.md"
+sha256 = "c72a773ab1aec7ca825e0923fcdae5fb78e7e13e35d8a402ce445c60e699358c"
+kind = "research-record"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/research/renderings.toml"
+sha256 = "9f3d558b694c42b22651bc791b8a2917d93023832f04ceddef14cdf6fa084e9d"
+kind = "research-record"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/research/scope.md"
+sha256 = "2ed2ed9e887ec5ad32c9de5e45b7e47e689c69a0e893d71a3464b0b948af6c90"
+kind = "research-scope"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/research/source-audit.md"
+sha256 = "e4f33f5fe00602611cad6cbb46fe15397ee0109a313f9de2897f5ad65968a26c"
+kind = "legacy-source-audit"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/research/source-bindings.toml"
+sha256 = "606047de6ba844d93fee407d3169daf523bf8e9d5241bf79a2ef2c7bf7d92d5a"
+kind = "source-binding"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/sections/01-tepeyac-1531-evangelizacion-nueva-espana.tex"
+sha256 = "eae539c3b11c483910925d32b7a22f4f4547cbb95beaf27f8805e896f07cfce0"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/sections/02-estratos-documentales-y-critica-historica.tex"
+sha256 = "79acabfab906a2c465b991def5269efcf3324a08c43756d55845cbcc28d26528"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/sections/03-teologia-inculturada-del-nican-mopohua.tex"
+sha256 = "8006e2776ba5f3fda753e195caff533e606f8661449f8889c5edba386ed4b755"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/sections/04-la-sagrada-imagen-iconografia-y-examen-material.tex"
+sha256 = "ca5496433390386efaf674dca56c5cbb3bee5df390d97884b3e265abd7511ca6"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/sections/05-recepcion-eclesial-actos-pontificios-y-estatuto-canonico.tex"
+sha256 = "320ea517a75999a2f0a879c8503bfa4d3111ea0229fd83432328544897efc6fd"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/sections/06-liturgia-y-devocion-del-12-de-diciembre.tex"
+sha256 = "da88a50ba44a538e371fcd40c8cf114c3922bd5f4a4f0687f224fc5018be6e4b"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/sections/07-sinopsis-del-expediente.tex"
+sha256 = "a0ef2c0e1adedf6ee804aac000235a98b1997502b0b3c97a5161279128e21365"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/sections/90-alcance-y-delimitaciones.tex"
+sha256 = "de7fe66204f9f00b81eeab6487a9526844e938a9010d65f1f90b434091aebd90"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/sections/99-referencias.tex"
+sha256 = "067b3df640b98d894c36cc5d8e744a2bd136a4d908736ced7aaa12f3b67445f9"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/guadalupe/web-edition.toml"
+sha256 = "e8b348b0defbee21f6c899401c570884414e9540235757852ddcac9fc4f61c8d"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/guadalupe"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/format.tex"
+sha256 = "e27bd5116e12ad8ecf15d9fdca23f5242c1c37f5e40c23a7bb6aec0c960600c7"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/main.tex"
+sha256 = "e508f69d5f824eda83a77fda3c7b95030d3a217bea04c8d57e5c81fb74cc247c"
+kind = "publication-main"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/publication.toml"
+sha256 = "067620d3f0f691a51c9c08fcb5ac8def9995fbb5bc19ecc3eb9ba932dd372602"
+kind = "publication-contract"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/research/artwork-audit.md"
+sha256 = "988c643f08ff323b1ab05285c8c1d9e951d022c54102ac8078fb62198323caba"
+kind = "research-record"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/research/cold-review.md"
+sha256 = "6761e882c96dd46e8b8c10269ab80d26f267d437855665613a98f8bab78b7836"
+kind = "research-record"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/research/renderings.toml"
+sha256 = "691b4ca166dbe8b273f05564dba6401538b2601f64144bce88d01335fb61b8e6"
+kind = "research-record"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/research/scope.md"
+sha256 = "58fe558e2264a59cfbef06f26fb1e96a6ad37e74c6b35fb5cccdc4700aa52f9c"
+kind = "research-scope"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/research/source-audit.md"
+sha256 = "9af5b2d72605fb19b56a93205c4cbe30f2fdcf008c560ed648f096c7f4082a60"
+kind = "legacy-source-audit"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/research/source-bindings.toml"
+sha256 = "cfcf925e144e7f6a1adc00644e52f5d78cd20b176b75beb3edf9b0dd2d572c7a"
+kind = "source-binding"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/01-el-dogma-definido.tex"
+sha256 = "dcd26c52f3165300eb0116fdd630fc2baa9e21b46981f7b8851a00b777842a6f"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/02-escritura-y-tipologia.tex"
+sha256 = "51c97320abc6786b1c54685e6e72c3b21eea5e6bb9ca74d1130a08c6cdec4174"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/03-testimonio-patristico.tex"
+sha256 = "86b20038798521c1c8d5e347c415822b2eb2bc95b3bcf20ee2d15cf8d6d49601"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/04-debate-escolastico-y-redencion-preservativa.tex"
+sha256 = "15faf7ec7900e97e44668105d1766c7e86d2300d96cf5313fe72df558bc1b6cc"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/05-camino-magisterial-y-lourdes.tex"
+sha256 = "079c951e8b9e51d2bdd26840adc388f6b4bfb9e870e243056ceaf8f1ecb6bed0"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/06-liturgia-y-disciplina.tex"
+sha256 = "9a6f43912f32c6fa2f72a33fdf22a73aa4bb4bdf3f8815648a812934420a94aa"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/07-devocion-y-preparacion-para-la-fiesta.tex"
+sha256 = "4deb757bfd6b423f706c3f31cc37ddc30efa5d0044d90fd21516579ef2333fc5"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/08-sintesis-dogmatica-y-liturgica.tex"
+sha256 = "3a1a0ada130a9ac72e6f66de134b04f2eeae8a84d4878b6969b7083864493ec1"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/90-alcance-y-delimitaciones.tex"
+sha256 = "f56def6210754ce18cbd2d5c500e291e12c8361df2255309e58bb9f3a6c3196c"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/sections/99-referencias.tex"
+sha256 = "4c2dcaca210c27ce50cea539f66076a42cdaab3c7d1484db0eedb3a97ae9335c"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/immaculate-conception/web-edition.toml"
+sha256 = "6098e4f89323b3e4d652e07270ea5c4fb9d95169b9c0509ebe3b951730a01ba8"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/immaculate-conception"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/format.tex"
+sha256 = "b7a9140819aaf8ef3250700795b48e741658acf73b31ad6e51c29dab99bbf07a"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/main.tex"
+sha256 = "85323b08060e82f937fdaf5644e5f06c3d6987327efb80568e92cc4c455a0927"
+kind = "publication-main"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/publication.toml"
+sha256 = "d53d0fd7cbd1cf006bd62967ea5e16b88b62b1fffade57b7d876ce2ee7343aa8"
+kind = "publication-contract"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/research/artwork-audit.md"
+sha256 = "88efdc2396461b9c2a3a8886e6c880d13f1b02486a4cad7b84f21dff1e4114c4"
+kind = "research-record"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/research/cold-review.md"
+sha256 = "b70c7b61b9a8d77cdf707e83de6cea9123c605ed1cd943630cd4b30370361e91"
+kind = "research-record"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/research/prayer-text-audit.md"
+sha256 = "6f40df76915c15e24b9327bc3dcc9be8fd0ef1c92f65fd805c67665bc5c36acc"
+kind = "research-record"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/research/renderings.toml"
+sha256 = "e8d77d783d6e93b3dffd8e57a1f406afa20b078d14669874a3fb679d9d120466"
+kind = "research-record"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/research/scope.md"
+sha256 = "7c472bb3ce1365c5a9cea086416ef82f3e40ba4caa194364dbe82f86280ed564"
+kind = "research-scope"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/research/source-audit.md"
+sha256 = "cbe30ca73d90b6473a63f52c77b7e44ac62237f42728e827ff3fa8690c17e22b"
+kind = "legacy-source-audit"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/research/source-bindings.toml"
+sha256 = "c39ec01ce28e61da5af918c660214771ac7e61e5e9f35cee7199340fe2832997"
+kind = "source-binding"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/sections/01-forma-completa-y-corona.tex"
+sha256 = "77548c5889418a1925467c56bee32965050acdee43622c01899717eb74d32d2a"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/sections/02-origenes-oraciones-y-contemplacion.tex"
+sha256 = "0fa5272077b6bea758c96e724f028aa40ae6cd391f60c8b17e27ba97be0b3d49"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/sections/03-misterios-gozosos.tex"
+sha256 = "622078a0e31d037763d8b0458a784659e9510368a9b027b44c825f5fc2b63e50"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/sections/04-misterios-luminosos.tex"
+sha256 = "99c0a6be3d5f13ade786a4c49e607d60c078998cd191da693ce21c1e847f16ea"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/sections/05-misterios-dolorosos.tex"
+sha256 = "bece246f254831d4928b431e3a65e3483d6cdd803138f067d5234ab87864b934"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/sections/06-misterios-gloriosos.tex"
+sha256 = "42ba6e2c32854974c0df9795ec5c4300ee6be58f619c942041eb08037d3a0a01"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/sections/07-practica-y-disciplina.tex"
+sha256 = "9a972545c2c0c9e41c865131295a58f2b91b7855cb3350fc91cb641da4be4dd8"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/sections/90-alcance-y-delimitaciones.tex"
+sha256 = "699fe49ca837d2ff7e52b10dcec5c851077976831db81601b9502878c3fcb791"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/sections/99-referencias.tex"
+sha256 = "c523fc3b0e3a2394d8780e2a8ec19648b00365c154300564318432fdae5953d4"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
+path = "src/gemini/theology/es-us/mariology/rosary/web-edition.toml"
+sha256 = "5a989954a224d65b3c7511fbab072eb65850629d66dd1ea7a82a972c55d0c252"
+kind = "rendered-content"
+owners = ["theology/es-us/mariology/rosary"]
+
+[[files]]
 path = "src/gemini/theology/es-us/sacraments-at-a-glance/main.tex"
 sha256 = "aa9d7d699e0d556eb3a61f2b51a5e0eaf8be91bde1828c987a0602af975b715d"
 kind = "publication-main"
@@ -23844,6 +26162,156 @@ path = "src/gemini/theology/es-us/sacraments/web-edition.toml"
 sha256 = "4ba36f91ffb366e4921c5c1e2e7f19083cf526430246d89af55dc47a2b85299d"
 kind = "rendered-content"
 owners = ["theology/es-us/sacraments"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/appendices/90-scope.tex"
+sha256 = "98ccd956a003479bcf69989fff3c51425a6224651bb81d8d7fc7134688d34324"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/appendices/95-synoptic-table.tex"
+sha256 = "a2f1ad13a5586b2b4e88ff91893439876f4811d58e65919fe9c5b8363fe164b3"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/appendices/99-references.tex"
+sha256 = "52d507bd2b2c74fb1dc02f319e21ae304df9b77588fd6c3c2766bf0374447f6f"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/format.tex"
+sha256 = "bd215183fff886c2b57c98e3f18e0e1032a890a94055e746dd405a635190e414"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/main.tex"
+sha256 = "264f36b97817b5061f940584170ea9357922ba922b116008b45339cfc9e76b48"
+kind = "publication-main"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/publication.toml"
+sha256 = "1165e609a77def717b68b44a160c8393cf18869f4c6a0624dbaeadaab460d8be"
+kind = "publication-contract"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/research/cold-review.md"
+sha256 = "4cc2d495796132b4b27c5962064bd04003fa21b136c1ae09c76c5b9ab017b608"
+kind = "research-record"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/research/renderings.toml"
+sha256 = "e9d15907df4955026cd6b4a0b14a82ae03987937aaca454615b566cd84775940"
+kind = "research-record"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/research/scope.md"
+sha256 = "dd26708d07d3d693f362f8698c75ae66faf6784b5b25f9ca16088f107597dfc6"
+kind = "research-scope"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/research/source-audit.md"
+sha256 = "7085987d34890ebd2f7953242b2dead42c4217c55cdac72cdecee0b58dc2c2a5"
+kind = "legacy-source-audit"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/research/source-bindings.toml"
+sha256 = "7286e3ba7147c9e778e0431d5045b65f5bd997c00094437d0987a71fa2088782"
+kind = "source-binding"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/research/terminology-audit.md"
+sha256 = "96a2d737d66adcfd1913baf4c665c5e2d8cb9aabbd623638b43e17e0dc81a0c9"
+kind = "research-record"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/research/virtue-inventory.md"
+sha256 = "1b19f6f534d3a6258b8dec8a15397ffa5ad12b63ab5572e42a18d62b3c57e551"
+kind = "research-record"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/01-foundations.tex"
+sha256 = "6b270bbf3c44775f45e82301d2ab6daa0fcf634001e7f693ee1bd5d0c73e11cb"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/02-theological-virtues.tex"
+sha256 = "48a41600eac285205324e4ca54995f4f0bd5c5dea2c4e39d5e64955e873da6ca"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/03-four-cardinal-virtues.tex"
+sha256 = "5facc2e001a7f59e4f4a241239610dfb36cb4b1c55564d2bd5fbeb3bdc470661"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/04-prudence.tex"
+sha256 = "d5f3bff48264c306c6cb10652058af65e1a4feae5c6dd6b5018858d232500312"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/05-justice.tex"
+sha256 = "7e1324b4ef19c427140e47f9c2083464941925b03d8a337e3fb488768a479700"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/06-fortitude.tex"
+sha256 = "87c26b68c3a94147b7f40257594bc408005a5c0eb591811da8c50aa82a1ca9a2"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/07-temperance.tex"
+sha256 = "d80cb8d11074ae3a1c930231d370504fe4b4458c3394eebd6d9cf1b1fd7ddede"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/08-residual-moral-virtues.tex"
+sha256 = "e75fbc4391417d0749c8870d633d5cdca8f56501fce0ca263fdf1c2ef52f7430"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/09-intellectual-virtues.tex"
+sha256 = "33a983b8e74cba83446f2c14670cd8becd164d50ed30e1ff2061c5443da80e66"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/10-qualified-states-and-boundaries.tex"
+sha256 = "d75de82f59ac3c4a695f4ca83c570b47e02e211bbc60764c900a6be09df385d5"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/sections/11-formation-and-synthesis.tex"
+sha256 = "db9983949510953b362d635b6341dbe918412fef59ea89010e14639a7f4faeee"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
+
+[[files]]
+path = "src/gemini/theology/es-us/virtues/web-edition.toml"
+sha256 = "9e01feef4092e4721d4e60e13a0a8c0b6e0d60f565889cb44150c552254d2f54"
+kind = "rendered-content"
+owners = ["theology/es-us/virtues"]
 
 [[files]]
 path = "src/gemini/theology/heresies/heresies-in-catholic-history/appendices/01-response-timeline.tex"
