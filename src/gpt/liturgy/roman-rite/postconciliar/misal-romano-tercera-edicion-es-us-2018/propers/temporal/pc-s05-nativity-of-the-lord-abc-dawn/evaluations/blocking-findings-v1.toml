@@ -1,0 +1,122 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn"
+provider = "gpt"
+run_id = "87e018ae94747c80"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+run_id = "87e018ae94747c80"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 5
+disposition = "PASS"
+run_id = "87e018ae94747c80"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 3
+disposition = "PASS"
+run_id = "87e018ae94747c80"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "87e018ae94747c80"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "study-review"
+id = "STU-008"
+severity = "advisory"
+location = "sections/50-comparison.tex:5"
+problem = "«Al hablar de un hombre que ha dejado de injuriar al prójimo» puede atribuir a Crisóstomo el ejemplo del estudio. En la homilía V sobre Tito, 3, se dirige a quien ahora obra bien y está a punto de injuriar a otro. La sección 40, líneas 5-9, distingue bien los dos casos."
+required_result = "Distinguir la exhortación del santo de su aplicación al retomar el ejemplo. Una posible redacción sería «Crisóstomo le pide a quien está a punto de injuriar a otro que recuerde su vida pasada. Volvamos al hombre de nuestro ejemplo, que ya no devuelve las ofensas. Puede comparar su conducta de antes con la de ahora»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-004"
+severity = "advisory"
+location = "sections/synthesis-05-commentary.tex:64 y sections/30-seeing-the-word.tex:55"
+problem = "Ambos pasajes conservan las tres explicaciones de los cielos en el Sal 96 (97), 6, pero atribuyen a Belarmino el reconocimiento de la sabiduría divina por el curso de los astros. En la Explicación de los salmos, II, p. 156, explicación 6, el movimiento de los astros permite reconocer que Dios gobierna el mundo con justicia. Belarmino menciona la sabiduría junto con el poder y la bondad al explicar qué pudieron conocer los pueblos por la predicación."
+required_result = "En la síntesis se puede precisar «Por el curso del sol y de la luna podemos reconocer que Dios gobierna el mundo con justicia. Por la predicación de los profetas y de los apóstoles, los pueblos pudieron conocer su poder, su sabiduría y su bondad». En el estudio bastaría «El curso del sol y de la luna permite reconocer la justicia con que Dios gobierna el mundo»."

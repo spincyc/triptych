@@ -50,27 +50,39 @@ run_id = "d03eb7bbbe837297"
 workflow = "proper-study"
 workflow_version = 22
 stage = "homily-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "d03eb7bbbe837297"
 workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
+iteration = 5
+disposition = "PASS"
+run_id = "d03eb7bbbe837297"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
 iteration = 4
 disposition = "PASS"
 run_id = "d03eb7bbbe837297"
@@ -82,20 +94,8 @@ advisory_count = 0
 observation_count = 0
 
 [[stages]]
-stage = "study-review"
-iteration = 3
-disposition = "PASS"
-run_id = "d03eb7bbbe837297"
-workflow = "proper-study"
-workflow_version = 22
-standing = 0
-accepted_count = 0
-advisory_count = 1
-observation_count = 0
-
-[[stages]]
 stage = "synthesis-review"
-iteration = 3
+iteration = 4
 disposition = "PASS"
 run_id = "d03eb7bbbe837297"
 workflow = "proper-study"
@@ -105,10 +105,46 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 1
+disposition = "PASS"
+run_id = "d03eb7bbbe837297"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
 [[advisories]]
-stage = "study-review"
-id = "STU-PS97-BELLARMINE-REPETITION"
+stage = "homily-review"
+id = "HOM-FORGIVENESS-001"
 severity = "advisory"
-location = "sections/40-confidence-before-the-judge.tex:73"
-problem = "“Bellarmine allows another possibility here” and “He allows two senses of judgment in this verse” announce the same distinction twice before explaining it."
-required_result = "Replace those two sentences with “For Bellarmine, the judgment in this verse can refer to either coming of Christ.” Keep the explanation of Christ’s rule in the flesh and his judgment at his return."
+location = "sections/homily-10-spoken.tex:57, final sentence"
+problem = "The phrase “the Lord who forgave you” assumes that the listener has already received forgiveness for the lie. The example has described possible sorrow and a possible apology to the brother. Both studies make the sequence clearer with “Once forgiven” (sections/40-confidence-before-the-judge.tex:45 and sections/synthesis-05-commentary.tex:106)."
+required_result = "Keep the link between pardon and perseverance explicit, for instance “Once the Lord has forgiven you, you can put his grace to work each time you set the story straight.”"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-ADDITIONAL-CHECKS"
+severity = "advisory"
+location = "research/production-review.md:21,151,167 and sections/synthesis-05-commentary.tex:24,56 against research/source-bindings.toml:231,551 and research/source-dispositions.toml:1241,1414"
+problem = "The production audit records checks beyond the passages listed for two registered editions. I verified Mary’s words and David’s restraint in Prevost’s Matthew III §§1 and 9, NPNF I.10 lines 1943–1952 and 2232–2264. Binding 29 lists only §5 for that homily. Binding 69 omits the check of Duffy p. 270 (PDF 280) on the duration of the mercies in Psalm 88. The full Greek homily and O’Sullivan’s explanation 1 already support the claims, and the narrower English admission remains accurate."
+required_result = "Distinguish the later comparisons from the originally registered selections in the audit. Cross-reference the additional English loci and Duffy p. 270 to the existing witnesses and their dispositions, keeping the limits of the admitted §5 excerpt and the nine corrected paragraphs explicit."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-CADENCE-001"
+severity = "advisory"
+location = "sections/30-joseph-names-the-son.tex:77, How long the promise lasts, canonical Markdown line 383"
+problem = "The sentence beginning “On the night the priest commemorates if he uses the Roman Canon” makes the listener wait through two clauses to hear what the Son did."
+required_result = "Give the conditional commemoration its own sentence. “On the night of his birth the Son of God shared the mortality of everyone in Mary’s household. If the priest uses the Roman Canon, he commemorates that night.”"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-REPETITION-001"
+severity = "advisory"
+location = "sections/40-confidence-before-the-judge.tex:73, The road to Communion, canonical Markdown line 479"
+problem = "The adjacent phrases “Bellarmine allows another possibility” and “He allows two senses” introduce the same distinction twice and briefly obscure the number of alternatives."
+required_result = "Introduce both senses once, for example, “Bellarmine takes the judgment in Psalm 97:9 to refer to either coming of Christ.” Keep the explanations of his rule at the first coming and his judgment at the second."
