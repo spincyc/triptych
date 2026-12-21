@@ -1,0 +1,33 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Dos misales, un solo sacrificio: comparación de los Misales Romanos de 1962 y posconciliar"
+pdfsubject = "Estudio litúrgico comparativo de la edición típica de 1962 y del Misal Romano posconciliar (1969/2002/2008; Misal Romano para los Estados Unidos, 2018): unidad sacrificial en el Concilio de Trento, santo Tomás de Aquino, Mediator Dei y Sacrosanctum Concilium; recorrido histórico desde el Canon Romano antiguo y Quo primum (1570) hasta 1962 y 1969-2018; comparación sinóptica en veintiocho movimientos de ambos Órdenes de la Misa; Leccionario, calendario, postura, lengua y silencio; validez sacramental, derecho litúrgico y disciplina canónica vigente al 14 de diciembre de 2026."
+pdfkeywords = "Misal Romano de 1962, Misal Romano posconciliar, Misal Romano 2018 Estados Unidos, Orden de la Misa, Canon Romano, Plegarias Eucarísticas, Concilio de Trento, Sacrosanctum Concilium, Instrucción General del Misal Romano, Summorum Pontificum, Traditionis custodes, liturgia comparada"
+title-style = "series-detail"
+series-line = "Estudio litúrgico comparativo de Triptych"
+title = "Dos misales, un solo sacrificio"
+subtitle = "Comparación de los Misales Romanos de 1962 y posconciliar"
+title-detail = '''\textit{Missale Romanum} (1962) y \textit{Missale Romanum} (2002/2008; Misal Romano para los EE.~UU., 2018)\\[0.35em]
+Unidad sacrificial, estructura ritual y disciplina canónica'''
+title-notice = '''Aquí se comparan los libros litúrgicos recibidos y se expone la disciplina
+canónica universal vigente al 14 de diciembre de 2026; estas páginas no
+constituyen un libro litúrgico oficial ni asesoría canónica. Véase el
+Apéndice~A, \textit{Alcance, ediciones y precisiones}.'''
+body = [
+  "sections/01-un-solo-sacrificio",
+  "sections/02-recorrido-historico",
+  "sections/03-orden-de-la-misa-comparado",
+  "sections/04-leccionario-calendario-postura-lengua",
+  "sections/05-validez-y-disciplina-canonica",
+  "sections/06-sintesis",
+]
+apparatus = [
+  { source = "sections/90-alcance-y-precisiones", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]

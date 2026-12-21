@@ -138,7 +138,7 @@ Pentecostés. La guía de invierno está prevista. [Misal de 1962, RGMR 298](htt
 *Para los cuatro últimos domingos del año* §<br>
 ChatGPT: [Los novísimos](faith.md#the-four-last-things) · La muerte, el juicio, el infierno y el cielo.<br>
 Claude: Previsto · [La muerte](../../web/claude/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/claude/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/claude/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/claude/articles/faith/four-last-things-04-heaven.html)<br>
-Gemini: Previsto · [La muerte](../../web/gemini/articles/faith/four-last-things-01-death.html) · Previsto · [El juicio](../../web/gemini/articles/faith/four-last-things-02-judgment.html) · Previsto · [El infierno](../../web/gemini/articles/faith/four-last-things-03-hell.html) · Previsto · [El cielo](../../web/gemini/articles/faith/four-last-things-04-heaven.html)
+Gemini: [Los novísimos](faith.md#the-four-last-things) · La muerte, el juicio, el infierno y el cielo.
 
 † Estos domingos cambian cada año según la fecha de Pascua. De la fecha de Pascua dependen cuántos domingos después de Epifanía se celebran antes de Septuagésima y cuántos de los omitidos se reanudan después de Pentecostés, antes del último domingo después de Pentecostés.
 

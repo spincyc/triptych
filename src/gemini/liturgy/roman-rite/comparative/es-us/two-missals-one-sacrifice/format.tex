@@ -1,0 +1,19 @@
+% Dos misales, un solo sacrificio (edición Gemini, es-US): formato tipográfico local.
+% Solo presentación tipográfica; todo el contenido pertenece a las secciones y registros.
+%
+% Paridad impresa/web: el diagrama TikZ de la sección 03 está protegido por
+% \ifdefined\TriptychPrintEdition con una alternativa estructurada en studybox
+% dentro de la rama \else para la edición web. Utiliza únicamente bibliotecas
+% TikZ del preámbulo común (arrows.meta, calc, positioning, shapes.geometric)
+% y entornos estándar compatibles con scripts/web-shim.tex.
+
+\def\TriptychPrintEdition{}
+\providecommand{\work}[1]{\textit{#1}}
+\usepackage{xurl}
+
+\setlength{\emergencystretch}{3.0em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}

@@ -1,0 +1,52 @@
+% Formato local para src/gemini/articles/es-us/faith/four-last-things-04-heaven/
+% Cargado por four-last-things-v1 después de common/preamble, common/language-es-us
+% y articles/es-us/faith/four-last-things-shared/format.tex.
+\usepackage{xurl}
+\newcommand{\gk}[1]{\textit{#1}}
+
+\ifdefined\TriptychPrintEdition
+\setlength{\emergencystretch}{3em}
+\hbadness=10000
+\AtBeginDocument{\pagenumbering{Alph}}
+\newenvironment{latinproper}{\begin{quote}\itshape}{\end{quote}}
+\renewenvironment{spanishwitness}[2]{%
+  \begin{quote}%
+  {\RaggedRight\textsc{#1}\par}\nopagebreak{}%
+}{\end{quote}}
+\renewcommand{\FourLastThingsTitlePage}[5]{%
+  \thispagestyle{empty}%
+  \begingroup
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0pt}%
+  \vspace*{0.14\textheight}%
+  \begin{center}
+    {\normalsize\scshape Los novísimos\enspace\textperiodcentered\enspace #1\par}%
+    \vspace{1.2em}%
+    {\rule{0.38\textwidth}{0.45pt}\par}%
+    \vspace{1.8em}%
+    {\Huge\bfseries #2\par}%
+    \vspace{0.9em}%
+    {\large\itshape #3\par}%
+    \vspace{2.4em}%
+    {\rule{0.22\textwidth}{0.35pt}\par}%
+    \vspace{2.0em}%
+    \begin{minipage}{0.76\textwidth}
+      \RaggedRight
+      \normalsize\itshape #4\par
+      \vspace{0.6em}%
+      \raggedleft\normalfont\small --- #5\par
+    \end{minipage}
+  \end{center}
+  \vfill
+  \endgroup
+  \clearpage
+  \pagenumbering{roman}%
+}
+\else
+\renewcommand{\FourLastThingsTitlePage}[5]{%
+  \begin{quote}
+  \itshape #4\par
+  \upshape --- #5
+  \end{quote}
+}
+\fi
