@@ -82,8 +82,8 @@ role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "Clementine comparator at the appointed verses. Differences in the liturgical recensions are retained."
 source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
-loci = ["Ps.2.1", "Ps.2.7", "Ps.88.8-17", "Ps.92.1-2", "Ps.95.11", "Ps.95.13", "Ps.97.1-4", "Ps.109.1", "Ps.109.3", "Ps.117.23", "Ps.117.26-27", "Ps.2.2", "Ps.88.1", "Ps.95.1", "Ps.117.1"]
-notes = "Ps 2:1,7, 88:12,15, 92:1–2, 95:11,13, 97:1–4, 109:1,3, 117:23,26–27. For the different verse divisions in Bellarmine, compare Ps 88:8–17."
+loci = ["Ps.2.1", "Ps.2.7", "Ps.88.8-17", "Ps.92.1-2", "Ps.95.11", "Ps.95.13", "Ps.97.1-4", "Ps.109.1", "Ps.109.3", "Ps.117.23", "Ps.117.26-27", "Ps.2.2", "Ps.88.1", "Ps.95.1", "Ps.117.1", "Ps.88.26-30"]
+notes = "Ps 2:1,7, 88:12,15, 92:1–2, 95:11,13, 97:1–4, 109:1,3, 117:23,26–27. For the different verse divisions in Bellarmine, compare Ps 88:8–17. Compare Ps 88:28, line 1476, for the firstborn in Cyril on Lk 2:7."
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
@@ -145,8 +145,8 @@ role = "translation-control"
 states = ["cataloged", "acquired", "inspected"]
 context = "English biblical text, including the full chapters for context. The Missal determines cuts and order."
 source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
-loci = ["Ps.2.1", "Ps.2.7", "Ps.88.12", "Ps.88.15", "Ps.92.1-2", "Ps.95.11", "Ps.95.13", "Ps.97.1-4", "Ps.109.1", "Ps.109.3", "Ps.117.23", "Ps.117.26-27"]
-notes = "Ps 2:1,7, 88:12,15, 92:1–2, 95:11,13, 97:1–4, 109:1,3, 117:23,26–27"
+loci = ["Ps.2.1", "Ps.2.7", "Ps.88.12", "Ps.88.15", "Ps.92.1-2", "Ps.95.11", "Ps.95.13", "Ps.97.1-4", "Ps.109.1", "Ps.109.3", "Ps.117.23", "Ps.117.26-27", "Ps.88.26-30"]
+notes = "Ps 2:1,7, 88:12,15, 92:1–2, 95:11,13, 97:1–4, 109:1,3, 117:23,26–27. Compare Ps 88:28, line 1476, for the firstborn in Cyril on Lk 2:7."
 
 [[bindings]]
 source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
@@ -240,9 +240,9 @@ loci = ["1.40", "3.8", "6.4"]
 source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
-context = "Payne Smith’s English from Syriac in Roger Pearse’s modernized web edition. Do not presume identity with passages from Greek catena fragments."
+context = "R. Payne Smith’s English, transcribed by Roger Pearse in 2006. Sermon I opens from Syriac MS 12,154. From Luke 2:4 through the firstborn and manger at 2:7 the English translates Mai’s Greek. Sermon II opens from Syriac MS 12,165."
 source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
-loci = ["Sermon I, Syriac notice at 85–87, preceding boundary at 103, Luke 2:7 at 105–115", "Sermon II on Lk 2:8–18, lines 117–137", "Notes on the text, especially 11 and 15, lines 305–325"]
+loci = ["Sermon I, census and transition at 85–95, comment on Luke 2:5 ending at 103, both Luke 2:7 lemmas at 105–115", "Sermon II on Lk 2:8–18, lines 117–137", "Notes 5, 9–11 and 15 within lines 305–325, transcription credit at 403"]
 
 [[bindings]]
 source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
@@ -468,9 +468,9 @@ loci = ["Psalm 97, explanation 4, line 13", "Psalm 109, explanations 1 and 3, li
 source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-36441dbd"
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "The host identifies the two Syriac sources, the translator’s textual warning and the modern transcription."
+context = "Pearse credits the transcription in 2006. The HTML retains both Syriac notices and omits the marginal credit to Mai at Luke 2:4."
 source_fingerprint = "sha256:12e5a795cc3be47aea942addf50858e5ec7e60c5cf57a0d7b513a34dedef95da"
-loci = ["Sermons I–II, headings at lines 123 and 160, note 11 at 376 and Pearse’s notice at 480–481"]
+loci = ["Sermons I–II, HTML lines 120–161, note 5 at 366–367, note 11 at 376 and credit at 480–481"]
 
 [[bindings]]
 source_id = "artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92-article-text"
@@ -603,8 +603,8 @@ role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 context = "Cyril explains Luke 2:1, 4–5. He appeals to John 1:14 to explain how the Word assumed flesh without confusion of the natures. The Greek transcription has breaks in lines 12–13."
 source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
-loci = ["2.1-2.5"]
-notes = "PG 72 Greek fragments in Sophia Scriptura, §§2.1, 2.4 and 2.5, lines 12–14"
+loci = ["2.1-2.5", "2.7.1-2.7.3"]
+notes = "PG 72 Greek fragments in Sophia Scriptura, §§2.1, 2.4 and 2.5, lines 12–14. Also §§2.7.1–2 and opening of §2.7.3, lines 15–16 and the swaddling lemma at 17, for comparison with Mai and Payne Smith."
 
 [[bindings]]
 source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-claude.complete-normalized-44e338b8"
@@ -612,8 +612,8 @@ role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 context = "This English comparison of the Greek fragments preserves the explanation of John 1:14 under Luke 2:4–5. It cannot establish the text in the damaged Greek passages."
 source_fingerprint = "sha256:e0aff536796502c2b635d03344f17706704c230a5dc58745cdee91dc5f78b854"
-loci = ["2.1-2.5"]
-notes = "Sophia Scriptura, Claude English, §§2.1, 2.4 and 2.5, lines 12–14"
+loci = ["2.1-2.5", "2.7.1-2.7.3"]
+notes = "Sophia Scriptura, Claude English, §§2.1, 2.4 and 2.5, lines 12–14. Also §§2.7.1–2 and opening of §2.7.3, lines 15–16 and the swaddling lemma at 17, for comparison with Mai and Payne Smith."
 
 [[bindings]]
 source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-1.32-33-2.13-21-checked-e43176f1"
@@ -646,10 +646,10 @@ notes = "Clementine Latin, lines 508–512, especially 511."
 source_id = "artifact.swete.old-testament-in-greek.cambridge-vol-3-1905.toronto-pdf-149fac27"
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "The Greek supplies the messenger title, the promise that God will come to save and the exclusion of an envoy or angel. The second saying in Augustine differs in person or tense from each parallel."
+context = "The Greek supplies the messenger title, the promise that God will come to save and the exclusion of an envoy or angel. The second saying in Augustine differs in person or tense from each parallel. Isaiah 44:6 also identifies the words in the argument about causality in Cyril despite Payne Smith’s second marginal reference."
 source_fingerprint = "sha256:2c4c17451fb9491f19c2283da2222766eb3a91ec0f257b0c5c84c4262662bb39"
-loci = ["Is.9.6", "Is.35.4", "Is.63.9"]
-notes = "Swete, The Old Testament in Greek according to the Septuagint, III, Cambridge, 1905. Title (PDF 7) and main text, pp. 116, 163 and 215 (PDF 140, 187 and 239 respectively), checked on page images."
+loci = ["Is.9.6", "Is.35.4", "Is.41.4", "Is.44.6", "Is.63.9"]
+notes = "Swete, The Old Testament in Greek according to the Septuagint, III, Cambridge, 1905. Title (PDF 7) and main text, pp. 116, 163, 175, 182 and 215 (PDF 140, 187, 199, 206 and 239 respectively), checked on page images."
 
 [[bindings]]
 source_id = "artifact.ildefonso-schuster.the-sacramentary.1933-marietti-volume-2-italian.facsimile-9f16b6b5"
@@ -659,3 +659,43 @@ context = "Comparison with the 1924 English on citizenship, the eternal Word and
 source_fingerprint = "sha256:7ec88380b55f078fc05b829e6496fa96fca91024bef74fc19b485b05aa54683b"
 loci = ["Title and verso, PDF 2–3", "Dawn Introit and Collect, p. 161 (PDF 156)", "Day Gradual, p. 167 (PDF 162)"]
 notes = "Schuster, Liber Sacramentorum, II, Marietti, fourth impression, 1933. Restricted facsimile, cited by locus only."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-oxford-1859.toronto-part-1-pdf-5b98f5a2"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Payne Smith’s margin changes from Syriac MS 12,154 to Mai at Luke 2:4 on p. 7. Note e on p. 10 compares Mai’s Latin with the Greek. The next notice identifies MS 12,165 at Sermon II on p. 12. Note l on p. 14 concerns a separate Syriac reading."
+source_fingerprint = "sha256:358e3eafb4d63bf6be0febc0afe193a539be53ce1372927a27007b2a692d5b00"
+loci = ["Oxford 1859, Part I, title, preface xvii–xviii, pp. 7–12 and 14 (PDF 5, 21–22, 31–36, 38)"]
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.syriac-payne-smith-oxford-1858.commons-pdf-90a0fcc6"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "The census extract is followed by the Nativity sermon on the shepherds. This checks the printed boundary. No intervening commentary on the firstborn and manger appears here."
+source_fingerprint = "sha256:3c6d605753faa0d7911fb4843f856a3a10e4add3213fc5809ab4140419f70486"
+loci = ["Oxford 1858, title, Latin preface vi and Syriac pp. *4–*5 (PDF 5, 10, 493 then 492)"]
+
+[[bindings]]
+source_id = "segment.cyril-of-alexandria.commentary-on-luke.mai-rome-1844.luke-2-pages-120-125"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "The Greek and facing Latin check the source of Payne Smith’s English from Luke 2:4. The v. 7 extracts on the firstborn and manger precede v. 8 on p. 124. The swaddling lemma on p. 125 is separate."
+source_fingerprint = "sha256:29c4774e06707595069f54e7c0cdbc206aa8d1cb402cd3485bb64ffd719a6ff3"
+loci = ["Mai, Novae Patrum Bibliothecae II, Rome 1844, Cyril on Luke 2, pp. 120–125 (PDF 138–143), especially 122–124"]
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-00-eintro-90bed031"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Roger Pearse distinguishes the transcription begun in 2006 from his decision in 2008 to modernize the remaining sermons. He gives no sermon number for the change."
+source_fingerprint = "sha256:bd94e138c5163bb3fc4935bbbb2b38305a901b82dda3104d23ac42841a2f34e9"
+loci = ["Roger Pearse, Preface to the online edition, 4 April 2008, HTML lines 44–78"]
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-00-intro-d9bc8960"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "The transcription preserves Payne Smith’s explanation that he translated Mai’s Greek fragments where the Syriac manuscript was defective. The printed margin locates the transition within Sermon I."
+source_fingerprint = "sha256:7c098cfb8f422dd711d9bc0393bbc7de1f43512395366faf76f1a04ccb90beca"
+loci = ["R. Payne Smith, Preface, Part I, p. xvii, third paragraph, HTML lines 95–99"]

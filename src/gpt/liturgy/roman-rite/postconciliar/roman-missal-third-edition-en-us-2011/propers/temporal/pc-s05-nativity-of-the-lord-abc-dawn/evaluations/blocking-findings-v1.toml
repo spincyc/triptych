@@ -50,51 +50,15 @@ run_id = "594513b0a474d448"
 workflow = "proper-study"
 workflow_version = 22
 stage = "homily-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
-disposition = "PASS"
-run_id = "594513b0a474d448"
-workflow = "proper-study"
-workflow_version = 22
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "research-review"
-iteration = 3
-disposition = "PASS"
-run_id = "594513b0a474d448"
-workflow = "proper-study"
-workflow_version = 22
-standing = 0
-accepted_count = 0
-advisory_count = 3
-observation_count = 0
-
-[[stages]]
-stage = "study-review"
-iteration = 3
-disposition = "PASS"
-run_id = "594513b0a474d448"
-workflow = "proper-study"
-workflow_version = 22
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "synthesis-review"
 iteration = 2
 disposition = "PASS"
 run_id = "594513b0a474d448"
@@ -106,8 +70,44 @@ advisory_count = 1
 observation_count = 0
 
 [[stages]]
+stage = "research-review"
+iteration = 8
+disposition = "PASS"
+run_id = "594513b0a474d448"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 5
+disposition = "PASS"
+run_id = "594513b0a474d448"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 3
+disposition = "PASS"
+run_id = "594513b0a474d448"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
 stage = "web-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "594513b0a474d448"
 workflow = "proper-study"
@@ -118,33 +118,9 @@ advisory_count = 0
 observation_count = 0
 
 [[advisories]]
-stage = "research-review"
-id = "RES-FORMULARY-COUNTS"
+stage = "homily-review"
+id = "HOM-SCENE-001"
 severity = "advisory"
-location = "research/scope.md:9"
-problem = "The phrase “40 loci across all four forms, including the ten for Dawn” conflates the two sides of the comparison. The formulary search counts 40 commentary loci against 43 Mass elements. Elements 23–32 belong to Dawn. Both match lists are indeed empty."
-required_result = "Distinguish the 40 commentary loci from the 43 elements across the four forms, ten of them at Dawn. Retain the negative result for both comparisons."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-HOLDINGS-SNAPSHOT"
-severity = "advisory"
-location = "research/witnesses.md:95,107,112–113,115,118"
-problem = "The survey date alone does not distinguish two versions of the index on 17 December. The sealed index includes the additions in 22130e087c for Chrysostom on Matthew III and Augustine on Psalm 109. They explain all five changes in fragments without a lead. All 46 rows still agree on leads and holdings."
-required_result = "Identify the survey as preceding the additional cross-references in 22130e087c, or date a fresh comparison and give the current fragment counts of 2 for Acts 13:16–17,22–25, 7 each for Luke 2:10–11 and 2:11, 22 for Luke 2:1–14 and 181 for John 1:1–18."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-PS88-HEADING"
-severity = "advisory"
-location = "research/scope.md:111"
-problem = "The cited lines of binding 34 contain §§1–2 but exclude the heading “Psalm LXXXIX. [4129]” confirmed on the printed page."
-required_result = "Cite line 43923 for the heading and retain lines 43925–43944 for §§1–2."
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-PS117-APPLICATION"
-severity = "advisory"
-location = "sections/synthesis-05-commentary.tex:68, in light of lines 58 and 66 and sections/40-mercy-and-works.tex:47"
-problem = "The speaker already knows his enemy is innocent of the new charge. After the builders misjudge the stone, ‘look again at the case’ briefly suggests that the facts need reconsidering. The full study directs the reader back to the man, which keeps the question of speaking in his defense in view."
-required_result = "Make the object of the speaker’s judgment explicit. One possible ending is ‘If the builders could misjudge that stone, I can misjudge the man I am tempted to leave without a defender.’"
+location = "sections/homily-10-spoken.tex:21–25, 37–39, 43 and sections/homily-90-notes.tex:5"
+problem = "The Vigil homily (PC-S05-ABC-VIGIL, sections/homily-10-spoken.tex:51–57) also has the family blaming a brother for failing to visit a hospitalized parent. Readers of both hear almost the same case twice. The moral decisions differ enough for Dawn to stand on its own. At the Vigil the speaker must correct his own lie. At Dawn the injured witness has told no lie and can protect both his brother and the accuser by speaking."
+required_result = "To vary the scene, keep the witness’s real grievance and the one fact only he can supply. For example, at line 21 use “Suppose your sister says your brother never lifted a finger to help you move. You and he spent Saturday morning loading the truck.” At lines 37–39 use “Tell your sister what he did that Saturday. You can still ask him why he left you to unload the truck alone.” Adjust the intervening details and source note to match."
