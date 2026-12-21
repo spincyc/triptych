@@ -5,7 +5,7 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-20.
+Last reconciled: 2026-12-21.
 
 ## The Nativity and its octave day in both Missals
 
@@ -447,6 +447,26 @@ The [U.S. Christmas formulary in Spanish](src/gpt/liturgy/roman-rite/postconcili
 now identifies the Father as the one addressed in the Prayer after
 Communion at the Mass during the Day. The Son grants the immortality
 for which the Church prays.
+
+### Joint source review on 21 December
+
+The sixteen Christmas studies account for 1,757 bindings and 2,225
+decisions on the use of sources. The review checked 602 distinct
+files against their sizes and hashes. The individual studies identify
+earlier deliveries for which only the catalog descriptions were
+available. The source inventory, the strict reader comparison and
+the 70 tests in `make check-sources` passed. All thirteen open studies
+passed research preflight with the revised catalog. The three earlier
+acceptances retain their separate reviews.
+
+An older [catalog note on Ambrose II.41](src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/1902-csel-32-4-schenkl/passages/ambrose-expositio-lucae-2.41.toml)
+confuses the two Johns. In [II.30 and II.41](https://sophiascriptura.com/fathers/ambrose-expositio-lucam/read/),
+Ambrose contrasts Luke’s silence about the infancy of John the Baptist
+with his description of Christ’s infancy. The comparison with the
+Evangelist John occurs in II.40. The error is in the description of
+the opening, outside the Latin excerpt about the manger. The studies
+use the excerpt. Correcting the shared note would also require checking
+the ten existing publications that bind the passage directly.
 
 We compared 666 searches in Vulgate numbering and 18 in Hebrew numbering
 before and after the catalog update. Twenty searches gained passages,
