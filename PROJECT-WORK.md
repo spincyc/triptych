@@ -536,6 +536,29 @@ catalog checks follow separately. Print layout remains unverified.
 | 2027-01-01 | U.S. solemnity of Mary, the Holy Mother of God | Spanish | [`cc1c15c4b4221bce`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md) |
 | 2026-12-25 | U.S. Christmas Mass during the Night | Spanish | [`7cd53dd85a493f5b`](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/production-review.md) |
 
+### Christmas readers and release records
+
+The four catalogs link each study, its concise comparison and its
+homily. The U.S. Christmas entries share one heading for Years A, B
+and C. The links distinguish the evening Vigil, Night, Dawn and Day.
+The 1962 entries lead to one Vigil study and one study of all three
+Christmas Masses in each language. The calendar test at `3649855754`
+checks the full guide in each provider’s column, including guides
+that open directly in the reader.
+
+The sixteen Christmas studies and the sixteen Sunday studies passed
+the conversion checks on all 96 readers. The browser build reproduced
+the exact Markdown inspected for the thirteen new studies awaiting
+publication checks and the fourteen previous studies reviewed again.
+The [browser record](release/browser-products.json) covers 3,276 files
+in thirteen products, including 652 web editions. It adds 78 readers
+to the set on main and removes none.
+
+The [release manifest](release/public-alpha.json) now binds 39,339
+site inputs. Of 1,940 newly required files, 381 were already on main
+with the same contents. Another 42 files had new checksums. Only the
+digest of the site sources changed in the [authorization record](release/rights/public-alpha-2026-07-15.md).
+
 ## Main integration of the January Sunday guides, 16 December 2026
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
