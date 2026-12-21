@@ -466,19 +466,24 @@ def _identity_batch(root: Path, recipes=None, *, capture_files=None) -> dict:
             excluded[key] = marked
         return selected, excluded
     memberships, markers = discover()
+    delivery_keys = [key for key, members in memberships.items()
+                     if safe_files._artifact_store.INDEX_PATH in members]
     names = set().union(*memberships.values())
     try:
-        external = safe_files._external_identities(root, names)
+        external = (safe_files._external_identities(
+            root, set().union(*(memberships[key] for key in delivery_keys)))
+            if delivery_keys else {})
     except (safe_files.SafeFileError, OSError, ValueError) as error:
         raise ProductError(f"invalid external source identities: {error}") from error
     names.update(external)
-    for key in memberships:
+    for key in delivery_keys:
         memberships[key].update(name for name, value in external.items() if value["manifest"] in memberships[key] or name in memberships[key])
     values = _input_hashes(root, names - external.keys())
     values.update({name: {"path": name, "external": value} for name, value in external.items()})
     after, after_markers = discover()
     for key in after:
-        after[key].update(name for name, value in external.items() if value["manifest"] in after[key] or name in after[key])
+        if safe_files._artifact_store.INDEX_PATH in after[key]:
+            after[key].update(name for name, value in external.items() if value["manifest"] in after[key] or name in after[key])
     if memberships != after or markers != after_markers:
         raise ProductError("canonical input membership changed while hashing")
     del after, after_markers

@@ -868,10 +868,14 @@ def _c7_identity_reference(root, recipes):
         return selected
     memberships = discover()
     before_markers = copy.deepcopy(markers)
+    delivery_keys = [key for key, members in memberships.items()
+                     if products.safe_files._artifact_store.INDEX_PATH in members]
     union = set().union(*memberships.values())
-    external = products.safe_files._external_identities(root, union)
+    external = (products.safe_files._external_identities(
+        root, set().union(*(memberships[key] for key in delivery_keys)))
+        if delivery_keys else {})
     union.update(external)
-    for key in memberships:
+    for key in delivery_keys:
         memberships[key].update(name for name, value in external.items() if value["manifest"] in memberships[key] or name in memberships[key])
     values = {}
     for name in sorted(union):
@@ -887,7 +891,8 @@ def _c7_identity_reference(root, recipes):
         values[name] = value
     after = discover()
     for key in after:
-        after[key].update(name for name, value in external.items() if value["manifest"] in after[key] or name in after[key])
+        if products.safe_files._artifact_store.INDEX_PATH in after[key]:
+            after[key].update(name for name, value in external.items() if value["manifest"] in after[key] or name in after[key])
     if memberships != after or markers != before_markers:
         raise products.ProductError("canonical input membership changed while hashing")
     result = {}
@@ -920,13 +925,14 @@ class BrowserIdentityLoopTests(unittest.TestCase):
                      "other/exact.txt", "other/exact.txt-neighbor", "other/nested/package-lock.json",
                      "requirements-tools.txt", "requirements-custom.txt", "requirements-doc.md",
                      "requirements-dir/one.txt", "package-lock.json", "Gemfile.lock",
+                     "src/sources/artifact-delivery.json",
                      "src/sources/external/artifact.toml"):
             path = self.root / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text("one\n")
         self.recipes = [
             self.recipe("a", ["src/a"], ["other/exact.txt", "requirements-doc.md"], ["src/a/excluded", "src/a/omit.json"]),
-            self.recipe("neighbor", ["src/a-neighbor", "src/sources/external"], [], ["requirements-custom.txt"]),
+            self.recipe("neighbor", ["src/a-neighbor", "src/sources/external"], ["src/sources/artifact-delivery.json"], ["requirements-custom.txt"]),
             self.recipe("empty", [], [], []),
             self.recipe("other", ["other", "requirements-dir"], [], []),
         ]
@@ -1063,6 +1069,36 @@ class BrowserIdentityLoopTests(unittest.TestCase):
         self.assertNotEqual(before[None]["sha256"], after[None]["sha256"])
         self.assertNotEqual(before["a"]["sha256"], after["a"]["sha256"])
         self.assertEqual(before["neighbor"], after["neighbor"])
+
+    def test_single_family_identity_matches_full_batch_with_external_delivery(self):
+        name = "src/sources/works/example/work/editions/1900/artifacts/scan/witness.pdf"
+        digest = products._sha(b"exact retained witness")
+        manifest_name = str(Path(name).parent / "artifact.toml")
+        manifest = {"schema": 1, "record_type": "artifact", "id": "artifact.example.scan",
+                    "storage": "tracked", "rights_status": "public-domain",
+                    "media_type": "application/pdf", "path": name,
+                    "sha256": digest, "byte_size": 22}
+        manifest_path = self.root / manifest_name
+        manifest_path.parent.mkdir(parents=True, exist_ok=True)
+        manifest_path.write_text("\n".join(f"{k} = {json.dumps(v)}" for k, v in manifest.items()) + "\n")
+        archive_hash = "a" * 64
+        sidecar = {"schema": "triptych-artifact-delivery/v1",
+                   "archives": [{"id": archive_hash, "name": "witnesses.tar", "sha256": archive_hash,
+                                 "bytes": 10240, "urls": ["https://example.org/witnesses.tar"]}],
+                   "artifacts": [{"path": name, "member": name, "sha256": digest,
+                                  "bytes": 22, "kind": "source-evidence",
+                                  "media_type": "application/pdf", "archive": archive_hash}]}
+        (self.root / "src/sources/artifact-delivery.json").write_text(json.dumps(sidecar))
+        recipes = [
+            self.recipe("full-sources", ["src/sources"], [], []),
+            self.recipe("narrow-work", ["src/sources/works/example/work"], [], []),
+        ]
+        batch = products._identity_batch(self.root, recipes)
+        for recipe in recipes:
+            single = products._identity_batch(self.root, [recipe])[recipe["id"]]
+            self.assertEqual(batch[recipe["id"]], single)
+        self.assertIn(name, batch["full-sources"]["source_paths"])
+        self.assertNotIn(name, batch["narrow-work"]["source_paths"])
 
 
 class RecipeExclusionValidationTests(unittest.TestCase):
