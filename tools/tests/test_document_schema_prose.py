@@ -105,6 +105,10 @@ class ProseChecks(unittest.TestCase):
             with self.subTest(missing=missing):
                 self.put(record, "sections/scope.tex", text.replace(missing, ""))
                 self.assertTrue(any(diagnostic in e for e in check(self.root, record)))
+        alt = ("\\subsection*{Alcance jurídico y vigencia}\n"
+               "CCEO de 1990 para las Iglesias católicas orientales. Enmiendas verificadas al 2026-12-14.\n")
+        self.put(record, "sections/scope.tex", alt)
+        self.assertEqual([], check(self.root, record))
 
     def test_canon_law_constant_appendix_can_be_defined_in_an_import(self):
         record = self.record("article-canon-law")

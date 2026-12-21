@@ -55,7 +55,7 @@ def _legal_scope(root: Path, record: dict, view, errors: list[str]) -> None:
     headings = [a[0] for name in ("section", "subsection", "subsubsection", "paragraph") for _, a in commands(text, name)]
     spanish = _spanish(root, record)
     label = "Ámbito jurídico y vigencia" if spanish else "Legal Scope and Currentness"
-    heading = r"ámbito\s+jurídico" if spanish else r"legal\s+scope"
+    heading = r"(?:ámbito|alcance)\s+jur[ií]dico" if spanish else r"legal\s+scope"
     if not any(re.search(heading, _plain(h), re.I) for h in headings):
         errors.append(f"canon-law article requires a reader-facing {label} block")
     scope = role_text(root, record, "scope") + "\n" + text
@@ -70,7 +70,7 @@ def _legal_scope(root: Path, record: dict, view, errors: list[str]) -> None:
     if spanish:
         requirements.update({
             "identified governing law": r"\b(?:CIC|CCEO|Codex|Código de Derecho Canónico|Código de Cánones de las Iglesias Orientales)\b",
-            "jurisdiction/persons": r"\b(?:jurisdicción|Iglesia latina|Iglesias orientales|personas|territorio)\b",
+            "jurisdiction/persons": r"\b(?:jurisdicción|Iglesia latina|Iglesias\s+(?:católicas\s+)?orientales|personas|territorio)\b",
             "amendments/currentness": r"\b(?:enmiendas?|reformas?|revisad[oa]s?|verificad[oa]s?|en vigor)\b",
         })
     for label, pattern in requirements.items():

@@ -223,14 +223,14 @@ FOUR_LAST_THINGS_DOCUMENTS = {
 # materialized per provider by _nonpublication_owners.
 PROVIDER_NONPUBLICATION_OWNERS = (
     *(
-        {"id": owner, "roots": [directory], "kind": "shared-render-owner", "providers": {"gpt"}}
+        {"id": owner, "roots": [directory], "kind": "shared-render-owner", "providers": {"gpt", "gemini"}}
         for directory, owner in ES_HISTORY_RENDER_OWNERS.items()
     ),
     {
         "id": ES_FOUR_LAST_THINGS_OWNER,
         "roots": ["articles/es-us/faith/four-last-things-shared"],
         "kind": "shared-render-owner",
-        "providers": {"gpt"},
+        "providers": {"gpt", "gemini"},
     },
     {
         "id": ES_BIOGRAPHY_OWNER,
@@ -550,9 +550,11 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
     if document.startswith("biographies/"):
         owner = ES_BIOGRAPHY_OWNER if spanish else BIOGRAPHY_OWNER
         edges.append({"id": owner, "relationship": "render-import"})
-    if base in novena_companions.values() or document == "theology/es-us/mariology/rosary":
+    if base in novena_companions.values() or (
+        provider == "gpt" and document == "theology/es-us/mariology/rosary"
+    ):
         edges.append({"id": novena_owner, "relationship": "render-import"})
-    if document in {
+    if provider == "gpt" and document in {
         "theology/es-us/mariology/angelus",
         "theology/es-us/mariology/rosary",
         "devotions/es-us/novenas/10-our-lady-of-mount-carmel",
@@ -563,7 +565,7 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
         "history/catholic-parish-histories/": PARISH_HISTORY_OWNER,
         "history/traditional-priestly-institutes/": INSTITUTE_HISTORY_OWNER,
     }
-    if provider == "gpt":
+    if provider in {"gpt", "gemini"}:
         history_render_owners.update({root + "/": owner for root, owner in ES_HISTORY_RENDER_OWNERS.items()})
     for prefix, owner_id in history_render_owners.items():
         if document.startswith(prefix):

@@ -1821,6 +1821,23 @@ $(filter $(BUILD_ROOT)/history/es-us/traditional-priestly-institutes/%,$(BUILD_P
 $(filter $(BUILD_ROOT)/history/es-us/catholic-exorcism/%,$(BUILD_PDFS)): \
 	$(ES_HISTORY)/catholic-exorcism/account-format.tex
 endif
+ifeq ($(PROVIDER),gemini)
+ES_FOUR_LAST_THINGS := $(filter articles/es-us/faith/four-last-things-%,$(CANONICAL_DOCUMENTS))
+$(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(ES_FOUR_LAST_THINGS))): \
+	$(SOURCE_ROOT)/articles/es-us/faith/four-last-things-shared/format.tex
+# Spanish Mariology studies reuse Gemini's own English graphite plates.
+$(BUILD_ROOT)/theology/es-us/mariology/guadalupe.pdf: \
+	$(wildcard $(SOURCE_ROOT)/theology/mariology/guadalupe/artwork/*.png)
+$(BUILD_ROOT)/theology/es-us/mariology/rosary.pdf: \
+	$(wildcard $(SOURCE_ROOT)/theology/mariology/rosary/artwork/*.png)
+$(BUILD_ROOT)/theology/es-us/mariology/ark-of-the-covenant.pdf: \
+	$(wildcard $(SOURCE_ROOT)/theology/mariology/ark-of-the-covenant/artwork/*.png)
+$(BUILD_ROOT)/theology/es-us/mariology/immaculate-conception.pdf: \
+	$(wildcard $(SOURCE_ROOT)/theology/mariology/immaculate-conception/artwork/*.png)
+ES_HISTORY := $(SOURCE_ROOT)/history/es-us
+$(filter $(BUILD_ROOT)/history/es-us/catholic-exorcism/%,$(BUILD_PDFS)): \
+	$(ES_HISTORY)/catholic-exorcism/account-format.tex
+endif
 $(HISTORICAL_TRANSLATION_BUILD_PDFS): $(HISTORICAL_TRANSLATION_SHARED)
 # A history outside that collection imports its account format across leaves,
 # so REGISTER_DOCUMENT_SOURCES --- which sees only one leaf --- never named it.
