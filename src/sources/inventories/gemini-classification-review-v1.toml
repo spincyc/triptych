@@ -1,8 +1,8 @@
 classification_schema = 1
 record_type = "publication-source-classification-review"
-audited_on = "2026-12-20"
-publication_snapshot = "sha256:20ef9b0263f5c23c6ba8dab4e90bcab5e11a1c3330daf3194e98a9db5a996db7"
-classification_snapshot = "sha256:7f31a388f9ffd6893914085b3a52b3896ff82d0144035a56d4df4659d12027bf"
+audited_on = "2026-12-21"
+publication_snapshot = "sha256:1a9d0854f154e77c97b1cee92f9586120a153d086ee866f01d8fceffdcab8aaa"
+classification_snapshot = "sha256:6db57aacd5847b6cc3bb999551f47e303e8c3b5d71dbdeb6892525923d51c8cf"
 
 [[classifications]]
 document = "articles/canon-law/natural-positive-divine-human-law"
@@ -11,6 +11,14 @@ source_categories = ["canon-law", "classical", "historical-primary", "institutio
 [[classifications]]
 document = "articles/es-us/canon-law/natural-positive-divine-human-law"
 source_categories = ["canon-law", "classical", "historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/faith/against-the-instrumentalists"
+source_categories = ["historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/faith/at-the-end-of-every-why"
+source_categories = ["magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/es-us/faith/four-last-things-01-death"
@@ -29,12 +37,36 @@ document = "articles/es-us/faith/four-last-things-04-heaven"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
 
 [[classifications]]
+document = "articles/es-us/faith/in-defense-of-the-particular"
+source_categories = ["historical-primary", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+
+[[classifications]]
+document = "articles/es-us/faith/ontological-vertigo"
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
 document = "articles/es-us/faith/that-great-and-terrible-commerce"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/faith/the-due-return"
+source_categories = ["canon-law", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/scripture/abraham-and-the-daylight-stars"
+source_categories = ["classical", "historical-primary", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
 
 [[classifications]]
 document = "articles/es-us/scripture/john-6-bread-from-heaven"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+
+[[classifications]]
+document = "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
 
 [[classifications]]
 document = "articles/faith/against-the-instrumentalists"

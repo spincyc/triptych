@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "gemini"
 audited_on = "2026-12-21"
 discovery_rule = "src/gemini/**/main.tex"
-publication_count = 140
-source_surface_file_count = 4246
-snapshot = "sha256:92151dccf8be1ec7d6a0c6ae7890e225ab3a5c2e4b1a28b070c26de64536ba4c"
+publication_count = 148
+source_surface_file_count = 4400
+snapshot = "sha256:a05c0299ddf86ab31985608ec8b35c974d506c8c9e52999a01f844f4c2e121e6"
 
 [[owners]]
 id = "owner.articles.es-us.faith.four-last-things"
@@ -100,6 +100,28 @@ id = "articles/es-us/canon-law/natural-positive-divine-human-law"
 relationship = "local"
 
 [[documents]]
+id = "articles/es-us/faith/against-the-instrumentalists"
+main = "src/gemini/articles/es-us/faith/against-the-instrumentalists/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "institutional-current", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/against-the-instrumentalists"
+relationship = "local"
+
+[[documents]]
+id = "articles/es-us/faith/at-the-end-of-every-why"
+main = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/at-the-end-of-every-why"
+relationship = "local"
+
+[[documents]]
 id = "articles/es-us/faith/four-last-things-01-death"
 main = "src/gemini/articles/es-us/faith/four-last-things-01-death/main.tex"
 publication_kind = "canonical"
@@ -156,6 +178,28 @@ id = "owner.articles.es-us.faith.four-last-things"
 relationship = "render-import"
 
 [[documents]]
+id = "articles/es-us/faith/in-defense-of-the-particular"
+main = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "magisterial", "patristic", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/in-defense-of-the-particular"
+relationship = "local"
+
+[[documents]]
+id = "articles/es-us/faith/ontological-vertigo"
+main = "src/gemini/articles/es-us/faith/ontological-vertigo/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/ontological-vertigo"
+relationship = "local"
+
+[[documents]]
 id = "articles/es-us/faith/that-great-and-terrible-commerce"
 main = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/main.tex"
 publication_kind = "canonical"
@@ -167,6 +211,39 @@ id = "articles/es-us/faith/that-great-and-terrible-commerce"
 relationship = "local"
 
 [[documents]]
+id = "articles/es-us/faith/the-due-return"
+main = "src/gemini/articles/es-us/faith/the-due-return/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["canon-law", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/faith/the-due-return"
+relationship = "local"
+
+[[documents]]
+id = "articles/es-us/scripture/abraham-and-the-daylight-stars"
+main = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["classical", "historical-primary", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/scripture/abraham-and-the-daylight-stars"
+relationship = "local"
+
+[[documents]]
+id = "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"
+main = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
+[[documents.record_owners]]
+id = "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"
+relationship = "local"
+
+[[documents]]
 id = "articles/es-us/scripture/john-6-bread-from-heaven"
 main = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/main.tex"
 publication_kind = "canonical"
@@ -175,6 +252,17 @@ inventory_state = "sources-categorized"
 source_categories = ["historical-primary", "liturgical", "magisterial", "patristic", "scholastic", "scripture"]
 [[documents.record_owners]]
 id = "articles/es-us/scripture/john-6-bread-from-heaven"
+relationship = "local"
+
+[[documents]]
+id = "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"
+main = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["classical", "historical-primary", "magisterial", "patristic", "prayer-devotional", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"
 relationship = "local"
 
 [[documents]]
@@ -2044,6 +2132,222 @@ kind = "rendered-content"
 owners = ["articles/es-us/canon-law/natural-positive-divine-human-law"]
 
 [[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/format.tex"
+sha256 = "870c01f1e94a2a71ea867d27d842cfd3cc0fa305fd623b2f72c8da9c354b981b"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/main.tex"
+sha256 = "ee138e0758890d7dfd259e9b20acf50488a017c108490fd82ffb211dae25e3da"
+kind = "publication-main"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/publication.toml"
+sha256 = "1fbaac32e8174efa56b5f59ac122445a8cfd3b7cfc1cb91f0eab5b187a2df723"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/research/cold-review.md"
+sha256 = "bb76a4a2273a2779bae014ef5fe297400f5fb76d606d90e3e6f8278d85bcef71"
+kind = "research-record"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/research/renderings.toml"
+sha256 = "35ac9b9326f7a49b85164508125c11b4c1b04f7205618e2bc92f1d043e40840d"
+kind = "research-record"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/research/scope.md"
+sha256 = "7d4beabae4983041a00380d41077b1924b0412761587b971cf7c57dab1e52b00"
+kind = "research-scope"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/research/source-audit.md"
+sha256 = "00a6fe5fdd3fd8bcf78bd647b6dc66b62caacb4c6498dd8c6e8c1bb1f5ccece0"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/research/source-bindings.toml"
+sha256 = "435a6a51160832dacd99e5c2c59afae19dae360c739987df898dbc759e15ccb4"
+kind = "source-binding"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/sections/01-la-medida-y-el-hacedor.tex"
+sha256 = "94e4895ccdb3afa1f3e7fbcaac8a8436a6917cba721206e93acecd82452b9564"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/sections/02-ninguna-medicion-se-lee-a-si-misma.tex"
+sha256 = "01b2569c77f9a335eae7fd0a7c6cfa611a332d5a2a9050675ac600943ec249d8"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/sections/03-la-regla-que-se-destruye-a-si-misma.tex"
+sha256 = "a3d6779c33ed3b26892bbb4b15fa3b1542dd7fa0a7a4ad26783fa547511d4dca"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/sections/04-de-los-sentidos-al-entendimiento.tex"
+sha256 = "92f902dabba7ba26e410df67689cd80aee55491948542d0d63df93b0a0625be6"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/sections/05-lo-que-confiesa-la-iglesia.tex"
+sha256 = "5b9f91242692a9036f845f8dbdf62bb9e2c05a74fa939d1d9596e3c193dc60b4"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/sections/06-la-razon-y-los-instrumentos-restaurados.tex"
+sha256 = "f36468207e82621538e078337d2de70dc7e40b4aae68da3db7c41443985f34e0"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/sections/85-sinopsis-de-posiciones.tex"
+sha256 = "37343fee7830859f623714139d339b065fd7035045e6d6c31c451f0d24dc7bb9"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/sections/90-alcance-metodo-delimitaciones.tex"
+sha256 = "10e9e8a5c41a61fa0aae0d2a887bc11de9692cec6f5350034271c8eb1980acdf"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/sections/99-referencias.tex"
+sha256 = "8cddd7c8992950f3e9e09b9f44171db65ecac893deaa12fb1947b69ae7b28f97"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/against-the-instrumentalists/web-edition.toml"
+sha256 = "0160c8338348163d8b4aaad1013eb33ceed71449d4484373ac954c0f4e003609"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/against-the-instrumentalists"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/format.tex"
+sha256 = "202114775b59ab1d2e9b89a75fc00055005b0c2c5f3ad8d266188ab5593b2b5b"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/main.tex"
+sha256 = "800620168ba21cb52d9e06360272943328828fc55e20fccaa81aa7d8636c67eb"
+kind = "publication-main"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/publication.toml"
+sha256 = "b6365aa1cd8f83613b424e1d36783929338cac4d28f96fe5e042ef896d1397ea"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/research/cold-review.md"
+sha256 = "90fe9200afcaa40b1a1bfd8799072ae45b35dbfb62e30a2c6077d99c7af86bd5"
+kind = "research-record"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/research/renderings.toml"
+sha256 = "dd3b0f06adc62bed600f7c745fc343c0bc6947649650b819b8b54af982d895f7"
+kind = "research-record"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/research/scope.md"
+sha256 = "64df0cef2558a611bb56929e8743403075b3e84e85a5b531fcea0c8c4c45dc6b"
+kind = "research-scope"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/research/source-audit.md"
+sha256 = "62d272af18087a9ffa428301185aebd992ab6424b8ce96a3bca31eb3bc5d57c7"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/research/source-bindings.toml"
+sha256 = "7d7b5f3cbf733a0207613951659ce4374515b4de1c3f638bc6cb213f914b02bf"
+kind = "source-binding"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/sections/01-la-cadena-de-los-porques.tex"
+sha256 = "e9024c220d1e0abb0f3434b1b579510e97761aba7800542c7e0695652195f5b8"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/sections/02-vision-mas-alla-de-la-naturaleza.tex"
+sha256 = "f7c1781d612320cee3d26d84c3318a59046f3b8c6359aa0a213c150f8c0a097a"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/sections/03-amor-mandado-y-amistad.tex"
+sha256 = "34a850724ff7dda2d4feb974a8b43cd7056d46d761e2f515d631f7b21666fdb9"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/sections/04-esperanza-oracion-y-sequedad.tex"
+sha256 = "574ffa0d4a8f71bf99735c1f38e7847a352afd0fbd9656922cda15cf299aeee7"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/sections/05-eucaristia-sufrimiento-y-projimo.tex"
+sha256 = "52e49349aa491974570fa16b1756208094d9272f3af8a11cc70ae24ee048742c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/sections/06-grados-del-amor-y-sabado-eterno.tex"
+sha256 = "4afb77f9f5c78f32cd0918dc7c5c7258c61478125fc44b18921c434aee37de1f"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/sections/80-distinciones-teologicas.tex"
+sha256 = "3f9e46e80cde24ff63c67c1c6590e7b8b8bc9029bec448cf5527dba28f732768"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/sections/90-alcance-metodo-delimitaciones.tex"
+sha256 = "3a51cca9dd16bd4272152121f78d4bc098bb2d4647f1748e423f682fa5b63550"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/sections/99-referencias.tex"
+sha256 = "c1e0e8bc7f7f08eeff8201b11ab7e9bd10f34ce9fd7899008cf04b29b5c1b01b"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/at-the-end-of-every-why/web-edition.toml"
+sha256 = "bad7745cedc40d90ba12e63c5da6875eaa2b67fd3017a88d62a31f8f03378c68"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/at-the-end-of-every-why"]
+
+[[files]]
 path = "src/gemini/articles/es-us/faith/four-last-things-01-death/format.tex"
 sha256 = "d3d6b50b7e250913c27b813b5a6b343ec012866f81a2b20d32888048b649644e"
 kind = "rendered-content"
@@ -2578,6 +2882,246 @@ kind = "rendered-content"
 owners = ["owner.articles.es-us.faith.four-last-things"]
 
 [[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/format.tex"
+sha256 = "9aa1704d6289b177192fefad7b6eb8068f45783209ca1106171ccf8b764aae58"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/main.tex"
+sha256 = "6b702900dc024fe047967a8a3cfab4914e393d8c9f49b5e7304f8d419cf453b2"
+kind = "publication-main"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/publication.toml"
+sha256 = "f1187130cfcf4065b44ccbd7a9621cb75ebdbf8c948ac41f4904c45d7e9d741b"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/research/cold-review.md"
+sha256 = "0a8043788a25ab337432f026cd15fc783225bf916d4b5d0d4098cdade2d8b275"
+kind = "research-record"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/research/renderings.toml"
+sha256 = "ee7a24c8b321db8ea521a9563b0741fe936582276c156dfc97fce6822c557b26"
+kind = "research-record"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/research/scope.md"
+sha256 = "8132d184444f49f58e2a4128dd70fdf9fde8d7b81fc3d570261652ba0efe8aa7"
+kind = "research-scope"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/research/source-audit.md"
+sha256 = "ec2fafa7d1d2cdb603ceaa408936f3f21a4a356400e0d6131fb4ba37ded43633"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/research/source-bindings.toml"
+sha256 = "4f3436689053e01b1d95fd67f81176b517aa92469e4ae213d17da5598ff8cd45"
+kind = "source-binding"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/01-nazaret-y-poncio-pilato.tex"
+sha256 = "a7077a3977bea6369e03981fce1bde106d57fba9bd9d3beb8d343886e4e92629"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/02-causa-universal.tex"
+sha256 = "49ca79a0e15053c29d61b6ab2d3d18ab1c95dbc48e34d00db05ff7e598009bf0"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/03-elegido-para-todos.tex"
+sha256 = "3a8668dba4b012eb75e924b8121f51132de275dfe48123f407312c584efc048c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/04-el-verbo-hecho-carne.tex"
+sha256 = "fb85275c98618b5d4a70fa2111ccfba14e1433501beb5de8af52f329367698a3"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/05-un-solo-mediador-para-todos.tex"
+sha256 = "99db4a2b75cc085c473f707ff5ab7f651d4b68cc1deb8c8cfda1f3001509da1a"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/06-agua-pan-y-projimo.tex"
+sha256 = "12e386a63c74a257bf624e1639689cbd784a36cf20fd917cddb9000f5ae69e74"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/07-escala-cosmica-y-nombre-nuevo.tex"
+sha256 = "bb4528211c82b4c15f059b00e7c672d54c775a404cdc6501d39684c7c8bafb75"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/80-sinopsis-teologica.tex"
+sha256 = "79912d2c05a85ed874642184c236c58db65dee3e411e296607f40fbc4ada28be"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/90-alcance-metodo-delimitaciones.tex"
+sha256 = "7ccc1509e0c9b30941d7796631c40b9ecbb0f265f88a1769a74def3004953e4a"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/sections/99-referencias.tex"
+sha256 = "b4c4b7f1957607849d3b9ef6c1ee9230e49cecc8404cc09c218c79a120444a8e"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/in-defense-of-the-particular/web-edition.toml"
+sha256 = "06651376dc74136b4fc356c87071067f65c7c63a4fd090c71d3942dc068c8120"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/in-defense-of-the-particular"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/format.tex"
+sha256 = "92736d6772e7a4841dabfeb39d4d52c19eaa9c37808af595860538fcf831f4d8"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/main.tex"
+sha256 = "3cb85ef4ebb02e84923c12f810d592b9f2faedc3af8a2db4b5125399455c9c86"
+kind = "publication-main"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/publication.toml"
+sha256 = "20833cb746dd5f7a0648e573ee7eae119dcadf0f25905bf814feea76fc5267f9"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/research/cold-review.md"
+sha256 = "ec5d319a20270c2719fe1afd6c362d0daa6094a710f846f6b39247b899c27f29"
+kind = "research-record"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/research/renderings.toml"
+sha256 = "9356f529b8dbde8ed7f05e1dd52adb9f30b79768d74c489b3761ff66d005d645"
+kind = "research-record"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/research/scope.md"
+sha256 = "7bc5e822346467718a9c04f9a02869b928ee1923dad04cfc30e82bbb506c1e06"
+kind = "research-scope"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/research/source-audit.md"
+sha256 = "192b687e9468b81dfa17afac7eea06dde5f88880d10ed3f576fa51776dfef7eb"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/research/source-bindings.toml"
+sha256 = "507db619c58e4dc1cfccd2ea0a3b47a116965d3c6facd6401c83aa2a071329c7"
+kind = "source-binding"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/01-devenir-y-ser.tex"
+sha256 = "e33fb80df13f4c7e1ddeac2a94bd7a6369de8e50412f3ee842a3a5520ef8f4a6"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/02-indagacion-antigua.tex"
+sha256 = "fdd9f4bea6be3d3437fceb753b51a37b2e46623ef395ab06e7193dd94a1ceab8"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/03-esencia-existencia-primera-via.tex"
+sha256 = "18538605302b5af9b9db507893671437477b1400f98581d4166ede40623d0ece"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/04-conservacion-presencia-intima.tex"
+sha256 = "8b1183346fd43e6308a07a058cd0809981628cb460bfa2849d32a38de3b7a638"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/05-el-que-es-escritura-padres-concilios.tex"
+sha256 = "44a3a659e3993d2abe5762dc430dfc1967bc2e4f63daeb62d7f98dfe2475ef1a"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/06-detencion-reflexiva-asimetria.tex"
+sha256 = "4ac45e241ec55a5bfaccc52acc6139b8d9e8938389799c51fb97f5957e54a28c"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/07-repliegue-causalidad-virtud.tex"
+sha256 = "8c38160a71cfa7cff507e3fe009ba2fa769a4d2390d6865c3287b8e9fb9ee419"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/08-consentimiento-libertad-amor.tex"
+sha256 = "e59f753b80c23ac7b6e1fba930952d6afcf33596c22407c4c3cedb2a875a26ed"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/09-via-negativa-umbral-adoracion.tex"
+sha256 = "fdb6455640f6f5a5cc0d447bfffc2153da38cc0cfb19850029d14cff958eb069"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/85-sinopsis-distinciones-doctrina.tex"
+sha256 = "3ca05c3ef6c32c839375ce2201a5208886e67aba11ef508754e71f549127e0b5"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/90-alcance-metodo-delimitaciones.tex"
+sha256 = "4ad1368f39aa60e98d0798fa9d53450590acc6ba35ffc37bc374cb92d5c72682"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/sections/99-referencias.tex"
+sha256 = "8b82a0c1c0218f5387b3c5c5352856d58ba88e39162a8908aacbd6f5dddd444d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/ontological-vertigo/web-edition.toml"
+sha256 = "46045e8bb0652162af31a48425301bdac3e3764bf1e49d5ed1dd2e3d927e7b11"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/ontological-vertigo"]
+
+[[files]]
 path = "src/gemini/articles/es-us/faith/that-great-and-terrible-commerce/format.tex"
 sha256 = "49392d346b94ff1fa64b1d0718ea051ff39a995fb44a0a128134a2997a7b3e9d"
 kind = "rendered-content"
@@ -2692,6 +3236,360 @@ kind = "rendered-content"
 owners = ["articles/es-us/faith/that-great-and-terrible-commerce"]
 
 [[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/format.tex"
+sha256 = "67719512722966f6a9c41a234d6262289b676f2b9b26f4a3c0819fa10973324f"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/main.tex"
+sha256 = "dc181e24589b16359e6fcbbfa6397ef3aff610cd3c8c56f952bf9683296413e1"
+kind = "publication-main"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/publication.toml"
+sha256 = "32e1d438b9b348adecc4940f38ef52efb012b086dbf7585b13d71c7fbe6e7a8a"
+kind = "publication-contract"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/research/cold-review.md"
+sha256 = "a0d48e60a21a7d812e19202e82d0c824d2533c4a43898d796eea79aec7a6f89e"
+kind = "research-record"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/research/renderings.toml"
+sha256 = "668143bb25d2142942973e645d0df202f23588e8f1bfb8f116bb3ac461b3e6e9"
+kind = "research-record"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/research/scope.md"
+sha256 = "1a9763d1b7e79f1685f2540bac1d702ca8e08eb967a91a08ccd2921026224321"
+kind = "research-scope"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/research/source-audit.md"
+sha256 = "a4ac23eb72c2520ca5ee6159ed59a5662e068ad1b55971199c8fe7aac3f3fd0f"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/research/source-bindings.toml"
+sha256 = "77140f66d8bc2f58e608767ba8834266a4d0a37dda9c990c36e592dc2238156c"
+kind = "source-binding"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/01-la-pregunta-tras-el-don.tex"
+sha256 = "84771f882f67e02bae3a81067d5e5e6f97d406a71d82387fe7903552b0e341dc"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/02-justicia-sin-equivalencia.tex"
+sha256 = "cf104f7fbe9a0bed1b971d5446a6b7d01ed3dba4b8ae2fe43190ffb9238e08ac"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/03-la-virtud-de-la-religion.tex"
+sha256 = "72dbce95a7f3bfdb876937e01658d9c8574e6281f16bdac94f6e41ad2494d3d4"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/04-sacrificio-y-oblacion-de-cristo.tex"
+sha256 = "e2183bf438cfc02b2ef4af27ef29211eeb46080039a6daab0442dc8200f34579"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/05-el-don-antes-del-precepto.tex"
+sha256 = "fc2dd5a30f0d8d765751d8fa074781c8e08aa86d3e54126febfb05c035807dd3"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/06-el-retorno-pasa-por-el-projimo.tex"
+sha256 = "a9d14322d5a82b54c832f6984959bcfddf560844dbd2402e2209c6c8a36bcfc2"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/07-caida-reconciliacion-y-mesura.tex"
+sha256 = "b652e2e8820ecf6f891531f8a1eb8a76aaee6bcb77ba1db615609626b2151ccc"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/08-getsemani-y-la-cuenta-abierta.tex"
+sha256 = "6b4ff9f38f4436a8eccaf40fc5824621a79f0ec4cba9d347754a29408ae93d0b"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/85-distinciones-conceptuales-y-juridicas.tex"
+sha256 = "bacd1cfc7c409a714593a9f0bcc9bd70bfadcb82758c883744f7fa2cb87f182e"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/90-alcance-metodo-delimitaciones.tex"
+sha256 = "a6472f221f9c2bb63ca7001315b765dad0971598f4dff65a51c8b73454adf590"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/sections/99-referencias.tex"
+sha256 = "b24b369c342ad72b54dff5e8454bc8c9a215ec30be1559c12f626f6472676d2d"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/faith/the-due-return/web-edition.toml"
+sha256 = "727409c23cf08bb6569c41a1053fb18b4886f82f8e4203b17d04b721e868dfcf"
+kind = "rendered-content"
+owners = ["articles/es-us/faith/the-due-return"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/format.tex"
+sha256 = "56be3cb233883d52eb2ec6159dc2a65bfff536f0d1be4a1375e8e1c82dca4701"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/main.tex"
+sha256 = "2a511bdc775cee3679f7f38ee27369d8d574d808c5a5482a113aea2c7a958543"
+kind = "publication-main"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/publication.toml"
+sha256 = "3f421c6d6c29d416fcb567171c9a91bb02d4b1b4cbcfdc42ffa54f84e23f4b7f"
+kind = "publication-contract"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/research/cold-review.md"
+sha256 = "ac695c56d7c2bb90912f1301e6d64b1c601a1ecdb7abde91aa5bf52cf126021a"
+kind = "research-record"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/research/renderings.toml"
+sha256 = "a138b752fbddf24c7f7e4a2ff1062459f15644b924f4de583d2a0ff01ada2161"
+kind = "research-record"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/research/scope.md"
+sha256 = "f5cb01063da07efdd2826b33f7664626aa2c4d79dd97f1782db17c250861a843"
+kind = "research-scope"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/research/source-audit.md"
+sha256 = "b32529043bbc42542c227468f5fa6f97acbafeb550ec534e7e561779adf8cefb"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/research/source-bindings.toml"
+sha256 = "4baa398c015f353a3ebedb1045cd07188c09f8fc327937100f33def66087fe96"
+kind = "source-binding"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/01-las-estrellas-antes-del-ocaso.tex"
+sha256 = "77be11a90f3fa51d139e03b0da5ba7bb24f2456648dee8ba1ff2a0cb5b8b3c39"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/02-gramatica-hebrea-y-tiempo-narrativo.tex"
+sha256 = "21839e11f8907fdfb773cd1c561294fe15265e6a6984c70eb4fd549c140479dc"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/03-versiones-antiguas-y-segundo-templo.tex"
+sha256 = "5e80ea86e01a97ea399257b2fdaf85412b8b16059bbd58eed16e9463932e7acb"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/04-abarbanel-y-el-dilema-diurno.tex"
+sha256 = "92a0cb9a7d5c40f52befa4f9a664aef297b7df1946d33923b7cdc9aed0863f1f"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/05-padres-santo-tomas-y-exegesis-catolica.tex"
+sha256 = "7312baca26d551c51ec1b6e00d71de844936594fc9cfa27796c7dbd36269eed2"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/06-testimonio-apostolico-y-afirmacion-moderna.tex"
+sha256 = "94ead122d50fed441130a922bd24b30c2d5c42ec72c109da4131396e7e443965"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/07-creer-antes-del-ocaso.tex"
+sha256 = "7953946f3029a038f8d3e8f859ca8057bd1bbc469e2f06e9d20e3b06ef6d9f04"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/80-registro-de-testimonios.tex"
+sha256 = "381e03cdc45f8eb6fdacb25361b8e5d9de029e33464a83f63b255285be14329f"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/90-alcance-y-delimitaciones.tex"
+sha256 = "a35225f18394a037383906b90090830651fdec0935c251c4df4dcff6a4e25e89"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/sections/95-referencias.tex"
+sha256 = "34dbafacd398e1abaa3f9ec6eeb77573d66b8704a936b9c8c86f0658d66e0102"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/abraham-and-the-daylight-stars/web-edition.toml"
+sha256 = "e8bbb00de88551cc8cb555a13b9bf99e0908fece578d051543d587c417ee6386"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/abraham-and-the-daylight-stars"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/format.tex"
+sha256 = "7ccf04a403b9dcb2a065503cd91d5b29c82fff7e24cb5abbb3dd6380c4b3b52e"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/main.tex"
+sha256 = "4a0b1dae2b728490228f92da89b17fdadb51301fc126501e4ad9a0667c30a15b"
+kind = "publication-main"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/publication.toml"
+sha256 = "f26955ca685a62facae2314dbd050c04224e553c9715d9111704db7148d4cbb2"
+kind = "publication-contract"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/research/artwork-audit.md"
+sha256 = "537721adbc00b8e90b37c227e65218d360c90317870de91a9dbdecd13af191e5"
+kind = "research-record"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/research/cold-review.md"
+sha256 = "e2f008c34555fac00174ad31d9e5ada8799213ba10bb29771abc72efaeed01eb"
+kind = "research-record"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/research/renderings.toml"
+sha256 = "85fb0f3ea348b04802946636934f7714a538b181bd53387c5d84ddd9b55cb117"
+kind = "research-record"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/research/scope.md"
+sha256 = "a2a877a38bdcdc05940b46f8842abcfe874f8049a0514e43f4a7691a1a424d22"
+kind = "research-scope"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/research/source-audit.md"
+sha256 = "bb4d8ae448e239a064d27e31de2de45cce34ab66fb618c13965fba249d7783ae"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/research/source-bindings.toml"
+sha256 = "f03e4e9fd5ae3afe811141f07355685f13d31ebfb3e4263e61f24edbe6b42c07"
+kind = "source-binding"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/01-sesenta-estadios-de-jerusalen.tex"
+sha256 = "6e174ffd03bdac0664057ae46607217d2ddb172cd5015b70e8d71e04724107a8"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/02-moises-los-profetas-y-la-fraccion-del-pan.tex"
+sha256 = "3fdf38d599a4748d9348996d479aed4b9a48c96dbaf57c5c3beb6dd589f29f17"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/03-clopas-hegesipo-y-el-hermano-de-san-jose.tex"
+sha256 = "4eb9e76a55d5dc0a59ed8eaf23668f999d9bc7ece1a6d4b7ae39ee75a3b4cb0c"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/04-el-patriarca-jose-figura-de-cristo.tex"
+sha256 = "9556d2cccd8c4fdf15d1a3b791fae8342b062238e770f046f406f360562134c2"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/05-del-patriarca-de-egipto-a-san-jose-de-nazaret.tex"
+sha256 = "cabad2bfb866d6aac92678611298e1c6629a6a33267628e162116c37a098d500"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/06-el-reconocimiento-velado-genesis-y-emaus.tex"
+sha256 = "70686db159f64548bd04055c8efdaa48bec76c2f4bcff12ee8e3d4920a5e7b86"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/07-historia-y-asombro-ante-la-mesa.tex"
+sha256 = "eac1d4bddb72fde156098942701eb80a6dd204f6520e468d342d7fdc641729f9"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/80-registro-lexico-y-testimonios.tex"
+sha256 = "391c5ff80beecf948580cb0ad934fc785884d335f7d53bb269a0c580f30cf7e7"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/90-alcance-y-delimitaciones.tex"
+sha256 = "7032a80441c4e9c5cd5c4c9a902fb0c16ed67835377e088a96d0b2531745a03d"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/sections/95-referencias.tex"
+sha256 = "79eed71cb524512455db92bc4a9e02cab54474a36cf628c568eeb03bb49b0dc3"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs/web-edition.toml"
+sha256 = "dad374fb70268d262de00a5650d7072ed1559f378d0439f94563a6dc8351fee4"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"]
+
+[[files]]
 path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/format.tex"
 sha256 = "e70c3e79f56c4a74ae784078cdb9457cf3752384085b41d9c21acaadcf11cde4"
 kind = "rendered-content"
@@ -2804,6 +3702,120 @@ path = "src/gemini/articles/es-us/scripture/john-6-bread-from-heaven/web-edition
 sha256 = "58bfcfa50b831f83ee1e244246532bbee5183cc34adbe5e9bfd638b674332572"
 kind = "rendered-content"
 owners = ["articles/es-us/scripture/john-6-bread-from-heaven"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/format.tex"
+sha256 = "7a7c918e69f097fb3d6034da32e806788dd91fa1972d8b2c18a8ee89c126b951"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/main.tex"
+sha256 = "f370d5e53c29c6ac4e533d6b5c053afb7213307e83fe7864e8c5c3522525df88"
+kind = "publication-main"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/publication.toml"
+sha256 = "a909aff813c3fa92a30157cf67b117a0d4b45e25052abbe118f4f3a63552c326"
+kind = "publication-contract"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/research/cold-review.md"
+sha256 = "5153de1d41cf17a7b5c55abbd6cd537a23dc6b440bf36ebd7888e70b8b49eebe"
+kind = "research-record"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/research/renderings.toml"
+sha256 = "a3a2e560d81ddd10fb705100c0fde1958606e3886e1b53a15d720f66077c5d83"
+kind = "research-record"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/research/scope.md"
+sha256 = "e90e760bb4026a58da674e36304514a7e767554e63726bbb1aea42782d2832d3"
+kind = "research-scope"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/research/source-audit.md"
+sha256 = "d22d91d6df5abe4a78d41c376953d80bf1f13525916875c0e3a3b69e378360c2"
+kind = "legacy-source-audit"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/research/source-bindings.toml"
+sha256 = "5a5f1e36fe99d3bb5f5bd63be772a011c8cf8c877b9fd889136b051d8a3dea41"
+kind = "source-binding"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/01-dos-discipulos-al-alba.tex"
+sha256 = "a30b1481eb1a5dcbee89e8cc795d12c07b81351b8510b7addf957ebab696b7a2"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/02-gramatica-griega-y-latina.tex"
+sha256 = "4915b4fb9ca0130ee17424a0097da3239b584f7fe805058c335ee3e7098ba187"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/03-la-costumbre-de-la-servilleta-doblada.tex"
+sha256 = "99fd5da5b3a1efe3dde50b62a0118eb109fd289dfc11409b3f27ee96b8342c18"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/04-lucas-y-juan.tex"
+sha256 = "42f6baa6110a8a528b1855455f1aa1786b3ce4037b762f37f829249b7d9e7501"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/05-exegesis-patristica-y-escolastica.tex"
+sha256 = "20b6ada33f5727b2124063a63dff52f01995babf2fd43a5a325cff6fa73e580d"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/06-propuestas-modernas-y-limites.tex"
+sha256 = "a5bfdb5d2765f93db47a9fbcf70adc4727e0176911a43c4d93ab6cd692f927a7"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/07-lazaro-y-cristo-resucitado.tex"
+sha256 = "4a15f94d86994c5f3b92d4545672ddbde678a9b3b98cbefa86f4612ca29964e9"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/80-registro-lexico-y-testimonios.tex"
+sha256 = "b43c2b4163e6241930ac94f13e20806c1533cd19c2682cb2ca48ff3c3c1c20a1"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/90-alcance-y-delimitaciones.tex"
+sha256 = "95ed903b331922064985305ca0454ad5ca2b4b695b6453f419d9e9d5422b2de1"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/sections/95-referencias.tex"
+sha256 = "8316d3c93b621fab1629887bb758541dd626baf62a98b982c3cb9dda2badb14f"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
+
+[[files]]
+path = "src/gemini/articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb/web-edition.toml"
+sha256 = "99ee30e31a91160cf66e90fd00daf736e0ed212f2f3994a47cb19118c6d62df5"
+kind = "rendered-content"
+owners = ["articles/es-us/scripture/the-linen-cloths-at-the-empty-tomb"]
 
 [[files]]
 path = "src/gemini/articles/faith/against-the-instrumentalists/main.tex"
