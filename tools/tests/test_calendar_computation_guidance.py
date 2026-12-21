@@ -581,36 +581,60 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
         self.assertTrue(source.is_file(), target)
 
   def test_approved_alpha_propers_do_not_regress_to_planned(self):
+    def assert_guide(cell, provider, leaf):
+      # The publisher maps legacy PDF links to the same edition as direct readers.
+      path = f"{provider}/liturgy/roman-rite/{leaf}"
+      self.assertTrue(
+        f"[Full Study Guide](../pdf/{path}.pdf)" in cell
+        or f"[Full Study Guide](../web/{path}.html)" in cell,
+        f"Missing full guide for {path} in {cell}",
+      )
+
     traditional = (ROOT / "library/traditional-latin-mass.md").read_text()
-    for proper_id in (39, 41, 43, 44, 45, 46, 47, 48):
+    for proper_id, slug in (
+      (39, "trinity-sunday"),
+      (41, "second-after-pentecost"),
+      (43, "third-after-pentecost"),
+      (44, "fourth-after-pentecost"),
+      (45, "fifth-after-pentecost"),
+      (46, "sixth-after-pentecost"),
+      (47, "seventh-after-pentecost"),
+      (48, "eighth-after-pentecost"),
+    ):
       row = re.search(rf"^\| {proper_id:02d} \|.*$", traditional, re.MULTILINE)
       self.assertIsNotNone(row)
-      self.assertIn("../pdf/gpt/", row.group())
+      _, _, gpt, claude, gemini = row.group().strip("| ").split(" | ")
+      leaf = f"1962/propers/temporal/{proper_id:02d}-{slug}"
+      assert_guide(gpt, "gpt", leaf)
       if proper_id == 48:
-        self.assertIn("../pdf/claude/", row.group())
-        self.assertIn("../web/claude/", row.group())
+        assert_guide(claude, "claude", leaf)
+        self.assertIn(f"](../web/claude/liturgy/roman-rite/{leaf}.html)", claude)
       else:
-        self.assertTrue(row.group().endswith("| Planned |"))
+        self.assertEqual(gemini, "Planned")
     self.assertIn("| 38 | **Pentecost Sunday** | Planned | Planned | Planned |", traditional)
 
     postconciliar = (ROOT / "library/novus-ordo-liturgy.md").read_text()
-    for name in (
-      "Most Holy Trinity",
-      "Eleventh Sunday in Ordinary Time",
-      "Twelfth Sunday in Ordinary Time",
-      "Thirteenth Sunday in Ordinary Time",
-      "Fourteenth Sunday in Ordinary Time",
-      "Fifteenth Sunday in Ordinary Time",
-      "Sixteenth Sunday in Ordinary Time",
-      "Most Holy Body and Blood of Christ",
+    for proper_id, name in (
+      (26, "Most Holy Trinity"),
+      (37, "Eleventh Sunday in Ordinary Time"),
+      (38, "Twelfth Sunday in Ordinary Time"),
+      (39, "Thirteenth Sunday in Ordinary Time"),
+      (40, "Fourteenth Sunday in Ordinary Time"),
+      (41, "Fifteenth Sunday in Ordinary Time"),
+      (42, "Sixteenth Sunday in Ordinary Time"),
+      (27, "Most Holy Body and Blood of Christ"),
     ):
       row = re.search(
         rf"^\| \*\*{re.escape(name)}\*\* \|.*$", postconciliar, re.MULTILINE
       )
       self.assertIsNotNone(row, f"Row not found for: {name}")
-      self.assertIn("../pdf/gpt/", row.group())
-      if name == "Sixteenth Sunday in Ordinary Time":
-        self.assertIn("../pdf/claude/", row.group())
+      _, gpt, claude, _ = row.group().strip("| ").split(" | ")
+      slug = name.lower().replace(" ", "-")
+      leaf = ("postconciliar/roman-missal-third-edition-en-us-2011/"
+              f"propers/temporal/pc-s{proper_id}-{slug}-year-a")
+      assert_guide(gpt, "gpt", leaf)
+      if proper_id == 42:
+        assert_guide(claude, "claude", leaf)
 
 
 @unittest.skipUnless(shutil.which("node"), "node is required by calendar-rubrics")
