@@ -50,51 +50,15 @@ run_id = "5322c7da3b09c29f"
 workflow = "proper-study"
 workflow_version = 22
 stage = "homily-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
-standing = 0
+standing = 1
 accepted_count = 0
-advisory_count = 0
-observation_count = 7
+advisory_count = 2
+observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
-disposition = "PASS"
-run_id = "5322c7da3b09c29f"
-workflow = "proper-study"
-workflow_version = 22
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 1
-
-[[stages]]
-stage = "research-review"
-iteration = 7
-disposition = "PASS"
-run_id = "5322c7da3b09c29f"
-workflow = "proper-study"
-workflow_version = 22
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "study-review"
-iteration = 4
-disposition = "PASS"
-run_id = "5322c7da3b09c29f"
-workflow = "proper-study"
-workflow_version = 22
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "synthesis-review"
 iteration = 2
 disposition = "PASS"
 run_id = "5322c7da3b09c29f"
@@ -103,39 +67,77 @@ workflow_version = 22
 standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 6
+observation_count = 0
 
-[[observations]]
-stage = "homily-review"
-location = "research/scope.md:147 and research/source-bindings.toml:1129, compared with sections/homily-90-notes.tex:12"
-note = "The research describes Pearse’s text of the early sermons as modernized, although his Preface to the online edition (cyril_on_luke_00_eintro.htm, lines 51–72) dates that decision to the remaining sermons in 2008 and the Sermons I–XI page credits a 2006 transcription, so the homily’s broader credit to Pearse as editor is sound."
+[[stages]]
+stage = "research-review"
+iteration = 8
+disposition = "PASS"
+run_id = "5322c7da3b09c29f"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
 
-[[observations]]
+[[stages]]
+stage = "study-review"
+iteration = 5
+disposition = "PASS"
+run_id = "5322c7da3b09c29f"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
 stage = "synthesis-review"
-location = "sections/synthesis-05-commentary.tex lines 43–77, 169–195, 362–384 and 399–431"
-note = "Before consulting the expansive study I could explain why the angels worship the messenger who made the peace his apostles announce, and why the only Son can welcome fellow heirs who each receive the Lord in full."
+iteration = 3
+disposition = "PASS"
+run_id = "5322c7da3b09c29f"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
 
-[[observations]]
-stage = "synthesis-review"
-location = "sections/synthesis-01-inventory.tex lines 3–16, sections/synthesis-02-overview.tex lines 3–6 and sections/synthesis-90-apparatus.tex lines 3–34"
-note = "The inventory and four senses precede the chronology, the two Alleluia forms follow the second reading as in Simple Gradual 20 and pp. 66–67, and the note preserves the distinction between the U.S. rubric before the Vigil readings (p. 97), the Latin direction after Matthew (p. 11) and Davenport’s local application."
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "5322c7da3b09c29f"
+workflow = "proper-study"
+workflow_version = 22
+standing = 1
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
 
-[[observations]]
-stage = "synthesis-review"
-location = "research/chronology-table.tex lines 142–143 with research/chronology-annotations.tex lines 558–563"
-note = "The Dawn Gospel lookup pairs Luke 2:15–20 with the shepherds finding the child in Bethlehem and returning in praise, with proposed dates around 7–3 BC in a row separate from Luke’s disputed place and time of writing."
+[[findings]]
+stage = "web-review"
+id = "WEB-CYRIL-001"
+severity = "blocking"
+location = "Canonical Markdown line 1172, read with lines 503–505 and 551–553 and notes 69–70 and 85–86. The credit comes from sections/90-apparatus.tex:183–184 and recurs in research/scope.md:147, research/source-bindings.toml:1122 and research/source-dispositions.toml:2129."
+problem = "The reference credits both sermons to Payne Smith’s English from the Syriac. In the 1859 Commentary on Luke, part I, preface xvii–xviii, Payne Smith explains how he filled gaps from Mai’s Greek collection. On p. 7 the margin changes from Syriac MS 12,154 to “From Mai” at Luke 2:4. This notice governs the Firstborn and manger passages on Luke 2:7, pp. 9–11, including the Greek reading discussed on p. 10 n. e. Both passages appear in Mai, Nova Patrum Bibliotheca II (1844), pp. 122–124. Sermon II on Luke 2:8–18 begins on p. 12 with a different notice, “From the Syriac, MS. 12,165.” The cited arguments are present, but the online transcription omits the decisive marginal switch. The research records also call these early sermons modernized, although Pearse’s preface of 4 April 2008 describes modernizing the later sermons."
+required_result = "Record the printed notices and the corresponding passages in Mai alongside the online text. Distinguish the two sources in the bindings, dispositions, scope and reader’s reference, keeping the attribution of the Greek excerpts appropriately qualified. For example, “Cyril of Alexandria, Commentary on Luke, translated by R. Payne Smith (Oxford, 1859), part I, online edition by Roger Pearse. Sermon I on Luke 2:7, pp. 9–11, from the Greek excerpts collected by Mai. Sermon II on Luke 2:8–18, p. 12 onward, from Syriac MS 12,165.” Describe Pearse’s role here as transcription and avoid inferring the occasion of delivery from the fragments. Reconcile the leaf with the shared passage records, refresh the evidence dependencies and regenerate the reader for a new review."
+repair_target = "research"
 
-[[observations]]
-stage = "synthesis-review"
-location = "research/chronology-table.tex line 179 with research/chronology-annotations.tex lines 636–638"
-note = "The Day reading at Hebrews 1:3–6 places the command to the angels alongside the letter’s composition in Italy, possibly Rome, with about AD 63 preferred and alternatives spanning about AD 60–64."
+[[advisories]]
+stage = "research-review"
+id = "RES-CYRIL-PEARSE-001"
+severity = "advisory"
+location = "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/edition.toml:9"
+problem = "The shared edition note attributes revision of biblical quotations toward the King James Version to Pearse’s online preface. His preface of 4 April 2008, lines 61–72, describes omissions and modernization of later sermons without naming a Bible version. The Day research already observes this limit in research/scope.md, line 161."
+required_result = "When maintaining the shared catalog, describe the omissions and modernization of the later sermons that Pearse reports. Retain a claim about a King James revision only with separate evidence that identifies its extent."
 
-[[observations]]
-stage = "synthesis-review"
-location = "sections/synthesis-04-themes.tex lines 53–67 and sections/synthesis-05-commentary.tex lines 100–128, 138–174"
-note = "Chrysostom on Hebrews III.1 and Bellarmine on Psalm 96, explanation 7, pp. 304–305, support the Incarnation and possible return respectively, and Augustine on John XXIV.7 supports the messenger title without making either Greek Isaiah 35:4 or 63:9 his exact wording (Swete III, pp. 163 and 215)."
-
-[[observations]]
-stage = "synthesis-review"
-location = "sections/synthesis-05-commentary.tex lines 293–317 and 399–431"
-note = "Cyril on Luke II distinguishes the prophets from the child who sent them, Bede on Luke 2:20 gives both reasons for the shepherds’ praise, and the closing petition preserves the roles of the Father and Savior in the Missal, p. 175, and the congregation’s Amen in General Instruction 89."
+[[advisories]]
+stage = "web-review"
+id = "WEB-TITLE-001"
+severity = "advisory"
+location = "Canonical Markdown lines 1–11 and the opening of the rendered reader, compared with main.tex lines 6–15."
+problem = "The opening displays the full title twice. The PDF subject about the inheritance of the children of God appears as a subtitle before the second title and the study’s own subtitle about the heirs of the only Son. The repeated heading and two competing subtitles delay the edition and date."
+required_result = "Where the metadata title duplicates the proper title, render the proper title once as the main heading, followed immediately by “The messenger whom angels worship and the heirs of the only Son”, the edition and the date in source order. Retain the PDF subject in metadata."
