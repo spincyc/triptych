@@ -13,8 +13,8 @@ Last reconciled: 2026-12-21.
 
 The [production plan](guidance/liturgy/propers-production-plan.md) opens sixteen GPT studies.
 Each has a concise comparison and a homily. The two U.S. languages
-have separate source checks, manuscripts and reviews. The request
-covers preparation on the feature branch.
+have separate source checks, manuscripts and reviews. The maintainer also requested
+[publication on main](#ninth-integration-with-18517df4e8).
 
 | Date | 1962 Missal | U.S. postconciliar Missal |
 | --- | --- | --- |
@@ -45,11 +45,11 @@ continues to govern the use of those texts.
 
 The 1962 Christmas chronology distinguishes the readings of all three
 Masses and the three prayers for St. Anastasia at Dawn. The chronology
-corpus, existing guides and focused tests passed. Two additional source
-tests in `test_missal_source_artifact_integrity.py` fail with the same
-inputs on `4780cabf62`. One expects the former individual file for
-*Postquam Summus Pontifex*. The other expects the Epiphany prayer in
-the table of untranslated orations.
+corpus, existing guides and focused tests passed. Two source tests failed on
+`4780cabf62`. They expected the former individual file for *Postquam
+Summus Pontifex* and the Epiphany prayer in the table of untranslated
+orations. On the combined tree at `225e4a5b52`, all twelve tests in
+`test_missal_source_artifact_integrity.py` passed.
 
 The eight English research packets passed their first checks. The
 shared chronology keeps the appointed limits of the longer and shorter
@@ -583,18 +583,57 @@ thirteen. That layout needs work before a print release.
 
 <!-- promised-deliverable: gpt-sunday-propers-main-2026-12-16 -->
 
-The maintainer will run the push to `origin/main`. The earlier command
-for `9ea1ce67bd` is superseded.
+The maintainer requested a direct push on 21 December. The equivalent
+fast-forward command is `git push origin feature/triptych/propers:refs/heads/main`.
+This supersedes the earlier handoff at `9ea1ce67bd`.
 
 ### Ninth integration with `18517df4e8`
 
-The eight incoming commits add seventeen Spanish Gemini editions
-and replace the tracked browser descriptor with [Make targets](make/browser-data.mk).
-The [evidence policy](guidance/promised-deliverables.md#historical-browser-product-evidence-after-makefile-dag-browser-data)
-preserves the earlier Sunday checks. The combined release, reader
-indexes, four catalogs and local Pages build still require verification
-before publication. The push, deployment and public route
-checks remain open.
+The merge at `da3cad5603` preserves the 117 published feature commits
+and the eight incoming commits on main. Those eight commits added
+seventeen Spanish Gemini editions and replaced the tracked browser
+descriptor with [Make targets](make/browser-data.mk). The
+[evidence policy](guidance/promised-deliverables.md#historical-browser-product-evidence-after-makefile-dag-browser-data)
+preserves the earlier Sunday checks.
+
+The four catalogs cover 32 GPT studies with comparisons and homilies.
+Of the 96 readers, 48 belong to the Christmas set, 30 fill the Sunday
+gaps and 18 were already on main. All 32 homilies matched the earlier
+copies exactly. Only the revision time changed in the studies and
+comparisons. The corrections to the six Gemini studies below affected
+seven readers. Their inspection records at `8e09eac757` match the
+rendered editions.
+
+The first site check found seventeen Spanish calendar meditations
+whose source paths still led to the second retrieval of Books XVI
+and XVIII of Augustine’s *City of God*. The retained texts match
+both books on main byte for byte. The [calendar sources](src/sources/calendar-ics/es-US/meditations/02-ciudad-de-dios.yaml)
+at `124e086f04` point to those texts. No quotation changed. All twelve
+calendar tests passed and the calendar check verified 863 meditations.
+
+The [release manifest](release/public-alpha.json) covers 42,151 inputs
+with no stale bindings. The rights terms are unchanged. After the
+calendar correction, the incremental update left the earlier source
+revision in the reader records. The full [index rebuild](src/index/)
+at `4ca8d01376` updated that revision. The independent check covered
+218,381 files and 172,588 records. The Make build produced 782 web
+editions. The catalog accounts for 822 editions of 518 documents.
+
+The local Pages build passed source and deployment checks. Its 8,605
+files occupy 789.58 MB, with a 514.27 MB compressed archive. Both
+figures exceed the warning thresholds and remain below the limits of
+800 MB and 600 MB. The largest file, a native print transport, is
+11.34 MB against a 20 MB limit.
+
+All four catalogs linked to the expected readers. The 96 GPT readers
+and seven corrected Gemini readers passed the browser checks at 390
+and 1,440 pixels. The English Gemini Holy Family comparison displays
+the asterisks whose TeX annotations triggered the first visibility
+check. Wide tables scroll within the page on phones. Some Spanish
+footnote links still have English tooltips. All 103 print routes
+opened locally. These checks do not approve a new print edition.
+
+The push, deployment and public route checks remain open.
 
 ### Eighth integration on `a18282af72`
 
