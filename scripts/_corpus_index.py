@@ -43,7 +43,7 @@ SCOPES = ('src', 'scripts', 'tools', 'guidance', 'release', 'web', 'library',
           'workflows/fragments', 'workflows/pipelines', 'workflows/schema')
 EXTRA_INPUTS = ('LICENSE', 'THIRD_PARTY.md')
 # Reviewed authority records the proper text pipeline reads by fixed path.
-# Mirrors the authority lists in _browser_product_recipes (2026-11-13).
+# Mirrors the authority lists in _browser_data (2026-11-13).
 AUTHORITIES = (
     'workflows/reviews/missal-english-completion-2026-10-29/roman-1962/finite-latin-authority-v2.json',
     'workflows/reviews/missal-english-completion-2026-11-12/postconciliar/lent-two-orations/actor-authority-v1.json',
@@ -151,7 +151,7 @@ def _relative(value):
 
 
 def _covered(path):
-    if path == INDEX or path.startswith(INDEX + '/') or path == 'release/browser-products.json':
+    if path == INDEX or path.startswith(INDEX + '/'):
         return False
     if path.startswith('tools/tests/') or path.endswith('.pyc') or '/__pycache__/' in path:
         return False

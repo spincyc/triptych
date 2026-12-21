@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from test_lectern import TEXTUAL, _lectern_tool
-import _browser_products as products
+import _browser_data as browser_data
 from lectern.repo import Refused
 
 
@@ -19,23 +19,25 @@ class LecternPreparationTests(unittest.TestCase):
 
     def test_first_and_warm_launch_check_index_without_product_generation(self):
         with (patch("_corpus_index.CorpusIndex") as index,
-              patch.object(products, "check") as check,
-              patch.object(products, "build") as build):
+              patch.object(browser_data, "build_family") as build_family,
+              patch.object(browser_data, "prepare_via_make") as prepare):
             self.tool._prepare_products()
             self.tool._prepare_products()
         self.assertEqual(index.call_count, 2)
-        check.assert_not_called()
-        build.assert_not_called()
+        build_family.assert_not_called()
+        prepare.assert_not_called()
         self.assertEqual(self.stdout.getvalue(), "")
         self.assertIn("checking the corpus index", self.stderr.getvalue())
 
     def test_stale_index_refuses_without_rewriting_or_rebuilding(self):
         from _corpus_index import CorpusIndexError
         with (patch("_corpus_index.CorpusIndex", side_effect=CorpusIndexError("stale corpus index")),
-              patch.object(products, "build") as build,
+              patch.object(browser_data, "build_family") as build_family,
+              patch.object(browser_data, "prepare_via_make") as prepare,
               self.assertRaisesRegex(Refused, "indexed reading data is unavailable: stale corpus index")):
             self.tool._prepare_products()
-        build.assert_not_called()
+        build_family.assert_not_called()
+        prepare.assert_not_called()
 
     def test_converter_is_not_needed_to_open_a_nonpublication_reading(self):
         with (patch("_corpus_index.CorpusIndex"),
@@ -50,11 +52,13 @@ class LecternStartupTests(unittest.TestCase):
         from _corpus_index import CorpusIndexError
         tool = _lectern_tool()
         with (patch("_corpus_index.CorpusIndex", side_effect=CorpusIndexError("stale corpus index")),
-              patch.object(products, "build") as build,
+              patch.object(browser_data, "build_family") as build_family,
+              patch.object(browser_data, "prepare_via_make") as prepare,
               patch("sys.stdout", new_callable=io.StringIO) as out,
               patch("sys.stderr", new_callable=io.StringIO) as err):
             self.assertEqual(tool.main(["snapshot", "--surface", "day"]), 2)
-        build.assert_not_called()
+        build_family.assert_not_called()
+        prepare.assert_not_called()
         self.assertEqual(out.getvalue(), "")
         self.assertIn("stale corpus index", err.getvalue())
         self.assertNotIn("Traceback", err.getvalue())

@@ -1,4 +1,4 @@
-"""A previous Sources pack can save compression only after a strict replay."""
+"""Deterministic source-reader pack emission and corpus-cache guard tests."""
 from __future__ import annotations
 
 import argparse
@@ -13,8 +13,6 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from tools.tests.test_source_reader_structure import reader
-import _browser_product_recipes as recipes
-import _gzip_packs as packs
 
 
 class SourcePackTests(unittest.TestCase):
@@ -37,76 +35,21 @@ class SourcePackTests(unittest.TestCase):
         self.enterContext(patch.object(reader, "load", return_value=SimpleNamespace(root=self.root)))
         self.enterContext(patch.object(reader, "corpus", return_value=[self.work]))
 
-    def build(self, name, candidates=None, **options):
+    def build(self, name, **options):
         out = self.root / name
         args = argparse.Namespace(**{"out": out, "strict": True, "check": False, **options})
-        reader.run_structure(args, cached_source_packs=candidates)
-        return {path.relative_to(out).as_posix(): path for path in out.rglob("*-packs/*.json.gz")}
+        reader.run_structure(args)
+        return {path.relative_to(out).as_posix(): path.read_bytes() for path in sorted(out.rglob("*-packs/*.json.gz"))}
 
-    def test_partial_reuse_still_derives_current_editions_and_checks_all_bytes(self):
-        original = self.build("first")
-        self.assertEqual(len(original), 2)
-        self.edition["title"] = "Edited title"
-        text = {name: path for name, path in original.items() if "/text-packs/" in name}
-        with patch.object(packs, "gzip_bytes", wraps=packs.gzip_bytes) as compress:
-            current = self.build("second", text)
-            self.assertEqual(compress.call_count, 2)  # discovery and edition
-            self.build("third", current)
-            self.assertEqual(compress.call_count, 3)  # discovery alone
-        self.build("second", check=True)
-        self.build("third", check=True)
-        self.assertEqual(len(current), 2)
-        self.assertEqual(len(text), 1)
-
-    def test_changed_text_or_rights_rejects_a_prior_pack_and_preserves_working_output(self):
-        previous = self.build("first")
-        text = {name: path for name, path in previous.items() if "/text-packs/" in name}
-        self.build("working")
-        target = self.root / "working" / reader.STRUCTURE_RELATIVE
-        before = reader._existing(target)
+    def test_strict_structure_emits_deterministic_packs_and_check_passes(self):
+        first = self.build("first")
+        second = self.build("second")
+        self.assertEqual(len(first), 2)
+        self.assertEqual(first, second)
+        self.build("first", check=True)
         self.passage["reading"]["text"] = "Different words."
-        with self.assertRaisesRegex(reader.ReaderError, "differs"):
-            self.build("working", text)
-        self.passage["reading"] = dict(readable=False, withheld="rights", reason="Restricted")
-        with self.assertRaisesRegex(reader.ReaderError, "unexpected cached"):
-            self.build("working", text)
-        self.assertEqual(before, reader._existing(target))
-        self.assertEqual(list(target.parent.iterdir()), [target])
-
-    def test_corrupt_or_redirected_candidates_fail_without_recompression(self):
-        previous = self.build("first")
-        name, path = next(iter(previous.items()))
-        for body in (b"not gzip", path.read_bytes()[:-2]):
-            with self.subTest(body=body[:10]), self.assertRaisesRegex(reader.ReaderError, "invalid cached"):
-                path.write_bytes(body)
-                self.build("broken", previous)
-        link = self.root / "link"
-        link.symlink_to(path.parent, target_is_directory=True)
-        with self.assertRaisesRegex(reader.ReaderError, "unsafe"):
-            self.build("broken", {name: link / path.name})
-
-    def test_pack_reuse_cannot_seed_a_record_check_or_non_strict_build(self):
-        previous = self.build("first")
-        with self.assertRaisesRegex(recipes.RecipeError, "cold source packs"):
-            recipes.generate(self.root, self.root / "new", ["sources"],
-                             cached_source_packs=previous, record_jobs=1)
-        for options in ({"check": True}, {"strict": False}):
-            with self.subTest(options=options), self.assertRaisesRegex(reader.ReaderError, "strict build"):
-                self.build("first", previous, **options)
-
-    def test_recipe_passes_staged_paths_only_to_strict_sources_child(self):
-        tool = self.root / "tools/source-reader"
-        tool.parent.mkdir()
-        tool.write_text(
-            "from pathlib import Path\n"
-            "def main(argv, *, cached_source_packs):\n"
-            "    assert argv[:3] == ['structure', '--strict', '--out']\n"
-            "    assert cached_source_packs == {'pack': Path(argv[-1]) / 'candidate'}\n"
-            "    Path(argv[-1], 'seen').touch()\n")
-        recipe = next(item for item in recipes.RECIPES if item["id"] == "sources")
-        recipes._run(self.root, self.root, recipe, dict(os.environ),
-                     cached_source_packs={"pack": self.root / "candidate"})
-        self.assertTrue((self.root / "seen").exists())
+        with self.assertRaisesRegex(reader.ReaderError, "drifted"):
+            self.build("first", check=True)
 
 
 class CorpusCacheTests(unittest.TestCase):
@@ -119,3 +62,7 @@ class CorpusCacheTests(unittest.TestCase):
             self.assertEqual(reader.corpus(library), [])
             derive.assert_called_once_with(library)
             fingerprint.assert_not_called()
+
+
+if __name__ == "__main__":
+    unittest.main()

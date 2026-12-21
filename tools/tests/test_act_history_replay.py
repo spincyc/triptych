@@ -83,7 +83,7 @@ class ActHistoryReplayTests(unittest.TestCase):
         sibling = out / "structure/sources/other.json"
         sibling.parent.mkdir(parents=True)
         sibling.write_bytes(b'{"other":true}\n')
-        with mock.patch("_browser_products.verified_products", side_effect=AssertionError("producer read products")):
+        with mock.patch("_browser_data.open_browser_data", side_effect=AssertionError("producer read products")):
             summary = replay._replay(self.root, out)
         self.assertEqual(2, summary["files"])
         for name, (_, body) in self.contents.items():
@@ -121,16 +121,16 @@ class ActHistoryReplayTests(unittest.TestCase):
             self.assertIsNone(sys.pycache_prefix)
         self.assertFalse((source.parent / "__pycache__").exists())
 
-    def test_structure_default_writes_unsealed_working_root(self):
+    def test_structure_default_writes_working_root(self):
         self.tool.ROOT = self.root
         summary = {"files": 2, "slices": ["fixture"], "stations": 1, "lines": 1,
                    "default": "fixture", "written": "fixture"}
-        with mock.patch.dict(os.environ, {"TRIPTYCH_BROWSER_DATA_ROOT": ".scratch/sealed-cache"}), \
+        with mock.patch.dict(os.environ, {"TRIPTYCH_BROWSER_DATA_ROOT": ".scratch/browser-data"}), \
                 mock.patch.object(self.tool, "structure_all", return_value=summary) as build, \
                 mock.patch.object(self.tool, "print_json"), \
                 redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
             self.assertEqual(0, self.tool.main(["structure", "--json"]))
-        build.assert_called_once_with(self.root / ".scratch/sealed-cache-work", check_only=False)
+        build.assert_called_once_with(self.root / ".scratch/browser-data", check_only=False)
 
     def test_structure_default_check_holds_verified_products(self):
         self.tool.ROOT = self.root
@@ -149,13 +149,12 @@ class ActHistoryReplayTests(unittest.TestCase):
         self.assertEqual(1, held.call_count)
         build.assert_called_once_with(self.data, check_only=True)
 
-    def test_structure_writer_refuses_explicit_sealed_cache_output(self):
+    def test_structure_writer_refuses_tracked_web_data_output(self):
         self.tool.ROOT = self.root
-        with mock.patch.dict(os.environ, {"TRIPTYCH_BROWSER_DATA_ROOT": ".scratch/sealed-cache"}), \
-                mock.patch.object(self.tool, "structure_all") as build, \
-                redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()) as errors:
+        with mock.patch.object(self.tool, "structure_all") as build, \
+                redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
             self.assertEqual(1, self.tool.main([
-                "structure", "--out", str(self.root / ".scratch/sealed-cache/identity/data"), "--json"
+                "structure", "--out", str(self.root / "src/web/data"), "--json"
             ]))
         build.assert_not_called()
 

@@ -116,9 +116,9 @@ class InputReceiptTests(unittest.TestCase):
         (data / "encyclicals/index.json").write_bytes((self.root / "src/web/data/encyclicals/index.json").read_bytes())
         (self.root / "src/web/data/encyclicals/index.json").unlink()
         self.cold()
-        pages = fixtures.catalog.source_pages(self.root, data_root=data, data_source_paths=("release/browser-products.json",))
+        pages = fixtures.catalog.source_pages(self.root, data_root=data, data_source_paths=("make/browser-data.mk",))
         paths = next(iter(pages.values()))["source_paths"]
-        self.assertIn("release/browser-products.json", paths)
+        self.assertIn("make/browser-data.mk", paths)
         self.assertFalse(any(".scratch/verified-data" in path for path in paths))
         (data / "encyclicals/index.json").unlink()
         with self.assertRaisesRegex(fixtures.catalog.PrintCatalogError, "omit.*encyclicals"):

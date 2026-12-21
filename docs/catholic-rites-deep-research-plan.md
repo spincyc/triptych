@@ -100,7 +100,7 @@ After every research or extraction wave, all new and modified records must pass 
 | **Axis 3** | **Promulgation Authority & Instruments** | (a) Strict distinction between Papal acts, Roman Dicasteries (SRC/Consilium/CDWDS/Propaganda Fide/Eastern Churches), Eastern Patriarchs & Synods (CCEO can. 657), Order General Chapters/Superiors, Diocesan Bishops/Chapters, custom, and civil acts; (b) Every `act_citation = "not-found"` or `"cited-externally"` tracked to closure; (c) All four permission review registers reconciled into one coherent active count with zero duplicate IDs, explicit `supersedes` links for upgraded findings, and strict `original-instrument` promotion tracking. |
 | **Axis 4** | **Textual Changes & Git Diffs** | (a) Every stage transition whose `from_stage` and `to_stage` both hold checked native text must bind its exact source-hashed `comparison_ids` in `catholic-eucharistic-history-v1.toml`; (b) Every `text_coverage = "partial"` stage reconciled between formal `native-book:*` bindings and legacy `text_sets`; (c) Aligned `native_path` trees verified against `git diff --word-diff=color` and `tools/act-history compare` so textual changes documented in stage prose match pixel-collated bytes word for word. |
 | **Axis 5** | **Cross-Rite Reception, Borrowing & Lineage** | (a) Every witness-to-witness relationship in `eucharistic-book-relationships-v1.toml` whose endpoints are both staged is audited for stage-transition parity (mirroring proven reception/borrowing/edition-succession edges without fabricating parentage); (b) Parallel coexistence preserved without false merges ([`guidance/time-machine.md`](../guidance/time-machine.md) Rule 2); (c) Latinization and de-Latinization claims grounded in paired primary witnesses (including non-Catholic ancestral/control witnesses where needed, clearly marked as comparison controls rather than Catholic editions). |
-| **Axis 6** | **Ledger, Source-Library & Product Parity** | Every canonical change propagates cleanly through `source-library validate`, `missal-coverage-reconciliation`, `act-history` (`check`, `structure`, `corpus`, `publish-repo --verify-determinism --verify-gc`), `browser-products` (`audit`, `record`, `check`), `corpus-index`, `release-bindings`, and `public-alpha verify`. |
+| **Axis 6** | **Ledger, Source-Library & Product Parity** | Every canonical change propagates cleanly through `source-library validate`, `missal-coverage-reconciliation`, `act-history` (`check`, `structure`, `corpus`, `publish-repo --verify-determinism --verify-gc`), `make browser-data-act-history browser-data-sources`, `corpus-index`, `release-bindings`, and `public-alpha verify`. |
 
 ---
 
@@ -424,10 +424,8 @@ PYTHONDONTWRITEBYTECODE=1 python3 tools/act-history publish-repo \
 #    unlinked comparison_ids on dual-text transitions, unmirrored staged relationships,
 #    taxonomy subregion completeness, permission register drift/duplicates, reviewer != transcriber.
 
-# 5. Browser-product purity, byte-for-byte determinism, corpus index & release bindings
-./tools/tpt browser-products audit --family act-history --family sources
-./tools/tpt browser-products record
-./tools/tpt browser-products check --json
+# 5. Browser-data stages, corpus index & release bindings
+make browser-data-act-history browser-data-sources
 ./tools/corpus-index refresh --readers && ./tools/corpus-index refresh
 ./tools/release-bindings status
 

@@ -343,11 +343,10 @@ other reproducible derivatives belong under ignored `build/sources/`. They are
 not authoritative inputs. A retained normalized or diplomatic text needed by
 future research is an artifact under `src/sources/`, not a build cache.
 
-Reader-facing projections instead follow `guidance/web-data.md`: their exact
-expected products are declared in `release/browser-products.json` and generated
-outside Git. They are rebuilt offline from the canonical source graph when an
-exact cache entry is absent. A cache key or product descriptor is never a new
-source identity, rights finding, or inspection event.
+Reader-facing projections instead follow `guidance/web-data.md`: they are
+built outside Git by deterministic GNU Make targets under
+`make/browser-data.mk` when their canonical inputs change. A generated browser
+file is never a new source identity, rights finding, or inspection event.
 
 ## Source-first acquisition and storage
 
@@ -879,17 +878,15 @@ as bytes. `tools/tpt source-reader list` reports the library's current extent â€
 works, editions, artifacts, passages, and how many of those are readable here â€”
 and is the derivation to quote rather than a count typed into prose.
 
-The source-reader and act-history projections are browser-product families.
-Their freshness, inputs and complete output membership are proved once, by the
-`release/browser-products.json` descriptor under `guidance/web-data.md`, which
-also owns why their former projection receipts were retired. All other source,
-rights, schema and currentness requirements remain in force.
+The source-reader and act-history projections are Make-driven browser-data
+families (`make browser-data-sources`, `make browser-data-act-history`) under
+`guidance/web-data.md`. All other source, rights, schema and currentness
+requirements remain in force.
 
 Ordinary `source-reader structure --out` and `act-history structure --out`
-write only an unsealed working tree. `structure --check` fully replays the
-sources against that tree; for act-history it replays against verified
-products when `--out` is absent. `make check-research-sources` runs both
-replays.
+write to an explicit working directory. `structure --check` replays the sources
+against the built browser data (`make check-source-reader`,
+`make check-act-history`, and `make check-research-sources`).
 
 The browser-product descriptor has `editorial_approval = false`. It proves
 mechanical freshness, not source inspection, rights clearance, or renewed

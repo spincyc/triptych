@@ -117,7 +117,7 @@ def files(root: pathlib.Path) -> dict[str, bytes]:
 def _capture_projection(root: pathlib.Path):
     payloads = files(root)
     if len(payloads) != expected_file_count():
-        raise RuntimeError("prepared act-history fixture is incomplete; run tools/browser-products build")
+        raise RuntimeError("prepared act-history fixture is incomplete; run make browser-data-act-history")
     index = json.loads(payloads["index.json"])
     summary = {"files": len(payloads), "slices": sorted(row["id"] for row in index["slices"]),
                "stations": sum(row["stations"] for row in index["slices"]),

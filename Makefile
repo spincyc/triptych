@@ -154,7 +154,6 @@ SOURCE_FAMILY_MIGRATION_TOOL := tools/tpt source-family-migration
 DOCUMENT_SCHEMA_TOOL := tools/tpt document-schema
 ARTIFACT_STORE_TOOL := tools/tpt artifact-store
 SNAPSHOT_STORE_TOOL := tools/tpt snapshot-store
-BROWSER_PRODUCTS_TOOL := tools/tpt browser-products
 PRINT_DOCUMENT_TOOL := tools/tpt print-document
 PRINT_EDITION ?= main
 PRINT_OUT ?= .scratch/print-document
@@ -262,7 +261,7 @@ override _TRIPTYCH_BOUNDED_PDF_JOB_OPTION = $(if $(strip $(_TRIPTYCH_MAKE_PARALL
 	check-septuagint check-sources check-research-sources check-deployment-sources check-source-library \
 	check-document-schemas check-document-content check-artifact-delivery \
 	check-snapshot-delivery check-papal-inputs \
-	prepare-browser-data check-browser-products check-corpus-index deployment-source-gates \
+	check-corpus-index deployment-source-gates \
 	pages-site pages-site-members pages-source-checks pages-source-products pages-generated-checks \
 	pages-protected-writer public-site-artifact pages-native-reference \
 	deployment-calendar-days deployment-calendar-ics deployment-calendar-masses deployment-calendar-rubrics deployment-propers deployment-reading-plan-ics \
@@ -451,20 +450,10 @@ check-curriculum-source-rights:
 		tools.tests.test_curriculum_liturgical_rights.CurriculumLiturgicalRightsTests.test_scanner_is_location_and_surface_sensitive \
 		tools.tests.test_curriculum_liturgical_rights.CurriculumLiturgicalRightsTests.test_tex_control_words_cannot_hide_a_window
 
-# Full derivation belongs to the explicit research lane. Publication authenticates
-# the same projection's inputs and outputs through the browser-product descriptor.
-check-act-history: | prepare-browser-data
+# Full derivation belongs to the explicit research lane. Make builds the
+# act-history family on demand through make/browser-data.mk.
+check-act-history: | browser-data-act-history
 	@$(PYTHON) tools/tpt act-history structure --check
-
-# The committed descriptor binds exact canonical inputs and output membership.
-# Warm builds verify cached bytes; misses derive only missing families offline.
-prepare-browser-data:
-	@$(PYTHON) $(BROWSER_PRODUCTS_TOOL) build $(if $(filter 1,$(TRIPTYCH_BROWSER_PRUNE)),--prune)
-
-# A strictly read-only diagnostic; publication preparation already performs this
-# verification, so it does not run a duplicate full cache check here.
-check-browser-products:
-	@$(PYTHON) $(BROWSER_PRODUCTS_TOOL) check
 
 # GNU Make normalizes --jobs=N to -jN in the active jobserver's MAKEFLAGS.
 # A serial invocation has one slot. Bare -j permits unlimited concurrent gates.
@@ -494,13 +483,13 @@ check-source-graph:
 check-source-evidence:
 	@$(PYTHON) $(SOURCE_LIBRARY_TOOL) validate --full-evidence
 
-check-document-schemas: check-tracked-file-sizes | prepare-browser-data
+check-document-schemas: check-tracked-file-sizes | browser-data-encyclicals browser-data-sources
 	@$(PYTHON) $(DOCUMENT_SCHEMA_TOOL) check --include-sources
 	@test -z "$$(git ls-files -- ':(icase)*.pdf')" || { printf '%s\n' 'Generated PDFs must remain untracked; keep their canonical sources and shared styles in Git.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- ':(icase)*.zip' ':(icase)*.zip.part-*')" || { printf '%s\n' 'Tracked binary archives must be preserved outside Git and replaced by exact manifests.' >&2; exit 1; }
-	@test -z "$$(git ls-files -- src/web/data)" || { printf '%s\n' 'Generated browser products must live in the validated content cache, not Git.' >&2; exit 1; }
+	@test -z "$$(git ls-files -- src/web/data)" || { printf '%s\n' 'Generated browser data must live in build/browser-data, not Git.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- release/papal-documents/inputs)" || { printf '%s\n' 'Historical papal input snapshots must be preserved outside Git and replaced by exact delivery and extraction records.' >&2; exit 1; }
-	@test -z "$$(git ls-files -- build/browser-data)" || { printf '%s\n' 'Browser product caches must remain untracked under build/.' >&2; exit 1; }
+	@test -z "$$(git ls-files -- build/browser-data)" || { printf '%s\n' 'Generated browser data must remain untracked under build/.' >&2; exit 1; }
 
 # This deeper phase reports inherited content/profile gaps separately from a
 # successful source publication. A source/schema pass never certifies them.
@@ -558,28 +547,11 @@ ifneq ($(filter pages-source-checks pages-generated-checks pages-protected-write
 $(PAGES_REMOTE_SOURCE_GATES): private export PYTHON_CPU_COUNT := 1
 endif
 
-# A standalone local source check uses a verified snapshot
-# of just the families it reads. Call the tool directly so the jobserver
-# descriptors reach the recursive Make. A dry run must not prepare products.
-ifneq ($(filter-out pages-source-checks pages-source-products pages-canonical-checks,$(MAKECMDGOALS)),)
-# Combined goals share the complete snapshot already needed by the site.
+# Each generated gate declares only the exact browser-data-<family> target(s)
+# it reads under make/browser-data.mk, so Make builds only needed families and
+# shares them automatically when combined with a site build.
 pages-source-products: $(PAGES_GENERATED_SOURCE_GATES)
-else
-pages-source-products:
-	+@$(if $(findstring n,$(filter-out -%,$(firstword $(MAKEFLAGS)))),echo )$(PYTHON) tools/browser-products build \
-		--family calendar --family ordinary --family propers --family rubrics \
-		--family encyclicals --family sources --run $(MAKE) --no-print-directory \
-		--assume-old=prepare-browser-data pages-generated-checks
-endif
-
 pages-generated-checks: $(PAGES_GENERATED_SOURCE_GATES)
-override _PAGES_CHECK_OUTPUT :=
-ifeq ($(MAKECMDGOALS),pages-generated-checks)
-ifeq ($(strip $(TRIPTYCH_SELECTED_BROWSER_OUTPUT)),)
-$(error pages-generated-checks requires the verified browser-products snapshot)
-endif
-override _PAGES_CHECK_OUTPUT := --out "$${TRIPTYCH_SELECTED_BROWSER_OUTPUT}"
-endif
 
 # The Actions coordinator waits for this target before independent artifact
 # read-back. A local pages-site invocation still runs its own source checks.
@@ -636,18 +608,18 @@ deployment-source-gates: export _TRIPTYCH_CORPUS_CAPACITY := $(or $(PYTHON_CPU_C
 deployment-source-gates: export PYTHON_CPU_COUNT := 1
 
 # Publication checks require every dependency. The mass tables checker
-# reads canonical sources; the other four compare prepared browser products.
+# reads canonical sources; the other three compare Make-built browser data.
 deployment-calendar-masses:
 	@$(PYTHON) tools/tpt check-calendar-masses
 
-deployment-calendar-days: | prepare-browser-data
-	@$(PYTHON) tools/tpt calendar-days check $(_PAGES_CHECK_OUTPUT)
+deployment-calendar-days: | browser-data-calendar
+	@$(PYTHON) tools/tpt calendar-days check
 
-deployment-propers: | prepare-browser-data
-	@$(PYTHON) tools/tpt mass-propers structure --check $(_PAGES_CHECK_OUTPUT)
+deployment-propers: | browser-data-propers
+	@$(PYTHON) tools/tpt mass-propers structure --check
 
-deployment-calendar-rubrics: | prepare-browser-data
-	@$(PYTHON) tools/tpt calendar-rubrics check $(_PAGES_CHECK_OUTPUT)
+deployment-calendar-rubrics: | browser-data-rubrics
+	@$(PYTHON) tools/tpt calendar-rubrics check
 
 deployment-calendar-ics:
 	@$(PYTHON) tools/tpt calendar-ics check
@@ -840,8 +812,9 @@ help:
 		'make check-sources  Validate the source library, inventory, and migration ledger' \
 		'make check-research-sources  Replay full evidence, source projections, and research inventories without automatic downloads' \
 		'make check-deployment-sources  Validate source publication, rights, and schemas without PDFs' \
-		'make prepare-browser-data  Verify exact cached browser products or derive missing families offline' \
-		'make check-browser-products  Check current browser product inputs and cached bytes without generation' \
+		'make browser-data  Deterministically build all browser data families into build/browser-data via Make' \
+		'make prepare-browser-data  Alias for make browser-data' \
+		'make clean-browser-data  Remove generated browser data under build/browser-data' \
 		'make check-document-schemas  Validate every publication type, identity, and source/output ownership' \
 		'make check-document-content  Audit deeper profile/content requirements and run their source gates' \
 		'make check-artifact-delivery  Validate external evidence delivery metadata without hydration' \
@@ -873,7 +846,6 @@ help:
 		'make pages-site  Run the deployment source gates beside the public artifact build' \
 		'make release-check  Build the site, verify Pages eligibility and enforce the artifact budget' \
 		'make check-build-graph  Test build ownership and deployment ordering' \
-		'make record-browser-products  Reproduce changed families twice and update their descriptor' \
 		'make refresh-corpus-index  Refresh all five reader indexes from committed sources' \
 		'make print-document DOCUMENT=<qualified-id> [PRINT_EDITION=main] [PRINT_OUT=.scratch/print-document]  Build one optional PDF and receipt' \
 		'make verify-public-preview  Recheck the existing private preview artifact' \
@@ -930,26 +902,25 @@ check-document-catalogue:
 # `structure --check` proves the cached projection is what the records produce
 # now, so a source record added, corrected or withdrawn without regenerating it
 # cannot reach the site as a stale reading.
-check-source-reader: | prepare-browser-data
+check-source-reader: | browser-data-sources
 	@$(PYTHON) $(SOURCE_READER_TOOL) check
 	@$(PYTHON) $(SOURCE_READER_TOOL) structure --check
 
-# Web readers are browser products: `tools/browser-products` converts every
-# reader output from its canonical TeX (the `web-editions` family) and no copy
-# of their text is tracked. This target writes Markdown under build/web for
-# inspecting one provider's eligible leaves; it is never an input.
+# Web readers are built by Make (`make browser-data-web-editions`) from their
+# canonical TeX and no copy of their text is tracked. This target writes
+# Markdown under build/web for inspecting one provider's eligible leaves.
 web-editions:
 	@set -eu; \
 		leaves=$$($(PYTHON) $(WEB_EDITION_CHECKER) --provider '$(PROVIDER)' --list-eligible); \
 		[ -n "$$leaves" ] || { echo 'No eligible leaf declares a web edition: $(PROVIDER)' >&2; exit 1; }; \
 		$(PYTHON) $(WEB_EDITION_TOOL) --provider '$(PROVIDER)' $$leaves
 
-# Figures are compiled from the TikZ sources the web-edition products name, and
+# Figures are compiled from the TikZ sources the web-edition outputs name, and
 # left alone while current. Locally they compile with the host's TeX; Pages sets
 # WEB_FIGURES_RUNNER=docker:<pinned TEXLIVE_IMAGE> (.github/workflows/pages.yml).
 WEB_FIGURES_RUNNER ?= host
 WEB_FIGURES = $(PYTHON) $(WEB_EDITION_TOOL) figures --runner '$(WEB_FIGURES_RUNNER)'
-web-figures: | prepare-browser-data
+web-figures: | browser-data-web-editions
 	@$(WEB_FIGURES)
 
 # Every reader output converts from its current TeX with every fidelity audit,
@@ -1254,8 +1225,8 @@ check-propers-census:
 # the artifacts they draw on and against the source library's own rights record,
 # and refuses a browser file that no longer matches. Needs no third-party
 # module, so it is a plain failure and never a skip.
-check-mass-ordinary: | prepare-browser-data
-	@$(PYTHON) tools/tpt mass-ordinary check $(_PAGES_CHECK_OUTPUT)
+check-mass-ordinary: | browser-data-ordinary
+	@$(PYTHON) tools/tpt mass-ordinary check
 
 # An indexed bible is keyed by the reference strings the calendars actually
 # make, so a calendar that gains a citation leaves every index stale, and
@@ -1302,12 +1273,12 @@ check-catena:
 # Guarded on PyYAML for the reason `check-catena` above them is --- the script
 # reads the calendars through it --- and the skip says so rather than
 # reporting a check that did not run.
-check-catena-structure: | prepare-browser-data
+check-catena-structure: | browser-data-catena
 	@if $(PYTHON) -c 'import yaml' 2>/dev/null; then \
 		$(PYTHON) scripts/_catena.py structure --check; \
 	else echo "PyYAML missing; skipping catena structure check"; fi
 
-check-catena-paragraphs: | prepare-browser-data
+check-catena-paragraphs: | browser-data-paragraphs
 	@if $(PYTHON) -c 'import yaml' 2>/dev/null; then \
 		$(PYTHON) scripts/_catena.py paragraphs --check; \
 	else echo "PyYAML missing; skipping catena paragraph check"; fi
@@ -1951,8 +1922,8 @@ track: $(if $(strip $(VOLUME)),$(READING_BUILD_ROOT)/$(VOLUME).pdf)
 check-plan-sources:
 	@$(PYTHON) $(READING_PLAN_TOOL) check
 
-# Producer diagnostics write an unsealed working tree. Only browser-products
-# record may update the two-build descriptor; prepare-browser-data reproduces it.
+# Producer diagnostics write into $(BROWSER_DATA_DIR); Make drives the
+# deterministic family stages under make/browser-data.mk.
 reading-structure:
 	@$(PYTHON) $(READING_PLAN_TOOL) structure
 

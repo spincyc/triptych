@@ -139,7 +139,6 @@ GROUPS: tuple[tuple[str, str, tuple[str, ...]], ...] = (
         "release",
         "Building, validating and publishing what a reader actually sees.",
         (
-            "browser-products",
             "check-curriculum-structure",
             "check-generation-metadata",
             "check-pdf-anchors",
@@ -212,7 +211,6 @@ NOTHING = "nothing"
 REACHES: dict[str, str] = {
     "artifact-store": NETWORK,
     "snapshot-store": NETWORK,
-    "browser-products": NOTHING,
     "document-schema": NOTHING,
     "document-types": NOTHING,
     "print-document": NOTHING,

@@ -108,10 +108,10 @@ def _replay(root: Path, out: Path) -> dict:
     sys.dont_write_bytecode = True
     sys.pycache_prefix = str(scratch / ("no-bytecode-" + os.urandom(16).hex()))
     try:
-        import _browser_products
+        import _browser_data
         try:
-            out = _browser_products.assert_working_output(root, out)
-        except _browser_products.ProductError as error:
+            out = _browser_data.assert_working_output(root, out)
+        except _browser_data.DataError as error:
             raise ReplayError(str(error)) from error
         tool = _tool()
         # Executable code remains this checkout's trusted tool; data may come

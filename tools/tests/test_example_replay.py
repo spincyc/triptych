@@ -81,7 +81,6 @@ class DeclarationTests(unittest.TestCase):
             sorted(replay.EXEMPT),
             sorted(
                 [
-                    "tools/browser-products record",
                     "tools/history-browser-acceptance --url http://127.0.0.1:0/history/ "
                     "--plan .scratch/history-browser-example/plan.json "
                     "--site .scratch/history-browser-example/site "

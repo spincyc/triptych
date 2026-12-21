@@ -118,19 +118,17 @@ workspace, the complete site path remains:
 ```sh
 export TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data
 python3 scripts/_native_tex_assets.py hydrate --fetch
-tools/browser-products build
-tools/browser-products check
+make browser-data
 make public-site
 ```
 
 The explicit hydration downloads the exact manifest-bound browser TeX runtime
 used by the site's print routes. These software assets are separate from corpus
-products and are unnecessary for ordinary terminal reading.
+data and are unnecessary for ordinary terminal reading.
 
-An intentional canonical change may require explicit browser-product
-recording before that build. Follow [Web data](../guidance/web-data.md#what-a-family-key-covers)
-for its independent derivation and review requirements. A successful terminal
-read is not evidence that a complete publication build or source audit ran.
+Make rebuilds only stale browser-data families automatically before site
+assembly. A successful terminal read is not evidence that a complete
+publication build or source audit ran.
 
 ## Measuring the change
 

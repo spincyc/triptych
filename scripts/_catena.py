@@ -61,7 +61,7 @@ from typing import Any, Iterable, NamedTuple
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from _browser_products import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
+from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 import _canon  # noqa: E402
 import _catena_scope  # noqa: E402
 import _catena_snippets  # noqa: E402

@@ -52,7 +52,7 @@ import sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from _browser_products import ProductError, assert_working_output, committed_data_root, working_data_root
+from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX_RELATIVE = Path("src/sources/papal-documents/encyclicals-index.json")

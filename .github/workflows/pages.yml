@@ -109,29 +109,21 @@ jobs:
       - name: Hydrate and verify native TeX runtime assets
         run: make -f make/pages.mk pages-runtime
 
-      # The descriptor's digest selects candidates cheaply. Browser preparation checks
-      # current canonical sources and every selected file before publication.
-      # A prefix match supplies candidate family entries only. The source gate
-      # verifies current family identities and every byte before any consumer
-      # reads them; a miss derives the exact products offline from sources.
-      - name: Restore browser product candidates
+      # Restore Make-built browser data as a warm incremental cache. Each family
+      # fingerprint is checked against current canonical sources by Make before
+      # any output is reused; changed families rebuild cleanly in one pass.
+      - name: Restore browser data cache
         id: browser-cache
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: build/browser-data
-          key: triptych-browser-products-v1-${{ env.BROWSER_CACHE_BASELINE || hashFiles('release/browser-products.json') }}
-          restore-keys: ${{ !env.BROWSER_CACHE_BASELINE && 'triptych-browser-products-v1-' || '' }}
+          key: triptych-browser-data-v2-${{ env.BROWSER_CACHE_BASELINE || github.sha }}
+          restore-keys: ${{ !env.BROWSER_CACHE_BASELINE && 'triptych-browser-data-v2-' || '' }}
           fail-on-cache-miss: ${{ env.BROWSER_CACHE_BASELINE != '' }}
 
-      # This optional public pack contains untrusted candidates, never authority.
-      # Only explicit CI bootstrap may fetch it; ordinary builds remain offline.
-      - name: Bootstrap optional browser product candidates
-        if: steps.browser-cache.outputs.cache-hit != 'true' || env.BROWSER_CACHE_BASELINE != ''
-        run: make -f make/pages.mk pages-bootstrap-products
-
       # Web readers are converted from canonical TeX at build time (the
-      # `web-editions` product family). Install exactly the pinned official
-      # converter so a cold family reproduces the committed bytes.
+      # `web-editions` Make target). Install exactly the pinned official
+      # converter so every build is deterministic.
       - name: Install the pinned web-edition converter
         run: make -f make/pages.mk pages-pandoc
 
@@ -165,7 +157,6 @@ jobs:
       - name: Validate sources, build and verify public artifact
         env:
           GH_TOKEN: ${{ github.token }}
-          TRIPTYCH_BROWSER_PRUNE: ${{ (steps.browser-cache.outputs.cache-hit != 'true' || env.BROWSER_CACHE_BASELINE != '') && '1' || '' }}
           TRIPTYCH_WEB_FIGURE_CANDIDATES: .scratch/pages-web-figures
         run: make -f make/pages.mk pages-verify-site
 
@@ -173,12 +164,12 @@ jobs:
         if: steps.figure-cache.outputs.cache-hit != 'true'
         run: make -f make/pages.mk pages-retain-figures
 
-      - name: Save verified browser products
+      - name: Save browser data cache
         if: steps.browser-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: build/browser-data
-          key: triptych-browser-products-v1-${{ hashFiles('release/browser-products.json') }}
+          key: triptych-browser-data-v2-${{ github.sha }}
 
       - name: Check Pages artifact budget and identify print bundles
         id: print-site-key

@@ -34,14 +34,13 @@ Git guarda los archivos y el historial del proyecto. Un agente de programación 
    los registros canónicos seleccionados; no construye antes el sitio completo.
    [Configuración y rendimiento del lector](../docs/reader-performance.md) explica la configuración,
    el mantenimiento del índice y las comprobaciones completas, que son aparte.
-   Los datos de lectura del navegador se generan fuera de Git a partir de las fuentes
-   canónicas. En un espacio de trabajo, definan
-   `TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data`; la construcción
-   verifica las salidas exactas almacenadas en caché o reconstruye sin conexión una caché ausente. No
-   confirmen en Git los datos de lectura generados ni editen una caché sellada. El índice ligero
-   versionado se mantiene aparte. Vean
-   [Datos web](../guidance/web-data.md) para el trabajo aislado con productores y las actualizaciones
-   explícitas del descriptor después de un cambio intencional en las fuentes.
+   Los datos de lectura del navegador se generan de forma determinista fuera de Git
+   a partir de las fuentes canónicas mediante objetivos de GNU Make
+   (`make browser-data-<family>` y `make prepare-browser-data`, configurados con
+   `BROWSER_DATA_DIR` o `TRIPTYCH_BROWSER_DATA_ROOT`). No confirmen en Git los
+   datos de lectura generados. El índice ligero versionado se mantiene aparte.
+   Vean [Datos web](../guidance/web-data.md) para los objetivos por familia y el
+   trabajo aislado con productores.
 3. Denle al agente una petición ordinaria, con las fuentes, preocupaciones, énfasis o límites que importen.
    El agente debe leer primero `PROJECT-WORK.md` y
    `promised-deliverables.toml`, registrar allí cualquier resultado nuevo prometido y

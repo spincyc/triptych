@@ -75,8 +75,9 @@ duplicates and were deleted with that check.
    figures; `tools/public-alpha` refuses a reader whose product or figure set
    is missing, stale or altered.
 
-`tools/browser-products record` establishes determinism the way it does for
-every family: two independent cold builds must agree byte for byte. `make
+`make browser-data-web-editions` builds web readers deterministically via
+`tools/web-edition products --incremental`, converting only leaves whose inputs
+changed and rewriting `web-editions/index.json` in canonical order. `make
 check-web-edition-conversions` (`tools/web-edition check`) converts every
 reader with every audit and writes nothing; `--leaf <provider>/<leaf>` checks
 one leaf's outputs. `make web-editions` writes one provider's eligible leaves

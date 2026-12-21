@@ -95,107 +95,59 @@ change. Publication revision metadata additionally requires committed source
 and producer inputs and usable complete history. Setup and measurement commands are in
 [Reader setup and performance](../docs/reader-performance.md).
 
-## Generated products and canonical inputs
+## Generated browser data and the Makefile DAG
 
-`release/browser-products.json` records each generated family's canonical input
-identity, recipe, complete output membership, hashes and byte counts, together
-with an aggregate identity. `tools/browser-products` validates and reproduces
-that descriptor through `scripts/_browser_products.py`. It is a mechanical
-record with `editorial_approval = false`, never source evidence or a substitute
-for rights, source review, or publication authorization.
+Browser JSON payloads (formerly under `src/web/data/`) and build-time web
+reader Markdown (`web-editions/`) are generated outside Git by deterministic
+GNU Make targets declared in [`make/browser-data.mk`](../make/browser-data.mk)
+and orchestrated by [`scripts/_browser_data.py`](../scripts/_browser_data.py).
+No tracked output-hash descriptor (`release/browser-products.json`) or
+two-cold-build recording pass (`tools/browser-products record`) is maintained;
+both were retired on 2026-12-21 in favor of a single-pass deterministic
+Makefile DAG.
 
-The default sealed cache is `build/browser-data`; workspace sessions set
-`TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data`. Mutable producer output
-defaults to the sibling `build/browser-data-work`, or `.scratch/browser-data-work`
-under that setting. Explicit `--out` selects an unsealed working destination;
-producers must never write into a sealed cache entry. The descriptor-relative
-paths such as `structure/propers/roman-1962.json` remain the logical publication
-paths regardless of where the cache lives.
+The default output directory is `build/browser-data`; workspace sessions may
+set `TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data` (or pass
+`BROWSER_DATA_DIR=...` to Make). Explicit `--out` on any producer writes to
+that working destination; producers refuse to write into tracked `src/web/data`.
+Logical publication paths (`bibles.json`, `encyclicals/...`,
+`structure/<family>/...`, `web-editions/...`) stay invariant regardless of
+`BROWSER_DATA_DIR`.
 
-Warm checks of sealed publication products hash current canonical inputs and
-every expected output, including exact family and aggregate membership. An exact cache miss may rebuild offline
-from canonical sources and compare with the committed expected bytes. Missing
-data must trigger that rebuild or an explicit failure, never a smaller library,
-empty catalog, or fewer print editions. A stale descriptor or corrupt entry
-fails closed; a build must not adopt new output hashes to make itself pass.
+Each of the 13 families (`bibles`, `encyclicals`, `act-history`, `calendar`,
+`catena`, `documents`, `ordinary`, `paragraphs`, `propers`, `readings`,
+`rubrics`, `sources`, `web-editions`) has its own Make target
+`browser-data-<family>` writing its stamp under
+`$(BROWSER_DATA_DIR)/.stamps/<family>.stamp`. Make builds only the exact
+families a consumer target depends on (`web-figures` depends only on
+`browser-data-web-editions`; `deployment-calendar-days` only on
+`browser-data-calendar`; `check-document-schemas` only on
+`browser-data-encyclicals` and `browser-data-sources`; `prepare-browser-data` /
+`browser-data` builds all 13). When both `propers` and `sources` are requested
+in the same Make invocation, Make orders `sources` after `propers` so the two
+largest `source-library` consumers do not peak memory simultaneously.
 
-An older family key can supply identical bytes after inputs change. The typed
-`.browser-products-candidates-v1.json` at the cache root only selects a possible
-match; the current committed descriptor still supplies every expected path,
-hash and size. Existing current-key entries are checked first. A corrupt current
-entry or matching candidate fails without repair or a generation fallback.
-Unrelated candidates have no effect. Promotion verifies complete membership
-before and after copying, then repeats the current-input checks. Cache entries
-still contain only `data/`; the candidate index is disposable metadata, never
-an input identity or a validation receipt. `record` retains its independent
-cold-build proof and does not use candidate reuse to establish new bytes.
+Each family runs once in an isolated process (`PYTHONDONTWRITEBYTECODE=1`)
+against an empty staging directory and atomically swaps its owned prefix into
+`$(BROWSER_DATA_DIR)` so removed sources leave no orphan files. Local
+fingerprints under `$(BROWSER_DATA_DIR)/.stamps/` skip unchanged families using
+Git index blob OIDs plus working-tree diffs (never tracked in Git); for
+`web-editions`, `tools/web-edition products --incremental` converts only
+outputs whose leaf or shared converter inputs changed and prunes orphans.
 
-When a previous web-reader family differs by only some editions, `build`
-can also stage individual reader files from that family. Each retained file
-must match the current descriptor's size and SHA-256. The converter generates
-the other editions and a fresh index, and the build verifies the entire
-family against the current descriptor before sealing it.
+In GitHub Pages, `actions/cache` restores and saves `build/browser-data` as an
+optional warm cache; Make's per-family fingerprints check every restored family
+against the current checkout and rebuild any stale family cleanly in one pass.
+No mechanical build step grants editorial, rights, or publication approval.
 
-The Sources writer can also reuse individual text and edition packs. It
-compares the uncompressed bytes of each privately staged candidate with a
-fresh strict projection of the current records. The compressed file must
-match the current descriptor. Indexes are regenerated and the entire family
-is verified before sealing. Neither pack reuse nor partial web-reader reuse
-is available to a cold recording pass.
+**Projection receipts retired (2026-11-04) and browser-products descriptor
+retired (2026-12-21).** Per-family receipts were retired in
+`935940abe2de9f04ae0253362034188d5149b0b1`. The repository-wide
+`release/browser-products.json` descriptor, `tools/browser-products`, and
+two-cold-build recording passes were retired on 2026-12-21 so deterministic
+single-pass Make targets own all generated browser data directly.
 
-Each build or cold pass gives the private Make graph in
-[`browser-families.mk`](../scripts/browser-families.mk) one request per
-missing family. It discovers requests in a fresh directory. A family runs
-once per pass, and the two largest source-library consumers run in sequence
-when both are needed. The product manager holds the lock, verifies outputs
-and inputs and promotes the result. Only `make record-browser-products`
-updates the descriptor after independent cold builds agree.
-
-The Pages build worker prepares the complete snapshot once for the writer
-and the generated checks. The separate source worker runs canonical checks.
-Locally, `make pages-source-checks` alone selects just the families its gates
-read. When combined with a site build, those gates share the complete set.
-For a check that reads only certain families, use
-`tools/browser-products build --family ID --family ID --run COMMAND …`.
-The child receives the private snapshot in `TRIPTYCH_SELECTED_BROWSER_OUTPUT`.
-The tool holds a shared lock during the check and rechecks the snapshot and
-inputs on exit. Publication still requires the complete product set. Input
-scans default to one worker for local trees of small files. To measure a
-different filesystem, set `TRIPTYCH_BROWSER_INPUT_WORKERS` to an integer
-from 1 through 8. The process CPU budget caps the effective count.
-
-Pages restores cache candidates from Actions. The optional public bootstrap
-is disabled while `archive` in `.github/browser-products-bootstrap.json` is
-`null`. Pin an immutable archive only when measured reuse warrants both
-downloads. The bootstrap checks transport bytes and archive membership,
-including packed JSON. Ordinary builds and checks remain offline and
-establish acceptance independently. CI saves current products after the
-independent site check. The final gates still precede deployment.
-
-The complete browser descriptor is the one freshness proof for every generated
-publication family, the source-reader and act-history projections included. Its input
-closure is the audited set each producer reads ([below](#what-a-family-key-covers)),
-and its cold path runs the strict producers (`source-reader structure --strict`,
-the act-history cold replay) in two fresh passes. Exact SHA-256, size and
-membership comparisons, fresh inputs before and after generation, current code
-without inherited bytecode, and the publisher's held private snapshot establish
-mechanical reuse. The full research replays (`source-reader structure --check`,
-`act-history structure --check`) stay in `make check-research-sources`. No
-mechanical proof confers publication authority.
-
-**Projection receipts retired, 2026-11-04.** The source-reader and act-history
-projections each also carried a tracked receipt under `src/sources/inventories/`.
-Each copied its family's complete output table (18,443 and 557 per-file hashes,
-about 3.5 MB) that the descriptor already records, and keyed freshness to a
-second, broad input scope (`src/sources`, both provider trees, `scripts/`,
-`tools/`, `guidance/`, `workflows/`) that staled on any guidance or test edit.
-Their other fields were tallies of the projection bytes the descriptor binds;
-the source index carries its `counted` block itself. Do not reintroduce a
-per-family receipt: a projection that needs a stronger proof gets it in its
-recipe or its family key. The last receipts are in commit
-`935940abe2de9f04ae0253362034188d5149b0b1`.
-
-This storage change does not move `src/sources/bibles/<edition>/chapters/`.
+This storage model does not move `src/sources/bibles/<edition>/chapters/`.
 Those fragments retain their existing owner and checks. It also does not move
 source artifacts, reinterpret their rights, or turn generated JSON into a new
 canonical authoring format.
@@ -210,82 +162,34 @@ fragment set keyed by mass and translation would be just as combinatorial. So
 the rule is that **file counts must be additive, never multiplicative**. Adding
 a translation adds that translation's fragments and changes nothing else.
 
-### What a family key covers
+### What a family fingerprint covers
 
-A family's input identity covers what its producer can read, and nothing else:
+Each family declaration in [`_browser_data.py`](../scripts/_browser_data.py)
+names its canonical data trees, fixed files, exclusions, and producer command.
+A family's local fingerprint covers its declared inputs, producer code under
+`scripts/` and `tools/`, `Makefile` and `make/*.mk`, and root dependency locks
+(`requirements*.txt`, `*.lock`, `*-lock.json`), excluding generated trees
+(`src/web/data`, `src/index`, `release/papal-documents/inputs`), provider
+`evaluations/` archives, provider review/bookkeeping inventories
+(`*publications-v1.toml`, `*classification-review-v1.toml`,
+`source-family-migration-v1.toml`), tests, and bytecode. Rights records omit
+only their generated SHA table rows so a binding refresh never stales browser
+data.
 
-- the data trees and files its recipe declares in
-  [`_browser_product_recipes.py`](../scripts/_browser_product_recipes.py);
-- the code closure of its producer, which
-  [`_browser_product_inputs.py`](../scripts/_browser_product_inputs.py)
-  computes from the current source and never takes from a list: modules
-  reached by `import`, by a literal `importlib.import_module` or `__import__`,
-  every module of a package imported by name prefix, and files under
-  `scripts/` or `tools/` that a path names (`ROOT / "tools" / "citations"`,
-  `sibling("mass-propers")`, a literal such as `"tools/source-library"`);
-- the harness that runs and identifies it, including `browser-families.mk`,
-  `_browser_products.py`, `_browser_product_recipes.py`,
-  `_browser_product_inputs.py` and their imports;
-- the root dependency pins (`requirements*.txt`, lock files), because the
-  installed library versions shape the bytes.
-
-Both halves stay conservative where a narrower closure has not been proved,
-while narrower audited closures keep unrelated edits from staling families.
-Code a producer could load counts even when a run does not execute it; the
-full-library consumers (`act-history`, `propers`, `sources`) still declare all
-of `src/sources` (and serialize in `scripts/browser-families.mk` when built
-together so they do not triple-load the 200k-file library concurrently). The
-narrower families declare only what their producers read: `bibles` declares
-`src/sources/bibles`; `calendar` and `rubrics` declare `src/sources/calendars`
-plus `missal-designators-v1.toml`; `readings` declares `src/sources/reading-plans`
-and the seven Bible work trees; `paragraphs` declares the Clementine Vulgate
-and the seven Bible work trees; `ordinary` declares `src/sources/calendars`,
-`src/sources/inventories` (excluding provider review records), and the 29 work
-trees named by `*-ordo-missae-v1.toml`; `catena` declares `src/sources/bibles`,
-`src/sources/commentary`, `src/sources/works`, and its two standing/permission
-inventories; and `documents` and `web-editions` declare provider trees,
-`src/common`, `src/sources/bibles`, `src/sources/calendars`,
-`src/sources/chronology`, `missal-designators-v1.toml`, and only the Bible,
-chronology, and sanctuary-dictionary work trees they actually open. When a
-caller requests a subset of families (`product_ids`), `_browser_products.py`
-hashes and verifies only those selected families rather than all thirteen, and
-subprocesses launched through `_run_selected` can inherit the parent's
-already-verified snapshot via a nonce-authenticated receipt (`inherited_selected_products`).
-Guidance, tests, docs, project records, review records no producer reads, and
-code outside every closure belong to no key. A rights or
-publication record is an input only of a family that reads it: `documents`
-and `web-editions` read `release/publications/` and the publication language
-table `release/site-languages.toml` (and the tracked discovery index mirrors
-those narrowed scopes in `scripts/_reader_index.py`, binding `AUTHORITIES` only
-to `sources`, `liturgy`, and `history`), `act-history` hashes the liturgical-text
-publication policy, and `propers` and `sources` read the reviewed authority
-records their recipes name. Publication does not rest on these keys: current
-rights/withheld-text filters, publishable-edition and hold/withdrawal
-membership checks, and reader/print completeness checks remain independent
-mandatory gates.
-
-**Exclusions.** A recipe's `exclude_paths` carves paths out of its declared
-trees. Each is a repository path inside one of those trees, never under
-`scripts/` or `tools/`; its segments are literal, or `**` for any number of
-whole segments. An excluded path that exists stays in the key by name and kind
-(a file, or a directory holding files), because a listing of its parent or a
-probe of the path itself sees exactly that: its appearance or disappearance
-stales the family. Its bytes, and everything beneath a directory, do not. The
-audit holds a producer to the same line: it fails a family that opens or lists
-an excluded path or touches anything beneath one.
-
-Every family whose trees contain `src/sources/inventories` excludes the
-provider review and bookkeeping records there (`publications-v1.toml`,
-`classification-review-v1.toml`, their `claude-` and `gemini-` counterparts, and
-`source-family-migration-v1.toml`), which change with nearly every
-publication. No code closure names them, and on 2026-11-12 the audit found no
-producer opening them: the source library's tree walk only lists and probes
-them. A provider's run archives and standing findings under a leaf's
-`evaluations/` are likewise excluded in every family that holds a provider tree
-(`act-history`, `documents`, `propers`, `sources`, `web-editions`) and in the
-reader-index derivation scopes: the source library's symlink preflight,
-binding discovery, and cache fingerprinting all stop at `evaluations/`, and no
-producer opens or lists files beneath them.
+The narrowed family scopes keep unrelated edits from staling families:
+`bibles` watches `src/sources/bibles`; `calendar` and `rubrics` watch
+`src/sources/calendars` plus `missal-designators-v1.toml`; `readings` watches
+`src/sources/reading-plans` and the seven Bible work trees; `paragraphs` watches
+the Clementine Vulgate and the seven Bible work trees; `ordinary` watches
+`src/sources/calendars`, `src/sources/inventories` (excluding provider review
+records), and the 29 work trees named by `*-ordo-missae-v1.toml`; `catena`
+watches `src/sources/bibles`, `src/sources/commentary`, `src/sources/works`,
+and its two standing/permission inventories; `documents` and `web-editions`
+watch provider trees, `src/common`, `src/sources/bibles`, `src/sources/calendars`,
+`src/sources/chronology`, `missal-designators-v1.toml`, `release/publications`,
+`release/site-languages.toml`, and only the Bible, chronology, and
+sanctuary-dictionary work trees they open; and `act-history`, `propers`, and
+`sources` retain their full source-library trees.
 
 Local `make web-figures` builds (`scripts/_web_figure_build.py`, without
 `--candidates` or `--force`) reuse verified unchanged SVGs in `build/web-figures`
@@ -294,51 +198,11 @@ versions match, double-compiling only missing or changed figures and pruning
 removed ones while leaving `scripts/_web_edition_figures.py` and the digest-pinned
 Pages cache contract untouched.
 
-Every family whose trees contain the thin reader index (`documents` and
-`web-editions`, which declare all of `src`) excludes `src/index`. Full
-publication derivations never read it, and keying its bytes would bind the
-release record, which the index hashes, back into the descriptor that record
-binds. `_browser_product_recipes.py` applies the exclusion to any recipe whose
-trees hold the index.
-
-The descriptor's aggregate identity commits to the sorted family input
-commitments and to nothing else, so a change outside every family's key stales
-nothing. Neither Git state, timestamps, mtimes, a cache pathname nor a restored
-cache supplies trust. The descriptor is excluded from its own input identity.
-Only complete verified families are promoted;
-publication consumes a verified snapshot for its whole operation and binds the
-union of the family keys as the products' canonical site sources.
-
-`tools/browser-products audit` is the executable proof that the keys are
-complete. It runs each producer cold with an audit hook installed through a
-temporary `sitecustomize`, so every Python child is observed as well (a
-forked child, such as each web-edition conversion, inherits the hook), records
-each repository file opened or probed and each directory listed, and fails if
-a family touches a path outside its key or reads ignored state such as
-`build/` or another `.scratch/` tree. A non-Python child is reported and the
-repository paths in its arguments are judged as reads; its own further reads
-are not observed. The full audit takes several minutes, so the suite runs it
-only on request (`TRIPTYCH_BROWSER_PRODUCT_AUDIT=1` with
-`tools/tests/test_browser_product_inputs.py`). Run it when a producer starts
-reading a new data file, and declare that file or tree in the recipe.
-
-**When to re-record.** `check` and `key` name the families whose inputs
-changed. A re-record is required after changing a family's declared data, a
-module in its code closure, the harness, a dependency pin, or a recipe, and
-only then. An edit to guidance, tests, docs, an unread review record or
-unrelated code leaves every key, and so the deployment, as it was. So does
-refreshing an excluded record in place, such as a provider publication
-inventory; creating or deleting one stales the families that exclude it.
-
-When changed inputs include edition content, commit those sources before
-recording. An uncommitted edition's revision stamp uses the build time, so
-independent document-catalog generations differ. Committed sources supply
-the stable author-time stamp required by the byte comparison.
-
-Keep test and validator bytecode out of canonical data trees, using
-`PYTHONDONTWRITEBYTECODE=1` or a scratch `PYTHONPYCACHEPREFIX`. Input membership
-includes ignored files there: a stray source-tree cache can bind the descriptor
-to a file that a fresh clone does not contain.
+Publication does not rest on these fingerprints: current rights/withheld-text
+filters, publishable-edition and hold/withdrawal membership checks, and
+reader/print completeness checks remain independent mandatory gates. Keep test
+and validator bytecode out of canonical data trees using
+`PYTHONDONTWRITEBYTECODE=1` or a scratch `PYTHONPYCACHEPREFIX`.
 
 ## A property that is global to the project lives once, at project level
 
@@ -1174,34 +1038,17 @@ For a workspace:
 
 ```sh
 export TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data
-tools/browser-products key
-tools/browser-products build
-tools/browser-products check
+make browser-data            # build only missing/stale families via Make
+make browser-data-calendar   # or build a single family
 make public-site
 ```
 
-`key` reports the current descriptor identity without generation. `build`
-verifies warm families and rebuilds only genuine exact misses from canonical
-inputs, offline. `check` checks existing cache bytes without generation or
-network. A cache restored from CI is only a candidate until these checks pass.
-A cold pass runs the missing families' producers side by side, each in its
-own process and staging directory, and collects them in recipe order; most
-producers are single-threaded, so one after another they left all but one
-core idle.
-
-When `check` reports changed inputs ([what a family key
-covers](#what-a-family-key-covers) says when), review the effects and run
-`tools/browser-products record`. It compares independent cold builds for the
-families whose recipe or inputs changed before updating the mechanical
-descriptor; every other family keeps its exact prior proof after fresh input
-and byte checks. Recording is explicit and grants no editorial or publication
-approval.
-
-For isolated producer work, use an unsealed destination, for example
-`tools/mass-propers structure --out .scratch/browser-data-work`. Such output is
-not a published cache entry. Public assembly uses the verified products and
-preserves the same logical data routes; it does not copy an arbitrary working
-tree or fetch binary evidence to fill a miss.
+Each family runs once through its owning producer when its inputs change;
+unchanged families skip immediately. For isolated producer inspection, pass an
+explicit `--out` directory outside `src/web/data`, for example
+`tools/mass-propers structure --out .scratch/browser-data-work`. Public
+assembly reads the Make-built `$(BROWSER_DATA_DIR)` outputs directly and
+preserves the same logical data routes.
 
 ### Native print pages and source bundles
 
@@ -1433,8 +1280,6 @@ static-hosting limits:
   - Tracked Git files: warn >= 25 MB, fail >= 45 MB (zero exceptions;
     `scripts/check_tracked_file_sizes.py`, wired into `make check-document-schemas`
     and `.github/workflows/repository-hygiene.yml`).
-  - `release/browser-products.json`: warn >= 10 MB, fail >= 20 MB; total
-    browser-product output files < 15,000 (`scripts/_browser_products.py`).
   - GitHub Pages site (`tools/public-alpha verify --deployment-target github-pages`
     and `.github/scripts/check-pages-artifact-budget.py` before upload):
     uncompressed warn >= 650 MB / fail >= 800 MB; compressed `tar.gz` warn >=

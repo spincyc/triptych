@@ -39,9 +39,8 @@ a disposable disk cache under `.scratch/reader-data`, bound to code, history
 and verified dependencies. Calendar-wide derivations that every selected Mass
 needs are computed once per session and re-verified on reuse, as
 [Web data](../../guidance/web-data.md#tracked-discovery-and-ordinary-indexed-reading)
-states. `TRIPTYCH_BROWSER_DATA_ROOT` still controls full
-publication builds; it is not the ordinary reading cache. Explicit verified
-browser-product snapshot mode remains available for product audits.
+states. `TRIPTYCH_BROWSER_DATA_ROOT` still controls Make-built browser data for full
+publication builds; it is not the ordinary reading cache.
 
 Opening a publication can invoke its pinned converter for that edition. Other
 views do not wait for unrelated publication conversions. Installation,

@@ -25,6 +25,7 @@ class MakefileBuildGraphTests(unittest.TestCase):
         shutil.copy2(REPOSITORY_ROOT / "Makefile", self.root / "Makefile")
         (self.root / "make").mkdir()
         shutil.copy2(REPOSITORY_ROOT / "make/workflows.mk", self.root / "make/workflows.mk")
+        shutil.copy2(REPOSITORY_ROOT / "make/browser-data.mk", self.root / "make/browser-data.mk")
         shutil.copy2(
             REPOSITORY_ROOT / "requirements-public-alpha.txt",
             self.root / "requirements-public-alpha.txt",
@@ -61,6 +62,16 @@ class MakefileBuildGraphTests(unittest.TestCase):
         scripts = self.root / "scripts"
         scripts.mkdir()
         shutil.copy2(REPOSITORY_ROOT / "scripts/_document_types.py", scripts / "_document_types.py")
+        (scripts / "_browser_data.py").write_text(
+            "import sys\nfrom pathlib import Path\n"
+            "args = sys.argv[1:]\n"
+            "fam = args[args.index('--family') + 1]\n"
+            "out = Path(args[args.index('--out') + 1])\n"
+            "stamps = out / '.stamps'\n"
+            "stamps.mkdir(parents=True, exist_ok=True)\n"
+            "(stamps / f'{fam}.stamp').write_text('ok\\n', encoding='utf-8')\n",
+            encoding="utf-8",
+        )
         (scripts / "check_tracked_file_sizes.py").write_text("pass\n")
         library = self.root / "tools"
         library.mkdir(parents=True)
@@ -200,7 +211,6 @@ with open(os.environ["MAKE_TEST_SOURCE_READER_LOG"], "a", encoding="utf-8") as l
             "act-history",
             "document-schema",
             "artifact-store",
-            "browser-products",
             "snapshot-store",
             "document-library",
             "calendar-days",

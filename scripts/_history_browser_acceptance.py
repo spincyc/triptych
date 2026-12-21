@@ -17,7 +17,7 @@ import time
 import urllib.parse
 import urllib.request
 
-from _browser_products import verified_products
+from _browser_data import open_browser_data as verified_products
 import _artifact_store
 from _gzip_packs import loads_json_or_gz
 from _safe_files import read_file

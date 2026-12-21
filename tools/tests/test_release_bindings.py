@@ -606,7 +606,7 @@ class ReleaseBindingsTests(unittest.TestCase):
         """A refresh must not invalidate browser products, as the rows never did."""
         sys.path.insert(0, str(REPO / "scripts"))
         try:
-            import _browser_products as products
+            import _browser_data as products
         finally:
             sys.path.remove(str(REPO / "scripts"))
         self.tool.refresh(self.tool.load_manifest())

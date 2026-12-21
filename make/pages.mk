@@ -5,7 +5,7 @@
 PYTHON ?= python
 
 .PHONY: pages-index-history pages-check-revision pages-dependencies pages-check-mirrors \
-	pages-runtime pages-bootstrap-products pages-pandoc pages-check-notices \
+	pages-runtime pages-pandoc pages-check-notices \
 	pages-bootstrap-figures pages-verify-site pages-retain-figures \
 	pages-artifact pages-artifact-budget pages-site-key \
 	pages-prepare-print pages-print-pins pages-print-reference pages-print-toolchain \
@@ -28,9 +28,6 @@ pages-check-mirrors:
 
 pages-runtime:
 	$(PYTHON) scripts/_native_tex_assets.py hydrate --fetch
-
-pages-bootstrap-products:
-	$(PYTHON) scripts/_browser_cache_bootstrap.py --fetch
 
 # GITHUB_PATH takes effect at the next step. Verify the actual binary there.
 pages-pandoc:

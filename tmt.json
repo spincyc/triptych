@@ -47,27 +47,6 @@
       "stage": "draft",
       "usage": "audit-latin-body-substitutions [--calendar roman-1962]"
     },
-    "browser-products": {
-      "idempotent": true,
-      "json": true,
-      "lang": "python",
-      "mutates": true,
-      "origin": "local",
-      "purpose": "Build and verify browser data from canonical sources with content-based caching.",
-      "requires": [
-        "act-history",
-        "calendar-days",
-        "calendar-rubrics",
-        "document-library",
-        "index-bible",
-        "mass-ordinary",
-        "mass-propers",
-        "reading-plan",
-        "source-reader"
-      ],
-      "stage": "draft",
-      "usage": "browser-products {key,check,build,record,prune,audit} [--root DIR] [--cache-root DIR] [--json] [--family ID ...] [--run COMMAND ...]"
-    },
     "bullarium": {
       "idempotent": true,
       "json": true,
@@ -222,7 +201,6 @@
       "purpose": "Validate the tracked promised-deliverable ledger.",
       "requires": [
         "artifact-store",
-        "browser-products",
         "public-alpha"
       ],
       "stage": "draft",

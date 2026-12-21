@@ -38,7 +38,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # requires every file in tools/ to be a registered tool, stays clean.
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from _browser_products import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
+from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 import _site_chrome  # noqa: E402
 
 from _corpus import (  # noqa: E402
@@ -1209,12 +1209,9 @@ def run_structure(arguments: argparse.Namespace) -> dict:
             if not path.is_file():
                 raise CorpusError(f"{path} does not exist; run `document-library structure`")
             if path.read_text(encoding="utf-8") != expected:
-                # Re-record with tools/browser-products record; this is advice,
-                # not a tool dependency (that producer calls this catalogue).
                 raise CorpusError(
                     f"{path} has drifted from the sources; "
-                    "explicitly re-record the verified browser products as described "
-                    "in guidance/web-data.md"
+                    "rebuild browser data with `make browser-data-documents`"
                 )
         return {**built["counted"], "current": str(target), "status": "ok"}
     target.parent.mkdir(parents=True, exist_ok=True)

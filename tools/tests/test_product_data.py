@@ -30,15 +30,15 @@ class ProductDataFixtures(unittest.TestCase):
         self.assertFalse((self.root / "release").exists())
         self.assertFalse((self.root / "build").exists())
 
-    def test_legacy_tree_does_not_substitute_for_missing_descriptor(self):
+    def test_legacy_tree_does_not_substitute_for_missing_browser_data(self):
         (self.root / "src/web/data").mkdir(parents=True)
-        with self.assertRaisesRegex(RuntimeError, "tools/browser-products build"):
+        with self.assertRaisesRegex(RuntimeError, "make prepare-browser-data"):
             fixtures.browser_data_root(self.root)
         self.assertFalse((self.root / "build").exists())
 
     def test_missing_explicit_fixture_fails_with_preparation_instruction(self):
         with mock.patch.dict(os.environ, {"TRIPTYCH_TEST_BROWSER_DATA_ROOT": "absent"}):
-            with self.assertRaisesRegex(RuntimeError, "browser test data is absent.*tools/browser-products build"):
+            with self.assertRaisesRegex(RuntimeError, "browser test data is absent.*make prepare-browser-data"):
                 fixtures.browser_data_root(self.root)
 
     def test_product_paths_cannot_escape_the_selected_fixture(self):

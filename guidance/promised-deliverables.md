@@ -90,3 +90,15 @@ build ([web editions](web-editions.md)) and no `web/<provider>/<leaf>.md` is
 tracked. Evidence that once named such a file, or the `web/` tree, names the
 leaf's `web-edition.toml` instead: the tracked declaration from which its
 reader is built. The requirement's original acceptance is unchanged.
+
+## Historical browser-product evidence after Makefile-DAG browser data
+
+Since 2026-12-21 `release/browser-products.json`, `tools/browser-products`, and
+the two-cold-build recording/sealed-cache layer have been retired in favor of
+deterministic, single-pass GNU Make targets under `make/browser-data.mk` and
+`scripts/_browser_data.py` ([web data](web-data.md)). Historical evidence
+entries that named `release/browser-products.json` or the retired
+`_browser_product*` / `browser-families.mk` modules point to
+`make/browser-data.mk`, `scripts/_browser_data.py`, or
+`tools/tests/test_browser_data.py` instead. The original acceptance of those
+historical deliverables is unchanged.

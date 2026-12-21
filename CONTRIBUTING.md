@@ -34,14 +34,13 @@ Git keeps the project’s files and history. An AI coding agent can edit, check,
    canonical records on demand; it does not first build the complete site.
    [Reader setup and performance](docs/reader-performance.md) explains setup,
    index maintenance and the separate full checks.
-   Browser reading payloads are generated outside Git from the canonical
-   sources. In a workspace set
-   `TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data`; the build
-   verifies exact cached outputs or rebuilds an absent cache offline. Do not
-   commit generated reading payloads or edit a sealed cache. The tracked thin
-   index is maintained separately. See
-   [Web data](guidance/web-data.md) for isolated producer work and explicit
-   descriptor refreshes after an intentional source change.
+   Browser reading payloads are generated deterministically outside Git from
+   the canonical sources through GNU Make targets (`make browser-data-<family>`
+   and `make prepare-browser-data`, configured by `BROWSER_DATA_DIR` or
+   `TRIPTYCH_BROWSER_DATA_ROOT`). Do not commit generated reading payloads.
+   The tracked thin index is maintained separately. See
+   [Web data](guidance/web-data.md) for the family targets and isolated
+   producer commands.
 3. Give the agent an ordinary request, including any sources, concerns, emphases, or limits that matter.
    The agent must first read `PROJECT-WORK.md` and
    `promised-deliverables.toml`, record any new promised outcome there, and

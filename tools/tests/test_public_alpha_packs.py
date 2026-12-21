@@ -341,41 +341,6 @@ class PublicAlphaPacksTest(unittest.TestCase):
         _, bad_errors = budget.evaluate_budget(bad_metrics)
         self.assertTrue(any("compressed Pages tar.gz" in err for err in bad_errors), bad_errors)
 
-    def test_browser_products_enforces_manifest_size_and_file_count_budgets(self) -> None:
-        import _browser_products as bp
-        bp._check_manifest_size(b"x" * 1000)
-        with self.assertRaisesRegex(bp.ProductError, "exceeds limit"):
-            bp._check_manifest_size(b"x" * bp.MANIFEST_BYTES_FAIL)
-        with mock.patch.object(bp, "PRODUCT_FILES_FAIL", 1):
-            recipe = {
-                "id": "demo", "version": 1, "output_prefixes": ["demo"],
-                "argv": ["tools/demo"], "input_trees": [], "input_files": [],
-                "exclude_paths": [], "delivery": "browser-data",
-            }
-            inputs_body = {
-                "schema": bp.INPUT_SCHEMA, "content": "0" * 64, "rights": "0" * 64,
-                "generator": "0" * 64, "lock": "0" * 64, "membership": "0" * 64, "count": 0,
-            }
-            inputs = {**inputs_body, "sha256": bp._sha(bp._json(inputs_body))}
-            files = {"demo/a.json": {"sha256": "0" * 64, "bytes": 2}}
-            product = {
-                "id": "demo", "inputs": inputs, "files": files, "count": 1, "bytes": 2,
-                "path_set_sha256": bp._sha(bp._json(sorted(files))),
-            }
-            product["key"] = bp.family_identity(product, [recipe])
-            manifest = {
-                "schema": bp.SCHEMA,
-                "inputs": bp._aggregate({"demo": inputs}),
-                "recipes": [recipe],
-                "products": [product],
-                "proof": bp.PROOF,
-                "editorial_approval": False,
-            }
-            with self.assertRaisesRegex(bp.ProductError, "exceeding limit"):
-                bp._validate_manifest(manifest, current_recipes=False)
-            # Migration path (`enforce_budgets=False`) still admits legacy manifests.
-            bp._validate_manifest(manifest, current_recipes=False, enforce_budgets=False)
-
 
 if __name__ == "__main__":
     unittest.main()

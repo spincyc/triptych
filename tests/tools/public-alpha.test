@@ -148,8 +148,8 @@ with tool.held_repository_inputs():
     assert tool.data_root_edition_ids(real_files) == offered
 
     # Original browser assets and separately owned Bible fragments bind raw
-    # source bytes. Product bytes bind through the exact descriptor inventory
-    # and freshly checked canonical input identities, never physical cache paths.
+    # source bytes. Make-built browser-data stages bind their canonical driver
+    # and generator inputs, never generated build or scratch paths.
     product_paths = set(products.files.values())
     real_copied_inputs = {
         path.relative_to(tool.ROOT).as_posix()
@@ -159,7 +159,7 @@ with tool.held_repository_inputs():
     assert real_copied_inputs <= real_bound_inputs, sorted(
         real_copied_inputs - real_bound_inputs
     )
-    assert tool.BROWSER_PRODUCTS_RELATIVE.as_posix() in real_bound_inputs
+    assert tool.BROWSER_DATA_DRIVER_PATH.as_posix() in real_bound_inputs
     product_bindings = set(products.source_paths) - products.projected_source_paths
     assert product_bindings <= real_bound_inputs, sorted(product_bindings - real_bound_inputs)
     assert not any(path.startswith(("build/", ".scratch/", "src/web/data/"))

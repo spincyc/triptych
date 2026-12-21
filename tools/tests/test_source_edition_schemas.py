@@ -91,9 +91,12 @@ class SourceSchemaTests(unittest.TestCase):
         def no_pdf_read(path, *args, **kwargs):
             self.assertNotEqual(path.suffix.lower(), ".pdf")
             return original_read(path, *args, **kwargs)
-        import _browser_products as products
+        import _browser_data as browser_data
+        data_root = browser_data.browser_data_root(ROOT)
+        if not (data_root / "encyclicals/index.json").is_file() or not (data_root / "structure/sources/index.json").is_file():
+            self.skipTest("requires `make browser-data-encyclicals browser-data-sources`")
         with patch.object(Path, "open", no_pdf_open), patch.object(Path, "read_bytes", no_pdf_read), \
-                patch.object(products, "_generate", side_effect=AssertionError("schema checks must not generate products")):
+                patch.object(browser_data, "build_family", side_effect=AssertionError("schema checks must not generate products")):
             report = schemas.check_source_editions(ROOT)
         self.assertTrue(report["ok"], report["errors"])
         families = {row["id"]: row for row in report["families"]}
@@ -181,8 +184,8 @@ class VerifiedProductSourceTests(unittest.TestCase):
     """
 
     def setUp(self):
-        import _browser_products as products
-        self.products = products
+        import _browser_data as browser_data
+        self.browser_data = browser_data
         scratch = ROOT / ".scratch/next-source-schema"
         scratch.mkdir(parents=True, exist_ok=True)
         self.temp = tempfile.TemporaryDirectory(dir=scratch)
@@ -193,7 +196,8 @@ class VerifiedProductSourceTests(unittest.TestCase):
         self.active = False
         self.holds = []
         self.papal_calls = []
-        self.write("scripts/_browser_products.py", "# Declared product-store contract fixture.\n")
+        self.write("scripts/_browser_data.py", "# Declared browser-data contract fixture.\n")
+        self.write(schemas.BROWSER_DRIVER, "# Make browser-data driver fixture.\n")
         self.write("scripts/fixture-schema-owner.py", "# Existing schema owner fixture.\n")
         self.write("src/sources/bibles/fixture/chapters/Gen/1.json", '{"schema":"fixture-canonical"}\n')
         self.write("src/web/data/structure/sources/index.json", '{"schema":"stale-unverified-trap"}\n')
@@ -215,17 +219,16 @@ class VerifiedProductSourceTests(unittest.TestCase):
             "encyclicals/index.json": {"counts": {"readers": 1}, "encyclicals": [{"readers": [{"release_id": "fixture", "language": "en"}]}]},
             "structure/sources/index.json": {"schema": "triptych-source-reader/v1", "counted": {"works": 1}, "works": [{"id": "fixture"}]},
         }
-        self.descriptor = {"schema": "cold-product-protocol-fixture/v1", "files": {}}
+        self.expected_files = {}
         for name, payload in self.payloads.items():
             body = (json.dumps(payload) + "\n").encode()
             target = self.seed / name
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(body)
-            self.descriptor["files"][name] = {"sha256": hashlib.sha256(body).hexdigest(), "bytes": len(body)}
-        self.save_descriptor()
+            self.expected_files[name] = target
         stack = self.enterContext(ExitStack())
-        self.store = stack.enter_context(patch.object(products, "verified_products", side_effect=self.verified))
-        self.generate = stack.enter_context(patch.object(products, "_generate", side_effect=AssertionError("no generation")))
+        self.store = stack.enter_context(patch.object(browser_data, "open_browser_data", side_effect=self.opened))
+        self.generate = stack.enter_context(patch.object(browser_data, "build_family", side_effect=AssertionError("no generation")))
         stack.enter_context(patch.object(schemas, "_bibles", side_effect=self.bibles))
         stack.enter_context(patch.object(schemas, "_plans", return_value=([{"id": "fixture-plan"}], [{"id": "fixture-volume"}])))
         stack.enter_context(patch.object(schemas, "_papal_manifests", return_value=(1, 1)))
@@ -236,38 +239,31 @@ class VerifiedProductSourceTests(unittest.TestCase):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(body, encoding="utf-8")
 
-    def save_descriptor(self):
-        self.write(schemas.BROWSER_DESCRIPTOR, json.dumps(self.descriptor) + "\n")
-
     @contextmanager
-    def verified(self, root, *, product_ids):
+    def opened(self, root, *, families, include_source_paths=True):
         self.assertEqual(root, self.root)
-        self.assertEqual(set(product_ids), {"encyclicals", "sources"})
-        descriptor = json.loads((root / schemas.BROWSER_DESCRIPTOR).read_text())
-        with tempfile.TemporaryDirectory(dir=self.seed.parent) as temporary:
-            data = Path(temporary) / "data"
-            data.mkdir()
-            files = {}
-            for name, identity in descriptor["files"].items():
-                try:
-                    body = (self.seed / name).read_bytes()
-                except OSError as error:
-                    raise self.products.ProductError(f"browser product bytes/membership differ: missing {name}") from error
-                if {"sha256": hashlib.sha256(body).hexdigest(), "bytes": len(body)} != identity:
-                    raise self.products.ProductError(f"browser product bytes/membership differ: changed {name}")
-                path = data / name
-                path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_bytes(body)
-                files[name] = path
-            held = SimpleNamespace(data_root=data, files=files,
-                source_paths={schemas.BROWSER_DESCRIPTOR, "scripts/_browser_products.py"},
-                products_identity=hashlib.sha256((root / schemas.BROWSER_DESCRIPTOR).read_bytes()).hexdigest())
-            self.holds.append(held)
-            self.active = True
-            try:
-                yield held
-            finally:
-                self.active = False
+        self.assertEqual(set(families), {"encyclicals", "sources"})
+        files = {}
+        digest = hashlib.sha256()
+        for name in sorted(self.expected_files):
+            path = self.seed / name
+            if not path.is_file():
+                raise self.browser_data.DataError(f"missing browser data output: {name}")
+            body = path.read_bytes()
+            digest.update(body)
+            files[name] = path
+        held = SimpleNamespace(
+            data_root=self.seed,
+            files=files,
+            source_paths={schemas.BROWSER_DRIVER, "scripts/_browser_data.py"},
+            products_identity=digest.hexdigest(),
+        )
+        self.holds.append(held)
+        self.active = True
+        try:
+            yield held
+        finally:
+            self.active = False
 
     def bibles(self, root, family):
         self.assertTrue(self.active)
@@ -275,7 +271,7 @@ class VerifiedProductSourceTests(unittest.TestCase):
 
     def papal(self, root, *, data_root, data_source_paths):
         self.assertTrue(self.active)
-        self.assertEqual(set(data_source_paths), {schemas.BROWSER_DESCRIPTOR, "scripts/_browser_products.py"})
+        self.assertEqual(set(data_source_paths), {schemas.BROWSER_DRIVER, "scripts/_browser_data.py"})
         self.assertNotIn("src/web/data/encyclicals/index.json", data_source_paths)
         self.papal_calls.append((data_root, data_source_paths))
         data = json.loads((data_root / "encyclicals/index.json").read_text())
@@ -290,37 +286,29 @@ class VerifiedProductSourceTests(unittest.TestCase):
         self.assertEqual(families["canonical-bible-fragment"]["members"], 1)
         self.assertEqual(families["papal-reader"]["members"], 1)
         self.assertEqual(report["browser_products_identity"], self.holds[0].products_identity)
-        self.assertFalse(self.holds[0].data_root.exists())
         self.assertNotIn(str(self.seed), json.dumps(report))
-        self.assertNotIn(str(self.holds[0].data_root), json.dumps(report))
         self.generate.assert_not_called()
 
-    def test_missing_descriptor_cannot_fall_back_to_existing_logical_files(self):
-        (self.root / schemas.BROWSER_DESCRIPTOR).unlink()
+    def test_missing_driver_cannot_fall_back_to_existing_logical_files(self):
+        (self.root / schemas.BROWSER_DRIVER).unlink()
         report = schemas.check_source_editions(self.root)
         self.assertFalse(report["ok"])
-        self.assertIn(schemas.BROWSER_DESCRIPTOR, report["errors"][0])
+        self.assertIn(schemas.BROWSER_DRIVER, report["errors"][0])
         self.store.assert_not_called()
         self.assertFalse(self.papal_calls)
 
-    def test_missing_product_module_and_corrupt_descriptor_fail_closed(self):
-        module = self.root / "scripts/_browser_products.py"
-        original = module.read_bytes()
+    def test_missing_browser_data_module_fails_closed(self):
+        module = self.root / "scripts/_browser_data.py"
         module.unlink()
         report = schemas.check_source_editions(self.root)
         self.assertFalse(report["ok"])
-        self.assertIn("scripts/_browser_products.py", report["errors"][0])
+        self.assertIn("scripts/_browser_data.py", report["errors"][0])
         self.store.assert_not_called()
-        module.write_bytes(original)
-        (self.root / schemas.BROWSER_DESCRIPTOR).write_text("{broken descriptor")
-        report = schemas.check_source_editions(self.root)
-        self.assertFalse(report["ok"])
-        self.assertFalse(self.papal_calls)
         self.generate.assert_not_called()
 
     def test_sparse_legacy_fixture_without_product_contract_keeps_logical_paths(self):
-        (self.root / "scripts/_browser_products.py").unlink()
-        (self.root / schemas.BROWSER_DESCRIPTOR).unlink()
+        (self.root / "scripts/_browser_data.py").unlink()
+        (self.root / schemas.BROWSER_DRIVER).unlink()
         with schemas._held_browser_products(self.root) as held:
             self.assertIsNone(held)
             paths = schemas._family_paths(self.root, ["src/web/data/structure/sources/index.json"], held)
@@ -328,42 +316,34 @@ class VerifiedProductSourceTests(unittest.TestCase):
                                  self.root / "src/web/data/structure/sources/index.json")])
         self.store.assert_not_called()
 
-    def test_missing_or_corrupt_cached_bytes_fail_without_generation(self):
+    def test_missing_or_corrupt_browser_data_fails_without_generation(self):
         path = self.seed / "structure/sources/index.json"
         original = path.read_bytes()
-        for mode in ("missing", "corrupt"):
-            with self.subTest(mode=mode):
-                if mode == "missing":
-                    path.unlink()
-                else:
-                    path.write_bytes(b"corrupt product bytes")
-                report = schemas.check_source_editions(self.root)
-                self.assertFalse(report["ok"])
-                self.assertIn("bytes/membership differ", report["errors"][0])
-                self.assertFalse(self.papal_calls)
-                path.write_bytes(original)
+        path.unlink()
+        report = schemas.check_source_editions(self.root)
+        self.assertFalse(report["ok"])
+        self.assertIn("missing browser data output", report["errors"][0])
+        self.assertFalse(self.papal_calls)
+        path.write_bytes(b"corrupt product bytes")
+        report = schemas.check_source_editions(self.root)
+        self.assertFalse(report["ok"])
+        self.assertIn("src/web/data/structure/sources/index.json", report["errors"][0])
+        path.write_bytes(original)
         self.generate.assert_not_called()
 
     def test_missing_verified_family_does_not_silently_count_zero(self):
-        del self.descriptor["files"]["structure/sources/index.json"]
-        self.save_descriptor()
+        del self.expected_files["structure/sources/index.json"]
         report = schemas.check_source_editions(self.root)
         self.assertFalse(report["ok"])
-        self.assertIn("source-reader-projection", report["errors"][0])
         self.assertIn("src/web/data/structure/sources/index.json", report["errors"][0])
 
     def test_product_schema_errors_name_logical_paths_not_cache_paths(self):
         path = self.seed / "structure/sources/index.json"
         path.write_text('{"schema":"wrong"}\n')
-        body = path.read_bytes()
-        self.descriptor["files"]["structure/sources/index.json"] = {
-            "sha256": hashlib.sha256(body).hexdigest(), "bytes": len(body)}
-        self.save_descriptor()
         report = schemas.check_source_editions(self.root)
         self.assertFalse(report["ok"])
         self.assertIn("src/web/data/structure/sources/index.json", report["errors"][0])
         self.assertNotIn(str(self.seed), report["errors"][0])
-        self.assertNotIn(str(self.holds[0].data_root), report["errors"][0])
 
 
 

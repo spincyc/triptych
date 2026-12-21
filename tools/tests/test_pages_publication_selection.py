@@ -55,13 +55,18 @@ GENERATED_CONSUMERS = {
     ("tools/tpt", "mass-ordinary", "check"),
 }
 WRITER_CHECKS = GENERATED_CONSUMERS | {("scripts/check_tracked_file_sizes.py",)}
-SOURCE_PRODUCTS = (
-    "tools/browser-products", "build", "--family", "calendar", "--family", "ordinary",
-    "--family", "propers", "--family", "rubrics", "--family", "encyclicals",
-    "--family", "sources", "--run", shutil.which("make"), "--no-print-directory",
-    "--assume-old=prepare-browser-data", "pages-generated-checks",
+ALL_BROWSER_FAMILIES = (
+    "bibles", "encyclicals", "act-history", "calendar", "catena", "documents",
+    "ordinary", "paragraphs", "propers", "readings", "rubrics", "sources", "web-editions",
 )
-BOOTSTRAP_CONDITION = "steps.browser-cache.outputs.cache-hit != 'true' || env.BROWSER_CACHE_BASELINE != ''"
+SOURCE_CHECK_FAMILIES = ("calendar", "encyclicals", "ordinary", "propers", "rubrics", "sources")
+CONSUMER_FAMILIES = {
+    ("tools/tpt", "document-schema", "check", "--include-sources"): ("encyclicals", "sources"),
+    ("tools/tpt", "calendar-days", "check"): ("calendar",),
+    ("tools/tpt", "mass-propers", "structure", "--check"): ("propers",),
+    ("tools/tpt", "calendar-rubrics", "check"): ("rubrics",),
+    ("tools/tpt", "mass-ordinary", "check"): ("ordinary",),
+}
 CACHE_ACTION = "55cc8345863c7cc4c66a329aec7e433d2d1c52a9"
 VERIFY_STEP = "Validate sources, build and verify public artifact"
 ARTIFACT_STEP = "Check Pages artifact budget and identify print bundles"
@@ -94,15 +99,6 @@ class DeploymentFixture:
         self.write("src/gpt/study/main.tex", "Canonical source, with no installed PDF.\n")
         self.write("src/gpt/held/main.tex", "Held canonical source.\n")
         self.write("src/common/preamble.tex", "% fixture\n")
-        # The real workflow's presence probe runs unchanged. Descriptor authority
-        # and bytes are checked at the browser-products boundary, not this stub.
-        self.write("scripts/_browser_products.py", '''import json
-from pathlib import Path
-def load_manifest(root):
-    return json.loads((root / "release/browser-products.json").read_text())
-def cache_directory(root):
-    return root / "build/browser-data"
-''')
         self.write("tools/public-alpha", '''from contextlib import nullcontext
 from pathlib import Path
 import subprocess
@@ -112,7 +108,7 @@ import os
 import sys
 ROOT = Path.cwd()
 sys.path.insert(0, str(ROOT))
-MANIFEST_PATH = Path("release/browser-products.json")
+MANIFEST_PATH = Path("Makefile")
 OUTPUT_ROOT = Path("build/public-alpha")
 load_manifest = validate_manifest = source_print_pages = site_source_paths = _require_reference_checkout = Mock()
 artifact_authorization = web_data_files = _hold_pages_publication_sources = publication_source_identity = Mock()
@@ -150,6 +146,10 @@ def validate_deployment_target(authorization, target, **kwargs):
                     "DEPLOYMENT_TEST_SOURCE_COMMANDS": json.dumps(sorted(SOURCE_COMMANDS)),
                     "DEPLOYMENT_TEST_GENERATED_CONSUMERS": json.dumps(sorted(GENERATED_CONSUMERS)),
                     "DEPLOYMENT_TEST_WRITER_CHECKS": json.dumps(sorted(WRITER_CHECKS)),
+                    "DEPLOYMENT_TEST_ALL_FAMILIES": json.dumps(list(ALL_BROWSER_FAMILIES)),
+                    "DEPLOYMENT_TEST_CONSUMER_FAMILIES": json.dumps({
+                        " ".join(cmd): list(fams) for cmd, fams in CONSUMER_FAMILIES.items()
+                    }),
                     "GITHUB_SHA": "1" * 40, "GITHUB_OUTPUT": str(self.root / "workflow-output"),
                     "GITHUB_PATH": str(self.root / "workflow-path"),
                     "RUNNER_TEMP": str(self.root / "runner-temp"),
@@ -165,11 +165,6 @@ import time
 
 args = sys.argv[1:]
 root = Path(os.environ["DEPLOYMENT_TEST_ROOT"])
-selected = os.environ.get("TRIPTYCH_SELECTED_BROWSER_OUTPUT")
-if selected and args[:2] in (["tools/tpt", "calendar-days"], ["tools/tpt", "calendar-rubrics"],
-                             ["tools/tpt", "mass-ordinary"], ["tools/tpt", "mass-propers"]):
-    assert args[-2:] == ["--out", selected]
-    args = args[:-2]
 if args[:5] == ["tools/tpt", "corpus-index", "check", "--readers", "--jobs"]:
     assert len(args) == 6 and 1 <= int(args[5]) <= 3 and os.environ["PYTHON_CPU_COUNT"] == args[5]
     (root / "corpus-workers").write_text(args[5])
@@ -183,19 +178,23 @@ if make:
     os.execv(executable, [executable, *args])
 allowed = {tuple(command) for command in json.loads(os.environ["DEPLOYMENT_TEST_SOURCE_COMMANDS"])}
 generated = {tuple(command) for command in json.loads(os.environ["DEPLOYMENT_TEST_GENERATED_CONSUMERS"])}
-ready = root / "build/browser-data/verified-ready"
-if " ".join(args) == os.environ.get("DEPLOYMENT_TEST_FAIL"):
+all_families = json.loads(os.environ["DEPLOYMENT_TEST_ALL_FAMILIES"])
+consumer_families = json.loads(os.environ["DEPLOYMENT_TEST_CONSUMER_FAMILIES"])
+stamps = root / "build/browser-data/.stamps"
+fail_spec = os.environ.get("DEPLOYMENT_TEST_FAIL")
+if " ".join(args) == fail_spec or (args[:3] == ["scripts/_browser_data.py", "build", "--family"] and f"scripts/_browser_data.py build --family {args[3]}" == fail_spec):
     raise SystemExit("deliberate source gate failure")
 if os.environ.get("DEPLOYMENT_TEST_OVERLAP"):
+    key = tuple(args[:4]) if args[:3] == ["scripts/_browser_data.py", "build", "--family"] else tuple(args)
     peers = {
-        ("tools/tpt", "browser-products", "build"): ("products", "corpus"),
+        ("scripts/_browser_data.py", "build", "--family", "bibles"): ("products", "corpus"),
         ("tools/tpt", "corpus-index", "check", "--readers"): ("corpus", "site"),
         ("tools/tpt", "public-alpha", "build", "--prepared-products"): ("site", None),
         ("tools/tpt", "calendar-days", "check"): ("days", "rubrics"),
         ("tools/tpt", "calendar-rubrics", "check"): ("rubrics", "days"),
     }
-    if tuple(args) in peers:
-        started, expected = peers[tuple(args)]
+    if key in peers:
+        started, expected = peers[key]
         if started == "corpus" and os.environ.get("PYTHON_CPU_COUNT") != "1":
             raise SystemExit("corpus workers could occupy the other Make slots")
         (root / started).touch()
@@ -208,19 +207,12 @@ if args[:1] == ["-c"]:
     os.execv(sys.executable, [sys.executable, *args])
 elif args == ["-"]:
     exec(compile(sys.stdin.read(), "workflow-stdin", "exec"))
-elif args[:2] == ["tools/browser-products", "build"]:
-    assert not selected
-    ready.parent.mkdir(parents=True, exist_ok=True)
-    ready.touch()
-    os.environ["TRIPTYCH_SELECTED_BROWSER_OUTPUT"] = str(root / "private verified data")
-    command = args[args.index("--run") + 1:]
-    os.execvp(command[0], command)
-elif args in (["tools/tpt", "browser-products", "build"], ["tools/tpt", "browser-products", "build", "--prune"]):
-    ready.parent.mkdir(parents=True, exist_ok=True)
-    ready.write_text("exact current products verified; no evidence downloads\n")
-elif args == ["tools/tpt", "browser-products", "prune"]:
-    if not ready.is_file():
-        raise SystemExit("cache retention ran before product verification")
+elif args[:3] == ["scripts/_browser_data.py", "build", "--family"]:
+    fam = args[3]
+    out = Path(args[args.index("--out") + 1])
+    target_stamps = out / ".stamps"
+    target_stamps.mkdir(parents=True, exist_ok=True)
+    (target_stamps / f"{fam}.stamp").write_text("built\n")
 elif args == [".github/scripts/verify-native-print.py", "site-key", "--site", "build/public-alpha/site",
               "--revision", os.environ["GITHUB_SHA"]]:
     if not (root / "build/public-alpha/site/index.html").is_file():
@@ -233,8 +225,6 @@ elif args[:2] == ["-m", "unittest"] and args[2:] in (
         ["tools.tests.test_site_languages.RepositoryParityTest.test_every_mirror_matches_its_english_page"],
         ["tools.tests.test_site_languages.WebEditionNoticeTest.test_pandoc_renders_the_spanish_notices"]):
     pass
-elif args == ["scripts/_browser_cache_bootstrap.py", "--fetch"]:
-    pass  # Optional untrusted candidates; the product build authenticates them.
 elif args == [".github/scripts/bootstrap-web-figures.py", ".scratch/pages-web-figures"]:
     pass  # Optional bounded download on the first figure cache miss.
 elif args == ["scripts/_native_tex_assets.py", "hydrate", "--fetch"]:
@@ -305,8 +295,9 @@ elif tuple(args) in allowed:
         raise SystemExit("a hosted generated check exceeded its reserved runner slot")
     if os.environ.get("DEPLOYMENT_TEST_SOURCE_RUNNER") and os.environ.get("PYTHON_CPU_COUNT") != "1":
         raise SystemExit("a hosted source check exceeded its reserved runner slot")
-    if tuple(args) in generated and not ready.is_file():
-        raise SystemExit("generated consumer ran before browser product preparation")
+    for fam in consumer_families.get(" ".join(args), ()):
+        if not (stamps / f"{fam}.stamp").is_file():
+            raise SystemExit(f"generated consumer ran before browser-data-{fam}")
 elif args[:3] == ["-m", "unittest", "-v"]:
     actual = {name.rsplit(".", 1)[-1] for name in args[3:]}
     if actual != set(json.loads(os.environ["DEPLOYMENT_TEST_RIGHTS"])):
@@ -317,8 +308,8 @@ elif args[:3] == ["-m", "pip", "install"]:
 elif args[:2] == ["tools/tpt", "check-proper-components"] and args[-1] in {"--list-synthesis", "--list-homily"}:
     pass  # Make's parse-time discovery, not PDF compilation.
 elif args == ["tools/tpt", "web-edition", "figures", "--runner", "host"]:
-    if not ready.is_file():
-        raise SystemExit("figures ran before product verification")
+    if not (stamps / "web-editions.stamp").is_file():
+        raise SystemExit("figures ran before browser-data-web-editions")
     (root / "build/web-figures").mkdir(parents=True, exist_ok=True)
 elif args[:3] == ["tools/tpt", "public-alpha", "build"]:
     if args[3:] in (["--prepared-products"], ["--preview", "--prepared-products"]):
@@ -332,8 +323,9 @@ elif args[:3] == ["tools/tpt", "public-alpha", "build"]:
             raise SystemExit("public site did not receive the verified runner reference")
     (root / "build/web-figures").mkdir(parents=True, exist_ok=True)
     (root / ".scratch").mkdir(exist_ok=True)
-    if not ready.is_file():
-        raise SystemExit("publication ran before product verification")
+    for fam in all_families:
+        if not (stamps / f"{fam}.stamp").is_file():
+            raise SystemExit(f"publication ran before browser-data-{fam}")
     target = root / "build/public-alpha" / ("preview" if "--preview" in args else "site") / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text("<html><body>source fixture</body></html>\n")
@@ -456,23 +448,13 @@ else:
         env["DEPLOYMENT_TEST_GATE_RESULTS"] = json.dumps([
             job_result(corpus["name"], [{"name": step["name"], "status": "completed", "conclusion": outcome}]),
             job_result(source["name"], self.run_source_checks(env, source))])
-        descriptor = self.root / "release/browser-products.json"
-        if not descriptor.exists():
-            self.write("release/browser-products.json", json.dumps({"products": [
-                {"id": "calendar-days", "key": "c" * 64},
-            ]}))
         for i, step in enumerate(self.pages()["jobs"]["build"]["steps"]):
-            if cache_hit and step.get("if") == BOOTSTRAP_CONDITION:
-                continue
             if "run" in step:
                 output_file = self.root / ("step-output-" + str(i))
                 output_file.unlink(missing_ok=True)
                 step_env = {**env, "GITHUB_OUTPUT": str(output_file)}
                 for key, value in step.get("env", {}).items():
-                    if key == "TRIPTYCH_BROWSER_PRUNE":
-                        self.assertEqual(value, "${{ (" + BOOTSTRAP_CONDITION + ") && '1' || '' }}")
-                        value = "" if cache_hit else "1"
-                    elif key == "GH_TOKEN":
+                    if key == "GH_TOKEN":
                         self.assertEqual(value, "${{ github.token }}")
                         value = "fixture-token"
                     value = value.replace("${{ runner.temp }}", env["RUNNER_TEMP"])
@@ -490,6 +472,17 @@ else:
 
 
 class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
+    @staticmethod
+    def built_families(commands):
+        return [cmd[3] for cmd in commands if cmd[:3] == ("scripts/_browser_data.py", "build", "--family")]
+
+    @staticmethod
+    def family_index(commands, family):
+        return next(
+            idx for idx, cmd in enumerate(commands)
+            if cmd[:4] == ("scripts/_browser_data.py", "build", "--family", family)
+        )
+
     def commands_for_step(self, step):
         from tools.tests.test_example_replay import make_reached, project_makefile
 
@@ -511,11 +504,14 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         result = self.shell("make -j4 pages-source-checks")
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         commands = self.commands()
-        self.assertEqual(commands.count(SOURCE_PRODUCTS), 1)
-        self.assertNotIn(("tools/tpt", "browser-products", "build"), commands)
-        for command in GENERATED_CONSUMERS:
+        built = self.built_families(commands)
+        self.assertEqual(len(built), len(SOURCE_CHECK_FAMILIES))
+        self.assertEqual(set(built), set(SOURCE_CHECK_FAMILIES))
+        self.assertLess(built.index("propers"), built.index("sources"))
+        for command, fams in CONSUMER_FAMILIES.items():
             self.assertEqual(commands.count(command), 1)
-            self.assertLess(commands.index(SOURCE_PRODUCTS), commands.index(command))
+            for fam in fams:
+                self.assertLess(self.family_index(commands, fam), commands.index(command))
 
     def test_combined_local_and_pages_goals_share_products_checks_and_site(self):
         # Visit aliases in opposite orders. Neither the jobserver bootstrap nor
@@ -525,17 +521,22 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         for command in ("make " + " ".join(goals), "make -j4 " + " ".join(reversed(goals))):
             with self.subTest(command=command):
                 self.log.unlink(missing_ok=True)
+                shutil.rmtree(self.root / "build", ignore_errors=True)
                 result = self.shell(command)
                 self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
                 commands = self.commands()
-                self.assertNotIn(SOURCE_PRODUCTS, commands)
-                for gate in SOURCE_COMMANDS | {("tools/tpt", "browser-products", "build")}:
+                built = self.built_families(commands)
+                self.assertEqual(len(built), len(ALL_BROWSER_FAMILIES))
+                self.assertEqual(set(built), set(ALL_BROWSER_FAMILIES))
+                self.assertLess(built.index("propers"), built.index("sources"))
+                for gate in SOURCE_COMMANDS:
                     self.assertEqual(commands.count(gate), 1, gate)
                 site = ("tools/tpt", "public-alpha", "build", "--prepared-products")
                 figures = ("tools/tpt", "web-edition", "figures", "--runner", "host")
                 preview = ("tools/tpt", "public-alpha", "build", "--preview", "--prepared-products")
                 self.assertEqual(commands.count(figures), 1)
                 self.assertEqual(commands.count(preview), 1)
+                self.assertLess(self.family_index(commands, "web-editions"), commands.index(figures))
                 self.assertLess(commands.index(figures), commands.index(preview))
                 self.assertLess(commands.index(figures), commands.index(site))
                 self.assertEqual(commands.count(site), 1)
@@ -602,9 +603,9 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         subprocess.run(["git", "init", "-q", "-b", "feature/no-pdfs"], cwd=self.root,
                        check=True, capture_output=True)
         for name, error in (
-            ("src/web/data/unexpected.json", "Generated browser products must live in the validated content cache"),
+            ("src/web/data/unexpected.json", "Generated browser data must live in build/browser-data, not Git"),
             ("release/papal-documents/inputs/unexpected.json", "Historical papal input snapshots must be preserved outside Git"),
-            ("build/browser-data/unexpected.json", "Browser product caches must remain untracked"),
+            ("build/browser-data/unexpected.json", "Generated browser data must remain untracked under build/"),
         ):
             with self.subTest(name=name):
                 self.write(name, '{"unexpected": true}\n')
@@ -623,7 +624,7 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.write(".gitignore", "build/\n")
         result = self.shell("make")
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-        ready = "build/browser-data/verified-ready"
+        ready = "build/browser-data/.stamps/calendar.stamp"
         self.assertTrue((self.root / ready).is_file())
         ignored = subprocess.run(["git", "check-ignore", ready], cwd=self.root,
                                  capture_output=True, text=True, check=True)
@@ -637,7 +638,10 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertTrue((self.root / "build/public-alpha/site/index.html").is_file())
         self.assertEqual(list(self.root.rglob("*.pdf")), [])
-        for command in SOURCE_COMMANDS | {("tools/tpt", "browser-products", "build")}:
+        built = self.built_families(self.commands())
+        self.assertEqual(len(built), len(ALL_BROWSER_FAMILIES))
+        self.assertEqual(set(built), set(ALL_BROWSER_FAMILIES))
+        for command in SOURCE_COMMANDS:
             with self.subTest(command=command):
                 self.assertEqual(self.commands().count(command), 1)
         self.assertNotIn((".github/scripts/pages-native-reference.py",), self.commands())
@@ -666,20 +670,20 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertCountEqual([command for command in commands
                                if "--assume-old=prepare-browser-data" in command], [writer])
         self.assertLess(commands.index(prep_make), commands.index(writer))
-        prepared = ("tools/tpt", "browser-products", "build", "--prune")
-        self.assertEqual(commands.count(prepared), 1)
-        self.assertLess(commands.index(prepared), commands.index(writer))
+        built = self.built_families(commands)
+        self.assertEqual(len(built), len(ALL_BROWSER_FAMILIES))
+        self.assertEqual(set(built), set(ALL_BROWSER_FAMILIES))
+        last_stage = max(self.family_index(commands, fam) for fam in ALL_BROWSER_FAMILIES)
+        self.assertLess(last_stage, commands.index(writer))
         writer_reference = ("--digest", "writer")
         self.assertEqual(commands.count(writer_reference), 1)
-        self.assertLess(commands.index(prepared), commands.index(writer_reference))
+        self.assertLess(last_stage, commands.index(writer_reference))
         self.assertLess(commands.index(writer_reference), commands.index(build))
         self.assertEqual(commands.count(("--digest", "verifier")), 1)
         self.assertLess(commands.index(("--digest", "verifier")), commands.index(verify))
-        self.assertNotIn(SOURCE_PRODUCTS, commands)
-        self.assertEqual(commands.count(("scripts/_browser_cache_bootstrap.py", "--fetch")), 1)
         self.assertFalse((self.source_runner / "build/browser-data").exists())
         for command in GENERATED_CONSUMERS:
-            self.assertLess(commands.index(prepared), commands.index(command))
+            self.assertLess(last_stage, commands.index(command))
         # Pages runs the gates beside the site build, so only the rights cases
         # (a prerequisite of the build) are ordered before it; every gate is
         # ordered before verification, which only a passing step reaches.
@@ -800,7 +804,7 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertTrue((self.source_runner / "future-gate-ran").is_file())
         self.assertFalse((self.root / "future-gate-ran").exists())
-        self.assertTrue((self.root / "build/browser-data/verified-ready").is_file())
+        self.assertTrue((self.root / "build/browser-data/.stamps/calendar.stamp").is_file())
         self.assertFalse((self.source_runner / "build/browser-data").exists())
         self.assertFalse((self.source_runner / "build/public-alpha/site").exists())
 
@@ -841,8 +845,7 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         # an assembled site on the runner. Read-back waits for every gate.
         before_make = ["-m unittest " + MIRROR_TEST, "-m unittest " + NOTICE_TEST,
                        "scripts/_native_tex_assets.py hydrate --fetch",
-                       "scripts/_browser_cache_bootstrap.py --fetch",
-                       "tools/tpt browser-products build --prune",
+                       "scripts/_browser_data.py build --family calendar",
                        "--digest",
                        "-m unittest -v " + " ".join(
                            "tools.tests.test_curriculum_liturgical_rights.CurriculumLiturgicalRightsTests." + name
@@ -867,7 +870,6 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
                 self.assertNotIn(VERIFY_OUTPUT, commands)
                 self.assertNotIn(VERIFY_TARGET, commands)
                 self.assertFalse(any(command[:2] == (".github/scripts/verify-native-print.py", "site-key") for command in commands))
-                self.assertNotIn(("tools/tpt", "browser-products", "prune"), commands)
                 if gate in before_make:
                     # Nothing the site build needs may be skipped: its own
                     # prerequisites still stop assembly outright.
@@ -876,7 +878,8 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
 
     def test_each_source_gate_failure_prevents_local_artifact_construction(self):
         # `make public-site` keeps the strict order: no gate, no assembly.
-        for gate in sorted(["tools/tpt browser-products build", *(" ".join(command) for command in SOURCE_COMMANDS)]):
+        for gate in sorted(["scripts/_browser_data.py build --family calendar",
+                            *(" ".join(command) for command in SOURCE_COMMANDS)]):
             with self.subTest(gate=gate):
                 self.log.unlink(missing_ok=True)
                 shutil.rmtree(self.root / "build", ignore_errors=True)
@@ -907,7 +910,6 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertNotIn("if", step)
         self.assertEqual(step["env"], {
             "GH_TOKEN": "${{ github.token }}",
-            "TRIPTYCH_BROWSER_PRUNE": "${{ (" + BOOTSTRAP_CONDITION + ") && '1' || '' }}",
             "TRIPTYCH_WEB_FIGURE_CANDIDATES": ".scratch/pages-web-figures",
         })
         reached = make_reached("pages-site", makefile)
@@ -927,9 +929,9 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         commands = self.commands()
         self.assertIn(("tools/tpt", "document-library", "check"), commands)
-        self.assertNotIn(("tools/tpt", "browser-products", "build"), commands)
+        self.assertEqual(self.built_families(commands), [])
 
-    def test_consumers_prepare_products_once_before_serial_or_parallel_reads(self):
+    def test_consumers_prepare_only_needed_families_once_before_serial_or_parallel_reads(self):
         for jobs in ("-j1", "-j4"):
             with self.subTest(jobs=jobs):
                 self.log.unlink(missing_ok=True)
@@ -937,44 +939,43 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
                 result = self.shell(f"make {jobs} check-document-schemas check-document-catalogue")
                 self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
                 commands = self.commands()
-                prepared = ("tools/tpt", "browser-products", "build")
-                self.assertEqual(commands.count(prepared), 1)
-                for consumer in GENERATED_CONSUMERS & set(commands):
-                    self.assertLess(commands.index(prepared), commands.index(consumer))
+                built = self.built_families(commands)
+                self.assertEqual(len(built), 2)
+                self.assertEqual(set(built), {"encyclicals", "sources"})
+                schema_idx = commands.index(("tools/tpt", "document-schema", "check", "--include-sources"))
+                self.assertLess(self.family_index(commands, "encyclicals"), schema_idx)
+                self.assertLess(self.family_index(commands, "sources"), schema_idx)
 
-    def test_exact_cache_hit_still_verifies_products_and_skips_cache_retention(self):
-        ready = self.root / "build/browser-data/verified-ready"
-        ready.parent.mkdir(parents=True)
-        ready.write_text("restored candidate bytes, still requiring verification\n")
+    def test_cache_hit_still_checks_make_stages_and_runs_only_expected_checks(self):
         result = self.run_pages_commands(cache_hit=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         commands = self.commands()
-        self.assertEqual(commands.count(("tools/tpt", "browser-products", "build")), 1)
-        self.assertNotIn(SOURCE_PRODUCTS, commands)
+        built = self.built_families(commands)
+        self.assertEqual(len(built), len(ALL_BROWSER_FAMILIES))
+        self.assertEqual(set(built), set(ALL_BROWSER_FAMILIES))
         self.assertEqual(commands.count(("scripts/_native_tex_assets.py", "hydrate", "--fetch")), 1)
-        self.assertNotIn(("tools/tpt", "browser-products", "prune"), commands)
         self.assertNotIn(("tools/tpt", "document-library", "structure", "--check"), commands)
         self.assertNotIn(("tools/tpt", "act-history", "structure", "--check"), commands)
 
-    def test_cache_keys_are_content_addressed_and_candidates_are_verified_before_save(self):
+    def test_cache_keys_are_versioned_and_saved_only_after_verification(self):
         steps = self.pages()["jobs"]["build"]["steps"]
         by_name = {step["name"]: step for step in steps}
-        restore = by_name["Restore browser product candidates"]
-        save = by_name["Save verified browser products"]
+        restore = by_name["Restore browser data cache"]
+        save = by_name["Save browser data cache"]
         self.assertEqual(restore["uses"], f"actions/cache/restore@{CACHE_ACTION}")
         self.assertEqual(save["uses"], f"actions/cache/save@{CACHE_ACTION}")
         self.assertEqual(restore["with"]["path"], "build/browser-data")
         self.assertEqual(save["with"]["path"], restore["with"]["path"])
-        self.assertEqual(save["with"]["key"], "triptych-browser-products-v1-${{ hashFiles('release/browser-products.json') }}")
+        self.assertEqual(save["with"]["key"], "triptych-browser-data-v2-${{ github.sha }}")
         self.assertEqual(restore["with"]["key"],
-                         "triptych-browser-products-v1-${{ env.BROWSER_CACHE_BASELINE || hashFiles('release/browser-products.json') }}")
+                         "triptych-browser-data-v2-${{ env.BROWSER_CACHE_BASELINE || github.sha }}")
         self.assertEqual(restore["with"]["restore-keys"],
-                         "${{ !env.BROWSER_CACHE_BASELINE && 'triptych-browser-products-v1-' || '' }}")
+                         "${{ !env.BROWSER_CACHE_BASELINE && 'triptych-browser-data-v2-' || '' }}")
         self.assertEqual(restore["with"]["fail-on-cache-miss"], "${{ env.BROWSER_CACHE_BASELINE != '' }}")
         self.assertEqual(self.pages()["env"]["BROWSER_CACHE_BASELINE"],
                          "${{ github.ref != 'refs/heads/main' && inputs.browser_cache_baseline || '' }}")
-        self.assertEqual(by_name["Bootstrap optional browser product candidates"]["if"], BOOTSTRAP_CONDITION)
         names = [step["name"] for step in steps]
+        self.assertNotIn("Bootstrap optional browser product candidates", names)
         self.assertLess(names.index(restore["name"]), names.index(VERIFY_STEP))
         self.assertLess(names.index(VERIFY_STEP), names.index(save["name"]))
         self.assertLess(names.index(VERIFY_STEP), names.index("Retain current web figures"))

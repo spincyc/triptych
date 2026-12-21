@@ -5,7 +5,39 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-20.
+Last reconciled: 2026-12-21.
+
+## Make-driven browser-data DAG and Gemini Spanish Wave 2 reconciled onto main, 21 December 2026
+
+Rebased and reconciled `feature/triptych/spanish` onto `origin/main` (`a18282af72`,
+which already integrates the 12 Gemini Advent leaves plus 26 new Gemini EN/ES
+Immaculate Conception, Christmas, Dec 27, Jan 3, and Jan 10 propers, narrowed
+family input scopes, incremental local `web-figures`, and CI pip caching).
+
+- Replayed the minimal Gemini `es-US` compatibility delta (`ec939bc9c8` ->
+  `30f1331734`) plus the 17 Wave 2 prose/reference editions not yet on `main`:
+  8 Phase 1B `es-US` editions (1962 *Cómo se compone la Misa*, 4 Mariology
+  studies, *Herejías*, *Las virtudes*, *Angelología*) and 9 Phase 2 `es-US`
+  editions (*El pan del cielo*, *Ese grande y terrible comercio*, *Dos misales,
+  un solo sacrificio*, *Ley natural y positiva*, *El exorcismo católico* CE-01,
+  and *Los novísimos* I–IV).
+- Removed the tracked `release/browser-products.json` output-hash descriptor,
+  `tools/browser-products`, the two-independent-cold-build recording pass
+  (`record-browser-products` / `_record_passes`), the sealed content-addressed
+  cache/bootstrapper layer (`scripts/_browser_products.py`,
+  `scripts/_browser_product_recipes.py`, `scripts/_browser_product_inputs.py`,
+  `scripts/_browser_cache_bootstrap.py`, `scripts/browser-families.mk`,
+  `.github/browser-products-bootstrap.json`), and their redundant tests.
+- Replaced them with a single-pass deterministic GNU Make DAG in
+  `make/browser-data.mk` and `scripts/_browser_data.py` adopting `origin/main`'s
+  narrowed family input scopes (`readings`, `paragraphs`, `ordinary`, `catena`,
+  `documents`, `web-editions`), pathspec-scoped Git-index fingerprinting (~0.3s
+  per family; ~1.0s end-to-end incremental no-op), atomic prefix swaps,
+  historical papal input guards, direct reads without 27k-file temp snapshots,
+  Make order-only serialization of `sources` after `propers`, per-leaf
+  incremental conversion in `tools/web-edition products --incremental`, and
+  direct family prerequisites on every `Makefile` gate. Local branch
+  `feature/triptych/spanish` only (not pushed).
 
 ## Gemini Advent, Immaculate Conception, Christmas, and upcoming Sunday propers plus build-graph fixes, 20 December 2026
 

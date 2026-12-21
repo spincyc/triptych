@@ -341,7 +341,8 @@ def verify_site():
             writer = spawn(["make", "-j3", *(f"--assume-old={goal}" for goal in prerequisites), "pages-protected-writer",
                             f"WEB_FIGURES_RUNNER=docker:{image}"], pass_fds=(pipe.fileno(),),
                            env={**env, "PAGES_NATIVE_REFERENCE_DIR": str(writer_dir),
-                                "PAGES_WRITER_REFERENCE_FD": str(pipe.fileno())})
+                                "PAGES_WRITER_REFERENCE_FD": str(pipe.fileno()),
+                                "TRIPTYCH_BROWSER_DATA_PREPARED": "1"})
 
         def authenticate():
             # A failed gate may finish before the parallel GitHub download.

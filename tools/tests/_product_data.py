@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SCRIPTS = str(ROOT / "scripts")
 if SCRIPTS not in sys.path:
     sys.path.insert(0, SCRIPTS)
-PREPARE = "prepare browser products with `tools/browser-products build` before running real-data tests"
+PREPARE = "prepare browser data with `make prepare-browser-data` before running real-data tests"
 
 
 def browser_data_root(root: Path = ROOT) -> Path:
@@ -29,11 +29,11 @@ def browser_data_root(root: Path = ROOT) -> Path:
         selected = Path(override).expanduser()
         selected = selected if selected.is_absolute() else root / selected
     else:
-        import _browser_products
+        import _browser_data
 
         try:
-            selected = _browser_products.committed_data_root(root)
-        except _browser_products.ProductError as error:
+            selected = _browser_data.committed_data_root(root)
+        except _browser_data.DataError as error:
             raise RuntimeError(f"{error}; {PREPARE}") from error
     if not selected.is_dir():
         raise RuntimeError(f"browser test data is absent at {selected}; {PREPARE}")

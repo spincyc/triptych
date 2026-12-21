@@ -27,17 +27,18 @@ Apply these rules in order:
   freshness, maintenance and the boundary between indexed reading and full
   publication checks.
 - Web readers are generated from those sources when the site is built
-  (the `web-editions` browser product); no reader text is tracked.
+  (the `browser-data-web-editions` Make target); no reader text is tracked.
   `guidance/web-editions.md` owns them.
 - `build/` contains ignored, reproducible site and build intermediates. In a
   workspace, task-created logs, review output, caches, and experiments go under
   the owning `.scratch/` directory.
-- Generated browser reading payloads are outside Git.
-  `release/browser-products.json` binds per-family canonical inputs and exact
-  expected outputs; `tools/browser-products`
-  verifies warm caches and rebuilds exact misses offline. Workspace caches use
-  `TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data`; direct producers write to
-  an unsealed sibling working tree. `guidance/web-data.md` owns this contract.
+- Generated browser reading payloads live outside Git under
+  `build/browser-data` (or `TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data`
+  in a workspace). Deterministic GNU Make targets under `make/browser-data.mk`
+  (`make browser-data` / `make browser-data-<family>`) build each family once
+  through its owning producer when its canonical inputs change. No tracked
+  output-hash descriptor or two-cold-build recording pass is maintained.
+  `guidance/web-data.md` owns this contract.
 - PDF files are downstream print outputs, generated on demand from canonical
   sections and current shared styles. Browser native TeX supplies the public
   action; `tools/print-document` builds one selected local edition. No PDF
@@ -337,9 +338,8 @@ pins explicit. Run `make check-build-graph` to exercise combined goals.
 Repository commands in Actions run as Make targets. Setup and sparse jobs
 can load their fragment directly with `make -f`. Actions controls runner
 credentials, artifact transfers, job dependencies and deployment. Updating
-tracked data remains explicit. For changed producers, run
-`make record-browser-products`, review `make check-release-bindings` and
-refresh the affected bindings with `make refresh-release-bindings`. Commit
+tracked release records remains explicit: review `make check-release-bindings`
+and refresh the affected bindings with `make refresh-release-bindings`. Commit
 the reviewed inputs before `make refresh-corpus-index` so the Publications
 reader can resolve their history. Commit the generated index separately.
 No build grants publication approval.

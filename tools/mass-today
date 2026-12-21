@@ -58,7 +58,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import _calendars  # noqa: E402
-from _browser_products import ProductError, verified_products  # noqa: E402
+from _browser_data import ProductError, verified_products  # noqa: E402
 from _ordinary_text import element_lines, witness_notices, wrap as wrap_lines  # noqa: E402
 from _tooling import (  # noqa: E402
     Example,

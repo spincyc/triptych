@@ -18,16 +18,16 @@ except ImportError:
     import test_public_alpha_source_first as source_fixtures
 
 
-class ProductError(ValueError):
+class DataError(ValueError):
     pass
 
 
 class PublicAlphaBrowserProductsTest(unittest.TestCase):
-    """Test publisher boundaries against the verified-products protocol.
+    """Test publisher boundaries against Make-driven browser data.
 
-    Cache-key construction, offline regeneration and safe cache installation
-    belong to the product store's tests. This fixture supplies its promised
-    private immutable snapshot, including fresh contexts for build and verify.
+    Stage fingerprinting, atomic prefix swaps, and Make DAG wiring belong to
+    test_browser_data.py. This fixture supplies held browser data contexts
+    across build and independent verify.
     """
 
     def setUp(self):
@@ -37,7 +37,7 @@ class PublicAlphaBrowserProductsTest(unittest.TestCase):
         self.fixture = self.base.fixture
         self.root, self.tool = self.fixture.root, self.fixture.tool
         self.manifest = self.fixture.manifest
-        self.seed = self.root / ".scratch/browser-products/seed"
+        self.seed = self.root / ".scratch/browser-data/seed"
         self.seed.mkdir(parents=True)
         self.write_product("bibles.json", {"bibles": [{
             "id": "offered", "label": "Offered", "language": "la",
@@ -58,12 +58,9 @@ class PublicAlphaBrowserProductsTest(unittest.TestCase):
                 '<body><main>Reader fixture</main>'
                 '<script src="../shared/browser-core.js"></script></body></html>\n'
             ).encode())
-        for relative in ("release/browser-products.json", "scripts/_browser_products.py",
-                         "scripts/_browser_product_recipes.py"):
-            self.fixture.write(relative, b"fixture product contract\n")
-        self.fixture.write_json("release/browser-products.json", {"products": []})
-        self.bindings = {"release/browser-products.json", "scripts/_browser_products.py",
-                         "scripts/_browser_product_recipes.py"}
+        for relative in ("make/browser-data.mk", "scripts/_browser_data.py"):
+            self.fixture.write(relative, b"# fixture browser-data contract\n")
+        self.bindings = {"make/browser-data.mk", "scripts/_browser_data.py"}
         self.held = None
         self.failure = None
         self.snapshots = []
@@ -71,24 +68,26 @@ class PublicAlphaBrowserProductsTest(unittest.TestCase):
         self.delivery = {"web-editions/index.json": "site-build"}
 
         @contextmanager
-        def verified_products(root, cache_root=None):
+        def open_browser_data(root, *, families=None, product_ids=None, data_root=None,
+                              cache_root=None, include_source_paths=True):
             self.assertEqual(root, self.root)
             if self.failure:
-                raise ProductError(self.failure)
+                raise DataError(self.failure)
             if self.held is not None:
                 yield self.held
                 return
             with tempfile.TemporaryDirectory(dir=self.seed.parent) as temporary:
-                data_root = Path(temporary) / "data"
-                shutil.copytree(self.seed, data_root)
-                self.snapshots.append(data_root)
+                data_root_dir = Path(temporary) / "data"
+                shutil.copytree(self.seed, data_root_dir)
+                self.snapshots.append(data_root_dir)
                 product = SimpleNamespace(
-                    data_root=data_root,
-                    files={p.relative_to(data_root).as_posix(): p for p in data_root.rglob("*.json")},
-                    delivery_by_path={p.relative_to(data_root).as_posix(): self.delivery.get(p.relative_to(data_root).as_posix(), "browser-data")
-                                      for p in data_root.rglob("*.json")},
+                    data_root=data_root_dir,
+                    files={p.relative_to(data_root_dir).as_posix(): p for p in data_root_dir.rglob("*.json")},
+                    delivery_by_path={p.relative_to(data_root_dir).as_posix(): self.delivery.get(p.relative_to(data_root_dir).as_posix(), "browser-data")
+                                      for p in data_root_dir.rglob("*.json")},
                     source_paths=set(self.bindings),
                     projected_source_paths=set(),
+                    identity="a" * 64,
                     products_identity="a" * 64,
                 )
                 self.held = product
@@ -97,16 +96,24 @@ class PublicAlphaBrowserProductsTest(unittest.TestCase):
                 finally:
                     self.held = None
 
-        def require_products(root):
+        def require_browser_data(root):
             if self.held is None:
-                raise ProductError("verified products require a held context")
+                raise DataError("browser data requires an active open_browser_data context")
             return self.held
 
-        module = SimpleNamespace(ProductError=ProductError,
-                                 verified_products=verified_products,
-                                 require_products=require_products,
-                                 build=lambda root: self.prepared.append(root))
-        self.modules = mock.patch.dict(sys.modules, {"_browser_products": module})
+        module = SimpleNamespace(
+            DRIVER_RELATIVE="make/browser-data.mk",
+            MODULE_RELATIVE="scripts/_browser_data.py",
+            DataError=DataError,
+            ProductError=DataError,
+            open_browser_data=open_browser_data,
+            verified_products=open_browser_data,
+            require_browser_data=require_browser_data,
+            require_products=require_browser_data,
+            canonical_source_paths=lambda root: set(self.bindings),
+            prepare_via_make=lambda root, **kwargs: self.prepared.append(root),
+        )
+        self.modules = mock.patch.dict(sys.modules, {"_browser_data": module})
         self.modules.start()
         self.addCleanup(self.modules.stop)
         self.pages = mock.patch("_print_catalog.source_pages", return_value={})
@@ -140,8 +147,8 @@ class PublicAlphaBrowserProductsTest(unittest.TestCase):
         self.assertFalse(any(path.startswith((".scratch/", "build/", "src/web/data/"))
                              for path in recorded))
         artifact = json.loads((output / "PUBLICATION-MANIFEST.json").read_text())
-        self.assertEqual(artifact["browser_products"], {
-            "manifest": "release/browser-products.json", "identity": "a" * 64,
+        self.assertEqual(artifact["browser_data"], {
+            "driver": "make/browser-data.mk", "identity": "a" * 64,
             "editorial_approval": False,
         })
 
@@ -307,18 +314,18 @@ class PublicAlphaBrowserProductsTest(unittest.TestCase):
         self.fixture.write("src/sources/fixture/text.txt", b"Complete lawful source text.\n")
         self.source_pages.return_value = {"papal-documents/fixture.html": {
             "title": "Fixture", "html": "<h1>Fixture</h1><p>Complete lawful source text.</p>",
-            "source_paths": ["release/browser-products.json", "src/sources/fixture/text.txt"],
+            "source_paths": ["make/browser-data.mk", "src/sources/fixture/text.txt"],
         }}
         with self.tool.held_repository_inputs():
             pages = self.tool.source_print_pages()
             self.assertIn("papal-documents/fixture.html", pages)
             self.source_pages.assert_called_once_with(
                 self.root, data_root=self.held.data_root,
-                data_source_paths=["release/browser-products.json"],
+                data_source_paths=["make/browser-data.mk", "scripts/_browser_data.py"],
             )
 
     def test_product_cache_paths_cannot_enter_canonical_input_closure(self):
-        self.bindings.add(".scratch/browser-products/seed/bibles.json")
+        self.bindings.add(".scratch/browser-data/seed/bibles.json")
         with self.assertRaisesRegex(self.tool.ReleaseError, "not a canonical input"):
             self.tool.site_source_paths(self.manifest)
 

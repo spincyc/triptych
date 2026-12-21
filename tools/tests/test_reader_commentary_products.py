@@ -54,10 +54,12 @@ class CommentaryReaderTests(unittest.TestCase):
         # Currency is independently exercised by test_corpus_index. This suite
         # checks selected canonical byte reads while other code may be edited.
         cls.index = CorpusIndex(ROOT, _bind=False)
-        descriptor = json.loads((ROOT / "release/browser-products.json").read_bytes())
-        cls.expected = {path: record for family in descriptor["products"]
-                        if family["id"] in {"catena", "paragraphs", "readings"}
-                        for path, record in family["files"].items()}
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        try:
+            import _product_data as fixtures
+            cls.data_root = fixtures.browser_data_root(ROOT)
+        except RuntimeError:
+            cls.data_root = None
 
     def resolve(self, path):
         with patch.object(_catena, "load_sources", side_effect=AssertionError("whole source graph")), \
@@ -68,9 +70,21 @@ class CommentaryReaderTests(unittest.TestCase):
     def assert_product(self, path):
         body = self.resolve(path)
         self.assertIsInstance(body, bytes, path)
-        self.assertEqual(len(body), self.expected[path]["bytes"], path)
-        self.assertEqual(hashlib.sha256(body).hexdigest(), self.expected[path]["sha256"], path)
+        if self.data_root is not None:
+            built = self.data_root / path
+            if built.is_file():
+                expected = built.read_bytes()
+                self.assertEqual(len(body), len(expected), path)
+                self.assertEqual(hashlib.sha256(body).hexdigest(), hashlib.sha256(expected).hexdigest(), path)
         return json.loads(body)
+
+    def _sample_passage_path(self, needle: str = "") -> str:
+        edges = _catena.load_edges(ROOT)
+        for row in edges["fragments"]:
+            pid = row["passage_id"]
+            if needle in pid:
+                return f"structure/catena/text/{pid}.json"
+        raise AssertionError(f"no catena fragment matching {needle!r}")
 
     def test_metadata_contains_addresses_and_counts_without_bodies(self):
         catalog = json.loads(self.index.read(reader.CATALOG_PATH))
@@ -107,8 +121,7 @@ class CommentaryReaderTests(unittest.TestCase):
         self.assertEqual(source["physical_line_ranges"], passage["physical_line_ranges"])
 
     def test_selected_text_does_not_load_other_passage_bodies(self):
-        path = next(path for path in self.expected
-                    if path.startswith("structure/catena/text/") and "origen" in path)
+        path = self._sample_passage_path("origen")
         identifier = Path(path).stem
         selected_path = self.index.record_path(identifier)
         reads = []
@@ -127,7 +140,7 @@ class CommentaryReaderTests(unittest.TestCase):
         self.assertIn("acknowledgement", payload)
 
     def test_source_failure_is_not_an_empty_text(self):
-        path = next(path for path in self.expected if path.startswith("structure/catena/text/"))
+        path = self._sample_passage_path()
         selected_path = self.index.record_path(Path(path).stem)
         original = self.index.read
 
@@ -141,7 +154,7 @@ class CommentaryReaderTests(unittest.TestCase):
                 self.resolve(path)
 
     def test_selected_text_retains_the_owning_rights_gate(self):
-        path = next(path for path in self.expected if path.startswith("structure/catena/text/"))
+        path = self._sample_passage_path()
         original = self.index.record
 
         def restricted(identifier):

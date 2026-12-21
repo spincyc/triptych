@@ -26,7 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from _browser_products import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
+from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 from _projection import (  # noqa: E402
     ALIAS_COLUMNS,

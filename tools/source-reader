@@ -1281,27 +1281,12 @@ def _as_bytes(body: str | bytes) -> bytes:
     return bytes(body) if isinstance(body, (bytes, bytearray)) else body.encode("utf-8")
 
 
-def _pack_bytes(name: str, mapping: dict, candidates: dict[str, Path]) -> bytes:
-    """Reuse only compression. Every public field still comes from current sources."""
-    raw = _gzip_packs.canonical_json_bytes(mapping)
-    path = candidates.pop(f"{STRUCTURE_RELATIVE.as_posix()}/{name}", None)
-    if path is None:
-        return _gzip_packs.gzip_bytes(raw)
-
-    # The manager staged a file matching the descriptor and will compare the
-    # final compressed bytes again. Refuse changed input without a retry.
-    from _browser_products import ProductError, _read
-    try:
-        body = _read(path.parent, path.name)
-        with gzip.GzipFile(fileobj=io.BytesIO(body), mode="rb") as stream:
-            if stream.read(len(raw) + 1) != raw:
-                raise ReaderError(f"cached source pack differs from the current projection: {name}")
-    except (ProductError, OSError, EOFError, zlib.error) as error:
-        raise ReaderError(f"invalid cached source pack {name}: {error}") from error
-    return body
+def _pack_bytes(mapping: dict) -> bytes:
+    """Serialize one deterministic gzipped pack from current canonical sources."""
+    return _gzip_packs.gzip_bytes(_gzip_packs.canonical_json_bytes(mapping))
 
 
-def _structure_files(root: Path, works: list[dict], counted: dict, candidates: dict[str, Path]):
+def _structure_files(root: Path, works: list[dict], counted: dict):
     """Hold references to bucket members and materialize one pack at a time."""
     from _septuagint import CROSSWALK, native_browser_product
 
@@ -1330,23 +1315,19 @@ def _structure_files(root: Path, works: list[dict], counted: dict, candidates: d
 
     for bucket in sorted(editions):
         name = f"{EDITION_PACKS_DIRECTORY}/{bucket}.json.gz"
-        yield name, _pack_bytes(name, {
+        yield name, _pack_bytes({
             path: compact_edition_payload(edition_payload(work, edition, versions.get(edition["id"])))
             for path, (work, edition) in editions.pop(bucket).items()
-        }, candidates)
+        })
     for bucket in sorted(texts):
         name = f"{TEXT_PACKS_DIRECTORY}/{bucket}.json.gz"
-        yield name, _pack_bytes(name, {
+        yield name, _pack_bytes({
             identifier: text_payload(*row) for identifier, row in texts.pop(bucket).items()
-        }, candidates)
-    if candidates:
-        raise ReaderError(f"unexpected cached source pack: {min(candidates)}")
+        })
 
 
-def run_structure(
-    arguments: argparse.Namespace, *, cached_source_packs: dict[str, Path] | None = None,
-) -> dict:
-    from _browser_products import ProductError, assert_working_output, working_data_root
+def run_structure(arguments: argparse.Namespace) -> dict:
+    from _browser_data import DataError, assert_working_output, working_data_root
     explicit_out = getattr(arguments, "out", None)
     out = Path(explicit_out) if explicit_out is not None else working_data_root(ROOT)
     out = out if out.is_absolute() else ROOT / out
@@ -1355,16 +1336,14 @@ def run_structure(
     if not arguments.check:
         try:
             target = assert_working_output(ROOT, target)
-        except ProductError as error:
+        except DataError as error:
             raise ReaderError(str(error)) from error
 
-    if cached_source_packs and (arguments.check or not arguments.strict):
-        raise ReaderError("source pack reuse requires a strict build")
     library = load(arguments)
     works = corpus(library)
     counted = tally(works)
     # The library and its input buffers can go before the first pack.
-    files = _structure_files(library.root if works else ROOT, works, counted, dict(cached_source_packs or {}))
+    files = _structure_files(library.root if works else ROOT, works, counted)
     del library
     total = 0
     if arguments.check:
@@ -1836,7 +1815,7 @@ EXAMPLES = {
 }
 
 
-def main(argv: list[str] | None = None, *, cached_source_packs: dict[str, Path] | None = None) -> int:
+def main(argv: list[str] | None = None) -> int:
     shared = argparse.ArgumentParser(add_help=False)
     shared.add_argument("--work", help="one work, by record id")
     shared.add_argument("--edition", help="one edition, by record id")
@@ -1914,7 +1893,7 @@ def main(argv: list[str] | None = None, *, cached_source_packs: dict[str, Path] 
             "check": run_check,
             "list": run_list,
             "show": run_show,
-            "structure": lambda args: run_structure(args, cached_source_packs=cached_source_packs),
+            "structure": run_structure,
             "index": run_index,
         },
         renderer=render,

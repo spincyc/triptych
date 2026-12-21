@@ -19,36 +19,27 @@ from _bible_artifacts import select_book_index
 
 REGISTRY = "src/common/document-schemas/source-types.toml"
 BROWSER_DATA = "src/web/data"
-BROWSER_DESCRIPTOR = "release/browser-products.json"
+BROWSER_DRIVER = "make/browser-data.mk"
 
 
 @contextmanager
 def _held_browser_products(root):
-    """Real product repositories never fall back to an unverified work tree."""
-    module = root / "scripts/_browser_products.py"
-    descriptor = root / BROWSER_DESCRIPTOR
-    declared = any(path.exists() or path.is_symlink() for path in (module, descriptor))
+    """Real repositories read Make-built browser data, never stale src/web/data."""
+    module = root / "scripts/_browser_data.py"
+    driver = root / BROWSER_DRIVER
+    declared = any(path.exists() or path.is_symlink() for path in (module, driver))
     if not declared:
-        yield None  # Sparse historical fixtures have no product contract.
+        yield None  # Sparse historical fixtures have no browser-data contract.
         return
-    _need(module.is_file() and not module.is_symlink(), "browser products require scripts/_browser_products.py")
-    _need(descriptor.is_file() and not descriptor.is_symlink(),
-          f"browser products require {BROWSER_DESCRIPTOR}; prepare the verified cache first")
-    from _browser_products import ProductError, inherited_selected_products, verified_products
+    _need(module.is_file() and not module.is_symlink(), "browser data requires scripts/_browser_data.py")
+    _need(driver.is_file() and not driver.is_symlink(),
+          f"browser data requires {BROWSER_DRIVER}; run `make browser-data-encyclicals browser-data-sources` first")
+    from _browser_data import DataError, open_browser_data
     try:
-        # When invoked inside `browser-products build --family ... --run`, reuse
-        # the parent's authenticated private snapshot instead of recopying and
-        # rescanning the cache. Standalone checks open their own verified snapshot.
-        with inherited_selected_products(root, product_ids=("encyclicals", "sources")) as inherited:
-            if inherited is not None:
-                yield inherited
-                return
-        # The source registry reads papal admissions and every source discovery
-        # shard/edition pack. Publication still verifies the complete store.
-        with verified_products(root, product_ids=("encyclicals", "sources")) as products:
+        with open_browser_data(root, families=("encyclicals", "sources"), include_source_paths=True) as products:
             yield products
-    except ProductError as error:
-        raise ValueError(f"{BROWSER_DESCRIPTOR}: {error}") from error
+    except DataError as error:
+        raise ValueError(f"{BROWSER_DRIVER}: {error}") from error
 
 
 def _family_paths(root, patterns, products):

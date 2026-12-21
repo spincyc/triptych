@@ -207,20 +207,17 @@ tools/tpt reading-plan structure --out .scratch/reading-plan-work   # inspect un
 sh tests/tools/reading-plan.test                                   # prints "ok"
 ```
 
-After reviewing an intentional plan or generator change, refresh and check the
-complete generated product set:
+After reviewing an intentional plan or generator change, rebuild the reading
+plan browser data via Make:
 
 ```sh
-tools/tpt browser-products record --cache-root .scratch/browser-data
-tools/tpt browser-products check --cache-root .scratch/browser-data
+make browser-data-readings
 ```
 
-`guidance/web-data.md` owns this outside-Git cache and its descriptor at
-`release/browser-products.json`. The producer's unsealed `--out` is for
-inspection and never updates that descriptor or publishes its bytes. Normal
-checks authenticate the complete descriptor; run `sh tests/tools/reading-plan.test`
-explicitly after any edit to the plan or tool. Neither mechanical check grants
-source, rights or publication approval.
+`guidance/web-data.md` owns the Make-driven `build/browser-data` targets under
+`make/browser-data.mk`. Run `sh tests/tools/reading-plan.test` explicitly after
+any edit to the plan or tool. Neither mechanical check grants source, rights or
+publication approval.
 
 ---
 

@@ -78,9 +78,9 @@ fragments:
         self.assertEqual(set(versions["latin"]["passages"]), {"a", "b"})
         self.assertEqual(set(versions["later"]["passages"]), {"f"})
 
-    def test_cold_producer_needs_no_descriptor_or_previous_projection(self):
+    def test_cold_producer_needs_no_previous_projection(self):
         target = self.root / ".scratch/new-working-data"
-        with mock.patch.object(reader, "ROOT", self.root), mock.patch.object(reader, "load", return_value=object()), mock.patch.object(reader, "corpus", return_value=[]), mock.patch("_browser_products.load_manifest", side_effect=AssertionError("old descriptor required")):
+        with mock.patch.object(reader, "ROOT", self.root), mock.patch.object(reader, "load", return_value=object()), mock.patch.object(reader, "corpus", return_value=[]):
             answer = reader.run_structure(self.arguments(out=str(target)))
             checked = reader.run_structure(self.arguments(out=str(target), check=True))
         self.assertEqual(answer["status"], "ok")
@@ -89,25 +89,22 @@ fragments:
         self.assertTrue((target / "structure/sources/index.json").is_file())
         self.assertFalse((self.root / "src/web/data").exists())
 
-    def test_default_producer_uses_the_shared_unsealed_working_root(self):
-        selected = self.root / ".scratch/selected-cache"
+    def test_default_producer_uses_the_configured_browser_data_root(self):
+        selected = self.root / ".scratch/selected-browser-data"
         with mock.patch.dict(os.environ, {"TRIPTYCH_BROWSER_DATA_ROOT": str(selected)}), mock.patch.object(reader, "ROOT", self.root), mock.patch.object(reader, "load", return_value=object()), mock.patch.object(reader, "corpus", return_value=[]):
             reader.run_structure(self.arguments())
-        self.assertTrue((selected.with_name("selected-cache-work") / "structure/sources/index.json").is_file())
-        self.assertFalse(selected.exists())
+        self.assertTrue((selected / "structure/sources/index.json").is_file())
+        self.assertFalse((self.root / "src/web/data").exists())
 
-    def test_ordinary_producer_cannot_modify_sealed_cache(self):
-        selected = self.root / ".scratch/selected-cache"
-        with mock.patch.dict(os.environ, {"TRIPTYCH_BROWSER_DATA_ROOT": str(selected)}), mock.patch.object(reader, "ROOT", self.root), mock.patch.object(reader, "load", side_effect=AssertionError("generator should not run")), self.assertRaisesRegex(reader.ReaderError, "outside the sealed"):
-            reader.run_structure(self.arguments(out=str(selected / "key/data")))
-        self.assertFalse(selected.exists())
-
-    def test_old_sealed_cache_stays_protected_after_environment_change(self):
-        original = self.root / ".scratch/old-cache"
-        original.mkdir(parents=True)
-        (original / ".browser-products-cache-v1").write_text("")
-        with mock.patch.dict(os.environ, {"TRIPTYCH_BROWSER_DATA_ROOT": str(self.root / ".scratch/new-cache")}), mock.patch.object(reader, "ROOT", self.root), self.assertRaisesRegex(reader.ReaderError, "outside the sealed"):
-            reader.run_structure(self.arguments(out=str(original / "key/data")))
+    def test_ordinary_producer_refuses_tracked_web_data_and_symlinks(self):
+        with mock.patch.object(reader, "ROOT", self.root), mock.patch.object(reader, "load", side_effect=AssertionError("generator should not run")), self.assertRaisesRegex(reader.ReaderError, "outside tracked src/web/data"):
+            reader.run_structure(self.arguments(out=str(self.root / "src/web/data")))
+        real_dir = self.root / ".scratch/real"
+        real_dir.mkdir(parents=True)
+        link = self.root / ".scratch/link"
+        link.symlink_to(real_dir, target_is_directory=True)
+        with mock.patch.object(reader, "ROOT", self.root), mock.patch.object(reader, "load", side_effect=AssertionError("generator should not run")), self.assertRaisesRegex(reader.ReaderError, "symlink|unsafe"):
+            reader.run_structure(self.arguments(out=str(link)))
 
     def test_output_option_keeps_its_value_before_the_verb(self):
         with mock.patch.object(reader, "run_verb_cli", side_effect=lambda **values: values["parser"].parse_args(values["argv"])):

@@ -143,9 +143,9 @@ PUBLIC_ALPHA = Path(__file__).with_name("public-alpha")
 SNAPSHOT_HEADER = "## Exact approved snapshots"
 SITE_HEADER = "## Exact approved reader-facing site sources"
 # The one row the site-source section keeps. Its shape, a backticked name and a
-# backticked SHA-256, is the generated-row shape `scripts/_browser_products.py`
-# omits from the rights record's cache identity, so a refresh that moves only
-# the digest leaves browser products current, exactly as the per-path rows did.
+# backticked SHA-256, is the generated-row shape `scripts/_browser_data.py`
+# omits from the rights record's fingerprint, so a refresh that moves only
+# the digest leaves browser data current, exactly as the per-path rows did.
 SITE_DIGEST_NAME = "release/public-alpha.json:site_sources"
 SITE_DIGEST_ROW = re.compile(
     r"^\| `" + re.escape(SITE_DIGEST_NAME) + r"` \| `([0-9a-f]{64})` \|$",

@@ -35,67 +35,82 @@ sys.modules[SPEC.name] = DRIVER
 SPEC.loader.exec_module(DRIVER)
 
 
-class EditionCandidateTests(unittest.TestCase):
+class EditionIncrementalTests(unittest.TestCase):
     def setUp(self):
-        import _browser_products as products
         self.root = Path(self.enterContext(tempfile.TemporaryDirectory()))
-        self.cache = self.root / "cache"
-        self.key = "1" * 64
-        self.data = self.cache / self.key / "data"
-        self.rows = [{"provider": "gpt", "document": name} for name in ("a", "b", "d")]
+        import hashlib
         self.records = {name: {
+            "schema": DRIVER.PRODUCT_SCHEMA,
             "id": "gpt/" + name, "provider": "gpt", "output": name, "canonical": name,
             "edition": "main", "eligibility": "eligible", "blocking_constructs": [],
-            "markdown_sha256": name * 64, "figures": [],
+            "markdown": f"# {name}\n",
+            "markdown_sha256": hashlib.sha256(f"# {name}\n".encode("utf-8")).hexdigest(),
+            "figures": [],
         } for name in ("a", "b", "c", "d")}
-        self.enterContext(mock.patch.object(DRIVER, "reader_outputs", return_value=self.rows))
+        self.digests = {"a": "dig-a-v1", "b": "dig-b-v1", "c": "dig-c-v1", "d": "dig-d-v1"}
         self.enterContext(mock.patch.object(DRIVER, "pinned_pandoc", return_value={"pandoc": "fixture"}))
+        self.enterContext(mock.patch.object(DRIVER, "_shared_web_inputs_digest", return_value="shared-v1"))
+        self.enterContext(mock.patch.object(DRIVER, "_row_input_digest",
+                                            side_effect=lambda row, shared: self.digests[row["document"]]))
         self.convert = self.enterContext(mock.patch.object(DRIVER, "convert_rows", side_effect=
             lambda rows, **kwargs: [self.records[row["document"]] for row in rows]))
-        self.cold = self.root / "cold"
-        DRIVER.build_products(self.cold)
-        self.convert.reset_mock()
-        inventory = products._inventory(self.cold)
-        self.product = {"id": "web-editions", "files": inventory}
-        # a still matches, b was edited, c is no longer admitted, and d is new.
-        target = self.data / "web-editions/gpt"
-        target.mkdir(parents=True)
-        for name in ("a", "b", "c"):
-            record = dict(self.records[name])
-            if name == "b":
-                record["markdown_sha256"] = "0" * 64
-            (target / (name + ".json")).write_bytes(DRIVER.canonical_json(record))
-        (target.parent / "index.json").write_bytes(b"{}")
-        self.entries = {self.key: products.candidate_hint(products._inventory(self.data))}
 
-    def warm_build(self, out):
-        import _browser_products as products
-        cached = products._reusable_web_editions(self.product, self.cache, self.entries)
-        return DRIVER.build_products(out, cached=cached)
+    @staticmethod
+    def _tree_bytes(root: Path) -> dict[str, bytes]:
+        base = root / "web-editions"
+        return {
+            path.relative_to(base).as_posix(): path.read_bytes()
+            for path in sorted(base.rglob("*"))
+            if path.is_file()
+        }
 
     def test_changed_new_and_removed_editions_match_the_complete_cold_build(self):
-        import _browser_products as products
+        first_rows = [{"provider": "gpt", "document": name} for name in ("a", "b", "c")]
+        second_rows = [{"provider": "gpt", "document": name} for name in ("a", "b", "d")]
         warm = self.root / "warm"
-        stats = self.warm_build(warm)
-        self.assertEqual(stats, {"editions": 3, "reused": 1, "converted": 2})
-        self.assertEqual(self.convert.call_args.args[0], self.rows[1:])
-        self.assertEqual(products._inventory(warm), products._inventory(self.cold))
+        with mock.patch.object(DRIVER, "reader_outputs", return_value=first_rows):
+            initial = DRIVER.build_products(warm, incremental=True)
+        self.assertEqual(initial, {"editions": 3, "reused": 0, "converted": 3})
+        self.convert.reset_mock()
 
-    def test_tampered_candidate_is_refused_before_conversion(self):
-        import _browser_products as products
-        (self.data / "web-editions/gpt/a.json").write_text("{}")
-        with self.assertRaisesRegex(products.ProductError, "inventory hint"):
-            self.warm_build(self.root / "warm")
-        self.convert.assert_not_called()
+        # a is unchanged, b's input changed, c was removed, and d is new.
+        import hashlib
+        self.digests["b"] = "dig-b-v2"
+        self.records["b"] = {
+            **self.records["b"],
+            "markdown": "# b v2\n",
+            "markdown_sha256": hashlib.sha256(b"# b v2\n").hexdigest(),
+        }
+        with mock.patch.object(DRIVER, "reader_outputs", return_value=second_rows):
+            updated = DRIVER.build_products(warm, incremental=True)
+        self.assertEqual(updated, {"editions": 3, "reused": 1, "converted": 2})
+        self.assertEqual(self.convert.call_args.args[0], second_rows[1:])
+        self.assertFalse((warm / "web-editions/gpt/c.json").exists())
 
-    def test_symlink_cannot_supply_an_edition_even_with_expected_bytes(self):
-        import _browser_products as products
-        path = self.data / "web-editions/gpt/a.json"
-        path.unlink()
-        path.symlink_to(self.cold / "web-editions/gpt/a.json")
-        with self.assertRaisesRegex(products.ProductError, "unsafe product"):
-            self.warm_build(self.root / "warm")
-        self.convert.assert_not_called()
+        cold = self.root / "cold"
+        with mock.patch.object(DRIVER, "reader_outputs", return_value=second_rows):
+            DRIVER.build_products(cold, incremental=False)
+        self.assertEqual(self._tree_bytes(warm), self._tree_bytes(cold))
+
+    def test_corrupt_or_symlinked_existing_output_is_reconverted_not_reused(self):
+        rows = [{"provider": "gpt", "document": "a"}]
+        warm = self.root / "warm"
+        with mock.patch.object(DRIVER, "reader_outputs", return_value=rows):
+            DRIVER.build_products(warm, incremental=True)
+            self.convert.reset_mock()
+            target = warm / "web-editions/gpt/a.json"
+            target.write_text("{corrupt")
+            repaired = DRIVER.build_products(warm, incremental=True)
+            self.assertEqual(repaired, {"editions": 1, "reused": 0, "converted": 1})
+
+            self.convert.reset_mock()
+            outside = self.root / "outside.json"
+            outside.write_bytes(target.read_bytes())
+            target.unlink()
+            target.symlink_to(outside)
+            replaced = DRIVER.build_products(warm, incremental=True)
+            self.assertEqual(replaced, {"editions": 1, "reused": 0, "converted": 1})
+            self.assertFalse(target.is_symlink())
 
 
 class EditionSelectionTests(unittest.TestCase):

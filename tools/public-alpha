@@ -43,7 +43,7 @@ from _corpus import (  # noqa: E402
 from _native_print import held_source_admissions  # noqa: E402
 from _scanning import markers_for  # noqa: E402
 import _qualified_public_domain  # noqa: E402
-from _browser_products import MANIFEST_RELATIVE as BROWSER_PRODUCTS_MANIFEST_RELATIVE  # noqa: E402
+from _browser_data import DRIVER_RELATIVE as BROWSER_DATA_DRIVER_RELATIVE, MODULE_RELATIVE as BROWSER_DATA_MODULE_RELATIVE  # noqa: E402
 from _markdown_render import (  # noqa: E402
     MARKDOWN_EXTENSIONS, MarkdownRenderError, render_markdown,
     require_locked_markdown_dependency as require_markdown_lock,
@@ -198,7 +198,7 @@ CALENDAR_ICS_SCRIPT_ASSET = "assets/calendar-ics.js"
 # <edition>/chapters/<BookToken>/<n>.json against one configurable root, so the
 # artifact carries a single data directory and the page needs no other setting.
 WEB_DATA_ROOT_RELATIVE = PurePosixPath("src/web/data")
-BROWSER_PRODUCTS_RELATIVE = PurePosixPath(BROWSER_PRODUCTS_MANIFEST_RELATIVE)
+BROWSER_DATA_DRIVER_PATH = PurePosixPath(BROWSER_DATA_DRIVER_RELATIVE)
 WEB_BROWSER_ROOT_RELATIVE = PurePosixPath("src/web/browser")
 BIBLE_SOURCE_ROOT_RELATIVE = PurePosixPath("src/sources/bibles")
 POSTCONCILIAR_TRANSLATIONS_RELATIVE = PurePosixPath(
@@ -1565,7 +1565,7 @@ def source_print_pages() -> dict[str, dict]:
         pages = source_pages(
             ROOT,
             data_root=products.data_root,
-            data_source_paths=[BROWSER_PRODUCTS_RELATIVE.as_posix()],
+            data_source_paths=[BROWSER_DATA_DRIVER_PATH.as_posix(), BROWSER_DATA_MODULE_RELATIVE],
         ) if products is not None else source_pages(ROOT)
         for relative, page in pages.items():
             path = PurePosixPath(relative)
@@ -4318,22 +4318,22 @@ def is_bound_web_data_source(path: Path) -> bool:
 def browser_products_declared() -> bool:
     """A product declaration cannot disappear with an empty physical cache.
 
-    Small imported-tool fixtures may omit the browser-product machinery and
-    retain their synthetic legacy data tree. A real checkout carries the
-    owning module, so removing its manifest fails in the product loader.
+    Small imported-tool fixtures may omit the Make-driven browser-data layer
+    and retain their synthetic legacy data tree. A real checkout carries
+    make/browser-data.mk and scripts/_browser_data.py.
     """
-    return ((ROOT / BROWSER_PRODUCTS_RELATIVE).exists()
-            or (ROOT / "scripts/_browser_products.py").is_file())
+    return ((ROOT / BROWSER_DATA_DRIVER_PATH).is_file()
+            or (ROOT / BROWSER_DATA_MODULE_RELATIVE).is_file())
 
 
 def held_browser_products():
     if not browser_products_declared():
         return None
-    from _browser_products import ProductError, require_products
+    from _browser_data import DataError, require_browser_data
     try:
-        return require_products(ROOT)
-    except ProductError as exc:
-        raise ReleaseError(f"browser products: {exc}") from exc
+        return require_browser_data(ROOT)
+    except DataError as exc:
+        raise ReleaseError(f"browser data: {exc}") from exc
 
 
 def browser_data_root() -> Path:
@@ -4342,55 +4342,54 @@ def browser_data_root() -> Path:
 
 
 def prepare_browser_products() -> None:
-    """Only a build may regenerate absent, exact-current products offline."""
+    """Build browser data through the repository Makefile targets."""
     if not browser_products_declared():
         return
-    from _browser_products import ProductError, build
+    from _browser_data import DataError, prepare_via_make
     try:
-        build(ROOT)
-    except ProductError as exc:
-        raise ReleaseError(f"browser products: {exc}") from exc
+        prepare_via_make(ROOT)
+    except DataError as exc:
+        raise ReleaseError(f"browser data: {exc}") from exc
 
 
 def browser_delivery_files(products) -> dict[str, Path]:
-    """Copy only products whose verified recipe declares public data delivery."""
+    """Copy only families whose declaration marks public browser-data delivery."""
     delivery = products.delivery_by_path
     if (set(delivery) != set(products.files)
             or set(delivery.values()) - {"browser-data", "site-build"}):
-        raise ReleaseError("browser products have incomplete or unknown delivery ownership")
+        raise ReleaseError("browser data has incomplete or unknown delivery ownership")
     return {relative: path for relative, path in products.files.items()
             if delivery[relative] == "browser-data"}
 
 
 def browser_product_source_paths(products, manifest: dict) -> set[str]:
-    """Bind canonical inputs while the descriptor binds derived output bytes.
-
-    Self-binding authorization files have typed policy projections in the
-    product identity. Recording their raw hashes in their own inventory would
-    introduce a cycle; current policy is independently checked by the loader.
-    """
+    """Bind canonical repository inputs that feed the Make browser-data stages."""
+    from _browser_data import canonical_source_paths
     projected = {"release/public-alpha.json", *getattr(products, "projected_source_paths", ())}
     for authorization in manifest.get("authorizations", {}).values():
         if isinstance(authorization, dict) and isinstance(authorization.get("rights_record"), str):
             projected.add(authorization["rights_record"])
-    recognized = set(products.source_paths) - projected
-    recognized.add(BROWSER_PRODUCTS_RELATIVE.as_posix())
+    source_set = set(products.source_paths) if products.source_paths else canonical_source_paths(ROOT)
+    recognized = source_set - projected
+    for relative in (BROWSER_DATA_DRIVER_PATH.as_posix(), BROWSER_DATA_MODULE_RELATIVE):
+        if (ROOT / relative).is_file():
+            recognized.add(relative)
     for relative in recognized:
-        safe_relative_path(relative, "browser product canonical input")
+        safe_relative_path(relative, "browser data canonical input")
         if relative.startswith(("build/", ".scratch/", "src/web/data/")):
-            raise ReleaseError(f"generated browser product is not a canonical input: {relative}")
+            raise ReleaseError(f"generated browser data is not a canonical input: {relative}")
     return recognized
 
 
 @contextmanager
 def held_repository_inputs(*, prefetch_web=False):
-    """Hold verified products and inventories for exactly one operation."""
+    """Hold Make-built browser data and inventories for one operation."""
     context = nullcontext()
     product_error = ()
     if browser_products_declared():
-        from _browser_products import ProductError, verified_products
-        product_error = ProductError
-        context = verified_products(ROOT)
+        from _browser_data import DataError, open_browser_data
+        product_error = DataError
+        context = open_browser_data(ROOT)
     reference_revision = None
     if _native_reference_loader() is not None:
         reference_revision = os.environ["GITHUB_SHA"]
@@ -4421,10 +4420,10 @@ def held_repository_inputs(*, prefetch_web=False):
         if reference_revision is not None:
             _require_reference_checkout(reference_revision)
     except ValueError as exc:
-        # ProductError inherits ValueError; avoid changing other validation
+        # DataError inherits ValueError; avoid changing other validation
         # exceptions raised by a caller inside this operation.
         if isinstance(exc, product_error):
-            raise ReleaseError(f"browser products: {exc}") from exc
+            raise ReleaseError(f"browser data: {exc}") from exc
         raise
 
 
@@ -4680,16 +4679,11 @@ def structure_loci(
 def site_source_paths(manifest: dict | None = None) -> set[str]:
     """Every repository input the artifact's approval binds.
 
-    Canonical sources, publication declarations and browser machinery remain
-    source inputs. Generated browser payloads are delivery products: their
-    descriptor commits the exact output inventory and full canonical input,
-    rights, schema, generator and membership identities. The product store
-    rechecks those commitments before these paths are recognized, so binding
-    the descriptor never substitutes a cache-success claim for currentness.
-    Its proof is mechanical and grants no source or publication approval.
-
-    Cache paths never enter this inventory. Offered Bible fragments outside
-    the moved product tree still bind their exact repository bytes, and only
+    Canonical sources, publication declarations, Make/generator inputs, and
+    browser machinery remain source inputs. Generated browser payloads are
+    built deterministically outside Git under `make/browser-data.mk` and
+    never enter this source inventory. Offered Bible fragments outside the
+    generated data tree still bind their exact repository bytes, and only
     the generated bibles.json inclusion decision may admit an edition.
     """
     # Release bookkeeping imports this function directly, outside `main`.
@@ -4734,9 +4728,9 @@ def site_source_paths(manifest: dict | None = None) -> set[str]:
     source_inputs.update(native_tex_catalog()["source_paths"])
     # Bind canonical source/schema and public projections, never optional
     # generated PDF bytes. External evidence hashes remain in their records.
-    # A web reader's Markdown is a browser product whose descriptor binds its
-    # bytes and its canonical TeX inputs; only a fixture without products
-    # still reads reader Markdown from files.
+    # A web reader's Markdown is built by the `browser-data-web-editions` Make
+    # target from canonical TeX inputs; only a fixture without browser-data
+    # stages still reads reader Markdown from files.
     reader_markdown = set(included_document_pages(set(included))) if web_edition_products() is None else set()
     return (
         set(SITE_SOURCE_PATHS)
@@ -5861,9 +5855,9 @@ def artifact_manifest_data(
     }
     products = held_browser_products()
     if products is not None:
-        result["browser_products"] = {
-            "manifest": BROWSER_PRODUCTS_RELATIVE.as_posix(),
-            "identity": products.products_identity,
+        result["browser_data"] = {
+            "driver": BROWSER_DATA_DRIVER_PATH.as_posix(),
+            "identity": products.identity,
             "editorial_approval": False,
         }
     native = native_tex_catalog()

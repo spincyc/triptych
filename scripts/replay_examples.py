@@ -172,8 +172,6 @@ EXEMPT: dict[str, str] = {
         "starts a persistent HTTP compiler service and requires an actual immutable toolchain identity",
     'tools/native-print-service serve --port 8081 --origin http://localhost:8000 --toolchain-id "$TRIPTYCH_PRINT_TOOLCHAIN"':
         "starts a persistent HTTP compiler service and requires an actual immutable toolchain identity",
-    "tools/browser-products record":
-        "rewrites the tracked mechanical product descriptor after independent generation; refresh is explicit",
     "tools/history-browser-acceptance --url http://127.0.0.1:0/history/ "
     "--plan .scratch/history-browser-example/plan.json "
     "--site .scratch/history-browser-example/site "

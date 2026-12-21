@@ -4559,47 +4559,196 @@ def check_main(argv: list[str]) -> int:
     return 0
 
 
-def build_products(out: Path, *, jobs: int | None = None, cached: dict[str, bytes] | None = None) -> dict:
+def _shared_web_inputs_digest() -> str:
+    """Hash shared converter, shim, language, and common preamble files once."""
+    digest = hashlib.sha256()
+    shared_paths = [
+        ROOT / "tools/web-edition",
+        ROOT / "scripts/web-shim.tex",
+        ROOT / "src/common/web-edition-toolchain.toml",
+        ROOT / "release/site-languages.toml",
+        ROOT / "scripts/_site_languages.py",
+        ROOT / "scripts/_web_edition_figures.py",
+        ROOT / "scripts/_edition_revision.py",
+        ROOT / "scripts/_print_document.py",
+        ROOT / "scripts/_corpus.py",
+        ROOT / "scripts/_document_types.py",
+    ]
+    common_dir = ROOT / "src/common"
+    if common_dir.is_dir():
+        shared_paths.extend(sorted(common_dir.glob("*.tex")))
+    seen: set[Path] = set()
+    for path in shared_paths:
+        if path in seen or not path.is_file() or path.is_symlink():
+            continue
+        seen.add(path)
+        rel = path.relative_to(ROOT).as_posix()
+        digest.update(rel.encode("utf-8") + b"\0" + path.read_bytes() + b"\0")
+    return digest.hexdigest()
+
+
+def _row_input_digest(row: dict, shared_digest: str) -> str:
+    """Hash one reader output's leaf files, release record, and shared family formats."""
+    digest = hashlib.sha256()
+    digest.update(shared_digest.encode("ascii") + b"\0")
+    digest.update(canonical_json(row) + b"\0")
+    provider_root = SRC / row["provider"]
+    leaf = provider_root / row["canonical"]
+    candidate_dirs = [leaf]
+    canonical = row["canonical"]
+    # Include shared family format / formulary directories that a leaf may import.
+    if "/four-last-things-" in canonical:
+        candidate_dirs.append(leaf.parent / "four-last-things-shared")
+    if canonical.startswith("biographies/"):
+        candidate_dirs.append(leaf.parent / "shared")
+    if canonical.startswith("devotions/"):
+        candidate_dirs.append(leaf.parent / "shared")
+    if canonical.startswith("history/"):
+        candidate_dirs.append(leaf.parent)
+        candidate_dirs.append(provider_root / "history/biblical-translations")
+    if "/propers/temporal/" in canonical:
+        candidate_dirs.append(leaf.parent / "shared")
+        candidate_dirs.append(leaf.parent.parent / "registry")
+    if "/theology/mariology/" in canonical or "/theology/es-us/mariology/" in canonical:
+        candidate_dirs.append(leaf.parent / "shared")
+        candidate_dirs.append(provider_root / "devotions/es-us/novenas/shared")
+        candidate_dirs.append(provider_root / "devotions/novenas/10-our-lady-of-mount-carmel/prayers")
+    seen_files: set[Path] = set()
+    for base in candidate_dirs:
+        if not base.is_dir():
+            continue
+        if base == leaf or base.name in {"shared", "four-last-things-shared", "registry", "prayers"}:
+            for current, dirs, names in os.walk(base, followlinks=False):
+                dirs[:] = sorted(d for d in dirs if d != "evaluations" and not (Path(current) / d).is_symlink())
+                for name in sorted(names):
+                    full = Path(current) / name
+                    if full.is_file() and not full.is_symlink():
+                        seen_files.add(full)
+        else:
+            for full in sorted(base.glob("*-format.tex")):
+                if full.is_file() and not full.is_symlink():
+                    seen_files.add(full)
+    release_file = ROOT / "release/publications" / row["provider"] / f"{row['document']}.json"
+    if release_file.is_file() and not release_file.is_symlink():
+        seen_files.add(release_file)
+    for full in sorted(seen_files):
+        rel = full.relative_to(ROOT).as_posix()
+        digest.update(rel.encode("utf-8") + b"\0" + full.read_bytes() + b"\0")
+    return digest.hexdigest()
+
+
+def _load_valid_existing(path: Path, row: dict) -> tuple[bytes, dict] | None:
+    if path.is_symlink() or not path.is_file():
+        return None
+    try:
+        body = path.read_bytes()
+        record = json.loads(body)
+    except (OSError, ValueError):
+        return None
+    if (
+        not isinstance(record, dict)
+        or record.get("schema") != PRODUCT_SCHEMA
+        or record.get("provider") != row["provider"]
+        or record.get("output") != row["document"]
+        or not isinstance(record.get("markdown"), str)
+        or hashlib.sha256(record["markdown"].encode("utf-8")).hexdigest() != record.get("markdown_sha256")
+    ):
+        return None
+    return body, record
+
+
+def build_products(out: Path, *, jobs: int | None = None, incremental: bool = False) -> dict:
     """Write every reader output as one JSON product below ``out``.
 
     Each output converts in its own process forked from a parent that has
     converted no leaf (`convert_rows`), so one leaf's macro state can never
-    reach another's, and outputs are collected in identity order. The run
-    fails if any output fails; nothing partial is left to adopt.
+    reach another's, and outputs are collected in identity order. When
+    ``incremental`` is True, unchanged outputs whose per-leaf input digest
+    matches the local build stamp are reused in place and orphans are removed.
     """
     toolchain = pinned_pandoc()
     rows = reader_outputs()
     if not rows:
         raise ConversionError("no web reader outputs are declared")
     destination = out / PRODUCT_PREFIX
-    if destination.exists():
+    if not incremental and destination.exists():
         raise ConversionError(f"product destination already exists: {destination}")
-    # Only browser-products build passes editions, after checking their exact
-    # bytes against the current descriptor. The CLI and cold proofs pass none.
-    cached = cached or {}
+    destination.mkdir(parents=True, exist_ok=True)
+    stamps_dir = out / ".stamps"
+    items_path = stamps_dir / "web-editions-items.json"
+    stored_digests: dict[str, str] = {}
+    if incremental and items_path.is_file() and not items_path.is_symlink():
+        try:
+            loaded = json.loads(items_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                stored_digests = {str(k): str(v) for k, v in loaded.items()}
+        except (OSError, ValueError):
+            stored_digests = {}
+
     paths = [f"{PRODUCT_PREFIX}/{row['provider']}/{row['document']}.json" for row in rows]
-    missing = [row for row, path in zip(rows, paths) if path not in cached]
+    shared_digest = _shared_web_inputs_digest() if incremental else ""
+    current_digests: dict[str, str] = {}
+    reused_records: dict[str, dict] = {}
+    missing: list[dict] = []
+    for row, relative in zip(rows, paths):
+        if incremental:
+            row_digest = _row_input_digest(row, shared_digest)
+            current_digests[relative] = row_digest
+            if stored_digests.get(relative) == row_digest:
+                existing = _load_valid_existing(out / relative, row)
+                if existing is not None:
+                    reused_records[relative] = existing[1]
+                    continue
+        missing.append(row)
+
     converted = iter(convert_rows(missing, jobs=jobs)) if missing else iter(())
     index = []
     for relative in paths:
-        if relative in cached:
-            body = cached[relative]
-            record = json.loads(body)
+        if relative in reused_records:
+            record = reused_records[relative]
         else:
             record = next(converted)
             body = canonical_json(record)
-        path = out / relative
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(body)
+            path = out / relative
+            path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+            tmp.write_bytes(body)
+            os.replace(tmp, path)
         index.append({key: record[key] for key in (
             "id", "provider", "output", "canonical", "edition", "eligibility",
             "blocking_constructs", "markdown_sha256")}
             | {"path": relative, "figures": [figure["id"] for figure in record["figures"]]})
-    (destination / "index.json").write_bytes(canonical_json(
+
+    # Remove stale outputs for deleted, withdrawn, or held leaves.
+    keep_paths = set(paths) | {f"{PRODUCT_PREFIX}/index.json"}
+    if incremental:
+        for current, dirs, names in os.walk(destination, topdown=False, followlinks=False):
+            for name in names:
+                full = Path(current) / name
+                rel = full.relative_to(out).as_posix()
+                if rel not in keep_paths:
+                    full.unlink(missing_ok=True)
+            cur_path = Path(current)
+            if cur_path != destination:
+                try:
+                    cur_path.rmdir()
+                except OSError:
+                    pass
+
+    index_tmp = destination / f".index.json.{os.getpid()}.tmp"
+    index_tmp.write_bytes(canonical_json(
         {"schema": INDEX_SCHEMA, "toolchain": toolchain, "editions": index}))
+    os.replace(index_tmp, destination / "index.json")
+
+    if incremental:
+        stamps_dir.mkdir(parents=True, exist_ok=True)
+        items_tmp = stamps_dir / f".web-editions-items.json.{os.getpid()}.tmp"
+        items_tmp.write_bytes(canonical_json(current_digests))
+        os.replace(items_tmp, items_path)
+
     summary = {"editions": len(index)}
-    if cached:
-        summary.update(reused=len(index) - len(missing), converted=len(missing))
+    if incremental:
+        summary.update(reused=len(reused_records), converted=len(missing))
     return summary
 
 
@@ -4662,13 +4811,13 @@ def figures_main(argv: list[str]) -> int:
     parser.add_argument("--force", action="store_true",
                         help="recompile even when the directory already holds every current figure")
     arguments = parser.parse_args(argv)
-    from _browser_products import ProductError, verified_products
+    from _browser_data import DataError, open_browser_data
     from _web_figure_build import prepare
     try:
-        with verified_products(ROOT, product_ids=["web-editions"]) as products:
+        with open_browser_data(ROOT, families=("web-editions",)) as products:
             report = prepare(ROOT, products, arguments.out, runner=arguments.runner,
                              candidates=arguments.candidates, force=arguments.force)
-    except (ProductError, web_figures.FigureError) as error:
+    except (DataError, web_figures.FigureError) as error:
         print(f"web-edition figures: {error}", file=sys.stderr)
         return 1
     print(json.dumps(report, sort_keys=True))
@@ -4678,13 +4827,15 @@ def figures_main(argv: list[str]) -> int:
 def products_main(argv: list[str]) -> int:
     parser = argparse.ArgumentParser(
         prog="web-edition products",
-        description="Build every web reader output as a browser product.")
+        description="Build every web reader output under --out/web-editions/.")
     parser.add_argument("--out", type=Path, required=True,
-                        help="empty unsealed destination; writes web-editions/ below it")
+                        help="destination root; writes web-editions/ below it")
     parser.add_argument("--jobs", type=int, default=None)
+    parser.add_argument("--incremental", action="store_true",
+                        help="reuse unchanged outputs in place and prune orphans")
     arguments = parser.parse_args(argv)
     try:
-        summary = build_products(arguments.out.resolve(), jobs=arguments.jobs)
+        summary = build_products(arguments.out.resolve(), jobs=arguments.jobs, incremental=arguments.incremental)
     except ConversionError as error:
         print(f"web-edition products: {error}", file=sys.stderr)
         return 1
