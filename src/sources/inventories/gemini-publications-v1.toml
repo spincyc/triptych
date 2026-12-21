@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "gemini"
 audited_on = "2026-12-21"
 discovery_rule = "src/gemini/**/main.tex"
-publication_count = 148
-source_surface_file_count = 4400
-snapshot = "sha256:a05c0299ddf86ab31985608ec8b35c974d506c8c9e52999a01f844f4c2e121e6"
+publication_count = 158
+source_surface_file_count = 4791
+snapshot = "sha256:563918a55d999c77b9b2274c888a617bc09f2753ab10197954b90ecc774b124a"
 
 [[owners]]
 id = "owner.articles.es-us.faith.four-last-things"
@@ -671,6 +671,17 @@ id = "liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"
+main = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus"
 main = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/main.tex"
 publication_kind = "canonical"
@@ -682,6 +693,17 @@ id = "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus"
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"
+main = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family"
 main = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/main.tex"
 publication_kind = "canonical"
@@ -690,6 +712,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
+main = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
 relationship = "local"
 
 [[documents]]
@@ -814,6 +847,17 @@ id = "liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativi
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
+main = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus"
 main = "src/gemini/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/main.tex"
 publication_kind = "canonical"
@@ -825,6 +869,17 @@ id = "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus"
 relationship = "local"
 
 [[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"
+main = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"
+relationship = "local"
+
+[[documents]]
 id = "liturgy/roman-rite/1962/propers/temporal/11-holy-family"
 main = "src/gemini/liturgy/roman-rite/1962/propers/temporal/11-holy-family/main.tex"
 publication_kind = "canonical"
@@ -833,6 +888,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/propers/temporal/11-holy-family"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"
+main = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"
 relationship = "local"
 
 [[documents]]
@@ -1490,6 +1556,20 @@ id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-
 relationship = "source-owner"
 
 [[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+main = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+relationship = "source-owner"
+
+[[documents]]
 id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day"
 main = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/main.tex"
 publication_kind = "proper-instance"
@@ -1498,6 +1578,20 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
+main = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
 relationship = "local"
 [[documents.record_owners]]
 id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
@@ -1680,6 +1774,20 @@ id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-20
 relationship = "source-owner"
 
 [[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+main = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+relationship = "source-owner"
+
+[[documents]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day"
 main = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/main.tex"
 publication_kind = "proper-instance"
@@ -1688,6 +1796,20 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
+main = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
 relationship = "local"
 [[documents.record_owners]]
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
@@ -8552,6 +8674,240 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/generated/scriptural-date-location-page.tex"
+sha256 = "28effff19e6f72accac424b8f738a3d7177f9f8266bda95c7af0aafadde33c85"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/generated/scriptural-date-location.tex"
+sha256 = "faa08fe5a302cfe4cd24665ad1669f4fc9684a3d732eead638a346fb097d181e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/homily.tex"
+sha256 = "5ceb61d30c764adabe945d28dda5156bab7dbd49af1ffee5379812d4010bfbc3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/main.tex"
+sha256 = "413ba54b10cc79052694a113da896b0aab65d8168cf21b95fb09666f61805e1b"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/proper-components.toml"
+sha256 = "992ff3b9628ca604178f9653239c13fa5d743dbd219333e589c087908c44b629"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/propers/retrieved.txt"
+sha256 = "d00beccc594f835e0163c4cab4cc6d784bbef75f6008771306723e549cc4054e"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/propers/verified.md"
+sha256 = "5210efd465d38654c4c1da83b0c75b1dc9b4a73659e4f2c139c0af9ad4c5a7fe"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/publication.toml"
+sha256 = "fb62dd2ef388a5c29557dd00f07eccd5cb4c31cacfcb6189e3ee7fd4f03518f0"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/chronology-annotations.tex"
+sha256 = "7d0807e996db9b4cc58c08488424d5842bd61d0a569ec1103c3fc7a6bf78620b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/chronology-table.tex"
+sha256 = "9beec927f1be3d5504df0664157bfe402f714287f67b42bbdb1125d01eb5a34b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/chronology.toml"
+sha256 = "61c48ae88424e897f3304d23498fa81fbb65bcfc5fd5fa165c525351b20123e2"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/cold-review.md"
+sha256 = "1a1184d37d3dc5a6ba8fa06ce87fc5ba6b2fa3138a376476364844338e67ddc0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/context.md"
+sha256 = "ec7ef743f60e4e2ee30a8aa12541ec336892a84067ee27c85e5572a99f40b243"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/interpretations.md"
+sha256 = "c3814c4f9e533a32542d10c082a998629bd831062142c8a685e4ff95ed2899ed"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/production-review.md"
+sha256 = "2b4c718210be328089e1fb5aafa0ca13ea2720ed373e4f9e4a1e18828521f7b3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/renderings.toml"
+sha256 = "7a805a25918766e799bec7c28df75e1816c0a61f857e6dc6373187a7e46b9861"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/review-dependencies.toml"
+sha256 = "82685993d34027a0110e1e7c712afbed4c38e39cc0a153435a61f88e16d425e0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/scope.md"
+sha256 = "ee94bcfde31bb0ae77fca3a51ecbc82a06e83ef996932ec1154756cee0030b60"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/source-bindings.toml"
+sha256 = "dc8a4cfd204b8ba28b27c13a26caa0c2f0e238fba2bf077fafbb751ec9bddc2c"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/research/source-dispositions.toml"
+sha256 = "b65522ce91e48ad829368feed960e82c145c4af17a75171276fd27298e0f1b2b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/01-opening.tex"
+sha256 = "1c000a4d08e6a4525affc43b608f1c637fdabcd4f8dfe082215b66ea9993577d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/02-appointed-text.tex"
+sha256 = "0ea6633491af760bc67fc8c3587bc188686fa41943a256aa6f364881da2a425f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/03-detailed-commentary.tex"
+sha256 = "41770d43e6121c1952e9a3d301f2c4a29cd569737d5b2aecc76e461057f216e7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/04-lane-eighth-day-circumcision-and-saving-name.tex"
+sha256 = "b7f9266f2fc1bd0910ec4dfa4fb5bfb7806d29b9573ac4fc87969f610ec013da"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/05-lane-angel-of-great-counsel-and-final-speech-in-the-son.tex"
+sha256 = "6a6e023d47d663816828cdcac31cb7d323181124f959fe4bfb092750ea0c9277"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/06-lane-pedagogy-of-grace-and-cleansed-people.tex"
+sha256 = "6eef0f47e216dc413935fab5b580797a9c96eb7e60bf7fd1437946414760de88"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/07-lane-fruitful-virginity-new-canticle-and-stational-memory.tex"
+sha256 = "546a5d59abd00269cdbeec3ff7e0a00de4a55edb82f39cfb5c634f2257c68b9f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/08-comparison.tex"
+sha256 = "4eda2904a608b2e265ee1cb13d7b93e848405e45dd90b00e954b4d0db086e6a3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/09-scope.tex"
+sha256 = "3f8a13f2343fa738e4fd6ef9cb8c64bd52903c5b7d3c40634846ab8fc43ebe47"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/10-references.tex"
+sha256 = "94e09c60aa155bcd544b25ec90e1d4a508430009603649feeda16ee5c2d9f44d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/11-concise-inventory.tex"
+sha256 = "ceceec82cf3da547f3ad98bd75bf6d922c2e60044125196a07d092e9fe9613ff"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/12-concise-overview.tex"
+sha256 = "2de06eaede4fd3f6f8837be3beaae5a627fec51e1c9b048f6924ce837d284e82"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/13-concise-themes.tex"
+sha256 = "d442aac701a8cad331cc7fe2f77d46dcae9d5ea2f354d92f929f5900b517161c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/14-concise-commentary.tex"
+sha256 = "60d46c1eded3fbe64697b2e35f7fca09f112da4c012ea953c87067f380f73f2d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/15-concise-apparatus.tex"
+sha256 = "9e0cfefa91331aa0dced18ffce263b7f69cc1b829adefccbba295df30657bb50"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/20-homily.tex"
+sha256 = "cdba0c633f37c0aea0a9a6bbac6d9e0b0ba18999c36ca065cbfc4dda18fc9aab"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/21-homily-note.tex"
+sha256 = "5dbf8dfff78ae29534f3f433118260b9e6c26214a269ca27b89cac59f9d39215"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/synthesis.tex"
+sha256 = "4fdead1d103455d957a77f43bf018f388a6f31f1606c713f3f124d5c8dee75f9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/web-edition.toml"
+sha256 = "bf5583493f07499f29a7abf6f8e3a03a975ab715bc289e12372d5783d654c394"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus/generated/scriptural-date-location-page.tex"
 sha256 = "6af77997fa2d8c9e80aa753d8e0c02ea05323120a688ad2b79c50d9bed51ad89"
 kind = "rendered-content"
@@ -8786,6 +9142,240 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generated/scriptural-date-location-page.tex"
+sha256 = "5e5605572b17fb29055cf6f4f95271633a2c751d0aa028be836792cc039d1354"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generated/scriptural-date-location.tex"
+sha256 = "6f467cada6ec940949c720f09d2e0493294ad63b7c07ad8ca244f77854a057d8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/homily.tex"
+sha256 = "d85455ce912b50803e39206fa7a9889ca154d2717fa2a26429ba444b08dcd614"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/main.tex"
+sha256 = "90354f85447eab8f4ad11da8cd50e80049d8c21b97e019599dc8bdda85f65bad"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+sha256 = "4ab019194d003ed049b837f2fb01b1d08735cb2faa01cf46110de68846f412a2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/propers/retrieved.txt"
+sha256 = "890f829a31da6f9cac9ad650057ce71a0324be34c864407259ce1daa5285244a"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/propers/verified.md"
+sha256 = "6fd7207f82e6bbc1d0f05a329e45147d91c65b4c973862162a66d5b2c780a091"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/publication.toml"
+sha256 = "2442a52c7112dbce641fa4d8275e3f288431e0b2acdde1345113f9e80a384bba"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/chronology-annotations.tex"
+sha256 = "63727339a2c637fa6bd8745f84972a3ec7f07970aba38104e805babb8a0a8319"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/chronology-table.tex"
+sha256 = "847017294a0af0be4a922bd23bd86be3c02e89dfdedcd6b9b1353a4c781c6a71"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/chronology.toml"
+sha256 = "090ab46a2796113efa86f17d1b23d646c10846bfe5ca84159ef872d0e107d369"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/cold-review.md"
+sha256 = "9e68ebf79ad253b660962c5b6a39c645356479b46839da2b81b2e4bf082028b7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/context.md"
+sha256 = "7e208989138346d5ef161998deb7727868192e0cfd7be9b5cb4d749017a479d6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/interpretations.md"
+sha256 = "933a23a960893b88fd020ed22dac52ada5a822c0f0df1958609513d006d2ed68"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/production-review.md"
+sha256 = "a80b6703f4c62a8b51c50409fdc12446af92b7d052f538f171578e4166cb3260"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/renderings.toml"
+sha256 = "522000f9330e7a88b3e7744df8eb40d9c9789d72e30ae094e1eb042632bf18ff"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/review-dependencies.toml"
+sha256 = "82685993d34027a0110e1e7c712afbed4c38e39cc0a153435a61f88e16d425e0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/scope.md"
+sha256 = "1429d604b84d28485c63a56f19992fcbf1d59ec6b56581e92c5b02630f7bc4a1"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/source-bindings.toml"
+sha256 = "5075c679fb1da3aaab3c424aaf9067be5c427cc947d39ca611bfaaa8bfeb0ad7"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/source-dispositions.toml"
+sha256 = "f05e0041b3d1ab631d8923d738fbef6af0f110bfec0d8b87593243b408d0fa6a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/01-opening.tex"
+sha256 = "614974ce448211ad047ffa2f4ace70efd0ed9aac4435bf7bc4f13892ebe65afe"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/02-appointed-text.tex"
+sha256 = "5a2b91c8bcdbf9e99df975b125d7cd49ff7497bbbd96d159b5c66927229d9547"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/03-detailed-commentary.tex"
+sha256 = "ba1e73a6062778fc95a639ced3a6843fe19204dfe08f2dbbb2cb98fc6a40852b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/04-lane-star-sign-and-overthrow-of-fate.tex"
+sha256 = "c6bd4bb4fc4717347f242cdcab0d89ae4bc24fe09797b8d1bebdde89c0c69650"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/05-lane-gold-incense-myrrh-and-the-eucharistic-exchange.tex"
+sha256 = "4e6e1f66e3cb7b948bf83bd3a09c745eb38df08f3ddf35025da427f861a4a023"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/06-lane-light-to-jerusalem-and-the-nations-gathered.tex"
+sha256 = "3ddb2c34d57d8c8fef1fcc9e13399dacb45f5b83bc576bca08ae68deb12bc652"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/07-lane-dominator-purified-mind-and-returning-by-another-way.tex"
+sha256 = "d505987a012476474bd3ecb3bc0c4deb97f6fe3ed76b68af6fd5f87495156042"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/08-comparison.tex"
+sha256 = "bad24792eb9e9e81707c67207ecf5dbfa42304b2977cff7c9f15ef163e952acf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/09-scope.tex"
+sha256 = "568414a22ee6b9e86783022b1e0be2c494b4730c12367d540e6c1cc389f4e283"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/10-references.tex"
+sha256 = "2f466c2ceacb732ba0b959c22e532162ef0ea30f3742f42890db889d2b43b7e1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/11-concise-inventory.tex"
+sha256 = "38f3627876d5721e844cbe2d000e32fddbca4f1ef14bfac04a6ba5e06307e21e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/12-concise-overview.tex"
+sha256 = "440805e1af4983dbe13ff353f5a9f90d132cbc49302c6439cd4365c881167d32"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/13-concise-themes.tex"
+sha256 = "d6abb10207d8b9b94f3aaadcfa3efdb29e4d5e052d38fcc77de778068f02cc56"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/14-concise-commentary.tex"
+sha256 = "93c8d6319747ed145a7122358365460912b6d8a142ac32ba822549388b954eb4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/15-concise-apparatus.tex"
+sha256 = "084d3b406ee62d5f096131ba3571ad21913ca3208edda52de48ffabbb290d1fd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/20-homily.tex"
+sha256 = "86a7e7484d7e92d0d4462650f3eada607fdcdad303c98c2b7b14928e16413d8b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/21-homily-note.tex"
+sha256 = "3bdeb448b02ca7bfe3cc0d15f6ad85e6dfcb1f74cdc288c73752fdc0b27d3742"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/synthesis.tex"
+sha256 = "7de5e643125a4bcd938c7ab7f42d7ac638c53bbc18bb45a0cbeefa90383a9539"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/web-edition.toml"
+sha256 = "1e1d8fe0383cbe7ce0022076cfa83e4e09b01cef29f739a03cc3465205211df8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family/generated/scriptural-date-location-page.tex"
 sha256 = "3374107868170213ae25ce127f5621e1fe9cf592c53fd45129c4899452284e0d"
 kind = "rendered-content"
@@ -9018,6 +9608,240 @@ path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family
 sha256 = "49d7c4d6bf6e7ee9b4bb39da26342db3f0b56118e69ad693d71720bd5d8a0058"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generated/scriptural-date-location-page.tex"
+sha256 = "c7d00483523531bb67fafcb6b63c5e310eed6e9d44fc69372f4aa0b5e5827c79"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generated/scriptural-date-location.tex"
+sha256 = "4fdd4b7b0d32f4fd063cdda23a7bdec455c8bbe30f18aedd0064c4ab37d1c926"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/homily.tex"
+sha256 = "4938283da232084d84ebbf664abc714bb1ec82c6340e0a9bdd435b36e4c01f69"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/main.tex"
+sha256 = "29befb656b930d4a0c97df295a232a6804fb9f5cb52817d786fefe88ac09304a"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/proper-components.toml"
+sha256 = "36a14d0598f8b925eebc900cec1d425107674374e7e562c3dc4f52c1a8595f33"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/propers/retrieved.txt"
+sha256 = "2faf6ef6aca278ae5e6b58d93d3a5f586b582e8881c783339678d65418b7d78d"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/propers/verified.md"
+sha256 = "ea9594647ba065ffad875470c64492fe356c5516a437a1d054a1d2305e7087cc"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/publication.toml"
+sha256 = "34aa3670917209cb282a6bd156e99a381a8fe8c6c0a799938d0a014c17e61e40"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology-annotations.tex"
+sha256 = "9f7035fe12a7907e4ee3533e1a6945e5c1225b66a504bf67e5f3947ead0e4793"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology-table.tex"
+sha256 = "5a7b13f698bb251a81d5da3e2a9bf6b70a72ebe090a82500c27f26b5e9b776a3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/chronology.toml"
+sha256 = "f7a940150cff9c7fb545b9826b4aedd5d9411bd065ab2340adf86709f4994f81"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/cold-review.md"
+sha256 = "2274553aad51c3dffcc8b0daf0bae3af338f7826a8871697eceb099eb8c08123"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/context.md"
+sha256 = "a464085a8b869e2dbd3c38b86a9752a636b1594928b4ccc567ea513481c79aa9"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/interpretations.md"
+sha256 = "c78a59d501a8d95bdf598d1d0558372a7030740efc43675645949d855b9a71c6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/production-review.md"
+sha256 = "db239e7baef104c8edd8bcfa6dd11b3187ddb9dea0b59a2ebf196728f78955aa"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/renderings.toml"
+sha256 = "2350c50f08f131f8bc1a56eb87fda768695b8805fb4fe0a753b2028ef3441ba1"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/review-dependencies.toml"
+sha256 = "82685993d34027a0110e1e7c712afbed4c38e39cc0a153435a61f88e16d425e0"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/scope.md"
+sha256 = "85ca38dedbda0c5d5eca03ce895dd7d5c3e9ce0c323aa071249d1377bc631e22"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml"
+sha256 = "11ad72978523ea56da9b22fcfc4e23c57630a0fa7a742ee34fbefec3338496b4"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/research/source-dispositions.toml"
+sha256 = "fd65a355b6a9da7c8d944c94f18ce336994caa246c5fca15aaec636de81cda5f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/01-opening.tex"
+sha256 = "14920eaa17bdbb9eae764563251582b3698421bb64094be17c62256d433926cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/02-appointed-text.tex"
+sha256 = "c4c4ceafe8fad78d5ed3e34bf72179e8b0266c76217679c73887d5eec3d17edb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/03-detailed-commentary.tex"
+sha256 = "b69a761a8a1a46292476420d3a51d87aa8b8331aa31943b6656439c7b385be3b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/04-lane-lamb-of-god-second-adam-and-abiding-spirit.tex"
+sha256 = "fc6d428e536e578a610fc22e5f84e09e4985fd761cb100b2fcfa20e791a71713"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/05-lane-one-baptizer-dove-of-unity-and-daily-altar.tex"
+sha256 = "286f4083080730c9733bb77730203392796f4103c72d8c628ffed9cbf17c92e2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/06-lane-universal-kingdom-from-jordan-to-ends-of-earth.tex"
+sha256 = "fe2164626a849b243a9251a53ed6caca1e34d5e4e0aa3a9db28ddea349b0d79e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/07-lane-two-heralds-star-and-baptist-threefold-epiphany.tex"
+sha256 = "473fb97933f9423d7aaa326e463c7dbf399bbb7c4b1045ec94439a655e4deaae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/08-comparison.tex"
+sha256 = "0ad7c1e3af4e376163be58406eaad359ec929bb3b89c414851b7c3c0cec3e2d3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/09-scope.tex"
+sha256 = "0c76f54c5584fc1965e01480038061f5172d1366b43f2513fd4c03db493706bd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/10-references.tex"
+sha256 = "38a8625ceedcc188c47191897e5122923c43707f482c014c05a76beaec950fe2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/11-concise-inventory.tex"
+sha256 = "4d7d580dd4d1c34a5131e0216ec07c5d37423285c5eef7fd8a6f5871d86a3648"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/12-concise-overview.tex"
+sha256 = "20d847a930b16c083eea12ed06ebf53e326a5c3529ceed9b52e3da7c40a6c2c1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/13-concise-themes.tex"
+sha256 = "7c7e7bc1c36639ed4437d963fbbb4c5e95a374dfbd1c85f603b06d122201ab83"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/14-concise-commentary.tex"
+sha256 = "1cb2125eca54fd9cc2eb514f3194da09efbc99e5e96630191424762b961c320e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/15-concise-apparatus.tex"
+sha256 = "5cd3d694dd7c355b73ff5d509f260c901899787ec7d74e583fdf593f7523eced"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/20-homily.tex"
+sha256 = "7210dff84ab79f6dcebbc768649ea551b8b270cd88baa758945fd724c601f8ab"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/sections/21-homily-note.tex"
+sha256 = "80592e30a85588aba30727d10c715d66e2f26966eb135a6e18016b0af2b42a84"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/synthesis.tex"
+sha256 = "5a737004b5a2ca01580f4fa9c8d425a1d62e0e656d8b951c916003364bb96215"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/web-edition.toml"
+sha256 = "6968a615ec9db263233e084e5d4bff2cb24e975f97f98e59c37f9c229febf195"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/f03-immaculate-conception/generated/scriptural-date-location-page.tex"
@@ -12446,6 +13270,234 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/07-sunday-within-octave-of-nativity"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generated/scriptural-date-location-page.tex"
+sha256 = "7d9b433f80be10346282476f2436fc1ae2f645eedac62f2e9c312f96d3bd076c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generated/scriptural-date-location.tex"
+sha256 = "4f9a5d2d5f8fe21009aa8d724917021d6a013c28a5c53c7c0379fe40afe9cb4d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/homily.tex"
+sha256 = "993aa852525d26b53c37014460fe81736596b74440932e50dea01a8ff26b7b3a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/main.tex"
+sha256 = "a97d0d1d3199780d44532454fdad6f902f16b1c2372af130fd0ef852571fda4e"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/proper-components.toml"
+sha256 = "992ff3b9628ca604178f9653239c13fa5d743dbd219333e589c087908c44b629"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/propers/retrieved.txt"
+sha256 = "cf469b7b00d9df46e71862918eb690d595d6eaec00218c94d585966b3c4d8377"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/propers/verified.md"
+sha256 = "64dbcdb18de030c9079a4b9a1416d9f25183e2cab9071d9fde6cc663db818855"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/publication.toml"
+sha256 = "8628727d579f19e0758b000f9190dc4b50d0752c2eaa4785ff539c2851beba2c"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-annotations.tex"
+sha256 = "d9838e5976d56d056f1c5fa26352e3ed81a22dc2ab465019adb1ea4eb7fc48a6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-table.tex"
+sha256 = "9beec927f1be3d5504df0664157bfe402f714287f67b42bbdb1125d01eb5a34b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology.toml"
+sha256 = "d8350112405423f319c970de98afdb2958d6f56b2016be651429fae5f5100b65"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/cold-review.md"
+sha256 = "ff1551a6e5966a184153391fb15fde82b6e16f16c976546b18e669b1557fb379"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/context.md"
+sha256 = "5ad40ea8155bdce73dc1834969a02abf1939193f1d3f69d040b8fb9611d97de9"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/interpretations.md"
+sha256 = "e0b3265e6f8b8e3102949a155a2d7ca9f0523dc761ae04c3e3ac912b5af29169"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/production-review.md"
+sha256 = "9083690d53a6edbbc2028f29e9fdd2450261c57c92da9251d8745258ef263e44"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/review-dependencies.toml"
+sha256 = "206e99600fcb5a166504361835e0016e82404b15f913ce3d6cc636e6a273a7b7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md"
+sha256 = "fd9afed8ca0a431c0a8df37d29245238731e5989c96dc95c8ff6f0256a3e7e75"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-bindings.toml"
+sha256 = "c49d0d0c765e9e173dad356b7b859339f455fde8a4696c0d02c36fc49d7bc3ff"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-dispositions.toml"
+sha256 = "5a3f4ea6f96ae550fdb3fc6445589e575080ac62897a9dd754ccccf2c9864aad"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/01-opening.tex"
+sha256 = "1aa05fa723089078b3a7e59b351d5d9739a9b23edebca960032b1f4896d86cc1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/02-appointed-text.tex"
+sha256 = "753f7f33d7caba96dd60749f7d4575062f30be7e1df9e35b19e034b122760a45"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/03-detailed-commentary.tex"
+sha256 = "52df9cfeb766ba4be1116a640f8a8957614e9a95d9d27c007a4c6d6ad00985ea"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/04-lane-eighth-day-circumcision-and-saving-name.tex"
+sha256 = "17337e2d964d3f3df4fcd0e4b644f9d00ac18229b33a1be15d37aa1bbf6bb893"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/05-lane-angel-of-great-counsel-and-final-speech-in-the-son.tex"
+sha256 = "a504e003769229ee6a28691ae14d989a065a9a9310c3b2644d7eef33b34cef46"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/06-lane-pedagogy-of-grace-and-cleansed-people.tex"
+sha256 = "d53599f563c48a2322c05bba55acaf143fca9c346de53b8aafd9f4b80c7233e7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/07-lane-fruitful-virginity-new-canticle-and-stational-memory.tex"
+sha256 = "d541c97b49e0959189c968841a471e56c8d004143671c684a054a4990f49ff06"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/08-comparison.tex"
+sha256 = "5675ad527e57bca16735fe77883409da1b61cd843e07505dbb4c3a4e1d95312d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/09-scope.tex"
+sha256 = "48303a258fb32399917310bbaad6816b21088e66e1eca8c4a28ee5dc5d918843"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/10-references.tex"
+sha256 = "baaf2ae8773aee53ee1892e9ce24c45114da1e0d8c6bc6e95c996a02aef71251"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/11-concise-inventory.tex"
+sha256 = "add133bad895afbc01bbbbcfeed4bce93042d8a6aad0660631ddabad50c1dfa6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/12-concise-overview.tex"
+sha256 = "95453891b6d7c7d8ce70f18e3354a2d902ad7aad951705d081caa9c78849e50d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/13-concise-themes.tex"
+sha256 = "1deba6ba8bdfa3e3d660719554dcbad9d0b23a29a575f764bb5c9bdbcab80cd4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/14-concise-commentary.tex"
+sha256 = "19cc91744528aecee1f392ede20d3c98ad414233e31e3303ee3ac44fa50e0aa2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/15-concise-apparatus.tex"
+sha256 = "a5fc65df93d4a19f09d7ff7e079d4a1ee4708986d592c15a469ba7b5adb6d1c5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/20-homily.tex"
+sha256 = "ea1894a821cd9ca7414511554088da4f2f5c4216940d068b02403d58e55ced9d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/21-homily-note.tex"
+sha256 = "856770d619bf86fa5c8f4a010d24a5c8fab9cd67e839d36e84a098c0e92f928a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/synthesis.tex"
+sha256 = "e46275941a7e1514225139bcccd4c7d6cf2b0169a7318dfd1539342a789925ce"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/web-edition.toml"
+sha256 = "88a52e8e07eb52e1e2ce778334c27a5c256d8a20296086e79493598eb45604df"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus/generated/scriptural-date-location-page.tex"
 sha256 = "fc710d1df20e563c25da774c67f4921a828b88fc5284c52d9f5125bc9e8cbedb"
 kind = "rendered-content"
@@ -12674,6 +13726,234 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generated/scriptural-date-location-page.tex"
+sha256 = "1d0424e5300ebb06f7418eff655f833236fe9b70bda4b2ac8cf55f9d61149628"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generated/scriptural-date-location.tex"
+sha256 = "a997ed4dce73f4eff2a6e6afef3b5f1b926c5d0e494554c5ef7b44182f100953"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/homily.tex"
+sha256 = "a1d64eeb7f10f94802e7f921cc3e429e8b3ef41228f115150c3d566028017cc6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/main.tex"
+sha256 = "294105320b0a7ee37e5088eb130393d4f3db6c8fe17e77125056d18aed0aed99"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+sha256 = "4ab019194d003ed049b837f2fb01b1d08735cb2faa01cf46110de68846f412a2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/propers/retrieved.txt"
+sha256 = "eadcd8c1433fcfc4015a4a1d78ff4aa28435f7b69c49adbd5cedb5bd52fc4c01"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/propers/verified.md"
+sha256 = "5b057544453ea6f4dd33a329f79bbbc66913a34224bf5d2890b20e36e59d61a5"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/publication.toml"
+sha256 = "abd7f2402911f4ebbd4571b8c61ff2a95a9dd3b5abbf394a7751f507cc217ac1"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/chronology-annotations.tex"
+sha256 = "3ed952e28115fc4cf9e713a3793c4713d5fe77242aa407e3861da4767bb8bfdf"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/chronology-table.tex"
+sha256 = "847017294a0af0be4a922bd23bd86be3c02e89dfdedcd6b9b1353a4c781c6a71"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/chronology.toml"
+sha256 = "8d32dd598c1f9022f2f8226181608ad11b24e5df275b221c62bfa17f37ed6fcc"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/cold-review.md"
+sha256 = "294d4ba9f9ff12adc2aa9a62aecf84c6af56eef61872976a3fbd870433ac7a7d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/context.md"
+sha256 = "3a73a16c8104ac4a8569214a361e7b4985587f62a9de30542d44f82da9ff2dc9"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/interpretations.md"
+sha256 = "d02dfeeada0c544a8f89eb4b758abea28a3b4159b0224c1ccfdc241a39cd2fa6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/production-review.md"
+sha256 = "8326633165bb6adfc021289236ce72269d16c31668f02c021965ca1cc573f9a5"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/review-dependencies.toml"
+sha256 = "206e99600fcb5a166504361835e0016e82404b15f913ce3d6cc636e6a273a7b7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/scope.md"
+sha256 = "ffa29c4e18bebe7ab1566c8ccb64a1cfc6219106bbb20325b2da843fec5ab481"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/source-bindings.toml"
+sha256 = "72202515ebb7b10481696dc0a674994d2ddd3ef240665675d664931cccf5fc26"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/source-dispositions.toml"
+sha256 = "49294426b6477384cbcb9918bdd979c5209ab9e38e365e02bb826628dc5f2fa9"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/01-opening.tex"
+sha256 = "c7bcc7bbfc6f677aef5b9671a0b058727efe9fdd3aae823bbfbd4228fa0159d9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/02-appointed-text.tex"
+sha256 = "f64680b4c567a5eac105ea329dab0599d9f44172391737c2904743b8993b5787"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/03-detailed-commentary.tex"
+sha256 = "784e09e3bc7b172995bd29709c56bbf1c5a2579d2ef1b85230d605c4bd2ed170"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/04-lane-star-sign-and-overthrow-of-fate.tex"
+sha256 = "8bbee82b85b8f050852db64b76552fd6f0bc4e5856508dbe9b197d74a1f9f389"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/05-lane-gold-incense-myrrh-and-the-eucharistic-exchange.tex"
+sha256 = "1a43c998a5816edaa8412a6eac3324ebaee7cbdffc334da5470616fd67447769"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/06-lane-light-to-jerusalem-and-the-nations-gathered.tex"
+sha256 = "4f80109eefe4f50a100a5ca50138c8377696ae515e8aae9adefd15431ba56764"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/07-lane-dominator-purified-mind-and-returning-by-another-way.tex"
+sha256 = "45222fc797ff9845e3d8f121c7beba905622f9b5ae5741438028b9e582d02cc8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/08-comparison.tex"
+sha256 = "c4c8bb8610a0bc56290f29f44d32d8cf79d5b695be94de219ea80b1394a44143"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/09-scope.tex"
+sha256 = "a6703898737d8f8b2fc75a278e4937af8cccb7d8ae8d5a0adec27cdc57a28f75"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/10-references.tex"
+sha256 = "a956bf933c478e2b73057b75657b2672fa325d1d967a4062e6a7f927dbf569b6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/11-concise-inventory.tex"
+sha256 = "c13f24306fe930cd6c2e8f27eac23de9892ba5a79084458c34c1dbe9e20cfb89"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/12-concise-overview.tex"
+sha256 = "2a39aca1859896cd0e85bd495c5318a9302565c53db058e624e88f22aa50791f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/13-concise-themes.tex"
+sha256 = "5f71e62d3accf2cd827e72ae8d22a5671674f90fb81eec2a5c56719b703529eb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/14-concise-commentary.tex"
+sha256 = "8c9af7b84df69d40a93bff2b34d7636a568f8296c83183eeb53a66ad598114f4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/15-concise-apparatus.tex"
+sha256 = "550c93c30b8d762b3a676ed5a9f11387d5334ae9664043a98495ebe9d2148441"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/20-homily.tex"
+sha256 = "db3442d80de590e586feedaeea4991a9130d7e5b9199caa5dfd8d226231222f2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/21-homily-note.tex"
+sha256 = "222c46d35783276db427bfd61a493d62f8214acd5fff4ab9efc9b798a2ba76ef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/synthesis.tex"
+sha256 = "c78c3039887da776a40208f4bec4ae5aa221e04aee0c52144dbe974cf5d33cff"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/web-edition.toml"
+sha256 = "3954577e69dd2d010211b5c390b734422a201e3b385325cc04fafe8e3645cba0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/11-holy-family/generated/scriptural-date-location-page.tex"
 sha256 = "b2c04e6172fd7119cd69fff818256b89125ac2dd9a1522fecd294d3fe6c8b686"
 kind = "rendered-content"
@@ -12900,6 +14180,234 @@ path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/11-holy-family/web-e
 sha256 = "d29ea271bd4645a003ca4e6433e5054a9709284560fa71f9e3294be828f8da9c"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/1962/propers/temporal/11-holy-family"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generated/scriptural-date-location-page.tex"
+sha256 = "3f8117cf7fcd21ddaa744d55c83a5c69dcb23a38f65dd7d8b1963565f3692c99"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generated/scriptural-date-location.tex"
+sha256 = "3ecf72223343bf3895774d6fd2f04c4386c7b69c9b555c120d091ab0d9b99777"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/homily.tex"
+sha256 = "5cbb820428bd6eea1122afa8ea9610329de2e2ed02cfa863468e864ba23840fd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/main.tex"
+sha256 = "ab0d01c7c64434c9248060fb01ff20dab16f569d957f4b0a8cfaca14d0832095"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/proper-components.toml"
+sha256 = "36a14d0598f8b925eebc900cec1d425107674374e7e562c3dc4f52c1a8595f33"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/propers/retrieved.txt"
+sha256 = "3c363d165bbed02ca4ce80a8cf585734ae1eadc347d43aaf73cc5acb062419e4"
+kind = "local-evidence-payload"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/propers/verified.md"
+sha256 = "c385ecf605c024f70efe13f5baa0966e86f77763fd4a623f2d438a1cd9354513"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/publication.toml"
+sha256 = "341793f5320facb9c9697fee9fb6d0f6491298a1036ff920272d94ef7ba7aced"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/chronology-annotations.tex"
+sha256 = "e42a8829a689a79c6b123224b7b0c48e2cb9650f1b2739a1c4e924076483244b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/chronology-table.tex"
+sha256 = "5a7b13f698bb251a81d5da3e2a9bf6b70a72ebe090a82500c27f26b5e9b776a3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/chronology.toml"
+sha256 = "30bf07bcf8d6e64372af04f0c500476562a58903aec4009641578b17ec1b6bb1"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/cold-review.md"
+sha256 = "cb60f1b2bb179a31dd6f3a9b88aba34d68a138995088e37fe219e6a3ec6aeb21"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/context.md"
+sha256 = "167024ea31be4936b6a1952e2351bca0e46c77536432f85f6567322f116178dc"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/interpretations.md"
+sha256 = "b93a27668cb43b8600aa0da14a2031981e1977c71176d5c3b730e2d0eb92de21"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/production-review.md"
+sha256 = "573e2386df76ba313144b07cbe3d73501ba2e48ae8dd67e6ad425d7d50cb739c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/review-dependencies.toml"
+sha256 = "206e99600fcb5a166504361835e0016e82404b15f913ce3d6cc636e6a273a7b7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/scope.md"
+sha256 = "4324cc4d31d8c8417d1056514f269ec27a57e7b90f5c655c27704c2a473b0fa6"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml"
+sha256 = "e5bbcbb5ef4b7b6f611b9536b4d4330a14d79a5c2d8cb66520ae61e114b7df6f"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/source-dispositions.toml"
+sha256 = "fabedd870f791d08b40db374d78b152f74d56e3a26e08574856d443ffe9d5486"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/01-opening.tex"
+sha256 = "8f2a3b9d864be4741da97308f92d0e2c2276985fb6223b39ff0bd5fa4d2c4620"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/02-appointed-text.tex"
+sha256 = "3cc29007ef120c8a8cdc08bf3d5c75b05395a808bdc7c1368e8e14c79fabfd1a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/03-detailed-commentary.tex"
+sha256 = "76ed551e1de804351c40387c09ebe6a0dd1325d490dddaa779cdf8accbbe392f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/04-lane-lamb-of-god-second-adam-and-abiding-spirit.tex"
+sha256 = "e99cddcfaa84dcd0b65a4e17cc14b1ef62937e94416ca0e107ddbd72ad867701"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/05-lane-one-baptizer-dove-of-unity-and-daily-altar.tex"
+sha256 = "8272034db052e9ccd8b7fe2a961475b57c642470bf6de838edd03f3288a48a5c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/06-lane-universal-kingdom-from-jordan-to-ends-of-earth.tex"
+sha256 = "7bffd69c5d08bc8020167253ce888b84723b56c9e7e2a8f12f1ede9c60d05168"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/07-lane-two-heralds-star-and-baptist-threefold-epiphany.tex"
+sha256 = "a87d26c641306beb44f5d7f0027f42bac173b6b5ef047a98464e0214e53601ec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/08-comparison.tex"
+sha256 = "19de3f0abe1220ef814d898d5dd901c84155b4dd0605ccb0edd73d427cdb56e7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/09-scope.tex"
+sha256 = "0a4058b7b7835ccc5903db2b476ded2a6c0101660c636bd03c3250f2f62ebe43"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/10-references.tex"
+sha256 = "0297ee2d2702bd8f850f5d0d9e540e5922e9f980ac97ad31833a5f6f3b051f83"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/11-concise-inventory.tex"
+sha256 = "337a6a7b8bc0a7dc4eb25dab19c158538acfcc68b9f469fea4dcec559e99bab8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/12-concise-overview.tex"
+sha256 = "b593ccf574fec550e5f1d6e0a7c02cca3517825c6d53b447516367bcf1be1f34"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/13-concise-themes.tex"
+sha256 = "c4fc5262a6f3dee3108de0427d3cf8e178bf70994112c0831d49e46913838361"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/14-concise-commentary.tex"
+sha256 = "c8ce72f6a63c52cb92c742b37fc23839ed145d3163d37d400e7255700762da55"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/15-concise-apparatus.tex"
+sha256 = "e85592e89f659bc8599d36072e75abe0f56512b11570220f9ead80c8cab5921e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/20-homily.tex"
+sha256 = "71f1745c2a2efdd68bc70090080c07b26e2b99f188ea9f7ba1d09dff46940bc3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/21-homily-note.tex"
+sha256 = "0ccc22e15271892fbe0c295d04033890ef868918b952fcb1589905e1e313962b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/synthesis.tex"
+sha256 = "1cbb91e0d77b71524b31471d232b020950ac943b09dd51ca9343b52735975110"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/web-edition.toml"
+sha256 = "e5eef50e53dbfdb4eae5dd74ddffe73cb5b506e27396b6a249db5251f3bacb01"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception/evaluations/blocking-findings-v1.toml"
@@ -16425,7 +17933,7 @@ owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-e
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md"
-sha256 = "6fd11fa584a6d2f20fba25d3996377466d33e4ba84b6ee8277ba353b4f05b6d8"
+sha256 = "58f31f1a9ee7491f7113e44b3b754f76f03270011b36b0703875b32a830d1bcc"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
@@ -16443,7 +17951,7 @@ owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-e
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/occurrences-2027.md"
-sha256 = "34b97469e47e62336df8e38e8b25b86f912c6e0633e63ef403d88a34375384f3"
+sha256 = "c8a0a94e36fb0337d7c17c495e54e74e6c4b0579b21a135f3c7337410687ca6d"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
@@ -20492,6 +22000,246 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location-page.tex"
+sha256 = "07931685edfb155765e849c4522095855386464d70ef59ec1f56c8c8f01e5bef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location.tex"
+sha256 = "ba76aaa45823e7fe46e57c6582248e8b875b07d684c156171ce37f06fc65b5d6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex"
+sha256 = "575a86d930f645728c23d77d8902ec5f9c11f1d6a2b0e69bdd273f867af005c3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/instance/manifest.md"
+sha256 = "6ec10e950dca6491c12d5ea969cafab29df50b77081a1541f7c2d86b3c0e4edc"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex"
+sha256 = "1c39beb6027d390a624d88d07542c758c55d2295695c580f12821f9ecd32cd55"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml"
+sha256 = "f3850603efdc757f3931a8244255ab6772eb69e661af9714285be2fb45cea29c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+sha256 = "67808318296d103fb34f8f34d139c409dc83add1d5a94bd46afda84bb8710966"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/publication.toml"
+sha256 = "db5a091d3ff9cda61a7debe558332f33075de67e39c8ab3d726278a78e56f873"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-annotations.tex"
+sha256 = "806077ad6e1319347ff1dc1fbe8b5002ae3338ea4536ff1045ba93074ee37a1f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-inputs.toml"
+sha256 = "1dc985bc7a09bce40a98c19fb4bdcb288592b1015906598bddcbed590db339b2"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-table.tex"
+sha256 = "9ad13d666a0910676eaea077c8791440417aa97bef1df4e68dea542b357819cb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology.toml"
+sha256 = "293a22dd5e5f7d6f6264fc2ee0448b52019fcb8b691396c8759b6cb9d69fe110"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/cold-review.md"
+sha256 = "d38f8c40ffc2f5a67c9b6219b2fcab8727788d6b5c365e7e6e2927637b237067"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/context.md"
+sha256 = "273a68efd65d24f85fd6065b670c108e0b459e3db052226ff1318bb68d29fe4b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md"
+sha256 = "a853d181bdb5157ce4c539bbb8282ac5149f5176cf8a3e5ec19ab85ed92fd572"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md"
+sha256 = "579e1560bedcedd3a4663362c0d7181656a5fa164e1dc1d039cd1cd85719bbed"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/renderings.toml"
+sha256 = "d8876a2bd7cbe2336f5a6368c3f2181f2fa4f9136791d2d7943cf9ac5a476f86"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/review-dependencies.toml"
+sha256 = "2226a03e6e16c957f33cc75bb7c3616aebc0ac7491286335dd220e3c21c9cdae"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md"
+sha256 = "949799cc6a9332d268467aa1ef79305a08612d4b1771832fe83cd6a15af734e7"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml"
+sha256 = "fc2bb91a500bc9bc6fbb6d1bcbcb12fff20a748fe89ce636d9f2f27de58cf1c5"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-dispositions.toml"
+sha256 = "5320bf281cb7dd2c9953ffc08d69e244453e8f742d955a9680902dc345a10dbe"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/10-apertura.tex"
+sha256 = "3e7baf74fd95a3b78ce039e3f7f134657fca5f8877e6af45d8cf7feb9773805f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/20-textos-senalados.tex"
+sha256 = "f1b48d49c619d02e7e94d87d2c047d4f833d90125c85d47ecf3e54103c3d5310"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/30-comentario-detallado.tex"
+sha256 = "b8fd060890b1385611fd7de21e7cf599d7a297457108960d376bbe829fe81035"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/40-interpretacion-theotokos-virginidad-fecunda.tex"
+sha256 = "7575bbf5da6043dcbeae548494d9ea143b2edaea931a5d695398b28f3b03e279"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/50-interpretacion-legislador-bajo-la-ley-adopcion.tex"
+sha256 = "a64c38017871a0924e7dc90e74ec78c3a49787c7c291bc6d6275b51c6fb14c8f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/60-interpretacion-rostro-contemplacion-paz.tex"
+sha256 = "2037d36b6125f030f482fecd60e6a0005be9d6c36ff478c6e6daa9619fafaf26"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/70-comparacion.tex"
+sha256 = "67df2ebe40f24606c38fcd5bc9b9480deb21cf80640e6312f7a25ec06bd8eba3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/80-resolucion-liturgica.tex"
+sha256 = "f86dc8c3e6b59d6e66e0f0a0479bc5f93618129d246750785838f3b00702fd34"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/90-alcance.tex"
+sha256 = "9f7d9b40a1053c58a6639590d741dceba914a4512089c9f9b8bcbc0ee03deec7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/95-referencias.tex"
+sha256 = "603d879afc3e9299e8021c4b0edf6ffb6f0ee2bb8c947b448fd00b97dacd6f2c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/10-homilia.tex"
+sha256 = "6a9c4f519e22d046ae05f871b48d3948ec138f0a976f762b66fa3dd2c11b2586"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/90-nota.tex"
+sha256 = "e8a79d1f0f68fe0a09c9bc0dfd2ae89196f13c4b3d364bdeb6b942923c698a24"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/10-inventario.tex"
+sha256 = "a87ba545583f6a16a2d2cff55f58e38d43d4e67c24549d45ca55e21e191a30b1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/20-panorama.tex"
+sha256 = "75a6d9ca1c86be83ec0e71ac35439005e5dfd629e3da8fd171cacbcd9b4444fb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/30-temas.tex"
+sha256 = "073c8c0957fc9b77ad25059af23b41df0078a38aa0b25c24100c600e00887b5f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/40-comentario.tex"
+sha256 = "24d36269c693059819335a5d9f908bed7affbe3362136d46ad009373ab8e2b11"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/90-aparato.tex"
+sha256 = "633f1ad552e28120d7a4658050857a0ae490c69dfbe2231aae79385a106a86ce"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex"
+sha256 = "0e217fa36fae4e8f31cb9ef56a6e557cac84d2e419dc4d7791e30fbda11b1b0e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/web-edition.toml"
+sha256 = "7cc279f6df048a2fc1b8ab8ae439acb688ee3b1c7c515608321aae5fee64c9a9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/generated/scriptural-date-location-page.tex"
 sha256 = "3675e88c93f76c937f0e9e10a72dce132ca5c6a3a22211fd4decfa8f8975be3a"
 kind = "rendered-content"
@@ -20730,6 +22478,246 @@ path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion
 sha256 = "5fe9ec18061fda38c1ebf5568b9676e887262399081b370ebea64c9202a35fe1"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generated/scriptural-date-location-page.tex"
+sha256 = "572ccf6a8679817da5f5766e9c1455877ee4ea7fe2c2911dc7e8faa3e67d3fa2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generated/scriptural-date-location.tex"
+sha256 = "fbb063b4b6e23329355c6733a3a639996edaeb7ff3e2017e00e3e5a663f4e565"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex"
+sha256 = "73dcfb796c53389accfe2513609750da88ab92b3bc36db81d615843015b2154d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/instance/manifest.md"
+sha256 = "b45b905c5f9b98d996c9987c5d63f863d358777517371870295f5e20d938663d"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex"
+sha256 = "234baf7f46c73f9f2521241914e54e3e1ad698b0008b221c3bc99c2ac14ba946"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+sha256 = "116bdf70bb50081d8d0e73f600dfe2189d22ab51437f0442220f9e572327b219"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/propers/verified.md"
+sha256 = "da3221c9865f7ab0950643004409d1681351a665804e7606055eceda035f8f4d"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/publication.toml"
+sha256 = "5c63476452470cd777e604a013cc459332e76444dafc51b5cd611b1db9c210f3"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology-annotations.tex"
+sha256 = "cb30e20f8b4ef6c6d75fb65529db96422c3767bd584cb123968e66a133ef1043"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology-inputs.toml"
+sha256 = "7cb035d011d757a17206aabda76d72e8a979960061fa1cfc0892526973f11002"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology-table.tex"
+sha256 = "74f9f9c25d098325ec5772d38738ccf7ab4619fb82199ddde2d4b3a475cd02f3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology.toml"
+sha256 = "498cea0fb0b0e2b486a802b0a9e248db21199838b683335f45c6ffc26f2eb509"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/cold-review.md"
+sha256 = "5828828e146d930a53df94bd9cf828a1bba8eb7f1f53fba7d15a3a0e9fa09014"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/context.md"
+sha256 = "a3add9d15e45c77c58aa382a5775466192f14399b994768f808e3c9330cb0efb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/interpretations.md"
+sha256 = "131d6f3d8e502dfc70cca502e45790c0eba1d63ef5052f1c7b97454432d1504f"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/production-review.md"
+sha256 = "11ba37df5d8fdaa59d30a73578c1badde7123f93e3f178e9a0b7d9b269b15b07"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/renderings.toml"
+sha256 = "0042dbb7ff6dd64f697b5d6cb5f21a739f07426b674e3787ff9630c20923ddae"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/review-dependencies.toml"
+sha256 = "c48f8bea53257c24c97318f9ef20b6d2818b332a75f2591b2ef77e9a355a1e9b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/scope.md"
+sha256 = "519711d736d5358e5752bd69edeff395468d82ee220cb7c2ba8d2075f709a91c"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/source-bindings.toml"
+sha256 = "32f43063440460f160bc7a8314fda68fcf5166008d5cf2d528c4033751393389"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/source-dispositions.toml"
+sha256 = "c3188b7342ac0443b93d139fed5cd7d62bd244e6d19970347dd007291a78083e"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/10-apertura.tex"
+sha256 = "1079b576eae5b2c373cf81eed44b15eb950bdb4f4a09c5eb3b25fe3dd8e3d13d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/20-textos-senalados.tex"
+sha256 = "1ce1aa2e9f351d711a52b0f7f431e2070074c0afde254b6b897ceadd47aff82f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/30-comentario-detallado.tex"
+sha256 = "dcf67287060215d085f4edb875b1416e2b500b32257928480a8b0ec056420e97"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/40-interpretacion-vigilia-ciudad-sin-noche.tex"
+sha256 = "949961471e0a412b881b99a0654d9bcf8cee773916688244282ac3bb5216a8e0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/50-interpretacion-exiliados-naciones.tex"
+sha256 = "a46ed89e3eecdbe77bee23d6aaeafc4d08c8ce017eddded86a13cc738f4edf19"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/60-interpretacion-rey-humilde-cordero-sacerdote.tex"
+sha256 = "92a845591e270aedb8af6b0017092dcf784c1f90c0ebe2d65a06f8051909e57b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/70-comparacion.tex"
+sha256 = "41215fbdc59e6369a33877f92ca49adac83bbb0e3ee16033caf386d6d867aa57"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/80-resolucion-liturgica.tex"
+sha256 = "8e8fa08db2b08e5536ac163a7dbca864174ab76ee24f58f93042f45342026680"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/90-alcance.tex"
+sha256 = "e014640d70b1cd49c63e86e9a388782739fe7d6d77231ae48b355067902cfb1a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/95-referencias.tex"
+sha256 = "acc62f4c177e83150bdec32547435fc9ddeee32e4c94af2c700d43d5105a1adc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/homily/10-homilia.tex"
+sha256 = "fc57a60e71feec04dd9f29d6e161962a6735b156e3a41196d2e8ee6094cd5660"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/homily/90-nota.tex"
+sha256 = "fbab6c5ec83b290dd71d61c3811984498c695cdec7e0db087f7f72b02fe35da9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/10-inventario.tex"
+sha256 = "37a2cb9cb3e21a52f305f4d6af346fed1461ca82ea62c2337c8ed7461da1a021"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/20-panorama.tex"
+sha256 = "e96db1921df9519b9cf7a017b080a100ee9f2afd406c3a5416912162dcc8de18"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/30-temas.tex"
+sha256 = "5fcec1047b3fb9d539ca143ef2c938a04bd36866e6f1968e8b9422a4f0efcf28"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/40-comentario.tex"
+sha256 = "c6341ba30c49260529be94176c66203264429ea58a532af260440be7d8050b42"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/90-aparato.tex"
+sha256 = "ab72778ceb9bcace08df813fbc6f59ca3f9da85ae0df3a75575093c0e21ab1db"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex"
+sha256 = "d6057f2fb0c54241f44fed5e8959792f80c5d32188c51ccb46ad60f0df3025cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/web-edition.toml"
+sha256 = "fe2ecc4d75b3cdd973908a697e443a7ae252c71ab0b1dd8f462f2842c9904a68"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b/generated/scriptural-date-location-page.tex"
@@ -21008,8 +22996,14 @@ kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+sha256 = "8075d3161e064c1f4f9742882a8d056c4d56e12d1fb89447122c36ee283d8d7a"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
-sha256 = "6f6e7b40e2c43c29529af7ca1e21bd9158153bd0fc58834c8d3e8ee903af0d1d"
+sha256 = "0894a2a5d3078cea294751135167e3a3c58dce8628a6d8c1772ffe8888277f9d"
 kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
@@ -21783,7 +23777,7 @@ owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md"
-sha256 = "7345a67c59948fd95dd5a9fa22b7e696c7cb34fcb70605e7381c363ab0492cbf"
+sha256 = "4477836da08462cf445b22dbf6ba135f9d9fb36bcfae554904b8d3ebdb6075f0"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
@@ -21795,7 +23789,7 @@ owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2027.md"
-sha256 = "2cd8713fa39fa59e31863b8008d89277c2e3dd454233313a726e138f0b57b8f4"
+sha256 = "94df28e8d223d8b99b05a69c884c4fb162888abbf7a6725663d553992b8183d3"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
@@ -25082,6 +27076,240 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location-page.tex"
+sha256 = "f26fcaedf6c60a08cecd5c199eaf5a1c40147e845a9d58a303f533f6d357e946"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location.tex"
+sha256 = "dd460468caabfb3cf921544c1412d84064a76b4cd1c46463a2838f767bf966fd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex"
+sha256 = "dbdf55cb37038e4ba83681a2087e530a1126677bbe652118846b6fa8964eb70f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/instance/manifest.md"
+sha256 = "9b8c3608c91e50a251f850caeb19f149f93077c84c111bcd81fe4bdd2eabecdf"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex"
+sha256 = "2ca4f620e8ad65d00b8707f05c86f10b1faa7382c169632b789d82b17353c31f"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml"
+sha256 = "0d1bd3d359831d0de70e3b987112851f3061fe32a7014940aa873f94ff1b26ec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+sha256 = "eadaa45d7f6131334401404546460b8a79ac2d483993118d61dc66bc754cde37"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/publication.toml"
+sha256 = "9b9638acf19e1dd691593056b99185d9c8cf3bf670384894736c6a419e36160b"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-annotations.tex"
+sha256 = "8f2441ef67157368bb0ab5385714e9ae4af0291afcbdabf26952c079fd3415a2"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-inputs.toml"
+sha256 = "0eecfb96b80aad56bfe015104fad8800cc1912712115fbcbbcdccb1584407ac2"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-table.tex"
+sha256 = "9ad13d666a0910676eaea077c8791440417aa97bef1df4e68dea542b357819cb"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology.toml"
+sha256 = "8fe78540cf4c594a672a328409507e3fdbe1732a94aa69f90a4c31f3b7338c61"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/cold-review.md"
+sha256 = "f6f5ad60b47c8b9e0caa71fd5fc2a45ca296e4da96dc17d8e3e9677307c0906d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/context.md"
+sha256 = "09e8801383e1cf08d6c62836312e98e9b583c52c23980cf7f4251740cbd63db7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md"
+sha256 = "07d2be60e8cccaae604a0a2e2dce6774c54fb4dcf7f46380719fca3c383d8162"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md"
+sha256 = "d752e701e9246592b060fc59dc2b87f686921a32da0f746da278c9e1067ef82a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/review-dependencies.toml"
+sha256 = "680ae1f86bde007b7e083d4f77a138d920a135937b42d834bfbe20d2b7f150fc"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md"
+sha256 = "babf19a6bf9834659888554c920590618e61272ba8f702b31e73453bc0042f78"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml"
+sha256 = "398726e4be2fee5ac8da12bfc1f704cc3b20d5a0c832c849b5eee27b5e2105de"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-dispositions.toml"
+sha256 = "e88aff714c74417b800930075bdf72297ffd87249661ab3aac83c28f29a2aacf"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/10-opening.tex"
+sha256 = "5ca0c82a4504135896186855dba207f85399ff76854fda70faec361e6d123e77"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/20-appointed-texts.tex"
+sha256 = "6f6f95385c45e00cb924143182e1e79f8cea920ab66ab082f382cf38762a9558"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/30-detailed-commentary.tex"
+sha256 = "68538279a8404e780fc3bbc5af7e6e4fc7fa2453c254fda27f6d20aa90395805"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/40-lane-theotokos-and-fruitful-virginity.tex"
+sha256 = "6a82ac6d3cbe75aa818ec9cc081cc74ed9baf4fe896130aef2693518adda1439"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/50-lane-lawgiver-under-law-and-adoption.tex"
+sha256 = "00abb669194f203f44a326fef8c7a517a55611cc4ba524db633d2574e67a9017"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/60-lane-blessing-contemplation-and-peace.tex"
+sha256 = "3659b47398c10703646aa10909a680746545a120266b87a7b7a8e22f56033d70"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/70-comparison.tex"
+sha256 = "8f2229e7d89aa864a8f3a8919aca629c7105ff9ae8c6f726ea1ccffde7a6227a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/80-liturgical-resolution.tex"
+sha256 = "bc5f5aa87352fb0f0aead00ee4a8d88b1810879630e7a4673921a4de3086a800"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/90-scope.tex"
+sha256 = "bbb3897bb3c19b3eb07c6c17319b6dc7013acaf8b5c0b0a30399e9a634469c20"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/95-references.tex"
+sha256 = "41ba69c98f8cfb2af26946ee66547334bb3d4ae5aa6bb40b6251ce2214461c34"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/10-homily.tex"
+sha256 = "47bfca3644096cc0de24efdf1297f36192d38c42f243d844ba50b475a2eaf23d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/90-note.tex"
+sha256 = "a72c0712bc6daefbc4aaca6442f44d54c066cf8bf50af058778ec08a64c6759d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/10-inventory.tex"
+sha256 = "8682045f90c1570c27989a20c5ce79a29f8d5b1e130eb6ead6f7eea4a072f3a3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/20-overview.tex"
+sha256 = "637646e01af0e2496668e63ecdec780668b8874c0b52836e097c34ecc753d1a7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/30-themes.tex"
+sha256 = "3137f59ee6bed05ba40a3dba46fc02039bc22142807eb2e3cad0f2ce74fd3cdd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/40-commentary.tex"
+sha256 = "a5b9bd9c554cc8f5f7a5fe25cf2de6ac3d96bc6cec89fdc41bb564030b9441e6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/synthesis/90-apparatus.tex"
+sha256 = "34f3afa9d6b6391886157257f9e4a489534ba7d700e0f112ce7e73f3180fe77c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex"
+sha256 = "31a5024d3b4a1d55b764db9fd8cb6b10d9ed7f7631922246e1e537f33cb38673"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/web-edition.toml"
+sha256 = "93939d3d6b380a16257a4181fb6afc4f02f0b9a2cc4a2f036aa728c2fa37d960"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day/generated/scriptural-date-location-page.tex"
 sha256 = "58dd86446e0aeb6d4e896267a841c700d90c04452e41703cf812e25dbff21285"
 kind = "rendered-content"
@@ -25314,6 +27542,240 @@ path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-e
 sha256 = "988f566214b85e6a0df3b300cf31004b44f56f62ca058ed24d19e155fb2ca045"
 kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generated/scriptural-date-location-page.tex"
+sha256 = "b382e345fd26821afb764c23f84fe3b7bbd0eb61a653880acd5ec0ad2381ad2f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generated/scriptural-date-location.tex"
+sha256 = "d76898b221c500aaf82a9e92ffacf292bd2c372b04c30111cfcda3e9daf85239"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex"
+sha256 = "798a36bae9e1875cf4c86c14c8abc45008963a337c7c3083c94b7d4a0a9f8946"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/instance/manifest.md"
+sha256 = "dc21ac344ef4334b215e3862cce62b1e636ba8b87e616273f7a4da712d10b9c5"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex"
+sha256 = "f2a2034a39545c58726a922ad58230d9bcecb96758ce9bef918a93f68967f8f8"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+sha256 = "5c5e321a5b78cb10778d93c2f915b1ff463ce4b1b2f538e1dcf1fdb613a8a001"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/propers/verified.md"
+sha256 = "ef9db1996434127b695ff596ec39879888f2be2e0a689fb894c307b6d91913a3"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/publication.toml"
+sha256 = "5ccc19a0f3a144681fd866c6761cd711230f74e8f3ce5330920b87826b5fb818"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology-annotations.tex"
+sha256 = "70237fb34dfa1bfd2b9d107c1c853e03ea2907dc96706c6be302bb2aeec96539"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology-inputs.toml"
+sha256 = "05431ce3ce8369173e0daee8165f1b7e720783d07142ecaaa2b9d48a1bec0e4a"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology-table.tex"
+sha256 = "74f9f9c25d098325ec5772d38738ccf7ab4619fb82199ddde2d4b3a475cd02f3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology.toml"
+sha256 = "2e11d3309bdf4d8c4f73fd7bf14f856d7011bdbbd791e04854b09f5eecd05679"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/cold-review.md"
+sha256 = "8d200dd10cc20768d1cc9738005367d318f8c8794597d132af232df06989ced1"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/context.md"
+sha256 = "122c814c5744fc96d94ba2145652b31d859a4d1e1603da270b77dad6a6407414"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/interpretations.md"
+sha256 = "de1372e8e87c3b61bc91a5b7595501232ce92d709265ddcb0f91b05d8cb71ad1"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/production-review.md"
+sha256 = "bce04caf837ecff16d56eb65b648d6d19a973d4568084a4dd9b21e415d228787"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/review-dependencies.toml"
+sha256 = "b155f048f33446f23aa59c59a9d735ee16c8664c7078fc5c2d8b17738a3997c6"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/scope.md"
+sha256 = "79d8f601fae3fca320da8655cba714917cc8a4c83c3ddf586c2ad3f23a1ae91d"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/source-bindings.toml"
+sha256 = "94e17e1f6cd3be55de54f7472f08345a4cc20683e95d751987c04e806bebfa16"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/source-dispositions.toml"
+sha256 = "3f78ba4ab7423ddb67e5cc66b0d99df30796e999dde74d9ad667de83f59633e4"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/10-opening.tex"
+sha256 = "f83103823bbeace7883291d128a3666711d3941231ccffecc4ee07d15c74e152"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/20-appointed-texts.tex"
+sha256 = "5a75dcdeba3dbe16f787afc439455216c0c787bf7b94c93819d2e822fb530bac"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/30-detailed-commentary.tex"
+sha256 = "141714572168bc60e03472fd876f42761ad97177590a4a72d0b01e8284ee3d02"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/40-lane-watch-to-nightless-city.tex"
+sha256 = "167af9f455d6fdee2148c47467c02a8993dc8f1c1310d0df0cfdb9bbc13d316e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/50-lane-exiles-and-nations-gathered.tex"
+sha256 = "95be4862e4e2dd3d4972b7027e927647f451fed47544d3dc17b93dd4e68872d2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/60-lane-humble-king-and-priestly-lamb.tex"
+sha256 = "0ba6014e33770f4cd28196ecf8b26c06d842bb5535afdc4b1bfa039be91bdc12"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/70-comparison.tex"
+sha256 = "aefd216b6597764bf38016880d01b0f13f2756f07016265bb9bbae61072bc0d4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/80-liturgical-resolution.tex"
+sha256 = "0b13c94491bda1c1af1b13ff95451e5ed85f1e9311b1b329f1725cffe09f6d55"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/90-scope.tex"
+sha256 = "c25a13dc7923270140907efe9fcf32fc1db6fbb03e80b5cf95a9f87fc474a3ab"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/95-references.tex"
+sha256 = "b0879ab0ee0c74da8c426a233b3f6427d516eab8ece30dd5baf303d803c178e9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/homily/10-homily.tex"
+sha256 = "5d5b314e28d9403f6e69d4a6b9a39b4d8a580e5be90ea444118971c1848f48f2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/homily/90-note.tex"
+sha256 = "fa16dfe50ed31de65ce21f13a22af3e6f1f4287dde01132fac49e6ffad6286eb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/10-inventory.tex"
+sha256 = "fda04d9ee32e3c18010b1215a65bdcaa02fe18c5f01c06f94fa3ed62eb6eb262"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/20-overview.tex"
+sha256 = "7e63056b2f0f0aaad3202d5a414fdecccf39d527f37be50c4d677d520269971d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/30-themes.tex"
+sha256 = "763b11de8ee2c6f447b80eecea01a55cf453e5f2b8c66b19e00519c09018c4d6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/40-commentary.tex"
+sha256 = "96a015ffe1dfe73c25562993d11d79a15218ef0e66279eb64091e715085d3087"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/synthesis/90-apparatus.tex"
+sha256 = "759a12dd20bc4612d4ebea4643f396602eb6a51be0710c751ffc2e26cdb67981"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex"
+sha256 = "8dbfe9a4fa9108dfbd6709084f616f7e9558f80ae374d567e71ccbe381fa8458"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
+
+[[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/web-edition.toml"
+sha256 = "0360e14b306fe92f9fb33c0a849f69c3589048e5ace9c218e85fb177a82b4775"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"]
 
 [[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b/generated/scriptural-date-location-page.tex"
@@ -25586,8 +28048,14 @@ kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
 [[files]]
+path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+sha256 = "b677beaffa2f6062c38b02cd5eda2fab82b573bc37583d77377faef2a4ba98d8"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
+
+[[files]]
 path = "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
-sha256 = "c285b1704cd8641aa18e443c3ac33f677d4a72b7a5e960749cd076b81d89464f"
+sha256 = "33dabb97214a8c74afeb4f6073638186f6472b1043865ff6b23a6cee139ad70e"
 kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"]
 
