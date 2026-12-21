@@ -497,6 +497,7 @@ catalog checks follow separately. Print layout remains unverified.
 | 2026-12-24 | Vigil of the Nativity in the 1962 Missal | English | [`0768f7f4381a533d`](src/gpt/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md) |
 | 2027-01-01 | octave day in the 1962 Missal | Spanish | [`3dda9f073b397a64`](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-nativity/research/production-review.md) |
 | 2026-12-24 | U.S. Christmas Vigil | English | [`d03eb7bbbe837297`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/production-review.md) |
+| 2026-12-25 | U.S. Christmas Mass during the Night | English | [`f9b466bc3c371000`](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/production-review.md) |
 
 ## Main integration of the January Sunday guides, 16 December 2026
 
