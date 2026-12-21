@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'The Nativity of the Lord (Christmas)'
+source-line = 'Roman Missal, Third Edition --- United States, Years A, B and C'
+running-head = 'The Nativity of the Lord at the Vigil Mass'
+
+[document.main]
+pdftitle = 'The Nativity of the Lord (Christmas) at the Vigil Mass'
+pdfsubject = 'Joseph, the name of Jesus and the return of the Judge in the U.S. Mass of 24 December 2026'
+subtitle = 'At the Vigil Mass'
+occasion-line = 'Thursday evening, 24 December 2026'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'joseph-names-the-son' },
+  { component = 'confidence-before-the-judge' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'The Nativity of the Lord at the Vigil Mass | Concise Study'
+pdfsubject = 'The two parts of the angel’s message to Joseph in Matthew 1:21 at the U.S. Vigil Mass'
+subtitle = 'At the Vigil Mass --- Concise Study'
+occasion-line = 'Thursday evening, 24 December 2026'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'The Nativity of the Lord at the Vigil Mass | Homily'
+pdfsubject = 'The promise in the name of Jesus and the hope of meeting him as Judge'
+subtitle = 'At the Vigil Mass --- Homily'
+occasion-line = 'Thursday evening, 24 December 2026'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
