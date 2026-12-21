@@ -1,0 +1,204 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night"
+calendar = "postconciliar"
+formula = "PC-S05-ABC-NIGHT"
+shared_owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+
+[[elements]]
+key = "martyrology"
+name = "Proclamation of the Nativity"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The proclamation gives a sequence of events without assigning a biblical pericope."
+
+[[elements]]
+key = "entrance"
+name = "Entrance"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = [{ ref = "Psalm 2:7", citation = "Psalm 2:7", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "entrance-rejoice"
+name = "Alternative Entrance"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "A composed invitation with no Scripture citation."
+
+[[elements]]
+key = "gradual-entrance"
+name = "Roman Gradual Entrance"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 2:7", citation = "Psalm 2:7", system = "vulgate", kind = "appointed" }, { ref = "Psalm 2:1-2,8", citation = "Psalm 2:1-2,8", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "simple-entrance"
+name = "Simple Gradual Entrance"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 2:7", citation = "Psalm 2:7", system = "vulgate", kind = "response" }, { ref = "Psalm 2:1,6a,8-11,13b", citation = "Psalm 2:1,6a,8-11,13b", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no biblical locus for this text (Collect)."
+
+[[elements]]
+key = "first-reading"
+name = "First reading"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Isaiah 9:2-7", citation = "Isaiah 9:2-7", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "psalm"
+name = "Responsorial Psalm"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 96:1-2a,2b-3,11-12,13", citation = "Psalm 96:1-2a,2b-3,11-12,13", system = "hebrew", kind = "appointed" }, { ref = "Luke 2:11", citation = "Luke 2:11", system = "vulgate", kind = "response" }]
+
+[[elements]]
+key = "gradual-responsory"
+name = "Roman Gradual responsory"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 109:3", citation = "Psalm 109:3", system = "vulgate", kind = "appointed" }, { ref = "Psalm 109:1", citation = "Psalm 109:1", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "simple-responsory"
+name = "Simple Gradual responsory"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 109:3d", citation = "Psalm 109:3d", system = "vulgate", kind = "response" }, { ref = "Psalm 109:3ab,1a,2,4-5,7", citation = "Psalm 109:3ab,1a,2,4-5,7", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "seasonal-response"
+name = "Christmas response (173)"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = []
+non_scriptural_reason = "The seasonal response on seeing glory has no printed Scripture reference."
+
+[[elements]]
+key = "seasonal-psalm"
+name = "Christmas psalm (174)"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 98:1,2-3ab,3cd-4,5-6", citation = "Psalm 98:1,2-3ab,3cd-4,5-6", system = "hebrew", kind = "identified-basis" }, { ref = "Psalm 98:3cd", citation = "Psalm 98:3cd", system = "hebrew", kind = "response" }]
+
+[[elements]]
+key = "second-reading"
+name = "Second reading"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Titus 2:11-14", citation = "Titus 2:11-14", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "acclamation"
+name = "Alleluia"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Cf. Luke 2:10-11", citation = "Luke 2:10-11", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gradual-alleluia"
+name = "Roman Gradual Alleluia"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 2:7", citation = "Psalm 2:7", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "simple-alleluia"
+name = "Simple Gradual Alleluia"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 97:1ab,2", citation = "Psalm 97:1ab,2", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simple-alleluiatic-psalm"
+name = "Simple Gradual alleluiatic psalm"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 97:1-4", citation = "Psalm 97:1-4", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Luke 2:1-14", citation = "Luke 2:1-14", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "christmas-intercession"
+name = "Christmas example for the Universal Prayer"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no biblical locus for this text (Christmas example for the Universal Prayer)."
+
+[[elements]]
+key = "gradual-offertory"
+name = "Roman Gradual Offertory"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 95:11a,13a", citation = "Psalm 95:11a,13a", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "simple-offertory"
+name = "Simple Gradual Offertory"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 95:11a,13a", citation = "Psalm 95:11a,13a", system = "vulgate", kind = "adaptation" }, { ref = "Psalm 95:1-3,8b-9a,13b", citation = "Psalm 95:1-3,8b-9a,13b", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "offerings"
+name = "Prayer over the Offerings"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no biblical locus for this text (Prayer over the Offerings)."
+
+[[elements]]
+key = "preface-light"
+name = "Preface I of the Nativity"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no biblical locus for this text (Preface I of the Nativity)."
+
+[[elements]]
+key = "preface-restoration"
+name = "Preface II of the Nativity"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no biblical locus for this text (Preface II of the Nativity)."
+
+[[elements]]
+key = "preface-exchange"
+name = "Preface III of the Nativity"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no biblical locus for this text (Preface III of the Nativity)."
+
+[[elements]]
+key = "communicantes"
+name = "Night commemoration in the Roman Canon"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no biblical locus for this text (Night commemoration in the Roman Canon)."
+
+[[elements]]
+key = "communion"
+name = "Communion"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = [{ ref = "John 1:14", citation = "John 1:14", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gradual-communion"
+name = "Roman Gradual Communion"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 109:3bcd", citation = "Psalm 109:3bcd", system = "vulgate", kind = "adaptation" }, { ref = "Psalm 109:1-5,7", citation = "Psalm 109:1-5,7", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simple-communion"
+name = "Simple Gradual Communion"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [{ ref = "Psalm 97:3cd", citation = "Psalm 97:3cd", system = "vulgate", kind = "response" }, { ref = "Psalm 97:1ab,4-9", citation = "Psalm 97:1ab,4-9", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "after-communion"
+name = "Prayer after Communion"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no biblical locus for this text (Prayer after Communion)."
+
+[[elements]]
+key = "nativity-blessing"
+name = "Solemn blessing of the Nativity"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Missal gives no biblical locus for this text (Solemn blessing of the Nativity)."
