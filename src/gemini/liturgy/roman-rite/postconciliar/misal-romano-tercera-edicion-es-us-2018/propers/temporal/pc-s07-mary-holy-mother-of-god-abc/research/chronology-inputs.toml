@@ -1,0 +1,106 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+calendar = "postconciliar"
+formula = "PC-S07-ABC"
+shared_owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon-salve"
+name = "Antífona de entrada (Opción 1)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Antífona de entrada compuesta en verso latino cristiano (Salve, sancta Parens, Sedulio, Carmen Paschale II, 63-64; latín colacionado de dominio público en Mame 1922 p. 49*; texto español del Misal Romano de 2018 retenido); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "entrance-antiphon-lux-fulgebit"
+name = "Antífona de entrada (Opción 2)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = [
+  { ref = "Isaiah 9:2", citation = "Isaiah 9:2", system = "vulgate", kind = "adaptation" },
+  { ref = "Isaiah 9:6", citation = "Isaiah 9:6", system = "vulgate", kind = "adaptation" },
+  { ref = "Luke 1:33", citation = "Luke 1:33", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Oración colecta"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración colecta compuesta del Misal Romano (Deus, qui salutis aeternae; latín colacionado de dominio público en Pustet 1862 p. 30 conforme a la enmienda de 2008, con testimonio histórico del Hadrianum p. 16; español de 2018 retenido); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Numbers 6:22-27", citation = "Numbers 6:22-27", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Salmo responsorial"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Psalm 67:2-3, 5, 6, 8", citation = "Psalm 67:2-3, 5, 6, 8", system = "hebrew", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Galatians 4:4-7", citation = "Galatians 4:4-7", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-acclamation"
+name = "Aclamación antes del Evangelio"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Hebrews 1:1-2", citation = "Hebrews 1:1-2", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Evangelio"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Luke 2:16-21", citation = "Luke 2:16-21", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-the-offerings"
+name = "Oración sobre las ofrendas"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración sobre las ofrendas compuesta del Misal Romano (íncipit Deus, qui bona cuncta inchoas; cuerpo latino moderno y español de 2018 retenidos sin reconstrucción); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "preface-bvm-1"
+name = "Prefacio I de Santa María Virgen"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Prefacio propio I de Santa María Virgen (postconciliar:preface:mary-1, Et te in sollemnitate, unido al Communicantes propio de la Octava en Plegaria I o a Plegarias II o III; textos retenidos); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Antífona de la Comunión"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = [
+  { ref = "Hebrews 13:8", citation = "Hebrews 13:8", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Oración después de la Comunión"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración después de la Comunión compuesta del Misal Romano (íncipit Sumpsimus, Domine, laeti; cuerpo latino moderno y español de 2018 retenidos sin reconstrucción); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "solemn-blessing-new-year"
+name = "Bendición solemne facultativa al comienzo del año"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Fórmula facultativa de bendición solemne al comienzo del año (Bendición solemne n. 3, Initio anni, Ordo Missae p. 371; IGMR 90; texto retenido); sin perícopa bíblica señalada."

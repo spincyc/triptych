@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Octava de la Natividad (1962)"
+
+[document.main]
+pdftitle = "La Octava de la Natividad del Señor: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para In octava Nativitatis Domini en el Missale Romanum de 1962 (viernes 1 de enero de 2027)"
+title = "La Octava de la Natividad del Señor"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{In octava Nativitatis Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In octava Nativitatis Domini}, I clase (Estación en Santa María en Trastévere)"
+occasion-line = "Viernes 1 de enero de 2027 --- Calendario Romano General universal (día de precepto)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-eighth-day-circumcision-and-saving-name" },
+  { component = "lane-angel-of-great-counsel-and-final-speech-in-the-son" },
+  { component = "lane-pedagogy-of-grace-and-cleansed-people" },
+  { component = "lane-fruitful-virginity-new-canticle-and-stational-memory" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "La Octava de la Natividad del Señor: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para In octava Nativitatis Domini en el Missale Romanum de 1962 (viernes 1 de enero de 2027)"
+title = "La Octava de la Natividad del Señor"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{In octava Nativitatis Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In octava Nativitatis Domini}, I clase (Estación en Santa María en Trastévere)"
+occasion-line = "Viernes 1 de enero de 2027 --- Calendario Romano General universal (día de precepto)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "La Octava de la Natividad del Señor: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para In octava Nativitatis Domini en el Missale Romanum de 1962 (viernes 1 de enero de 2027)"
+title = "La Octava de la Natividad del Señor"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{In octava Nativitatis Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In octava Nativitatis Domini}, I clase (Estación en Santa María en Trastévere)"
+occasion-line = "Viernes 1 de enero de 2027 --- Calendario Romano General universal (día de precepto)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

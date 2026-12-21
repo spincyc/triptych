@@ -1,0 +1,97 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
+calendar = "postconciliar"
+formula = "PC-S09-ABC-VIGIL"
+shared_owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Antífona de entrada"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "Baruch 5:5", citation = "Baruch 5:5", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Oración colecta"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración colecta compuesta de la Misa de la Vigilia (íncipit Corda nostra, quaesumus, Domine; body_status = removed, cuerpo latino moderno y español de 2018 retenidos; conclusión larga IGMR 54); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Isaiah 60:1-6", citation = "Isaiah 60:1-6", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Salmo responsorial"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Psalm 72:1-2, 7-8, 10-11, 12-13", citation = "Psalm 72:1-2, 7-8, 10-11, 12-13", system = "hebrew", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Ephesians 3:2-3a, 5-6", citation = "Ephesians 3:2-3a, 5-6", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-acclamation"
+name = "Aclamación antes del Evangelio"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Matthew 2:2", citation = "Matthew 2:2", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Evangelio"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/propers/verified.md"
+citations = [
+  { ref = "Matthew 2:1-12", citation = "Matthew 2:1-12", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-the-offerings"
+name = "Oración sobre las ofrendas"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración sobre las ofrendas compuesta de la Misa de la Vigilia (íncipit Suscipe, quaesumus, Domine, munera nostra; body_status = removed, cuerpo latino moderno y español de 2018 retenidos; conclusión breve IGMR 77); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "preface-of-the-epiphany"
+name = "Prefacio de la Epifanía"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Prefacio propio de la Epifanía del Señor (postconciliar:preface:epiphany-1 en Ordo Missae, Praefationes, artefacto PDF pp. 311-346, acoplado con Plegaria Eucarística I con Communicantes propio, II o III; textos retenidos); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Antífona de la Comunión"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
+citations = [
+  { ref = "Revelation 21:23", citation = "Revelation 21:23", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Oración después de la Comunión"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración después de la Comunión compuesta de la Misa de la Vigilia (íncipit Sacra alimonia renovati; body_status = removed, cuerpo latino moderno y español de 2018 retenidos; conclusión breve IGMR 89); sin perícopa bíblica señalada."
+
+[[elements]]
+key = "solemn-blessing-epiphany"
+name = "Bendición solemne de la Epifanía del Señor (facultativa)"
+owner = "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Bendición solemne facultativa de la Epifanía del Señor (n. 4, In Epiphania Domini; Ordo Missae, Benedictiones sollemnes, artefacto PDF p. 372, IGMR 90; texto retenido); sin perícopa bíblica señalada."

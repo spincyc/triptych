@@ -1,0 +1,813 @@
+# Disposiciones de fuentes para La Octava de la Natividad del Señor (Missale Romanum de 1962, es-US).
+# Reconcilia 1 a 1 los 69 vínculos de research/source-bindings.toml con sus huellas exactas binding_sha256.
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"
+numbering = "vulgate"
+
+[[sources]]
+id = "missale-1962-cmaa-facsimile-pdf"
+binding_index = 1
+binding_sha256 = "f3e9d47ea608ead418452cfd2a81d4ee3c6e337f1488a7fa92189fff47edf52b"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+locus = "Missale Romanum (1962), pp. 33-34, 284 y 302-305"
+relationship = "lead"
+disposition = "lead"
+reason = "Facsímil remoto catalogado del Missale Romanum de 1962 sin inspección local directa; las oraciones, rúbricas, grado, estación y Communicantes se verifican mediante los pasajes colacionados registrados."
+
+[[sources]]
+id = "missale-1962-octava-orations"
+binding_index = 2
+binding_sha256 = "980af72778bf8ab3ce1c4916dc701f597fce57724f80b3b949012d641e4737c3"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-octava-nativitatis-domini-orations"
+source_fingerprint = "sha256:ad151fd6834a6e8a4da1086807816a26804287a55ed8bb9fd7e2c59adb05d972"
+locus = "Missale Romanum (1962), pp. 33-34, nn. 227 y 233"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación visual oficial de la Colecta y Secreta de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-octava-postcommunion"
+binding_index = 3
+binding_sha256 = "4396eaea1b0d6b9bc4940635a0b098d151a1795384d3b1af62b25c0a9c802d0f"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.next-leads-3-octava-nativitatis-domini-postcommunion-20261023"
+source_fingerprint = "sha256:54872444a61424acc627a10a62dd4829d14eb713628bdbc06f4b13923315b4d3"
+locus = "Missale Romanum (1962), p. 34, n. 235"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación visual oficial a 200/400 ppp de la Poscomunión de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-propers-collation"
+binding_index = 4
+binding_sha256 = "a0d0b1ff84e6a2d8af19aa711b5a3793967ff42bb70bdad40dcdd6ca94e737f4"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-handbook-1962-propers-collation"
+source_fingerprint = "sha256:135fc67f27da511274dc82ae4d1bf7e07b64d21894a721e6d9cf37a5d4894cfd"
+locus = "Missale Romanum (1962), pp. 33-34, nn. 226-235"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación visual oficial de íncipits, rúbricas y propios del 1 de enero; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-titles-ranks-stations"
+binding_index = 5
+binding_sha256 = "18545a1118ce44d1afdfd44d53055d4a96f39768c2e11d104984fb402b00f392"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.christmas-handbook-1962-hist-octave-titles-ranks-stations"
+source_fingerprint = "sha256:6789af53e82728675b498e8235415c24005ed46e2958b22ded5ab6b73ce63ff8"
+locus = "Missale Romanum (1962), p. 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación oficial de título, grado de I clase y estación romana; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-rgmr"
+binding_index = 6
+binding_sha256 = "8b984aa5bd516043ef11bc179679d8ef187d2171513b10a666a17e1a588cf6d3"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+locus = "Missale Romanum (1962), Rubricae generales Missalis Romani"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Derecho rubrical oficial del Misal de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "missale-1962-canon-communicantes"
+binding_index = 7
+binding_sha256 = "59bf3de4c1169b6b542cecd4538d41555d83d0243194b843d5b20c095e9b656a"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+locus = "Missale Romanum (1962), pp. 302-305, nn. 1090 y 1093-1100"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación visual oficial del Canon Communicantes con san José; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-calendarium-christmas"
+binding_index = 8
+binding_sha256 = "834dfd8e520f1a50349fb3dd513911094dcfa4b00e623965c60c81eb3adaf139"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-calendarium-christmas-entries"
+source_fingerprint = "sha256:9b16c7e04b83fdad9deb0e823ee0e94b6104c0f57918969aaac44d2f6017d019"
+locus = "AAS 52 (1960), p. 686, Ianuarius 1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Calendario romano promulgado en 1960; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-variationes-calendario"
+binding_index = 9
+binding_sha256 = "a4ab168ac9e06de264d3f39a7fffc8cf6ed7a972b3a1fcf0abbb0cb6d2f8bf8f"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-variationes-calendario-christmas"
+source_fingerprint = "sha256:5ea051b8b738622e001741a6198a74560c4b9d28b975877055f695300571f288"
+locus = "AAS 52 (1960), pp. 706-707, cap. I, nn. 6 a y 12 a"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Decreto rubrical de 1960 sobre título y grado del 1 de enero; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-rg-67"
+binding_index = 10
+binding_sha256 = "a831159a5928c6bb0864386bface531dde9610cfc9798f829d3ff1b1f83f7104"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-67"
+source_fingerprint = "sha256:ac976046f8c9811997692496a114ffc347428b4b75181b20a30091f928f40b9b"
+locus = "AAS 52 (1960), p. 606, RG 67"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical de 1960 sobre la Octava de la Natividad; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-rg-72"
+binding_index = 11
+binding_sha256 = "9953fd91b22a8863f46f503aafe7cf8aa6e2a2fd649b5b143600adda3dc1ce87"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-72"
+source_fingerprint = "sha256:37abf048c30660e7045a5e45dcfc5787d6ef86bb888e769b8aa66fcc73cb54db"
+locus = "AAS 52 (1960), p. 607, RG 72 y 72 a-b"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical de 1960 sobre los límites del tiempo natalicio; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-rg-115-a-c"
+binding_index = 12
+binding_sha256 = "855888dc2d369556932ee3ad75c6a27abca2dc2c825eb24005775a2576c3152f"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+locus = "AAS 52 (1960), p. 616, RG 115 a-c"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical de 1960 sobre conclusiones de oraciones; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-rgmr-475"
+binding_index = 13
+binding_sha256 = "1390047e5258407da757f87e78d81a6e3301cbab46537759dcbcdb1c338ca0f5"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-475"
+source_fingerprint = "sha256:4310cb59c72cb771949c363592b923f2a55a10ccd01f384b585242b920ff8724"
+locus = "AAS 52 (1960), pp. 676-677, RGMR 475 b y d"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical de 1960 sobre el Credo; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-rgmr-484"
+binding_index = 14
+binding_sha256 = "26697b8c5494f9695cdab1231408ea94f4ba1ee8bb4ed2fc5cfee031a66da600"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-484"
+source_fingerprint = "sha256:95bc9bdb755a2a852417248611e1ece27d522dfecb90d9e6f20f444c7e095155"
+locus = "AAS 52 (1960), p. 678, RGMR 484 a"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical de 1960 sobre el Prefacio de la Natividad; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-rgmr-501"
+binding_index = 15
+binding_sha256 = "dd2df7ba02020cb2d483c01228cfd65958dcd5d752d696df101ffcf105374d8d"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-501"
+source_fingerprint = "sha256:ff092a15add2062688d0e00c1be4e1f51422ae9d9881ceac807354350bdc3033"
+locus = "AAS 52 (1960), p. 679, RGMR 501"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical de 1960 sobre el Communicantes propio; no es comentario bíblico."
+
+[[sources]]
+id = "aas-52-rgmr-507"
+binding_index = 16
+binding_sha256 = "7ba823fd4b197b5d451223a52e05d6cc6775280e8bc3c15ca6343fd416e3ddb8"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+locus = "AAS 52 (1960), RGMR 507"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Norma rubrical de 1960 sobre la despedida; no es comentario bíblico."
+
+[[sources]]
+id = "cic-1917-can-1247"
+binding_index = 17
+binding_sha256 = "133576bd2dfe5c3b2b58f582e425dcd15a3193046cec421be9890f59b0172377"
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-1247-paragraphs-1-3"
+source_fingerprint = "sha256:279531e77240f30ed7541f38348f157c8654f0e5dc8398b1b8d3bebed2d7c717"
+locus = "Codex Iuris Canonici (1917), can. 1247 §§ 1 y 3 (p. 357)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Derecho canónico histórico de 1917 sobre días de precepto; no es comentario bíblico."
+
+[[sources]]
+id = "cic-1917-can-1248"
+binding_index = 18
+binding_sha256 = "60b3990b512d7eb123e372fa03fd54506f1ba9179f16f91ca2544343141cac61"
+source_id = "passage.catholic-church.codex-iuris-canonici-1917.vatican-polyglot-1918.christmas-handbook-1962-law-canon-1248"
+source_fingerprint = "sha256:2f804da2c9314d7ca7fbf5a173217dc7905caea1fb3dfd57592e005f7141c5a5"
+locus = "Codex Iuris Canonici (1917), can. 1248 (p. 357)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Derecho canónico histórico de 1917 sobre la observancia festiva; no es comentario bíblico."
+
+[[sources]]
+id = "pustet-1862-octava"
+binding_index = 19
+binding_sha256 = "d5c1aac5121a56ac2e39640d221b6bf14ee37938d94bb79d95e185b62d8e4eab"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Pustet Ratisbona 1862, pp. 30-31"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo litúrgico latino en dominio público; no es comentario bíblico."
+
+[[sources]]
+id = "pustet-1862-postcommunion-images"
+binding_index = 20
+binding_sha256 = "cf1b28284451b24875444eec4ec3341d1ac96c7d6aed96fe373e0cfed949bba5"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.next-leads-3-octava-nativitatis-domini-postcommunion-20261023"
+source_fingerprint = "sha256:db561695b473fadcb072f58b8ecf623e763a3d35d134ee61ccabfc7f732f1df5"
+locus = "Pustet Ratisbona 1862, pp. 30-31 (Poscomunión)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo latino verificado de página de Pustet 1862; no es comentario bíblico."
+
+[[sources]]
+id = "projection-1962-collect"
+binding_index = 21
+binding_sha256 = "f5804be09a8da08648e5bf2c3f9bdb7ba223b7ab420d0bd0b0b6067336a1574d"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.octava-nativitatis-domini-collect"
+source_fingerprint = "sha256:9c4b45c488011abc428f7f6dd0915f79268f01e7922a3672ab33f8d45b1e65b3"
+locus = "Proyección editorial latina: Colecta del 1 de enero"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial del texto latino de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "projection-1962-secret"
+binding_index = 22
+binding_sha256 = "df597b7e6c32163f12917e0195c821ccbbf666862915ee4b9f77535cfe1934d3"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.octava-nativitatis-domini-secret"
+source_fingerprint = "sha256:8fac9e21f77f1c21c66cca66b25a907e10db378197aafecbad5e5eb6a8054bb8"
+locus = "Proyección editorial latina: Secreta del 1 de enero"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial del texto latino de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "projection-1962-postcommunion"
+binding_index = 23
+binding_sha256 = "ecee3b0e58f3bbc5237fbc96f6ff897e141158414ceb5a9e06880c13f34df699"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-23-next-leads-3.target-damage-octava-nativitatis-domini-postcommunion"
+source_fingerprint = "sha256:086f53f92d7f25e9f70e097c2b54e370bb96a5920ae44901aa8ad613309d5736"
+locus = "Proyección editorial latina: Poscomunión del 1 de enero"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial del texto latino de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "mame-1922-preface-nativity"
+binding_index = 24
+binding_sha256 = "0ad88dbe7524f5de088bcd5608eddc1f60e76843a5cb7de17be7aa8d43cd29ed"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-nativitate"
+source_fingerprint = "sha256:842583adc816d6058b4e80e27f3d8269e49a3c71961aa22f292d171de50f3f2f"
+locus = "Tours Mame 1922, p. 329, Praefatio de Nativitate"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo latino en dominio público del Prefacio; no es comentario bíblico."
+
+[[sources]]
+id = "mame-1922-communicantes-common"
+binding_index = 25
+binding_sha256 = "158f7196198a405eb2e23688f030822fc880e782af9199bee2c139616c6abd97"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+locus = "Tours Mame 1922, p. 341, Communicantes común"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo latino en dominio público del Canon; no es comentario bíblico."
+
+[[sources]]
+id = "projection-1962-communicantes-heads"
+binding_index = 26
+binding_sha256 = "16a29b076e6f31c6180ff360d6cbec652a1b7440fd33a1f2c04027935f02a4f7"
+source_id = "artifact.triptych.roman-1962-ordinary-editorial-projection.editorial-projection-2026-10-19.proper-communicantes-four-heads-20261026-1e80c25b"
+source_fingerprint = "sha256:d13911bd8aa56c42134f789524cdde893e32967f72790e705a55c069b7198498"
+locus = "Proyección editorial: Communicantes propio de la Natividad (forma diurna)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial del Ordinario de 1962; no es comentario bíblico."
+
+[[sources]]
+id = "hadrianum-wilson-1915-octave-day"
+binding_index = 27
+binding_sha256 = "f6dcd8dab4730b39fe115985db08f94d5dbe6de7d0514598db25f9d2891633d7"
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-handbook-1962-hist-hadrianum-octave-day"
+source_fingerprint = "sha256:7c68cab30f623d04051c868fcc1865bbfa89730b72683a3ee28030bd4e440bd0"
+locus = "Hadrianum (Wilson 1915), p. 16, fol. 19v"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pasaje verificado de sacramentario histórico latino; no es comentario bíblico."
+
+[[sources]]
+id = "hadrianum-wilson-1915-full"
+binding_index = 28
+binding_sha256 = "8096ed919a434ee3d67b8f7da7809e7575d4b99e369c0b5a8d72b0304105833c"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+locus = "Hadrianum (Wilson 1915), fols. 9, 19v, 83v y 159"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico de sacramentario latino; no es comentario bíblico."
+
+[[sources]]
+id = "gelasianum-wilson-1894"
+binding_index = 29
+binding_sha256 = "0c5c20343aa8a624fcf12fbf5e771559463cd010ff1acef2d307c395937f5c5a"
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+locus = "Sacramentarium Gelasianum Vetus (Wilson 1894)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico de sacramentario latino; no es comentario bíblico."
+
+[[sources]]
+id = "vulgate-isaias"
+binding_index = 30
+binding_sha256 = "62f086080d5460fdeeefae2fe7a850080c7befc0da6849db4e2082a2329f326b"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Isa.9.6-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico canónico latino; no es comentario."
+
+[[sources]]
+id = "vulgate-psalms"
+binding_index = 31
+binding_sha256 = "a1f1cd14dc61178570864cfe5e0205da22e3013a06b9ad4c18fd71b5df39732d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.88.12-15; Ps.97.1-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico canónico latino; no es comentario."
+
+[[sources]]
+id = "vulgate-luke"
+binding_index = 32
+binding_sha256 = "9be83b2d8db2c6df415a52173f2ee048eeeb385ca04c38f052d28589b60bf446"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.2.21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico canónico latino; no es comentario."
+
+[[sources]]
+id = "vulgate-titus"
+binding_index = 33
+binding_sha256 = "17977d15e42dbde7678392e8e3d5fbb97cd21e5de3653f002b91c8dbfb9bdb32"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-63-titus-83aa7065"
+source_fingerprint = "sha256:4434d1e24e43571b069936a7fced03afa045cd8a94182a5e992d0268cfcb2ac7"
+locus = "Titus.2.11-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico canónico latino; no es comentario."
+
+[[sources]]
+id = "vulgate-hebrews"
+binding_index = 34
+binding_sha256 = "d04810f8386be00369462c72b338014dc3a32c365e48b4272efc733b597fc9fb"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+locus = "Heb.1.1-3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico canónico latino; no es comentario."
+
+[[sources]]
+id = "torres-amat-isaias"
+binding_index = 35
+binding_sha256 = "9f17d55a6f52b504573cb966391cd303a02d52c742bc48e970dbffc94c77cd11"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Isa.9.6-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Traducción bíblica de estudio en español en dominio público; no es comentario."
+
+[[sources]]
+id = "torres-amat-salmos"
+binding_index = 36
+binding_sha256 = "b0d6c5a862758eb527c1dc013af0f25076ef4e6eec5be23abcf98eeb0c6321f6"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.88.12-15; Ps.97.1-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Traducción bíblica de estudio en español en dominio público; no es comentario."
+
+[[sources]]
+id = "torres-amat-lucas"
+binding_index = 37
+binding_sha256 = "4de4a27ffcb959dce3e74f4e49778fad0b83092d13e17457387391e44a0b192b"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Luke.2.21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Traducción bíblica de estudio en español en dominio público; no es comentario."
+
+[[sources]]
+id = "torres-amat-tito"
+binding_index = 38
+binding_sha256 = "9253871182fb263ba3cb0836e6d5de93f0324a8868e4c35ae339263aa6e62e00"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-63-tito-f049bef5"
+source_fingerprint = "sha256:8d28ff4508d8cf0b3c6d0829deb5bf312911c136cf17ca29199e05c5b744a77f"
+locus = "Titus.2.11-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Traducción bíblica de estudio en español en dominio público; no es comentario."
+
+[[sources]]
+id = "torres-amat-hebreos"
+binding_index = 39
+binding_sha256 = "a4fbabb094a9d0fc73d96c3f93408eb38e40eed289ad1e858d5a2c62a0d6eb42"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+locus = "Heb.1.1-2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Traducción bíblica de estudio en español en dominio público; no es comentario."
+
+[[sources]]
+id = "bernard-sermones-circuncision-es"
+binding_index = 40
+binding_sha256 = "f5a0d684028e9eec8dfb178b091bc7aff77b7195116f2f4bc75f64478bca5f0e"
+source_id = "artifact.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.spanish-3f8a92f0"
+source_fingerprint = "sha256:5feaa3f207914967332778aaca73295a9c52a4523f3903f126856a1d01e49ffd"
+locus = "Sermones en la Circuncisión I, II, III y Octava (Sabbatismus es)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }, { token = "Is", first_chapter = 9, first_verse = 6, last_chapter = 9, last_verse = 6 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Predicación doctoral en traducción española publicada (Sabbatismus, CC BY-SA 4.0) inspeccionada directamente; diferida en espera de extracción de pasaje en Catena."
+
+[[sources]]
+id = "leo-sermones-21-22-24-es"
+binding_index = 41
+binding_sha256 = "9d66bf0c9c95da0c23519eca330a41dc75dc46a12e59ba714e4ff0dcd61d305d"
+source_id = "artifact.leo-the-great.sermones.2026-sabbatismus-spanish.spanish-paragraphs-b065e794"
+source_fingerprint = "sha256:01222f03b99561ddf79c752441b0ef44165b4fc9ce430d452039e9958f93fdb9"
+locus = "Sermones XXI, XXII y XXIV en la Natividad (Sabbatismus es)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Heb", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 2 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Sermones patrísticos en traducción española publicada (Sabbatismus, CC BY-SA 4.0) inspeccionados directamente; diferidos en espera de extracción de pasaje en Catena."
+
+[[sources]]
+id = "jerome-in-isaiam-9-6-es"
+binding_index = 42
+binding_sha256 = "d18b7bbf76b3e056f98a94977e09d658bcd79c5128cc46f840950a6adb3455ec"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.spanish-paragraphs-b942c0d9"
+source_fingerprint = "sha256:a0bb36cf68dedd5ecc13ab7faef1bccb46473331215fbed47c643f8d586d856d"
+locus = "Libro III, sobre Is 9, 6-7 (Sabbatismus es)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-6"]
+reason = "Pasaje español verificado preexistente en Catena (3-9-6) para san Jerónimo sobre Is 9, 6-7."
+
+[[sources]]
+id = "jerome-in-isaiam-9-6-la"
+binding_index = 43
+binding_sha256 = "82d5d8173d736438b3c9e0e6aa300cabf3c521446326215de7d98780c6474cc0"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+locus = "Libro III, sobre Is 9, 6-7 (PL 24 latín)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-6"]
+reason = "Pasaje latino verificado preexistente en Catena (3-9-6) que verifica los términos hebreos PHELE, IOES, EL y GIBBOR."
+
+[[sources]]
+id = "jerome-in-titum-2-11-15-es"
+binding_index = 44
+binding_sha256 = "7af2f8899ab7d12ce9c32480612daad91555ad882ada761b9a6573bee9a7805d"
+source_id = "artifact.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-spanish.spanish-paragraphs-5608ab37"
+source_fingerprint = "sha256:e9879f523619f2a772e116876128bbf264b699c98d9bc82cbb90292475a52aa3"
+locus = "Sobre Tit 2, 11-15 (Sabbatismus es)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-spanish.2.9", "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-spanish.2.12", "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-spanish.2.15"]
+reason = "Pasajes españoles verificados preexistentes en Catena (2.9, 2.12 y 2.15) para san Jerónimo sobre Tit 2, 11-15."
+
+[[sources]]
+id = "jerome-in-titum-2-11-15-la"
+binding_index = 45
+binding_sha256 = "09087407ac5dee6fefcb84da2fff23c86d6008bbf953ade762de5a4a46f2a85e"
+source_id = "artifact.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.complete-latin-e027ff1b"
+source_fingerprint = "sha256:8a60090e31c2590fcd2ef4a3d9bef6b6c4a06bf80a8b5e51f55160b2a73dc396"
+locus = "Sobre Tit 2, 11-15 (PL 26 Sabbatismus latín)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.2.9", "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.2.12", "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.2.15"]
+reason = "Pasajes latinos verificados preexistentes en Catena (2.9, 2.12 y 2.15) para control léxico de san Jerónimo sobre Tit 2, 11-15."
+
+[[sources]]
+id = "cyril-in-lucam-2-21-grc"
+binding_index = 46
+binding_sha256 = "f9dee6bf788782b8f3c5a3f1230aa8b028b5755bec905f057f4ffce04e61a5bc"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
+locus = "Commentarius in Lucam, sobre Lc 2, 21 (PG 72 griego)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-10-24"]
+reason = "Pasaje griego verificado preexistente en Catena (luke-02-10-24) para san Cirilo de Alejandría sobre Lc 2, 21."
+
+[[sources]]
+id = "cyril-in-isaiam-9-6-grc"
+binding_index = 47
+binding_sha256 = "9b0e503f35819cfaac6470a19417058924df48a3bfe9460278775815507914c0"
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+locus = "Commentarius in Isaiam I, 5, 21, sobre Is 9, 6 (PG 70 griego)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21"]
+reason = "Pasaje griego verificado preexistente en Catena (1-5-21) para san Cirilo de Alejandría sobre Is 9, 6."
+
+[[sources]]
+id = "chrysostom-in-titum-hom5-grc"
+binding_index = 48
+binding_sha256 = "3cc5354388a3b0e4e9194f024d0d228cc649d20a6ee5b0e34f1e524769b95d89"
+source_id = "artifact.john-chrysostom.homilies-on-titus.1860-pg62-migne-reading-room.complete-greek-homilies-3d29f0d8"
+source_fingerprint = "sha256:b580f71121913ae131549beb0f007e8614ba4a4c59c3d0d25fb7d115ea87172e"
+locus = "Homilia V in Epistolam ad Titum (PG 62 griego)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homilies-on-titus.1860-pg62-migne-reading-room.5"]
+reason = "Pasaje griego verificado preexistente en Catena (5) para san Juan Crisóstomo sobre Tit 2, 11-15."
+
+[[sources]]
+id = "chrysostom-in-hebraeos-hom1-grc"
+binding_index = 49
+binding_sha256 = "06f9714b54697e703a5c2db457195a73c70d4cee917a86926f3d01f4e483fccf"
+source_id = "artifact.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.complete-discourses-e39141b2"
+source_fingerprint = "sha256:a64c30d93aeeadf2ca43a9bb2e503e33777ddcb7f06f20a569c2ade075e627c9"
+locus = "Homilia I in Epistolam ad Hebraeos (PG 63 griego)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-1"]
+reason = "Pasaje griego verificado preexistente en Catena (homily-1) para san Juan Crisóstomo sobre Hb 1, 1-2."
+
+[[sources]]
+id = "theodoret-in-hebraeos-1-1-2-grc"
+binding_index = 50
+binding_sha256 = "8b684c91833f510e59da7370e7e7751d680940dc343c1c1a2927b964fa192525"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.complete-normalized-0f8d520e"
+source_fingerprint = "sha256:0c4baf09eb835b585b874983e24de689a4ede2151ddb06e51ccfee473e3c9307"
+locus = "Interpretatio Epistolae ad Hebraeos, sobre Hb 1, 1-2 (PG 82 griego)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Heb", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 2 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exégesis léxica griega directa de Teodoreto sobre Hb 1, 1-2 inspeccionada en PG 82 (apoyo no portador con censura de 553 declarada); diferida en espera de extracción de pasaje."
+
+[[sources]]
+id = "aquinas-st-iii-q37"
+binding_index = 51
+binding_sha256 = "86135038fe31b425219628d9b34e7f9008bb8b02ef10af321c15b97a499b2474"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+locus = "Summa Theologiae III, q. 37, aa. 1-2 (latín leonino)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }, { token = "Is", first_chapter = 9, first_verse = 6, last_chapter = 9, last_verse = 6 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Síntesis doctoral latina directa inspeccionada en Corpus Thomisticum; diferida en espera de extracción verificada de pasaje."
+
+[[sources]]
+id = "bede-in-lucam-2-21-pl92"
+binding_index = 52
+binding_sha256 = "7dcb5aa8896f2c782a6a2400efbce328d4c367f21c7ab62fff8fb9a4204dd2a5"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+locus = "In Lucae Evangelium expositio I, sobre Lc 2, 21 (PL 92, cols. 336-338)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Exégesis latina directa de san Beda inspeccionada en PL 92; diferida en espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "bede-homilia-10-pl94"
+binding_index = 53
+binding_sha256 = "018cdd99fc274ed0a176d9bf1e3e78726a1bfdcc9631d8d96b0d912823365880"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+locus = "Homiliae Evangelii I, Homilia X in Circumcisione Domini (PL 94, cols. 54-58)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Homilía latina directa de san Beda inspeccionada en PL 94; diferida en espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "ambrose-in-lucam-octava-csel32"
+binding_index = 54
+binding_sha256 = "b3be33fdde70131bd9198fd1a1fecb94db596785c4eccb63bcd169e9048f7ff7"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-normalized-de3e03d6"
+source_fingerprint = "sha256:44093bdcd8fc616a73951302bfd44ab35f5f6669a8dfaab521be205a0e754884"
+locus = "Expositio Evangelii secundum Lucam II y VII, § 6 (CSEL 32.4)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.7-6"]
+reason = "Pasaje latino verificado preexistente en Catena (7-6) para la teología ambrosiana del octavo día, con consulta paralela del libro II en el mismo artefacto."
+
+[[sources]]
+id = "origen-homilia-14-in-lucam"
+binding_index = 55
+binding_sha256 = "e4b81cf7f4ee4fb8192409741407a9309da2a1018fdc3430c0f2d023eb8cff57"
+source_id = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+source_fingerprint = "sha256:1e9c770ac99f56b6d9f21991ff71d0e5436d83c65e79d3182db0cec93b21c587"
+locus = "Homilia XIV in Lucam (versión latina de san Jerónimo, PL 26)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Testigo patrístico de apoyo no portador inspeccionado en latín de PL 26 (censuras históricas declaradas); diferido en espera de extracción de pasaje."
+
+[[sources]]
+id = "ambrosiaster-in-titum-2-11-15"
+binding_index = 56
+binding_sha256 = "57134d5de7c38a7c55d7c1668c03673706bbce87b5bfab3bac2b2d73a245318d"
+source_id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-titum.2026-sophia-scriptura-pl17-latin.complete-normalized-046221d6"
+source_fingerprint = "sha256:c56303aa1d0f0d7d256b5c82355063ce48112d3d50e40063f993f360c085e032"
+locus = "Commentarius in Epistolam ad Titum, sobre Tit 2, 11-15 (PL 17)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrosiaster.commentarius-in-epistolam-ad-titum.2026-sophia-scriptura-pl17-latin.2-11"]
+reason = "Pasaje latino verificado preexistente en Catena (2-11) para Ambrosiaster sobre Tit 2, 11-15."
+
+[[sources]]
+id = "augustine-enarr-ps88-la"
+binding_index = 57
+binding_sha256 = "f9a73a8c1c2547c18b173faab67f305e1d40164902ae970fe81dbd08973db067"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "Enarrationes in Psalmos, In Psalmum 88 (89), sermo I, §§ 11-15 (PL 37)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 88, first_verse = 12, last_chapter = 88, last_verse = 15 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exposición salmódica latina directa de san Agustín inspeccionada en PL 37 parte 9; diferida en espera de extracción de pasaje."
+
+[[sources]]
+id = "augustine-enarr-ps97-la"
+binding_index = 58
+binding_sha256 = "ab68d3441b57165926b2475fb9bfdb0a3172cdd1c6f3a215f7a981a2eb9ab9db"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+locus = "Enarrationes in Psalmos, In Psalmum 97 (98), §§ 1-6 (PL 37)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 97, first_verse = 1, last_chapter = 97, last_verse = 4 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exposición salmódica latina directa de san Agustín inspeccionada en PL 37 parte 10; diferida en espera de extracción de pasaje."
+
+[[sources]]
+id = "augustine-sermo-185-1"
+binding_index = 59
+binding_sha256 = "b2874f12baab5079bdb55b65fed6307e813b195e09ae9e70bb42b27e3bd4e5d2"
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.185.1-checked-text-c5c00bfd"
+source_fingerprint = "sha256:9c816e0bafe7f8f1e0cc9982c54e2543640dad06ce9deaa6f5dd0172125b76f1"
+locus = "Sermo 185, § 1 (PL 38 texto verificado)"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+passage_ids = ["passage.augustine.sermo-185.1845-migne-pl38.185.1"]
+reason = "Pasaje latino verificado preexistente en Catena (185.1) para san Agustín en Navidad."
+
+[[sources]]
+id = "augustine-sermo-191-1"
+binding_index = 60
+binding_sha256 = "4db2e810f63d409622809520631e664badc21a03a5e8983a7a777ec6f75feedc"
+source_id = "artifact.augustine.sermo-191.1845-migne-pl38.191.1-checked-text-29aef2f4"
+source_fingerprint = "sha256:87a3edf098389cedfec45a92431106c8eff8eb3f29d00ae57682bc40e6609725"
+locus = "Sermo 191, § 1 (PL 38 texto verificado)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Heb", first_chapter = 1, first_verse = 2, last_chapter = 1, last_verse = 2 }]
+missing_criteria = ["catena-edge-admission"]
+reason = "Sermón patrístico latino verificado inspeccionado en PL 38; diferido en espera de admisión en Catena."
+
+[[sources]]
+id = "beleth-summa-cap-71-checked"
+binding_index = 61
+binding_sha256 = "6af5f5748705c07fcee97d461b168843c9e78352d3a88d1ab741b86bd998b3ae"
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxx-lxxi-cols-77-78-checked-text-f79e6e73"
+source_fingerprint = "sha256:64a7ed4433a13ae45ba50fc0098ca69aaaac6eb3fd8ed60140d340515c861008"
+locus = "Summa de ecclesiasticis officiis, cap. 71 (PL 202, col. 78, texto verificado)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["catena-edge-admission"]
+reason = "Testigo litúrgico latino verificado sobre las dos Misas del 1 de enero; diferido en espera de admisión en Catena."
+
+[[sources]]
+id = "beleth-summa-cap-71-ocr"
+binding_index = 62
+binding_sha256 = "aad9b9d7eb61ba875911d03c44e4068573f3aa76874a25b4ab3c0d3674304491"
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+locus = "Summa de ecclesiasticis officiis, cap. 71 (PL 202, cols. 78-80)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico latino sobre la clasificación cuádruple de las octavas inspeccionado en PL 202; diferido en espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "sicard-mitrale-v-7"
+binding_index = 63
+binding_sha256 = "904e464545d36efe91e0c856e474ee78dc0aed69ab8ae3b7fc4d30e4a8acb892"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale V, cap. 7 (De Octava Domini, PL 213)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico latino sobre el 1 de enero inspeccionado en PL 213; diferido en espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "rupert-de-divinis-officiis-octave"
+binding_index = 64
+binding_sha256 = "8317ec61e1e34e6347304cab403e0c189190be2348261221a51ea4f216a4cf88"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+locus = "De divinis officiis, teología del octavo día y diapason (PL 170)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico latino sobre el misterio del octavo día enraizado en Gn 17 inspeccionado en PL 170; diferido en espera de colación facsimilar y extracción de pasaje."
+
+[[sources]]
+id = "bellarmine-psalms-97-and-88"
+binding_index = 65
+binding_sha256 = "986ba41d9aec8fc9b78da0bec3816b0daa9f2d8cf71fe9af2c86dbd800b04b8e"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Explanatio in Psalmos (trad. O'Sullivan 1866), Sal 97 y Sal 88"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-1", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-2", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-3"]
+reason = "Pasajes verificados preexistentes en Catena para san Roberto Belarmino sobre Sal 97 (con consulta de Sal 88 en el mismo artefacto; expuesto estrictamente en prosa indirecta española)."
+
+[[sources]]
+id = "alphonsus-incarnation-circumcision"
+binding_index = 66
+binding_sha256 = "63ec38c9f6571415a5b5e665d454fd8496fd7b867bcafc6f53d6655f0d2ddad8"
+source_id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-djvu-text-571b32b3"
+source_fingerprint = "sha256:d2f5ccc31fcef24345024de7e8cfaa8c5e256a4ce96461c4a14e2b044b996118"
+locus = "The Incarnation, Birth, and Infancy of Jesus Christ (1886), pp. 316-317"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Meditación doctoral sobre la Circuncisión consultada en edición inglesa en dominio público (expuesta en prosa indirecta española); diferida en espera de extracción de pasaje."
+
+[[sources]]
+id = "schuster-sacramentary-vol1-jan1"
+binding_index = 67
+binding_sha256 = "1032c35a5421be0c9ccc3c70ab58e766aa5c3f80cca0e6fb55b77d6b1777068d"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+locus = "The Sacramentary, vol. 1 (1924), pp. 395-398"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Heb", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 2 }, { token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico consultado en edición inglesa en dominio público (expuesto en prosa indirecta española); diferido en espera de extracción de pasaje."
+
+[[sources]]
+id = "gueranger-liturgical-year-vol2-jan1-checked"
+binding_index = 68
+binding_sha256 = "6cb7f5fae817e0a3626e625d0effacd29e03e851da4b942e60f5e662923d0cd8"
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-circumcision-mother-of-god"
+source_fingerprint = "sha256:1d780e891fe2f4dc4a7351111bec7c62743c3cfa7980756095c603e186e4dfe7"
+locus = "The Liturgical Year, vol. 2 (1868), pp. 409-411"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }]
+missing_criteria = ["catena-edge-admission"]
+reason = "Pasaje verificado de comentario litúrgico consultado en edición inglesa en dominio público (expuesto en prosa indirecta española); diferido en espera de admisión en Catena."
+
+[[sources]]
+id = "gueranger-liturgical-year-vol2-jan1-mass"
+binding_index = 69
+binding_sha256 = "f198eecd6a5f6d4bf36d1a899dc34fde675a0bd4acb6e6daf536049246223a3d"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.ia-djvu-text-975e7e8e"
+source_fingerprint = "sha256:eed76ce990ab1985338b0a046c3ea080e69689837acf766ba2f78c3431862694"
+locus = "The Liturgical Year, vol. 2 (1868), pp. 420-425"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Tit", first_chapter = 2, first_verse = 11, last_chapter = 2, last_verse = 15 }, { token = "Luke", first_chapter = 2, first_verse = 21, last_chapter = 2, last_verse = 21 }, { token = "Ps", first_chapter = 88, first_verse = 12, last_chapter = 88, last_verse = 15 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico sobre la Misa del 1 de enero consultado en edición inglesa en dominio público (expuesto en prosa indirecta española); diferido en espera de extracción de pasaje."

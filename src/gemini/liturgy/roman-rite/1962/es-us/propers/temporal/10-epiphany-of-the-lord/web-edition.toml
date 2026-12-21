@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled 39-page PDF (built via tools/print-document build, 0 overfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved; all 10 proper anchors intact. Zero raw TeX macros, zero MathML, zero empty table headers, zero backwards opening apostrophes. 20113 rendered words. Markdown SHA-256 ce4ed97761fa37fd94b61dca812e42a698547aec4f6c4badba65002e3ac12580."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled 11-page PDF (built via tools/print-document build, interpretive-pagination-v1 pp. 1, 2, 3-4, 5+, 0 overfull hboxes, 0 bad underfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero MathML, zero empty table headers, zero truncated brackets. 5969 rendered words. Markdown SHA-256 2b386080cf56c377ad6a6e11417b9ae4603e01f1912969b49124fb8bf7681b73."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled 3-page PDF (built via tools/print-document build, 1491 spoken words, 2 full spoken pages + 1 full apparatus page, 0 overfull hboxes, 0 bad underfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero MathML, zero empty table headers. 2052 rendered words. Markdown SHA-256 41c302e896c7f81de16429a175c5b01fd67c9ed8e9bc2a7e5a73abfea2014b4f."

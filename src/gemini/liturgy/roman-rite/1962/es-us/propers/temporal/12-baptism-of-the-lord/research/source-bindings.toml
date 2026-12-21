@@ -1,0 +1,525 @@
+# Vínculos de fuentes para La Conmemoración del Bautismo de Nuestro Señor Jesucristo (Missale Romanum de 1962, es-US).
+# Todos los source_id y sus huellas source_fingerprint fueron verificados mecánicamente contra src/sources/ el 2026-12-21.
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+role = "lead"
+states = ["cataloged"]
+loci = ["Proprium de tempore, In Commemoratione Baptismatis Domini Nostri Iesu Christi, pp. impresas 42-43; propios compartidos de la Epifanía, pp. 37-38; Praefatio de Epiphania, p. 285; Canon Communicantes, pp. 302-304"]
+context = "Facsímil PDF remoto de la edición típica vaticana de 1962 (storage = remote, rights = unresolved); citado mediante colaciones registradas de imágenes de página para las tres oraciones propias del 13 de enero, las Rubricae generales Missalis y el Canon Communicantes."
+notes = "Control facsimilar remoto; los cuerpos latinos preexistentes viajan lícitamente bajo 17 U.S.C. 103(b) junto con los misales en dominio público anteriores a 1931 (Pustet 1862, Tours Mame 1922)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-commemoratione-baptismatis-domini-nostri-iesu-christi-orations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación registrada sobre imagen de página de la edición típica de 1962 verificando la Colecta (Deus, cuius Unigenitus, Qui tecum) y la Secreta (Hostias tibi, Domine, Qui tecum) de In Commemoratione Baptismatis Domini Nostri Iesu Christi (pp. 42-43)."
+source_fingerprint = "sha256:35a7d52b8491e61800a144e8d73ec10a8a4a87639dd661895a6972547119045f"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.next-leads-3-commemoratione-baptismatis-domini-nostri-iesu-christi-postcommunion-20261023"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación registrada a 200/400 ppp sobre imagen de página de 1962 verificando la Poscomunión (Caelesti lumine, quaesumus, Domine... Per Dominum., p. 43)."
+source_fingerprint = "sha256:a6accd1dcd0f1c86b9602b6a5be7a828c93f7750191859ac301c275369dfbc2e"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Rubricae generales Missalis Romani de 1962 nn. 299, 424-432 (Gloria Patri, Gloria in excelsis), 471-476 (Credo en fiestas de II clase del Señor), 480-484 (Secreta, Prefacio de la Epifanía), 500-503 (Canon y Communicantes), 507-510 (Ite missa est, Último Evangelio Jn 1, 1-14)."
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación visual registrada del Canon de 1962 (pp. 302-305, nn. 1090 y 1094) confirmando el Communicantes común con la inserción de san José del 13 de noviembre de 1962 y la restricción in festo tantum del Communicantes propio de la Epifanía."
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["In Epiphania Domini, líneas 16923-17082; In Octava Epiphaniae, líneas 17298-17358"]
+context = "Misal latino en dominio público anterior a 1931 (Pustet Ratisbona 1862) que corrobora los diez elementos propios (cantos y Lección compartidos de la Epifanía más oraciones propias del 13 de enero y Evangelio de Jn 1, 29-34)."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-epiphania"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo latino en dominio público (Tours Mame 1922, p. 330) que verifica palabra por palabra el Prefacio de la Epifanía (armonizado a iustum de 1962)."
+source_fingerprint = "sha256:1752291278adaaff624cd9c3747a72094b2665473b2cc2793c6d237408e7fa61"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo latino en dominio público (Tours Mame 1922, p. 341) del cuerpo común del Communicantes (ortografía Per eumdem frente a Per eundem de 1962)."
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.commemoratione-baptismatis-domini-nostri-iesu-christi-collect"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial que reconcilia Pustet 1862 con la colación de imagen de 1962 para la Colecta Deus, cuius Unigenitus."
+source_fingerprint = "sha256:0b053a351a550f69eb21341f9ef61273077810abe2fc952acca30a507003a222"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.commemoratione-baptismatis-domini-nostri-iesu-christi-secret"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial que reconcilia Pustet 1862 con la colación de imagen de 1962 para la Secreta Hostias tibi, Domine."
+source_fingerprint = "sha256:486d4f7e3d4e87578fa5abe57a549a327e3a686bef68142d1fe003f45e54db93"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-23-next-leads-3.target-damage-commemoratione-baptismatis-domini-nostri-iesu-christi-postcommunion"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial que reconcilia Pustet 1862 con la colación de imagen a 200/400 ppp de 1962 para la Poscomunión Caelesti lumine, quaesumus, Domine."
+source_fingerprint = "sha256:c2e1d1fbc641d80f3cbdcf48848fcc7fe00dfee16744482686e4e824d203e222"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-72"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 72 y 72 b (AAS 52, p. 607): delimita el Tempus natalicium y el Tempus Epiphaniae hasta el 13 de enero inclusive."
+source_fingerprint = "sha256:37abf048c30660e7045a5e45dcfc5787d6ef86bb888e769b8aa66fcc73cb54db"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-91-tabella-christmas-rows"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 91 Tabla de precedencia (AAS 52, pp. 610-612): coloca las fiestas de II clase del Señor en la fila 14."
+source_fingerprint = "sha256:d96cd2ab3bae7f319160a4688849395d6f9d748182b82b98df853b4df94aa3e3"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 115 a-c (AAS 52, p. 616): rige las conclusiones de las oraciones (Qui tecum en Colecta y Secreta; Per Dominum en Poscomunión)."
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-475"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 475 c (AAS 52, pp. 676-677): prescribe el Credo en fiestas de II clase del Señor."
+source_fingerprint = "sha256:4310cb59c72cb771949c363592b923f2a55a10ccd01f384b585242b920ff8724"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-501"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 501 (AAS 52, p. 679): rige los Communicantes y Hanc igitur propios, limitando el Communicantes de la Epifanía al 6 de enero."
+source_fingerprint = "sha256:ff092a15add2062688d0e00c1be4e1f51422ae9d9881ceac807354350bdc3033"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 507: prescribe Ite, missa est siempre que se dice el Gloria in excelsis."
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-54-1962.p-873"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Decreto Novis hisce temporibus (13 de noviembre de 1962, AAS 54 [1962], p. 873): inserción del nombre de san José en el Communicantes del Canon Romano."
+source_fingerprint = "sha256:7e56d7ba78bc744492cfd85815e7638edcaeb4eaf97e05bc08820bffe6bb18e2"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["p. 17 (Epiphania ad S. Petrum: Prefacio y Alia Deus cuius Unigenitus leyendo foris); p. 69 (Ad complendum diebus festis: Alia Caelesti lumine leyendo affectu)"]
+context = "Sacramentario Gregoriano (Hadrianum, ed. H. A. Wilson, 1915) que atestigua el Prefacio de la Epifanía, la Colecta Deus cuius Unigenitus (foris) y la Poscomunión Caelesti lumine (affectu) junto a Praesta quaesumus."
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Libro I.xii Item in Theophania, pp. 11-13 (Deus cuius Unigenitus leyendo foras, Hostias tibi, Caelesti lumine leyendo effectu); Apéndice In Oct. Theophaniae (Gerbert p. 19)"]
+context = "Sacramentario Gelasiano antiguo (ed. H. A. Wilson, 1894) que conserva las tres oraciones del 13 de enero en el libro I.xii y su reunión en el Apéndice gelasiano del s. VIII para In Oct. Theophaniae."
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-44-malachias-8fc54627"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Mal.3.1"]
+context = "Vulgata Clementina Mal 3, 1 verificada para el Introito Ecce advenit."
+source_fingerprint = "sha256:1ff6bad3ca58822cbdbcb52b105060a36e3c70b3ceaa2f6f842fff20fe172acb"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-13-1-paralipomenon-9ee94256"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1Par.29.11-12"]
+context = "Vulgata Clementina 1 Cr (1 Par) 29, 11-12 verificada para el Introito Ecce advenit."
+source_fingerprint = "sha256:a9d9c241e213c373383bf99060fc6401470cf31c766a181f7c282375d5b8693d"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.71.1-2", "Ps.71.8", "Ps.71.10-11"]
+context = "Vulgata Clementina Sal 71 (72) verificada para el verso del Introito y el Ofertorio Reges Tharsis."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Is.60.1-6"]
+context = "Vulgata Clementina Is 60, 1-6 verificada para la Lección Surge, illuminare y el Gradual Omnes de Saba."
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Matt.2.2"]
+context = "Vulgata Clementina Mt 2, 2 verificada para el Aleluya y la Comunión Vidimus stellam."
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["John.1.29-34"]
+context = "Vulgata Clementina Jn 1, 29-34 verificada para el Evangelio Vidit Ioannes Iesum."
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-44-malaquias-a09acbe5"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Mal.3.1"]
+context = "Texto bíblico de estudio en dominio público (Félix Torres Amat, Barcelona 1883-1884, CC0 1.0) para Mal 3, 1, colacionado con el escaneo AI158 hoja 0391."
+source_fingerprint = "sha256:98c9afd3adeb27608089b8a95c5bee240f2a63db3218a39e2e64506bd6f2bb52"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-13-1-cronicas-e415d651"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1Chr.29.11-12"]
+context = "Texto bíblico de estudio en dominio público (Félix Torres Amat, Barcelona 1883-1884, CC0 1.0) para 1 Cr 29, 11-12."
+source_fingerprint = "sha256:63e627d96ef7ecbe557914afeea3aa346b9b2eb8c33561c9965e186052d17716"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.71.1-2", "Ps.71.8", "Ps.71.10-11"]
+context = "Texto bíblico de estudio en dominio público (Félix Torres Amat, Barcelona 1883-1884, CC0 1.0) para Sal 71 (72), 1-2, 8 y 10-11."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Is.60.1-6"]
+context = "Texto bíblico de estudio en dominio público (Félix Torres Amat, Barcelona 1883-1884, CC0 1.0) para Is 60, 1-6."
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Matt.2.2"]
+context = "Texto bíblico de estudio en dominio público (Félix Torres Amat, Barcelona 1883-1884, CC0 1.0) para Mt 2, 2."
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["John.1.29-34"]
+context = "Texto bíblico de estudio en dominio público (Félix Torres Amat, Barcelona 1883-1884, CC0 1.0) para Jn 1, 29-34."
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.leo-the-great.sermones.2026-sabbatismus-spanish.spanish-paragraphs-b065e794"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["31.2", "32.4", "33.2", "33.4", "35.1"]
+context = "San León Magno en traducción española publicada (Sabbatismus, CC BY-SA 4.0): los magos como primicias de los gentiles, la adoración del Verbo en la carne, los tres dones ofrecidos desde el tesoro del corazón y la resonancia de Jn 1, 29."
+source_fingerprint = "sha256:01222f03b99561ddf79c752441b0ef44165b4fc9ce430d452039e9958f93fdb9"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.spanish-paragraphs-297a49ac"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["10.1-7"]
+context = "San Gregorio Magno en traducción española publicada (Sabbatismus, CC BY-SA 4.0): los elementos atestiguan al Creador, refutación del fatalismo priscilianista, significación de los tres dones y retorno al paraíso por otro camino."
+source_fingerprint = "sha256:bfd141876684c639c608c56ca002a272ba03ea96b2be3a380210f456094cdd69"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sabbatismus-spanish.spanish-paragraphs-343583be"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2"]
+context = "San Hilario de Poitiers en traducción española publicada (Sabbatismus, CC BY-SA 4.0): el bautismo de Cristo en el Jordán santificando al hombre tanto al asumirlo como con el baño."
+source_fingerprint = "sha256:fd39a52eb109f1776c130c45c667a0a07d8b436d447614d69399242186904079"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.spanish-paragraphs-b942c0d9"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Libro XVII, sobre Is 60, 1-6 (Sabbatismus es, CC BY-SA 4.0)"]
+context = "San Jerónimo en traducción española publicada (Sabbatismus, CC BY-SA 4.0): refutación del milenarismo carnal, la Iglesia iluminada, las hijas que maman al costado, el corazón dilatado y los dones de Madián, Efa y Sabá."
+source_fingerprint = "sha256:a0bb36cf68dedd5ecc13ab7faef1bccb46473331215fbed47c643f8d586d856d"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-malachiam.2026-sabbatismus-spanish.spanish-paragraphs-4f39e03d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["3.1"]
+context = "San Jerónimo en traducción española publicada (Sabbatismus, CC BY-SA 4.0): identificación del mensajero con san Juan Bautista y del Dominador que entra en su templo (la Iglesia), enlazando explícitamente Sal 71 (72), 1."
+source_fingerprint = "sha256:bb9ef772f3414c7a5a5f0bf398c1cf8cf4b8b57d16042978a841b3ebda66b164"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sabbatismus-spanish.spanish-paragraphs-b68d2a40"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["liber-1.3"]
+context = "San Jerónimo en traducción española publicada (Sabbatismus, CC BY-SA 4.0): la estrella vinculada al oráculo de Balaam (Nm 24, 17) y el simbolismo de los dones de los magos."
+source_fingerprint = "sha256:81cbcc1cff94e418ebbaf92c4a4dd72616627b3991efaf5683c2d450d68011f8"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.complete-normalized-793d5bb5"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2"]
+context = "San Cirilo de Alejandría en griego (PG 73): Cristo como verdadero Cordero pascual que borra la raíz común del pecado y Segundo Adán que recibe el Espíritu para acostumbrarlo a permanecer en nosotros."
+source_fingerprint = "sha256:ed47893fcd541d408ec40e673768035afa2fc4d89d9c3e5fa2545f83fece336a"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["5.4.15"]
+context = "San Cirilo de Alejandría en griego (PG 70): la Iglesia formada de judíos y gentiles iluminada por Cristo y el tributo espiritual de las naciones."
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-pg71-72-greek.complete-normalized-1a960faf"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["12.3.1"]
+context = "San Cirilo de Alejandría en griego (PG 72): san Juan Bautista mensajero por oficio que prepara el camino al Señor que viene a su templo."
+source_fingerprint = "sha256:3f797ed2c04858b8ee0214f80ecfc9596a6242e51c26d88601fa5e3ae06c6ec3"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-normalized-f4947432"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["17"]
+context = "San Juan Crisóstomo en griego (PG 59): por qué Jesús volvió al día siguiente del bautismo, resolución cronológica de «yo no lo conocía» contra toda sospecha de colusión, refutación de los milagros apócrifos de la infancia y el Espíritu atrayendo la voz paterna hacia la cabeza de Cristo."
+source_fingerprint = "sha256:1507868dba127b794a6514f0003f8bade5b565092aa495ed08a9a0c04d18fbcc"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["6"]
+context = "San Juan Crisóstomo en griego (Field / PG 57): refutación de la astrología, pruebas de que la estrella fue una potencia racional invisible y condescendencia divina con los magos."
+source_fingerprint = "sha256:8bc780a9df75aebe4cd482b68ee65481949d9a3b9948a6854eca7139e0a340f0"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["5.6", "5.15", "6.2", "6.4", "6.7"]
+context = "San Agustín de Hipona en latín (PL 35): potestad bautismal exclusiva de Cristo frente al ministerio humano (Trat. V, §§ 6 y 15; Trat. VI, § 7), el canal de piedra, el cuervo de Noé frente a la paloma sin hiel de la unidad eclesial y la unión de paloma y fuego en san Esteban (Trat. VI, §§ 2 y 4)."
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["71.1", "71.11", "71.13"]
+context = "San Agustín de Hipona en latín (PL 36): Cristo verdadero Salomón Pacífico (§ 1), identificación explícita de «el río» (v. 8) con el Jordán (§ 11) y los dones vivos —hombres y mártires— conducidos a la Iglesia de Cristo por la autoridad de los reyes (§ 13)."
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["10-11", "14", "24-25"]
+context = "San Ambrosio de Milán en latín: unidad tipológica del diluvio (§§ 10-11), las aguas amargas de Mará endulzadas por el madero de la Cruz (§ 14) y la paloma del Bautismo (§§ 24-25)."
+source_fingerprint = "sha256:09b946511444c45d03b376007be4f45cdbdac0d8f1becf18fb2f4c31fe89f358"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["III.36.3.corpus", "III.36.7.corpus", "III.38.4.objection-2", "III.38.5.objection-1", "III.39.1.corpus", "III.39.3.corpus", "III.39.4.corpus", "III.39.5.corpus", "III.39.6.corpus", "III.39.6.reply-4", "III.39.8.corpus"]
+context = "Santo Tomás de Aquino en latín (Corpus Thomisticum): manifestación a los magos y naturaleza de la estrella (q. 36, aa. 3 y 7), cita de Beda en q. 38, aa. 4-5 (obj.) y síntesis escolástica del Bautismo de Cristo en el Jordán (q. 39, aa. 1, 3-6 —incluyendo a. 6, ad 4— y 8)."
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Libro XVII, sobre Is 60, 1-6 (PL 24 latín; Sophia Scriptura, CC BY-SA 4.0)"]
+context = "Control latino paralelo de san Jerónimo sobre Is 60, 1-6 (in latere sugent, corazón dilatado, Madián y Sabá)."
+source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.complete-normalized-11d8501a"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["3.1"]
+context = "Control latino paralelo de san Jerónimo sobre Mal 3, 1 (PL 25)."
+source_fingerprint = "sha256:61c7c81d6129c9fb4e6082a90782676ebe8ab81774fe1e8f5b3fa6d15cb05ad1"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-normalized-aed86f23"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["liber-1.3"]
+context = "Control latino paralelo de san Jerónimo sobre Mt 2, 2 (PL 26)."
+source_fingerprint = "sha256:ad72e3e396d7c287fd7d939fb708103d6ae2c7c13e68819ea6778aa3d231bd4d"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin.complete-normalized-b134b4d2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2"]
+context = "Control latino paralelo de san Hilario de Poitiers sobre Mt 3 (hominem et assumptione sanctificans et lavacro)."
+source_fingerprint = "sha256:eaf63d5171e6e8b29cd4193a7c7910387ab2115378cca8d84e9d13c3957fcb1f"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["10.1-7"]
+context = "Control latino paralelo de san Gregorio Magno, Homilía X (non enim pueri fatum stella, sed stellae fatum puer qui apparuit)."
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-malachiam-prophetam.lapide-org-latin.complete-reading-text-0dfc5b9c"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in Malachiam, cap. 3, v. 1 (Lapide.org latín, CC0 1.0)"]
+context = "Cornelio a Lápide en latín sobre Mal 3, 1: términos hebreos ha-Adón y berit, sentidos del templo y refutación del error censurado de Orígenes que convertía a san Juan Bautista en un ángel encarnado (siguiendo a san Cirilo, In Ioannem I, cap. 7)."
+source_fingerprint = "sha256:2185a91c0562b02322453ffd1ce45c5c5bf9400e9211f3262cc7b055f1c2c3d8"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Homilia XIV (Hom. I.15, sobre Jn 1, 29-34, PL 94, cols. 70-74; OCR sin colación facsimilar)"]
+context = "San Beda el Venerable sobre Jn 1, 29-34: Cristo borra cada día los pecados en el altar eucarístico, análisis tripartito del v. 30 y profundización epistémica de «yo no lo conocía». Expuesto estrictamente en prosa indirecta por tratarse de OCR sin colación facsimilar."
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Mitrale, libro V, cap. 9 (PL 213, cols. 235-240, esp. cols. 236 y 239-240; OCR sin colación facsimilar)"]
+context = "Sicardo de Cremona sobre la triple Epifanía, la divergencia entre Oriente y Roma respecto de la primacía festiva y las antífonas del séptimo tono de la octava (col. 239). Expuesto estrictamente en prosa indirecta por tratarse de OCR sin colación facsimilar."
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-7.ccel-web-2026-10-06.ccel-text-56d84cfa"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["San Gregorio Nacianceno, Discurso XXXIX (Sobre las Santas Luces), §§ 1-8 y 14-20 (NPNF2 vol. 7, dominio público)"]
+context = "San Gregorio Nacianceno sobre la fiesta de las Santas Luces (Ta Phota), la sepultura del viejo Adán en el Jordán, la reapertura del paraíso y los cinco bautismos contra el novacianismo. Testigo en inglés en dominio público; expuesto estrictamente en prosa indirecta española."
+source_fingerprint = "sha256:1f357ee73bda8276cc25eb0133278376e91529929c0187de2d364f9c3b192261"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["San Efrén de Siria, Himnos sobre la Epifanía, Himno I, estrofas 7-19 (NPNF2 vol. 13, dominio público)"]
+context = "San Efrén de Siria enlazando directamente la estrella y a san Juan Bautista como los dos heraldos del Hijo (uno celeste y otro terreno). Testigo en inglés en dominio público; expuesto estrictamente en prosa indirecta española."
+source_fingerprint = "sha256:433322775153c5d222ad80af22a06edfafdf8594ac6b3a0c7e90809c1535a021"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["San Roberto Belarmino, Commentary on the Book of Psalms, Sal 71 (72), exps. 1, 7, 9, 10 y 13 (trad. O'Sullivan 1866, dominio público)"]
+context = "San Roberto Belarmino sobre Sal 71 (72): paso del sentido literal salomónico al plenario mesiánico (exp. 1), identificación de «el río» (v. 8) con el Jordán (exp. 7), dones de oro, incienso y mirra (exp. 9) y liberación de la deuda del pecado original y de la usura de los pecados actuales (exp. 13). Testigo en inglés en dominio público; expuesto estrictamente en prosa indirecta española."
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+verified_on = "2026-12-21"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Beato Alfredo Ildefonso Schuster, O.S.B., The Sacramentary, vol. 1 (Londres 1924), pp. 81 y 408-409"]
+context = "Beato Alfredo Ildefonso Schuster sobre el origen bizantino de Ecce advenit, la compilación gelasiana del 13 de enero con el Evangelio del miércoles tras la Teofanía, la polémica antignóstica contra el adopcionismo y el eco de las Santas Luces en Caelesti lumine. Testigo en inglés en dominio público; expuesto estrictamente en prosa indirecta española."
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.christmas-handbooks-b-gueranger-christmas-vol-2-checked-d765fbd2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["vol-iii-p-121", "vol-iii-p-236", "vol-iii-p-237", "vol-iii-p-238"]
+context = "Dom Próspero Guéranger sobre la triple Epifanía, la unión entre fe y agua bautismal (Mc 16, 16) y el contraste entre Josué que cruzó el Jordán en seco y Jesús que entra en las aguas para santificarlas. Testigo en inglés en dominio público; expuesto estrictamente en prosa indirecta española."
+source_fingerprint = "sha256:fb417b65a1d5c1b902e4d212b129769b0a83648aa92a25b8715f959eca215107"
+verified_on = "2026-12-21"

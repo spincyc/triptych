@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "La Epifanía del Señor (1962)"
+
+[document.main]
+pdftitle = "La Epifanía del Señor: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para In Epiphania Domini en el Missale Romanum de 1962 (miércoles 6 de enero de 2027)"
+title = "La Epifanía del Señor"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{In Epiphania Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In Epiphania Domini}, I clase"
+occasion-line = "Miércoles 6 de enero de 2027 --- Calendario Romano General universal (Prefacio propio de la Epifanía y \\textit{Communicantes} propio \\textit{in festo tantum})"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-star-sign-and-overthrow-of-fate" },
+  { component = "lane-gold-incense-myrrh-and-the-eucharistic-exchange" },
+  { component = "lane-light-to-jerusalem-and-the-nations-gathered" },
+  { component = "lane-dominator-purified-mind-and-returning-by-another-way" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "La Epifanía del Señor: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para In Epiphania Domini en el Missale Romanum de 1962 (miércoles 6 de enero de 2027)"
+title = "La Epifanía del Señor"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{In Epiphania Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In Epiphania Domini}, I clase"
+occasion-line = "Miércoles 6 de enero de 2027 --- Calendario Romano General universal (Prefacio propio de la Epifanía y \\textit{Communicantes} propio \\textit{in festo tantum})"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "La Epifanía del Señor: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para In Epiphania Domini en el Missale Romanum de 1962 (miércoles 6 de enero de 2027)"
+title = "La Epifanía del Señor"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{In Epiphania Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{In Epiphania Domini}, I clase"
+occasion-line = "Miércoles 6 de enero de 2027 --- Calendario Romano General universal (Prefacio propio de la Epifanía y \\textit{Communicantes} propio \\textit{in festo tantum})"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

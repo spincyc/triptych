@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Octave of the Nativity verification"
+inspection = "Markdown output audited directly against TeX sources and compiled 42-page PDF (tools/print-document build) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 24389 rendered words. Markdown SHA-256 61a49d8187e3e13a03f5efa31533b789ea20a825cea422ef776448bfcf3c6219."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Octave of the Nativity verification"
+inspection = "Markdown output audited directly against TeX sources and compiled 11-page PDF (tools/print-document build, exact interpretive-pagination-v1 breaks p. 1 / p. 2 / pp. 3-4 / p. 5+) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6470 rendered words. Markdown SHA-256 253fd2aced3736dca633d31ec5a92037b2ed526b12561a68baa96d1d284c6204."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Octave of the Nativity verification"
+inspection = "Markdown output audited directly against TeX sources and compiled 3-page PDF (tools/print-document build, pp. 1-2 spoken homily, p. 3 note and references) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2166 rendered words (1521 spoken words). Markdown SHA-256 94c1efb1a8ab46a597a8ddd774194f770028e815d214b735676ff1db560f6250."

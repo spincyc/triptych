@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification"
+inspection = "Markdown output audited directly against TeX sources and compiled 43-page PDF (0 Overfull hboxes; clean tail colophon on p. 43) without headless Chromium viewport capture. All 10 proper anchors present, 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 22980 rendered words. Markdown SHA-256 571e327e795a32602ec11037677c809fef4bd5597d6c788a58d6d538176aa7c6."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification"
+inspection = "Markdown output audited directly against TeX sources and compiled 10-page PDF (exact pp. 1, 2, 3-4, 5+ pagination; 0 Overfull hboxes; zero sparse pages) without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 5714 rendered words. Markdown SHA-256 2dbd6fd885752868270a965de8275a96578f3c8ecd5c54eb6604f3fe2677cb09."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification"
+inspection = "Markdown output audited directly against TeX sources and compiled 4-page PDF (1620 spoken words; 0 Overfull hboxes; clean rights colophon on p. 4 with zero spill page) without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 2208 rendered words. Markdown SHA-256 2e460d9ff923f130bafdbc29c72e2816fd7c1aa7d9226cb53b4b83df425bff75."

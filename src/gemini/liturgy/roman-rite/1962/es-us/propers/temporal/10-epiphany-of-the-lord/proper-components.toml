@@ -1,0 +1,531 @@
+schema = 2
+appointed_text_completeness = "complete"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/01-opening.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/02-appointed-text.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/03-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "lane-star-sign-and-overthrow-of-fate"
+kind = "interpretive-lane"
+path = "sections/04-lane-star-sign-and-overthrow-of-fate.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-gold-incense-myrrh-and-the-eucharistic-exchange"
+kind = "interpretive-lane"
+path = "sections/05-lane-gold-incense-myrrh-and-the-eucharistic-exchange.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-light-to-jerusalem-and-the-nations-gathered"
+kind = "interpretive-lane"
+path = "sections/06-lane-light-to-jerusalem-and-the-nations-gathered.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-dominator-purified-mind-and-returning-by-another-way"
+kind = "interpretive-lane"
+path = "sections/07-lane-dominator-purified-mind-and-returning-by-another-way.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "comparison"
+kind = "terminal-apparatus"
+path = "sections/08-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = [
+  "lane-star-sign-and-overthrow-of-fate",
+  "lane-gold-incense-myrrh-and-the-eucharistic-exchange",
+  "lane-light-to-jerusalem-and-the-nations-gathered",
+  "lane-dominator-purified-mind-and-returning-by-another-way",
+]
+references = []
+
+[[components]]
+key = "study-chronology"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "study-scope"
+kind = "terminal-apparatus"
+path = "sections/09-scope.tex"
+modes = ["research"]
+element_keys = []
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "study-references"
+kind = "terminal-apparatus"
+path = "sections/10-references.tex"
+modes = ["research"]
+element_keys = []
+depends_on = [
+  "proper-treatment",
+  "lane-star-sign-and-overthrow-of-fate",
+  "lane-gold-incense-myrrh-and-the-eucharistic-exchange",
+  "lane-light-to-jerusalem-and-the-nations-gathered",
+  "lane-dominator-purified-mind-and-returning-by-another-way",
+  "comparison",
+  "study-scope",
+]
+references = []
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/11-concise-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/12-concise-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory"]
+references = []
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/13-concise-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory", "concise-overview"]
+references = []
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/14-concise-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-themes"]
+references = []
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/15-concise-apparatus.tex"
+modes = ["synthesis"]
+element_keys = []
+depends_on = ["concise-commentary"]
+references = []
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/20-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/21-homily-note.tex"
+modes = ["homily"]
+element_keys = []
+depends_on = ["homily-spoken"]
+references = []
+
+[[lanes]]
+key = "star-sign-and-overthrow-of-fate"
+authors = [
+  "John Chrysostom",
+  "Gregory the Great",
+  "Peter Chrysologus",
+  "Ambrose of Milan",
+  "Thomas Aquinas",
+  "Augustine of Hippo",
+]
+carrying_authors = [
+  "John Chrysostom",
+  "Gregory the Great",
+  "Peter Chrysologus",
+  "Ambrose of Milan",
+  "Thomas Aquinas",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-star-sign-and-overthrow-of-fate"]
+
+[[lanes]]
+key = "gold-incense-myrrh-and-the-eucharistic-exchange"
+authors = [
+  "Irenaeus of Lyons",
+  "Leo the Great",
+  "Hilary of Poitiers",
+  "Gregory the Great",
+  "John Chrysostom",
+  "Ambrose of Milan",
+  "Jerome",
+  "Thomas Aquinas",
+]
+carrying_authors = [
+  "Irenaeus of Lyons",
+  "Leo the Great",
+  "Hilary of Poitiers",
+  "Gregory the Great",
+  "John Chrysostom",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-gold-incense-myrrh-and-the-eucharistic-exchange"]
+
+[[lanes]]
+key = "light-to-jerusalem-and-the-nations-gathered"
+authors = [
+  "Augustine of Hippo",
+  "Jerome",
+  "Cyril of Alexandria",
+  "Robert Bellarmine",
+  "Justin Martyr",
+  "Leo the Great",
+  "Prosper Guéranger",
+]
+carrying_authors = [
+  "Augustine of Hippo",
+  "Jerome",
+  "Cyril of Alexandria",
+  "Robert Bellarmine",
+  "Justin Martyr",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-light-to-jerusalem-and-the-nations-gathered"]
+
+[[lanes]]
+key = "dominator-purified-mind-and-returning-by-another-way"
+authors = [
+  "Jerome",
+  "Gregory the Great",
+  "Cyril of Alexandria",
+  "Alfredo Ildefonso Schuster",
+  "Ambrose of Milan",
+  "Hilary of Poitiers",
+  "Prosper Guéranger",
+  "Rupert of Deutz",
+  "Sicard of Cremona",
+  "Cornelius a Lapide",
+  "Theodoret of Cyrus",
+]
+carrying_authors = [
+  "Jerome",
+  "Gregory the Great",
+  "Cyril of Alexandria",
+  "Alfredo Ildefonso Schuster",
+  "Ambrose of Milan",
+  "Hilary of Poitiers",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "lesson",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-dominator-purified-mind-and-returning-by-another-way"]
