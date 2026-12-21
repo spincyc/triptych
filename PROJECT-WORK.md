@@ -397,6 +397,62 @@ The joint source check passed for 290 GPT publications and 8,482
 files. The library validated 18,436 bindings. All 2,091 files under
 review retained their checksums during the inventory update.
 
+### Cyril on the firstborn and the naming of Jesus
+
+Payne Smith identifies a change of source in the margin of
+[Part I, p. 7](https://archive.org/download/commentaryluke01cyriuoft/commentaryluke01cyriuoft.pdf#page=31).
+The start of Sermon I comes from Syriac MS 12,154. At Luke 2:4 he
+turns to the Greek excerpts published by Angelo Mai. The two
+explanations of Luke 2:7 on pp. 9–11 follow that notice. Compare
+[Mai II, pp. 122–124](https://upload.wikimedia.org/wikipedia/commons/0/00/Nova_Patrum_bibliotheca_Vol._2.pdf#page=140).
+Sermon II begins with the notice of Syriac MS 12,165 on p. 12.
+
+The [Luke register](src/sources/commentary/fragment-loci/Luke.yaml)
+distinguishes Payne Smith’s marginal reference to Isaiah 41:4 on
+p. 11 from the wording of the Greek quotation, which follows
+Isaiah 44:6. It also records eight comparisons from the passages
+on the firstborn, the circumcision and the presentation. At
+Galatians 4 the two Sophia Scriptura records retain vv. 4–5.
+The quotation begins in v. 3, but the explanation concerns the way
+the Lawgiver redeems those under the law. Payne Smith’s longer
+treatment also develops the contrast with slavery.
+
+The [first group of sermons](https://www.tertullian.org/fathers/cyril_on_luke_01_sermons_01_11.htm)
+credits Roger Pearse with the transcription in 2006.
+[His preface](https://www.tertullian.org/fathers/cyril_on_luke_00_eintro.htm)
+describes the decision to modernize later sermons. The older catalog
+description attributes a comparison with the King James Version to
+that preface. The preface does not substantiate this detail. The studies
+use the credit on the actual text. The existing record for the dated
+web edition and the earlier reviews that cite it retain their original
+checksums.
+
+The [Spanish commentary on Titus](src/sources/commentary/fragment-loci/Tit.yaml)
+now locates Jerome’s comparison of the people Christ claims in Titus
+2:14 with Psalm 134:4 and the petition for bread in Matthew 6:11.
+The Latin and English records already included those verses.
+
+The [U.S. Christmas formulary in Spanish](src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md)
+now identifies the Father as the one addressed in the Prayer after
+Communion at the Mass during the Day. The Son grants the immortality
+for which the Church prays.
+
+We compared 666 searches in Vulgate numbering and 18 in Hebrew numbering
+before and after the catalog update. Twenty searches gained passages,
+52 returned additional addresses on existing results and 70 reported
+changes to the available editions. The counts overlap. No work or
+passage disappeared. The two indexes still refer to 93,902 distinct
+fragments and now include eleven additional links to books of Scripture.
+
+The [English Octave review](src/gpt/liturgy/roman-rite/1962/propers/temporal/08-octave-of-nativity/research/production-review.md)
+records the corrected credit, independent checks and new reader hash.
+The English 1962 Vigil and the Spanish Octave retain the same evidence
+and conclusions after review. The first Spanish Night dossier preserves
+the research and six manuscript divisions of the replacement English run
+at the time of pairing. The new checks on the origin of the firstborn
+passage and on the tribute imposed by the oppressor apply to both
+languages.
+
 ### Reviewed Christmas manuscripts
 
 The three source documents in each row passed independent review
