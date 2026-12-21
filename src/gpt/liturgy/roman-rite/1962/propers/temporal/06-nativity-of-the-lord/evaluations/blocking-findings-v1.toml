@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "b5f9bc2f53b43326"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 3
 disposition = "PASS"
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
@@ -107,33 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 2
-disposition = "CHANGES_REQUIRED"
+iteration = 3
+disposition = "PASS"
 run_id = "b5f9bc2f53b43326"
 workflow = "proper-study"
 workflow_version = 22
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-CYRIL-001"
-severity = "blocking"
-location = "research/scope.md:23, research/source-bindings.toml:243–245, research/source-dispositions.toml:582"
-problem = "The research assigns the two Lk 2:7 lemmas on the firstborn and the manger to the Syriac translation on the strength of the manuscript notice at the opening of Sermon I. Pearse’s transcription omits an intervening marginal credit. In R. Payne Smith’s 1859 English edition, vol. I, p. 7, the source changes to “From Mai.” at Lk 2:4. Both lemmas on pp. 9–11 occur in the Greek excerpts printed in Angelo Mai, Nova Patrum Bibliotheca II (1844), pp. 122–124. Payne Smith’s note e on p. 10 discusses Mai’s rendering of the Greek. The next Syriac notice introduces Sermon II on p. 12."
-required_result = "Document the change of source at Lk 2:4 and bind the print evidence for it. Reconcile the scope, bindings and dispositions for Lk 2:7 with the registered passage and the Greek excerpts in Mai. Distinguish Payne Smith’s English translation and Pearse’s transcription from the Syriac witnesses for the opening of Sermon I and for Sermon II."
-repair_target = "research"
-
-[[findings]]
-stage = "web-review"
-id = "WEB-CYRIL-002"
-severity = "blocking"
-location = "sections/90-apparatus.tex:9 and 28, sections/40-heirs.tex:73 (web lines 822, 1157, 1175 and note 91 at 1373)"
-problem = "The reader’s references credit both sermons to Payne Smith’s translation from Syriac. The scope identifies only the passage on Mary as a Greek fragment. This misidentifies the source of the firstborn argument in note 91, which Payne Smith prints under Sermon I from Mai’s Greek excerpts. The Greek supports the argument about sonship and resurrection."
-required_result = "Correct the scope and reference entry to distinguish the Lk 2:7 Greek excerpts in Mai from Sermon II in Syriac. Identify the source in note 91, for example “Cyril, Commentary on Luke, Greek excerpts on Lk 2:7 in Mai, Nova Patrum Bibliotheca II, pp. 122–124, translated by R. Payne Smith under Sermon I, pp. 9–11.” Retain the biblical cross-references and the separate PG 72 credit for the passage on Mary in note 43."
-repair_target = "study"
 
 [[advisories]]
 stage = "synthesis-review"

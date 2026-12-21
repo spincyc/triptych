@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "5de924b849afe130"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5de924b849afe130"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-LC-TIEMPO-001"
@@ -120,3 +132,11 @@ severity = "advisory"
 location = "research/source-dispositions.toml:861 (B70), linked to src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/1902-csel-32-4-schenkl/passages/ambrose-expositio-lucae-2.41.toml:9"
 problem = "The shared passage’s context says that II, 41 opens by asking why John omitted Christ’s infancy. In B61, line 84, Ambrose says that Luke passes over the infancy of Elizabeth’s son. Line 95 resumes that point with «Iohannis infantiam … Christi uero infantiam». The comparison of the two evangelists belongs to II, 40, line 94. The Spanish study uses that comparison correctly and quotes the later sentence on poverty accurately."
 required_result = "Correct the last sentence of the shared context to say that Ambrose asks why Luke passes over John the Baptist’s infancy while describing Christ’s. Preserve the Latin excerpt and the Spanish rendering of the sentence on poverty."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/10-appointed-text.tex, líneas 3-7 y 592. Estudio web, líneas 85 y 407-411, Evangelio de la Misa del día (#proper-day-gospel)."
+problem = "La introducción indica que la cursiva latina corresponde a lo que se dice en la Misa. En la página web «(Hic genuflectitur)» queda en la misma cursiva que las palabras del Evangelio. Los paréntesis del Misal (p. 21, n.º 136) y la indicación en español inmediatamente anterior permiten reconocer el gesto."
+required_result = "Conservar en redonda «(Hic genuflectitur)» dentro del pasaje en cursiva, por ejemplo con \\textnormal{(Hic genuflectitur)} en el original. Comprobar que «Et Verbum caro factum est» sigue en cursiva tras la conversión."

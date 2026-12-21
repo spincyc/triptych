@@ -226,3 +226,19 @@ I checked the other appointments in the study at nos. 108, 110, 113, 121, 132–
 In a silent reading for one hearing I kept the last sentence about all three people. The friend who might have shared the anger can pray for the person who gave offense without hearing the insult. I compared the endings for Advent IV, the Vigil, the Sunday within the octave, the octave day and the Holy Name. The invitation at the Holy Name also concerns someone who did harm. Here the friend is the person who could have been drawn into the quarrel. The speech alone has 1,414 words, about 11 minutes 47 seconds at 120 words a minute. There was no audible rehearsal or timed human delivery.
 
 The existing homily declaration places the spoken text and terminal note in order. Refresh found the generated files current. The selected component, generation metadata, run provenance, web eligibility, publication content schema, house voice, section reference and structural label checks passed. All six references were used. I matched the speech after normalizing spacing and apostrophes in the homily conversion with Pandoc 3.11 and the HTML rendered with Python Markdown 3.10.3. The Markdown SHA-256 was `55d52e1126d021c5e539dc312ed74d344e90a7f49b6b8a63a59fe12852ef4dd4`. Independent review remains separate. No print proof was made.
+
+## Source and reader checks for the revised Nativity studies, 21 December 2026
+
+In run `b5f9bc2f53b43326`, independent research review 7, study review 5, concise study review 4 and homily review 3 passed. The reviewers checked the Greek source of Cyril’s comments on Luke 2:7 and the address to the Father in the Day Postcommunion. The concise study retains advisory `SYN-AUG-001` about Augustine’s distinction between a messenger announcing the present and a prophet foretelling the future. No blocking finding remains. The homily review was a silent reading.
+
+At installation 2 I matched the review records to their packets and compared their complete inputs with the current files. The research review covers 2,122 files, including the records behind 83 bindings. The three source reviews cover 21, 17 and 10 files respectively. The publication schema, generation metadata, component and content checks passed for the three outputs. I checked the evidence metadata and ancestry without reinspecting external source images. The content, evidence, render and three output identities agree with source validation 3 and web review 3.
+
+The independent web reviewer compared the full study with its TeX and inspected local Chromium previews at 1344 and 390 pixels. Web review 3 passed for the conversion identified in `web-artifact.json`. I recorded this inspection in `web-edition.toml` and converted the three entrypoints again. The full study matched the reviewed bytes exactly. The companion readers passed converter checks only. All three editions derive their revision from commit `faaeb722f5`.
+
+| Entrypoint | Reader SHA-256 |
+| --- | --- |
+| `main.tex` | `2272260c91cc7aedb10c8b09656eec34bb43e596fea43fd6e37edf77cf8884ff` |
+| `synthesis.tex` | `5e95e039b0509c109178303df84a83a0e887570db893a8876b18a6a111e0e535` |
+| `homily.tex` | `efe54f768bc10e3b43c175511408b27deed723b70c768a9d74e32e469f82cc9a` |
+
+I added the three alpha decisions under `release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/` and checked the proposed ChatGPT links for row 06 of `library/traditional-latin-mass.md` against the catalog preview. At this handoff the shared catalog, inventories, browser products, release bindings and terminal publication checks remained with the coordinator. There was no print export, print review or deployment.

@@ -546,3 +546,63 @@ todo el cuerpo. Se conservaron la nota aparte y los seis enlaces
 de las referencias. Suma SHA-256 de la prueba de autor,
 `ca334ec80ca77d8b501b288d6026c43e912bef4af33e53dcf96f97c48ade3259`.
 Queda pendiente la revisión independiente. No se hizo prueba impresa.
+
+## Revisiones independientes e instalación local · 21 de diciembre de 2026
+
+Ejecución `f35c8bfe060f40e3` de `proper-study` 22. El primer control
+de los originales (`artifact-gates` 0000) detectó que habían cambiado
+datos de la investigación. Se repitieron la búsqueda, el registro de
+fuentes (0004) y las revisiones independientes. El segundo control
+(`artifact-gates` 0001) pasó con las versiones siguientes.
+
+| Texto | Versión | Revisión independiente | Resultado |
+| --- | --- | --- | --- |
+| Investigación | 0003 | `research-review` 0003 | PASS, una observación |
+| Estudio completo | 0004 | `study-review` 0003 | PASS |
+| Síntesis | 0002 | `synthesis-review` 0002 | PASS |
+| Homilía | 0001 | `homily-review` 0001 | PASS |
+
+Se volvieron a calcular los datos de las cinco revisiones en el modo
+de publicación de fuentes. Coinciden los de investigación (1988 archivos
+y sus dependencias de cálculo), estudio (23), síntesis (20) y homilía
+(14). Coinciden también las huellas de contenido, documentación y
+composición de las tres ediciones con las de la revisión web. Este cotejo
+no supone una nueva inspección de los archivos externos.
+
+Sigue en pie la advertencia RES-PS79-001 sobre los resúmenes de la
+investigación. Al comentar el Sal 79 (80), § 3, san Agustín se refiere
+primero al ángel vencido que bendice a Jacob y luego a Jacob bendecido
+y cojo. Ambos estudios explican la primera comparación. Se comprobó
+también que la síntesis conserva la corrección sobre el rocío en Ex 16
+y que la homilía explica por qué esperamos con confianza al juez.
+
+La revisión independiente de la edición web del estudio completo
+(`web-review` 0000, PASS) cotejó las siete secciones de los originales,
+las dos tablas, las 44 notas y los créditos. Se comprobó la presentación
+y se probaron los enlaces internos en Chromium local a 1280 y 390 px.
+La inspección consta en [la declaración web](../web-edition.toml).
+No se comprobó la disponibilidad de los enlaces externos ni el sitio
+publicado.
+
+Se convirtieron de nuevo las tres entradas por separado. El estudio
+coincide byte por byte con la conversión revisada y su suma coincide
+con la del [registro de la conversión](web-artifact.json).
+La síntesis y la homilía pasaron los controles del conversor y carecen de
+inspección visual propia. Las tres ediciones conservan la revisión de
+`fa827b0b87a2e5cacb9ef8933fd223718b03499e`.
+
+| Entrada | SHA-256 del Markdown |
+| --- | --- |
+| `main.tex` | `8d5aeece002b096599e2202be090b2c59d70c2e1d3f58b21c956c274c67db45e` |
+| `synthesis.tex` | `67787b532964e7eb9d059e9d3b6d2bd1d72033360c476a73ca84fa34fc59d009` |
+| `homily.tex` | `76f22d4d85e15b98d3a8ef30b91d9208a80a69c6eee73481dc10b46cb1ddaeca` |
+
+Se validaron el manifiesto y las tres entradas. Cada edición tiene
+su propio registro `alpha` con la autorización
+`perpetual-public-repository-2026`. Se prepararon los tres enlaces
+para la columna de ChatGPT de la fila 05 de
+`es/library/traditional-latin-mass.md`. Al cerrar esta comprobación
+local quedan para la revisión conjunta el catálogo, los inventarios,
+la comprobación web con `--leaf`, los productos del navegador y la
+validación de la autorización del conjunto. No hubo prueba impresa
+ni despliegue.

@@ -314,3 +314,50 @@ las tres referencias. La huella SHA-256 del fragmento HTML es
 `f737c89d4de8cdf6c7539ecdd5768aa99d1e4c2bdd6c7a39a7a21f0f8cadadfa`.
 Esta comprobación de autor no constituye revisión independiente.
 No se exportó PDF.
+
+## Revisiones independientes e instalación local · 21 de diciembre de 2026
+
+En la ejecución `5de924b849afe130` de `proper-study` v22 se aprobaron la
+investigación (0003), el estudio completo (0002), la síntesis (0001)
+y la homilía para la Misa del día (0000). La última revisión de la
+investigación comprendió 105 vínculos y 132 decisiones sobre las fuentes.
+En las tres obras se distingue, al explicar la Poscomunión del día,
+al Padre a quien pedimos la inmortalidad y al Hijo que nos la concede.
+
+Los datos de las cuatro revisiones coinciden con los actuales. Abarcan
+2083 archivos de investigación, 24 del estudio, 20 de la síntesis y 13
+de la homilía. Se comprobaron la declaración, las tres entradas y la
+correspondencia de estructura con la edición inglesa. Coinciden también
+con la revisión web las huellas SHA-256 del contenido y de las fuentes
+documentales, respectivamente.
+
+- `5a16c1238fe7e49249cd97863f0358a56a6b202bc31549cad94e732783d4b703`
+- `62dc3562da369f32805701e63557371043a5e19464b5e53882f8d3ab70c26b04`
+
+La revisión web 0000 aprobó el estudio completo en vistas locales de
+Chromium de 390 y 1152 píxeles de ancho. Se conservan tres observaciones
+menores en `evaluations/blocking-findings-v1.toml`. Una nota compartida
+sobre san Ambrosio, II, 41, confunde a los evangelistas y a los dos
+niños. La homilía precisa más de lo que dice Lc 2, 5-6 sobre la cercanía
+del parto durante el viaje. La rúbrica de genuflexión en Jn 1, 14 figura
+en cursiva junto al Evangelio. Se conservaron los originales revisados.
+
+Las conversiones de las tres obras con Pandoc 3.11 pasaron los controles
+de fidelidad. La del estudio coincide byte por byte con la inspeccionada.
+La síntesis y la homilía cuentan solo con la comprobación del conversor.
+Las tres muestran la revisión del 21 de diciembre a las 08:24:59 UTC.
+
+| Obra | SHA-256 de la conversión a Markdown |
+| --- | --- |
+| Estudio completo | `88ef639915d1c5cd16f0b8909accc48991c62190be6f78c267bbd92958a4808f` |
+| Síntesis | `63cf2825221b079c559437ed50a724410c3eb28781128e7a3b2b3f71133f95f9` |
+| Homilía | `c6d7185977823d7f0daf355b5ae5d4593da1738a8af437bdc901f76c9188661d` |
+
+Se registraron la inspección del estudio y las tres decisiones de
+distribución en fase alfa con la autorización `perpetual-public-repository-2026`.
+Se cotejó la propuesta de enlaces para la fila 06 del catálogo en español
+con la vista previa. La integración del catálogo, los inventarios, la
+comprobación conjunta de los lectores y demás recursos del navegador y
+la actualización de los registros comunes de distribución corresponden
+a la fase de coordinación. No se exportó ni se aprobó una edición impresa.
+Sigue pendiente el ajuste de la tabla cronológica para imprimir la síntesis.
