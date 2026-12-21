@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Most Holy Name of Jesus (1962)"
+
+[document.main]
+pdftitle = "The Most Holy Name of Jesus: 1962 Roman Missal Study"
+pdfsubject = "Expansive source-first proper study for Sanctissimi Nominis Iesu in the 1962 Missale Romanum (Sunday, 3 January 2027)"
+title = "The Most Holy Name of Jesus"
+subtitle = "Expansive Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Sanctissimi Nominis Iesu}, II classis"
+occasion-line = "Sunday, 3 January 2027 --- Universal General Roman Calendar"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-circumcision-name-and-saving-blood" },
+  { component = "lane-exalted-name-and-universal-confession" },
+  { component = "lane-covenant-gathering-and-paternal-name" },
+  { component = "lane-eucharistic-invocation-and-predestined-names" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "The Most Holy Name of Jesus: 1962 Roman Missal Concise Study"
+pdfsubject = "Concise comparative proper study for Sanctissimi Nominis Iesu in the 1962 Missale Romanum (Sunday, 3 January 2027)"
+title = "The Most Holy Name of Jesus"
+subtitle = "Concise Comparative Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Sanctissimi Nominis Iesu}, II classis"
+occasion-line = "Sunday, 3 January 2027 --- Universal General Roman Calendar"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "The Most Holy Name of Jesus: Homily (1962 Roman Missal)"
+pdfsubject = "Spoken homily and source note for Sanctissimi Nominis Iesu in the 1962 Missale Romanum (Sunday, 3 January 2027)"
+title = "The Most Holy Name of Jesus"
+subtitle = "Homily for an Adult Parish Assembly"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Sanctissimi Nominis Iesu}, II classis"
+occasion-line = "Sunday, 3 January 2027 --- Universal General Roman Calendar"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

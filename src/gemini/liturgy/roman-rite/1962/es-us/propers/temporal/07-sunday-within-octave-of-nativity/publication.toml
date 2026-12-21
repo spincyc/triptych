@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Domingo en la Octava de la Natividad (1962)"
+
+[document.main]
+pdftitle = "El Domingo dentro de la Octava de la Natividad del Señor: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para Dominica infra octavam Nativitatis Domini en el Missale Romanum de 1962 (domingo 27 de diciembre de 2026)"
+title = "El Domingo dentro de la Octava de la Natividad del Señor"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{Dominica infra octavam Nativitatis Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica infra octavam Nativitatis Domini}, II clase"
+occasion-line = "Domingo 27 de diciembre de 2026 --- Calendario Romano General universal (conmemoración de san Juan en Misas rezadas y conventuales)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-sign-of-contradiction-and-sword-of-the-cross" },
+  { component = "lane-fullness-of-time-and-adoption-of-sons" },
+  { component = "lane-royal-beauty-and-girded-humility" },
+  { component = "lane-midnight-word-exile-return-and-altar-purification" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "El Domingo dentro de la Octava de la Natividad del Señor: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para Dominica infra octavam Nativitatis Domini en el Missale Romanum de 1962 (domingo 27 de diciembre de 2026)"
+title = "El Domingo dentro de la Octava de la Natividad del Señor"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{Dominica infra octavam Nativitatis Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica infra octavam Nativitatis Domini}, II clase"
+occasion-line = "Domingo 27 de diciembre de 2026 --- Calendario Romano General universal (conmemoración de san Juan en Misas rezadas y conventuales)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "El Domingo dentro de la Octava de la Natividad del Señor: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para Dominica infra octavam Nativitatis Domini en el Missale Romanum de 1962 (domingo 27 de diciembre de 2026)"
+title = "El Domingo dentro de la Octava de la Natividad del Señor"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{Dominica infra octavam Nativitatis Domini})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica infra octavam Nativitatis Domini}, II clase"
+occasion-line = "Domingo 27 de diciembre de 2026 --- Calendario Romano General universal (conmemoración de san Juan en Misas rezadas y conventuales)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas Propers verification"
+inspection = "Post-cold-review Pandoc Markdown and Python Markdown 3.10.3 audit via tools/web-edition against TeX sources and compiled 37-page PDF (0 undefined references, 0 overfull >15pt, max 4.16pt). All 1 fragment link resolved (sec:date-location). Zero raw TeX macros, zero empty table headers. 20913 rendered words. Markdown SHA-256 74ba4cc11716927a681edda61492400bb168bd9a433b468a3dcc68b7734c93c4."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas Propers verification"
+inspection = "Post-cold-review Pandoc Markdown and Python Markdown 3.10.3 audit via tools/web-edition against TeX sources and compiled 10-page PDF (0 undefined references, 0 overfull >15pt, max 0.00pt; p. 1 inventory/overview/4 senses verified in synthesis.aux and rendered PNG, dual-path 20-row shared chronology table spans pp. 2-3 as an open upstream shared-template print-export boundary, themes pp. 4-5 with max 96 words per paragraph, commentary start p. 6). All 2 footnote fragment links resolved. Zero raw TeX macros, zero empty table headers. 5474 rendered words. Markdown SHA-256 6e29a739464db681638336a8f1567dba4df5825e6284e692e2a87d793a443b53."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Christmas Propers verification"
+inspection = "Post-cold-review Pandoc Markdown and Python Markdown 3.10.3 audit via tools/web-edition against TeX sources and compiled 4-page PDF (1522 spoken words, 0 undefined references, 0 overfull >15pt, max 0.00pt). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2951 rendered words. Markdown SHA-256 246209cbc37e0991ec890ad1e8cd0066672954c574d57b6a5dbdc33957b8f114."

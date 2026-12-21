@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/11-holy-family"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, The Holy Family of Jesus, Mary, and Joseph post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 39-page PDF (without headless Chromium viewport capture). All 65 fragment links resolved. Zero raw TeX macros, zero empty table headers. 25046 rendered words. Markdown SHA-256 bd2d5da9cd88476336d82b5f8a8833e1143c5a2690a8375766c7a7327954f7da."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, The Holy Family of Jesus, Mary, and Joseph post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 18 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5765 rendered words. Markdown SHA-256 a3a7f044aa0cd5774d48f7fb24c28493234bd3cd03f21a8cec8268140ced5d59."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, The Holy Family of Jesus, Mary, and Joseph post-cold-review verification"
+inspection = "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 4-page PDF (without headless Chromium viewport capture). All 3 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2496 rendered words. Markdown SHA-256 20f3361df2ab4c688d23058e17454c538e587412af2385209befb72caec57531."

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/07-sunday-within-octave-of-nativity"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-21"
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Sunday within the Octave of the Nativity post-remediation verification"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled PDFs without headless Chromium viewport capture. All 11 fragment links resolved. Zero raw TeX macros, zero empty table headers. 25110 rendered words. Markdown SHA-256 2ec282462a1428c2de38bea168e8f93531b7545bc2b28fa9e7bbf3ed19539924."
+
+[companions.synthesis]
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Sunday within the Octave of the Nativity post-remediation verification"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled PDFs without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5958 rendered words. Markdown SHA-256 95de5638ae986b0b7399564748547674f9a1f87627ae3f54afce8b9f5ebe5924."
+
+[companions.homily]
+inspected = "2026-12-21"
+inspected_by = "Gemini, 1962 es-US Sunday within the Octave of the Nativity post-remediation verification"
+inspection = "HTML and Markdown output audited directly against TeX sources and compiled PDFs without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2151 rendered words. Markdown SHA-256 2208b52c9ee0112ea0041731498ae555431c60e2d866fa44a6e1c3d1e2f970c9."

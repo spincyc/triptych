@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "The Holy Family of Jesus, Mary, and Joseph (1962)"
+
+[document.main]
+pdftitle = "The Holy Family of Jesus, Mary, and Joseph: 1962 Roman Missal Study"
+pdfsubject = "Expansive source-first proper study for Sanctae Familiae Iesu, Mariae, Ioseph in the 1962 Missale Romanum (First Sunday after the Epiphany, Sunday, 10 January 2027)"
+title = "The Holy Family of Jesus, Mary, and Joseph"
+subtitle = "Expansive Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Sanctae Familiae Iesu, Mariae, Ioseph}, II classis"
+occasion-line = "First Sunday after the Epiphany --- Sunday, 10 January 2027 --- Universal General Roman Calendar"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-hidden-king-and-subjection-of-piety" },
+  { component = "lane-fathers-house-and-eternal-tabernacles" },
+  { component = "lane-household-of-charity-peace-and-the-name" },
+  { component = "lane-altar-presentation-and-descent-to-nazareth" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "The Holy Family of Jesus, Mary, and Joseph: 1962 Roman Missal Concise Study"
+pdfsubject = "Concise comparative proper study for Sanctae Familiae Iesu, Mariae, Ioseph in the 1962 Missale Romanum (First Sunday after the Epiphany, Sunday, 10 January 2027)"
+title = "The Holy Family of Jesus, Mary, and Joseph"
+subtitle = "Concise Comparative Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Sanctae Familiae Iesu, Mariae, Ioseph}, II classis"
+occasion-line = "First Sunday after the Epiphany --- Sunday, 10 January 2027 --- Universal General Roman Calendar"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "The Holy Family of Jesus, Mary, and Joseph: Homily (1962 Roman Missal)"
+pdfsubject = "Spoken homily and source note for Sanctae Familiae Iesu, Mariae, Ioseph in the 1962 Missale Romanum (First Sunday after the Epiphany, Sunday, 10 January 2027)"
+title = "The Holy Family of Jesus, Mary, and Joseph"
+subtitle = "Homily for an Adult Parish Assembly"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Sanctae Familiae Iesu, Mariae, Ioseph}, II classis"
+occasion-line = "First Sunday after the Epiphany --- Sunday, 10 January 2027 --- Universal General Roman Calendar"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

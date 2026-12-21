@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, Most Holy Name of Jesus post-cold-review remediation"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and locally compiled 39-page PDF (offline environment, no headless Chromium browser capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 24168 rendered words. Markdown SHA-256 fbd73d8c48078aa8be6198a2ab47cf35ce320b02ffc0383cb500a2522b961d2f."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Most Holy Name of Jesus post-cold-review remediation"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and locally compiled 11-page PDF (offline environment, no headless Chromium browser capture; physical page 1 inventory/overview/4-senses settled, 2-page themes settled, upstream 20-row chronologysharedtable overflow onto page 3 documented in research/production-review.md). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6031 rendered words. Markdown SHA-256 226edffd3a7169a64fff41e8df5d4daab9fac924c78421600a2b382e3e0d1cb6."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Most Holy Name of Jesus post-cold-review remediation"
+inspection = "Site renderer HTML and Markdown audit against TeX sources and locally compiled 4-page PDF (offline environment, no headless Chromium browser capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2348 rendered words (1538 spoken words). Markdown SHA-256 72df84b33b2c5d43f2733a51460b4a487db6fefeac716a743706ddb5073fa4b2."

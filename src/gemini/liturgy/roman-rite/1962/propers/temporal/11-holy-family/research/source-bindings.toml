@@ -1,0 +1,492 @@
+# Source bindings for The Holy Family of Jesus, Mary, and Joseph (1962 Missale Romanum).
+# All source_id values and source_fingerprint digests resolved mechanically
+# against tools/source-library on 2026-12-20.
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/propers/temporal/11-holy-family"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-holy-family-orations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition page-image collation verifying Collect (Domine Iesu Christe, qui Mariae et Ioseph subditus, Qui vivis), Secret (Placationis hostiam, Per eundem), and Postcommunion (Quos caelestibus, Qui vivis) of Sanctae Familiae Iesu, Mariae, Ioseph (printed pp. 39-40)."
+source_fingerprint = "sha256:f13720cb74f84e5558e185170cb0955a90879a35d68323537dc1becb4d537257"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "1962 Missal front-matter Rubricae generales Missalis nn. 424-432 (Gloria Patri, Gloria in excelsis), 471-476 (Credo), 480-481 (Secret), 500-503 (Canon / Communicantes / Hanc igitur), and 507-510 (Ite missa est, Last Gospel John 1:1-14). Seasonal Epiphany Preface (RGMR 485 b) is corroborated in src/sources/inventories/roman-1962-ordo-missae-v1.toml."
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-conclusions-115-116-20261112"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "1962 Missale Romanum page-image collation of Rubricae generales nn. 115-116 verifying RG 115 d (Qui vivis et regnas cum Deo Patre in unitate for orations addressed directly to Christ: Collect and Postcommunion) and RG 115 b (Per eundem... for Secret addressed to the Father)."
+source_fingerprint = "sha256:c67b150970eb9ef1e2cdd67751f43f672153369f7cafdbb5bc821b0d02b31656"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.praefationes"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition running-head enumeration of the fifteen Prefaces (pp. 223-298, including Praefatio de Epiphania). Full Epiphany Preface text and p. 285 in festo tantum rubric are verified via Tours Mame 1922 p. 330 and src/sources/inventories/roman-1962-ordo-missae-v1.toml."
+source_fingerprint = "sha256:0b6181f5e4e6ec4ffc5351a5a4ee617e4c7684aee12e7a13fc7f87b9bfb67d91"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition page-image collation of the Canon Communicantes (printed p. 302, marginal n. 1090), visually confirming the common Communicantes wording with Genetricis, Per eundem, and the 13 November 1962 insertion of St. Joseph."
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-47-1955.christmas-handbook-1962-hist-cum-nostra-christmas"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Sacred Congregation of Rites general decree Cum nostra hac aetate (23 March 1955; AAS 47 [1955], p. 220, tit. II, nn. 11, 15): suppresses the Octave of the Epiphany (leaving ferias 7-12 January without an octave)."
+source_fingerprint = "sha256:800f07c5a041248eef1fa21c4df0e9d5a4035860070e3d16f02e0855651dbbad"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-17"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 17 (AAS 52, pp. 598-599): transcribes clause (a) (Holy Name) and the general closing rule ('Haec festa locum tenent dominicae occurrentis cum omnibus iuribus et privilegiis: de dominica, proinde, nulla fit commemoratio'); clause (b) (Holy Family on First Sunday after Epiphany) is corroborated in src/sources/calendars/roman-1962/rubrics.yaml and propers.yaml."
+source_fingerprint = "sha256:536faf5d50fc52efd131bb4dd54bd5d9cce6f6ce86555278108ec5aa8860fd03"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-72"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 72 and 72 b (AAS 52, p. 607): bounds Tempus natalicium through 13 January inclusive and Tempus Epiphaniae from First Vespers of Epiphany (6 January) through 13 January inclusive."
+source_fingerprint = "sha256:37abf048c30660e7045a5e45dcfc5787d6ef86bb888e769b8aa66fcc73cb54db"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-91-tabella-christmas-rows"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 91 Table of Precedence (AAS 52, pp. 610-612): places 2nd-class feasts of the Lord (row 14, including Holy Family) above 2nd-class Sundays (row 15)."
+source_fingerprint = "sha256:d96cd2ab3bae7f319160a4688849395d6f9d748182b82b98df853b4df94aa3e3"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-112-a-c"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 112 a-c (AAS 52, p. 616): confirms that when a 2nd-class feast of the Lord takes the place of a 2nd-class Sunday, no commemoration of the displaced Sunday is made."
+source_fingerprint = "sha256:3679e2195c339e8d3145eff069fdf0f8721c0fa2c06cd2dcade608bf1f195bf3"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 115 a-c (AAS 52, p. 616): governs oration conclusions addressed to the Father (including RG 115 b, Per eundem..., used in the Secret)."
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-475"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 475 a, c (AAS 52): prescribes the Credo on all Sundays and on 2nd-class feasts of the Lord."
+source_fingerprint = "sha256:4310cb59c72cb771949c363592b923f2a55a10ccd01f384b585242b920ff8724"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-501"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 501 (AAS 52): restricts the proper Epiphany Communicantes strictly to 6 January, assigning the common Communicantes and common Hanc igitur on 10 January."
+source_fingerprint = "sha256:ff092a15add2062688d0e00c1be4e1f51422ae9d9881ceac807354350bdc3033"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 507 (AAS 52): prescribes Ite, missa est as the dismissal of Mass."
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-54-1962.p-873"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Sacred Congregation of Rites decree of 13 November 1962 (AAS 54 [1962], p. 873): inserts 'sed et beati Ioseph, eiusdem Virginis Sponsi' into the Roman Canon Communicantes effective 8 December 1962."
+source_fingerprint = "sha256:7e56d7ba78bc744492cfd85815e7638edcaeb4eaf97e05bc08820bffe6bb18e2"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.holy-family-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain pre-1931 Latin Missal witness (Tours Mame 1922, printed pp. 500, 502) corroborating the verbatim Latin wording of the Holy Family orations (1893/1921 composition) under 17 U.S.C. 103(b)."
+source_fingerprint = "sha256:c85134f30cf4829b7f72d77cc447f6f61f455831e106c428e83f29deda266bd3"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-epiphania"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain pre-1931 Latin Missal witness (Tours Mame 1922, printed p. 330) corroborating Praefatio de Epiphania (Quia, cum Unigenitus tuus in substantia nostrae mortalitatis apparuit) verbatim."
+source_fingerprint = "sha256:1752291278adaaff624cd9c3747a72094b2665473b2cc2793c6d237408e7fa61"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain pre-1931 Latin Missal witness (Tours Mame 1922, printed p. 341) corroborating the common Canon Communicantes body (printing Genitricis/Per eumdem against 1962 Genetricis/Per eundem)."
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.holy-family-collect"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Project editorial projection of the 1962 Collect (Domine Iesu Christe, qui Mariae et Ioseph subditus) collated against Tours Mame 1922 and 1962 typical page images."
+source_fingerprint = "sha256:fbcf216e8ddf0f940ddc894c0190829018eebccfdec2e2fe710bb211fdbd7c2f"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.holy-family-secret"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Project editorial projection of the 1962 Secret (Placationis hostiam) collated against Tours Mame 1922 and 1962 typical page images."
+source_fingerprint = "sha256:0f0d88fdd5b11a376989893d4ca4f0c67af35f890689b91c2b9051916519d3ad"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.holy-family-postcommunion"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Project editorial projection of the 1962 Postcommunion (Quos caelestibus) collated against Tours Mame 1922 and 1962 typical page images."
+source_fingerprint = "sha256:3e37a7649fc80f9827136ae82d36f44b868e9d4c6a296e5882dd974dbc7fc77d"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.holy-family-collect"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Verified public-domain historical English translation of the Holy Family Collect (Lasance/Walsh 1945, printed p. 179, conclusion cue 'Who livest.')."
+source_fingerprint = "sha256:0f323bdbeca8efa9ee20c5be3f4ac36288fd810a2e9305c77cb5a707047abb44"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.holy-family-secret"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Verified public-domain historical English translation of the Holy Family Secret (Lasance/Walsh 1945, printed p. 181, conclusion cue 'Through the same.')."
+source_fingerprint = "sha256:b0c7b8621e01deb27e717036b6a0b0457a310aa6eaff0d0d0391a353f8eb8d37"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.holy-family-postcommunion"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Verified public-domain historical English translation of the Holy Family Postcommunion (Lasance/Walsh 1945, printed pp. 181-182, conclusion cue 'Who livest.')."
+source_fingerprint = "sha256:2b15c771b93f3b3a4207615930328c788303731d999eda8d009f1a64cc36545b"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-epiphania"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Verified public-domain historical English translation of the Preface of the Epiphany (Lasance/Walsh 1945, printed pp. 800-801)."
+source_fingerprint = "sha256:4f632481695dbef49f7e98ed88aaed332f544ff42380bafd8464a5c44ffc519e"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.new-roman-missal-text-80b34759"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Lasance/Walsh (1945), Holy Family printed pp. 178-182, 196-197; Epiphany Preface pp. 800-801"]
+context = "Full text layer of Lasance/Walsh (1945) inspected directly to confirm printed pages 178-182 and 196-197 for the Holy Family propers and pp. 800-801 for the Epiphany Preface."
+source_fingerprint = "sha256:244feaa4640a598b268f6a3c82130d020246340db5f96e6b147ce2ba800e4c88"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.26.4", "Ps.83.2-3", "Ps.83.5"]
+context = "Canonical Latin Scripture control (Clementine Vulgate) verifying Introit verse (Ps 83:2-3) and Gradual (Ps 26:4a; Ps 83:5)."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Prov.23.24-25"]
+context = "Canonical Latin Scripture control (Clementine Vulgate) verifying the Introit antiphon (Prov 23:24-25, including Vulgate 'qui genuit sapientem' omitted in the Missal chant)."
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Is.45.15"]
+context = "Canonical Latin Scripture control (Clementine Vulgate) verifying Is 45:15 ('Vere tu es Deus absconditus') against the Missal Alleluia's substitution 'Rex absconditus'."
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Luke.2.22", "Luke.2.42-52"]
+context = "Canonical Latin Scripture control (Clementine Vulgate) verifying Gospel (Luke 2:42-52), Offertory (Luke 2:22b), and Communion (Luke 2:51a), including liturgical adaptations."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-58-colossians-f1d99c90"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Col.3.12-17", "Col.3.20"]
+context = "Canonical Latin Scripture control (Clementine Vulgate) verifying the Epistle pericope (Col 3:12-17) and liturgical opening 'Fratres:'."
+source_fingerprint = "sha256:06c3c5e04fba34cae98e1467242b5e3fc63bbef88a55a37845bf7527b33da821"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.26.4", "Ps.83.2-3", "Ps.83.5"]
+context = "Public-domain English Scripture witness (Challoner Douay-Rheims, Vulgate psalm numbering) verifying Ps 26:4 and Ps 83:2-3, 5 verbatim."
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-22-proverbs-e8c05f66"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Prov.23.24-25"]
+context = "Public-domain English Scripture witness (Challoner Douay-Rheims) verifying Prov 23:24-25 verbatim."
+source_fingerprint = "sha256:483bdfb997b52fe6fb5c5a8fe17893eca7b6ee57a54ae75da6c25b001a3b670c"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Is.45.15"]
+context = "Public-domain English Scripture witness (Challoner Douay-Rheims) verifying Is 45:15 verbatim."
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Luke.2.22", "Luke.2.42-52"]
+context = "Public-domain English Scripture witness (Challoner Douay-Rheims) verifying Luke 2:22 and Luke 2:42-52 verbatim."
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-58-colossians-d17592ce"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Col.3.12-17"]
+context = "Public-domain English Scripture witness (Challoner Douay-Rheims) verifying Col 3:12-17 verbatim."
+source_fingerprint = "sha256:5cf6c513d39ffc83a9faab86e624dd181f93dfa845f96437b40365ff711ed0ca"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg027.1st1k-grc1-82ff6cdb"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.26.4", "Ps.83.2-3", "Ps.83.5"]
+context = "Greek Septuagint textual control (H. B. Swete, Vol. 2, Cambridge 1896; First1KGreek / University of Leipzig & Harvard College Library, rev. ed91552c, CC BY-SA 4.0) for Ps 26 [27]:4 and Ps 83 [84]:2-3, 5."
+source_fingerprint = "sha256:d76881b21ca060d1196f1d9585ab6ff281c77329cb198786f89752c4e4dc4cab"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg029.1st1k-grc1-3005816c"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Prov.23.24-25"]
+context = "Greek Septuagint textual control (H. B. Swete, Vol. 2, Cambridge 1896; First1KGreek / University of Leipzig & Harvard College Library, rev. ed91552c, CC BY-SA 4.0) for Prov 23:24-25."
+source_fingerprint = "sha256:53941dd3f135254c605cec844cee724837ca0443cddd9834972322fa620a4b72"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg048.1st1k-grc1-aa37d126"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Is.45.15"]
+context = "Greek Septuagint textual control (H. B. Swete, Vol. 3, Cambridge 1905; First1KGreek / University of Leipzig & Harvard College Library, rev. ed91552c, CC BY-SA 4.0) verifying LXX Is 45:15 ('sy gar ei theos, kai ouk eideimen, ho theos tou Israel')."
+source_fingerprint = "sha256:4e47668b3c8e6354dcb1803b529df3ca5623b80147cfcddf257a7fd55957072b"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-normalized-de3e03d6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Ambrose of Milan, Expositio Evangelii secundum Lucam, II.63-65 and VIII.73-79 (specifically § 74, CSEL 32.4:428-429; ed. Karl Schenkl, Sophia Scriptura CC BY-SA 4.0): three days' search as Passion/Resurrection type, Christ's two generations (divine and human), anti-Arian exposition of 'erat subditus illis' as 'pietatis subiectio', and honoring parents 'non naturae debito, sed pietatis officio' in Book VIII."
+source_fingerprint = "sha256:44093bdcd8fc616a73951302bfd44ab35f5f6669a8dfaab521be205a0e754884"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Athanasius of Alexandria, Expositiones in Psalmos, on Ps. 83 [84]:2-5 (PG 27; Sophia Scriptura public-domain): local churches as beloved tabernacles hastening toward the heavenly house and blessedness of unceasing praise."
+source_fingerprint = "sha256:657da9a3a9e8344cc6e5b0bdb33f5475676f49b3e36bf529ed5437278b4e995c"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.complete-normalized-c3efafb6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Cyril of Alexandria, Commentarius in Isaiam, Book IV, Oratio 2, on Is 45:14-15 (PG 70; Sophia Scriptura CC0 1.0): reads LXX 'and we knew it not' as the Gentiles' Epiphany confession recognizing the Word incarnate (Col 2:9) and defines true Israel as 'nous horon Theon' (mind seeing God)."
+source_fingerprint = "sha256:7ee59b8047bbd905779365871cfa66fe453583d06202c26db90d563e41ca312c"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Jerome, Commentarii in Isaiam, Book XIII, on Is 45:14-15 (PL 24; Sophia Scriptura CC BY-SA 4.0): rejects referring Is 45:15 to King Cyrus and refers 'Deus absconditus' directly to Christ hidden 'propter assumpti corporis sacramentum'."
+source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.8.col-3.12-15"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. John Chrysostom, Homilies on Colossians, Homily VIII, on Col 3:12-15 (trans. J. Ashworth, rev. John A. Broadus, ed. Philip Schaff, NPNF I, Vol. 13, 1889): the clothing of mercy and humility, charity as the girding bond holding virtues together, and the peace of Christ acting as umpire ('brabeueto') inside the heart."
+source_fingerprint = "sha256:cc54cec0d66481e123d651c77c6d5543d1d1fa3b9ce2b72fafe04b02eb7901f5"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.9.col-3.16-17"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. John Chrysostom, Homilies on Colossians, Homily IX, on Col 3:16-17 (trans. J. Ashworth, rev. John A. Broadus, ed. Philip Schaff, NPNF I, Vol. 13, 1889): addressing married householders directly ('Hearken ye, as many as are worldly, and have the charge of wife and children... procure books that will be medicines for the soul'), domestic psalmody, and doing every household work in the Name of Jesus."
+source_fingerprint = "sha256:ad0c39ca37e685c1408f9de18603ae2624a099e2d5c3d4c8ca838c8925221486"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Robert Bellarmine, Commentary on the Book of Psalms, on Ps. 26 [27]:4 and Ps. 83 [84]:2-5 (trans. John O'Sullivan, Dublin 1866): explicitly links Ps 26:4 with Ps 83:5, contrasting earthly walking in God's tent with eternal dwelling in his heavenly house."
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-thompson-english.complete-reading-42a5ccfa"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Thomas Aquinas, Super Epistolam ad Colossenses Lectura, ch. 3, lects. 3-4, on Col 3:12-17, 20 (trans. Phil Thompson, Institute for Colossians Studies, 2026, CC BY 4.0): ordered progression of domestic virtues, charity as Christ's seamless tunic, peace as tranquility of order, habitual fulfillment of the precept in v. 17, and charity perfecting the law of nature at v. 20."
+source_fingerprint = "sha256:53dec5a90ca01087133b69f3683b25fe1d42a24d9c45c58d1d4156a224bccca2"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-colossenses.2026-sophia-scriptura-pl17-latin.complete-normalized-8cd87a19"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Ambrosiaster, Commentarius in Epistolam ad Colossenses, on Col 3:12-17 (PL 17; Sophia Scriptura CC BY-SA 4.0): Old Latin 'vinculum unitatis', fear versus willing charity, and 'peace may be spoken without charity, whereas charity always carries peace with itself'. Supporting witness."
+source_fingerprint = "sha256:ed6115eaa9e981ba2fce65db6ac94b75016d836b1fc22a2063540162af81d094"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.complete-reading-text-c15d67c3"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Cornelius a Lapide, Commentarius in Isaiam Prophetam, on Is 45:15 (farant/lapide Latin, CC0 1.0): reflexive force of Hebrew 'mistatter' ('abscondens se'), God's unapproachable majesty, and Christ hiding his divinity beneath lowly human flesh. Supporting witness."
+source_fingerprint = "sha256:f348375f36fda5601da2d5f9796fd918fe31b7c02098293c74e6478c1cd0c709"
+verified_on = "2026-12-20"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["26.1-4", "83.1-8"]
+context = "St. Augustine of Hippo, Enarrationes in Psalmos (NPNF I, Vol. 8, Oxford trans., ed. A. C. Coxe, 1888): winepresses of Christ's Passion, 'In thy own house thou wilt fear robbers; of the house of God, He is Himself the wall', and unceasing Alleluia when earthly necessity ceases."
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+
+[[bindings]]
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Homiliae Evangelii, Homilia XII (In Dominica prima post Epiphaniam), PL 94, cols. 63-68 (cols. 66-67 on Luke 2:51)"]
+context = "St. Bede the Venerable, Homiliae Evangelii, Homilia XII (Migne PL 94, cols. 63-68 OCR): inspected at cols. 66-67 for Bede's exposition of Christ's descent ('Descendit') from the citadel of so great a mystery ('arcem tanti mysterii') to the lower plane of his parents' way of life ('ad inferiora conversationis eorum')."
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+
+[[bindings]]
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.missus-est-checked-reading-b4145271"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Homiliae super 'Missus est', Homily I, §§ 7-8 (on Luke 2:51); Homily II (on Luke 2:52)"]
+context = "St. Bernard of Clairvaux, Sermons on the Glories of the Virgin Mother ('Missus est'), Homily I §§ 7-8 and Homily II (trans. A Priest of Mount Melleray, Dublin: Browne and Nolan, 1921): verbatim contemplation of 'erat subditus illis' ('condescension without parallel... Learn, O man, to obey; learn, O earth, to bear the yoke; learn, O dust, to be submissive')."
+source_fingerprint = "sha256:eff8574384ca2736132ad96f8a62b0826622a4758835886b077ffc7777dd6d32"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Commentary on Luke, Sermon III (on Luke 2:22-24) and Sermon V (on Luke 2:42-52), trans. R. Payne Smith, Oxford 1859"]
+context = "St. Cyril of Alexandria, Commentary on Luke, Sermons III and V (trans. Robert Payne Smith, Oxford 1859): the divine Legislator submitting to his own Mosaic decrees (Sermon III, Luke 2:22) and the divine nature revealing its own wisdom in proportion to the measure of bodily growth (Sermon V, Luke 2:40-52)."
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.colossians-reading-abed21b3"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["In Epistolam ad Colossenses Homiliae VIII-IX (PG 62, cols. 351-366)"]
+context = "St. John Chrysostom, Greek control (Migne PG 62) verifying key Greek lexical terms ('syndesmos tes teleiotetos', 'brabeueto') cited alongside the verified NPNF I Vol. 13 passages."
+source_fingerprint = "sha256:b8434bff095879cfaad2688d196be9e2e58669d8ff0e6c2431bfd9ad08d15e31"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ocr-1455eb5f"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Catena Aurea in Lucam, Part I, on Luke 2:22-24 (pp. 79-82) and Luke 2:42-52 (pp. 97-104)"]
+context = "St. Thomas Aquinas, Catena Aurea in Lucam, Part I (trans. Thomas Dudley Ryder, ed. John Henry Newman, Oxford 1843): preserves St. Athanasius, St. Bede, St. Basil, St. Epiphanius, St. Gregory of Nyssa, St. Ambrose, and St. Cyril on Luke 2:22-24 and 2:42-52."
+source_fingerprint = "sha256:7dcbae2b900619de9e61e3d836d7b2312ceab9d8753c79904921f8352c94040e"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["III.7.12.corpus", "III.12.1.corpus", "III.12.2.corpus", "III.12.3.reply-1", "III.37.3.corpus", "III.37.3.reply-2", "III.37.3.reply-3"]
+context = "St. Thomas Aquinas, Summa Theologiae, Tertia Pars (trans. Fathers of the English Dominican Province, Benziger Brothers, New York, ed. David McClamrock, Project Gutenberg eBook 19950): Christ's fullness of habitual grace and beatific/infused knowledge versus true growth in acquired (experimental) human knowledge (Luke 2:46-52), and the Presentation of the Firstborn with the poor offering of turtledoves/pigeons (Luke 2:22-24)."
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+
+[[bindings]]
+source_id = "artifact.origen.homiliae-in-lucam.2026-12-03-latin-migne-wikisource.wikisource-latin-text-6818be31"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Homiliae in Lucam, Homilies XIV (Luke 2:22-24) and XVIII-XX (Luke 2:42-52), trans. St. Jerome, PL 26"]
+context = "Origen of Alexandria, Homiliae in Lucam (St. Jerome's Latin trans., Migne / Corpus Corporum via Latin Wikisource, https://la.wikisource.org/wiki/Translatio_XXXIX_Homiliarum): anti-Marcionite unity of the Testaments at the Presentation, searching for Christ in the Temple rather than among crowds, teaching by questioning (quoted by Aquinas ST III q. 12 a. 3 ad 1), and Christ's repeated descent ('Descendit'). Supporting witness with explicit standing disclosure."
+source_fingerprint = "sha256:1e9c770ac99f56b6d9f21991ff71d0e5436d83c65e79d3182db0cec93b21c587"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["The Sacramentary, Vol. 1 (trans. Arthur Levelis-Marke, London 1924), pp. 406-407 (strictly on Luke 2:42-52)"]
+context = "Bl. Alfredo Ildefonso Schuster, O.S.B., The Sacramentary, Vol. 1 (London 1924, pp. 406-407): expounds the older First Sunday after Epiphany Mass (In excelso throno), sharing only Luke 2:42-52; cited strictly as supporting witness for his p. 406 remark that 'Et erat subditus illis' sums up Christ's life from ages twelve to thirty and pp. 406-407 on Mary's sorrow and non-comprehension anticipating Calvary."
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-djvu-text-9996de6d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["vol-iii-p-159", "vol-iii-p-160", "vol-iii-p-161"]
+context = "Dom Prosper Gueranger, O.S.B., The Liturgical Year, Vol. 3 (Dublin 1868, pp. 160-161): predates the universal 1921 Feast of the Holy Family and expounds In excelso throno; cited strictly as supporting witness on the shared Gospel Luke 2:42-52 (Jesus instructing the doctors and Mary's maternal sorrow anticipating Calvary's sharper sword)."
+source_fingerprint = "sha256:e36ea495e4314c86beee45f0cec38a335f90d8508a424bfa57d0527d7c5a4b7f"

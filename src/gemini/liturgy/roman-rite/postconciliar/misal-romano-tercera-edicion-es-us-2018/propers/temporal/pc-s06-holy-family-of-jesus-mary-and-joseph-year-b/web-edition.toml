@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-20"
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Spanish Postconciliar Wave (production web-edition audit)"
+inspection = "Site renderer HTML and Markdown audit against remediated TeX sources and compiled PDFs (static renderer inspection; no browser viewport capture performed). All fragment links resolved. Zero raw TeX macros, zero empty table headers. 24647 rendered words. Markdown SHA-256 8f91719ac74d81703644ead054b51c5321d1018276109b8d1a795f22429c57ef."
+
+[companions.synthesis]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)"
+inspection = "Site renderer HTML and Markdown audit against remediated TeX sources and compiled PDFs (static renderer inspection; no browser viewport capture performed). All fragment links resolved. Zero raw TeX macros, zero empty table headers. 5656 rendered words. Markdown SHA-256 439b547a312aa2e967d93ff4f5e8aba563e6678c6eb8e1bab29f5dd7efc91790."
+
+[companions.homily]
+inspected = "2026-12-20"
+inspected_by = "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)"
+inspection = "Site renderer HTML and Markdown audit against remediated TeX sources and compiled PDFs (static renderer inspection; no browser viewport capture performed). All fragment links resolved. Zero raw TeX macros, zero empty table headers. 2476 rendered words. Markdown SHA-256 2effe86b78851df764eb8130801efa73e047a2e77a9fd1d0b560c7139d8ba8a3."

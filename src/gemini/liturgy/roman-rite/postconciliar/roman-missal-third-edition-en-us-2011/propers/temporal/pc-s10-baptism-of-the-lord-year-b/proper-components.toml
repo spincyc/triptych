@@ -1,0 +1,512 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/10-opening.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/20-appointed-texts.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/30-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+depends_on = ["appointed-text"]
+
+[[components]]
+key = "lane-trinitarian-theophany"
+kind = "interpretive-lane"
+path = "sections/40-lane-trinitarian-theophany.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-consecration-waters-rebirth"
+kind = "interpretive-lane"
+path = "sections/50-lane-consecration-waters-rebirth.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-covenant-water-and-blood"
+kind = "interpretive-lane"
+path = "sections/60-lane-covenant-water-and-blood.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/70-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+depends_on = [
+  "lane-trinitarian-theophany",
+  "lane-consecration-waters-rebirth",
+  "lane-covenant-water-and-blood",
+]
+
+[[components]]
+key = "chronology-appendix"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "liturgical-resolution"
+kind = "terminal-apparatus"
+path = "sections/80-liturgical-resolution.tex"
+modes = ["research"]
+
+[[components]]
+key = "scope-qualifications"
+kind = "terminal-apparatus"
+path = "sections/90-scope.tex"
+modes = ["research"]
+
+[[components]]
+key = "references"
+kind = "terminal-apparatus"
+path = "sections/95-references.tex"
+modes = ["research"]
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/synthesis/10-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/synthesis/20-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/synthesis/30-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/synthesis/40-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/synthesis/90-apparatus.tex"
+modes = ["synthesis"]
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/homily/10-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homily/90-note.tex"
+modes = ["homily"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[lanes]]
+key = "trinitarian-theophany-and-messianic-anointing"
+authors = [
+  "Cyril of Alexandria",
+  "Jerome",
+  "John Chrysostom",
+  "Chromatius of Aquileia",
+  "Bede",
+  "Thomas Aquinas",
+]
+carrying_authors = [
+  "Cyril of Alexandria",
+  "Jerome",
+  "John Chrysostom",
+  "Chromatius of Aquileia",
+  "Bede",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+component_keys = ["lane-trinitarian-theophany"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "consecration-of-the-waters-and-adoptive-rebirth"
+authors = [
+  "Gregory of Nazianzus",
+  "Hilary of Poitiers",
+  "Basil of Caesarea",
+  "Thomas Aquinas",
+  "Ambrose of Milan",
+  "Bede",
+  "Robert Bellarmine",
+  "Athanasius of Alexandria",
+  "Ildefonso Schuster",
+]
+carrying_authors = [
+  "Gregory of Nazianzus",
+  "Hilary of Poitiers",
+  "Basil of Caesarea",
+  "Thomas Aquinas",
+  "Ambrose of Milan",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+component_keys = ["lane-consecration-waters-rebirth"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "covenant-to-the-nations-and-the-water-and-blood"
+authors = [
+  "Augustine of Hippo",
+  "Bede",
+  "John Chrysostom",
+  "Cyril of Alexandria",
+  "Jerome",
+  "Eucherius of Lyon",
+  "Robert Bellarmine",
+]
+carrying_authors = [
+  "Augustine of Hippo",
+  "Bede",
+  "John Chrysostom",
+  "Cyril of Alexandria",
+  "Jerome",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect-primary",
+  "collect-alternative",
+  "first-reading-common",
+  "first-reading-year-b",
+  "responsorial-psalm-common",
+  "responsorial-psalm-year-b",
+  "second-reading-common",
+  "second-reading-year-b",
+  "acclamation-common",
+  "acclamation-year-b",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-baptism-of-the-lord",
+  "communion-antiphon",
+  "prayer-after-communion",
+]
+component_keys = ["lane-covenant-water-and-blood"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
