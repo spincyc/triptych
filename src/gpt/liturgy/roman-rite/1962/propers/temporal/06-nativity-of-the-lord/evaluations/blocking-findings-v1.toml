@@ -50,28 +50,28 @@ run_id = "b5f9bc2f53b43326"
 workflow = "proper-study"
 workflow_version = 22
 stage = "homily-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
-standing = 0
-accepted_count = 0
-advisory_count = 3
-observation_count = 0
-
-[[stages]]
-stage = "homily-review"
-iteration = 1
-disposition = "PASS"
-run_id = "b5f9bc2f53b43326"
-workflow = "proper-study"
-workflow_version = 22
 standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
 [[stages]]
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+run_id = "b5f9bc2f53b43326"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
 stage = "research-review"
-iteration = 3
+iteration = 6
 disposition = "PASS"
 run_id = "b5f9bc2f53b43326"
 workflow = "proper-study"
@@ -83,7 +83,7 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 2
+iteration = 4
 disposition = "PASS"
 run_id = "b5f9bc2f53b43326"
 workflow = "proper-study"
@@ -95,7 +95,7 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "b5f9bc2f53b43326"
 workflow = "proper-study"
@@ -107,36 +107,20 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "b5f9bc2f53b43326"
 workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[advisories]]
-stage = "homily-review"
-id = "HOM-003"
-severity = "advisory"
-location = "sections/homily/90-apparatus.tex:11, for sections/homily/10-body.tex:25"
-problem = "The new reference to Psalm 2:1–2, 7–8 skips the verse that identifies the speaker as King. In Challoner the kings in verse 2 oppose the Lord and his Christ. It is in verse 6 that the speaker says he was appointed king over Sion, just before reporting what the Lord said to him."
-required_result = "Extend the Douay–Rheims reference to Psalm 2:1–2, 6–8. Keep the Night Introit (no. 108) distinct from this context and Augustine’s quotation of verses 7–8."
-
-[[advisories]]
 stage = "synthesis-review"
-id = "SYN-TIT-001"
+id = "SYN-AUG-001"
 severity = "advisory"
-location = "sections/concise/10-commentary.tex:50"
-problem = "“Chrysostom compares the servant’s plight” makes it sound as though he returns to the pardoned servant from the opening of Homily V. At Titus 2:14 he describes us all as incurably sick. The explanation of grace and zeal remains sound."
-required_result = "Give the second image its own subject. For example, “At verse 14 Chrysostom speaks of us all as so ill that we could never have healed ourselves. After God has rescued us, what comes next depends on us as well as on him.” The servant waiting for an order can still illustrate the need for zeal."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-001"
-severity = "advisory"
-location = "Canonical Markdown line 734, first Anagogical summary (sections/30-child.tex:77). Compare sections/10-appointed-text.tex:148,480."
-problem = "The phrase “ask at the third Mass to enjoy his company forever” can leave a reader thinking the third Postcommunion asks for Christ’s companionship. The study rightly joins the two hopes, but the Night prayer asks for companionship (no. 117) and the Day prayer asks for immortality (no. 140), as the preceding exposition explains."
-required_result = "Keep the connection while distinguishing the two petitions. For example, “At Night we pray to live in the company of the Lord we have come to know in his humility. At the third Mass we ask that he whose years will never fail give us immortality.”"
+location = "sections/concise/10-commentary.tex:72"
+problem = "Augustine twice pairs the present with the future in Tractates on John XXIV.7 (PL 35, col. 1595, Gibb p. 160), and the expansive study keeps that pairing in sections/30-child.tex:65. The concise phrase “announce what has already come to pass” can describe a present fulfillment, but it can also suggest that a messenger recounts a past event. The two offices and Christ's lordship over both remain clear."
+required_result = "Make the present explicit in the first sentence about the two offices, for example, “The Word made flesh can himself foretell the future and announce what is already present.” Keep the note distinguishing the promise in Isaiah 35:4 from the past deliverance in Greek Isaiah 63:9."

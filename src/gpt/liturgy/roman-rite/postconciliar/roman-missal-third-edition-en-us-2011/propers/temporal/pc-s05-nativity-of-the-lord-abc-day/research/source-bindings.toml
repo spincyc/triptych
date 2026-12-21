@@ -345,12 +345,12 @@ notes = "Challoner, Luke 2:1–20, TSV LF 82–101"
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
-loci = ["Is.9.2-7", "Is.52.7-10", "Is.62.1-5", "Is.62.11-12"]
+loci = ["Is.9.2-7", "Is.35.4", "Is.52.7-10", "Is.62.1-5", "Is.62.11-12", "Is.63.9"]
 role = "context"
 states = ["cataloged", "acquired", "inspected"]
 context = "Canonical numbering and Latin comparison for the whole-verse lookup. Liturgical adaptations retain their own boundaries."
 source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
-notes = "Clementine, Isaiah 9:2–7, 52:7–10, 62:1–5, 11–12, TSV LF 178–183, 1050–1053, 1202–1206, 1212–1213"
+notes = "Clementine, Isaiah 9:2–7, 35:4, 52:7–10, 62:1–5, 11–12, 63:9, TSV LF 178–183, 671, 1050–1053, 1202–1206, 1212–1213, 1222. The two passages on salvation outside the readings serve for comparison with Augustine XXIV.7."
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
@@ -1249,12 +1249,12 @@ notes = "Clementine, Luke.11.13, TSV LF 526."
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
-loci = ["John.5.35-36", "John.13.5"]
+loci = ["John.5.35-36", "John.6.1-15", "John.13.5"]
 role = "context"
 states = ["cataloged", "acquired", "inspected"]
 context = "Verse numbering and wording for comparison with the patristic arguments. These references do not extend the liturgical appointments."
 source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
-notes = "Clementine, John.5.35-36, John.13.5, TSV LF 202–203, 592."
+notes = "Clementine, John 5:35–36, 6:1–15, 13:5, TSV LF 202–203, 215–229, 592. Augustine XXIV ends with the crowd’s response in 6:14."
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
@@ -1523,3 +1523,48 @@ states = ["cataloged", "acquired", "inspected"]
 context = "Coverage comparison only. The translation covers the three Greek sections, signals gaps and rearranges part of the account of the union. It supplies no independent evidence for restoring the Greek."
 source_fingerprint = "sha256:70d8f2f240b0182b47424894c99567937508adf663490602ec01982e794c4be9"
 notes = "English by Claude, Sophia Scriptura, §§2.1, 2.4, 2.5, LF 12–14, especially LF 13 and the closing clause of LF 14."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-024"
+loci = ["24.1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "On the sign of the loaves Augustine explains the crowd’s name for Jesus by comparison with Moses. The same argument explains how the Lord of angels can bear the messenger title in Isaiah 9:6."
+source_fingerprint = "sha256:58d54dd85826fe78e947101fc1ea079a7dc31dff8637e0e5691d04e62aa7ffde"
+notes = "In Iohannis evangelium XXIV §§1–7, PL 35, cols. 1591–1595, Sophia Scriptura Latin LF 394–400, especially §7 at 400. Digital text only."
+
+[[bindings]]
+source_id = "segment.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.tractate-24"
+loci = ["24.7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Gibb preserves Augustine’s distinction between announcing the present and foretelling the future. The note on Isaiah 35:4 leaves the exclusion of an envoy or angel unexplained."
+source_fingerprint = "sha256:4b49826c3c08d5b10e839dd9574085487c3e34d9b75c4ac7681594a2d9e890b0"
+notes = "Tractate XXIV §7, Gibb, NPNF I.7, p. 160. CCEL heading LF 12471–12473, end of §6 and §7 with notes through [486], LF 12625–12680."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.tractate-024"
+loci = ["24.1"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Coverage comparison only. The English retains the contrast between the Word with the prophets and the Word himself as prophet. Augustine’s reasoning here rests on the Latin and Gibb."
+source_fingerprint = "sha256:5305e09e03d89eb423cd619ec0115196e080464db3a3e420edcb1498a5a1ea63"
+notes = "Tractate XXIV, Sophia Scriptura English by Claude. Registered unit §§1–7, LF 394–400. Comparison limited to §§6–7, LF 399–400."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.cambridge-vol-3-1905.toronto-pdf-149fac27"
+loci = ["Is.9.6", "Is.35.4", "Is.63.9"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Swete’s Greek text supplies the messenger title and two distinct parallels to Augustine’s saying about salvation. The wording differs from the Clementine."
+source_fingerprint = "sha256:2c4c17451fb9491f19c2283da2222766eb3a91ec0f257b0c5c84c4262662bb39"
+notes = "Swete, The Old Testament in Greek III (1905), Isaiah 9:6, 35:4 and 63:9, pp. 116, 163, 215 (PDF 140, 187, 239)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-05-deuteronomy-d8a18f11"
+loci = ["Deut.18.15-19"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "God addresses Moses in verse 18. That direction of speech identifies Augustine’s comparison more precisely than the promise Moses makes to the people in verse 15."
+source_fingerprint = "sha256:ae1a6fff86f123489da5aaf0ea8d91b55c8c1f5a4a19138d92fa62824f5e8eee"
+notes = "Clementine, Deuteronomy 18:15–19, TSV LF 508–512."
