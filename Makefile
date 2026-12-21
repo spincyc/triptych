@@ -1796,7 +1796,9 @@ ifeq ($(PROVIDER),gemini)
 ES_FOUR_LAST_THINGS := $(filter articles/es-us/faith/four-last-things-%,$(CANONICAL_DOCUMENTS))
 $(addprefix $(BUILD_ROOT)/,$(addsuffix .pdf,$(ES_FOUR_LAST_THINGS))): \
 	$(SOURCE_ROOT)/articles/es-us/faith/four-last-things-shared/format.tex
-# Spanish Mariology studies reuse Gemini's own English graphite plates.
+# Spanish illustrated studies reuse Gemini's own English graphite plates.
+$(BUILD_ROOT)/articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs.pdf: \
+	$(wildcard $(SOURCE_ROOT)/articles/scripture/cleopas-emmaus-and-the-two-josephs/artwork/*.png)
 $(BUILD_ROOT)/theology/es-us/mariology/guadalupe.pdf: \
 	$(wildcard $(SOURCE_ROOT)/theology/mariology/guadalupe/artwork/*.png)
 $(BUILD_ROOT)/theology/es-us/mariology/rosary.pdf: \

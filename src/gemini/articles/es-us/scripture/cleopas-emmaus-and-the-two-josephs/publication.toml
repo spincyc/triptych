@@ -1,0 +1,39 @@
+render_inputs = ["src/gemini/articles/scripture/cleopas-emmaus-and-the-two-josephs/artwork/*.png"]
+
+[document]
+type = 'article-v1'
+pdftitle = 'Cleofás, Emaús y los dos José'
+pdfsubject = 'Estudio bíblico católico sobre Lucas 24, 13-35, Clopas el hermano de san José en Hegesipo y Eusebio de Cesarea, la tipología del patriarca José en Génesis 37-50 y el reconocimiento velado al partir el pan'
+kicker = 'Sagrada Escritura'
+subkicker = 'Estudio de un pasaje bíblico'
+title = 'Cleofás, Emaús y los dos José'
+subtitle = 'Lucas 24, 13--35, el hermano de san José y el reconocimiento de Génesis 42--45'
+note = 'El alcance, los límites textuales y las delimitaciones de fuentes figuran en el apéndice final.'
+emergencystretch = '2.5em'
+
+[document.main]
+notes = 'endnotes'
+notes-title = 'Notas'
+body = [
+  'sections/01-sesenta-estadios-de-jerusalen',
+  'sections/02-moises-los-profetas-y-la-fraccion-del-pan',
+  'sections/03-clopas-hegesipo-y-el-hermano-de-san-jose',
+  'sections/04-el-patriarca-jose-figura-de-cristo',
+  'sections/05-del-patriarca-de-egipto-a-san-jose-de-nazaret',
+  'sections/06-el-reconocimiento-velado-genesis-y-emaus',
+  'sections/07-historia-y-asombro-ante-la-mesa',
+  '\clearpage',
+]
+appendices = [
+  { source = 'sections/80-registro-lexico-y-testimonios', roles = ['lexicon-register'] },
+  { source = 'sections/90-alcance-y-delimitaciones', roles = ['scope-appendix'] },
+  { source = 'sections/95-referencias', roles = ['references'] },
+]
+
+[[structure]]
+role = 'source-bindings'
+source = 'research/source-bindings.toml'
+
+[[structure]]
+role = 'artwork-audit'
+source = 'research/artwork-audit.md'

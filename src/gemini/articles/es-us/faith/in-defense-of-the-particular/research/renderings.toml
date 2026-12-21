@@ -1,0 +1,106 @@
+schema = 1
+record_type = "proper-study-renderings"
+document = "articles/es-us/faith/in-defense-of-the-particular"
+language = "es-US"
+
+# --- Sagrada Escritura: Biblia de Félix Torres Amat (Barcelona, 1883-1884) ---
+
+[[renderings]]
+key = "ta-gn-12-1-3"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-01-genesis-52830a88"
+locus = "Gn 12, 1-3"
+notes = "Texto de estudio en dominio público (Torres Amat, 1883-1884); no es el texto litúrgico proclamado en la Misa; se conserva la ortografía y puntuación original."
+
+[[renderings]]
+key = "ta-dt-7-6-8"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-05-deuteronomio-a85ba49b"
+locus = "Dt 7, 6-8"
+notes = "Texto de estudio en dominio público (Torres Amat, 1883-1884); se conserva la ortografía original y el vosotros del impreso."
+
+[[renderings]]
+key = "ta-dt-10-14-19"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-05-deuteronomio-a85ba49b"
+locus = "Dt 10, 14-15. 17-19"
+notes = "Texto de estudio en dominio público (Torres Amat, 1883-1884); omisión de Dt 10, 16 señalada con […]; se conserva la ortografía original y el vosotros del impreso."
+
+[[renderings]]
+key = "ta-1jn-4-19-21"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-69-1-juan-682dcae7"
+locus = "1 Jn 4, 19-21"
+notes = "Texto de estudio en dominio público (Torres Amat, 1883-1884); se conserva la ortografía original."
+
+[[renderings]]
+key = "ta-ap-2-17"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-73-apocalipsis-8f520747"
+locus = "Ap 2, 17"
+notes = "Texto de estudio en dominio público (Torres Amat, 1883-1884); se conserva la ortografía original."
+
+# --- Traducciones españolas publicadas bajo licencia abierta (CC BY-SA 4.0) ---
+
+[[renderings]]
+key = "ireneo-ah-3-18-1"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.spanish-6d4d4642"
+locus = "Contra las herejías III, 18, 1"
+translator = "Inversiones San Juan Diego (Sabbatismus)"
+notes = "Traducción española de Sabbatismus bajo licencia CC BY-SA 4.0 sobre la versión latina antigua (ed. Massuet, PG 7); corte inicial señalado con […]."
+
+[[renderings]]
+key = "ireneo-ah-4-22-2"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.spanish-6d4d4642"
+locus = "Contra las herejías IV, 22, 2"
+translator = "Inversiones San Juan Diego (Sabbatismus)"
+notes = "Traducción española de Sabbatismus bajo licencia CC BY-SA 4.0."
+
+[[renderings]]
+key = "leon-sermo-74-2"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.leo-the-great.sermones.2026-sabbatismus-spanish.spanish-paragraphs-b065e794"
+locus = "Sermón 74 sobre la Ascensión del Señor, II, 2"
+translator = "Inversiones San Juan Diego (Sabbatismus)"
+notes = "Traducción española de Sabbatismus bajo licencia CC BY-SA 4.0, cotejada con el texto latino de PL 54, col. 398."
+
+[[renderings]]
+key = "agustin-ep-137-4-8"
+voice = "published-translation"
+language = "es"
+source_id = "artifact.augustine.epistulae.2026-sabbatismus-es.spanish-text-76f7f376"
+locus = "Carta 137 a Volusiano, 4 y 8"
+translator = "Inversiones San Juan Diego (Sabbatismus)"
+notes = "Traducción española de Sabbatismus bajo licencia CC BY-SA 4.0; omisiones entre secciones señaladas con […]."
+
+# --- Traducciones propias directas del latín y del griego ---
+
+[[renderings]]
+key = "agustin-tract-jn-80-3"
+voice = "own-rendering"
+language = "es"
+locus = "Tratado 80 sobre el Evangelio de san Juan, 3"
+original_language = "la"
+original_source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+original_locus = "In Iohannis evangelium tractatus LXXX, 3 (PL 35, col. 1840)"
+notes = "Traducción propia directa del original latino de san Agustín (PL 35, edición digital de Sophia Scriptura bajo CC BY-SA 4.0)."
+
+[[renderings]]
+key = "crisostomo-mt-50-4"
+voice = "own-rendering"
+language = "es"
+locus = "Homilía 50 sobre san Mateo, 4 (PG 58: 50, 4-5)"
+original_language = "grc"
+original_source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+original_locus = "Homiliae in Matthaeum, Hom. 50, 4 (ed. Field, 1839)"
+notes = "Traducción propia directa del original griego de san Juan Crisóstomo (ed. Field, Sophia Scriptura, CC0 1.0); segunda persona singular acorde al griego; omisión interna señalada con […]."

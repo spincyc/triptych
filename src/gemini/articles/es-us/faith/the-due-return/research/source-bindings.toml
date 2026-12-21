@@ -1,0 +1,496 @@
+schema = 2
+record_type = "bindings"
+document = "articles/es-us/faith/the-due-return"
+
+# --- Ediciones bíblicas de control ---
+
+[[bindings]]
+source_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+loci = [
+  "Ex.19.4-6",
+  "Ex.20.2-3",
+  "Dt.5.6-15",
+  "Dt.6.20-21",
+  "Sal.39.7-9",
+  "Sal.45.11",
+  "Sal.49.12-14",
+  "Sal.115.3-4",
+  "Sal.115.7-8",
+  "Prov.19.17",
+  "Is.1.11",
+  "Is.1.15-17",
+  "Os.6.6",
+  "Am.5.23-24",
+  "Miq.6.6-8",
+  "Mal.1.11",
+  "Mt.5.23-24",
+  "Mt.9.13",
+  "Mt.12.7",
+  "Mt.21.28-31",
+  "Mt.25.35",
+  "Mt.25.40",
+  "Mt.26.37-39",
+  "Lc.17.10",
+  "Lc.22.42",
+  "Jn.4.23-24",
+  "Jn.6.38",
+  "Rom.1.20-25",
+  "Rom.11.35-36",
+  "Rom.12.1-5",
+  "Rom.13.8",
+  "1Cor.4.7",
+  "1Cor.11.20",
+  "1Cor.11.22",
+  "Heb.10.5-10",
+  "Heb.13.16",
+  "Sant.1.27",
+  "1Pe.2.5",
+  "1Pe.2.9",
+  "1Jn.5.3",
+]
+role = "textual-control"
+states = ["cataloged"]
+context = "Edición de estudio en español en dominio público de Félix Torres Amat (Barcelona: Montaner y Simón, 1883-1884; transcripción de Emendatio bajo CC0 1.0). Los dieciocho archivos por libro inspeccionados en disco se vinculan por separado."
+
+[[bindings]]
+source_id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
+loci = [
+  "Ex.19.4-6",
+  "Ex.20.2-3",
+  "Ps.39.7-9",
+  "Ps.45.11",
+  "Ps.49.12-14",
+  "Ps.115.3-4",
+  "Ps.115.7-8",
+  "Matt.5.23-24",
+  "Matt.21.28-31",
+  "Matt.25.35-40",
+  "Matt.26.37-39",
+  "Luke.17.10",
+  "Luke.22.42",
+  "Rom.1.20-25",
+  "Rom.11.35-36",
+  "Rom.12.1-5",
+  "Rom.13.8",
+]
+role = "textual-control"
+states = ["cataloged"]
+context = "Control latino de la Vulgata Clementina (1592/1598; dominio público); los cinco libros inspeccionados en disco se vinculan por separado."
+
+# --- Sagrada Escritura: Biblia de Félix Torres Amat (1883-1884) ---
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-02-exodo-b5997fb6"
+loci = ["Ex.19.4-6", "Ex.20.2-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5e343679d7f30d30e4cc37eaaea4abef26f3056149b7f413b550a25fa327f3e7"
+context = "Inspeccionado en disco para Ex 19, 4-6 y Ex 20, 2-3 (alianza del Sinaí y prólogo del Decálogo)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-05-deuteronomio-a85ba49b"
+loci = ["Dt.5.6-15", "Dt.6.20-21"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4a3df13af7429a47d53e799ce7d09de05f43e1854909400a843c84f5f77b2218"
+context = "Inspeccionado en disco para Dt 5, 6-15 (sábado fundado en la liberación de Egipto) y Dt 6, 20-21."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Sal.39.7-9", "Sal.45.11", "Sal.49.12-14", "Sal.115.3-4", "Sal.115.7-8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+context = "Inspeccionado en disco para Sal 39 (40), 7-9; Sal 45 (46), 11; Sal 49 (50), 12-14; y Sal 115 (116), 3-4 y 7-8 (reinicio versicular 1-10 en Torres Amat)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-22-proverbios-c3143fbe"
+loci = ["Prov.19.17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:015ab32962b713877b0d901b139336c4ed74f0dc3152f97e99aac0fa2cc25e3e"
+context = "Inspeccionado en disco para Prov 19, 17 («Quien se compadece del pobre, da prestado al Señor»)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = ["Is.1.11", "Is.1.15-17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+context = "Inspeccionado en disco para Is 1, 11 y 15-17 (rechazo de los sacrificios unidos a la injusticia)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-33-oseas-fa317cd1"
+loci = ["Os.6.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d6e862e9b0fbd60f5bfa1cb167aed1a264bd7aa9225a21f559d213ba1034f9dd"
+context = "Inspeccionado en disco para Os 6, 6 sobre la misericordia preferida al sacrificio exterior."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-35-amos-5fd41e36"
+loci = ["Am.5.23-24"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a08b28bb8189b1756ac9a120c15419278b2ba490acf252fc4022577b23a59ba4"
+context = "Inspeccionado en disco para Am 5, 23-24 sobre la justicia como torrente impetuoso."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-38-miqueas-c28b4ade"
+loci = ["Miq.6.6-8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8744bb026ae2b14e87290b636fd2264d5a5b79c9f91b9bbbf2350aea7a716a4c"
+context = "Inspeccionado en disco para Miq 6, 6-8 (obrar con justicia, amar la misericordia y andar solícito con Dios)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-44-malaquias-a09acbe5"
+loci = ["Mal.1.11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:98c9afd3adeb27608089b8a95c5bee240f2a63db3218a39e2e64506bd6f2bb52"
+context = "Inspeccionado en disco para Mal 1, 11 sobre la ofrenda pura en todo lugar."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Mt.5.23-24", "Mt.9.13", "Mt.12.7", "Mt.21.28-31", "Mt.25.35", "Mt.25.40", "Mt.26.37-39"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+context = "Inspeccionado en disco para Mt 5, 23-24; 9, 13; 12, 7; 21, 28-31 (dos hijos); 25, 35 y 40; y 26, 37-39 (Getsemaní)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Lc.17.10", "Lc.22.42"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+context = "Inspeccionado en disco para Lc 17, 10 (siervos inútiles) y Lc 22, 42 (oración en el huerto)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+loci = ["Jn.4.23-24", "Jn.6.38"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+context = "Inspeccionado en disco para Jn 4, 23-24 (adorar en espíritu y en verdad) y Jn 6, 38."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+loci = ["Rom.1.20-25", "Rom.11.35-36", "Rom.12.1-5", "Rom.13.8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+context = "Inspeccionado en disco para Rom 1, 20-25; 11, 35-36; 12, 1-5; y 13, 8."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.4.7", "1Cor.11.20", "1Cor.11.22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+context = "Inspeccionado en disco para 1 Cor 4, 7 (todo lo recibido) y 1 Cor 11, 20 y 22 (cena del Señor y vergüenza infligida a los pobres)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.10.5-10", "Heb.13.16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+context = "Inspeccionado en disco para Heb 10, 5-10 (oblación única del cuerpo de Cristo) y Heb 13, 16 (beneficencia y ofrendas gratas a Dios)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-66-santiago-375be859"
+loci = ["Sant.1.27"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:10fcdf4bef42430b490723d6d7946048df2cdc6e766582069f8d7f3c3dd7d66b"
+context = "Inspeccionado en disco para Sant 1, 27 sobre la religión pura y sin mancha."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-67-1-pedro-3d1458bc"
+loci = ["1Pe.2.5", "1Pe.2.9"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0241b83278712194fed181ea95a09681c49b78f60cf6e44187c878fe1e7cdb4a"
+context = "Inspeccionado en disco para 1 Pe 2, 5 y 9 sobre el sacerdocio real y los sacrificios espirituales."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-69-1-juan-682dcae7"
+loci = ["1Jn.5.3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da87e3f481fe3cfd1d9c3fe32deb65db1541744051f94bf3dd0d3be39c0862ef"
+context = "Inspeccionado en disco para 1 Jn 5, 3 («sus mandamientos no son pesados»)."
+
+# --- Control bíblico latino: Vulgata Clementina ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
+loci = ["Ex.19.4-6", "Ex.20.2-3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
+context = "Control latino en disco para la alianza del Sinaí y el prólogo del Decálogo."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.39.7-9", "Ps.45.11", "Ps.49.12-14", "Ps.115.3-4", "Ps.115.7-8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Inspeccionado en disco para Quid retribuam Domino, Calicem salutaris accipiam, Dirupisti vincula mea y la numeración 115, 1-10."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = ["Matt.5.23-24", "Matt.21.28-31", "Matt.25.35-40", "Matt.26.37-39"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+context = "Control latino en disco para Nolo / Eo, domine en la parábola de los dos hijos y Getsemaní."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.17.10", "Luke.22.42"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+context = "Control latino en disco para servi inutiles (Lc 17, 10) y Lc 22, 42."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+loci = ["Rom.1.20-25", "Rom.11.35-36", "Rom.12.1-5", "Rom.13.8"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+context = "Inspeccionado en disco para non sicut Deum glorificaverunt, aut gratias egerunt y rationabile obsequium."
+
+# --- Padres de la Iglesia, escolástica y tradición espiritual ---
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-1-tei"
+loci = ["10.1", "10.3", "10.5-6", "10.19-20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a2bb5ceb6cd8bd6948a84c369f38dae8a20e8e1b4d3a784ef29b542a74dea615"
+context = "Texto latino crítico de Emanuel Hoffmann (CSEL 40/1, Viena, 1899; edición digital TEI de la Universidad de Leipzig / OpenGreekAndLatin bajo CC BY-SA 4.0) inspeccionado en disco para De civitate Dei X, 1, 3, 5-6 y 19-20; base directa de las traducciones propias del latín."
+
+[[bindings]]
+source_id = "artifact.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.spanish-6d4d4642"
+loci = ["4.14.1-3", "4.17.1-5", "4.18.1-6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:87065e071fc60e8eb1e8b7e6975955bf10682d47523568babbd62253ce711e19"
+context = "Traducción española de Sabbatismus (Inversiones San Juan Diego, 2026; CC BY-SA 4.0) inspeccionada en disco para san Ireneo, Contra las herejías IV, 14, 1-3; 17, 1-5; y 18, 1-6."
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-greek-json-2a029a48"
+loci = ["50.3", "50.4", "67.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:64e29113f9992148f442edb9b50847d48450b446dd7badef6d5accceb17d23f6"
+context = "Edición griega de Frederick Field (Cambridge, 1839; digitalización de Sophia Scriptura bajo CC0 1.0) inspeccionada en disco para san Juan Crisóstomo, Homilías sobre san Mateo 50, 3-4 y 67, 2; base directa de las traducciones propias del griego."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3017-text-56b44f37"
+loci = ["II-II.17.1.corpus", "II-II.17.2.corpus", "II-II.17.5.corpus", "II-II.17.5.reply-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d2987493d6751da52497c8df40ca82288113e388a0debc2e6c76b2d202eee60f"
+context = "Texto latino del Corpus Thomisticum (dominio público) inspeccionado en disco para ST II-II, q. 17 sobre la esperanza teologal."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3057-text-539ca9dd"
+loci = ["II-II.58.1.corpus", "II-II.58.2.corpus", "II-II.58.11.corpus"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2f39413f70bba5f6068375731f603a0c1fe1e92b52a2f34f0d979912c22c1476"
+context = "Texto latino del Corpus Thomisticum (dominio público) inspeccionado en disco para ST II-II, q. 58 sobre la definición y el acto propio de la justicia."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3081-text-b2f8fcc4"
+loci = [
+  "II-II.81.1.corpus",
+  "II-II.81.1.reply-1",
+  "II-II.81.1.reply-3",
+  "II-II.81.3.corpus",
+  "II-II.81.4.corpus",
+  "II-II.81.5.corpus",
+  "II-II.81.5.reply-1",
+  "II-II.81.5.reply-3",
+  "II-II.81.6.corpus",
+  "II-II.81.6.reply-1",
+  "II-II.81.7.corpus",
+  "II-II.81.7.reply-2",
+  "II-II.81.8.corpus",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:504571d37b76727eb55961060527c2642ebf6dd637607d0dc61845590dc81ae3"
+context = "Texto latino del Corpus Thomisticum (dominio público) inspeccionado en disco para ST II-II, q. 81 sobre la virtud de la religión."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3106-text-ac175ab8"
+loci = ["II-II.106.1.corpus", "II-II.106.1.reply-1", "II-II.106.4.corpus", "II-II.106.6.corpus", "II-II.106.6.reply-1", "II-II.106.6.reply-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f88a3f52615a8da85058599805d0d55bfa23f422229dcc68b7e62df758b88afa"
+context = "Texto latino del Corpus Thomisticum (dominio público) inspeccionado en disco para ST II-II, q. 106 sobre la gratitud y el deudor reacio."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth4084-text-98b85191"
+loci = ["III.84.1.reply-2", "III.84.5.corpus", "III.85.1.corpus", "III.85.2.corpus", "III.85.3.corpus", "III.85.3.reply-2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:407fa3b49dad10c293cebe8e2f2acf881760f126fadd369b7adf53bf7ccecc37"
+context = "Texto latino del Corpus Thomisticum (dominio público) inspeccionado en disco para ST III, qq. 84-85 sobre el sacramento y la virtud de la penitencia."
+
+[[bindings]]
+source_id = "artifact.benedict-of-nursia.regula-benedicti.latin-wikisource-web-2026-09-05.regula-latin-text"
+loci = ["49", "72"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7437374ba0f7d381913f9581217e7f4d5d89a11a6b9475f572c4f23d2949cc27"
+context = "Texto latino recibido de la Regla de san Benito (dominio público) inspeccionado en disco para los caps. 49 y 72; base directa de la traducción propia del latín."
+
+[[bindings]]
+source_id = "artifact.francis-de-sales.introduction-a-la-vie-devote.perisse-freres-french-gutenberg.gutenberg-53540-text-c2d4183f"
+loci = ["Parte I, caps. 1-2", "Parte III, caps. 9 y 23", "Parte IV, cap. 11"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ee493f29c7284f8a952cf21e1a66a18caee81af7ef5c95b66364099de3e010cc"
+context = "Edición francesa original (Périsse Frères, 1832; Project Gutenberg eBook 53540, dominio público) inspeccionada en disco para I, 1-2; III, 9 y 23; y IV, 11; base directa de las citas en traducción propia del francés."
+
+[[bindings]]
+source_id = "edition.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05"
+loci = ["115.9-13"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición latina catalogada de las Enarrationes in Psalmos (PL 37); el Salmo 115 se expone en resumen doctrinal sin cita literal al no hallarse incluido en las partes latinas locales."
+
+[[bindings]]
+source_id = "edition.justin-martyr.first-apology.los-toldos-es-2026-12-16"
+loci = ["13", "65", "66", "67"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición española catalogada de la Primera Apología de san Justino Mártir; citada en resumen doctrinal de la asamblea dominical (caps. 13 y 65-67)."
+
+# --- Fuentes conciliares, magisteriales y canónicas ---
+
+[[bindings]]
+source_id = "artifact.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.historical-latin-text-1577b504"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cadfa054445c5ceb7764e430f82ff9e357466ad837f0e874307239e34f4651e4"
+context = "Texto histórico latino de la Santa Sede (dominio público) inspeccionado en disco para Dei Filius, cap. III y canon 5 De fide; base directa de las traducciones propias del latín."
+
+[[bindings]]
+source_id = "edition.council-of-trent.canones-et-decreta.latin-tauchnitz-1887"
+loci = [
+  "sessio-6-decretum-8",
+  "sessio-6-decretum-14",
+  "sessio-6-decretum-16",
+  "sessio-14-decretum-1",
+  "sessio-14-decretum-8",
+  "sessio-14-canon-2",
+  "sessio-22-decretum-1",
+  "sessio-22-decretum-2",
+]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición latina de Tauchnitz (Leipzig, 1887; dominio público) para las sesiones VI, XIV y XXII del Concilio de Trento expuestas en prosa doctrinal."
+
+[[bindings]]
+source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-6-decretum-16"
+loci = ["sessio-6-decretum-16"]
+role = "textual-control"
+states = ["cataloged", "acquired"]
+source_fingerprint = "sha256:42c43372ed24ae44dcbb9fb3a49e44467458067e7fd6c8722c0060b61a3e5467"
+context = "Registro de pasaje latino sobre Tauchnitz (1887) para Trento, Sesión VI, cap. 16 sobre gracia y mérito."
+
+[[bindings]]
+source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-22-decretum-1"
+loci = ["sessio-22-decretum-1"]
+role = "textual-control"
+states = ["cataloged", "acquired"]
+source_fingerprint = "sha256:9f748a177fe6ebc5850103f6f7e44d6ed2581bc86b4a46d1816c223be6c926de"
+context = "Registro de pasaje latino sobre Tauchnitz (1887) para Trento, Sesión XXII, cap. 1 sobre la institución del sacrificio visible de la Misa."
+
+[[bindings]]
+source_id = "passage.council-of-trent.canones-et-decreta.latin-tauchnitz-1887.sessio-22-decretum-2"
+loci = ["sessio-22-decretum-2"]
+role = "textual-control"
+states = ["cataloged", "acquired"]
+source_fingerprint = "sha256:ec6f86c23a9a2edf9293304c379f557da745fcdc8e0dc6469060a0efb2b88482"
+context = "Registro de pasaje latino sobre Tauchnitz (1887) para Trento, Sesión XXII, cap. 2 sobre la única Víctima y el mismo Sacerdote."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.sacrosanctum-concilium.latin-aas-56-1964"
+loci = ["7", "10", "14", "47-48", "106"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición oficial latina (AAS 56 [1964]; derechos reservados) citada estrictamente en paráfrasis doctrinal."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.lumen-gentium.latin-aas-57-1965"
+loci = ["10-11", "34"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición oficial latina (AAS 57 [1965]; derechos reservados) citada estrictamente en paráfrasis doctrinal."
+
+[[bindings]]
+source_id = "edition.second-vatican-council.dignitatis-humanae.latin-aas-58-1966"
+loci = ["1-3"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición oficial latina (AAS 58 [1966]; derechos reservados) citada estrictamente en paráfrasis doctrinal."
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.latin-typical-1997"
+loci = ["1440-1460", "2006-2011", "2095-2109"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición típica latina de 1997 del Catecismo de la Iglesia Católica (derechos reservados) citada estrictamente en paráfrasis doctrinal."
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.2026-12-12-spanish-vatican-web"
+loci = ["1440-1460", "2006-2011", "2095-2109"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Edición oficial en español del Catecismo de la Iglesia Católica (derechos reservados) citada estrictamente en paráfrasis doctrinal."
+
+[[bindings]]
+source_id = "edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25"
+loci = ["canon-1", "canon-11", "canon-87", "canon-1245", "canon-1246", "canon-1247", "canon-1248"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Registro latino de la Santa Sede (Libros I-V y VII, 2026-07-25; derechos reservados) resumido estrictamente en paráfrasis jurídica original en español para la Iglesia latina universal."
+
+[[bindings]]
+source_id = "edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-2026-07-25"
+loci = ["canon-1311", "canon-1314"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Registro latino de la Santa Sede del Libro VI reformado (2026-07-25, en vigor desde el 8 de diciembre de 2021; derechos reservados) citado estrictamente en paráfrasis jurídica original."
+
+[[bindings]]
+source_id = "edition.john-paul-ii.sacrae-disciplinae-leges.2026-10-26-vatican-la"
+loci = ["complete-text"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Constitución apostólica promulgatoria del Código de Derecho Canónico de 1983 (25 de enero de 1983; derechos reservados) citada en Alcance jurídico y vigencia."
+
+[[bindings]]
+source_id = "edition.francis.pascite-gregem-dei.2026-10-26-vatican-la"
+loci = ["complete-text"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Constitución apostólica de reforma del Libro VI del CIC 1983 (23 de mayo de 2021; derechos reservados) citada en Alcance jurídico y vigencia."
+
+[[bindings]]
+source_id = "edition.catholic-church.codex-canonum-ecclesiarum-orientalium.latin-aas-82-1990"
+loci = ["canon-1"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Código de Cánones de las Iglesias Orientales (1990) citado únicamente para delimitar la exclusión jurisdiccional de las Iglesias orientales sui iuris respecto del Código latino de 1983."

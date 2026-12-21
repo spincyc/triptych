@@ -1,0 +1,358 @@
+schema = 2
+record_type = "bindings"
+document = "articles/es-us/faith/ontological-vertigo"
+
+# --- Ediciones de control bibliográfico ---
+
+[[bindings]]
+source_id = "edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon"
+loci = [
+  "Ex.3.14",
+  "Sal.99.3",
+  "Sal.103.29-30",
+  "Sab.11.25-27",
+  "Mt.4.10",
+  "Hch.17.27-28",
+  "Rom.1.20",
+  "Rom.11.33-36",
+  "1Cor.4.7",
+  "Col.1.17",
+  "Heb.1.3",
+]
+role = "textual-control"
+states = ["cataloged"]
+context = "Edición española de estudio en dominio público de Félix Torres Amat (Barcelona: Montaner y Simón, 1883-1884; transcripción de Emendatio bajo CC0 1.0; no sustituye al leccionario litúrgico de la Misa). Los nueve archivos por libro inspeccionados en disco se vinculan por separado."
+
+[[bindings]]
+source_id = "edition.catholic-church.vulgata-clementina.ebible-latvuc"
+loci = [
+  "Exod.3.14",
+  "Ps.99.3",
+  "Ps.103.29-30",
+  "Wis.11.25-27",
+  "Matt.4.10",
+  "Acts.17.27-28",
+  "Rom.1.20",
+  "Rom.11.33-36",
+  "1Cor.4.7",
+  "Col.1.17",
+  "Heb.1.3",
+]
+role = "textual-control"
+states = ["cataloged"]
+context = "Control latino de la Vulgata Clementina (1592/1598; dominio público) cotejado con Torres Amat en los once pasajes bíblicos citados; los nueve archivos por libro inspeccionados se vinculan por separado."
+
+# --- Sagrada Escritura: Biblia de Félix Torres Amat (1883-1884, inspeccionada en disco) ---
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-02-exodo-b5997fb6"
+loci = ["Ex.3.14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5e343679d7f30d30e4cc37eaaea4abef26f3056149b7f413b550a25fa327f3e7"
+context = "Inspeccionado en disco para Éx 3, 14 («YO SOY EL QUE SOY... EL QUE ES, me ha enviado á vosotros») en Torres Amat (1883-1884)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Sal.99.3", "Sal.103.29-30"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+context = "Inspeccionado en disco para Sal 99 (100), 3 y Sal 103 (104), 29-30 en Torres Amat (1883-1884)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-25-sabiduria-f85a0e31"
+loci = ["Sab.11.25-27"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:463464caaca04bff5e4d31bbf025277d468e675d6e6ffe69a05d71e5a16cc64b"
+context = "Inspeccionado en disco para Sab 11, 25-27 sobre el amor divino a todo cuanto tiene ser y la conservación continua en Torres Amat (1883-1884)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Mt.4.10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+context = "Inspeccionado en disco para Mt 4, 10 («Adorarás al Señor Dios tuyo, y á él solo servirás») en Torres Amat (1883-1884)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-51-hechos-de-los-apostoles-0b020d02"
+loci = ["Hch.17.27-28"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c0565264b887de9ac76952edbcfae59b77b44ac3cb1918429cb020317c65737a"
+context = "Inspeccionado en disco para Hch 17, 27-28 («Porque dentro de él vivimos, nos movemos, y existimos») en Torres Amat (1883-1884)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+loci = ["Rom.1.20", "Rom.11.33-36"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+context = "Inspeccionado en disco para Rom 1, 20 y la doxología final de Rom 11, 33-36 en Torres Amat (1883-1884)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.4.7"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+context = "Inspeccionado en disco para 1 Cor 4, 7 sobre todo bien recibido de Dios en Torres Amat (1883-1884)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-58-colosenses-c6b18194"
+loci = ["Col.1.17"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:15bdd7b988acb85803a2e838a0848d5e53be8c3ff5f600247565fa906ae52e51"
+context = "Inspeccionado en disco para Col 1, 17 («todas subsisten por él y por él son conservadas») en Torres Amat (1883-1884)."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.1.3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+context = "Inspeccionado en disco para Heb 1, 3 («sustentándolo y rigiéndolo todo con sola su poderosa palabra») en Torres Amat (1883-1884)."
+
+# --- Sagrada Escritura: Vulgata Clementina (control latino inspeccionado en disco) ---
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
+loci = ["Exod.3.14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
+context = "Control latino de la Vulgata Clementina para Éx 3, 14 (Ego sum qui sum; Qui est, misit me ad vos)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.99.3", "Ps.103.29-30"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Control latino y numeración de la Vulgata para Sal 99 (100), 3 y Sal 103 (104), 29-30."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-25-wisdom-bfeace21"
+loci = ["Wis.11.25-27"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:01e5e218108eb21d6687c5b3827acc8fba2a63a49e0bbd1a444d9b75f0926653"
+context = "Control latino de la Vulgata Clementina para Sab 11, 25-27."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = ["Matt.4.10"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+context = "Control latino de la Vulgata Clementina para Mt 4, 10."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+loci = ["Acts.17.27-28"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+context = "Control latino de la Vulgata Clementina para Hch 17, 27-28 (In ipso enim vivimus, et movemur, et sumus)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+loci = ["Rom.1.20", "Rom.11.33-36"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+context = "Control latino de la Vulgata Clementina para Rom 1, 20 y Rom 11, 33-36."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+loci = ["1Cor.4.7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+context = "Control latino de la Vulgata Clementina para 1 Cor 4, 7."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-58-colossians-f1d99c90"
+loci = ["Col.1.17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:06c3c5e04fba34cae98e1467242b5e3fc63bbef88a55a37845bf7527b33da821"
+context = "Control latino de la Vulgata Clementina para Col 1, 17 (omnia in ipso constant)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+loci = ["Heb.1.3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+context = "Control latino de la Vulgata Clementina para Heb 1, 3 (portansque omnia verbo virtutis suae)."
+
+# --- Santo Tomás de Aquino (originales latinos inspeccionados en disco y referencia bibliográfica leonina) ---
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.de-ente-et-essentia.1933-latin-corpus-thomisticum-2026-09-29.oee-historical-latin-aa6b1de0"
+loci = ["4", "5"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:abc4c485ce30b7b7ffa6d89b54f682f54383016890362e88c3e95aee6ce11ac6"
+context = "Texto latino de De ente et essentia (caps. 4-5; Corpus Thomisticum / Baur-Koch, dominio público) inspeccionado en disco para la distinción real entre esencia y esse, la unicidad del ser subsistente, la distinción frente al esse commune y la traducción propia del cap. 4."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3123-text-01ed4140"
+loci = [
+  "II-II.129.1.corpus",
+  "II-II.129.1.reply-3",
+  "II-II.129.3.reply-4",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6bdeaa68a890430be625c8ba644a0eef372a48f5a0988bde54a6aba9be51c73"
+context = "Texto latino leonino del Corpus Thomisticum (dominio público) inspeccionado en disco para Summa theologiae II-II, q. 129, aa. 1 y 3 (ad 4) sobre la magnanimidad y su concordia con la humildad; citado en traducción propia del latín."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3155-text-14fcfbf8"
+loci = [
+  "II-II.161.1.corpus",
+  "II-II.161.1.reply-1",
+  "II-II.161.1.reply-2",
+  "II-II.161.1.reply-5",
+  "II-II.161.2.corpus",
+  "II-II.161.2.reply-2",
+  "II-II.161.2.reply-3",
+  "II-II.161.3.corpus",
+]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:723d50925f3efa6d5a87c57a42cf054341ab92cd32de3d63683e7201b8760bcc"
+context = "Texto latino leonino del Corpus Thomisticum (dominio público) inspeccionado en disco para Summa theologiae II-II, q. 161, aa. 1-3 sobre la humildad; citado en traducción propia del latín."
+
+[[bindings]]
+source_id = "edition.thomas-aquinas.summa-theologiae.1889-latin-corpus-thomisticum-2026-09-29"
+loci = [
+  "I.2.3.corpus",
+  "I.3.4.corpus",
+  "I.3.4.reply-1",
+  "I.3.4.reply-2",
+  "I.8.1.corpus",
+  "I.8.1.reply-1",
+  "I.8.1.reply-2",
+  "I.12.12.corpus",
+  "I.12.13.reply-1",
+  "I.13.5.corpus",
+  "I.13.7.objection-5",
+  "I.13.7.corpus",
+  "I.13.7.reply-3",
+  "I.13.7.reply-5",
+  "I.13.11.corpus",
+  "I.13.11.reply-1",
+  "I.19.3.corpus",
+  "I.19.3.reply-4",
+  "I.20.2.sed-contra",
+  "I.20.2.corpus",
+  "I.20.2.reply-4",
+  "I.21.1.corpus",
+  "I.21.1.reply-1",
+  "I.21.1.reply-2",
+  "I.21.1.reply-3",
+  "I.21.4.corpus",
+  "I.21.4.reply-4",
+  "I.32.1.corpus",
+  "I.32.1.reply-3",
+  "I.44.1.corpus",
+  "I.44.2.corpus",
+  "I.45.2.reply-1",
+  "I.45.2.reply-2",
+  "I.45.3.corpus",
+  "I.45.3.reply-1",
+  "I.45.3.reply-3",
+  "I.46.2.corpus",
+  "I.46.2.reply-1",
+  "I.46.2.reply-7",
+  "I.104.1.objection-2",
+  "I.104.1.objection-3",
+  "I.104.1.sed-contra",
+  "I.104.1.corpus",
+  "I.104.1.reply-2",
+  "I.104.1.reply-4",
+  "I.105.5.objection-1",
+  "I.105.5.objection-2",
+  "I.105.5.corpus",
+  "I.105.5.reply-1",
+  "I.105.5.reply-2",
+  "I-II.79.2.corpus",
+  "I-II.79.2.reply-2",
+  "II-II.84.1.sed-contra",
+  "II-II.84.1.corpus",
+  "II-II.84.1.reply-1",
+]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a la edición leonina latina de la Summa theologiae para los lugares de Prima Pars, Prima Secundae (q. 79, a. 2) y Secunda Secundae (q. 84, a. 1) expuestos fielmente en prosa teológica sin cita literal (al no disponerse en disco de los archivos latinos locales de esas cuestiones)."
+
+# --- Padres de la Iglesia (testigos españoles y latinos inspeccionados en disco) ---
+
+[[bindings]]
+source_id = "artifact.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.spanish-6d4d4642"
+loci = ["2.34.3-4", "4.39.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:87065e071fc60e8eb1e8b7e6975955bf10682d47523568babbd62253ce711e19"
+context = "Traducción española publicada por Inversiones San Juan Diego (Sabbatismus, 2026, CC BY-SA 4.0) sobre el texto latino de Massuet (PG 7), inspeccionada en disco para san Ireneo, Adversus haereses II, 34, 3-4 y IV, 39, 2."
+
+[[bindings]]
+source_id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-1-tei"
+loci = ["11.10", "11.24", "12.1", "12.2", "12.6", "12.7", "12.26"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a2bb5ceb6cd8bd6948a84c369f38dae8a20e8e1b4d3a784ef29b542a74dea615"
+context = "Texto latino crítico de Emanuel Hoffmann (CSEL 40/1, 1899; TEI Universidad de Leipzig / OpenGreekAndLatin bajo CC BY-SA 4.0) inspeccionado en disco para san Agustín, De civitate Dei XI, 10 y 24 y XII, 1, 2, 6, 7 y 26 (XII, 25 en Dods); citado en traducción propia del latín."
+
+[[bindings]]
+source_id = "artifact.augustine.de-genesi-ad-litteram.migne-pl-34.degenesi-latin-text-ec363ece"
+loci = ["4.12"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:347652235b2c125f6ade2fec74892c678d0af01ae04f16d58965af426ee30b4b"
+context = "Texto latino de Migne (PL 34, dominio público) inspeccionado en disco para san Agustín, De Genesi ad litteram IV, 12 (nn. 22-23) sobre el constructor y la casa frente al gobierno continuo de Dios; citado en traducción propia del latín."
+
+[[bindings]]
+source_id = "edition.augustine-of-hippo.confessiones.1896-knoll-csel-33"
+loci = ["3.6.11", "7.10.16", "7.11.17", "7.17.23"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a la edición latina crítica de Pius Knöll (CSEL 33, 1896) para los pasajes de Confesiones III, 6, 11 y VII, 10, 16; 11, 17 y 17, 23 expuestos en prosa doctrinal sin citas literales."
+
+[[bindings]]
+source_id = "edition.pseudo-dionysius-the-areopagite.de-caelesti-hierarchia.1857-migne-pg3"
+loci = ["2.3", "4.1"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a PG 3 (París: Migne, 1857) para Pseudo-Dionisio Areopagita, De caelesti hierarchia II, 3 y IV, 1, expuesto en prosa doctrinal (sin citar el OCR sin corregir de PG 3)."
+
+# --- Concilios ecuménicos y Catecismo ---
+
+[[bindings]]
+source_id = "segment.fourth-lateran-council.firmiter-credimus.2026-09-29-latin-patristica.complete-constitution"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:92daebd55a99f65bc1817a2f2e4c4cf3016457cc7bb36218ca2a69bcc78901f5"
+context = "Texto latino de la Constitución 1 del IV Concilio de Letrán (Firmiter credimus, DS 800; dominio público) inspeccionado en disco para la definición solemne de la creación ex nihilo; traducido directamente del latín."
+
+[[bindings]]
+source_id = "artifact.first-vatican-council.dei-filius.latin-vatican-web-2026-07-24.historical-latin-text-1577b504"
+loci = ["complete-text"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cadfa054445c5ceb7764e430f82ff9e357466ad837f0e874307239e34f4651e4"
+context = "Texto latino histórico de la Constitución dogmática Dei Filius (Concilio Vaticano I, 1870; dominio público) inspeccionado en disco en los caps. 1, 2 y 4, canon 5 De Deo rerum omnium creatore y canon 1 De revelatione; citado en traducción propia del latín."
+
+[[bindings]]
+source_id = "edition.catholic-church.catechism.2026-12-12-spanish-vatican-web"
+loci = ["300", "301"]
+role = "bibliographic"
+states = ["cataloged"]
+context = "Referencia bibliográfica a la edición oficial en español del Catecismo de la Iglesia Católica (derechos reservados; resumido doctrinalmente en nn. 300-301 sin reproducción literal)."

@@ -1,0 +1,40 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "El retorno debido"
+pdfsubject = "Parte II de La criatura ante Dios: el culto como retorno debido de la criatura, la religión anexa a la justicia, el sacrificio, la forma común, la misericordia, la gracia, la esperanza y Getsemaní"
+title-page = "kicker"
+kicker = "La criatura ante Dios"
+subkicker = "Parte II"
+title = "El retorno debido"
+subtitle = "Justicia sin equivalencia, culto encarnado y libertad del don"
+tocdepth = "1"
+widows = "strict"
+notes = "endnotes"
+notes-title = "Notas"
+notes-parskip = "0.45em"
+note = "Parte II de La criatura ante Dios. Véase Alcance, método y delimitaciones para las ediciones, traducciones y límites jurídicos."
+
+[document.main]
+body = [
+  "sections/01-la-pregunta-tras-el-don",
+  "sections/02-justicia-sin-equivalencia",
+  "sections/03-la-virtud-de-la-religion",
+  "sections/04-sacrificio-y-oblacion-de-cristo",
+  "sections/05-el-don-antes-del-precepto",
+  "sections/06-el-retorno-pasa-por-el-projimo",
+  "sections/07-caida-reconciliacion-y-mesura",
+  "sections/08-getsemani-y-la-cuenta-abierta",
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  { source = "sections/85-distinciones-conceptuales-y-juridicas", roles = ["argument"] },
+  '\clearpage',
+  { source = "sections/90-alcance-metodo-delimitaciones", roles = ["scope-appendix"] },
+  '\clearpage',
+  { source = "sections/99-referencias", roles = ["references"] },
+]

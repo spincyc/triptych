@@ -1,0 +1,108 @@
+schema = 1
+record_type = "proper-study-renderings"
+document = "articles/es-us/scripture/cleopas-emmaus-and-the-two-josephs"
+language = "es-US"
+
+# --- Sagrada Escritura: Biblia de Félix Torres Amat (Barcelona, 1883-1884) ---
+
+[[renderings]]
+key = "ta-lc-24-13-35"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+locus = "Lc 24, 13-35"
+notes = "Texto bíblico de estudio en dominio público (Torres Amat, 1883-1884); no es el texto litúrgico proclamado en la Misa; conserva la ortografía y el trato de segunda persona plural de 1884."
+
+# --- Textos bíblicos griegos (Septuaginta y Nuevo Testamento) ---
+
+[[renderings]]
+key = "lxx-gn-42-8"
+voice = "own-rendering"
+language = "es"
+locus = "Génesis 42, 8 (Septuaginta griega)"
+original_language = "grc"
+original_source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg001.1st1k-grc1-be962fb9"
+original_locus = "Gen 42, 8 (Swete, The Old Testament in Greek)"
+notes = "Traducción propia directa de la Septuaginta griega de Swete para mostrar el verbo compuesto epiginosko."
+
+[[renderings]]
+key = "gnt-lc-24-16-31"
+voice = "own-rendering"
+language = "es"
+locus = "San Lucas 24, 16 y 31 (Nuevo Testamento griego)"
+original_language = "grc"
+original_source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.luke-main-102d65ec"
+original_locus = "Lc 24, 16 y 31 (SBLGNT)"
+notes = "Traducción propia directa del griego neotestamentario para mostrar el paralelismo exacto de epiginosko con Gn 42, 8 LXX."
+
+# --- Testigos patrísticos y pontificios (traducciones propias directas del latín y del griego) ---
+
+[[renderings]]
+key = "agustin-sermo-234-2"
+voice = "own-rendering"
+language = "es"
+locus = "San Agustín, Sermón 234, § 2 (PL 38, col. 1116)"
+original_language = "la"
+original_source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+original_locus = "Sermo CCXXXIV, § 2 (Migne, PL 38, col. 1116)"
+notes = "Traducción propia directa del latín de PL 38; segunda persona plural vertida con ustedes (Recuerden)."
+
+[[renderings]]
+key = "agustin-sermo-235-3-pan"
+voice = "own-rendering"
+language = "es"
+locus = "San Agustín, Sermón 235, § 3 (PL 38, col. 1118)"
+original_language = "la"
+original_source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+original_locus = "Sermo CCXXXV, § 3 (Migne, PL 38, col. 1118)"
+notes = "Traducción propia directa del latín de PL 38; omisión interna señalada con […]; singular latino (consoletur te, habeto, non vides) vertido en singular (tú)."
+
+[[renderings]]
+key = "agustin-sermo-235-3-huesped"
+voice = "own-rendering"
+language = "es"
+locus = "San Agustín, Sermón 235, § 3 (PL 38, col. 1119)"
+original_language = "la"
+original_source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+original_locus = "Sermo CCXXXV, § 3 (Migne, PL 38, col. 1119)"
+notes = "Traducción propia directa del latín de PL 38; singular latino (Tene, vis) vertido con tú, plural latino (Discite, quaeratis, habeatis, agnoscatis, manducatis) vertido con ustedes."
+
+[[renderings]]
+key = "ambrosio-de-ioseph-14"
+voice = "own-rendering"
+language = "es"
+locus = "San Ambrosio de Milán, De Ioseph, cap. III, § 14 (CSEL 32/2, p. 81)"
+original_language = "la"
+original_source_id = "artifact.ambrose.de-ioseph.2014-leipzig-schenkl-csel-32-2.sections-1-85-13ffbf1c"
+original_locus = "De Ioseph, cap. III, § 14 (Schenkl, CSEL 32/2, p. 81)"
+notes = "Traducción propia directa del latín de CSEL 32/2 (Universidad de Leipzig, CC BY-SA 4.0); omisiones internas señaladas con […]; plural uenite vertido con ustedes (Vengan)."
+
+[[renderings]]
+key = "crisostomo-hom-hch-16"
+voice = "own-rendering"
+language = "es"
+locus = "San Juan Crisóstomo, Homilía 16 sobre los Hechos de los Apóstoles, §§ 1-2 (PG 60)"
+original_language = "grc"
+original_source_id = "artifact.john-chrysostom.homilies-on-acts.2026-sophia-scriptura-pg60-greek.complete-greek-json-4813df94"
+original_locus = "Homilia XVI in Acta Apostolorum, §§ 1-2 (Migne, PG 60)"
+notes = "Traducción propia directa del griego de Migne PG 60 (Sophia Scriptura, CC0 1.0); omisiones internas entre §§ 1 y 2 señaladas con […]."
+
+[[renderings]]
+key = "pio-ix-quemadmodum-deus"
+voice = "own-rendering"
+language = "es"
+locus = "Papa Pío IX (Sagrada Congregación de Ritos), decreto Quemadmodum Deus, 8 de diciembre de 1870 (ASS VI, p. 193)"
+original_language = "la"
+original_source_id = "artifact.acta-papal-archives.ass.006.historical-text-138dbd94"
+original_locus = "Decretum Urbis et Orbis Quemadmodum Deus (Acta Sanctae Sedis, vol. 6, p. 193)"
+notes = "Traducción propia directa del latín de Acta Sanctae Sedis vol. 6; omisión interna señalada con […]."
+
+[[renderings]]
+key = "leon-xiii-quamquam-pluries"
+voice = "own-rendering"
+language = "es"
+locus = "Papa León XIII, encíclica Quamquam pluries, 15 de agosto de 1889 (texto latino oficial)"
+original_language = "la"
+original_source_id = "artifact.papal.leo-xiii.hf-l-xiii-enc-15081889-quamquam-pluries.2026-10-26-vatican-la.latin-text-9b0e7c64245f"
+original_locus = "Quamquam pluries (15 de agosto de 1889), párrafo sobre el patriarca José"
+notes = "Traducción propia directa del texto latino oficial vaticano; segunda persona plural (facile intelligitis) vertida con ustedes."

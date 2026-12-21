@@ -1,0 +1,36 @@
+# Auditoría de fuentes: Abraham y las estrellas a plena luz del día (es-US)
+
+Auditado el 2026-12-21. Los 44 enlaces de `research/source-bindings.toml` fueron comprobados directamente sobre los registros y archivos de `src/sources/works/` y `src/sources/calendars/`, con sus huellas canónicas calculadas mediante `tools/source-library`. Todas las citas en bloque en español proceden o bien del texto bíblico de estudio en dominio público de Félix Torres Amat (1883--1884), o bien de traducciones propias directas del hebreo, griego o latín originales, registradas en `research/renderings.toml` sin mediación inglesa.
+
+## 1. Techos de verificación y clasificación de enlaces (44 enlaces)
+
+- **Testigos verificados contra imágenes de página o transcripciones comprobadas (`verified`, `verified_on = "2026-12-21"` — 8 enlaces):**
+  - Texto Masorético hebreo: Kittel y Beer, *Biblia Hebraica* I (Leipzig, 1909), pasajes verificados en imagen de página pp. 18--19 (`gen-15.5`, `gen-15.12`, `gen-15.17-18`).
+  - Septuaginta griega: Swete (Cambridge, 4.ª ed., 1909), texto griego comprobado de Gn 15, 1--21 (`gen-15-checked-text-a7b4f38b`, Códice Alejandrino ante la laguna del Vaticano Gn 1, 1--46, 28a).
+  - Isaac Abarbanel: texto hebreo comprobado de Varsovia 1862 (`gen-15-question-7-checked-text-718b7f8c`, fórmula inicial y Cuestiones 7 y 16).
+  - Cornelio a Lápide: notas latinas comprobadas de la edición en folio de 1700 (`gen-15-notes-checked-text-ea514bf7`, Gn 15, 1. 5. 11. 12. 17).
+  - *Missale Romanum*, Canon Missae (*Supra quae*): edición vaticana de 1635 (`canon-reading-4c671eae`) y edición típica de 1962 (`canon-anamnesis`, núm. marginal 1107).
+- **Testigos locales inspeccionados sin cotejo directo contra imágenes de página (`["cataloged", "acquired", "inspected"]`, sin `verified_on` — 35 enlaces):**
+  - Los 14 archivos `verse-text-*` de Félix Torres Amat (1883--1884, Emendatio CC0 1.0): Génesis, Éxodo, Números, Deuteronomio, 1 Crónicas, Nehemías, Ezequiel, Mateo, Lucas, Romanos, 1 Corintios, Gálatas, Filipenses y Hebreos. Se comprobaron en disco las glosas y paráfrasis de Torres Amat en Gn 15, 12 («un vapor grande»), Gn 15, 18 («Entonces», «ó Nilo») y Rom 4, 18 («Innumerable será tu descendencia»), advertidas en el texto del artículo.
+  - Vulgata Clementina (`ebible-latvuc`): Génesis 15 y Romanos 4.
+  - Códice de Leningrado / Open Scriptures Hebrew Bible Project (`wlc-genesis-xml-0526e5c9`, CC BY 4.0): confirma la cantilación llana (*zaqef qaton*) de `bāʾāh` en Gn 15, 17 y la vocalización de Gn 15, 1. 5. 12. 17--18.
+  - Control sixtino de la Septuaginta (Brenton, 1844, Gn 15, 17--18, sin cita literal inglesa) y Peshitta siríaca (`genesis-15-5-12-17-18`).
+  - Testigos del Segundo Templo resumidos sin cita literal inglesa: *Libro de los Jubileos* 14, 1--20 (Charles, 1913) y Flavio Josefo, *Antigüedades judías* I, 10, 3 (Whiston, 1737).
+  - Testigos patrísticos y medievales leídos directamente en griego o latín original: san Clemente de Roma (*1 Clemente* 10, 6, Kirsopp Lake 1912 / First1KGreek, CC BY-SA 4.0); san Jerónimo (*Quaestiones Hebraicae* cap. 15, PL 23); san Agustín (*De Civitate Dei* X, 8 con extracto antepuesto de *Retractationes* II, 43 en CSEL 40/1 y XVI, 23--24 en CSEL 40/2, CC BY-SA 4.0; *De Genesi ad litteram* XII, 6, PL 34); san Juan Crisóstomo (*Homilías sobre Romanos* Hom. 9 en griego PG 60, Sophia Scriptura CC0 1.0; *Comentario a Gálatas* sobre 3, 6 en griego PG 61, Migne Reading Room dominio público); san Beda el Venerable (*In principium Genesis* PL 91); Alcuino (*Interrogationes* QQ. 165--170, PL 100); Angelomo (*Commentarius in Genesim* cap. 15, PL 115); santo Tomás de Aquino (*ST* III, q. 30, a. 3, ad 3 en latín leonino 1903 y *Super Galatas* 3, 16 en latín Dessain 1857 OCR).
+  - Testigos doctrinales y de recepción consultados únicamente en traducción inglesa y expuestos en paráfrasis propia sin cita literal: san Ambrosio (*De excessu fratris Satyri* II, 95, NPNF2 vol. 10) y santo Tomás de Aquino (*ST* II-II, q. 173, a. 3 y q. 174, a. 6, Gutenberg English Dominicans).
+- **Registro bibliográfico sin reproducción de texto protegido (`states = ["cataloged"]`, `role = "bibliographic"`, sin `source_fingerprint` — 1 enlace):**
+  - *Ordo Lectionum Missae* (1981, *editio typica altera*, núm. 27, II Domingo de Cuaresma, ciclo C), cuya asignación (Gn 15, 5--12. 17--18 y Lc 9, 28b--36) se verificó en `src/sources/calendars/postconciliar/propers.yaml` (`lent-2`).
+
+## 2. Atribuciones de licencia verificadas
+
+- **Félix Torres Amat (1883--1884):** dominio público; transcripción digital de Emendatio bajo CC0 1.0 (`https://creativecommons.org/publicdomain/zero/1.0/`); no es el texto litúrgico proclamado en la Misa.
+- **Open Scriptures Hebrew Bible Project (OSHB):** Westminster Leningrad Codex en dominio público; marcado morfológico de Daniel Owens y David Troidl (`https://github.com/openscriptures/morphhb`) bajo CC BY 4.0 (`https://creativecommons.org/licenses/by/4.0/`).
+- **San Clemente de Roma (*1 Clemente*, Kirsopp Lake 1912):** texto de 1912 en dominio público; transcripción digital de First Thousand Years of Greek / Open Greek and Latin (`https://github.com/OpenGreekAndLatin/First1KGreek`) bajo CC BY-SA 4.0 (`https://creativecommons.org/licenses/by-sa/4.0/`).
+- **San Agustín (*De Civitate Dei*, Hoffmann CSEL 40/1--2, 1899--1900):** edición impresa en dominio público; archivos digitales TEI bajo CC BY-SA 4.0 (`https://creativecommons.org/licenses/by-sa/4.0/`).
+- **San Juan Crisóstomo (*Homilías sobre Romanos*, PG 60):** texto de Migne (1862) en dominio público; presentación griega digital de Sophia Scriptura (`https://sophiascriptura.com/fathers/chrysostom-hom-romanos/`) bajo CC0 1.0 (`https://creativecommons.org/publicdomain/zero/1.0/`).
+
+## 3. Hallazgos negativos sustantivos y comprobaciones clave
+
+1. **Cero respaldo para estrellas diurnas en estado de vigilia:** ninguno de los testigos hebreos, griegos, latinos, siríacos, del Segundo Templo, neotestamentarios, patrísticos, medievales ni del siglo XVII examinados sostiene que Abram contara estrellas invisibles a plena luz del día; Isaac Abarbanel plantea la hipótesis diurna en vigilia únicamente para rechazarla por imposible (*'i 'efshar*).
+2. **Mejoras de verificación directa en lenguas originales respecto al cotejo inicial:** en esta edición española se verificaron y tradujeron directamente desde su griego o latín original *1 Clemente* 10, 6 (Kirsopp Lake 1912), *La Ciudad de Dios* X, 8 y XVI, 23--24 junto con el pasaje antepuesto de *Retractationes* II, 43 (Hoffmann CSEL 40/1--2), *Homilías sobre Romanos* Hom. 9 y *Comentario a Gálatas* 3, 6 de san Juan Crisóstomo (PG 60 y PG 61), y *Suma de Teología* III, q. 30, a. 3, ad 3 de santo Tomás de Aquino (edición leonina 1903), eliminando toda mediación inglesa en las citas en bloque.
+3. **Exclusiones preservadas:** los comentarios judíos y cristianos no cotejados en este estudio (Tárgumes, Filón, Talmud y Midrás en texto propio, Rashi, Ibn Ezra, Maimónides, Radak, Rambán, Jizkuni, Bahya, Jacob ben Asher, Malbim, Netziv; Crisóstomo *Homilías sobre el Génesis*, Efrén, Teodoreto, Ambrosio *De Abraham*, Haydock) quedan delimitados expresamente en el Apéndice~B (`sections/90-alcance-y-delimitaciones.tex`).

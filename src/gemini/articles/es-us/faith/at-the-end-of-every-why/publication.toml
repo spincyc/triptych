@@ -1,0 +1,38 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "Al término de todo porqué"
+pdfsubject = "Parte III de La criatura ante Dios: el fin último, la visión beatífica, la caridad como amistad con Dios, la esperanza, la oración, la sequedad, el deseo eucarístico, el sufrimiento, el amor al prójimo y el sábado eterno"
+title-page = "kicker"
+kicker = "La criatura ante Dios"
+subkicker = "Parte III"
+title = "Al término de todo porqué"
+subtitle = "La bienaventuranza, la caridad como amistad y la criatura deseada"
+note = "Estudio de Triptych sobre la fe y la teología católicas. El alcance, las fuentes y las precisiones doctrinales figuran en el apéndice final."
+tocdepth = "1"
+widows = "strict"
+notes = "endnotes"
+notes-title = "Notas"
+notes-parskip = "0.28em"
+
+[document.main]
+body = [
+  "sections/01-la-cadena-de-los-porques",
+  "sections/02-vision-mas-alla-de-la-naturaleza",
+  "sections/03-amor-mandado-y-amistad",
+  "sections/04-esperanza-oracion-y-sequedad",
+  "sections/05-eucaristia-sufrimiento-y-projimo",
+  "sections/06-grados-del-amor-y-sabado-eterno",
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  { source = "sections/80-distinciones-teologicas", roles = ["synopsis"] },
+  '\clearpage',
+  { source = "sections/90-alcance-metodo-delimitaciones", roles = ["scope-appendix"] },
+  '\clearpage',
+  { source = "sections/99-referencias", roles = ["references"] },
+]

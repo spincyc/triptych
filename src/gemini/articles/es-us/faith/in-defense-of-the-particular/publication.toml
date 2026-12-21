@@ -1,0 +1,39 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "article-v1"
+pdftitle = "En defensa de lo particular"
+pdfsubject = "Ensayo complementario de La criatura ante Dios: por qué la universalidad de Dios obra mediante la elección concreta, la Encarnación, la providencia, los sacramentos y el prójimo"
+title-page = "kicker"
+kicker = "La criatura ante Dios"
+subkicker = "Ensayo complementario"
+title = "En defensa de lo particular"
+subtitle = "Causalidad universal, elección, Encarnación y la economía concreta de la gracia"
+note = "Ensayo complementario de La criatura ante Dios. Estudio de filosofía y teología católicas; el alcance, las ediciones y las delimitaciones figuran en el apéndice final."
+tocdepth = "1"
+widows = "strict"
+notes = "endnotes"
+notes-title = "Notas"
+notes-parskip = "0.45em"
+
+[document.main]
+body = [
+  "sections/01-nazaret-y-poncio-pilato",
+  "sections/02-causa-universal",
+  "sections/03-elegido-para-todos",
+  "sections/04-el-verbo-hecho-carne",
+  "sections/05-un-solo-mediador-para-todos",
+  "sections/06-agua-pan-y-projimo",
+  "sections/07-escala-cosmica-y-nombre-nuevo",
+  '\clearpage',
+]
+appendices = [
+  '\clearpage',
+  { source = "sections/80-sinopsis-teologica", roles = ["synopsis"] },
+  '\clearpage',
+  { source = "sections/90-alcance-metodo-delimitaciones", roles = ["scope-appendix"] },
+  '\clearpage',
+  { source = "sections/99-referencias", roles = ["references"] },
+]
