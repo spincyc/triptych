@@ -50,24 +50,24 @@ run_id = "9aa73eff76e06af8"
 workflow = "proper-study"
 workflow_version = 22
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
-standing = 0
+standing = 2
 accepted_count = 0
-advisory_count = 3
-observation_count = 0
+advisory_count = 4
+observation_count = 1
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "9aa73eff76e06af8"
 workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 0
+advisory_count = 0
+observation_count = 1
 
 [[stages]]
 stage = "research-review"
@@ -83,7 +83,7 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "9aa73eff76e06af8"
 workflow = "proper-study"
@@ -95,23 +95,45 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "9aa73eff76e06af8"
 workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
-[[advisories]]
-stage = "homily-review"
-id = "HOM-ENCARNACION-001"
-severity = "advisory"
-location = "sections/homily-10-spoken.tex:7, 27"
-problem = "Al oír «Al nacer de María empieza a vivir entre nosotros como hombre», se puede entender que la vida humana del Hijo comienza en el parto. La línea 27 sitúa expresamente la Encarnación en el seno de María, como enseña el Catecismo de la Iglesia Católica, 466 y 504, pero esa precisión llega varios minutos después."
-required_result = "En la línea 7 se puede decir «El Hijo se hizo hombre en el seno de María y vino a vivir entre nosotros» o «El niño que nació de María es el Hijo que vive desde siempre junto al Padre». Conservar en la línea 27 el vínculo con el gesto del Credo."
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "9aa73eff76e06af8"
+workflow = "proper-study"
+workflow_version = 22
+standing = 2
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "web-review"
+id = "WEB-HEB-CASA-REAL"
+severity = "blocking"
+location = "sections/30-the-messenger-and-the-angels.tex:63, «El día de la generación y la entrada en el mundo», Markdown 481, nota 25"
+problem = "«Crisóstomo imagina al dueño que hace entrar al heredero en su casa» reúne dos comparaciones y asigna el papel de dueño a quien hace entrar al Hijo. En la homilía III sobre Hebreos, 1, 2-3 (PG 63, texto griego, línea 4, y traducción de Merino Rodríguez, pp. 94-95), el heredero que toma posesión de sus bienes explica la entrada de Cristo según la carne. En la segunda comparación alguien presenta a un hombre en la casa de un rey y manda a los oficiales inclinarse ante el recién llegado. La adoración muestra cuánto supera el Hijo a los ángeles, como el señor al siervo. El cambio de papeles oculta precisamente lo que prueba la adoración en Heb 1, 6."
+required_result = "Distinguir las dos comparaciones y su función. Se puede empezar así. «Para explicar la entrada del Primogénito en el mundo, Crisóstomo piensa en un heredero que toma posesión de sus bienes». Conservar la pregunta sobre Jn 1, 10 y explicar que el Hijo entra al hacerse hombre. Después, «Para explicar la adoración, Crisóstomo nos lleva al palacio de un rey. Alguien hace entrar a un hombre y manda a los oficiales inclinarse ante él. Así, cuando el Padre presenta a su Hijo, los ángeles lo adoran como a su Señor»."
+repair_target = "study"
+
+[[findings]]
+stage = "web-review"
+id = "WEB-OFERTORIO-SAL95"
+severity = "blocking"
+location = "sections/20-commentary.tex:79, ofertorio del Gradual Simple, Markdown 411, nota 14. Véase también el inventario en Markdown 299-303"
+problem = "La frase «En el ofertorio del Gradual Simple la invitación a llevar dones a los atrios se dirige a las familias de los pueblos» atribuye al canto el destinatario expreso del Sal 95 (96), 7. En la p. 67 del Gradual Simple los versos tercero y cuarto pasan del v. 3, que manda anunciar las maravillas de Dios entre los pueblos, al v. 8b, que invita a entrar con ofrendas. El v. 7 queda fuera. Agustín comenta ese vocativo en el apartado 8, que no figura en la nota 14, y las ofrendas en el 9."
+required_result = "Distinguir lo que se canta del contexto del salmo. Cabe escribir «En el ofertorio del Gradual Simple, después de invitarnos a anunciar las maravillas de Dios entre los pueblos, el salmo nos invita a entrar con ofrendas en sus atrios». Si se conservan las familias, precisar «En el salmo completo, el v. 7 nombra a las familias de las naciones. El canto pasa del v. 3 a la invitación a entrar con ofrendas del v. 8» y remitir también al apartado 8 de Agustín si se explica su comentario a ese versículo."
+repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
@@ -123,8 +145,29 @@ required_result = "Para citar ambos versículos, indicar «Sal 2, 11-12, líneas
 
 [[advisories]]
 stage = "study-review"
-id = "STU-SAL2-CURSIVA"
+id = "STU-SIGLA-USCCB"
 severity = "advisory"
-location = "sections/10-texts.tex:22 (entrada del Gradual Simple, Sal 2, 1)"
-problem = "Torres Amat imprime «tanto» en cursiva (AI158, hoja 0015, columna 3). La cita lo deja en redonda y pierde la distinción entre las palabras del salmo y la explicación del traductor anunciada en la línea 3. Ninguna de las dos interpretaciones depende del adverbio."
-required_result = "Restituir la cursiva solo en «tanto» en el v. 1, de modo que se lea «se han embravecido \\textit{tanto} las naciones»."
+location = "sections/30-the-messenger-and-the-angels.tex:67"
+problem = "La sigla «USCCB» aparece al explicar Heb 1, 6. El lector solo encuentra el nombre de la institución junto a la sigla en el apéndice (sections/90-apparatus.tex:39)."
+required_result = "Identificar a los obispos en la misma frase. Puede decirse «En la página que los obispos de los Estados Unidos publican en español se anuncia otra cita de la Escritura» o «La versión en español de la Conferencia de Obispos Católicos de los Estados Unidos anuncia otra cita de la Escritura»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-HEB-CONSERVACION"
+severity = "advisory"
+location = "sections/synthesis-05-commentary.tex:49, «La entrada del Primogénito en el mundo», y sections/30-the-messenger-and-the-angels.tex:51"
+problem = "«Hace falta tanto poder» puede sonar a un cálculo de cuánto poder exigen dos obras. El estudio dice que ambas «exigen un mismo poder». Se entiende en ambos casos que el Hijo sostiene lo que creó, pero se pierde el asombro de Crisóstomo. En Homilías sobre Hebreos II, 3, al comparar las obras, juzga que conservar el mundo es tan grande como crearlo y se atreve a decir que es aún mayor (οὐχ ἧττον … καὶ μεῖζον)."
+required_result = "En la síntesis cabría decir «A Crisóstomo le asombra aún más que el Hijo mantenga unidas las cosas que tienden a disgregarse». En el estudio se podría desarrollar el matiz con «Para Crisóstomo, conservar el mundo es una obra tan grande como crearlo. Hasta se atreve a decir que es mayor»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-SAL2-CURSIVA"
+severity = "advisory"
+location = "sections/10-texts.tex:22, entrada del Gradual Simple, Sal 2, 1, Markdown 79"
+problem = "El impreso de Torres Amat (AI158, hoja 0015, col. 3) distingue «tanto» en cursiva. El original del estudio y la página web lo dejan en redonda, pese al aviso sobre las aclaraciones del traductor. Se confirma la observación STU-SAL2-CURSIVA. El argumento de las dos interpretaciones no depende del adverbio."
+required_result = "Restituir la cursiva solo en «tanto» para que se lea «se han embravecido *tanto* las naciones»."
+
+[[observations]]
+stage = "homily-review"
+location = "src/sources/inventories/liturgical-terms-es-us-v1.toml:49-52, 88-95 y sections/homily-90-notes.tex:15"
+note = "La nota emplea «Instrucción General del Misal Romano» conforme al inventario, pero la portada española de la USCCB (captura del 22 de abril de 2026, línea 534), el encabezado del capítulo II (línea 536) y el índice del Misal de Catholic Book Publishing (muestra, p. 2, remisión a 21*) dicen «Institución», sin que varíe lo indicado en el n.º 89 sobre el Amén del pueblo."

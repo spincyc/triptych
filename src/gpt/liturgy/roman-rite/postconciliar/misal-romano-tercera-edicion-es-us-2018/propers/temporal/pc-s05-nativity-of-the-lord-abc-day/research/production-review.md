@@ -116,3 +116,78 @@ Las huellas SHA-256 de `tools/document-schema identities` corresponden a las fue
 | Estudio completo | `81a71cb743c077a43903de6c3413e5e4b0c86dcda457345e03d3696e5fa54b6b` |
 | Síntesis | `820e1a6ff7e8acc099b7e29783ac87d636b7f464a57864e4799ea91e34e5945a` |
 | Homilía | `e799e1d6dc55fdf32746aceb2577b3d852427c86b70bf34ddfa8ef07499b791d` |
+
+## author-study-0002 · 21 de diciembre de 2026
+
+Revisión del estudio completo en español de la Misa del día de Navidad para las parroquias de los Estados Unidos. La exposición suma **9 412 palabras** con el mismo criterio de la revisión anterior. Se contaron 337 en la apertura, 3 106 en el comentario, 2 923 en la interpretación del mensajero, 2 828 en la de los herederos y 218 en la comparación.
+
+### Cotejo de las correcciones
+
+- **WEB-HEB-CASA-REAL.** Se cotejaron la homilía III de san Juan Crisóstomo sobre Hebreos, apartado 1 (PG 63, griego, línea 4), y la traducción de Marcelo Merino Rodríguez, III, 1, 2-3, pp. 94-95. El heredero que toma posesión de un campo explica la entrada del Hijo en el mundo. Según Jn 1, 10, ya estaba en el mundo que hizo. Entra en él al hacerse hombre. En la otra comparación, quien presenta a un hombre en palacio manda a los oficiales que se inclinen ante el recién llegado. Al adorar al Hijo, los ángeles reconocen en él a su Señor. Se distinguieron también dos explicaciones de *iterum* en santo Tomás, cap. 1, lección 3, y se cotejó la indicación de otra cita en la página española de la USCCB, n.º 16.
+- **WEB-OFERTORIO-SAL95.** En el Gradual Simple, p. 67, los versos 3 y 4 del ofertorio pasan del Sal 95 (96), 3 al 8b. Se retiró la mención de las familias del v. 7. En la exposición latina de san Agustín se distinguió el comentario del v. 7 (apartado 8) del relativo a las ofrendas (apartado 9). En este último, los mismos que entran con el corazón contrito forman la casa de Dios.
+- **WEB-SAL2-CURSIVA.** La hoja 0015 de AI158, t. III, col. 3, distingue en cursiva «tanto» en el Sal 2, 1. La transcripción de Emendatio conserva la palabra sin esa distinción. Las tablas de cotejo y correcciones no contienen una entrada para el versículo. Se restituyó la cursiva en el texto de estudio.
+
+Se mantienen el acceso parcial al Misal de altar, la falta de cotejo del Leccionario mexicano impreso y la reserva sobre la autorización de la serie de la vigilia en español. No se atribuye a la parroquia ninguna elección de cantos. Se conservaron la investigación aprobada y los documentos derivados.
+
+### Comprobaciones de autor
+
+Pasaron la validación de la entrada generada, el esquema de contenido, los componentes del estudio, la declaración web y la procedencia de la generación. Se comprobaron las formas verbales, los restos de inglés, las citas bíblicas, las fuentes de las citas, el uso de las 16 referencias, los rótulos, las remisiones y la voz del estudio.
+
+La prueba con Pandoc 3.11 y Python Markdown 3.10.3 conservó los 44 destinos del inventario y los 30 bloques de citas con sus rótulos. Se leyeron los pasajes corregidos y las notas 14, 25 y 26, y se comprobó la cursiva del Sal 2, 1 en el resultado. SHA-256 del Markdown de prueba `9d35f83c8c438a724ad1504c9cafc1058ecbc058103900342cff962b8430ac82`. Quedan pendientes los controles de conjunto, la revisión independiente de esta versión, la nueva preparación y revisión de los documentos derivados y la edición web definitiva. No se produjo una prueba impresa.
+
+## derive-synthesis-0002 · 21 de diciembre de 2026
+
+La síntesis tiene **3 840 palabras** de exposición, 739 en los temas y 3 101 en el comentario. Se aplicó el criterio de la primera redacción, que da 3 790 para la versión anterior. Se conservan los cinco extractos y sus créditos.
+
+### Cotejo con el estudio revisado
+
+- En Heb 1, 6 se distinguen las dos comparaciones de san Juan Crisóstomo. El heredero toma posesión de un campo. El Hijo entra como hombre en el mundo que él mismo hizo (Jn 1, 10). En palacio los oficiales se inclinan ante el recién llegado. Así se entiende por qué los ángeles adoran al Hijo como a su Señor. Se cotejaron el griego de la homilía III, 1 (PG 63, línea 4), y la traducción de Marcelo Merino Rodríguez, III, 1, 2-3, pp. 94-95.
+- Se distinguieron dos explicaciones de *iterum* en santo Tomás, comentario a Hebreos, cap. 1, lección 3. Puede referirse a la presencia visible del Hijo o a las repetidas menciones de la Encarnación en la Escritura. Se identifica en el mismo párrafo a los obispos de los Estados Unidos, cuya versión española introduce otra cita (n.º 16). La referencia de Belarmino a la segunda venida sigue vinculada al Sal 96 (97), 7, fuera del pasaje de la aurora.
+- Los versos 3 y 4 del ofertorio del Gradual Simple, p. 67, pasan del Sal 95 (96), 3 al 8b. Se mantiene la invitación a entrar con dones y se recoge la explicación de Agustín, apartado 9. Quienes entran con corazón contrito y humilde son la casa de Dios. La síntesis no incluye el vocativo del v. 7.
+- En Torres Amat, la cursiva de «tanto» en el Sal 2, 1 (AI158, hoja 0015) solo afecta a la transcripción del estudio completo. En Jn 1, 13 (AI159, hoja 0110), «por la gracia» es una aclaración del traductor. Se conserva la distinción respecto del texto latino de Agustín. Se cotejaron las cinco citas con los pasajes registrados de Jerónimo, Crisóstomo, el comentario atribuido a Cirilo, Agustín y Tomás.
+
+Sin los títulos se distinguen la misión del que hace la paz por la cruz y la adopción de quienes lo reciben. El testigo puede ayudar a otros a conocer la luz que él mismo recibió. Para quien ha recibido la herencia queda la dificultad de desear que la comparta también su enemigo. En Heb 1, 5 se conserva la diferencia entre el día de la Encarnación en Crisóstomo y el presente eterno en Belarmino.
+
+Se comprobó la distinción entre la respuesta del n.º 16 que da pie al ejemplo de Simeón y la respuesta común para el canto de Navidad (IGMR 61 y *Ordo lectionum Missae*, p. 97, núms. 173-174). No se cotejó el Leccionario mexicano impreso. El uso de la serie de la vigilia en español sigue sujeto a autorización. Persisten los límites de acceso al Misal de altar estadounidense y a la reimpresión latina de 2008. Se desconocen las opciones parroquiales.
+
+### Comprobaciones de autor
+
+La entrada generada sigue al día. Pasaron el esquema de contenido, la selección de la síntesis, sus seis componentes, la correspondencia de las 44 claves con la ficha de la celebración, la declaración web y los controles de procedencia. Se comprobaron las formas verbales, los restos de inglés, las citas bíblicas, las fuentes de las cinco citas, el uso de las 13 referencias, la voz, los rótulos y las remisiones.
+
+La prueba de conversión de la síntesis con Pandoc 3.11 y Python Markdown 3.10.3 conservó las tres tablas, los cuatro sentidos, las cinco citas y las 30 llamadas de nota. Se leyeron los pasajes revisados, las notas 5, 14 y 15 y los avisos finales. SHA-256 del Markdown de prueba `fb6cbcb32372d1150a643789ff06d1d34bdef462811d6f6444100f02a5f48f97`. Los datos comunes de la cronología siguen en inglés. Quedan pendientes los controles de conjunto, la revisión independiente de esta versión y la edición web definitiva. No se generó un PDF ni se comprobó la paginación física.
+
+## derive-homily-0001 · 21 de diciembre de 2026
+
+«Los hermanos del Hijo único» se dirige a una asamblea parroquial hispana de adultos en los Estados Unidos para la Misa del día del 25 de diciembre de 2026. El cuerpo tiene **1461 palabras**, frente a las 1462 de la primera versión. Coinciden el recuento por espacios y el de secuencias de letras. A 130-140 palabras por minuto se estiman de 10 minutos 26 segundos a 11 minutos 14 segundos. Se revisó la predicación de corrido para comprobar el sentido en una sola escucha. No hubo ensayo audible ni lectura humana cronometrada.
+
+### Interpretación y respuesta de la asamblea
+
+- La segunda interpretación, común al estudio y a la síntesis, parte de Jn 1, 12-14. Juan habla del nacimiento de muchos hijos antes de proclamar la gloria del Hijo único. Se atendió la observación HOM-ENCARNACION-001. Desde la primera mención de María se distingue la Encarnación en su seno del nacimiento en Belén. La genuflexión del Credo recuerda la Encarnación.
+- En el tratado II sobre Juan, apartados 13-15, se cotejaron la versión de Fuertes Lanero y Anoz Gutiérrez y el latín de Migne, *Patrología latina*, 35, en Sophia Scriptura, líneas 32-34. Agustín explica la adopción por gracia y la herencia recíproca con el Sal 2, 7-8 y el Sal 15 (16), 5. El heredero de Heb 1, 2 puede darse entero a cada hermano. El ejemplo de las parcelas y la luz procede del estudio. Se distingue del campo de la comparación de Crisóstomo sobre la entrada del Primogénito y de su ejemplo de palacio sobre la adoración. Ninguno de estos dos ejemplos se predica aquí.
+- Se cotejó la lección 6 de santo Tomás sobre Jn 1, 11-13 (Corpus Thomisticum, 87424). A quienes ya creen se les concede llegar a ser hijos. Pueden obrar como el Padre al amar a sus enemigos (Mt 5, 44) y esperan la gloria también para el cuerpo (Rm 8, 23 y Flp 3, 21). El caso hipotético de los socios distingue lo que cabe exigir en justicia de lo que se desea por el bien del otro. Aun saldada la deuda, queda por desear que el antiguo socio comparta la herencia del Hijo.
+- Al comparar las invitaciones de Adviento y de Navidad se dejó el ejemplo de la acusación para la vigilia y la petición de enmienda en la oración de los fieles para la aurora. En la Misa del día la Iglesia pide al Padre que el Hijo, de quien recibimos el nuevo nacimiento, nos conceda la inmortalidad. La homilía propone que, al responder Amén, pidamos ese mismo don para quien nos dañó. Se cotejaron el Misal latino de 2002, pp. 106-107 de la reproducción, incluida la colecta y la oración sobre las ofrendas, y la Instrucción General del Misal Romano, n.º 89.
+
+### Fuentes y comprobaciones de autor
+
+Se cotejó la página en español de la USCCB del 25 de diciembre, n.º 16. En Is 52, 7-10 los centinelas ven volver al Señor, mientras que en la transcripción de Torres Amat el Señor hace volver a Sión. Heb 1, 1-6 termina con la orden de adorar al Hijo. Se utilizan versículos comunes a Jn 1, 1-18 y 1, 1-5. 9-14. En Torres Amat, IV, hoja 0110, se distinguieron las explicaciones en cursiva de Jn 1, 13-14. Se consultaron las tablas de cotejo y correcciones, sin entradas para estos pasajes. Se conserva el límite de la numeración de la página estadounidense. Falta cotejar el Leccionario mexicano impreso y confirmar el alcance nacional de la opción de la vigilia en español. La homilía presupone la serie propia del día y ninguna elección de canto. Se mantienen los límites de acceso al Misal de altar estadounidense y a la reimpresión latina íntegra de 2008.
+
+La generación mantuvo las tres entradas y los archivos de cronología sin cambios. Pasaron el esquema de contenido, los componentes de la homilía, el cotejo de las 44 claves con la ficha de la celebración, la declaración web y los datos de generación. Pasaron los controles de español, voz, citas, rótulos, remisiones y uso de las cinco referencias. La prueba de conversión de la homilía con Pandoc 3.11 y Python Markdown 3.10.3 conservó el cuerpo íntegro y las cinco referencias. SHA-256 del Markdown de prueba `e0446926a47bdee8e9c6e467d6fa31db1ee882b63fd40526eaf900f6704edd65`. Quedan pendientes la revisión independiente, los controles de conjunto y la edición web definitiva. No se produjo un PDF.
+
+## build-artifacts-0001 · 21 de diciembre de 2026
+
+Tras la revisión del estudio, de la síntesis y de la homilía, `tools/document-schema check --phase content --run-gates` verificó un documento y tres salidas sin errores. Pasaron los controles de procedencia, componentes y contenido. Las tres entradas y los cinco archivos de cronología coinciden byte por byte con los que produce la declaración actual. Las entradas conservan, en orden, los 9, 6 y 2 componentes de sus respectivos documentos. Las tres incluyen una sola vez la ficha de generación. El texto hablado tiene 1 461 palabras.
+
+Coinciden las 44 claves de la ficha de la celebración, del manifiesto de componentes y de la cronología. De ellas, 32 tienen citas bíblicas. Se contaron 39 citas en la consulta y 128 filas en la tabla. Se comprobaron las siete huellas que determinan la selección de pasajes.
+
+Se comprobaron las huellas de los cuatro dictámenes y se compararon sus datos con los actuales. Coinciden los de `research-review-0002` (2 066 archivos, incluidas las 49 dependencias declaradas), `study-review-0002` (25), `synthesis-review-0002` (16) y `homily-review-0001` (10). Las cinco diferencias ya señaladas en el expediente preliminar de la edición inglesa siguen fuera de las dependencias de estas revisiones. Se mantiene la correspondencia entre ambas ediciones en las secciones, las dos interpretaciones y las claves de los elementos.
+
+Las huellas de `tools/document-schema identities` corresponden a las fuentes y a los registros documentales. No se volvieron a cotejar los originales externos. Se conservan los límites del cotejo de los libros litúrgicos y la reserva sobre el uso de la serie de la vigilia. Quedan pendientes la nueva conversión y la revisión web de las correcciones. No se solicitó una edición impresa.
+
+| Objeto | SHA-256 |
+| --- | --- |
+| Contenido | `3cf289bf7821a781834d4a4f6b47a4282894aa3109ce771bac0cf9e08ba53e78` |
+| Documentación de las fuentes | `0bdc11882a34ad061bb4a04c9bb9fcfaf59829a5694529f75c7b877cb7cab382` |
+| Composición | `8bd86e42241347fc5f915bfde4f3e0e9297079db71fe78d3748d4b92d65a92e0` |
+| Estudio completo | `b2e4b2c9fe87300fa8284bc36ff98b03e052aab2d150845e87db71b7c4929ce9` |
+| Síntesis | `a201c9ef1ff8da084017d8e0026975ef566eca92335f577c16af6f275d2c1c9a` |
+| Homilía | `a283368d5d34992b7062eb49338e1ba00c3bddc09b31bab9de4f0e092aa40f2f` |
