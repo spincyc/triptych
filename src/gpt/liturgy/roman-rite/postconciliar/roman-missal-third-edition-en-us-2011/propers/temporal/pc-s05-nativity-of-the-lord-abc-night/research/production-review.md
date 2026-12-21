@@ -103,3 +103,32 @@ I compared both studies with the bishops’ dated readings, Isaiah 9:1–6 (the 
 The earlier questions under HOM-001 through HOM-004 are resolved in the research and both studies. I compared Mai II, pp. 122–124, with the source change at Luke 2:4 in Payne Smith I, p. 7, and the passages on pp. 9 and 11. Both comments on Luke 2:7 come from Greek excerpts attributed to Cyril, the firstborn on pp. 9–11 and the manger on p. 11. Sermon II begins on p. 12 from Syriac manuscript 12,165, with the objection on p. 13 and the translator’s qualification on p. 14, note l. Roger Pearse’s credit is for the 2006 transcription. I compared published passages only. In Jerome on Isaiah III.9.2 the Latin at line 105 in Sophia Scriptura and the clearer text in revision 229788 of Latin Wikisource, line 85, describe a tyrant compelling payment in sins. The just debt to a worker belongs to a separate illustration of Titus 2:12. Neither comparison requires an additional authority in the spoken text.
 
 The document type was current. The selected homily passed component, generation metadata, provenance, references, voice, heading, section reference and quotation attribution checks. The content schema check reported no errors across the three outputs. I compared the rendered speech with all 1,314 words of the source, allowing for apostrophes and spacing, and found all five references after the delivery note. The author conversion used Pandoc 3.11 and Python Markdown 3.10.3. Markdown SHA-256 was 3ed5f15c4d3c60768007b99aedc15990621cbb6ed25a1f0c73e9b4e2a1b9dfac. Independent review and full preflight remain separate. No print proof was made or inspected.
+
+## Independent reviews and installation, 21 December 2026
+
+The U.S. English Mass during the Night follows Lectionary no. 14 on 25 December. In proper-study v22 run `f9b466bc3c371000`, the first homily review returned the family to research. The following independent reviews cover the revised sources.
+
+| Review | Passing iteration | Scope |
+| --- | --- | --- |
+| Research | 0003 | Appointments, alternative Christmas sets, 145 bindings, 170 dispositions and 94 chronology rows. Some chronology evidence was available only at registered loci. The full U.S. altar Lectionary remained unavailable. |
+| Expansive study | 0003 | All 31 appointments and two interpretations, each with four senses. The reviewer checked the Greek origin of the two Luke 2:7 excerpts against Mai II, pp. 122–124. |
+| Concise comparison | 0001 | Both arguments and the Bethlehem entry for Luke 2:1–14, distinguishing the proposed dates of the birth from the date of writing. |
+| Homily | 0001 | The spoken argument and note against both studies and the sources. At Luke 2:7 and 12 the angel’s sign recalls the care Mary gave the child. The estimate for 1,314 words remains about eleven minutes without a timed delivery. |
+
+The study reviewer left one advisory, STU-ISAIAH-MARGIN. Payne Smith’s margin on p. 11 gives Isaiah 41:4. The study cites 44:6 for the argument about “first” as cause. The comparison with Mai, p. 123, and Swete in `scope.md` explains why. The reviewed text stands. The limits concerning the digital Missal printing and seasonal refrain remain.
+
+The source build and artifact gates passed at iteration 0000. The canonical web review passed at iteration 0000 on 21 December. GPT-6 compared the study and 75 notes with TeX and eleven quotation blocks with Challoner. Local Chromium previews at widths of 1280 and 390 pixels covered 31 anchors, three tables, both groups of four senses and note navigation. The reviewer compared external URLs with the sources without testing live destinations. Only the full study has an inspection in `web-edition.toml`.
+
+Fresh conversions of the three entrypoints passed the converter’s fidelity checks. All three carried the revision from commit `ad8bd9935b`. The full study matched the inspected Markdown byte for byte and agreed with `research/web-artifact.json`. The two companion readers have converter verification only.
+
+| Entrypoint | Markdown SHA-256 |
+| --- | --- |
+| `main.tex` | `a9a197a4b2270fbfa89a1631a1d0ce5b33572bdecba2c4944c70b5ab1b87bdc6` |
+| `synthesis.tex` | `47da3c3207fded8268213e331b52224f0b6fc484d8f28a2d85465ccc9a9216fe` |
+| `homily.tex` | `00d2d1f62de8ba1973db892f3314e8ca54790296398f19eee11b14909d56db53` |
+
+The content schema, generation, component and content preflight checks passed for the family. Generated entrypoints were current and the web declaration passed validation. The recomputed review inputs agreed with all five passing reviews, including the research evidence and computation records, all three source editions and the web review’s content, evidence, render and output identities.
+
+Each output has an alpha decision under `perpetual-public-repository-2026`. The proposed Night entry in the ChatGPT column of `library/novus-ordo-liturgy.md` matched the preview between Vigil and Dawn, with one marker for the study and links to all three readers in source order under the common cycle heading.
+
+At handoff the coordinator retained the shared catalog update, inventory checks, family web check, browser product recording and verification, scoped release refresh and terminal publication checks. No print edition was requested or inspected. This record covers local installation only.

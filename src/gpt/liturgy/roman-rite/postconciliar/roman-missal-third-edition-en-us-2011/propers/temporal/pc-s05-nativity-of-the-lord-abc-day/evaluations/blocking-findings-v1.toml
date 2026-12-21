@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "5322c7da3b09c29f"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
-iteration = 2
+stage = "web-review"
+iteration = 1
 disposition = "PASS"
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
@@ -107,24 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "5322c7da3b09c29f"
 workflow = "proper-study"
 workflow_version = 22
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-CYRIL-001"
-severity = "blocking"
-location = "Canonical Markdown line 1172, read with lines 503–505 and 551–553 and notes 69–70 and 85–86. The credit comes from sections/90-apparatus.tex:183–184 and recurs in research/scope.md:147, research/source-bindings.toml:1122 and research/source-dispositions.toml:2129."
-problem = "The reference credits both sermons to Payne Smith’s English from the Syriac. In the 1859 Commentary on Luke, part I, preface xvii–xviii, Payne Smith explains how he filled gaps from Mai’s Greek collection. On p. 7 the margin changes from Syriac MS 12,154 to “From Mai” at Luke 2:4. This notice governs the Firstborn and manger passages on Luke 2:7, pp. 9–11, including the Greek reading discussed on p. 10 n. e. Both passages appear in Mai, Nova Patrum Bibliotheca II (1844), pp. 122–124. Sermon II on Luke 2:8–18 begins on p. 12 with a different notice, “From the Syriac, MS. 12,165.” The cited arguments are present, but the online transcription omits the decisive marginal switch. The research records also call these early sermons modernized, although Pearse’s preface of 4 April 2008 describes modernizing the later sermons."
-required_result = "Record the printed notices and the corresponding passages in Mai alongside the online text. Distinguish the two sources in the bindings, dispositions, scope and reader’s reference, keeping the attribution of the Greek excerpts appropriately qualified. For example, “Cyril of Alexandria, Commentary on Luke, translated by R. Payne Smith (Oxford, 1859), part I, online edition by Roger Pearse. Sermon I on Luke 2:7, pp. 9–11, from the Greek excerpts collected by Mai. Sermon II on Luke 2:8–18, p. 12 onward, from Syriac MS 12,165.” Describe Pearse’s role here as transcription and avoid inferring the occasion of delivery from the fragments. Reconcile the leaf with the shared passage records, refresh the evidence dependencies and regenerate the reader for a new review."
-repair_target = "research"
 
 [[advisories]]
 stage = "research-review"
@@ -138,6 +129,6 @@ required_result = "When maintaining the shared catalog, describe the omissions a
 stage = "web-review"
 id = "WEB-TITLE-001"
 severity = "advisory"
-location = "Canonical Markdown lines 1–11 and the opening of the rendered reader, compared with main.tex lines 6–15."
-problem = "The opening displays the full title twice. The PDF subject about the inheritance of the children of God appears as a subtitle before the second title and the study’s own subtitle about the heirs of the only Son. The repeated heading and two competing subtitles delay the edition and date."
-required_result = "Where the metadata title duplicates the proper title, render the proper title once as the main heading, followed immediately by “The messenger whom angels worship and the heirs of the only Son”, the edition and the date in source order. Retain the PDF subject in metadata."
+location = "Canonical Markdown lines 1–11 and main.tex lines 6–15."
+problem = "At both widths the opening shows the celebration twice. The PDF subject appears in italics after the heading, followed by the same title in bold and a second subtitle. This delays the date and edition, especially on a phone."
+required_result = "Display the celebration once as the main heading, followed by “The messenger whom angels worship and the heirs of the only Son”, the edition and the date. Keep the PDF subject in metadata."

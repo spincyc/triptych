@@ -128,3 +128,19 @@ Se comprobaron los SHA-256 de los resultados de las cuatro últimas revisiones f
 Las nueve huellas del expediente preliminar `p07es.md` coinciden con los registros ingleses en la revisión inicial `4163809ff7e9`. Al cotejarlo con la edición inglesa actual mediante `--handoff-check`, difieren cinco huellas de su investigación (`scope.md`, `interpretations.md`, `source-bindings.toml`, `source-dispositions.toml` y `review-dependencies.toml`). El expediente aportó pistas al iniciar el trabajo. Esos archivos ingleses quedan fuera de las cuatro revisiones españolas. Para volver a utilizar el expediente en otra ejecución se deberá actualizar el bloque generado.
 
 La identidad de las fuentes comprende los registros y sus relaciones. No se repitió el cotejo de los ejemplares originales. Subsisten los límites de acceso al Misal estadounidense en español y al Leccionario mexicano impreso. Queda pendiente la revisión de la edición web. No se solicitó una edición impresa ni se comprobó la paginación física.
+
+## install-publication-0000 · 21 de diciembre de 2026
+
+En la ejecución `cc1c15c4b4221bce`, las revisiones independientes `research-review-0003`, `study-review-0001`, `synthesis-review-0001`, `homily-review-0000` y `web-review-0000` dieron dictamen favorable. Se cotejaron los resúmenes SHA-256 de los cinco resultados y sus entradas con las fuentes actuales. La comprobación de `publication.toml` con `tools/document-schema check --phase content --run-gates` dio un documento, tres salidas y cero errores. Se conservan las observaciones STU-BEN-001, HOM-ORAL-001 y HOM-ORT-001 y los límites del cotejo de los libros impresos.
+
+La inspección de GPT-6 en Chromium a 1366, 390 y 320 px corresponde únicamente al estudio completo. Consta en `web-edition.toml`, que pasó la comprobación de la declaración. Se convirtieron de nuevo las tres obras a partir de sus respectivas entradas. El estudio coincidió byte por byte con la conversión revisada y su resumen con el de `research/web-artifact.json`. Para la síntesis y la homilía solo se comprobaron las conversiones con los controles automáticos.
+
+| Entrada | SHA-256 del Markdown |
+| --- | --- |
+| `main.tex` | `8815222e86a4f29e82c99b46eb5122e28cddf4b809bde5f471681570a08ab919` |
+| `synthesis.tex` | `239cfe035616efd7ebae8afc9b473604d295c97fb26172997f7eb1ccda0206f1` |
+| `homily.tex` | `cf45ce22a0cc44ad0526c41aef3f2d1fefacfd304236ec18261b727fe0f67ed6` |
+
+Se crearon los tres registros de `release/publications/gpt` con estado `alpha` y autorización `perpetual-public-repository-2026`. Los tres remiten a `es/library/novus-ordo-liturgy.md`. La propuesta para la columna de ChatGPT coincide con la vista previa de «Santa María, Madre de Dios». Lleva un solo marcador para el estudio y, bajo «Años A, B y C», los enlaces a Estudio completo, Síntesis y Homilía, en ese orden.
+
+Quedan para la comprobación conjunta la incorporación al catálogo, los inventarios de documentos y fuentes, `tools/tpt web-edition check --leaf`, el registro y la validación de los productos del navegador y la actualización de los vínculos de publicación. Esta entrega local no acredita la aceptación final, el despliegue ni una edición impresa.

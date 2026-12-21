@@ -398,9 +398,19 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     self.assertNotRegex(calendar, r"\bPC-[A-Z0-9-]+\b")
     # The production plan no longer restates the registry's counts, so there
     # is no totals table to assert on; the registry above is the one source.
-    self.assertIn(
-      "| **Nativity of the Lord** | Planned | Planned | Planned |",
-      landing,
+    nativity = re.search(
+      r"^\| \*\*Nativity of the Lord\*\* \| ([^|]+) \| Planned \| Planned \|$",
+      calendar, re.MULTILINE,
+    )
+    self.assertIsNotNone(nativity)
+    label, *forms = nativity.group(1).split("<br>")
+    self.assertEqual(label, "Years A, B, and C")
+    base = ("../web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
+            "propers/temporal/pc-s05-nativity-of-the-lord-abc-")
+    self.assertEqual(
+      [re.findall(r"\]\(([^)]+)\)", form) for form in forms],
+      [[f"{base}{form}{suffix}.html" for suffix in ("", "-synthesis", "-homily")]
+       for form in ("vigil", "night", "dawn", "day")],
     )
     self.assertNotRegex(landing, r"\b\d+ planned\b")
     self.assertIn(

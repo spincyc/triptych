@@ -221,3 +221,19 @@ I checked the U.S. Missal, p. 175, Order of Mass 18–19 and General Instruction
 On a silent reading for a single hearing I repeated “the Son” after mentioning the writer to keep the subject clear. In the last paragraph the title from Colossians leads directly to the hope of bodily resurrection. The 1,364 spoken words would take about 11 minutes 22 seconds at 120 words per minute, counting contractions once and excluding the title and apparatus. There was no audible rehearsal or timed human delivery.
 
 The document type refresh found the generated files current. The three outputs passed content schema validation. The homily’s components, generation metadata, run provenance, prose, headings, section references and web declaration passed their checks. All five references occur in the body. After conversion with Pandoc 3.11 and Python Markdown 3.10.3 I checked all 27 spoken paragraphs once each in order and the six links in the references. The Markdown SHA-256 digest was `fc09f06642fe6f280a0a0b58d8f8c464ecfa7736904a4c93c65cee68d84090c0`. Independent review and web acceptance remain pending. No print proof was requested or produced.
+
+## Source and reader checks, 21 December 2026
+
+In proper-study v22, run `5322c7da3b09c29f`, the independent reviews passed for research 8, expansive study 5, concise study 3 and homily 2. The source checks passed at artifact gates 2. I verified the recorded results and recomputed the inputs for those reviews and web review 1. They matched, including the three outputs of [the publication manifest](../publication.toml). The evidence check covers the source records and their dependencies. The [limits on collation and use](scope.md#currentness-and-rights) still apply.
+
+GPT-6 inspected the full study against its TeX in Chromium at 1366 × 800 and 390 × 844. Web review 1 passed. The [inspection](../web-edition.toml) concerns the [recorded conversion](web-artifact.json) alone. I converted each entrypoint afresh and compared the full study byte for byte with that conversion. The two companion readers passed the converter checks without separate visual inspection.
+
+| Entrypoint | Markdown SHA-256 |
+| --- | --- |
+| `main.tex` | `fc19ba9170477c3e3b5b99f7ab2b094f072f3b2346c16489b43d4b65713c67f3` |
+| `synthesis.tex` | `44be1e394b3f7b560f08589b34b13ef9313237cf74e415e120d82fc9448481c1` |
+| `homily.tex` | `83e9a8c31c8680e53470e1b2678a2a8bc671b58c3a833dd3e4eb18b3f2d798bd` |
+
+Two [advisories](../evaluations/blocking-findings-v1.toml) remain. Pearse’s preface does not identify the Bible version used in revising quotations, as the research notes explain. The full reader repeats the title before the edition and date.
+
+The three release records specify alpha under `perpetual-public-repository-2026`. The proposed English catalog links match the fourth Mass under the single heading for Years A, B, and C. Shared catalog and inventory checks, the full reader check for this study and its companions, browser products, release bindings and the final publication gates remain for coordinated verification. No print edition was requested or inspected.

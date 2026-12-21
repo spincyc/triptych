@@ -201,3 +201,25 @@ In `mercy-and-works` I checked Titus 2:14 and 3:1–8, Thomas, *On Titus* III, l
 I checked the Collect, Creed rubric, Prayer over the Offerings and Prayer after Communion in the U.S. Missal, p. 174. The uncertainty about the printing and the publication limits recorded above remain. The Latin *Post communionem* (2002 Missal, PDF p. 106) also asks for knowledge and love of the mystery of the Nativity. The application to the two siblings is the homily’s own.
 
 All 128 listed witness files matched their sizes and SHA-256 values. The existing homily declaration and both component placements remain current. The component, generation metadata, run provenance and web declaration checks passed. The selected checks found all five references in use and no errors in house voice, headings or section references. The author conversion using Pandoc 3.11 and Python Markdown 3.10.3 preserved each of the 24 paragraphs once, allowing for typographic apostrophes. The Markdown SHA-256 is `1853752237bd1c1cd4847ea0298aca3d7968d40ece332e961e62ee24b20e2c77`. The two studies, approved evidence and generated chronology retained their hashes. No print export was made.
+
+## Source and web installation, 21 December 2026
+
+In run `594513b0a474d448`, changes to the evidence and chronology had prevented installation of the earlier study. The following independent reviews passed on the revised inputs. The packet and result hashes matched the run record for each review. Recomputing the inputs gave the same files and identities in each case.
+
+| Review | Iteration | Scope |
+| --- | --- | --- |
+| Research | 8 | 2,290 files, including the updated Augustine and Cyril evidence. The review covered 109 bindings and 209 dispositions. |
+| Expansive study | 5 | 19 files, including the evidence for the two interpretations. |
+| Concise study | 3 | 14 files, including the revised comparison and chronology. |
+| Homily | 2 | 8 files. The reviewer noted that the Vigil uses a similar hospital visit. At Dawn the witness can defend his brother, while at the Vigil the speaker has to correct his own lie. This remains advisory (`HOM-SCENE-001`). |
+| Canonical web edition | 3 | The reviewer compared the whole study with the TeX, inspected the reader in Chromium at 1280 and 390 pixels and checked layout and links at 320 pixels. Links returning HTTP 403 were checked against preserved witnesses. |
+
+The content schema and the three entrypoints passed validation. The web review binds the content, evidence and rendering identities and all three output identities. The following fresh conversions each showed the committed revision of 21 December at 08:15:12 UTC. The study matched the reviewed conversion byte for byte and agreed with `research/web-artifact.json`. Only the study has a recorded web inspection.
+
+| Entrypoint | Reader Markdown SHA-256 |
+| --- | --- |
+| `main.tex` | `ab4808158f1a08482d48ed9e991652c841c2ecd60ca3d8cbb577292abb21d32e` |
+| `synthesis.tex` | `4413a498af087ab2f1a319fa53af50dcb9c1a80ea472a443ffedeebf8ef0d9fe` |
+| `homily.tex` | `57c28cf5240a7a418d4be949819feb9399deadcb2cf80aaf43c52f5df566502d` |
+
+The three release records specify `alpha` under `perpetual-public-repository-2026`. At this step the combined catalog, inventory, reader, browser product, release binding and terminal publication checks remained with the coordinator. The source limitations above still apply. No print edition was exported or inspected. The concise chronology still needs a print layout check.

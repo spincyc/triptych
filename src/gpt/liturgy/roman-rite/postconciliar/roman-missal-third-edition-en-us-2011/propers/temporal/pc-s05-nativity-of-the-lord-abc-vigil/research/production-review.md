@@ -240,3 +240,29 @@ I checked both lengths of Matthew in the bishops’ display of no. 13 and compar
 The *Simple Gradual*, introduction nos. 19–20 and pp. 66–69, permits the closing verses of Vulgate Psalm 97 at Communion. The rivers and hills occur in stanza 6, which reaches into verse 9. Stanza 7 completes it. Neither choice after Acts includes them. The homily follows Augustine’s *Expositions*, English Psalm 98 §8, on the return of the Judge and the time left for amendment. On the silent reading I separated the innocent man in Augustine’s example from the imagined lie and clarified why the missed call was concealed. The brother’s denial could still be doubted. The one who told the lie can correct it before the very people who believed it. I compared the invitations in the four Year B Advent homilies and Holy Family. Even the repayment of wages in Advent calls for a different remedy.
 
 The existing declaration places both homily components by key. Refresh reported the assembly current. The content schema passed for all three outputs. The homily component, generation metadata, web declaration and house voice checks passed. I matched the provenance to the packet and verified all five references were used. The selected homily conversion retained every spoken paragraph once in order before the note and references, allowing for typographic apostrophes (Markdown SHA-256 `1bd7956286e09ff11f3dd155e382f574eb363fc1690353a35d06e0b798ca30ef`). The other 36 leaf files retained their checksums. Independent review and full workflow gates remain separate. No print edition was produced.
+
+## Installation, iteration 1 · 21 December 2026
+
+Run `d03eb7bbbe837297` of `proper-study` v22 concerns the U.S. English Vigil Mass on the evening of 24 December, Lectionary no. 13. The first publication gate found that research review 4 and web review 1 no longer covered the evidence. The new independent reviews passed for research (5), the expansive study (4), the concise study (4), the homily (3) and the canonical web reader (2). Artifact gates 3 passed. The current inputs match the five reviews, including the 2,139 files in the research review. Evidence checks cover the registered records and their ancestry. This installation did not reopen external binary witnesses.
+
+The two studies distinguish the father's charge to name the child from the child's power to forgive in Matthew 1:21. The research review included the 28 appointments and 85 chronology rows. The concise reviewer located Paul's preaching in Antioch in Pisidia separately from the composition of Acts. The homily reviewer followed the case of the false accusation through to the correction owed to the people who believed it. The [standing findings](../evaluations/blocking-findings-v1.toml) retain two advisories. The additional comparisons in study iteration 4 above address RES-ADDITIONAL-CHECKS. HOM-FORGIVENESS-001 remains open on the assumption of prior pardon in the homily.
+
+### Source and reader identities
+
+The current [manifest](../publication.toml) and all three entrypoints passed the content and assembly checks. These SHA-256 values identify the source inputs and the three fresh conversions. The word counts use the methods in the corresponding author records above.
+
+| Entrypoint | Words | Source output SHA-256 | Markdown SHA-256 |
+| --- | ---: | --- | --- |
+| `main.tex` | 9,715 | `21c892c6202fa3548a6270d5eeb39ae4b994362f30374fba4e2d612e02a08868` | `54d724d544c9c49a5530e8762001317333d82111460d9247c6c0ae7c5361e7d3` |
+| `synthesis.tex` | 4,462 | `0ad94b00f3284384b468a4a6148c5585206ca3bbfcd29a0b797e5fca88807937` | `c46300a0460ad2d6aea0b5e03917efef13e19ccc36729bd166f441c1027c1ca6` |
+| `homily.tex` | 1,403 | `404a6521001fbb02c2c699676ff75865718433d867be4dfda350e08e1bacecef` | `bb99176918da67b8dc45717fff018690a2b1cc51a0bdcd9c807197c8d95f4c4b` |
+
+| Shared inputs | SHA-256 |
+| --- | --- |
+| Content | `1f1ceaf63189550d1ba2f9eb3929cd78f3584d61568d98cb504d0e0c4acdbadd` |
+| Evidence | `fcfab6d67fedbd8c2188b325084a4dbb360bdbe74145023fd6d68396a2cda912` |
+| Render | `b5906e2cbad33a53389095142d27221840403cad45e14dfd192d4f3e911708c8` |
+
+The fresh canonical reader matched the [reviewed conversion](web-artifact.json) byte for byte. The [inspection](../web-edition.toml) covers the study alone. The reviewer compared the text against the TeX, checked the commemoration in the Roman Canon and Bellarmine on Psalm 97:9, and inspected the tables, 28 appointed-text anchors and 86 linked notes in Chromium at widths of 1280, 390 and 320 pixels. The Night, Dawn and Day links to the U.S. bishops' readings returned HTTP 403, so the reviewer used verified captures. Both companion readers passed conversion checks. Neither has an independent web inspection. No print edition was requested or inspected.
+
+Each output has an alpha release record under `release/publications/gpt` with authorization `perpetual-public-repository-2026`. The proposal for the [postconciliar catalog](../../../../../../../../../../library/novus-ordo-liturgy.md) places the Vigil first under one cycle label for the four Christmas Masses. At this handoff the shared catalog, inventories, full web check, browser products, release bindings and terminal publication gates await coordinated verification.

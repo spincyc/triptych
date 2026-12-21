@@ -141,3 +141,25 @@ Huellas SHA-256 de `tools/document-schema identities` en esta etapa.
 | Homilía | `f76d96bada3353176244666a53555aa5a0b4560bf853d81a790053fc39cc2315` |
 
 Las huellas de las fuentes y de sus metadatos no acreditan un nuevo cotejo de los facsímiles. Se mantienen las limitaciones sobre los libros impresos y las observaciones de los revisores. No se exportó un PDF. La revisión web y la autorización de publicación quedan fuera de esta comprobación.
+
+## Instalación local · install-publication-0000 · 21 de diciembre de 2026
+
+La ejecución `7cd53dd85a493f5b` de `proper-study` v22 corresponde a la Misa de medianoche en español para las diócesis de los Estados Unidos, n.º 14. Los cinco dictámenes independientes vigentes fueron favorables. A las cuatro revisiones de la tabla anterior se sumó `web-review-0000` el 21 de diciembre. Se cotejaron las huellas de los paquetes y resultados con el registro de la ejecución. Los datos de las cinco revisiones, calculados de nuevo en modo fuente con el contrato `proper-study-v5` para la investigación, coinciden con los que examinaron los revisores. Se conservan las seis huellas de fuente de la tabla anterior. La comprobación del esquema de contenido y sus controles para las tres entradas concluyó sin errores.
+
+El [registro de evaluaciones](../evaluations/blocking-findings-v1.toml) conserva cuatro recomendaciones que no impiden la publicación. Una distingue las interpretaciones de las lecturas de la Misa. Dos conciernen a la homilía, una sobre la diferencia entre la petición de la colecta y el comentario de Schuster, y otra sobre la identificación del códice del Colegio de Navarra de París. La cuarta, `WEB-001`, señala que a 390 y 320 píxeles la tabla «La Misa de medianoche» permite llegar con el teclado a la columna «Lo que dice», pero falta una indicación del desplazamiento horizontal. Se mantienen los límites del cotejo de los libros impresos.
+
+### Lectores web
+
+Las tres conversiones se hicieron de nuevo a partir de sus respectivas entradas. La del estudio coincidió byte por byte con la de [la revisión web](web-artifact.json). Solo para ese estudio se registró en [la declaración web](../web-edition.toml) el cotejo con el original en TeX y el examen en Chromium a 1440, 390 y 320 píxeles. La síntesis y la homilía pasaron los controles del conversor. No se exportó ni se revisó ningún PDF.
+
+| Entrada | SHA-256 del Markdown |
+| --- | --- |
+| `main.tex` | `5fd8072094a2763ec82a4b386b76d8f12d9672a307acfc086b307842b25e4e3a` |
+| `synthesis.tex` | `3af88789776a325cde0250b733b100cefe8b6c7cf1d8f004d98dd9acfb652465` |
+| `homily.tex` | `55bc5e8b908a8b31f1a6437541ee1f8e0d1af971074cb6450be9c7315531707f` |
+
+### Decisiones de publicación
+
+Los tres registros de `release/publications/gpt` declaran `alpha` bajo la autorización `perpetual-public-repository-2026`. El esquema los asigna a `es/library/novus-ordo-liturgy.md`. Se cotejaron con la vista previa el marcador del estudio y los enlaces del estudio completo, la síntesis y la homilía. La Misa de medianoche ocupa el segundo lugar, entre la vigilia y la aurora, bajo el encabezamiento común «Años A, B y C».
+
+Al concluir esta comprobación local quedan a cargo de la coordinación la integración y el control del catálogo, los inventarios de documentos y fuentes, la comprobación de las tres conversiones con `web-edition check --leaf`, la actualización y verificación de todos los productos del navegador, la actualización de las vinculaciones de publicación y los controles finales del conjunto.

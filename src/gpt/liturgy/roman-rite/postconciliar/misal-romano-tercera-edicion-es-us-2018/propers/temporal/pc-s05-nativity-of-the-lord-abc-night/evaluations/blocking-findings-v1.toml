@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "7cd53dd85a493f5b"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "7cd53dd85a493f5b"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-COLECTA-001"
@@ -128,3 +140,11 @@ severity = "advisory"
 location = "research/interpretations.md:1, 3, 73"
 problem = "Al pasar de Isaías a «la primera lectura del conjunto» y «la segunda», se puede entender que se sigue hablando de las lecturas bíblicas de la Misa. Las dos preguntas y sus argumentos se distinguen bien en el resto de estas notas internas."
 required_result = "Al redactar, llamar a las dos propuestas «interpretaciones». El título puede ser «Dos interpretaciones de la Misa de medianoche». En el pasaje sobre Isaías, «La primera interpretación pregunta quién es el niño que recibe el gobierno. La segunda pregunta qué cambia para los gobernados»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "«La Misa de medianoche», tabla de sections/01-map.tex:5–22 (Markdown, líneas 27–44), src/web/browser/shared/publication-reader.css:412–428"
+problem = "En pantallas de 390 y 320 px, la columna «Lo que dice» queda por completo fuera de la vista inicial. La tabla mide 560 px y solo se ven 311 y 241 px, respectivamente. Las flechas del teclado permiten leer la tercera columna, pero junto a los encabezados nada indica que hay más contenido a la derecha."
+required_result = "En el lector web compartido, indicar desde el encabezado que se puede desplazar la tabla hacia la derecha y dar a la zona desplazable el nombre accesible «La Misa de medianoche». Verificar a 390 y 320 px que la señal desaparezca al llegar al extremo derecho y que las tres columnas sigan accesibles con el teclado."

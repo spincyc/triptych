@@ -171,3 +171,17 @@ Se siguió la interpretación `confidence-before-the-judge` al relacionar el tem
 Se consultaron la colecta, la oración sobre las ofrendas y la oración después de la Comunión en el *Missale Romanum* de 2002, pp. 103-104 de la edición digital. Después de comulgar pedimos al Padre nuevas fuerzas al celebrar el nacimiento de su Hijo. Las muestras de Catholic Book Publishing y Liturgical Press no incluyen el propio completo. Siguen pendientes el cotejo íntegro de la reimpresión latina de 2008 y el del propio del Misal de altar estadounidense en español. No se reprodujeron los textos españoles del Misal ni del Leccionario.
 
 La composición actualizó solo la entrada de la homilía. Pasaron las comprobaciones del esquema de contenido, los componentes de la homilía, la ficha de generación, la declaración web, los cuatro criterios de español, la redacción y las seis referencias usadas. La conversión de prueba a Markdown (SHA-256 `07c530ce074b47099cc061945b3d41071bc8a184961ea2f7adcc1e89c4eccb52`) conservó todos los párrafos y la nota fuera del cuerpo hablado. No se hizo prueba de imprenta. La revisión independiente y la aceptación de la edición web corresponden a otras etapas.
+
+## install-publication-0000 · 21 de diciembre de 2026
+
+La primera comprobación conjunta (`artifact-gates-0000`) detectó cambios en los archivos de la investigación, el estudio y la síntesis. En la ejecución `096358d3677a1b27` se volvieron a revisar los textos y sus fuentes. Pasaron `research-review-0005`, `study-review-0003`, `synthesis-review-0003`, `homily-review-0001` y `artifact-gates-0001`. Al cotejar los archivos actuales con los dictámenes se comprobaron 2 074 archivos de investigación, 19 del cálculo cronológico y ocho de la admisión de fuentes, además de 25 del estudio, 22 de la síntesis y diez de la homilía. Siguen vigentes las reservas sobre el propio del Misal de altar estadounidense en español, la reimpresión latina de 2008 y la numeración y la rúbrica del Leccionario mexicano impreso.
+
+La revisión independiente `web-review-0000` aprobó la edición web del estudio completo. En `web-edition.toml` consta el cotejo de las 24 citas y el examen de la página local en Chromium a 390 y 1280 píxeles de ancho. Al convertir de nuevo las tres entradas de `publication.toml`, el estudio coincidió byte por byte con el ejemplar revisado y su huella coincidió con la de `research/web-artifact.json`. La síntesis y la homilía pasaron los controles de fidelidad del conversor. No hubo inspección web independiente de estas dos ediciones ni prueba de imprenta.
+
+| Entrada | SHA-256 del Markdown |
+| --- | --- |
+| `main.tex` | `dae2d2f132fe1b3f7705da755f1580f63e477e7c1c2ac33ef2c6aeaa4528f0c0` |
+| `synthesis.tex` | `70dab2f3b1530dec36894067d314d68205118926b27b34b6d484704fd8d81813` |
+| `homily.tex` | `811941b7ebb623e6919703ac1c6ebb38e172cd2eda4d4865024fa1df55639fbe` |
+
+Las tres ediciones corresponden a la revisión `632ff7d5d9`. Se registró para cada una la decisión `alpha` con la autorización `perpetual-public-repository-2026`. Se cotejó la propuesta de los tres enlaces para `es/library/novus-ordo-liturgy.md`. La vigilia ocupa el primer lugar entre las cuatro Misas de la Natividad, bajo el rótulo común «Años A, B y C». Al cierre de la comprobación local quedan a cargo de la coordinación la integración del catálogo, los inventarios, la comprobación conjunta de las ediciones web, los datos del navegador, la actualización de las vinculaciones de publicación y los controles finales.

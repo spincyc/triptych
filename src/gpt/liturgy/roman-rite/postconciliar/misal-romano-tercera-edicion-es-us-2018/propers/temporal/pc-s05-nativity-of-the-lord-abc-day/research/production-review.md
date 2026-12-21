@@ -191,3 +191,21 @@ Las huellas de `tools/document-schema identities` corresponden a las fuentes y a
 | Estudio completo | `b2e4b2c9fe87300fa8284bc36ff98b03e052aab2d150845e87db71b7c4929ce9` |
 | Síntesis | `a201c9ef1ff8da084017d8e0026975ef566eca92335f577c16af6f275d2c1c9a` |
 | Homilía | `a283368d5d34992b7062eb49338e1ba00c3bddc09b31bab9de4f0e092aa40f2f` |
+
+## install-publication-0000 · 21 de diciembre de 2026
+
+En la ejecución `9aa73eff76e06af8` de `proper-study` v22 se comprobaron las huellas de los dictámenes y se volvieron a calcular los datos que se habían sometido a revisión. Coinciden los de la investigación (`research-review-0002`, 2 066 archivos), el estudio (`study-review-0002`, 25), la síntesis (`synthesis-review-0002`, 16) y la homilía (`homily-review-0001`, 10). Los cuatro dictámenes fueron favorables. También coinciden las fuentes, los registros documentales y las tres salidas con las huellas consignadas en `build-artifacts-0001`. Se conservan las reservas sobre la serie de la vigilia y los límites del cotejo de los libros litúrgicos.
+
+La primera revisión web pidió distinguir las comparaciones del campo y del palacio en Crisóstomo y precisar el salto del v. 3 al 8b del Sal 95 (96) en el ofertorio del Gradual Simple. Tras las correcciones se revisaron de nuevo los tres escritos y pasaron los controles de `artifact-gates-0001`. En `web-review-0001`, GPT-6 cotejó el estudio con el TeX y lo examinó en Chromium a cuatro anchos de pantalla. Confirmó las dos correcciones y la cursiva de «tanto» en el Sal 2, 1. Para cinco páginas de la USCCB que devolvieron el código 403 se consultaron copias archivadas.
+
+Se comprobaron el manifiesto y las tres entradas. La nueva conversión del estudio coincide byte por byte con la que recibió el dictamen favorable y con la huella de `research/web-artifact.json`. Solo el estudio tiene constancia de inspección en `web-edition.toml`. La síntesis y la homilía pasaron las comprobaciones del conversor. No se generó ni se revisó una edición impresa.
+
+| Entrada | SHA-256 de la conversión a Markdown |
+| --- | --- |
+| `main.tex` | `8205c55575d1d0beb3f86390667f171423aa3ddd6e308be2b16d285f5af77ce9` |
+| `synthesis.tex` | `199f379372af22bcc8ac3f222fcbf566d78d8a5f27a5381fa3b2a91cbf801e60` |
+| `homily.tex` | `376d2d6bcc93d48d8a94566a9f902282baec067ab58bfce1579a28f21cc64dd4` |
+
+Quedan anotadas las sugerencias sobre la referencia al Sal 2 en el texto hebreo, la primera mención de la USCCB, la comparación de Crisóstomo entre crear y conservar el mundo y el texto en inglés que aparece al pasar el puntero sobre los enlaces de regreso de las notas. El revisor de la homilía observó además la diferencia entre «Instrucción» en el inventario y «Institución» en la portada de la USCCB, sin cambio de sentido en el n.º 89.
+
+Se registraron las tres salidas como `alpha` bajo la autorización `perpetual-public-repository-2026`. En la propuesta para `es/library/novus-ordo-liturgy.md`, la Misa del día ocupa el cuarto lugar, después de la aurora, bajo el rótulo común «Años A, B y C». Al cerrar esta comprobación local quedaban para la revisión conjunta la incorporación de los enlaces y el marcador, la comprobación de los lectores con `web-edition check --leaf`, los inventarios, los productos del navegador y la actualización de los registros compartidos de publicación.

@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "9aa73eff76e06af8"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 4
 observation_count = 1
@@ -107,33 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "9aa73eff76e06af8"
 workflow = "proper-study"
 workflow_version = 22
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-HEB-CASA-REAL"
-severity = "blocking"
-location = "sections/30-the-messenger-and-the-angels.tex:63, «El día de la generación y la entrada en el mundo», Markdown 481, nota 25"
-problem = "«Crisóstomo imagina al dueño que hace entrar al heredero en su casa» reúne dos comparaciones y asigna el papel de dueño a quien hace entrar al Hijo. En la homilía III sobre Hebreos, 1, 2-3 (PG 63, texto griego, línea 4, y traducción de Merino Rodríguez, pp. 94-95), el heredero que toma posesión de sus bienes explica la entrada de Cristo según la carne. En la segunda comparación alguien presenta a un hombre en la casa de un rey y manda a los oficiales inclinarse ante el recién llegado. La adoración muestra cuánto supera el Hijo a los ángeles, como el señor al siervo. El cambio de papeles oculta precisamente lo que prueba la adoración en Heb 1, 6."
-required_result = "Distinguir las dos comparaciones y su función. Se puede empezar así. «Para explicar la entrada del Primogénito en el mundo, Crisóstomo piensa en un heredero que toma posesión de sus bienes». Conservar la pregunta sobre Jn 1, 10 y explicar que el Hijo entra al hacerse hombre. Después, «Para explicar la adoración, Crisóstomo nos lleva al palacio de un rey. Alguien hace entrar a un hombre y manda a los oficiales inclinarse ante él. Así, cuando el Padre presenta a su Hijo, los ángeles lo adoran como a su Señor»."
-repair_target = "study"
-
-[[findings]]
-stage = "web-review"
-id = "WEB-OFERTORIO-SAL95"
-severity = "blocking"
-location = "sections/20-commentary.tex:79, ofertorio del Gradual Simple, Markdown 411, nota 14. Véase también el inventario en Markdown 299-303"
-problem = "La frase «En el ofertorio del Gradual Simple la invitación a llevar dones a los atrios se dirige a las familias de los pueblos» atribuye al canto el destinatario expreso del Sal 95 (96), 7. En la p. 67 del Gradual Simple los versos tercero y cuarto pasan del v. 3, que manda anunciar las maravillas de Dios entre los pueblos, al v. 8b, que invita a entrar con ofrendas. El v. 7 queda fuera. Agustín comenta ese vocativo en el apartado 8, que no figura en la nota 14, y las ofrendas en el 9."
-required_result = "Distinguir lo que se canta del contexto del salmo. Cabe escribir «En el ofertorio del Gradual Simple, después de invitarnos a anunciar las maravillas de Dios entre los pueblos, el salmo nos invita a entrar con ofrendas en sus atrios». Si se conservan las familias, precisar «En el salmo completo, el v. 7 nombra a las familias de las naciones. El canto pasa del v. 3 a la invitación a entrar con ofrendas del v. 8» y remitir también al apartado 8 de Agustín si se explica su comentario a ese versículo."
-repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
@@ -161,11 +143,11 @@ required_result = "En la síntesis cabría decir «A Crisóstomo le asombra aún
 
 [[advisories]]
 stage = "web-review"
-id = "WEB-SAL2-CURSIVA"
+id = "WEB-NOTAS-IDIOMA"
 severity = "advisory"
-location = "sections/10-texts.tex:22, entrada del Gradual Simple, Sal 2, 1, Markdown 79"
-problem = "El impreso de Torres Amat (AI158, hoja 0015, col. 3) distingue «tanto» en cursiva. El original del estudio y la página web lo dejan en redonda, pese al aviso sobre las aclaraciones del traductor. Se confirma la observación STU-SAL2-CURSIVA. El argumento de las dos interpretaciones no depende del adverbio."
-required_result = "Restituir la cursiva solo en «tanto» para que se lea «se han embravecido *tanto* las naciones»."
+location = "scripts/_markdown_render.py:79–84, atributo title de los enlaces .footnote-backref de las notas 1–42 del lector es-US, por ejemplo las notas 14 y 25"
+problem = "Al posar el puntero sobre la flecha de regreso, el lector en español muestra en inglés «Jump back to footnote 14 in the text». Los enlaces vuelven correctamente a las llamadas de las notas."
+required_result = "En el lector es-US, usar «Volver a la llamada de la nota 14» y «Volver a la llamada de la nota 25», con el número correspondiente en las demás notas y sin cambiar los destinos."
 
 [[observations]]
 stage = "homily-review"
