@@ -1,0 +1,756 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
+numbering = "vulgate"
+
+[[sources]]
+id = "misal-1962-bautismo"
+binding_index = 1
+binding_sha256 = "5eec30d2b31dba3d9d3506accc5a1d0e266b7e4271464164cb04389807a50cb8"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "PDF 2, 13, 15, 17, 29–33, 41, 47, 82–83, 119, 123–124, 366 · Proprium de tempore, pp. 42–43, nn. 286–295 · Praefatio de Epiphania, p. 285, n. 1074"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La edición típica establece los textos, el rango, la fecha, las rúbricas y el Prefacio."
+
+[[sources]]
+id = "pustet-octava-epifania"
+binding_index = 2
+binding_sha256 = "60feefe7a5016eadf497009f74bb691f19b0d56ddad36500eea51fce210cea04"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "In Octava Epiphaniae, pp. 36–37 · In Epiphania Domini, pp. [33]–34 · pp. 1–2, 247"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La octava y sus remisiones documentan la forma antigua de los textos latinos. En Is 60, 5 se conserva la forma de 1962 sin el segundo et después de afflues."
+
+[[sources]]
+id = "benziger-bautismo"
+binding_index = 3
+binding_sha256 = "e58c5a236865c5241915bd6bf0e1d817b02d0bddc5e7551b0aa8effe922b5fa0"
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
+source_fingerprint = "sha256:5c2d162e9079b438862a80692742bb1e85a16c60e9730040aeef4a0275a32144"
+locus = "ll. 24281–24453, 49161–49211"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El reconocimiento óptico permitió localizar el formulario y el Prefacio. El cotejo se hizo en imágenes."
+
+[[sources]]
+id = "acta-te-deum"
+binding_index = 4
+binding_sha256 = "58087450f36a22c0d1c7b16d05b09195bb9d1d482de4b22c8e084999a12759ae"
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.ia-microfilm-issue-pdf-51e41032"
+source_fingerprint = "sha256:75d50fdf3fc3a5cfb79b1863ee631d4670b0110592b6e87a878ca157cbc5522f"
+locus = "AAS 52, p. 637, n. 237c"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La rúbrica de Maitines determina cuándo corresponde el Te Deum."
+
+[[sources]]
+id = "ordo-francia-enero-13"
+binding_index = 5
+binding_sha256 = "dfdb3108b9700c8a8cb4f811e90bb540393a552d4209c625f4acfa0c67479fe1"
+source_id = "artifact.icrsp-france.ordo.2026-12-16-web.html-c7c4e497"
+source_fingerprint = "sha256:bcaf2bed9214a5baeb56ce5d1e0aa6750e5163cce7eb49d518b7f7f3ba3b7f63"
+locus = "13 de enero de 2027, ll. 779–810, 1442–1444"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El Ordo provincial permite comparar la fecha y el rango con el calendario general."
+
+[[sources]]
+id = "torres-amat-mal-3"
+binding_index = 6
+binding_sha256 = "6107ab72c51c274f2546ca29dcf56230e56a8320ea1c60923f37797bd629ba9d"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-44-malaquias-a09acbe5"
+source_fingerprint = "sha256:98c9afd3adeb27608089b8a95c5bee240f2a63db3218a39e2e64506bd6f2bb52"
+locus = "Mal.2.17 y Mal.3.1-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "En Torres Amat, la pregunta de Mal 2, 17 y la continuación del capítulo 3 dan el contexto de la cita del Introito."
+
+[[sources]]
+id = "emendatio-mal-3"
+binding_index = 7
+binding_sha256 = "266fb55cdc66a09a919d42f793e7d341b8dd554d012085dbffe88e53c8746533"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-44-mal-f857fae1"
+source_fingerprint = "sha256:9d61e6577c9b664e2ae7be2ad2be9688d94e4366bde1d7b83af8d04c44b72d5a"
+locus = "Mal.3.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se cotejó la transcripción de Emendatio con la columna impresa y el texto por versículos."
+
+[[sources]]
+id = "barcelona-mal-3"
+binding_index = 8
+binding_sha256 = "affcab571aae22bc5882b285fe575e5563b5194ff51c948dd7b4c3a09a1df54c"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0391-decaf92b"
+source_fingerprint = "sha256:221cbd199ce51a434d4573f82a1fbe56012131cae8538e467769c2d8285caaab"
+locus = "ia-ai158-leaf-0391-decaf92b · Mal 2, 17 y 3, 1, col. 640"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen permite distinguir la letra redonda y las adiciones en cursiva del traductor."
+
+[[sources]]
+id = "clementina-mal-3"
+binding_index = 9
+binding_sha256 = "a2bf78878e4ef53c1b742dead0d1db2aa4dad7c017f8b124c77a515f3feeaa86"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-44-malachias-8fc54627"
+source_fingerprint = "sha256:1ff6bad3ca58822cbdbcb52b105060a36e3c70b3ceaa2f6f842fff20fe172acb"
+locus = "Mal.3.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La Vulgata Clementina permite comparar la formulación bíblica con el texto latino del Misal."
+
+[[sources]]
+id = "torres-amat-1-cr-29"
+binding_index = 10
+binding_sha256 = "dc57c05b45ae81f92a5c27a25f2d60aac7a3d9f615cbb4a492a9b8c013443336"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-13-1-cronicas-e415d651"
+source_fingerprint = "sha256:63e627d96ef7ecbe557914afeea3aa346b9b2eb8c33561c9965e186052d17716"
+locus = "1Par.29.1-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El capítulo completo de Torres Amat da el contexto de la cita española de estudio."
+
+[[sources]]
+id = "emendatio-1-cr-29"
+binding_index = 11
+binding_sha256 = "b7c63fcc508283899487011516be577e958262fb39f741f64559f4228218702a"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-13-1ch-bcfe6dbc"
+source_fingerprint = "sha256:721a6ffc2886dbeacd92b20b785cda0599fbbd7f8b004c11738016e8d0c8629c"
+locus = "1Par.29.12 · 1Par.29.14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se cotejó la transcripción de Emendatio con la columna impresa y el texto por versículos."
+
+[[sources]]
+id = "barcelona-1-cr-29"
+binding_index = 12
+binding_sha256 = "2c945052639552cca228721046ff2e64a5d003fa6725f372fa8a43828eae845b"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai157-leaf-0165-b0fd54c6"
+source_fingerprint = "sha256:64c774576c3535a523953865f41910e5dd26a81541b39641fac4dedd8bf9c5ea"
+locus = "ia-ai157-leaf-0165-b0fd54c6 · 1 Cr 29, 12. 14, col. 208"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen permite distinguir la letra redonda y las adiciones en cursiva del traductor."
+
+[[sources]]
+id = "clementina-1-cr-29"
+binding_index = 13
+binding_sha256 = "cd0aa116183438c6c2dd1f5f687f825931b0167cf758a8037aa8f76f63ccc766"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-13-1-paralipomenon-9ee94256"
+source_fingerprint = "sha256:a9d9c241e213c373383bf99060fc6401470cf31c766a181f7c282375d5b8693d"
+locus = "1Par.29.11-12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La Vulgata Clementina permite comparar la formulación bíblica con el texto latino del Misal."
+
+[[sources]]
+id = "torres-amat-sal-71"
+binding_index = 14
+binding_sha256 = "ee1d09cb6fb6400c89b380ede8037c8651665cbd748f6b72ace9a047e33c03bd"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.71.1-20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El capítulo completo de Torres Amat da el contexto de la cita española de estudio."
+
+[[sources]]
+id = "emendatio-sal-71"
+binding_index = 15
+binding_sha256 = "5c8fc02b4066bb0ccd6acfeb2d26d192ea1f67c962947abf9ea62391562f5acb"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-21-psa-62452afc"
+source_fingerprint = "sha256:2015fcb739e3977d4e48f5c8ccff62e292877659df22504168678bf9c4884523"
+locus = "Ps.71.1-2 · Ps.71.10-11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se cotejó la transcripción de Emendatio con la columna impresa y el texto por versículos."
+
+[[sources]]
+id = "barcelona-sal-71"
+binding_index = 16
+binding_sha256 = "276c2b956269325c47f045f9ec932276b6ada5766800eb6637b264909e4fc860"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0042-d565a02a"
+source_fingerprint = "sha256:8ec92ddd285b3f8d3d352c225767418ff7f4891bc36ce2bf4c200fc85aa33d62"
+locus = "ia-ai158-leaf-0042-d565a02a · Sal 71 (72), 1-2a. 10-11, col. 50 y nota 4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen permite distinguir la letra redonda y las adiciones en cursiva del traductor."
+
+[[sources]]
+id = "clementina-sal-71"
+binding_index = 17
+binding_sha256 = "490c902f927bd93e5eee2d8efff57ebb4ac4b8001567005809f916ed296820aa"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.71.1-2 · Ps.71.10-11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La Vulgata Clementina permite comparar la formulación bíblica con el texto latino del Misal."
+
+[[sources]]
+id = "torres-amat-is-60"
+binding_index = 18
+binding_sha256 = "7bc66ba798af25868a022d1f7f87fe5d4a040744be046d16a6fad1c8a9a4d612"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Is.60.1-22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El capítulo completo de Torres Amat da el contexto de la cita española de estudio."
+
+[[sources]]
+id = "emendatio-is-60"
+binding_index = 19
+binding_sha256 = "d4cc0261e769544e5399f9595c2ed782d50d1a0c06798aac2354d0df729f9303"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-27-isa-9565bd56"
+source_fingerprint = "sha256:2a332c667a6254434d2d46451298fbb75795ce7e8a8b44b95d4502715295d03d"
+locus = "Is.60.1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se cotejó la transcripción de Emendatio con la columna impresa y el texto por versículos."
+
+[[sources]]
+id = "barcelona-is-60"
+binding_index = 20
+binding_sha256 = "87aa82e1814051d217968dad1af3d98e24fed0dc75e95d338b87c924aefa2226"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0213-8c7d4e7b"
+source_fingerprint = "sha256:462a881fa5b791f71b060b7ca3dd0cd25a656af11048ceb12f72f05e8f3e7c04"
+locus = "ia-ai158-leaf-0213-8c7d4e7b · Is 60, 1-6, col. 339"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen permite distinguir la letra redonda y las adiciones en cursiva del traductor."
+
+[[sources]]
+id = "clementina-is-60"
+binding_index = 21
+binding_sha256 = "51c7a872ec753b6c5c885ffd20261f39443fa947ae769ea7fa4e1248bc660986"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Is.60.1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La Vulgata Clementina permite comparar la formulación bíblica con el texto latino del Misal."
+
+[[sources]]
+id = "torres-amat-mt-2"
+binding_index = 22
+binding_sha256 = "250266873538b4e73b20acf9113116824a0fc1666005a3a82b415f68477b5903"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+locus = "Matt.2.1-23"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El capítulo completo de Torres Amat da el contexto de la cita española de estudio."
+
+[[sources]]
+id = "emendatio-mt-2"
+binding_index = 23
+binding_sha256 = "549ec9d1baddc91ecd8c7e7dc7c13be89cfb506bc45bf373ae4d070e9194b5d7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-47-mat-4dde4885"
+source_fingerprint = "sha256:90c72d71f52dc4ea994355fb39b194464872f52002517c084893c91d4d8fe0b3"
+locus = "Matt.2.2 · Matt.2.11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se cotejó la transcripción de Emendatio con la columna impresa y el texto por versículos."
+
+[[sources]]
+id = "barcelona-mt-2"
+binding_index = 24
+binding_sha256 = "2ae8c4368e4a9ad72552cf9c4efb2fb1eb2d40a36b1b500613cfbf937812126f"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0015-b6a8a789"
+source_fingerprint = "sha256:dba27705efc6025391005bc2bd5a6fc371d1f96ff4959653b621a835a19eff37"
+locus = "ia-ai159-leaf-0015-b6a8a789 · Mt 2, 2. 11, col. 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen permite distinguir la letra redonda y las adiciones en cursiva del traductor."
+
+[[sources]]
+id = "clementina-mt-2"
+binding_index = 25
+binding_sha256 = "bcbdcd2a11acf7732e1c5193eb681fda6ca7de7d389c43b1d5a2b456d34b6c0e"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.2.2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La Vulgata Clementina permite comparar la formulación bíblica con el texto latino del Misal."
+
+[[sources]]
+id = "torres-amat-jn-1"
+binding_index = 26
+binding_sha256 = "0775dd6c2ddf07d1b090e012257d0a5984d718ffcdf8902a63bb85d2dbcaa400"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+locus = "John.1.1-51"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El capítulo completo de Torres Amat da el contexto de la cita española de estudio."
+
+[[sources]]
+id = "emendatio-jn-1"
+binding_index = 27
+binding_sha256 = "b36fa0289076fedfd7b6663d29c240fd06cbbf08b7a4a6c10c9642c805f5f51f"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-50-jhn-d488fece"
+source_fingerprint = "sha256:8c67f3097467613a7024b5f1a74acacebb41fefc38f8957b1930b394b98126cd"
+locus = "John.1.29-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se cotejó la transcripción de Emendatio con la columna impresa y el texto por versículos."
+
+[[sources]]
+id = "barcelona-jn-1"
+binding_index = 28
+binding_sha256 = "9009ee948721c934f306f08a4414f0d7bfdfc89eeb3b9d2e50635fa2043009fa"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0111-9f075763"
+source_fingerprint = "sha256:b8a2a38583dcac1309c8eaa300e59244481f07d9aea477be25fade19f83f3731"
+locus = "ia-ai159-leaf-0111-9f075763 · Jn 1, 29-34, col. 131"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen permite distinguir la letra redonda y las adiciones en cursiva del traductor."
+
+[[sources]]
+id = "clementina-jn-1"
+binding_index = 29
+binding_sha256 = "58e14f274fa8a36514c583107dec5b744bce0028ed6b0f5daaf13f8a0cf76bac"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+locus = "John.1.29-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La Vulgata Clementina permite comparar la formulación bíblica con el texto latino del Misal."
+
+[[sources]]
+id = "scan-collation-6fcf70b4"
+binding_index = 30
+binding_sha256 = "0d9463562e1e8a846f509e9f868ba4aeb8c852cc5e6c877a52fcd6eb6f0d32e9"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+locus = "Consulta de la columna locus · Mal.3.1, 1Par.29.12, Ps.71.1-2, Ps.71.10-11, Is.60.1-6, Matt.2.2, John.1.29-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La tabla de cotejo consigna Mal 3, 1 y señala que la transcripción pierde la cursiva."
+
+[[sources]]
+id = "scan-collation-f5fb50f1"
+binding_index = 31
+binding_sha256 = "ffa6a9be15181fa4aa5054bd090f693ac4de468525e14665bab4754e8f8b48ee"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+locus = "Consulta de la columna locus · Mal.3.1, 1Par.29.12, Ps.71.1-2, Ps.71.10-11, Is.60.1-6, Matt.2.2, John.1.29-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La tabla de cotejo consigna Mal 3, 1 y señala que la transcripción pierde la cursiva."
+
+[[sources]]
+id = "scan-corrections-26102476"
+binding_index = 32
+binding_sha256 = "9c26d1dc8a34e2f0ab0f02f6387254ce357bd87eafb3d6aca4db5006239ba686"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+locus = "Consulta de la columna locus · Mal.3.1, 1Par.29.12, Ps.71.1-2, Ps.71.10-11, Is.60.1-6, Matt.2.2, John.1.29-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La tabla de correcciones no registra cambios para los lugares buscados."
+
+[[sources]]
+id = "scan-corrections-713b360d"
+binding_index = 33
+binding_sha256 = "5d8e7647cf499b55ea5ec5d1f521be731a57c985295108d47e7e792975677752"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+source_fingerprint = "sha256:79142ff1e415cd29c40db41431a314fa78167a7196522269a49bcec7ea69e928"
+locus = "Consulta de la columna locus · Mal.3.1, 1Par.29.12, Ps.71.1-2, Ps.71.10-11, Is.60.1-6, Matt.2.2, John.1.29-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La tabla de correcciones no registra cambios para los lugares buscados."
+
+[[sources]]
+id = "schuster-octava-epifania"
+binding_index = 34
+binding_sha256 = "0c92a80fbabe1358f44ddf0860f8eb0a20f0d96758ea81917cd8213139384d2d"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1933-marietti-volume-2-italian.facsimile-9f16b6b5"
+source_fingerprint = "sha256:7ec88380b55f078fc05b829e6496fa96fca91024bef74fc19b485b05aa54683b"
+locus = "II, Ottava dell’Epifania, pp. 201–202, PDF 196–197"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Schuster explica el Evangelio del Jordán junto a las oraciones de la octava. La reproducción del impreso italiano queda sin resolver."
+missing_criteria = ["Acreditar la redistribución de la edición Marietti de 1933.", "Delimitar y transcribir en la p. 201 el comentario a Juan por separado de las oraciones."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 29, last_chapter = 1, last_verse = 34 }]
+
+[[sources]]
+id = "agustin-juan-v-bac"
+binding_index = 35
+binding_sha256 = "73666687c72be815ba661046d1ee3b1b120aafbc29831ab7e0ec809fb1bd1e98"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-12-16-spanish-bac-augustinus-it.omelia-005-testo-8583da3a"
+source_fingerprint = "sha256:03a60d539015e3305cdc90a44612bde55d8e91ba9e152c8ad308b438fd77c41b"
+locus = "Tratado V, §§ 1–20, versión de Miguel Fuertes Lanero y José Anoz Gutiérrez"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El texto español explica la potestad de Cristo y las comparaciones del tratado V (§§ 2, 8, 14, 16 y 18–19). No consta permiso para redistribuir la versión de la BAC."
+missing_criteria = ["Documentar el permiso para reproducir la traducción española del tratado V."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 33, last_chapter = 1, last_verse = 33 }, { token = "Matt", first_chapter = 3, first_verse = 14, last_chapter = 3, last_verse = 16 }, { token = "Luke", first_chapter = 20, first_verse = 2, last_chapter = 20, last_verse = 8 }, { token = "John", first_chapter = 1, first_verse = 29, last_chapter = 1, last_verse = 29 }, { token = "John", first_chapter = 5, first_verse = 35, last_chapter = 5, last_verse = 35 }, { token = "Ps", first_chapter = 131, first_verse = 17, last_chapter = 131, last_verse = 18 }, { token = "Acts", first_chapter = 19, first_verse = 3, last_chapter = 19, last_verse = 5 }, { token = "John", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 2 }, { token = "Phil", first_chapter = 1, first_verse = 15, last_chapter = 1, last_verse = 18 }, { token = "1John", first_chapter = 3, first_verse = 15, last_chapter = 3, last_verse = 15 }]
+
+[[sources]]
+id = "crisostomo-juan-xvii-ramirez"
+binding_index = 36
+binding_sha256 = "9d18280457229f816a96fe926b1bbf98a1aaa3d8c05779475bcc6aa35f0c8c2b"
+source_id = "artifact.john-chrysostom.homilies-on-john.1981-ramirez-torres-clerus.part-07-99cd4321"
+source_fingerprint = "sha256:d16acdb950d2c736547e015119cc934ac23f7b72ec0c3a622f30c889dff52fe6"
+locus = "Homilía XVII (XVI), desde Betania hasta la doxología anterior a LXXIII"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Ramírez Torres traduce la exposición de Jn 1, 28-34 y la comparación con Mateo sobre el bautismo y el encarcelamiento de Juan. No consta autorización para redistribuir su versión."
+missing_criteria = ["Acreditar derechos de reproducción y delimitar la homilía en el archivo que también contiene la anterior."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 28, last_chapter = 1, last_verse = 34 }, { token = "Matt", first_chapter = 4, first_verse = 12, last_chapter = 4, last_verse = 12 }, { token = "John", first_chapter = 3, first_verse = 24, last_chapter = 3, last_verse = 24 }, { token = "Matt", first_chapter = 3, first_verse = 13, last_chapter = 3, last_verse = 17 }]
+
+[[sources]]
+id = "agustin-juan-v-latin"
+binding_index = 37
+binding_sha256 = "9294c016696789366ee359aeab8734c52fc4cf7d6f179d213e4c59888c9a07d5"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+locus = "Tractatus V, §§ 1–20, líneas 73–92"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Agustín investiga lo que Juan aprendió por la paloma. Distingue la potestad del Señor y el ministerio de quien bautiza."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-005"]
+
+[[sources]]
+id = "crisostomo-juan-xvii-griego"
+binding_index = 38
+binding_sha256 = "c93a1b495cf88c9b3549d65b8a649b05ad775bdb5c1452a46d057c7c7515921e"
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-normalized-f4947432"
+source_fingerprint = "sha256:1507868dba127b794a6514f0003f8bade5b565092aa495ed08a9a0c04d18fbcc"
+locus = "In Ioannem XVII, Sophia Scriptura 17.1 (línea 44, pasaje del desierto tras la marca β΄), 17.3 (45) y 17.4 (46)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Crisóstomo distingue el tiempo anterior de la proximidad del bautismo en 17.3. Al comparar la objeción de Juan, la paloma y la voz, explica cómo se reconoce al Hijo."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-17"]
+
+[[sources]]
+id = "tomas-suma-iii-36"
+binding_index = 39
+binding_sha256 = "0b3c77bb5254d906de0f3dcfd456ad407339c718dacab99195fb3750f551afd1"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+locus = "III, q. 36, aa. 5, 7 y 8, cuerpos y a. 8 ad 3–4, líneas 432, 449, 458, 461–462"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Las respuestas sobre el signo y la adoración de los magos ilustran el canto y sus dones. La última conserva la atribución que hace Tomás."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-5-corpus", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-7-corpus", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-8-corpus", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-8-reply-3", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-8-reply-4"]
+
+[[sources]]
+id = "tomas-juan-i-14"
+binding_index = 40
+binding_sha256 = "563dadcfbe1ccd758ae0dbea59a5e80166c39a6f108cfcc1625fb1ed7396c3e5"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b3014660faaa076387e"
+locus = "Super Ioannem, cap. 1, lect. 14 [87432]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Tomás atribuye a Crisóstomo una familiaridad por visitas frecuentes, recoge el parecer de Jerónimo y prefiere el de Agustín. Compara las dos venidas de Jesús a Juan y sitúa la visión de la paloma según Mateo y Lucas. El editor se reserva los derechos de la presentación electrónica."
+missing_criteria = ["Obtener permiso para reproducir la lección 14 del Corpus Thomisticum o cotejar una edición libre con su propio identificador."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 29, last_chapter = 1, last_verse = 34 }, { token = "Matt", first_chapter = 3, first_verse = 13, last_chapter = 3, last_verse = 14 }, { token = "Matt", first_chapter = 3, first_verse = 16, last_chapter = 3, last_verse = 17 }, { token = "Luke", first_chapter = 3, first_verse = 21, last_chapter = 3, last_verse = 22 }]
+
+[[sources]]
+id = "tomas-isaias-60"
+binding_index = 41
+binding_sha256 = "9d29dfd9db1434ca3b47d70c946c9a5c7ccb6ecee3ca5159820351e30ccf1358"
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.2026-11-23-corpus-thomisticum.chapters-50-66-5300798b"
+source_fingerprint = "sha256:22ba450dad5ea54b90bfd0503a3ab4661fc400d960caa9a3b87d84eef6935289"
+locus = "Super Isaiam, cap. 60 [85020], exposición de los vv. 1–7"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Tomás explica la restauración de la ciudad y el culto de las naciones. No consta licencia de la edición digital."
+missing_criteria = ["Acreditar autorización para el texto electrónico y fijar el final del pasaje tras las ofrendas sobre el altar."]
+scripture_extents = [{ token = "Is", first_chapter = 60, first_verse = 1, last_chapter = 60, last_verse = 7 }]
+
+[[sources]]
+id = "jeronimo-isaias-xvii-latin"
+binding_index = 42
+binding_sha256 = "f0d957c2268c09e0668ce8f00bc15e35993e264fb0850520af23470f15f3aa32"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.complete-normalized-431d312b"
+source_fingerprint = "sha256:b5513f7e6e6eea6a841fc084dea6793299a1246680289155574a7522747be167"
+locus = "In Isaiam XVII, 60, 1. 4. 6, líneas 506–508"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Tres unidades abarcan la luz, los hijos que vuelven y las ofrendas, incluida la continuación en el v. 7."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-60-1", "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-60-4", "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-60-6"]
+
+[[sources]]
+id = "jeronimo-mal-3-latin"
+binding_index = 43
+binding_sha256 = "77a425b2665db4581b9fdd5f9c6c9162b927589d79de433ec6c73e0b365a247f"
+source_id = "artifact.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.complete-normalized-11d8501a"
+source_fingerprint = "sha256:61c7c81d6129c9fb4e6082a90782676ebe8ab81774fe1e8f5b3fa6d15cb05ad1"
+locus = "In Malachiam 3, 1, línea 16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Jerónimo distingue al Bautista del Señor del templo. Compara la proclamación del mensajero en los Evangelios y explica por qué Jesús identifica a Juan con Elías."
+passage_ids = ["passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.3-1"]
+
+[[sources]]
+id = "gregorio-evangelios-x"
+binding_index = 44
+binding_sha256 = "58562a40f7e420e1d652efd2110fdcaf4c56fefd9499bca62d20454a85a39a60"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.spanish-paragraphs-297a49ac"
+source_fingerprint = "sha256:bfd141876684c639c608c56ca002a272ba03ea96b2be3a380210f456094cdd69"
+locus = "Homilía X, §§ 1–7, líneas 91–97, tras el título y la lectura de las líneas 89–90"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La versión de Sabbatismus expone Mt 2, 1-12 desde la aparición de la estrella hasta el regreso por otro camino."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.10.1-7"]
+
+[[sources]]
+id = "agustin-salmo-71"
+binding_index = 45
+binding_sha256 = "beb863d2ba23c4cd03b41fcad3052cb272dc54497c25dfbf2b783deeeac09033"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.wikisource-part-8-latin-text"
+source_fingerprint = "sha256:16b6bd931cc8d47c8c4027712cd065055300b817e371a88ac4d44029bc704d4e"
+locus = "Enarratio in Psalmum LXXI, §§ 1–2 y 13–15, línea 3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El salmista pide a Dios que dé al rey su juicio y al hijo del rey su justicia. Agustín reconoce en ambos títulos a Cristo (§ 2). Al comentar el homenaje de los reyes explica también el rescate del pobre (vv. 12-13)."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.71.1", "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.71.2", "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.71.13", "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.71.14", "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.71.15"]
+
+[[sources]]
+id = "belarmino-salmo-71"
+binding_index = 46
+binding_sha256 = "31df2ca843532f18637a38f402305dfe8dd3981b6aefae8644046bcc0b8d7b10"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1611-brescia-marchettum.ia-facsimile-154da199"
+source_fingerprint = "sha256:13144b860893205cb26188e8de461a9f735228bfa6333f7192d45a22146bb479"
+locus = "In Ps. LXXI, tit., vv. 1–2. 10-11, pp. 423, 427–428, PDF 442, 446–447"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El facsímil de Brescia documenta el título, la justicia del rey y la adoración. El cotejo de las imágenes no produjo una transcripción íntegra."
+missing_criteria = ["Cotejar una transcripción del latín de las pp. 423 y 427–428 con las páginas contiguas para fijar los límites de cada explicación."]
+scripture_extents = [{ token = "Ps", first_chapter = 71, first_verse = 1, last_chapter = 71, last_verse = 2 }, { token = "Ps", first_chapter = 71, first_verse = 10, last_chapter = 71, last_verse = 11 }]
+
+[[sources]]
+id = "lapide-sinopsis-cronicas-29"
+binding_index = 47
+binding_sha256 = "43741f4c25c9c9711f16c4de82cdfb4d791644cea020aea358f67c1713ddbe29"
+source_id = "passage.cornelius-a-lapide.commentarius-in-primum-librum-paralipomenon.lapide-org-latin.chapter-29-synopsis"
+source_fingerprint = "sha256:a306c5d7ec136344537e562e096967b93b817518b1544532b83cfaf1271ebcec"
+locus = "I Paralipomenon, Synopsis Capitis XXIX, líneas 451–452"
+relationship = "analogue"
+disposition = "admitted"
+reason = "La sinopsis resume las contribuciones y la segunda unción de Salomón. No explica por separado el v. 12."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-primum-librum-paralipomenon.lapide-org-latin.chapter-29-synopsis"]
+
+[[sources]]
+id = "teodoreto-cronicas-5-2"
+binding_index = 48
+binding_sha256 = "198cd2abd28225e710ff06ef030c18850e4bdb587f5c5fd4ee513fc9894f31ee"
+source_id = "passage.theodoret-of-cyrus.quaestiones-in-libros-regnorum-et-paralipomenon.2026-sophia-scriptura-pg80-greek.5-2"
+locus = "Quaestiones, 5.2"
+relationship = "lead"
+disposition = "lead"
+reason = "El catálogo indica una coincidencia amplia. No se leyó el pasaje ni se le atribuye una explicación de 1 Cr 29, 12."
+
+[[sources]]
+id = "enciclopedia-david"
+binding_index = 49
+binding_sha256 = "aa762f1b162f170e1eebcac3c980c7cb5fdd9978140b6cb52a18418762f478e2"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "David, l. 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Artículo de consulta histórica. Marco convencional del reinado de David."
+
+[[sources]]
+id = "enciclopedia-isaias"
+binding_index = 50
+binding_sha256 = "4d6d42c464e2757cca58f105af049e77d7789a1c8bc8a3553863937e7007cecc"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"
+source_fingerprint = "sha256:f4d698ee3bc68e9257a7106cb2a663c8b5a4d2c78d05e3b3ad9cc535e938c5c8"
+locus = "Isaias, ll. 9, 11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Artículo de consulta histórica. Contexto temporal del ministerio de Isaías."
+
+[[sources]]
+id = "enciclopedia-paralipomenon"
+binding_index = 51
+binding_sha256 = "8f1a1631cf4fbe9595a4bbc337e3395a510f42da8ff4dc08526cc24a59841c77"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11472a-5b13e868-article-text"
+source_fingerprint = "sha256:22362835ed219ccd5be435dd17c94473c0b0eaa254b0578c178eae3560e39092"
+locus = "Paralipomenon, l. 23"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Artículo de consulta histórica. Datación propuesta para la compilación de Crónicas."
+
+[[sources]]
+id = "enciclopedia-mateo"
+binding_index = 52
+binding_sha256 = "b77b0942d0a04c55691048c3322345eb84cfe019222b7af3d5550fa1c260fe08"
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef-article-text"
+source_fingerprint = "sha256:a5698ebe70292d9dc1c32df2c8cc440778cb8d0dc2f840f11d127482a4c4d5dd"
+locus = "Matthew, l. 201"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Artículo de consulta histórica. Propuestas de datación del original semítico."
+
+[[sources]]
+id = "enciclopedia-nuevo-testamento"
+binding_index = 53
+binding_sha256 = "7ea831abe75e355f3d125131b14100bf3f7b1a437cff8ec5b25c765ecc8e75ec"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The New Testament, ll. 29 y 35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Artículo de consulta histórica. Cronología de los escritos del Nuevo Testamento."
+
+[[sources]]
+id = "enciclopedia-juan"
+binding_index = 54
+binding_sha256 = "3e64b3d63258e465af5b5d5eb471dc6778ebab3f8c38ab87eb64ca14d65e0427"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c-article-text"
+source_fingerprint = "sha256:2d7748398f07ac0668c1cedf99f2140fdcbbeee432e46056d379c5b1e6d4dcfb"
+locus = "John, ll. 95–109"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Artículo de consulta histórica. Tradición de Éfeso y propuestas sobre la composición del Evangelio."
+
+[[sources]]
+id = "usccb-juan"
+binding_index = 55
+binding_sha256 = "fa57060758fc7259421754274df5286e00d5abf80e61a5eb32ad59286555eb83"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"
+source_fingerprint = "sha256:32dbebaf7469146a87e96238ed3bdb90a563b0bc376048ec08494e7761549b66"
+locus = "John, Introduction, líneas 75–81 (L74–80)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La introducción distingue la época de redacción del Evangelio y su posible lugar de origen."
+
+[[sources]]
+id = "corbett-david"
+binding_index = 56
+binding_sha256 = "d85a02144b5d0b75f3b58c5e7b9200e4afb9cc9d7fd0ad5c99f4bca91e10c8b2"
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "David, King, p. 642, párrafo inicial (PDF 722), firma en p. 644 (PDF 726)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La datación habitual de Corbett y su alternativa conciernen al reinado de David."
+
+[[sources]]
+id = "crisostomo-juan-xvii-claves"
+binding_index = 57
+binding_sha256 = "91f534a758081cbbf7ac5024c4b77f728248d36aeaf726e874433b7795b1327c"
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-greek-json-b8af78ab"
+source_fingerprint = "sha256:9ceb9d90f32691cfad382447323103d03dd30d7bb0050c2f82c9a30ad2c09184"
+locus = "Sophia Scriptura, chrysostom-hom-ioannem/17.1, 17.3 y 17.4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Las tres claves del JSON corresponden a las líneas 44, 45 y 46 del griego normalizado. Se cotejó la numeración del mismo pasaje registrado en el n.º 38."
+
+[[sources]]
+id = "usccb-malaquias-extracto"
+binding_index = 58
+binding_sha256 = "ada6036e845cf20f6d15804cccf2d456ade028748a8dcf07f4c5f90bf215e384"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-21-usccb-web.malachi-introduction-numbered-e4378bd0"
+source_fingerprint = "sha256:6ff238a574b97bad7501a6de7c9de7e892b2f5b0c176906a80ea901070beebdf"
+locus = "The Book of Malachi, L19–24"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El extracto numerado sitúa la obra después del destierro y deja abierta su relación temporal con Nehemías. No se cotejó con el HTML."
+
+[[sources]]
+id = "usccb-isaias-html"
+binding_index = 59
+binding_sha256 = "9ca54cd58ea6ec476d28ffa271f573529925f73657eea36174fe9afeaa868706"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-15-usccb-web.isaiah-introduction-beb1cbd6"
+source_fingerprint = "sha256:e0ad6ab5a430d99e8a0d8e3a9225bab3bf7162dbbf21c28f7ce911dcb1c4f89e"
+locus = "The Book of Isaiah, HTML, líneas 748–754"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La introducción distingue la época del ministerio de Isaías de la composición posterior al exilio de los oráculos de Is 56–66."
+
+[[sources]]
+id = "usccb-mateo-html"
+binding_index = 60
+binding_sha256 = "c13777c0dc371f09e3873c4ae7a50e643faa90beb13a6df928ccb0ebc3c5def7"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-21-usccb-web.matthew-introduction-html-c3dfbac2"
+source_fingerprint = "sha256:79113271ca621607e2dacf50fb3240dd71f24a0d336e1279e2196ad320dd8874"
+locus = "The Gospel According to Matthew, HTML, líneas 713–721"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La introducción fecha la composición griega después del año 70, probablemente una década o más tarde. Propone Antioquía como posibilidad."
+
+[[sources]]
+id = "usccb-salterio-extracto"
+binding_index = 61
+binding_sha256 = "a7d536572e30b1e2df0509a86c37f13cf634012fd66063d64a3720e71b15fc12"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+locus = "The Book of Psalms, L308–311"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El extracto distingue las atribuciones a David de la fecha incierta de cada salmo."
+
+[[sources]]
+id = "agustin-salmo-55-bac"
+binding_index = 62
+binding_sha256 = "10a7606a5d4a2df49f9e4dc256a6bfa15ee4416b36559f9b26b59205c2329de4"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-071-testo-8cab8ecb"
+source_fingerprint = "sha256:e91041a5c6b209801a57951ed0d81521cc63c36a84c261ef8bcc573c8a531921"
+locus = "Exposición del Salmo 55, título y § 1, encabezamiento del v. 1"
+relationship = "analogue"
+disposition = "rejected"
+reason = "La página cuyo nombre contiene 071 abre la exposición del Salmo 55. Se descartó para el Salmo 71."
+missing_criteria = ["El título corresponde a otro salmo. La versión española carece de permiso de reproducción."]
+scripture_extents = [{ token = "Ps", first_chapter = 55, first_verse = 1, last_chapter = 55, last_verse = 1 }]
+
+[[sources]]
+id = "crisostomo-juan-xviii-ramirez"
+binding_index = 63
+binding_sha256 = "5eeae5460d1bc0ea22fe73bfcbbfe8e197ef8f792c858b33e0c177a16cf893ba"
+source_id = "artifact.john-chrysostom.homilies-on-john.1981-ramirez-torres-clerus.part-08-c227049a"
+source_fingerprint = "sha256:7ea3d20c5aee362c517413748a553338eef37aba7f53b04b5b3b685c843ff057"
+locus = "Homilía XVIII (XVII), encabezamiento de Jn 1, 35-37"
+relationship = "analogue"
+disposition = "rejected"
+reason = "Esta homilía comienza cuando dos discípulos siguen a Jesús, después de la perícopa de la Misa. Solo se comprobó el límite."
+missing_criteria = ["El lema comienza en el v. 35. Falta tanto el cotejo de la exposición completa como el permiso de reproducción."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 35, last_chapter = 1, last_verse = 37 }]
+
+[[sources]]
+id = "gregorio-epub-x"
+binding_index = 64
+binding_sha256 = "18165968a03028ea046abe245fab2b73318d90832b47e9b93cdfad5d36fb78b7"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.bilingual-epub-0e9f2b8c"
+source_fingerprint = "sha256:66e88f00bafe29a3cb6cdc8113866eddf4558ff8f5241092d9deb508db4d73f6"
+locus = "OEBPS/ch016.xhtml, pares 3–9 de la homilía X"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El cotejo con el latín del EPUB confirma los siete apartados de la traducción española. El fragmento conserva solo el español."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.10.1-7"]
+
+[[sources]]
+id = "jeronimo-mal-3-es"
+binding_index = 65
+binding_sha256 = "4d661e79a6a786a6581612e5ff469fe7a707d8de2ecc6a12d47c768b8d3728f1"
+source_id = "passage.jerome.commentarii-in-malachiam.2026-sabbatismus-spanish.3-1"
+source_fingerprint = "sha256:a4abc1edc4e74edc7a58626d529b3455fe9ca621530c56cbaf4169ad4e4e55db"
+locus = "Comentario a Malaquías 3, 1, líneas 83–87"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La versión de Sabbatismus conserva la distinción entre el Bautista y el Señor del templo, el cotejo del anuncio en los Evangelios y la explicación de Juan como Elías."
+passage_ids = ["passage.jerome.commentarii-in-malachiam.2026-sabbatismus-spanish.3-1"]
+
+[[sources]]
+id = "jeronimo-isaias-xvii-es"
+binding_index = 66
+binding_sha256 = "9afa7a9b033d41e118c6d792e8cecc776e459ac1d67915de342ae83c66008e84"
+source_id = "artifact.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.spanish-paragraphs-b942c0d9"
+source_fingerprint = "sha256:a0bb36cf68dedd5ecc13ab7faef1bccb46473331215fbed47c643f8d586d856d"
+locus = "Comentario a Isaías XVII, 60, 4. 6, líneas 1412–1424"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La versión de Sabbatismus distingue la alabanza del lema y la salvación que menciona el comentario."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.17-60-4", "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.17-60-6"]

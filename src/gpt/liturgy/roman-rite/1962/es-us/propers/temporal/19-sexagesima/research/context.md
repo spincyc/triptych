@@ -1,0 +1,54 @@
+# Domingo de Sexagésima · 31 de enero de 2027
+
+La autorización del 21 de diciembre de 2026 en `guidance/liturgy/propers-production-plan.md` corresponde al proveedor `gpt` y a la identidad `liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima`. El n.º 19 del ciclo temporal de `guidance/liturgy/roman-1962-propers.md` lleva en `es/library/traditional-latin-mass.md` el título **Domingo de Sexagésima**. Se prevé el texto completo en el estudio extenso. La edición en español de los Estados Unidos se dirige a una asamblea parroquial hispana de adultos.
+
+## Día y precedencia
+
+Rige el *Missale Romanum* latino, edición típica vaticana de 1962, con el calendario romano general. Se estudia la Misa del domingo, sin suponer calendario particular de diócesis, instituto o iglesia. El *Proprium de tempore*, *Tempus Septuagesimae*, pp. 51-53, da el título **Dominica in Sexagesima**, II classis, y la estación *ad S. Paulum*. El color es morado. Las mismas lecturas corresponden cada año a esta Misa.
+
+La Pascua del 28 de marzo de 2027 sitúa la Septuagésima nueve semanas antes, el 24 de enero, y la Sexagésima ocho semanas antes, el 31 de enero. Véanse la fila de 2027 de `guidance/liturgy/calendar-computation.md` y las *Rubricae generales* (RG) 12, 73 y 128b (PDF 10, 14 y 18). La fecha cae entre las primeras vísperas de Septuagésima y las completas del martes de Quincuagésima, 9 de febrero.
+
+El *Calendarium* del Misal (31 de enero, PDF 47) inscribe a san Juan Bosco, confesor, de III clase. En la tabla de precedencia el domingo de II clase ocupa el puesto 15 y la fiesta universal de III clase el 24. En esta ocurrencia accidental se omite la fiesta este año, sin traslado ni conmemoración, incluso en la Misa rezada (RG 91-95, 109 y 111b, pp. XVI-XVIII, PDF 14-16, y *Rubricae generales Missalis romani*, en adelante RGMR, 434b-435, p. XXXI, PDF 29). La estación en San Pablo y su invocación en la Colecta tampoco hacen de esta una Misa del Apóstol a la que se aplique RG 110. Hay una sola serie de oraciones.
+
+El [Ordo del Instituto de Cristo Rey Sumo Sacerdote, provincia de Francia](https://icrspfrance.fr/ordo.php?d=2027-01-31#j2027-01-31), entradas del 24 y del 31 de enero, confirma ambos domingos. El 31 señala la Misa *Exsurge*, de II clase, de morado, sin Gloria, con Credo y Prefacio de la Santísima Trinidad. La indicación *Or. pro Papa* y la nota sobre la solemnidad de san Francisco de Sales en blanco, con conmemoración y Último Evangelio del domingo, pertenecen al Ordo particular. Ninguna se incorpora aquí. Se comprobó la respuesta fechada del 31 en `artifact.icrsp-france.ordo.2026-12-21-web.html-d8b82684`, obtenida el 21 de diciembre de 2026, SHA-256 `d8b82684e1e07131af309edbcf91d3fe3528833049db784e03c01647bc1d2809`. Solo se conservan la referencia y los datos pertinentes.
+
+## Orden y límites de los textos
+
+El 21 de diciembre de 2026 se examinaron las imágenes del [Misal de 1962 en la CMAA](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=132), `artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf`, SHA-256 `648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a`. Las páginas del PDF se cuentan desde 1. Las pp. 51, 52 y 53 corresponden a las páginas 132, 133 y 134 del PDF. La Sexagésima empieza bajo el n.º 355 y termina antes del título de la Quincuagésima, pese al encabezado de la p. 53. Los diez números y el Prefacio indicado son obligatorios. Las indicaciones latinas de límites se dan sin acentos de pronunciación.
+
+Se emplean los nombres de `[[mass_parts_1962]]` y las siglas de `[[books]]` en `src/sources/inventories/liturgical-terms-es-us-v1.toml`. Sal designa los Salmos, 2 Co la segunda carta de san Pablo a los Corintios y Lc el Evangelio según san Lucas. Va primero el número del salmo en la Vulgata, entre paréntesis el hebreo. Los versículos siguen al Misal. Para distinguir las adaptaciones se cotejaron los pasajes de los cinco salmos con la Vulgata Clementina de la colección.
+
+| Lugar | N.º y página impresa | Límites y forma |
+| --- | --- | --- |
+| Introito, entrada | 356, 51 derecha | Sal 43 (44), 23-26. 2. La antífona va de *Exsurge, quare obdormis* a *et libera nos*. Abrevia los vv. 24-25 y cambia la petición final del v. 26. Del v. 2 toma desde *Deus, auribus nostris* hasta *patres nostri annuntiaverunt nobis*. Siguen el *Gloria Patri* y la repetición de la antífona. |
+| Colecta, después del Kyrie | 357, 51 derecha | *Deus, qui conspicis* hasta *Doctoris gentium protectione muniamur*. Conclusión indicada por *Per Dominum*. |
+| Epístola, después de la Colecta | 358, 52 ambas columnas | 2 Co 11, 19-33 y 12, 1-9, sin interrupción. Tras el título, *Fratres*, luego *Libenter suffertis insipientes*. Incluye la huida de Damasco y acaba con *ut inhabitet in me virtus Christi*, antes de 12, 10. |
+| Gradual, después de la Epístola | 359, 52 derecha | Sal 82 (83), 19. 14, en ese orden. *Sciant gentes* hasta *super omnem terram*, con *Deus* donde la Biblia dice *Dominus*. El versículo va de *Deus meus, pone illos* a *ante faciem venti*. |
+| Tracto, antes del Evangelio | 360, 52 derecha | Sal 59 (60), 4. 6. El v. 4 se divide entre *Commovisti, Domine, terram* y *Sana contritiones eius*, hasta *quia mota est*. El último versículo comienza dentro del v. 6 en *Ut fugiant a facie arcus* y acaba en *electi tui*, donde la Clementina dice *dilecti tui*. |
+| Evangelio | 361, 53 izquierda | Lc 8, 4-15. Tras el anuncio y *In illo tempore*, *Cum turba plurima* introduce la parábola. Se incluye toda la explicación a los discípulos hasta *et fructum afferunt in patientia*. Sigue el Credo, después de la homilía si la hay. |
+| Ofertorio, después del Credo | 362, 53 de izquierda a derecha | Sal 16 (17), 5. 6-7. Del v. 5, *Perfice gressus meos* hasta *vestigia mea*. El v. 6 comienza en *inclina aurem tuam* y omite *mihi*. El v. 7 termina con la invocación añadida en *sperantes in te, Domine*. |
+| Secreta, sobre las ofrendas | 363, 53 derecha | *Oblatum tibi, Domine, sacrificium* hasta *vivificet nos semper et muniat*. Conclusión indicada por *Per Dominum*. |
+| Prefacio de la Santísima Trinidad, antes del Sanctus | Rúbrica tras 363, 53 derecha, y [1082, 293](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=374), PDF 374 | Prefacio de la Santísima Trinidad prescrito *de tempore* (RGMR 482 y 494b, PDF 32). Tras el diálogo, desde *Vere dignum* hasta *una voce dicentes*. El Canon romano sigue al Sanctus sin inserción propia (RGMR 500-501). |
+| Comunión, antífona | 364, 53 derecha | Sal 42 (43), 4. Desde *Introibo ad altare Dei* hasta *qui laetificat iuventutem meam*, sin el *Et* inicial ni la segunda parte del versículo sobre la cítara. |
+| Poscomunión | 365, 53 derecha | *Supplices te rogamus, omnipotens Deus* hasta *dignanter deservire concedas*. Conclusión indicada por *Per Dominum nostrum*. |
+
+Se conserva la doxología del Introito (n.º 1, p. 1, PDF 82 y RGMR 427-428). Se omite el *Gloria in excelsis* (rúbrica tras 346, p. 50, PDF 131 y RGMR 432b). Las conclusiones de las tres oraciones siguen RG 115a (p. XIX, PDF 17) y el n.º 8 (p. 2, PDF 83). El *Per omnia* final de la Secreta abre el diálogo del Prefacio y se cuenta una sola vez (RGMR 480-481, PDF 32).
+
+El Tracto sustituye al Aleluya. No hay Secuencia, lectura suplementaria ni forma breve. Solo si se usa esta Misa en feria se conserva el Gradual sin el Tracto, se omite el Credo y se emplea el prefacio común (rúbricas tras 6 y 8 en la p. 2, tras 349 en la p. 50 y tras 359 en la p. 52). Esta variante queda fuera del domingo. Véanse RGMR 466-471, 475a y 477-478 (PDF 31). Para la conclusión ordinaria sin procesión siguen vigentes *Ite, missa est*, la bendición y el Último Evangelio habitual, comienzo de san Juan (RGMR 504-510, PDF 33). No se presupone elección musical ni ceremonia local.
+
+## Fuentes y cotejo de la edición española
+
+- El facsímil de 1962 fija la asignación y la forma latina. La publicación del latín heredado exige acreditar cada pasaje en un testimonio de dominio público según `src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml`. Se localizaron los textos en [Pustet, Ratisbona, 1862](https://archive.org/download/bub_gb_E7sPAAAAIAAJ/bub_gb_E7sPAAAAIAAJ.pdf), `artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3`, pp. 47-49 y 251-252 (PDF 133-135 y 337-338). El cotejo comprende también las fórmulas comunes (PDF 87-88), grafías y conclusiones. Se comprobaron las oraciones de 1962 a 200 y 400 ppp. Se excluyen las oraciones adicionales y la despedida de Pustet. Se conserva la extracción orientativa en `propers/retrieved.txt` y el texto cotejado, con discrepancias, en `propers/verified.md`. No se redistribuyen el facsímil ni su aparato.
+- Describir en español lo que piden la Colecta, la Secreta y la Poscomunión y lo que proclama el Prefacio. No se ha establecido aquí un misal manual español de dominio público. No reproducir versiones protegidas ni componer o traducir plegarias para la recitación.
+- Para los dos pasajes leídos y los cinco cantos se comprobaron los 49 versículos de referencia en la transcripción de Emendatio (CC0, versión 1.0.0) de Félix Torres Amat, *La Sagrada Biblia*, Barcelona, Montaner y Simón, 1883-1884. No falta ninguno. Coinciden los SHA-256 de los tres archivos con sus registros en `edition.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon`. En la primera aparición y en el apéndice de alcance se identificará esta Biblia como texto de estudio de dominio público, distinto del texto litúrgico proclamado. Dar los versículos bíblicos sin rehacer en español los cortes ni las adaptaciones de los cantos.
+- Las tablas registradas `scan-collation-*` y `scan-corrections-*` no cubren estos pasajes. Se cotejaron los USFM, los archivos de versículos y las nueve imágenes indicadas. La lectura impresa prevalece. En Sal 43 (44), 2 se repone la raya después de «contado». Se conserva «Cura su llagas» en Sal 59 (60), 4. En Lc 8, 10 va en cursiva «en castigo de su malicia, se les habla». Las demás adiciones se señalan en el texto cotejado. Véanse `research/renderings.toml`, `research/source-bindings.toml` y `research/review-dependencies.toml`.
+
+| Texto completo disponible en la transcripción | Archivo registrado | Hojas cotejadas |
+| --- | --- | --- |
+| Introito, Sal 43 (44), 23-26. 2 | `usfm-21-psa-62452afc` | III, AI158, 0030-0031 |
+| Epístola, 2 Co 11, 19-33 y 12, 1-9 | `usfm-54-2co-545fa942` | IV, AI159, 0245 |
+| Gradual, Sal 82 (83), 19. 14 | `usfm-21-psa-62452afc` | III, AI158, 0050 |
+| Tracto, Sal 59 (60), 4. 6 | `usfm-21-psa-62452afc` | III, AI158, 0038 |
+| Evangelio, Lc 8, 4-15 | `usfm-49-luk-1f073b83` | IV, AI159, 0082-0083 |
+| Ofertorio, Sal 16 (17), 5. 6-7 | `usfm-21-psa-62452afc` | III, AI158, 0018-0019 |
+| Comunión, Sal 42 (43), 4 | `usfm-21-psa-62452afc` | III, AI158, 0030 |

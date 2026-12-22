@@ -1,0 +1,914 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/19-sexagesima"
+numbering = "vulgate"
+
+[[sources]]
+id = "typica-sexagesima"
+binding_index = 1
+binding_sha256 = "47a89fab478007a860e9bdc672352a02c3bf483e48ec93277a4c9eecb780ea9d"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "January 31, RG 12,73,91–95,109–111,115,128, RGMR 427–432,434,466–471,475,477–482,494,500–501,504–510, nos. 1,8,346,349,355–365,1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Controlling calendar, rubrics, appointments and Latin text."
+
+[[sources]]
+id = "typica-prayers"
+binding_index = 2
+binding_sha256 = "2f959c8ecf1c4e5ff4d684b4720764abe8fdb3e295768f54a951021c4b578ae2"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-sexagesima-orations"
+source_fingerprint = "sha256:779237df8e31d596867bdeda717327c43bf9ca5e135dfdaafc155dded5eeea02"
+locus = "Collect at printed p. 51, no. 357; artifact PDF p. 132; Secret at printed p. 53, no. 363; artifact PDF p. 134; Postcommunion at printed p. 53, no. 365; artifact PDF p. 134"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The three appointed prayers are liturgical texts."
+
+[[sources]]
+id = "pustet-images"
+binding_index = 3
+binding_sha256 = "e39857fc2c301633d9a980b67901aeb3c36f875f7ceb7f515f54df8159e6a22d"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 1–2, 47–49, 251–252 (PDF 87–88, 133–135, 337–338)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 1862 images attest the earlier Latin forms and the common formulas."
+
+[[sources]]
+id = "pustet-pull"
+binding_index = 4
+binding_sha256 = "76cec2e1a399bdc5e9de4f81d51a4b09ef6bd1808b97efd62edd8ec4ba3f8673"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "lines 18606–18884"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The OCR preserves the unedited starting text and neighboring material for collation."
+
+[[sources]]
+id = "benziger-boundaries"
+binding_index = 5
+binding_sha256 = "000d8965239b8c5fff2c18d30936d562ea1af90d2f782f9d03de5c7128f1baeb"
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
+source_fingerprint = "sha256:5c2d162e9079b438862a80692742bb1e85a16c60e9730040aeef4a0275a32144"
+locus = "lines 25424–25448, lines 25630–25651"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The OCR locates the Mass and the short ending."
+
+[[sources]]
+id = "lasance-sunday"
+binding_index = 6
+binding_sha256 = "f1035d14c15c254370009b447bfc9d5005af5068e1fcacf0e1fd9a68b5b0f223"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "pp. 103, 206–211, 772–774, 819"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Sunday pages and the Ordinary supply the historical study English."
+
+[[sources]]
+id = "lasance-collect"
+binding_index = 7
+binding_sha256 = "cad74f934ffa30b902d2194e758124c3c11eda86f79e6f61587fd88b657ebc12"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-sexagesima--main--collect--all--1"
+source_fingerprint = "sha256:365d63656803b3cdb9cf0224fa8b5cc0329a331e77db9d8a7977b3aa29887eac"
+locus = "Lasance/Walsh revised-1945: Sexagesima Sunday, Collect. Own source section and full continuation inspected.; printed pp. 206-207; PDF pp. 206-207"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The registered Collect records the wording across the page break."
+
+[[sources]]
+id = "icrsp-january"
+binding_index = 8
+binding_sha256 = "af6bc3bf2d3b93cccb3afbb2832f7d3625b1a10234bdbd26df24fd8524b499a3"
+source_id = "artifact.icrsp-france.ordo.2026-12-21-web.html-d8b82684"
+source_fingerprint = "sha256:ba8b4a246568916edd5a711c1f2d061b6d8db923daf64b677a40ae98d53e8c13"
+locus = "2027-01-24, 2027-01-31"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The provincial Ordo corroborates the Sundays and separates local directions."
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 9
+binding_sha256 = "88907978a998f57eac03e9b6a1ee6d9121080c973708ea4adbf0283f27a56552"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.16.1-15, Ps.42.1-5, Ps.43.1-26, Ps.59.1-14, Ps.82.1-19, Ps.64.14, Ps.65.4, Ps.103.25-26, Ps.119.5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The five appointed psalms control biblical wording and verse divisions. Verse 1 of Psalms 16, 42 and 59 names David. Only Psalm 59 continues with the campaigns in verse 2. The four additional psalms identify passages used by Anthony."
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 10
+binding_sha256 = "210becfd42c71d031f0651bffe96cef7b5a3b9fe561e40afad794a6754c7334a"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.8.1-56, Luke.4.19, Luke.15.4-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Chapter 8 supplies the Gospel and its context. Chapters 4 and 15 help identify Anthony’s allusions."
+
+[[sources]]
+id = "clementine-paul"
+binding_index = 11
+binding_sha256 = "c8d1d8a2c25d35e5fb958d2ce9956a4e903f3c763eafb1c93468613cedc9800e"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-54-2-corinthians-3f55ae7b"
+source_fingerprint = "sha256:ea2cf7fbc67cab278014e3602d0ba89a0c5fed1d0c21d075ae20d83e28ec8d61"
+locus = "2Cor.11.1-33, 2Cor.12.1-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Both chapters supply the context of the continuous Epistle."
+
+[[sources]]
+id = "challoner-psalms"
+binding_index = 12
+binding_sha256 = "2423651262777fe3e543322c1e3399743faa4ea8f28d6b5c3806a2b1761b8da4"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.16.1-15, Ps.42.1-6, Ps.43.1-26, Ps.59.1-14, Ps.82.1-19"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This historical English Bible supplies the psalm texts, including the separate verse for the harp. It distinguishes a prayer of David (16:1), a psalm for David (42:1) and a title addressed to David himself (59:1)."
+
+[[sources]]
+id = "challoner-luke"
+binding_index = 13
+binding_sha256 = "2f1cc3e530b6eaaf840f985afab44c88d0e12058f8456835ce62247d19d5f59a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke.8.1-56, Luke.1.1-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This historical English Bible supplies the Gospel context and the author’s prologue."
+
+[[sources]]
+id = "challoner-paul"
+binding_index = 14
+binding_sha256 = "8a0412250953393047656249bd397020bf7fdab917c1c520891897a410814b4a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-54-2-corinthians-f732ea5d"
+source_fingerprint = "sha256:d46805368cfb0a0832754b383d0c21f3e10361c941f720df0f6e28be6a1f43d2"
+locus = "2Cor.1.1, 2Cor.11.1-33, 2Cor.12.1-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The letter identifies its recipients in the opening address. Chapters 11 and 12 supply the continuous lesson."
+
+[[sources]]
+id = "challoner-david"
+binding_index = 15
+binding_sha256 = "460eddc53165ebd99dbafdcbc8c978a041f98ebfbad06ece754767050563b94a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-10-2-kings-43e91e43"
+source_fingerprint = "sha256:061272147044e3f69c09a97f95c580308b2ef47bfbb3f353a01b1cbbb345e106"
+locus = "2Kings.5.4-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The forty years and the succession of Hebron and Jerusalem describe David’s reign. They leave the campaigns in Psalm 59:2 undated."
+
+[[sources]]
+id = "augustine-16-1-8"
+binding_index = 16
+binding_sha256 = "120caf2e54b1faffcfefaf0ccb33cf92553186c399e5c2fe5029bbe3438226ef"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Enarrationes, NPNF I.8, Psalm XVII, §§1–8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "NPNF I.8, Psalm XVII, §§1–8. Augustine gives the prayer to Christ with his body, the Church. The prayer runs from the plea for justice to the first words about the wicked in verse 9."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.16.1-8"]
+
+[[sources]]
+id = "augustine-42-5"
+binding_index = 16
+binding_sha256 = "120caf2e54b1faffcfefaf0ccb33cf92553186c399e5c2fe5029bbe3438226ef"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Enarrationes, NPNF I.8, Psalm XLIII, §5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "NPNF I.8, Psalm XLIII, §5. Augustine explains the altar, the renewal of youth and praise on the harp together. All three belong to verse 4 in the Clementine Vulgate."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42.5"]
+
+[[sources]]
+id = "augustine-43-3"
+binding_index = 16
+binding_sha256 = "120caf2e54b1faffcfefaf0ccb33cf92553186c399e5c2fe5029bbe3438226ef"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Enarrationes, NPNF I.8, Psalm XLIV, §3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "NPNF I.8, Psalm XLIV, §3. The fathers recount the gift of the land. Augustine contrasts the sword of the people with the arm of God. The title takes the first verse in the Vulgate."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-43.3"]
+
+[[sources]]
+id = "augustine-43-18-21"
+binding_index = 16
+binding_sha256 = "120caf2e54b1faffcfefaf0ccb33cf92553186c399e5c2fe5029bbe3438226ef"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Enarrationes, NPNF I.8, Psalm XLIV, §§18–21"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "NPNF I.8, Psalm XLIV, §§18–21. The martyrs ask that their persecutors know the risen Lord. Augustine continues through the plea for help for the sake of God’s name."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-43.18-21"]
+
+[[sources]]
+id = "augustine-59-4-7"
+binding_index = 16
+binding_sha256 = "120caf2e54b1faffcfefaf0ccb33cf92553186c399e5c2fe5029bbe3438226ef"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Enarrationes, NPNF I.8, Psalm LX, §§4–7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "NPNF I.8, Psalm LX, §§4–7. The shaking of the earth troubles the conscience. Augustine follows the warnings of the wine and the bow with the prayer for salvation at God’s right hand. English verses 2–5 correspond to Vulgate verses 4–7."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-scratton-coxe.psalm-59.4-7"]
+
+[[sources]]
+id = "augustine-82-8-12"
+binding_index = 16
+binding_sha256 = "120caf2e54b1faffcfefaf0ccb33cf92553186c399e5c2fe5029bbe3438226ef"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Enarrationes, NPNF I.8, Psalm LXXXIII, §§8–12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "NPNF I.8, Psalm LXXXIII, §§8–12. The last words of verse 12 name the princes whose ambition Augustine explains in verse 13. From the wheel and flying stubble he proceeds to judgment and the conversion of some enemies."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-82.8-12"]
+
+[[sources]]
+id = "bellarmine-psalm-16-explanation-5"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 16, explanation 5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 16, explanation 5 in John O’Sullivan’s abridged English translation. Perseverance in justice requires the grace of God."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-16-explanation-5"]
+
+[[sources]]
+id = "bellarmine-psalm-16-explanation-6"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 16, explanation 6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 16, explanation 6 in John O’Sullivan’s abridged English translation. Earlier answers give the petitioner confidence to ask again."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-16-explanation-6"]
+
+[[sources]]
+id = "bellarmine-psalm-16-explanation-7"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 16, explanation 7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 16, explanation 7 in John O’Sullivan’s abridged English translation. Innocence of one accusation leaves room to plead for mercy over other sins."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-16-explanation-7"]
+
+[[sources]]
+id = "bellarmine-psalm-42-explanation-4"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 42, explanation 4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 42, explanation 4 in John O’Sullivan’s abridged English translation. The worshipper offers praise in the heavenly house and recovers his youth. The harp belongs to the next explanation."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-42-explanation-4"]
+
+[[sources]]
+id = "bellarmine-psalm-43-explanation-1"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 43, explanation 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 43, explanation 1 in John O’Sullivan’s abridged English translation. The ears and the testimony of trustworthy fathers give certainty to the account of God’s deeds. The Vulgate counts the title as verse 1."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-43-explanation-1"]
+
+[[sources]]
+id = "bellarmine-psalm-43-explanation-20-21"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 43, explanation 20–21"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 43, explanation 20–21 in John O’Sullivan’s abridged English translation. God knows the secrets of the heart and the fidelity of those counted as sheep for slaughter."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-43-explanation-20-21"]
+
+[[sources]]
+id = "bellarmine-psalm-43-explanation-22"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 43, explanation 22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 43, explanation 22 in John O’Sullivan’s abridged English translation. The plea that God awake asks him to end the persecution."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-43-explanation-22"]
+
+[[sources]]
+id = "bellarmine-psalm-43-explanation-23"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 43, explanation 23"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 43, explanation 23 in John O’Sullivan’s abridged English translation. The hidden face and forgetfulness express the absence of help."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-43-explanation-23"]
+
+[[sources]]
+id = "bellarmine-psalm-43-explanation-24"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 43, explanation 24"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 43, explanation 24 in John O’Sullivan’s abridged English translation. To pray prostrate expresses the utmost humility."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-43-explanation-24"]
+
+[[sources]]
+id = "bellarmine-psalm-43-explanation-25"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 43, explanation 25"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 43, explanation 25 in John O’Sullivan’s abridged English translation. The appeal to God’s name opens four questions about suffering and the petitions of the innocent."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-43-explanation-25"]
+
+[[sources]]
+id = "bellarmine-psalm-59-explanation-2"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 59, explanation 2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 59, explanation 2 in John O’Sullivan’s abridged English translation. The land can mean Israel or the Church throughout the world. The one who struck can heal. The title fills two verses in the Vulgate."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-59-explanation-2"]
+
+[[sources]]
+id = "bellarmine-psalm-59-explanation-3"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 59, explanation 3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 59, explanation 3 in John O’Sullivan’s abridged English translation. The cup of sorrow brings the people to penance."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-59-explanation-3"]
+
+[[sources]]
+id = "bellarmine-psalm-59-explanation-4"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 59, explanation 4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 59, explanation 4 in John O’Sullivan’s abridged English translation. Present affliction warns of judgment. The prayer for deliverance of the beloved closes the verse."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-59-explanation-4"]
+
+[[sources]]
+id = "bellarmine-psalm-82-explanation-13"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 82, explanation 13"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 82, explanation 13 in John O’Sullivan’s abridged English translation. The wheel rolls down a precipice. The wind scatters the straw. Bellarmine reads both as predictions of the fate of persecutors."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-82-explanation-13"]
+
+[[sources]]
+id = "bellarmine-psalm-82-explanation-16-18"
+binding_index = 17
+binding_sha256 = "6255d0d8537b0b7a15e8f938d958059a1ceab4a7dc297b8f5d6897c79d1d4592"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 82, explanation 16–18"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalm 82, explanation 16–18 in John O’Sullivan’s abridged English translation. Shame leads some to conversion. The obstinate too will learn the Lord’s power against their will."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-82-explanation-16-18"]
+
+[[sources]]
+id = "gregory-xv"
+binding_index = 18
+binding_sha256 = "39b22c9320d0295816fcae73f16ad6e834a6ae78efe999647cecad4e1f85b5f8"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homilia XV, §§1–5, lines 155–162"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Gregory, Homily XV, Sexagesima at St Paul’s. The lection runs from the gathering of the crowd to the fruit of patient hearing in Luke 8:4–15. Gregory compares Matthew 13:22 on deceitful riches in §1 and closes in §5 with the example of Servulus."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.15.1-5-luke-8"]
+
+[[sources]]
+id = "cyril-xli"
+binding_index = 19
+binding_sha256 = "a4a9acac47f2a90c3ab4945f6cda0d1ff5e8512c1cce96fe593124b3758108d1"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-04-sermons-39-46-a4dd68bd"
+source_fingerprint = "sha256:584cf6d65c5d82860e4c6db85c49fa75bf3a11a34fcffc1f5760939b93e379b4"
+locus = "Sermon XLI, HTML lines 92–115, converted text lines 57–81"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Cyril, Sermon XLI, from the heading to the doxology. The lemma gives Luke 8:4–8. The explanation includes the question and the Lord’s answer through verse 15. The close compares the three yields in Matthew 13:8 with the three losses."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-41"]
+
+[[sources]]
+id = "anthony-sexagesima"
+binding_index = 20
+binding_sha256 = "7a94cd08609ce3e9489db2f05b326bc8916b4b3b0c70687cc970a5111e623883"
+source_id = "artifact.anthony-of-padua.sermons-for-sundays-and-festivals.2026-09-05-spilsbury-hosted-compilation.compilation-pdf-3699ff43"
+source_fingerprint = "sha256:533c8a3b3ee1941ebfb0aeb49fce670f1f4920f455bfe2326f6fdb23ba7471e2"
+locus = "Sexagesima, §§1–12, especially §§2–3 and 6–12, PDF 3, extracted lines 1087–1425"
+relationship = "liturgical-commentary"
+disposition = "rejected"
+reason = "Spilsbury reserves rights in this translation. The sermon joins the four soils to the Introit and applies selected verses of Paul to different ways of life. The English reading gives three yields under Luke’s name. See the section on Scripture in Anthony’s sermon in scope.md for the grounds of the separated ranges. The matching Latin sermon has not been established in the registered holdings."
+missing_criteria = ["permission-to-republish-spilsbury-translation"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 8, first_verse = 5, last_chapter = 8, last_verse = 8 },
+  { token = "Luke", first_chapter = 8, first_verse = 11, last_chapter = 8, last_verse = 12 },
+  { token = "Luke", first_chapter = 8, first_verse = 14, last_chapter = 8, last_verse = 14 },
+  { token = "Is", first_chapter = 32, first_verse = 20, last_chapter = 32, last_verse = 20 },
+  { token = "Eccles", first_chapter = 1, first_verse = 7, last_chapter = 1, last_verse = 7 },
+  { token = "Gen", first_chapter = 3, first_verse = 19, last_chapter = 3, last_verse = 19 },
+  { token = "Is", first_chapter = 52, first_verse = 6, last_chapter = 52, last_verse = 6 },
+  { token = "Gen", first_chapter = 26, first_verse = 12, last_chapter = 26, last_verse = 12 },
+  { token = "Is", first_chapter = 35, first_verse = 10, last_chapter = 35, last_verse = 10 },
+  { token = "Ps", first_chapter = 119, first_verse = 5, last_chapter = 119, last_verse = 5 },
+  { token = "Cant", first_chapter = 2, first_verse = 12, last_chapter = 2, last_verse = 12 },
+  { token = "Is", first_chapter = 27, first_verse = 8, last_chapter = 27, last_verse = 8 },
+  { token = "Luke", first_chapter = 15, first_verse = 4, last_chapter = 15, last_verse = 6 },
+  { token = "Gen", first_chapter = 6, first_verse = 14, last_chapter = 6, last_verse = 15 },
+  { token = "Matt", first_chapter = 11, first_verse = 28, last_chapter = 11, last_verse = 28 },
+  { token = "Eccles", first_chapter = 11, first_verse = 6, last_chapter = 11, last_verse = 6 },
+  { token = "Mark", first_chapter = 4, first_verse = 28, last_chapter = 4, last_verse = 28 },
+  { token = "Gen", first_chapter = 1, first_verse = 11, last_chapter = 1, last_verse = 11 },
+  { token = "Ps", first_chapter = 64, first_verse = 14, last_chapter = 64, last_verse = 14 },
+  { token = "Is", first_chapter = 51, first_verse = 23, last_chapter = 51, last_verse = 23 },
+  { token = "Is", first_chapter = 28, first_verse = 3, last_chapter = 28, last_verse = 3 },
+  { token = "Os", first_chapter = 7, first_verse = 9, last_chapter = 7, last_verse = 9 },
+  { token = "Ps", first_chapter = 82, first_verse = 11, last_chapter = 82, last_verse = 11 },
+  { token = "Abd", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 3 },
+  { token = "Jer", first_chapter = 18, first_verse = 14, last_chapter = 18, last_verse = 14 },
+  { token = "Matt", first_chapter = 13, first_verse = 6, last_chapter = 13, last_verse = 6 },
+  { token = "Joel", first_chapter = 1, first_verse = 17, last_chapter = 1, last_verse = 17 },
+  { token = "Matt", first_chapter = 19, first_verse = 27, last_chapter = 19, last_verse = 27 },
+  { token = "Jer", first_chapter = 46, first_verse = 20, last_chapter = 46, last_verse = 20 },
+  { token = "Is", first_chapter = 33, first_verse = 12, last_chapter = 33, last_verse = 12 },
+  { token = "Lev", first_chapter = 17, first_verse = 14, last_chapter = 17, last_verse = 14 },
+  { token = "Os", first_chapter = 10, first_verse = 8, last_chapter = 10, last_verse = 8 },
+  { token = "Ps", first_chapter = 103, first_verse = 25, last_chapter = 103, last_verse = 26 },
+  { token = "Matt", first_chapter = 7, first_verse = 13, last_chapter = 7, last_verse = 13 },
+  { token = "Joel", first_chapter = 1, first_verse = 6, last_chapter = 1, last_verse = 7 },
+  { token = "Ps", first_chapter = 43, first_verse = 23, last_chapter = 43, last_verse = 26 },
+  { token = "Ps", first_chapter = 65, first_verse = 4, last_chapter = 65, last_verse = 4 },
+  { token = "2Cor", first_chapter = 11, first_verse = 19, last_chapter = 11, last_verse = 20 },
+  { token = "2Cor", first_chapter = 11, first_verse = 27, last_chapter = 11, last_verse = 27 },
+  { token = "2Cor", first_chapter = 12, first_verse = 2, last_chapter = 12, last_verse = 4 },
+]
+
+[[sources]]
+id = "chrysostom-homily-24"
+binding_index = 21
+binding_sha256 = "eac676da20a8274df1e920196d7fd9b5d4d186e78865c45728571abfdd9e4938"
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-24"
+source_fingerprint = "sha256:88f71ee6f1385dccb1411bfbf8d613d11eb636156655764d7e75dfd157a29dc4"
+locus = "Homily 24 on 2 Corinthians, §2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Chrysostom explains the supposed wisdom of submitting to predatory teachers."
+passage_ids = ["passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-24"]
+
+[[sources]]
+id = "chrysostom-homily-25"
+binding_index = 22
+binding_sha256 = "bcc64f6e9ef7dea390bc697466723b3b982cefbd75ae7fb5deecdf9b7902fe17"
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-25"
+source_fingerprint = "sha256:9ded7b80721ef4eff88d0708d5cab2285437de4db98c16569836bcf04d24b453"
+locus = "Homily 25 on 2 Corinthians, §2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Chrysostom explains Paul’s identification with the weakest members of the churches."
+passage_ids = ["passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-25"]
+
+[[sources]]
+id = "chrysostom-homily-26"
+binding_index = 23
+binding_sha256 = "54d44e34659f811684fbcf24ea5795f1fd692d7cd768cd4454afcd67e8c2c88e"
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-26"
+source_fingerprint = "sha256:4dff2daba754f3f7f8ed2e3270fdea1a0913ec1900f96d19f38c56c33f1d317e"
+locus = "Homily 26 on 2 Corinthians, §§1–4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Chrysostom interprets the visions, the thorn and the answer to Paul’s prayer through verse 10. In §4 he explains the danger of idolatry when people admire men beyond their deserts."
+passage_ids = ["passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-26"]
+
+[[sources]]
+id = "chrysostom-patronage"
+binding_index = 23
+binding_sha256 = "54d44e34659f811684fbcf24ea5795f1fd692d7cd768cd4454afcd67e8c2c88e"
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-26"
+source_fingerprint = "sha256:4dff2daba754f3f7f8ed2e3270fdea1a0913ec1900f96d19f38c56c33f1d317e"
+locus = "Homily 26 on 2 Corinthians, §5"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "The crowned ruler asking the apostles for patronage supplies an analogy for the Collect. The homily’s Scripture remains the subject of its own recorded edge."
+passage_ids = ["passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-26"]
+
+[[sources]]
+id = "dessain-ocr"
+binding_index = 24
+binding_sha256 = "f8601393f95de02dcac7d87a46c97082857b885faf0516d2df70938cb4250f1e"
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-ocr-2b7b11dc"
+source_fingerprint = "sha256:fc0fe651fc1f34b1d124831a6538442a81cd47acb7ec6161c19a7bfb4269aadf"
+locus = "Dessain II, II ad Corinthios XII, lectio 3, OCR lines 13350–13438 and 13535–13575"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The locator misreads Latin words and breaks the text across columns. The printed pages control the interpretation."
+missing_criteria = ["reliable-transcription-from-page-images"]
+scripture_extents = [{ token = "2Cor", first_chapter = 12, first_verse = 7, last_chapter = 12, last_verse = 9 }]
+
+[[sources]]
+id = "dessain-xi"
+binding_index = 25
+binding_sha256 = "e0a3189a7fdaeb71292af5ec8f7ab98a410f508dd95bc0e4f979d9e1b9ca682a"
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.ia-pdf-8d69fd95"
+source_fingerprint = "sha256:5fcad52d2fe395b5ce61c901a137a6119d0bb1c7fa8f8a8a3af725712ea04f7c"
+locus = "Dessain II, II ad Corinthios XI, p. 113, right column, PDF 120"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The checked column explains the loss of liberty and ends mid-sentence. The historical Latin can be separated from the modern wrapper, but the checked images lack a verified continuous transcription under the constituent commentary."
+missing_criteria = ["constituent-commentary-segment", "image-collated-latin-transcription"]
+scripture_extents = [{ token = "2Cor", first_chapter = 11, first_verse = 19, last_chapter = 11, last_verse = 20 }]
+
+[[sources]]
+id = "dessain-xii"
+binding_index = 25
+binding_sha256 = "e0a3189a7fdaeb71292af5ec8f7ab98a410f508dd95bc0e4f979d9e1b9ca682a"
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.ia-pdf-8d69fd95"
+source_fingerprint = "sha256:5fcad52d2fe395b5ce61c901a137a6119d0bb1c7fa8f8a8a3af725712ea04f7c"
+locus = "Dessain II, II ad Corinthios XII, lectio 3, pp. 129–132, PDF 134–137"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The lectio continues through verse 10 before the next heading. The historical Latin can be separated from the modern wrapper, but the checked images lack a verified continuous transcription under the constituent commentary."
+missing_criteria = ["constituent-commentary-segment", "image-collated-latin-transcription"]
+scripture_extents = [{ token = "2Cor", first_chapter = 12, first_verse = 7, last_chapter = 12, last_verse = 10 }]
+
+[[sources]]
+id = "encyclopedia-corinthians"
+binding_index = 26
+binding_sha256 = "24f0b9f55129d9c2950d381ede77dcc1b0c5f119bbf9ed4c7308bc3eb3184d91"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04364a-2b6b401d-article-text"
+source_fingerprint = "sha256:2c5a67a9de90b5b450ea940a7cb51ea9be20294327949032898093fe32b1f20c"
+locus = "Epistles to the Corinthians, line 111"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical reference for the interval between letters and travel through Macedonia."
+
+[[sources]]
+id = "encyclopedia-paul"
+binding_index = 27
+binding_sha256 = "8da4a0b3e5392e82b7ecf92d470b1b06549e4ea1ce75a9ad112256ee89c0e97b"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "St. Paul, line 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical reference for a proposed year for the second letter."
+
+[[sources]]
+id = "encyclopedia-psalms"
+binding_index = 28
+binding_sha256 = "8b99136d6f6c0e7c853f36e51ab83eed1a3462785ca54c4af5ec5f20b1223490"
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
+source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
+locus = "Psalms, lines 72, 158, 162, 172, 176"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article lists Hebrew Psalm 43 as anonymous and discusses the Korahite group separately. It also reports competing dates for the Asaphite Psalm 82 in Vulgate numbering."
+
+[[sources]]
+id = "encyclopedia-testament"
+binding_index = 29
+binding_sha256 = "719c7944fee3ac084d4b370faedf214f4b92e882b9b8945c23f794e32da26013"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The New Testament, line 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article reports a proposed composition date for Luke."
+
+[[sources]]
+id = "encyclopedia-luke"
+binding_index = 30
+binding_sha256 = "4e1f11490db81776e16f86088130e3fe3e77f52ec5fdd28abd2fa2efccd1d0a9"
+source_id = "artifact.catholic-encyclopedia.volume-9.new-york-1910.newadvent-09420a-9b79d2a9-article-text"
+source_fingerprint = "sha256:6aecb06a7fe8ccae8001ed3a565a1583c995a60d3220799da7846da43a1c2282"
+locus = "Gospel of Saint Luke, line 28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article reports the Achaia tradition with a qualification."
+
+[[sources]]
+id = "biblical-commission-luke"
+binding_index = 31
+binding_sha256 = "aa569a22096568ea296014cd0c56083776ea844648eefdc26072421910101045"
+source_id = "passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"
+source_fingerprint = "sha256:bfd0d8ccb0b19b093c81145ef7a767e5ceca93476dff495d146e0d8c0672631f"
+locus = "Responsa VI–VII, AAS 4 (1912), p. 464"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Responsa VI–VII address the date of the Gospel in relation to Acts and Paul’s imprisonment."
+
+[[sources]]
+id = "nabre-psalms-extract"
+binding_index = 32
+binding_sha256 = "f2b57d04c27c90bc649bb854a7794ab35a524f51cf5ed0b4d0e2126d8430ea62"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+locus = "The Book of Psalms, reader lines 309–310"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The introductory paragraphs address collection history and superscriptions."
+
+[[sources]]
+id = "nabre-psalms-html"
+binding_index = 33
+binding_sha256 = "02aecd229bb734919166644cfe9162a72c951e1e1b5d0a9ac7ae44c9b9eff0b0"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-21-usccb-web.psalms-introduction-html-ed6c06b1"
+source_fingerprint = "sha256:a7722ab3b84e65319e1d9718d821d24e41d2a27e1065ea056a499d5156aac1b4"
+locus = "The Book of Psalms, first two paragraphs, HTML lines 914–916"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The owner page corroborates the collective chronological limit."
+
+[[sources]]
+id = "augustinus-chronology"
+binding_index = 34
+binding_sha256 = "04ba81c2d05ec13a4664fa667be20a09c8d2f1d8ff9cb9c3397eee0d7b720ec9"
+source_id = "artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d"
+source_fingerprint = "sha256:5c0f18d8472e66612ff885b073884ed87a9fcae9ff0eb187b18ffb60427bdaa2"
+locus = "Tavola cronologica, lines 23–36, 49–59, 258–279, 390–400, 632–642, 1277"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chronology compares proposed dates for Augustine’s expositions."
+
+[[sources]]
+id = "payne-smith-introduction"
+binding_index = 35
+binding_sha256 = "04414d9794600dafee9c5126e926e95d1c2dfe91209f5d20d13b0d37392797c3"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-00-intro-d9bc8960"
+source_fingerprint = "sha256:7c098cfb8f422dd711d9bc0393bbc7de1f43512395366faf76f1a04ccb90beca"
+locus = "Payne Smith, Introduction, lines 75–76"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The translator discusses how Cyril preached and the text behind the lemmata."
+
+[[sources]]
+id = "clementine-matthew"
+binding_index = 36
+binding_sha256 = "9c90835e753abed133b9ea2d304be84b1e69d6c745fac3ac0805291a9d30544d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.13.8, Matt.13.22-23, Matt.7.13-14, Matt.11.28, Matt.13.6, Matt.19.27"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical text identifies parallels in Gregory, Cyril and Anthony."
+
+[[sources]]
+id = "bute-ocr"
+binding_index = 37
+binding_sha256 = "e6b1ccf01d6592c78695cbc8181034c617a8ca4ad34fd3040aa23024ecc90dc3"
+source_id = "artifact.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.ia-djvu-text-4f48bba8"
+source_fingerprint = "sha256:c184db02b11b3ff4e22a3241e772e369d47874ad999e241a1e0f8ca976ee941c"
+locus = "Winter, Sexagesima, third nocturn, lines 57148–57271"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The OCR corrupts the homily number and two initials. The English excerpt admitted from the scan corrects them."
+missing_criteria = ["accurate-optical-text"]
+scripture_extents = [
+  { token = "Luke", first_chapter = 8, first_verse = 5, last_chapter = 8, last_verse = 5 },
+  { token = "Luke", first_chapter = 8, first_verse = 7, last_chapter = 8, last_verse = 7 },
+  { token = "Luke", first_chapter = 8, first_verse = 10, last_chapter = 8, last_verse = 12 },
+  { token = "Luke", first_chapter = 8, first_verse = 14, last_chapter = 8, last_verse = 15 },
+  { token = "Matt", first_chapter = 13, first_verse = 22, last_chapter = 13, last_verse = 22 },
+]
+
+[[sources]]
+id = "bute-gregory-xv"
+binding_index = 38
+binding_sha256 = "b119bee8bddd9cb45d9c1abd5d44de0aab7f04aae7bfd84383aae183976f6692"
+source_id = "artifact.catholic-church.breviarium-romanum.blackwood-bute-winter-1908.english-completion-20261029-postconciliar-bute1908-pdf"
+source_fingerprint = "sha256:dfec0bea7679eced6b26dec737f6d4069e7693f1a23b41f84f039c3e64529ceb"
+locus = "Winter, Sexagesima, third nocturn, lessons VII–IX, pp. 435–436, Homily XV §1 and beginning of §2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bute, Winter (1908), Sexagesima, third nocturn, lessons VII–IX, pp. 435–436. Gregory connects the seed, birds and thorns of Luke 8:5 and 7 with Christ’s use of parables and his explanation of the word and the devil in verses 10–12. He treats the riches and the retention of the word in verses 14–15, explaining why Matthew 13:22 calls riches deceitful. The lessons end at the comparison with a sick stomach in Homily XV §2."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.sexagesima-lessons"]
+
+[[sources]]
+id = "clementine-gen"
+binding_index = 39
+binding_sha256 = "a865ea71589f916e20910ef980c3b68e77e3fd4af8a4ac63a823c8eb5a9547ab"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-01-genesis-aef47948"
+source_fingerprint = "sha256:5df2123b7aac068d93661dfff80cc9cd65231a5056a1e8688ade8551d006da79"
+locus = "Gen.3.19, Gen.26.12, Gen.6.14-15, Gen.1.11, Gen.3.9, Gen.5.29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-lev"
+binding_index = 40
+binding_sha256 = "4fbd0519736c1a25d1b2bbf5df70ef4380619b2c186f031b9624f7d3f361c78d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-03-leviticus-8c16a38f"
+source_fingerprint = "sha256:a4d36526218aa6d3bc07f5cac8ece09ae5ed05385c5e1c15a121552f7955530b"
+locus = "Lev.17.14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-eccles"
+binding_index = 41
+binding_sha256 = "9bd73b043ff6cdeb55780e1f51c8e92613395c873b494c247426bd54fd437e6b"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-23-ecclesiastes-c887c1be"
+source_fingerprint = "sha256:a69f254424b8180c730ac296bd43a18df89616ed79367225628c8b4a69655297"
+locus = "Eccles.1.7, Eccles.11.6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-cant"
+binding_index = 42
+binding_sha256 = "016a37c63b62707a372ed6ab4fe58e567b706b481d724e934633a5010fd63f59"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+locus = "Cant.2.12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-ecclus"
+binding_index = 43
+binding_sha256 = "1ec5a15ffaec843074f037c3fe56f7bac876028d11c62a58d527b8cdd75be64b"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+source_fingerprint = "sha256:4684fa2aecac39a227241c498dc62c7533a1d2a760a7e2040f6ce6383ffa848e"
+locus = "Ecclus.9.10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-is"
+binding_index = 44
+binding_sha256 = "53669662b871ae35f907b4653f5684b525fd018d3989f3f0f0fb50574fe19fc1"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Is.32.20, Is.52.6, Is.35.10, Is.27.8, Is.51.23, Is.28.3, Is.33.12, Is.61.2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-jer"
+binding_index = 45
+binding_sha256 = "8eab336bb4be13e31d224f7273b089e76dca7883a0b46a6f095909f1dfc1f956"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-28-jeremias-b95e824b"
+source_fingerprint = "sha256:c98fbf3b45d0574987077decf419c93dd9b50901a4a298cd7df79eb64a54cdbe"
+locus = "Jer.18.14, Jer.46.20, Jer.1.14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-ezech"
+binding_index = 46
+binding_sha256 = "6e1197d62a097c167009d837eb7975b643c1290a7e59aaed7a97a0bc10b99363"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-31-ezechiel-f0675e77"
+source_fingerprint = "sha256:c91b9fa9dc5a8e1948174d494dbd3f0746a128e5b31173d33765b7fc9a1167a3"
+locus = "Ezech.14.14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-os"
+binding_index = 47
+binding_sha256 = "2170f664019da12099baffffc9a8d19ed1019029390a5f041d8be2bc974be470"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-33-osee-0341e42a"
+source_fingerprint = "sha256:ad284197ea041098b03dc689d77d3f5ba3aa531f1252a759f85d50d4cef5d89a"
+locus = "Os.7.9, Os.10.8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-joel"
+binding_index = 48
+binding_sha256 = "4dc75166671d60885e5cc817f136a0451ff534d9299a4e19cb63e5367eb98c50"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-34-joel-0f92ea56"
+source_fingerprint = "sha256:8d1a808a19b5702d2a6a0b1bebf36d4b98b76be55f67148a96fe664cb009e328"
+locus = "Joel.1.17, Joel.1.6-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-abd"
+binding_index = 49
+binding_sha256 = "a59e0b65dee6d0d78948e1f1afbeffcf258cad0f455a0bbc4412aad8aa451100"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-36-abdias-9ad1b58f"
+source_fingerprint = "sha256:f3f2097a40f3c6ab0dc52cdbcf52bc469e953b3ca551ed3a3284ea75936fd6e9"
+locus = "Abd.1.3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-mark"
+binding_index = 50
+binding_sha256 = "006e44198c066e846970b4ba394d88d994ec72f3bd1f3a9a72744747030bba07"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-48-mark-ab7b8b95"
+source_fingerprint = "sha256:b735f8e604c3e75982f2a5b38d3f9340c60bf3764ae851e54be2a26cc50846fe"
+locus = "Mark.4.28, Mark.4.8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-acts"
+binding_index = 51
+binding_sha256 = "c244141557364d5633002dfca5eb4d9ed2c18cc4cf58dd2e97e3c85a36b39a37"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+locus = "Acts.4.32"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "clementine-apoc"
+binding_index = 52
+binding_sha256 = "b2d7861d72a88c4b12b80ca1c6beab7340221e4eb74ad78400e33f333fdc85a9"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"
+locus = "Apoc.17.15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Biblical text for identifying the passages Anthony quotes or recalls at Sexagesima."
+
+[[sources]]
+id = "corbett-david-print"
+binding_index = 53
+binding_sha256 = "5b93edc4037037a2a2abd4780e1b16b438748cf6d1519b238b1789315399f626"
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "article 'David, King,' printed p. 642, opening paragraph"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The conventional dates 1055–1015 B.C. and the alternative 30–50 years later concern the king named in Psalms 16:1, 42:1 and 59:1. They establish no date for a campaign or the writing of a psalm."
+
+[[sources]]
+id = "corbett-david-text"
+binding_index = 54
+binding_sha256 = "f55538bc707d2ca3e8117a95deb304b30b33f962e404a62cbfa9304d8aa9295d"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "King David, line 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The retained text of Corbett’s article preserves both accounts of the reign. It transmits the same historical reference as the printed page."

@@ -1,0 +1,554 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+loci = ["PDF 10, 14–18, 29–33, 46–47, 82–83, 131–132 (346–355), 374 (1082)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Calendario, rúbricas, palabras y límites de cada pieza."
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-septuagesima-orations"
+loci = ["Collect at printed p. 50, no. 347; artifact PDF p. 131; Secret at printed p. 51, no. 353; artifact PDF p. 132; Postcommunion at printed p. 51, no. 355; artifact PDF p. 132"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Oraciones y conclusiones abreviadas."
+source_fingerprint = "sha256:91c6a5faa598507436797e1ce4fd4e9d5ce3e348e54cf9d577e272aa62db2a95"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+loci = ["pp. 1–2, 45–47, 251–252 (PDF 87–88, 131–133, 337–338)"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Impresión anterior de las palabras latinas. Las rúbricas antiguas no gobiernan la selección."
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+loci = ["líneas 18351–18615"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Extracción de control, con los errores del reconocimiento óptico."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+
+[[bindings]]
+source_id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.septuagesima-orations-04c4c47e"
+loci = ["líneas 1–10"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Tres oraciones de la proyección editorial. Confrontación con las terminaciones impresas."
+source_fingerprint = "sha256:54a94df2a19eb42f8b71753317b850c89623946bca5241f8a64e506992c957f6"
+
+[[bindings]]
+source_id = "artifact.icrsp-france.ordo.2026-12-16-web.html-c7c4e497"
+loci = ["j2027-01-24, líneas 1155–1185"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Ordo francés, cotejo de fecha y diferencias particulares."
+source_fingerprint = "sha256:bcaf2bed9214a5baeb56ce5d1e0aa6750e5163cce7eb49d518b7f7f3ba3b7f63"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Ps.17.5-7", "Ps.17.2-3", "Ps.9.10-11", "Ps.9.19-20", "Ps.129.1-4", "Ps.91.2", "Ps.30.17-18", "Ps.17.1-51", "Ps.9.1-39", "Ps.129.1-8", "Ps.91.1-16", "Ps.30.1-25"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Biblia de estudio. Texto y contexto completos, con los recortes litúrgicos señalados en el cotejo."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-21-psa-62452afc"
+loci = ["Ps.17.5-7", "Ps.17.2-3", "Ps.9.10-11", "Ps.9.19-20", "Ps.129.1-4", "Ps.91.2", "Ps.30.17-18"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Transcripción de partida y control de referencias."
+source_fingerprint = "sha256:2015fcb739e3977d4e48f5c8ccff62e292877659df22504168678bf9c4884523"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.17.5-7", "Ps.17.2-3", "Ps.9.10-11", "Ps.9.19-20", "Ps.129.1-4", "Ps.91.2", "Ps.30.17-18", "Ps.39.6", "Ps.58.18", "Ps.129.1-8", "Ps.49.18", "Ps.3.1", "Ps.9.1", "Ps.17.1", "Ps.30.1"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina, control de variantes de la adaptación litúrgica. Se cotejó también el alcance del argumento de Belarmino sobre el Sal 129 y de las explicaciones de Gregorio sobre Sal 39, 6 y 58, 18. Sal 49, 18 sobre el consentimiento según san Agustín. Títulos davídicos de los salmos 9, 17 y 30 y huida ante Absalón en el título del Sal 3."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+loci = ["1Cor.9.24-27", "1Cor.10.1-5", "1Cor.8.1-13", "1Cor.9.1-27", "1Cor.10.1-33", "1Cor.11.1", "1Cor.16.8"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Biblia de estudio. Texto y contexto completos, con los recortes litúrgicos señalados en el cotejo."
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-53-1co-ea8cb45e"
+loci = ["1Cor.9.24-27", "1Cor.10.1-5"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Transcripción de partida y control de referencias."
+source_fingerprint = "sha256:aac8a0d4ee64ad156f62976e3647ee812f56d0c015266adc60a2e2aead299851"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+loci = ["1Cor.9.24-27", "1Cor.10.1-5", "1Cor.10.6-13", "1Cor.11.31-32", "1Cor.8.8", "1Cor.6.13", "1Cor.15.29"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina, control de variantes de la adaptación litúrgica. Límite entre las homilías XXIII y XXIV, paralelos sobre los alimentos y el bautismo en XXIII y juicio de sí mismo en la homilía LXIV sobre Mateo."
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+loci = ["Matt.20.1-16", "Matt.19.1-30", "Matt.20.1-34"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Biblia de estudio. Texto y contexto completos, con los recortes litúrgicos señalados en el cotejo."
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-47-mat-4dde4885"
+loci = ["Matt.20.1-16"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Transcripción de partida y control de referencias."
+source_fingerprint = "sha256:90c72d71f52dc4ea994355fb39b194464872f52002517c084893c91d4d8fe0b3"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+loci = ["Matt.20.1-16", "Matt.19.21", "Matt.19.27-30", "Matt.5.20", "Matt.5.22", "Matt.5.25", "Matt.6.12", "Matt.10.39", "Matt.12.41-42", "Matt.25.32"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina, control de variantes de la adaptación litúrgica. Pasajes comparados por el Crisóstomo, Gregorio y Agustín."
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.emendatio-bible-pages-3eac55e2"
+loci = ["Ps.17.5-7", "Ps.17.2-3", "Ps.9.10-11", "Ps.9.19-20", "Ps.129.1-4", "Ps.91.2", "Ps.30.17-18", "1Cor.9.24-27", "1Cor.10.1-5", "Matt.20.1-16"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Mapa de hojas. Solo para localizar las imágenes."
+source_fingerprint = "sha256:d00880c9ea97de15da4cd56eabbc922b9322bdb045e78921389d2a511c4d3093"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+loci = ["Is.63.15"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Primer registro como localizador del índice. Se buscó la cobertura de los pasajes del domingo y no la hay."
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+loci = ["Is.63.15"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Primer registro como localizador del índice. Se buscó la cobertura de los pasajes del domingo y no la hay."
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+loci = ["Ps.79.15"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Primer registro como localizador del índice. Se buscó la cobertura de los pasajes del domingo y no la hay."
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+loci = ["Ps.79.15"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Primer registro como localizador del índice. Se buscó la cobertura de los pasajes del domingo y no la hay."
+source_fingerprint = "sha256:79142ff1e415cd29c40db41431a314fa78167a7196522269a49bcec7ea69e928"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0016-24116a1c"
+loci = ["Ps.9.10", "Ps.9.11"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cotejo de palabras y cursivas sobre la columna impresa."
+source_fingerprint = "sha256:471d5395ddd4b422decd365412b4c5430cb701cae9abb28b2f39ca292dac3d7a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0017-2c25c0ed"
+loci = ["Ps.9.19", "Ps.9.20"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cotejo de palabras y cursivas sobre la columna impresa."
+source_fingerprint = "sha256:4540a2e9bb4ce9f68f33a8c3e1fbba407978c814c964e3b198794d9dc8291040"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0019-79ced88c"
+loci = ["Ps.17.2", "Ps.17.3", "Ps.17.5", "Ps.17.6", "Ps.17.7"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cotejo de palabras y cursivas sobre la columna impresa."
+source_fingerprint = "sha256:99e2cb0f5ab5dea187c56c19a582623cce399de7970e7d94cad273cd53ab8902"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0024-909f38cc"
+loci = ["Ps.30.17", "Ps.30.18"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cotejo de palabras y cursivas sobre la columna impresa."
+source_fingerprint = "sha256:412e43336c99f2670f0746c5eeb448e56f189faeb6b50ada20e6dd1a3c324bab"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0053-2921184f"
+loci = ["Ps.91.2"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cotejo de palabras y cursivas sobre la columna impresa."
+source_fingerprint = "sha256:7a1ccbe27538ff11faf01983f27ec6dceb1ab4e06ae75dc9a40ac793be5b1d31"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0069-5048d9b8"
+loci = ["Ps.129.1", "Ps.129.2", "Ps.129.3", "Ps.129.4"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cotejo de palabras y cursivas sobre la columna impresa."
+source_fingerprint = "sha256:4f52359350280b0f01fced05edc08a08fd9dc39600c26ff9afe3b293431c9a9a"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0220-1fc0d404"
+loci = ["1Cor.9.24", "1Cor.9.25", "1Cor.9.26", "1Cor.9.27", "1Cor.10.1", "1Cor.10.2", "1Cor.10.3", "1Cor.10.4", "1Cor.10.5"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cotejo de palabras y cursivas sobre la columna impresa."
+source_fingerprint = "sha256:085fad67412e980db3ae91b3638253ee9ea6175526a8643c1098dd3ce7d45629"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0034-f4be5aff"
+loci = ["Matt.20.1", "Matt.20.2", "Matt.20.3", "Matt.20.4", "Matt.20.5", "Matt.20.6", "Matt.20.7", "Matt.20.8"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cotejo de palabras y cursivas sobre la columna impresa."
+source_fingerprint = "sha256:ed53a0cac689251d5d7dbecc47df5c5cc734279fb20e76444f88230a17c97d87"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0035-ed4d87fa"
+loci = ["Matt.20.8", "Matt.20.9", "Matt.20.10", "Matt.20.11", "Matt.20.12", "Matt.20.13", "Matt.20.14", "Matt.20.15", "Matt.20.16"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Cotejo de palabras y cursivas sobre la columna impresa."
+source_fingerprint = "sha256:7f31ff926e6d63011af3c8f6a2d5ce7c8bb56fd8f39b40c8ec0fb5d4672f14f8"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.spanish-paragraphs-297a49ac"
+loci = ["19.1-7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Gregorio Magno, homilía XIX. Encabezamiento, lectura y explicación completa de Mt 20, 1-16, líneas 173–181."
+source_fingerprint = "sha256:bfd141876684c639c608c56ca002a272ba03ea96b2be3a380210f456094cdd69"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2006-aegean-digital-patrology.complete-greek-pdf-78bbb240"
+loci = ["XXIII, 1–5 (PG 61, 188–198, PDF 142–149)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Juan Crisóstomo, 1 Cor 9, 24 a 10, 12. En los §§1–2 explica también 1 Cor 8, 8, 1 Cor 6, 13 y 1 Cor 15, 29 (hojas 142–143). El final sobre la avaricia precede al comienzo de XXIV en 10, 13."
+source_fingerprint = "sha256:4e38445c952c4118f3b150a09778d831b446a16e29ba9fc0e32bdfe25cf21779"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+loci = ["64"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Juan Crisóstomo, homilía LXIV sobre Mateo, texto griego de Field, líneas 288–290."
+source_fingerprint = "sha256:8bc780a9df75aebe4cd482b68ee65481949d9a3b9948a6854eca7139e0a340f0"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-64"
+loci = ["64"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Unidad completa. La parábola después de la pregunta de Pedro."
+source_fingerprint = "sha256:6d6db945e1f207554b4760336bf0270a79ca3bd4bca4b6b49980a1ceb2a67060"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-ramirez-torres-clerus.part-36-85f95130"
+loci = ["64"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Rafael Ramírez Torres. Control en castellano entre las anclas cf y cg. Sin reproducción."
+source_fingerprint = "sha256:744aa1d4de1ab0800627397b2a08907dbd66224bc3fd30e20904d0115db6c12e"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-009-testo-e588c23a"
+loci = ["9.10-11", "9.18-19"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Agustín, explicación del salmo. Numeración de párrafos. Solo paráfrasis."
+source_fingerprint = "sha256:24238f28817b7df701d95344d6e6cb5cc4dd0b27c588b22363d1a1ddea1a4206"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-017-testo-144ec129"
+loci = ["17.2-7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Agustín, explicación del salmo. Numeración de párrafos. Solo paráfrasis."
+source_fingerprint = "sha256:db643e4ec5bc5acb5676a192ff49fdefebac0612c2b729dfdf8481f8a6fecb7a"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-035-testo-ce4ce47c"
+loci = ["30.17-18"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Agustín, explicación del salmo (primera exposición). Numeración de párrafos. Solo paráfrasis."
+source_fingerprint = "sha256:917217c3ffebf70967902f546a7a5299cf2ba73c5211b197984d7bedf6c1a6a0"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-112-testo-e988c317"
+loci = ["91.3-4"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Agustín, explicación del salmo. Numeración de párrafos. Solo paráfrasis."
+source_fingerprint = "sha256:834e3b161cac752136eb4087c3ee12733d62441d83f51ccbcd25d7425dc50000"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-187-testo-1f732c17"
+loci = ["129.1-5"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Agustín, explicación del salmo. Numeración de párrafos. Solo paráfrasis."
+source_fingerprint = "sha256:33645f3eef504ac8f977b058a8bc5ebdf7482a936943bcf7d8051e5bd81d0135"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+loci = ["Dedicatoria a Pablo V, PDF 3–4", "IX, 9–10 y 19–20, pp. 53, 55", "XVII, 1 y 5–8, pp. 92–94", "XXX, 20, p. 179"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Roberto Belarmino, explicación latina de los salmos según la numeración de la obra. La dedicatoria informa sobre la composición."
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+loci = ["XCI, 1, pp. 128–129", "CXXIX, título y 1–4, pp. 371–373"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "San Roberto Belarmino, explicación latina de los salmos según la numeración de la obra."
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.bilingual-epub-0e9f2b8c"
+loci = ["19.1-7"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Homilía XIX de san Gregorio. Se cotejó el castellano de la extracción con el EPUB bilingüe, incluido el latín paralelo del encabezamiento, la lectura y los siete párrafos (ch029.xhtml y ch030.xhtml)."
+source_fingerprint = "sha256:66e88f00bafe29a3cb6cdc8113866eddf4558ff8f5241092d9deb508db4d73f6"
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.internet-archive-google-pdf-adb333e0"
+loci = ["Portada, PDF 3", "Super Matthaeum, cap. XX, lectio 1 (a), Venecia, 1745, III, pp. 258–263a, PDF 276–281"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+context = "Santo Tomás de Aquino, comentario latino a Mt 20, 1-16. Denario, murmuración, justicia, misericordia y sentencia final hasta el comienzo de (b)."
+source_fingerprint = "sha256:d7899f29a0c836a95f288f542cb1d25f6126057349cb6d32d24329b9b1eaf2fe"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
+loci = ["Ex.3.14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. La revelación del Nombre que explica san Agustín en el Sal 9."
+source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-10-2-kings-b6d70f82"
+loci = ["2Kings.22.1-2"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. El v. 1 sitúa el cántico el día de la liberación de David, como en Sal 17 (18), 1. Belarmino compara el comienzo del v. 2 con el del mismo salmo."
+source_fingerprint = "sha256:198f875f125d2f22c1f8331c58e3f2f9d3460e06357fdf189bc1ede5d798eb55"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+loci = ["Prov.18.3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. El desprecio del pecador en el abismo que explica Agustín en el Sal 129."
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-28-jeremias-b95e824b"
+loci = ["Jer.18.7-10", "Jer.26.8", "Jer.26.16", "Jer.26.24"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. La condición de las promesas en el Crisóstomo y el sentido de «todo el pueblo» en santo Tomás. El v. 24 del cap. 26 permite distinguir a Ajicán de la multitud."
+source_fingerprint = "sha256:c98fbf3b45d0574987077decf419c93dd9b50901a4a298cd7df79eb64a54cdbe"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-37-jonas-2039c4b8"
+loci = ["Jon.2.2-3"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. La oración desde el vientre del pez en la explicación del Sal 129."
+source_fingerprint = "sha256:e382ddc9fceecd6ca61c2eb07158fe98cab74ca85694fed8fe7f6bbc7e03d6ac"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.10.17", "Luke.10.20", "Luke.15.28-30", "Luke.23.42-43"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. El gozo de los discípulos en Agustín, el hijo mayor en el Crisóstomo y el ladrón en Gregorio."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+loci = ["John.7.39", "John.14.2"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. El don del Espíritu y las moradas de la casa del Padre en la exposición de santo Tomás."
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+loci = ["Acts.7.57-59", "Acts.15.10"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. Las vestiduras y la complicidad de Saulo en Gregorio. El yugo de la ley en santo Tomás."
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+loci = ["Rom.7.12"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. La santidad de la ley en la explicación agustiniana del Sal 129."
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-55-galatians-000c0a2a"
+loci = ["Gal.1.15", "Gal.3.21", "Gal.6.1-2"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. El momento de la llamada de Pablo en el Crisóstomo. La ley, la corrección y las cargas mutuas en Agustín."
+source_fingerprint = "sha256:d677aa095affc31965ecdb46671bfe93f29d1fad8e9648ac1346f560d0ccaae5"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-69-1-john-a1189392"
+loci = ["1John.3.4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Vulgata clementina. Sentido de la iniquidad en el comentario de Belarmino al Sal 129."
+source_fingerprint = "sha256:9132aab427fb7bb416e9eb9d4153bb5287f2c7b8d204d974db4bbdcc4b28600a"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-09-1-kings-06dfaecc"
+loci = ["1Kings.13.1"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "El versículo habla del reinado de Saúl sin dar un año de calendario para su comienzo."
+source_fingerprint = "sha256:a67a0bf8329596a39b4aaad013ff1270c79bb095db3a6c696dd246440067ce52"
+
+[[bindings]]
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+loci = ["article 'David, King,' printed p. 642, opening paragraph"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Se cotejaron el reinado según el cómputo habitual de 1055–1015 a. C., la propuesta de situarlo de 30 a 50 años más tarde y la firma del autor."
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+loci = ["The Catholic Encyclopedia, «King David», 04642b, líneas 3 y 5"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "El artículo recoge ambas cronologías y distingue el reinado sobre Judá en Hebrón del reinado sobre todo Israel en Jerusalén."
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+loci = ["The Catholic Encyclopedia, «Biblical Chronology», 03731a, línea 191"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "El artículo propone como probable el año 7 a. C. para la Natividad, tras examinar otras fechas."
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b-article-text"
+loci = ["The Catholic Encyclopedia, «General Chronology», 03738a, línea 33"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Al explicar la era cristiana, el autor recoge la opinión de quienes adelantan la Natividad al año 3 a. C."
+source_fingerprint = "sha256:f05c8e31ca06decdffb3ed7f5260eb25a1908d50ba9984368d7937e7044f6edf"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+loci = ["The Catholic Encyclopedia, «St. Paul», 11567b, línea 45"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "La cronología de san Pablo sitúa las dos cartas a los corintios en el año 56."
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04364a-2b6b401d-article-text"
+loci = ["The Catholic Encyclopedia, «Epistles to the Corinthians», 04364a, línea 23"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "El autor sitúa el envío de la primera carta a los corintios hacia la Pascua del año 57."
+source_fingerprint = "sha256:2c5a67a9de90b5b450ea940a7cb51ea9be20294327949032898093fe32b1f20c"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef-article-text"
+loci = ["The Catholic Encyclopedia, «Gospel of St. Matthew», 10057a, línea 201"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Se examinan las tradiciones sobre la partida de Mateo de Palestina, las propuestas de 40–42 y 60–68 y la dificultad de deducir de san Ireneo una fecha entre 64 y 67."
+source_fingerprint = "sha256:a5698ebe70292d9dc1c32df2c8cc440778cb8d0dc2f840f11d127482a4c4d5dd"
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+loci = ["The Catholic Encyclopedia, «The New Testament», 14530a, línea 29"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Se propone hacia el año 50 para el original arameo y se deja abierta la fecha de la versión griega."
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+loci = ["NABRE, The Book of Psalms, introducción, extracto L309–311 (líneas 91–93)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "El párrafo sobre las inscripciones distingue salmos anteriores y posteriores al exilio y excluye una composición tan tardía como la época macabea, hacia 165 a. C. Solo se consultó el extracto registrado."
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+
+[[bindings]]
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-30-traditional-settings"
+loci = ["Ps.30.1"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "Entre las ocasiones propuestas para el salmo se cuentan el peligro en Maón y la conjura de Absalón. La nota no indica el año."
+source_fingerprint = "sha256:fa270f0fb10067aceee0c270e427a77180cd7a9926d880533114c6008c720960"
+
+[[bindings]]
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.first-kings-23-maon-chronology"
+loci = ["1K.23.1-28"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "La llamada al principio del capítulo indica A. M. 2945 y A. C. 1059. Los vv. 24-28 narran la persecución en Maón antes de la subida de David al trono."
+source_fingerprint = "sha256:01ae8f3b053ee9cae460ddc982161204d7910f6a85ee474c1fe8502f1aff7301"
+
+[[bindings]]
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-14-16-absalom-markers"
+loci = ["2K.14-16"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "La primera llamada de la p. 400 remite a Joab (14, 29). La segunda fecha los preparativos de Absalón en 1024 a. C. (15, 1). El v. 7 carece de llamada. David ordena huir en el v. 14 y sale en el v. 16, que lleva solo A. M. 2981. En 16, 1 figuran A. M. 2981 y A. C. 1023."
+source_fingerprint = "sha256:0194077f46e29339d3d22ed2c08b94cb66ed6f52d75e90a3776872268f4336c9"
+
+[[bindings]]
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology"
+loci = ["Ps.70.1"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "La nota atribuye a Usher los años de los cautiverios. Las fechas de los libros de los Reyes carecen de firma."
+source_fingerprint = "sha256:990320f2c5e36d93cd853a817851aaae26d68f0b2434706f3e5162f92f2c709f"
+
+[[bindings]]
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-129-possible-davidic-composition"
+loci = ["Ps.129.1"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+context = "La nota recoge la posibilidad que señala Berthier de que David compusiera el salmo después de su pecado. El título no nombra al autor."
+source_fingerprint = "sha256:0f040502892b6c1cb0d0440dc31d784bb44729111485680f752da37b98f43d63"

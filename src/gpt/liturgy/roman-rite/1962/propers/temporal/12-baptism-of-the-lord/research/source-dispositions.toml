@@ -1,0 +1,978 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"
+numbering = "vulgate"
+
+[[sources]]
+id = "vatican-baptism"
+binding_index = 1
+binding_sha256 = "8121df3c87c40a9fce7379e9d2e3ccbf34e1f724766676b2ffac83e348bb7552"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "PDF 2, 13, 15, 17, 29, 31–33, 41, 47, 82–83, 119, 123–124, 298–301, 307–308, 366, 383–385, 404, 408–409. Especially 286–295, 1074."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This typical edition governs the date, rubrics, eleven appointments and Ordinary decisions."
+
+[[sources]]
+id = "benziger-search"
+binding_index = 2
+binding_sha256 = "012f1abe555c73fcf958d16cd72e6ff48cfdffc11bd6859478a693edae20e800"
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr"
+source_fingerprint = "sha256:5c2d162e9079b438862a80692742bb1e85a16c60e9730040aeef4a0275a32144"
+locus = "Benziger Missal, OCR lines 24281–24453 and 49157–49211"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The OCR locates the feast and Preface. The Vatican images control their wording."
+
+[[sources]]
+id = "pustet-octave"
+binding_index = 3
+binding_sha256 = "9a434acf39513c4fb903eed9738b008359f1ed95250b838120e3bd7d50b82d24"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "Pp. 1–2, 33–34, 36–37, 247. PDF 87–88, 119–120, 122–123, 333."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The earlier book supplies antecedent Latin for the Mass and its Preface."
+
+[[sources]]
+id = "pustet-search"
+binding_index = 4
+binding_sha256 = "d4256c6a8d5793f4506992bede69db1d4419f662951de38fd2273a36acf753b9"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Pustet, OCR lines 16912–17094, 17288–17371, 40308–40346"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "These raw OCR lines locate the texts in Pustet despite interleaved columns."
+
+[[sources]]
+id = "lasance-octave"
+binding_index = 5
+binding_sha256 = "e48098f4fce7cc6ec242c1fd9e480c98899854bfe0685464143e205301741fc7"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "Pp. 175–178, 184–185, 800–801, 819. PDF 176–179, 185–186, 799–800, 818."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This hand missal supplies historical English renderings and their endings."
+
+[[sources]]
+id = "aas-te-deum"
+binding_index = 6
+binding_sha256 = "a1a339bf71fef4c906bdf66a0e19c4e97dbe7d6a52dbf98d582e3ef8e08cbfac"
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.ia-microfilm-issue-pdf-51e41032"
+source_fingerprint = "sha256:75d50fdf3fc3a5cfb79b1863ee631d4670b0110592b6e87a878ca157cbc5522f"
+locus = "AAS 52 (1960) 637, PDF 49, RGBR 237c"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The printed rubric on the Te Deum informs the Gloria decision."
+
+[[sources]]
+id = "icrsp-january-thirteen"
+binding_index = 7
+binding_sha256 = "c380cce6574ee6b3c879aff7cd60e8f0caf010e94dc9e56e3936b31ba5d055bf"
+source_id = "artifact.icrsp-france.ordo.2026-12-16-web.html-c7c4e497"
+source_fingerprint = "sha256:bcaf2bed9214a5baeb56ce5d1e0aa6750e5163cce7eb49d518b7f7f3ba3b7f63"
+locus = "January Ordo, j2027-01-13, HTML lines 779–811"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dated provincial calendar entry corroborates the observance. The conflicting feria note is excluded."
+
+[[sources]]
+id = "rgbr-te-deum"
+binding_index = 8
+binding_sha256 = "91aa1692397ea0a6031e6326bd043b87f9a779e6cfde044aea95f42d3fba1f4a"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgbr-237"
+source_fingerprint = "sha256:dda3a470b76247d950c618eeb917aa777dbe43e6f573b9d07cbc940d1a1db3c9"
+locus = "AAS 52, p. 637, RGBR 237c, extract lines 55–56"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The checked extract locates the breviary rule applicable to this feast."
+
+[[sources]]
+id = "mame-epiphany-preface"
+binding_index = 9
+binding_sha256 = "5bbd7925d8979e5dabd893b2222e52a12bdaac68f248741bd3cbc97da2fa5016"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-epiphania"
+source_fingerprint = "sha256:1752291278adaaff624cd9c3747a72094b2665473b2cc2793c6d237408e7fa61"
+locus = "Mame, p. 330, Preface of Epiphany, TSV line 6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The normalized Latin row corroborates the Preface body."
+
+[[sources]]
+id = "vatican-postcommunion"
+binding_index = 10
+binding_sha256 = "6b2533fe1d89a373a8db24b7711a5918cf61dc9dd96d2d3a6455483ddac53703"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.next-leads-3-commemoratione-baptismatis-domini-nostri-iesu-christi-postcommunion-20261023"
+source_fingerprint = "sha256:a6accd1dcd0f1c86b9602b6a5be7a828c93f7750191859ac301c275369dfbc2e"
+locus = "Vatican typical edition, p. 43, no. 295 (PDF 124)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The passage locates the printed prayer for comparison with the image."
+
+[[sources]]
+id = "vatican-secret"
+binding_index = 11
+binding_sha256 = "56f73a7380864734dc5d12c83bc1edea5bd7253ae94e9978790e9e282b15d322"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-commemoratione-baptismatis-domini-nostri-iesu-christi-orations"
+source_fingerprint = "sha256:35a7d52b8491e61800a144e8d73ec10a8a4a87639dd661895a6972547119045f"
+locus = "Vatican typical edition, p. 43, no. 293 (PDF 124)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The passage locates the printed prayer for comparison with the image."
+
+[[sources]]
+id = "lasance-collect"
+binding_index = 12
+binding_sha256 = "f25e61ac671b79b32f3083bf6e6d4716c5358adcc4b9dad1867fee7eec88165b"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-commemoratione-baptismatis-domini-nostri-iesu-christi--main--collect--all--1"
+source_fingerprint = "sha256:72de3bfad318dbc14f8e2c703d173ee59aa839dc60ab109c5e5d70e8401b2c0d"
+locus = "Lasance and Walsh, Octave-Day of the Epiphany, Collect, p. 184 (PDF 185)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The English prayer row was compared with the historical hand missal."
+
+[[sources]]
+id = "lasance-secret"
+binding_index = 13
+binding_sha256 = "08c542f2a919d9410e0f844885b81e4c58e22d07a88b1356811a05b11c0d5952"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-commemoratione-baptismatis-domini-nostri-iesu-christi--main--secret--all--1"
+source_fingerprint = "sha256:8155648c091edb866f721a391b72e40dcb68084bda017542ca8f35f088d8622c"
+locus = "Lasance and Walsh, Octave-Day of the Epiphany, Secret, p. 185 (PDF 186)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The English prayer row was compared with the historical hand missal."
+
+[[sources]]
+id = "lasance-postcommunion"
+binding_index = 14
+binding_sha256 = "718e1b2149b2e46cd5c7fd1f8ab1d67d241cee5e685f20730320f0a23364ef53"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-postrepair-increment-ordinary11-publish-commemoratione-baptismatis-domini-nostri-iesu-christi--main--postcommunion--all--1"
+source_fingerprint = "sha256:d1d68f8a888ed2d914a46ac83dbcf8ed90c12f841ad41dbb71e8f4b8e0e5e7ec"
+locus = "Lasance and Walsh, Octave-Day of the Epiphany, Postcommunion, p. 185 (PDF 186)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The English prayer row was compared with the historical hand missal."
+
+[[sources]]
+id = "challoner-malachi"
+binding_index = 15
+binding_sha256 = "741ae7ee98aa68b32bed649528a72b06b2ad012be7af0a6de090bfa1dc1564ad"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-44-malachias-0085acf6"
+source_fingerprint = "sha256:9b9df8d7a2bbd53cddefaf98818bbd7b8f7876fa69a9177160e4552853a47455"
+locus = "Malachias 3:1 and chapter context"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse text supplies English Scripture and the surrounding chapter."
+
+[[sources]]
+id = "clementine-malachi"
+binding_index = 16
+binding_sha256 = "272b835554719298adc55ba657ec406c2b772ceb962fb825e937e5b3a6c06c22"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-44-malachias-8fc54627"
+source_fingerprint = "sha256:1ff6bad3ca58822cbdbcb52b105060a36e3c70b3ceaa2f6f842fff20fe172acb"
+locus = "Malachi 3:1 and 4:5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text controls the Latin biblical comparison and verse numbering."
+
+[[sources]]
+id = "challoner-paralipomenon"
+binding_index = 17
+binding_sha256 = "513ff6a6279f843774ab2cf5b4ec2418501cb7c8d3eb634c3f26829460c3aad8"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-13-1-paralipomenon-5919e86c"
+source_fingerprint = "sha256:c6cbea59541d6788362c21a0e619f9773182a20979dbd4b60532d7605c6bf5dd"
+locus = "1 Paralipomenon 29:12 and chapter context"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse text supplies English Scripture and the surrounding chapter."
+
+[[sources]]
+id = "clementine-paralipomenon"
+binding_index = 18
+binding_sha256 = "524bec5bb835d5e3c8bdce1c21359d90efa47598771574330570eaf43e5a659a"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-13-1-paralipomenon-9ee94256"
+source_fingerprint = "sha256:a9d9c241e213c373383bf99060fc6401470cf31c766a181f7c282375d5b8693d"
+locus = "1 Paralipomenon 29:12"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text controls the Latin biblical comparison and verse numbering."
+
+[[sources]]
+id = "challoner-psalm"
+binding_index = 19
+binding_sha256 = "ea3ad379b4fbd3f9b32bc53000691c984097b077beda75eff9ab658a1c4f58ca"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Psalm 71:1–2, 10–11 and chapter context"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse text supplies English Scripture and the surrounding chapter."
+
+[[sources]]
+id = "clementine-psalm"
+binding_index = 20
+binding_sha256 = "b162011b998405ddb595b655a442e0add137849e544910a9a62abfc3d20802b5"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Psalms 71:1–2, 10–11 and 131:17–18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text controls the Latin biblical comparison and verse numbering."
+
+[[sources]]
+id = "challoner-isaiah"
+binding_index = 21
+binding_sha256 = "eda55945ad4dc23b7685194ba3a57f0d1c065c4433965e723b4f684ca9cea776"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+locus = "Isaias 60:1–6 and chapter context"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse text supplies English Scripture and the surrounding chapter."
+
+[[sources]]
+id = "clementine-isaiah"
+binding_index = 22
+binding_sha256 = "2e27bcb63083ba6f4893a4739b9e31208e554ca926044738fbac6d6eb9b609ce"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Isaiah 11:2, 40:3 and 60:1–6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text controls the Latin biblical comparison and verse numbering."
+
+[[sources]]
+id = "challoner-matthew"
+binding_index = 23
+binding_sha256 = "83beecf8d6e0e6426cf9b0a7a5099ac28754f8fff11378a8d4ccb1a3c08f2025"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matthew 2:2 and chapter context"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse text supplies English Scripture and the surrounding chapter."
+
+[[sources]]
+id = "clementine-matthew"
+binding_index = 24
+binding_sha256 = "815f8c615568e7553899128f9674585d8d167accd6b84ed4a974645ccd2bced7"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matthew 2:1–12, 3:13–17, 4:12, 11:10, 14, 14:13, 19:24 and 28:19"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text controls the Latin biblical comparison and verse numbering."
+
+[[sources]]
+id = "challoner-john"
+binding_index = 25
+binding_sha256 = "f8f774b74fdc98792565eef6a2609d87e530e56a04e1567ef1b045a35cd967b5"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+locus = "John 1:29–34 and chapter context"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse text supplies English Scripture and the surrounding chapter."
+
+[[sources]]
+id = "clementine-john"
+binding_index = 26
+binding_sha256 = "34366cc5b2f2d71deab3fe0863081559ff820ffc224acc7b8d4ce72900e7674c"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+locus = "John 1:23, 29–34, 3:24, 4:1–2 and 5:35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text controls the Latin biblical comparison and verse numbering."
+
+[[sources]]
+id = "augustine-tractate-five"
+binding_index = 27
+binding_sha256 = "224931dfa6d9352336ff19c59d7eb0fdac64c7dca151c3d64ef4b254df7f03da"
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-005"
+source_fingerprint = "sha256:f22decef36680a838500c3f9594461cc69bd3fb78b8a241a017cba0e16bcd959"
+locus = "Tractatus in Ioannem V §§1–20 (PL 35, 1413–1425), especially §§2, 6, 8, 11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The protest precedes the descent. Augustine reads the reply about justice as a lesson in humility and distinguishes the power Christ retains from the ministry he entrusts to others."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-005"]
+
+[[sources]]
+id = "chrysostom-bethabara"
+binding_index = 28
+binding_sha256 = "762dc99a460f08b9258ed0988c8ea09d6a33e6f571c829913c7ead0915526309"
+source_id = "segment.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.homily-17"
+source_fingerprint = "sha256:d03efae9064916ec344804d90932680bf117cb4a1d5b52df250e12a71f73b4b3"
+locus = "NPNF I.14, Homily XVII §1, lines 5958–5991"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Chrysostom explains why the place matters and states his preference for Bethabara."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.17"]
+
+[[sources]]
+id = "chrysostom-lamb"
+binding_index = 28
+binding_sha256 = "762dc99a460f08b9258ed0988c8ea09d6a33e6f571c829913c7ead0915526309"
+source_id = "segment.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.homily-17"
+source_fingerprint = "sha256:d03efae9064916ec344804d90932680bf117cb4a1d5b52df250e12a71f73b4b3"
+locus = "NPNF I.14, Homily XVII §§1–3, lines 5993–6202"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Chrysostom distinguishes two approaches to John, reconciles his protest with his former ignorance and explains how the dove identifies the Son named by the voice."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.17.1-3"]
+
+[[sources]]
+id = "thomas-john-lecture-fourteen"
+binding_index = 29
+binding_sha256 = "9e5acaf7c16a5d6691781d51c3802bc67796c5b2d6762c67c4705fc355b6c7db"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b3014660faaa076387e"
+locus = "Super Ioannem I, lect. 14 [87432], HTML line 128"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Thomas distinguishes the approaches in Matthew and John and explains the protest, the descent and the power to baptize. The registered electronic edition reserves rights and its work pattern accepts only a single digit for the lecture."
+missing_criteria = ["redistributable-lecture-text", "native-locus-for-lecture-14", "verified-passage-and-edge"]
+scripture_extents = [
+  { token = "John", first_chapter = 1, first_verse = 29, last_chapter = 1, last_verse = 34 },
+  { token = "Matt", first_chapter = 3, first_verse = 13, last_chapter = 3, last_verse = 14 },
+  { token = "Matt", first_chapter = 3, first_verse = 16, last_chapter = 3, last_verse = 17 },
+  { token = "Luke", first_chapter = 3, first_verse = 21, last_chapter = 3, last_verse = 22 },
+  { token = "Matt", first_chapter = 28, first_verse = 19, last_chapter = 28, last_verse = 19 },
+  { token = "Luke", first_chapter = 1, first_verse = 39, last_chapter = 1, last_verse = 41 },
+  { token = "Num", first_chapter = 28, first_verse = 3, last_chapter = 28, last_verse = 4 },
+  { token = "Luke", first_chapter = 1, first_verse = 44, last_chapter = 1, last_verse = 44 },
+  { token = "Is", first_chapter = 11, first_verse = 2, last_chapter = 11, last_verse = 2 },
+  { token = "Acts", first_chapter = 2, first_verse = 3, last_chapter = 2, last_verse = 4 },
+]
+
+[[sources]]
+id = "augustine-psalm-71-section-1"
+binding_index = 30
+binding_sha256 = "965af298d9e7c1458c1dde82952936a3b4a8d5f8e678d0947a8f53700672a2a0"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-1"
+source_fingerprint = "sha256:0ad9986d3133a1b4a5d1685824b13137ceb13a84a6b95c0269970c3b2675737d"
+locus = "NPNF I.8, Psalm LXXII §1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Solomon’s name introduces the figure of the peacemaker."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-1"]
+
+[[sources]]
+id = "augustine-psalm-71-section-2"
+binding_index = 31
+binding_sha256 = "e35d637109517215efa956cc306f415af184282d6671bbfd516ba035b46aad18"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-2"
+source_fingerprint = "sha256:c314d8721cc9fa252cd5058bf942be44a35f0befd9a3bcf46fbbff8e01fd954f"
+locus = "NPNF I.8, Psalm LXXII §2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The king and the king’s son name one person in Augustine’s reading."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-2"]
+
+[[sources]]
+id = "augustine-psalm-71-section-13"
+binding_index = 32
+binding_sha256 = "d6f221ab8b787adf23ea458e74cec5eb3b2d53e2579319a8c8bdb005de793a18"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-13"
+source_fingerprint = "sha256:4f5944ce22725ed26b634e4a50c79511e210681b5522f877426f3f9796733e1f"
+locus = "NPNF I.8, Psalm LXXII §13"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine asks how gifts can be led and answers that the gifts are persons."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-13"]
+
+[[sources]]
+id = "augustine-psalm-71-section-14"
+binding_index = 33
+binding_sha256 = "8a732424f8301afd7ab9cc2255d511ccbf1ea7bd48112d80dafc7db87ff3cfd5"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-14"
+source_fingerprint = "sha256:87fa6f4d1969a302b8975c090a4d9b7e522c8a64f92d33b3cc170eebeb2fffd1"
+locus = "NPNF I.8, Psalm LXXII §14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The reason for the kings’ service includes their own need of rescue."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-14"]
+
+[[sources]]
+id = "augustine-psalm-71-section-15"
+binding_index = 34
+binding_sha256 = "61b3c3a39ee7a5acd05ba7a4cfc82dff6cbccd72e98759c99d9e23dcbfea5b58"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-15"
+source_fingerprint = "sha256:1923a2fe614c759e15f27404a919cd20c1b189bf7dd4f84ae3c190e4e140499f"
+locus = "NPNF I.8, Psalm LXXII §15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Sparing and saving the poor involve pardon and the gift of justice."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-71-coxe-15"]
+
+[[sources]]
+id = "bellarmine-psalm-71-explanation-1"
+binding_index = 35
+binding_sha256 = "4b369acd2dad6ecab03ac56c6f735fbf30f8cd5f8bb2292f997b34de321a7173"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-71-explanation-1"
+source_fingerprint = "sha256:b517c4ca1759a8b1aac4f44fc63d4136546c8ae888ae8066fd05c419b45d33a0"
+locus = "O’Sullivan, Psalm 71, explanation 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "David’s prayer for Solomon concerns the justice of his rule."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-71-explanation-1"]
+
+[[sources]]
+id = "bellarmine-psalm-71-explanation-9"
+binding_index = 36
+binding_sha256 = "f18534038a36b89750db7b6d31e4b21423c8106a33b3eb34b3f50c930891c11f"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-71-explanation-9"
+source_fingerprint = "sha256:578527dce6abfd44f430584db2e7e0bc5dcf95ec00bb40d650cf3126106d2f38"
+locus = "O’Sullivan, Psalm 71, explanation 9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine reads the gifts morally as offerings of love and prayer."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-71-explanation-9"]
+
+[[sources]]
+id = "bellarmine-psalm-71-explanation-10"
+binding_index = 37
+binding_sha256 = "f065f0b056e227faf7fd4f72e975f23d7836ae3da913bd6e5341722ca35f6cb1"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-71-explanation-10"
+source_fingerprint = "sha256:1c946971bf404faf4cb8526e965e4429634bb2997013332519dde37da656205d"
+locus = "O’Sullivan, Psalm 71, explanation 10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine distinguishes present worship, universal authority and eventual acknowledgment."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-71-explanation-10"]
+
+[[sources]]
+id = "jerome-malachi"
+binding_index = 38
+binding_sha256 = "145e7841f0a3e647c567c1327e61a1e1ef45b68e6920422cfa63c345139edda6"
+source_id = "passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.3-1"
+source_fingerprint = "sha256:5813505d5a9227d958c05375b78d8e1406177c0170efdb2943fee410886a9551"
+locus = "In Malachiam 3.1, PL 25, 1640d–1642c"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Jerome explains Mark’s composite citation, compares the Gospel forms of Isaiah’s words and uses the promise of Elijah to explain John’s office."
+passage_ids = ["passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.3-1"]
+
+[[sources]]
+id = "augustine-city-malachi"
+binding_index = 39
+binding_sha256 = "94ad137f7d5ec0fd7018664dc269458ec16064c8273c890f5c1211e6418a7428"
+source_id = "passage.augustine.de-civitate-dei.dods-1871.18.35-malachi"
+source_fingerprint = "sha256:5476459a0c72e7533a4487276e669385e063936c49dbe10fa67efddd3731701a"
+locus = "De civitate Dei XVIII.35, Malachi discussion, Dods lines 10480–10555"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine distinguishes the temple of Christ’s flesh from his coming to judge."
+passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.18.35-malachi"]
+
+[[sources]]
+id = "challoner-messenger"
+binding_index = 40
+binding_sha256 = "8e0b3785d77844c8ade79f0650c14470a41b30f960757171058c96a66e2fd295"
+source_id = "passage.richard-challoner.old-testament-annotations.gutenberg-1581.mal-3-1"
+source_fingerprint = "sha256:61d8d6cf41592b920aae32e37030bb0afb09561fc5058204f4da874036f4dfee"
+locus = "Old Testament annotations, Malachias 3:1, lines 104342–104343"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The separate note identifies the messenger."
+passage_ids = ["passage.richard-challoner.old-testament-annotations.gutenberg-1581.mal-3-1"]
+
+[[sources]]
+id = "bede-mark-messenger"
+binding_index = 41
+binding_sha256 = "224f18e62f8c67f5abf042cf4d389f7a075d27be2eb338556a2d2521be9cf58f"
+source_id = "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-1-3"
+source_fingerprint = "sha256:d2b86a31fa0376376b39dca65c594da39692640dceccb29b9d01a028b360db72"
+locus = "In Marci Evangelium I, Mark 1:1–3, lines 4–6"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Bede expounds the messenger within Mark’s opening and offers a comparison for the Collect."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-1-3"]
+
+[[sources]]
+id = "theodoret-paralipomenon"
+binding_index = 42
+binding_sha256 = "9b43fd5ac931fbb77a3193e42b40e709e168bcc5d0c987ddbff380f1f68f6dd9"
+source_id = "passage.theodoret-of-cyrus.quaestiones-in-libros-regnorum-et-paralipomenon.2026-sophia-scriptura-pg80-greek.5-2"
+source_fingerprint = "sha256:cbbd384a007b9a7dbe4337bd949401c1611f11fe01841087398639a210d37e1f"
+locus = "Questions on 1 Paralipomenon, unit 5.2, end of line 237"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Theodoret discusses voluntary gifts, David’s prayer and Solomon’s throne in the surrounding chapter."
+passage_ids = ["passage.theodoret-of-cyrus.quaestiones-in-libros-regnorum-et-paralipomenon.2026-sophia-scriptura-pg80-greek.5-2"]
+
+[[sources]]
+id = "lapide-gifts"
+binding_index = 43
+binding_sha256 = "1342f46c892fd5ab23a5a3c5b2ccb641f965e0ed9fe51812bfec07040e1216cb"
+source_id = "passage.cornelius-a-lapide.commentarius-in-primum-librum-paralipomenon.lapide-org-latin.chapter-29-synopsis"
+source_fingerprint = "sha256:a306c5d7ec136344537e562e096967b93b817518b1544532b83cfaf1271ebcec"
+locus = "1 Paralipomenon 29, Synopsis Capitis, lines 451–452"
+relationship = "analogue"
+disposition = "admitted"
+reason = "The synopsis places the temple contributions in the sequence of the chapter."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-primum-librum-paralipomenon.lapide-org-latin.chapter-29-synopsis"]
+
+[[sources]]
+id = "lapide-strength"
+binding_index = 44
+binding_sha256 = "7afdff74e5f2fc240e3ce498e7e584e5d01ede8ce578a7fe626efa831a5dff2c"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-60-verse-6"
+source_fingerprint = "sha256:2db8918302582e0df32214b659f4804ae7931e02ce0aa35a2d1c630110e32ced"
+locus = "In Isaiam, chapter 60, unit headed 6, lines 7162–7170"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The unit begins with the strength of the nations at the end of the Clementine fifth verse and proceeds to the camels and gifts."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-60-verse-6"]
+
+[[sources]]
+id = "chrysostom-matthew-six"
+binding_index = 45
+binding_sha256 = "fe1f94363ef16462b8cc448607763c22e2d664873f0c39d091388f643f6137a1"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-06"
+source_fingerprint = "sha256:7eb625e972d78d47dde2f73ce2e7c5e7d0d31ba7cc00b930badbccd5fef9efcd"
+locus = "Homiliae in Matthaeum VI, especially Field Greek lines 30–31"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Chrysostom explains how the guide could stop over the child and suggests an invisible power appearing as a star."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-06"]
+
+[[sources]]
+id = "jerome-magi"
+binding_index = 46
+binding_sha256 = "f33d1e3cade136acfed20b1de14279ffd0ecbdb63aca30f939ce73d02d97f4ad"
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-1-3"
+source_fingerprint = "sha256:7a27555f77ec435ba240c06c8e797e2757e01e147092a259c52ca2e6b2f6e9c5"
+locus = "In Matthaeum I, unit 3, PL 26, 26a–27a"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Jerome starts with the Magi’s report and discusses Bethlehem, then resumes with the opening of the treasures and the warning to return another way."
+passage_ids = ["passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-1-3"]
+
+[[sources]]
+id = "jerome-jerusalem"
+binding_index = 47
+binding_sha256 = "02f19773c4eb7d0bbd43cf31cdd7345955460111dea06c9a4f5acf7884bb0f91"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-60-1"
+source_fingerprint = "sha256:6d6808553efe611d414a420156b4bed8a38aac4e52261c2f4ecaded73baba7c0"
+locus = "In Isaiam XVII, unit 60:1, PL 24, 609b–611d"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Jerome discusses the address to Jerusalem and the light that draws the nations."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-60-1"]
+
+[[sources]]
+id = "jerome-children"
+binding_index = 48
+binding_sha256 = "86bb6d847757f0b11ca7623a45670afe007ddf9e0b7bde6510a478d762a2efae"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-60-4"
+source_fingerprint = "sha256:adb1be490e1a2e3a8ac7e52dc6912e314e34958c0687e34d74f1cfbf45cd6a33"
+locus = "In Isaiam XVII, unit 60:4, PL 24, 611d–613a"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The return of the children gives context for the widening of the heart."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-60-4"]
+
+[[sources]]
+id = "jerome-saba"
+binding_index = 49
+binding_sha256 = "d676e63a56f3486fe15522769a32a75cf29657ebde281470d999b02b746297ad"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-60-6"
+source_fingerprint = "sha256:801d9f0855d0f15c3fe72ef82ef71f9e20faceea6fb4b82b84b169adfff0dc6d"
+locus = "In Isaiam XVII, unit 60:6, PL 24, 613a–615b"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Jerome reads gold and incense spiritually in his account of the arriving peoples."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.17-60-6"]
+
+[[sources]]
+id = "thomas-revelation"
+binding_index = 50
+binding_sha256 = "70bccfc845b1f21a71ef0007ef4c176815519aeb7507e845d2b01ef7b47cc51d"
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-5-corpus"
+source_fingerprint = "sha256:73b5a560473accbb8e02e216348196c360d0ed0ccdede882f250de4cf136492b"
+locus = "Summa theologiae III, q. 36, a. 5, corpus"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Thomas asks how the signs suit those receiving them."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-5-corpus"]
+
+[[sources]]
+id = "thomas-star"
+binding_index = 51
+binding_sha256 = "84c2e7ed9d5bb421a47d3bd1bdf177afc87d813de729e602db997625f13127ed"
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-7-corpus"
+source_fingerprint = "sha256:c39ce923e7ecbefffcf14a6169f5b4c40b7fc00e97d441c3ad858f2c838bee98"
+locus = "Summa theologiae III, q. 36, a. 7, corpus"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Thomas finds a newly created star in the air near earth more probable than an invisible power taking that appearance."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-7-corpus"]
+
+[[sources]]
+id = "thomas-prophecy"
+binding_index = 52
+binding_sha256 = "9daeb69460ffae187ddf4470540fb4b9cb8637fca789271e1ffd56fcecf57a99"
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-8-reply-3"
+source_fingerprint = "sha256:da1420fc042ea8fea4a3bdc36e2205b89d77346e86cea6bc7f6185f11af9e823"
+locus = "Summa theologiae III, q. 36, a. 8, ad 3"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Thomas explains the star’s disappearance and the additional testimony of prophecy."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-8-reply-3"]
+
+[[sources]]
+id = "gueranger-octave"
+binding_index = 53
+binding_sha256 = "4dec22951d28ea26789b94dc3bdb44e2298c8115cdb354d46a0ad2775eafbccd"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "The Liturgical Year III, January 13, pp. 236–245, especially the meditation after the Gospel, pp. 243–244 (PDF 257–258)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Shepherd’s English edition applies the Lamb and the dove to baptism. The image establishes the reading, but the searchable columns are interleaved and the checked excerpts on pp. 236 and 238 do not include the Gospel meditation."
+missing_criteria = ["collated-english-meditation-text", "verified-passage-and-edge"]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 29, last_chapter = 1, last_verse = 34 }]
+
+[[sources]]
+id = "schuster-octave-english"
+binding_index = 54
+binding_sha256 = "767ee552ecd74388858728dc3b59b0aea32b7928820bab7262dbb734f50a4404"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.ia-original-volume-1-13aa55ad"
+source_fingerprint = "sha256:ebc4de4527c14f714355a5f72f7075cc3e57cb1471b9effa4350c1238a8bbd12"
+locus = "The Sacramentary I, Octave of the Epiphany, pp. 408–409, Gospel paragraph on p. 408 (PDF 424)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Levelis-Marke’s Gospel paragraph explains the manifestation and the rebirth of adopted children. The scan is image-only and the separate OCR corrupts words throughout this paragraph."
+missing_criteria = ["collated-english-gospel-paragraph", "verified-passage-and-edge"]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 29, last_chapter = 1, last_verse = 34 }]
+
+[[sources]]
+id = "gueranger-christmas-one"
+binding_index = 55
+binding_sha256 = "9b86292b1c07368d90616aa254f2d1e789916d46212fe55adf77ca199b3bc2da"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.ia-pdf-4f65ad5f"
+source_fingerprint = "sha256:ea8c47487d78f6dd3a91109a6e85abb740210470a29718d4c47f82c34e3e9366"
+locus = "The Liturgical Year II, Christmas I, volume search for Epiphany and January 13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This was a search of the other Christmas volume. The January 13 commentary used here is in Christmas II."
+
+[[sources]]
+id = "jacquier-matthew"
+binding_index = 56
+binding_sha256 = "299dde90a229b6b93a96c5ea411c234756a39d87ecd3f7b8076456d25e084659"
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef-article-text"
+source_fingerprint = "sha256:a5698ebe70292d9dc1c32df2c8cc440778cb8d0dc2f840f11d127482a4c4d5dd"
+locus = "Catholic Encyclopedia, Jacquier, article lines 201"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical background on proposals for the date of an early Matthew."
+
+[[sources]]
+id = "bechtel-paralipomenon"
+binding_index = 57
+binding_sha256 = "7063f66f0f728337eb20cb2d1e9f686bdbacdd80c4b2ee737b745f50037e6bf4"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11472a-5b13e868-article-text"
+source_fingerprint = "sha256:22362835ed219ccd5be435dd17c94473c0b0eaa254b0578c178eae3560e39092"
+locus = "Catholic Encyclopedia, Bechtel, article lines 23"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical background on the composition of Paralipomenon."
+
+[[sources]]
+id = "durand-gospels"
+binding_index = 58
+binding_sha256 = "883c3e8f4e40a5f69ce6099ab5e9b9b25352c7adba8efdafe77585a48728ed14"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "Catholic Encyclopedia, Durand, article lines 29, 35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical background on dating proposals for Matthew and John."
+
+[[sources]]
+id = "corbett-david"
+binding_index = 59
+binding_sha256 = "59fbee0844bf2f75aac3353d9bc868c3308bcf5014869ab287c407fb9e1f02f4"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "Catholic Encyclopedia, Corbett, article lines 3, 5, 13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical background on the chronology of David’s reign."
+
+[[sources]]
+id = "souvay-isaias"
+binding_index = 60
+binding_sha256 = "9cec3c33d1a8ae1fb2118e36fe03fc0b3f239c5415cdaadcedb958b1c3976bb4"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"
+source_fingerprint = "sha256:f4d698ee3bc68e9257a7106cb2a663c8b5a4d2c78d05e3b3ad9cc535e938c5c8"
+locus = "Catholic Encyclopedia, Souvay, article lines 11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical background on the prophet’s ministry."
+
+[[sources]]
+id = "fonck-john"
+binding_index = 61
+binding_sha256 = "2e886fb68116c000dfb71f50a2b74db65e0467068816e7b066fc65b9862d9d1c"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c-article-text"
+source_fingerprint = "sha256:2d7748398f07ac0668c1cedf99f2140fdcbbeee432e46056d379c5b1e6d4dcfb"
+locus = "Catholic Encyclopedia, Fonck, article lines 95, 107, 109"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical background on John’s date and the Ephesian tradition."
+
+[[sources]]
+id = "psalms-reader"
+binding_index = 62
+binding_sha256 = "b46334d8671d690a3230962cb503006d389c8d618a67f0a9d0d519ab03698f76"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+locus = "Psalms introduction, L310, physical line 92"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Broad limits on dating the Psalter."
+
+[[sources]]
+id = "john-reader"
+binding_index = 63
+binding_sha256 = "7f52b9ea8ea57eefcd49292665234b7b91e40e756321991c96419a591a079c24"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"
+source_fingerprint = "sha256:32dbebaf7469146a87e96238ed3bdb90a563b0bc376048ec08494e7761549b66"
+locus = "John introduction, L80"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The introduction dates the final editing of the Gospel."
+
+[[sources]]
+id = "corbett-david-image"
+binding_index = 64
+binding_sha256 = "84e82ec6b8f6e9fbdbc294df8fb085e721ebe778e754bcd352d92d409f47d188"
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "article 'David, King,' printed p. 642, opening paragraph"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article opening gives a historical chronology of the reign."
+
+[[sources]]
+id = "psalms-summary"
+binding_index = 65
+binding_sha256 = "49f741094790ec80a080729c04f0b4f9cecb091fec4620cd7758b4e86eb5a3a7"
+source_id = "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+source_fingerprint = "sha256:9d846d7a068a2f4ff21fbe83aa4460c0a7c96864afb26ad6692af23b96ab63df"
+locus = "Psalms introduction, registered summary"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Only the registered summary supplies historical background here. A separately bound delivery corroborates it."
+
+[[sources]]
+id = "malachi-summary"
+binding_index = 66
+binding_sha256 = "8e904eef45dd2dd9a948c1b1d6650a079d78e88c096ad3ff2423f7acc1f943ad"
+source_id = "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-04.malachi-introduction"
+source_fingerprint = "sha256:b89b88af5a35052d19a963e1ae01793c2836d6e0c7ffdd3306d8914d2c2c1f15"
+locus = "Malachi introduction, registered summary"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Only the registered summary supplies historical background here. A separately bound delivery corroborates it."
+
+[[sources]]
+id = "isaiah-summary"
+binding_index = 67
+binding_sha256 = "9ca250594482d3342091436a91262d4430b625cf768c6285d833e4265d9c09ac"
+source_id = "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-21.isaiah-introduction"
+source_fingerprint = "sha256:fa0ac0484eb3790c7e3447c55fe8b6e344caaefd599a0cad4e71a927f698f2e3"
+locus = "Isaiah introduction, especially the final two prose paragraphs before the outline, registered summary"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Only the registered summary supplies historical background here. A separately bound delivery corroborates it."
+
+[[sources]]
+id = "isaiah-introduction"
+binding_index = 68
+binding_sha256 = "c17118a2991c63a65db65bb410fc2772d9301f683cf9154964ae13c84f6e7204"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-15-usccb-web.isaiah-introduction-beb1cbd6"
+source_fingerprint = "sha256:e0ad6ab5a430d99e8a0d8e3a9225bab3bf7162dbbf21c28f7ce911dcb1c4f89e"
+locus = "Introduction, closing prose on chapters 56–66"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This introduction corroborates the postexilic setting of chapters 56–66."
+
+[[sources]]
+id = "schuster-english-two"
+binding_index = 69
+binding_sha256 = "e4c2325b2e57a049bbe140fa891603a5aa23562ab9bd49876fb79a92c45c7161"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-benziger-volume-2-english.isidore-machine-text-4f45cab9"
+source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa383fe65f77d157f"
+locus = "English II, front matter and search hits for the Epiphany, including 3890"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The search concerned the order of the English volumes and produced no usable section for this feast."
+
+[[sources]]
+id = "schuster-octave-italian"
+binding_index = 70
+binding_sha256 = "49d59c24971d96aaab99f503802c003ce18f9ab34d3ff4af33cb34872f65aef4"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1933-marietti-volume-2-italian.facsimile-9f16b6b5"
+source_fingerprint = "sha256:7ec88380b55f078fc05b829e6496fa96fca91024bef74fc19b485b05aa54683b"
+locus = "Liber Sacramentorum II, Ottava dell’Epifania, pp. 201–202, Gospel paragraph on p. 201 (PDF 196)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The Gospel paragraph explains the manifestation and adoption. The 1933 facsimile carries a literary property notice and no redistribution basis was established. The 1924 English version is a separate witness."
+missing_criteria = ["redistributable-italian-text", "verified-passage-and-edge"]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 29, last_chapter = 1, last_verse = 34 }]
+
+[[sources]]
+id = "malachi-reader"
+binding_index = 71
+binding_sha256 = "36f88d3b2f18bec85325fbbbc00254ee92f8133e635daec08beb724964e86cc3"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-21-usccb-web.malachi-introduction-numbered-e4378bd0"
+source_fingerprint = "sha256:6ff238a574b97bad7501a6de7c9de7e892b2f5b0c176906a80ea901070beebdf"
+locus = "Malachi introduction, L20–L21, physical lines 21–22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The introduction corroborates alternatives relative to Nehemiah’s return."
+
+[[sources]]
+id = "schuster-english-ocr"
+binding_index = 72
+binding_sha256 = "c34689cfc7936b1c6f5fdcbfca450b4665993b95cfd8912bce5406a1fe7d4a30"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+locus = "The Sacramentary I, Octave of the Epiphany, pp. 408–409, physical lines 22651–22695 and 22702–22706"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The machine extraction located the chapter for image comparison. The separate facsimile binding records the commentary itself."
+
+[[sources]]
+id = "clementine-mark"
+binding_index = 73
+binding_sha256 = "0c1c69f03ee636b6f4fb3eb382c6f5f5a60c07cc9af45a8a0eb38ec3cc7beaf5"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-48-mark-ab7b8b95"
+source_fingerprint = "sha256:b735f8e604c3e75982f2a5b38d3f9340c60bf3764ae851e54be2a26cc50846fe"
+locus = "Mark 1:1–4, lines 2–5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Jerome divides Mark’s opening citation between Malachi and Isaiah."
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 74
+binding_sha256 = "c912fc9c4769e643b9ab2ebf81dc752d8319b59b9ae252ba55e1a878f7e28c73"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke 1:17, 39–41, 44, 3:4, 21–22, 7:27 and 20:2–8, lines 18, 40–42, 45, 137, 154–155, 330 and 889–895"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Comparison of the prophecies, visitation, baptism and question of authority."
+
+[[sources]]
+id = "clementine-acts"
+binding_index = 75
+binding_sha256 = "1a17b6af78d40448fa193b309e75c76a78fdcec10ebaaf58f5afe4e44ae60e43"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+locus = "Acts 2:3–4 and 19:3–5, lines 30–31 and 664–666"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The divided tongues of fire and baptism after John in Thomas and Augustine."
+
+[[sources]]
+id = "clementine-numbers"
+binding_index = 76
+binding_sha256 = "eb20bca3643ddde35e05a91cbc47ea4ca6aca9d8716849aef390e5e3b93ff6e6"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-04-numbers-ffae0eab"
+source_fingerprint = "sha256:6aef5d5ca0fc93e262a279b3445bbd15a3b86ffd6bb0f0c53228153762e01623"
+locus = "Numbers 28:3–4, lines 977–978"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Thomas explains the morning and evening offerings in his exposition of the Lamb."
+
+[[sources]]
+id = "clementine-philippians"
+binding_index = 77
+binding_sha256 = "f950d6d4aa9c5d9d5007f1bb924ca3352db820263dbfe078830df937c8612c30"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-57-philippians-6a713d52"
+source_fingerprint = "sha256:1fc788bbf3dabb568234efb74b3bd8af99bc07194b569682aa582748f2e47168"
+locus = "Philippians 1:15–18, lines 16–19"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Augustine asks what Paul could rejoice in when people preached Christ out of envy."
+
+[[sources]]
+id = "clementine-first-john"
+binding_index = 78
+binding_sha256 = "2ee335cec6c9077b72203c91f14c38c05ce28f3658564c210650a4ef2d2f00d2"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-69-1-john-a1189392"
+source_fingerprint = "sha256:9132aab427fb7bb416e9eb9d4153bb5287f2c7b8d204d974db4bbdcc4b28600a"
+locus = "1 John 3:15, line 55"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Augustine connects the envy of the preachers to the warning that hatred of a brother is murder."
+
+[[sources]]
+id = "augustine-tractate-five-english"
+binding_index = 79
+binding_sha256 = "f05612a6e73545e5a800232e80885748058c09b2ddf9dfcc712a4744cd1ca4da"
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.tractate-005"
+source_fingerprint = "sha256:fa5201609dda22e0101dc0d93dd16b2a3406618d3f1f30d436ec3a829e6fb1dc"
+locus = "Tractate V §§1–20, lines 73–92"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The twenty sections include the order of protest and descent and the lesson in humility."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.tractate-005"]
+
+[[sources]]
+id = "jerome-malachi-english"
+binding_index = 80
+binding_sha256 = "e4a7debd1b764b6837785a6770edce383b867678623fd884fae598acc75cec3e"
+source_id = "passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-claude.3-1"
+source_fingerprint = "sha256:b89ceac9df945e44b539ca8b941f2cbe6b15aefef9e66bf8a64da1ba3e724ad1"
+locus = "In Malachiam 3.1, line 16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The complete comparison of the Gospel texts and Elijah survives despite an ambiguity in the opening English attribution."
+passage_ids = ["passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-claude.3-1"]
+
+[[sources]]
+id = "lapide-strength-english"
+binding_index = 81
+binding_sha256 = "51a26dd0eb7a99c351625558bcf23ef6805b982b764961fb7309f0050d666e8e"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-60-verse-6"
+source_fingerprint = "sha256:1f7101562c99db79ce7dc6ee41cbb727b130a0e3f8238c32029e042ba5ab465c"
+locus = "In Isaiam, chapter 60, unit 6, lines 7161–7170"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The heading repeats the opening. The unit begins with the end of verse 5 and explains the camels and gifts of verse 6."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-claude.chapter-60-verse-6"]
+
+[[sources]]
+id = "chrysostom-matthew-six-english"
+binding_index = 82
+binding_sha256 = "ac6178c6a9defee5a040530a4d0b3b9305c9c6c1c7ce5d09c87b0e97fe8207ea"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-06"
+source_fingerprint = "sha256:4b3fb4a378cdb7dbe33492e7db20acac311ad940d0db87d3b6b19f6845702a58"
+locus = "Homily VI on Matthew, lines 79–92"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The entire homily includes the explanation of the star’s halt in Matthew 2:9."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-06"]
+
+[[sources]]
+id = "jerome-magi-english"
+binding_index = 83
+binding_sha256 = "4c2952bcecebbfd4b6dee9d1891db5a92644363473c81a511c96800f9d7c5b4a"
+source_id = "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-1-3"
+source_fingerprint = "sha256:3068f156c4c8dd51f73bb726043925de0be749e4baa1d34e0fc070ad32e6f810"
+locus = "In Matthaeum I, unit 3, lines 14–16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The three sections move from Bethlehem in verse 6 to the opened treasures in verse 11."
+passage_ids = ["passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-1-3"]

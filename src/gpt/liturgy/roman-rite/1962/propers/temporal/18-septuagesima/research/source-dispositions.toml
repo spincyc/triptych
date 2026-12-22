@@ -1,0 +1,885 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/18-septuagesima"
+numbering = "vulgate"
+
+[[sources]]
+id = "vatican-1962-septuagesima"
+binding_index = 1
+binding_sha256 = "81d173a236ee92004d13b8cc86c49a6a57896dc2e09500a71b658d232afca655"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "RG 11–14, 73–74, 91 rows 15 and 24, 92–95, 109, 111b, 115a, 127a, 128b, RGMR 427–434, 466–479, 480–482, 494b, 500–501, 504–510, PDF 44, 46–47, pp. [1]–2, 49–51, 293, nos. 1, 8, 345–356, 1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The typical edition determines rank, ritual, texts, cuts and the preface. Its temporary year table on PDF 44 stops at 2011."
+
+[[sources]]
+id = "icrsp-france-ordo-january"
+binding_index = 2
+binding_sha256 = "3fe4ea19a61cdd3b72125963954b2489329f581b0cc53c9b1fa095b9a3ebb4b0"
+source_id = "artifact.icrsp-france.ordo.2026-12-16-web.html-c7c4e497"
+source_fingerprint = "sha256:bcaf2bed9214a5baeb56ce5d1e0aa6750e5163cce7eb49d518b7f7f3ba3b7f63"
+locus = "24 January 2027, lines 1155–1185"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This provincial calendar corroborates the occasion and preface. Its direction pro Papa applies locally."
+
+[[sources]]
+id = "pustet-1862-pages"
+binding_index = 3
+binding_sha256 = "5a3de4890faa14339ce55db9088a7cc451b2160690f730e6c5922851f81c64cd"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 1–2, 45–47, 251–252"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The images document the older wording of the formulary and common conclusions."
+
+[[sources]]
+id = "pustet-1862-ocr"
+binding_index = 4
+binding_sha256 = "399ff3d1d502a23fd6cefe9eb07ba8610d20bfc82819caef5f5dbebd12226d45"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "lines 18351–18615"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The text layer locates the formulary. The images resolve its interleaved columns and misread letters."
+
+[[sources]]
+id = "vatican-1962-orations"
+binding_index = 5
+binding_sha256 = "2faf3a709489b1f044c5dc96889c80f6e5b440a88a86c092f864472ef16f5cae"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-septuagesima-orations"
+source_fingerprint = "sha256:91c6a5faa598507436797e1ce4fd4e9d5ce3e348e54cf9d577e272aa62db2a95"
+locus = "Dominica in Septuagesima, pp. 50–51, nos. 347, 353 and 355"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The three prayers establish the appointed forms and lengths of their conclusions."
+
+[[sources]]
+id = "pustet-1862-orations"
+binding_index = 6
+binding_sha256 = "6584a7a7396b5bd5defbbf17cd9cd53a60fd4ac6ec9784776486f6bdc5d27d53"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.septuagesima-orations"
+source_fingerprint = "sha256:37d914b9662545eb86031578bb4a3feb2a752b0179eb450b01bbfe0cfbb445af"
+locus = "Dominica in Septuagesima, pp. 45, 47, text lines 18391–18396, 18564–18569 and 18598–18602"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The same three prayers supply independent evidence of inherited wording."
+
+[[sources]]
+id = "lasance-revised-pages"
+binding_index = 7
+binding_sha256 = "e773fc86f50eb29c26d1dfa95b3170da50ffe296b11f51937e5b4b113155be14"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "pp. 103, 202–206, 772–774, 819"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This bilingual missal supplies historical English prayers, chant forms and ordinary formulas."
+
+[[sources]]
+id = "lasance-orations-table"
+binding_index = 8
+binding_sha256 = "0bfbeaa41ed4af857a396d7edc9ac477a8f0528669d5b3fdb14aa8419134c6b5"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-5a4e83f7"
+source_fingerprint = "sha256:5739ae34770facb15d9af8e13b15c90402324901b42e71419b3d45361d27a048"
+locus = "lines 139–141"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Three English prayer rows transcribed from the historical pages."
+
+[[sources]]
+id = "lasance-collect-row"
+binding_index = 9
+binding_sha256 = "57960ffe8fc7488f8c1009e0e31f77f260c7dccfd80fc75ed85794926aa6dc27"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-septuagesima--main--collect--all--1"
+source_fingerprint = "sha256:86ef3a038255e6d5723ec2ea6766945b45e54d4eba972ccc2cf2ac7d85dbf277"
+locus = "Septuagesima Sunday, Collect, p. 202, derivative line 139"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The bounded English prayer text matches the historical page."
+
+[[sources]]
+id = "lasance-collect-image"
+binding_index = 12
+binding_sha256 = "d485ce9a8a47eaf7a02ad7e0f50d1ad4baef8c9ea5ade81c3b37da96fd1068cd"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-verify-septuagesima--main--collect--all--1"
+source_fingerprint = "sha256:ce940af30ccd7ab308bcda71926b46331229a767f708a100ccec892fd1058570"
+locus = "Septuagesima Sunday, Collect, p. 202"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The page controls the prayer wording and its boundary in the derivative."
+
+[[sources]]
+id = "lasance-postcommunion-row"
+binding_index = 10
+binding_sha256 = "b9b297ec080319ea675c9d7465911c4e63a09955b4ee15b394974e069d1e3934"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-septuagesima--main--postcommunion--all--1"
+source_fingerprint = "sha256:fc84cf4506a39d9bd11e9cb76caf2bdbc04a5fbbdce0516b7b4fcf55b08621c3"
+locus = "Septuagesima Sunday, Postcommunion, p. 206, derivative line 140"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The bounded English prayer text matches the historical page."
+
+[[sources]]
+id = "lasance-postcommunion-image"
+binding_index = 13
+binding_sha256 = "2e7511119143aeb58e3afa3e4cfb7a2801a427cd0c57d2ad55be4d4ae6278a5c"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-verify-septuagesima--main--postcommunion--all--1"
+source_fingerprint = "sha256:397ab459449451e5feacd8ed52a15c6046a53ef3ebc6804e6646248cccbd2b8f"
+locus = "Septuagesima Sunday, Postcommunion, p. 206"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The page controls the prayer wording and its boundary in the derivative."
+
+[[sources]]
+id = "lasance-secret-row"
+binding_index = 11
+binding_sha256 = "4e80484c2ea33ebd63ec28263b417c7a787f0985fe4c558d9e35be7d550400f1"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-septuagesima--main--secret--all--1"
+source_fingerprint = "sha256:bda6a0511059016db08ef48d28ab9627dfec11c4919f62c3aee1dbb958f63d0f"
+locus = "Septuagesima Sunday, Secret, p. 205, derivative line 141"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The bounded English prayer text matches the historical page."
+
+[[sources]]
+id = "lasance-secret-image"
+binding_index = 14
+binding_sha256 = "1bb435c24e0ad571109aad4a73a467fab92181dcbeafe0a5569708a4afc9e72c"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-verify-septuagesima--main--secret--all--1"
+source_fingerprint = "sha256:44b2a9496e2204d31bf16b427ba106ca296665d4f033ba2e627d2346f02750d0"
+locus = "Septuagesima Sunday, Secret, p. 205"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The page controls the prayer wording and its boundary in the derivative."
+
+[[sources]]
+id = "douay-psalter"
+binding_index = 15
+binding_sha256 = "4401df7e895cbf1696c630ab8e5de2829ebcb65a2a8a7b56c5d368f09006fdb4"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.3.1-2, Ps.9.1-39, Ps.17.1-51, Ps.30.1-25, Ps.91.1-16, Ps.129.1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The five complete psalms give the English setting of the chants. The title of Psalm 3 specifies the flight from Absalom."
+
+[[sources]]
+id = "clementine-psalter"
+binding_index = 16
+binding_sha256 = "b6eb650167b3e7aaa6c95d3e42ff8dbf4ea275497d7d8f839894a92aa4bc43d4"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.3.1, Ps.9.1, Ps.9.10-11, Ps.9.19-20, Ps.17.1-3, Ps.17.5-7, Ps.30.1, Ps.30.17-18, Ps.39.6, Ps.91.1-2, Ps.129.1-4, Ps.131.17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Latin verses show where the chants cut or change the text and locate the comparisons in Gregory and Bellarmine. Psalms 9, 17 and 30 name David. Psalm 17 names his deliverance from Saul. Psalm 3 explicitly names the flight from Absalom, while Psalm 30 mentions ecstasy. Neither Psalm 91 nor Psalm 129 names David."
+
+[[sources]]
+id = "douay-matthew"
+binding_index = 17
+binding_sha256 = "624918bbfc4b431aa5137c9139a8e941d6002fbc3271c897fbab61c88c00f85b"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matt.19.1-30, Matt.20.1-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The surrounding Gospel places the vineyard after the saying about the first and last and before the ascent to Jerusalem."
+
+[[sources]]
+id = "clementine-matthew"
+binding_index = 18
+binding_sha256 = "70e2c90370cf5327b846b4c2a75b266482d21401ee7e7f3bc4ef79653c94dc1b"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.4.2-3, Matt.5.25, Matt.19.30, Matt.20.1-16, Matt.25.32"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Latin Gospel controls the verse divisions in the vineyard and its closing sayings and locates the other Matthean verses discussed by the commentators."
+
+[[sources]]
+id = "douay-first-corinthians"
+binding_index = 19
+binding_sha256 = "88797e30a219f34ea7e0ac413ed93a3d077a2199c56033e34aace5b6db483a37"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-53-1-corinthians-ffc4f260"
+source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
+locus = "1Cor.1.2, 1Cor.8.1-13, 1Cor.9.1-27, 1Cor.10.1-33, 1Cor.16.8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The letter supplies the English lesson, its argument about food and freedom, and the addresses to Corinth and from Ephesus."
+
+[[sources]]
+id = "clementine-first-corinthians"
+binding_index = 20
+binding_sha256 = "1135954bf774bdf4867426124a8d52ddf37e6b55c1aa93ad6a0b808b66278a50"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+locus = "1Cor.6.13, 1Cor.8.8, 1Cor.9.24-27, 1Cor.10.1-5, 1Cor.15.29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Latin verses locate the cut within 10:5 and the sayings on food and baptism taken up by Chrysostom."
+
+[[sources]]
+id = "augustine-sermon-87-vineyard"
+binding_index = 21
+binding_sha256 = "b1887735909fcb78c9ad782b10cd9abd5fc7f3d5d6dfb079464ebcc9db24d25c"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "NPNF I.6, Sermon XXXVII (Benedictine 87), §§4–8, lines 36049–36190"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The NPNF heading credits MacMullen. The registered constituent edition omits the translator and the broader inspected passage supplies no verified transcription of these sections."
+missing_criteria = ["Reconcile the MacMullen translation with the registered constituent edition.", "Verify and retain the exact §§4–8 text separately from the broader inspected selection."]
+scripture_extents = [{ token = "Matt", first_chapter = 20, first_verse = 1, last_chapter = 20, last_verse = 16 }]
+
+[[sources]]
+id = "chrysostom-matthew-64-vineyard"
+binding_index = 22
+binding_sha256 = "b218e467f4bc11387d2b2485cb2dbdeb7d0ad4ec7f93199498317aa13d812913"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9"
+source_fingerprint = "sha256:0209917237dc0599614ab5b3a70d1563de63045007c4a8d4eb7776dd6ec37992"
+locus = "NPNF I.10, Matthew LXIV, within §2 through the exhortation in §4, lines 36366–36542"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Chrysostom distinguishes the sayings on either side of the story from the equal wages in it. He compares the complaint to the elder son’s protest about his brother’s reception. He also considers when Paul was ready to answer his call and how those who shared the same food and drink perished (notes 2441–2442)."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.64.vineyard"]
+
+[[sources]]
+id = "chrysostom-first-corinthians-23-race"
+binding_index = 23
+binding_sha256 = "2d03c845a10372a1ed75847f6305fdf3a6abe07eeee702c9951d82a649e115f1"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-12.ccel-web-2026-09-28.ccel-text-10a3454d"
+source_fingerprint = "sha256:c72d9f88324042269c8b3ece8011d4a9732317bb6ce9105acd5d3690f1794509"
+locus = "NPNF I.12, First Corinthians XXIII, §§1–3 and opening of §4, lines 11628–11854"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Chrysostom follows Paul from the race and mastery of the body through the warning in Israel’s passage across the sea. He explains the sayings on the belly (6:13) and on food in the idol temples (8:8) in relation to the athlete’s discipline. He takes baptism for the dead (15:29) to refer to the resurrection of our own bodies in his account of baptism into Moses."
+passage_ids = ["passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-23-race-and-wilderness"]
+
+[[sources]]
+id = "augustine-psalm-9-10"
+binding_index = 24
+binding_sha256 = "dadf02b14833754c8a8b63d857d981a44263136f17b0e3e7890aaa018fdf6658"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm IX §10, lines 3865–3878"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine explains why tribulation turns the soul to its refuge in God."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.9.10"]
+
+[[sources]]
+id = "augustine-psalm-9-11"
+binding_index = 24
+binding_sha256 = "dadf02b14833754c8a8b63d857d981a44263136f17b0e3e7890aaa018fdf6658"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm IX §11, lines 3880–3903"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The English lemma is verse 10. Augustine reads the present tense of the divine name revealed to Moses as a reason to trust in the eternal God. The saying about two masters supports the appeal to turn from transient things."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.9.11"]
+
+[[sources]]
+id = "augustine-psalm-9-18-19"
+binding_index = 24
+binding_sha256 = "dadf02b14833754c8a8b63d857d981a44263136f17b0e3e7890aaa018fdf6658"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm IX §§18–19, lines 4020–4037"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine considers the patience of the poor and the judgment for which they pray. Section 19 also explains the petition for a lawgiver. The English verses are 18–20."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.9.18-19"]
+
+[[sources]]
+id = "augustine-psalm-17-1-4"
+binding_index = 24
+binding_sha256 = "dadf02b14833754c8a8b63d857d981a44263136f17b0e3e7890aaa018fdf6658"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm XVIII §§1–4, lines 5589–5619"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine reads the title and the opening profession of love and reliance in the voice of Christ and the Church."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.17.1-4"]
+
+[[sources]]
+id = "augustine-psalm-17-5-7"
+binding_index = 24
+binding_sha256 = "dadf02b14833754c8a8b63d857d981a44263136f17b0e3e7890aaa018fdf6658"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm XVIII §§5–7, lines 5621–5639"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine reads the pains of death and the envy of the pursuers together. God hears the inward cry from the temple of the heart. The English verses are 4–6."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.17.5-7"]
+
+[[sources]]
+id = "augustine-psalm-30-17-18"
+binding_index = 24
+binding_sha256 = "dadf02b14833754c8a8b63d857d981a44263136f17b0e3e7890aaa018fdf6658"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm XXXI §§17–18, lines 7696–7704"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The servant asks that others may recognize whom he serves. His appeal about shame extends to those who call on stones. The English verses are 16–17."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-30.17-18"]
+
+[[sources]]
+id = "augustine-psalm-91-3"
+binding_index = 24
+binding_sha256 = "dadf02b14833754c8a8b63d857d981a44263136f17b0e3e7890aaa018fdf6658"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm XCII §3, lines 46254–46277"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine explains confession as owning one’s sins and giving God the credit for good works. The Vulgate counts the sabbath title separately."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-91.3"]
+
+[[sources]]
+id = "augustine-psalm-129-1-3"
+binding_index = 24
+binding_sha256 = "dadf02b14833754c8a8b63d857d981a44263136f17b0e3e7890aaa018fdf6658"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm CXXX §§1–3, lines 62173–62248"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Note 5567 cites Jonah ii. 2. In the Vulgate, verse 2 introduces Jonah’s prayer inside the fish and verse 3 reports that God heard his cry. Augustine explains God’s presence to Jonah, the prosperous sinner’s contempt in Proverbs and how to befriend the adversary on the road. He grounds hope in Christ’s sacrifice and reaches the soul’s waiting at the end of Vulgate Psalm 129:4."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-129.1-3"]
+
+[[sources]]
+id = "bellarmine-psalm-9-explanation-8-9"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 9, explanation 8–9, line 319"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The joint explanation moves from judgment to the refuge offered to the poor."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-9-explanation-8-9"]
+
+[[sources]]
+id = "bellarmine-psalm-9-explanation-10"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 9, explanation 10, line 321"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Knowing God’s name means knowing his power and mercy and trusting him in distress. The Vulgate counts the title as verse 1."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-9-explanation-10"]
+
+[[sources]]
+id = "bellarmine-psalm-9-explanation-18"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 9, explanation 18, line 337"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine distinguishes the time the poor must wait from the lasting reward of their patience. The Vulgate counts the title as verse 1."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-9-explanation-18"]
+
+[[sources]]
+id = "bellarmine-psalm-9-explanation-19"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 9, explanation 19, line 339"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The psalmist asks God to restrain the wicked and judge the nations. The Vulgate counts the title as verse 1."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-9-explanation-19"]
+
+[[sources]]
+id = "bellarmine-psalm-17-explanation-1-2"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 17, explanation 1–2, line 559"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine distinguishes safety in danger from release after capture. The bull and calf illustrate why the horn promised to David means strength to conquer. The other horn citations give examples of usage."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-17-explanation-1-2"]
+
+[[sources]]
+id = "bellarmine-psalm-17-explanation-4-5"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 17, explanation 4–5, line 563"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine takes the torrent and snares as images of open attack and hidden conspiracy during Saul’s pursuit of David. The Vulgate counts the title as verse 1."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-17-explanation-4-5"]
+
+[[sources]]
+id = "bellarmine-psalm-17-explanation-6"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 17, explanation 6, line 565"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "David calls to God under persecution. Bellarmine identifies the holy temple from which God hears him as heaven. The Vulgate counts the title as verse 1."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-17-explanation-6"]
+
+[[sources]]
+id = "bellarmine-psalm-30-explanation-1"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 30, explanation 1, line 1055"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Bellarmine sets the opening appeal for deliverance during David’s flight from Absalom. The Vulgate counts the title as verse 1."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-30-explanation-1"]
+
+[[sources]]
+id = "bellarmine-psalm-30-explanation-16-17"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 30, explanation 16–17, line 1083"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The servant asks for reconciliation and rescue. Bellarmine explains why the servant trusts his master to hear him. The Vulgate counts the title as verse 1."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-30-explanation-16-17"]
+
+[[sources]]
+id = "bellarmine-psalm-91-explanation-1"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 91, explanation 1, line 3289"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine explains the goodness of praising God with the voice and with instruments. The Vulgate counts the title as verse 1."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-91-explanation-1"]
+
+[[sources]]
+id = "bellarmine-psalm-129-explanation-1-2"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 129, explanation 1–2, line 4685"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The penitent cries from the depths of misery and of the heart, asking God to hear and attend. The title and the opening cry share verse 1 in the Vulgate."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-129-explanation-1-2"]
+
+[[sources]]
+id = "bellarmine-psalm-129-explanation-3"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 129, explanation 3, line 4687"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine compares the marking of sins to a creditor’s account. He explains John’s use of iniquity for any violation of law, including sins outside the narrower class of offenses against justice."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-129-explanation-3"]
+
+[[sources]]
+id = "bellarmine-psalm-129-explanation-4-5"
+binding_index = 25
+binding_sha256 = "d05e1c57c443a2eaa8906c5a4e09f7986989d10ebec1e63330f885fcf53b0d9a"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 129, explanation 4–5, line 4689"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine explains why the penitent can hope in the promise of forgiveness after recognizing the gravity of his sins. The title and the opening cry share verse 1 in the Vulgate."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-129-explanation-4-5"]
+
+[[sources]]
+id = "summa-preacher-discipline"
+binding_index = 26
+binding_sha256 = "4b1aa28129c217a47a516cd1d1a02547b994134e8c1d7096f8dcc26fb7cca653"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "Summa theologiae III.41.3 ad 1, lines 20746–20756. Context from the article heading at 20691."
+relationship = "doctrinal-illumination"
+disposition = "rejected"
+reason = "The reply explains the exceptional austerity of Christ’s fast after baptism (Mt 4:2). Thomas applies Paul’s example in 1 Cor 9:27 to preparation for preaching without developing the Pauline passage. The preceding objections and the citation of Mt 4:2–3 establish the question."
+missing_criteria = ["An exegetical unit on Paul’s self-discipline distinct from its application to the preacher."]
+scripture_extents = [
+  { token = "Matt", first_chapter = 4, first_verse = 2, last_chapter = 4, last_verse = 2 },
+  { token = "1Cor", first_chapter = 9, first_verse = 27, last_chapter = 9, last_verse = 27 }
+]
+
+[[sources]]
+id = "summa-rock-and-dove"
+binding_index = 26
+binding_sha256 = "4b1aa28129c217a47a516cd1d1a02547b994134e8c1d7096f8dcc26fb7cca653"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "Summa theologiae III.39.6 ad 2, lines 19796–19821. Context from the article heading at 19742."
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "To explain how the Spirit descended as a dove without incarnation (Lk 3:22), Thomas cites Augustine. Bodily sight of the dove differs from John’s spiritual vision of the Lamb (Apoc 5:6). The dove existed for this sign alone, while the rock already existed when its action signified Christ (1 Cor 10:4). The attribution has been inspected in Thomas alone."
+missing_criteria = ["Identify the exact De Trinitate II passage and separate Augustine’s wording from Thomas’s argument.", "Verify the attributed excerpt in the McClamrock revision against its proper controller."]
+scripture_extents = [
+  { token = "Luke", first_chapter = 3, first_verse = 22, last_chapter = 3, last_verse = 22 },
+  { token = "Apoc", first_chapter = 5, first_verse = 6, last_chapter = 5, last_verse = 6 },
+  { token = "1Cor", first_chapter = 10, first_verse = 4, last_chapter = 10, last_verse = 4 }
+]
+
+[[sources]]
+id = "gregory-19-delivery"
+binding_index = 27
+binding_sha256 = "4b10959b8f66d218c8b061fcd6b238d980bdb6ca17577119b47e780e0f54a52f"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "Homilia XIX, heading, lemma and §§1–6, lines 216–225"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Wikisource transcription and its inspected selection represent the same homily. The registered comparison flags Operator and in vigilant against Operari and invigilant in PL 76. In §5 Gregory explains the number exceeded in Ps 39:6 by the difference between professing faith and belonging to the elect. The present mixed flock awaits the separation of the proud from the humble in Mt 25:32. In §6 he reads Saul’s custody of the garments at Stephen’s death as participation in the stoning (Acts 7:57–59)."
+missing_criteria = ["Resolve the variant readings against PL 76 without conflating the two witnesses.", "Verify section boundaries in lines 219 and 224 and separate the page marker on line 222 before transcribing the Latin."]
+scripture_extents = [
+  { token = "Matt", first_chapter = 20, first_verse = 1, last_chapter = 20, last_verse = 16 },
+  { token = "Ps", first_chapter = 39, first_verse = 6, last_chapter = 39, last_verse = 6 },
+  { token = "Matt", first_chapter = 25, first_verse = 32, last_chapter = 25, last_verse = 32 },
+  { token = "Acts", first_chapter = 7, first_verse = 57, last_chapter = 7, last_verse = 59 }
+]
+
+[[sources]]
+id = "gregory-19-sections"
+binding_index = 28
+binding_sha256 = "be1ef178d864fe1c02b09b1a24da91e2825a9d7affc542ecf5c63fd7309d0f8f"
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.19.1-6"
+source_fingerprint = "sha256:98fec94ea8d342409f343469d7bef3906ff8e44ed291fc556da6d8d15eab8054"
+locus = "Homilia XIX, §§1–6, lines 219–225"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Wikisource transcription and its inspected selection represent the same homily. The registered comparison flags Operator and in vigilant against Operari and invigilant in PL 76. In §5 Gregory explains the number exceeded in Ps 39:6 by the difference between professing faith and belonging to the elect. The present mixed flock awaits the separation of the proud from the humble in Mt 25:32. In §6 he reads Saul’s custody of the garments at Stephen’s death as participation in the stoning (Acts 7:57–59)."
+missing_criteria = ["Resolve the variant readings against PL 76 without conflating the two witnesses.", "Verify section boundaries in lines 219 and 224 and separate the page marker on line 222 before transcribing the Latin."]
+scripture_extents = [
+  { token = "Matt", first_chapter = 20, first_verse = 1, last_chapter = 20, last_verse = 16 },
+  { token = "Ps", first_chapter = 39, first_verse = 6, last_chapter = 39, last_verse = 6 },
+  { token = "Matt", first_chapter = 25, first_verse = 32, last_chapter = 25, last_verse = 32 },
+  { token = "Acts", first_chapter = 7, first_verse = 57, last_chapter = 7, last_verse = 59 }
+]
+
+[[sources]]
+id = "aquinas-venice-matthew-20"
+binding_index = 29
+binding_sha256 = "70c8d7d55c071870bf9b87bbd756595eca976fdb23b6f9611ca07aa0fe608e14"
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.internet-archive-google-pdf-adb333e0"
+source_fingerprint = "sha256:d7899f29a0c836a95f288f542cb1d25f6126057349cb6d32d24329b9b1eaf2fe"
+locus = "Super Matthaeum XX, lectio 1, printed 262–263 (first lines on 263), PDF 280–281"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The page begins during the treatment of the complaint. From the burden of the day to the concluding reversal the argument is legible, but the 1745 text cannot yet be assigned to a particular report."
+missing_criteria = ["Identify the report and its relation to the printed lecture.", "Transcribe a complete unit from the images with an independently checked opening boundary for the complaint."]
+scripture_extents = [{ token = "Matt", first_chapter = 20, first_verse = 11, last_chapter = 20, last_verse = 16 }]
+
+[[sources]]
+id = "corpus-thomisticum-c1c-end"
+binding_index = 30
+binding_sha256 = "2ee9d696dc92b0f8818d8a1059ca5977fdfd96ce6a24ea94d2af7e2eadec98cc"
+source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomisticum-web-2026-07-26.c1c-html-8be5b71c"
+source_fingerprint = "sha256:b19414609ff57fc7c9dd943ed4bc54893a47bc6fe1fb131964a23ce1e0c6a47a"
+locus = "Super I ad Corinthios, c1c, end of chapter 7, lectio 2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "I checked where this delivery ends. It stops before the chapters of the Epistle."
+
+[[sources]]
+id = "corpus-thomisticum-c1r-opening"
+binding_index = 31
+binding_sha256 = "34fabf27ffc09df2e0ca1a9dec86854c7addfc98e697e49865d3f139439ef133"
+source_id = "artifact.thomas-aquinas.super-i-ad-corinthios.latin-corpusthomisticum-web-2026-07-26.c1r-html-69b559c1"
+source_fingerprint = "sha256:dbc0c182154f6441760679b93d20c55ed446e44e2b6c40d1ad1f6473d49fee29"
+locus = "Super I ad Corinthios, c1r, opening of chapter 11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The opening of Reginald of Piperno’s report leaves chapters 9–10 outside this delivery."
+
+[[sources]]
+id = "haydock-chronology"
+binding_index = 32
+binding_sha256 = "e9f507caf69d1e0deca994b19bcba235dcbee47df0d28553bac83325e3d5deba"
+source_id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.ia-facsimile-pdf-9d2dd602"
+source_fingerprint = "sha256:0f81f5f8d2eae9368c5d657c2cb700344530e21f00fa20daf13f882870824158"
+locus = "1 Kings 23:1–28 and 24:1, pp. 370–371, PDF 400–401"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The unsigned date at the opening of chapter 23 is A.C. 1059. The pursuit at Maon in verses 24–28 precedes the next marker, A.C. 1058 at 24:1. These dates concern the narrative in Kings."
+
+[[sources]]
+id = "haydock-absalom-markers"
+binding_index = 32
+binding_sha256 = "e9f507caf69d1e0deca994b19bcba235dcbee47df0d28553bac83325e3d5deba"
+source_id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.ia-facsimile-pdf-9d2dd602"
+source_fingerprint = "sha256:0f81f5f8d2eae9368c5d657c2cb700344530e21f00fa20daf13f882870824158"
+locus = "2 Kings 14:29, 15:1–16 and 16:1, pp. 400–402, PDF 430–432"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The edition marks Absalom’s summons to Joab with A.C. 1025 and his preparations with A.C. 1024. At David’s departure in 15:16 it prints A.M. 2981 alone. At 16:1 it pairs that year with A.C. 1023. These unsigned markers distinguish preparations from flight."
+
+[[sources]]
+id = "haydock-captivity-dates"
+binding_index = 32
+binding_sha256 = "e9f507caf69d1e0deca994b19bcba235dcbee47df0d28553bac83325e3d5deba"
+source_id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.ia-facsimile-pdf-9d2dd602"
+source_fingerprint = "sha256:0f81f5f8d2eae9368c5d657c2cb700344530e21f00fa20daf13f882870824158"
+locus = "Psalm 70:1, note on the captives, p. 740, PDF 776"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The note names Usher for three captivity dates. This comparison supplies indirect evidence for the system of dates in Kings. It gives no explicit attribution for the individual Kings markers."
+
+[[sources]]
+id = "haydock-psalm-30-title"
+binding_index = 32
+binding_sha256 = "e9f507caf69d1e0deca994b19bcba235dcbee47df0d28553bac83325e3d5deba"
+source_id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.ia-facsimile-pdf-9d2dd602"
+source_fingerprint = "sha256:0f81f5f8d2eae9368c5d657c2cb700344530e21f00fa20daf13f882870824158"
+locus = "Psalm 30:1, note on the title, p. 706, PDF 742"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The note on the title reports several possible occasions, including danger at Maon (Kimchi and Du Pin) and Absalom’s conspiracy (Theodoret and Menochius). It supplies no year. Only the compilation was checked."
+missing_criteria = ["Verify the extent and attribution of each contribution within the compiled note.", "Collate the note against a public-domain printing and establish a reusable text apart from the 2014 edition."]
+scripture_extents = [{ token = "Ps", first_chapter = 30, first_verse = 1, last_chapter = 30, last_verse = 1 }]
+
+[[sources]]
+id = "haydock-psalm-129-title"
+binding_index = 32
+binding_sha256 = "e9f507caf69d1e0deca994b19bcba235dcbee47df0d28553bac83325e3d5deba"
+source_id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.ia-facsimile-pdf-9d2dd602"
+source_fingerprint = "sha256:0f81f5f8d2eae9368c5d657c2cb700344530e21f00fa20daf13f882870824158"
+locus = "Psalm 129:1, p. 790, PDF 826"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The note reports Berthier’s proposed occasion among other applications. It does not secure the authorship or date of the psalm."
+missing_criteria = ["Distinguish Berthier’s contribution from the surrounding editorial material.", "Establish reuse rights and verify the historical note separately from the 2014 edition."]
+scripture_extents = [{ token = "Ps", first_chapter = 129, first_verse = 1, last_chapter = 129, last_verse = 1 }]
+
+[[sources]]
+id = "encyclopedia-matthew"
+binding_index = 33
+binding_sha256 = "ca7cfd2714bfbec2b07e23488b38d782d4b2bf00b4666e6738bdf10bcb024a07"
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef-article-text"
+source_fingerprint = "sha256:a5698ebe70292d9dc1c32df2c8cc440778cb8d0dc2f840f11d127482a4c4d5dd"
+locus = "Gospel of St. Matthew, line 201"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The argument concerns the composition date and language of the Gospel."
+
+[[sources]]
+id = "encyclopedia-paul"
+binding_index = 34
+binding_sha256 = "5db6030c55ab1b70ae2cf2f0a6af608c9a65ca0893cfee4632b90a4a71d2d6ad"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "St. Paul, line 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article places the writing of the letter within Paul’s travels."
+
+[[sources]]
+id = "encyclopedia-new-testament"
+binding_index = 35
+binding_sha256 = "60442210816dbd43ae83fba7ebd502a6d40529e4ea8176a0935431c1c2746229"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The New Testament, line 29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The proposed dates concern Gospel composition."
+
+[[sources]]
+id = "encyclopedia-biblical-chronology"
+binding_index = 36
+binding_sha256 = "a992534e9007b9a58f68ca3f6d92fb5e05bf39d0790e8b572b5dcf27bdf47629"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+locus = "Biblical Chronology, line 191"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Nativity proposal bears on the chronology of a later referent."
+
+[[sources]]
+id = "encyclopedia-general-chronology"
+binding_index = 37
+binding_sha256 = "e6acd626b19e263fed76c92a86247f159d712e83acb1691e9a8d35f340a18f25"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b-article-text"
+source_fingerprint = "sha256:f05c8e31ca06decdffb3ed7f5260eb25a1908d50ba9984368d7937e7044f6edf"
+locus = "General Chronology, line 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article supplies an alternative reckoning for the Nativity."
+
+[[sources]]
+id = "encyclopedia-corinthians"
+binding_index = 38
+binding_sha256 = "a08f33ee67c6df90e003125798d73aee0404e9809146b99e7944d92348bd605a"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04364a-2b6b401d-article-text"
+source_fingerprint = "sha256:2c5a67a9de90b5b450ea940a7cb51ea9be20294327949032898093fe32b1f20c"
+locus = "Epistles to the Corinthians, line 23"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article weighs the date of composition of First Corinthians."
+
+[[sources]]
+id = "encyclopedia-david"
+binding_index = 39
+binding_sha256 = "dd89c5ee2a3e46507760090386019abb688fd7eb299fdf2f24e676e6188b3fec"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "King David, lines 3, 5, 11, 13 and 15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Corbett’s biography places Saul’s death before David’s accession at Hebron and identifies Jerusalem as his later capital. The two chronologies he reports concern the reign. Neither fixes the dates of the psalms."
+
+[[sources]]
+id = "douay-first-kings"
+binding_index = 40
+binding_sha256 = "2af5d97aab52f616a08b3a77662bb09a587fea5310bde3f6fb2721c28e9ce18f"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-09-1-kings-7f8a0c63"
+source_fingerprint = "sha256:2625f554ce298f823d5de124e8d5b3ba904cf57387e5ef8276199dd99d6513be"
+locus = "1Kings.13.1-2, 1Kings.23.24-28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The narrative describes Saul’s reign and the pursuit of David at Maon."
+
+[[sources]]
+id = "douay-second-kings"
+binding_index = 41
+binding_sha256 = "1162047f394275cc81abdce08dde024c7dc1c8cdb6aecb7d68fbeaa1fb70a3bb"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-10-2-kings-43e91e43"
+source_fingerprint = "sha256:061272147044e3f69c09a97f95c580308b2ef47bfbb3f353a01b1cbbb345e106"
+locus = "2Kings.5.1-5, 2Kings.15.1, 2Kings.15.13-16, 2Kings.16.1, 2Kings.22.1-3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The narrative distinguishes David’s rule at Hebron from his rule at Jerusalem, recounts the flight from Absalom proposed as a setting for Psalm 30 and introduces David’s song with the same deliverance named in Psalm 17:1."
+
+[[sources]]
+id = "clementine-exodus"
+binding_index = 42
+binding_sha256 = "8f6bc113b9742bcf9f19dc0b44c6eaaf4779a45f1ccc2485e46e0ab6656e0684"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
+source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
+locus = "Ex.3.14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The name revealed to Moses underlies Augustine’s explanation of hope in Psalm 9."
+
+[[sources]]
+id = "clementine-proverbs"
+binding_index = 43
+binding_sha256 = "686ac3d5faddb390fd24c76a4c9fa59afc24d91c817438455f7cd854bc0102f1"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+locus = "Prov.18.3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Augustine explains the contempt of the sinner in the depths."
+
+[[sources]]
+id = "clementine-jonas"
+binding_index = 44
+binding_sha256 = "a1ae1122060418c19c94b06997c5b5eb319e6830efb0ccd345f7165bd6b857db"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-37-jonas-2039c4b8"
+source_fingerprint = "sha256:e382ddc9fceecd6ca61c2eb07158fe98cab74ca85694fed8fe7f6bbc7e03d6ac"
+locus = "Jon.2.1-3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The swallowing precedes the introduction to the prayer in verse 2 and the cry in verse 3."
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 45
+binding_sha256 = "2f48a1f25b9e83757ce59c2ce8b5027f4ec497be8b62630d1812077af27363b8"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.3.22, Luke.15.28-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The baptismal dove figures in Thomas’s reply and the elder son’s protest in Chrysostom’s comparison."
+
+[[sources]]
+id = "clementine-acts"
+binding_index = 46
+binding_sha256 = "d3dff9e4d7651119275f6f5f80df06fcb7f6a8adcd482f9842fafddc296b0ddc"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+locus = "Acts.7.56-59"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The attack precedes the laying down of garments in verse 57. The stoning, death and consent complete the episode."
+
+[[sources]]
+id = "clementine-galatians"
+binding_index = 47
+binding_sha256 = "05173e2c3f453ebcc65a4eae10381dad6d6feb4effa02044d4bafe01ae063451"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-55-galatians-000c0a2a"
+source_fingerprint = "sha256:d677aa095affc31965ecdb46671bfe93f29d1fad8e9648ac1346f560d0ccaae5"
+locus = "Gal.1.15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Chrysostom asks when Paul was ready for the call described here."
+
+[[sources]]
+id = "clementine-first-john"
+binding_index = 48
+binding_sha256 = "8d35e162ed6c10b91a2369478438cfc5f11215d835827630ba698fa8d642dd25"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-69-1-john-a1189392"
+source_fingerprint = "sha256:9132aab427fb7bb416e9eb9d4153bb5287f2c7b8d204d974db4bbdcc4b28600a"
+locus = "1John.3.4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bellarmine explains the identification of sin with iniquity."
+
+[[sources]]
+id = "clementine-apocalypse"
+binding_index = 49
+binding_sha256 = "9338d31f3a494489edc64cb29d1c278329c867946c51fd80cff823545553818e"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-73-apocalypse-8f990cb5"
+source_fingerprint = "sha256:1e09288828e4aec305ad49b08772c911f0d6a98526f66f7a5c47ed359ecad92b"
+locus = "Apoc.5.6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "John’s vision of the Lamb figures in the contrast with the dove seen at Christ’s baptism."
+
+[[sources]]
+id = "corbett-david-print"
+binding_index = 50
+binding_sha256 = "09c74c7430d2d27c8b5f946ff0198a75e24a64ca1a774132ca536c70271863c3"
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "David, King, opening paragraph across both columns, p. 642 (PDF 722). Byline on p. 644 (PDF 726)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "John Corbett gives 1055–1015 B.C. as the usual chronology of David’s reign, then reports dates thirty to fifty years later. The printed article verifies the wording and authorship of this historical comparison."
+
+[[sources]]
+id = "usccb-psalter-december"
+binding_index = 51
+binding_sha256 = "139bfd60244882dc186b00dc2c56e7f2a0b3ea9b8c2925bc0f344bcc72ffb119"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+locus = "The Book of Psalms, L308–311, physical lines 90–93"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The December reader extract at L310 distinguishes traditional attribution from dating an individual psalm. It supports a collection-wide limit before about 165 B.C. The July passage record summarizes a separate inspection. The July HTML was not inspected here."

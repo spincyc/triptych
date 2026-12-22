@@ -1,0 +1,982 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"
+numbering = "vulgate"
+
+[[sources]]
+id = "typica-1962-septuagesima"
+binding_index = 1
+binding_sha256 = "a1e37d6789d12178ca83e9a53dfba6ae238c3fb6f0f0a302f16a246f2528965c"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Missale Romanum, 1962, PDF 10, 14–18, 29–33, 46–47, 82–83, 131–132 (nn. 346–355) y 374 (n. 1082)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El calendario, las rúbricas, el formulario y el prefacio determinan la celebración y sus textos."
+
+[[sources]]
+id = "typica-1962-oraciones"
+binding_index = 2
+binding_sha256 = "5815dff0d8438b3929db7999e9110dfa1b6e67b2fe231566753d68f7ae60d085"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-septuagesima-orations"
+source_fingerprint = "sha256:91c6a5faa598507436797e1ce4fd4e9d5ce3e348e54cf9d577e272aa62db2a95"
+locus = "Dominica in Septuagesima, pp. 50–51, nn. 347, 353 y 355"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pasaje de control de las oraciones y sus conclusiones abreviadas."
+
+[[sources]]
+id = "pustet-1862-facsimil"
+binding_index = 3
+binding_sha256 = "3e5da09c6e8361d2bb1c7d27156004386bb41e208bd06f67f59816d596f2cf2b"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "Pustet, 1862, pp. 1–2, 45–47 y 251–252 (PDF 87–88, 131–133 y 337–338)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testimonio impreso anterior del texto latino común a ambos misales."
+
+[[sources]]
+id = "pustet-1862-ocr"
+binding_index = 4
+binding_sha256 = "070f1688c5718f01630d88b0d15a0327253fa8872e977bae7480915ac5bdfc51"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Extracción de Pustet, líneas 18351–18615"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El reconocimiento óptico permitió localizar el propio para el cotejo con el impreso."
+
+[[sources]]
+id = "proyeccion-oraciones"
+binding_index = 5
+binding_sha256 = "33b3ad45b75cc942ff4a5fe9de436120ace26b01734567dbc7f6e3b0246087af"
+source_id = "artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.septuagesima-orations-04c4c47e"
+source_fingerprint = "sha256:54a94df2a19eb42f8b71753317b850c89623946bca5241f8a64e506992c957f6"
+locus = "Septuagesima, proyección editorial latina, líneas 1–10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control de la colecta, secreta y poscomunión frente a las terminaciones del impreso."
+
+[[sources]]
+id = "icrsp-francia-2027-01-24"
+binding_index = 6
+binding_sha256 = "f25135bccf5a87a2bba3da2e3857b42124e8b68371a5158d18830e65f5ad196b"
+source_id = "artifact.icrsp-france.ordo.2026-12-16-web.html-c7c4e497"
+source_fingerprint = "sha256:bcaf2bed9214a5baeb56ce5d1e0aa6750e5163cce7eb49d518b7f7f3ba3b7f63"
+locus = "Ordo de enero de 2027, j2027-01-24, líneas 1155–1185"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo provincial de la fecha y del domingo. La indicación local por el Papa no se incorpora al formulario general."
+
+[[sources]]
+id = "torres-amat-salmos"
+binding_index = 7
+binding_sha256 = "4f615a1fc33ba98e0cefeb2c190912b514590ce6cd51ad918e21c82191b7ff01"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Sal 9, 17, 30, 91 y 129 completos. Versículos de los cantos en las líneas 101–102, 110–111, 193–194, 196–198, 427–428, 1537 y 2268–2271"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio y contexto de los cinco cantos."
+
+[[sources]]
+id = "torres-amat-psa-usfm"
+binding_index = 8
+binding_sha256 = "4db8608b6bc8719f23a72eb04d23a60d48a26a05f63a4010da8421fb7c9e108d"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-21-psa-62452afc"
+source_fingerprint = "sha256:2015fcb739e3977d4e48f5c8ccff62e292877659df22504168678bf9c4884523"
+locus = "PSA, líneas 111–112, 120–121, 211–212, 214–216, 458–459, 1629 y 2398–2401"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Transcripción española de partida para el cotejo de los salmos con las hojas impresas."
+
+[[sources]]
+id = "clementina-salmos"
+binding_index = 9
+binding_sha256 = "a3fb84d9fabc0761aaeb377d7a221651799c5dabaf6914557f27a824677e62d7"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Psalms, líneas 21, 92, 101–102, 110–111, 191–193, 195–197, 410, 426–427, 614, 777, 909, 1536 y 2267–2274"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino para delimitar las variantes de los cantos y las explicaciones de Gregorio y Belarmino. Sal 49, 18 para san Agustín. Los títulos de los salmos 9, 17 y 30 nombran a David. El del Sal 3 menciona la huida ante Absalón."
+
+[[sources]]
+id = "torres-amat-1-corintios"
+binding_index = 10
+binding_sha256 = "161a3e98cba60c35e7da83479d54b94619c15d51053282f7a190a651d417ded9"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+locus = "1 Cor 8, 1 a 11, 1 y 16, 8. Epístola en las líneas 202–210"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto de estudio con la argumentación de Pablo y la referencia a Éfeso."
+
+[[sources]]
+id = "torres-amat-1co-usfm"
+binding_index = 11
+binding_sha256 = "b0cf7678b97c386fe26623e18046db077f206cae63c5ba6a4985523e9b7d80f7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-53-1co-ea8cb45e"
+source_fingerprint = "sha256:aac8a0d4ee64ad156f62976e3647ee812f56d0c015266adc60a2e2aead299851"
+locus = "1CO, líneas 212–215 y 217–221"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Transcripción bíblica de partida para cotejar el final del capítulo 9 y los primeros versículos del 10."
+
+[[sources]]
+id = "clementina-1-corintios"
+binding_index = 12
+binding_sha256 = "462ccdb0a348d2dbf92cdea04f5995bc061be451f46ac07ef4be75d86d78db2a"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+locus = "1 Corinthians, líneas 118, 173, 202–218, 269–270 y 385"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control del latín de la Epístola, incluida la identificación de la piedra con Cristo. También se cotejaron los pasajes paralelos de la homilía XXIII sobre los alimentos y el bautismo, el paso a la homilía XXIV y la enseñanza sobre el juicio de uno mismo."
+
+[[sources]]
+id = "torres-amat-mateo"
+binding_index = 13
+binding_sha256 = "37d94a823a7482cdc9cdcbba4cce5dfa4b8e75657ef31d987b75b4c47a620c68"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+locus = "Mt 19–20 completos. Parábola y sentencia final en las líneas 649–664"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto de estudio del Evangelio con su contexto anterior y posterior."
+
+[[sources]]
+id = "torres-amat-mat-usfm"
+binding_index = 14
+binding_sha256 = "b1d1b4f074167be45865d1ce97878ced21bd755de9467edae5d47b3d6605aa39"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-47-mat-4dde4885"
+source_fingerprint = "sha256:90c72d71f52dc4ea994355fb39b194464872f52002517c084893c91d4d8fe0b3"
+locus = "MAT, líneas 670–685"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Transcripción española de partida para cotejar Mt 20, 1-16 con las dos hojas impresas."
+
+[[sources]]
+id = "clementina-mateo"
+binding_index = 15
+binding_sha256 = "907c8d900d13b258b6b14f4f90fc5995fe31c57cd61b62d82dcfbe0cc1fef622"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matthew, líneas 111, 113, 116, 151, 313, 387–388, 639, 645–664 y 896"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto latino de la parábola para delimitar la introducción litúrgica y la lección. Comparaciones bíblicas de las homilías y de los comentarios a los salmos."
+
+[[sources]]
+id = "emendatio-mapa"
+binding_index = 16
+binding_sha256 = "cf83bc20281373eae29a392258cb1f1b2dd122161c87e66a213cd10ee7818943"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.emendatio-bible-pages-3eac55e2"
+source_fingerprint = "sha256:d00880c9ea97de15da4cd56eabbc922b9322bdb045e78921389d2a511c4d3093"
+locus = "Mapa es-torres-amat-1884, PSA 9, 17, 30, 91 y 129, 1CO 9–10 y MAT 20. Hojas AI158 0016, 0017, 0019, 0024, 0053 y 0069 y AI159 0034, 0035 y 0220"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Índice de imágenes para localizar las columnas, incluido el cambio de hoja dentro de Mt 20, 8."
+
+[[sources]]
+id = "torres-amat-cotejos-2026-12-12"
+binding_index = 17
+binding_sha256 = "33906dab06acc6159dea09073026792b6b0eed47ee2e715f37fe32891875997a"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+locus = "Tabla de cotejos del 12 de diciembre de 2026, desde Is 63, 15. Búsqueda de los versículos de las lecturas y cantos."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Índice editorial sin entradas que cubran los versículos del propio. El cotejo se hizo en el impreso."
+
+[[sources]]
+id = "torres-amat-cotejos-2026-12-14"
+binding_index = 18
+binding_sha256 = "06163e504af50f316df7c5f8c785f4f83b8a2f2fb5e9019545f2e67050f345e9"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+locus = "Tabla de cotejos del 14 de diciembre de 2026, desde Is 63, 15. Búsqueda de los versículos de las lecturas y cantos."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Índice editorial sin entradas que cubran los versículos del propio. El cotejo se hizo en el impreso."
+
+[[sources]]
+id = "torres-amat-correcciones-2026-12-14"
+binding_index = 19
+binding_sha256 = "0f76bbe468e35cc76d0af287adef17be6ad53554dbe8755ae1f0bd7f93aea907"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+locus = "Tabla de correcciones del 14 de diciembre de 2026, desde Sal 79, 15. Búsqueda de los versículos de las lecturas y cantos."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Índice editorial sin entradas que cubran los versículos del propio. El cotejo se hizo en el impreso."
+
+[[sources]]
+id = "torres-amat-correcciones-2026-12-12"
+binding_index = 20
+binding_sha256 = "88ac8ec8f79be312628c20df128bd3f343c753c7addb5695c597e383456c2f0b"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+source_fingerprint = "sha256:79142ff1e415cd29c40db41431a314fa78167a7196522269a49bcec7ea69e928"
+locus = "Tabla de correcciones del 12 de diciembre de 2026, desde Sal 79, 15. Búsqueda de los versículos de las lecturas y cantos."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Índice editorial sin entradas que cubran los versículos del propio. El cotejo se hizo en el impreso."
+
+[[sources]]
+id = "torres-amat-ai158-0016"
+binding_index = 21
+binding_sha256 = "ce7cd32122501f746dfe838a6e231a08e7d2f87efe762a731f37bc82c69cc0d1"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0016-24116a1c"
+source_fingerprint = "sha256:471d5395ddd4b422decd365412b4c5430cb701cae9abb28b2f39ca292dac3d7a"
+locus = "AI158, hoja 0016, col. 6, Sal 9, 10-11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del texto bíblico impreso. Nombre y confianza en Dios, con las cursivas del v. 11. Sal 9, 11 comienza con «Confíen», con tilde en el impreso."
+
+[[sources]]
+id = "torres-amat-ai158-0017"
+binding_index = 22
+binding_sha256 = "2b8e4d5d39feaf7cd713aeaabbe0c44173f2ad014ac491661e7272be072353a8"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0017-2c25c0ed"
+source_fingerprint = "sha256:4540a2e9bb4ce9f68f33a8c3e1fbba407978c814c964e3b198794d9dc8291040"
+locus = "AI158, hoja 0017, col. 7, Sal 9, 19-20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del texto bíblico impreso. Segundo tramo del Gradual, con el corte antes del juicio de las gentes."
+
+[[sources]]
+id = "torres-amat-ai158-0019"
+binding_index = 23
+binding_sha256 = "97e7740fab0505abdb0799b888f6504a75725011d61ae04e17dd4f30b40586b0"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0019-79ced88c"
+source_fingerprint = "sha256:99e2cb0f5ab5dea187c56c19a582623cce399de7970e7d94cad273cd53ab8902"
+locus = "AI158, hoja 0019, col. 11, Sal 17, 2-3 y 5-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del texto bíblico impreso. Orden de los versículos y palabras en cursiva del Introito."
+
+[[sources]]
+id = "torres-amat-ai158-0024"
+binding_index = 24
+binding_sha256 = "b1de8e1b825f912b9084abf94560a9f0f6b25c9e3793fb13ad5a9821e7c4cc81"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0024-909f38cc"
+source_fingerprint = "sha256:412e43336c99f2670f0746c5eeb448e56f189faeb6b50ada20e6dd1a3c324bab"
+locus = "AI158, hoja 0024, col. 21, Sal 30, 17-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del texto bíblico impreso. Límite de la Comunión dentro del v. 18."
+
+[[sources]]
+id = "torres-amat-ai158-0053"
+binding_index = 25
+binding_sha256 = "122599604d4a4cb87479d88d9429ccdebc606b57ad43af03e7c0d76514388da5"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0053-2921184f"
+source_fingerprint = "sha256:7a1ccbe27538ff11faf01983f27ec6dceb1ab4e06ae75dc9a40ac793be5b1d31"
+locus = "AI158, hoja 0053, col. 67, Sal 91, 2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del texto bíblico impreso. Texto del Ofertorio y ausencia de cursivas."
+
+[[sources]]
+id = "torres-amat-ai158-0069"
+binding_index = 26
+binding_sha256 = "b01c8080cfa3dd1fb9fc453912119731a56d5439f52b472740a29fa92e9a96c2"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0069-5048d9b8"
+source_fingerprint = "sha256:4f52359350280b0f01fced05edc08a08fd9dc39600c26ff9afe3b293431c9a9a"
+locus = "AI158, hoja 0069, col. 95, Sal 129, 1-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del texto bíblico impreso. Súplica y límite del Tracto en el v. 4."
+
+[[sources]]
+id = "torres-amat-ai159-0220"
+binding_index = 27
+binding_sha256 = "d14d83046b1d48493cbe7cd839db9df506778a72b3a43d48f01def74ca12f7e2"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0220-1fc0d404"
+source_fingerprint = "sha256:085fad67412e980db3ae91b3638253ee9ea6175526a8643c1098dd3ce7d45629"
+locus = "AI159, hoja 0220, col. 250, 1 Cor 9, 24 a 10, 5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del texto bíblico impreso. Paso de la carrera al desierto y cursivas de la explicación del traductor en 10, 4."
+
+[[sources]]
+id = "torres-amat-ai159-0034"
+binding_index = 28
+binding_sha256 = "5d48fc1851075716eb8e83b21cc6ed54d406bbd28be85018b9e998dbd6c5e4de"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0034-f4be5aff"
+source_fingerprint = "sha256:ed53a0cac689251d5d7dbecc47df5c5cc734279fb20e76444f88230a17c97d87"
+locus = "AI159, hoja 0034, col. 30, Mt 20, 1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del texto bíblico impreso. Primera parte del Evangelio hasta el cambio de columna después de mayordomo."
+
+[[sources]]
+id = "torres-amat-ai159-0035"
+binding_index = 29
+binding_sha256 = "92bad3eb445296f64662a0f1d86eb6a4a99c9023a312ce06ccbb273b473ccba7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0035-ed4d87fa"
+source_fingerprint = "sha256:7f31ff926e6d63011af3c8f6a2d5ce7c8bb56fd8f39b40c8ec0fb5d4672f14f8"
+locus = "AI159, hoja 0035, col. 31, Mt 20, 8-16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo del texto bíblico impreso. Continuación del v. 8, pago de los obreros y sentencia final."
+
+[[sources]]
+id = "gregorio-xix-castellano"
+binding_index = 30
+binding_sha256 = "d227f55f1ca434f5c3df6e11033c73e35536983d6f984ca5a25515f9594b7203"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.spanish-paragraphs-297a49ac"
+source_fingerprint = "sha256:bfd141876684c639c608c56ca002a272ba03ea96b2be3a380210f456094cdd69"
+locus = "Homilías sobre los Evangelios XIX, encabezamiento, lectura y §§1–7, líneas 173–181"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La traducción de Sabbatismus permite comprobar las citas sobre las horas de la llamada, el denario y los elegidos. Se conserva el cuerpo completo de la explicación con su crédito y licencia CC BY-SA 4.0. En los §§3, 5 y 6 Gregorio explica la precedencia del ladrón, la separación de humildes y soberbios y la complicidad de Saulo al guardar las vestiduras."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.19.1-7"]
+
+[[sources]]
+id = "crisostomo-corintios-xxiii-egeo"
+binding_index = 31
+binding_sha256 = "8505d096b00ab696555af8f593d4efd42d4cd682fb44272543cc9b0ff489b735"
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2006-aegean-digital-patrology.complete-greek-pdf-78bbb240"
+source_fingerprint = "sha256:4e38445c952c4118f3b150a09778d831b446a16e29ba9fc0e32bdfe25cf21779"
+locus = "Homilías sobre la primera carta a los Corintios XXIII, §§1–5, PG 61, 188–198, PDF 142–149"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Desde la carrera hasta el aviso a quien se cree firme. En el §1, comer no nos hace más gratos a Dios (8, 8, col. 189) y el vínculo entre vientre y alimentos denuncia la gula (6, 13, col. 190). En el §2, los muertos por quienes nos bautizamos son nuestros propios cuerpos (15, 29, col. 191). En la hoja 149 se completa el ejemplo de los presos y la exhortación contra la avaricia de pobres y ricos. La homilía siguiente abre en esa misma hoja con 10, 13. La Universidad del Egeo concede uso libre con atribución. Ese permiso propio carece de identificador admitido por Catena y el PDF no ofrece por sí solo un texto indexable."
+missing_criteria = ["Documentar una licencia de redistribución admitida por Catena para este testimonio de la Universidad del Egeo.", "Cotejar una transcripción griega indexable de XXIII, §§1–5 con las hojas 142–149, separando marcas de columna y pies de página."]
+scripture_extents = [
+  { token = "1Cor", first_chapter = 9, first_verse = 24, last_chapter = 10, last_verse = 12 },
+  { token = "1Cor", first_chapter = 8, first_verse = 8, last_chapter = 8, last_verse = 8 },
+  { token = "1Cor", first_chapter = 6, first_verse = 13, last_chapter = 6, last_verse = 13 },
+  { token = "1Cor", first_chapter = 15, first_verse = 29, last_chapter = 15, last_verse = 29 },
+]
+
+[[sources]]
+id = "crisostomo-mateo-lxiv-field"
+binding_index = 32
+binding_sha256 = "3e7127924ceeeabf40a294fee61a18f1be78ab577a0912077f07193a1ae4f885"
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+source_fingerprint = "sha256:8bc780a9df75aebe4cd482b68ee65481949d9a3b9948a6854eca7139e0a340f0"
+locus = "Homilías sobre Mateo LXIV, §§1–5, Field, líneas 288–290 de la edición digital"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Los tres segmentos del griego coinciden con la extracción de Sophia Scriptura. La pregunta de Pedro precede a la parábola y el §5 aplica la enseñanza a la limosna. Las comparaciones de los §§1–5 pertenecen a esta misma homilía, incluida la explicación de la caída de quienes compartieron la comida y la bebida del desierto."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-64"]
+
+[[sources]]
+id = "crisostomo-mateo-lxiv-pasaje"
+binding_index = 33
+binding_sha256 = "b8b8fbd6637279f7d7116f08d389858f385a1b8d5cea4318cae4ae155548efcd"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-64"
+source_fingerprint = "sha256:6d6db945e1f207554b4760336bf0270a79ca3bd4bca4b6b49980a1ceb2a67060"
+locus = "Homilías sobre Mateo LXIV, §§1–5, pasaje completo, en particular la pregunta del §5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La unidad verificada conserva el contexto de la pregunta sobre el compañero de servicio. Las deficiencias del reconocimiento óptico aconsejan limitar la cita al texto griego legible cotejado. Las comparaciones de los §§1–5 pertenecen a esta misma homilía, incluida la explicación de la caída de quienes compartieron la comida y la bebida del desierto."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-64"]
+
+[[sources]]
+id = "crisostomo-mateo-lxiv-ramirez-torres"
+binding_index = 34
+binding_sha256 = "c2a5bf6bb9cdaeb51c53c9a44aee11fb82595dfcaf64722b106c6e996031dbb8"
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-ramirez-torres-clerus.part-36-85f95130"
+source_fingerprint = "sha256:744aa1d4de1ab0800627397b2a08907dbd66224bc3fd30e20904d0115db6c12e"
+locus = "Biblia Clerus, parte 36, Homilía LXIV (LXV), anclas cf a cg"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "La versión de Rafael Ramírez Torres sirvió para cotejo privado de la pregunta de Pedro, la jornada y la aplicación a las limosnas. El acceso en línea no acredita el derecho de republicarla. Entre cf y cg se cotejaron por separado las dos exigencias al rico, la condición de las promesas, los tronos, la pérdida de la vida por Cristo, la queja del hijo mayor, la obediencia de Pablo, la caída en el desierto, la medida de la limosna y el examen de uno mismo."
+missing_criteria = ["Autorización para redistribuir la traducción de Rafael Ramírez Torres en Catena."]
+scripture_extents = [
+  { token = "Matt", first_chapter = 19, first_verse = 27, last_chapter = 20, last_verse = 16 },
+  { token = "Matt", first_chapter = 19, first_verse = 21, last_chapter = 19, last_verse = 21 },
+  { token = "Jer", first_chapter = 18, first_verse = 7, last_chapter = 18, last_verse = 10 },
+  { token = "Matt", first_chapter = 12, first_verse = 41, last_chapter = 12, last_verse = 42 },
+  { token = "Matt", first_chapter = 10, first_verse = 39, last_chapter = 10, last_verse = 39 },
+  { token = "Luke", first_chapter = 15, first_verse = 28, last_chapter = 15, last_verse = 30 },
+  { token = "Gal", first_chapter = 1, first_verse = 15, last_chapter = 1, last_verse = 15 },
+  { token = "1Cor", first_chapter = 10, first_verse = 3, last_chapter = 10, last_verse = 5 },
+  { token = "Matt", first_chapter = 5, first_verse = 20, last_chapter = 5, last_verse = 20 },
+  { token = "1Cor", first_chapter = 11, first_verse = 31, last_chapter = 11, last_verse = 32 },
+]
+
+[[sources]]
+id = "agustin-bac-salmo-9-10-11"
+binding_index = 35
+binding_sha256 = "b93b14917feccce1fe7f16c01e190099b9b708fbf9540463b71a263b0673da7e"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-009-testo-e588c23a"
+source_fingerprint = "sha256:24238f28817b7df701d95344d6e6cb5cc4dd0b27c588b22363d1a1ddea1a4206"
+locus = "Comentarios a los salmos, hoja 009, Sal 9, §§10–11"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "Refugio del pobre y esperanza de quienes conocen el Nombre. La versión BAC se consultó para exponer el argumento en palabras propias. Su uso privado no autoriza la reproducción. El §11 explica la eternidad de quien se da a conocer a Moisés frente a lo que pasa con el tiempo."
+missing_criteria = ["Permiso de redistribución de la versión española de la BAC y la Federación Agustiniana Española."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 9, first_verse = 10, last_chapter = 9, last_verse = 11 },
+  { token = "Ex", first_chapter = 3, first_verse = 14, last_chapter = 3, last_verse = 14 },
+]
+
+[[sources]]
+id = "agustin-bac-salmo-9-19-21"
+binding_index = 35
+binding_sha256 = "b93b14917feccce1fe7f16c01e190099b9b708fbf9540463b71a263b0673da7e"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-009-testo-e588c23a"
+source_fingerprint = "sha256:24238f28817b7df701d95344d6e6cb5cc4dd0b27c588b22363d1a1ddea1a4206"
+locus = "Comentarios a los salmos, hoja 009, Sal 9, §§18–19"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "La explicación de la espera del pobre incluye en el §19 la petición del v. 21, más allá del Gradual. La versión BAC se consultó para exponer el argumento en palabras propias. Su uso privado no autoriza la reproducción."
+missing_criteria = ["Permiso de redistribución de la versión española de la BAC y la Federación Agustiniana Española."]
+scripture_extents = [{ token = "Ps", first_chapter = 9, first_verse = 19, last_chapter = 9, last_verse = 21 }]
+
+[[sources]]
+id = "agustin-bac-salmo-17-2-7"
+binding_index = 36
+binding_sha256 = "bea9af16226a63d34cd85733322cbbcb2afcd8407fd967de8f2b6f3cf3e0eff8"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-017-testo-144ec129"
+source_fingerprint = "sha256:db643e4ec5bc5acb5676a192ff49fdefebac0612c2b729dfdf8481f8a6fecb7a"
+locus = "Comentarios a los salmos, hoja 017, Sal 17, §§2–7"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "La voz de Cristo y la Iglesia, la invocación y la respuesta desde el templo. El §4 une los dos tramos empleados en el Introito. La versión BAC se consultó para exponer el argumento en palabras propias. Su uso privado no autoriza la reproducción."
+missing_criteria = ["Permiso de redistribución de la versión española de la BAC y la Federación Agustiniana Española."]
+scripture_extents = [{ token = "Ps", first_chapter = 17, first_verse = 2, last_chapter = 17, last_verse = 7 }]
+
+[[sources]]
+id = "agustin-bac-salmo-30-17-18"
+binding_index = 37
+binding_sha256 = "a6504d657ea47bad61d880850c9bffcec63c8448c55cb0db9112b377ad9b5008"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-035-testo-ce4ce47c"
+source_fingerprint = "sha256:917217c3ffebf70967902f546a7a5299cf2ba73c5211b197984d7bedf6c1a6a0"
+locus = "Comentarios a los salmos, hoja 035, Sal 30, primera exposición, §§17–18"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "El rostro sobre el siervo y la petición de no quedar confundido, con el resto del v. 18. La versión BAC se consultó para exponer el argumento en palabras propias. Su uso privado no autoriza la reproducción."
+missing_criteria = ["Permiso de redistribución de la versión española de la BAC y la Federación Agustiniana Española."]
+scripture_extents = [{ token = "Ps", first_chapter = 30, first_verse = 17, last_chapter = 30, last_verse = 18 }]
+
+[[sources]]
+id = "agustin-bac-salmo-91-2-3"
+binding_index = 38
+binding_sha256 = "647ce943b34d58c37400d6f1abb418fc9910f331dc6c923d562feba99da1e779"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-112-testo-e988c317"
+source_fingerprint = "sha256:834e3b161cac752136eb4087c3ee12733d62441d83f51ccbcd25d7425dc50000"
+locus = "Comentarios a los salmos, hoja 112, Sal 91, §§3–4"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "La alabanza del v. 2 y el anuncio de la misericordia por la mañana en el v. 3. La versión BAC se consultó para exponer el argumento en palabras propias. Su uso privado no autoriza la reproducción. El §3 distingue el orgullo por el poder sobre los demonios del gozo por los nombres escritos en el cielo."
+missing_criteria = ["Permiso de redistribución de la versión española de la BAC y la Federación Agustiniana Española."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 91, first_verse = 2, last_chapter = 91, last_verse = 3 },
+  { token = "Luke", first_chapter = 10, first_verse = 17, last_chapter = 10, last_verse = 17 },
+  { token = "Luke", first_chapter = 10, first_verse = 20, last_chapter = 10, last_verse = 20 },
+]
+
+[[sources]]
+id = "agustin-bac-salmo-129-1-4"
+binding_index = 39
+binding_sha256 = "d9195ef2ab9143644eb6a2f250d8e939af5cf5c0af0fa4893035f5a52af37c45"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-187-testo-1f732c17"
+source_fingerprint = "sha256:33645f3eef504ac8f977b058a8bc5ebdf7482a936943bcf7d8051e5bd81d0135"
+locus = "Comentarios a los salmos, hoja 187, Sal 129, §§1–5"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "Del clamor a la propiciación y la ley del amor. El rótulo del §3 abarca hasta el v. 6, pero aquí se llega solo a la explicación de la ley en el §5. La versión BAC se consultó para exponer el argumento en palabras propias. Su uso privado no autoriza la reproducción. En el §1 explica cómo Dios oye a Jonás y por qué el pecador se desentiende en el abismo. En el §3 compara la ley santa que muestra el pecado con la ley de misericordia, identifica al adversario y explica la petición de perdón. El §4 aplica a quien corrige con mansedumbre el riesgo de caer y la obligación de llevar la carga ajena. Distingue ese deber de consentir en el robo. El §5 mide la gravedad del insulto por la pena que anuncia Jesús."
+missing_criteria = ["Permiso de redistribución de la versión española de la BAC y la Federación Agustiniana Española."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 129, first_verse = 1, last_chapter = 129, last_verse = 4 },
+  { token = "Jon", first_chapter = 2, first_verse = 2, last_chapter = 2, last_verse = 3 },
+  { token = "Prov", first_chapter = 18, first_verse = 3, last_chapter = 18, last_verse = 3 },
+  { token = "Rom", first_chapter = 7, first_verse = 12, last_chapter = 7, last_verse = 12 },
+  { token = "Gal", first_chapter = 3, first_verse = 21, last_chapter = 3, last_verse = 21 },
+  { token = "Matt", first_chapter = 5, first_verse = 25, last_chapter = 5, last_verse = 25 },
+  { token = "Matt", first_chapter = 6, first_verse = 12, last_chapter = 6, last_verse = 12 },
+  { token = "Gal", first_chapter = 6, first_verse = 1, last_chapter = 6, last_verse = 2 },
+  { token = "Ps", first_chapter = 49, first_verse = 18, last_chapter = 49, last_verse = 18 },
+  { token = "Matt", first_chapter = 5, first_verse = 22, last_chapter = 5, last_verse = 22 },
+]
+
+[[sources]]
+id = "belarmino-vives-dedicatoria"
+binding_index = 40
+binding_sha256 = "c119954475bf4608b0d72e204c52652c11a69b853e13d74020b751a0a67fe17c"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Vivès I, dedicatoria a Pablo V, PDF 3–4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testimonio sobre las interrupciones de la obra y su conclusión. La dedicatoria impresa no indica el año."
+
+[[sources]]
+id = "belarmino-vives-salmo-9-9-10"
+binding_index = 40
+binding_sha256 = "c119954475bf4608b0d72e204c52652c11a69b853e13d74020b751a0a67fe17c"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Salmo 9, explicatio 9–10 (Vivès, I, 53b)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El enlace al final del n. 9 introduce la explicación de la confianza en Dios en el n. 10."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-9-explanation-9-10"]
+
+[[sources]]
+id = "belarmino-vives-salmo-9-19"
+binding_index = 40
+binding_sha256 = "c119954475bf4608b0d72e204c52652c11a69b853e13d74020b751a0a67fe17c"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Salmo 9, explicatio 19 (Vivès, I, 55a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La negación del primer miembro y su alcance en la promesa al pobre."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-9-explanation-19"]
+
+[[sources]]
+id = "belarmino-vives-salmo-9-20"
+binding_index = 40
+binding_sha256 = "c119954475bf4608b0d72e204c52652c11a69b853e13d74020b751a0a67fe17c"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Salmo 9, explicatio 20 (Vivès, I, 55a–b)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La petición de justicia incluye el juicio de las gentes."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-9-explanation-20"]
+
+[[sources]]
+id = "belarmino-vives-salmo-17-1"
+binding_index = 40
+binding_sha256 = "c119954475bf4608b0d72e204c52652c11a69b853e13d74020b751a0a67fe17c"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Salmo 17, explicatio 1 (Vivès, I, 92–93)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Explica el amor y los nombres de Dios hasta la primera mención del libertador. En I, 93a compara el comienzo de 2 Re 22, 2 con la declaración de amor que, a su juicio, añadió David."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-17-explanation-1"]
+
+[[sources]]
+id = "belarmino-vives-salmo-17-5-6"
+binding_index = 40
+binding_sha256 = "c119954475bf4608b0d72e204c52652c11a69b853e13d74020b751a0a67fe17c"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Salmo 17, explicatio 5–6 (Vivès, I, 93b–94a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Los torrentes y las trampas expresan dos peligros distintos para David."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-17-explanation-5-6"]
+
+[[sources]]
+id = "belarmino-vives-salmo-17-7-8"
+binding_index = 40
+binding_sha256 = "c119954475bf4608b0d72e204c52652c11a69b853e13d74020b751a0a67fe17c"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Salmo 17, explicatio 7–8 (Vivès, I, 94a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Dos lemas del comentario abarcan el clamor y la respuesta de un solo versículo."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-17-explanation-7-8"]
+
+[[sources]]
+id = "belarmino-vives-salmo-30-20"
+binding_index = 40
+binding_sha256 = "c119954475bf4608b0d72e204c52652c11a69b853e13d74020b751a0a67fe17c"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Salmo 30, explicatio 20 (Vivès, I, 179b)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La luz del rostro y la misericordia fundamentan la súplica del siervo hasta la primera parte del v. 18."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-30-explanation-20"]
+
+[[sources]]
+id = "belarmino-vives-salmo-91-1"
+binding_index = 41
+binding_sha256 = "a4ccc967498a7249d421e98d43ea9b810c1f8efae4a83304d9f05b94876d41bd"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Salmo 91, explicatio 1 (Vivès, II, 128–129)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La alabanza del amado con la voz y el salterio incluye la frase de la traducción propia."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-91-explanation-1"]
+
+[[sources]]
+id = "belarmino-vives-salmo-129-titulo"
+binding_index = 41
+binding_sha256 = "a4ccc967498a7249d421e98d43ea9b810c1f8efae4a83304d9f05b94876d41bd"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Salmo 129, Titulus et argumentum (Vivès, II, 371)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El argumento recorre el salmo entero desde la petición a Dios hasta el anuncio de la redención."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-title"]
+
+[[sources]]
+id = "belarmino-vives-salmo-129-1"
+binding_index = 41
+binding_sha256 = "a4ccc967498a7249d421e98d43ea9b810c1f8efae4a83304d9f05b94876d41bd"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Salmo 129, explicatio 1 (Vivès, II, 371)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Los dos abismos del que clama y la primera petición de ser escuchado."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-1"]
+
+[[sources]]
+id = "belarmino-vives-salmo-129-2"
+binding_index = 41
+binding_sha256 = "a4ccc967498a7249d421e98d43ea9b810c1f8efae4a83304d9f05b94876d41bd"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Salmo 129, explicatio 2 (Vivès, II, 371b–372a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La segunda parte del v. 2 pide la atención de quien oye."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-2"]
+
+[[sources]]
+id = "belarmino-vives-salmo-129-3"
+binding_index = 41
+binding_sha256 = "a4ccc967498a7249d421e98d43ea9b810c1f8efae4a83304d9f05b94876d41bd"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Salmo 129, explicatio 3 (Vivès, II, 372a–b)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Belarmino distingue resistir en el juicio de esperar con paciencia. En II, 372a contrapone los verbos de los vv. 3 y 4 y aclara por 1 Jn 3, 4 el sentido amplio de iniquidad."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-3"]
+
+[[sources]]
+id = "belarmino-vives-salmo-129-4"
+binding_index = 41
+binding_sha256 = "a4ccc967498a7249d421e98d43ea9b810c1f8efae4a83304d9f05b94876d41bd"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Salmo 129, explicatio 4 (Vivès, II, 372b–373a)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "En la p. 372b Belarmino aprueba la identificación agustiniana de la ley con la caridad. Prefiere entender la propiciación del v. 4 como la disposición de Dios a perdonar al penitente. La explicación de la ley y la esperanza continúa hasta la p. 373."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-4"]
+
+[[sources]]
+id = "gregorio-xix-epub"
+binding_index = 42
+binding_sha256 = "90a46a016ad94c9d6987778ef7a3966b1538d7b39c5b6131cf7a7bba51ebe947"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.bilingual-epub-0e9f2b8c"
+source_fingerprint = "sha256:66e88f00bafe29a3cb6cdc8113866eddf4558ff8f5241092d9deb508db4d73f6"
+locus = "Homilías sobre los Evangelios XIX, ch029.xhtml, encabezamiento y ch030.xhtml, lectura y §§1–7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El EPUB de Sabbatismus permite cotejar la extracción española con los párrafos bilingües de la edición. La admisión corresponde a la voz castellana. En los §§3, 5 y 6 Gregorio explica la precedencia del ladrón, la separación de humildes y soberbios y la complicidad de Saulo al guardar las vestiduras."
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.19.1-7"]
+
+[[sources]]
+id = "tomas-mateo-xx-1"
+binding_index = 43
+binding_sha256 = "08d814d214d14432815ed2e3eae1c02513a8676fa3ad9c7b51eae9102cce7f2a"
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.internet-archive-google-pdf-adb333e0"
+source_fingerprint = "sha256:d7899f29a0c836a95f288f542cb1d25f6126057349cb6d32d24329b9b1eaf2fe"
+locus = "Super Matthaeum, cap. XX, lectio 1 (a), Venecia, 1745, III, pp. 258–263a, PDF 276–281 y portada, PDF 3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El facsímil completo permite leer el final de la explicación de Mt 20, 16 en la p. 263a. El extracto de siete hojas omite esa página. El PDF completo no ofrece texto latino cotejado para la búsqueda y el volumen colectivo carece de fecha de composición de la lección."
+missing_criteria = ["Delimitar la obra en el tomo y establecer la fecha de la lección o justificar que se desconoce.", "Transcribir y cotejar el latín de (a), desde la p. 258 hasta las cinco primeras líneas de la p. 263a, respetando el orden de ambas columnas y separando el texto bíblico, las variantes y el reclamo. Registrar el texto apto para búsqueda y el pasaje correspondiente."]
+scripture_extents = [
+  { token = "Matt", first_chapter = 20, first_verse = 1, last_chapter = 20, last_verse = 16 },
+  { token = "John", first_chapter = 7, first_verse = 39, last_chapter = 7, last_verse = 39 },
+  { token = "John", first_chapter = 14, first_verse = 2, last_chapter = 14, last_verse = 2 },
+  { token = "Jer", first_chapter = 26, first_verse = 8, last_chapter = 26, last_verse = 8 },
+  { token = "Jer", first_chapter = 26, first_verse = 16, last_chapter = 26, last_verse = 16 },
+  { token = "Acts", first_chapter = 15, first_verse = 10, last_chapter = 15, last_verse = 10 },
+]
+
+[[sources]]
+id = "clementina-exodus"
+binding_index = 44
+binding_sha256 = "44db91b4aad42651b2e3cab246d8ad13572a9ec70a702cc88a874c9b27bca572"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2"
+source_fingerprint = "sha256:f66a5f177501b3101db81fae4b4549108e0ddb13478544d42bd760398f415a02"
+locus = "Vulgata clementina, Ex.3.14, línea 62"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La revelación del Nombre que explica san Agustín en el Sal 9."
+
+[[sources]]
+id = "clementina-2-kings"
+binding_index = 45
+binding_sha256 = "b17f38ad8b2dcbd2277dce9718a422bb903cb46c3febe79d060d709abf668ac7"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-10-2-kings-b6d70f82"
+source_fingerprint = "sha256:198f875f125d2f22c1f8331c58e3f2f9d3460e06357fdf189bc1ede5d798eb55"
+locus = "Vulgata clementina, 2Kings.22.1-2, líneas 582–583"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se cotejaron la ocasión que señala el título del Sal 17 (18) y la diferencia que observa Belarmino al comenzar el cántico."
+
+[[sources]]
+id = "clementina-proverbs"
+binding_index = 46
+binding_sha256 = "7bc1bd19c603be2c17e13e3e6c7e51dc569acd3a51b7762f9260d8886c014a53"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+locus = "Vulgata clementina, Prov.18.3, línea 505"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El desprecio del pecador en el abismo que explica Agustín en el Sal 129."
+
+[[sources]]
+id = "clementina-jeremias"
+binding_index = 47
+binding_sha256 = "2b5a8de30cf16164b61eadb6fe554ffd8dcf66bd00c3ba6f92be4ad44d7afcfc"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-28-jeremias-b95e824b"
+source_fingerprint = "sha256:c98fbf3b45d0574987077decf419c93dd9b50901a4a298cd7df79eb64a54cdbe"
+locus = "Vulgata clementina, Jer.18.7-10, Jer.26.8, Jer.26.16, Jer.26.24, líneas 446, 447, 448, 449, 635, 643, 651"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La condición de las promesas en el Crisóstomo y el sentido de «todo el pueblo» en santo Tomás. El v. 24 del cap. 26 permite distinguir a Ajicán de la multitud."
+
+[[sources]]
+id = "clementina-jonas"
+binding_index = 48
+binding_sha256 = "aa818301ac269c9eb2d9ce9b980a77bce41ad0f8843f3dbe7aff2f8b634de742"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-37-jonas-2039c4b8"
+source_fingerprint = "sha256:e382ddc9fceecd6ca61c2eb07158fe98cab74ca85694fed8fe7f6bbc7e03d6ac"
+locus = "Vulgata clementina, Jon.2.2-3, líneas 19, 20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La oración desde el vientre del pez en la explicación del Sal 129."
+
+[[sources]]
+id = "clementina-luke"
+binding_index = 49
+binding_sha256 = "869f657043fe2a410a4ce599eebfc6f53db7d96582d9590f558b3c3cfa40ec1f"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Vulgata clementina, Luke.10.17, Luke.10.20, Luke.15.28-30, Luke.23.42-43, líneas 488, 491, 724, 725, 726, 1085, 1086"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El gozo de los discípulos en Agustín, el hijo mayor en el Crisóstomo y el ladrón en Gregorio."
+
+[[sources]]
+id = "clementina-john"
+binding_index = 50
+binding_sha256 = "efb2fcbfb9e7795b875598ecc7ecdc88f3618e2d7f9a8d1c02e8701a6bb8560d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+locus = "Vulgata clementina, John.7.39, John.14.2, líneas 325, 627"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El don del Espíritu y las moradas de la casa del Padre en la exposición de santo Tomás."
+
+[[sources]]
+id = "clementina-acts"
+binding_index = 51
+binding_sha256 = "c31dc1259b9e7783c7a46449e48def5ff2be560927fe26c6523f1f3a589485c3"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
+source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
+locus = "Vulgata clementina, Acts.7.57-59, Acts.15.10, líneas 251, 252, 253, 528"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Las vestiduras y la complicidad de Saulo en Gregorio. El yugo de la ley en santo Tomás."
+
+[[sources]]
+id = "clementina-romans"
+binding_index = 52
+binding_sha256 = "ce14aef5b41da895b88df82cf2cc621e6c71c5f8ceafe67363f2df89fff01a3d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Vulgata clementina, Rom.7.12, línea 174"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La santidad de la ley en la explicación agustiniana del Sal 129."
+
+[[sources]]
+id = "clementina-galatians"
+binding_index = 53
+binding_sha256 = "181717fbbcdf5ec8933d62345da812ecc3c2e4f3947d25f13cbeb038eac3be2f"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-55-galatians-000c0a2a"
+source_fingerprint = "sha256:d677aa095affc31965ecdb46671bfe93f29d1fad8e9648ac1346f560d0ccaae5"
+locus = "Vulgata clementina, Gal.1.15, Gal.3.21, Gal.6.1-2, líneas 16, 67, 133, 134"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El momento de la llamada de Pablo en el Crisóstomo. La ley, la corrección y las cargas mutuas en Agustín."
+
+[[sources]]
+id = "clementina-1-john"
+binding_index = 54
+binding_sha256 = "a67db4057c4989d1f00cbef0b590fe110fe75f97459941384b4b1c57f112a7ac"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-69-1-john-a1189392"
+source_fingerprint = "sha256:9132aab427fb7bb416e9eb9d4153bb5287f2c7b8d204d974db4bbdcc4b28600a"
+locus = "Vulgata clementina, 1John.3.4, línea 44"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sentido de la iniquidad en el comentario de Belarmino al Sal 129."
+
+[[sources]]
+id = "clementina-1-kings"
+binding_index = 55
+binding_sha256 = "8fb98ee8c73da4043570abd8ee8270a639b276ab2294327975309e022c229465"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-09-1-kings-06dfaecc"
+source_fingerprint = "sha256:a67a0bf8329596a39b4aaad013ff1270c79bb095db3a6c696dd246440067ce52"
+locus = "Vulgata clementina, 1Kings.13.1, línea 275"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control bíblico del límite de la cronología de Saúl."
+
+[[sources]]
+id = "corbett-david-facsimil"
+binding_index = 56
+binding_sha256 = "65ccf167eeb04b27c0bde40e8f31f125784fa42d401b3d517d8df7bc33c2553d"
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "John Corbett, «David, King», The Catholic Encyclopedia IV, p. 642, párrafo inicial (PDF 722). Firma en p. 644 (PDF 726)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La fecha del reinado orienta la atribución tradicional de los salmos 9, 17 (18) y 30 (31)."
+
+[[sources]]
+id = "enciclopedia-04642b"
+binding_index = 57
+binding_sha256 = "97383ac7ce94654aee9cafac91e1ddb06da70f2a0d3704ce0487b118a5fcd8ab"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "The Catholic Encyclopedia, «King David», 04642b, líneas 3 y 5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo de la época y las sedes del reinado de David con el artículo impreso."
+
+[[sources]]
+id = "enciclopedia-03731a"
+binding_index = 58
+binding_sha256 = "f1ebd0ae71a67915e49b27d231615d6783252a4195578004fc99f23065ed4b81"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+locus = "The Catholic Encyclopedia, «Biblical Chronology», 03731a, línea 191"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cronología de la Natividad que acompaña a la referencia cristiana del Sal 17 (18)."
+
+[[sources]]
+id = "enciclopedia-03738a"
+binding_index = 59
+binding_sha256 = "f6d9ee54120ed288b8c50dacb7ae8b1eb15a2f72ccbf6bcde88ff89cbaba8756"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b-article-text"
+source_fingerprint = "sha256:f05c8e31ca06decdffb3ed7f5260eb25a1908d50ba9984368d7937e7044f6edf"
+locus = "The Catholic Encyclopedia, «General Chronology», 03738a, línea 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fecha alternativa del nacimiento de Cristo."
+
+[[sources]]
+id = "enciclopedia-11567b"
+binding_index = 60
+binding_sha256 = "aae3d7a01536430bf5cb454dffe67d826c735374788958224610495dd1a3750b"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "The Catholic Encyclopedia, «St. Paul», 11567b, línea 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Propuesta para fechar la carta de la que se toma la Epístola."
+
+[[sources]]
+id = "enciclopedia-04364a"
+binding_index = 61
+binding_sha256 = "d4ce0a573846007fc6a642d561420bb3137da894cdb2ecfb7709577031c3542b"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04364a-2b6b401d-article-text"
+source_fingerprint = "sha256:2c5a67a9de90b5b450ea940a7cb51ea9be20294327949032898093fe32b1f20c"
+locus = "The Catholic Encyclopedia, «Epistles to the Corinthians», 04364a, línea 23"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fecha alternativa de la primera carta."
+
+[[sources]]
+id = "enciclopedia-10057a"
+binding_index = 62
+binding_sha256 = "63207249d48fa0fcc99e5b5636021b77d0f72d3b3371cea2b85976e3a24d6b14"
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef-article-text"
+source_fingerprint = "sha256:a5698ebe70292d9dc1c32df2c8cc440778cb8d0dc2f840f11d127482a4c4d5dd"
+locus = "The Catholic Encyclopedia, «Gospel of St. Matthew», 10057a, línea 201"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cronología de la redacción del Evangelio según san Mateo."
+
+[[sources]]
+id = "enciclopedia-14530a"
+binding_index = 63
+binding_sha256 = "c859312f85d2dc58ef028c19db4b57f6d3d15b90e7238819032d8dca3767d695"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The Catholic Encyclopedia, «The New Testament», 14530a, línea 29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fecha alternativa de la redacción de Mateo."
+
+[[sources]]
+id = "nabre-introduccion-salmos"
+binding_index = 64
+binding_sha256 = "4fcaeb68a631721e761740a19cd2996a23315c29121200eebed88b07eb5ab1c6"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+locus = "NABRE, The Book of Psalms, introducción, extracto L309–311 (líneas 91–93)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Límite general para el Salterio. El texto deja sin fecha segura cada salmo y no se reproduce."
+
+[[sources]]
+id = "haydock-salmo-30"
+binding_index = 65
+binding_sha256 = "3791bd3c7d6918bf07e8d73f452711170da499f728afe7cba94c8478bff09f10"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-30-traditional-settings"
+source_fingerprint = "sha256:fa270f0fb10067aceee0c270e427a77180cd7a9926d880533114c6008c720960"
+locus = "Sal 30 (31), 1, título y nota, p. 706 (PDF 742)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se identificaron las dos hipótesis históricas que acompañan al salmo de la Comunión."
+
+[[sources]]
+id = "haydock-maon"
+binding_index = 66
+binding_sha256 = "53624b664da1fade69a8d59b8170df282a856efdd7577ae79b3c18148accb73a"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.first-kings-23-maon-chronology"
+source_fingerprint = "sha256:01ae8f3b053ee9cae460ddc982161204d7910f6a85ee474c1fe8502f1aff7301"
+locus = "1 Re 23, 1-28, pp. 370–371 (PDF 400–401)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Comprobación de las cifras impresas y del lugar del episodio."
+
+[[sources]]
+id = "haydock-absalon"
+binding_index = 67
+binding_sha256 = "a1407056fc1bfe5cb746cf229c8e22efec03f9aea0dff4d811b621e97f85305e"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-14-16-absalom-markers"
+source_fingerprint = "sha256:0194077f46e29339d3d22ed2c08b94cb66ed6f52d75e90a3776872268f4336c9"
+locus = "2 Re 14, 29 a 16, 1, pp. 400–402 (PDF 430–432)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Comprobación del intervalo de 1024–1023 a. C. para los preparativos de la revuelta y la huida de David."
+
+[[sources]]
+id = "haydock-cautiverios"
+binding_index = 68
+binding_sha256 = "a6825c06f98f20af81e9c17ed5d08a85c9216270b33b92fec689ea0995ba4808"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology"
+source_fingerprint = "sha256:990320f2c5e36d93cd853a817851aaae26d68f0b2434706f3e5162f92f2c709f"
+locus = "Sal 70 (71), 1, nota al título, p. 740 (PDF 776)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La atribución del cómputo en los libros de los Reyes se hace por comparación."
+
+[[sources]]
+id = "haydock-salmo-129"
+binding_index = 69
+binding_sha256 = "88dfbdcaeecfd11a001f79b157bf74d48296d1ea854b605bf78278baedf3a9c2"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-129-possible-davidic-composition"
+source_fingerprint = "sha256:0f040502892b6c1cb0d0440dc31d784bb44729111485680f752da37b98f43d63"
+locus = "Sal 129 (130), 1, título y nota, p. 790 (PDF 826)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se comprobó el carácter condicional de la propuesta cronológica para el salmo del Tracto."
