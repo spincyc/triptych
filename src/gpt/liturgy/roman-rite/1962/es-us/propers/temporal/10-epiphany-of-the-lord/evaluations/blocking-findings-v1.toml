@@ -50,23 +50,23 @@ run_id = "9f607779d606be1e"
 workflow = "proper-study"
 workflow_version = 22
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
-standing = 0
+standing = 1
 accepted_count = 0
-advisory_count = 4
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "9f607779d606be1e"
 workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -83,35 +83,48 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "9f607779d606be1e"
 workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "9f607779d606be1e"
 workflow = "proper-study"
 workflow_version = 22
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
-[[advisories]]
-stage = "homily-review"
-id = "HOM-REF-001"
-severity = "advisory"
-location = "sections/homily/90-apparatus.tex:12,14 en relación con sections/homily/10-body.tex:33,47"
-problem = "Dos detalles ciertos se comprueban más directamente fuera de los pasajes señalados. La pregunta por el Dios de la justicia está en Mal 2, 17, pero es en Mal 3, 15 donde se dice que prosperan los impíos. El n. 258 del Misal contiene las palabras de la Secreta y la rúbrica general del Misal n. 480 indica que el sacerdote las dice en voz baja."
-required_result = "Precisar en las referencias «Mal 2, 17 y 3, 1-5. 15» y añadir al asiento del Misal «Para la recitación de la Secreta en voz baja, véanse las Rúbricas generales del Misal Romano, nn. 480-481, p. XXXIV». Se conserva el texto hablado."
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "9f607779d606be1e"
+workflow = "proper-study"
+workflow_version = 22
+standing = 1
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[findings]]
+stage = "web-review"
+id = "WEB-RUBRIC-001"
+severity = "blocking"
+location = "sections/10-appointed-text.tex, líneas 100 y 166. Markdown, líneas 140 y 202 (#proper-gospel y #proper-communicantes)."
+problem = "El Misal de 1962 distingue dos indicaciones de gesto (pp. 38 y 305). Dentro de latinproper, \\emph no las distingue en la web. En el Evangelio solo quedan los paréntesis de «(hic genuflectitur)». En el Canon, «Iungit manus.» se lee en la misma cursiva y sin separación entre «muniamur auxilio.» y «Per eundem Christum», como si el sacerdote hubiera de pronunciar esas palabras. En ambos tamaños de pantalla el HTML incluye la rúbrica y el resto del párrafo en un solo elemento em."
+required_result = "En el estudio, conservar las palabras y la posición de las dos rúbricas y marcarlas con \\textnormal{(hic genuflectitur)} y \\textnormal{Iungit manus.}, según scripts/web-shim.tex, líneas 144–148. Mantener la explicación de la genuflexión y aclarar el gesto del Canon en la prosa española, por ejemplo, «El sacerdote junta las manos antes de concluir la oración». En la nueva conversión, comprobar que ambas rúbricas se lean en redonda dentro del latín en cursiva."
+repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
@@ -122,17 +135,17 @@ problem = "En el vínculo 39 y en la decisión tomas-mateo-2 quedó un asterisco
 required_result = "Si se revisan estos registros, escribir «Super Matthaeum, cap. 2, lect. 1–3 [87330–87332], en particular la tercera» en ambos y actualizar la huella del vínculo en la decisión correspondiente."
 
 [[advisories]]
-stage = "study-review"
-id = "STU-ES-SIGHT-001"
+stage = "web-review"
+id = "WEB-FOOTNOTE-LANG-001"
 severity = "advisory"
-location = "sections/30-sight.tex:58–59"
-problem = "Al oír «preguntan por el recién nacido en Jerusalén» se puede tomar Jerusalén por lugar del nacimiento hasta que se menciona Belén. En la frase siguiente sobre Jerusalén, «reunida primero de Israel» deja menos claro el origen de la Iglesia que la explicación de la línea 13. El desarrollo anterior aclara ambos puntos."
-required_result = "En el resumen de los sentidos literal y alegórico, aclarar dónde se hizo la pregunta y recuperar la expresión de la línea 13. Por ejemplo, «En Jerusalén, los Magos preguntan por el recién nacido» y «En la Jerusalén iluminada, san Jerónimo reconoce a la Iglesia que los apóstoles reunieron primero en el seno de Israel»."
+location = "Notas 1–29, flechas de regreso del HTML (a.footnote-backref[title], #fn:1 a #fn:29). Markdown, líneas 614–670."
+problem = "Las 29 flechas de regreso llevan un título emergente en inglés, como «Jump back to footnote 1 in the text». Los enlaces funcionan y las notas conservan su texto. El título se añade al generar el HTML."
+required_result = "Localizar esos títulos en el lector compartido para es-US, por ejemplo, «Volver a la llamada de la nota 1» y «Volver a la llamada de la nota 29». Conservar el destino de cada enlace."
 
 [[advisories]]
-stage = "synthesis-review"
-id = "SYN-SAL71-07-08"
+stage = "web-review"
+id = "WEB-SIGHT-001"
 severity = "advisory"
-location = "sections/concise/10-commentary.tex:62 y sections/concise/90-apparatus.tex:12"
-problem = "La paz y el dominio de mar a mar se encuentran en Sal 71 (72), 7-8. El comentario identifica el salmo, pero la nota remite solo a los comentaristas y la entrada de Torres Amat pasa del versículo 2 al 10. El lector que busque la promesa en esos versículos no la encontrará."
-required_result = "Añadir «(Sal 71 (72), 7-8)» al final de la primera oración de ese párrafo y ampliar la entrada de Torres Amat a «Sal 71 (72), 2. 7-8. 10-13»."
+location = "sections/30-sight.tex, líneas 58–59. Markdown, líneas 380 y 384, «Los cuatro sentidos» de la primera interpretación."
+problem = "En el resumen literal, «preguntan por el recién nacido en Jerusalén» permite atribuir por un instante el lugar al nacimiento. La frase siguiente aclara que la profecía señala Belén. En el sentido alegórico resulta poco natural «la Iglesia, reunida primero de Israel»."
+required_result = "Dar a los dos resúmenes una sintaxis más clara al oído. «En Jerusalén, los Magos preguntan por el recién nacido». «San Jerónimo reconoce en la Jerusalén iluminada a la Iglesia que se congregó primero en el seno de Israel»."
