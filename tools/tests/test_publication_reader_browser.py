@@ -2,8 +2,8 @@
 
 Run with TRIPTYCH_READER_BROWSER=1 and TRIPTYCH_READER_SITE pointing at the
 already generated site. TRIPTYCH_READER_EVIDENCE selects an ignored scratch
-directory for screenshots and measured reports. No synthetic publication body
-or browser package is used. The server also exposes the /triptych/ project path.
+directory for screenshots and measured reports. Legacy chronology layouts use
+test-only tables alongside a real reader. The server also exposes /triptych/.
 """
 from __future__ import annotations
 
@@ -219,45 +219,82 @@ class PublicationReaderBrowserTest(unittest.TestCase):
         desktop = [row["contentWidth"] for row in report if row["width"] == 1440]
         self.assertLessEqual(max(desktop) - min(desktop), 80)
 
-    def test_source_spanned_chronology_notes_keep_the_reading_width(self):
-        routes = (
-            "web/claude/liturgy/roman-rite/1962/propers/temporal/53-thirteenth-after-pentecost.html",
-            "web/gpt/liturgy/roman-rite/1962/propers/temporal/43-third-after-pentecost.html",
-        )
+    def check_legacy_chronology(self, fixture, markup, selector, count):
+        # The current guides use three columns. Exercise the older table shapes
+        # in the same CSS context without changing any generated table.
+        self.visit(FULL)
+        self.browser.js("""
+            const heading = document.querySelector('[data-reader-content] h2[id="sec:date-location"]');
+            heading.insertAdjacentHTML('afterend', '<table data-fixture>' + arguments[0] + '</table>');
+        """, markup)
         report = []
-        for route in routes:
-            self.visit(route)
-            for width, height in ((1440, 900), (390, 844)):
+        for width, height in ((1440, 900), (390, 844), (320, 852)):
+            with self.subTest(fixture=fixture, width=width):
                 self.browser.viewport(width, height)
-                metrics = self.browser.js("""const content=document.querySelector('[data-reader-content]');
-                    const tables=[...content.querySelectorAll('table')].filter(table=>{
-                      const heading=table.querySelector('thead')?.innerText || '';
-                      return heading.includes('Location') && heading.includes('Date');
-                    });
+                self.browser.wait(lambda: self.browser.js("return document.fonts.status === 'loaded'"))
+                metrics = self.browser.js("""
+                    const tables = document.querySelectorAll('table[data-fixture]');
+                    const cells = [...tables[0].querySelectorAll(arguments[0])];
                     return {width:innerWidth,documentWidth:document.documentElement.scrollWidth,
-                      notes:tables.flatMap(table=>[...table.querySelectorAll('td[colspan="4"]')].map(cell=>{
+                      tables:tables.length,tableWidth:tables[0].getBoundingClientRect().width,
+                      rows:cells.map(cell=>{
                         const bounds=cell.getBoundingClientRect(),row=cell.parentElement.getBoundingClientRect();
+                        const range=document.createRange();
+                        range.selectNodeContents(cell);
+                        let overflow=0;
+                        for(const rect of range.getClientRects()) if(rect.width)
+                          overflow=Math.max(overflow,bounds.left-rect.left,rect.right-bounds.right);
                         return {text:cell.innerText.length,cells:cell.parentElement.children.length,
                           width:bounds.width,rowWidth:row.width,left:bounds.left-row.left,
-                          client:cell.clientWidth,scroll:cell.scrollWidth};
-                      }))};""")
-                report.append({"route": route, **metrics})
-                with self.subTest(route=route, width=width):
-                    self.assertTrue(metrics["notes"], "Source multicolumn notes were lost")
-                    self.assertLessEqual(metrics["documentWidth"], metrics["width"] + 1)
-                    for note in metrics["notes"]:
-                        self.assertGreater(note["text"], 20)
-                        self.assertEqual(note["cells"], 1)
-                        self.assertLessEqual(abs(note["left"]), 2)
-                        self.assertLessEqual(abs(note["width"] - note["rowWidth"]), 2)
-                        self.assertLessEqual(note["scroll"], note["client"] + 1)
+                          client:cell.clientWidth,scroll:cell.scrollWidth,textOverflow:overflow};
+                      })};""", selector)
+                report.append({"fixture": fixture, **metrics})
+                self.assertEqual(metrics["tables"], 1)
+                self.assertEqual(len(metrics["rows"]), count)
+                self.assertEqual(metrics["width"], width)
+                self.assertLessEqual(metrics["documentWidth"], width + 1)
+                for row in metrics["rows"]:
+                    self.assertGreater(row["text"], 20)
+                    self.assertEqual(row["cells"], 1)
+                    self.assertGreater(row["width"], 0)
+                    self.assertLessEqual(abs(row["left"]), 2)
+                    self.assertLessEqual(abs(row["width"] - row["rowWidth"]), 2)
+                    self.assertLessEqual(abs(row["rowWidth"] - metrics["tableWidth"]), 2)
+                    self.assertLessEqual(row["scroll"], row["client"] + 1)
+                    self.assertLessEqual(row["textOverflow"], 1)
                 self.assert_console_clean()
-        (self.evidence / "source-spanned-chronology.json").write_text(
+        (self.evidence / f"{fixture}-chronology.json").write_text(
             json.dumps(report, indent=2) + "\n")
+
+    def test_source_spanned_chronology_notes_keep_the_reading_width(self):
+        self.check_legacy_chronology("source-spanned", """
+            <thead><tr><th>Proper</th><th>Citation</th><th>Location</th><th>Date</th></tr></thead>
+            <tbody>
+              <tr><td>Gospel</td><td>Luke 17:11–19</td><td>Village</td><td>Unknown</td></tr>
+              <tr><td colspan="4">A note about the location of the event should wrap across
+                the full width of all four columns on a narrow screen.</td></tr>
+            </tbody>
+        """, 'td[colspan="4"]', 1)
+
+    def test_single_column_chronology_rows_keep_the_reading_width(self):
+        self.check_legacy_chronology("single-column", """
+            <tbody>
+              <tr><td><strong>Gospel</strong> — Luke 7:11–16</td></tr>
+              <tr><td>A longer account of the setting with an <em>inline note</em>
+                and a reference at the end of the line (Luke 7:11–16).</td></tr>
+            </tbody>
+        """, 'td:not([colspan])', 2)
 
     def test_chronology_passages_stay_clear_of_their_context(self):
         base = "web/gpt/liturgy/roman-rite/postconciliar/"
+        temporal = "liturgy/roman-rite/1962/propers/temporal"
         routes = (
+            (f"web/claude/{temporal}/53-thirteenth-after-pentecost.html", "17:11–19"),
+            (f"web/gpt/{temporal}/43-third-after-pentecost.html", "15:1–10"),
+            (f"web/claude/{temporal}/55-fifteenth-after-pentecost.html", "7:11–16"),
+            (f"web/gpt/{temporal}/55-fifteenth-after-pentecost.html", "7:11–16"),
+            (f"web/claude/{temporal}/56-sixteenth-after-pentecost.html", "14:1–11"),
+            (f"web/gpt/{temporal}/56-sixteenth-after-pentecost.html", "14:1–11"),
             (base + "roman-missal-third-edition-en-us-2011/propers/temporal/"
              "pc-s29-third-sunday-in-ordinary-time-year-b.html", "118:1,20,40,48,65,103,167,174"),
             (base + "misal-romano-tercera-edicion-es-us-2018/propers/temporal/"
@@ -271,7 +308,19 @@ class PublicationReaderBrowserTest(unittest.TestCase):
                     self.browser.wait(lambda: self.browser.js("return document.fonts.status === 'loaded'"))
                     # The table itself can fit even when text paints across a cell divider.
                     metrics = self.browser.js("""
-                        const table = document.querySelector('h2[id="sec:date-location"] ~ table');
+                        const table = document.querySelector('[data-reader-content] h2[id="sec:date-location"] ~ table');
+                        const headers = [...table.tHead.rows[0].cells];
+                        const rows = [...table.tBodies[0].rows];
+                        // Continuation rows have an empty Passage, but Context
+                        // and Date must still line up with their headings.
+                        const aligned = rows.every(row => row.cells.length === headers.length &&
+                            [...row.cells].every((c, i) => {
+                                const rect = c.getBoundingClientRect();
+                                const head = headers[i].getBoundingClientRect();
+                                return rect.width > 0 && (i === 0 || c.innerText.trim()) &&
+                                    Math.abs(rect.left - head.left) <= 1 &&
+                                    Math.abs(rect.right - head.right) <= 1;
+                            }));
                         const citation = arguments[0];
                         const cell = [...table.querySelectorAll('td:first-child')]
                             .find(c => c.textContent.includes(citation));
@@ -281,64 +330,19 @@ class PublicationReaderBrowserTest(unittest.TestCase):
                         const start = cell.firstChild.data.indexOf(citation);
                         range.setStart(cell.firstChild, start);
                         range.setEnd(cell.firstChild, start + citation.length);
-                        return {overflow: right - cell.getBoundingClientRect().right,
+                        return {headings: headers.map(c => c.innerText.trim()), aligned,
+                                documentWidth: document.documentElement.scrollWidth,
+                                overflow: right - cell.getBoundingClientRect().right,
                                 lines: range.getClientRects().length,
                                 scroll: table.scrollWidth - table.clientWidth};""", passage)
+                    self.assertEqual(len(metrics["headings"]), 3)
+                    self.assertTrue(all(metrics["headings"]))
+                    self.assertTrue(metrics["aligned"])
+                    self.assertLessEqual(metrics["documentWidth"], width + 1)
                     self.assertLessEqual(metrics["overflow"], 0)
                     self.assertEqual(metrics["lines"], 1)
                     self.assertLessEqual(metrics["scroll"], 1)
             self.assert_console_clean()
-
-    def test_single_column_chronology_rows_keep_the_reading_width(self):
-        routes = tuple(
-            f"web/{provider}/liturgy/roman-rite/1962/propers/temporal/{leaf}.html"
-            for provider in ("claude", "gpt")
-            for leaf in ("55-fifteenth-after-pentecost", "56-sixteenth-after-pentecost")
-        )
-        report = []
-        for route in routes:
-            self.visit(route)
-            for width, height in ((1440, 900), (390, 844), (320, 852)):
-                self.browser.viewport(width, height)
-                metrics = self.browser.js("""const content=document.querySelector('[data-reader-content]');
-                    const headings=new Set(['sec:date-location','scriptural-date-and-location',
-                      'appendix-scriptural-date-and-location','historical-appendix']);
-                    const tables=[...content.querySelectorAll('table')].filter(table=>{
-                      let prior=table.previousElementSibling;
-                      while(prior && prior.tagName!=='H2') prior=prior.previousElementSibling;
-                      return prior && headings.has(prior.id)
-                        && !table.querySelector('tr > :nth-child(2), [colspan]');
-                    });
-                    return {width:innerWidth,documentWidth:document.documentElement.scrollWidth,
-                      tables:tables.length,rows:tables.flatMap(table=>[...table.querySelectorAll('td')].map(cell=>{
-                        const bounds=cell.getBoundingClientRect(),row=cell.parentElement.getBoundingClientRect();
-                        const walker=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT);
-                        let node,overflow=0;
-                        while(node=walker.nextNode()){
-                          if(!node.textContent.trim()) continue;
-                          const range=document.createRange();range.selectNodeContents(node);
-                          for(const rect of range.getClientRects()) if(rect.width)
-                            overflow=Math.max(overflow,bounds.left-rect.left,rect.right-bounds.right);
-                        }
-                        return {text:cell.innerText.length,cells:cell.parentElement.children.length,
-                          width:bounds.width,rowWidth:row.width,left:bounds.left-row.left,
-                          client:cell.clientWidth,scroll:cell.scrollWidth,textOverflow:overflow};
-                      }))};""")
-                report.append({"route": route, **metrics})
-                with self.subTest(route=route, width=width):
-                    self.assertEqual(metrics["tables"], 1, "Source single-column chronology was lost")
-                    self.assertTrue(metrics["rows"])
-                    self.assertLessEqual(metrics["documentWidth"], metrics["width"] + 1)
-                    for row in metrics["rows"]:
-                        self.assertGreater(row["text"], 0)
-                        self.assertEqual(row["cells"], 1)
-                        self.assertLessEqual(abs(row["left"]), 2)
-                        self.assertLessEqual(abs(row["width"] - row["rowWidth"]), 2)
-                        self.assertLessEqual(row["scroll"], row["client"] + 1)
-                        self.assertLessEqual(row["textOverflow"], 1)
-                self.assert_console_clean()
-        (self.evidence / "single-column-chronology.json").write_text(
-            json.dumps(report, indent=2) + "\n")
 
     def test_section_links_focus_reload_and_back(self):
         for prefix in ("", "triptych/"):
