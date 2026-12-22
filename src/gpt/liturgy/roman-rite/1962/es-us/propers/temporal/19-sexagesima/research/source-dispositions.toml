@@ -72,13 +72,13 @@ reason = "Comprobación de la fecha en un calendario particular."
 [[sources]]
 id = "clementina-salmos"
 binding_index = 7
-binding_sha256 = "05899cf32103084048a557c2f6c7d50ff6139b1ca07f580ec651b3d9c089803f"
+binding_sha256 = "e2cf7c156abed306342277943627e333045b0d9564483cad17595da2a6c02bb5"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
 source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
-locus = "Ps.16.1-15 · Ps.42.1-5 · Ps.43.1-26 · Ps.59.1-14 · Ps.82.1-19 · Ps.64.14 · Ps.65.4 · Ps.103.25-26 · Ps.107.10 · Ps.119.5 · Ps.40.1 · Ps.41.1-12 · Ps.79.9-12"
+locus = "Ps.16.1-15 · Ps.42.1-5 · Ps.43.1-26 · Ps.59.1-14 · Ps.82.1-19 · Ps.64.14 · Ps.65.4 · Ps.103.25-26 · Ps.107.10 · Ps.119.5 · Ps.40.1 · Ps.41.1-12 · Ps.79.9-12 · Ps.21.1-32"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Contexto bíblico latino y control de cortes y cambios del Misal. También se cotejaron los salmos de las comparaciones de Antonio y Belarmino."
+reason = "Contexto bíblico latino y control de cortes y cambios del Misal. Comparaciones de Antonio y Belarmino y cotejo de Sal 21 (22), 2-3 para Agustín, exposición de Sal 59 (60), §7."
 
 [[sources]]
 id = "torres-amat-salmos"
@@ -561,7 +561,7 @@ scripture_extents = [{ token = "2Cor", first_chapter = 12, first_verse = 7, last
 [[sources]]
 id = "agustin-pl36-salmo-16"
 binding_index = 43
-binding_sha256 = "2d8ac0cb04a112600b3f1c6066834acd8311ce6989cdd9c4f32403edfee40655"
+binding_sha256 = "108372f6127d3f30179bd98b13700e1e1b750c57baab5763d06cbc083dc051b0"
 source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-36.1845-paris.gallica-lille-pdf-1cb097bb"
 source_fingerprint = "sha256:4fa488b370d841a3dafa096bedfbc0991c49b4b113df5004c504bdc9c1272369"
 locus = "Enarratio in Psalmum 16, §§1–8, PL 36, cols. 146–147, PDF 74–75. El §8 incluye solo el primer miembro del v. 9 de la Clementina, hasta afflixerunt."
@@ -574,15 +574,23 @@ scripture_extents = [{ token = "Ps", first_chapter = 16, first_verse = 1, last_c
 [[sources]]
 id = "agustin-pl36-salmo-59"
 binding_index = 43
-binding_sha256 = "2d8ac0cb04a112600b3f1c6066834acd8311ce6989cdd9c4f32403edfee40655"
+binding_sha256 = "108372f6127d3f30179bd98b13700e1e1b750c57baab5763d06cbc083dc051b0"
 source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-36.1845-paris.gallica-lille-pdf-1cb097bb"
 source_fingerprint = "sha256:4fa488b370d841a3dafa096bedfbc0991c49b4b113df5004c504bdc9c1272369"
-locus = "Enarratio in Psalmum 59, §§3–9, PL 36, col. 716–720."
+locus = "Enarratio in Psalmum 59, §§3–9, PL 36, cols. 716–720 (PDF 359–361). El §9 termina antes de Juda rex meus, todavía en Sal 59 (60), 9. Del Sal 21 (22), 2 toma las palabras finales sobre los pecados. De Jn 12, 25 solo entra el comienzo, hasta multum fructum affert."
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "El facsímil de Lille tiene restricciones de distribución. El alcance sigue los lemas de la exposición latina."
-missing_criteria = ["Texto latino de los párrafos bajo un testimonio redistribuible y control del límite final."]
-scripture_extents = [{ token = "Ps", first_chapter = 59, first_verse = 3, last_chapter = 59, last_verse = 9 }]
+reason = "El facsímil de Lille tiene restricciones de distribución. Falta una transcripción cotejada del latín de estos párrafos. Además del salmo, Agustín explica la exhortación de Pedro, el clamor del Sal 21 (22), la carga de Cristo, el oprobio que olvidó la Iglesia y la relación entre el fruto del grano y la fuerza de atracción del Crucificado."
+missing_criteria = ["Transcripción latina cotejada con un testimonio redistribuible de los §§3–9 hasta el final de la explicación de Efraín."]
+scripture_extents = [
+  { token = "Ps", first_chapter = 59, first_verse = 3, last_chapter = 59, last_verse = 9 },
+  { token = "1Pet", first_chapter = 4, first_verse = 17, last_chapter = 4, last_verse = 17 },
+  { token = "Ps", first_chapter = 21, first_verse = 2, last_chapter = 21, last_verse = 3 },
+  { token = "Matt", first_chapter = 11, first_verse = 30, last_chapter = 11, last_verse = 30 },
+  { token = "Is", first_chapter = 54, first_verse = 4, last_chapter = 54, last_verse = 4 },
+  { token = "John", first_chapter = 12, first_verse = 24, last_chapter = 12, last_verse = 25 },
+  { token = "John", first_chapter = 12, first_verse = 32, last_chapter = 12, last_verse = 32 },
+]
 
 [[sources]]
 id = "agustin-salmo-42"
@@ -890,13 +898,13 @@ reason = "Cotejo de los lugares bíblicos del sermón de Sexagésima de Antonio 
 [[sources]]
 id = "clementina-is-cotejo"
 binding_index = 63
-binding_sha256 = "d9b1d7baac16ac5eb8bc61dfb3ae7cf54d4dd3c655cf41f5be1fbc048e5f77a0"
+binding_sha256 = "c562a48e798e32015e6254c060850d02919b67c4cedf16c824bd10a42b8b9592"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
 source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
-locus = "Is.27.8 · Is.28.3 · Is.32.20 · Is.33.12 · Is.35.10 · Is.51.23 · Is.52.6"
+locus = "Is.27.8 · Is.28.3 · Is.32.20 · Is.33.12 · Is.35.10 · Is.51.23 · Is.52.6 · Is.54.1-17"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Cotejo de los lugares bíblicos del sermón de Sexagésima de Antonio de Padua, sin añadir lecturas a la Misa."
+reason = "Cotejo de los lugares bíblicos del sermón de Sexagésima de Antonio de Padua, sin añadir lecturas a la Misa. Is 54, 4 se cotejó para Agustín, exposición de Sal 59 (60), §9."
 
 [[sources]]
 id = "clementina-jer-cotejo"
@@ -945,13 +953,13 @@ reason = "Cotejo de los lugares bíblicos del sermón de Sexagésima de Antonio 
 [[sources]]
 id = "clementina-matt-cotejo"
 binding_index = 68
-binding_sha256 = "11dbabcde6909f204f30d56c4dfbe60edc30366776450b3b1e6812e74f95939d"
+binding_sha256 = "64d5749bc07e02b88b4b20e34feaff882a7635ac1881b0eda3686dba25366a16"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
 source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
-locus = "Matt.7.13 · Matt.11.28 · Matt.13.6 · Matt.13.8 · Matt.13.22 · Matt.19.27 · Matt.19.29 · Matt.26.36-46"
+locus = "Matt.7.13 · Matt.11.20-30 · Matt.13.6 · Matt.13.8 · Matt.13.22 · Matt.19.27 · Matt.19.29 · Matt.26.36-46"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Cotejo de los lugares bíblicos del sermón de Sexagésima de Antonio de Padua, sin añadir lecturas a la Misa. Mt 13, 22 se cotejó para Gregorio, XV, 1. Mt 26, 39 se cotejó para la explicación 27 de Belarmino sobre el Sal 43 (44)."
+reason = "Cotejo de los lugares bíblicos del sermón de Sexagésima de Antonio de Padua, sin añadir lecturas a la Misa. Mt 13, 22 se cotejó para Gregorio, XV, 1. Mt 26, 39 se cotejó para la explicación 27 de Belarmino sobre el Sal 43 (44). Mt 11, 30 se cotejó para Agustín, exposición de Sal 59 (60), §8."
 
 [[sources]]
 id = "clementina-mark-cotejo"
@@ -1051,3 +1059,25 @@ locus = "1John.1.1-5"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "El testimonio de los sentidos en 1 Jn 1, 1 y en las explicaciones 1–2 de Belarmino sobre Sal 43 (44)."
+
+[[sources]]
+id = "clementina-juan"
+binding_index = 78
+binding_sha256 = "daf66bc8411d63f9f1bcfe63bff409fac381d3d03ffbce1ad2ff406da79478e8"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+locus = "John.12.20-36"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Agustín, exposición de Sal 59 (60), §9. Cotejo de Jn 12, 24-25a, hasta multum fructum affert, y del v. 32."
+
+[[sources]]
+id = "clementina-1-pedro"
+binding_index = 79
+binding_sha256 = "50e68851b2aa4baf394569f916ce2a7cb00402ceb302e86fade219c62b82f96f"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-67-1-peter-7398fdf6"
+source_fingerprint = "sha256:07af396c4c2c2eac39b396a9531b9a9aaac458362361b50803f0ccadfaceddb8"
+locus = "1Pet.4.1-19"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Agustín, exposición de Sal 59 (60), §6. Explica 1 Pe 4, 17 y prolonga la cita hasta el v. 18."
