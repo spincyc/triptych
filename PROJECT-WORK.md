@@ -134,13 +134,37 @@ scrolls to the right (`d761fe379d`). All thirteen Chromium tests at
 `8dbcd8649f` passed in a local preview. The Catena and Septuagint index
 at `748d2169c1` includes Aquinas on Hebrews 4:15.
 
-At this checkpoint the independent approvals cover 17 research records,
-16 studies, 16 comparisons, 16 homilies and the 16 studies’ web
-conversions. The review included 34,165 input checks. Seven pairs of
-manuscripts have matching liturgical elements and component order.
-The source library validated 114,493 passages and 26,113 bindings.
-Its checks on 763 outside witnesses cover metadata. Catalog and
-release checks remain open.
+At this checkpoint the sixteen completed guide families (48 readers across
+the Epiphany Vigil, Epiphany, English Baptism of the Lord, Septuagesima,
+English Sexagesima, Quinquagesima, and the Third, Fourth and Fifth Sundays
+in Ordinary Time, Year B) have passed all independent research, study,
+comparison, homily, web, and `publication-gates` checks and reached
+**ACCEPTED**. All 34,165 recorded review inputs matched, and seven bilingual
+pairs match in liturgical elements and component order. Commit `0146d70919`
+records their local production audits, release decisions and links across
+the four English and U.S. Spanish liturgy catalogs (with mirror-parity
+English fallback links in `es/library/traditional-latin-mass.md` for
+Baptism of the Lord and Sexagesima while their Spanish counterparts remain
+unauthored). Commit `ff1ccb7129` binds all 907 scoped site inputs in
+`release/public-alpha.json` and `release/rights/public-alpha-2026-07-15.md`
+(43,673 total bound site sources, zero stale bindings, 908 publications:
+906 alpha and 2 hold). Commit `05eefdb2e2` archives all sixteen
+replay-verified run records under `evaluations/proper-study-results/` and
+links them from the [review history](workflows/reviews/gpt-epiphany-to-lent-2027/CYCLES.md).
+
+The remaining six unauthored families — U.S. Spanish 1962 Baptism of the
+Lord and Sexagesima, and all four First Sunday of Lent guides — remain
+committed as research-only records without landing-page links. Commit
+`60a629a870` preserves their research prose, chronologies, collations,
+evaluation ledgers and parked `research/pending-registration/` bindings and
+dispositions so `check-source-graph`, `check-document-schemas` and the
+public site checks pass cleanly on a fresh checkout while those six
+families await shared commentary integration and authoring. The 22-family
+source inventory at `2062278dcf` (`src/sources/inventories/publications-v1.toml`)
+retains their registrations and awaits those six manuscripts before
+`check-publication-inventories` can pass on a clean checkout. No
+substantive editorial revisions were applied during this checkpoint
+recovery; pending follow-up proposals remain unapplied.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 
