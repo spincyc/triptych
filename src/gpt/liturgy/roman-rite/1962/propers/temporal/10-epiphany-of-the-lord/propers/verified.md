@@ -117,7 +117,7 @@ See T PDF 385, L PDF 801. The dagger returns to the Ordinary on T p. 305. Its co
 
 Vidimus stellam eius in Oriente, et venimus cum muneribus adorare Dominum.
 
-L. We have seen His star in the east: and are come with gifts to adore the Lord.
+L. We have seen His star in the east, and are come with gifts to adore the Lord.
 
 Matthew 2:2 adapted as at 255. Omit the framing Alleluias.
 
