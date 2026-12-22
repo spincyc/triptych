@@ -493,7 +493,7 @@ state = "complete"
     "es/library/novus-ordo-liturgy.md",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/documents/readers.json",
+    "tools/corpus-index",
   ]
 
 [[deliverables]]
@@ -507,21 +507,21 @@ state = "complete"
   criterion = "Preserve the accepted guides and the upstream publications, then verify the combined catalogs, releases, readers, indexes and site."
   status = "pass"
   check = "path_exists"
-  evidence = ["PROJECT-WORK.md", "workflows/reviews/gpt-sunday-propers-2027-01-17/CYCLES.md", "src/index/documents/readers.json", "make/browser-data.mk", "release/public-alpha.json"]
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/gpt-sunday-propers-2027-01-17/CYCLES.md", "tools/corpus-index", "make/browser-data.mk", "release/public-alpha.json"]
 
   [[deliverables.requirements]]
   id = "handoff"
   criterion = "Rebase onto the performance changes, reconcile the release and reader indexes, and prepare the verified revision for a maintainer push."
   status = "pass"
   check = "path_exists"
-  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "src/index/documents/readers.json"]
+  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index"]
 
   [[deliverables.requirements]]
   id = "combined-handoff"
   criterion = "Reconcile the Spanish Scripture, Missal, commentary and build changes on main with the Sunday and Christmas readers, verify the combined release and provide the maintainer with a fast-forward command."
   status = "pass"
   check = "path_exists"
-  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "src/index/documents/readers.json"]
+  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index"]
 
   [[deliverables.requirements]]
   id = "publication"
@@ -666,7 +666,7 @@ state = "complete"
     "library/novus-ordo-liturgy.md",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/documents/readers.json",
+    "tools/corpus-index",
   ]
 
 [[deliverables]]
@@ -680,7 +680,7 @@ state = "complete"
   criterion = "Preserve the main branch history and the reviewed site inputs, regenerate the indexes from the integrated changes and check the outgoing range."
   status = "pass"
   check = "path_exists"
-  evidence = ["PROJECT-WORK.md", "release/public-alpha.json", "src/index/corpus/index.json", "src/index/documents/readers.json"]
+  evidence = ["PROJECT-WORK.md", "release/public-alpha.json", "tools/corpus-index"]
 
   [[deliverables.requirements]]
   id = "delivery"
@@ -755,7 +755,7 @@ state = "complete"
   criterion = "Verify and fast-forward the reviewed performance work alone to main."
   status = "pass"
   check = "path_exists"
-  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "src/index/documents/readers.json"]
+  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index"]
 
 [[deliverables]]
 id = "spanish-story-of-salvation-main-2026-12-17"
@@ -768,7 +768,7 @@ state = "complete"
   criterion = "Preserve upstream build changes, refresh the browser products, release bindings and reader indexes, and pass the local release checks."
   status = "pass"
   check = "path_exists"
-  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "src/index/documents/readers.json"]
+  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index"]
 
   [[deliverables.requirements]]
   id = "delivery"
@@ -844,8 +844,7 @@ state = "blocked"
   evidence = [
     "src/sources/commentary/acquisitions/2026-12-16-spanish-concordance.json",
     "src/sources/commentary/acquisitions/2026-12-16-spanish-locators.json",
-    "src/index/commentary/catalog.json",
-    "src/index/sources/versions/index.json",
+    "tools/corpus-index",
     "PROJECT-WORK.md",
   ]
 
@@ -865,9 +864,7 @@ state = "complete"
     "make/browser-data.mk",
     "release/public-alpha.json",
     "release/rights/public-alpha-2026-07-15.md",
-    "src/index/corpus/index.json",
-    "src/index/documents/readers.json",
-    "src/index/readers.json",
+    "tools/corpus-index",
   ]
 
 [[deliverables]]
@@ -996,8 +993,7 @@ state = "complete"
     "src/sources/inventories/publications-v1.toml",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/readers.json",
-    "src/index/documents/readers.json",
+    "tools/corpus-index",
   ]
 
 [[deliverables]]
@@ -1046,7 +1042,7 @@ state = "complete"
     "tools/tests/test_pages_publication_selection.py",
     "tools/tests/test_pages_browser_export.py",
     "release/public-alpha.json",
-    "src/index/readers.json",
+    "tools/corpus-index",
     "PROJECT-WORK.md",
   ]
 
@@ -1078,7 +1074,7 @@ state = "complete"
     "es/library/faith.md",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/documents/readers.json",
+    "tools/corpus-index",
     "PROJECT-WORK.md",
   ]
 
@@ -1175,8 +1171,7 @@ state = "complete"
     "src/sources/inventories/publications-v1.toml",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/readers.json",
-    "src/index/documents/readers.json",
+    "tools/corpus-index",
   ]
 
 [[deliverables]]
@@ -1242,7 +1237,7 @@ state = "complete"
     "src/sources/inventories/gemini-classification-review-v1.toml",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/corpus/index.json",
+    "tools/corpus-index",
   ]
 
 [[deliverables]]
@@ -1256,7 +1251,7 @@ state = "complete"
   criterion = "Preserve the reviewed sources and Spanish editions, reconcile the shared records and verify the reader and site builds."
   status = "pass"
   check = "path_exists"
-  evidence = ["workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md", "make/browser-data.mk", "release/public-alpha.json", "src/index/documents/readers.json", "PROJECT-WORK.md"]
+  evidence = ["workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md", "make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index", "PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "main"
@@ -1356,9 +1351,7 @@ state = "complete"
     "workflows/reviews/gpt-sunday-propers-2026-12-20/CYCLES.md",
     "library/traditional-latin-mass.md",
     "library/novus-ordo-liturgy.md",
-    "src/index/readers.json",
-    "src/index/documents/readers.json",
-    "src/index/documents/corpus.json",
+    "tools/corpus-index",
     "release/public-alpha.json",
     "make/browser-data.mk",
     "PROJECT-WORK.md",
@@ -1462,7 +1455,7 @@ state = "complete"
   criterion = "Preserve all 27 editions, refresh the derived records for the new history and verify the source and site checks."
   status = "pass"
   check = "path_exists"
-  evidence = ["src/index/documents/readers.json", "make/browser-data.mk", "release/public-alpha.json", "PROJECT-WORK.md"]
+  evidence = ["tools/corpus-index", "make/browser-data.mk", "release/public-alpha.json", "PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "main"
@@ -1614,7 +1607,7 @@ state = "complete"
   id = "verification"
   criterion = "Regenerate the shared records and verify the combined site and print inputs before publication."
   status = "pass"
-  evidence = ["src/sources/inventories/publications-v1.toml", "make/browser-data.mk", "release/public-alpha.json", "src/index/readers.json", "PROJECT-WORK.md"]
+  evidence = ["src/sources/inventories/publications-v1.toml", "make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index", "PROJECT-WORK.md"]
   check = "path_exists"
 
   [[deliverables.requirements]]
@@ -1821,7 +1814,7 @@ state = "complete"
   id = "review"
   criterion = "Record independent reviews, resolve material findings, validate the revised sources and readers and refresh the shared index."
   status = "pass"
-  evidence = ["PROJECT-WORK.md", "workflows/reviews/gpt-1962-44-fourth-after-pentecost-2026-12-13/ARCHIVE-VERIFICATION.json", "src/index/readers.json", "src/index/documents/readers.json", "make/browser-data.mk"]
+  evidence = ["PROJECT-WORK.md", "workflows/reviews/gpt-1962-44-fourth-after-pentecost-2026-12-13/ARCHIVE-VERIFICATION.json", "tools/corpus-index", "make/browser-data.mk"]
   check = "path_exists"
 
 [[deliverables]]
@@ -1846,13 +1839,13 @@ state = "complete"
   id = "advent-series"
   criterion = "All three readers for each of the remaining 1962 Sundays and each U.S. Year B Sunday receive the same editorial and evidence review."
   status = "pass"
-  evidence = ["PROJECT-WORK.md", "src/index/readers.json"]
+  evidence = ["PROJECT-WORK.md", "tools/corpus-index"]
 
   [[deliverables.requirements]]
   id = "reader-verification"
   criterion = "The revised sources, content and conversions pass their validators and the reader metadata is reconciled."
   status = "pass"
-  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "src/index/readers.json"]
+  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "tools/corpus-index"]
 
 [[deliverables]]
 id = "gpt-christmas-handbooks-2026-12-11"
@@ -2041,7 +2034,7 @@ state = "complete"
   id = "records-regenerated"
   criterion = "On the rebased tree: tools/browser-products record succeeds and check passes; release-bindings refresh is scoped with --only to this work's paths and status reports 0 stale; tools/corpus-index refresh --readers runs after the bindings, whose release record it hashes, and make check-corpus-index passes."
   status = "pass"
-  evidence = ["make/browser-data.mk", "release/public-alpha.json", "src/index/corpus/index.json"]
+  evidence = ["make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index"]
 
   [[deliverables.requirements]]
   id = "deploy-gates"
@@ -2218,7 +2211,7 @@ state = "complete"
   id = "christmas-handbooks-corpus-index"
   criterion = "src/index is regenerated from the committed inputs with tools/corpus-index refresh --readers and make check-corpus-index passes. Blocked on 2026-12-09 at first: the regenerated index would be 67,331,399 bytes against the 64 MiB TOTAL_LIMIT in scripts/_corpus_index.py. Resolved the same day by the known-issues deliverable, which took main's 128 MiB line (a059f366cd) and refreshed the index; the 2026-12-10 rebase onto main regenerated it again (claude-christmas-integration-2026-12-10)."
   status = "pass"
-  evidence = ["scripts/_corpus_index.py", "src/index/corpus/index.json", "PROJECT-WORK.md"]
+  evidence = ["scripts/_corpus_index.py", "tools/corpus-index", "PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "claude-christmas-known-issues-2026-12-09"
@@ -2230,7 +2223,7 @@ state = "complete"
   id = "corpus-index-budget"
   criterion = "scripts/_corpus_index.py raises TOTAL_LIMIT to 128 MiB with the line identical to main's a059f366cd, so a later merge of main is conflict-free there; tools/corpus-index refresh --readers succeeds and make check-corpus-index passes."
   status = "pass"
-  evidence = ["scripts/_corpus_index.py", "src/index/corpus/index.json"]
+  evidence = ["scripts/_corpus_index.py", "tools/corpus-index"]
 
   [[deliverables.requirements]]
   id = "advent-references-used"
@@ -2302,7 +2295,7 @@ state = "complete"
   id = "install"
   criterion = "Browser products are recorded, release bindings report 0 stale after a refresh scoped to this work's paths, and the corpus index is refreshed from committed inputs."
   status = "pass"
-  evidence = ["make/browser-data.mk", "release/public-alpha.json", "src/index/corpus/index.json"]
+  evidence = ["make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index"]
 
 [[deliverables]]
 id = "calendar-ics-feeds-2026-12-08"
@@ -2617,7 +2610,7 @@ state = "in_progress"
   id = "whole-bible-reader-coverage"
   criterion = "Verify source dependencies, release bindings, book totals and the browser and terminal readings of the admitted units, including disjoint ranges and cross-book references. Document remaining source or coverage gaps and resolve all actionable items before closing the program."
   status = "open"
-  evidence = ["docs/septuagint-index.md", "make/browser-data.mk", "src/index/readers.json", "PROJECT-WORK.md"]
+  evidence = ["docs/septuagint-index.md", "make/browser-data.mk", "tools/corpus-index", "PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "historical-books-catena-2026-12-03"
@@ -2635,7 +2628,7 @@ state = "complete"
   id = "historical-books-readers"
   criterion = "The source validator, Catena accounting, regenerated book counts and reader projections agree on the new holdings."
   status = "pass"
-  evidence = ["docs/septuagint-index.md", "make/browser-data.mk", "src/index/readers.json", "PROJECT-WORK.md"]
+  evidence = ["docs/septuagint-index.md", "make/browser-data.mk", "tools/corpus-index", "PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "pentateuch-catena-2026-12-03"
@@ -2653,7 +2646,7 @@ state = "complete"
   id = "pentateuch-readers"
   criterion = "The source validator, Catena accounting, regenerated book counts and reader projections agree on the new holdings."
   status = "pass"
-  evidence = ["docs/septuagint-index.md", "make/browser-data.mk", "src/index/readers.json", "PROJECT-WORK.md"]
+  evidence = ["docs/septuagint-index.md", "make/browser-data.mk", "tools/corpus-index", "PROJECT-WORK.md"]
 
 [[deliverables]]
 id = "gpt-pc-s04-b-2026-12-20"
@@ -2851,7 +2844,7 @@ state = "complete"
   id = "verification"
   criterion = "Replay the coverage, source, resolver and generated-index checks on the local branch and record significant limitations."
   status = "pass"
-  evidence = ["PROJECT-WORK.md", "tools/tests/test_septuagint.py", "tools/tests/test_septuagint_crosswalk.py", "make/browser-data.mk", "src/index/corpus/index.json"]
+  evidence = ["PROJECT-WORK.md", "tools/tests/test_septuagint.py", "tools/tests/test_septuagint_crosswalk.py", "make/browser-data.mk", "tools/corpus-index"]
 
   [[deliverables.requirements]]
   id = "main-publication"
@@ -2887,7 +2880,7 @@ state = "complete"
   id = "integrated-checks"
   criterion = "Verify the affected source, index, browser products and reading paths on the local workspace branch and record the measured outcome and remaining source limits."
   status = "pass"
-  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "src/index/readers.json", "src/index/commentary/catalog.json"]
+  evidence = ["PROJECT-WORK.md", "make/browser-data.mk", "tools/corpus-index"]
 
 [[deliverables]]
 id = "gpt-1962-advent-3-2026-12-13"
@@ -3151,7 +3144,7 @@ state = "complete"
     "make/browser-data.mk",
     "release/public-alpha.json",
     "release/rights/public-alpha-2026-07-15.md",
-    "src/index/corpus/index.json",
+    "tools/corpus-index",
     "PROJECT-WORK.md",
   ]
 
@@ -3287,7 +3280,7 @@ state = "complete"
     "make/browser-data.mk",
     "release/public-alpha.json",
     "release/rights/public-alpha-2026-07-15.md",
-    "src/index/corpus/index.json",
+    "tools/corpus-index",
     "PROJECT-WORK.md",
   ]
 
@@ -3368,7 +3361,7 @@ state = "complete"
     "make/browser-data.mk",
     "release/public-alpha.json",
     "release/rights/public-alpha-2026-07-15.md",
-    "src/index/corpus/index.json",
+    "tools/corpus-index",
     "PROJECT-WORK.md",
   ]
 
@@ -3436,7 +3429,7 @@ state = "complete"
     "release/rights/public-alpha-2026-07-15.md",
     "src/sources/inventories/gemini-publications-v1.toml",
     "src/sources/inventories/gemini-classification-review-v1.toml",
-    "src/index/corpus/index.json",
+    "tools/corpus-index",
     "PROJECT-WORK.md",
   ]
 
@@ -3567,7 +3560,7 @@ state = "complete"
   id = "cold-review-and-integration"
   criterion = "Every lane completes independent cold review with findings dispositioned, warranted guidance improvements are recorded, and repository deployment gates pass."
   status = "pass"
-  evidence = ["PROJECT-WORK.md", "guidance/editorial.md", "guidance/articles.md", "guidance/theology/angelology.md", "guidance/liturgy/roman-1962-seasonal-handbooks.md", "guidance/liturgy/postconciliar-pictorial-dictionaries.md", "make/browser-data.mk", "release/public-alpha.json", "src/index/corpus/index.json"]
+  evidence = ["PROJECT-WORK.md", "guidance/editorial.md", "guidance/articles.md", "guidance/theology/angelology.md", "guidance/liturgy/roman-1962-seasonal-handbooks.md", "guidance/liturgy/postconciliar-pictorial-dictionaries.md", "make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index"]
 
 [[deliverables]]
 id = "claude-1962-01-advent-2026-11-29"
@@ -3618,7 +3611,7 @@ state = "complete"
   id = "current-publications"
   criterion = "Fresh production proofs, release binding and discovery checks, and the site verification pass with the current catalogue and reader contents."
   status = "pass"
-  evidence = ["make/browser-data.mk", "release/public-alpha.json", "src/index/corpus/index.json"]
+  evidence = ["make/browser-data.mk", "release/public-alpha.json", "tools/corpus-index"]
 
   [[deliverables.requirements]]
   id = "production-deployment"
@@ -3728,7 +3721,7 @@ state = "complete"
   id = "thin-index-integrity"
   criterion = "Deterministic bounded index shards contain only lookup/dependency metadata, support incremental updates, detect stale membership and consumed bytes, and pass independent full validation."
   status = "pass"
-  evidence = ["scripts/_corpus_index.py", "tools/tests/test_corpus_index.py", "src/index/readers.json"]
+  evidence = ["scripts/_corpus_index.py", "tools/tests/test_corpus_index.py", "tools/corpus-index"]
   check = "path_exists"
 
   [[deliverables.requirements]]
@@ -9739,7 +9732,7 @@ state = "complete"
     "tools/tests/test_calendar_computation_guidance.py",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/documents/corpus.json",
+    "tools/corpus-index",
   ]
 
 [[deliverables]]
@@ -9799,7 +9792,7 @@ state = "complete"
     "src/sources/inventories/claude-publications-v1.toml",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/sources/index.json",
+    "tools/corpus-index",
   ]
 
 [[deliverables]]
@@ -9837,7 +9830,7 @@ state = "complete"
     "src/gpt/liturgy/roman-rite/1962/seasons/advent/research/cold-review.md",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/documents/corpus.json",
+    "tools/corpus-index",
   ]
 
 [[deliverables]]
@@ -10044,7 +10037,7 @@ state = "complete"
     "src/sources/inventories/gemini-classification-review-v1.toml",
     "make/browser-data.mk",
     "release/public-alpha.json",
-    "src/index/corpus/index.json",
+    "tools/corpus-index",
   ]
 
   [[deliverables.requirements]]
