@@ -79,7 +79,7 @@ Use `tools/tpt commentary-work-index queue --book Gen` with the token shown in t
 | 2 Timothy (`2Tim`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-2timothy-catalogues.json) | 103 | 61 | 42 | 0 | 28 | 22 | 425 |
 | Titus (`Tit`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-titus-catalogues.json) | 74 | 38 | 35 | 1 | 7 | 8 | 251 |
 | Philemon (`Philem`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-philemon-catalogues.json) | 92 | 42 | 50 | 0 | 7 | 6 | 164 |
-| Hebrews (`Heb`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-hebrews-catalogues.json) | 153 | 97 | 56 | 0 | 39 | 35 | 1202 |
+| Hebrews (`Heb`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-hebrews-catalogues.json) | 153 | 97 | 56 | 0 | 39 | 35 | 1203 |
 | James (`James`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-james-catalogues.json) | 94 | 54 | 40 | 0 | 15 | 12 | 362 |
 | 1 Peter (`1Pet`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-first-peter-catalogues.json) | 106 | 58 | 47 | 1 | 18 | 17 | 335 |
 | 2 Peter (`2Pet`) | [2026-12-04](../src/sources/commentary/acquisitions/2026-12-04-second-peter-catalogues.json) | 73 | 30 | 42 | 1 | 9 | 8 | 282 |
