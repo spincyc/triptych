@@ -6,13 +6,13 @@ numbering = "vulgate"
 [[sources]]
 id = "misal-vaticano"
 binding_index = 1
-binding_sha256 = "80185572fa114a435b2dc2efc3e0a2cbd862a134bba1180cf733ce6557149f7e"
+binding_sha256 = "376d5972c78daaba557cc4e85d2ebe39e954d9a270b6e75d9950a099e054e7aa"
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
-locus = "PDF 10, 15–18, 29–33, 48, 82–83, 144–146, 367"
+locus = "PDF 10, 15–18, 29–33, 48, 82–83, 126–127, 144–146, 176–177, 367"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "La edición típica determina el calendario, las rúbricas y los textos de esta Misa."
+reason = "La edición típica determina el calendario, las rúbricas y los textos del domingo. Los nn. 312 y 625–634 permiten identificar los cantos del martes que comenta Schuster."
 
 [[sources]]
 id = "oraciones-cuaresma"
@@ -83,24 +83,24 @@ reason = "Texto bíblico latino. Respuestas de Jesús al tentador."
 [[sources]]
 id = "clementina-salmo"
 binding_index = 8
-binding_sha256 = "49502c161782f2f3e1682b9649050b4ccb4709daf9252d5354c475a7efce5798"
+binding_sha256 = "3292155970258bba31f2bff3b61e24736bfa43471cc670230bf1ea61c8cf3c21"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
 source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
-locus = "Ps.90.1-16"
+locus = "Ps.90.1-16 · Ps.14.1-2 · Ps.16.8-9 · Ps.18.13-14 · Ps.117.15-17"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "El texto latino permite cotejar los cantos. El título nombra a David sin fechar el salmo."
+reason = "El salmo 90 permite cotejar los cinco cantos del domingo. Los otros cuatro salmos precisan el alcance del comentario del martes en Schuster."
 
 [[sources]]
 id = "clementina-isaias"
 binding_index = 9
-binding_sha256 = "5e2f1fa1fed05418a1e42b9c714e7bed8610ac36a62ea90d8b95a96999765176"
+binding_sha256 = "9db0d5894a0d3188e0e61fd0a5e344c18d6bd6faf7b2d986ecf5921fe5edc2a3"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
 source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
-locus = "Is.49.1-13"
+locus = "Is.49.1-13 · Is.58.1-7"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Texto bíblico latino. Contexto de la cita de Pablo."
+reason = "El capítulo 49 da el contexto de la cita de Pablo y el 58, el de la respuesta de Tomás sobre el ayuno y las riñas."
 
 [[sources]]
 id = "clementina-mateo"
@@ -327,28 +327,28 @@ scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_c
 [[sources]]
 id = "agustin-salmo-90-ii"
 binding_index = 30
-binding_sha256 = "a670e72b223d4af9ad31e0f826ef4c643a075924a27024e9e1b6b0712906b8c8"
+binding_sha256 = "1d070672739113d07a5318a31d7283f2c8ffa628ec840872d7e59483f1f24175"
 source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-111-testo-344f1939"
 source_fingerprint = "sha256:d53f0679a6ff92250ac73e4bf53028b4fe7cda2175aa76fafd73bb2012095a0d"
 locus = "Comentarios a los Salmos, Salmo 90, sermón II, 1–13"
 relationship = "direct-exegesis"
 disposition = "rejected"
-reason = "La traducción de Miguel Fuertes Lanero se consultó para estudiar el sermón. No consta permiso de reproducción de esta versión española."
+reason = "Al recorrer el salmo, Agustín explica en los apartados 6 y 7 el hambre de Jesús, la propuesta de convertir las piedras en pan y la invitación a arrojarse desde el templo. No trata la oferta de los reinos. Falta autorización para reproducir la traducción de Miguel Fuertes Lanero."
 missing_criteria = ["redistribution-rights"]
-scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_chapter = 90, last_verse = 16 }]
+scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_chapter = 90, last_verse = 16 }, { token = "Matt", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 7 }]
 
 [[sources]]
 id = "crisostomo-mateo-esp"
 binding_index = 31
-binding_sha256 = "a669901ed6a4236487931e02dee7155637ec4b97f3386aebd8d4bb693167f643"
+binding_sha256 = "0ed4b45984b3a0553a2b9ab70ba25894743a4d3a8a61aca77d30ebc994ddd373"
 source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-ramirez-torres-clerus.part-08-019ff5b7"
 source_fingerprint = "sha256:6d643d4dd8b441812fed2f1e9dfd2ec0ea28d5cce5810d419d9fe3002d20bf86"
 locus = "Homilías sobre san Mateo, XIII, parte 08 de Biblia Clerus, hasta el amén"
 relationship = "direct-exegesis"
 disposition = "rejected"
-reason = "La traducción de Rafael Ramírez Torres permite seguir la homilía completa. No consta permiso para reproducirla."
+reason = "Crisóstomo explica las fieras del desierto, las dos primeras respuestas de Jesús, el sentido de la promesa sobre los ángeles, el engaño del primer hombre y el regreso del tentador. Cita Dt 6, 13 en la tercera respuesta y aduce a Moisés y a Elías como ejemplos. No consta permiso para reproducir la traducción de Rafael Ramírez Torres."
 missing_criteria = ["redistribution-rights"]
-scripture_extents = [{ token = "Matt", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 11 }]
+scripture_extents = [{ token = "Matt", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 11 }, { token = "Mark", first_chapter = 1, first_verse = 13, last_chapter = 1, last_verse = 13 }, { token = "Deut", first_chapter = 8, first_verse = 3, last_chapter = 8, last_verse = 3 }, { token = "Deut", first_chapter = 6, first_verse = 16, last_chapter = 6, last_verse = 16 }, { token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 12 }, { token = "Gen", first_chapter = 3, first_verse = 5, last_chapter = 3, last_verse = 5 }, { token = "Luke", first_chapter = 4, first_verse = 13, last_chapter = 4, last_verse = 13 }]
 
 [[sources]]
 id = "crisostomo-mateo-limite"
@@ -388,27 +388,73 @@ passage_ids = ["passage.john-chrysostom.homilies-on-second-corinthians.migne-pg6
 [[sources]]
 id = "tomas-tentaciones"
 binding_index = 35
-binding_sha256 = "2080710fb01235660e41c8ed7ef82207732bca9d1a5e627780d0580d2101af04"
+binding_sha256 = "7c1a7ce5a10245bacc671eecce9fdb5090b05e2056be8cccac45bbc23c2ba668"
 source_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-text-22082723"
 source_fingerprint = "sha256:90468a8a923c37ce9269639d216633e12f5fb3a7c60468cdffb545bf7b32405b"
-locus = "Suma teológica III, q. 41, aa. 1–4. Selección del cuerpo y la respuesta 1 del a. 1, del cuerpo del a. 3 y del cuerpo y las respuestas 1–3 y 5–6 del a. 4."
+locus = "Suma teológica III, q. 41, aa. 1–4. Selección del cuerpo y las respuestas 1 y 2 del a. 1, del cuerpo y la respuesta 2 del a. 3 y del cuerpo y las respuestas 1–3 y 5–6 del a. 4."
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Tomás considera la tentación del Señor, el ayuno y las tres propuestas del diablo. En el artículo 3 cuenta el ayuno entre las armas de la justicia."
-passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-1-corpus", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-1-reply-1", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-3-corpus", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-corpus", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-1", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-2", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-3", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-5", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-6"]
+reason = "Tomás distingue la acción del Espíritu de lo que Cristo permite al diablo. Compara el relato de Marcos con el de Mateo y explica las tres tentaciones. En el artículo 3 cuenta el ayuno entre las armas de la justicia."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-1-corpus", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-1-reply-1", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-1-reply-2", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-3-corpus", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-3-reply-2", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-corpus", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-1", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-2", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-3", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-5", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-4-reply-6"]
+
+[[sources]]
+id = "tomas-tentacion-sin-pecado"
+binding_index = 35
+binding_sha256 = "7c1a7ce5a10245bacc671eecce9fdb5090b05e2056be8cccac45bbc23c2ba668"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-text-22082723"
+source_fingerprint = "sha256:90468a8a923c37ce9269639d216633e12f5fb3a7c60468cdffb545bf7b32405b"
+locus = "Suma teológica III, q. 41, a. 1, respuesta 3, línea 42"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "La explicación de Heb 4, 15 distingue la sugestión exterior de la concupiscencia y aclara cómo sufrió Cristo la tentación."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-1-reply-3"]
+
+[[sources]]
+id = "tomas-desierto"
+binding_index = 35
+binding_sha256 = "7c1a7ce5a10245bacc671eecce9fdb5090b05e2056be8cccac45bbc23c2ba668"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-text-22082723"
+source_fingerprint = "sha256:90468a8a923c37ce9269639d216633e12f5fb3a7c60468cdffb545bf7b32405b"
+locus = "Suma teológica III, q. 41, a. 2, respuesta 2, línea 49"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Al explicar el desierto de Mt 4, 1, Tomás distingue buscar la ocasión de pecar de sufrir la tentación al emprender una obra buena. Lot ilustra el primer caso. La relación con los caminos del Gradual pertenece al estudio."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-41-2-reply-2"]
 
 [[sources]]
 id = "tomas-ayuno-html"
 binding_index = 36
-binding_sha256 = "d8a1bcad96620d58973d457e2063ba38e88ba80d78cc197c7b3a78f91cec3f96"
+binding_sha256 = "994eadb60b82122ad56a718ba5f9dc4dc501768805c12b9c34ddc09ae8e8f17f"
 source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-web-secunda-secundae-123-154-2026-07-27.ct-sth3146-html"
 source_fingerprint = "sha256:aa2dc52658b64475a884009ba23c53a9043834b9fb8b891206b2604af2b185fc"
-locus = "Suma teológica II-II, q. 147, a. 1, HTML, líneas 547–554"
+locus = "Suma teológica II-II, q. 147, a. 1, HTML, argumento en contra, cuerpo y respuesta 1, líneas 550–552"
 relationship = "doctrinal-illumination"
 disposition = "rejected"
-reason = "Se consultó la página completa del artículo. El editor reserva los derechos de la presentación electrónica. Se admite por separado el texto latino cotejado."
+reason = "Tomás explica la relación entre el ayuno y la castidad en la Epístola. En la primera respuesta interpreta el reproche de Isaías a quienes ayunan entre riñas. El editor reserva los derechos de la presentación electrónica."
 missing_criteria = ["html-redistribution-rights"]
-scripture_extents = [{ token = "2Cor", first_chapter = 6, first_verse = 5, last_chapter = 6, last_verse = 6 }]
+scripture_extents = [{ token = "2Cor", first_chapter = 6, first_verse = 5, last_chapter = 6, last_verse = 6 }, { token = "Is", first_chapter = 58, first_verse = 3, last_chapter = 58, last_verse = 4 }]
+
+[[sources]]
+id = "tomas-ayuno-html-objeciones"
+binding_index = 36
+binding_sha256 = "994eadb60b82122ad56a718ba5f9dc4dc501768805c12b9c34ddc09ae8e8f17f"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-web-secunda-secundae-123-154-2026-07-27.ct-sth3146-html"
+source_fingerprint = "sha256:aa2dc52658b64475a884009ba23c53a9043834b9fb8b891206b2604af2b185fc"
+locus = "Suma teológica II-II, q. 147, a. 1, HTML, objeciones 1–3, líneas 547–549"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Las objeciones plantean la cuestión de la virtud del ayuno. La primera cita Is 58, 3. La explicación del pasaje viene en la respuesta."
+
+[[sources]]
+id = "tomas-ayuno-html-medida"
+binding_index = 36
+binding_sha256 = "994eadb60b82122ad56a718ba5f9dc4dc501768805c12b9c34ddc09ae8e8f17f"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-web-secunda-secundae-123-154-2026-07-27.ct-sth3146-html"
+source_fingerprint = "sha256:aa2dc52658b64475a884009ba23c53a9043834b9fb8b891206b2604af2b185fc"
+locus = "Suma teológica II-II, q. 147, a. 1, HTML, respuestas 2 y 3, líneas 553–554"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tomás distingue la medida prudente de la privación y el propósito de quien ayuna. Estas razones morales carecen de comentario bíblico propio."
 
 [[sources]]
 id = "belarmino-salmo-90"
@@ -515,19 +561,41 @@ reason = "La introducción aporta un límite cronológico para el conjunto de lo
 [[sources]]
 id = "tomas-ayuno-latin"
 binding_index = 45
-binding_sha256 = "9ec8e66092b5aa442f463788080c683cf40cc0715da1a00f7dc8294d301f5978"
+binding_sha256 = "651d2a4d5d6d89c7b635efb283d8260f4edfdacb024d6f5a36c9fadb7a0513cc"
 source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
 source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
-locus = "Suma teológica II-II, q. 147, a. 1, argumento en contra y cuerpo, líneas 24–25 en el contexto de 21–28"
+locus = "Suma teológica II-II, q. 147, a. 1, texto latino, argumento en contra, cuerpo y respuesta 1, líneas 24–26"
 relationship = "doctrinal-illumination"
 disposition = "admitted"
-reason = "La exposición del ayuno virtuoso comenta la secuencia de Pablo. Se cotejó el artículo íntegro con el HTML y se conservaron los dos pasajes latinos sobre la Epístola."
-passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.ii-ii-147-1-sed-contra", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.ii-ii-147-1-corpus"]
+reason = "Tomás explica la relación entre el ayuno y la castidad en la Epístola. En la primera respuesta interpreta el reproche de Isaías a quienes ayunan entre riñas."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.ii-ii-147-1-sed-contra", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.ii-ii-147-1-corpus", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.ii-ii-147-1-reply-1"]
+
+[[sources]]
+id = "tomas-ayuno-latin-objeciones"
+binding_index = 45
+binding_sha256 = "651d2a4d5d6d89c7b635efb283d8260f4edfdacb024d6f5a36c9fadb7a0513cc"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
+source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
+locus = "Suma teológica II-II, q. 147, a. 1, texto latino, objeciones 1–3, líneas 21–23"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Las objeciones plantean la cuestión de la virtud del ayuno. La primera cita Is 58, 3. La explicación del pasaje viene en la respuesta."
+
+[[sources]]
+id = "tomas-ayuno-latin-medida"
+binding_index = 45
+binding_sha256 = "651d2a4d5d6d89c7b635efb283d8260f4edfdacb024d6f5a36c9fadb7a0513cc"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
+source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
+locus = "Suma teológica II-II, q. 147, a. 1, texto latino, respuestas 2 y 3, líneas 27–28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tomás distingue la medida prudente de la privación y el propósito de quien ayuna. Estas razones morales carecen de comentario bíblico propio."
 
 [[sources]]
 id = "schuster-londres-introduccion"
 binding_index = 46
-binding_sha256 = "2cc6919e47d8394299034a3bcce81422cac2668cbdee68e17e617e975244876c"
+binding_sha256 = "5d1d4d572999f282721934e06152eaf496e0894d251c48c36845105c68a14bef"
 source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
 source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
 locus = "The Sacramentary II, portada, reverso e índice, PDF 9–12. The Lenten Liturgy at Rome, pp. 3–5, PDF 19–21"
@@ -538,7 +606,7 @@ reason = "Identificación de la edición y contexto histórico de la Secreta. La
 [[sources]]
 id = "schuster-londres-domingo"
 binding_index = 46
-binding_sha256 = "2cc6919e47d8394299034a3bcce81422cac2668cbdee68e17e617e975244876c"
+binding_sha256 = "5d1d4d572999f282721934e06152eaf496e0894d251c48c36845105c68a14bef"
 source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
 source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
 locus = "The Sacramentary II, The First Sunday in Lent, Station at St John Lateran, pp. 53–58, PDF 69–74"
@@ -551,13 +619,39 @@ scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_c
 [[sources]]
 id = "schuster-londres-prefacio"
 binding_index = 46
-binding_sha256 = "2cc6919e47d8394299034a3bcce81422cac2668cbdee68e17e617e975244876c"
+binding_sha256 = "5d1d4d572999f282721934e06152eaf496e0894d251c48c36845105c68a14bef"
 source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
 source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
-locus = "The Sacramentary II, Tuesday after the Third Sunday in Lent, pp. 101–103, PDF 117–119, en particular p. 101"
+locus = "The Sacramentary II, Tuesday after the Third Sunday in Lent, comentario de la Colecta, p. 101, PDF 117"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "Se retiene solo la mención del Prefacio de Cuaresma en el comentario de la Colecta del martes. Esta observación sobre los frutos del ayuno no explica un pasaje bíblico."
+reason = "Solo se aplica al domingo la cláusula del Prefacio de Cuaresma que Schuster cita al explicar la Colecta del martes. Aquí habla de los frutos del ayuno."
+
+[[sources]]
+id = "schuster-londres-martes"
+binding_index = 46
+binding_sha256 = "5d1d4d572999f282721934e06152eaf496e0894d251c48c36845105c68a14bef"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Tuesday after the Third Sunday in Lent, pp. 101–102, conclusión en la p. 103, PDF 117–119"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Schuster comenta las alas protectoras, el aceite de Eliseo, el peligro de las malas compañías, la unidad de la Iglesia y la pureza necesaria para entrar en el cielo. Estos textos corresponden al martes. Faltan una transcripción cotejada con la edición londinense y la fecha de composición del original italiano."
+missing_criteria = ["verified-transcription", "commentary-text-date"]
+scripture_extents = [{ token = "Ps", first_chapter = 16, first_verse = 8, last_chapter = 16, last_verse = 8 }, { token = "4Kings", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 7 }, { token = "Ps", first_chapter = 18, first_verse = 13, last_chapter = 18, last_verse = 14 }, { token = "Matt", first_chapter = 18, first_verse = 15, last_chapter = 18, last_verse = 22 }, { token = "Ps", first_chapter = 14, first_verse = 1, last_chapter = 14, last_verse = 2 }]
+
+[[sources]]
+id = "schuster-londres-martes-ofertorio"
+binding_index = 46
+binding_sha256 = "5d1d4d572999f282721934e06152eaf496e0894d251c48c36845105c68a14bef"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, Tuesday after the Third Sunday in Lent, Ofertorio, p. 102, PDF 118"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Schuster llama al Ofertorio canto de triunfo y remite al tercer domingo después de Epifanía. El cotejo de los nn. 312 y 630 del Misal de 1962 identifica indirectamente el canto. Schuster no explica cada versículo. Faltan la transcripción cotejada y la fecha de composición del original italiano."
+missing_criteria = ["verified-transcription", "commentary-text-date"]
+scripture_extents = [{ token = "Ps", first_chapter = 117, first_verse = 16, last_chapter = 117, last_verse = 17 }]
 
 [[sources]]
 id = "douay-titulo-salmo"
@@ -591,3 +685,15 @@ locus = "King David, líneas 3, 5, 13 y 15"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "La noticia histórica sitúa el reinado primero en Hebrón y luego en Jerusalén. Queda sin identificar el lugar de composición del salmo."
+
+[[sources]]
+id = "tomas-desierto-dominicos"
+binding_index = 50
+binding_sha256 = "0de01d237a9fbebc1a956d0bd737450ecb5e581423b401f920c894e15c08cc5c"
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+locus = "Summa Theologica III, q. 41, a. 2, respuesta 2, versión de los dominicos ingleses, líneas 20655–20680"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La versión paralela de la explicación de Mt 4, 1 identifica en nota el Opus imperfectum y recoge la variante magis. El estudio conserva maius del latín y solo consulta el inglés por sus notas."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-41-2-reply-2"]
