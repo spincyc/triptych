@@ -434,7 +434,15 @@ Scripture coordinates alone cannot establish that relationship. Each English
 reading retains its own complete record, translator, rights and natural bounds.
 Run `python3 scripts/_catena.py linkage --json` to see each admitted passage’s
 English coverage. An unlinked passage has no checked counterpart in the Catena.
-The link is available from each chapter in which the linked source stands.
+An English link normally applies to every chapter the original addresses.
+When an excerpt stops before the author turns to another biblical book,
+give the link a `book` field naming the original’s primary book. The reader
+then offers that excerpt only in that book. It must still reach every
+chapter the original addresses there. For example, the abridged English
+text of Augustine on Psalm 77 ends before his discussion of Paul. The
+reader offers the excerpt in Psalms and retains the Latin discussion in
+both letters to the Corinthians. A `whole` translation must cover every
+range of the original.
 
 When an edition divides the translation between several people and identifies
 who translated a particular book, set `passage_translators` on the fragment

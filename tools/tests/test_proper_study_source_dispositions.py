@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import _catena
 import _proper_study as study
 from tools.tests import test_source_library as source_fixture
-from tools.tests.test_catena import BOOK_INDEX
+from tools.tests.test_catena import BOOK_INDEX, write_standing_fixture
 
 DOCUMENT = "liturgy/roman-rite/1962/propers/temporal/57-seventeenth-after-pentecost"
 SOURCE_LIBRARY = source_fixture.SOURCE_LIBRARY
@@ -61,6 +61,7 @@ class SourceDispositionTests(unittest.TestCase):
         self.edition = next(self.root.glob("src/sources/works/augustine/*/editions/*/edition.toml"))
         self.artifact = next(self.root.glob("src/sources/works/augustine/*/editions/*/artifacts/*/artifact.toml"))
         self.passage = next(self.root.glob("src/sources/works/augustine/*/editions/*/passages/*.toml"))
+        write_standing_fixture(self.write)
         self.canonical_fixture()
         self.bindings = [{"source_id": ARTIFACT_ID, "role": "reception",
                           "states": ["inspected"], "loci": ["book-10.chapter-6"],
@@ -310,6 +311,14 @@ path="{target}"
         self.assertIn(self.root / _catena.ALIASES_RELATIVE, paths)
         self.assertIn(self.root / "src/sources/bibles/clementine-vulgate/chapters/Gen/1.json", paths)
 
+    def test_admitted_passage_seals_additional_scripture_extents(self):
+        self.admit()
+        chapter = self.write("src/sources/bibles/clementine-vulgate/chapters/Rom/1.json",
+                             json.dumps({"book": "Rom", "chapter": 1,
+                                         "verses": {str(n): "Synthetic verse" for n in range(1, 33)}}))
+        self.map_passage(additional_extents=[{**EXTENT, "token": "Rom"}])
+        self.assertIn(chapter, self.check())
+
     def test_anthology_admission_seals_the_constituent_work_outside_controller_ancestry(self):
         self.work.write_text(self.work.read_text().replace(
             'work_type = "patristic-treatise"', 'work_type = "anthology"'))
@@ -443,11 +452,12 @@ class WorkflowHandoffTests(unittest.TestCase):
         self.assertEqual(stages["source-registration"]["next"], "research-preflight")
         checks = stages["research-preflight"]["checks"]
         self.assertIn("--require-source-dispositions", checks[0]["command"])
-        self.assertTrue(any("source-reader structure --check" in check["command"] for check in checks))
+        self.assertTrue(any("source-reader structure --strict --check" in check["command"] for check in checks))
         self.assertIn("--review-contract proper-study-v5", stages["research-review"]["review_input_command"])
 
     def test_research_check_enforces_dispositions_when_the_pipeline_requests_it(self):
         with patch.object(study, "scope"), patch.object(study, "reference_only_contract"), \
+                patch.object(study, "language_seal", return_value=None), \
                 patch.object(study, "run"), patch.object(study, "review_inputs"), \
                 patch.object(study, "source_dispositions", side_effect=ValueError("missing handoff")) as guard, \
                 patch.object(study, "leaf_path", return_value=ROOT / "workflows/fragments/proper-study"):

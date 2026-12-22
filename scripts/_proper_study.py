@@ -647,7 +647,8 @@ def source_dispositions(root: Path, provider: str, document: str, *,
         paths.update(source_evidence(root, {item["work_id"] for item in selected}, "admitted commentary work",
                                      metadata_only=metadata_only))
         for item in selected:
-            canonical_evidence(_catena._extent(item["extent"]))
+            for extent in _catena.fragment_extents(item):
+                canonical_evidence(extent)
         paths.update(root / name for name in (*_catena.edges_paths(root), _catena.ALIASES_RELATIVE,
                                              _catena.ABSENCES_RELATIVE) if (root / name).is_file())
     relevant = {str(one.relative_to(root)) + ": " for one in paths | {binding_path}}

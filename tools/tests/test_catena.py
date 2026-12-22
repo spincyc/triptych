@@ -35,27 +35,31 @@ BOOK_INDEX = (
 )
 
 
+def write_standing_fixture(write):
+    # Catholic eligibility is explicit fixture evidence, not a production
+    # fallback when a miniature repository lacks its standing registry.
+    import tomllib
+    import _standing
+    registry = tomllib.loads((ROOT / _standing.REGISTRY_RELATIVE).read_text())
+    standing = [f'schema = {json.dumps(registry["schema"])}',
+                f'record_type = {json.dumps(registry["record_type"])}',
+                f'audited_on = {json.dumps(registry["audited_on"])}']
+    for person in registry["persons"]:
+        if person["id"] not in {"augustine", "basil-of-caesarea"}:
+            continue
+        standing.append("[[persons]]")
+        for key in ("id", "name", "names", "died", "standing", "standing_basis", "basis_sources", "confession"):
+            standing.append(f"{key} = {json.dumps(person[key])}")
+    write(_standing.REGISTRY_RELATIVE.as_posix(), "\n".join(standing))
+
+
 class CatenaFixture(unittest.TestCase):
     """A repository just large enough to answer one question at a time."""
 
     def setUp(self) -> None:
         self.temporary_directory = tempfile.TemporaryDirectory()
         self.root = Path(self.temporary_directory.name)
-        # Catholic eligibility is explicit fixture evidence, not a production
-        # fallback when a miniature repository lacks its standing registry.
-        import tomllib
-        import _standing
-        registry = tomllib.loads((ROOT / _standing.REGISTRY_RELATIVE).read_text())
-        standing = [f'schema = {json.dumps(registry["schema"])}',
-                    f'record_type = {json.dumps(registry["record_type"])}',
-                    f'audited_on = {json.dumps(registry["audited_on"])}']
-        for person in registry["persons"]:
-            if person["id"] not in {"augustine", "basil-of-caesarea"}:
-                continue
-            standing.append("[[persons]]")
-            for key in ("id", "name", "names", "died", "standing", "standing_basis", "basis_sources", "confession"):
-                standing.append(f"{key} = {json.dumps(person[key])}")
-        self.write(_standing.REGISTRY_RELATIVE.as_posix(), "\n".join(standing))
+        write_standing_fixture(self.write)
         self.write(
             "src/sources/works/catholic-church/vulgata-clementina/editions/"
             "ebible-latvuc/artifacts/book-index-fcad78c2/book-index.tsv",
@@ -247,6 +251,44 @@ class EnglishVersionTests(unittest.TestCase):
         self.source["english_versions"][0]["coverage"] = "excerpt"
         self.target["additional_extents"][0]["token"] = "Ps"
         self.assertIn("every source chapter", " ".join(self.errors()))
+
+    def test_excerpt_stops_before_a_comparison_with_another_book(self):
+        self.source["additional_extents"] = [{**self.source["extent"], "token": "Rom"}]
+        self.assertIn("every source chapter", " ".join(self.errors()))
+        link, = self.source["english_versions"]
+        expected = link.copy()
+        link["book"] = "Gen"
+        self.assertEqual(self.errors(), [])
+        self.assertEqual(_catena._english_versions_for_book(self.source, "Gen"), [expected])
+        self.assertEqual(_catena._english_versions_for_book(self.source, "Rom"), [])
+        self.source["additional_extents"].append(
+            {**self.source["extent"], "first_chapter": 2, "last_chapter": 2})
+        self.assertIn("every source chapter", " ".join(self.errors()))
+
+    def test_only_an_excerpt_can_limit_its_link_to_the_primary_book(self):
+        link, = self.source["english_versions"]
+        link["book"] = "Gen"
+        self.assertTrue(self.errors())
+        self.source["additional_extents"] = [{**self.source["extent"], "token": "Rom"}]
+        for book in ("Rom", "Ps", None, ""):
+            with self.subTest(book=book):
+                link["book"] = book
+                self.assertTrue(self.errors())
+        link.update(book="Gen", coverage="whole")
+        self.target["additional_extents"] = self.source["additional_extents"]
+        self.assertTrue(self.errors())
+
+    def test_excerpt_links_remain_distinct_where_the_translation_is_split(self):
+        extra = {**self.source["extent"], "token": "Rom"}
+        self.source["additional_extents"] = [extra]
+        self.target["additional_extents"] = [extra]
+        self.assertEqual(self.errors(), [])
+        full, = self.source["english_versions"]
+        primary = {**full, "passage_id": "part", "book": "Gen"}
+        self.source["english_versions"].append(primary)
+        self.assertEqual(_catena._english_versions_for_book(self.source, "Rom"), [full])
+        self.assertEqual([v["passage_id"] for v in _catena._english_versions_for_book(self.source, "Gen")],
+                         ["target", "part"])
 
     def test_incomplete_or_repeated_attestation(self):
         link, = self.source["english_versions"]

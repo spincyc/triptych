@@ -1418,11 +1418,21 @@ def _english_version_problems(sources, fragments, *, passage_ids=None):
         extents = fragment_extents(row)
         seen = set()
         for link in versions:
-            if (not isinstance(link, dict) or set(link) != {"passage_id", "basis", "coverage"}
+            if (not isinstance(link, dict) or set(link) - {"book"} != {"passage_id", "basis", "coverage"}
                     or not all(isinstance(value, str) and value.strip() for value in link.values())
                     or link["coverage"] not in ("whole", "excerpt")):
                 yield identifier, (f"{identifier}: English version needs an id, a textual basis and whole/excerpt coverage")
                 continue
+            # Some translations stop before a comparison with another book.
+            # The link can appear only where the corresponding text is held.
+            advertised = extents
+            if "book" in link:
+                if (link["coverage"] != "excerpt" or not extents or link["book"] != extents[0].token
+                        or all(extent.token == link["book"] for extent in extents)):
+                    yield identifier, (f"{identifier}: only an excerpt of a multi-book fragment "
+                                       "can name its primary book")
+                    continue
+                advertised = tuple(extent for extent in extents if extent.token == link["book"])
             target_id = link["passage_id"]
             target = by_id.get(target_id)
             if target_id in seen or not target or target.get("work_id") != row.get("work_id") or language(target_id) != "en":
@@ -1436,7 +1446,7 @@ def _english_version_problems(sources, fragments, *, passage_ids=None):
                 return all(any(other.touches(chapter) for other in overlapping)
                            for chapter in range(extent.first_chapter, extent.last_chapter + 1))
 
-            if not extents or not all(readable_in_each_chapter(extent) for extent in extents):
+            if not advertised or not all(readable_in_each_chapter(extent) for extent in advertised):
                 yield identifier, (f"{identifier}: {target_id} must overlap the locus and be readable in every source chapter")
             elif link["coverage"] == "whole" and not all(any(
                     other.token == extent.token and other.start <= extent.start
@@ -2463,6 +2473,14 @@ def text_structure_for_passage(
 # ---------------------------------------------------------------------------
 
 
+def _english_versions_for_book(fragment: dict, token: str) -> list[dict]:
+    """Publish the checked links for this book in the reader's existing format."""
+    return [
+        {key: value for key, value in link.items() if key != "book"}
+        for link in fragment.get("english_versions", []) if link.get("book", token) == token
+    ]
+
+
 def fragments_for_book(
     root: Path,
     token: str,
@@ -2508,6 +2526,7 @@ def fragments_for_book(
         local = [extent for extent in extents if extent.token == token]
         if not local:
             continue
+        versions = _english_versions_for_book(fragment, token)
         passage = sources.passages.get(str(fragment["passage_id"])) or {}
         work_id = str(fragment["work_id"])
         if not scope.allowed_work(work_id):
@@ -2551,7 +2570,7 @@ def fragments_for_book(
                 "edition_published": str(edition.get("publication") or ""),
                 "translators": _passage_translators(fragment, edition),
                 "locator": str(passage.get("locus") or ""),
-                **({"english_versions": fragment["english_versions"]} if "english_versions" in fragment else {}),
+                **({"english_versions": versions} if versions else {}),
                 "rights": str(artifact.get("rights_status") or ""),
                 **_rights_notice(artifact, root=root),
                 # Shown truthfully or not at all. `inspected` means someone read
