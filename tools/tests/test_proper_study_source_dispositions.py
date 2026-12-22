@@ -442,18 +442,55 @@ composed_basis="Synthetic fixture date only."
             self.assertNotEqual(current, study.review_inputs(
                 self.root, "gpt", DOCUMENT, "research", review_contract=study.SOURCE_DISPOSITIONS_CONTRACT))
 
+    def test_v6_narrow_research_seal_ignores_global_scripts_and_unrelated_catena_entries(self):
+        self.write(
+            f"src/gpt/{DOCUMENT}/research/chronology.toml",
+            'schema = 2\n[[elements]]\nkey = "introit"\n'
+            f'[[elements.claims]]\nsources = ["{ARTIFACT_ID}"]\n',
+        )
+        self.admit()
+        edge = self.map_passage()
+        self.save_rows()
+        seal = lambda: study.review_inputs(
+            self.root, "gpt", DOCUMENT, "research",
+            review_contract=study.NARROW_SEAL_CONTRACT, mode="source",
+        )
+        before = seal()
+        self.assertEqual(before["review_contract"], study.NARROW_SEAL_CONTRACT)
+        self.assertEqual(before["chronology_cited_sources"], [ARTIFACT_ID])
+        self.assertNotIn("chronology_computation_inputs", before)
+        self.assertNotIn("source_admission_computation_inputs", before)
+        self.assertEqual(len(before["admitted_catena_edges"]), 1)
+        # Adding an unrelated Catena entry or editing a global script does not invalidate v6.
+        data = yaml.safe_load(edge.read_text(encoding="utf-8"))
+        unrelated = copy.deepcopy(data["fragments"][0])
+        unrelated["passage_id"] = "passage.unrelated.book.1"
+        data["fragments"].append(unrelated)
+        edge.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        (self.root / "scripts").mkdir(exist_ok=True)
+        (self.root / "scripts/_tooling.py").write_text("# unrelated script change\n")
+        self.assertEqual(before, seal())
+        # Editing this leaf's admitted Catena edge DOES invalidate v6.
+        data["fragments"][0]["extent"]["last_verse"] = 6
+        edge.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        self.assertNotEqual(before, seal())
+
 
 class WorkflowHandoffTests(unittest.TestCase):
-    def test_new_runs_must_register_sources_then_pass_the_engine_gate_and_v5_seal(self):
+    def test_new_runs_must_register_sources_then_pass_the_engine_gate_and_v6_seal(self):
         pipeline = json.loads((ROOT / "workflows/pipelines/proper-study.json").read_text())
         stages = {stage["id"]: stage for stage in pipeline["stages"]}
-        self.assertGreaterEqual(pipeline["version"], 15)
+        self.assertGreaterEqual(pipeline["version"], 23)
         self.assertEqual(stages["research"]["next"], "source-registration")
         self.assertEqual(stages["source-registration"]["next"], "research-preflight")
         checks = stages["research-preflight"]["checks"]
         self.assertIn("--require-source-dispositions", checks[0]["command"])
         self.assertTrue(any("source-reader structure --strict --check" in check["command"] for check in checks))
-        self.assertIn("--review-contract proper-study-v5", stages["research-review"]["review_input_command"])
+        self.assertIn("--review-contract proper-study-v6", stages["research-review"]["review_input_command"])
+        self.assertIn("--review-contract proper-study-v6", stages["web-review"]["review_input_command"])
+        pub_checks = {c["id"]: c["command"] for c in stages["publication-gates"]["checks"]}
+        self.assertNotIn("release-bindings", pub_checks)
+        self.assertNotIn("document-library structure --check", pub_checks["document-catalogue"])
 
     def test_research_check_enforces_dispositions_when_the_pipeline_requests_it(self):
         with patch.object(study, "scope"), patch.object(study, "reference_only_contract"), \

@@ -167,8 +167,8 @@ class DefinitionTests(unittest.TestCase):
         self.workflow = WorkflowEngine(ROOT, ROOT / "workflows").load_workflow("proper-study")
         self.stages = {stage["id"]: stage for stage in self.workflow["stages"]}
 
-    def test_version_22_derives_language_and_never_takes_it(self):
-        self.assertEqual(self.workflow["version"], 22)
+    def test_version_23_derives_language_and_never_takes_it(self):
+        self.assertEqual(self.workflow["version"], 23)
         language = self.workflow["argument_schema"]["language"]
         self.assertEqual(language["derived"],
                          "python3 scripts/_proper_study.py language --document {proper}")

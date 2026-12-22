@@ -16,7 +16,7 @@ preserves the established first four pages for the concise companion when
 printed, while its remaining argument and the expansive study follow their
 distinct roles. Read
 `guidance/liturgy/propers-three-documents.md` for the owning standard. The
-`proper-study` workflow is at version 22. Its current path publishes source
+`proper-study` workflow is at version 23. Its current path publishes source
 and reader editions; optional print rendering is separate. The version
 paragraphs below retain the contracts of earlier runs.
 
@@ -47,7 +47,16 @@ same-edition owner. All Souls requires one complete adopted expansion; mixed or
 partial shapes fail closed. Other postconciliar families require an explicit
 registry resolver rather than a grammar-only pass.
 
-### Current source and reader path: version 22
+### Current source and reader path: version 23
+
+Version 23 narrows `research-review` and `web-review` seals to
+`proper-study-v6` (leaf-local evidence, cited chronology sources, admitted
+Catena edge records, and leaf content/evidence identities — excluding global
+toolchain scripts, `Makefile`, unrelated language-chrome entries, and
+unrelated Catena book shards) and scopes `publication-gates` strictly to the
+leaf (`three-document-publication`, `public-alpha check --provider/--document`,
+`document-library check --provider/--document`, and `web-edition check --leaf`).
+Historical version 22 runs remain valid archived records.
 
 The sequence is context, research, reusable source registration, cold research
 review, expansive study and cold review, concise study and cold review, homily

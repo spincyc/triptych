@@ -205,11 +205,28 @@ class SourceFixture(unittest.TestCase):
                 self.assertRaisesRegex(ValueError, "explicit print export"):
             study.review_inputs(self.root, "gpt", DOCUMENT, "visual", mode="source")
 
+    def test_v6_narrow_web_seal_ignores_global_scripts_makefile_and_language_chrome(self):
+        seal = lambda: study.review_inputs(
+            self.root, "gpt", DOCUMENT, "web",
+            review_contract=study.NARROW_SEAL_CONTRACT, mode="source",
+        )
+        before = seal()
+        self.assertEqual(before["review_contract"], study.NARROW_SEAL_CONTRACT)
+        self.assertNotIn("render", before["source_publication"]["identities"])
+        # Unrelated global scripts, Makefile, and language chrome do not stale a v6 web review.
+        (self.root / "Makefile").write_text("# unrelated make edit\n")
+        (self.root / "scripts").mkdir(exist_ok=True)
+        (self.root / "scripts/_unrelated_helper.py").write_text("X = 1\n")
+        self.assertEqual(before, seal())
+        # Leaf TeX or web output edits DO stale a v6 web review.
+        (self.leaf / "sermon.tex").write_text("Changed homily under narrow web seal.\n")
+        self.assertNotEqual(before, seal())
+
 
 class SourceWorkflowTests(unittest.TestCase):
     def test_source_route_finishes_after_independent_source_and_web_reviews(self):
         fixture = EngineFixture(self, source_mode=True)
-        self.assertEqual(fixture.workflow["version"], 22)
+        self.assertEqual(fixture.workflow["version"], 23)
         self.assertNotIn("visual-review", fixture.stages)
         fixture.drive_to("artifact-gates")
         fixture.advance()

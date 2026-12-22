@@ -50,8 +50,15 @@ CHRONOLOGY_READS_CONTRACT = "proper-study-v4"
 # v5 (proper-study version 15) adds the reusable-source handoff. Older seals
 # retain their exact shape; neither historical bindings nor verdicts migrate.
 SOURCE_DISPOSITIONS_CONTRACT = "proper-study-v5"
+# v6 (proper-study version 23) narrows research and web seals to leaf-local
+# evidence, cited chronology sources, admitted Catena edge records, and leaf
+# content/evidence identities so unrelated global scripts, Makefiles, language
+# chrome, or other-book Catena shards never invalidate a completed review.
+NARROW_SEAL_CONTRACT = "proper-study-v6"
 RESEARCH_REVIEW_CONTRACTS = (RESEARCH_REVIEW_CONTRACT, CHRONOLOGY_READS_CONTRACT,
-                           SOURCE_DISPOSITIONS_CONTRACT)
+                           SOURCE_DISPOSITIONS_CONTRACT, NARROW_SEAL_CONTRACT)
+WEB_REVIEW_CONTRACTS = (NARROW_SEAL_CONTRACT,)
+ALL_REVIEW_CONTRACTS = RESEARCH_REVIEW_CONTRACTS
 SOURCE_DISPOSITIONS = "research/source-dispositions.toml"
 # The per-leaf record of every quotation's witness, language and voice in a
 # second-language edition; the quotation-sources preflight reads it.
@@ -469,7 +476,8 @@ def source_admission_computation_inputs(root: Path) -> dict[str, str]:
 
 
 def source_dispositions(root: Path, provider: str, document: str, *,
-                        metadata_only: bool = False) -> set[Path]:
+                        metadata_only: bool = False, narrow: bool = False,
+                        admitted_edges_out: list[dict] | None = None) -> set[Path]:
     """Reconcile research bindings with reusable holdings and fragment admission.
 
     This is a workflow contract, not an extension of the frozen source schemas.
@@ -519,6 +527,8 @@ def source_dispositions(root: Path, provider: str, document: str, *,
 
     def canonical_evidence(extent) -> None:
         nonlocal vulgata_book_indexes
+        if narrow:
+            return
         # These exact canonical bytes bound candidate and admitted Scripture
         # endpoints, including analogues outside this leaf's appointments.
         if vulgata_book_indexes is None:
@@ -638,19 +648,34 @@ def source_dispositions(root: Path, provider: str, document: str, *,
         mapped = {item.get("passage_id") for item in edges.get("fragments", []) if isinstance(item, dict)}
         if admitted - mapped:
             raise ValueError("admitted passages lack a canonical Scripture edge: " + ", ".join(sorted(admitted - mapped)))
-        errors = _catena.validate(root)
-        if errors:
-            raise ValueError("Catena admission failed:\n" + "\n".join(errors))
-        selected = [item for item in edges["fragments"] if item["passage_id"] in admitted]
+        selected = sorted(
+            (item for item in edges["fragments"] if item.get("passage_id") in admitted),
+            key=lambda item: item["passage_id"],
+        )
+        if narrow:
+            if ceilings is None:
+                ceilings = _catena._chapter_ceiling(root)
+            for item in selected:
+                for extent in _catena.fragment_extents(item):
+                    errors = _catena._extent_errors(root, item["passage_id"], extent, ceilings)
+                    if errors:
+                        raise ValueError("Catena admission failed:\n" + "\n".join(errors))
+            if admitted_edges_out is not None:
+                admitted_edges_out.extend(selected)
+        else:
+            errors = _catena.validate(root)
+            if errors:
+                raise ValueError("Catena admission failed:\n" + "\n".join(errors))
         # Anthology passages can name a constituent work outside their source
         # controller's ancestry. Its attribution, language and date also count.
         paths.update(source_evidence(root, {item["work_id"] for item in selected}, "admitted commentary work",
                                      metadata_only=metadata_only))
-        for item in selected:
-            for extent in _catena.fragment_extents(item):
-                canonical_evidence(extent)
-        paths.update(root / name for name in (*_catena.edges_paths(root), _catena.ALIASES_RELATIVE,
-                                             _catena.ABSENCES_RELATIVE) if (root / name).is_file())
+        if not narrow:
+            for item in selected:
+                for extent in _catena.fragment_extents(item):
+                    canonical_evidence(extent)
+            paths.update(root / name for name in (*_catena.edges_paths(root), _catena.ALIASES_RELATIVE,
+                                                 _catena.ABSENCES_RELATIVE) if (root / name).is_file())
     relevant = {str(one.relative_to(root)) + ": " for one in paths | {binding_path}}
     errors = [error for error in library.errors if any(error.startswith(prefix) for prefix in relevant)]
     if errors:
@@ -805,6 +830,31 @@ def chronology_reads(root: Path, provider: str, document: str) -> tuple[set[Path
     return paths, modules, traced["sources"]
 
 
+def _chronology_cited_sources(chronology_path: Path) -> list[str]:
+    """Extract sorted non-Bible source-library IDs cited in research/chronology.toml."""
+    try:
+        data = tomllib.loads(chronology_path.read_text(encoding="utf-8"))
+    except ValueError:
+        return []
+    cited: set[str] = set()
+
+    def walk(node) -> None:
+        if isinstance(node, dict):
+            sources = node.get("sources")
+            if isinstance(sources, list):
+                for source in sources:
+                    if isinstance(source, str) and source and not source.startswith("bible:"):
+                        cited.add(source)
+            for value in node.values():
+                walk(value)
+        elif isinstance(node, list):
+            for item in node:
+                walk(item)
+
+    walk(data)
+    return sorted(cited)
+
+
 def review_inputs(root: Path, provider: str, document: str, review: str, *,
                   review_contract: str | None = None, mode: str = "print") -> dict:
     """Stable evidence scope for each independent review, sealed by the engine.
@@ -817,9 +867,13 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
     if mode not in {"source", "print"}:
         raise ValueError("publication mode must be source or print")
     metadata_only = mode == "source"
-    if review_contract is not None and (review_contract not in RESEARCH_REVIEW_CONTRACTS
-                                        or review != "research"):
-        raise ValueError(f"review-contract {review_contract} applies only to research review")
+    if review_contract is not None:
+        if review == "research" and review_contract in RESEARCH_REVIEW_CONTRACTS:
+            pass
+        elif review == "web" and review_contract in WEB_REVIEW_CONTRACTS:
+            pass
+        else:
+            raise ValueError(f"review-contract {review_contract} applies only to research review")
     paths: set[Path] = set()
     value = {"schema": 1, "provider": provider, "document": document, "review": review}
     if review == "research":
@@ -841,18 +895,30 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
                     raise ValueError(f"{review_contract} research review requires canonical "
                                      f"chronology input: {name}")
             value["review_contract"] = review_contract
-            computation = chronology_computation_inputs(root, provider, document)
-            if review_contract in {CHRONOLOGY_READS_CONTRACT, SOURCE_DISPOSITIONS_CONTRACT}:
-                reads, modules, cited = chronology_reads(root, provider, document)
-                # The named list stays; anything else the computation compiled joins it.
-                computation.update(modules)
-                paths.update(reads)
+            if review_contract == NARROW_SEAL_CONTRACT:
+                cited = _chronology_cited_sources(leaf / "research/chronology.toml")
                 paths.update(source_evidence(root, cited, "chronology source", metadata_only=metadata_only))
                 value["chronology_cited_sources"] = cited
-            value["chronology_computation_inputs"] = computation
-            if review_contract == SOURCE_DISPOSITIONS_CONTRACT:
-                paths.update(source_dispositions(root, provider, document, metadata_only=metadata_only))
-                value["source_admission_computation_inputs"] = source_admission_computation_inputs(root)
+                admitted_edges: list[dict] = []
+                paths.update(source_dispositions(
+                    root, provider, document, metadata_only=metadata_only,
+                    narrow=True, admitted_edges_out=admitted_edges,
+                ))
+                if admitted_edges:
+                    value["admitted_catena_edges"] = admitted_edges
+            else:
+                computation = chronology_computation_inputs(root, provider, document)
+                if review_contract in {CHRONOLOGY_READS_CONTRACT, SOURCE_DISPOSITIONS_CONTRACT}:
+                    reads, modules, cited = chronology_reads(root, provider, document)
+                    # The named list stays; anything else the computation compiled joins it.
+                    computation.update(modules)
+                    paths.update(reads)
+                    paths.update(source_evidence(root, cited, "chronology source", metadata_only=metadata_only))
+                    value["chronology_cited_sources"] = cited
+                value["chronology_computation_inputs"] = computation
+                if review_contract == SOURCE_DISPOSITIONS_CONTRACT:
+                    paths.update(source_dispositions(root, provider, document, metadata_only=metadata_only))
+                    value["source_admission_computation_inputs"] = source_admission_computation_inputs(root)
         if metadata_only:
             from _document_schema import evidence_metadata
             paths = evidence_metadata(root, paths)
@@ -902,8 +968,13 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
     elif review == "web":
         path = root / "build/web" / provider / f"{document}.md"
         value["web"] = {str(path.relative_to(root)): digest(path)}
+        if review_contract == NARROW_SEAL_CONTRACT:
+            value["review_contract"] = review_contract
         if mode == "source":
-            value["source_publication"] = source_state(root, provider, document, run_gates=False)
+            value["source_publication"] = source_state(
+                root, provider, document, run_gates=False,
+                narrow=review_contract == NARROW_SEAL_CONTRACT,
+            )
     else:
         raise ValueError("unknown review scope")
     for path in paths:
@@ -955,11 +1026,16 @@ def artifacts(root: Path, provider: str, document: str) -> None:
             str(root / "build" / provider / f"{output}.pdf"))
 
 
-def source_state(root: Path, provider: str, document: str, *, run_gates: bool = True) -> dict:
+def source_state(root: Path, provider: str, document: str, *, run_gates: bool = True,
+                 narrow: bool = False) -> dict:
     """Validate declared source outputs without opening a print artifact.
 
     This identity is sealed by the independent web review after all three
     source reviews. It records inputs, never an editorial or print approval.
+    When ``narrow`` is True (``proper-study-v6``), global render inputs such as
+    ``scripts/*.py``, ``Makefile``, and ``release/site-languages.toml`` are
+    omitted so unrelated toolchain or language-chrome edits do not invalidate a
+    completed web review.
     """
     import _document_schema
 
@@ -972,8 +1048,30 @@ def source_state(root: Path, provider: str, document: str, *, run_gates: bool = 
                 for mode, suffix in EDITIONS.items()]
     if [(item["role"], item["id"]) for item in record["outputs"]] != expected:
         raise ValueError("publication must declare the ordered canonical, synthesis and homily source outputs")
+    full = _document_schema.identities(root, record)
+    if narrow:
+        identities = {
+            "content": full["content"],
+            "evidence": full["evidence"],
+            "outputs": {
+                item["role"]: hashlib.sha256(
+                    json.dumps(
+                        {
+                            "output": {k: v for k, v in item.items() if k in _document_schema.OUTPUT_FIELDS},
+                            "content": full["content"]["sha256"],
+                            "evidence": full["evidence"]["sha256"],
+                        },
+                        sort_keys=True,
+                        separators=(",", ":"),
+                    ).encode("utf-8")
+                ).hexdigest()
+                for item in record["outputs"]
+            },
+        }
+        return {"schema": 2, "publication_mode": "source", "provider": provider,
+                "document": document, "identities": identities}
     return {"schema": 1, "publication_mode": "source", "provider": provider,
-            "document": document, "identities": _document_schema.identities(root, record)}
+            "document": document, "identities": full}
 
 
 PROVIDER_LABELS = {"gpt": "GPT", "claude": "Claude", "gemini": "Gemini"}
@@ -1214,8 +1312,8 @@ def main() -> int:
                         help="[handoff] verify that this dossier's generated part is current "
                              "instead of printing it")
     parser.add_argument("--review", choices=("research", "study", "synthesis", "homily", "visual", "web"))
-    parser.add_argument("--review-contract", choices=RESEARCH_REVIEW_CONTRACTS,
-                        help="explicit versioned research seal; omitted for historical review receipts")
+    parser.add_argument("--review-contract", choices=ALL_REVIEW_CONTRACTS,
+                        help="explicit versioned review seal; omitted for historical review receipts")
     args = parser.parse_args()
     root = args.root.resolve()
     try:

@@ -45,10 +45,11 @@ publications do not rewrite `release/public-alpha.json` or its rights record.
 Record completed source and web reviews and publication facts in the production
 audit using actual engine results and receipts, never invented acceptance.
 
-The terminal gate checks current source/schema/metadata contracts, independent
-source and web review identities, exact release records, catalog links, release
-bindings, document catalog, and web freshness. Source/release/authorization
-checks remain global; this family's acceptance does not approve an unrelated
+The terminal gate checks this leaf's source/schema/metadata contracts,
+independent source and web review identities, exact release records, catalog
+links, document-library leaf entry, and web conversion freshness. Corpus-wide
+deployment checks remain in `make check-deployment-sources` and `make
+release-check`; this family's acceptance does not approve an unrelated
 publication or deployment. On a failed gate sent here, repair wiring only.
 Report stale reviewed inputs so production returns to their proper boundary.
 
