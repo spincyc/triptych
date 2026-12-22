@@ -114,17 +114,33 @@ come out alive. The martyrs die in hope of the resurrection.
 
 The first Spanish Epiphany web review returned two rubrics to the
 author. In the Gospel, the priest genuflects at the adoration of the Magi.
-In the *Communicantes* he joins his hands. Both directions now appear
-in upright type within the Latin text. The new source needs fresh
-reviews. In the English Sexagesima study the web reader checked 71 notes,
-27 table rows and 197 internal links.
+In the *Communicantes* he joins his hands. The texts at `82fa5b52dd`
+passed fresh reviews. The two directions appear in upright type in the
+Latin passages. In the English Sexagesima study the web reader checked
+71 notes, 27 table rows and 197 internal links.
 
-At this checkpoint the current independent approvals cover 17 research
-records, 15 studies, 15 comparisons, 13 homilies and four web conversions.
-The review included 34,079 input checks. Seven pairs of manuscripts have
-matching liturgical elements and component order. The source library
-validated 114,493 passages and 26,113 bindings. Its checks on 763 outside
-witnesses cover metadata. Catalog and release checks remain open.
+The Spanish texts for the Fourth and Fifth Sundays in Ordinary Time at
+`eddf0adbc0` and `0c9b3bc8a9` passed source review. Both studies also
+passed web review. The Fourth Sunday comparison clarifies Bellarmine’s reading of the
+Communion antiphon. The petitioner asks for reconciliation if God is
+displeased with him. The corresponding sentence in the study still
+needs that qualification.
+
+In the English study for the Third Sunday in Ordinary Time a long
+list of verses from Psalm 118 crossed into the next column on a narrow
+screen. The Reader at `e51af6d28e` gives the passage a line of its own.
+In wider tables the last column now remains visible when a reader
+scrolls to the right (`d761fe379d`). All thirteen Chromium tests at
+`8dbcd8649f` passed in a local preview. The Catena and Septuagint index
+at `748d2169c1` includes Aquinas on Hebrews 4:15.
+
+At this checkpoint the independent approvals cover 17 research records,
+16 studies, 16 comparisons, 16 homilies and the 16 studies’ web
+conversions. The review included 34,165 input checks. Seven pairs of
+manuscripts have matching liturgical elements and component order.
+The source library validated 114,493 passages and 26,113 bindings.
+Its checks on 763 outside witnesses cover metadata. Catalog and
+release checks remain open.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 
