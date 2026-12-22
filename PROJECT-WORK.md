@@ -80,13 +80,26 @@ each Mass still need their catalog and release checks. A trial typesetting
 of the Septuagesima comparison places its chronology on pages 2 and 3
 and the commentary on page 6. This work covers source and web editions.
 
-At this checkpoint independent readers have approved 17 research records,
-15 studies, four comparisons and three homilies. The Spanish research for
-Sexagesima at `dba61e822b` distinguishes Cyril’s remarks on the sower
+The Spanish research for Sexagesima at `dba61e822b` distinguishes Cyril’s remarks on the sower
 from those on the storm. The evidence for the Spanish First Sunday of
 Lent at `888ff25f4a` includes the Latin and English texts of Aquinas on
 the desert, III, question 41, article 2, reply 2. The two new passage
 records and their references to Matthew 4:1 await integration.
+
+The [Spanish Epiphany texts](src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/publication.toml)
+at `3ea239116d` and [English Sexagesima texts](src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/publication.toml)
+at `a2cec0d1e1` have passed source review. The independent reader of
+the English Epiphany study checked all 190 navigation links in desktop
+and mobile previews and all 14 source URLs. The archive tool at
+`8e55d05658` preserves the exact diagnostic from three preflight
+timeouts, including the name of the system interpreter in the Makefile.
+The review record and the next packet keep their original hashes.
+
+At this checkpoint independent readers have approved 17 research records,
+16 studies, 14 comparisons, five homilies and three web conversions.
+The review included 34,015 input checks. The source library validated
+114,493 passages and 26,113 bindings. Its checks on 763 outside witnesses
+cover metadata. Catalog and release checks remain open.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 
