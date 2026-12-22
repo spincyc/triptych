@@ -24,10 +24,12 @@ a person who robbed another can return what was taken.
    decides for the latter. A local disaster therefore supplies no
    counterexample. At 102 he tests a higher reading with the case of
    the plunderer. He will neither promise that every soul is incapable
-   of ruin nor counsel despair. His instance is Zacchaeus, whose return
-   of the proceeds puts repentance within reach of someone who has done
-   damage. The bare promise of a fresh start would leave the widow
-   dispossessed.
+   of ruin nor counsel despair. Even the man who has driven out widows
+   and orphans can repent. Ambrose tells him to restore what he took.
+   He then recalls why Zacchaeus found pardon. Zacchaeus promised to
+   repay fourfold anyone he had wronged and to give half his estate
+   to the poor. Ambrose recounts the pledge and leaves its fulfillment
+   unreported.
 2. **Who remembers whom?** In Gen 9:13–15 God sets his bow and
    remembers. Ambrose 103–104 disputes the common identification with
    the natural rainbow, reasoning from the absence of the visible arc in
@@ -169,11 +171,15 @@ without making the timing or visible manner of rescue a condition of faith.
    in trouble, a line important to the whole psalm even when the
    antiphon shortens it. Augustine §§19–20 asks the hearer to awaken
    faith like the sleeping Christ in the storm. He tests his answer
-   against two outcomes in fire. The three youths escape bodily.
-   The Maccabean martyrs are delivered in spirit. God's fidelity can
-   hold in both, and the days sufficient to satisfy finally mean
-   eternal life and sight of Christ. This leaves room for the bodily
-   mercy requested. An assurance that faithful people always survive
+   against two outcomes. God brings the three youths out of the furnace
+   unharmed to confound unbelievers. The king himself blesses their
+   God (Dan 3:93–96). God delivers the Maccabean martyrs spiritually
+   so the faithful may imitate them. The mother who sees her sons die
+   trusts the Creator to restore their life (2 Machabees 7:20–23).
+   The time we set for help cannot decide whether God has heard us.
+   In §20 only days without end can satisfy. Augustine understands
+   the promised sight of salvation as seeing Christ. This leaves room
+   for bodily rescue. An assurance that faithful people always survive
    an ordeal would collapse before Peter's righteous sufferer.
 
 **Four senses.** Literally Jesus undergoes temptation and preaches in
@@ -207,7 +213,7 @@ actually made. The [audit](../propers/verified.md) governs substitutions.
 | `second-reading` | Peter supplies the comparison explicitly and names the resurrection as its power. | The innocent one suffers before his humanity is exalted over angels. Humiliation cannot decide the Father's verdict. |
 | `acclamation` | The new life requires continuing nourishment from the word. | Matthew supplies the reply Mark leaves unspoken. No miracle is owed to the challenger. |
 | `gradual-tract` | Refuge through snares ends with the promise to show salvation, Augustine's sight of Christ. | The fuller context sets the angels beside the serpent and the pledge of presence in distress. |
-| `simplex-second-psalm` | At Ps 40:5 Augustine protects the sinlessness of the scourged Lord. Bellarmine lets him speak the sins of his members as his own. The penitent can pray even when betrayed by a table companion. | Having admitted sin at 5, the sick person still suffers real injustice from visitors and a trusted friend. A trial fails as a verdict on guilt. |
+| `simplex-second-psalm` | At Ps 40:5 Augustine (§5) contrasts the sinless Lord who was scourged with the sinner who confesses and asks for healing. In Bellarmine's first reading (explanation 4), Christ takes his members' sins upon himself and asks mercy for them. The penitent can pray even when betrayed by a table companion. | Having admitted sin at 5, the sick person still suffers real injustice from visitors and a trusted friend. A trial fails as a verdict on guilt. |
 | `simplex-acclamation` | Gregory 15 treats the received explanation like food to be retained. The cry for healing gives the hearer something to do with that gift. | Aquinas III.42.3 gives the instructed disciples a task of transmission. Amid hostile speech the word must endure and bear fruit, as Gregory stresses. |
 | `simplex-tract` | Confession at 5 and upheld innocence at 13 can meet in one restored life. | Whispering enemies lose the final word. The abrupt leap to 13 gives God's judgment precedence. |
 | `gospel` | The Spirit leads from the Jordan toward a call to abandon dead works. Repentance describes what must perish. | The one driven out still commands belief. John in custody sharpens the cost of that command. |

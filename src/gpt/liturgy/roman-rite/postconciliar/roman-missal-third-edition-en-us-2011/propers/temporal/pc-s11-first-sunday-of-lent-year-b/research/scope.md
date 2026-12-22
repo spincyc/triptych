@@ -1,6 +1,6 @@
 # First Sunday of Lent, Year B · U.S. English research
 
-21 December 2026. **Rights-limited** local project for 14 February 2027.
+21–22 December 2026. **Rights-limited** local project for 14 February 2027.
 The [instance](../instance/manifest.md) fixes the identity and order.
 The [context](context.md) and [composition audit](../propers/verified.md)
 control the branches and the exact extracts, including sung alternatives.
@@ -58,8 +58,9 @@ introductory narrative of Mt 4:4 is context. Use the saying for comparison.
   heart precede the blessing and restraint on shedding blood. At 9:8–15
   the sons, descendants and creatures matter. In the study wording the
   bow belongs to a covenant with the earth. The following sight of the
-  bow in 16–17 reinforces the pledge. Noah's subsequent drunkenness
-  prevents an inference of moral perfection. Do not extend the lection.
+  bow in v. 16 and the summary in v. 17 reinforce the pledge. Noah's
+  subsequent drunkenness prevents an inference of moral perfection.
+  Do not extend the lection.
 * **Ps 24 (25).** The psalm opens in trust and fear of shame, turns to
   instruction and pardon, then closes with danger and Israel's distress.
   At 4–9 the cut moves from first-person requests to God's manner of
@@ -181,10 +182,18 @@ Keep native scriptural targets for registration. Analogy with a prayer
 or another Gospel does not supply a second passage of direct exposition.
 
 * Ambrose, *De Noe* 27.101–104, Latin, Schenkl CSEL 32.1, pp. 483–484,
-  on the extent of Gen 9:11 and the nature of the bow. Bede, *In
-  principium Genesis* II.79–80, PL 91, lines 208–209 in the Latin
-  derivative, on the covenant through 9:17. Their disagreement on the
-  visible sign is material.
+  on the extent of Gen 9:11 and the nature of the bow. In §102 the
+  command that a plunderer restore what he took (p. 483) precedes
+  Zacchaeus's promise (p. 484, compare Lk 19:1–10, especially v. 8).
+  The Leipzig TEI preserves the page break between them (lines
+  3204–3222). The continuous Latin derivative has both on line 102.
+  Bede, *In principium Genesis* II.79–80, PL 91, Latin derivative
+  lines 208–209, treats Gen 9:8–11 and 9:13–16 respectively. II.80
+  opens with the bow in v. 13 and returns to the words of v. 16 in
+  explaining divine remembrance. The next lemma begins at 9:20
+  (line 210). Compare Clementine Gen 9:8–20. Verse 12 belongs to the
+  appointed 9:8–15, v. 16 extends beyond it and v. 17 belongs to
+  the wider narrative. The two authors disagree about the visible sign.
 * Bede, *In primam epistolam S. Petri* III into IV, PL 93, cols. 57–61,
   scan 25–27. Checked images, including flesh at 58 and variant prison
   at 59, the eight and resurrection at 60 and the return to patient
@@ -208,6 +217,25 @@ or another Gospel does not supply a second passage of direct exposition.
   1–16 at 90 and 1–2 at 121. Explanation numbers need not equal
   Challoner's verses. Differences concern the speaker of the confession,
   the work of grace, the meaning of divine protection and pilgrimage.
+  At Ps 40:5, NPNF Psalm XLI §5 (lines 13678–13687) contrasts the
+  Only-Begotten who suffered without sin with the sinner who turns to
+  God for mercy and healing. Bellarmine's explanation 4 (line 1531)
+  gives the specific reading of Christ taking his members' sins on
+  himself. He also offers a Passion reading. In both he appeals to
+  Christ's innocence.
+* In Psalm XCI §19 (lines 46094–46108), Augustine reads Ps 90:15
+  through the storm and two rescues. Compare Mt 8:23–27 and the notes
+  at lines 46206–46210. Note 4321 prints “Dan. iii. 29, 30.” In
+  Challoner those numbers fall within the prayer of Azarias. The scene
+  of the three emerging unharmed and the king acknowledging their God
+  is Dan 3:93–96. Their refusal at 3:17–18 stands even if they die.
+  Note 4322 points to 2 Machabees 7. The seven brothers and their
+  mother die (vv. 1–41), yet the brothers expect resurrection
+  (vv. 9, 11, 14) and their mother trusts the Creator to give them
+  life again (v. 23). Augustine explains why God delivers the two
+  groups differently. The first rescue confounds unbelievers. The
+  second gives believers an example to follow. Both narratives serve
+  as comparisons outside the Sunday lessons.
 * Cyril of Alexandria on Isaiah V.4.1, Greek line 561 near 58:8–9,
   checked beside the generated English aid, lines 1652–53. No independent
   authority for the aid. Aquinas II-II.147.1 body and ad 1 concerns
@@ -262,18 +290,30 @@ Nonbiblical prayers receive no borrowed dates.
   of the oracles in 56–66 answer different questions. Compare the
   *Catholic Encyclopedia* article 08179b and the NABRE introduction.
 * The desert after the Jordan and the Galilee preaching in Mk 1 have
-  distinct settings and unresolved dates. Rome is traditional for writing.
-  Article 09674b's reported A.D. 38–40, 40, 43, 50–67 and 60–70 and
-  the 1912 relative placement before Jerusalem's destruction after the
-  original Matthew are alternatives. For Mt 4 the Temple and mountain
-  describe the wider episode. At Mt 6:3 the secret gift is part of the
-  discourse. Article 10057a's c. 40–42, 50, 60–68 and 64–67 concern a
-  proposed Semitic Matthew associated with Palestine. For Lk 8 the
-  sower setting is secure. Achaia as place of writing rests on a
-  preface tradition. Compare 14530a's c. 70 with the earlier relative
-  placement before Acts and the close of Paul's Roman imprisonment.
-  Read the Commission's responses in AAS 4, pp. 463–465, especially
-  I, V–VIII, as historical evidence for those positions.
+  distinct settings and unresolved dates. *Catholic Encyclopedia*
+  09674b (lines 61–65) favors Rome for composition, reports A.D.
+  38–40, 40 and 43 and judges 50–67 probable. For Mt 4 the Temple
+  and mountain describe the wider episode. At Mt 6:3 the secret gift
+  is part of the discourse. Article 10057a (line 201) relates the
+  proposed Semitic Matthew to the evangelist's departure from
+  Palestine. Different reckonings yield c. A.D. 40–42 or 60–68.
+  It cautions against a firm inference of 64–67 from Irenaeus.
+* The separate article *New Testament* (14530a, lines 29, 31, 33)
+  proposes c. A.D. 50 for the putative Aramaic original of Matthew,
+  60–70 for Mark and c. 70 for Luke. It leaves the date of Matthew's
+  Greek rendering open. Keep the Biblical Commission's 1912 judgments distinct
+  (AAS 4, pp. 463–465, especially V–VII). They place Mark after
+  the original Matthew and before Luke, both before Jerusalem's
+  destruction. They place Luke before Acts and no later than the
+  close of Paul's Roman imprisonment.
+* The sower supplies the setting of Lk 8:10. Luke's own prologue
+  (1:1–4) names Theophilus but gives no place of writing. Cornelius
+  Aherne, *Gospel of Saint Luke* (09420a), I, “Biography of Saint
+  Luke,” line 28, reports the *Prefatio vel Argumentum Lucæ* tradition
+  that Luke wrote in Achaia. The place remains uncertain. This check
+  used the registered article extract, a later state of the article
+  cataloged under vol. 9 (1910). Neither the ancient preface itself
+  nor the remote HTML delivery of 26 August 2026 was inspected here.
 * 1 Pet 1:1 addresses dispersed readers in Asia Minor. The Babylon
   greeting in 5:13 is distinct from the usual Roman identification.
   Article 11752a's late 63 or early 64 dates the letter in the traditional
