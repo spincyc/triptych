@@ -262,3 +262,38 @@ b2749825cd85870013f60c07029d17cffc1caf1c52fe93598606a5953440cd60.
 El texto hablado aparece íntegro una sola vez. Le siguen la nota y las
 cuatro referencias. Se trata de una prueba de autor. La revisión
 independiente queda pendiente. No se generó un PDF.
+
+## install-publication-0000 · 22 de diciembre de 2026
+
+En la ejecución `fc35435c4c1c02ea` de `proper-study` v22, las revisiones
+independientes de la investigación y del estudio pidieron cambios en las
+rondas 0000 y 0001. Pasaron `research-review-0002` y `study-review-0002`.
+La revisión de la investigación cotejó las once piezas y los 41 versículos
+en nueve hojas de Torres Amat. La del estudio comprobó, entre otros puntos,
+que se distinguiera «figura de», aclaración de Torres Amat en 1 Cor 10, 4,
+de las palabras de la Epístola. Pasaron también `synthesis-review-0000` y
+`homily-review-0000`. La observación SYN-001 sobre «apenas igualan» quedó
+como recomendación para la síntesis. La revisión de la homilía confirmó
+las 1410 palabras y la relación entre el ejemplo de los ciervos de san
+Agustín y la petición de la madre a su hijo.
+
+Pasaron `artifact-gates-0000` y `generate-web-0000`. La revisión
+`web-review-0000` aprobó la conversión del estudio completo, SHA-256
+`48fbba4451ae27965009935886cba45c77c794c8925cd338d716236c6bb1aea6`.
+Se conservaron las 29 citas, las dos tablas y las 17 notas. En Chromium
+a 1280 y 375 píxeles funcionaron los 89 enlaces internos. La revisión
+señaló en WEB-ES-BACKLINK-001 que las flechas de retorno de las notas
+mostraban una indicación en inglés. La síntesis y la homilía tuvieron
+pruebas de conversión sin inspección web independiente.
+
+Al preparar los tres registros locales de distribución `alpha`, se
+comprobaron la declaración web, el esquema de contenido, los componentes
+y la generación de las tres ediciones. Coincidieron las huellas de los
+archivos locales de las cuatro revisiones de fuentes y contenido y la
+de la conversión con la de `research/web-artifact.json` y la de la revisión
+web. La propuesta para la fila 18 de `es/library/traditional-latin-mass.md`
+coincidió con las dos vistas previas. Quedaron para la comprobación
+conjunta las dependencias externas de la investigación, las identidades
+de las fuentes, la nueva conversión de las tres ediciones, el catálogo
+definitivo, los inventarios, los datos del navegador y las autorizaciones
+de distribución. No se generó ni se revisó una edición impresa.

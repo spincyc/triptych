@@ -135,3 +135,31 @@ La lectura silenciosa de corrido confirmó que se podía conservar el texto para
 Comprobé la generación, la correspondencia de los manifiestos, los componentes, el esquema de contenido de las tres ediciones, la procedencia y los metadatos. La homilía resuelve sus diez archivos de entrada. Pasaron las comprobaciones seleccionadas de español, citas, referencias, estilo, remisiones, rótulos, restricciones, identificadores y cobertura. Coincidieron las huellas de los 35 archivos preservados de la publicación.
 
 La prueba con Pandoc y Python Markdown 3.10.3 en `build/tpt-runs/9f607779d606be1e/artifacts/derive-homily-0001/web-probe/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-homily.md`, SHA-256 `288bf6367ffdd2a99698eda649a4edbe1afe07855f9658ab954d4afe7e82a7eb`, conservó el texto hablado y la nota final. Respecto de la prueba anterior cambiaron solo las dos referencias y la fecha de revisión. Quedan para sus etapas las comprobaciones comunes y la revisión independiente. No se preparó un PDF.
+
+## Revisiones independientes e instalación local · 22 de diciembre de 2026
+
+En `proper-study` v22, ejecución `9f607779d606be1e`, constan los siguientes resultados para la Epifanía del Señor del 6 de enero de 2027 según el Misal Romano de 1962.
+
+| Revisión | Resultado y alcance |
+| --- | --- |
+| `research-review-0003` | PASS tras las correcciones y la nueva comprobación de las fuentes. Se cotejaron los doce propios en el Misal y en Pustet, cinco láminas de Torres Amat, 17 filas de cronología y 60 decisiones sobre 56 vínculos. Las cuatro introducciones de la NABRE se corroboraron en sus páginas actuales, sin recuperar el HTML histórico. |
+| `study-review-0002` | PASS. Se comprobaron las dos interpretaciones y sus atribuciones. La pregunta de los Magos tiene lugar en Jerusalén. En el Sal 71 (72), el v. 12, fuera del Ofertorio, explica por qué los mismos reyes necesitan perdón. |
+| `synthesis-review-0002` | PASS. La síntesis conserva la distinción entre las dos interpretaciones. En la tabla de Mt 2, 1-12 se pudo distinguir la fecha incierta del viaje de los Magos de las fechas de composición del Evangelio. |
+| `homily-review-0001` | PASS. La aplicación al jornal adeudado se apoya en la obediencia de los Magos y en la necesidad de perdón de quienes presentan los dones. Se conserva la estimación de la duración, sin ensayo cronometrado. |
+| `web-review-0001` | PASS del estudio completo después de corregir las rúbricas del Evangelio y del Canon. El cotejo abarcó el texto y las 29 notas. La vista previa aislada en Chromium a 1366, 390 y 320 píxeles permitió revisar las tablas, los cuatro sentidos de cada interpretación, la tipografía y la navegación interna. |
+
+Quedan dos observaciones sin carácter impeditivo. En el vínculo 39 y su registro correspondiente sobra un asterisco tras el título de la obra de santo Tomás (`RES-039`). Los enlaces de regreso de las 29 notas funcionan, aunque el lector muestra en inglés la indicación al pasar el puntero (`WEB-FOOTNOTE-LANG-001`).
+
+Pasaron `build-artifacts-0001`, `artifact-gates-0001` y `generate-web-0001`. En la instalación se cotejaron las huellas de los 50 resultados anteriores y de 1937 archivos distintos consignados en las cinco revisiones finales, incluida la conversión. El esquema de contenido validó las tres ediciones. Las identidades de contenido, pruebas documentales, presentación y salidas coincidieron con las de la revisión web incluso después de registrar la inspección en `web-edition.toml`.
+
+| Entrada | SHA-256 de la salida de fuentes |
+| --- | --- |
+| `main.tex` | `1effe16b1ba7cfb7b82cc440fa36135339f38650a64f52552e76ccf026a55f20` |
+| `synthesis.tex` | `a984a76f592e0aa8c750e8686359b6bfeb350d117149b8b0d89e71267bbdcbd2` |
+| `homily.tex` | `ab9cf3160d97cf8981557abf0926c5ce2b9d3644d03179520f9b3af55c2596ab` |
+
+Una nueva conversión del estudio coincidió byte por byte con `build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord.md`. Su SHA-256, `bc3f143589fd5297cb183673e98e72f545dda0de05ebb5f868789d74487498e2`, coincide con `research/web-artifact.json` y con la revisión web. La síntesis y la homilía cuentan con las comprobaciones del conversor, sin inspección web independiente. No se exportó ni se revisó ningún PDF.
+
+Se validaron la declaración web y las tres entradas. Los tres registros en `release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/` para `10-epiphany-of-the-lord` y sus variantes `-synthesis` y `-homily` declaran `alpha` con la autorización `perpetual-public-repository-2026`. El marcador único y los tres enlaces propuestos para la columna GPT de la fila 10 de `es/library/traditional-latin-mass.md` coincidieron con ambas vistas previas.
+
+Al concluir esta comprobación local quedaban a cargo de la coordinación la integración y revisión del catálogo, los inventarios, la comprobación conjunta de los datos de revisión, el descubrimiento de los lectores y la prueba `web-edition check --leaf`, las trece familias de datos del navegador, la actualización acotada de los registros comunes de publicación y las comprobaciones finales. Esta instalación local no desplegó el sitio.

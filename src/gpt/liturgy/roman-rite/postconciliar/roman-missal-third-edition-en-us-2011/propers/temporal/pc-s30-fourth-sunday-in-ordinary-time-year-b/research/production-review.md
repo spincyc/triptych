@@ -270,3 +270,39 @@ before the note, references, revision and colophon. The study's limits
 on direct collation remain. Binding validation, independent review and
 release checks are separate. No print proof or rendered web inspection
 was performed.
+
+## Independent reviews and local installation · 22 December 2026
+
+For the U.S. English Mass of 31 January 2027, PC-S30-B, the following
+reviews passed in `proper-study` v22 run `e30a64c71ce13234`.
+
+| Review | Iteration | Scope |
+| --- | --- | --- |
+| Research | 2 | After study review 0 returned the Missal references to research, the reviewer checked Lectionary 71, Week IV, the chant choices, chronology sources and cited commentators. The limits on direct collation and reproduction above remain. |
+| Expansive study | 1 | Both interpretations and their four senses covered the 24 appointments. The reviewer checked Bede on forced recognition and Chrysostom and Thomas on the freedom to choose virginity. |
+| Concise study | 1 | The reviewer compared the arguments and witnesses with the expansive study and distinguished the undated synagogue encounter at Capernaum from the proposed dates for the composition of Mark. |
+| Homily | 0 | The reviewer checked the speech and notes, including the choir example and the invitation to correct advice mistakenly given as a command of God. The delivery time remains an estimate. |
+| Web study | 0 | The reviewer compared the rendered study with the TeX and checked the appointments, all 14 Challoner passages and selected commentary. In Chromium at 1366, 320 and 390 CSS pixels, 50 contents links, 24 proper anchors and 69 note pairs resolved. The chronology reflowed and the wide tables scrolled locally. |
+
+The source build and artifact gates passed at iteration 0. Web generation
+reported committed sources at `395d20b5f1`. At installation the packet and
+result hashes matched the run records, and the review inputs matched the
+corresponding packets. The 13 local research files and the 22 study, 14
+concise and eight homily inputs retained their recorded hashes. The source
+identities recorded by the build agreed with those in the web review.
+
+The content schema, current assembly, component manifest, generation record
+and web declaration passed local checks. A fresh conversion matched the
+reviewed study byte for byte, SHA-256
+`a18478d2f500e8298ac15f2d1512b53e9295d118750d390e68d036e1f0098492`.
+The synthesis and homily have converter checks only. No print export or
+deployment took place.
+
+Each of the three recipes resolves to its own entrypoint and reader. Each
+release record declares `alpha` under `perpetual-public-repository-2026`.
+Both catalog previews matched the proposed single marker and Year B links
+for Full Study Guide, Synthesis and Homily in the ChatGPT column. At this
+handoff the coordinator still has to verify the complete review dependencies
+and identities, update and check the shared catalog and inventories, run
+reader discovery and the leaf check, check all thirteen browser-data families,
+refresh scoped release bindings and run the terminal gates.

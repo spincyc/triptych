@@ -306,3 +306,45 @@ Markdown SHA-256 was
 `94b344305bc0e132e7806cd11d394926fa4494897b0977d953aa36bf45d62d42`.
 Independent review and aggregate validation remain separate.
 No PDF or print review was requested or performed.
+
+## Independent reviews and local installation · 22 December 2026
+
+The following reviews passed in `proper-study` v22 run `f5c2aaac6c1a6df2`
+for PC-S31-B, the U.S. English Mass of 7 February 2027.
+
+| Review | Iteration | What the reviewer checked |
+| --- | --- | --- |
+| Research | 2 | The appointments, chant alternatives and chronology, with 42 deliveries, 68 dispositions and 63 admitted passages. The limits on modern printings and historical web captures remain. |
+| Expansive study | 1 | Both interpretations and their four senses across 25 entries. Bede sees the speed of the cure in the woman's service. Chrysostom distinguishes Paul's commission from his choice to waive support. |
+| Concise study | 1 | The two reasons for service were distinguishable at commentary line 38. The Mark 1 rows separated the undated events at Capernaum and in Galilee from the proposed dates and place of composition. |
+| Homily | 0 | The speech and notes, including the connection between Job's prayer for his visitors and a sick friend's offer of prayer. The delivery time remains an estimate. |
+| Web study | 0 | The full conversion against TeX, 16 Scripture blocks against Challoner and selected commentary. Chromium at 1366, 390 and 320 CSS pixels preserved both four-sense lists, three tables, 51 contents targets, 25 appointed anchors, 88 note pairs, 13 references, revision and rights. |
+
+The three advisories remain recorded in `evaluations/blocking-findings-v1.toml`.
+They concern the Chrysostom line range, repetition about Jesus praying
+alone, and the homily's details about counting months and arriving at a
+dry stream. Installation left the reviewed texts and evidence unchanged.
+
+The source build and artifact gates passed at iteration 0. Web generation
+reported committed sources at `268baad4b8`. The installation check matched
+34 packet and 33 result hashes to the run records, the five reviews to
+their packet inputs and 2,001 distinct file hashes to the four source
+reviews, including computation inputs. The three source identities and
+three output identities in the build record agreed with the web review.
+A fresh conversion matched the reviewed Markdown byte for byte, SHA-256
+`d7a3e2a707dfcdc3218fd778e8b5d9b3a7bbb9817a06fa07f01bd55cb6e30583`.
+Only the expansive study received a web inspection. The companion readers
+have converter checks only. No PDF was exported or inspected.
+
+The content schema, assembly, component, metadata and web declaration
+checks passed. The three reader recipes resolve to `main.tex`,
+`synthesis.tex` and `homily.tex`. Each local release decision records
+`alpha` under `perpetual-public-repository-2026`. Both catalog previews
+matched one canonical marker and the Year B links for Full Study Guide,
+Synthesis and Homily in the ChatGPT column.
+
+At handoff the coordinator still has to recompute the review dependencies
+and identities, integrate and check the shared catalog and inventories,
+run reader discovery and the individual web conversion check, validate
+all thirteen browser-data families, refresh the scoped release bindings
+and run the terminal gates. This installation made no deployment.

@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "6e6465f9fef6ae28"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "6e6465f9fef6ae28"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-REF-001"
@@ -128,3 +140,11 @@ severity = "advisory"
 location = "sections/10-texts.tex:122,172 y sections/40-guiding-light.tex:47"
 problem = "Dos expresiones admiten una lectura equívoca de la p. 58 del Gradual Romano. En el Aleluya «se dirigen al Señor» puede sugerir que los magos le hablan, aunque dicen a quién han venido a adorar. En el ofertorio «llegan hasta la adoración de los reyes» puede sonar a final del canto. Aún se canta el servicio de las naciones en la segunda mitad del v. 11, como ya se indica en 10-texts, línea 172."
 required_result = "En 10-texts, línea 122, «Los magos dicen que han venido con regalos a adorar al Señor». En 40-guiding-light, línea 47, «En el ofertorio del Gradual Romano los reyes traen sus dones y se postran ante el Señor. Al final se canta que todas las naciones lo servirán»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-ES-001"
+severity = "advisory"
+location = "Canonical Markdown lines 782–828, rendered a.footnote-backref for notes 1–24, scripts/_markdown_render.py lines 79–83."
+problem = "The shared Markdown renderer gives every return arrow an English tooltip, for example «Jump back to footnote 1 in the text». The links return correctly and the visible citations are complete. The default title is a minor localization defect in the shared reader controls."
+required_result = "Localize the generated return title for es-US readers while preserving the numbered targets. Examples are «Volver al pasaje que remite a la nota 1» and «Volver al pasaje que remite a la nota 24»."

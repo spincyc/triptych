@@ -96,3 +96,19 @@ Se revisaron las lecturas de la USCCB del 7 de febrero de 2027, n.º 74, en la c
 Se compararon los dos manifiestos de estructura en ambos idiomas. Coinciden los 17 componentes, las dos interpretaciones y los 25 elementos en su orden. Al regenerar las entradas se confirmaron los ocho archivos sin cambios. Pasaron las pruebas de componentes, metadatos, declaración web y esquema de las tres salidas. Se ejecutaron sin error las 17 comprobaciones individuales de contenido de la homilía, incluidas la procedencia y las cuatro referencias. La validación conjunta de las vinculaciones corresponde a la coordinación.
 
 La conversión de prueba con Pandoc 3.11 y Markdown 3.10.3 conservó los 23 párrafos hablados una sola vez, antes de la nota y las cuatro referencias. El SHA-256 del Markdown es 0aca767e2ace0b37137537395469ee431f6ec199d2e1d036b32d5b5de424d548. No se generó PDF. Quedan pendientes la nueva evaluación independiente de la homilía y la aceptación de la edición web.
+
+## install-publication-0000 · proper-study v22 · 4ffbbec866597095 · 22 de diciembre de 2026
+
+Pasaron las revisiones independientes de la investigación y del estudio (iteración 2 de cada uno), de la síntesis y de la homilía (iteración 1 de cada una). Quedaron dos sugerencias de estilo, STU-TRANSICION-CORINTO y HOM-ES-NUM-001. Se conservaron las fuentes aprobadas y la salvedad sobre la falta de cotejo directo de los libros litúrgicos impresos en español.
+
+La comprobación de las fuentes en `build-artifacts-0000` abarcó 2049 entradas. Las seis identidades registradas entonces para `0c9b3bc8a9` coinciden con las de `web-review-0000`. En esta instalación se verificaron las huellas de los 39 resultados anteriores, los 14 archivos locales de la investigación y los 25, 16 y 10 archivos de las respectivas revisiones del estudio, la síntesis y la homilía. Pasaron la validación del manifiesto, la de las tres entradas generadas y la de la declaración web.
+
+La revisión independiente del estudio en pantalla pasó en la iteración 0. Incluyó las 17 citas, las tres tablas, las 25 notas y los 62 destinos internos, entre ellos los 25 textos de la Misa o sus referencias. Se cotejó el texto con el TeX y se comprobó la navegación en Chromium a seis anchos de 320 a 1440 píxeles CSS. La conversión actual reprodujo los 96 947 bytes de la copia revisada, con la huella de `research/web-artifact.json`. Para la síntesis y la homilía se comprobó la conversión automática, sin inspección independiente en pantalla. No se generó ni evaluó un PDF.
+
+| Entrada | SHA-256 del Markdown |
+| --- | --- |
+| `main.tex` | `b874a0754c44b20531c14517668376bbb36ff0b5e1f80e6e436068066f672399` |
+| `synthesis.tex` | `286590c13caee83346e7865e6372f44b176d8ee2b6afd1508a2e52994f528d7c` |
+| `homily.tex` | `8d7198c47d1bf366f7acfdb265802c350c2801658b5053b45d12e38a564c5efa` |
+
+Se registraron las tres decisiones locales de distribución `alpha` bajo `perpetual-public-repository-2026`. En ambas vistas previas de `es/library/novus-ordo-liturgy.md` coinciden el marcador del estudio y los enlaces de GPT para el año B. Al entregar estos registros a la coordinación quedan pendientes la integración y la comprobación del catálogo definitivo, la validación completa de las fuentes y sus dependencias, la comprobación de los lectores con `web-edition check --leaf`, los inventarios, las trece familias de datos del navegador, la actualización de las autorizaciones para este grupo y las pruebas finales de publicación.

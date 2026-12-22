@@ -67,3 +67,51 @@ Pasaron las pruebas de componentes y contenido en modo fuente, las 13 funciones 
 Se releyeron «El profeta a quien obedecen los espíritus» y «Libres para servir al Señor» y su comparación en la síntesis. Se cotejaron los pasajes de la primera entrega en la página española del día de la USCCB, n.º 71, y en la transcripción de Torres Amat. Se consultaron las tablas de cotejos y correcciones, sin repetir el examen de las imágenes de esa Biblia. Se revisaron Beda, I, sobre Mc 1, 22-27, Agustín, tratado 24 sobre Juan, en especial el n.º 7, y santo Tomás, II-II, 152, 4, cuerpo y respuesta segunda. Se comprobó en Belarmino, Vivès, I, p. 179, columna derecha, explicación 20, que el siervo pide primero la reconciliación si Dios le es adverso. La observación sobre el estudio completo permanece en la revisión anterior. Se cotejaron las oraciones, la antífona del Sal 30 (31), 17-18a y el prefacio VIII en las pp. 271 y 330 del Misal latino de 2002. Se mantienen las limitaciones sobre los impresos y las opciones parroquiales.
 
 Pasaron la comprobación de las 13 funciones del manifiesto, la comparación de los dos manifiestos de estructura con los de la edición inglesa, los componentes y el contenido en modo fuente, los metadatos y la declaración web. La regeneración dejó intactas las tres entradas. Se comprobaron el español, el estilo, las siete referencias, la reproducción restringida, la cobertura, la cronología y la procedencia. La conversión de prueba conservó una sola vez el texto íntegro, seguido de la nota y las referencias con sus enlaces. SHA-256 del Markdown `753c35d1559ed865380115272eb648b98f9ce217bb7db6517d8d0717f2600e91`. Quedan pendientes la validación conjunta de las fuentes y la revisión independiente. No se generó PDF.
+
+## install-publication-0000 · proper-study v22 · 4df724ca56bac90c · 2026-12-22
+
+Las revisiones independientes de las fuentes terminaron con `PASS` en
+`research-review-0002`, `study-review-0001`, `synthesis-review-0001` y
+`homily-review-0001`. La investigación se revisó de nuevo tras corregir
+las dependencias de derechos y la cronología y quedar desactualizada la
+segunda revisión. Se mantienen los límites de consulta de los impresos
+indicados arriba. En dos pasajes auxiliares de san Agustín la revisión
+consultó páginas HTML cuyas huellas diferían de las registradas.
+
+La corrección de la síntesis sobre Belarmino no se extendió al estudio
+completo. En `sections/20-treatment.tex`, línea 101, «el Dios con quien se
+ha reconciliado» da por cumplida la petición que Belarmino explica en
+el Sal 30 (31), n.º 20 (Vivès, I, p. 179). Queda señalada para la revisión
+del estudio. La instalación conservó el texto examinado.
+
+Pasó `artifact-gates-0000`. En la instalación se comprobó el esquema de
+contenido y el ensamblaje de `main.tex`, `synthesis.tex` y `homily.tex`.
+Coincidieron las 2048 huellas registradas en las cuatro revisiones y las
+identidades calculadas sobre las listas de archivos de la revisión web.
+
+| Registro | SHA-256 |
+| --- | --- |
+| Contenido | `04b218ee5036a668f71ef7f528ddfc2bbc374763281e85bdab0e16b132a37af4` |
+| Documentación de las fuentes | `dd7040002c784c1f9ce23bfca6842f1f17f844dca5054dc540817bcd36c90669` |
+| Presentación | `2bf5c503f40c962d70d00b9be9c422358902423f3216be08e019857816764507` |
+| Estudio completo | `ffdd4a150866d65cab4b20a2515e30f70a3d8c0926e7d9efe87f9a3a45f9d429` |
+| Síntesis | `2a317e5b106e3a2a675216224edf7c065b0f96f56ab5c9d9f3aa8e8364a6d1a4` |
+| Homilía | `322b8298ddf5d3e342f8597aace2d7981d78220801ae41acdad92bd57634c5de` |
+
+El Markdown del estudio coincide con `research/web-artifact.json` y con
+la conversión aprobada en `web-review-0000`, SHA-256
+`fbc886f65c8840a271f5673e046f5c30179ecac5ec36111da07de34840804bf0`.
+La inspección en Chromium consta en `web-edition.toml`. Las flechas
+de las 27 notas llevan a su destino, aunque sus rótulos emergentes
+siguen en inglés (`WEB-ES-BACKLINK-TITLE-001`). En la síntesis y la
+homilía solo se comprobó la conversión. No se generó ni se revisó un PDF.
+
+Se registraron tres decisiones locales `alpha` con la autorización
+`perpetual-public-repository-2026`. En ambas vistas previas de
+`es/library/novus-ordo-liturgy.md` coinciden el marcador y los tres
+enlaces propuestos para el año B del Cuarto Domingo del Tiempo Ordinario.
+Quedaron a cargo de la coordinación la verificación independiente de las
+dependencias, el catálogo definitivo y los inventarios, la conversión de
+las tres salidas con `web-edition check --leaf`, las trece familias de datos
+del sitio y la actualización y comprobación de las autorizaciones. Esta
+actuación local no acredita el despliegue del sitio.

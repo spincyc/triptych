@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "4df724ca56bac90c"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -104,3 +104,23 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "4df724ca56bac90c"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-ES-BACKLINK-TITLE-001"
+severity = "advisory"
+location = "Canonical es-US reader, Markdown lines 767–819, rendered a.footnote-backref[title] for notes 1–27."
+problem = "The shared Markdown renderer gives each return arrow an English tooltip such as “Jump back to footnote 1 in the text” on the Spanish page. The arrows reach the correct citations and the Spanish source notes are intact."
+required_result = "Localize the shared return-link titles for Spanish readers, for example «Volver a la llamada de la nota 1» and «Volver a la llamada de la nota 20», preserving the numbered targets."

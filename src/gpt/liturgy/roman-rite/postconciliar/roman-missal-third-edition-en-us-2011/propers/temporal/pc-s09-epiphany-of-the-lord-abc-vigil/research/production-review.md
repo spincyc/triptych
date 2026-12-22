@@ -404,3 +404,48 @@ has SHA-256
 `5de76753a55581cdd54e79c66a603997710a5c48406fa50e096659fb5c623030`.
 No independent review of this revision, print export or page check
 is claimed.
+
+## Source and web installation, 22 December 2026
+
+For the U.S. English Epiphany Vigil, proper-study v22 run
+`4b201c78deca9499` recorded passing independent reviews of the research
+(iteration 4), expansive study (2), synthesis (1) and homily (1).
+The source reviews retain the collation limits above. RES-CHRONOLOGY-OWNER
+concerns the old appointment digest in two saved records. The live
+assembly passed. STU-GS-001 concerns the optional selection of verses
+from the Simple Gradual in the expansive study. The concise comparison
+makes that choice explicit.
+
+The artifact gates passed at iteration 0. The output identities in the
+build result agree with those in the web review.
+
+| Output | Source output SHA-256 |
+| --- | --- |
+| Study | `4b0551ddba1ae4b714889c955a0f26a9420f114395246a169afff515c4975531` |
+| Synthesis | `1903152126046768a1693751b78519dc85eb455b7e934e90f01a502c7c0e090b` |
+| Homily | `4dcf92b604b3a90a0f9055476f151669f0c0c827365ed047c1190b45f4c33716` |
+
+Web review 0 passed for the study. The reviewer compared the whole
+reader with the TeX, checked 27 appointed targets, 64 notes, 45 chronology
+rows and 170 fragment links, and tested navigation in Chromium at 1440,
+390 and 320 px. At 320 px on desktop with a vertical scrollbar, scrolling
+the inventory or choices table fully right can hide the first letters
+in the last column. Scrolling back slightly restores them (WEB-001).
+The final columns fit in the mobile tests. The companion readers have converter
+checks only. No print export or live deployment was reviewed.
+
+At installation the fresh study conversion matched the reviewed Markdown
+byte for byte and agreed with `research/web-artifact.json` and the web
+review, SHA-256
+`6c195f1488defad8a6b0bd33913a1c4f15145aeaacd22371fbd7b0dd079a9965`.
+The recorded file hashes matched for the research files inside this leaf
+and all files listed by the three final source reviews. The content schema,
+live assembly, web declaration and three output recipes passed local
+checks. Each output has its own alpha decision under the standing
+authorization. The proposed catalog entry places the Vigil before the
+Mass during the Day for Years A, B and C.
+
+The joint publication checks cover the full review dependencies, final
+catalog, reader discovery and individual leaf check, inventories, browser
+data and scoped release bindings. This entry records only the local
+installation before those checks.

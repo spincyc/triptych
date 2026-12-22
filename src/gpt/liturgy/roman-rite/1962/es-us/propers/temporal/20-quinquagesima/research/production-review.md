@@ -236,3 +236,44 @@ SHA-256 `54f6cc1e8b1119249708286c9e30e9bda63b8c1f6b8ac7b7e3b8ea70fa6691f3`.
 Cotejé el texto hablado íntegro y su separación de la nota y las
 referencias. La prueba no constituye revisión independiente ni aprobación
 de la edición web. No se generó PDF.
+
+## Revisiones independientes e instalación local · 22 de diciembre de 2026
+
+En la ejecución `7b79ddab643b4c59` de `proper-study` v22, la primera
+revisión de la investigación pidió corregir la cronología de la huida de
+David y documentar la recepción. Tras las correcciones, `research-review-0001`
+dio por buena la investigación. La revisión del estudio pidió corregir la
+atribución a Belarmino y desarrollar las siglas. En `study-review-0001`
+se aprobaron las dos interpretaciones y sus cuatro sentidos. La síntesis
+y la homilía pasaron en `synthesis-review-0000` y `homily-review-0000`.
+La revisión de la síntesis comprobó que la fila de Lc 18, 31-43 identifica
+el anuncio de la Pasión y la curación cerca de Jericó y deja sin resolver
+la fecha del episodio. La de la homilía aconsejó identificar al padre de
+familia al comienzo del ejemplo de la visita al enfermo.
+
+Pasaron `build-artifacts-0000`, `artifact-gates-0000` y `generate-web-0000`.
+La revisión `web-review-0000` aprobó la conversión del estudio completo.
+El SHA-256 del Markdown coincide con el de la revisión y el de
+`research/web-artifact.json` en
+`6ac2e6b5f64486696225139f3a5ef6bb784c1cb99352beaaede1be380a268c5d`.
+En Chromium funcionaron los enlaces de regreso de las 29 notas, aunque
+sus títulos emergentes aparecían en inglés (WEB-001). La inspección
+registrada en `web-edition.toml` abarca solo el estudio completo.
+Los lectores de la síntesis y la homilía dependen de las comprobaciones
+del conversor. No se generó ni se revisó una edición en PDF.
+
+Al preparar la instalación se cotejaron las huellas de los paquetes,
+los resultados y los archivos enumerados en las revisiones aprobadas.
+Se validaron la declaración web, el esquema de contenido y la composición
+de `main.tex`, `synthesis.tex` y `homily.tex`. Los tres registros locales
+de `release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/`
+declaran `alpha` con la autorización `perpetual-public-repository-2026`.
+La propuesta para la fila 20 de `es/library/traditional-latin-mass.md`
+coincide con las dos vistas previas.
+
+En esta etapa quedan a cargo de la coordinación la incorporación de la
+fila al catálogo, la comprobación de las dependencias de las revisiones,
+la conversión actual de los tres lectores, la comparación con el estudio
+inspeccionado, los inventarios, la preparación y comprobación de las
+trece familias de datos web y la actualización de las autorizaciones
+correspondientes antes de la validación final.

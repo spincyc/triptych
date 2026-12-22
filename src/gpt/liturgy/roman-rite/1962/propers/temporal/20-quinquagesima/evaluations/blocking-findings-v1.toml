@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "d55ee2f627395ff2"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "d55ee2f627395ff2"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -120,3 +132,11 @@ severity = "advisory"
 location = "research/scope.md:61"
 problem = "The statement that the mirror lies beyond the report could suggest that Reginald never mentions it. The final paragraph of c1r [87658], line 379, cites the opening words of 1 Corinthians 13:12 to outline Paul’s second point. The exposition itself ends at 13:11."
 required_result = "Clarify that the report anticipates the mirror in 13:12 but ends before explaining it. Keep Chrysostom as the source for the interpretation of the mirror."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-MAP-001"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima.md lines 25–38, opening map, third column. Shared styling in src/web/browser/shared/publication-reader.css line 605."
+problem = "At 320 px with a reserved desktop scrollbar, the map has 241 px available and its last column is 256 px wide. Scrolling fully right leaves the starts of 27 lines about 8 px beyond the left edge. The text remains reachable by scrolling back, including by keyboard. The entire column fits in mobile emulation at 320 px and in both modes at 390 px."
+required_result = "Let the final column wrap within the available table width at this narrow size so its first and last letters remain visible together at the rightmost scroll position. Preserve the chronology layout and recheck with both reserved and overlay scrollbars."

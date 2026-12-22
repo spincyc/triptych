@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "9f607779d606be1e"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -107,24 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "9f607779d606be1e"
 workflow = "proper-study"
 workflow_version = 22
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-RUBRIC-001"
-severity = "blocking"
-location = "sections/10-appointed-text.tex, líneas 100 y 166. Markdown, líneas 140 y 202 (#proper-gospel y #proper-communicantes)."
-problem = "El Misal de 1962 distingue dos indicaciones de gesto (pp. 38 y 305). Dentro de latinproper, \\emph no las distingue en la web. En el Evangelio solo quedan los paréntesis de «(hic genuflectitur)». En el Canon, «Iungit manus.» se lee en la misma cursiva y sin separación entre «muniamur auxilio.» y «Per eundem Christum», como si el sacerdote hubiera de pronunciar esas palabras. En ambos tamaños de pantalla el HTML incluye la rúbrica y el resto del párrafo en un solo elemento em."
-required_result = "En el estudio, conservar las palabras y la posición de las dos rúbricas y marcarlas con \\textnormal{(hic genuflectitur)} y \\textnormal{Iungit manus.}, según scripts/web-shim.tex, líneas 144–148. Mantener la explicación de la genuflexión y aclarar el gesto del Canon en la prosa española, por ejemplo, «El sacerdote junta las manos antes de concluir la oración». En la nueva conversión, comprobar que ambas rúbricas se lean en redonda dentro del latín en cursiva."
-repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
@@ -138,14 +129,6 @@ required_result = "Si se revisan estos registros, escribir «Super Matthaeum, ca
 stage = "web-review"
 id = "WEB-FOOTNOTE-LANG-001"
 severity = "advisory"
-location = "Notas 1–29, flechas de regreso del HTML (a.footnote-backref[title], #fn:1 a #fn:29). Markdown, líneas 614–670."
-problem = "Las 29 flechas de regreso llevan un título emergente en inglés, como «Jump back to footnote 1 in the text». Los enlaces funcionan y las notas conservan su texto. El título se añade al generar el HTML."
-required_result = "Localizar esos títulos en el lector compartido para es-US, por ejemplo, «Volver a la llamada de la nota 1» y «Volver a la llamada de la nota 29». Conservar el destino de cada enlace."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-SIGHT-001"
-severity = "advisory"
-location = "sections/30-sight.tex, líneas 58–59. Markdown, líneas 380 y 384, «Los cuatro sentidos» de la primera interpretación."
-problem = "En el resumen literal, «preguntan por el recién nacido en Jerusalén» permite atribuir por un instante el lugar al nacimiento. La frase siguiente aclara que la profecía señala Belén. En el sentido alegórico resulta poco natural «la Iglesia, reunida primero de Israel»."
-required_result = "Dar a los dos resúmenes una sintaxis más clara al oído. «En Jerusalén, los Magos preguntan por el recién nacido». «San Jerónimo reconoce en la Jerusalén iluminada a la Iglesia que se congregó primero en el seno de Israel»."
+location = "Notas 1–29 en el HTML del estudio, a.footnote-backref[title], de #fn:1 a #fn:29 (Markdown, líneas 614–670)."
+problem = "Las 29 flechas de regreso funcionan, pero al pasar el puntero muestran instrucciones en inglés, por ejemplo «Jump back to footnote 1 in the text». El lector genera estos títulos al convertir a HTML."
+required_result = "Usar el español en los títulos que genera el lector para es-US, por ejemplo «Volver a la llamada de la nota 1» y «Volver a la llamada de la nota 29». Conservar los destinos de los enlaces."

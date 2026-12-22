@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "fc35435c4c1c02ea"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "fc35435c4c1c02ea"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-PAUL-FIRST-PERSON"
@@ -128,3 +140,11 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex, líneas 217–223"
 problem = "Al oír «apenas igualan» se puede entender que a duras penas alcanzan el mismo jornal. El Crisóstomo distingue la igualdad de la paga en la parábola de la inversión de los puestos que anuncia Jesús (Sobre Mateo, LXIV, 4). El denario entero y el peligro de la negligencia ya se explican en las líneas 152–155 y 211–214."
 required_result = "Para que se oiga de inmediato la diferencia, se puede decir «En la viña, los últimos cobran primero, pero reciben lo mismo que los demás». Al precisar la segunda sorpresa, «Si el que empezó de joven descuida el bien que hacía, puede adelantarlo quien acaba de enmendar su vida»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-ES-BACKLINK-001"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima.md:623–655, rendered .footnote-backref[title] for notes 1–17"
+problem = "The shared renderer supplies an English tooltip for each Spanish footnote return arrow, including “Jump back to footnote 1 in the text”. The destinations work and this wording appears only in the generated HTML."
+required_result = "Localize the shared return-link title for es-US, for example “Volver a la llamada de la nota 1” and “Volver a la llamada de la nota 17”, retaining each destination and the canonical Markdown."

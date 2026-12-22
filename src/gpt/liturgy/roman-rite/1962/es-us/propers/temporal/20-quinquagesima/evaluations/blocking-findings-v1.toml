@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "7b79ddab643b4c59"
 workflow = "proper-study"
 workflow_version = 22
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 5
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "7b79ddab643b4c59"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -136,3 +148,11 @@ severity = "advisory"
 location = "sections/concise/04-themes.tex:11-12"
 problem = "Al oír «pide a Dios dónde ponerse a salvo» cuesta distinguir si el salmista pide refugio o pregunta adónde ir. El resto del párrafo aclara la súplica."
 required_result = "Expresar directamente lo que pide el salmista. Una posibilidad es «En el Introito, un hombre en peligro de muerte le pide a Dios que sea su refugio»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "HTML del lector en español, enlaces a.footnote-backref de las notas 1 a 29 (20-quinquagesima.md, líneas 559–615, impares)."
+problem = "El lector añade en inglés el título emergente de los 29 enlaces de regreso, por ejemplo «Jump back to footnote 1 in the text». Los destinos funcionan y las notas del estudio se conservan íntegras. El texto inglés procede de una sola plantilla de la vista HTML y no figura en el Markdown revisado."
+required_result = "Adaptar el título de regreso al idioma de la publicación en la plantilla compartida. En esta edición se leería «Volver a la llamada de la nota 1» y «Volver a la llamada de la nota 29», con el número correspondiente en cada enlace y el mismo destino actual."

@@ -105,3 +105,38 @@ Se generó `homily.tex` con las dos secciones ya declaradas en el repertorio de 
 Pasaron las 17 comprobaciones individuales de la homilía, incluidas las seis referencias y el respeto de las restricciones de reproducción. Se verificaron también los componentes, la generación del documento, la declaración de las tres salidas, los datos de procedencia y la declaración de la edición digital. La comprobación general de los vínculos con la biblioteca se hace por separado.
 
 La conversión de prueba de la homilía con Pandoc 3.11 y Python Markdown 3.10.3 conservó literalmente los 23 párrafos, seguidos de la nota y las referencias. Huella SHA-256 del Markdown de prueba `b49c32f546930903194afe65fc84f1ecaade68afa4d4735fbd95f8d7473f70cb`. Queda pendiente la revisión independiente. No se generó una prueba impresa ni se verificó la paginación.
+
+## Revisiones independientes e instalación local del 22 de diciembre de 2026
+
+En la ejecución `6e6465f9fef6ae28` de `proper-study` v22 se repitió la
+revisión de la investigación tras los cambios de archivos detectados en las
+tres primeras rondas. Pasaron `research-review-0003`, `study-review-0000`,
+`synthesis-review-0003` y `homily-review-0000`. La síntesis aprobada es la de
+la tercera revisión. Siguen vigentes los límites del cotejo de los libros
+impresos. Las observaciones sobre la comparación con Torres Amat, los cantos
+del Gradual Romano y las referencias bíblicas de la homilía se conservan en
+`evaluations/blocking-findings-v1.toml`.
+
+Pasaron `build-artifacts-0000` y `artifact-gates-0000`. Las huellas de
+contenido, evidencia, presentación y las tres salidas consignadas en la
+preparación coinciden con las de la revisión digital. En la instalación se
+verificaron las huellas SHA-256 de los cinco resultados de revisión aprobados
+y de los archivos enumerados en ellos. Se comprobó también el ensamblaje
+actual de `main.tex`, `synthesis.tex` y `homily.tex`.
+
+La revisión `web-review-0000` aprobó el estudio completo que identifica
+`research/web-artifact.json`. El Markdown conservaba la huella SHA-256
+`81f03e154da56713e9d9903e35ff8acbab7354ef5360f4d78fc9088eb2824b4f`.
+La inspección en Chromium consta en `web-edition.toml`. Los enlaces de
+retorno de las 24 notas funcionaron, aunque su texto de ayuda seguía en
+inglés (WEB-ES-001). Para la síntesis y la homilía solo consta la
+comprobación del conversor. No se inspeccionó una edición impresa.
+
+Se registraron y verificaron las tres decisiones locales de distribución
+`alpha` bajo la autorización `perpetual-public-repository-2026`. Se cotejó
+la propuesta de enlaces de la vigilia para `es/library/novus-ordo-liturgy.md`
+con las dos vistas previas, antes de la Misa del día. Al cerrar esta
+comprobación local quedaban para la integración conjunta el catálogo
+definitivo, los inventarios, la nueva verificación de las fuentes y las
+conversiones, los datos del navegador y la comprobación de las autorizaciones
+del conjunto. Esta revisión no acredita el despliegue del sitio.

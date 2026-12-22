@@ -113,3 +113,19 @@ Pandoc with Python Markdown 3.10.3 selected only the two homily components. The 
 
 - Probe `build/tpt-runs/d55ee2f627395ff2/artifacts/derive-homily-0000/web-probe/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-homily.md`
 - SHA-256 `e66baa452966c58fa74c58f5d8d6bc1be68ba27ddbe80302c82e248e5314604a`
+
+## Independent reviews, 22 December 2026
+
+In GPT proper-study run `d55ee2f627395ff2`, the research inputs changed during review 0. Review 1 passed. Study review 0 returned the edition of Reginald’s report to research. Research review 2 passed after checking the corrected sources, seven Scripture units, chronology and commentary. The report anticipates the mirror in 1 Corinthians 13:12 but stops explaining the text at 13:11. Chrysostom supplies the interpretation of the mirror.
+
+Study review 2 passed after the corrections above, including the distinction between Gregory as author and Mizardellorsa as contributor. The reviewer traced both interpretations through all twelve appointments. Synthesis review 0 recovered the two answers about faith before understanding and a gift without charity. The reviewer located the cure near Jericho at Luke 18:31–43 in the table and distinguished the unresolved event date from the dates of composition. Homily review 0 traced the invitation to let a friend speak to the help the Twelve themselves received from the beggar. Both reviews passed. The [advisories](../evaluations/blocking-findings-v1.toml) include the distinction between Gregory’s preaching and the public reading of his dictated homily.
+
+Web review 0 passed for the expansive study. The reviewer compared the rendered text with the eight TeX components, checked the seven Challoner extracts and followed section and note links in Chromium. At 320 px with a reserved scrollbar, the last column of the opening map requires some scrolling back to see the beginnings of lines. The text remains reachable by keyboard. The column fit in mobile emulation and at 390 px. The review excluded external availability, both companion readers and print.
+
+## Local installation, 22 December 2026
+
+All 34 packet hashes and 33 prior result hashes agreed with the run record. The recorded hashes matched for 1,867 research files, 16 chronology inputs, eight source admission inputs, 19 study files, 16 synthesis files and ten homily files. Artifact gates 0 passed. Local checks confirmed the content schema and [web declaration](../web-edition.toml). The content, evidence, render and three output identities matched web review 0. A fresh conversion matched the [reviewed study](web-artifact.json) byte for byte, SHA-256 `17817fad832a488384ced1b4f518c22b3c74a7432e4d527fcc03c93d56662088`.
+
+The local alpha records under `release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/` cover `20-quinquagesima`, `20-quinquagesima-synthesis` and `20-quinquagesima-homily` under `perpetual-public-repository-2026`. Their reader recipes selected `main.tex`, `synthesis.tex` and `homily.tex` respectively. Both previews of `library/traditional-latin-mass.md` showed one canonical marker and the three links in that order in the ChatGPT cell of row 20.
+
+At handoff the coordinator still had to check the full review closure, final catalog, global discovery and conversion of all three readers, document and source inventories, all thirteen browser data families, scoped release bindings and terminal gates. This installation included no print export or deployment.

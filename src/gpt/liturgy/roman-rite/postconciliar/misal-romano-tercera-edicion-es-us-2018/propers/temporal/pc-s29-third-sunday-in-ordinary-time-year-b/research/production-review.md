@@ -249,3 +249,54 @@ La conversión a Markdown conservó el texto hablado completo al igualar
 espacios, las referencias y los créditos. SHA-256 de la prueba
 `2cf3f636b983b8f098ced41b7741eefdc33c3f203428cd3d0ce18cbde97f4746`.
 No se exportó PDF. Queda pendiente la revisión independiente.
+
+## install-publication-0000 · proper-study v22 · 0c7ccaffcf37799d
+
+### Revisiones independientes
+
+La primera revisión de la investigación pidió corregir las cursivas de
+Jon 3, 5, el alcance del comentario de Agustín al salmo 118 (119) y la
+explicación de Gregorio sobre la alegría temporal. Durante la segunda
+cambiaron las fuentes y el resultado quedó invalidado. Pasó
+`research-review-0002`. Siguen sin cotejo directo los impresos españoles
+del Misal y del Leccionario. No consta la elección local de los cantos.
+
+Pasaron `study-review-0001` y `synthesis-review-0001` tras las correcciones
+descritas arriba. La revisión de la síntesis distinguió en la tabla
+la llamada junto al mar de Galilea (Mc 1, 16-20), de fecha indeterminada,
+de la redacción del Evangelio. Pasó `homily-review-0000` con la sugerencia
+HOM-001 de escribir «1408» sin punto en la nota de duración. Se conservó
+el texto revisado.
+
+### Ediciones y comprobaciones locales del 22 de diciembre de 2026
+
+Pasaron `build-artifacts-0000` y `artifact-gates-0000`. Se comprobaron
+las tres entradas de `publication.toml` y las sumas SHA-256 de los archivos
+enumerados en las revisiones. Al aplicar las listas de la revisión web
+se obtuvieron las mismas identidades que en la preparación de las ediciones.
+
+| Registro | SHA-256 |
+| --- | --- |
+| Contenido | `225bf09568a54c9cda870eefed5fa7faeccc10504be0a394633624d2f52226cb` |
+| Documentación de las fuentes | `ff789f513a4dc8fee528048b4699ee461d79a2cbd74cbd5e68418f8c95da70e1` |
+| Entradas de composición | `0c9d83f8ef9da89733b70e54b7e83f4543e3173790ff06d72f33bf9884922bb9` |
+| Estudio, `main.tex` | `46a5c4babf346e4d414cee38c561a213b829a0a6e59ddca44351c772ca05f627` |
+| Síntesis, `synthesis.tex` | `fe69b790f8218e951df7f8ee1437b13fc3a03def9742f159a9787dffd6e34a7d` |
+| Homilía, `homily.tex` | `2927213a2ddd09e8cb3c5f7cf31285ce34a9f1dea73b0173ff3b6b3a884799ce` |
+
+La conversión de `generate-web-0000` coincide con `research/web-artifact.json`
+y con el estudio que pasó `web-review-0000`, SHA-256
+`ac0cbcc93f3c56328518f020689204f4df14a7160a8c2440f99bffde4dcede97`.
+La inspección en Chromium a 320, 390 y 1366 px consta en `web-edition.toml`.
+La síntesis y la homilía cuentan solo con la comprobación del conversor.
+No se exportó PDF.
+
+Se registraron las tres decisiones locales `alpha` bajo
+`perpetual-public-repository-2026`. El marcador y los tres enlaces
+propuestos para el año B del Tercer Domingo del Tiempo Ordinario en
+`es/library/novus-ordo-liturgy.md` coinciden con ambas vistas previas.
+En esta etapa quedaron a cargo de la coordinación el catálogo definitivo,
+los inventarios, la comprobación independiente de las dependencias,
+la nueva conversión de las tres ediciones, las trece familias de datos
+del sitio y la validación conjunta de las autorizaciones. Este registro
+no acredita la publicación del sitio.

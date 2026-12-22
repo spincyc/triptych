@@ -406,11 +406,23 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     )
 
   def test_nativity_catalogs_link_each_mass_and_its_companions(self):
+    self.check_mass_catalogs(
+      "pc-s05-nativity-of-the-lord-abc", "Nativity of the Lord", "La Natividad del Señor",
+      ("vigil", "night", "dawn", "day"),
+    )
+
+  def test_epiphany_catalogs_link_each_mass_and_its_companions(self):
+    self.check_mass_catalogs(
+      "pc-s09-epiphany-of-the-lord-abc", "Epiphany of the Lord", "La Epifanía del Señor",
+      ("vigil", "day"),
+    )
+
+  def check_mass_catalogs(self, slug, english, spanish, mass_names):
     for root, prefix, missal, name, cycle, planned in (
         (ROOT, "../", "roman-missal-third-edition-en-us-2011",
-         "Nativity of the Lord", "Years A, B, and C", "Planned"),
+         english, "Years A, B, and C", "Planned"),
         (ROOT / "es", "../../", "misal-romano-tercera-edicion-es-us-2018",
-         "La Natividad del Señor", "Años A, B y C", "Previsto"),
+         spanish, "Años A, B y C", "Previsto"),
     ):
       catalog = (root / "library/novus-ordo-liturgy.md").read_text()
       rows = [line.split(" | ") for line in catalog.splitlines()
@@ -423,11 +435,11 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
       for provider, entries in (("gpt", forms), ("gemini", gemini.split("<br>"))):
         with self.subTest(missal=missal, provider=provider):
           base = (f"{prefix}web/{provider}/liturgy/roman-rite/postconciliar/{missal}/"
-                  "propers/temporal/pc-s05-nativity-of-the-lord-abc-")
+                  f"propers/temporal/{slug}-")
           self.assertEqual(
             [re.findall(r"\]\(([^)]+)\)", entry) for entry in entries],
             [[f"{base}{form}{suffix}.html" for suffix in ("", "-synthesis", "-homily")]
-             for form in ("vigil", "night", "dawn", "day")],
+             for form in mass_names],
           )
 
   def test_postconciliar_solemnity_family_and_fixed_queue_counts(self):
