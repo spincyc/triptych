@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'V Domingo del Tiempo Ordinario'
+source-line = 'Misal Romano, tercera edición para los Estados Unidos. Leccionario, n.º 74'
+running-head = 'V Domingo del Tiempo Ordinario, ciclo B'
+
+[document.main]
+pdftitle = 'V Domingo del Tiempo Ordinario, ciclo B. La casa de Simón y Andrés'
+pdfsubject = 'El sufrimiento de Job, las curaciones de Jesús y la libertad de san Pablo en la Misa del 7 de febrero de 2027'
+subtitle = 'Dominica V per annum'
+occasion-line = 'Ciclo B. 7 de febrero de 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'restored-service' },
+  { component = 'free-preaching' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'V Domingo del Tiempo Ordinario, ciclo B. Síntesis'
+pdfsubject = 'El servicio de la suegra de Simón y la predicación gratuita de san Pablo'
+subtitle = 'La mujer que se levantó a servir y el apóstol que quiso servir a todos'
+occasion-line = 'Ciclo B. 7 de febrero de 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'V Domingo del Tiempo Ordinario, ciclo B. Homilía'
+pdfsubject = 'La visita al enfermo a la luz de la curación de la suegra de Simón y la noche de Job'
+subtitle = 'Antes de que la enferma se levantara'
+occasion-line = 'Homilía. Ciclo B. 7 de febrero de 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
