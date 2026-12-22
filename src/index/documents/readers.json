@@ -1,5 +1,5 @@
 {
- "generation_commit": "c879037a0728a922420f761b0d6a22090e3e0e36",
+ "generation_commit": "17f4d7244ac1788717d1f99171041cf1e4a9ece8",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -29811,6 +29811,156 @@
    "source_format": "latex",
    "title": "Santísimo Nombre de Jesús — La obediencia de Jesús y el gozo de adorarlo"
   },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT, proper-study v22, 9f607779d606be1e, web-review-0001",
+    "inspection": "Estudio completo, Markdown SHA-256 bc3f143589fd5297cb183673e98e72f545dda0de05ebb5f868789d74487498e2. La revisión cotejó el texto y las 29 notas con el TeX. En una vista previa aislada de Chromium a 1366, 390 y 320 píxeles de ancho se comprobaron las dos tablas, las dos interpretaciones con sus cuatro sentidos, las rúbricas, las cursivas y la navegación interna.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Epifanía del Señor — La adoración de los Magos"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT, proper-study v22, 9f607779d606be1e, web-review-0001",
+    "inspection": "Estudio completo, Markdown SHA-256 bc3f143589fd5297cb183673e98e72f545dda0de05ebb5f868789d74487498e2. La revisión cotejó el texto y las 29 notas con el TeX. En una vista previa aislada de Chromium a 1366, 390 y 320 píxeles de ancho se comprobaron las dos tablas, las dos interpretaciones con sus cuatro sentidos, las rúbricas, las cursivas y la navegación interna.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Epifanía del Señor — Homilía"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT, proper-study v22, 9f607779d606be1e, web-review-0001",
+    "inspection": "Estudio completo, Markdown SHA-256 bc3f143589fd5297cb183673e98e72f545dda0de05ebb5f868789d74487498e2. La revisión cotejó el texto y las 29 notas con el TeX. En una vista previa aislada de Chromium a 1366, 390 y 320 píxeles de ancho se comprobaron las dos tablas, las dos interpretaciones con sus cuatro sentidos, las rúbricas, las cursivas y la navegación interna.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Epifanía del Señor — La fe y la ofrenda de los Magos"
+  },
   "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family": {
    "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family",
    "command": [
@@ -30110,6 +30260,306 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Segundo Domingo después de Epifanía en el Misal Romano de 1962. Síntesis"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22, fc35435c4c1c02ea, web-review-0000",
+    "inspection": "Cotejo con el TeX completo, el latín verificado, las imágenes de Torres Amat y comentarios escogidos. En Chromium a 1280 y 375 px se comprobaron las dos tablas, las notas y los 89 enlaces internos. SHA-256 48fbba4451ae27965009935886cba45c77c794c8925cd338d716236c6bb1aea6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Domingo de Septuagésima — El jornal de una hora"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22, fc35435c4c1c02ea, web-review-0000",
+    "inspection": "Cotejo con el TeX completo, el latín verificado, las imágenes de Torres Amat y comentarios escogidos. En Chromium a 1280 y 375 px se comprobaron las dos tablas, las notas y los 89 enlaces internos. SHA-256 48fbba4451ae27965009935886cba45c77c794c8925cd338d716236c6bb1aea6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Domingo de Septuagésima — La oración del último"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22, fc35435c4c1c02ea, web-review-0000",
+    "inspection": "Cotejo con el TeX completo, el latín verificado, las imágenes de Torres Amat y comentarios escogidos. En Chromium a 1280 y 375 px se comprobaron las dos tablas, las notas y los 89 enlaces internos. SHA-256 48fbba4451ae27965009935886cba45c77c794c8925cd338d716236c6bb1aea6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Domingo de Septuagésima — La carrera y el jornal"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT · proper-study 7b79ddab643b4c59 · web-review-0000",
+    "inspection": "Cotejo de las siete secciones del estudio con el TeX, incluidas las dos interpretaciones, sus cuatro sentidos, las tablas y las 29 notas. En Chromium a 320, 390 y 1366 px se comprobaron los 115 destinos internos y el regreso de las notas al texto. SHA-256 6ac2e6b5f64486696225139f3a5ef6bb784c1cb99352beaaede1be380a268c5d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Domingo de Quincuagésima — El ciego de Jericó y la caridad"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT · proper-study 7b79ddab643b4c59 · web-review-0000",
+    "inspection": "Cotejo de las siete secciones del estudio con el TeX, incluidas las dos interpretaciones, sus cuatro sentidos, las tablas y las 29 notas. En Chromium a 320, 390 y 1366 px se comprobaron los 115 destinos internos y el regreso de las notas al texto. SHA-256 6ac2e6b5f64486696225139f3a5ef6bb784c1cb99352beaaede1be380a268c5d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Domingo de Quincuagésima — Homilía"
+  },
+  "gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT · proper-study 7b79ddab643b4c59 · web-review-0000",
+    "inspection": "Cotejo de las siete secciones del estudio con el TeX, incluidas las dos interpretaciones, sus cuatro sentidos, las tablas y las 29 notas. En Chromium a 320, 390 y 1366 px se comprobaron los 115 destinos internos y el regreso de las notas al texto. SHA-256 6ac2e6b5f64486696225139f3a5ef6bb784c1cb99352beaaede1be380a268c5d.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Domingo de Quincuagésima — Los que llevaron al ciego ante Jesús"
   },
   "gpt/liturgy/roman-rite/1962/es-us/reference/assembling-the-mass": {
    "canonical": "liturgy/roman-rite/1962/es-us/reference/assembling-the-mass",
@@ -31904,6 +32354,156 @@
    "source_format": "latex",
    "title": "The Most Holy Name of Jesus — Who Will Rejoice at His Coming?"
   },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run dc005b6659bcdb39, web-review 0000",
+    "inspection": "Compared the full study with its TeX, including the twelve bilingual appointments, tables, notes and terminal material. Checked 190 links in an isolated Chromium preview with the site renderer at 1440 and 390 px and keyboard scrolling of the inventory at 390 and 320 px. Markdown SHA-256 210ac5030d02849c43ed4b2d8e847d863d1b6478b3967f4d2f86ab4aeb442d13.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord — The Star and the Gifts"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run dc005b6659bcdb39, web-review 0000",
+    "inspection": "Compared the full study with its TeX, including the twelve bilingual appointments, tables, notes and terminal material. Checked 190 links in an isolated Chromium preview with the site renderer at 1440 and 390 px and keyboard scrolling of the inventory at 390 and 320 px. Markdown SHA-256 210ac5030d02849c43ed4b2d8e847d863d1b6478b3967f4d2f86ab4aeb442d13.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord — Homily on the Gifts of the Magi"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run dc005b6659bcdb39, web-review 0000",
+    "inspection": "Compared the full study with its TeX, including the twelve bilingual appointments, tables, notes and terminal material. Checked 190 links in an isolated Chromium preview with the site renderer at 1440 and 390 px and keyboard scrolling of the inventory at 390 and 320 px. Markdown SHA-256 210ac5030d02849c43ed4b2d8e847d863d1b6478b3967f4d2f86ab4aeb442d13.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord — What the Magi Brought to Bethlehem"
+  },
   "gpt/liturgy/roman-rite/1962/propers/temporal/11-holy-family": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
    "command": [
@@ -32054,6 +32654,156 @@
    "source_format": "latex",
    "title": "The Holy Family of Jesus, Mary and Joseph — Going Home Together"
   },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run d3e95b1e15c1086a, web review 0",
+    "inspection": "Compared 340 blocks and cells and 74 notes in the canonical reader with the TeX. Tested all 198 internal links in a local Chromium preview at 320, 390 and 1320 px. Checked responses from 21 source URLs. Markdown SHA-256 a903da3a0b0af0a2758fd8bfc9317bf8d2f1869125b95da2e32bdc4965d85ce4.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Baptism of the Lord — What John Saw at the Jordan"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run d3e95b1e15c1086a, web review 0",
+    "inspection": "Compared 340 blocks and cells and 74 notes in the canonical reader with the TeX. Tested all 198 internal links in a local Chromium preview at 320, 390 and 1320 px. Checked responses from 21 source URLs. Markdown SHA-256 a903da3a0b0af0a2758fd8bfc9317bf8d2f1869125b95da2e32bdc4965d85ce4.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Baptism of the Lord — Who Baptized You?"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run d3e95b1e15c1086a, web review 0",
+    "inspection": "Compared 340 blocks and cells and 74 notes in the canonical reader with the TeX. Tested all 198 internal links in a local Chromium preview at 320, 390 and 1320 px. Checked responses from 21 source URLs. Markdown SHA-256 a903da3a0b0af0a2758fd8bfc9317bf8d2f1869125b95da2e32bdc4965d85ce4.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Baptism of the Lord — The Star, the Dove and the Lamb"
+  },
   "gpt/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany",
    "command": [
@@ -32203,6 +32953,456 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Second Sunday after the Epiphany in the 1962 Roman Missal, a concise study"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run ed84a1ae9a890a31, web review 0",
+    "inspection": "Compared the full study, 102 table cells and 63 notes with the TeX and generated chronology. Tested section links, 11 proper anchors, note returns and table access in a local Chromium preview at 1280, 390 and 320 px. Markdown SHA-256 efd8a395918535fd4118bfae515a0257d2d32dfc2a5844b242ce48974a76692a.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Septuagesima Sunday — The Wage and the Crown"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run ed84a1ae9a890a31, web review 0",
+    "inspection": "Compared the full study, 102 table cells and 63 notes with the TeX and generated chronology. Tested section links, 11 proper anchors, note returns and table access in a local Chromium preview at 1280, 390 and 320 px. Markdown SHA-256 efd8a395918535fd4118bfae515a0257d2d32dfc2a5844b242ce48974a76692a.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Septuagesima Sunday — The Men Who Came at Dawn"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study run ed84a1ae9a890a31, web review 0",
+    "inspection": "Compared the full study, 102 table cells and 63 notes with the TeX and generated chronology. Tested section links, 11 proper anchors, note returns and table access in a local Chromium preview at 1280, 390 and 320 px. Markdown SHA-256 efd8a395918535fd4118bfae515a0257d2d32dfc2a5844b242ce48974a76692a.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Septuagesima Sunday — The First and the Last"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study run dd53a0864e8a0426, web review 0",
+    "inspection": "Compared the complete study with the TeX, including 11 appointments, 27 table rows and 71 notes. Inspected the isolated Chromium Reader at 1280 and 390 px, tested reflow from 320 to 1440 px and checked 197 fragment links. Markdown SHA-256 8e201df0a509463c826a7a627abd804dde0874699b35c478978be87d64f135a3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Sexagesima Sunday in the 1962 Roman Missal"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study run dd53a0864e8a0426, web review 0",
+    "inspection": "Compared the complete study with the TeX, including 11 appointments, 27 table rows and 71 notes. Inspected the isolated Chromium Reader at 1280 and 390 px, tested reflow from 320 to 1440 px and checked 197 fragment links. Markdown SHA-256 8e201df0a509463c826a7a627abd804dde0874699b35c478978be87d64f135a3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Sexagesima Sunday — The Care of All the Churches"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study run dd53a0864e8a0426, web review 0",
+    "inspection": "Compared the complete study with the TeX, including 11 appointments, 27 table rows and 71 notes. Inspected the isolated Chromium Reader at 1280 and 390 px, tested reflow from 320 to 1440 px and checked 197 fragment links. Markdown SHA-256 8e201df0a509463c826a7a627abd804dde0874699b35c478978be87d64f135a3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Sexagesima Sunday in the 1962 Roman Missal — Concise Study"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study run d55ee2f627395ff2, web review 0",
+    "inspection": "Compared the whole study with eight TeX components, including tables, both sets of four senses, 57 notes, references, revision and rights. Tested 47 section targets and note navigation in an isolated Chromium preview at 1440, 390 and 320 px. Markdown SHA-256 17817fad832a488384ced1b4f518c22b3c74a7432e4d527fcc03c93d56662088.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/main.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Quinquagesima Sunday — The Beggar Who Followed Jesus"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study run d55ee2f627395ff2, web review 0",
+    "inspection": "Compared the whole study with eight TeX components, including tables, both sets of four senses, 57 notes, references, revision and rights. Tested 47 section targets and note navigation in an isolated Chromium preview at 1440, 390 and 320 px. Markdown SHA-256 17817fad832a488384ced1b4f518c22b3c74a7432e4d527fcc03c93d56662088.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/homily.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-homily",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Quinquagesima Sunday — What the Beggar Wanted"
+  },
+  "gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study run d55ee2f627395ff2, web review 0",
+    "inspection": "Compared the whole study with eight TeX components, including tables, both sets of four senses, 57 notes, references, revision and rights. Tested 47 section targets and note navigation in an isolated Chromium preview at 1440, 390 and 320 px. Markdown SHA-256 17817fad832a488384ced1b4f518c22b3c74a7432e4d527fcc03c93d56662088.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima-synthesis",
+   "kind": "proper-1962",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Quinquagesima Sunday — What the Crowd Saw at Jericho"
   },
   "gpt/liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/39-trinity-sunday",
@@ -36522,9 +37722,9 @@
     "blocking_constructs": [],
     "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
     "eligibility": "eligible",
-    "inspected": "2026-12-20",
-    "inspected_by": "OpenAI GPT-6, Codex, revisión independiente de la edición web (p06es)",
-    "inspection": "Leí de principio a fin la edición web del estudio de la Sagrada Familia del ciclo B para el 27 de diciembre de 2026. La huella SHA-256 del Markdown, a623942c3914f6217bb3688c8b65f011cb2b0ac39bbe160d8fd81c379e549401, coincide con la registrada. Cotejé el HTML generado localmente con el original en TeX, incluidas las variantes litúrgicas, las dos interpretaciones con sus cuatro sentidos, las notas y la tabla de fechas y lugares. Verifiqué los enlaces internos, los 34 pasajes de Torres Amat en la transcripción y las siete traducciones propias en sus fuentes griegas o latinas. Comprobé las referencias litúrgicas, exegéticas y cronológicas en los pasajes pertinentes de las fuentes disponibles y examiné una selección de facsímiles. Para la página de la USCCB del 31 de diciembre de 2023 solo pude consultar el texto indexado por el buscador. No cotejé los ejemplares impresos del Misal estadounidense ni del Leccionario mexicano ni la reimpresión latina de 2008. La revisión se limitó al estudio extenso y no incluyó pruebas de presentación en un navegador ni en papel. No encontré discrepancias que requieran corrección.",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, revisión independiente de la cronología (p06es)",
+    "inspection": "Leí el estudio canónico completo en español y cotejé el Markdown (SHA-256 fa3c7838bd7c823def9b64450025a149a44e916d830fa75947cf9a47151c5b53) con el original en TeX, las fuentes y el apéndice generado. Examiné el HTML producido por el sitio, sin abrirlo en un navegador. Las dos interpretaciones conservan sus cuatro sentidos y el respaldo de sus fuentes. La fecha corregida concuerda con los facsímiles. Para el 31 de diciembre de 2023 comprobé las lecturas en una copia nueva de la página oficial. Faltaba la extracción histórica de 11 344 bytes para verificar su huella.",
     "record_type": "web-edition",
     "reviewed": "2026-12-15",
     "schema": 1
@@ -36572,9 +37772,9 @@
     "blocking_constructs": [],
     "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
     "eligibility": "eligible",
-    "inspected": "2026-12-20",
-    "inspected_by": "OpenAI GPT-6, Codex, revisión independiente de la edición web (p06es)",
-    "inspection": "Leí de principio a fin la edición web del estudio de la Sagrada Familia del ciclo B para el 27 de diciembre de 2026. La huella SHA-256 del Markdown, a623942c3914f6217bb3688c8b65f011cb2b0ac39bbe160d8fd81c379e549401, coincide con la registrada. Cotejé el HTML generado localmente con el original en TeX, incluidas las variantes litúrgicas, las dos interpretaciones con sus cuatro sentidos, las notas y la tabla de fechas y lugares. Verifiqué los enlaces internos, los 34 pasajes de Torres Amat en la transcripción y las siete traducciones propias en sus fuentes griegas o latinas. Comprobé las referencias litúrgicas, exegéticas y cronológicas en los pasajes pertinentes de las fuentes disponibles y examiné una selección de facsímiles. Para la página de la USCCB del 31 de diciembre de 2023 solo pude consultar el texto indexado por el buscador. No cotejé los ejemplares impresos del Misal estadounidense ni del Leccionario mexicano ni la reimpresión latina de 2008. La revisión se limitó al estudio extenso y no incluyó pruebas de presentación en un navegador ni en papel. No encontré discrepancias que requieran corrección.",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, revisión independiente de la cronología (p06es)",
+    "inspection": "Leí el estudio canónico completo en español y cotejé el Markdown (SHA-256 fa3c7838bd7c823def9b64450025a149a44e916d830fa75947cf9a47151c5b53) con el original en TeX, las fuentes y el apéndice generado. Examiné el HTML producido por el sitio, sin abrirlo en un navegador. Las dos interpretaciones conservan sus cuatro sentidos y el respaldo de sus fuentes. La fecha corregida concuerda con los facsímiles. Para el 31 de diciembre de 2023 comprobé las lecturas en una copia nueva de la página oficial. Faltaba la extracción histórica de 11 344 bytes para verificar su huella.",
     "record_type": "web-edition",
     "reviewed": "2026-12-15",
     "schema": 1
@@ -36622,9 +37822,9 @@
     "blocking_constructs": [],
     "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
     "eligibility": "eligible",
-    "inspected": "2026-12-20",
-    "inspected_by": "OpenAI GPT-6, Codex, revisión independiente de la edición web (p06es)",
-    "inspection": "Leí de principio a fin la edición web del estudio de la Sagrada Familia del ciclo B para el 27 de diciembre de 2026. La huella SHA-256 del Markdown, a623942c3914f6217bb3688c8b65f011cb2b0ac39bbe160d8fd81c379e549401, coincide con la registrada. Cotejé el HTML generado localmente con el original en TeX, incluidas las variantes litúrgicas, las dos interpretaciones con sus cuatro sentidos, las notas y la tabla de fechas y lugares. Verifiqué los enlaces internos, los 34 pasajes de Torres Amat en la transcripción y las siete traducciones propias en sus fuentes griegas o latinas. Comprobé las referencias litúrgicas, exegéticas y cronológicas en los pasajes pertinentes de las fuentes disponibles y examiné una selección de facsímiles. Para la página de la USCCB del 31 de diciembre de 2023 solo pude consultar el texto indexado por el buscador. No cotejé los ejemplares impresos del Misal estadounidense ni del Leccionario mexicano ni la reimpresión latina de 2008. La revisión se limitó al estudio extenso y no incluyó pruebas de presentación en un navegador ni en papel. No encontré discrepancias que requieran corrección.",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, revisión independiente de la cronología (p06es)",
+    "inspection": "Leí el estudio canónico completo en español y cotejé el Markdown (SHA-256 fa3c7838bd7c823def9b64450025a149a44e916d830fa75947cf9a47151c5b53) con el original en TeX, las fuentes y el apéndice generado. Examiné el HTML producido por el sitio, sin abrirlo en un navegador. Las dos interpretaciones conservan sus cuatro sentidos y el respaldo de sus fuentes. La fecha corregida concuerda con los facsímiles. Para el 31 de diciembre de 2023 comprobé las lecturas en una copia nueva de la página oficial. Faltaba la extracción histórica de 11 344 bytes para verificar su huella.",
     "record_type": "web-edition",
     "reviewed": "2026-12-15",
     "schema": 1
@@ -36959,6 +38159,156 @@
    "source_format": "latex",
    "title": "Epifanía del Señor, Misa del día. Síntesis"
   },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study v22, 6e6465f9fef6ae28, web-review-0000",
+    "inspection": "Se cotejó con el original en TeX el estudio completo de la vigilia (Markdown, SHA-256 81f03e154da56713e9d9903e35ff8acbab7354ef5360f4d78fc9088eb2824b4f), incluidas las dos interpretaciones con sus cuatro sentidos, las 24 citas, las 24 notas, los enlaces y las dos tablas. En Chromium, a 320, 390 y 1440 píxeles de ancho, se probaron la navegación interna y el desplazamiento por el inventario. Se comprobaron las direcciones de los enlaces externos sin probar su disponibilidad.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Epifanía del Señor, Misa de la vigilia"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study v22, 6e6465f9fef6ae28, web-review-0000",
+    "inspection": "Se cotejó con el original en TeX el estudio completo de la vigilia (Markdown, SHA-256 81f03e154da56713e9d9903e35ff8acbab7354ef5360f4d78fc9088eb2824b4f), incluidas las dos interpretaciones con sus cuatro sentidos, las 24 citas, las 24 notas, los enlaces y las dos tablas. En Chromium, a 320, 390 y 1440 píxeles de ancho, se probaron la navegación interna y el desplazamiento por el inventario. Se comprobaron las direcciones de los enlaces externos sin probar su disponibilidad.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Epifanía del Señor, Misa de la vigilia · Homilía"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study v22, 6e6465f9fef6ae28, web-review-0000",
+    "inspection": "Se cotejó con el original en TeX el estudio completo de la vigilia (Markdown, SHA-256 81f03e154da56713e9d9903e35ff8acbab7354ef5360f4d78fc9088eb2824b4f), incluidas las dos interpretaciones con sus cuatro sentidos, las 24 citas, las 24 notas, los enlaces y las dos tablas. En Chromium, a 320, 390 y 1440 píxeles de ancho, se probaron la navegación interna y el desplazamiento por el inventario. Se comprobaron las direcciones de los enlaces externos sin probar su disponibilidad.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Epifanía del Señor, Misa de la vigilia · Síntesis"
+  },
   "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
    "command": [
@@ -37258,6 +38608,456 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "II Domingo del Tiempo Ordinario, ciclo B. Síntesis"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study v22, 0c7ccaffcf37799d, web-review-0000",
+    "inspection": "Se cotejó con el TeX y las fuentes el estudio completo (SHA-256 ac0cbcc93f3c56328518f020689204f4df14a7160a8c2440f99bffde4dcede97), incluidos los cuatro sentidos de ambas interpretaciones, las 31 citas en bloque, las 32 notas y las tres tablas. En Chromium local, a 320, 390 y 1366 px, se comprobaron la navegación interna, las cursivas y la lista del salmo 118 (119) en la cronología. Se usó la copia fechada de las lecturas de la USCCB porque el sitio devolvió HTTP 403.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo del Tiempo Ordinario, ciclo B. Nínive y los pescadores de Galilea"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study v22, 0c7ccaffcf37799d, web-review-0000",
+    "inspection": "Se cotejó con el TeX y las fuentes el estudio completo (SHA-256 ac0cbcc93f3c56328518f020689204f4df14a7160a8c2440f99bffde4dcede97), incluidos los cuatro sentidos de ambas interpretaciones, las 31 citas en bloque, las 32 notas y las tres tablas. En Chromium local, a 320, 390 y 1366 px, se comprobaron la navegación interna, las cursivas y la lista del salmo 118 (119) en la cronología. Se usó la copia fechada de las lecturas de la USCCB porque el sitio devolvió HTTP 403.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo del Tiempo Ordinario, ciclo B. Homilía"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, proper-study v22, 0c7ccaffcf37799d, web-review-0000",
+    "inspection": "Se cotejó con el TeX y las fuentes el estudio completo (SHA-256 ac0cbcc93f3c56328518f020689204f4df14a7160a8c2440f99bffde4dcede97), incluidos los cuatro sentidos de ambas interpretaciones, las 31 citas en bloque, las 32 notas y las tres tablas. En Chromium local, a 320, 390 y 1366 px, se comprobaron la navegación interna, las cursivas y la lista del salmo 118 (119) en la cronología. Se usó la copia fechada de las lecturas de la USCCB porque el sitio devolvió HTTP 403.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "III Domingo del Tiempo Ordinario, ciclo B. Síntesis de los propios"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT, Codex, proper-study v22, 4df724ca56bac90c, web-review-0000",
+    "inspection": "Se cotejó el estudio completo con el TeX, incluidas las dos interpretaciones, sus cuatro sentidos, las 19 citas, las 27 notas y las tres tablas. En Chromium, a 1440, 390 y 320 px, se comprobaron los 57 enlaces de sección, los 24 destinos de los textos de la Misa, los enlaces de las notas y el acceso a las tablas. SHA-256 del Markdown fbc886f65c8840a271f5673e046f5c30179ecac5ec36111da07de34840804bf0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo del Tiempo Ordinario, ciclo B. La autoridad de Jesús en Cafarnaúm"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT, Codex, proper-study v22, 4df724ca56bac90c, web-review-0000",
+    "inspection": "Se cotejó el estudio completo con el TeX, incluidas las dos interpretaciones, sus cuatro sentidos, las 19 citas, las 27 notas y las tres tablas. En Chromium, a 1440, 390 y 320 px, se comprobaron los 57 enlaces de sección, los 24 destinos de los textos de la Misa, los enlaces de las notas y el acceso a las tablas. SHA-256 del Markdown fbc886f65c8840a271f5673e046f5c30179ecac5ec36111da07de34840804bf0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo del Tiempo Ordinario, ciclo B. La libertad del hombre de Cafarnaúm"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT, Codex, proper-study v22, 4df724ca56bac90c, web-review-0000",
+    "inspection": "Se cotejó el estudio completo con el TeX, incluidas las dos interpretaciones, sus cuatro sentidos, las 19 citas, las 27 notas y las tres tablas. En Chromium, a 1440, 390 y 320 px, se comprobaron los 57 enlaces de sección, los 24 destinos de los textos de la Misa, los enlaces de las notas y el acceso a las tablas. SHA-256 del Markdown fbc886f65c8840a271f5673e046f5c30179ecac5ec36111da07de34840804bf0.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "IV Domingo del Tiempo Ordinario, ciclo B. El mandato de Jesús y el consejo de san Pablo"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT · proper-study v22 · 4ffbbec866597095 · web-review-0000",
+    "inspection": "Cotejo del Markdown completo y del texto renderizado con el TeX del estudio. En Chromium, a 1440, 1024, 768, 393, 390 y 320 píxeles CSS, se comprobaron 62 destinos internos, la navegación de las notas y la lectura de las tablas. SHA-256 del Markdown b874a0754c44b20531c14517668376bbb36ff0b5e1f80e6e436068066f672399.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "V Domingo del Tiempo Ordinario, ciclo B. La casa de Simón y Andrés"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT · proper-study v22 · 4ffbbec866597095 · web-review-0000",
+    "inspection": "Cotejo del Markdown completo y del texto renderizado con el TeX del estudio. En Chromium, a 1440, 1024, 768, 393, 390 y 320 píxeles CSS, se comprobaron 62 destinos internos, la navegación de las notas y la lectura de las tablas. SHA-256 del Markdown b874a0754c44b20531c14517668376bbb36ff0b5e1f80e6e436068066f672399.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "V Domingo del Tiempo Ordinario, ciclo B. Homilía"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT · proper-study v22 · 4ffbbec866597095 · web-review-0000",
+    "inspection": "Cotejo del Markdown completo y del texto renderizado con el TeX del estudio. En Chromium, a 1440, 1024, 768, 393, 390 y 320 píxeles CSS, se comprobaron 62 destinos internos, la navegación de las notas y la lectura de las tablas. SHA-256 del Markdown b874a0754c44b20531c14517668376bbb36ff0b5e1f80e6e436068066f672399.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "V Domingo del Tiempo Ordinario, ciclo B. Síntesis"
   },
   "gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/reference/liturgical-calendar",
@@ -38907,9 +40707,9 @@
     "blocking_constructs": [],
     "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
     "eligibility": "eligible",
-    "inspected": "2026-12-20",
-    "inspected_by": "OpenAI GPT-6, Codex, independent web inspection (p06en)",
-    "inspection": "I read the complete English Holy Family, Year B study in Markdown and verified SHA-256 e40684ff52f3be31b6d72ba7c4a510dab586afcf57c412c1c9b253d998f74a07 against the conversion receipt. I compared the text, tables and notes in the locally rendered HTML with the canonical TeX and chronology records. I checked both sets of readings, their four senses, the alternative forms, headings, passage targets, notation and links. I compared the numbered Scripture excerpts with Challoner and traced the dates, places and competing proposals to the cited texts and editions. I sampled the liturgical and interpretive witnesses. Three USCCB pages blocked direct command-line requests. I checked the dated reading through a separate web retrieval and the two chapters through indexed USCCB text. This inspection covered the canonical study only. It did not include browser layout, print, a physical U.S. Lectionary or a new collation of every cited edition.",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, independent chronology review (p06en)",
+    "inspection": "I read the full English Holy Family study for Year B and matched its SHA-256 0f49cb2c8bd972e202548cdef478b7f16a10a35dd24d233d547106db52707d4b to the conversion receipt. I compared the text, tables and notes in the site renderer’s local HTML with the canonical TeX. I checked both reading sets, the shorter and longer forms, the two interpretations and their four senses, the headings, targets, references, revision and rights notice. I compared all numbered excerpts with Challoner and traced the dates, places and alternatives to the chronology records and selected witnesses, including Haydock’s printed pages 400–402. Three bishops’ links blocked command-line access. I checked the dated readings through a separate web retrieval and the two chapters in indexed USCCB text. This inspection covered the full study only. It did not include browser layout, print, a physical U.S. Lectionary or a fresh collation of every edition.",
     "record_type": "web-edition",
     "reviewed": "2026-12-14",
     "schema": 1
@@ -38957,9 +40757,9 @@
     "blocking_constructs": [],
     "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
     "eligibility": "eligible",
-    "inspected": "2026-12-20",
-    "inspected_by": "OpenAI GPT-6, Codex, independent web inspection (p06en)",
-    "inspection": "I read the complete English Holy Family, Year B study in Markdown and verified SHA-256 e40684ff52f3be31b6d72ba7c4a510dab586afcf57c412c1c9b253d998f74a07 against the conversion receipt. I compared the text, tables and notes in the locally rendered HTML with the canonical TeX and chronology records. I checked both sets of readings, their four senses, the alternative forms, headings, passage targets, notation and links. I compared the numbered Scripture excerpts with Challoner and traced the dates, places and competing proposals to the cited texts and editions. I sampled the liturgical and interpretive witnesses. Three USCCB pages blocked direct command-line requests. I checked the dated reading through a separate web retrieval and the two chapters through indexed USCCB text. This inspection covered the canonical study only. It did not include browser layout, print, a physical U.S. Lectionary or a new collation of every cited edition.",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, independent chronology review (p06en)",
+    "inspection": "I read the full English Holy Family study for Year B and matched its SHA-256 0f49cb2c8bd972e202548cdef478b7f16a10a35dd24d233d547106db52707d4b to the conversion receipt. I compared the text, tables and notes in the site renderer’s local HTML with the canonical TeX. I checked both reading sets, the shorter and longer forms, the two interpretations and their four senses, the headings, targets, references, revision and rights notice. I compared all numbered excerpts with Challoner and traced the dates, places and alternatives to the chronology records and selected witnesses, including Haydock’s printed pages 400–402. Three bishops’ links blocked command-line access. I checked the dated readings through a separate web retrieval and the two chapters in indexed USCCB text. This inspection covered the full study only. It did not include browser layout, print, a physical U.S. Lectionary or a fresh collation of every edition.",
     "record_type": "web-edition",
     "reviewed": "2026-12-14",
     "schema": 1
@@ -39007,9 +40807,9 @@
     "blocking_constructs": [],
     "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
     "eligibility": "eligible",
-    "inspected": "2026-12-20",
-    "inspected_by": "OpenAI GPT-6, Codex, independent web inspection (p06en)",
-    "inspection": "I read the complete English Holy Family, Year B study in Markdown and verified SHA-256 e40684ff52f3be31b6d72ba7c4a510dab586afcf57c412c1c9b253d998f74a07 against the conversion receipt. I compared the text, tables and notes in the locally rendered HTML with the canonical TeX and chronology records. I checked both sets of readings, their four senses, the alternative forms, headings, passage targets, notation and links. I compared the numbered Scripture excerpts with Challoner and traced the dates, places and competing proposals to the cited texts and editions. I sampled the liturgical and interpretive witnesses. Three USCCB pages blocked direct command-line requests. I checked the dated reading through a separate web retrieval and the two chapters through indexed USCCB text. This inspection covered the canonical study only. It did not include browser layout, print, a physical U.S. Lectionary or a new collation of every cited edition.",
+    "inspected": "2026-12-22",
+    "inspected_by": "OpenAI GPT-6, Codex, independent chronology review (p06en)",
+    "inspection": "I read the full English Holy Family study for Year B and matched its SHA-256 0f49cb2c8bd972e202548cdef478b7f16a10a35dd24d233d547106db52707d4b to the conversion receipt. I compared the text, tables and notes in the site renderer’s local HTML with the canonical TeX. I checked both reading sets, the shorter and longer forms, the two interpretations and their four senses, the headings, targets, references, revision and rights notice. I compared all numbered excerpts with Challoner and traced the dates, places and alternatives to the chronology records and selected witnesses, including Haydock’s printed pages 400–402. Three bishops’ links blocked command-line access. I checked the dated readings through a separate web retrieval and the two chapters in indexed USCCB text. This inspection covered the full study only. It did not include browser layout, print, a physical U.S. Lectionary or a fresh collation of every edition.",
     "record_type": "web-edition",
     "reviewed": "2026-12-14",
     "schema": 1
@@ -39343,6 +41143,156 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Epiphany of the Lord, Mass during the Day, concise study"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study run 4b201c78deca9499, web-review 0",
+    "inspection": "Compared the full study with its TeX, checked all 71 Scripture selections against Challoner and tested navigation in Chromium at 1440, 390 and 320 px. See WEB-001 for the narrow desktop table limit. Markdown SHA-256 6c195f1488defad8a6b0bd33913a1c4f15145aeaacd22371fbd7b0dd079a9965.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord at the Vigil Mass"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study run 4b201c78deca9499, web-review 0",
+    "inspection": "Compared the full study with its TeX, checked all 71 Scripture selections against Challoner and tested navigation in Chromium at 1440, 390 and 320 px. See WEB-001 for the narrow desktop table limit. Markdown SHA-256 6c195f1488defad8a6b0bd33913a1c4f15145aeaacd22371fbd7b0dd079a9965.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Homily for the Epiphany of the Lord at the Vigil Mass"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study run 4b201c78deca9499, web-review 0",
+    "inspection": "Compared the full study with its TeX, checked all 71 Scripture selections against Challoner and tested navigation in Chromium at 1440, 390 and 320 px. See WEB-001 for the narrow desktop table limit. Markdown SHA-256 6c195f1488defad8a6b0bd33913a1c4f15145aeaacd22371fbd7b0dd079a9965.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "A Concise Study of the Epiphany of the Lord at the Vigil Mass"
   },
   "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
@@ -39743,6 +41693,456 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "Second Sunday in Ordinary Time, Year B. Concise study"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run a29ab8f886cf0d53, web-review 0001",
+    "inspection": "Compared the complete study with its TeX, including both interpretations, the three tables, 26 anchors, 80 notes, 17 Challoner quotations and terminal apparatus. Checked all 49 contents links, note returns and the long Psalm references in an isolated Chromium Reader preview at 1440, 1024, 768, 760, 390 and 320 CSS pixels. Markdown SHA-256 040e2a3efd8a3223d84b848eacc4cfe5c5f9e03b0d01a9bf2c4090622d3ff4fb.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday in Ordinary Time, Year B"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run a29ab8f886cf0d53, web-review 0001",
+    "inspection": "Compared the complete study with its TeX, including both interpretations, the three tables, 26 anchors, 80 notes, 17 Challoner quotations and terminal apparatus. Checked all 49 contents links, note returns and the long Psalm references in an isolated Chromium Reader preview at 1440, 1024, 768, 760, 390 and 320 CSS pixels. Markdown SHA-256 040e2a3efd8a3223d84b848eacc4cfe5c5f9e03b0d01a9bf2c4090622d3ff4fb.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday in Ordinary Time, Year B. The men who stayed in the boat"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run a29ab8f886cf0d53, web-review 0001",
+    "inspection": "Compared the complete study with its TeX, including both interpretations, the three tables, 26 anchors, 80 notes, 17 Challoner quotations and terminal apparatus. Checked all 49 contents links, note returns and the long Psalm references in an isolated Chromium Reader preview at 1440, 1024, 768, 760, 390 and 320 CSS pixels. Markdown SHA-256 040e2a3efd8a3223d84b848eacc4cfe5c5f9e03b0d01a9bf2c4090622d3ff4fb.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Third Sunday in Ordinary Time, Year B. Concise study"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run e30a64c71ce13234, web-review 0000",
+    "inspection": "Compared the rendered study with its TeX, including both interpretations, their four senses, three tables and 14 Challoner passages. In an isolated Chromium preview at 1366, 320 and 390 CSS pixels, checked 50 contents links, 24 appointed anchors, 69 note pairs, chronology reflow and local table scrolling. Markdown SHA-256 a18478d2f500e8298ac15f2d1512b53e9295d118750d390e68d036e1f0098492.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday in Ordinary Time, Year B"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run e30a64c71ce13234, web-review 0000",
+    "inspection": "Compared the rendered study with its TeX, including both interpretations, their four senses, three tables and 14 Challoner passages. In an isolated Chromium preview at 1366, 320 and 390 CSS pixels, checked 50 contents links, 24 appointed anchors, 69 note pairs, chronology reflow and local table scrolling. Markdown SHA-256 a18478d2f500e8298ac15f2d1512b53e9295d118750d390e68d036e1f0098492.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday in Ordinary Time, Year B. The command Saint Paul would not give"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run e30a64c71ce13234, web-review 0000",
+    "inspection": "Compared the rendered study with its TeX, including both interpretations, their four senses, three tables and 14 Challoner passages. In an isolated Chromium preview at 1366, 320 and 390 CSS pixels, checked 50 contents links, 24 appointed anchors, 69 note pairs, chronology reflow and local table scrolling. Markdown SHA-256 a18478d2f500e8298ac15f2d1512b53e9295d118750d390e68d036e1f0098492.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fourth Sunday in Ordinary Time, Year B. Concise study"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run f5c2aaac6c1a6df2, web-review 0000",
+    "inspection": "Compared the complete study conversion with its TeX and all 16 Scripture blocks with Challoner. Checked three tables, 51 contents targets, 25 appointed anchors and 88 note pairs in an isolated Chromium preview at 1366, 390 and 320 CSS pixels. Markdown SHA-256 d7a3e2a707dfcdc3218fd778e8b5d9b3a7bbb9817a06fa07f01bd55cb6e30583.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/main.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "edition": "main",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fifth Sunday in Ordinary Time, Year B"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run f5c2aaac6c1a6df2, web-review 0000",
+    "inspection": "Compared the complete study conversion with its TeX and all 16 Scripture blocks with Challoner. Checked three tables, 51 contents targets, 25 appointed anchors and 88 note pairs in an isolated Chromium preview at 1366, 390 and 320 CSS pixels. Markdown SHA-256 d7a3e2a707dfcdc3218fd778e8b5d9b3a7bbb9817a06fa07f01bd55cb6e30583.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/homily.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-homily",
+   "edition": "homily",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fifth Sunday in Ordinary Time, Year B. The prayers of a sick friend"
+  },
+  "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "eligibility": "eligible",
+    "inspected": "2026-12-22",
+    "inspected_by": "GPT, proper-study v22 run f5c2aaac6c1a6df2, web-review 0000",
+    "inspection": "Compared the complete study conversion with its TeX and all 16 Scripture blocks with Challoner. Checked three tables, 51 contents targets, 25 appointed anchors and 88 note pairs in an isolated Chromium preview at 1366, 390 and 320 CSS pixels. Markdown SHA-256 d7a3e2a707dfcdc3218fd778e8b5d9b3a7bbb9817a06fa07f01bd55cb6e30583.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-22",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/generation-metadata.tex",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/proper-components.toml",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gpt",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Fifth Sunday in Ordinary Time, Year B. Concise study"
   },
   "gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s37-eleventh-sunday-in-ordinary-time-year-a": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s37-eleventh-sunday-in-ordinary-time-year-a",
