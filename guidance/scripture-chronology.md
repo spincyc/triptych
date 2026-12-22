@@ -1525,7 +1525,8 @@ wording. Both versions use the same Scripture addresses and dates.
 
 A description appears with the undated occasion or narrated event. Use
 `dated_occasion: true` to distinguish episodes within a dated narrative,
-historical setting or superscription. When a psalm title names an episode
+historical setting, utterance or superscription. For instance, Moses speaks
+in Moab about what Israel asked at Horeb. When a psalm title names an episode
 within a reign, keep the date with the reign and mark any uncertainty
 about the year of the episode in the caption.
 For example, Luke’s account of the birth and his account of the shepherds’

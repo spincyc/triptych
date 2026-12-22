@@ -88,6 +88,30 @@ class SharedTableTests(unittest.TestCase):
         self.assertIn(caption.sources[0], dated.context_sources)
         self.assertEqual(chronology.orientation_date(original), chronology.orientation_date(dated))
 
+    def test_opening_utterance_requires_opt_in_and_keeps_its_date(self):
+        found = chronology.dossier(BASE + "48-eighth-after-pentecost", provider="gpt")
+        element = next(e for e in found.elements if "Ps.17.28" in e.loci)
+        claims = tuple(c for c in element.claims if c.relation == "utterance")
+        spoken = element._replace(claims=claims, publication_claims=claims)
+        caption = corpus.OrientationContext(
+            (corpus.Span("vulgate", "Ps", 17, 28, 32),),
+            "David sings of deliverance from Saul", ("bible:douay-rheims:Ps.17.1",),
+            "The title names Saul among David’s enemies.")
+
+        def opening(context):
+            passage = found._replace(elements=(spoken,), orientation_contexts=(context,),
+                                     profile_comparisons=(), anchor_contexts=())
+            row = chronology.orientation_rows(passage, chronology.ORIENTATION_V4)[0]
+            self.assertEqual(row.group.relation, "utterance")
+            return row
+
+        original = opening(caption)
+        dated = opening(caption._replace(dated_occasion=True))
+        self.assertFalse(original.context_label)
+        self.assertEqual(dated.context_label, caption.label)
+        self.assertIn(caption.sources[0], dated.context_sources)
+        self.assertEqual(chronology.orientation_date(original), chronology.orientation_date(dated))
+
     def test_attestation_keeps_its_passage_caption_and_witness_date(self):
         document = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
                     "propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b")

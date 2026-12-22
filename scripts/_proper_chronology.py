@@ -1988,6 +1988,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             context = contexts.get((passage.element_key, passage.loci[0]))
             if context and (
                 (occasion and (not row.group.claims or (start and context.dated_occasion)))
+                or (start and row.group.relation == "utterance" and context.dated_occasion)
                 or (start and textual and row.passages not in undated_occasions)
             ):
                 row = row._replace(context_label=context.label, context_sources=tuple(
