@@ -9,6 +9,8 @@ from __future__ import annotations
 import argparse
 import fcntl
 import hashlib
+import importlib.machinery
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -73,6 +75,23 @@ def _run(argv: list[str], root: Path, *, log: Path | None = None) -> str:
         location = f"; log: {log}" if log is not None else ""
         raise PrintError(f"{argv[0]} failed ({result.returncode}){location}: {detail}")
     return result.stdout
+
+
+_DEFAULT_RUN = _run
+_GENERATION_METADATA_MODULE = None
+
+
+def _generation_metadata_module():
+    global _GENERATION_METADATA_MODULE
+    if _GENERATION_METADATA_MODULE is None:
+        tool_path = ROOT / "tools" / "check-generation-metadata"
+        loader = importlib.machinery.SourceFileLoader("_print_check_generation_metadata", str(tool_path))
+        spec = importlib.util.spec_from_loader(loader.name, loader)
+        module = importlib.util.module_from_spec(spec)
+        sys.modules[loader.name] = module
+        loader.exec_module(module)
+        _GENERATION_METADATA_MODULE = module
+    return _GENERATION_METADATA_MODULE
 
 
 def _tool(root: Path, name: str, *arguments: str) -> list[str]:
@@ -471,13 +490,27 @@ def check_many(recipes: list[dict], *, root: Path = ROOT, jobs: int | None = Non
     recipes = list(recipes)
     publications = [recipe for recipe in recipes if recipe["family"] == "publication"]
 
-    def metadata_gate(recipe: dict) -> PrintError | None:
-        try:
-            _run(_tool(root, "check-generation-metadata", "--provider", recipe["provider"],
-                       "--document", recipe["document"]), root)
-        except PrintError as error:
-            return error
-        return None
+    in_process = root == ROOT and _run is _DEFAULT_RUN
+    if in_process:
+        audit_document = _generation_metadata_module().audit_document
+
+        def metadata_gate(recipe: dict) -> PrintError | None:
+            try:
+                audit_document(root / "src" / recipe["provider"], recipe["document"])
+            except (OSError, ValueError) as error:
+                return PrintError(
+                    f"{root / 'tools' / 'check-generation-metadata'} failed (1): "
+                    f"metadata error: {recipe['document']}: {error}"
+                )
+            return None
+    else:
+        def metadata_gate(recipe: dict) -> PrintError | None:
+            try:
+                _run(_tool(root, "check-generation-metadata", "--provider", recipe["provider"],
+                           "--document", recipe["document"]), root)
+            except PrintError as error:
+                return error
+            return None
 
     # Each edition's gate is its own read-only process, so they run side by
     # side; the first failure in selection order is the one raised.

@@ -4,13 +4,14 @@
 from __future__ import annotations
 
 import argparse
-from concurrent.futures import Future, ThreadPoolExecutor
+from concurrent.futures import Future, ProcessPoolExecutor, ThreadPoolExecutor
 from contextlib import ExitStack, contextmanager, nullcontext
 from contextvars import copy_context
 import hashlib
 import html
 from html.parser import HTMLParser
 import json
+import multiprocessing
 import os
 import posixpath
 import re
@@ -1379,6 +1380,25 @@ def document_pages(keys: set[tuple[str, str]] | None = None) -> dict[str, str]:
 def included_document_pages(included_ids: set[tuple[str, str]]) -> dict[str, str]:
     """Return the document pages this artifact actually renders."""
     return document_pages(eligible_document_ids() & set(included_ids))
+
+
+def _parallel_workers(count: int, *, minimum: int = 16) -> int:
+    if count < minimum:
+        return 1
+    available = getattr(os, "process_cpu_count", os.cpu_count)() or 1
+    return max(1, min(8, available, count))
+
+
+def _can_fork_worker(worker_fn) -> bool:
+    if "fork" not in multiprocessing.get_all_start_methods():
+        return False
+    module = sys.modules.get(worker_fn.__module__)
+    return module is not None and getattr(module, worker_fn.__name__, None) is worker_fn
+
+
+def _path_stat_signature(path: Path) -> tuple[int, int, int, int, int]:
+    st = path.stat()
+    return (st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, st.st_ctime_ns)
 
 
 def held_source_inventory(name: str, derive: Callable[[], object]):
@@ -3266,6 +3286,18 @@ def validate_liturgical_public_data(
     )
 
 
+_EXECUTION_KEY_MARKERS = (
+    b"source_local_actor_sequences",
+    b"publication_owner",
+    b"conclusion_execution",
+    b"name_execution_source_coverage",
+    b"name_execution_sources",
+    b"execution_source_coverage",
+    b"execution_sources",
+    b"\\u",
+)
+
+
 def _validate_liturgical_public_data(
     path: Path, *, logical_relative: str | None,
     proper_reader_binding: str | None = None, quarantine_match: Callable[[str], str | None] | None,
@@ -3290,8 +3322,9 @@ def _validate_liturgical_public_data(
     try:
         raw = path.read_bytes()
         source_hash = hashlib.sha256(raw).hexdigest()
-        payload = json.loads(gunzip_bytes(raw).decode("utf-8"))
+        plain_bytes = gunzip_bytes(raw)
         del raw
+        payload = json.loads(plain_bytes.decode("utf-8"))
     except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as exc:
         raise ReleaseError(f"cannot read liturgical structure {label}: {exc}") from exc
     reader_metadata = parts[:3] == ("structure", "propers", "reader")
@@ -3532,7 +3565,9 @@ def _validate_liturgical_public_data(
                     except (ValueError, KeyError, TypeError) as error:
                         raise ReleaseError(f"{label} {_address(trail)}: {error}") from error
                 visit_execution(item, trail + (key,), mass_key, active_calendar)
-    visit_execution(payload)
+    if any(marker in plain_bytes for marker in _EXECUTION_KEY_MARKERS):
+        visit_execution(payload)
+    del plain_bytes
     # The recursive walkers close over themselves. Break their cycles as
     # soon as each finishes so a scan never queues decoded packs (or their
     # source tables) for a later cyclic garbage collection.
@@ -4484,6 +4519,24 @@ def _validated_font_assets(mapping: dict[str, PurePosixPath], kind: str) -> dict
     return files
 
 
+_FORK_WEB_DATA_STATE = None
+
+
+def _validate_web_data_worker(item: tuple[str, Path]) -> tuple[str, str | None, str | None]:
+    relative, path = item
+    quarantine_match, conclusions = _FORK_WEB_DATA_STATE
+    try:
+        digest = _validate_liturgical_public_data(
+            path,
+            logical_relative=relative,
+            quarantine_match=quarantine_match,
+            conclusions=conclusions,
+        )
+        return relative, digest, None
+    except ReleaseError as exc:
+        return relative, None, str(exc)
+
+
 def _scan_web_data_files() -> dict[str, Path]:
     """Walk the repository for the copied data inputs, validating every one."""
     if not web_data_manifest_path().is_file():
@@ -4517,7 +4570,9 @@ def _scan_web_data_files() -> dict[str, Path]:
     quarantine_signature, quarantined_text_hashes = _quarantine_fingerprints()
     conclusions = _ConclusionSources()
     quarantine_match = _quarantine_matcher(quarantined_text_hashes)
-    reader_metadata, validated_sources = [], {}
+    reader_metadata: list[tuple[str, Path]] = []
+    non_reader: list[tuple[str, Path]] = []
+    validated_sources: dict[str, str | None] = {}
     for relative, path in inputs:
         if path.is_dir() and not path.is_symlink():
             continue
@@ -4531,16 +4586,60 @@ def _scan_web_data_files() -> dict[str, Path]:
         if PurePosixPath(relative).parts[:3] == ("structure", "propers", "reader"):
             reader_metadata.append((relative, path))
         else:
+            non_reader.append((relative, path))
+        files[(SITE_DATA_ROOT / relative).as_posix()] = path
+    workers = _parallel_workers(len(non_reader), minimum=32)
+    if workers > 1 and _can_fork_worker(_validate_web_data_worker):
+        # Warm shared read-only conclusion tables once before fork so workers
+        # share them copy-on-write and check_current() validates them afterward.
+        conclusions.authority_rows()
+        _ = conclusions.protected_identities
+        global _FORK_WEB_DATA_STATE
+        _FORK_WEB_DATA_STATE = (quarantine_match, conclusions)
+        try:
+            ctx = multiprocessing.get_context("fork")
+            with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+                results = list(pool.map(_validate_web_data_worker, non_reader, chunksize=16))
+        finally:
+            _FORK_WEB_DATA_STATE = None
+        for relative, digest, error in results:
+            if error is not None:
+                raise ReleaseError(error)
+            validated_sources[relative] = digest
+    else:
+        for relative, path in non_reader:
             validated_sources[relative] = _validate_liturgical_public_data(
                 path, logical_relative=relative, quarantine_match=quarantine_match, conclusions=conclusions,
             )
-        files[(SITE_DATA_ROOT / relative).as_posix()] = path
+    if _HELD_SOURCE_INVENTORIES:
+        retained_hashes = held_source_inventory("validated-web-data-hashes", dict)
+        for relative, path in non_reader:
+            digest = validated_sources.get(relative)
+            if digest is not None:
+                try:
+                    retained_hashes[(SITE_DATA_ROOT / relative).as_posix()] = (
+                        str(path),
+                        _path_stat_signature(path),
+                        digest,
+                    )
+                except OSError:
+                    pass
     reader_bindings = validate_propers_read_payload_sources(data_root, validated_sources=validated_sources)
     for relative, path in reader_metadata:
-        _validate_liturgical_public_data(
+        digest = _validate_liturgical_public_data(
             path, logical_relative=relative, proper_reader_binding=reader_bindings.get(relative),
             quarantine_match=quarantine_match, conclusions=conclusions,
         )
+        if _HELD_SOURCE_INVENTORIES and digest is not None:
+            retained_hashes = held_source_inventory("validated-web-data-hashes", dict)
+            try:
+                retained_hashes[(SITE_DATA_ROOT / relative).as_posix()] = (
+                    str(path),
+                    _path_stat_signature(path),
+                    digest,
+                )
+            except OSError:
+                pass
     conclusions.check_current()
     if _quarantine_fingerprints()[0] != quarantine_signature:
         raise ReleaseError("postconciliar quarantine inputs changed during the public data scan")
@@ -4605,14 +4704,19 @@ def bible_book_pack_sources() -> dict[str, tuple[tuple[str, Path], ...]]:
     return packs
 
 
-def bible_book_pack_bytes(chapter_sources: tuple[tuple[str, Path], ...]) -> bytes:
-    """Serialize one offered Bible book's chapters into a deterministic .json.gz pack."""
+def _bible_book_pack_payload(chapter_sources: tuple[tuple[str, Path], ...]) -> tuple[bytes, bytes]:
+    """Serialize one offered Bible book's chapters into (plain_json_bytes, gzipped_bytes)."""
     from _gzip_packs import canonical_json_bytes, gzip_bytes
     chapters = {}
     for stem, path in chapter_sources:
         chapters[stem] = json.loads(path.read_text(encoding="utf-8"))
-    payload = {"schema": BIBLE_BOOK_PACK_SCHEMA, "chapters": chapters}
-    return gzip_bytes(canonical_json_bytes(payload))
+    plain = canonical_json_bytes({"schema": BIBLE_BOOK_PACK_SCHEMA, "chapters": chapters})
+    return plain, gzip_bytes(plain)
+
+
+def bible_book_pack_bytes(chapter_sources: tuple[tuple[str, Path], ...]) -> bytes:
+    """Serialize one offered Bible book's chapters into a deterministic .json.gz pack."""
+    return _bible_book_pack_payload(chapter_sources)[1]
 
 
 def bible_source_paths() -> set[str]:
@@ -9203,6 +9307,29 @@ def parsed_html(path: Path) -> LinkParser:
     return parser
 
 
+def _parse_html_fields_worker(path: Path) -> tuple[Path, list[str], list[str], set[str], list[str]]:
+    parser = parsed_html(path)
+    return path, parser.links, parser.anchors, parser.ids, parser.duplicate_ids
+
+
+def _bulk_parsed_html(paths: list[Path]) -> dict[Path, LinkParser]:
+    workers = _parallel_workers(len(paths), minimum=32)
+    if workers > 1 and _can_fork_worker(_parse_html_fields_worker):
+        ctx = multiprocessing.get_context("fork")
+        with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+            rows = list(pool.map(_parse_html_fields_worker, paths, chunksize=16))
+        result: dict[Path, LinkParser] = {}
+        for path, links, anchors, ids, duplicate_ids in rows:
+            parser = LinkParser()
+            parser.links = links
+            parser.anchors = anchors
+            parser.ids = ids
+            parser.duplicate_ids = duplicate_ids
+            result[path] = parser
+        return result
+    return {path: parsed_html(path) for path in paths}
+
+
 def _day_language_fragments(output: Path) -> set[str]:
     """Catalog links set a Bible and its prayer language, leaving the missal to the reader."""
     def read(relative: str) -> dict:
@@ -9382,6 +9509,7 @@ def verify_catalog_reachability(
 def verify_web_data(
     output: Path, pdf_aliases: dict[str, str] | None = None, *,
     inspect_pack: Callable[[str, str], None] | None = None,
+    inspect_bible_pack: Callable[[str, str], None] | None = None,
 ) -> list[str]:
     """Compare copied machinery and data with independently validated inputs."""
     expected = web_data_files()
@@ -9398,29 +9526,73 @@ def verify_web_data(
         for path in data_root.rglob("*")
         if path.is_file()
     }
-    for relative, source in sorted(expected.items()):
+    retained_hashes = (
+        held_source_inventory("validated-web-data-hashes", dict)
+        if _HELD_SOURCE_INVENTORIES else {}
+    )
+    expected_items = sorted(expected.items())
+
+    def _check_copied_web_data(item: tuple[str, Path]) -> str | None:
+        relative, source = item
         artifact = output / relative
+        if not artifact.is_file():
+            return None
         # Presence is owned by the exact artifact file-set check. This parity
         # check independently authenticates every copied byte, including JS and
         # CSS outside the data root; regenerating artifact-local checksums must
         # not make a modified browser program acceptable.
         projection = projected_web_data(relative, source, pdf_aliases)
-        expected_hash = (
-            hashlib.sha256(projection.encode("utf-8")).hexdigest()
-            if projection is not None else sha256(source)
-        )
-        if artifact.is_file() and sha256(artifact) != expected_hash:
-            errors.append(
-                f"{relative}: copied browser/data file does not match its repository source"
-            )
-    for relative, chapters in sorted(bible_book_pack_sources().items()):
+        if projection is not None:
+            expected_hash = hashlib.sha256(projection.encode("utf-8")).hexdigest()
+        else:
+            cached = retained_hashes.get(relative)
+            if cached is not None and cached[0] == str(source):
+                try:
+                    expected_hash = cached[2] if _path_stat_signature(source) == cached[1] else sha256(source)
+                except OSError:
+                    expected_hash = sha256(source)
+            else:
+                expected_hash = sha256(source)
+        if sha256(artifact) != expected_hash:
+            return f"{relative}: copied browser/data file does not match its repository source"
+        return None
+
+    copy_workers = _parallel_workers(len(expected_items), minimum=32)
+    if copy_workers > 1:
+        with ThreadPoolExecutor(max_workers=copy_workers) as pool:
+            for problem in pool.map(_check_copied_web_data, expected_items):
+                if problem is not None:
+                    errors.append(problem)
+    else:
+        for item in expected_items:
+            problem = _check_copied_web_data(item)
+            if problem is not None:
+                errors.append(problem)
+
+    pack_items = sorted(bible_book_pack_sources().items())
+
+    def _check_bible_pack(item: tuple[str, tuple[tuple[str, Path], ...]]) -> tuple[str, str | None, str | None]:
+        relative, chapters = item
         artifact = output / relative
-        if artifact.is_file():
-            expected_hash = hashlib.sha256(bible_book_pack_bytes(chapters)).hexdigest()
-            if sha256(artifact) != expected_hash:
-                errors.append(
-                    f"{relative}: packed Bible book does not match its canonical chapter sources"
-                )
+        if not artifact.is_file():
+            return relative, None, None
+        plain_bytes, packed_bytes = _bible_book_pack_payload(chapters)
+        expected_hash = hashlib.sha256(packed_bytes).hexdigest()
+        if sha256(artifact) != expected_hash:
+            return relative, f"{relative}: packed Bible book does not match its canonical chapter sources", None
+        return relative, None, plain_bytes.decode("utf-8") if inspect_bible_pack is not None else None
+
+    pack_workers = _parallel_workers(len(pack_items), minimum=8)
+    if pack_workers > 1:
+        with ThreadPoolExecutor(max_workers=pack_workers) as pool:
+            pack_results = list(pool.map(_check_bible_pack, pack_items))
+    else:
+        pack_results = [_check_bible_pack(item) for item in pack_items]
+    for relative, problem, plain_text in pack_results:
+        if problem is not None:
+            errors.append(problem)
+        elif plain_text is not None and inspect_bible_pack is not None:
+            inspect_bible_pack(relative, plain_text)
 
     manifest_relative = (SITE_DATA_ROOT / "bibles.json").as_posix()
     if manifest_relative not in actual:
@@ -9630,9 +9802,15 @@ def write_checksums(output: Path) -> None:
 
 def expected_checksum_text(output: Path) -> str:
     checksum_path = output / "SHA256SUMS"
-    lines = []
-    for path in sorted(item for item in output.rglob("*") if item.is_file() and item != checksum_path):
-        lines.append(f"{sha256(path)}  {path.relative_to(output).as_posix()}")
+    paths = sorted(item for item in output.rglob("*") if item.is_file() and item != checksum_path)
+    workers = _parallel_workers(len(paths), minimum=32)
+    if workers > 1:
+        def _entry(path: Path) -> str:
+            return f"{sha256(path)}  {path.relative_to(output).as_posix()}"
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            lines = list(pool.map(_entry, paths))
+    else:
+        lines = [f"{sha256(path)}  {path.relative_to(output).as_posix()}" for path in paths]
     return "\n".join(lines) + "\n"
 
 
@@ -9904,6 +10082,47 @@ def _verify_output_contents(
             _require_artifact_topology_matches(output_fd, topology)
 
 
+_FORK_SOURCE_PAGE_STATE = None
+
+
+def _render_source_page_worker(item: tuple[str, str]) -> tuple[str, str, str]:
+    source, route = item
+    included_ids, preview, authorization, digest_only = _FORK_SOURCE_PAGE_STATE
+    page = render_source_page(source, route, included_ids, preview, authorization)
+    if digest_only:
+        return source, route, hashlib.sha256(page.encode("utf-8")).hexdigest()
+    return source, route, page
+
+
+def _render_source_pages_batch(
+    pages: dict[str, str],
+    included_ids: set[tuple[str, str]],
+    preview: bool,
+    authorization: dict,
+    *,
+    digest_only: bool,
+) -> dict[tuple[str, str], str]:
+    items = list(pages.items())
+    workers = _parallel_workers(len(items), minimum=16)
+    if workers > 1 and _can_fork_worker(_render_source_page_worker):
+        global _FORK_SOURCE_PAGE_STATE
+        _FORK_SOURCE_PAGE_STATE = (included_ids, preview, authorization, digest_only)
+        try:
+            ctx = multiprocessing.get_context("fork")
+            with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+                rows = list(pool.map(_render_source_page_worker, items, chunksize=8))
+        finally:
+            _FORK_SOURCE_PAGE_STATE = None
+        return {(source, route): value for source, route, value in rows}
+    result: dict[tuple[str, str], str] = {}
+    for source, route in items:
+        page = render_source_page(source, route, included_ids, preview, authorization)
+        result[(source, route)] = (
+            hashlib.sha256(page.encode("utf-8")).hexdigest() if digest_only else page
+        )
+    return result
+
+
 def _verification_source_page_renderer(included_ids, preview, authorization, *, prepare=False):
     """Keep only SHA-256 expectations from this verifier's canonical UTF-8 HTML."""
     def render(source, route):
@@ -9911,16 +10130,17 @@ def _verification_source_page_renderer(included_ids, preview, authorization, *, 
         return hashlib.sha256(page.encode("utf-8")).hexdigest()
 
     retained = held_source_inventory("verified-source-page-expectations", dict)
-    if not retained and not prepare:
-        return render
     # Refreshed policy objects compare by value. Include the entire authorization,
     # including its approved source hashes, not only the fields rendered today.
     binding = (frozenset(included_ids), preview, hashlib.sha256(json.dumps(
         authorization, sort_keys=True, ensure_ascii=False,
     ).encode("utf-8")).digest())
-    if prepare:
+    if prepare or binding not in retained:
         pages = {**PAGE_MAP, **included_document_pages(included_ids)}
-        retained[binding] = {(source, route): render(source, route) for source, route in pages.items()}
+        if prepare or _parallel_workers(len(pages), minimum=16) > 1:
+            retained[binding] = _render_source_pages_batch(
+                pages, included_ids, preview, authorization, digest_only=True,
+            )
     expected = retained.get(binding, {})
     def lookup(source, route):
         key = (source, route)
@@ -10086,8 +10306,18 @@ def _verify_snapshot_contents(
             artifact_path = output / card["destination"]
             if artifact_path.is_file() and sha256(artifact_path) != card["sha256"]:
                 errors.append(f"{card['destination']}: gallery PNG does not match canonical bytes")
-    if calendar_ics_declared():
-        expected_ics = calendar_ics_payloads()
+    has_calendar_ics = calendar_ics_declared()
+    has_rp_ics = reading_plan_ics_declared()
+    if has_calendar_ics and has_rp_ics:
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            f_cal = pool.submit(copy_context().run, calendar_ics_payloads)
+            f_rp = pool.submit(copy_context().run, reading_plan_ics_payloads)
+            expected_ics = f_cal.result()
+            expected_rp_ics = f_rp.result()
+    else:
+        expected_ics = calendar_ics_payloads() if has_calendar_ics else None
+        expected_rp_ics = reading_plan_ics_payloads() if has_rp_ics else None
+    if has_calendar_ics and expected_ics is not None:
         for route, item in expected_ics.items():
             artifact_path = output / route
             if artifact_path.is_file() and sha256(artifact_path) != item["sha256"]:
@@ -10098,8 +10328,7 @@ def _verify_snapshot_contents(
                 encoding="utf-8", errors="replace"
             ) != expected_page:
                 errors.append(f"{route}: generated calendar page does not match canonical inputs")
-    if reading_plan_ics_declared():
-        expected_rp_ics = reading_plan_ics_payloads()
+    if has_rp_ics and expected_rp_ics is not None:
         for route, item in expected_rp_ics.items():
             artifact_path = output / route
             if artifact_path.is_file() and sha256(artifact_path) != item["sha256"]:
@@ -10186,7 +10415,17 @@ def _verify_snapshot_contents(
     # Privacy, fragment and catalog checks read the same private artifact
     # snapshot. Discard its parsed links and anchors with this verification.
     from _gzip_packs import gunzip_bytes
-    parse_html = cache(parsed_html)
+    html_files = sorted(p.resolve() for p in output.rglob("*.html") if p.is_file())
+    preparsed_html = _bulk_parsed_html(html_files)
+
+    def parse_html(path: Path) -> LinkParser:
+        key = path.resolve()
+        hit = preparsed_html.get(key)
+        if hit is not None:
+            return hit
+        parsed = parsed_html(path)
+        preparsed_html[key] = parsed
+        return parsed
 
     def inspect_artifact_text(path: Path, relative: str, text: str) -> None:
         is_gzip_json = path.name.endswith(".json.gz")
@@ -10232,7 +10471,7 @@ def _verify_snapshot_contents(
         inspect_artifact_text(output / relative, relative, text)
         inspected_packs.add(relative)
 
-    errors.extend(verify_web_data(output, pdf_aliases, inspect_pack=inspect_pack))
+    errors.extend(verify_web_data(output, pdf_aliases, inspect_pack=inspect_pack, inspect_bible_pack=inspect_pack))
     # Only an actual inspection above exempts a file from this pass. This
     # includes unexpected packs, invalid UTF-8, and early manifest failures.
     for path in output.rglob("*"):
@@ -10730,8 +10969,16 @@ def assemble_web_data(
             writer.copy(source, destination_relative)
         else:
             writer.text(destination_relative, projection)
-    for destination_relative, chapter_sources in sorted(book_packs.items()):
-        writer.bytes(destination_relative, bible_book_pack_bytes(chapter_sources))
+    pack_items = sorted(book_packs.items())
+    pack_workers = _parallel_workers(len(pack_items), minimum=8)
+    if pack_workers > 1:
+        with ThreadPoolExecutor(max_workers=pack_workers) as pool:
+            packed = list(pool.map(lambda pair: (pair[0], bible_book_pack_bytes(pair[1])), pack_items))
+        for destination_relative, payload in packed:
+            writer.bytes(destination_relative, payload)
+    else:
+        for destination_relative, chapter_sources in pack_items:
+            writer.bytes(destination_relative, bible_book_pack_bytes(chapter_sources))
     for output_relative, source in sorted(web_browser_pages().items()):
         writer.text(
             output_relative,
@@ -10782,17 +11029,11 @@ def _build_site_contents(
     rendered_pages = {**PAGE_MAP, **included_document_pages(included_ids)}
     rendered_routes = set(rendered_pages.values())
     reader_routes = publication_reader_routes(included_ids)
+    rendered_html = _render_source_pages_batch(
+        rendered_pages, included_ids, preview, authorization, digest_only=False,
+    )
     for source_relative, output_relative in rendered_pages.items():
-        writer.text(
-            output_relative,
-            render_source_page(
-                source_relative,
-                output_relative,
-                included_ids,
-                preview,
-                authorization,
-            ),
-        )
+        writer.text(output_relative, rendered_html[(source_relative, output_relative)])
     for figure, path in included_web_figures(included_ids).items():
         writer.copy(path, web_figure_route(figure))
     for provider, leaf in included:
@@ -10823,14 +11064,23 @@ def _build_site_contents(
             POSTCONCILIAR_PICTORIAL_GALLERY_OUTPUT,
             render_postconciliar_pictorial_gallery(preview, authorization, native_assets=native_assets),
         )
-    if calendar_ics_declared():
-        ics_payloads = calendar_ics_payloads()
+    has_calendar_ics = calendar_ics_declared()
+    has_rp_ics = reading_plan_ics_declared()
+    if has_calendar_ics and has_rp_ics:
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            f_cal = pool.submit(copy_context().run, calendar_ics_payloads)
+            f_rp = pool.submit(copy_context().run, reading_plan_ics_payloads)
+            ics_payloads = f_cal.result()
+            rp_ics_payloads = f_rp.result()
+    else:
+        ics_payloads = calendar_ics_payloads() if has_calendar_ics else None
+        rp_ics_payloads = reading_plan_ics_payloads() if has_rp_ics else None
+    if has_calendar_ics and ics_payloads is not None:
         for route, item in ics_payloads.items():
             writer.bytes(route, item["bytes"])
         for language, route in CALENDAR_ICS_PAGES.items():
             writer.text(route, render_calendar_ics_page(preview, authorization, ics_payloads, language))
-    if reading_plan_ics_declared():
-        rp_ics_payloads = reading_plan_ics_payloads()
+    if has_rp_ics and rp_ics_payloads is not None:
         for route, item in rp_ics_payloads.items():
             writer.bytes(route, item["bytes"])
         for language, route in READING_PLAN_ICS_PAGES.items():

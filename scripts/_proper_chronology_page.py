@@ -517,7 +517,7 @@ def reader_source_text(text: str) -> str:
 
 def _reader_token(token: str) -> str | None:
     """A locus's book token, or the one canon token it uniquely abbreviates ("1K")."""
-    tokens = [book["token"] for book in wiring._canon.books()]
+    tokens = tuple(wiring._tokens().values())
     if token in tokens:
         return token
     matches = [candidate for candidate in tokens if candidate.startswith(token)]
@@ -573,23 +573,16 @@ def source_label(source: str, root: Path = wiring.ROOT, *, reader: bool = False)
             title = reader_source_text(title)
         return f"{title}, {_locus(locus)}" if title and locus else source
     root_str = str(root)
-    record = _direct_source_record(root_str, source)
+    records = _source_records(root_str)
+    record = records.get(source)
     if record is None:
-        records = _source_records(root_str)
-        record = records.get(source)
-        if record is None:
-            return source
-        kind = record.get("record_type")
-        edition = record if kind == "edition" else records.get(record.get("edition_id", ""))
+        return source
+    kind = record.get("record_type")
+    if kind == "edition":
+        edition = record
     else:
-        kind = record.get("record_type")
-        if kind == "edition":
-            edition = record
-        else:
-            edition_id = record.get("edition_id", "")
-            edition = _direct_source_record(root_str, edition_id) if isinstance(edition_id, str) and edition_id else None
-            if edition is None and isinstance(edition_id, str) and edition_id:
-                edition = _source_records(root_str).get(edition_id)
+        edition_id = record.get("edition_id", "")
+        edition = records.get(edition_id) if isinstance(edition_id, str) and edition_id else None
     if edition is None:
         title = str(record.get("title") or source)
         return reader_source_text(title) if reader else title

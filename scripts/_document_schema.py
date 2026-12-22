@@ -176,9 +176,22 @@ def _id(value: str) -> tuple[str, str]:
     return provider, leaf
 
 
+_RESOLVED_ROOTS: dict[Path, Path] = {}
+
+
+def _resolved_root(root: Path) -> Path:
+    resolved = _RESOLVED_ROOTS.get(root)
+    if resolved is None:
+        resolved = root.resolve()
+        if len(_RESOLVED_ROOTS) >= 64:
+            _RESOLVED_ROOTS.clear()
+        _RESOLVED_ROOTS[root] = resolved
+    return resolved
+
+
 def _within(root: Path, path: Path) -> Path:
     resolved = path.resolve()
-    if not resolved.is_relative_to(root.resolve()):
+    if not resolved.is_relative_to(_resolved_root(root)):
         raise SchemaError(f"path escapes repository: {path}")
     return resolved
 
@@ -1498,6 +1511,51 @@ def _canonical_source_path(root: Path, source_id: str) -> Path | None:
     return None
 
 
+_EVIDENCE_TOML_EDGES: dict[Path, tuple[tuple[int, int, int, int, int], tuple[str, ...], tuple[str, ...]]] = {}
+_SOURCE_METADATA_EDGES: dict[Path, tuple[tuple[int, int, int, int, int], str | None, tuple[str, ...]]] = {}
+
+
+def _stat_signature(path: Path) -> tuple[int, int, int, int, int]:
+    st = path.stat()
+    return (st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, st.st_ctime_ns)
+
+
+def _evidence_toml_edges(path: Path) -> tuple[tuple[str, ...], tuple[str, ...]]:
+    """Stat-cached binding source_ids and review-dependency patterns for one TOML."""
+    sig = _stat_signature(path)
+    cached = _EVIDENCE_TOML_EDGES.get(path)
+    if cached is not None and cached[0] == sig:
+        return cached[1], cached[2]
+    data = tomllib.loads(path.read_text(encoding="utf-8"))
+    sids: list[str] = []
+    patterns: list[str] = []
+    if path.name == "source-bindings.toml":
+        for binding in data.get("bindings", []):
+            if isinstance(binding, dict) and isinstance(binding.get("source_id"), str):
+                sids.append(binding["source_id"])
+    if path.name == "review-dependencies.toml":
+        patterns.extend(_strings(data.get("paths", []), "review dependencies paths"))
+    result = (tuple(sids), tuple(patterns))
+    if _stat_signature(path) == sig:
+        _EVIDENCE_TOML_EDGES[path] = (sig, result[0], result[1])
+    return result
+
+
+def _source_metadata_edges(path: Path, module) -> tuple[str | None, tuple[str, ...]]:
+    """Stat-cached (id, dependency_ids) for one source-library metadata TOML."""
+    sig = _stat_signature(path)
+    cached = _SOURCE_METADATA_EDGES.get(path)
+    if cached is not None and cached[0] == sig:
+        return cached[1], cached[2]
+    data = tomllib.loads(path.read_text(encoding="utf-8"))
+    ident = data.get("id")
+    record = SimpleNamespace(record_type=data.get("record_type"), data=data)
+    deps = tuple(module._dependency_ids(record))
+    if _stat_signature(path) == sig:
+        _SOURCE_METADATA_EDGES[path] = (sig, ident, deps)
+    return ident, deps
+
+
 def _evidence_ancestry(root: Path, evidence: set[Path], *, source_ids=(),
                        validated_toml: set[bytes] | None = None) -> set[Path]:
     """Follow declared owners and source-library ancestry, without payload IO."""
@@ -1513,22 +1571,10 @@ def _evidence_ancestry(root: Path, evidence: set[Path], *, source_ids=(),
         seen.add(path)
         if path.suffix != ".toml":
             continue
-        text = path.read_text(encoding="utf-8")
-        if validated_toml is not None and path.name not in {"source-bindings.toml", "review-dependencies.toml"}:
-            # Other TOMLs contribute their bytes, but have no edges to follow.
-            # Validate every distinct text once, retaining only its digest.
-            digest = hashlib.sha256(text.encode("utf-8")).digest()
-            if digest not in validated_toml:
-                tomllib.loads(text)
-                validated_toml.add(digest)
-            continue
-        data = tomllib.loads(text)
-        if path.name == "source-bindings.toml":
-            for binding in data.get("bindings", []):
-                if isinstance(binding, dict) and isinstance(binding.get("source_id"), str):
-                    source_ids.add(binding["source_id"])
-        if path.name == "review-dependencies.toml":
-            for pattern in _strings(data.get("paths", []), "review dependencies paths"):
+        if path.name in {"source-bindings.toml", "review-dependencies.toml"}:
+            sids, patterns = _evidence_toml_edges(path)
+            source_ids.update(sids)
+            for pattern in patterns:
                 if not pattern.startswith("src/"):
                     raise SchemaError("review dependencies must remain beneath src/")
                 for dependency in _review_dependency_paths(root, pattern):
@@ -1536,6 +1582,17 @@ def _evidence_ancestry(root: Path, evidence: set[Path], *, source_ids=(),
                         continue
                     result.add(dependency)
                     pending.append(dependency)
+            continue
+        text = path.read_text(encoding="utf-8")
+        if validated_toml is not None:
+            # Other TOMLs contribute their bytes, but have no edges to follow.
+            # Validate every distinct text once, retaining only its digest.
+            digest = hashlib.sha256(text.encode("utf-8")).digest()
+            if digest not in validated_toml:
+                tomllib.loads(text)
+                validated_toml.add(digest)
+            continue
+        tomllib.loads(text)
     if not source_ids:
         return result
     module = _source_module()
@@ -1550,17 +1607,19 @@ def _evidence_ancestry(root: Path, evidence: set[Path], *, source_ids=(),
         if source_id in visited:
             return
         path = None
-        data = None
+        ident = None
+        deps = None
         if index is not None and source_id in index:
             path = index[source_id]
         else:
             candidate = _canonical_source_path(root, source_id)
             if candidate is not None:
                 _within(root, candidate)
-                parsed = tomllib.loads(candidate.read_text(encoding="utf-8"))
-                if parsed.get("id") == source_id:
+                cand_id, cand_deps = _source_metadata_edges(candidate, module)
+                if cand_id == source_id:
                     path = candidate
-                    data = parsed
+                    ident = cand_id
+                    deps = cand_deps
         if path is None:
             if index is None:
                 index = _source_index(root)
@@ -1570,14 +1629,13 @@ def _evidence_ancestry(root: Path, evidence: set[Path], *, source_ids=(),
                 raise SchemaError(f"bound source has no canonical metadata record: {source_id}")
             path = index[source_id]
         _within(root, path)
-        if data is None:
-            data = tomllib.loads(path.read_text(encoding="utf-8"))
-        if data.get("id") != source_id:
+        if deps is None:
+            ident, deps = _source_metadata_edges(path, module)
+        if ident != source_id:
             raise SchemaError(f"bound source metadata identity changed: {source_id}")
         active.add(source_id)
         result.add(path)
-        record = SimpleNamespace(record_type=data.get("record_type"), data=data)
-        for dependency in module._dependency_ids(record):
+        for dependency in deps:
             visit(dependency)
         active.remove(source_id)
         visited.add(source_id)
@@ -1684,13 +1742,24 @@ def identities(root: Path, record: dict, *, output: str | None = None, assembly=
             content.update(paths)
     render = set(content)
     render.update(assembly.dependencies(leaf_dir))
-    render_patterns = ["src/common/*.tex", "src/common/*.sty", "scripts/*.py",
-                       "scripts/document_schema_checks/*.py",
-                       "tools/web-edition", str(REGISTRY), "Makefile"]
-    if record["kind"] == "pictorial-dictionary":
-        render_patterns.append("tools/render-sanctuary-dictionary")
-    for pattern in render_patterns:
-        render.update(_paths(root, pattern, must_exist=False))
+    render_cache = getattr(assembly, "_static_render_paths", None)
+    if render_cache is None:
+        render_cache = {}
+        assembly._static_render_paths = render_cache
+    is_pictorial = record["kind"] == "pictorial-dictionary"
+    static_render = render_cache.get(is_pictorial)
+    if static_render is None:
+        render_patterns = ["src/common/*.tex", "src/common/*.sty", "scripts/*.py",
+                           "scripts/document_schema_checks/*.py",
+                           "tools/web-edition", str(REGISTRY), "Makefile"]
+        if is_pictorial:
+            render_patterns.append("tools/render-sanctuary-dictionary")
+        gathered: set[Path] = set()
+        for pattern in render_patterns:
+            gathered.update(_paths(root, pattern, must_exist=False))
+        static_render = frozenset(gathered)
+        render_cache[is_pictorial] = static_render
+    render.update(static_render)
     for field, target in (("content_inputs", content), ("evidence_inputs", evidence), ("render_inputs", render)):
         for pattern in record.get(field, []):
             target.update(_paths(root, pattern))

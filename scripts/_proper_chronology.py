@@ -2350,7 +2350,7 @@ def _passage_display_v4(name: str, citations: tuple[Citation, ...], calendar: st
             text += " " + notes[index]
         items.append(text)
     display = f"{name}: {', '.join(items)}"
-    canonical = {book["name"] for book in _canon.books()}
+    canonical = set(_tokens())
     for citation in citations:
         short = _short_book_names().get(citation.book, citation.book)
         reader = reader_book_names().get(citation.book, short)

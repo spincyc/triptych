@@ -2845,28 +2845,45 @@ def _chronology_assembly(leaf: Path, root: Path):
                            for path in files) else None
 
 
-def _corpus_answer(leaf: Path, root: Path, assembly=None):
-    """What the chronology corpus answers about this proper, right now."""
+def _corpus_answer_and_projection(leaf: Path, root: Path, assembly=None):
+    """What the chronology corpus answers about this proper, cached per assembly."""
     wiring = _wiring()
     if assembly is not None:
+        cache = getattr(assembly, "_chronology_cache", None)
+        if cache is None:
+            cache = {}
+            assembly._chronology_cache = cache
+        key = (leaf.resolve(), root.resolve())
+        cached = cache.get(key)
+        if cached is not None:
+            return cached
         import _proper_chronology_page as page
 
-        found, _projection, absent = page.projection(
+        found, projection, absent = page.projection(
             _leaf_document(leaf, root), root=root,
             corpus_root=root / "src/sources/chronology",
             provider=leaf.relative_to(root / "src").parts[0])
-        if found is not None:
-            return found
-        # Pending appointment research supplies no claim that authored prose
-        # can borrow; preserve that absence while still checking the prose.
-        return wiring.Dossier(_leaf_document(leaf, root), "postconciliar", "", "", "",
-                              absent, page.ABSENT[absent], ())
-    return wiring.dossier(
+        if found is None:
+            # Pending appointment research supplies no claim that authored prose
+            # can borrow; preserve that absence while still checking the prose.
+            found = wiring.Dossier(_leaf_document(leaf, root), "postconciliar", "", "", "",
+                                   absent, page.ABSENT[absent], ())
+            projection = None
+        result = (found, projection)
+        cache[key] = result
+        return result
+    found = wiring.dossier(
         _leaf_document(leaf, root),
         root=root,
         corpus_root=root / "src" / "sources" / "chronology",
         provider=leaf.relative_to(root / "src").parts[0],
     )
+    return found, None
+
+
+def _corpus_answer(leaf: Path, root: Path, assembly=None):
+    """What the chronology corpus answers about this proper, right now."""
+    return _corpus_answer_and_projection(leaf, root, assembly)[0]
 
 
 def check_chronology_record_current(leaf: Path, root: Path,
@@ -2951,8 +2968,9 @@ def check_chronology_annotations_current(
         )
         return problems, ""
 
-    found = _corpus_answer(leaf, root, assembly)
-    projection = wiring.annotations(found)
+    found, projection = _corpus_answer_and_projection(leaf, root, assembly)
+    if projection is None:
+        projection = wiring.annotations(found)
     rendered = wiring.render_annotations_tex(projection)
     if wiring.shared_table(found.presentation):
         table_path = leaf / wiring.ORIENTATION_TABLE_RECORD
@@ -2982,10 +3000,11 @@ def check_chronology_annotations_current(
     )
 
 
-def _orientation_tables(printed, found, leaf, *, required):
+def _orientation_tables(printed, found, leaf, *, required, projection=None):
     """A row's passage, subject and dates are generated as one indivisible unit."""
     wiring = _wiring()
-    projection = wiring.annotations(found)
+    if projection is None:
+        projection = wiring.annotations(found)
     shared = wiring.shared_table(found.presentation)
     expected = {row.key: row for row in (wiring.compact_orientation_rows(projection)
                                         if shared else projection.orientation_rows)}
@@ -3131,7 +3150,7 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
         mark in text for text in printed.values() for mark in marks
     ):
         return [], f"no chronology claim printed ({why})"
-    found = _corpus_answer(leaf, root, assembly)
+    found, projection = _corpus_answer_and_projection(leaf, root, assembly)
     orientation = bool(found.presentation)
     orientation_seen = 0
     orientation_problems = []
@@ -3141,7 +3160,8 @@ def check_chronology_claims_supported(leaf: Path, root: Path,
                 _wiring().shared_table(found.presentation)
                 and edition in {RESEARCH_EDITION, SYNTHESIS_EDITION}
                 and (assembly is None or leaf / _wiring().ORIENTATION_TABLE_RECORD
-                     in assembly.files(leaf))))
+                     in assembly.files(leaf))),
+            projection=projection)
         if macros and any(r"\chronodate" in text for text in printed.values()):
             orientation_problems.append("orientation page two uses generated rows, not element-wide date cells")
     elif any(r"\chronologyorientationrow" in text for text in printed.values()):

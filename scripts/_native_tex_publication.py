@@ -11,6 +11,7 @@ import gzip
 import hashlib
 import io
 import json
+import os
 from pathlib import Path, PurePosixPath
 import posixpath
 import re
@@ -312,6 +313,7 @@ def build_catalog(root: Path, *, documents: dict, revision: str,
     declared_source_assets = set()
     packed_text_assets = set()
     unpacked_source_assets = set()
+    pending_bundles: list[tuple[str, str, dict]] = []
     for identity, descriptor in sorted(source_catalog["bundles"].items()):
         route = _route(descriptor.get("route"))
         _need(route.startswith("native-tex/sources/") and route.endswith(".json"),
@@ -381,7 +383,21 @@ def build_catalog(root: Path, *, documents: dict, revision: str,
         else:
             bundle_stem = PurePosixPath(route).stem
         published_route = _route(f"native-tex/sources/{bundle_stem}.json.gz")
-        published_asset = _asset(gzip_bytes(_json(published_bundle)), kind="source-bundle")
+        pending_bundles.append((identity, published_route, published_bundle))
+
+    def _compress_bundle(item: tuple[str, str, dict]) -> tuple[str, str, dict]:
+        identity, published_route, published_bundle = item
+        return identity, published_route, _asset(gzip_bytes(_json(published_bundle)), kind="source-bundle")
+
+    from concurrent.futures import ThreadPoolExecutor
+    available = getattr(os, "process_cpu_count", os.cpu_count)() or 1
+    workers = min(8, available)
+    if workers > 1 and len(pending_bundles) >= 8:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            compressed_bundles = list(pool.map(_compress_bundle, pending_bundles))
+    else:
+        compressed_bundles = [_compress_bundle(item) for item in pending_bundles]
+    for identity, published_route, published_asset in compressed_bundles:
         _need(published_route not in assets or assets[published_route] == published_asset,
               "native source bundle route collision")
         assets[published_route] = published_asset
@@ -396,9 +412,13 @@ def build_catalog(root: Path, *, documents: dict, revision: str,
     expected_runtime = _runtime_records(runtime_manifest)
     _need(expected_runtime and set(expected_runtime) == set(runtime_paths),
           "native runtime payload inventory is incomplete or includes an unowned file")
-    for route, identity in sorted(expected_runtime.items()):
+    runtime_items = sorted(expected_runtime.items())
+    for route, _identity in runtime_items:
         _need(route not in assets and route != RUNTIME_ROUTE,
               "native runtime payload route collision")
+
+    def _verify_runtime(item: tuple[str, dict]) -> tuple[str, Path, dict]:
+        route, identity = item
         path = Path(runtime_paths[route])
         _need(path.is_file() and not path.is_symlink(), "native runtime payload is redirected or missing")
         digest = hashlib.sha256()
@@ -407,6 +427,14 @@ def build_catalog(root: Path, *, documents: dict, revision: str,
                 digest.update(chunk)
         _need(path.stat().st_size == identity["bytes"] and digest.hexdigest() == identity["sha256"],
               "native runtime payload differs from its pinned bytes: " + route)
+        return route, path, identity
+
+    if workers > 1 and len(runtime_items) >= 8:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            verified_runtime = list(pool.map(_verify_runtime, runtime_items))
+    else:
+        verified_runtime = [_verify_runtime(item) for item in runtime_items]
+    for route, path, identity in verified_runtime:
         assets[route] = {"path": path, **identity, "kind": "runtime"}
 
     packs, packed_assets = _pack_tex_files(runtime_manifest.get("texFiles", []), assets)

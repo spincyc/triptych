@@ -11,7 +11,10 @@ import tempfile
 import tomllib
 import unittest
 import yaml
+from concurrent.futures import ProcessPoolExecutor
 from functools import cache
+import multiprocessing
+import os
 from pathlib import Path
 from unittest.mock import patch
 
@@ -64,6 +67,24 @@ def _kind(root: Path, leaf: Path) -> str | None:
         return None
 
 
+_FRESHNESS_CHECKS = (
+    "chronology-record-current",
+    "chronology-annotations-current",
+    "chronology-claims-supported",
+)
+_FORK_ASSEMBLY = None
+
+
+def _check_leaf_freshness(leaf: Path) -> tuple[str, list[tuple[str, list[str]]]]:
+    relative = str(leaf.relative_to(ROOT))
+    results: list[tuple[str, list[str]]] = []
+    with patch.object(document_types, "Assembly", lambda root: _FORK_ASSEMBLY):
+        for name in _FRESHNESS_CHECKS:
+            problems, _ = PREFLIGHT.CHECKS[name](leaf, ROOT)
+            results.append((name, problems))
+    return relative, results
+
+
 class GeneratedProperChronologyFreshnessTests(unittest.TestCase):
     def test_source_maintenance_and_publication_reach_the_freshness_gate(self):
         makefile = (ROOT / "Makefile").read_text()
@@ -75,15 +96,40 @@ class GeneratedProperChronologyFreshnessTests(unittest.TestCase):
                               reached["check-proper-chronology-current"])
 
     def test_every_adopted_projection_and_authored_claim_is_current(self):
+        global _FORK_ASSEMBLY
         leaves = generated_leaves(ROOT)
         self.assertTrue(leaves, "No generated chronology consumers discovered")
-        with preflight_operation():
-            for leaf in leaves:
-                for name in ("chronology-record-current", "chronology-annotations-current",
-                             "chronology-claims-supported"):
-                    with self.subTest(leaf=str(leaf.relative_to(ROOT)), check=name):
-                        problems, _ = PREFLIGHT.CHECKS[name](leaf, ROOT)
-                        self.assertEqual(problems, [])
+        available = getattr(os, "process_cpu_count", os.cpu_count)() or 1
+        workers = min(8, available, len(leaves))
+        can_fork = workers > 1 and "fork" in multiprocessing.get_all_start_methods()
+        if not can_fork:
+            with preflight_operation():
+                for leaf in leaves:
+                    for name in _FRESHNESS_CHECKS:
+                        with self.subTest(leaf=str(leaf.relative_to(ROOT)), check=name):
+                            problems, _ = PREFLIGHT.CHECKS[name](leaf, ROOT)
+                            self.assertEqual(problems, [])
+            return
+        # Warm immutable corpus, canon, and type-discovery caches once before fork
+        # so copy-on-write workers avoid repeating cold startup per leaf.
+        import _proper_chronology
+        import _proper_chronology_page
+
+        corpus.load()
+        _proper_chronology._tokens()
+        _proper_chronology_page._book_short_names()
+        _proper_chronology_page._source_records(str(ROOT))
+        assembly = document_types.Assembly(ROOT)
+        _FORK_ASSEMBLY = assembly
+        try:
+            ctx = multiprocessing.get_context("fork")
+            with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+                for relative, results in pool.map(_check_leaf_freshness, leaves, chunksize=4):
+                    for name, problems in results:
+                        with self.subTest(leaf=relative, check=name):
+                            self.assertEqual(problems, [])
+        finally:
+            _FORK_ASSEMBLY = None
 
 
 class FreshnessFixture(unittest.TestCase):

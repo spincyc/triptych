@@ -9,11 +9,12 @@ from __future__ import annotations
 
 import base64
 from collections import Counter, defaultdict
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from contextvars import copy_context
 import gzip
 import hashlib
 import json
+import multiprocessing
 import os
 from pathlib import Path, PurePosixPath
 import posixpath
@@ -501,6 +502,24 @@ def prepare_bundle(output_id: str, *, root: Path = ROOT, scratch_root: Path | No
     return _externalize(bundle, external_assets) if external_assets is not None else bundle
 
 
+_DEFAULT_PREPARE_BUNDLE = prepare_bundle
+_FORK_CATALOG_STATE = None
+
+
+def _prepare_bundle_worker(item: tuple[str, dict]) -> tuple[str, dict, dict[str, bytes], dict]:
+    identity, recipe = item
+    root, scratch_root, documents, revision, repository, assembly = _FORK_CATALOG_STATE
+    local_inputs = _CatalogInputs(root)
+    local_assets: dict[str, bytes] = {}
+    bundle = prepare_bundle(
+        identity, root=root, scratch_root=scratch_root, documents=documents,
+        revision=revision, recipe=recipe, _catalog_inputs=local_inputs,
+        external_assets=local_assets, _checked=True, revision_repository=repository,
+        assembly=assembly,
+    )
+    return identity, bundle, local_assets, local_inputs.observed
+
+
 def validate_bundle(bundle: dict) -> dict:
     _need(isinstance(bundle, dict) and bundle.get("schema") == SCHEMA, "invalid native source bundle")
     expected = bundle.get("content_sha256")
@@ -623,12 +642,43 @@ def prepare_catalog(root: Path = ROOT, *, scratch_root: Path | None = None,
             checked = validation.result()
     assets, prepared = {}, {}
     inputs = _CatalogInputs(root)
-    for identity, recipe in zip(wanted, checked, strict=True):
-        bundle = prepare_bundle(identity, root=root, scratch_root=scratch_root, documents=documents,
-                                revision=revision, recipe=recipe, _catalog_inputs=inputs,
-                                external_assets=assets, _checked=True, revision_repository=repository,
-                                assembly=assembly)
-        prepared[identity] = bundle
+    pairs = list(zip(wanted, checked, strict=True))
+    workers = min(8, available, len(pairs))
+    can_fork = (
+        len(pairs) >= 16
+        and workers > 1
+        and "fork" in multiprocessing.get_all_start_methods()
+        and prepare_bundle is _DEFAULT_PREPARE_BUNDLE
+    )
+    if can_fork:
+        global _FORK_CATALOG_STATE
+        _FORK_CATALOG_STATE = (root, scratch_root, documents, revision, repository, assembly)
+        try:
+            ctx = multiprocessing.get_context("fork")
+            with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+                results = list(pool.map(_prepare_bundle_worker, pairs, chunksize=4))
+        finally:
+            _FORK_CATALOG_STATE = None
+        for identity, bundle, local_assets, local_observed in results:
+            for route, payload in local_assets.items():
+                if route in assets:
+                    _need(assets[route] == payload, "conflicting native artwork content identity")
+                else:
+                    assets[route] = payload
+            for name, entry in local_observed.items():
+                if name in inputs.observed:
+                    _need(inputs.observed[name][0] == entry[0],
+                          "canonical native print inputs changed during preparation: " + name)
+                else:
+                    inputs.observed[name] = entry
+            prepared[identity] = bundle
+    else:
+        for identity, recipe in pairs:
+            bundle = prepare_bundle(identity, root=root, scratch_root=scratch_root, documents=documents,
+                                    revision=revision, recipe=recipe, _catalog_inputs=inputs,
+                                    external_assets=assets, _checked=True, revision_repository=repository,
+                                    assembly=assembly)
+            prepared[identity] = bundle
     result = package_catalog(prepared, assets, revision)
     inputs.verify()
     return result
