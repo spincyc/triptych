@@ -1,0 +1,533 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "research/context.md:120\u2013121, research/source-bindings.toml:55, research/acquisitions.md:20, research/source-dispositions.toml:78, carried into sections/90-apparatus.tex:30",
+      "problem": "The U.S. Missal citation for the circumstances permitting these prayers begins at the concelebrants\u2019 directions. In 1cf11339, printed pp. 757 and 773 (PDF 755 and 771) only divide the work of concelebration. The rubric for both Reconciliation prayers is on printed p. 758 (PDF 756). The four Various Needs forms each give examples of appropriate Masses in no. 1 on printed pp. 774, 780, 786 and 792 (PDF 772, 778, 784 and 790). The conclusion about this Sunday can stand.",
+      "repair_target": "research",
+      "required_result": "Check and record the actual introductory rubrics at printed p. 758 and pp. 774, 780, 786, 792. Synchronize the research register, binding and dependent records, including the binding digest. The study footnote must follow those corrected loci. Preserve the limited conclusion that no special occasion has been established here.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-treatment.tex:9,35,63, sections/30-prophet.tex:9, sections/40-undivided.tex:31,39",
+      "problem": "Several explanations give the study\u2019s questions, illustrations or order of exposition to a commentator. Bellarmine on Psalms 104 \u00a71 and 91 \u00a71 describes the lover's delight in praise without posing the questions assigned to him. Augustine on Psalm 112 \u00a76 urges those raised from the dust to remain humble before God. The application to looking down on poor people is a further step. Against Faustus XVI begins its reply at \u00a79, and even \u00a715 argues for partial likeness before introducing the lamb and rock. Chrysostom on First Corinthians XIX \u00a77 (lines 9787\u20139791) argues that resorting to force suggests distrust of one's own reasons. The teacher and pupils are the study's illustration. Aquinas II\u2013II.152.4 ad 2 explicitly quotes Augustine, On Holy Virginity 44, for the question about readiness for martyrdom.",
+      "repair_target": "study",
+      "required_result": "Distinguish each writer\u2019s actual argument from the questions and examples used to teach it. For instance, \u2018Augustine explains that two things can be alike in one respect and differ in others. He takes the lamb and the rock as examples.\u2019 Or, \u2018Chrysostom says that if Paul resorted to force after giving his reasons, he would seem to doubt them himself.\u2019 State Bellarmine\u2019s reasons directly, draw the application to the poor in the study\u2019s voice, and introduce the question about martyrdom as Augustine\u2019s, quoted by Thomas.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/90-apparatus.tex:20",
+      "problem": "\u2018The procession may be accompanied\u2019 obscures which action is discretionary. Appendix II no. 4, printed p. 1455, permits the priest to move through the church when appropriate and directs singing during the sprinkling.",
+      "required_result": "Say that during sprinkling one of the listed chants or another suitable chant is sung. If mentioning the priest moving through the church, retain the qualification \u2018if appropriate\u2019.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-004",
+      "location": "research/source-bindings.toml:87, research/acquisitions.md:24, research/source-dispositions.toml:122, research/context.md:138\u2013140, sections/90-apparatus.tex:24,49",
+      "problem": "The Simple Gradual binding records only the introduction, which supports the claims about combining seasonal choices, the intervening chants and Psalm 33. The reader also gets the accurate page range 215\u2013252 for the sets, without a corresponding indication of the extent checked in the research record.",
+      "required_result": "Distinguish the range supplied for reader navigation from the introduction used for the rules. Record any actual seasonal page inspection precisely when synchronizing the records, without implying a page-by-page collation.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": [
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-texts.tex",
+          "references": [
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "prophet",
+          "kind": "interpretive-lane",
+          "path": "sections/30-prophet.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "undivided",
+          "kind": "interpretive-lane",
+          "path": "sections/40-undivided.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "instance/manifest.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory",
+        "offerings",
+        "sunday-i",
+        "sunday-ii",
+        "sunday-iii",
+        "sunday-iv",
+        "sunday-v",
+        "sunday-vi",
+        "sunday-vii",
+        "sunday-viii",
+        "communion-psalm",
+        "communion-matthew",
+        "gradual-communion",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "prophet"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "prophet",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The prophet and the voice he silences"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Bede",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "undivided"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "undivided",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "What the Lord frees a person to do"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generated/scriptural-date-location.tex": "863bd6e39c1ac778537969171ee4c9cf5256efb337911661b551096c2dac9845",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/instance/manifest.md": "40c0362b475115f6e28d2c4f57ba1301c7b613232efc150e479c02d7acde7d3c",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/main.tex": "cc10e7eeedecc6ecf460dc7c1be233dd613d569a18dd7a44ff69786dc0a3f099",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/propers/verified.md": "72c661abc1ea8f2ef9e7d3a247ff170f822a6b1dac5d5329b3a63e9e52ea5283",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/chronology-annotations.tex": "80c474106fcbe1508f8ddfa4c19eb3c02d6422974ee19808636edf345434b2a8",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/chronology-table.tex": "074c01ba63e231568e91f0d483223dd880230beb45144fe6d613304823a84522",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/context.md": "27fe456374041dfca23c5e2bbfcb82dd8bf4727deb367529566722db195c39ca",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/interpretations.md": "769141c2fce98e0c6e5e45283e890a74a3c58698ded818e1d51cf7a80f34e69b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/scope.md": "969f8ba386c07229aa30cb6f666510585b28e2283588feda93751c5bfce9147b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/source-bindings.toml": "2cba1e5c3b220c75924b782ab560a92a686f54823eed4b9063c33833a3796168",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/00-opening.tex": "0121de757eb65747c233a2d8935205917424f8eeee2f9f9ca4a6387d82d169d0",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/01-map.tex": "7a2ca491383aac8a27f9aa621bf6b68baf7ccdc62be1d5169f5b70eb65bcf730",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/10-texts.tex": "9a0a2df820d1e26383b920350f933e42810b67e82e024edfd05e7053e34b9fd3",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/20-treatment.tex": "c60df6f53306168a0ad053a87efc7c7881221f50cf14eb710e19f9eb6097e075",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/30-prophet.tex": "b369f474f00cbe1e79ecd4804a2eeca61b54edccfdba31719018142f6e419d08",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/40-undivided.tex": "dea6d934fa5df88d99414582364b9a18b5a5183fb2314201d3ca5893f90006cf",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/50-comparison.tex": "406b64ff67214272b2e6169d7a206295c4eb2096be298cb6735274e12837496d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/90-apparatus.tex": "9d52efca709962f6b33e028be68c796d05b2613b670775196b0eee404c7e612f"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "e30a64c71ce13234",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Changes required for the rights-limited PC-S30-B study of 31 January 2027 after checking the calendar, U.S. readings, Latin order, Missals, Graduals, all 14 Challoner extracts and cited commentators for accuracy and attribution, excluding generated date judgments, web or print layout and unavailable authenticated U.S. print copies. The two interpretations and their four senses are distinct, especially Bede on Mark 1:23\u201327 (fear forces confession, the deliverance prompts inquiry) and Chrysostom XIX \u00a77 with Aquinas I\u2013II.108.4 ad 1 (compulsion undermines counsel, which must suit the person)."
+}

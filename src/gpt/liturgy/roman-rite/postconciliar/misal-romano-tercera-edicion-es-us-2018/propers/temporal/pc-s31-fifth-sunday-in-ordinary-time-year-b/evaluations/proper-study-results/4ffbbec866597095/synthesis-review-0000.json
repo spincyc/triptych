@@ -1,0 +1,414 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-JOB-001",
+      "location": "sections/synthesis-05-commentary.tex:48",
+      "problem": "\u00abEl v. 5 describe las costras que le cubren la piel\u00bb atribuye al vers\u00edculo un detalle que Torres Amat a\u00f1ade en cursiva. La edici\u00f3n de 1883\u20131884, AI157, hoja 0275, col. 352, Job 7, 5, distingue \u00abde costras\u00bb del texto en redonda sobre el estado de la piel. La transcripci\u00f3n pierde esa distinci\u00f3n. La p\u00e1gina episcopal omite el v. 5 y el estudio amplio solo habla de la piel de Job (sections/20-treatment.tex:19 y sections/40-free-preaching.tex:17).",
+      "repair_target": "synthesis",
+      "required_result": "Suprimir el detalle a\u00f1adido y conservar la relaci\u00f3n entre el dolor y el desvelo, por ejemplo \u00abEl v. 5, que se omite en la Misa, describe la piel de Job. Cuesta imaginar una postura en que pueda descansar\u00bb. Tambi\u00e9n cabe \u00abEntre una y otra queja, Job habla del estado de su piel. Ese vers\u00edculo no lo o\u00edmos en la Misa\u00bb. Mantener aparte las dos im\u00e1genes del v. 6.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-VOZ-001",
+      "location": "sections/synthesis-04-themes.tex:16",
+      "problem": "Al leer \u00abun cristiano puede causar a otro aun sentados a la misma mesa\u00bb, el salto del sujeto singular al plural \u00absentados\u00bb obliga al oyente a reunir de nuevo a los dos comensales.",
+      "required_result": "Dar a la frase un giro m\u00e1s directo, por ejemplo \u00abPablo sabe que hasta en la mesa puede un cristiano herir a otro\u00bb o \u00abPablo sabe cu\u00e1nto da\u00f1o pueden hacerse dos hermanos mientras comparten la mesa\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory",
+        "offerings",
+        "sunday-i",
+        "sunday-ii",
+        "sunday-iii",
+        "sunday-iv",
+        "sunday-v",
+        "sunday-vi",
+        "sunday-vii",
+        "sunday-viii",
+        "communion-psalm",
+        "communion-matthew",
+        "gradual-communion",
+        "gradual-communion-general",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "restored-service"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "restored-service",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "La mano que Jes\u00fas san\u00f3 vuelve a servir"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "component_keys": [
+            "free-preaching"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "free-preaching",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Lo que Pablo puede dar por voluntad propia"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/generated/scriptural-date-location-page.tex": "5d050dc62764df0555afcfd8c72a353bcee9804fa3ebf7baedf806f588d20a8c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/chronology-annotations.tex": "4bae534b32a17c8fa1cc8b7505fbf62a80a7ec9b998ffb55dd7053be818b2538",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/chronology-table.tex": "df3baecd21ba6689476f74d93abc25c5a504dbbfee0444c0010cd22eb3681be7",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/interpretations.md": "1bcf5917425e2e1181487fcc9c543fd9cab21bb02d24d789be25af0c9b79baca",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/synthesis-01-inventory.tex": "2d54fbcb806752136915fce28f6612e69d2f5b6a17916e145453248e4930b3dc",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/synthesis-02-overview.tex": "f23b6d00e2cb7bdfa304e97e462d8fcaf02ed2170feeac35ddd7eb2b4e22d822",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/synthesis-04-themes.tex": "04e5441f48f844ce753a7e783496f11e1a68d4a60e6ffa285c8cfe2834e7cc03",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/synthesis-05-commentary.tex": "40597f97fbc14ddebe80023c90201e4e01ee19c9bec6dd66b98c6a99701dfa2a",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/synthesis-90-apparatus.tex": "34e7e6b26fe6e0f614e45af007dcbfa1e4878230e6a4d17acd12ede7036a6044",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/synthesis.tex": "48284e53a0d7b8a03cf76fc827e08badfea36052a5af5c736a5e3ceb2fc20331"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "4ffbbec866597095",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis del V Domingo del Tiempo Ordinario B distingue la salud que permite servir y el derecho al sustento que Pablo cede por sus hermanos, pero exige corregir Job 7, 5 tras el cotejo con el estudio amplio, los libros latinos, la p\u00e1gina episcopal, los facs\u00edmiles de Torres Amat, las cinco citas en su contexto y los cr\u00e9ditos de cada obra. En las fuentes, sin juzgar la paginaci\u00f3n ni los libros impresos en espa\u00f1ol, pude distinguir en la tabla de Mc 1, 29-39 los hechos de Cafarna\u00fan y Galilea, sin fecha resuelta, de la redacci\u00f3n, situada por tradici\u00f3n en Roma con fechas propuestas entre el 38 y el 70 d. C."
+}

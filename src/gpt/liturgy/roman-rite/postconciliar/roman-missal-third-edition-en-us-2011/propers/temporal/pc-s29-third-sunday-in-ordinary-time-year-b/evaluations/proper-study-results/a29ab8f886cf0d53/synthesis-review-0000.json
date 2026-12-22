@@ -1,0 +1,405 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-ATT-001",
+      "location": "sections/synthesis-05-commentary.tex:14\u201316, 34 (compare sections/30-mercy.tex:57 and sections/40-freedom.tex:7)",
+      "problem": "The compression puts the study\u2019s questions into two Fathers\u2019 mouths. Bede on Mark 1:15 asks what good believing does without good works (Quid prodest credere sine bonis operibus?). Line 16 instead has him ask why Jesus commands belief when he wants good deeds. The next two sentences preserve the order but lose Bede\u2019s point that prior works did not earn faith. At line 34 Gregory\u2019s question in Homilies on the Gospels V.1 about his hearers\u2019 hesitation is reported accurately, then he is made to ask us to imagine leaving without the reassurance of the catch. That comparison with Bede is the study\u2019s inference. In V.2 the imagined listener weighs the value of the fishermen\u2019s meager property.",
+      "repair_target": "synthesis",
+      "required_result": "Give Bede his own question and both halves of his reasoning. For example, \u201cBede asks what use it is to believe if we do no good. Yet none of us earned faith by doing good. Faith comes first, and good works follow.\u201d Keep the contrast about the catch in the study\u2019s voice. For example, \u201cIf we follow Bede, Simon could remember the two boats full of fish. If we follow Gregory, he left at Jesus\u2019 word without having seen a single miracle.\u201d Preserve the distinction between Gregory preaching on Matthew and Bede explaining Mark.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-CIT-001",
+      "location": "sections/synthesis-90-apparatus.tex:3, 13",
+      "problem": "The U.S. calendar, pp. 5 and 15\u201316, establishes the cycle and the green Sunday but does not name the displaced memorial or give the rule of precedence. The named saint and the rule are verifiable in the Missal but the short note drops those locators.",
+      "required_result": "Add the General Roman Calendar entry for January 24 and Universal Norms nos. 59\u201360, table entries 6 and 10 (Missal pp. 119\u2013120), to the existing reference for the precedence claim.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-general",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-general",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-general",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-general",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-general",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "gradual-entrance-general",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory",
+        "offerings",
+        "sunday-i",
+        "sunday-ii",
+        "sunday-iii",
+        "sunday-iv",
+        "sunday-v",
+        "sunday-vi",
+        "sunday-vii",
+        "sunday-viii",
+        "communion-psalm",
+        "communion-john",
+        "gradual-communion",
+        "gradual-communion-general",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Augustine of Hippo",
+            "Bede",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mercy"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-general",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "mercy",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How a warning saved Nineveh"
+        },
+        {
+          "authors": [
+            "Gregory the Great",
+            "John Chrysostom",
+            "Bede",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "freedom"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-general",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-john",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "freedom",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "What a disciple must leave behind"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/generated/scriptural-date-location-page.tex": "9e92775c4f61d4b66d428be2ffd67f97c70dcf309a5c69d662a748861dbcd904",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/chronology-annotations.tex": "bf83bbfb1319dee80f994e27e0fb864c9fcf9a0c724175fe38675ad649e4472a",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/chronology-table.tex": "08140081a86eb0ea96f6e9826bf85051d3a3e1a600e46a51870b657705221e42",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/interpretations.md": "58817bca1f85efbe4be93aa77551414c89cdb38a6b714ccf511831a8da2db45c",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/synthesis-01-inventory.tex": "4de5d734ac49b26426e4a21767b3640cf074c16c87ed814753c927c2dcf7373f",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/synthesis-02-overview.tex": "12ec4a5cec00de1bd19fab3c6c0ba7a7bc5293ea604a55c1177d3e326b5a2bc4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/synthesis-04-themes.tex": "8fd931e2e3947566b2f8908792e2771b65c253333a0549baf740bfd74e946cfa",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/synthesis-05-commentary.tex": "b35396d461b1dea8ecc9029c9c11f9f686fe02afb62ca24a58d4c3408b9ea393",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/sections/synthesis-90-apparatus.tex": "7cd3be35de2ccf21979af46f2198439d55e809aec29f66d684013e145ce8b8ca",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/synthesis.tex": "cf29a8e3152fa8c59e7fc618797cf05bf1ede3c94359be20ab06e8aae5f098b4"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "a29ab8f886cf0d53",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "PC-S29-B synthesis.tex needs an attribution repair after comparison with the full study, USCCB no. 68 and calendar, Latin order, Missal comparisons, Roman Gradual pp. 264\u2013268, Challoner and the cited commentaries, including separate Sophia Scriptura credits for Jerome, Augustine and Chrysostom. The merchant\u2019s wages distinguish repentance from detachment, and the generated Mark 1:16\u201320 row locates the call at the Sea of Galilee, date unresolved, apart from traditional Rome and A.D. 38\u201370 proposals for composition (source review only, without the bound U.S. Lectionary, authenticated current altar printing or complete 2008 Latin reprint)."
+}

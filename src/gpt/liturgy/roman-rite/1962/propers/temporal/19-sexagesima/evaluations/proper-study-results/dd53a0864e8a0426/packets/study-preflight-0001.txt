@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: dd53a0864e8a0426
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-31","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/19-sexagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-002","location":"sections/40-hearing-with-fruit.tex:15","problem":"Counting \u201cthree petitions\u201d between the wheel and the acknowledgment of God\u2019s name blurs the shift in Psalm 82 (83):16\u201318. The first clause is a prediction in both texts (\u201cSo shalt thou pursue them\u201d and \u201cita persequeris illos\u201d), followed by requests for shame that leads to seeking God and for everlasting shame. The preceding paragraph has just drawn attention to Augustine\u2019s prophetic reading.","required_result":"Let the change in voice be heard before posing the difficulty about the two requests. For instance, \u201cThe Gradual leaves out the next verses. The psalmist says that God will pursue his enemies in his anger. Then he makes two requests.\u201d","severity":"advisory"},{"id":"STU-003","location":"sections/30-defense-in-weakness.tex:13","problem":"\u201cBeaten, jailed and finally smuggled out of a town\u201d can sound like a chronology of Paul\u2019s sufferings. The escape closes the list in 2 Corinthians 11:23\u201333, and Chrysostom in XXV \u00a72 even considers how long before the letter the escape may have occurred when explaining Paul\u2019s oath.","required_result":"Locate the sequence in the telling, as the commentary already does. For example, \u201cPaul has just told the Corinthians about his beatings, his imprisonments and, last of all, his escape from Damascus.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

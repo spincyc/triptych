@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: d3e95b1e15c1086a
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-13","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/concise/04-themes.tex:33, \u201cYet we are about to receive the Lord.\u201d","problem":"The sentence works for a person awaiting Communion while the choir sings, but can suggest that the antiphon regularly precedes reception. The 1962 Missal, Ritus servandus X.9 and XI.1, p. LXIII, has the choir sing during distribution at solemn Mass and the celebrant read the antiphon after purification.","required_result":"Keep the comparison between our gifts and Christ's gift without fixing the timing for every communicant. For example, \u201cWe still speak of the gifts we bring. At Communion we receive the Lord himself.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

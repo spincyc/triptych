@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: ed84a1ae9a890a31
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-24","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/18-septuagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-008","location":"research/context.md:20, research/source-bindings.toml:11 and research/source-dispositions.toml:12","problem":"The claim that the temporary table ends in 2011 is correct on Vatican PDF 44. The registered calendar loci start at PDF 46, leaving that subsidiary reference out of the inventory.","required_result":"Include PDF 44 in the two corresponding locus lists and refresh the binding digest if retaining this subsidiary check, or drop the unused observation about the temporary table.","severity":"advisory"},{"id":"RES-009","location":"research/context.md:35\u201339","problem":"\u2018Omission of the Gloria, Creed and Trinity Preface\u2019 can be read as a list of three omissions. The Ordo\u2019s Messe line and its flags omit the Gloria, prescribe the Creed and name the Trinity Preface. The later inventory correctly distinguishes them.","required_result":"Use separate verbs to state what is omitted and what is said. Retain the provincial qualification on pro Papa.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 0c7ccaffcf37799d
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-24","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/20-treatment.tex:94-100","problem":"\u00abDio prisa al mensajero\u00bb deja sin precisar cu\u00e1nto camino hizo Jon\u00e1s seg\u00fan Jer\u00f3nimo. En el comentario sobre Jon 3, 3, la diferencia entre las dos explicaciones consiste en si en un d\u00eda recorri\u00f3 todo el trayecto o solo una tercera parte.","required_result":"Hacer expl\u00edcitas las dos distancias. Por ejemplo, \u00abSan Jer\u00f3nimo piensa que Jon\u00e1s, al recordar la orden de Dios y el naufragio, recorri\u00f3 en un d\u00eda el camino de tres. Otros, a\u00f1ade, entienden que predic\u00f3 en una tercera parte de la ciudad y que la noticia se le adelant\u00f3\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-REGINALD-EDITION",
+      "note": "The research now follows each transcription\u2019s editorial notice. The year 1969 records supply of the Leonine text. A print date remains unverified. Registration and study corrections belong to the following stages.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Rechecked the two registered files against .scratch/next/control/witness/t20en.tsv by size and SHA-256. The retained copies are listed in .scratch/next/workers/t20en/d55ee2f627395ff2/research-0002/receipts.json. The online headings corroborate the registered files. All 37 bindings passed fast.py. Registration must update both binding_sha256 values in research/source-dispositions.toml from .scratch/next/workers/t20en/d55ee2f627395ff2/research-0002/digests. For aquinas-reginald-13-2-3 (17) correct the locus and reason to Reginald\u2019s report, Leonine text supplied in 1969, Corpus Thomisticum c1r lines 35\u201337, 46, 352 and 355 [87649\u201387650]. Keep direct exegesis of 1 Cor 13:2\u20133 deferred with both missing criteria. The heading and paragraph [87658] at line 379 establish 13:11 despite 13:9 in the HTML title. For aquinas-c1c-coverage (18) identify Turin 1953, c1c lines 35\u201336, 45, 96, 100 and 166, prologue through 7:10. Keep this as a coverage check only. No redistribution of either transcription. The study author must replace Turin 1953 at sections/90-apparatus.tex:94 with the Leonine text supplied in 1969, retaining Reginald, c1r and the paragraph numbers. No shared or downstream files changed.",
+  "stage": "research",
+  "summary": "Corrected research/scope.md and research/source-bindings.toml to distinguish the Leonine text supplied in 1969 for Reginald of Piperno\u2019s report from the Turin 1953 text of the earlier chapters. In research/interpretations.md I tied the distinction between obtaining a gift and meriting it to c1r [87649\u201387650] on 1 Corinthians 13:2\u20133."
+}

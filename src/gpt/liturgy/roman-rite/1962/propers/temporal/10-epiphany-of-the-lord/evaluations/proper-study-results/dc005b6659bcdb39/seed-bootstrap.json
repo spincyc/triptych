@@ -1,0 +1,21 @@
+{
+  "bootstrap_version": 1,
+  "instructions": "EXECUTION POLICY: PROGRAM GATE\n\nThis stage is run by tpt. Do not start any subagent for it.\n\n1. This stage is a program gate. No AI worker runs it.\n2. Run: tools/tpt proper-study liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord advance dc005b6659bcdb39 --run-gate\n3. Follow the next packet tpt emits.\n4. Stop only at ACCEPTED or BLOCKED.",
+  "iteration": 0,
+  "normalized_args": {
+    "audience": "adult parish assembly",
+    "date": "2027-01-06",
+    "language": "en-US",
+    "proper": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "provider": "gpt",
+    "research_handoff": "none"
+  },
+  "packet_hash": "dc8181834a4c2408c45310c619a0179a3ffc0a876535a2011713422b284d8fbf",
+  "packet_path": "build/tpt-runs/dc005b6659bcdb39/packets/scope-gate-0000.txt",
+  "repo_commit": "67e6829df7148100f3c9dd1714a357ba0841c443",
+  "run_id": "dc005b6659bcdb39",
+  "stage": "scope-gate",
+  "workflow_digest": "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+  "workflow_id": "proper-study",
+  "workflow_version": 22
+}

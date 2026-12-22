@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "Rechecked the new ranges against both witnessed texts and Scripture, reran the nine uncapped searches and formulary comparison, and checked all 17 chronology rows. The revised research is ready for fresh independent review.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Changed research/scope.md and research/review-dependencies.toml. No change to bindings or appointment texts. All 38 requested authority records resolve. The 56 bindings passed the focused validation and the 60 disposition rows match their local digests. Receipts are at .scratch/next/workers/t10es/9f607779d606be1e/research-0002/receipts.json and .scratch/next/workers/t10es/9f607779d606be1e/research-0002/epub-receipt.json, with hash-checked files in .scratch/next/workers/t10es/9f607779d606be1e/research-0002/bytes/ and range checks in .scratch/next/workers/t10es/9f607779d606be1e/research-0002/ranges.json. NABRE rows 49\u201352 use registered evidence only, without original HTML. Aggregate gates, registration and independent review remain separate.",
+  "stage": "research",
+  "summary": "Checked both editions of Jerome on Malachi 3:1 against the revised commentary coverage and confirmed the generated chronology remains current. Clarified the Ordo and Malachi attributions and included the underlying authorities for the next independent review."
+}

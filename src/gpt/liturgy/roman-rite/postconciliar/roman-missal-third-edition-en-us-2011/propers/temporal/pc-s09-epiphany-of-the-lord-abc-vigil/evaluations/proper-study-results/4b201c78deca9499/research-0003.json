@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "Only scripts/_proper_chronology.py and src/sources/chronology/orientation.yaml differed from the prior review inputs. The current record, orientation-v4 annotations and table passed currency checks. A new independent review must evaluate the updated inputs.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Wrote only .scratch/next/workers/p09ven/4b201c78deca9499/research-0003/result.json and .scratch/next/workers/p09ven/4b201c78deca9499/research-0003/audit.log. Rechecked 85 bindings and 68 dependencies, 81 payload uses with 79 distinct hashes, 109 dispositions with 67 admitted passage IDs, the 20 uncapped discovery receipts and the 40-locus formulary comparison. The Missal and calendar checks confirm the evening Vigil and Lectionary 20. The three dated reading texts agree after removing the date. Confirmed the scope of the Psalm petitions, Ephesians 3:2\u20133a, 5\u20136 and Revelation 21:23\u201324a. Checked the principal arguments against Chrysostom VI on Ephesians, Aquinas on Ephesians 3 and Isaiah 60, Chrysostom and Aquinas on the star, and Bede III on Revelation 21, Marshall p. 164. No new acquisitions. Retain .scratch/next/workers/p09ven/4b201c78deca9499/research-0000/receipts.json, .scratch/next/workers/p09ven/4b201c78deca9499/research-0000/bytes/, .scratch/next/workers/p09ven/4b201c78deca9499/research-0000/010426.html, .scratch/next/workers/p09ven/4b201c78deca9499/research-0000/010222.html, .scratch/next/workers/p09ven/4b201c78deca9499/research-0000/disc.json, .scratch/next/workers/p09ven/4b201c78deca9499/research-0000/formulary.json, .scratch/next/workers/p09ven/4b201c78deca9499/research-0002/receipts.json, .scratch/next/workers/p09ven/4b201c78deca9499/research-0002/inspection.json, .scratch/next/workers/p09ven/4b201c78deca9499/research-0002/78b290d420736cb04d1e744375caa0b97edf374dbdcc53076277a7bb20897f9a.pdf and .scratch/next/workers/p09ven/4b201c78deca9499/research-0002/p298.png. Keep restricted evidence private. Bindings 66\u201368 and 70 remain summary-only. Printed edition and local choice limits in scope.md stand. Shared validations and review dispatch remain with the coordinator.",
+  "stage": "research",
+  "summary": "Rechecked the English Epiphany Vigil against the shared chronology update at 9f43035d8a. All 45 rows in 21 passage groups still match the sealed research, so the leaf is unchanged and ready for fresh independent review."
+}

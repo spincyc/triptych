@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "Rechecked the regenerated chronology against the Missal, psalm headings, Kings, Corbett, Haydock and the December Psalter extract. Updated research/scope.md and research/source-bindings.toml for registration and a fresh independent review. The earlier verdict does not cover these inputs.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Current checks passed for chronology.toml, the orientation-v4 annotations and table, and 51 bindings with zero issues. The 42 artifact sizes and hashes match .scratch/next/workers/t18en/ed84a1ae9a890a31/research-0003/receipts.tsv. This directory also holds the two additional cached witnesses, additional.tsv, Haydock PDF 742, Corbett PDF 722 and 726 images and the verification logs. Original retrievals remain at .scratch/next/workers/t18en/ed84a1ae9a890a31/research-0000/receipts.tsv and research-0001/additional.tsv within the same run. I checked Haydock PDF 430\u2013432 using the images at .scratch/next/workers/t20es/7b79ddab643b4c59/research-review-0000/. The underlying volume is receipt 32. No new external retrieval. The July Psalter HTML remains uninspected here. The registered December extract confirms the collection limit at L310. Corbett p. 642 reports a competing chronology thirty to fifty years later. The inspected Haydock compilation reports alternatives without determining the occasion of Psalm 30 or verifying the underlying authors separately. The readings in research/interpretations.md require no chronology change. Registration must refresh dispositions for amended bindings 16, 32, 39 and 41, including a decision on Haydock\u2019s Psalm 30:1 note (printed p. 706, PDF 742) distinct from his edition\u2019s unsigned date markers, and add dispositions for 50 (Corbett opening passage, parent artifact d1b059b1) and 51 (restricted USCCB extract fb2773a2). Registration, aggregate checks and independent review remain separate.",
+  "stage": "research",
+  "summary": "Reconciled the English Septuagesima research with all 23 rows under eight passage headings. The revised notes distinguish David\u2019s disputed reign from the settings proposed for Psalms 17 and 30, the unknown occasion of Psalm 9 and the limits on composition."
+}

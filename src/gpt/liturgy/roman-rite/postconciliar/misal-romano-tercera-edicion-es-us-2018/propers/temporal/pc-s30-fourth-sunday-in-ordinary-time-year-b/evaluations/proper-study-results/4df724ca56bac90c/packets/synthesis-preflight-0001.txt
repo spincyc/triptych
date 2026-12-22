@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4df724ca56bac90c
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-31","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-PREF-001","location":"sections/synthesis-04-themes.tex:30","problem":"Al o\u00edr \u00absus hijos dispersos por la sangre del Hijo y la fuerza del Esp\u00edritu Santo\u00bb, se puede entender por un momento que la sangre y la fuerza del Esp\u00edritu causaron la dispersi\u00f3n. El prefacio VIII las vincula con la reuni\u00f3n de los hijos.","required_result":"Acercar el complemento al verbo que le corresponde. Por ejemplo, \u00abSi elige el VIII, damos gracias al Padre porque, por la sangre del Hijo y la fuerza del Esp\u00edritu Santo, reuni\u00f3 a sus hijos dispersos\u00bb.","severity":"advisory"},{"id":"SYN-CRED-001","location":"sections/synthesis-90-apparatus.tex:20","problem":"Los cr\u00e9ditos de Augustinus.it est\u00e1n presentes, pero en \u00abtraducciones de Miguel Fuertes Lanero, revisada por P\u00edo de Luis Vizca\u00edno, Balbino Mart\u00ednez P\u00e9rez y Balbino Mart\u00edn P\u00e9rez\u00bb los dos \u00faltimos traductores se pueden leer como revisores de la primera versi\u00f3n.","required_result":"Separar la \u00fanica revisi\u00f3n de las otras dos traducciones. Por ejemplo, \u00abLa versi\u00f3n del Sal 30 (31) es de Miguel Fuertes Lanero, con revisi\u00f3n de P\u00edo de Luis Vizca\u00edno. Las de los salmos 112 (113) y 137 (138) son, respectivamente, de Balbino Mart\u00ednez P\u00e9rez y Balbino Mart\u00edn P\u00e9rez\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

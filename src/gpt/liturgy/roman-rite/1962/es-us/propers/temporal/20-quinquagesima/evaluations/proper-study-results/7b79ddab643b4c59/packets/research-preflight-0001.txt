@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 7b79ddab643b4c59
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-07","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"research/scope.md:82\u201384 y research/interpretations.md:26\u201328","problem":"Dos formulaciones sobre Lucas admiten m\u00e1s precisi\u00f3n. En Lc 18, 15 Torres Amat dice que los disc\u00edpulos imped\u00edan el acercamiento con \u00e1speras palabras, sin identificar a los ni\u00f1os como destinatarios de la reprensi\u00f3n. La falta de una explicaci\u00f3n a los Doce se circunscribe al episodio de Jeric\u00f3. Lc 24, 44-46 relata c\u00f3mo el Resucitado abri\u00f3 el entendimiento de los reunidos para comprender las Escrituras acerca de su Pasi\u00f3n y resurrecci\u00f3n.","required_result":"En el contexto puede decirse \u00ablos disc\u00edpulos impiden que acerquen los ni\u00f1os a Jes\u00fas\u00bb. En el argumento conviene acotar la frase a \u00abEn este episodio Lucas no dice cu\u00e1ndo llegan a entender los Doce el anuncio\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

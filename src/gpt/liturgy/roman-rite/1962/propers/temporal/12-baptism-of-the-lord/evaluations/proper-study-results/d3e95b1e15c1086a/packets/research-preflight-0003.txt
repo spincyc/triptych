@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: d3e95b1e15c1086a
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-13","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-THOMAS-ATTRIBUTION","location":"research/interpretations.md:17,24","problem":"The recognition proposal calls walking by faith and longing for sight Thomas\u2019s distinction. In Summa theologiae III, q. 36, a. 8, ad 3 (line 461), Thomas expressly credits Augustine for that comparison and Leo for the two witnesses that strengthen faith. His reply supports the reading, but the shorthand obscures whose words he takes up.","required_result":"In drafting, identify Thomas as drawing on Augustine for the Magi\u2019s seeking in faith and on Leo for the combined testimony of star and prophecy. Cite the checked reply in the Summa and keep both sermon attributions indirect.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

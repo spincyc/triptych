@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 9f607779d606be1e
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-06","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-PROSA-001","location":"sections/concise/10-commentary.tex:10, \u00abY el hecho de que se acomode a la marcha de los viajeros\u00bb","problem":"La construcci\u00f3n \u00abel hecho de que\u00bb demora innecesariamente la comparaci\u00f3n del Cris\u00f3stomo con la nube. Es un caso aislado.","required_result":"Dar a la estrella el papel de sujeto y conservar la atribuci\u00f3n de la comparaci\u00f3n. Por ejemplo, \u00abLa estrella avanza y se detiene con los viajeros. Al Cris\u00f3stomo le recuerda la nube que indicaba a Israel cu\u00e1ndo partir y cu\u00e1ndo acampar\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

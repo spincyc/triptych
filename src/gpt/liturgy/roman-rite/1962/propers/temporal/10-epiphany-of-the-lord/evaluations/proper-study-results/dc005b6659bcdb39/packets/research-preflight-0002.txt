@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: dc005b6659bcdb39
+COMMIT: 67e6829df7148100f3c9dd1714a357ba0841c443
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-06","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-PSALM-71-CONJUNCTION","location":"research/interpretations.md:34 and research/source-bindings.toml:110\u2013115","problem":"The Latin quia in Psalm 71:12 is correct in the Clementine text at TSV line 1125, one line past the recorded comparison. The argument is fully supported by the bound English Psalm and Augustine \u00a714, whose English text says \u201cbecause\u201d.","required_result":"In drafting, use \u201cFor\u201d from the bound Challoner verse or \u201cbecause\u201d from Augustine \u00a714 to show why the kings serve. If retaining the Latin, document the comparison through line 1125 as context beyond the chant.","severity":"advisory"},{"id":"RES-POSTCOMMUNION-PETITION","location":"research/interpretations.md:51","problem":"\u201cEven a mind able to grasp\u201d can suggest understanding is already secured. In no. 260 the worshippers ask to attain what they celebrate through the understanding of a purified mind, as the first reading at line 26 recognizes.","required_result":"Keep the second reading\u2019s conclusion about the giver as petitioner and make the object of the petition clear. For example, \u201cAfter bringing our gifts, we still ask God to let us grasp with a purified mind what we have celebrated.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

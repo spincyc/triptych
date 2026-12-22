@@ -1,0 +1,182 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "equal-wage"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "equal-wage",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "perseverance"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "perseverance",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/homily.tex": "df1b9d380b9432c3bc4295d6db39bcf659c9e55055660c788b7f0e39336fde74",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/interpretations.md": "0b97aa9f0239046097aae9aded1469bf7bbe75831847ecb5276e4900a9686c9a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/scope.md": "299b0862bf0bebfb6a598bf9c10179495e8d8571d2a0d2d0f7745e4a55b0d712",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/source-bindings.toml": "324d7bd76b0c379b30af176c3b5968ed5eb636a721fec7047bd2e5a95558af76",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/homily/10-body.tex": "f30daf7bf8e38205155280389075cf3ad144f78aa6c01f3cba8f58a5c5e0677d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/homily/90-apparatus.tex": "937f815b51712d33fcf61aacffe5b33f7feeb257e3e646e2594731fb95a29072"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "ed84a1ae9a890a31",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS for the complete Septuagesima homily and notes after comparison with both studies, the 1962 Missal nos. 347\u2013348, 350\u2013351 and 355, Lasance\u2013Walsh pp. 202, 204 and 206, Challoner\u2019s Matthew 19\u201320 and 1 Corinthians 8\u201310, Augustine\u2019s Sermon 87 and Psalm CXXX, Chrysostom\u2019s Matthew LXIV and First Corinthians XXIII, and Aquinas on Matthew 20, pp. 262\u2013263. The workers\u2019 complaint confirms the latecomer\u2019s full gift (body lines 58\u201368), and Paul\u2019s care for his fellow runner leads to the Postcommunion request for both men to persevere (94\u201397, 130\u2013140), clear in one continuous reading of 1,431 words at an estimated 11\u00bd minutes at 125 words per minute, without timed human delivery or render review."
+}

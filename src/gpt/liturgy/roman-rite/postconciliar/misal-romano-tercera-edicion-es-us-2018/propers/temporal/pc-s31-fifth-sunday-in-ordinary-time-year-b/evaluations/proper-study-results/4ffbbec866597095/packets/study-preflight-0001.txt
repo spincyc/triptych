@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4ffbbec866597095
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-07","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"proper-components.toml:183 | sections/20-treatment.tex:89-95 | sections/40-free-preaching.tex:67","problem":"La segunda interpretaci\u00f3n declara a Jer\u00f3nimo entre quienes la sostienen. Su explicaci\u00f3n del hambre de justicia figura en el comentario com\u00fan, pero el ejemplo parroquial de la segunda interpretaci\u00f3n solo desarrolla expresamente la raz\u00f3n de santo Tom\u00e1s. Cris\u00f3stomo y Tom\u00e1s ya ofrecen dos contribuciones sustantivas.","required_result":"Hacer visible la aportaci\u00f3n de Jer\u00f3nimo en el ejemplo o ajustar la declaraci\u00f3n a los dos autores que efectivamente llevan el argumento. Podr\u00eda decirse \u00abComo recuerda san Jer\u00f3nimo, aun despu\u00e9s de una obra justa seguimos teniendo hambre de justicia. Si este mes la parroquia pag\u00f3 el sueldo del catequista, \u00bfcon qu\u00e9 contar\u00e1 \u00e9l el mes que viene?\u00bb.","severity":"advisory"},{"id":"STU-004","location":"sections/90-apparatus.tex:17,37","problem":"La menci\u00f3n de los dos s\u00edmbolos es correcta. La IGMR, nn. 65\u201371, respalda la profesi\u00f3n de fe dominical, pero el lector que siga esa referencia no encontrar\u00e1 all\u00ed la facultad de usar el S\u00edmbolo de los Ap\u00f3stoles. La r\u00fabrica figura en el Ordinario de la Misa, n.\u00ba 19, del Missale Romanum citado.","required_result":"Agregar \u00abOrdinario de la Misa, n.\u00ba 19\u00bb a la referencia de la fila del Credo e incluir ese n\u00famero junto a los nn. 52\u201359 en la referencia bibliogr\u00e1fica del Misal.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

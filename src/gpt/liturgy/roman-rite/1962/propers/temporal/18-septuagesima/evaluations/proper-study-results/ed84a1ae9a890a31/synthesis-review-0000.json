@@ -1,0 +1,295 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-CIT-001",
+      "location": "sections/concise/10-commentary.tex:24, final citation",
+      "problem": "The note cites only the opening lines of page 263 for Thomas\u2019s question and answer. In the 1745 Bettinelli edition, the question whether all the first will be saved begins at the foot of page 262, column 2. The answer about faith and good works continues on page 263, column 1. The preceding note already gives both pages.",
+      "required_result": "Cite Thomas\u2019s question and answer together as \u2018Commentary on Matthew, pp. 262\u2013263, across the page break.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "equal-wage"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "equal-wage",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "perseverance"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "perseverance",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/generated/scriptural-date-location-page.tex": "dd6d8cc5f4411630a17670d499fbcc40c8a32f758468e3b7ddfc58b5206f2a50",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/chronology-annotations.tex": "9377755d5481fa5ec100a5f1950d0470623ced452bef192158b38226326540b1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/chronology-table.tex": "852c4a67f63d88398533dfbb431a91b89ec2e4f567780be4c298257fb98be281",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/chronology.toml": "6b2731a3a76a4ed3472e6e6e4464b7149145a7c3e52cca2a9813a74c167e55c0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/interpretations.md": "0b97aa9f0239046097aae9aded1469bf7bbe75831847ecb5276e4900a9686c9a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/scope.md": "299b0862bf0bebfb6a598bf9c10179495e8d8571d2a0d2d0f7745e4a55b0d712",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/source-bindings.toml": "324d7bd76b0c379b30af176c3b5968ed5eb636a721fec7047bd2e5a95558af76",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/01-inventory.tex": "dacf7c2ffdb1e961189be3ba9d1128651487c167828b353de33a68ed4a907609",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/02-overview.tex": "09bd00b0ae9f9d5a822821beb383e8742d1d8d143211164f1ed8c4011c7b9ffb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/04-themes.tex": "5c526ade8065c54a4a02e82a6b805ccbc80f0f8c3705a6d664d26c1d16045da1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/10-commentary.tex": "00790a47061d2344371bdff9e193e09f878b1b3ab5c903093a6eda0d57e0897a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/concise/90-apparatus.tex": "c80d878bb1bae98e3ef099855e3aa7fea1bc49d3482828893f6e8f8c3ed10e1d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/synthesis.tex": "a70134c7a97631f6bdd43b34ad07f3261c192aeea9c7ca271771306646ac62fa"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "ed84a1ae9a890a31",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "The Septuagesima concise study (synthesis.tex) passes source review with one advisory after comparison with the expansive study, both missals, Scripture and all five commentators, including Augustine\u2019s equality in eternal life and Chrysostom\u2019s reversal in virtue at Matthew 20:16 (10-commentary.tex, lines 18\u201324 and 40). The generated table pairs 1 Corinthians 9:24\u201310:5 with Paul\u2019s call to discipline and account of Israel, probably written from Ephesus to Corinth in AD 56 or 57 (source lookup only, no web or print inspection)."
+}

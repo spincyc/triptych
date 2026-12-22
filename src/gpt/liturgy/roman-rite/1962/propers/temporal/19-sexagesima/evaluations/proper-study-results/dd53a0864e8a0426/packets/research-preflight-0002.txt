@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: dd53a0864e8a0426
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-31","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/19-sexagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-PAUL-LOCUS","location":"research/source-dispositions.toml:122 (clementine-paul) and research/source-bindings.toml:91 (binding 11)","problem":"The Clementine disposition lists 2Cor.1.1 alongside chapters 11 and 12, although binding 11 and the row\u2019s own reason cover only the two chapters of the Epistle. The Challoner binding expressly covers 1:1, and both texts confirm the address to Corinth and Achaia.","required_result":"Limit the Clementine row to the two chapters in binding 11 and retain 2Cor.1.1 in the Challoner row for the address.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

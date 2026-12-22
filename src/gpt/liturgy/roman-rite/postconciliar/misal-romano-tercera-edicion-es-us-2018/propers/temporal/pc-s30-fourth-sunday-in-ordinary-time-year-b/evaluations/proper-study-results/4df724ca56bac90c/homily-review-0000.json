@@ -1,0 +1,262 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex:39-41",
+      "problem": "\u00abSi alguna vez ustedes\u00bb plantea una posibilidad. Al continuar con \u00aba quienes nos hemos equivocado as\u00ed\u00bb, el predicador se incluye entre los que de hecho presentaron un deseo propio como mandato de Dios. Quien lo lea tal cual puede dar a entender a la parroquia que \u00e9l mismo ejerci\u00f3 esa presi\u00f3n sobre alguien. El caso de la madrina se hab\u00eda presentado expresamente como supuesto.",
+      "repair_target": "homily",
+      "required_result": "Conservar la invitaci\u00f3n a reparar el da\u00f1o y pedir perd\u00f3n sin atribuirle al predicador esa experiencia. Se puede dejar la l\u00ednea 39 y empezar la 41 con \u00abSi hemos obrado as\u00ed, tambi\u00e9n a nosotros nos hace falta el perd\u00f3n de Dios\u00bb. Otra posibilidad es \u00abCuando confundimos nuestros deseos con la voluntad de Dios, necesitamos su perd\u00f3n\u00bb. Mantener el paso a la s\u00faplica del siervo y ajustar el c\u00f3mputo y la duraci\u00f3n si cambian.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily-90-notes.tex:4",
+      "problem": "El punto de millares en \u00ab1.441 palabras\u00bb se aparta de la ortograf\u00eda espa\u00f1ola para una cifra de cuatro d\u00edgitos. La cantidad coincide con el recuento del texto hablado.",
+      "required_result": "Escribir la cifra seguida, sin punto, por ejemplo \u00abEl texto hablado tiene 1441 palabras\u00bb o \u00abLa homil\u00eda tiene 1441 palabras\u00bb, con el total que resulte despu\u00e9s de la revisi\u00f3n.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory",
+        "offerings",
+        "sunday-i",
+        "sunday-ii",
+        "sunday-iii",
+        "sunday-iv",
+        "sunday-v",
+        "sunday-vi",
+        "sunday-vii",
+        "sunday-viii",
+        "communion-psalm",
+        "communion-matthew",
+        "gradual-communion",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "prophet"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "prophet",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El profeta a quien obedecen los esp\u00edritus"
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Bede",
+            "Ambrosiaster"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Bede"
+          ],
+          "component_keys": [
+            "undivided"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "undivided",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Libres para servir al Se\u00f1or"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/homily.tex": "a833015935f8f29d743142c47ba8135fcfb453e623f3e1c2fe3ba3e30520dc3a",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/interpretations.md": "ee79ca46f8f1b04ead2403e8859051880600aff713c458cf26f1b193199953e1",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/homily-10-spoken.tex": "636a3aff1adb7ebab87c47c6f0c197f051ff260cf8cf5037e572f1f929c114a1",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex": "cfba0cd5363099c00710bd72967bd845803e421181589c679fa2d93dc2cc8720"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "4df724ca56bac90c",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "La homil\u00eda \u00abLa libertad del hombre de Cafarna\u00fam\u00bb tiene 1441 palabras, de 10 min 18 s a 11 min 5 s a 140\u2013130 palabras por minuto seg\u00fan c\u00e1lculo, sin ensayo cronometrado, y el contraste de la l\u00ednea 31 entre el esp\u00edritu obligado a obedecer y los corintios libres para ofrecer su vida da sentido al consejo a los padrinos, aunque la l\u00ednea 41 pone una admisi\u00f3n personal en labios del predicador. Cotej\u00e9 el texto y la nota con las dos interpretaciones espa\u00f1olas, el calendario y las lecturas de la USCCB del 31 de enero de 2027, Torres Amat, Beda sobre Mc 1, 22-27, Agust\u00edn sobre Juan 24, 7, la Suma II-II, 152, 4, Belarmino sobre el Sal 30, explicaci\u00f3n 20, y el Misal latino, pp. 268, 271 y 330 de la edici\u00f3n digital, con el \u00edndice y los cr\u00e9ditos del Misal estadounidense en espa\u00f1ol, sin cotejo del propio espa\u00f1ol de altar."
+}

@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "The admission uses the existing passage 10.1-7 and Matthew edge. Pairs 1\u20132 contain the heading and Gospel. The seven segments match pairs 3\u20139 and lines 91\u201397. The \u00a7 6 quotation and the \u00a7 7 rursus remain.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Separated the psalmist\u2019s petition and its purpose in the continuation of Sal 71 (72), 2 from our recognition of the King. Checked Augustine \u00a7\u00a7 2\u20133 and Bellarmine pp. 423\u2013424.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Related the antiphon to the priest\u2019s prayer without implying anyone heard the body of the Secret. Checked RGMR 480\u2013481 and 512 on PDF 32\u201333.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Changed research/context.md, interpretations.md, scope.md, source-bindings.toml and source-dispositions.toml. Verified the Canon cross-reference on printed p. 302 (PDF 383). Updated digests for bindings 1 and 42. Left generated chronology files and renderings unchanged. Source-registration handoff in .scratch/next/workers/t10es/9f607779d606be1e/research-0001/receipts.json with retained file locations and .scratch/next/workers/t10es/9f607779d606be1e/research-0001/epub-receipt.json with the bilingual witness in this directory. Confirmed hashes and sizes for 48 distinct prior files plus the EPUB. Bindings 48\u201352 remain based on registered chronology evidence without the historical originals. Verified the seven Spanish segments and Matthew edge, 56 local bindings and 60 decision digests. Seventeen admitted passages and nine deferred decisions remain. Shared validation is with the coordinator. No shared records changed.",
+  "stage": "research",
+  "summary": "Verified the seven paragraphs of Gregory\u2019s Homily X against the bilingual EPUB and reused the admitted Spanish passage for Matthew 2, 1\u201312. Corrected the Introit and Communion interpretations, the Canon locator and the chronology language note."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4df724ca56bac90c
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-31","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-002","location":"sections/homily-90-notes.tex:4","problem":"El punto de millares en \u00ab1.441 palabras\u00bb se aparta de la ortograf\u00eda espa\u00f1ola para una cifra de cuatro d\u00edgitos. La cantidad coincide con el recuento del texto hablado.","required_result":"Escribir la cifra seguida, sin punto, por ejemplo \u00abEl texto hablado tiene 1441 palabras\u00bb o \u00abLa homil\u00eda tiene 1441 palabras\u00bb, con el total que resulte despu\u00e9s de la revisi\u00f3n.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4b201c78deca9499
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 5
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-02","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/30-one-body.tex:61 and sections/40-guiding-light.tex:63, concluding blessing","problem":"The applications dwell on receiving the Magi's joy. In the third invocation on U.S. Missal p. 676 the petition is to come to Christ at the end of the pilgrimage. The joy describes how the Magi found him. Sharing that joy is a reasonable inference whose basis the reader would understand better if the person sought were explicit.","required_result":"For example, \u201cThe priest asks that we too may come to the Lord whom the Magi found with such joy.\u201d In the second interpretation connect the pilgrims' destination to the Lamb who is their life.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

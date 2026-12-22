@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: ed84a1ae9a890a31
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-24","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/18-septuagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-GRADUAL-CUTS","location":"research/chronology-annotations.tex:64,70","problem":"The split rows legitimately use whole verses for chronology, but their descriptions stress the shelter of the poor in Psalm 9:10a and judgment of the nations in 9:20b. Missal no. 349 starts at the timely help of 10b and ends at \u201cnon praevaleat homo\u201d in 20a. Under a Gradual label, readers could mistake the surrounding context for what is sung.","required_result":"The shared descriptions could emphasize God\u2019s timely help in distress and the plea that he rise and keep man from prevailing. These clauses belong to both the psalm and the Gradual and allow the existing chronology references to stand.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

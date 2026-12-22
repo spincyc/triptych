@@ -1,0 +1,575 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "propers/verified.md:70\u201374, Simple Gradual acclamation",
+      "problem": "The audit leaves an apparent difference between the two Psalm 28 chants in the expressions for power and worship, which the study then asserts explicitly. The 2007 Graduale simplex images, printed pp. 78\u201379 (PDF 91\u201392), give potentiam and in splendore sancto in both the short Alleluia verse 1 and the longer psalm lines 1\u20132. The different wording belongs to the Clementine Psalm 28:2, honorem and in atrio sancto ejus.",
+      "repair_target": "research",
+      "required_result": "Identify the two texts being compared in the collation. Record that the two chant options agree in those expressions, distinguish their different extent and distribution of the responses, and locate the wording difference against the Clementine and Challoner forms. Keep the verse numbering distinctions.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "propers/verified.md:75\u201377, Simple Gradual Offertory",
+      "problem": "The description of the adaptation of Psalm 71:10a as a royal address mistakes its grammar. On printed p. 79 of the Graduale simplex (PDF 92), offerent is third person plural and regi Domino is dative. The chant reports to whom the kings bring their gifts. It does not address the king.",
+      "repair_target": "research",
+      "required_result": "Record the addition as an explicit identification of the recipient of the gifts. Preserve the separate scope of the antiphon and the psalm verses on pp. 79\u201380.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/10-texts.tex:99\u2013109, 133 and sections/20-treatment.tex:49, 61",
+      "problem": "The study tells singers that the two chant options differ in their Latin for power and holy worship, and twice turns the third-person Offertory into a direct address. The same wording appears in both forms on Graduale simplex pp. 78\u201379. Augustine's holy court belongs to the psalm wording he expounds, also found in the Challoner text, while the chants speak of holy splendor. The Offertory on p. 79 adds the recipient to its account of the gifts.",
+      "repair_target": "study",
+      "required_result": "Correct the reader's comparison alongside the texts and in the commentary. For example, \u201cBoth chants speak of power and holy splendor where Challoner speaks of honour and a holy court.\u201d Make clear whose words prompt Augustine's question. For the Offertory, \u201cThe Simple Gradual identifies the Lord as the king who receives the gifts.\u201d Keep the grain and mountain image in the account of the accompanying verses.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/20-treatment.tex:71 and sections/30-one-body.tex:57",
+      "problem": "Two accounts of the Fathers change who is making an observation. Saying that Bede reads the absence of a temple differently implies that Victorinus offered another explanation of that absence. Victorinus 21.1\u20132 describes the city, its light and the territory promised to Abraham. Only Bede at 21:22 explains the lack of a temple in these passages. In Expositions XCVI.1 Augustine imagines what his listeners might have expected after hearing the psalm title. The study reports it as Augustine's own expectation.",
+      "repair_target": "study",
+      "required_result": "Limit the comparison to the claims each writer makes and restore the audience of Augustine's illustration. For example, \u201cBede asks why John saw no temple in the city. God himself is the resting place of the saints.\u201d And \u201cAugustine imagines his hearers expecting stones, beams and columns when they hear the title about rebuilding a house. Instead they hear a call to sing.\u201d Retain Victorinus's original recension and Augustine's explanation of charity.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/30-one-body.tex:61 and sections/40-guiding-light.tex:63, concluding blessing",
+      "problem": "The applications dwell on receiving the Magi's joy. In the third invocation on U.S. Missal p. 676 the petition is to come to Christ at the end of the pilgrimage. The joy describes how the Magi found him. Sharing that joy is a reasonable inference whose basis the reader would understand better if the person sought were explicit.",
+      "required_result": "For example, \u201cThe priest asks that we too may come to the Lord whom the Magi found with such joy.\u201d In the second interpretation connect the pilgrims' destination to the Lamb who is their life.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": [
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-texts.tex",
+          "references": [
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "one-body",
+          "kind": "interpretive-lane",
+          "path": "sections/30-one-body.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "guiding-light",
+          "kind": "interpretive-lane",
+          "path": "sections/40-guiding-light.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "instance/manifest.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "gradual-entrance-psalm",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel",
+        "epiphany-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "gradual-communion-psalm",
+        "simple-communion-psalm",
+        "after-communion",
+        "epiphany-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "one-body"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "one-body",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The visitors share the inheritance"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Bede"
+          ],
+          "component_keys": [
+            "guiding-light"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "guiding-light",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The Lord who leads the travelers is their light at home"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generated/scriptural-date-location.tex": "22e605d89099f4f66fc4aec8c6df2fb28bb1806d41a84e19f4d8af46fbc7aee1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/instance/manifest.md": "43e7d2208708594bd5a1056aec9320658ea4a7f74823ea8fb0c84f7b881bc76b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex": "88ebe3affb6e51fa93660b692cbc2774735a84e271a4c4e7799a107e8ce98df2",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/propers/verified.md": "190c9f3152f958dd4bea2afcc25c8a7780261f1583ca2aa943cc92b1fb7014e3",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology-annotations.tex": "56ce57f60a69902c70e1f5008a3339659ecddff3ddcdfa92e081eb82d1eb5093",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/chronology-table.tex": "4e819df28ea40dff82e8483e26ab6fd49512e36a0c4bffe265eeec3939c2d391",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/context.md": "75aad116f4fa4ea575317ea39383eb599030e4d2fbe780adc09d3583e26af93d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/interpretations.md": "0bb5ab51192f967e1045e33b1a49f7a94a0d2457f96d87568e331059a734f0d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/scope.md": "335d273106039a1e7b67b29db502d724496e0838df37a47e6b849846be356911",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/source-bindings.toml": "4d9c80de490a0a5fe0aabb3be66f2d836c29af9d7baaadfdc59b0ef7a2cdfd35",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/00-opening.tex": "0c61633a8dc7387be0dc26508f6b42f11c092b29c14698307f7472e30422d824",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/01-map.tex": "b5f9f7b42070aa0bc06bc3dd91b5ded9da0caf20d25595437b7311669000b80c",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/10-texts.tex": "528caef46357fb1996c415e344961859fc8106da11b97df795d8926c5bbcb455",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/20-treatment.tex": "4e80345b63da4282596de350ae81a2946ade899a4dbdf4f1e3b3ac8a967b564a",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/30-one-body.tex": "5411dea4ad1f9a781e5ffcd24b6eddd345f68f2034e8ca05a67489c1844bade1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/40-guiding-light.tex": "884676106a4b3b217725c6c157302bea656260c6a1c0fd2149651041e5808de5",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/50-comparison.tex": "add9afbe795aa7a7bb05fa902f13cdde9f8917cdca70cb12c3fa0333983ee7f9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/90-apparatus.tex": "8577b3630a7e12a614d75cda6dd975cf36c91648579a15115b22abeafac96436"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "4b201c78deca9499",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "CHANGES_REQUIRED for the U.S. Epiphany Vigil expansive study, main.tex and all eight authored sections. The authorized rights-limited mode, 27 appointments, 71 Challoner verse selections and two distinct four-sense arguments were checked against the Missal, Lectionary, chant scores and cited passages. At 30-one-body:15\u201331 Chrysostom VI on Ephesians 3:5\u20136 and Aquinas 87801 explain why a foreseen calling could still surprise Peter in the sharing of one body. At 40-guiding-light:33\u201335 and 61 Chrysostom VII\u2013VIII distinguishes finding the house from recognizing its occupant, and Bede III on Revelation 21:22\u201325 distinguishes discernment from final enjoyment, confirmed in PL 93, 203C\u2013D and Marshall p. 164. Correct two chant claims and the attribution details below. Source review only, using the available digital editions and dated U.S. readings, without authenticating a current altar printing, recollating the printed Lectionary or reviewing generated dates, web or print."
+}

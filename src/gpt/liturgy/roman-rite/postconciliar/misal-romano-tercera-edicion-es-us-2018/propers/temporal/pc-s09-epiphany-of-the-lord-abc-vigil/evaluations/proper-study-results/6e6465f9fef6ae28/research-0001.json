@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-RESEARCH-REVIEW",
+      "note": "Se cotejaron los cambios con los testimonios, se actualizaron las dependencias y se regener\u00f3 la cronolog\u00eda. Corresponde una nueva revisi\u00f3n independiente.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Checked receipts in .scratch/next/workers/p09ves/6e6465f9fef6ae28/research-0001/receipts.tsv, original payloads in .scratch/next/workers/p09ves/6e6465f9fef6ae28/research-0000/files/<sha256>, index page images in .scratch/next/workers/p09ves/6e6465f9fef6ae28/research-0001/indice2.png and .scratch/next/workers/p09ves/6e6465f9fef6ae28/research-0001/indice5.png. Uncapped Mal 3:1 rerun in .scratch/next/workers/p09ves/6e6465f9fef6ae28/research-0001/malachi.json still gives 11 works and the same set of held passages. Full prior discovery and formulary receipts in .scratch/next/workers/p09ves/6e6465f9fef6ae28/research-0000/. See .scratch/next/workers/p09ves/6e6465f9fef6ae28/research-0001/check.log and .scratch/next/workers/p09ves/6e6465f9fef6ae28/research-0001/chrono.log. The 75 receipt hashes and sizes, 80 binding digests, 38 dependency paths and all eight chronology input digests matched. Corrected propers/verified.md, research/scope.md, source-bindings.toml, source-dispositions.toml, review-dependencies.toml and chronology-inputs.toml. Regenerated chronology.toml and chronology-annotations.tex, checking the unchanged chronology-table.tex with 45 rows across 21 passage groups. The origins of the Psalm 71 and 94 performances remain undated. The Spanish altar book, printed Mexican Leccionario and complete 2008 Latin reprint remain unavailable for full collation. Aggregate validation, any shared caption refresh and fresh review are pending with the coordinator.",
+  "stage": "research",
+  "summary": "Revis\u00e9 el comentario de Jer\u00f3nimo sobre Mal 3, 1 y los pasajes a\u00f1adidos, incorpor\u00e9 los documentos de respaldo y precis\u00e9 la p\u00e1gina de los ap\u00e9ndices III y VI. Se distinguen ahora la respuesta del Leccionario y la del Gradual Simple en la cronolog\u00eda de la vigilia."
+}

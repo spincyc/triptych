@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: ed84a1ae9a890a31
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-24","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/18-septuagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/40-perseverance.tex:74\u201384","problem":"The paragraph distinguishes Chrysostom\u2019s \u201call\u201d from Paul\u2019s \u201cmost\u201d but leaves his explanation of Paul\u2019s restraint unstated. First Corinthians XXIII \u00a74 on 10:5 supplies it immediately, and it bears directly on what warning a Christian should hear.","required_result":"Consider adding that, in Chrysostom\u2019s view, Paul says \u201cmost\u201d lest the Corinthians think he was predicting the destruction of every one of them. Retain the distinction between Paul\u2019s text and the homilist\u2019s inference.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

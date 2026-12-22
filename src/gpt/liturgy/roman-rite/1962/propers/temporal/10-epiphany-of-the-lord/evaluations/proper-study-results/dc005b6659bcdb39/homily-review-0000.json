@@ -1,0 +1,186 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "sight",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/homily.tex": "4db6ef419b56fc6df1c1e7ffb412fc030716913c9ddd91ca91a8773100e9e4f5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/interpretations.md": "46dc68735e870df58910f415a140a063beb81ba65631f5a0a1fbe7dd4b016651",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/scope.md": "ff977fefc5a5a3e5ba613474a18d9774ecc7c1d3437f1e09499549b76cdfae10",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/source-bindings.toml": "c99e3f03abcfefc10282a6f8cd33cf7b8ec7310b33073bbddc76e80d3486db5d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/homily/10-body.tex": "531fc908455a3ef80d1e09be49d9cbc88db051ac72f193c217fc12a274d510a6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/homily/90-apparatus.tex": "84d6154bbd26a4626fdae4c6fccbd2262138f060cf52906aac98f7cce48aae00"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "dc005b6659bcdb39",
+            "67e6829df7148100f3c9dd1714a357ba0841c443",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS for the English Epiphany homily and note after comparison with both studies, the 1962 Missal (XXXIV, [37]\u201338), Challoner, Augustine on Psalm LXXII \u00a7\u00a71\u20132 and 14\u201315, Chrysostom on Matthew VII.3, VII.6 and VIII.1, Aquinas on Matthew 2, lecture 3, and Gu\u00e9ranger, Christmas II, p. 142. Line 23 counts the gift-bearing kings among the needy of Psalm 71:12, just beyond the Offertory, so the Secret\u2019s account of giving and receiving leads naturally to asking Christ for the love to visit a sick friend (1,342 spoken words, estimated 11 minutes 11 seconds at 120 words per minute, no timed delivery or render review)."
+}

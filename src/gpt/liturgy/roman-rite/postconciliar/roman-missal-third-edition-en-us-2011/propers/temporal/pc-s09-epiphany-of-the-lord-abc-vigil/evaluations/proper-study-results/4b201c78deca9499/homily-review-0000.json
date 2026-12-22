@@ -1,0 +1,278 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-90-notes.tex:12",
+      "problem": "The reference assigns CC BY-SA 4.0 to Chrysostom\u2019s Greek Homilies on Matthew. The cited Field edition is public domain. Sophia Scriptura lists the edition under Text from and dedicates its own data under CC0 1.0. The registered Greek artifacts 2a029a48 and 582e48e9 and THIRD_PARTY.md at the Homiliae in Matthaeum entry agree. This notice tells readers the wrong reuse terms.",
+      "repair_target": "homily",
+      "required_result": "Keep Chrysostom, Field, Sophia Scriptura and the exact locus. Remove the ShareAlike label and link from this reference. If stating rights, distinguish Field\u2019s public-domain Greek edition from Sophia Scriptura\u2019s CC0 data. The publisher identifies both at https://sophiascriptura.com/fathers/chrysostom-hom-matthaeum/.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/90-apparatus.tex:52\u201354",
+      "problem": "The same notice in the expansive study puts five authors under one ShareAlike label. The registered Field Greek of Chrysostom and the Migne Greek of Cyril and Theodoret are public-domain editions with Sophia Scriptura\u2019s CC0 data. Only the cited digital Latin texts of Jerome and Victorinus carry CC BY-SA 4.0 in this group. The individual Sophia Scriptura work pages and corresponding artifact records distinguish these sources.",
+      "repair_target": "study",
+      "required_result": "Separate the notice for the Greek editions of Chrysostom, Cyril and Theodoret from the digital Latin of Jerome and Victorinus. Attach the ShareAlike credit and link only to the latter, retaining the individual author, edition and access credits.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/synthesis-90-apparatus.tex:20",
+      "problem": "The concise reference assigns CC BY-SA 4.0 to both Chrysostom and Victorinus. The Field Greek record 582e48e9 identifies a public-domain edition with CC0 data. The digital Latin of Victorinus, record ac590350, carries ShareAlike. The publisher\u2019s respective work pages confirm the distinction.",
+      "repair_target": "synthesis",
+      "required_result": "Keep both credits to Sophia Scriptura and attach the ShareAlike label and link specifically to the digital Latin of Victorinus. Distinguish the public-domain Field edition if stating its rights.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homily-90-notes.tex:5",
+      "problem": "After identifying what comes from the study, the note can be read as claiming the address example and the connection with the Prayer after Communion originate in the homily. Both appear already in sections/40-guiding-light.tex at lines 49, 63 and 68 and the connection is explicit in sections/50-comparison.tex:5. The meal and the visitor\u2019s proposed gift are distinctive to the speech.",
+      "required_result": "Clarify the shared application while keeping it distinct from patristic exegesis. For example, \u2018The study and the homily apply the warning to the Magi to our own need for light after Communion. The homily develops the study\u2019s example of protecting a family by imagining a visitor who brings a meal.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "gradual-entrance-psalm",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-responsory",
+        "simple-responsory",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "simple-alleluia",
+        "simple-alleluiatic-psalm",
+        "gospel",
+        "epiphany-intercession",
+        "gradual-offertory",
+        "simple-offertory",
+        "offerings",
+        "preface",
+        "communicantes",
+        "communion",
+        "gradual-communion",
+        "gradual-communion-psalm",
+        "simple-communion-psalm",
+        "after-communion",
+        "epiphany-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "one-body"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "one-body",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The visitors share the inheritance"
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Bede"
+          ],
+          "component_keys": [
+            "guiding-light"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "gradual-entrance-psalm",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-responsory",
+            "simple-responsory",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "simple-alleluia",
+            "simple-alleluiatic-psalm",
+            "gospel",
+            "epiphany-intercession",
+            "gradual-offertory",
+            "simple-offertory",
+            "offerings",
+            "preface",
+            "communicantes",
+            "communion",
+            "gradual-communion",
+            "gradual-communion-psalm",
+            "simple-communion-psalm",
+            "after-communion",
+            "epiphany-blessing"
+          ],
+          "key": "guiding-light",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The Lord who leads the travelers is their light at home"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex": "54531191e23a66ccadf3bb6b0eef1ab4f4368ba870073e2c789ebcdf228c9abc",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/interpretations.md": "9e9e3788885b1de7ca07796ba22c6d2bd3f7acfdd085b22568fe44266db8b8eb",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/homily-10-spoken.tex": "e271cc0f734875571418f81ca0544081402af07440532fa9ab204e4bfbfeb7e4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/sections/homily-90-notes.tex": "b326fd4158ae4dcb29a2e4967a59e1f0829f2c72cf0228c912c51e8c4ecc0a5c"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "4b201c78deca9499",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The Epiphany Vigil homily makes Matthew 2:12\u201313 concrete at lines 39\u201353, where the Magi\u2019s silence and the Vigil prayer for light explain why a listener should protect a family\u2019s address (1,343 words, estimated 10 minutes 45 seconds at 125 wpm, no timed performance or render review). Checking Lectionary 20, the biblical contexts, the unidentified Missal printing at pp. 187 and 544\u2013545, Aquinas III.36.8, Gregory X.6, Chrysostom VIII.1 in Greek, Bede III at p. 164 and the studies confirmed the argument but exposed incorrect reuse notices requiring changes in all three editions."
+}

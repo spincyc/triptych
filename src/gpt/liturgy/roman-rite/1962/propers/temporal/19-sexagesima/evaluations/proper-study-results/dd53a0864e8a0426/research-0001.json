@@ -1,0 +1,35 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Checked the complete English paragraph on Lasance and Walsh pp. 773\u2013774 (PDF 772\u2013773), correcting the transposition in propers/verified.md.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Checked the regenerated Tract caption against Psalm 59:1\u20132, 4 and 6. The campaign is undated, the forty years belong to the reign alone and the collective composition limit is separate.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Rechecked Spilsbury\u2019s Sexagesima \u00a7\u00a71\u201312 in PDF 3. The rejected candidate retains its witness pin and identifies the separated scriptural comparisons. The scope explains the address corrections and distinguishes supporting citations.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Corrected the Introit opening to Psalm 43:23. Both records distinguish Anthony\u2019s supplicants from the three groups named in \u00a710 and identify self-examination as the study\u2019s application.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "Added the encyclopedia rights inventory and the four supporting owner files. Verified inclusion in both research dependency projections, preserving the exclusion of New Advent web matter.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Changed propers/verified.md and research/{scope.md,interpretations.md,source-bindings.toml,source-dispositions.toml,review-dependencies.toml,chronology-annotations.tex,chronology-table.tex}. The generated chronology.toml was already current. Registration receipts and bytes are in .scratch/next/workers/t19en/dd53a0864e8a0426/research-0001/receipts.json and .scratch/next/workers/t19en/dd53a0864e8a0426/research-0001/bytes/ for 14 additional registered Clementine books. The other witnesses are in .scratch/next/workers/t19en/dd53a0864e8a0426/research-0000/receipts.json, research-0000/bytes/ and source-registration-0000/ under the same run, including its bind.py and bute.pdf. The revised Gregory excerpt and optical text ranges agree. Chrysostom XXVI \u00a7\u00a71\u20135 now include \u00a74 on idolatry. Local validation covered 49 source hashes and sizes, 52 bindings, 73 disposition pins, the candidate ranges and all 11 adjusted shared ranges. See recheck.log, checked-dependencies.json, fast.log and chronology logs in .scratch/next/workers/t19en/dd53a0864e8a0426/research-0001. The English Anthony translation remains excluded from republication. Full shared checks and compilation of the new review seal belong to the coordinator.",
+  "stage": "research",
+  "summary": "Corrected the historical Preface, the attribution of the Introit prayer, the Scripture comparisons in Anthony\u2019s sermon, the references to Chrysostom and the rights dependencies. Regenerated and checked the chronology, including the undated campaign, the petition for steady steps and the letter\u2019s origin in Macedonia."
+}

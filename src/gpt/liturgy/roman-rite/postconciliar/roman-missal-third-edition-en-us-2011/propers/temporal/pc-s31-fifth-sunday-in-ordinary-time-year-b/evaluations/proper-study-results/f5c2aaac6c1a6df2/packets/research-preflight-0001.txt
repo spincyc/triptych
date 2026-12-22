@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: f5c2aaac6c1a6df2
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-07","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/scope.md:62 and research/interpretations.md:175","problem":"Augustine on Psalm 95 \u00a7\u00a79\u201310 (English XCVI) contrasts those entering humbly with a gift and the proud entering empty. Both summaries fold the economic application to the poor into his account, although this passage speaks of contrition and pride.","required_result":"In scope, use \u201cAugustine calls the humble, contrite heart a gift brought into God's courts.\u201d In the interpretation, mark the implication separately if retained, for example \u201cWe can see here a gift even someone without money can bring.\u201d","severity":"advisory"},{"id":"RES-003","location":"research/scope.md:69","problem":"\u201cEspecially as compunction\u201d understates Chrysostom's express restriction in Homily XV.4 on Matthew. He limits the blessed mourning to sorrow over sins and explicitly extends it to the sins of others.","required_result":"State his limit directly, for example \u201cChrysostom takes the blessed mourners to be those who grieve intensely for their own sins or those of others.\u201d Keep wider applications to suffering distinct from his interpretation.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

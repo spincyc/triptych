@@ -1,0 +1,382 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-commentary.tex:37-39, sections/30-sight.tex:13",
+      "problem": "Al comparar a los comentaristas, el estudio atribuye a Jer\u00f3nimo dos precisiones que exceden su explicaci\u00f3n. En el Comentario a Isa\u00edas, XVII, sobre Is 60, 6-7 (p. 109), sit\u00faa Madi\u00e1n y Efa \u00abtrans Arabiam\u00bb, al otro lado de Arabia, y llama Sab\u00e1 a toda la provincia. Decir \u00aben tierras de Arabia\u00bb y a\u00f1adir \u00abTambi\u00e9n\u00bb presenta como suya la ubicaci\u00f3n que defiende Belarmino. Sobre Is 60, 1-4 (pp. 106-107), Jer\u00f3nimo explica a qui\u00e9n se dirige la profec\u00eda y c\u00f3mo lleg\u00f3 la luz a las naciones. Advierte que el nombre de Jerusal\u00e9n figura en los Setenta y falta en el hebreo, como ya se anticipa en 20-commentary, 27. \u00abExplica por qu\u00e9 la llama precisamente Jerusal\u00e9n\u00bb le atribuye adem\u00e1s una explicaci\u00f3n de la elecci\u00f3n del nombre.",
+      "repair_target": "study",
+      "required_result": "Distinguir lo que afirma cada comentarista y mantener el l\u00edmite de lo que dice Mateo. En el Gradual cabr\u00eda escribir \u00abSan Jer\u00f3nimo sit\u00faa Madi\u00e1n y Efa al otro lado de Arabia y llama Sab\u00e1 a toda esa regi\u00f3n. Al comentar el salmo del Ofertorio, san Roberto Belarmino identifica la Sab\u00e1 de Isa\u00edas con Arabia Feliz. Santo Tom\u00e1s habla de una ciudad en los confines de Etiop\u00eda\u00bb. En la explicaci\u00f3n de la luz cabr\u00eda decir \u00abPara san Jer\u00f3nimo, Isa\u00edas se dirige a la Iglesia. Los ap\u00f3stoles la reunieron primero en Sion, entre los hijos de Israel. Por medio de ellos la Iglesia comunic\u00f3 a las naciones la luz que hab\u00eda amanecido sobre ella\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/40-gifts.tex:21,57",
+      "problem": "Las l\u00edneas 57-59 explican bien la pobreza del rey. Antes, \u00abAgust\u00edn se pregunta si\u00bb y \u00abDe ser as\u00ed\u00bb dejan en suspenso lo que el santo ya afirma en la Exposici\u00f3n del salmo 71 (72), 3, al identificar al pueblo de Dios con sus pobres. Al retomar la cuesti\u00f3n, \u00abde quien lo ten\u00eda cautivo por ellos\u00bb deja al lector la tarea de identificar al captor que Agust\u00edn nombra en el apartado 15.",
+      "required_result": "Conviene reservar la pregunta para la consecuencia que el lector descubrir\u00e1 al llegar al Ofertorio. Por ejemplo, \u00abPara san Agust\u00edn, el pueblo de Dios y los pobres de Dios son los mismos. \u00bfHabr\u00e1 que contar entre esos pobres a los reyes que traen regalos?\u00bb. Al dar la respuesta, \u00abTambi\u00e9n el rey necesita confesar sus pecados y pedir a Cristo que lo libre del diablo, que lo ten\u00eda cautivo a causa de esos pecados\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "sight",
+          "kind": "interpretive-lane",
+          "path": "sections/30-sight.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "kind": "interpretive-lane",
+          "path": "sections/40-gifts.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "sight",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generated/scriptural-date-location.tex": "a53163e1696aa52e850ec04445c21dcab50ca59d0851383cf895b5d84cc0d4c7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/main.tex": "f319774a1961460298590c15b31fd9b99b57cbb8c46ebac03980a136f4fc1c96",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/propers/verified.md": "f62bb15c7f1fa394531e32b4a1df18b88d1b510e19fc5dc600dcbaa5a5e1391e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/chronology-annotations.tex": "4b957653ef8f4172e990d3a6a4f5e7de8dc8710510f091ff48eaa043e214f5ee",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/chronology-table.tex": "10bf190c1f421ecb9eb8f6fc7dd03c65284e5b8f7192a2fc50e1c9c10a60db75",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/chronology.toml": "4ebb34a9c9ebeb4d7357e5e015571f7bea81c4307c9869263adbddba64c789f8",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/interpretations.md": "1f640d58c79928ae2cd3f79962a3ec061508dcf08b50dcd6d3e8134b1308f086",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/renderings.toml": "f50fff7e6ee5c573dd80df646da7fdff8478efca296cdb1ff290af1fc1088b2d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/scope.md": "926b735f7d1f53c13a4a61cd2f66d7d37962ba7be160581e3852f47e95229484",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/research/source-bindings.toml": "009b9c2d6304ed0997650de683a6c6e1f34a02cec85d0e278e8c0330842fdeb2",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/00-opening.tex": "abe233bd817f6f932acbb33875df17ec525f607ffcd8417c8e93ba9d6b222c76",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/10-appointed-text.tex": "1b9c8ecc209323c83350d4f5288181b2c4cf617748178815bcc98011af1e16e3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/20-commentary.tex": "7afd0b1bee47b71a61f4909b78e0316354e8f586f008a0d74cf3617cbfb8ee9a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/30-sight.tex": "3fb831d489ed15ed76f50ebcfb442a4736f771b51d09837b06f7b738fab01f02",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/40-gifts.tex": "d75ad304b9075bc361fce650b4703cbd7aaf3c688ac3522fc35592ccd82a4095",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/50-comparison.tex": "2c2c0a6bb5d06fd8f9c3c9ffd688e8079844e342144a2b7a4408c1d74bfcdf58",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/sections/90-apparatus.tex": "458dd87dfd5990f3d9bc35328e29ba17b6217cc7d667e9793687f0a5acffd634"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "9f607779d606be1e",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed el estudio completo de la Epifan\u00eda del Se\u00f1or en espa\u00f1ol y cotej\u00e9 el Misal de 1962, los facs\u00edmiles de Torres Amat y los comentarios citados, sin evaluar la impresi\u00f3n ni volver a fechar el ap\u00e9ndice generado. Las dos interpretaciones se sostienen y el estudio explica bien tanto el intercambio de noticias en Jerusal\u00e9n (30-sight, 5-9, Cris\u00f3stomo, homil\u00eda VII) como la raz\u00f3n por la que los mismos reyes necesitan rescate (40-gifts, 57-59, Agust\u00edn, Sal 71 [72], 14-15), pero requiere correcciones en lo que atribuye a san Jer\u00f3nimo."
+}

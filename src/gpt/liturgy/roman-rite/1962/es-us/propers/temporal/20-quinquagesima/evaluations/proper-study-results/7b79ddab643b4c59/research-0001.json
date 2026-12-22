@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Comprob\u00e9 las pp. 400\u2013402 (PDF 430\u2013432). La llamada a pertenece a 2 Re 14, 29, la b a 15, 1. En 15, 7 no hay a\u00f1o. La tabla regenerada sit\u00faa la revuelta hacia 1024\u20131023 a. C. El v\u00ednculo con Sal 30 sigue siendo hipot\u00e9tico. Se vincul\u00f3 y clasific\u00f3 el nuevo pasaje.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "La tabla por pasaje distingue usos, testimonios, lenguas, lugares, fuentes y l\u00edmites. PG 72, cols. 861 y 863, y Beda V, cap. XVIII, se cotejaron con la homil\u00eda II de Gregorio. Los dos fragmentos griegos ya tienen correspondencia en la cadena y se difiere la reproducci\u00f3n del lat\u00edn de Beda.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Se actualizaron research/scope.md, interpretations.md, source-bindings.toml y source-dispositions.toml. Los 63 v\u00ednculos y las 72 disposiciones concuerdan por identidad, huella y resumen del v\u00ednculo. La relaci\u00f3n de recibos se conserva en .scratch/next/workers/t20es/7b79ddab643b4c59/research-0001/all-receipts.tsv y sus rutas apuntan a research-0000/bytes/ y research-0001/bytes/ del mismo expediente. Im\u00e1genes de la edici\u00f3n de Haydock en .scratch/next/workers/t20es/7b79ddab643b4c59/research-review-0000/h430.jpg, h430q.jpg, h431.jpg, h432.jpg, h432q.jpg, h400.jpg, h401.jpg, h742.jpg, h776.jpg y h817.jpg. Consultas previas sin tope en research-0000/other.json, Psalm 30:3-4.json y form. Para la advertencia RES-003 se revisaron Lc 18, 15 y 24, 33-49. No se a\u00f1aden citas directas de Beda ni de Cirilo. Su comprobaci\u00f3n se limita a las transcripciones registradas. La validaci\u00f3n general de las fuentes y de la cadena corresponde a la etapa siguiente.",
+  "stage": "research",
+  "summary": "Cotej\u00e9 en el facs\u00edmil las llamadas de la edici\u00f3n de Haydock y distingu\u00ed la preparaci\u00f3n de la revuelta de la huida de David, con Ma\u00f3n como otra ocasi\u00f3n posible del salmo. Complet\u00e9 ocho filas de recepci\u00f3n, contrast\u00e9 a Gregorio con los fragmentos griegos de Cirilo y con Beda, y precis\u00e9 el contexto de Lc 18 a la luz de Lc 24 en Torres Amat."
+}

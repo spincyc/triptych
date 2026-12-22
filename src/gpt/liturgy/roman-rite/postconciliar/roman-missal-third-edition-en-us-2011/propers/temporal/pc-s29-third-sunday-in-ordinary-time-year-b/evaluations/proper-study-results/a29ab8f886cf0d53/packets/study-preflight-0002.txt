@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: a29ab8f886cf0d53
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-HEAVENS-001","location":"sections/20-treatment.tex line 11","problem":"The comparison can leave the impression that Bellarmine supplies only the visible heavens and Augustine alone reads them as heralds. Bellarmine on Psalm 18, no. 4 (binding 24, line 653), also identifies the heavens with apostles and preachers, citing Paul's use of the psalm. This is an instructive point of agreement at the very place where fishermen are being called.","required_result":"Make the overlap explicit in the comparison. For example, \u2018Bellarmine also recalls how Paul used this psalm to speak of preaching among the nations. In the heavens he too sees the apostles.\u2019 Retain Augustine's own reason in Psalm 18, no. 2.","severity":"advisory"},{"id":"STU-ASHES-001","location":"sections/20-treatment.tex line 31","problem":"\u2018He compares his food to ashes\u2019 reverses the terms of the image in the cited study translation. Challoner, Psalm 101:10, has the poor man eat ashes like bread and mingle weeping with his drink.","required_result":"Keep the psalmist's image in its own order, for example, \u2018In Psalm 101 the poor man eats ashes as if they were bread and mixes his tears with his drink.\u2019","severity":"advisory"},{"id":"STU-HOUSE-001","location":"sections/30-mercy.tex line 47","problem":"Augustine's explicit recollection of the psalm title occurs in no. 1 of the Exposition on Vulgate Psalm 95 (English XCVI, lines 47847\u201355). The cited and bound no. 2 explains the building in charity and no. 7 the order of confession and beauty. The title itself is already available in Challoner, Psalm 95:1.","required_result":"Distinguish the biblical title from Augustine's explanation using the existing citations. For example, \u2018The title of Psalm 95 recalls the building of a house after the captivity. For Augustine, the people singing together in charity are themselves the house God is building.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

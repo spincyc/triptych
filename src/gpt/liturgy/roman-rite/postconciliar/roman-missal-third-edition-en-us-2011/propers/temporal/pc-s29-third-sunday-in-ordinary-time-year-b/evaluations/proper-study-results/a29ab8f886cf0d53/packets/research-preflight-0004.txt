@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: a29ab8f886cf0d53
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-004","location":"sections/30-mercy.tex:15\u201317","problem":"The statement that Jerome's first question concerns the word evil reverses the order in his comment on Jonah 3:10. He discusses the change in conduct and sentence first and closes by explaining the threatened evil as punishment.","required_result":"Keep the helpful teaching order without attributing the order to Jerome. For example, 'The word evil occurs twice in the same verse. Jerome distinguishes what the people did from the punishment they feared.'","severity":"advisory"},{"id":"STU-005","location":"sections/20-treatment.tex:73\u201375 and sections/30-mercy.tex:63","problem":"Bellarmine, Psalm 33, no. 5, goes beyond the two ways of approaching the Lord. He explicitly cites John 8:12 in explaining conversion and illumination. The reader encounters those two Communion options side by side without learning that the commentator himself already connected the verses.","required_result":"Give the link its source where the two alternatives meet. Explain briefly that in speaking of the grace of justification Bellarmine quotes Christ's promise of the light of life. Leave the liturgical application to the study.","severity":"advisory"},{"id":"STU-006","location":"sections/90-apparatus.tex:14,20,30","problem":"The alternatives are correctly listed but two practical qualifications are missing. Ordinary Time rubric 6 prefers the Communion antiphon in harmony with the Gospel. The introduction to the Eucharistic Prayers for Reconciliation specifies Masses that convey the mystery of reconciliation in a special way. 'Where pastoral circumstances warrant' leaves the latter condition vague.","required_result":"State the Gospel preference without assigning either antiphon to a fixed cycle. Specify the reconciliation condition in the account of the Preface options, retaining the absence of any established parish selection.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

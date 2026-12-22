@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4df724ca56bac90c
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-31","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-PS137-001","location":"sections/20-treatment.tex:63","problem":"\u00abVuelve al v. 1. All\u00ed aparecen los \u00e1ngeles\u00bb es f\u00e1cil de seguir en Torres Amat, pero quien abra la p\u00e1gina citada de Belarmino (Viv\u00e8s, II, p. 409) encontrar\u00e1 la menci\u00f3n de los \u00e1ngeles al comienzo del v. 2. La interpretaci\u00f3n del templo celeste es fiel a Belarmino. La ambig\u00fcedad afecta solo al modo de localizar el pasaje.","required_result":"Indicar de qu\u00e9 divisi\u00f3n de los versos se habla o prescindir del n\u00famero al recordar el razonamiento. Una posibilidad es \u00abBelarmino recuerda que el salmista canta en presencia de los \u00e1ngeles. En Torres Amat esas palabras cierran el v. 1\u00bb. Otra es \u00abPara entender de qu\u00e9 templo se trata, Belarmino recuerda que el salmista alaba a Dios de todo coraz\u00f3n y canta en presencia de los \u00e1ngeles\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

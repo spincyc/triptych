@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 9f607779d606be1e
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-06","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-002","location":"sections/40-gifts.tex:21,57","problem":"Las l\u00edneas 57-59 explican bien la pobreza del rey. Antes, \u00abAgust\u00edn se pregunta si\u00bb y \u00abDe ser as\u00ed\u00bb dejan en suspenso lo que el santo ya afirma en la Exposici\u00f3n del salmo 71 (72), 3, al identificar al pueblo de Dios con sus pobres. Al retomar la cuesti\u00f3n, \u00abde quien lo ten\u00eda cautivo por ellos\u00bb deja al lector la tarea de identificar al captor que Agust\u00edn nombra en el apartado 15.","required_result":"Conviene reservar la pregunta para la consecuencia que el lector descubrir\u00e1 al llegar al Ofertorio. Por ejemplo, \u00abPara san Agust\u00edn, el pueblo de Dios y los pobres de Dios son los mismos. \u00bfHabr\u00e1 que contar entre esos pobres a los reyes que traen regalos?\u00bb. Al dar la respuesta, \u00abTambi\u00e9n el rey necesita confesar sus pecados y pedir a Cristo que lo libre del diablo, que lo ten\u00eda cautivo a causa de esos pecados\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

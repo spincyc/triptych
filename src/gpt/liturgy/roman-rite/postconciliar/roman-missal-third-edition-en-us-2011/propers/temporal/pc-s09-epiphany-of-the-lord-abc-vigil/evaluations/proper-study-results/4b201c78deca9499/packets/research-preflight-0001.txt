@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4b201c78deca9499
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-02","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-LOCUS-001","location":"research/source-dispositions.toml lines 367, 382 and 901\u2013909, research/source-bindings.toml binding 52, lines 413\u2013419","problem":"The two deferred Augustine title notes correctly locate the Davidic song and the house after captivity in Clementine Psalms 94:1 and 95:1 respectively. Both chapter files are already in the evidence seal, but the local Clementine binding and its disposition record only Psalms 28 and 71. The Psalm numbering concordance in binding 50 is a different witness.","required_result":"Check the two titles in the registered Clementine text, include Ps.94.1 and Ps.95.1 in binding 52\u2019s loci and context, and align its disposition and binding digest. Preserve the separate deferrals for the two Augustine introductions.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

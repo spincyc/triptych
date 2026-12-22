@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Numbered Latin \u00a7\u00a77\u201310 match lines 514\u2013517. The two receipts, bindings and dispositions now distinguish present faith and future sight, the rich man, face-to-face vision and final peace. The scope and Freedom interpretation cite the corresponding sections.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Greek XIX.6 matches line 76. Updated both deliveries and the analysis to distinguish the material on 1 Corinthians 7:28\u201329 and 32\u201335 from Gregory XXXVI.12 on all five comparisons in vv. 29\u201331. Preserved the full admitted homily.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Compared Graduale Romanum p. 264 with both psalters. The collation explains Deum in place of eum and the editorial 8a up to the daughters of Judah, before the judgments clause. The inventory and chronology inputs preserve the same cut. Both generated checks passed.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Reused registered witnesses. The 58 delivery receipts and exact bytes are at .scratch/next/workers/p29en/a29ab8f886cf0d53/research-0000/receipts.json and .scratch/next/workers/p29en/a29ab8f886cf0d53/research-0000/bytes/<sha256>. All 58 sizes and hashes matched. The new p. 264 render is .scratch/next/workers/p29en/a29ab8f886cf0d53/research-0001/gr264.png. Changes cover instance/manifest.md, propers/verified.md, research/acquisitions.md, research/source-bindings.toml, research/source-dispositions.toml, research/scope.md, research/interpretations.md, research/chronology-inputs.toml, research/chronology.toml and research/chronology-annotations.tex. The scope distinguishes the three Psalm 96 cuts, none containing v. 11, and records the Matthew and John settings and the action of Psalms 24, 101, 117 and 118. The coordinator owns shared descriptions and the final rerender. The current shared setting still mentions v. 11. The national altar volume, the 2008 reprint comparison and the optical spelling limits in the prior audit remain open. No new acquisition, rights or admission claimed.",
+  "stage": "research",
+  "summary": "Matched Augustine XXXIV.7\u201310 and Chrysostom XIX.6 to their numbered deliveries, distinguished Gregory\u2019s account of all five comparisons and corrected the weekly Entrance through the rejoicing of the daughters of Judah. Regenerated and checked the chronology, verified all 61 bindings and matched all 77 dispositions to the binding digests."
+}

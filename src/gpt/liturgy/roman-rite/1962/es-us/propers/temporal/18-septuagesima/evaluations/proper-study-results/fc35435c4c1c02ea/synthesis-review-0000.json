@@ -1,0 +1,313 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/10-commentary.tex, l\u00edneas 217\u2013223",
+      "problem": "Al o\u00edr \u00abapenas igualan\u00bb se puede entender que a duras penas alcanzan el mismo jornal. El Cris\u00f3stomo distingue la igualdad de la paga en la par\u00e1bola de la inversi\u00f3n de los puestos que anuncia Jes\u00fas (Sobre Mateo, LXIV, 4). El denario entero y el peligro de la negligencia ya se explican en las l\u00edneas 152\u2013155 y 211\u2013214.",
+      "required_result": "Para que se oiga de inmediato la diferencia, se puede decir \u00abEn la vi\u00f1a, los \u00faltimos cobran primero, pero reciben lo mismo que los dem\u00e1s\u00bb. Al precisar la segunda sorpresa, \u00abSi el que empez\u00f3 de joven descuida el bien que hac\u00eda, puede adelantarlo quien acaba de enmendar su vida\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "equal-wage"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "equal-wage",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "perseverance"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "perseverance",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/generated/scriptural-date-location-page.tex": "8afd6a436521e568d5e89410217b2b34ba35dd030d5a24e4f4fa9fd64a6b776a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/chronology-annotations.tex": "37a6fe8da722b210bb8e133ebf134d726ec9adf698ef2800f06c740936bff894",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/chronology-table.tex": "852c4a67f63d88398533dfbb431a91b89ec2e4f567780be4c298257fb98be281",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/chronology.toml": "f2c4b52912d6d12e863a2e371c92b4b96c1cfa4583c66406fb5cacc30b8b269b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/interpretations.md": "a29f37fb84ba067b679a259c3e7da7ba78966bac429bf728f542e359ce2d0c2b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/renderings.toml": "f257a548ccd7ff38e7abf1b1e5d3b70fe44b90a6d1af2db4043845e616d42d2c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/scope.md": "b0d8f5a66c3b0ddb2869a4b6923c0e769d75c7589a0235d4e70bbf746a55f91f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/source-bindings.toml": "51bfaa1a72508879a37bd82e309d60f32cf2a10cbe16dba863752a2edc21ab9e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/concise/01-inventory.tex": "addc40791dcddf886421b98fff790ce08b7c9ba2b01036a2fc702c715d4fdfdd",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/concise/02-overview.tex": "4b580be3dbcdf021c530437b148908dba876a54e807e49b6923b008c6d0272f7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/concise/04-themes.tex": "d65fc5aa59fb07b4edc290ead429decd69c3f927b6364bf3b570eeec063340a7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/concise/10-commentary.tex": "67b34d33f04a7d4a72e7b61fd4bd29847bce744cbec7d8b3cd3c1f103059a834",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/concise/90-apparatus.tex": "9e7d28a3c0f31813921dabb23455498d67dbf75c9c4445ab048f53dc42a0bc70",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/synthesis.tex": "8999876124e4ec1e564809a0de0ac47f06e93b39647372955ecb1d23a3dcffc9"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "fc35435c4c1c02ea",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "PASS para la s\u00edntesis de Septuag\u00e9sima en espa\u00f1ol tras cotejar el estudio extenso, el Misal de 1962, la Escritura, las cursivas de Torres Amat y los textos y cr\u00e9ditos de Agust\u00edn, Belarmino, Tom\u00e1s, el Cris\u00f3stomo y Gregorio. La queja de Mt 20, 11-12 muestra para el Cris\u00f3stomo la generosidad con el \u00faltimo y para Gregorio la espera de los justos antiguos, y la tabla de Mt 20, 1-16 distingue el relato en lugar sin nombre y fecha incierta de las propuestas de composici\u00f3n entre los a\u00f1os 40 y 68 aproximadamente (revisi\u00f3n de contenido sin evaluar la paginaci\u00f3n)."
+}

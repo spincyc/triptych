@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 0c7ccaffcf37799d
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-24","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-REF-001","location":"sections/synthesis-90-apparatus.tex:3\u20136, 36\u201338","problem":"Las p\u00e1ginas citadas del calendario episcopal de 2027 permiten localizar el domingo y su t\u00edtulo. La entrada del 24 de enero que identifica a san Francisco de Sales figura en el Propio de los santos de la p\u00e1gina siguiente, la 55.","required_result":"Ampliar la referencia a \u00abcalendario lit\u00fargico de 2027, pp. 5, 15-16 y 54-55\u00bb para que el lector encuentre tambi\u00e9n la memoria que cede ese domingo.","severity":"advisory"},{"id":"SYN-REF-002","location":"sections/synthesis-90-apparatus.tex:70\u201372","problem":"\u00abSophia Scriptura, CC0 1.0\u00bb deja impl\u00edcito el alcance de CC0. La ficha de esta obra en Sophia Scriptura distingue la edici\u00f3n griega de Migne, de dominio p\u00fablico, de los datos propios de Sophia Scriptura.","required_result":"Mantener el enlace y los n\u00fameros de la homil\u00eda y precisar el cr\u00e9dito, por ejemplo, \u00abTexto griego de la edici\u00f3n de J.-P. Migne, Patrolog\u00eda griega, 61 (Par\u00eds, 1862), de dominio p\u00fablico. Datos de Sophia Scriptura, CC0 1.0\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: e30a64c71ce13234
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-31","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/synthesis-04-themes.tex:8, opening of Gathered to hear God speak","problem":"\u201cThe people who ask God to gather them at the Entrance once stood together on the shore of the Red Sea\u201d can describe Israel collectively, but the uninterrupted \u201cthey\u201d across the paragraph makes the scattered singers sound like the very generation that crossed the sea. Psalm 105:6\u20137 calls that generation their fathers, and verse 27 distinguishes their scattered descendants. The long study makes this clear.","required_result":"Name the generations while keeping the continuity of Israel\u2019s prayer. For example, \u201cAt the Entrance the scattered people of Israel ask God to gather them. Psalm 105 recalls how their fathers sang together on the far shore of the Red Sea.\u201d Let the petition for renewed praise belong to the later singers.","severity":"advisory"},{"id":"SYN-003","location":"sections/synthesis-04-themes.tex:14, footnote on Psalm 94","problem":"The note cites Augustine \u00a79 alone for the two reasons for confidence. In the cited abridgment (NPNF I.8, Psalm XCV) the explicit argument about confidence in the Maker who values the work of his hands is in \u00a78. Section 9 explains why the psalm interchanges the attributes of the people and the sheep.","required_result":"Cite \u00a7\u00a78\u20139 together and let the reader see the paired expressions, for instance, \u201cAugustine asks why the psalm calls us the people of God\u2019s pasture and the sheep of his hand. The God who made us with his hands also feeds us as his flock.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

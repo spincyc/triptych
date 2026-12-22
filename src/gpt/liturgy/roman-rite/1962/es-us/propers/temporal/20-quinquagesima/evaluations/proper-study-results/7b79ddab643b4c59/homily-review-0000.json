@@ -1,0 +1,211 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:80\u201381, 85\u201395, 119\u2013120",
+      "problem": "\u00abSupongamos\u00bb presenta la visita como imaginaria, pero el oyente solo descubre al o\u00edr \u00abmi hijo\u00bb que el predicador ha tomado la voz de un padre de familia. En boca del sacerdote, esa primera menci\u00f3n puede distraer justo cuando se descubre que el enfermo tambi\u00e9n se preocupa por quien le llev\u00f3 la comida. \u00abEse padre\u00bb lo aclara m\u00e1s adelante.",
+      "required_result": "Identificar al padre al comenzar el ejemplo y conservar la primera persona. La entrada podr\u00eda decir \u00abSupongamos que soy un padre de familia y voy a llevarle la comida a un enfermo de la parroquia\u00bb. Tambi\u00e9n se puede anticipar el disgusto all\u00ed mismo con \u00abImaginen que soy un padre de familia. Llevo meses sin hablar con mi hijo. Hoy voy a llevarle la comida a un amigo enfermo de la parroquia\u00bb. En ese caso bastar\u00eda despu\u00e9s con \u00abCuando empezamos a preparar la fiesta, le cont\u00e9 a mi amigo lo que hab\u00eda pasado\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "creed",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Cyril of Alexandria",
+            "Bede",
+            "John Chrysostom",
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Ambrose of Milan"
+          ],
+          "component_keys": [
+            "sight-and-passion"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "sight-and-passion",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "charity-and-gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "charity-and-gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/homily.tex": "0cd8c7f8da9a6f6ae33580f189f55261b2643a274ccf9f47470a4f5c875f042b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/interpretations.md": "2067abdc92cec44922df132a48f2ee4cc40d3714f433639fa49962c62b21a642",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/scope.md": "5fffca1b1049b65cac19637ab74e00a4ec65ded7685a0b5cd203998d4e77bb36",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/source-bindings.toml": "23b02161d5510685a9b9e51e2183f972f5d061516251489e74f2bd224544e7e8",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/homily/10-body.tex": "32ac9c9a5ffbeb4e674e2eaf9d72aff055077ea75fbaf201824208e6b4dc2b25",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/sections/homily/90-apparatus.tex": "be12b917f9e75e8d23c50917c1f5986f73c156538a52cd24be4b98dca0ffd0ca"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "7b79ddab643b4c59",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo con una sugerencia oral \u00abLo que el ciego quer\u00eda pedirle a Jes\u00fas\u00bb, le\u00edda \u00edntegra con su nota y referencias y contrastada con las dos interpretaciones del estudio, el Misal de 1962 (pp. 53\u201355), Torres Amat (III, col. 20 y IV, cols. 114 y 255), los fragmentos griegos de Cirilo (PG 72, cols. 861 y 863, en Sophia Scriptura) y el lat\u00edn de santo Tom\u00e1s (Super I ad Corinthios, nn. 87649\u201387650). En las l\u00edneas 66\u201368 se distingue a qui\u00e9n le aprovech\u00f3 el pan y en las 104\u2013107 y 119\u2013120 la paciencia para escuchar al enfermo nos permite descubrir su fe, como la del ciego junto a Jeric\u00f3, y pedirle que rece por nosotros (1417 palabras cotejadas con el registro, unos 10 minutos y 30 segundos a 135 palabras por minuto, sin lectura humana cronometrada)."
+}

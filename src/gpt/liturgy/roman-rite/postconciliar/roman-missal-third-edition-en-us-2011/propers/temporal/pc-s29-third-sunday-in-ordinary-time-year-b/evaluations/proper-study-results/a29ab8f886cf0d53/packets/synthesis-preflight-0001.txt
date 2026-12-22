@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: a29ab8f886cf0d53
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-CIT-001","location":"sections/synthesis-90-apparatus.tex:3, 13","problem":"The U.S. calendar, pp. 5 and 15\u201316, establishes the cycle and the green Sunday but does not name the displaced memorial or give the rule of precedence. The named saint and the rule are verifiable in the Missal but the short note drops those locators.","required_result":"Add the General Roman Calendar entry for January 24 and Universal Norms nos. 59\u201360, table entries 6 and 10 (Missal pp. 119\u2013120), to the existing reference for the precedence claim.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

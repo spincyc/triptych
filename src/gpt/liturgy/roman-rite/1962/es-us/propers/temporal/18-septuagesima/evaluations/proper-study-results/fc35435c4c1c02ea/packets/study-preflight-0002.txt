@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: fc35435c4c1c02ea
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-24","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-COR-MESA","location":"sections/20-commentary.tex:70-76,105-110,125-129 y sections/30-equal-wage.tex:156-164","problem":"La menci\u00f3n de la libertad de comer carne y del derecho a disfrutar de un plato se enlaza con el caso del templo sin aclarar a qu\u00e9 se extiende ese derecho. Se entiende la renuncia a toda carne por el hermano y se menciona la advertencia contra la idolatr\u00eda, pero queda f\u00e1cil confundir una comida l\u00edcita con la participaci\u00f3n en la mesa del \u00eddolo. Pablo distingue ambas en 1 Cor 10, 19-21. 25-29. El Cris\u00f3stomo explica que el comensal del templo tambi\u00e9n responde por su propia conducta aunque ning\u00fan hermano tropiece (sobre 1 Cor, XXIII, PG 61, cols. 189-190 y 192).","required_result":"Aclarar en la Ep\u00edstola \u00abPablo permite comer la carne que se vende en el mercado. Tambi\u00e9n advierte que quien participa de la mesa del Se\u00f1or no puede participar de la mesa de los demonios\u00bb (1 Cor 10, 19-21. 25). En la aplicaci\u00f3n se puede precisar \u00abPor el bien de su hermano, Pablo est\u00e1 dispuesto a renunciar incluso a la carne que le ser\u00eda l\u00edcito comer\u00bb.","severity":"advisory"},{"id":"STU-GREG-XIX-007","location":"sections/40-perseverance.tex:169-171","problem":"\u00abApenas pod\u00eda hablar\u00bb difumina la secuencia que cuenta Gregorio (Homil\u00edas sobre los Evangelios, XIX, 7). El joven pide a gritos que se aparten (\u00abmagnis vocibus coepit clamare\u00bb). Despu\u00e9s responde como puede a la invitaci\u00f3n de santiguarse y describe c\u00f3mo el drag\u00f3n le aprieta la garganta.","required_result":"Conservar el detalle del grito o suprimir la inferencia sobre el habla. Bastar\u00eda \u00abAl ver que un drag\u00f3n ven\u00eda a devorarlo, el joven pidi\u00f3 a gritos que se apartaran de \u00e9l. Los hermanos rezaron con m\u00e1s insistencia\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

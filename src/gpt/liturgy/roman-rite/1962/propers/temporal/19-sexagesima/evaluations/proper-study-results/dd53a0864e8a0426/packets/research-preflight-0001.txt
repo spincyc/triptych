@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: dd53a0864e8a0426
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-31","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/19-sexagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-006","location":"research/interpretations.md:13 and research/source-bindings.toml:184","problem":"The paragraph cites Chrysostom XXVI \u00a71 for several successive moves. That section explains Paul\u2019s reticence, the fourteen years and the unknown bodily mode. The warning against estimating him above what is seen or heard is explained under verse 6 in \u00a72. The explicit generalization about idolatry growing from excessive admiration occurs in \u00a74, outside the stated \u00a7\u00a71\u20133, 5.","required_result":"Give \u00a7\u00a71\u20132 at their respective claims. Either describe \u00a72\u2019s concrete example of men being taken for gods or check and include \u00a74 for the wider generalization, updating the local binding and disposition pins if its recorded use expands.","severity":"advisory"},{"id":"RES-007","location":"research/chronology-annotations.tex:57, Offertory, Psalm 16:5\u20137","problem":"The unresolved date is well founded, but the context cell says only \u201cHistorical setting\u201d. The reader gets no indication of the action in the passage, although the plea for steady steps and a hearing is clear in both Bibles.","required_result":"A shared description limited to these verses could say \u201cThe petitioner asks God to steady his steps and hear his prayer.\u201d Keep the occasion unresolved and supply no conjectural site.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

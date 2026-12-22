@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/propers/verified.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-LASANCE-259",
+      "note": "The left column on p. 178 (PDF 179) prints \u201ceast, and\u201d under Communion. The Alleluia on p. 176 (PDF 177) prints \u201ceast: and\u201d. Only propers/verified.md line 120 changed. The study author must carry the comma into sections/10-appointed-text.tex line 158.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": "The historical English follows binding 8, Lasance and Walsh, The New Roman Missal, revised 1945, registered later impression. I checked both page images and rendered the passages again at 400 dpi from the registered PDF. The previous research review covered 1,882 distinct files. Only the one punctuation mark in the collation changed. The focused check found no issues in 44 bindings. The 38 retained payloads match the registered sizes and SHA-256 values. No new source or rights decision. Reused receipts and bytes are in .scratch/next/workers/t10en/dc005b6659bcdb39/research-0004/receipts.json and .scratch/next/workers/t10en/dc005b6659bcdb39/research-0004/bytes/. The checked excerpts are alleluia.png and communion.png in the same scratch directory. Registration and independent review remain for their owners.",
+  "stage": "research",
+  "summary": "Restored the comma after \u201ceast\u201d in the historical English Communion, no. 259, after checking Lasance and Walsh, pp. 176 and 178. The English Alleluia retains the colon and both Latin texts remain unchanged."
+}

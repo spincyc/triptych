@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: e30a64c71ce13234
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-31","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/90-apparatus.tex:20","problem":"\u2018The procession may be accompanied\u2019 obscures which action is discretionary. Appendix II no. 4, printed p. 1455, permits the priest to move through the church when appropriate and directs singing during the sprinkling.","required_result":"Say that during sprinkling one of the listed chants or another suitable chant is sung. If mentioning the priest moving through the church, retain the qualification \u2018if appropriate\u2019.","severity":"advisory"},{"id":"STU-004","location":"research/source-bindings.toml:87, research/acquisitions.md:24, research/source-dispositions.toml:122, research/context.md:138\u2013140, sections/90-apparatus.tex:24,49","problem":"The Simple Gradual binding records only the introduction, which supports the claims about combining seasonal choices, the intervening chants and Psalm 33. The reader also gets the accurate page range 215\u2013252 for the sets, without a corresponding indication of the extent checked in the research record.","required_result":"Distinguish the range supplied for reader navigation from the introduction used for the rules. Record any actual seasonal page inspection precisely when synchronizing the records, without implying a page-by-page collation.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

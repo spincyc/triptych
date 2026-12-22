@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4ffbbec866597095
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-07","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-VOZ-001","location":"sections/synthesis-04-themes.tex:16","problem":"Al leer \u00abun cristiano puede causar a otro aun sentados a la misma mesa\u00bb, el salto del sujeto singular al plural \u00absentados\u00bb obliga al oyente a reunir de nuevo a los dos comensales.","required_result":"Dar a la frase un giro m\u00e1s directo, por ejemplo \u00abPablo sabe que hasta en la mesa puede un cristiano herir a otro\u00bb o \u00abPablo sabe cu\u00e1nto da\u00f1o pueden hacerse dos hermanos mientras comparten la mesa\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

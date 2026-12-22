@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: dc005b6659bcdb39
+COMMIT: 67e6829df7148100f3c9dd1714a357ba0841c443
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-06","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-002","location":"sections/00-opening.tex:5 and sections/10-appointed-text.tex:91","problem":"The Missal prints the genuflection cue between the two clauses, as the study shows. Saying that the priest bends the knee \u2018between the words\u2019 could suggest a separate pause before the second clause. In a sung Gospel the priest genuflects as the words are sung (Mass rubrics 518a and 519, p. XXXVI).","required_result":"Describe the position of the printed direction without prescribing a separate pause. For example, \u2018Between \u201cMary his mother\u201d and \u201cand falling down they adored him\u201d the Missal calls for a genuflection.\u2019 The note can simply identify the direction in parentheses.","severity":"advisory"},{"id":"STU-003","location":"sections/20-commentary.tex:45","problem":"\u2018A second man\u2019 makes the reader look back for a single first speaker. Matthew 2:2 gives the Magi a collective voice. Herod speaks in the singular in 2:8.","required_result":"Name the speaker and let his echo of the visitors' words make the comparison. For example, \u2018In the Gospel Herod too will say he wants to adore the child.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

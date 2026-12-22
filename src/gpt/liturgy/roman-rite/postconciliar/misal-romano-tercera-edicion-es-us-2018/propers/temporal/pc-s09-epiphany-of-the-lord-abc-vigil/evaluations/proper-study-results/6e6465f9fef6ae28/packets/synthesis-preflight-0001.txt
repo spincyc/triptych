@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 6e6465f9fef6ae28
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-02","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-004","location":"sections/synthesis-04-themes.tex:10, entrada del Gradual Simple","problem":"En la descripci\u00f3n de los ritos iniciales, \u00abCon el Gradual Simple tambi\u00e9n nosotros doblamos las rodillas\u00bb puede entenderse como un cambio de postura de la asamblea durante la entrada. La nota aclara que es la invitaci\u00f3n del salmo. La IGMR, n.\u00ba 43, indica que los fieles permanecen de pie en este momento.","required_result":"Hacer audible en el cuerpo del p\u00e1rrafo que la invitaci\u00f3n pertenece al canto. Por ejemplo, \u00abEn el Gradual Simple cantamos la invitaci\u00f3n a arrodillarnos ante el Creador\u00bb o \u00abEl salmo del Gradual Simple nos invita tambi\u00e9n a doblar las rodillas\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

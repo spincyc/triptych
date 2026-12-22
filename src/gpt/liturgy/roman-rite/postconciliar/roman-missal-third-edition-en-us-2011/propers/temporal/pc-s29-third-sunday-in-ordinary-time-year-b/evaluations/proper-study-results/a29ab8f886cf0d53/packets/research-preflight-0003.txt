@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: a29ab8f886cf0d53
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-JONAH-DECREE","location":"research/interpretations.md:15 and research/scope.md:50","problem":"The account of the omitted royal decree says it names violence. The cited Challoner text of Jonas 3:8 (acquisition 16, line 36) speaks more broadly of the iniquity in their hands. The dated U.S. reading skips verses 6\u20139. The distinction does not affect the argument from the change of conduct in verse 10.","required_result":"In the study, describe the king\u2019s demand that each person abandon the evil in his hands. Reserve a specific claim about the wording \u2018violence\u2019 for an identified and checked version of verse 8 that uses it.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

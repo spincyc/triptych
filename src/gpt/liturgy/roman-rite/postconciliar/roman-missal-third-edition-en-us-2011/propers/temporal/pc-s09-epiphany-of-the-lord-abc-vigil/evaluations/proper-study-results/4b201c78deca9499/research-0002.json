@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-LAPIDE-MAL-001",
+      "note": "Binding 55, Latin line 277, distinguishes the correction of the priests from the answer to those who question divine justice.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-AUG-PS-001",
+      "note": "Binding 20, NPNF Psalm LXXII.15, lines 34022\u201334037, links sparing the poor to forgiveness and saving their souls to imparting righteousness.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Changed research/chronology-annotations.tex, research/chronology-inputs.toml, research/chronology.toml, research/review-dependencies.toml, research/scope.md, research/source-bindings.toml, research/source-dispositions.toml. Duffy 1866, p. 298 (PDF image 308), left column, has \u201clet us make bricks\u201d and \u201cexpress their joy\u201d. Binding 85 is a textual check only. The admitted digital passage in binding 21 remains faithful to eCatholic2000, line 3389. Retain the argument in paraphrase. Original and updated receipts are in .scratch/next/workers/p09ven/4b201c78deca9499/research-0000/receipts.json, bytes/, 010426.html, 010222.html, disc.json and formulary.json, and .scratch/next/workers/p09ven/4b201c78deca9499/research-0002/receipts.json, inspection.json, 78b290d420736cb04d1e744375caa0b97edf374dbdcc53076277a7bb20897f9a.pdf and p298.png. No new retrieval. Keep restricted evidence private. Bindings 66\u201368 and 70 remain summary-only. Audit confirmed 81 payload uses, 79 distinct hashes, 85 bindings, 109 dispositions, 67 admitted passage IDs, all five revised scopes against the integrated Scripture edges, 68 dependencies and 21 chronology groups. Both chronology checks and the local binding check passed. Full shared validation remains with the coordinator.",
+  "stage": "research",
+  "summary": "Corrected Lapide\u2019s two reasons for turning to Christ and Augustine\u2019s distinction between forgiveness and the gift of righteousness. Collated O\u2019Sullivan\u2019s Psalm 94 against the 1866 printing, completed the review dependencies and identified the response verse in the generated chronology."
+}

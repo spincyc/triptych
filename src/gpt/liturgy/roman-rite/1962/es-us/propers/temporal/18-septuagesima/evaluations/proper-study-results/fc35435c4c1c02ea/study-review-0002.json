@@ -1,0 +1,359 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "equal-wage",
+          "kind": "interpretive-lane",
+          "path": "sections/30-equal-wage.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "perseverance",
+          "kind": "interpretive-lane",
+          "path": "sections/40-perseverance.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "equal-wage"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "equal-wage",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "perseverance"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "perseverance",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/generated/scriptural-date-location.tex": "8fc2261d2df8ffa425d051e850c6ff03bb366b5dbcb52151d74da85d54a23186",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/main.tex": "b059552ac1918213a1ff4df67ac8e174819833b04aa76e142535651b13761b68",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/propers/verified.md": "9c99c2902a8e77075a4f272ed05227030e5bdeea0cf622e3a5b0fd2e555b6bca",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/chronology-annotations.tex": "37a6fe8da722b210bb8e133ebf134d726ec9adf698ef2800f06c740936bff894",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/chronology-table.tex": "852c4a67f63d88398533dfbb431a91b89ec2e4f567780be4c298257fb98be281",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/chronology.toml": "f2c4b52912d6d12e863a2e371c92b4b96c1cfa4583c66406fb5cacc30b8b269b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/interpretations.md": "a29f37fb84ba067b679a259c3e7da7ba78966bac429bf728f542e359ce2d0c2b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/renderings.toml": "f257a548ccd7ff38e7abf1b1e5d3b70fe44b90a6d1af2db4043845e616d42d2c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/scope.md": "b0d8f5a66c3b0ddb2869a4b6923c0e769d75c7589a0235d4e70bbf746a55f91f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/source-bindings.toml": "51bfaa1a72508879a37bd82e309d60f32cf2a10cbe16dba863752a2edc21ab9e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/00-opening.tex": "93ff029c4693fba0300c269e45aa8fb3ec4a2d5f37b041a76d45971847687eb9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/10-appointed-text.tex": "0118ab0b97321405d829b2581a81b1e2cf0f6aed696fb3f977a9eb70bf70ce25",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/20-commentary.tex": "3ab7b2da793255ba52e911df30c2a8059159494c314ad91fd2f612d70f3d5321",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/30-equal-wage.tex": "9e86b56e98aec298fcfd68b48389d1089f319e272bb176b81afe2f1b1bb7548b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/40-perseverance.tex": "62c42a61e9a2bdff45bc6b6a4555e6285ba9ebce8bf4e8910163d724e17355f6",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/50-comparison.tex": "af27c7325a06444dd72a8b1e61c5953dea481d7f72bc456a2086c3d8d0a3ad10",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/sections/90-apparatus.tex": "61f936694c3bbd70680946deebd23a2bd26960bc09eccee5e3f9020507cb79ee"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "fc35435c4c1c02ea",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Apruebo las dos interpretaciones del estudio en espa\u00f1ol del Domingo de Septuag\u00e9sima tras cotejar los misales de 1962 y 1862, las nueve hojas de Torres Amat y los comentarios de los cinco santos citados, sin evaluar las fechas del ap\u00e9ndice generado ni la presentaci\u00f3n web o impresa. En \u00abLa piedra que los segu\u00eda\u00bb, el estudio distingue la aclaraci\u00f3n \u00abfigura de\u00bb de Torres Amat en 1 Cor 10, 4 y explica fielmente por qu\u00e9 el Cris\u00f3stomo reconoce en Cristo al que dio de beber a Israel y al que hoy prepara la mesa eucar\u00edstica (Sobre la primera carta a los Corintios, XXIII, 2, PG 61, col. 191)."
+}

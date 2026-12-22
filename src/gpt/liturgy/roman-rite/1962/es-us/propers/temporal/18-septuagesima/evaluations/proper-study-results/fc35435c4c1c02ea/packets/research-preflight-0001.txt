@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: fc35435c4c1c02ea
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-24","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"research/scope.md:43\u201347,58 and research/renderings.toml:22\u201328","problem":"AI158 leaf 0016, col. 6, Ps 9:11 prints \u00abConf\u00eden\u00bb with an acute, while the Emendatio TSV line 102 has \u00abConfien\u00bb. The finding of no lexical substitution is sound, but the instruction to preserve spelling leaves this typographical variant unresolved.","required_result":"Record the accent in the local collation and direct the study to reproduce \u00abConf\u00eden\u00bb from the registered printed column. Keep the original TSV unchanged.","severity":"advisory"},{"id":"RES-006","location":"research/scope.md:104\u2013114","problem":"Nine of the ten discovery totals reproduce. With the sealed index the 1 Cor 10:1\u20135 query returns 14 works and 55 fragments without a lead, including the newly indexed vineyard passage. The record has 14 and 54. A historical count can predate other registrations.","required_result":"Identify the search snapshot or refresh this count after the shared commentary updates. Keep the distinction between discoverable entries and texts actually read.","severity":"advisory"},{"id":"RES-007","location":"research/interpretations.md:1,206 and research/renderings.toml:113\u2013166","problem":"The internal plan uses \u00abDos lecturas\u00bb and \u00abla primera lectura\u00bb for the two interpretations, which would collide with the appointed readings in the study. The handoff also omits the requested reminder about plural address in original Spanish renderings.","required_result":"For the draft use \u00abDos interpretaciones de la Misa del Domingo de Septuag\u00e9sima\u00bb and \u00abLa primera interpretaci\u00f3n pregunta qu\u00e9 perdi\u00f3 el jornalero cuando cobr\u00f3 el \u00faltimo\u00bb. Flag ustedes for plural address in own renderings. Preserve the singular question in LXIV \u00a75, where the Greek addresses one person.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

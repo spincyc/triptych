@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-projection-current",
+      "id": "GATE-SOURCE-PROJECTION-CURRENT",
+      "problem": "command exited 2: source-reader: the source library does not validate: src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/second-kings-14-16-absalom-markers.toml: locus does not match work.george-leo-haydock.douay-rheims-with-haydock-commentary locus_pattern: 2 Kings 14:29\u201316:1 (locus_pattern '[1-5]?[A-Z][A-Za-z]*\\.[1-9][0-9]*(?:\\.[1-9][0-9]*)?(?:-[1-9][0-9]*)?')",
+      "required_result": "The strict working source-library projection must reflect the registered records. Generate it after source registration; aggregate browser products wait until publication declarations and release records exist.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 3,
+  "stage": "research-preflight"
+}

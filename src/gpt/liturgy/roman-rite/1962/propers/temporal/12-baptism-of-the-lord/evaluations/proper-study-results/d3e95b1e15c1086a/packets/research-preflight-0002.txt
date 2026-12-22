@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: d3e95b1e15c1086a
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-13","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-007","location":"research/scope.md:17","problem":"The Lasance rights pointer to THIRD_PARTY.md lines 678\u2013704 ends before the relevant text. The named registrations and excluded insert ranges are present at lines 722\u2013726. The underlying inventory supports the stated limits.","required_result":"Point to the Lasance and Walsh passage around lines 710\u2013728 or use its distinctive registration numbers as a durable locator. Preserve the United States and numbered-page qualifications.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

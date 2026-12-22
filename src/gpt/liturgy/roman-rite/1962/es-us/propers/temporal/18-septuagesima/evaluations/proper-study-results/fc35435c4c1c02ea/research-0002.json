@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-PS30-ABSALOM",
+      "note": "Checked the corrected shared passage second-kings-14-16-absalom-markers against Haydock pp. 400\u2013402, PDF 430\u2013432. The earlier call at 14, 29 concerns Joab. At 15, 1 the preparations are dated 1024 BC. Verse 7 carries no year. David orders flight at 15, 14, leaves in AM 2981 at 15, 16 and continues in AM 2981 / AC 1023 at 16, 1. The regenerated row 7265ea44529ed20b and scope distinguish the approximate 1024\u20131023 BC frame from Psalm 3\u2019s relative occasion, the proposed earlier Maon episode, David\u2019s reign and the collection-wide bound on composition.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Revised research/scope.md, interpretations.md, source-bindings.toml, source-dispositions.toml and review-dependencies.toml in the Spanish leaf. The coordinator owns the shared correction and generated files. The title evidence is in the Clementine Psalms TSV at lines 21, 92, 191 and 410. Corbett 04642b lines 3 and 5 give the conventional reign, the later alternative and the two seats of government. Haydock pp. 370\u2013371, 706 and 740 also checked. The unsigned dating system is attributed by comparison. Neither proposed occasion dates the writing.\nAegean PDF 142\u2013143, PG 61, 189\u2013191, explains 1 Cor 8, 8, 1 Cor 6, 13 and 1 Cor 15, 29 within the homily on 1 Cor 9, 24 through 10, 12. Existing license and transcription deferral stands. The Epistle ends at 10, 5a. Bellarmine II, CXXIX, n. 4, pp. 372b\u2013373a and Augustine on Ps 129, \u00a7\u00a73\u20135 support the revised comparison. No new quotation or admission.\nReceipts in .scratch/next/workers/t18es/fc35435c4c1c02ea/research-0002/verified.json list all 52 rehashed artifacts, the current loci and the original byte locations. The same directory holds chronology-receipts.json for the rehashed Haydock PDF and Corbett article, digests.json for the updated bindings and check.py for the focused checks. Original receipts and witnesses remain in .scratch/next/workers/t18es/fc35435c4c1c02ea/research-0000/ and research-0001/. Inspected Haydock images are in .scratch/next/workers/t20es/7b79ddab643b4c59/research-review-0000/ (h400, h401, h430\u2013h432, h432q, h742, h776).\nFocused checks passed for 54 bindings, 67 disposition digests and declared candidate extents, 82 resolved dependencies, the three added verse matches and the four regenerated Communion rows. Aggregate validation and advancement remain with the coordinator.",
+  "stage": "research",
+  "summary": "Corrected the Spanish Septuagesima research on the proposed occasions of Psalm 30 (31) and checked the regenerated Communion rows. Added the three separate parallels in Chrysostom XXIII and distinguished Bellarmine\u2019s agreement with Augustine on charity from his preference on propitiation."
+}

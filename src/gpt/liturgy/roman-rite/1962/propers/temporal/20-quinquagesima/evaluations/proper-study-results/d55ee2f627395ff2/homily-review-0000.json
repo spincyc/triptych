@@ -1,0 +1,198 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:39\u201340, also sections/90-apparatus.tex:38\u201339 and sections/concise/10-commentary.tex:6\u20137",
+      "problem": "\u201cGregory the Great preached \u2026 at Saint Peter's in Rome\u201d can suggest that the people heard his own voice. The heading of Homilies on the Gospels I.II confirms the church and Sunday. In the preface to Secundinus, Gregory distinguishes the first twenty homilies, dictated for a notary to read to the people, from those he delivered in person. In II.XXI \u00a71 he calls the earlier practice speaking by dictation and explains that he could not read the words himself (Latin Wikisource, gregory-whole.txt, lines 6, 21\u201325, 252). The attribution of the preaching and its teaching to Gregory stands.",
+      "required_result": "Name the homily and its occasion as in sections/30-sight-and-passion.tex:6\u20137. In the speech, \u201cIn his homily for Quinquagesima Sunday at Saint Peter\u2019s in Rome, Saint Gregory the Great considers what a shock it would be for the disciples to see our Lord die.\u201d In the studies, \u201cThe people at St. Peter\u2019s heard Gregory\u2019s homily on this Gospel on Quinquagesima.\u201d If the speech changes, update the count and estimate in its note and audit.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "creed",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "sight-and-passion"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "sight-and-passion",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "charity-and-gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "charity-and-gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/homily.tex": "c101fc6c8f74d77442c333ee93f93a12319f83d8ac0ff23c3fbb3de73a89be02",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/interpretations.md": "f832952a6d7fe10eed99017587b15c7e78412159f3ea0756a0c4a0cf8e47719c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/scope.md": "abe171231675cf8649cee661915f70d76ce3e5de0ad52590e7615d10559e377f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/source-bindings.toml": "0752e25897dc0305cb1e95c52dba30c9942b16583b3879e2bb7dcd2d6a096e62",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/homily/10-body.tex": "3475d114cb959deab4a467edefe148cfc77262308a141079b57948e543a0d7e7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/homily/90-apparatus.tex": "397709d0bc91ae48b7c902dcda640be591de7fee97624867553b0c4d27ded450"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "d55ee2f627395ff2",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "What the Beggar Wanted passes for adult parish preaching after comparison with both studies, the 1962 Missal pp. 53\u201355, Douay\u2013Rheims Luke 18 and 1 Corinthians 12\u201313, Cyril on Luke 18:38\u201343, Gregory I.II and Chrysostom XXXII \u00a7\u00a78\u20139 and XXXIV \u00a7\u00a72, 5. Lines 52\u201359 show why even the Twelve needed the man others tried to silence, earning the invitation to let a friend speak for himself (1,360 words, estimated 10 minutes 53 seconds at 125 words per minute, no timed delivery or print or web inspection)."
+}

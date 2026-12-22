@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: a29ab8f886cf0d53
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-24","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-004","location":"research/chronology-annotations.tex:182,194,206 and src/sources/chronology/orientation.yaml:939\u2013942","problem":"The shared whole-psalm description says the just receive light. This is supported by Vulgate Psalm 96:11 in context, but all three uses omit precisely that verse, including the optional Communion series that passes from 10 to 12. A reader of the single-verse Alleluia could take the second clause as part of its text.","required_result":"Consider narrower source-owned descriptions for these cuts, starting with the earth and islands rejoicing at v. 1. Preserve the unresolved occasion, attribution, collection bound and separate Christian referent. Regenerate through the chronology owner if adopted.","severity":"advisory"},{"id":"RES-005","location":"research/chronology-annotations.tex:152,215,221,230,239,242,266","problem":"The appointment records preserve uncertainty correctly, but the Matthew and John antiphon groups give only writing or editing information. The research already locates the call by the Sea of Galilee and the saying about light in the temple treasury. The unresolved settings for Psalms 24, 101, 117 and 118 also carry no description of their action.","required_result":"Consider adding brief shared descriptions for these passages. Matthew 4:18\u201320 distinguishes the call and the response, and John 8:20 supplies the location for 8:12. The psalms ask to be taught, anticipate Zion\u2019s rebuilding, promise to recount the Lord\u2019s works and express longing for the commandments respectively. Preserve the separate dates of writing and leave unidentified occasions unresolved.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

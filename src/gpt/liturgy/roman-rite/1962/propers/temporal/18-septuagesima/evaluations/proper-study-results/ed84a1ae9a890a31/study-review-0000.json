@@ -1,0 +1,363 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/30-equal-wage.tex:64\u201373",
+      "problem": "The words in quotation marks, \u201cthe last shall be first and the first last,\u201d match neither witness cited here. MacMullen\u2019s Augustine, Sermon 87 \u00a74, says \u201cthe last became first, and the first last\u201d and then \u201cthe last were first, and the first last.\u201d The appointed Matthew 20:16 begins \u201cSo shall the last be first\u201d (sections/10-appointed-text.tex:104). The quoted word order occurs in the English Chrysostom, Matthew LXIV \u00a74, whose interpretation of the saying differs from Augustine\u2019s.",
+      "repair_target": "study",
+      "required_result": "Quote the appointed Gospel exactly and identify it as the saying Augustine interprets, quote MacMullen\u2019s rendering with credit, or use indirect speech. Keep Augustine\u2019s explanation of equal treatment and his separate question about the order of payment.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/40-perseverance.tex:34\u201345",
+      "problem": "\u201cA runner will forgo wine\u201d makes complete abstinence an example Chrysostom gives of surrendering lawful pleasures. In First Corinthians XXIII \u00a71 on 9:25 he excludes \u201cexcess of wine\u201d at the time of the contest. What athletes put aside altogether in this passage is other business so that they can train.",
+      "repair_target": "study",
+      "required_result": "Restore Chrysostom\u2019s qualification about excess and the time of the contest, or omit the wine example. Ground the point about forgoing something lawful in the athlete\u2019s other occupations and Paul\u2019s willingness to leave a meal untouched.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/40-perseverance.tex:74\u201384",
+      "problem": "The paragraph distinguishes Chrysostom\u2019s \u201call\u201d from Paul\u2019s \u201cmost\u201d but leaves his explanation of Paul\u2019s restraint unstated. First Corinthians XXIII \u00a74 on 10:5 supplies it immediately, and it bears directly on what warning a Christian should hear.",
+      "required_result": "Consider adding that, in Chrysostom\u2019s view, Paul says \u201cmost\u201d lest the Corinthians think he was predicting the destruction of every one of them. Retain the distinction between Paul\u2019s text and the homilist\u2019s inference.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "equal-wage",
+          "kind": "interpretive-lane",
+          "path": "sections/30-equal-wage.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "perseverance",
+          "kind": "interpretive-lane",
+          "path": "sections/40-perseverance.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Gregory the Great",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "equal-wage"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "equal-wage",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "perseverance"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "perseverance",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/18-septuagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/generated/scriptural-date-location.tex": "4812f00d87ccdfff95fd390d229e3ec42a3a843bfcf1f52ce60ffb3d3219e29d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/main.tex": "c0cf18ae517bc25f1c47538ee2aeb5ee911e5f5e4d19eab553b1f727039fd253",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/propers/verified.md": "ceac93f716b02286c332d05a2fe38071e7bf123145dd7a04835a8a13115a5939",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/chronology-annotations.tex": "9377755d5481fa5ec100a5f1950d0470623ced452bef192158b38226326540b1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/chronology-table.tex": "852c4a67f63d88398533dfbb431a91b89ec2e4f567780be4c298257fb98be281",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/chronology.toml": "6b2731a3a76a4ed3472e6e6e4464b7149145a7c3e52cca2a9813a74c167e55c0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/interpretations.md": "0b97aa9f0239046097aae9aded1469bf7bbe75831847ecb5276e4900a9686c9a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/scope.md": "299b0862bf0bebfb6a598bf9c10179495e8d8571d2a0d2d0f7745e4a55b0d712",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/source-bindings.toml": "324d7bd76b0c379b30af176c3b5968ed5eb636a721fec7047bd2e5a95558af76",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/00-opening.tex": "e4f0660f2b39a975c17c9d5e8798b999a9154fda8e6021c17cfb1f2106438b48",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/10-appointed-text.tex": "ea6a4e08c1892e5531b4752b359a67cef818cb4c786d8ef9d682ed13b8025f08",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/20-commentary.tex": "79d543c7b92341b6a1e6f3f16880df5446d56879f50e916d511fcb1760437a86",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/30-equal-wage.tex": "d8491e55e35bcd068c5af84b50b5a4ded25c77c672d70354592b41f4aace6810",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/40-perseverance.tex": "2a1aee4ef5b22964b11669404bda6bd3c551c1c939d259924444722c50d0db4a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/50-comparison.tex": "0cda4ea05f592fb875e6a70584140d62484f633f319cb325aa82b1c087b3f92e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/sections/90-apparatus.tex": "55298205879a89bf9e853d4df994d5b6d274ffa3c0f781bbedbaadaab6cf7b4d"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "ed84a1ae9a890a31",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "I checked the complete English Septuagesima study, including all eleven appointments, both readings and the apparatus, against the Missal facsimiles, Scripture and cited commentaries, excluding print layout and generated chronology. The study explains why actual payment rules out damnation for Thomas (Matthew 20, lecture 1, p. 262) and why Chrysostom reads a further reversal beyond equal pay (Matthew LXIV.4), but two source inaccuracies require revision."
+}

@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/propers/verified.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "note": "Printed p. 758 (PDF 756) governs use of the Eucharistic Prayers for Reconciliation and their Prefaces. Printed p. 774 (PDF 772), no. 1, concerns Various Needs I. The preceding pages cover concelebration. The audit, acquisition register, binding and disposition now identify both rubrics.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-002",
+      "note": "U.S. GIRM 61, printed pp. 32\u201333 (PDF 30\u201331), excludes every song or hymn as a replacement. The audit distinguishes the Gradual choices and approved psalm settings, including metrical psalms.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Changed propers/verified.md and research/acquisitions.md, source-bindings.toml, source-dispositions.toml, chronology.toml and chronology-annotations.tex in the same leaf. The original 42 deliveries and receipts remain in .scratch/next/workers/p31en/f5c2aaac6c1a6df2/research-0000/ under their full SHA-256 names. No new retrieval. Updated receipts, images GIRM-start.png, GIRM.png, 755.png, 756.png, 771.png, 772.png, digests.after.json and checks.log are in .scratch/next/workers/p31en/f5c2aaac6c1a6df2/research-0002/. The register is receipts.md. Missal 1cf11339cb0c3a25d78dd8d1fd94c88a50e7175d7122cd562cfb02863df9cb7b has 56,408,992 bytes. Registration should verify binding 7 and disposition us-missal-comparison, new binding digest 17934037d14728b08b31a0ba95c9a318bf35b5cfcb6bf8061dcb168b1afd6ad7. All 42 hashes, extents and loci matched. Focused validation found zero issues. All 68 local disposition digests matched, with unchanged decisions and source fingerprints. The 63 declared owners are in the prior review seal. Only these six leaf files differ among its 1,955 files. Both chronology checks passed. Only the appointment digest changed in the generated record and annotations. The table and inputs are byte-identical. The comparison printing remains unauthenticated. No current U.S. altar printing, emended 2008 altar book or printed Lectionary was newly inspected. Local choices remain unknown. Aggregate verification belongs to the coordinator. Study edits remain with the next author, including the hymn sentence at sections/90-apparatus.tex line 32 and the status note in research/production-review.md. The study already cites pp. 758 and 774.",
+  "stage": "research",
+  "summary": "Checked the U.S. comparison Missal page images, corrected the prayer rubrics and recorded the full prohibition on substituting songs or hymns for the Responsorial Psalm. Refreshed the Missal binding and disposition and regenerated the chronology with all 41 rows unchanged."
+}

@@ -1,0 +1,276 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-90-notes.tex:6, en relaci\u00f3n con sections/homily-10-spoken.tex:31-33",
+      "problem": "La nota atribuye a \u00abLo que Pablo puede dar por voluntad propia\u00bb el ejemplo preciso del ap\u00f3stol dispuesto a privarse de la carne. Esa interpretaci\u00f3n explica la decisi\u00f3n de un invitado advertido durante una comida (1 Cor 10, 25-29, sections/40-free-preaching.tex:53-55). La resoluci\u00f3n personal de Pablo est\u00e1 en 1 Cor 8, 13, citado en el comentario com\u00fan (sections/20-treatment.tex:43) y comprendido en el pasaje de la primera interpretaci\u00f3n (research/interpretations.md:17). La predicaci\u00f3n es fiel a Pablo, pero el lector que sigue la indicaci\u00f3n de la nota encuentra otro caso y otro sujeto.",
+      "repair_target": "homily",
+      "required_result": "Distinguir la procedencia del ejemplo de su afinidad con la segunda interpretaci\u00f3n. Por ejemplo, \u00abEn 1 Cor 8, 13, Pablo se declara dispuesto a privarse de la carne por amor a un hermano. Esta renuncia se entiende a la luz de la segunda interpretaci\u00f3n, \u201cLo que Pablo puede dar por voluntad propia\u201d\u00bb. Conservar la referencia b\u00edblica y las comillas angulares del t\u00edtulo en el texto definitivo.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily-10-spoken.tex:17",
+      "problem": "El viajero sediento aparece en indicativo dentro del relato de lo que Job dijo. Torres Amat, Job 6, 14-21 (AI157, hoja 275, columnas 351-352), habla del torrente, las ca\u00f1adas, las veredas y el miedo de los amigos. El viajero que da por seguro que encontrar\u00e1 agua es una ilustraci\u00f3n posible de esa decepci\u00f3n. Al o\u00edrla una sola vez cuesta distinguirla de lo que narra la versi\u00f3n citada.",
+      "required_result": "Introducir la comparaci\u00f3n como tal. Podr\u00eda decirse \u00abA Job le pasa como al viajero que llega muerto de sed a la ca\u00f1ada y descubre que el agua ya pas\u00f3\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily-10-spoken.tex:25",
+      "problem": "\u00abA lo largo de su vida lo escucharon unos pocos en su tierra\u00bb se puede entender como un recuento absoluto de oyentes, llamativo despu\u00e9s de la ciudad entera en la l\u00ednea 23 y de las multitudes que Marcos presenta en otros lugares (Mc 4, 1-2 y 6, 34). Beda, I, sobre Mc 1, 32, compara a los pocos de su pueblo a quienes ense\u00f1\u00f3 Jes\u00fas con todas las naciones que recibieron el don de la salvaci\u00f3n.",
+      "required_result": "Hacer audible el t\u00e9rmino de la comparaci\u00f3n, por ejemplo, \u00abBeda piensa en la peque\u00f1a parte del pueblo de Israel que pudo o\u00edr a Jes\u00fas en persona. Despu\u00e9s de su muerte y resurrecci\u00f3n, el don de la fe y de la salvaci\u00f3n lleg\u00f3 a todos los pueblos\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory",
+        "offerings",
+        "sunday-i",
+        "sunday-ii",
+        "sunday-iii",
+        "sunday-iv",
+        "sunday-v",
+        "sunday-vi",
+        "sunday-vii",
+        "sunday-viii",
+        "communion-psalm",
+        "communion-matthew",
+        "gradual-communion",
+        "gradual-communion-general",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "component_keys": [
+            "restored-service"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "restored-service",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "La mano que Jes\u00fas san\u00f3 vuelve a servir"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "Jerome",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "component_keys": [
+            "free-preaching"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "gradual-communion-general",
+            "after-communion"
+          ],
+          "key": "free-preaching",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Lo que Pablo puede dar por voluntad propia"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/homily.tex": "995fc66243a02625cc6bf58f1c21b01aff15bc1c25a209ec18a99fa4c9a4bda0",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/interpretations.md": "1bcf5917425e2e1181487fcc9c543fd9cab21bb02d24d789be25af0c9b79baca",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-10-spoken.tex": "aea6d0d156f5f17d915a45d61d1079285a3650aea236b8d781829892a6b19cf0",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/sections/homily-90-notes.tex": "74cad720511e5cd14c1b2bcc173bd23d4672613baa9049f92a4e410a4d8077fc"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "4ffbbec866597095",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "La homil\u00eda del V Domingo del Tiempo Ordinario, ciclo B, es apta para la asamblea hispana adulta una vez corregida la atribuci\u00f3n de la nota, pues en las l\u00edneas 29 y 43 se entiende por qu\u00e9 el enfermo puede orar y la comunidad servir mientras \u00e9l sigue en cama, y la visita que deja descansar a dos personas nace de la noche de Job y de la renuncia de Pablo (1 403 palabras, de 10 min 1 s a 10 min 48 s a ritmos de 140 y 130 palabras por minuto, sin ensayo cronometrado). Cotej\u00e9 la exposici\u00f3n espa\u00f1ola, el calendario y las lecturas espa\u00f1olas de la USCCB del 7 de febrero de 2027, n.\u00ba 74, Torres Amat (Job, caps. 1, 6\u20137 y 42, Mc 1 y 1 Cor 8\u201310, con facs\u00edmiles parciales y la nota 12 de Job 7), Beda I sobre Mc 1, 29-39 en espa\u00f1ol y lat\u00edn, las tres oraciones latinas del domingo V y los cr\u00e9ditos, sin cotejo integral del Misal espa\u00f1ol ni revisi\u00f3n de una edici\u00f3n impresa."
+}

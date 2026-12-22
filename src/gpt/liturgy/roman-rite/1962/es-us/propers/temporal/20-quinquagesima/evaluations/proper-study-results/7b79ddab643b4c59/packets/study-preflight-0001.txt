@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 7b79ddab643b4c59
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-07","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/20-commentary.tex:183\u2013190,194\u2013203","problem":"La frase de Beda sobre el poder y la misericordia de Jes\u00fas empieza en 559B y el cambio a 559C cae dentro de la expresi\u00f3n sobre la fe insistente. La nota del Credo localiza correctamente la r\u00fabrica, aunque el desarrollo sobre \u00abseg\u00fan las Escrituras\u00bb se lee en el Ordinario, p. 220, n.\u00ba 1029, del mismo Misal. Comprob\u00e9 ambos pasajes y el contenido del comentario es fiel.","required_result":"Precisar \u00absobre Lc 18, 43, cols. 559B\u2013C\u00bb. En la otra nota, distinguir \u00abPara el lugar del Credo en la Misa, v\u00e9anse la p. 55, despu\u00e9s del n.\u00ba 371, y las Rubricae generales Missalis romani, nn. 474\u2013475a\u00bb. La referencia al texto del Credo, si se incluye, es \u00abOrdinario de la Misa, p. 220, n.\u00ba 1029\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: fc35435c4c1c02ea
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-24","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-XXIII-PARALLELS","location":"research/source-dispositions.toml:338\u2013348, research/scope.md:191\u2013204","problem":"The deferred Greek XXIII entry preserves its correct continuous subject, 1 Cor 9, 24\u201310, 12, but loses three separately interpreted verses. Aegean PDF 142\u2013143, PG 61, 189\u2013191, explains food and commendation before God (8, 8), the belly and food (6, 13), and baptism for the dead as referring to our own bodies (15, 29). This affects the future candidate\u2019s coverage. The current Mass boundary and the quoted Greek claims hold.","required_result":"Preserve the continuous extent and add the three discrete canonical candidate extents with brief grounds from the Greek. Keep this edition deferred on the recorded rights and transcription criteria.","severity":"advisory"},{"id":"RES-PS129-CHARITY","location":"research/interpretations.md:206\u2013214","problem":"The comparison correctly locates Bellarmine\u2019s preference on propitiation, but his explicit endorsement of Augustine on the law of charity at Viv\u00e8s II, 372b (CXXIX, n. 4, \u00abRecte ergo S. Augustinus dicit hic agi de lege charitatis\u00bb) is easy to miss under the heading \u00abDiscrepancia sobre el Tracto\u00bb.","required_result":"Separate their shared identification of the law with charity from their different applications and the dispute over the immediate sense of propitiation. For example, \u00abBelarmino da la raz\u00f3n a san Agust\u00edn cuando llama a esta ley la ley de la caridad. Agust\u00edn explica c\u00f3mo llevamos las cargas de los dem\u00e1s y Belarmino c\u00f3mo Dios ofrece el perd\u00f3n al pecador\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: d55ee2f627395ff2
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-07","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/20-quinquagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-CYRIL-EXTENT","location":"research/scope.md:85","problem":"The final sentence says the Catena indexes Cyril\u2019s entire scene from Luke 18:35. Both records in src/sources/commentary/fragment-loci/Luke.yaml:53362\u201353408 begin at verse 38, where the cry to the Son of David opens Greek line 238 and English line 261. Only the passage identifiers retain 35. The source bindings and interpretations already use the correct extent.","required_result":"Describe both Catena entries as covering Luke 18:38\u201343. If verses 35\u201337 are mentioned, identify them as the narrative setting. Keep the stable passage identifiers.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

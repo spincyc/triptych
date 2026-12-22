@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4ffbbec866597095
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-07","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-002","location":"sections/homily-10-spoken.tex:17","problem":"El viajero sediento aparece en indicativo dentro del relato de lo que Job dijo. Torres Amat, Job 6, 14-21 (AI157, hoja 275, columnas 351-352), habla del torrente, las ca\u00f1adas, las veredas y el miedo de los amigos. El viajero que da por seguro que encontrar\u00e1 agua es una ilustraci\u00f3n posible de esa decepci\u00f3n. Al o\u00edrla una sola vez cuesta distinguirla de lo que narra la versi\u00f3n citada.","required_result":"Introducir la comparaci\u00f3n como tal. Podr\u00eda decirse \u00abA Job le pasa como al viajero que llega muerto de sed a la ca\u00f1ada y descubre que el agua ya pas\u00f3\u00bb.","severity":"advisory"},{"id":"HOM-003","location":"sections/homily-10-spoken.tex:25","problem":"\u00abA lo largo de su vida lo escucharon unos pocos en su tierra\u00bb se puede entender como un recuento absoluto de oyentes, llamativo despu\u00e9s de la ciudad entera en la l\u00ednea 23 y de las multitudes que Marcos presenta en otros lugares (Mc 4, 1-2 y 6, 34). Beda, I, sobre Mc 1, 32, compara a los pocos de su pueblo a quienes ense\u00f1\u00f3 Jes\u00fas con todas las naciones que recibieron el don de la salvaci\u00f3n.","required_result":"Hacer audible el t\u00e9rmino de la comparaci\u00f3n, por ejemplo, \u00abBeda piensa en la peque\u00f1a parte del pueblo de Israel que pudo o\u00edr a Jes\u00fas en persona. Despu\u00e9s de su muerte y resurrecci\u00f3n, el don de la fe y de la salvaci\u00f3n lleg\u00f3 a todos los pueblos\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

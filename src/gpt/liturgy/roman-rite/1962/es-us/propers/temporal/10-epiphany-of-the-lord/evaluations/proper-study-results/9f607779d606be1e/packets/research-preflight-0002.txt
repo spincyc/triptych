@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 9f607779d606be1e
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-06","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-SCOPE-001","location":"research/scope.md:3,74","problem":"Two summaries blur which witness establishes a detail. \u00abEstos datos del d\u00eda\u00bb can suggest that the French Ordo, lines 549\u2013579, also gives the Roman station, which comes from the Missal [37]. The NABRE alternatives relative to Nehemiah concern the writing of Malachi. \u00abSi el profeta actu\u00f3\u00bb shifts the subject to his ministry. The detailed records in context.md:7\u201310 and chronology-annotations.tex:94 preserve both distinctions.","required_result":"Narrow the two attributions when next editing the notes. For line 3, \u00abEl Ordo de la provincia de Francia, l\u00edneas 549\u2013579, confirma el mi\u00e9rcoles 6, la fiesta, su clase y color, el Gloria, el Credo, el Prefacio y el Communicantes propios\u00bb. For line 74, \u00abLa introducci\u00f3n a Malaqu\u00edas de la NABRE deja abierto si el libro se escribi\u00f3 antes, durante o despu\u00e9s de la estancia de Nehem\u00edas en Jerusal\u00e9n iniciada en 445 a. C.\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

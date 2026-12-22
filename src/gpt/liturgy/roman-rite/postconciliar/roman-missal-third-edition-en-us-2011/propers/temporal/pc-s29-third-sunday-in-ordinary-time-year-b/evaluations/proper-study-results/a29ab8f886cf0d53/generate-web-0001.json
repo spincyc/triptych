@@ -1,0 +1,14 @@
+{
+  "artifact_path": "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "note": "The full Psalm 118 verse list in row 30 stays on one line above Context and Date at 320 and 390 CSS pixels. No text crossed a cell boundary in any of the 45 chronology rows. The desktop capture at 1440 pixels matched the original byte for byte.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "generate-web",
+  "summary": "All three editions report committed source revisions at c84b7f2ce6. Regenerating the canonical study preserved the Markdown and receipt byte for byte (Markdown SHA-256 040e2a3efd8a3223d84b848eacc4cfe5c5f9e03b0d01a9bf2c4090622d3ff4fb), and an isolated Chromium Reader preview confirmed the shared CSS repair for WEB-001 at 320, 390 and 1440 CSS pixels."
+}

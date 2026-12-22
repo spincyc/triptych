@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: dd53a0864e8a0426
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-31","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/19-sexagesima","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-PHRASING-001","location":"sections/concise/10-commentary.tex:24, Chrysostom on the proposed headache","problem":"The adjective \u2018violent\u2019 adds a degree of pain to Chrysostom's report of \u2018a kind of pain in the head\u2019 (XXVI \u00a72, Ashworth and Chambers). The force of his objection concerns the devil\u2019s power over Paul.","required_result":"Use \u2018a headache\u2019 or \u2018pain in the head\u2019 and retain the explanation of why Chrysostom rejects that account.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

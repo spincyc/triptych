@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4ffbbec866597095
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-02-07","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/renderings.toml:140-149","problem":"La ficha de la traducci\u00f3n propia de Cris\u00f3stomo identifica el original griego y el cr\u00e9dito, pero no recuerda el tratamiento de \u00abustedes\u00bb previsto en el contrato espa\u00f1ol. Todav\u00eda no hay una traducci\u00f3n redactada con tratamiento incorrecto.","required_result":"Indicar en la ficha de \u00abcrisostomo-recompensa\u00bb que se emplear\u00e1 \u00abustedes\u00bb si el pasaje traducido se dirige a los oyentes en plural. Mantener intactas las traducciones publicadas.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

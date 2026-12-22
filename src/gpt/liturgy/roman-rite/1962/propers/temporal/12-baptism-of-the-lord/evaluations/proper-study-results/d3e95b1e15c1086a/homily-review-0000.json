@@ -1,0 +1,195 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "research/source-bindings.toml:182\u2013187 and research/source-dispositions.toml:249\u2013257, compared with sections/homily/10-body.tex:1\u20133,17 and sections/homily/90-apparatus.tex:11",
+      "problem": "The Challoner Matthew entry records only 2:2 and its chapter. The homily also cites 3:13\u201317 and 28:19 in that edition. I verified the opening quotation at verse 3:14 in the registered English text and the cited passages in both languages. The reader\u2019s citation is accurate, but the local index records those additional passages only for the Clementine Latin.",
+      "required_result": "At the next research update, include Matthew 3:13\u201317 and 28:19 in the Challoner Matthew entry and its corresponding disposition after checking lines 62\u201366 and 1070 of the registered English verse file. Refresh the binding digest and affected reviews with that change.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Bede",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "recognition"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "recognition",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Theodoret of Cyrus",
+            "Jerome",
+            "Alfredo Ildefonso Schuster",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/homily.tex": "3db1ace02786860b44ff395a7242130a30d038315464bb00a8e685567395e58c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/interpretations.md": "29a3e4e24ff41e04d35f9c9c2beef74d0e30024f9d1e2120e05c97ec600bf551",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/scope.md": "c6ef1209789acb50e9700d2ba90557f20cc43637f724f55e11daf56874a28b5d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/research/source-bindings.toml": "70e3dec014a6a7403b5e4f077ffb2ad02c649769598aede9688dd2dc1d85114e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/homily/10-body.tex": "a42242e65f20037648186743d0045ffb76bfd9658f9ca6f4235bb9c6bb22ca30",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/sections/homily/90-apparatus.tex": "8962ba9ef6b2664cee269f2d1713619209e4a765dc381c835f93fd600016d83d"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "d3e95b1e15c1086a",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "\u201cWho Baptized You?\u201d and its note pass a continuous reading against both studies, the 1962 Missal pp. 42\u201343, Challoner, the Clementine Vulgate, Augustine V, Aquinas on John I.14 and Jerome on Isaiah 60:4\u20135, with John\u2019s protest before the dove (line 11) leading to Christ\u2019s power to cleanse through any minister (line 21) and our shared adoption giving a reason to welcome the isolated parishioner (lines 39\u201341). The 1,364 spoken words yield an estimated 10:30\u201311:22 at 120\u2013130 words per minute without a timed human delivery or rendering review."
+}

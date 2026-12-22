@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Verified the end of XXIII \u00a75 on Aegean PDF 149 before XXIV. Updated the three records and deferred collation through 149, preserving 1 Cor 10:12, the Mass cutoff at 10:5a and quotation locations in PG 61, 189\u2013191.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Read the full 1745 Latin facsimile adb333e0, pp. 258\u2013263a, PDF 276\u2013281. The extract d362fdfe breaks at Multi sunt with the catchword vocati. The first five lines on 263a finish the answer. Both interpretations now compare the denarius, differing participation in beatitude, the protest and the warning. Catena transcription remains deferred.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Checked the Greek LXIV and the Spanish cf\u2013cg independently. The integrated Greek entry and the rejected Spanish candidate each retain Mt 19:27\u201320:16 and nine separate comparisons. The Spanish translation remains restricted.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Checked the integrated Gregory XIX and both Viv\u00e8s explanations, including Ps 129:4. Expanded the rejected BAC comparisons, including Gal 6:1\u20132. Verified the chapter evidence in the review dependencies and kept the BAC text private.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Updated under src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research \u2014 interpretations.md, renderings.toml, review-dependencies.toml, scope.md, source-bindings.toml, source-dispositions.toml.\nVerified receipts with the current loci and exact byte paths for all 52 artifacts are in .scratch/next/workers/t18es/fc35435c4c1c02ea/research-0001/verified.json. The two passage bindings use the corresponding registered witnesses. See .scratch/next/workers/t18es/fc35435c4c1c02ea/research-0001/receipts.json and .scratch/next/workers/t18es/fc35435c4c1c02ea/research-0001/digests.json for the added records and the current binding digests.\nThe earlier receipts are at .scratch/next/workers/t18es/fc35435c4c1c02ea/research-0000/receipts.json and the individual .receipt files there, with the witnesses in bytes/ by SHA-256. The Gregorian EPUB is in .scratch/next/workers/t18es/fc35435c4c1c02ea/research-0001/0e9f2b8c18e897a75dd078fff0dea56c5619571516e7d5abdf8d1c0e46b75d45.epub. Vulgate TSVs are retained at their registered paths.\nThe Venice retrieval is in .scratch/next/workers/t18es/fc35435c4c1c02ea/research-review-0000/aquinas.pdf with aquinas.sh, aquinas.log and aquinas.exit. The title and pages inspected are in .scratch/next/workers/t18es/fc35435c4c1c02ea/research-0001/title.jpg and aq-276.jpg through aq-281.jpg. The Aegean and Venice texts remain deferred for Catena. No new quotation was introduced.\nThe 21 December 2026 discovery table uses .scratch/next/workers/t18es/fc35435c4c1c02ea/research-review-0000/disc.json, compared with .scratch/next/workers/t18es/fc35435c4c1c02ea/research-0000/disc.json. The two responses predate the latest shared expansions. The leaf distinguishes the earlier 54 from the later 55 fragments without a lead for 1 Cor 10:1\u20135. The printed Conf\u00eden, the two interpretation labels, plural ustedes and the singular Greek question are recorded.\nLeaf checks passed for 54 bindings, 67 dispositions, all 20 ranges in the four integrated entries, the ten recorded queries and the chronology record and annotations. All 39 requested underlying rights records are covered by 79 resolved review dependencies. The coordinator handles the aggregate checks.",
+  "stage": "research",
+  "summary": "Repaired the four research findings and the three advisories for Septuagesima in Spanish. Verified all 52 artifacts and the four corrected shared entries against the revised leaf."
+}

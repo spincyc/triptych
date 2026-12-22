@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4b201c78deca9499
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-02","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"HOM-004","location":"sections/homily-90-notes.tex:5","problem":"After identifying what comes from the study, the note can be read as claiming the address example and the connection with the Prayer after Communion originate in the homily. Both appear already in sections/40-guiding-light.tex at lines 49, 63 and 68 and the connection is explicit in sections/50-comparison.tex:5. The meal and the visitor\u2019s proposed gift are distinctive to the speech.","required_result":"Clarify the shared application while keeping it distinct from patristic exegesis. For example, \u2018The study and the homily apply the warning to the Magi to our own need for light after Communion. The homily develops the study\u2019s example of protecting a family by imagining a visitor who brings a meal.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

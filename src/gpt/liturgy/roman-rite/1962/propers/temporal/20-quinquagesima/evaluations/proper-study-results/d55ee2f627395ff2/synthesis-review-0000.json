@@ -1,0 +1,299 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "creed",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Gregory the Great",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Gregory the Great",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "sight-and-passion"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "sight-and-passion",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "charity-and-gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "charity-and-gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/generated/scriptural-date-location-page.tex": "d62154fda7479203858d5c02a4d8d5cd1b8c6c7dc1fae8a759f1b815ff24a090",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/chronology-annotations.tex": "e5b14758e5790f04abf4d99758a282ab03653e267194666014dee729b50cb557",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/chronology-table.tex": "3f32e806346ffa2d4b367a2cee221b97e4b1f5daf40ff1ce4dd218ce73602658",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/chronology.toml": "5670e8284705d7bfa0bcdad90c9ba953916afcf0d00b4cbce489e21ff42cff93",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/interpretations.md": "f832952a6d7fe10eed99017587b15c7e78412159f3ea0756a0c4a0cf8e47719c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/scope.md": "abe171231675cf8649cee661915f70d76ce3e5de0ad52590e7615d10559e377f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/source-bindings.toml": "0752e25897dc0305cb1e95c52dba30c9942b16583b3879e2bb7dcd2d6a096e62",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/concise/01-inventory.tex": "8aa182185972d8566d49b455364d9390177c015e9e16663cf312637c2d0834ac",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/concise/02-overview.tex": "af4d053679e3dfba85e0d5034264c06dd590a8e48d45145ed6f0aad82878a3e0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/concise/04-themes.tex": "275cc100748b828ec1bf9a63c945676c624d03f8bf7fc2bae428c21712324196",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/concise/10-commentary.tex": "d06727ff97e43f49f602309409276e34739dee3021168445e593e4dc47925a21",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/sections/concise/90-apparatus.tex": "f3badb08c20deca3abd65732eeba2b1277cfd11da5f67c993ae23e9df962497c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/synthesis.tex": "099406fb5d97d1a2f792174ed2a67dab6e97320dab7e64f96abb4d3b3bf318c8"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "d55ee2f627395ff2",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "PASS for the Quinquagesima concise study What the Crowd Saw at Jericho, checked against the expansive study, 1962 Missal and rubrics, Challoner and all seven cited commentators, with two clear answers on first reading \u2014 the cure can strengthen trust in the Resurrection before understanding (commentary 13\u201324), and a gift can feed the poor while its giver still needs to learn charity (103\u2013140, 254\u2013281). In a separate table preview, Luke 18:31\u201343 led directly to the Passion prediction and cure near Jericho with date unresolved, clearly distinguished from Luke\u2019s disputed composition dates (source review only, no pagination or HTML verdict)."
+}

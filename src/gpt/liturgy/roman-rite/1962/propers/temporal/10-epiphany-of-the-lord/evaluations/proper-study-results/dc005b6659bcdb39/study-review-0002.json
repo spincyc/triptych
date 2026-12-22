@@ -1,0 +1,349 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "sight",
+          "kind": "interpretive-lane",
+          "path": "sections/30-sight.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "kind": "interpretive-lane",
+          "path": "sections/40-gifts.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+      "element_keys": [
+        "introit",
+        "collect",
+        "lesson",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "sight"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "sight",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "gifts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "lesson",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "gifts",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generated/scriptural-date-location.tex": "4afbc13aa5cd5339ab653f1b31a74ae9d2a046b7000fb8abe4b7d3943a56d325",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/main.tex": "8a747303712d4b63a03288ad0ac436cc40157d42c5dc49c1a82865f2e820a4ea",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/propers/verified.md": "5ed03ff69d466c62f98dec478a793404216d97ce037b445c147cc5c60d9f069d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/chronology-annotations.tex": "10690d687905f62a2654dc94289ce76628115a9fbe9b459a6ae1014483f1f1f8",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/chronology-table.tex": "10bf190c1f421ecb9eb8f6fc7dd03c65284e5b8f7192a2fc50e1c9c10a60db75",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/chronology.toml": "3cff8f632fcd6710e5bd865539dcb40c62d8fb19c30cabab9106b3390a636eca",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/interpretations.md": "46dc68735e870df58910f415a140a063beb81ba65631f5a0a1fbe7dd4b016651",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/scope.md": "ff977fefc5a5a3e5ba613474a18d9774ecc7c1d3437f1e09499549b76cdfae10",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/research/source-bindings.toml": "c99e3f03abcfefc10282a6f8cd33cf7b8ec7310b33073bbddc76e80d3486db5d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/00-opening.tex": "b1065bf0a765b52adc11386b543441dc82fbc169e077e030ee9cb559aae2befe",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/10-appointed-text.tex": "797167b64f55d4c9ecdc1671f8e6669050a542352d9a52848734479c2bb63b35",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/20-commentary.tex": "21b5abbfe099d8315c831d97ee564c0a43105dde3f562acb7fd699a7fdca3881",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/30-sight.tex": "7071defebd1c9c3951ef77b6cdb30a82673c89540e7d7d8275595b6251f68b4d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/40-gifts.tex": "e4ff43650fcf4f9b18bd4ffff420c306a4c94b0efc87d9e99ff0a68a640cb410",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/50-comparison.tex": "2555b6874d76c0376c6604e25186454fe46ade0449a335fba88fcab1c98ce3d8",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/sections/90-apparatus.tex": "10f9d2669cd7ad02b12ff0c75d45c5964b833e70672034772bd7a3bcac21ca47"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "dc005b6659bcdb39",
+            "67e6829df7148100f3c9dd1714a357ba0841c443",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The English Epiphany study The Star and the Gifts passes source review of all twelve appointments against the 1962 Missal, earlier Latin witnesses, Challoner and Lasance and Walsh, including the distinct chant punctuation and prayer endings (no reassessment of generated dates or print or web inspection). Both interpretations develop four senses across the Mass, showing why knowing the town still leaves the child to be recognized (30-sight lines 17\u201333, Chrysostom VII.1, 4 and VIII.1, Aquinas on Matthew 2, lecture 3) and how Augustine reads the verse after the Offertory and counts the kings themselves among those needing rescue (40-gifts lines 45\u201357, Augustine on Psalm LXXII \u00a7\u00a713\u201315 and Bellarmine on Psalm 71 explanations 9\u201312 in the cited abridgments)."
+}

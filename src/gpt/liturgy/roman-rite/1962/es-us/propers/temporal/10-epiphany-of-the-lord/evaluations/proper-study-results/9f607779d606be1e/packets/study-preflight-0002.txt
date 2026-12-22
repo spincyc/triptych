@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 9f607779d606be1e
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2027-01-06","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-FOOTNOTE-LANG-001","location":"Notas 1\u201329, flechas de regreso del HTML (a.footnote-backref[title], #fn:1 a #fn:29). Markdown, l\u00edneas 614\u2013670.","problem":"Las 29 flechas de regreso llevan un t\u00edtulo emergente en ingl\u00e9s, como \u00abJump back to footnote 1 in the text\u00bb. Los enlaces funcionan y las notas conservan su texto. El t\u00edtulo se a\u00f1ade al generar el HTML.","required_result":"Localizar esos t\u00edtulos en el lector compartido para es-US, por ejemplo, \u00abVolver a la llamada de la nota 1\u00bb y \u00abVolver a la llamada de la nota 29\u00bb. Conservar el destino de cada enlace.","severity":"advisory"},{"id":"WEB-SIGHT-001","location":"sections/30-sight.tex, l\u00edneas 58\u201359. Markdown, l\u00edneas 380 y 384, \u00abLos cuatro sentidos\u00bb de la primera interpretaci\u00f3n.","problem":"En el resumen literal, \u00abpreguntan por el reci\u00e9n nacido en Jerusal\u00e9n\u00bb permite atribuir por un instante el lugar al nacimiento. La frase siguiente aclara que la profec\u00eda se\u00f1ala Bel\u00e9n. En el sentido aleg\u00f3rico resulta poco natural \u00abla Iglesia, reunida primero de Israel\u00bb.","required_result":"Dar a los dos res\u00famenes una sintaxis m\u00e1s clara al o\u00eddo. \u00abEn Jerusal\u00e9n, los Magos preguntan por el reci\u00e9n nacido\u00bb. \u00abSan Jer\u00f3nimo reconoce en la Jerusal\u00e9n iluminada a la Iglesia que se congreg\u00f3 primero en el seno de Israel\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

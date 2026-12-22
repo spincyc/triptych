@@ -1,0 +1,424 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-COR-001",
+      "location": "sections/synthesis-05-commentary.tex:58",
+      "problem": "La frase \u00abla joven que se casa no peca\u00bb se atribuye directamente a Pablo en el vers\u00edculo que sigue a la lectura. En Torres Amat (1 Cor 7, 36, AI159, f. 0217, cols. 247-248), \u00abno peca, si ella se casa\u00bb se refiere al padre que decide acerca del matrimonio de su hija. Ambrosiaster s\u00ed aplica ese vers\u00edculo a la joven (\u00abnon peccare virginem, si nubat\u00bb). Pablo lo dice de ella expresamente en el v. 28, anterior a la lectura.",
+      "repair_target": "synthesis",
+      "required_result": "Conservar el alcance del estudio (sections/40-undivided.tex:21) sin cambiar el sujeto del v. 36 ni presentar la interpretaci\u00f3n de Ambrosiaster como palabras del ap\u00f3stol. Por ejemplo, \u00abEn el vers\u00edculo que sigue a la lectura, Pablo trata del matrimonio de una joven y aclara que en ello no hay pecado (1 Cor 7, 36)\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-BEL-001",
+      "location": "sections/synthesis-05-commentary.tex:98",
+      "problem": "\u00abLo que experimenta el propio siervo al saberse reconciliado\u00bb convierte en certeza presente lo que Belarmino explica como petici\u00f3n. En la explicaci\u00f3n 20 del Sal 30 (31), Viv\u00e8s, I, p. 179, col. b, escribe \u00abPetit igitur primum reconciliationem cum Deo, si forte adversus sit\u00bb y a continuaci\u00f3n explica la s\u00faplica de salvaci\u00f3n por misericordia. No describe la experiencia del siervo de saberse ya reconciliado.",
+      "repair_target": "synthesis",
+      "required_result": "Mantener la diferencia con Agust\u00edn, que atiende a lo que Dios da a conocer a los dem\u00e1s, y restituir el car\u00e1cter de s\u00faplica. Por ejemplo, \u00abPara Belarmino, el siervo pide que Dios le vuelva a mostrar su favor y lo salve por misericordia\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-PREF-001",
+      "location": "sections/synthesis-04-themes.tex:30",
+      "problem": "Al o\u00edr \u00absus hijos dispersos por la sangre del Hijo y la fuerza del Esp\u00edritu Santo\u00bb, se puede entender por un momento que la sangre y la fuerza del Esp\u00edritu causaron la dispersi\u00f3n. El prefacio VIII las vincula con la reuni\u00f3n de los hijos.",
+      "required_result": "Acercar el complemento al verbo que le corresponde. Por ejemplo, \u00abSi elige el VIII, damos gracias al Padre porque, por la sangre del Hijo y la fuerza del Esp\u00edritu Santo, reuni\u00f3 a sus hijos dispersos\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-CRED-001",
+      "location": "sections/synthesis-90-apparatus.tex:20",
+      "problem": "Los cr\u00e9ditos de Augustinus.it est\u00e1n presentes, pero en \u00abtraducciones de Miguel Fuertes Lanero, revisada por P\u00edo de Luis Vizca\u00edno, Balbino Mart\u00ednez P\u00e9rez y Balbino Mart\u00edn P\u00e9rez\u00bb los dos \u00faltimos traductores se pueden leer como revisores de la primera versi\u00f3n.",
+      "required_result": "Separar la \u00fanica revisi\u00f3n de las otras dos traducciones. Por ejemplo, \u00abLa versi\u00f3n del Sal 30 (31) es de Miguel Fuertes Lanero, con revisi\u00f3n de P\u00edo de Luis Vizca\u00edno. Las de los salmos 112 (113) y 137 (138) son, respectivamente, de Balbino Mart\u00ednez P\u00e9rez y Balbino Mart\u00edn P\u00e9rez\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": [
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": [
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+      "element_keys": [
+        "entrance",
+        "gradual-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "gradual-response",
+        "second-reading",
+        "acclamation",
+        "gradual-alleluia",
+        "gospel",
+        "gradual-offertory",
+        "offerings",
+        "sunday-i",
+        "sunday-ii",
+        "sunday-iii",
+        "sunday-iv",
+        "sunday-v",
+        "sunday-vi",
+        "sunday-vii",
+        "sunday-viii",
+        "communion-psalm",
+        "communion-matthew",
+        "gradual-communion",
+        "after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "prophet"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "prophet",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El profeta a quien obedecen los esp\u00edritus"
+        },
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Bede",
+            "Ambrosiaster"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Bede"
+          ],
+          "component_keys": [
+            "undivided"
+          ],
+          "element_keys": [
+            "entrance",
+            "gradual-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "gradual-response",
+            "second-reading",
+            "acclamation",
+            "gradual-alleluia",
+            "gospel",
+            "gradual-offertory",
+            "offerings",
+            "sunday-i",
+            "sunday-ii",
+            "sunday-iii",
+            "sunday-iv",
+            "sunday-v",
+            "sunday-vi",
+            "sunday-vii",
+            "sunday-viii",
+            "communion-psalm",
+            "communion-matthew",
+            "gradual-communion",
+            "after-communion"
+          ],
+          "key": "undivided",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Libres para servir al Se\u00f1or"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generated/scriptural-date-location-page.tex": "f857b3f035b2c18c9d61b7419cddb081fd9d9f96b0a52fc50efe0bf52393f0ef",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/chronology-annotations.tex": "ecb45c001d0542d3cba5f3a7575886fc574da52a91ecdb66990a43e141b11121",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/chronology-table.tex": "074c01ba63e231568e91f0d483223dd880230beb45144fe6d613304823a84522",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/interpretations.md": "ee79ca46f8f1b04ead2403e8859051880600aff713c458cf26f1b193199953e1",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/renderings.toml": "dce5ef05172caa2525978ab1cfdffb7dd3d29dcb8d555c8ef29d95d4edf9aa4b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/synthesis-01-inventory.tex": "3cc095be5328dc3ca28943c873efa53d00eb6a7aa3b63a045ee811e9cb0f62b7",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/synthesis-02-overview.tex": "0da2c71157a56298c40b92fa92a34cb4ef3f7a15ffa1f26fd95a6cbe612779bb",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/synthesis-04-themes.tex": "09f9ff5039b1ff96d80397d45d2c8f78770e0b67238cbc12bbe77cd738d135af",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/synthesis-05-commentary.tex": "d699105ccb49893970d14f89aed3635ee4414d32b9149278de43359f86b65f69",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/sections/synthesis-90-apparatus.tex": "9e619856a79a1734075b933e76941d16324556d476be23b04d4a5676096dd0a1",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/synthesis.tex": "5f6b45de6aac15f8f2e6bdf815567e1c3fb6e7ebc74567047107adb1f906aee9"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "4df724ca56bac90c",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis de PC-S30-B (synthesis.tex) distingue la autoridad de Cristo que libera al cautivo y la libertad para servir al Se\u00f1or que busca el consejo de Pablo, pero el cotejo con el estudio espa\u00f1ol, los libros lit\u00fargicos disponibles, Torres Amat y los comentaristas, incluidas las seis citas y los cr\u00e9ditos, exige corregir dos atribuciones. La consulta de Mc 1, 21-28 en la tabla permite distinguir la ense\u00f1anza y el exorcismo en la sinagoga de Cafarna\u00fam, sin fecha determinada, de la redacci\u00f3n, tradicionalmente en Roma, con propuestas entre los a\u00f1os 38 y 70 de nuestra era (revisi\u00f3n del texto fuente, sin cotejo de los vol\u00famenes impresos en espa\u00f1ol del Misal y el Leccionario ni evaluaci\u00f3n del PDF o el HTML)."
+}

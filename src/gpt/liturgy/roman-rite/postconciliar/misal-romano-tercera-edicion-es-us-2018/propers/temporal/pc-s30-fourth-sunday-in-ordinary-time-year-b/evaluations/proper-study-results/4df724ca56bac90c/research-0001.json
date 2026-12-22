@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "La expansi\u00f3n de las dependencias incluye las obras, ediciones, pasajes y archivos del decreto de 2021, nn. 2, 3 y 40, y de las directrices de 2025, p\u00e1rrs. 7\u201313. El inventario de espa\u00f1ol identifica las pp. 37\u201338 por el PDF completo. Se mantienen las restricciones de uso.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Se cotejaron las l\u00edneas 30\u201347 del n.\u00ba 71 y se comprob\u00f3 la indicaci\u00f3n de respuesta en los dos grupos visibles, con las dos citas de entrada intactas y la doble numeraci\u00f3n.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Updated review-dependencies.toml, scope.md, interpretations.md, source-bindings.toml and chronology-inputs.toml, chronology.toml, chronology-annotations.tex and chronology-table.tex under src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research. No new witnesses acquired. Reused .scratch/next/workers/p30es/4df724ca56bac90c/research-0000/ (recheck.html and usccb.receipt, 44aec67d*, ce4ce47c*, 6d403a86* with receipts, scans and calendar) and .scratch/next/workers/p30es/4df724ca56bac90c/source-registration-0000/verify.py. Dated extraction in .scratch/next/control/dated/lecturas-013127.txt, registered scans in .scratch/next/control/spanish/, books and IGMR in .scratch/nativity/control/witness/files/. Receipts in .scratch/next/workers/p30es/4df724ca56bac90c/research-0001/ include metadata-expansion.json, coverage.json, discover.json, formulary.json, chronology.log, recheck.log, fast.log and binding-digests.json. Registration must refresh the four source-dispositions entries for bindings 35 and 36. Both languages of Bede I cover Mc 1, 21-27 and 29-32. 34, at Latin lines 14\u201317 and 18\u201321, Spanish lines 20\u201323 and 24\u201327. Keep existing passage IDs, including those ending in 23-28. The 24 changed fragment ranges match their integrated owners. English Augustine additions remain bibliographic leads only. The 2005 decree, Spanish altar volume and printed Mexican Lectionary remain uncollated. Both chronology checks and 52 binding checks passed. Full source-dispositions and compiled review seal belong to the following registration and review stages.",
+  "stage": "research",
+  "summary": "Se incorporaron 25 registros de control a las dependencias de PC-S30-B y se precis\u00f3 el alcance de los comentarios de Beda. La cronolog\u00eda regenerada identifica el v. 8 como respuesta del Sal 94 (95) y mantiene el v. 9 en su propio grupo."
+}

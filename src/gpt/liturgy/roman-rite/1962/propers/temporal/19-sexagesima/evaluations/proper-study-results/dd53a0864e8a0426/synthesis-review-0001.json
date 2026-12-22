@@ -1,0 +1,304 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-GREG-001",
+      "location": "sections/concise/10-commentary.tex:62, last two sentences",
+      "problem": "Gregory, Homilies on the Gospels XV \u00a72, says the hearer who detests greed praises detachment from possessions and then forgets what he praised (obliviscitur quod laudabat). The expansive account at sections/40-hearing-with-fruit.tex:41 preserves that point. The shorter phrase \u2018forget his sorrow\u2019 blends this illustration with Gregory\u2019s later remark about returning to sins after tears. The lesson about failing to retain the word survives, though the particular thing forgotten is less precise.",
+      "required_result": "Keep the object of the man\u2019s praise in view. For example, \u2018During a sermon against greed a man can praise those who care little for possessions. As soon as he sees something he wants, he forgets what he praised.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "defense-in-weakness"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "defense-in-weakness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Anthony of Padua"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Anthony of Padua"
+          ],
+          "component_keys": [
+            "hearing-with-fruit"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hearing-with-fruit",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/19-sexagesima",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/generated/scriptural-date-location-page.tex": "8d9ace2e1cfc18fe91ad2b73d7a9ee85d89e0acc5c221c657f2352a3340fd554",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/chronology-annotations.tex": "5e40d15fd465d456a62b6e5b26e9f54467f322d15b54c48c5935d31df936847e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/chronology-table.tex": "2c910f8fd4df7ae661c8bf646beb2af898513277d4a371318d977a20d2aa3747",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/chronology.toml": "9a55cdbe69eb91ea62ead31c4aee1919f8af54f05284a3fded7e878bb3d61193",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/context.md": "a3f6d379c99c111de27ce6ff13767f0cf1800b982281b47273d113103b2de925",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/interpretations.md": "e5116512b1b4eca4e2774c3f8b58a9bf5ccba5805ba5577e556a4759da43f7ed",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/scope.md": "4bfd38c2d0884372d4e7dffbc61844724d6f61c2bfcbdec6fc1a5caf720e9fa7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/source-bindings.toml": "c4a7f4313b114c46a0d5c235678c0690a73b6b2272d00c3d9139b50209b93709",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/concise/01-inventory.tex": "cf2fe7682cbf40dc7bf553d34f418932f39b37e9a5ce9bbce0c1a347af86135e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/concise/02-overview.tex": "4553d63b2ef4101f11348863e4dec0aeeedb72d76dc5c41ffbb9664c9cf9b6ae",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/concise/04-themes.tex": "c14a24fa87d46d85f6cdcbe25b8e2afd3a81fe15f462867b944a4f254cc29fe0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/concise/10-commentary.tex": "ba3b26740119716ffef47f3519fdc589c73e20c9c432123293d7d0298d465b29",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/sections/concise/90-apparatus.tex": "c2c8396f7797de92eaaaa0f3067e66eb14d4ae87c08a5b76cef4a614069b0058",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/synthesis.tex": "f74e2782cb433cdc0163c3fa5f6352eb308d81920bca08c6eede5849a70eaf14"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "22",
+            "bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47",
+            "dd53a0864e8a0426",
+            "a03044d4597f76e10fd981314c6e4d6485a4da93",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Sexagesima synthesis.tex passes source review with one advisory after comparison with the expansive study, the 1962 Missal, Challoner, seven commentators and the Wikisource credits (no print or web inspection). The prisoner can still serve an unmoved guard (commentary lines 16, 34), whose forced acknowledgment differs from conversion (44\u201348), and the chronology table clearly locates 2 Corinthians 11:19\u201333 and 12:1\u20139 as Paul writing from Macedonia to Corinth about his trials and Christ\u2019s reply, with AD 56 proposed."
+}

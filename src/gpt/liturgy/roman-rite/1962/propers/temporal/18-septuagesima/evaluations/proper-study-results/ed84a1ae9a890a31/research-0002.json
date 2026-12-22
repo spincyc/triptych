@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-GOSPEL-EVENT",
+      "note": "The event row in chronology-annotations.tex at line 145 identifies Jesus telling the parable of the vineyard workers at an unnamed place and leaves the date unresolved. Matthew 19:1, 15, 27\u201330 and 20:1\u201317, 29 distinguish Jesus\u2019 travels from the setting of his story. The writing proposals and association with Palestine remain separate at line 148.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-EPISTLE-PLACE",
+      "note": "Line 151 gives Corinth as the destination and Ephesus as the probable writing site on the evidence of 1 Corinthians 1:2 and 16:8. Paul urges discipline and recalls Israel. The alternatives A.D. 56 and 57 date the letter. The Missal stops at 10:5a, before the explicit mention of the desert.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "The coordinator regenerated the shared descriptions and leaf files. I checked the resulting rows, including lines 64 and 70 for the Gradual. Vatican 1962 pp. 50\u201351, PDF 131\u2013132, nos. 348, 349 and 351 agree with the recorded limits. The Gradual begins with timely aid in Psalm 9:10b and ends with the plea in 20a. The full verses provide context. I checked the Douay\u2013Rheims text of Psalm 9, Matthew 19\u201320 and 1 Corinthians 1:2, 8\u201310 and 16:8, the corresponding appointed Clementine verses and the bound Catholic Encyclopedia discussions of Matthew, Paul, Corinthians and David. The restricted Psalter introduction remains represented through its chronology records. The existing bindings cover the passages used. No new acquisitions. The retrieval receipts and raw witnesses remain at .scratch/next/workers/t18en/ed84a1ae9a890a31/research-0000/receipts.tsv and its directory, with research-0001/additional.tsv and source-registration-0001/receipts.tsv under the same run. All 40 retained artifact hashes match the latter list. The chronology record and orientation-v4 annotations checks passed. The focused binding check found 49 bindings and zero issues. Verification logs and the facsimile pages are in .scratch/next/workers/t18en/ed84a1ae9a890a31/research-0002/. Aggregate checks belong to the coordinator.",
+  "stage": "research",
+  "summary": "Checked the regenerated Septuagesima chronology against the 1962 Missal and the registered Scripture and historical sources. Revised research/scope.md to explain the unnamed place of Jesus\u2019 teaching, Paul\u2019s likely place of writing, the Epistle\u2019s cutoff and both Gradual descriptions."
+}

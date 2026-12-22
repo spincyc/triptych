@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v22
+WORKFLOW_DIGEST: bee5410c0b9839497ff043870bd587b2a5e50373b1ad427d4f5fc6ce9e518e47
+RUN_ID: 4b201c78deca9499
+COMMIT: a03044d4597f76e10fd981314c6e4d6485a4da93
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-02","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-BELLARMINE-PS94-001","location":"research/scope.md:377\u2013382 and research/source-dispositions.toml:481\u2013491","problem":"The digital witness\u2019s two readings are disclosed accurately, and the paraphrase is supported. There is now direct evidence to settle the variants. I checked Duffy\u2019s 1866 printing of O\u2019Sullivan, p. 298, left column, PDF image 308 of SHA-256 78b290d420736cb04d1e744375caa0b97edf374dbdcc53076277a7bb20897f9a. It reads \u201clet us make bricks\u201d and \u201cexpress their joy\u201d.","required_result":"If using the print readings, check that page directly and record the print witness separately from the eCatholic2000 transcription in the bindings and dispositions. The present restriction to paraphrase is sufficient for the argument.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
