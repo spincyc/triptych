@@ -76,8 +76,11 @@ la paradoja de que aquel que parece necesitar el ministerio de Juan
 pueda hacer lo que Juan no puede. La misma dificultad reaparece ante el
 Niño de los magos. ¿Qué aspecto real presenta en la casa?
 
-Gregorio Magno (44, X, §§ 1 y 4–5) reconoce la conveniencia de un signo
-mudo para anunciar al Niño y rechaza que una estrella gobierne su suerte.
+Gregorio Magno (44, X, §§ 1 y 4–5) pregunta por qué un ángel habla
+a los pastores y una estrella guía a los magos. Le parece conveniente
+que un signo mudo anuncie al Niño que todavía no habla. La estrella va
+hacia el Niño y se detiene donde él está (Mt 2, 9). ¿Cómo podría regir
+la vida de aquel a quien sirve?
 Tomás (39, III, q. 36, aa. 5, 7, 8) considera la adecuación de un signo a
 quien lo recibe. En 8 ad 3 los magos saben del nacimiento y preguntan
 por el lugar. Al faltarles la estrella reciben de quienes conocen la
@@ -163,7 +166,7 @@ incienso, ni al Aleluya, que no los enumera.
 | Aleluya | *Cum muneribus*, añadido a Mt 2, 2, anticipa la apertura de los tesoros del v. 11. Gregorio invita a discernir qué confesamos con lo que llevamos. |
 | Evangelio | Juan da el agua que se le encomendó. El Cordero quita el pecado y bautiza en Espíritu Santo. La permanencia del Espíritu enseña a Agustín a distinguir al ministro y a aquel de quien depende el don. |
 | Ofertorio | *Munera offerent* y *dona adducent* permiten ver con Agustín que el rey que ofrece necesita la gracia tanto como los hombres que conduce. El salmo obliga a preguntar por el pobre sin defensor. |
-| Secreta | *Auctor* y *susceptor* se predican del mismo Cristo. Schuster (34) destaca que aquel de quien procede la ofrenda se digna aceptarla. El adjetivo *misericors* explica con qué confianza puede ofrecer un necesitado. |
+| Secreta | *Auctor* y *susceptor* se predican del mismo Cristo. Según Schuster (34, p. 201), la Iglesia pide que quien instituyó la ofrenda la reciba con misericordia. La palabra *misericors* explica con qué confianza puede ofrecer un necesitado. Al relacionar esta súplica con las palabras de David (1 Cr 29, 14), entendemos que aun lo que ofrecemos lo hemos recibido de Dios. |
 | Prefacio | La mortalidad que compartió el Hijo nos abrió a su inmortalidad. La respuesta es dar gracias por la renovación ya recibida. |
 | Comunión | La voz de los que llegan con dones acompaña el momento de recibir. La reversión de posiciones se deduce del lugar del canto. La frase es idéntica a la del Aleluya. |
 | Poscomunión | Incluso después de recibir, la Iglesia pide que la luz se adelante a su mirada y a su amor. Que Dios haga digna la respuesta prolonga la petición de la Secreta. |

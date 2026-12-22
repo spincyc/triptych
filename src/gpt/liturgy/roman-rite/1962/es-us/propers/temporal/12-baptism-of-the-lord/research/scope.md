@@ -80,7 +80,7 @@ remiten a los testigos de la tabla final.
 | Aleluya y Comunión, Mt 2, 2, 16 obras | Gregorio (44), homilía X, Epifanía en San Pedro, sobre 2, 1-12, §§ 1–7. Estrella muda, libertad frente al fatalismo, dones y cambio de camino. Tomás (39), *Suma*, III, q. 36, aa. 5, 7 y 8, especialmente 8 ad 3–4. Distingue el testimonio de la estrella y el de la profecía. Prefiere entender la estrella como creada para esta ocasión. No se identifica con la paloma. Los comentarios explican el relato, sin asignar un sentido a las dos posiciones del canto. |
 | Evangelio, Jn 1, 29-34, 17 obras | Se leyeron completos Crisóstomo, XVII (XVI), en la versión de Rafael Ramírez Torres (36), y Agustín, tratado V, 1–20, en la de Miguel Fuertes Lanero y José Anoz Gutiérrez (35). Se cotejaron los tres bloques digitales de Sophia Scriptura (57) con el griego de la homilía XVII (38). Hacia el final de 17.1 (línea 44), tras la marca β΄, Crisóstomo recuerda que Juan vivía en el desierto, lejos de la casa paterna. En 17.3 (línea 45), el Padre le revela quién es Jesús al acercarse el bautismo. Allí mismo figura el ejemplo de los artesanos. En 17.4 (línea 46) prosigue la exhortación a corregir la conducta. El latín de Agustín (37), V, líneas 73–92, distingue la potestad del ministerio (§§ 6–8). Tomás (40), *Super Io.* I, lección 14 [87432], recuerda el desierto en el v. 31. En el v. 33 atribuye a Crisóstomo una familiaridad por visitas frecuentes que la homilía no aduce. Refiere otra solución de Jerónimo, conocida aquí solo por Tomás, y prefiere la de Agustín. El patrón numérico del catálogo admite lecciones de un dígito. Se mantiene la referencia completa en el campo de contexto. El testimonio de 1, 6-8 anticipa la escena. Tras las preguntas de 19–28, Juan señala al Cordero. En 35–37 dos discípulos lo siguen y en 49 se unen los títulos de Hijo y Rey. El pasaje asignado termina en 34. |
 | Ofertorio, Sal 71, 10-11, 12 obras | Agustín (45), §§ 13–15, y Belarmino (46), pp. 427–428. El verbo *adducent* sugiere a Agustín personas que caminan. Los reyes mismos necesitan gracia. Los vv. 12–13 explican el homenaje por el rescate del pobre. Son contexto, quedan fuera del canto. Belarmino distingue el homenaje presente y el juicio. |
-| Secreta | Schuster (34), mismas páginas. Cristo, de quien proceden los dones, se digna recibirlos. La correspondencia con la potestad bautismal es propuesta del estudio. |
+| Secreta | Según Schuster (34, p. 201, PDF 196), la Iglesia pide que el mismo Cristo que instituyó esta ofrenda la reciba con misericordia. El estudio relaciona esta petición con las palabras de David sobre el origen de los dones (1 Cr 29, 14) y con la potestad de Cristo de bautizar. |
 | Prefacio | La remisión global de Schuster a la Epifanía y la diferencia entre el Hijo y nuestra adopción iluminan la fórmula. No se obtuvo glosa independiente de la cláusula de 1074. Su lectura se funda en el cotejo de pp. 38 y 285 y Pustet, p. 247. |
 | Poscomunión | Schuster (34) relaciona la iluminación pedida y la verdad en la conducta. La petición de luz después de participar en el misterio se verifica en la oración misma. |
 
@@ -119,12 +119,75 @@ evangelista se detiene en lo ocurrido antes de la prisión (Jn 3, 24). Distingue
 (40) compara también esas dos ocasiones y se vale de Mt 3, 16-17 y
 Lc 3, 21-22 para situar la visión de la paloma.
 
-Jerónimo, al comentar Mal 3, 1, distingue en Mc 1, 1-4 las palabras de
-Malaquías y las de Is 40, 3.
-Compara la orden de preparar el camino con Lc 3, 4 y Jn 1, 23. Al final
-explica la identificación de Juan con Elías (Mt 11, 14 y Mal 4, 5) por el
-espíritu y la fuerza de Elías (Lc 1, 17). Estas comparaciones pertenecen
-a la exégesis de los autores, sin ampliar las citas de la Misa.
+Jerónimo (43, línea 16) compara las palabras de Jesús sobre el Bautista
+con la versión de Mal 3, 1 de los Setenta. Allí el mensajero prepara el
+camino *ante faciem meam*. En el dicho evangélico el mensajero es enviado
+*ante faciem tuam* y prepara *viam tuam*. Para Jerónimo, la diferencia
+verbal deja intacto el sentido. Sabbatismus (65, línea 83) remite a
+Mt 11, 10. Dos detalles favorecen esa referencia. En la Clementina,
+Mateo conserva *ego* como en la cita de Jerónimo. En ese mismo discurso
+Jesús identifica a Juan con Elías (Mt 11, 14). Jerónimo, sin embargo,
+solo dice *in Evangelio*. También en Lc 7, 27 Jesús habla de Juan y
+cita al profeta. Ambos evangelios en la Clementina (25 y 67) terminan
+el dicho con *ante te*, donde Jerónimo dice *coram me*. El latín por
+sí solo no permite elegir con certeza entre ambos.
+
+Jerónimo distingue luego en Mc 1, 1-4 las palabras de Malaquías y las
+de Is 40, 3. Compara la orden de preparar el camino con Lc 3, 4 y
+Jn 1, 23. Solo al final (65, línea 87) explica la identificación de Juan
+con Elías (Mt 11, 14 y Mal 4, 5) por el espíritu y la fuerza de Elías
+(Lc 1, 17). Para el Introito importa la distinción entre Juan, enviado
+por delante, y el Señor que viene. El canto anuncia la venida del Señor
+sin mencionar al mensajero.
+
+### La homilía de san Gregorio sobre los magos
+
+En la homilía X de Epifanía, Gregorio comenta Mt 2, 1-12. Se cotejaron
+el español (44, líneas 89–97) y el latín del volumen bilingüe (64,
+*OEBPS/ch016.xhtml*, pares 1–9). El 22 de diciembre de 2026 se revisaron
+las comparaciones en la numeración de la Clementina (25 y 67–71).
+
+- § 1, línea 91, par 3. ¿Por qué habla un ángel a los pastores mientras
+  una estrella guía a los magos? En Lc 2, 8-11 el ángel anuncia el
+  nacimiento. Gregorio no comenta los pañales ni el pesebre del v. 12.
+  Para explicar quién recibe cada anuncio, aplica a los pastores la
+  profecía para los creyentes y a los magos los signos para los que aún
+  no creen. En 1 Co 14, 22 Pablo habla del don de lenguas como signo.
+  Gregorio extiende esa distinción a la estrella.
+- § 2, línea 92, par 4. El temblor, las rocas partidas y los muertos que
+  vuelven a la vida permiten reconocer Mt 27, 51-52. Gregorio añade los
+  muros. La creación reconoce a su Señor y hasta la piedra se parte,
+  mientras hay corazones que se resisten a la penitencia. Las alusiones
+  al mar y al sol no permiten precisar un evangelista. A quienes indican
+  a Herodes el lugar del nacimiento sin reconocer al recién nacido los
+  compara con Isaac. Ciego (Gn 27, 1), prevé en la bendición el porvenir
+  de Jacob (vv. 28-29) sin poder ver al hijo que tiene delante.
+- § 4, línea 94, par 6. En Gn 25, 25 Jacob tiene asido el pie de Esaú.
+  De ahí deduce Gregorio que Jacob ya nacía antes de que su hermano
+  acabara de nacer. Sus vidas tan distintas desmienten que la posición
+  de los astros al nacer determine la suerte de cada uno.
+- § 6, línea 96, par 8. Gregorio oye en Ct 5, 5 la voz de la Iglesia.
+  Sus manos destilan mirra porque sus obreros luchan por Dios hasta la
+  muerte. Al explicar la continencia, compara la carne que la mirra
+  preserva de la corrupción con la suerte de los animales de Jl 1, 17.
+  En las bestias que se pudren en su estiércol ve a quienes mueren
+  esclavos de la lujuria. Solo explica la primera frase del versículo.
+- § 7, línea 97, par 9. En el otro camino de los magos ve el regreso al
+  paraíso. Los detalles de Gn 3, 6 permiten reconocer el camino de ida.
+  Al atractivo de lo visible y al gusto del fruto prohibido opone el
+  desprendimiento y el dominio del apetito.
+
+Pr 21, 30 apoya el juicio sobre el fracaso de Herodes (§ 3). Pr 21, 20
+según los Setenta y Sal 140 (141), 2 ilustran la sabiduría y la oración
+(§ 6). Sal 94 (95), 2, Lc 6, 25, Pr 14, 13, Ecl 2, 2 y 7, 5 y Sal 50
+(51), 19 apoyan la exhortación a la penitencia (§ 7). Gregorio cita esos
+textos sin detenerse a explicarlos.
+
+El estudio recoge de Gregorio la estrella que anuncia al Niño, la
+libertad ante los astros y el sentido de los dones. El Aleluya y la
+Comunión adaptan solo Mt 2, 2 (Misal, p. 43, nn. 290 y 294). La
+relación de esos dos cantos con el testimonio del Bautista y con la
+ofrenda de la Iglesia pertenece al estudio.
 
 ## Cronología y geografía
 
@@ -306,3 +369,8 @@ numeración original de los apartados del n.º 38.
 | 64 | [bilingual-epub-0e9f2b8c](<https://www.sabbatismus.com/content/books/homiliae-in-evangelia-gregorio-magno/homiliae-in-evangelia-gregorio-magno-bi-es.epub>) | 2026-12-16 | 555252 | 0e9f2b8c18e897a75dd078fff0dea56c5619571516e7d5abdf8d1c0e46b75d45 | licensed |
 | 65 | [3-1](<https://www.sabbatismus.com/content/books/commentariorum-in-malachiam-jeronimo/commentariorum-in-malachiam-jeronimo-bi-es.epub>) | 2026-12-16 | 111641 | 4f39e03d7fec5b3fe54d89d336bcb11aa6fdc16f2d6f1a4d679863f2af7f6ca6 | licensed |
 | 66 | [spanish-paragraphs-b942c0d9](<https://www.sabbatismus.com/content/books/commentarium-in-isaiam-jeronimo/commentarium-in-isaiam-jeronimo-bi-es.epub>) | 2026-12-16 | 1958818 | b942c0d968fd5b956dae3fc10c6d52534a52411c0352903c5e041dccbe32d7bd | licensed |
+| 67 | [verse-text-49-luke-28ae5d9a](<https://eBible.org/Scriptures/latVUC_usfm.zip>) | 2026-07-30 | 128316 | 28ae5d9a4362d3b51809a5447f446507aba922ebed237d967ea7b9102b838515 | public-domain |
+| 68 | [verse-text-53-1-corinthians-82f86d50](<https://eBible.org/Scriptures/latVUC_usfm.zip>) | 2026-07-30 | 47070 | 82f86d50b5d85bdc8f2e3237be8cd229511f6f77dd7079c11675726544d74f59 | public-domain |
+| 69 | [verse-text-01-genesis-aef47948](<https://eBible.org/Scriptures/latVUC_usfm.zip>) | 2026-07-30 | 180990 | aef479485257a5bcf5b2731ae40c2b8b31bf876955eae6b3a9c7101e54f50506 | public-domain |
+| 70 | [verse-text-24-canticle-of-canticles-cbb93891](<https://eBible.org/Scriptures/latVUC_usfm.zip>) | 2026-07-30 | 13530 | cbb938913b192a280a4fdea61fedb999fe20766df706e902dd3ebefc5152f153 | public-domain |
+| 71 | [verse-text-34-joel-0f92ea56](<https://eBible.org/Scriptures/latVUC_usfm.zip>) | 2026-07-30 | 9777 | 0f92ea566df038c559c75eaaaffe83caf3a16a7b5d23f5af80295e2e10de0c89 | public-domain |

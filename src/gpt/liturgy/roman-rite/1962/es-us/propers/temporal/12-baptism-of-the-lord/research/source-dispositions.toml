@@ -138,13 +138,13 @@ reason = "La imagen permite distinguir la letra redonda y las adiciones en cursi
 [[sources]]
 id = "clementina-1-cr-29"
 binding_index = 13
-binding_sha256 = "cd0aa116183438c6c2dd1f5f687f825931b0167cf758a8037aa8f76f63ccc766"
+binding_sha256 = "3c4a42f7ecd94d7e27a21c6d09a5ffa55c30e0e7b7d6fadd42c949bce3d4c2e1"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-13-1-paralipomenon-9ee94256"
 source_fingerprint = "sha256:a9d9c241e213c373383bf99060fc6401470cf31c766a181f7c282375d5b8693d"
-locus = "1Par.29.11-12"
+locus = "1Par.29.11-12 · 1Par.29.14"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "La Vulgata Clementina permite comparar la formulación bíblica con el texto latino del Misal."
+reason = "David reconoce el poder de Dios en los vv. 11-12. En el v. 14 reconoce que él y su pueblo ofrecen a Dios lo que de él recibieron. El estudio relaciona este versículo con la Secreta. El Introito no lo incluye."
 
 [[sources]]
 id = "torres-amat-sal-71"
@@ -270,13 +270,13 @@ reason = "La imagen permite distinguir la letra redonda y las adiciones en cursi
 [[sources]]
 id = "clementina-mt-2"
 binding_index = 25
-binding_sha256 = "bcbdcd2a11acf7732e1c5193eb681fda6ca7de7d389c43b1d5a2b456d34b6c0e"
+binding_sha256 = "5b634fa7b2602def065bb293f6c8c50729f50b0eb7c0e59dbe5d476d01666b25"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
 source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
-locus = "Matt.2.2"
+locus = "Matt.2.1-12 · Matt.11.7-15 · Matt.27.50-53"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "La Vulgata Clementina permite comparar la formulación bíblica con el texto latino del Misal."
+reason = "El Aleluya y la Comunión adaptan Mt 2, 2. Gregorio comenta el relato de los magos y evoca los signos de la muerte de Cristo. El discurso sobre Juan permite cotejar las palabras que cita Jerónimo."
 
 [[sources]]
 id = "torres-amat-jn-1"
@@ -488,7 +488,7 @@ source_fingerprint = "sha256:61c7c81d6129c9fb4e6082a90782676ebe8ab81774fe1e8f5b3
 locus = "In Malachiam 3, 1, línea 16"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Jerónimo distingue al Bautista del Señor del templo. Compara la proclamación del mensajero en los Evangelios y explica por qué Jesús identifica a Juan con Elías."
+reason = "Jerónimo distingue al Bautista del Señor del templo y compara el dicho de Jesús sobre el mensajero con Mal 3, 1 en los Setenta. Escribe «in Evangelio» sin nombrar al evangelista. Tanto Mt 11, 10 como Lc 7, 27 ofrecen un paralelo. Después explica en qué sentido Juan es Elías."
 passage_ids = ["passage.jerome.commentarii-in-malachiam.2026-sophia-scriptura-pl25-latin.3-1"]
 
 [[sources]]
@@ -500,7 +500,7 @@ source_fingerprint = "sha256:bfd141876684c639c608c56ca002a272ba03ea96b2be3a38021
 locus = "Homilía X, §§ 1–7, líneas 91–97, tras el título y la lectura de las líneas 89–90"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "La versión de Sabbatismus expone Mt 2, 1-12 desde la aparición de la estrella hasta el regreso por otro camino."
+reason = "Gregorio comenta el relato de los magos en Mt 2, 1-12. Compara el anuncio del ángel con la estrella y explica el sentido de los dones y del regreso por otro camino."
 passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.10.1-7"]
 
 [[sources]]
@@ -725,7 +725,7 @@ binding_index = 64
 binding_sha256 = "18165968a03028ea046abe245fab2b73318d90832b47e9b93cdfad5d36fb78b7"
 source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.bilingual-epub-0e9f2b8c"
 source_fingerprint = "sha256:66e88f00bafe29a3cb6cdc8113866eddf4558ff8f5241092d9deb508db4d73f6"
-locus = "OEBPS/ch016.xhtml, pares 3–9 de la homilía X"
+locus = "OEBPS/ch016.xhtml, encabezamiento y lectura de la homilía X (pares 1–2) y exposición (pares 3–9)"
 relationship = "direct-exegesis"
 disposition = "admitted"
 reason = "El cotejo con el latín del EPUB confirma los siete apartados de la traducción española. El fragmento conserva solo el español."
@@ -740,7 +740,7 @@ source_fingerprint = "sha256:a4abc1edc4e74edc7a58626d529b3455fe9ca621530c56cbaf4
 locus = "Comentario a Malaquías 3, 1, líneas 83–87"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "La versión de Sabbatismus conserva la distinción entre el Bautista y el Señor del templo, el cotejo del anuncio en los Evangelios y la explicación de Juan como Elías."
+reason = "Sabbatismus remite a Mt 11, 10 en la comparación del dicho sobre el mensajero con los Setenta (línea 83). La referencia a Mt 11, 14 corresponde a la identificación de Juan con Elías (línea 87)."
 passage_ids = ["passage.jerome.commentarii-in-malachiam.2026-sabbatismus-spanish.3-1"]
 
 [[sources]]
@@ -754,3 +754,58 @@ relationship = "direct-exegesis"
 disposition = "admitted"
 reason = "La versión de Sabbatismus distingue la alabanza del lema y la salvación que menciona el comentario."
 passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.17-60-4", "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.17-60-6"]
+
+[[sources]]
+id = "clementina-lc-2-7"
+binding_index = 67
+binding_sha256 = "94e4b367019f48b74885e395e65c3955475b784c4b8b7fd348bc9297df573221"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.2.8-12 · Luke.7.24-28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "En Lc 2, 8-11 el ángel anuncia el nacimiento a los pastores. Gregorio deja fuera de su comparación los pañales y el pesebre del v. 12. Lc 7, 27 ofrece un paralelo al dicho sobre el mensajero que cita Jerónimo."
+
+[[sources]]
+id = "clementina-1-co-14"
+binding_index = 68
+binding_sha256 = "ba365993b4b74d8c037f39304cf647a90cc9ca4c4064cf1cce08355f271e3ba1"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+locus = "1Cor.14.20-24"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pablo distingue el don de lenguas como signo para los que no creen y la profecía para los creyentes. Gregorio aplica la distinción del v. 22 a los magos y a los pastores."
+
+[[sources]]
+id = "clementina-gn-3-25-27"
+binding_index = 69
+binding_sha256 = "6f8eb5d7be3d1d78ab9d94db4ee95dad3cf1c858d6f63f153465485e813913dc"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-01-genesis-aef47948"
+source_fingerprint = "sha256:5df2123b7aac068d93661dfff80cc9cd65231a5056a1e8688ade8551d006da79"
+locus = "Gen.3.4-8 · Gen.25.21-28 · Gen.27.1 · Gen.27.26-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Los pasajes permiten reconocer las comparaciones de Gregorio con el fruto prohibido, el nacimiento de los gemelos y la bendición que Isaac, ya ciego, da a Jacob."
+
+[[sources]]
+id = "clementina-ct-5"
+binding_index = 70
+binding_sha256 = "a8ba378448a50473874d3a3bc89d2ec1a28a483f8543c7d492c274c3a7e22a74"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+locus = "Cant.5.4-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La mirra que destilan las manos de la esposa en el v. 5 sirve a Gregorio para explicar la ofrenda de los magos."
+
+[[sources]]
+id = "clementina-jl-1"
+binding_index = 71
+binding_sha256 = "e1e1474461f5da99358df10ec7fc0c1e55f2031f55cf99cc65b0135caa031ae7"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-34-joel-0f92ea56"
+source_fingerprint = "sha256:8d1a808a19b5702d2a6a0b1bebf36d4b98b76be55f67148a96fe664cb009e328"
+locus = "Joel.1.16-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Gregorio comenta la primera frase del v. 17, sobre las bestias que se pudren, al explicar el sentido de la mirra y la continencia."

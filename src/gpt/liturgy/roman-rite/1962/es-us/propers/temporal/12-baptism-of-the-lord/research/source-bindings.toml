@@ -108,9 +108,9 @@ loci = ["1Par.29.12", "1Par.29.14"]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-13-1-paralipomenon-9ee94256"
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Comparación bíblica con el texto litúrgico. 1 Par 29, 11-12."
+context = "El poder de Dios en el Introito y la devolución de lo recibido en el v. 14, contexto de la comparación con la Secreta."
 source_fingerprint = "sha256:a9d9c241e213c373383bf99060fc6401470cf31c766a181f7c282375d5b8693d"
-loci = ["1Par.29.11-12"]
+loci = ["1Par.29.11-12", "1Par.29.14"]
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
@@ -207,9 +207,9 @@ loci = ["Matt.2.2", "Matt.2.11"]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "Comparación bíblica con el texto litúrgico. Mt 2, 2."
+context = "Mt 2, 2 en los cantos y relato de los magos en la homilía X. Dichos sobre Juan en el comentario de Jerónimo. Signos al morir Cristo en Gregorio y límite del v. 53."
 source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
-loci = ["Matt.2.2"]
+loci = ["Matt.2.1-12", "Matt.11.7-15", "Matt.27.50-53"]
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
@@ -536,3 +536,43 @@ role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 context = "Jerónimo, Comentario a Isaías, XVII, sobre 60, 4-7, versión de Sabbatismus, líneas 1412–1424. Reunión en Sión y dones de Sabá. Diferencia entre la alabanza del lema y la salvación del comentario."
 source_fingerprint = "sha256:a0bb36cf68dedd5ecc13ab7faef1bccb46473331215fbed47c643f8d586d856d"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Anuncio del ángel a los pastores y límite del v. 12 en la comparación de Gregorio. Paralelo del dicho sobre Juan citado por Jerónimo."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+loci = ["Luke.2.8-12", "Luke.7.24-28"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Las lenguas como signo y la profecía. Gregorio aplica la distinción del v. 22 a los destinatarios de los dos anuncios."
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+loci = ["1Cor.14.20-24"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-01-genesis-aef47948"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La vista y el fruto prohibido, los nacimientos de Esaú y Jacob y la bendición de Isaac. Cotejo de las comparaciones de Gregorio y de sus límites."
+source_fingerprint = "sha256:5df2123b7aac068d93661dfff80cc9cd65231a5056a1e8688ade8551d006da79"
+loci = ["Gen.3.4-8", "Gen.25.21-28", "Gen.27.1", "Gen.27.26-30"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-24-canticle-of-canticles-cbb93891"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La mirra en las manos de la esposa en el v. 5 y el sentido que les da Gregorio."
+source_fingerprint = "sha256:f5b1259590b0a5b3904017bb478a20dde6861ca937559ef467c3b5ed49d8d681"
+loci = ["Cant.5.4-6"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-34-joel-0f92ea56"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Gregorio comenta la primera cláusula del v. 17, sobre la corrupción de las bestias."
+source_fingerprint = "sha256:8d1a808a19b5702d2a6a0b1bebf36d4b98b76be55f67148a96fe664cb009e328"
+loci = ["Joel.1.16-18"]
