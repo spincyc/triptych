@@ -1,0 +1,45 @@
+[document]
+type = "proper-study-v1"
+title = "Sexagesima Sunday"
+running-head = "Sexagesima Sunday"
+
+[document.main]
+pdftitle = "Sexagesima Sunday in the 1962 Roman Missal"
+pdfsubject = "The prayer of St. Paul and the parable of the sower, 31 January 2027"
+subtitle = "The Apostle’s Prayer and the Sower’s Seed"
+source-line = "1962 Roman Missal · Station at St. Paul’s"
+occasion-line = "31 January 2027 · Sunday of the second class"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "defense-in-weakness" },
+  { component = "hearing-with-fruit" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Sexagesima Sunday in the 1962 Roman Missal — Concise Study"
+pdfsubject = "Paul's plea for relief and the prayer for his enemies, 31 January 2027"
+subtitle = "The Prisoner and His Captors"
+source-line = "1962 Roman Missal · Concise Study"
+occasion-line = "31 January 2027 · Station at St. Paul’s"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Sexagesima Sunday — The Care of All the Churches"
+pdfsubject = "A homily on Saint Paul and the thorns in the parable of the sower, 31 January 2027"
+subtitle = "The Care of All the Churches"
+source-line = "1962 Roman Missal · Homily"
+occasion-line = "31 January 2027 · Station at St. Paul’s"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
