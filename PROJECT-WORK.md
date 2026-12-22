@@ -5,7 +5,7 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-21.
+Last reconciled: 2026-12-22.
 
 ## From the Epiphany Vigil to the First Sunday of Lent in 2027
 
@@ -31,12 +31,20 @@ two Missals and the two languages have separate research records. The
 commentary additions at `20676c43ff` and `49010ba462` include Augustine
 on the king's judgment in Psalm 71. The review at `4818d8d6ea` reconciled
 294 Scripture ranges and added four selections from Augustine on Moses
-and the Beatitudes. The registration results for the 22 guides cover
-1,277 bindings and 623 distinct admitted passages. The source graph
-check covered 26,039 bindings across the project. The strict source reader
-and the Septuagint checks passed. The chronology at `1135ae5a83` keeps
-the date of David's reign distinct from the undated campaigns named in
-Psalm 59.
+and the Beatitudes. The reply on temptation in Aquinas, *Summa
+theologiae* III, question 41, article 1, now has both Latin and English
+entries at Hebrews 4:15 (`dae83832d0`). The strict reader check covered
+114,493 passages across the project.
+
+The twelve 1962 research records at `ee11b8e650` and the ten U.S.
+records at `9a4565a12b` contain 1,330 bindings, 1,604 source decisions
+and 625 distinct admitted passages. All ten U.S. calendar entries
+resolve to their own formularies and dates. The chronology tables have
+730 rows. They distinguish the traditional attribution to David from
+proposed occasions and dates of composition. The revised dates for
+Absalom's revolt at `dbce63a5da` also affect the two existing Holy
+Family studies. Their regenerated appendices at `5953cf2e29` await
+independent web inspection.
 
 For Septuagesima, the seven-page excerpt `d362fdfe` of the Venice
 printing of Aquinas ends its Matthew selection on page 262 at
