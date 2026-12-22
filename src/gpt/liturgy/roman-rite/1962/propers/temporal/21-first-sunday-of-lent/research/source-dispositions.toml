@@ -287,9 +287,9 @@ source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa38
 locus = "The Sacramentary II, The First Sunday in Lent, lines 4790–4808, 4869–4896, 4938–4939 and 4974"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "The split words obscure the account of how the psalm recurs. Discovery only. The London pages cannot certify the Benziger transcription."
+reason = "The split words obscure the account of how the psalm recurs in answer to Satan’s quotation of it. Discovery only. The London pages cannot certify the Benziger transcription."
 missing_criteria = ["printed-page-collation", "verified-transcription"]
-scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_chapter = 90, last_verse = 7 }, { token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 16 }]
+scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_chapter = 90, last_verse = 7 }, { token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 16 }, { token = "Matt", first_chapter = 4, first_verse = 6, last_chapter = 4, last_verse = 6 }]
 
 [[sources]]
 id = "schuster-lent-epistle"
@@ -300,9 +300,9 @@ source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa38
 locus = "The Sacramentary II, The First Sunday in Lent, lines 4813–4829 and 5004–5012"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "The lesson on reform and service contains broken words. Discovery only. The London pages cannot certify the Benziger transcription."
+reason = "The text links Paul’s example to Christ entering the desert. The lesson on reform and service contains broken words. Discovery only. The London pages cannot certify the Benziger transcription."
 missing_criteria = ["printed-page-collation", "verified-transcription"]
-scripture_extents = [{ token = "2Cor", first_chapter = 6, first_verse = 1, last_chapter = 6, last_verse = 10 }]
+scripture_extents = [{ token = "2Cor", first_chapter = 6, first_verse = 1, last_chapter = 6, last_verse = 10 }, { token = "Matt", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 1 }]
 
 [[sources]]
 id = "schuster-lent-gradual"
@@ -313,9 +313,9 @@ source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa38
 locus = "The Sacramentary II, The First Sunday in Lent, lines 4830–4868"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "The account of angelic service crosses a damaged running header. Discovery only. The London pages cannot certify the Benziger transcription."
+reason = "The text connects the angel verses with the temptation in the Gospel. The account of angelic service crosses a damaged running header. Discovery only. The London pages cannot certify the Benziger transcription."
 missing_criteria = ["printed-page-collation", "verified-transcription"]
-scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 12 }]
+scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 12 }, { token = "Matt", first_chapter = 4, first_verse = 6, last_chapter = 4, last_verse = 6 }]
 
 [[sources]]
 id = "schuster-lent-gospel"
@@ -452,9 +452,9 @@ source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487
 locus = "The Sacramentary II, The First Sunday in Lent, pp. 53–54, 55–57, opening discussion of Psalm XC, Introit, Tract, Offertory and Communion"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "The return to God and the suggested reparation concern the psalm across the chants. The introductory list omits the Tract, printed separately on p. 55. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
+reason = "Schuster hears the returning penitent in the psalm and suggests that its repetition makes reparation for Satan’s misuse of it in the Gospel. His list omits the Tract, printed separately on p. 55. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
 missing_criteria = ["verified-transcription", "passage-boundaries"]
-scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_chapter = 90, last_verse = 7 }, { token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 16 }]
+scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 1, last_chapter = 90, last_verse = 7 }, { token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 16 }, { token = "Matt", first_chapter = 4, first_verse = 6, last_chapter = 4, last_verse = 6 }]
 
 [[sources]]
 id = "schuster-london-epistle"
@@ -465,9 +465,9 @@ source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487
 locus = "The Sacramentary II, The First Sunday in Lent, pp. 54 and 58, lesson and final paragraph before Monday"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "He applies Paul to the amendment of life and connects the gifts outweighing sufferings with Christ going before his people into the desert. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
+reason = "He applies Paul to the amendment of life. On p. 58 Christ leads his people into the desert and Paul follows, showing how the gifts of the Spirit outweigh his sufferings. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
 missing_criteria = ["verified-transcription", "passage-boundaries"]
-scripture_extents = [{ token = "2Cor", first_chapter = 6, first_verse = 1, last_chapter = 6, last_verse = 10 }]
+scripture_extents = [{ token = "2Cor", first_chapter = 6, first_verse = 1, last_chapter = 6, last_verse = 10 }, { token = "Matt", first_chapter = 4, first_verse = 1, last_chapter = 4, last_verse = 1 }]
 
 [[sources]]
 id = "schuster-london-gradual"
@@ -478,9 +478,9 @@ source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487
 locus = "The Sacramentary II, The First Sunday in Lent, pp. 54–55, the Gradual to the paragraph before the Tract"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "He distinguishes the angels’ adoration of Christ from the assistance his members need. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
+reason = "Schuster identifies the Gradual as the promise Satan will invoke in the Gospel. He distinguishes the angels’ adoration of Christ from the assistance his members need. The London images support this reading. The excerpt still needs delimiting and transcription checked against the print."
 missing_criteria = ["verified-transcription", "passage-boundaries"]
-scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 12 }]
+scripture_extents = [{ token = "Ps", first_chapter = 90, first_verse = 11, last_chapter = 90, last_verse = 12 }, { token = "Matt", first_chapter = 4, first_verse = 6, last_chapter = 4, last_verse = 6 }]
 
 [[sources]]
 id = "schuster-london-gospel"
@@ -540,3 +540,14 @@ locus = "King David, New Advent, lines 3 and 5"
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Confirms the reported alternative and distinguishes the reign at Hebron and Jerusalem from any setting for Psalm 90."
+
+[[sources]]
+id = "douay-daniel-and-machabees"
+binding_index = 32
+binding_sha256 = "bafcbd508add40e83b3d9cd13772327ec57b7deb84031c396e14bc0cc96a6e8b"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78"
+source_fingerprint = "sha256:192362da4273317daa469770d5b137a16215f015fc72fae410c0ece2bf70e03f"
+locus = "Dan.3.1-100, 2Mach.7.1-42"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "These chapters identify the two episodes Augustine compares in Psalm XCI §19. The three men emerge unharmed from the furnace. The seven brothers and their mother remain faithful through martyrdom. Neither passage is appointed for this Sunday."

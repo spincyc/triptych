@@ -67,10 +67,21 @@ person to jump. The order to jump comes from the tempter. The answer,
 
 A harder case than the leap is the death of someone who did call for
 help. *Cum ipso sum in tribulatione* belongs to the same verse as the
-promise to answer. Augustine §§18–20 asks whether the God who rescued
-the three children from fire deserted the Maccabees. He distinguishes
-bodily rescue from spiritual rescue and locates lasting satisfaction
-in seeing Christ. Bernard XVII, pp. 297–299, reads the length of days
+promise to answer. Augustine, Psalm XCI §19, asks whether the God who
+rescued the three young men from the furnace deserted the Maccabees.
+He answers that God delivered both. The three walked out unharmed
+before the king and his officials (Daniel 3:93–96). Augustine says
+their bodily rescue confounded unbelievers. The seven brothers and
+their mother died (2 Machabees 7:1–41). Their spiritual deliverance
+gave believers an example to follow. What could they imitate? The
+fifth brother, already under torture, denies that God has forsaken
+his people (7:15–16). That detail from the narrative illustrates
+Augustine's warning. We can think God has deserted us simply because
+he has not rescued us when we wished.
+In §20 Augustine reads the promised length of days as eternal life
+and the promise of salvation as the sight of Christ.
+
+Bernard XVII, pp. 297–299, reads the length of days
 back into the preceding promise of glory. The risen Head gives his
 members grounds to look beyond human honors. Thus Paul's beatings
 are evidence one must account for. The promise is strong enough to

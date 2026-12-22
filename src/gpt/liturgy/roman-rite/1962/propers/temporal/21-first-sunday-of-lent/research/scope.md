@@ -206,6 +206,35 @@ page was collated and no equivalence of the editions is assumed.
   Church, two forms of rescue and the vision of Christ. His psalm
   lemmata differ from M. In particular he argues from satisfaction
   by length of days and love in v. 14 where M has hope.
+
+  In §19 (46094–46108) he asks whether the God who rescued the three
+  children deserted the Maccabees. His answer in lines 46104–46108
+  gives a purpose for each deliverance. The bodily rescue confounds
+  unbelievers. The spiritual rescue gives the faithful an example.
+  NPNF notes 4321 and 4322 (46208, 46210) supply the references
+  “Dan. iii. 29, 30.” and “2 Macc. vii.” Augustine names the two
+  groups without citing verse numbers. The following limits identify
+  the episodes he compares in his exposition of Psalm 90 (91):15.
+  Neither passage is appointed for this Sunday.
+
+  - Daniel 3:93–96 (D, lines 97480–97500). The men come out of the
+    furnace, the officials inspect their unharmed bodies and the king
+    blesses their God. His decree acknowledges that no other god can
+    save this way. In v. 15 the king himself had asked what god could
+    save them from him. Their promotion in v. 97 follows his admission.
+    Note 4321 uses shorter numbering. In D, Azarias confesses sin in
+    3:29–30 (97275–97280). The Vulgate limits follow the account of
+    the rescue itself.
+  - 2 Machabees 7:1–41 (D, lines 108847–109006). The seven brothers
+    and their mother face torture for refusing forbidden food. The
+    second son expects resurrection (v. 9), the fifth denies that God
+    has forsaken his people (v. 16) and the mother trusts the Creator
+    to restore life (vv. 20–23). The youngest speaks of eternal life
+    for his brothers (v. 36) and dies trusting God. Their mother dies
+    last (vv. 40–41). Verse 42 closes the account. These speeches
+    clarify the example for believers. Augustine does not quote them
+    or comment on each verse separately.
+
 - **John Chrysostom**, Matthew XIII §§1–5, NPNF I.10, lines
   7763–8049. He distinguishes being led into testing from volunteering
   for it, explains why the Son answers as man, and rejects both the
@@ -397,6 +426,18 @@ Checked loci include Is.49.4-12.
 [2026-07-25](<https://www.gutenberg.org/ebooks/1581.txt.utf-8>) · public-domain · 205243 bytes
 `7c9a1228fe44b5f1ad6e3053788a6cac78e2a0fd400b8ede7b7ea8e2dc365df9`
 
+### D · Daniel and 2 Machabees
+
+Douay–Rheims, Challoner, Gutenberg 1581. Read Daniel 3:1–100
+(lines 97154–97517) and 2 Machabees 7:1–42 (108847–109009) in the
+complete electronic text for the comparison in Augustine, Psalm XCI §19.
+The narrower episodes are identified above. The registered file retains
+the Project Gutenberg notice and license.
+
+`artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78`
+[2026-07-25](<https://www.gutenberg.org/ebooks/1581.txt.utf-8>) · public-domain · 5880580 bytes
+`7d10da78d8ec97db53b4e2bd8719cc01e16106b44937a673ba34aa534a04c007`
+
 ### C · Ps
 
 Clementine, eBible Latin verse file. Biblical wording and limits of liturgical adaptation.
@@ -574,7 +615,7 @@ NABRE Psalms introduction, opening discussion of dating, second paragraph. Decem
 
 ## Registration and parallel texts
 
-On 22 December 2026 the 28 artifacts above and the two Dominican texts
+On 22 December 2026 the 29 artifacts above and the two Dominican texts
 below matched their registered lengths and SHA-256 digests.
 The July Psalms passage is separately bound
 for its recorded identity and scope. The December reader supplies the
