@@ -602,7 +602,7 @@
     /* Preserve whole words and useful column measures on narrow screens. */
     .publication-reader__content table :is(th, td) { min-width: 11rem; }
     .publication-reader__content table tr > :first-child { min-width: 8rem; }
-    .publication-reader__content table tr > :last-child { min-width: 16rem; }
+    .publication-reader__content table tr > :last-child { min-width: min(16rem, 100cqi); }
 
     /* Chronology rows already reflow into a grid. Long unspaced text must
        wrap within its cell even when the reader enlarges the type. */

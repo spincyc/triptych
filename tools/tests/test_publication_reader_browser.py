@@ -219,6 +219,29 @@ class PublicationReaderBrowserTest(unittest.TestCase):
         desktop = [row["contentWidth"] for row in report if row["width"] == 1440]
         self.assertLessEqual(max(desktop) - min(desktop), 80)
 
+    def test_inventory_last_column_fits_at_the_right_scroll_limit(self):
+        self.visit(FULL)
+        for width in (320, 390):
+            with self.subTest(width=width):
+                self.browser.viewport(width, 852)
+                self.browser.wait(lambda: self.browser.js("return document.fonts.status === 'loaded'"))
+                metrics = self.browser.js("""
+                    const table = document.querySelector('[data-reader-content] table');
+                    table.scrollLeft = table.scrollWidth;
+                    const bounds = table.getBoundingClientRect();
+                    const range = document.createRange();
+                    const lines = [...table.rows].flatMap(row => {
+                        range.selectNodeContents(row.lastElementChild);
+                        return [...range.getClientRects()].filter(rect => rect.width);
+                    });
+                    return {scroll: table.scrollLeft, lines: lines.length,
+                            overflow: Math.max(...lines.map(r =>
+                                Math.max(bounds.left - r.left, r.right - bounds.right)))};""")
+                self.assertGreater(metrics["scroll"], 0)
+                self.assertGreater(metrics["lines"], 1)
+                self.assertLessEqual(metrics["overflow"], 1)
+        self.assert_console_clean()
+
     def check_legacy_chronology(self, fixture, markup, selector, count):
         # The current guides use three columns. Exercise the older table shapes
         # in the same CSS context without changing any generated table.
