@@ -95,11 +95,36 @@ and mobile previews and all 14 source URLs. The archive tool at
 timeouts, including the name of the system interpreter in the Makefile.
 The review record and the next packet keep their original hashes.
 
-At this checkpoint independent readers have approved 17 research records,
-16 studies, 14 comparisons, five homilies and three web conversions.
-The review included 34,015 input checks. The source library validated
-114,493 passages and 26,113 bindings. Its checks on 763 outside witnesses
-cover metadata. Catalog and release checks remain open.
+The English and Spanish texts for the U.S. Vigil at `162d9ddbd6` and
+`388a013729` passed source review. Both studies distinguish Matthew’s
+account of the journey from explanations of why the star disappeared.
+The Spanish Septuagesima texts at `e67855264e` and the two sets for
+Quinquagesima at `f23afb7e85` and `dfbdfbc85c` have independent reviews.
+Gregory’s preface to Secundinus distinguishes his first twenty homilies,
+read aloud by a notary, from those he delivered in person. The references
+to his preaching at the Roman stations need a check for that distinction.
+
+The English and Spanish studies and companions for the Third Sunday in
+Ordinary Time at `c84b7f2ce6` and `4f96130663` passed source review.
+So did the English sets for the Fourth and Fifth Sundays at `395d20b5f1`
+and `268baad4b8`. For the First Sunday of Lent, the English research
+at `f4cc385d93` and `20c88e8616` checks Augustine’s explanation of
+Psalm 90 against Daniel 3 and 2 Machabees 7. The youths in the furnace
+come out alive. The martyrs die in hope of the resurrection.
+
+The first Spanish Epiphany web review returned two rubrics to the
+author. In the Gospel, the priest genuflects at the adoration of the Magi.
+In the *Communicantes* he joins his hands. Both directions now appear
+in upright type within the Latin text. The new source needs fresh
+reviews. In the English Sexagesima study the web reader checked 71 notes,
+27 table rows and 197 internal links.
+
+At this checkpoint the current independent approvals cover 17 research
+records, 15 studies, 15 comparisons, 13 homilies and four web conversions.
+The review included 34,079 input checks. Seven pairs of manuscripts have
+matching liturgical elements and component order. The source library
+validated 114,493 passages and 26,113 bindings. Its checks on 763 outside
+witnesses cover metadata. Catalog and release checks remain open.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 
