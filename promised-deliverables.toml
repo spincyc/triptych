@@ -152,6 +152,26 @@ state = "in_progress"
   evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
 
 [[deliverables]]
+id = "january-catalogs-pages-50941576621"
+owner = "PROJECT-WORK.md"
+promise = "Reconcile the propers branch with main and fix the missing catalog links that blocked Pages run 50941576621."
+state = "complete"
+
+  [[deliverables.requirements]]
+  id = "reconciliation"
+  criterion = "Retain the incoming January studies and both providers' assignments in the production plan."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "guidance/liturgy/propers-production-plan.md"]
+
+  [[deliverables.requirements]]
+  id = "catalogs"
+  criterion = "Restore the 78 missing links and confirm that every public document has its own catalog entry and the release bindings match."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "library/traditional-latin-mass.md", "es/library/traditional-latin-mass.md", "library/novus-ordo-liturgy.md", "es/library/novus-ordo-liturgy.md", "release/public-alpha.json", "release/rights/public-alpha-2026-07-15.md"]
+
+[[deliverables]]
 id = "gpt-nativity-propers-2026-12-16"
 owner = "PROJECT-WORK.md"
 promise = "Prepare English and Spanish studies, comparisons and homilies for the Vigil, Nativity and octave day in both Missals, including Mary, Mother of God, and verify the Holy Family sets."

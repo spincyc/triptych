@@ -26,8 +26,31 @@ The request covers local production on the assigned branch.
 | 7 February | Quinquagesima | Fifth Sunday in Ordinary Time, Year B |
 | 14 February | First Sunday of Lent | First Sunday of Lent, Year B |
 
-Source verification and the separate production runs are in progress.
-The existing Epiphany Day studies remain distinct from the Vigil.
+The existing Epiphany Day studies remain distinct from the Vigil. The
+two Missals and the two languages have separate research records. The
+commentary additions at `20676c43ff` and `49010ba462` include Augustine
+on the king's judgment in Psalm 71. The source graph check covered 25,982
+bindings. The strict source reader and the Septuagint checks passed.
+Independent research reviews are in progress. The manuscripts and reader checks remain open.
+
+## Reconciliation of the January catalogs on 21 December 2026
+
+<!-- promised-deliverable: january-catalogs-pages-50941576621 -->
+
+The rebase onto `0d499f17d9` retained both providers' assignments in
+the production plan. [Pages run 50941576621](https://github.com/spincyc/triptych/actions/runs/50941576621)
+failed when the native reference builder validated the release manifest.
+The four English and Spanish liturgy catalogs had lost 26 GPT entries.
+Their studies, comparisons and homilies still had release records, leaving
+78 missing links. The same check reproduced all 78 on the incoming revision.
+
+The local repair at `c879037a07` restores the entries alongside the
+January additions and refreshes the four catalog hashes and the rights
+record. The discovery indexes follow at `5f169e4c65`. At that checkpoint
+all 858 alpha publications had their catalog links, two publications
+remained on hold and all release bindings matched. The catalog and language
+tests, mirror checks and corpus index verification passed. The hosted run
+has not been repeated. Publication remains with the maintainer.
 
 ## The Nativity and its octave day in both Missals
 
