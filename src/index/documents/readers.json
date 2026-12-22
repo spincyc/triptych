@@ -1,5 +1,5 @@
 {
- "generation_commit": "feb47a2179aa07632c5035297fdba29f25a4aafc",
+ "generation_commit": "1ab6033b12e348d6fd35c84d69dfd99c4e47c43f",
  "readers": {
   "claude/articles/canon-law/clerical-celibacy-chastity-and-continence": {
    "canonical": "articles/canon-law/clerical-celibacy-chastity-and-continence",
@@ -10356,6 +10356,192 @@
    "source_format": "latex",
    "title": "El Domingo dentro de la Octava de la Natividad del Señor: estudio conciso del Misal Romano de 1962"
   },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Octave of the Nativity verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 3-page PDF (tools/print-document build, pp. 1-2 spoken homily, p. 3 note and references) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2166 rendered words (1521 spoken words). Markdown SHA-256 94c1efb1a8ab46a597a8ddd774194f770028e815d214b735676ff1db560f6250."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Octave of the Nativity verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 11-page PDF (tools/print-document build, exact interpretive-pagination-v1 breaks p. 1 / p. 2 / pp. 3-4 / p. 5+) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6470 rendered words. Markdown SHA-256 253fd2aced3736dca633d31ec5a92037b2ed526b12561a68baa96d1d284c6204."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, 1962 es-US Octave of the Nativity verification",
+    "inspection": "Markdown output audited directly against TeX sources and compiled 42-page PDF (tools/print-document build) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 24389 rendered words. Markdown SHA-256 61a49d8187e3e13a03f5efa31533b789ea20a825cea422ef776448bfcf3c6219.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Octava de la Natividad del Señor: estudio del Misal Romano de 1962"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Octave of the Nativity verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 3-page PDF (tools/print-document build, pp. 1-2 spoken homily, p. 3 note and references) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2166 rendered words (1521 spoken words). Markdown SHA-256 94c1efb1a8ab46a597a8ddd774194f770028e815d214b735676ff1db560f6250."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Octave of the Nativity verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 11-page PDF (tools/print-document build, exact interpretive-pagination-v1 breaks p. 1 / p. 2 / pp. 3-4 / p. 5+) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6470 rendered words. Markdown SHA-256 253fd2aced3736dca633d31ec5a92037b2ed526b12561a68baa96d1d284c6204."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, 1962 es-US Octave of the Nativity verification",
+    "inspection": "Markdown output audited directly against TeX sources and compiled 42-page PDF (tools/print-document build) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 24389 rendered words. Markdown SHA-256 61a49d8187e3e13a03f5efa31533b789ea20a825cea422ef776448bfcf3c6219.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Octava de la Natividad del Señor: homilía (Misal Romano de 1962)"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Octave of the Nativity verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 3-page PDF (tools/print-document build, pp. 1-2 spoken homily, p. 3 note and references) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2166 rendered words (1521 spoken words). Markdown SHA-256 94c1efb1a8ab46a597a8ddd774194f770028e815d214b735676ff1db560f6250."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Octave of the Nativity verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 11-page PDF (tools/print-document build, exact interpretive-pagination-v1 breaks p. 1 / p. 2 / pp. 3-4 / p. 5+) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 6470 rendered words. Markdown SHA-256 253fd2aced3736dca633d31ec5a92037b2ed526b12561a68baa96d1d284c6204."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, 1962 es-US Octave of the Nativity verification",
+    "inspection": "Markdown output audited directly against TeX sources and compiled 42-page PDF (tools/print-document build) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers. 24389 rendered words. Markdown SHA-256 61a49d8187e3e13a03f5efa31533b789ea20a825cea422ef776448bfcf3c6219.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Octava de la Natividad del Señor: estudio conciso del Misal Romano de 1962"
+  },
   "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus": {
    "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/09-most-holy-name-of-jesus",
    "command": [
@@ -10542,6 +10728,192 @@
    "source_format": "latex",
    "title": "El Santísimo Nombre de Jesús: estudio conciso del Misal Romano de 1962"
   },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification",
+      "inspection": "HTML and Markdown output audited directly against TeX sources and compiled 3-page PDF (built via tools/print-document build, 1491 spoken words, 2 full spoken pages + 1 full apparatus page, 0 overfull hboxes, 0 bad underfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero MathML, zero empty table headers. 2052 rendered words. Markdown SHA-256 41c302e896c7f81de16429a175c5b01fd67c9ed8e9bc2a7e5a73abfea2014b4f."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification",
+      "inspection": "HTML and Markdown output audited directly against TeX sources and compiled 11-page PDF (built via tools/print-document build, interpretive-pagination-v1 pp. 1, 2, 3-4, 5+, 0 overfull hboxes, 0 bad underfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero MathML, zero empty table headers, zero truncated brackets. 5969 rendered words. Markdown SHA-256 2b386080cf56c377ad6a6e11417b9ae4603e01f1912969b49124fb8bf7681b73."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification",
+    "inspection": "HTML and Markdown output audited directly against TeX sources and compiled 39-page PDF (built via tools/print-document build, 0 overfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved; all 10 proper anchors intact. Zero raw TeX macros, zero MathML, zero empty table headers, zero backwards opening apostrophes. 20113 rendered words. Markdown SHA-256 ce4ed97761fa37fd94b61dca812e42a698547aec4f6c4badba65002e3ac12580.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Epifanía del Señor: estudio del Misal Romano de 1962"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification",
+      "inspection": "HTML and Markdown output audited directly against TeX sources and compiled 3-page PDF (built via tools/print-document build, 1491 spoken words, 2 full spoken pages + 1 full apparatus page, 0 overfull hboxes, 0 bad underfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero MathML, zero empty table headers. 2052 rendered words. Markdown SHA-256 41c302e896c7f81de16429a175c5b01fd67c9ed8e9bc2a7e5a73abfea2014b4f."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification",
+      "inspection": "HTML and Markdown output audited directly against TeX sources and compiled 11-page PDF (built via tools/print-document build, interpretive-pagination-v1 pp. 1, 2, 3-4, 5+, 0 overfull hboxes, 0 bad underfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero MathML, zero empty table headers, zero truncated brackets. 5969 rendered words. Markdown SHA-256 2b386080cf56c377ad6a6e11417b9ae4603e01f1912969b49124fb8bf7681b73."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification",
+    "inspection": "HTML and Markdown output audited directly against TeX sources and compiled 39-page PDF (built via tools/print-document build, 0 overfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved; all 10 proper anchors intact. Zero raw TeX macros, zero MathML, zero empty table headers, zero backwards opening apostrophes. 20113 rendered words. Markdown SHA-256 ce4ed97761fa37fd94b61dca812e42a698547aec4f6c4badba65002e3ac12580.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Epifanía del Señor: homilía (Misal Romano de 1962)"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification",
+      "inspection": "HTML and Markdown output audited directly against TeX sources and compiled 3-page PDF (built via tools/print-document build, 1491 spoken words, 2 full spoken pages + 1 full apparatus page, 0 overfull hboxes, 0 bad underfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero MathML, zero empty table headers. 2052 rendered words. Markdown SHA-256 41c302e896c7f81de16429a175c5b01fd67c9ed8e9bc2a7e5a73abfea2014b4f."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification",
+      "inspection": "HTML and Markdown output audited directly against TeX sources and compiled 11-page PDF (built via tools/print-document build, interpretive-pagination-v1 pp. 1, 2, 3-4, 5+, 0 overfull hboxes, 0 bad underfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved. Zero raw TeX macros, zero MathML, zero empty table headers, zero truncated brackets. 5969 rendered words. Markdown SHA-256 2b386080cf56c377ad6a6e11417b9ae4603e01f1912969b49124fb8bf7681b73."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, 1962 es-US Epiphany of the Lord post-remediation verification",
+    "inspection": "HTML and Markdown output audited directly against TeX sources and compiled 39-page PDF (built via tools/print-document build, 0 overfull hboxes) without headless Chromium viewport capture. All 0 fragment links resolved; all 10 proper anchors intact. Zero raw TeX macros, zero MathML, zero empty table headers, zero backwards opening apostrophes. 20113 rendered words. Markdown SHA-256 ce4ed97761fa37fd94b61dca812e42a698547aec4f6c4badba65002e3ac12580.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Epifanía del Señor: estudio conciso del Misal Romano de 1962"
+  },
   "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family": {
    "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family",
    "command": [
@@ -10727,6 +11099,192 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "La Sagrada Familia de Jesús, María y José: estudio conciso del Misal Romano de 1962"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 4-page PDF (1620 spoken words; 0 Overfull hboxes; clean rights colophon on p. 4 with zero spill page) without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 2208 rendered words. Markdown SHA-256 2e460d9ff923f130bafdbc29c72e2816fd7c1aa7d9226cb53b4b83df425bff75."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 10-page PDF (exact pp. 1, 2, 3-4, 5+ pagination; 0 Overfull hboxes; zero sparse pages) without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 5714 rendered words. Markdown SHA-256 2dbd6fd885752868270a965de8275a96578f3c8ecd5c54eb6604f3fe2677cb09."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification",
+    "inspection": "Markdown output audited directly against TeX sources and compiled 43-page PDF (0 Overfull hboxes; clean tail colophon on p. 43) without headless Chromium viewport capture. All 10 proper anchors present, 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 22980 rendered words. Markdown SHA-256 571e327e795a32602ec11037677c809fef4bd5597d6c788a58d6d538176aa7c6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Conmemoración del Bautismo de Nuestro Señor Jesucristo: estudio del Misal Romano de 1962"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord-homily": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 4-page PDF (1620 spoken words; 0 Overfull hboxes; clean rights colophon on p. 4 with zero spill page) without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 2208 rendered words. Markdown SHA-256 2e460d9ff923f130bafdbc29c72e2816fd7c1aa7d9226cb53b4b83df425bff75."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 10-page PDF (exact pp. 1, 2, 3-4, 5+ pagination; 0 Overfull hboxes; zero sparse pages) without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 5714 rendered words. Markdown SHA-256 2dbd6fd885752868270a965de8275a96578f3c8ecd5c54eb6604f3fe2677cb09."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification",
+    "inspection": "Markdown output audited directly against TeX sources and compiled 43-page PDF (0 Overfull hboxes; clean tail colophon on p. 43) without headless Chromium viewport capture. All 10 proper anchors present, 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 22980 rendered words. Markdown SHA-256 571e327e795a32602ec11037677c809fef4bd5597d6c788a58d6d538176aa7c6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Conmemoración del Bautismo de Nuestro Señor Jesucristo: homilía (Misal Romano de 1962)"
+  },
+  "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 4-page PDF (1620 spoken words; 0 Overfull hboxes; clean rights colophon on p. 4 with zero spill page) without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 2208 rendered words. Markdown SHA-256 2e460d9ff923f130bafdbc29c72e2816fd7c1aa7d9226cb53b4b83df425bff75."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification",
+      "inspection": "Markdown output audited directly against TeX sources and compiled 10-page PDF (exact pp. 1, 2, 3-4, 5+ pagination; 0 Overfull hboxes; zero sparse pages) without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 5714 rendered words. Markdown SHA-256 2dbd6fd885752868270a965de8275a96578f3c8ecd5c54eb6604f3fe2677cb09."
+     }
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, 1962 es-US Commemoration of the Baptism of the Lord verification",
+    "inspection": "Markdown output audited directly against TeX sources and compiled 43-page PDF (0 Overfull hboxes; clean tail colophon on p. 43) without headless Chromium viewport capture. All 10 proper anchors present, 0 unresolved fragment links, zero raw TeX macros, zero empty table headers, zero MathML. 22980 rendered words. Markdown SHA-256 571e327e795a32602ec11037677c809fef4bd5597d6c788a58d6d538176aa7c6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Conmemoración del Bautismo de Nuestro Señor Jesucristo: estudio conciso del Misal Romano de 1962"
   },
   "gemini/liturgy/roman-rite/1962/es-us/propers/temporal/f03-immaculate-conception": {
    "canonical": "liturgy/roman-rite/1962/es-us/propers/temporal/f03-immaculate-conception",
@@ -12270,6 +12828,195 @@
    "source_format": "latex",
    "title": "Sunday within the Octave of the Nativity: 1962 Roman Missal Concise Study"
   },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 5-page PDF (without headless Chromium viewport capture). All 3 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 3047 rendered words (1608 spoken words). Markdown SHA-256 100978d062a1947d327a8000017e2cd6fd8deb5fe639128d6913dda8d6a720d2."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 18 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 6133 rendered words. Markdown SHA-256 70d97768ca86be15287c69c7ebb3d126e89a3063ea06b7b1e4d6a985f84f90d4."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification",
+    "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 38-page PDF (without headless Chromium viewport capture). All 72 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 23016 rendered words. Markdown SHA-256 b763dc33b46b91ade355cb1271cb1393ae5b2039375bd3727e0de067da60c249.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Octave of the Nativity of the Lord: 1962 Roman Missal Study"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 5-page PDF (without headless Chromium viewport capture). All 3 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 3047 rendered words (1608 spoken words). Markdown SHA-256 100978d062a1947d327a8000017e2cd6fd8deb5fe639128d6913dda8d6a720d2."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 18 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 6133 rendered words. Markdown SHA-256 70d97768ca86be15287c69c7ebb3d126e89a3063ea06b7b1e4d6a985f84f90d4."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification",
+    "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 38-page PDF (without headless Chromium viewport capture). All 72 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 23016 rendered words. Markdown SHA-256 b763dc33b46b91ade355cb1271cb1393ae5b2039375bd3727e0de067da60c249.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Octave of the Nativity of the Lord: Homily (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 5-page PDF (without headless Chromium viewport capture). All 3 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 3047 rendered words (1608 spoken words). Markdown SHA-256 100978d062a1947d327a8000017e2cd6fd8deb5fe639128d6913dda8d6a720d2."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 18 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 6133 rendered words. Markdown SHA-256 70d97768ca86be15287c69c7ebb3d126e89a3063ea06b7b1e4d6a985f84f90d4."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Octave of the Nativity of the Lord (1962) post-cold-review verification",
+    "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 38-page PDF (without headless Chromium viewport capture). All 72 fragment links resolved. Zero raw TeX macros, zero escaped markdown asterisks, zero empty table headers. 23016 rendered words. Markdown SHA-256 b763dc33b46b91ade355cb1271cb1393ae5b2039375bd3727e0de067da60c249.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Octave of the Nativity of the Lord: 1962 Roman Missal Concise Study"
+  },
   "gemini/liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/09-most-holy-name-of-jesus",
    "command": [
@@ -12459,6 +13206,195 @@
    "source_format": "latex",
    "title": "The Most Holy Name of Jesus: 1962 Roman Missal Concise Study"
   },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, The Epiphany of the Lord post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 4-page PDF (without headless Chromium viewport capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2896 rendered words. Markdown SHA-256 76e8a32f52e0d82478a57d6685feaf59c9ba0d3a149ffcec32ed83724ec5bb87."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, The Epiphany of the Lord post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5976 rendered words. Markdown SHA-256 b934c61bdb1a5cf0e736f567839ffd1d019f644d9fc8dde5bd4d17fede6cf760."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, The Epiphany of the Lord post-cold-review verification",
+    "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 38-page PDF (without headless Chromium viewport capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23159 rendered words. Markdown SHA-256 fffb4c03a726da3475916538680d4b6fcbc0d9492f84ff54ae2a97775930db11.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord: 1962 Roman Missal Study"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, The Epiphany of the Lord post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 4-page PDF (without headless Chromium viewport capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2896 rendered words. Markdown SHA-256 76e8a32f52e0d82478a57d6685feaf59c9ba0d3a149ffcec32ed83724ec5bb87."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, The Epiphany of the Lord post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5976 rendered words. Markdown SHA-256 b934c61bdb1a5cf0e736f567839ffd1d019f644d9fc8dde5bd4d17fede6cf760."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, The Epiphany of the Lord post-cold-review verification",
+    "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 38-page PDF (without headless Chromium viewport capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23159 rendered words. Markdown SHA-256 fffb4c03a726da3475916538680d4b6fcbc0d9492f84ff54ae2a97775930db11.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord: Homily (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, The Epiphany of the Lord post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 4-page PDF (without headless Chromium viewport capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2896 rendered words. Markdown SHA-256 76e8a32f52e0d82478a57d6685feaf59c9ba0d3a149ffcec32ed83724ec5bb87."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, The Epiphany of the Lord post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts (without headless Chromium viewport capture). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5976 rendered words. Markdown SHA-256 b934c61bdb1a5cf0e736f567839ffd1d019f644d9fc8dde5bd4d17fede6cf760."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, The Epiphany of the Lord post-cold-review verification",
+    "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 38-page PDF (without headless Chromium viewport capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23159 rendered words. Markdown SHA-256 fffb4c03a726da3475916538680d4b6fcbc0d9492f84ff54ae2a97775930db11.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord: 1962 Roman Missal Concise Study"
+  },
   "gemini/liturgy/roman-rite/1962/propers/temporal/11-holy-family": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
    "command": [
@@ -12647,6 +13583,195 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Holy Family of Jesus, Mary, and Joseph: 1962 Roman Missal Concise Study"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 5-page PDF with zero overfull boxes (without headless Chromium viewport capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2866 rendered words (1595 spoken homily words). Markdown SHA-256 15684b63aac0613e08968199b4fc474124d4808e346295c9a3828b90b977ceff."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts with zero overfull boxes (without headless Chromium viewport capture). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5949 rendered words. Markdown SHA-256 2e443f80ac57ab5b60528a73c12f2e5323c81094c261ae7d620d0bec87711711."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification",
+    "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 39-page PDF with zero overfull boxes (without headless Chromium viewport capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23810 rendered words. Markdown SHA-256 32579b0c31cecbabf09ac426e3080e6255439e64a07d5e87911722a804bb03b6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/main.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Commemoration of the Baptism of the Lord: 1962 Roman Missal Study"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-homily": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 5-page PDF with zero overfull boxes (without headless Chromium viewport capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2866 rendered words (1595 spoken homily words). Markdown SHA-256 15684b63aac0613e08968199b4fc474124d4808e346295c9a3828b90b977ceff."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts with zero overfull boxes (without headless Chromium viewport capture). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5949 rendered words. Markdown SHA-256 2e443f80ac57ab5b60528a73c12f2e5323c81094c261ae7d620d0bec87711711."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification",
+    "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 39-page PDF with zero overfull boxes (without headless Chromium viewport capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23810 rendered words. Markdown SHA-256 32579b0c31cecbabf09ac426e3080e6255439e64a07d5e87911722a804bb03b6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/homily.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-homily",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Commemoration of the Baptism of the Lord: Homily (1962 Roman Missal)"
+  },
+  "gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-synthesis": {
+   "canonical": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 5-page PDF with zero overfull boxes (without headless Chromium viewport capture). All 2 fragment links resolved. Zero raw TeX macros, zero empty table headers. 2866 rendered words (1595 spoken homily words). Markdown SHA-256 15684b63aac0613e08968199b4fc474124d4808e346295c9a3828b90b977ceff."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification",
+      "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 10-page PDF verified by check-proper-components --phase artifacts with zero overfull boxes (without headless Chromium viewport capture). All 5 fragment links resolved. Zero raw TeX macros, zero empty table headers. 5949 rendered words. Markdown SHA-256 2e443f80ac57ab5b60528a73c12f2e5323c81094c261ae7d620d0bec87711711."
+     }
+    },
+    "contents": true,
+    "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Commemoration of the Baptism of the Lord (1962) post-cold-review verification",
+    "inspection": "Site renderer HTML and Markdown audit (pinned Python-Markdown 3.10.3) against post-remediation TeX sources and locally compiled 39-page PDF with zero overfull boxes (without headless Chromium viewport capture). All 16 fragment links resolved. Zero raw TeX macros, zero empty table headers. 23810 rendered words. Markdown SHA-256 32579b0c31cecbabf09ac426e3080e6255439e64a07d5e87911722a804bb03b6.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord-synthesis",
+   "kind": "proper-1962",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Commemoration of the Baptism of the Lord: 1962 Roman Missal Concise Study"
   },
   "gemini/liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception": {
    "canonical": "liturgy/roman-rite/1962/propers/temporal/f03-immaculate-conception",
@@ -16572,6 +17697,192 @@
    "source_format": "latex",
    "title": "La Sagrada Familia de Jesús, María y José (Año B): Estudio conciso"
   },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 4-page print-document PDF (without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML. 2451 rendered words (1436 spoken words). Markdown SHA-256 2a190ab81d4c33c290361de82ade7d005b3d7af9512c1989f58e605b0933a14c."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 12-page print-document PDF (without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML. 6905 rendered words. Markdown SHA-256 87927b9a0387bd9d1b113bffeea533f02949cc2ae92910b6a453b5d3a9ab5147."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 35-page print-document PDF (without headless Chromium viewport capture). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML. 21896 rendered words. Markdown SHA-256 3d1b77ba6d6663300dd83a004646d3545404a27f18a06bd533d1ba603d229f23.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Solemnidad de Santa María, Madre de Dios: Estudio amplio"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 4-page print-document PDF (without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML. 2451 rendered words (1436 spoken words). Markdown SHA-256 2a190ab81d4c33c290361de82ade7d005b3d7af9512c1989f58e605b0933a14c."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 12-page print-document PDF (without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML. 6905 rendered words. Markdown SHA-256 87927b9a0387bd9d1b113bffeea533f02949cc2ae92910b6a453b5d3a9ab5147."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 35-page print-document PDF (without headless Chromium viewport capture). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML. 21896 rendered words. Markdown SHA-256 3d1b77ba6d6663300dd83a004646d3545404a27f18a06bd533d1ba603d229f23.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Solemnidad de Santa María, Madre de Dios: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 4-page print-document PDF (without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML. 2451 rendered words (1436 spoken words). Markdown SHA-256 2a190ab81d4c33c290361de82ade7d005b3d7af9512c1989f58e605b0933a14c."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 12-page print-document PDF (without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML. 6905 rendered words. Markdown SHA-256 87927b9a0387bd9d1b113bffeea533f02949cc2ae92910b6a453b5d3a9ab5147."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review web-edition audit)",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and compiled 35-page print-document PDF (without headless Chromium viewport capture). All 12 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML. 21896 rendered words. Markdown SHA-256 3d1b77ba6d6663300dd83a004646d3545404a27f18a06bd533d1ba603d229f23.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Solemnidad de Santa María, Madre de Dios: Estudio conciso"
+  },
   "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
    "command": [
@@ -16757,6 +18068,192 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "La Epifanía del Señor: Misa del día: Estudio conciso"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-remediation web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and stamped PDF (3 pp., 1461 spoken words, 0 Overfull hbox, without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML, zero raw double hyphens. 2116 rendered words. Markdown SHA-256 3af5f1051d90e1ac2bbc048cf140da40ed43e67f2670309c2d35ed1acb4b4081."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-remediation web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and stamped PDF (10 pp., exact interpretive-pagination-v1 pp. 1/2/3-4/5+, 0 Overfull hbox, without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML, zero raw double hyphens. 5937 rendered words. Markdown SHA-256 07d4f5d02572c4f250bd7c3bc881e793eb2e64f4dc6e0b5dbff492e7f6b10c16."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-remediation web-edition audit)",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and stamped PDF (36 pp., 0 Overfull hbox, without headless Chromium viewport capture). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML, zero raw double hyphens. 22412 rendered words. Markdown SHA-256 0d37da8064a446d525c909892f513d19c18d57fa11222e09bef28b5822ffba68.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Epifanía del Señor: Misa de la Vigilia: Estudio amplio"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-remediation web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and stamped PDF (3 pp., 1461 spoken words, 0 Overfull hbox, without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML, zero raw double hyphens. 2116 rendered words. Markdown SHA-256 3af5f1051d90e1ac2bbc048cf140da40ed43e67f2670309c2d35ed1acb4b4081."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-remediation web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and stamped PDF (10 pp., exact interpretive-pagination-v1 pp. 1/2/3-4/5+, 0 Overfull hbox, without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML, zero raw double hyphens. 5937 rendered words. Markdown SHA-256 07d4f5d02572c4f250bd7c3bc881e793eb2e64f4dc6e0b5dbff492e7f6b10c16."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-remediation web-edition audit)",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and stamped PDF (36 pp., 0 Overfull hbox, without headless Chromium viewport capture). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML, zero raw double hyphens. 22412 rendered words. Markdown SHA-256 0d37da8064a446d525c909892f513d19c18d57fa11222e09bef28b5822ffba68.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Epifanía del Señor: Misa de la Vigilia: Homilía"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-remediation web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and stamped PDF (3 pp., 1461 spoken words, 0 Overfull hbox, without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML, zero raw double hyphens. 2116 rendered words. Markdown SHA-256 3af5f1051d90e1ac2bbc048cf140da40ed43e67f2670309c2d35ed1acb4b4081."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-remediation web-edition audit)",
+      "inspection": "Site renderer HTML and Markdown audit against TeX sources and stamped PDF (10 pp., exact interpretive-pagination-v1 pp. 1/2/3-4/5+, 0 Overfull hbox, without headless Chromium viewport capture). All 0 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML, zero raw double hyphens. 5937 rendered words. Markdown SHA-256 07d4f5d02572c4f250bd7c3bc881e793eb2e64f4dc6e0b5dbff492e7f6b10c16."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Spanish Postconciliar Wave (post-remediation web-edition audit)",
+    "inspection": "Site renderer HTML and Markdown audit against TeX sources and stamped PDF (36 pp., 0 Overfull hbox, without headless Chromium viewport capture). All 13 fragment links resolved. Zero raw TeX macros, zero empty table headers, zero MathML, zero raw double hyphens. 22412 rendered words. Markdown SHA-256 0d37da8064a446d525c909892f513d19c18d57fa11222e09bef28b5822ffba68.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "La Epifanía del Señor: Misa de la Vigilia: Estudio conciso"
   },
   "gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
@@ -18760,6 +20257,192 @@
    "source_format": "latex",
    "title": "The Holy Family of Jesus, Mary, and Joseph (Year B): Concise Study"
   },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 5-page PDF (0.00pt max overfull; 1599 spoken words; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 2303 rendered words. Markdown SHA-256 4b4d9c596efed1b17f50bf1d1808602b555840031d5f3392da8e0e8be34c96c3."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 10-page PDF (0.00pt max overfull; interpretive-pagination-v1 verified: p. 1 inventory/overview, p. 2 chronology, pp. 3-4 themes, p. 5 commentary start; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 5782 rendered words. Markdown SHA-256 17b994687aa4262b610638de7438ca1b9bb5d74c82f4680722742a0ce58841e1."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification",
+    "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 36-page PDF (0.00pt max overfull; no headless browser viewport capture available). All 2 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 21502 rendered words. Markdown SHA-256 035ed272b73d6e9aa18389315e82734be4e4c25d2227a47f9a7fadc608e832e3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Solemnity of Mary, the Holy Mother of God: Expansive Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 5-page PDF (0.00pt max overfull; 1599 spoken words; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 2303 rendered words. Markdown SHA-256 4b4d9c596efed1b17f50bf1d1808602b555840031d5f3392da8e0e8be34c96c3."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 10-page PDF (0.00pt max overfull; interpretive-pagination-v1 verified: p. 1 inventory/overview, p. 2 chronology, pp. 3-4 themes, p. 5 commentary start; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 5782 rendered words. Markdown SHA-256 17b994687aa4262b610638de7438ca1b9bb5d74c82f4680722742a0ce58841e1."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification",
+    "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 36-page PDF (0.00pt max overfull; no headless browser viewport capture available). All 2 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 21502 rendered words. Markdown SHA-256 035ed272b73d6e9aa18389315e82734be4e4c25d2227a47f9a7fadc608e832e3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Solemnity of Mary, the Holy Mother of God: Homily"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 5-page PDF (0.00pt max overfull; 1599 spoken words; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 2303 rendered words. Markdown SHA-256 4b4d9c596efed1b17f50bf1d1808602b555840031d5f3392da8e0e8be34c96c3."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 10-page PDF (0.00pt max overfull; interpretive-pagination-v1 verified: p. 1 inventory/overview, p. 2 chronology, pp. 3-4 themes, p. 5 commentary start; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 5782 rendered words. Markdown SHA-256 17b994687aa4262b610638de7438ca1b9bb5d74c82f4680722742a0ce58841e1."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Solemnity of Mary Mother of God Propers cold-review remediation and verification",
+    "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 36-page PDF (0.00pt max overfull; no headless browser viewport capture available). All 2 fragment links resolved. Zero raw TeX macros, zero <math> tags, zero empty table headers. 21502 rendered words. Markdown SHA-256 035ed272b73d6e9aa18389315e82734be4e4c25d2227a47f9a7fadc608e832e3.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "Solemnity of Mary, the Holy Mother of God: Concise Study"
+  },
   "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-day",
    "command": [
@@ -18945,6 +20628,192 @@
    "release_status": "alpha",
    "source_format": "latex",
    "title": "The Epiphany of the Lord: Mass during the Day: Concise Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Epiphany Vigil cold-review remediation verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 4-page PDF (1581 spoken words; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 2193 rendered words. Markdown SHA-256 44feb3e6ccca1d09332355417c72d64946304e3e96cf7e8d08fc91a799cc11d8."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Epiphany Vigil cold-review remediation verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 10-page PDF (interpretive-pagination-v1 verified: p. 1 inventory/overview, p. 2 chronology, pp. 3-4 themes, p. 5 commentary start; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 5590 rendered words. Markdown SHA-256 8a9c3d8758e07bdf6848deae0d9d5e371586d4de065d90d98d25bc214a3a3d12."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Epiphany Vigil cold-review remediation verification",
+    "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 33-page PDF (no headless browser viewport capture available). All 1 fragment link resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 19091 rendered words. Markdown SHA-256 94530b31504f697752d141e82f367efb87cd7dae36e595111452423b68014217.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "edition": "main",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/main.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord: Vigil Mass: Expansive Study"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Epiphany Vigil cold-review remediation verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 4-page PDF (1581 spoken words; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 2193 rendered words. Markdown SHA-256 44feb3e6ccca1d09332355417c72d64946304e3e96cf7e8d08fc91a799cc11d8."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Epiphany Vigil cold-review remediation verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 10-page PDF (interpretive-pagination-v1 verified: p. 1 inventory/overview, p. 2 chronology, pp. 3-4 themes, p. 5 commentary start; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 5590 rendered words. Markdown SHA-256 8a9c3d8758e07bdf6848deae0d9d5e371586d4de065d90d98d25bc214a3a3d12."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Epiphany Vigil cold-review remediation verification",
+    "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 33-page PDF (no headless browser viewport capture available). All 1 fragment link resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 19091 rendered words. Markdown SHA-256 94530b31504f697752d141e82f367efb87cd7dae36e595111452423b68014217.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily",
+   "edition": "homily",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/homily.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-homily",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord: Vigil Mass: Homily"
+  },
+  "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis": {
+   "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+   "command": [
+    "tools/tpt",
+    "print-document",
+    "build",
+    "--document",
+    "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis"
+   ],
+   "declaration": {
+    "blocking_constructs": [],
+    "companions": {
+     "homily": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Epiphany Vigil cold-review remediation verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 4-page PDF (1581 spoken words; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 2193 rendered words. Markdown SHA-256 44feb3e6ccca1d09332355417c72d64946304e3e96cf7e8d08fc91a799cc11d8."
+     },
+     "synthesis": {
+      "inspected": "2026-12-21",
+      "inspected_by": "Gemini, Antigravity Epiphany Vigil cold-review remediation verification",
+      "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 10-page PDF (interpretive-pagination-v1 verified: p. 1 inventory/overview, p. 2 chronology, pp. 3-4 themes, p. 5 commentary start; no headless browser viewport capture available). All 0 fragment links resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 5590 rendered words. Markdown SHA-256 8a9c3d8758e07bdf6848deae0d9d5e371586d4de065d90d98d25bc214a3a3d12."
+     }
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "eligibility": "eligible",
+    "inspected": "2026-12-21",
+    "inspected_by": "Gemini, Antigravity Epiphany Vigil cold-review remediation verification",
+    "inspection": "Pandoc Markdown audit via tools/web-edition against TeX sources and compiled 33-page PDF (no headless browser viewport capture available). All 1 fragment link resolved. Zero raw TeX macros, zero MathML blocks, zero empty table headers. 19091 rendered words. Markdown SHA-256 94530b31504f697752d141e82f367efb87cd7dae36e595111452423b68014217.",
+    "record_type": "web-edition",
+    "reviewed": "2026-12-21",
+    "schema": 1
+   },
+   "dependencies": [
+    "Makefile",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/generation-metadata.tex",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/proper-components.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex"
+   ],
+   "dependency_model": "selected Make target; recorder-checked during compilation",
+   "dependency_roots": [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil",
+    "src/common"
+   ],
+   "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis",
+   "edition": "synthesis",
+   "entrypoint": "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex",
+   "family": "publication",
+   "formats": [
+    "pdf"
+   ],
+   "id": "publication:gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil-synthesis",
+   "kind": "proper-postconciliar",
+   "provider": "gemini",
+   "qualifications": [
+    "Canonical authored layout, figures and source notices are preserved.",
+    "Generated output is not a new visual-review or publication approval."
+   ],
+   "recipe": "make doc",
+   "release_status": "alpha",
+   "source_format": "latex",
+   "title": "The Epiphany of the Lord: Vigil Mass: Concise Study"
   },
   "gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b": {
    "canonical": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s10-baptism-of-the-lord-year-b",
