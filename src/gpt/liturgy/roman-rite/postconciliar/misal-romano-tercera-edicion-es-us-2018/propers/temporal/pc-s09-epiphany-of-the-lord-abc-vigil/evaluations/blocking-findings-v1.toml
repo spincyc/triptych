@@ -1,0 +1,130 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil"
+provider = "gpt"
+run_id = "6e6465f9fef6ae28"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "6e6465f9fef6ae28"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "6e6465f9fef6ae28"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "PASS"
+run_id = "6e6465f9fef6ae28"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 3
+disposition = "PASS"
+run_id = "6e6465f9fef6ae28"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-REF-001"
+severity = "advisory"
+location = "sections/homily-90-notes.tex:13,16; sections/homily-10-spoken.tex:23,25; research/source-bindings.toml:142-146,190-194,462-466"
+problem = "La bibliografía coloca Mt 8, 11 y Jn 10, 16 bajo Torres Amat, aunque para estos dos libros la ficha de esa edición registra Mt 2 y Jn 6. Ambos pasajes constan en la transcripción de Emendatio y en el comentario latino de santo Tomás [87801], a quien la homilía atribuye expresamente los ejemplos. La explicación de la mesa y del rebaño está bien fundada."
+required_result = "Para distinguir las citas de Tomás de los textos de estudio, la entrada de Torres Amat puede decir «Is 60, 1-6, Mt 2, 1-12, Ef 2, 11-19 y 3, 2-6». En la del Comentario, añadir «Al explicar Ef 3, 6, santo Tomás cita Mt 8, 11 y Jn 10, 16»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-001"
+severity = "advisory"
+location = "sections/20-treatment.tex:47,55"
+problem = "En el paso del salmo a la carta, dos detalles de Torres Amat podrían tomarse por rasgos de la proclamación. «Abrevia los nombres» deja en duda si en el salmo de la página de los obispos aún se oye Sabá. Allí se omiten Arabia y Sabá y se habla de occidente en lugar de Tarsis. En Ef 3, 2 la frase viene del v. 1 en Torres Amat, mientras que en la página de los obispos se abre una frase independiente."
+required_result = "En la línea 47 cabría decir «Entre los reyes que llevan presentes, Torres Amat vuelve a nombrar a los de Sabá. En la página de los obispos solo se mencionan los de occidente y los de las islas». En la línea 55, «En la Biblia de Torres Amat el pasaje escogido para la segunda lectura empieza en medio de una frase»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-002"
+severity = "advisory"
+location = "sections/10-texts.tex:122,172 y sections/40-guiding-light.tex:47"
+problem = "Dos expresiones admiten una lectura equívoca de la p. 58 del Gradual Romano. En el Aleluya «se dirigen al Señor» puede sugerir que los magos le hablan, aunque dicen a quién han venido a adorar. En el ofertorio «llegan hasta la adoración de los reyes» puede sonar a final del canto. Aún se canta el servicio de las naciones en la segunda mitad del v. 11, como ya se indica en 10-texts, línea 172."
+required_result = "En 10-texts, línea 122, «Los magos dicen que han venido con regalos a adorar al Señor». En 40-guiding-light, línea 47, «En el ofertorio del Gradual Romano los reyes traen sus dones y se postran ante el Señor. Al final se canta que todas las naciones lo servirán»."

@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Epifanía del Señor'
+source-line = 'Misal Romano, tercera edición (Estados Unidos, 2018) · Leccionario, n.º 20'
+running-head = 'Epifanía del Señor · Misa de la vigilia'
+
+[document.main]
+pdftitle = 'Epifanía del Señor, Misa de la vigilia'
+pdfsubject = 'La herencia de los pueblos y la luz que guía a los magos en la Misa de la vigilia de la Epifanía'
+subtitle = 'In Epiphania Domini · Misa de la vigilia'
+occasion-line = 'Estudio completo · Sábado 2 de enero de 2027 por la tarde · Año B'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'one-body' },
+  { component = 'guiding-light' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Epifanía del Señor, Misa de la vigilia · Síntesis'
+pdfsubject = 'Los magos ante el niño de Belén. Los pueblos que comparten la herencia y la luz que los guía'
+subtitle = 'Misa de la vigilia · Síntesis'
+occasion-line = 'Sábado 2 de enero de 2027 por la tarde · Año B'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Epifanía del Señor, Misa de la vigilia · Homilía'
+pdfsubject = 'Los magos y la herencia que compartimos en Cristo con los creyentes de Israel'
+subtitle = 'Misa de la vigilia · Homilía'
+occasion-line = 'Sábado 2 de enero de 2027 por la tarde · Año B'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]

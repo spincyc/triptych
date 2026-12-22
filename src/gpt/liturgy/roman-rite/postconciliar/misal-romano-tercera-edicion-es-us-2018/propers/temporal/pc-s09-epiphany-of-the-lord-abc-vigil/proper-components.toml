@@ -1,0 +1,187 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+path = "sections/00-opening.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "study-map"
+path = "sections/01-map.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/context.md"]
+
+[[components]]
+key = "texts"
+path = "sections/10-texts.tex"
+kind = "appointed-text"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/source-bindings.toml", "propers/verified.md"]
+
+[[components]]
+key = "treatment"
+path = "sections/20-treatment.tex"
+kind = "proper-treatment"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/scope.md", "research/source-bindings.toml"]
+
+[[components]]
+key = "one-body"
+path = "sections/30-one-body.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+
+[[components]]
+key = "guiding-light"
+path = "sections/40-guiding-light.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+
+[[components]]
+key = "comparison"
+path = "sections/50-comparison.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "chronology"
+path = "generated/scriptural-date-location.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "apparatus"
+path = "sections/90-apparatus.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = []
+depends_on = []
+references = ["research/context.md", "research/scope.md", "instance/manifest.md"]
+
+[[components]]
+key = "concise-inventory"
+path = "sections/synthesis-01-inventory.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+path = "sections/synthesis-02-overview.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-chronology"
+path = "generated/scriptural-date-location-page.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "concise-themes"
+path = "sections/synthesis-04-themes.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-commentary"
+path = "sections/synthesis-05-commentary.tex"
+kind = "integrated-commentary"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "concise-apparatus"
+path = "sections/synthesis-90-apparatus.tex"
+kind = "terminal-apparatus"
+modes = ["synthesis"]
+element_keys = []
+depends_on = []
+references = []
+
+[[components]]
+key = "spoken"
+path = "sections/homily-10-spoken.tex"
+kind = "homily"
+modes = ["homily"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "homily-notes"
+path = "sections/homily-90-notes.tex"
+kind = "terminal-apparatus"
+modes = ["homily"]
+element_keys = []
+depends_on = []
+references = []
+
+[[lanes]]
+key = "one-body"
+title = "Los pueblos que traen dones también heredan"
+authors = ["John Chrysostom", "Thomas Aquinas", "Augustine of Hippo"]
+carrying_authors = ["John Chrysostom", "Thomas Aquinas", "Augustine of Hippo"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["one-body"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+
+[[lanes]]
+key = "guiding-light"
+title = "Cristo nos guía hasta que podamos verlo"
+authors = ["John Chrysostom", "Thomas Aquinas", "Bede"]
+carrying_authors = ["John Chrysostom", "Thomas Aquinas", "Bede"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["guiding-light"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-psalm", "simple-entrance", "collect", "first-reading", "psalm", "gradual-responsory", "simple-responsory", "second-reading", "acclamation", "gradual-alleluia", "simple-alleluia", "simple-alleluiatic-psalm", "gospel", "epiphany-intercession", "gradual-offertory", "simple-offertory", "offerings", "preface", "communicantes", "communion", "gradual-communion", "gradual-communion-psalm", "simple-communion-psalm", "after-communion", "epiphany-blessing"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
