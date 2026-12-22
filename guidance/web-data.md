@@ -166,15 +166,18 @@ a translation adds that translation's fragments and changes nothing else.
 
 Each family declaration in [`_browser_data.py`](../scripts/_browser_data.py)
 names its canonical data trees, fixed files, exclusions, and producer command.
-A family's local fingerprint covers its declared inputs, producer code under
-`scripts/` and `tools/`, `Makefile` and `make/*.mk`, and root dependency locks
-(`requirements*.txt`, `*.lock`, `*-lock.json`), excluding generated trees
-(`src/web/data`, `src/index`, `release/papal-documents/inputs`), provider
-`evaluations/` archives, provider review/bookkeeping inventories
-(`*publications-v1.toml`, `*classification-review-v1.toml`,
-`source-family-migration-v1.toml`), tests, and bytecode. Rights records omit
-only their generated SHA table rows so a binding refresh never stales browser
-data.
+A family's local fingerprint covers its declared inputs, its own producer
+entrypoint and resolved local Python/dynamic code closure (plus
+`scripts/_browser_data.py` and `make/browser-data.mk`), and root build
+dependency locks (`requirements*.txt` excluding `requirements-tui.txt`,
+`*.lock`, `*-lock.json`), excluding generated trees (`src/web/data`,
+`src/index`, `release/papal-documents/inputs`), provider `evaluations/`
+archives, provider review/bookkeeping inventories (`*publications-v1.toml`,
+`*classification-review-v1.toml`, `source-family-migration-v1.toml`), tests,
+and bytecode. Editing an unrelated tool such as `tools/public-alpha` or
+`make/pages.mk` therefore does not invalidate unaffected families. Rights
+records omit only their generated SHA table rows so a binding refresh never
+stales browser data.
 
 The narrowed family scopes keep unrelated edits from staling families:
 `bibles` watches `src/sources/bibles`; `calendar` and `rubrics` watch
@@ -1277,8 +1280,9 @@ static-hosting limits:
   - Tracked Git files: warn >= 25 MB, fail >= 45 MB (zero exceptions;
     `scripts/check_tracked_file_sizes.py`, wired into `make check-document-schemas`
     and `.github/workflows/repository-hygiene.yml`).
-  - GitHub Pages site (`tools/public-alpha verify --deployment-target github-pages`
-    and `.github/scripts/check-pages-artifact-budget.py` before upload):
+  - GitHub Pages site (`release/pages-budget.toml`, shared by
+    `tools/public-alpha verify --deployment-target github-pages` and
+    `.github/scripts/check-pages-artifact-budget.py` before upload):
     uncompressed warn >= 650 MB / fail >= 850 MB; compressed `tar.gz` warn >=
     400 MB / fail >= 600 MB; file count warn >= 12,000 / fail >= 20,000; single
     file warn >= 10 MB / fail >= 20 MB; `PUBLICATION-MANIFEST.json` and

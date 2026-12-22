@@ -12,16 +12,21 @@ import os
 from pathlib import Path
 import sys
 import tarfile
+import tomllib
 
-UNCOMPRESSED_WARN = 650_000_000
-UNCOMPRESSED_FAIL = 850_000_000
-COMPRESSED_TAR_GZ_WARN = 400_000_000
-COMPRESSED_TAR_GZ_FAIL = 600_000_000
-FILES_WARN = 12_000
-FILES_FAIL = 20_000
-SINGLE_FILE_WARN = 10_000_000
-SINGLE_FILE_FAIL = 20_000_000
-MANIFEST_FILE_FAIL = 5_000_000
+_BUDGET_CONFIG = tomllib.loads(
+    (Path(__file__).resolve().parents[2] / "release/pages-budget.toml").read_text(encoding="utf-8")
+)["github_pages"]
+
+UNCOMPRESSED_WARN = int(_BUDGET_CONFIG["uncompressed_warn_bytes"])
+UNCOMPRESSED_FAIL = int(_BUDGET_CONFIG["uncompressed_fail_bytes"])
+COMPRESSED_TAR_GZ_WARN = int(_BUDGET_CONFIG["compressed_tar_gz_warn_bytes"])
+COMPRESSED_TAR_GZ_FAIL = int(_BUDGET_CONFIG["compressed_tar_gz_fail_bytes"])
+FILES_WARN = int(_BUDGET_CONFIG["files_warn"])
+FILES_FAIL = int(_BUDGET_CONFIG["files_fail"])
+SINGLE_FILE_WARN = int(_BUDGET_CONFIG["single_file_warn_bytes"])
+SINGLE_FILE_FAIL = int(_BUDGET_CONFIG["single_file_fail_bytes"])
+MANIFEST_FILE_FAIL = int(_BUDGET_CONFIG["manifest_file_fail_bytes"])
 
 
 class _CountingSink(io.RawIOBase):

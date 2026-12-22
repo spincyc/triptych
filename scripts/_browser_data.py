@@ -8,6 +8,7 @@ hash descriptor or two-cold-build recording pass is maintained.
 from __future__ import annotations
 
 import argparse
+import ast
 from contextlib import contextmanager
 from contextvars import ContextVar
 from dataclasses import dataclass
@@ -589,42 +590,157 @@ def _excluded_path(path: str, excludes: tuple[str, ...]) -> bool:
     return any(path == exc or path.startswith(exc + "/") for exc in excludes)
 
 
-def _matches_family(path: str, family: dict[str, Any]) -> bool:
+_DYNAMIC_CODE_EDGES: dict[str, tuple[str, ...]] = {
+    "scripts/_act_history_replay.py": ("tools/act-history",),
+    "scripts/_catena.py": ("tools/source-library", "tools/source-reader"),
+    "scripts/_eucharistic_texts.py": ("tools/source-library",),
+    "scripts/_proper_latin.py": ("tools/source-library",),
+    "scripts/_document_schema.py": ("tools/source-library", "scripts/document_schema_checks"),
+    "scripts/_document_types.py": ("scripts/document_projections",),
+    "scripts/_edition_revision.py": ("tools/render-sanctuary-dictionary",),
+    "scripts/_proper_chronology_inputs.py": ("tools/citations",),
+    "scripts/_native_print_artwork.py": ("tools/render-sanctuary-dictionary", "tools/web-edition"),
+    "scripts/document_schema_checks/liturgy.py": (
+        "tools/check-curriculum-structure",
+        "tools/check-proper-components",
+        "tools/check-content-preflight",
+        "tools/calendar-spine",
+    ),
+    "tools/index-bible": ("tools/mass-propers", "tools/citations"),
+    "tools/mass-propers": ("tools/calendar-rubrics", "tools/citations"),
+    "tools/source-reader": ("tools/source-library",),
+    "tools/web-edition": ("scripts/web-shim.tex",),
+}
+
+
+def _is_family_lock_file(path: str) -> bool:
+    return (
+        "/" not in path
+        and path != "requirements-tui.txt"
+        and (
+            (path.startswith("requirements") and path.endswith(".txt"))
+            or path.endswith((".lock", "-lock.json"))
+        )
+    )
+
+
+def _is_python_code_path(rel: str) -> bool:
+    if rel.endswith(".py"):
+        return True
+    parts = PurePosixPath(rel).parts
+    return len(parts) == 2 and parts[0] == "tools" and "." not in parts[1]
+
+
+def _resolve_module_candidates(root: Path, base: PurePosixPath, parts: tuple[str, ...], names: tuple[str, ...] = ()) -> list[str]:
+    hits: list[str] = []
+    # Include enclosing package __init__.py files when present.
+    cur = base
+    for part in parts[:-1]:
+        cur = cur / part
+        init_rel = (cur / "__init__.py").as_posix()
+        if (root / init_rel).is_file():
+            hits.append(init_rel)
+    target = base.joinpath(*parts) if parts else base
+    for suffix in (".py", "/__init__.py"):
+        rel = (target.as_posix() + suffix).lstrip("/")
+        if rel and (root / rel).is_file():
+            hits.append(rel)
+    for name in names:
+        if not name or name == "*":
+            continue
+        sub = target / name
+        for suffix in (".py", "/__init__.py"):
+            rel = (sub.as_posix() + suffix).lstrip("/")
+            if rel and (root / rel).is_file():
+                hits.append(rel)
+    return hits
+
+
+def _family_code_files(root: Path, family: dict[str, Any]) -> frozenset[str]:
+    """Resolve the local producer code closure for one browser-data family."""
+    seeds: list[str] = [MODULE_RELATIVE, DRIVER_RELATIVE]
+    if family.get("argv"):
+        seeds.append(family["argv"][0])
+    if family.get("adapter"):
+        seeds.append(family["adapter"])
+
+    found: set[str] = set()
+    queue: list[str] = []
+
+    def enqueue(rel: str) -> None:
+        rel = PurePosixPath(rel).as_posix()
+        if rel in found or _excluded_path(rel, family["exclude_paths"]):
+            return
+        full = root / rel
+        if full.is_symlink() or not full.exists():
+            return
+        if full.is_dir():
+            for child in sorted(full.rglob("*.py")):
+                if not child.is_symlink() and child.is_file():
+                    enqueue(child.relative_to(root).as_posix())
+            return
+        if full.is_file():
+            found.add(rel)
+            queue.append(rel)
+
+    for seed in seeds:
+        enqueue(seed)
+
+    while queue:
+        rel = queue.pop()
+        for edge in _DYNAMIC_CODE_EDGES.get(rel, ()):
+            enqueue(edge)
+        if not _is_python_code_path(rel):
+            continue
+        try:
+            tree = ast.parse((root / rel).read_text(encoding="utf-8"), filename=rel)
+        except (OSError, UnicodeDecodeError, SyntaxError):
+            continue
+        current_dir = PurePosixPath(rel).parent
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for alias in node.names:
+                    parts = tuple(p for p in alias.name.split(".") if p)
+                    for base in (PurePosixPath(""), PurePosixPath("scripts"), PurePosixPath("tools")):
+                        for hit in _resolve_module_candidates(root, base, parts):
+                            enqueue(hit)
+            elif isinstance(node, ast.ImportFrom):
+                names = tuple(alias.name for alias in node.names)
+                parts = tuple(p for p in (node.module or "").split(".") if p)
+                if node.level > 0:
+                    base = current_dir
+                    for _ in range(node.level - 1):
+                        base = base.parent
+                    for hit in _resolve_module_candidates(root, base, parts, names):
+                        enqueue(hit)
+                else:
+                    for base in (PurePosixPath(""), PurePosixPath("scripts"), PurePosixPath("tools")):
+                        for hit in _resolve_module_candidates(root, base, parts, names):
+                            enqueue(hit)
+
+    return frozenset(found)
+
+
+def _matches_family(path: str, family: dict[str, Any], code_files: frozenset[str]) -> bool:
     if _excluded_path(path, family["exclude_paths"]):
         return False
-    if path in family["input_files"]:
+    if path in family["input_files"] or path in code_files:
         return True
     if any(path == tree or path.startswith(tree + "/") for tree in family["input_trees"]):
         return True
-    # Shared generator code, Make definitions, and dependency locks.
-    if (
-        path.startswith(("scripts/", "tools/", "make/"))
-        or path == "Makefile"
-        or ("/" not in path and (
-            (path.startswith("requirements") and path.endswith(".txt"))
-            or path.endswith((".lock", "-lock.json"))
-        ))
-    ):
-        return True
-    return False
+    return _is_family_lock_file(path)
 
 
-def _family_pathspecs(root: Path, family: dict[str, Any]) -> list[str]:
+def _family_pathspecs(root: Path, family: dict[str, Any], code_files: frozenset[str]) -> list[str]:
     specs: list[str] = []
     seen: set[str] = set()
     candidates = [
         *family["input_trees"],
         *family["input_files"],
-        "scripts",
-        "tools",
-        "make",
-        "Makefile",
+        *sorted(code_files),
     ]
     for entry in os.scandir(root):
-        if entry.is_file(follow_symlinks=False) and (
-            (entry.name.startswith("requirements") and entry.name.endswith(".txt"))
-            or entry.name.endswith((".lock", "-lock.json"))
-        ):
+        if entry.is_file(follow_symlinks=False) and _is_family_lock_file(entry.name):
             candidates.append(entry.name)
     for item in candidates:
         if item not in seen and (root / item).exists():
@@ -694,10 +810,9 @@ def _hash_working_file(root: Path, rel: str) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def _walk_matching_paths(root: Path, family: dict[str, Any]) -> set[str]:
+def _walk_matching_paths(root: Path, family: dict[str, Any], code_files: frozenset[str]) -> set[str]:
     found: set[str] = set()
-    trees = (*family["input_trees"], "scripts", "tools", "make")
-    for tree in trees:
+    for tree in family["input_trees"]:
         base = root / tree
         if not base.exists():
             continue
@@ -710,13 +825,13 @@ def _walk_matching_paths(root: Path, family: dict[str, Any]) -> set[str]:
             )
             for name in files:
                 rel = f"{rel_dir}/{name}"
-                if _matches_family(rel, family):
+                if _matches_family(rel, family, code_files):
                     found.add(rel)
-    for rel in (*family["input_files"], "Makefile"):
-        if (root / rel).is_file() and _matches_family(rel, family):
+    for rel in (*family["input_files"], *sorted(code_files)):
+        if (root / rel).is_file() and _matches_family(rel, family, code_files):
             found.add(rel)
     for entry in os.scandir(root):
-        if _matches_family(entry.name, family) and entry.is_file(follow_symlinks=False):
+        if _matches_family(entry.name, family, code_files) and entry.is_file(follow_symlinks=False):
             found.add(entry.name)
     return found
 
@@ -734,12 +849,13 @@ def family_fingerprint(root: Path, family: dict[str, Any]) -> str:
     }
     digest.update(json.dumps(spec, sort_keys=True, separators=(",", ":")).encode("utf-8"))
     digest.update(b"\n")
-    snapshot = _git_snapshot(root, _family_pathspecs(root, family))
+    code_files = _family_code_files(root, family)
+    snapshot = _git_snapshot(root, _family_pathspecs(root, family, code_files))
     if snapshot is not None:
         tracked, dirty, deleted = snapshot
         candidates = (set(tracked) | dirty) - deleted
         rows = []
-        for rel in sorted(p for p in candidates if _matches_family(p, family)):
+        for rel in sorted(p for p in candidates if _matches_family(p, family, code_files)):
             if rel in dirty or rel not in tracked or rel.startswith("release/rights/"):
                 if not (root / rel).exists():
                     continue
@@ -750,7 +866,7 @@ def family_fingerprint(root: Path, family: dict[str, Any]) -> str:
         for row in rows:
             digest.update(row.encode("utf-8"))
     else:
-        for rel in sorted(_walk_matching_paths(root, family)):
+        for rel in sorted(_walk_matching_paths(root, family, code_files)):
             token = "sha256:" + _hash_working_file(root, rel)
             digest.update(f"{rel}\t{token}\n".encode("utf-8"))
     return digest.hexdigest()

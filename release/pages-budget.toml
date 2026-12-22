@@ -1,0 +1,12 @@
+schema_version = 1
+
+[github_pages]
+uncompressed_warn_bytes = 650_000_000
+uncompressed_fail_bytes = 850_000_000
+compressed_tar_gz_warn_bytes = 400_000_000
+compressed_tar_gz_fail_bytes = 600_000_000
+files_warn = 12_000
+files_fail = 20_000
+single_file_warn_bytes = 10_000_000
+single_file_fail_bytes = 20_000_000
+manifest_file_fail_bytes = 5_000_000

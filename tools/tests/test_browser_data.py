@@ -141,6 +141,32 @@ class BrowserDataStageTests(unittest.TestCase):
         self.assertEqual(third["status"], "current")
         self.assertEqual(self.log.read_text(encoding="utf-8").splitlines(), ["version: 1"])
 
+        # Editing an unrelated tool or Make fragment does not stale calendar.
+        (self.root / "tools/public-alpha").write_text("#!/usr/bin/env python3\nX = 1\n", encoding="utf-8")
+        (self.root / "make").mkdir(exist_ok=True)
+        (self.root / "make/pages.mk").write_text("# pages\n", encoding="utf-8")
+        unrelated = bd.build_family(self.root, "calendar", data_root=dest)
+        self.assertEqual(unrelated["status"], "current")
+        self.assertEqual(unrelated["fingerprint"], first["fingerprint"])
+
+        # Editing a locally imported helper module DOES stale calendar.
+        (self.root / "scripts").mkdir(exist_ok=True)
+        (self.root / "scripts/_cal_helper.py").write_text("VAL = 1\n", encoding="utf-8")
+        producer = self.root / "tools/calendar-days"
+        producer.write_text(
+            "import pathlib, sys\n"
+            "sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'scripts'))\n"
+            "import _cal_helper\n"
+            + producer.read_text(encoding="utf-8"),
+            encoding="utf-8",
+        )
+        imported = bd.build_family(self.root, "calendar", data_root=dest)
+        self.assertEqual(imported["status"], "built")
+        (self.root / "scripts/_cal_helper.py").write_text("VAL = 2\n", encoding="utf-8")
+        imported2 = bd.build_family(self.root, "calendar", data_root=dest)
+        self.assertEqual(imported2["status"], "built")
+        self.assertNotEqual(imported2["fingerprint"], imported["fingerprint"])
+
         # Editing canonical calendar source triggers one rebuild and prunes stale orphan.
         (self.root / "src/sources/calendars/spec.yaml").write_text("version: 2\n", encoding="utf-8")
         fourth = bd.build_family(self.root, "calendar", data_root=dest)
@@ -148,7 +174,22 @@ class BrowserDataStageTests(unittest.TestCase):
         self.assertNotEqual(fourth["fingerprint"], first["fingerprint"])
         self.assertEqual(json.loads((dest / "structure/calendar/2026.json").read_text()), {"spec": "version: 2"})
         self.assertFalse((dest / "structure/calendar/orphan.json").exists())
-        self.assertEqual(self.log.read_text(encoding="utf-8").splitlines(), ["version: 1", "version: 2"])
+        self.assertEqual(
+            self.log.read_text(encoding="utf-8").splitlines(),
+            ["version: 1", "version: 1", "version: 1", "version: 2"],
+        )
+
+    def test_real_repo_code_closures_exclude_unrelated_tools(self):
+        repo = Path(__file__).resolve().parents[2]
+        for fam_id, family in bd.FAMILY_BY_ID.items():
+            code = bd._family_code_files(repo, family)
+            self.assertNotIn("tools/public-alpha", code, fam_id)
+            self.assertNotIn("make/pages.mk", code, fam_id)
+            self.assertIn("scripts/_browser_data.py", code, fam_id)
+            self.assertIn("make/browser-data.mk", code, fam_id)
+        self.assertIn("scripts/web-shim.tex", bd._family_code_files(repo, bd.FAMILY_BY_ID["web-editions"]))
+        self.assertIn("tools/source-library", bd._family_code_files(repo, bd.FAMILY_BY_ID["sources"]))
+        self.assertNotIn("tools/source-library", bd._family_code_files(repo, bd.FAMILY_BY_ID["calendar"]))
 
     def test_open_browser_data_reads_directly_and_rejects_missing_or_symlinks(self):
         dest = self.root / "build/browser-data"

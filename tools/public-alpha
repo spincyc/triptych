@@ -5691,13 +5691,16 @@ def artifact_authorization(manifest: dict, included: dict[tuple[str, str], dict]
     }
 
 
-PAGES_SITE_BYTES_WARN = 650_000_000
-PAGES_SITE_BYTES_FAIL = 850_000_000
-PAGES_SITE_FILES_WARN = 12_000
-PAGES_SITE_FILES_FAIL = 20_000
-PAGES_SINGLE_FILE_BYTES_WARN = 10_000_000
-PAGES_SINGLE_FILE_BYTES_FAIL = 20_000_000
-PAGES_MANIFEST_BYTES_FAIL = 5_000_000
+_PAGES_BUDGET_CONFIG = tomllib.loads(
+    (Path(__file__).resolve().parents[1] / "release/pages-budget.toml").read_text(encoding="utf-8")
+)["github_pages"]
+PAGES_SITE_BYTES_WARN = int(_PAGES_BUDGET_CONFIG["uncompressed_warn_bytes"])
+PAGES_SITE_BYTES_FAIL = int(_PAGES_BUDGET_CONFIG["uncompressed_fail_bytes"])
+PAGES_SITE_FILES_WARN = int(_PAGES_BUDGET_CONFIG["files_warn"])
+PAGES_SITE_FILES_FAIL = int(_PAGES_BUDGET_CONFIG["files_fail"])
+PAGES_SINGLE_FILE_BYTES_WARN = int(_PAGES_BUDGET_CONFIG["single_file_warn_bytes"])
+PAGES_SINGLE_FILE_BYTES_FAIL = int(_PAGES_BUDGET_CONFIG["single_file_fail_bytes"])
+PAGES_MANIFEST_BYTES_FAIL = int(_PAGES_BUDGET_CONFIG["manifest_file_fail_bytes"])
 
 
 def artifact_budget_metrics(
