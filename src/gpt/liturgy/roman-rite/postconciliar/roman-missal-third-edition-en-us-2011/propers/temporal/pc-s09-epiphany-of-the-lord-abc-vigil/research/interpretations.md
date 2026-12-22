@@ -84,9 +84,10 @@ make the causal link audible in a parish.
   of a harvest. The offering prayer supports that figure. The census
   of a nation cannot delimit this body.
 - **Moral.** Test a public profession of belonging by what happens to
-  someone without an advocate. A parishioner can accompany a newcomer
-  to a hearing where that person would otherwise stand alone. Augustine
-  also asks the helper to recognize a shared need for mercy.
+  someone without an advocate. Augustine LXXII.14–15 counts even the
+  kings who worship Christ among those in need of his grace. By the
+  same reasoning a parishioner who accompanies a newcomer to a hearing
+  shares that person's need for mercy.
 - **Anagogical.** The fellow heirs await the same feast. The city's
   gates name Israel's tribes and its foundations the apostles. The
   nations enter its light. The warning about impurity in Apocalypse
@@ -186,11 +187,11 @@ how God teaches people to recognize and follow the one he sends.
 | `acclamation` | The choir or cantor sings the Magi's reason for coming. The whole assembly answers with Alleluia (GIRM 62). | The verse names the sign and purpose, leaving the difficulty of finding the king for the Gospel. |
 | `gradual-alleluia` | Those coming to share a promise bring gifts of their own. | The addition anticipates what sight will lead them to do. |
 | `simple-alleluia` | Worship before the Lord ends in peace for his people. | Glory is recognized through the strength and peace God gives. |
-| `simple-alleluiatic-psalm` | A voice above the waters brings the many worshippers to one acclamation. | The voice that breaks cedars and the final peace complicate an easy equation of guidance with comfort. |
+| `simple-alleluiatic-psalm` | The worshippers answer each half-line with the same Alleluia, from the call to God's children to the blessing of his people. | The voice that breaks cedars and the final peace complicate an easy equation of guidance with comfort. |
 | `gospel` | Visitors from the East prostrate themselves before the Jewish Child. Israel's prophet has identified his town. | Herod learns where to send the Magi. They worship the Child and obey the warning to avoid Herod. |
 | `epiphany-intercession` | The afflicted have a claim on the praying community. | Knowing who suffers gives direction to action after Mass. |
 | `gradual-offertory` | The tribute of kings gives the procession a public scope. The poor remain in the Psalm's next verse. | Gifts express a judgment already made about who is king. |
-| `simple-offertory` | Abundance on the heights puts material welfare beside universal rule. | The worshipper must reckon with the scale of the dominion attributed to the Child. |
+| `simple-offertory` | The antiphon names the Lord who receives the gifts. The verses describe the peace and abundance his people receive. | The worshipper must reckon with the scale of the dominion attributed to the Child. |
 | `offerings` | First fruits imply a harvest beyond the original travelers. | Gifts become an act of praise ordered toward salvation. |
 | `preface` | Renewal in the Son's humanity reaches people of every nation. | Mortal appearance is precisely how divine glory becomes accessible. |
 | `communicantes` | In the Roman Canon the Church keeps this manifestation in the company of the saints. | The eternal Son seen in flesh is the one whom the travelers worship. |
@@ -199,7 +200,7 @@ how God teaches people to recognize and follow the one he sends.
 | `gradual-communion-psalm` | The nations' blessing ends in praise of Israel's God. | Rescue and the enduring name disclose the character of the king they found. |
 | `simple-communion-psalm` | The new song gives the whole earth a part in proclaiming salvation. | The trees rejoice at the coming of the judge who will set things right. |
 | `after-communion` | Confessing God becomes a common treasure, under the demand of justice. | Those fed still need lasting illumination. Bede's two tenses remain distinct. |
-| `epiphany-blessing` | A whole congregation may receive the joy of the few who came first. | The final invocation gives the travelers' joy a future horizon. |
+| `epiphany-blessing` | The third invocation asks that all the pilgrims come to Christ, whom the Magi found with joy. | At journey's end the pilgrims seek Christ himself. Compare Bede on the Lamb who is their way now and their life in the city. |
 
 With sprinkling the texts of cleansing and rebirth can sharpen membership
 or the need for a changed heart. Christmas Psalm 97 would stress public

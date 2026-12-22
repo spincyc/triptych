@@ -1,6 +1,6 @@
 # Evidence for PC-S29-B
 
-Rechecked 21 December 2026. Entries follow the [binding register](source-bindings.toml). Each identifier gives author or body, work, edition and artifact or passage. The link goes to the source of the delivery. Dates are recorded acquisition dates. Counts and SHA-256 identify the actual bytes used, including local derivatives rather than the enclosing HTML where applicable. Passage rows identify the parent file. A full-file hash establishes identity only. Reading extends to the specified loci, with physical lines counted from one. The [scope](scope.md) records the allowed uses and limitations.
+Rechecked 21 December 2026. Entries follow the [binding register](source-bindings.toml). Each identifier gives author or body, work, edition and artifact or passage. The link goes to the source of the delivery. Dates are recorded acquisition dates. Counts and SHA-256 identify the actual bytes used, including local derivatives rather than the enclosing HTML where applicable. Passage rows identify the parent file. A full-file hash establishes identity only. Reading extends to the specified loci, with physical lines counted from one. The [scope](scope.md) records the checks added on 22 December, allowed uses and limitations.
 
 ## 1. usccb-pdf-d7997b57
 
@@ -70,7 +70,7 @@ Notitiae 44 (2008) p. 371. Scope of Ordinary Time corrections.
 
 `1cf11339cb0c3a25d78dd8d1fd94c88a50e7175d7122cd562cfb02863df9cb7b`
 
-U.S. Missal pp. 460, 463, Universal Norms 59–60, January 24, GIRM 48, 51, 53–54, 61–63, 66–71, 74, 87–88, 357, 365. Order 20, 52–59, prayers pp. 757, 773, blessings 9–14 and Prayers 1–26, Appendix II 1–6. Comparison printing only.
+U.S. Missal pp. 460, 463, Universal Norms 59–60, January 24, GIRM 48, 51, 53–54, 61–63, 66–71, 74, 87–88, 357, 365. Ordinary Time rubrics 5–6, Order 20, 52–59, Appendix to the Order of Mass, Reconciliation introduction p. 758 and Various Needs I–IV no. 1 on pp. 774, 780, 786, 792, blessings 9–14 and Prayers 1–26, Appendix II 1–6. Comparison printing only.
 
 ## 8. secondary-digital-pdf-0b458944
 
@@ -250,7 +250,9 @@ Psalm 18 §§1–4, Psalm 24 §§4–9, Psalm 33 §5, Psalm 95 §§1, 6, Psalm 9
 
 `3d0f2c40fc76b37ba372efea283012d85fb497c6342abad3eb3516931ba755b3`
 
-3.4, 3.5, 3.10. Jerome on Jonah 3, lines 30–31 and 33. Forty days, order of response and changed sentence.
+3.4, 3.5, 3.10, 4.1, 4.2. Jerome on Jonah 3:4–5, 10 and 4:1–3, lines 30–31 and 33–35. Forty days, order of response, changed sentence and grief for Israel. Unit 4.1 includes the opening of v. 2. Unit 4.2 continues through v. 3.
+
+For the numbered Latin text and PL column references see no. 62.
 
 ## 26. pg45305-body-lf
 
@@ -260,7 +262,7 @@ Psalm 18 §§1–4, Psalm 24 §§4–9, Psalm 33 §5, Psalm 95 §§1, 6, Psalm 9
 
 `9cb737d9d8e33d67335d4f5585cf3318f40d2b120ca7212beae8aa26cb9a473a`
 
-18.44, 21.24. Augustine, Dods vol. II, lines 10952–84 and 18125–47, with the chapter heading at 18016–17 and notes at 18882–86. Jonah 3 within arguments on the Septuagint and final punishment.
+18.44, 21.24. Augustine, Dods vol. II, lines 10952–84 and 18125–47, with the chapter heading at 18016–17 and notes at 18882–86. Jonah 3 within arguments on the Septuagint and final punishment. In XXI.24, lines 18143–47, the prophet’s reaction in Jonah 4:1 contrasts with God’s foreknowledge of how the threat would be fulfilled.
 
 ## 27. complete-reading-text-d4d386a3
 
@@ -611,3 +613,13 @@ Dods, volume I, historical introduction, lines 239–43. Composition interval fo
 `116db0ca16f41a0388e3dd3ba08624dc14da88cdb079d3d2efaa73b604247d8a`
 
 Bede, Book II, Luke 4:22, wikitext lines 360 and 362, between the adjacent lemmata. Collation aid for PL 92 col. 375A–C. The printed page controls both paragraphs.
+
+## 62. complete-latin-json-266a0fa0
+
+`artifact.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.complete-latin-json-266a0fa0`
+
+[Source](https://sophiascriptura.com/data/idx/text/jerome-commentarii-ionam.json) · 2026-12-06 · licensed (CC BY-SA 4.0) · 91,426 bytes
+
+`266a0fa0d14fc8b3fa8d132e6088493b9c433ca53b5b88779ba6a22bcc59392a`
+
+On 22 December 2026 the Latin of 3.4, 3.5, 3.10, 4.1 and 4.2 matched lines 30–31 and 33–35 of no. 25 after whitespace normalization. The numbered extract gives PL 25, 1194c–1195b, 1195b–1196a, 1199b–1199d, 1199d–1200b and 1200b–1201b respectively. These are the delivery’s column references. No print collation is claimed.

@@ -72,9 +72,10 @@ Additional external controls are in [review-dependencies.toml](review-dependenci
   numbers distinct from Challoner's combined last verse. The Clementine
   text (52, lines 1579 and 1590) includes the titles within 94:1 and
   95:1. Augustine XCV.1 draws joy and devotion from the song of praise
-  ascribed to David. In XCVI.1 the house under construction after
-  captivity prompts his question about the absence of building materials
-  in the song. Neither title is sung in these Simple Gradual selections.
+  ascribed to David. In XCVI.1 (20, lines 47848–47855) he imagines that
+  his hearers, learning of the house built after captivity, may expect
+  to hear about stones, beams and columns. Neither title is sung in
+  these Simple Gradual selections.
 
 ## Search and selection
 
@@ -201,8 +202,11 @@ dominion, rescue and blessing. In 11–12 a causal particle connects
 homage with deliverance. Compare the poor person's cry in the U.S.
 reading with deliverance from the mighty in Challoner. The Roman
 Offertory stops before that reason. The Simple response restores it,
-adding defense of children and blessing. The Simple Offertory includes
-abundance and longevity. The Roman Communion also reaches praise of
+adding defense of children and blessing. The Simple Offertory antiphon
+names the Lord as the recipient of the gifts. Compare the same book's
+responsorial Psalm, line 6 (p. 77), which retains both parts of 71:10
+without that addition. The Offertory verses include peace and abundant
+grain on the heights. The Roman Communion also reaches praise of
 Israel's God. Augustine LXXII.1–3, 10–11, 13–15 (20) argues from poetic
 parallelism for one royal subject and from true peacemaking for Christ.
 He identifies the river with the Jordan and sees in the gifts people
@@ -242,12 +246,17 @@ homilies. No independent consultation of Gregory for the interpretation
 mediated by Aquinas. No number or royal rank of visitors supplied by
 Matthew. No adoption of a commentator's generalizations about Jews.
 
-Simple Psalm 28 sets the Lord's voice over waters, cedars and wilderness
-between calls to worship and the gift of peace. Only the longer choice
-retains the storm. Augustine XXIX.1–3 (20) hears apostolic preaching
-and worship in the holy heart. Bellarmine 28 nos. 1–2 (21) connects
-giving glory with deeds. These are expositions of the Psalm. No source
-here states that the storm is the star.
+Both Simple Gradual settings of Psalm 28 call for worship in holy
+splendor and end with strength and peace. Only the longer one includes
+the Lord's voice over the waters and the breaking of cedars. It skips
+vv. 6–9, including the desert of v. 8. Augustine XXIX.2–3 (20, lines
+7355–7370) reads the young of rams as people begotten by the apostles
+through the Gospel and the holy court as the heart enlarged and made
+holy. Both images occur in the Psalm he expounds and in Challoner.
+Neither occurs in the chants. In the thunder over the waters Augustine
+hears Christ preaching repentance to the peoples. Bellarmine 28 nos.
+1–2 (21) connects giving glory with deeds. These are expositions of
+the Psalm. No source here states that the storm is the star.
 
 **Communion.** Apocalypse 21 describes a bride and city descending from
 God, tribal gates, apostolic foundations, no separate temple, the Lamb as

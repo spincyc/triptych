@@ -34,10 +34,11 @@ cycle division occurs here. The U.S. order agrees. In Isaiah the light
 and the journey of the families precede the caravans. Stop with praise
 from Sheba before the flocks and altar. The U.S. Psalm 72 (Hebrew)
 numbers the two opening petitions 1–2. Both are in Challoner 71:2 after
-a separate title. Verse 11 addresses kings and nations, the adapted
-response addresses the Lord about the nations. Ephesians begins after
-the prisoner’s self-identification. End v. 3a after revelation of the
-mystery, resume at 5, omit 3b–4, end on the threefold sharing through
+a separate title. Verse 11 describes the homage of kings and the service
+of nations. The adapted response addresses the Lord about the nations.
+Ephesians begins after the prisoner’s self-identification.
+End v. 3a after revelation of the mystery, resume at 5, omit 3b–4,
+end on the threefold sharing through
 the Gospel before Paul's ministry in 7. The acclamation uses only the
 declaration within 2:2. Compare the U.S. temporal phrasing for the
 star with Challoner’s directional expression. The Gospel ends with
@@ -58,23 +59,37 @@ pp. 56–59, and [Simple Gradual](https://media.churchmusicassociation.org/books
 pp. 76–81, each give a single Epiphany set. Psalm numbers below are
 Vulgate. The [inventory](../instance/manifest.md) preserves the verse
 selections, including partial lines. Psalm divisions were compared with
-Challoner and, for 28 and 71, the Clementine.
+Challoner and, for 28 and 71, the Clementine. The Simple Gradual images
+on pp. 77–80 (PDF pp. 90–93) were rechecked on 22 December 2026.
 
 - Entrance. Roman pp. 56–57 combine the Lord's coming (cf. Malachi 3:1)
   and dominion (cf. 1 Chronicles 29:12). The Psalm uses the first petition
   alone and 10–11. Simple p. 76 draws on Psalm 94:1–7, through the flock.
 - Response. Roman p. 57 starts with the Sheba portion of Isaiah 60:6
   and returns to the command and the rising of glory in v. 1. Simple
-  pp. 77–78 use Psalm 71:11 in two parts. Lines 2–3 together correspond
+  pp. 77–78 divide Psalm 71:11 between the opening verse about the kings
+  and the response about the nations. Lines 2–3 together correspond
   to Challoner v. 2, 4–5 to vv. 3–4, 6 to 10, 7–8 to 12–13 and 9–10 to 17.
 - Acclamation. Roman p. 58 draws on Matthew 2:2, adding gifts as in v. 11.
-  Simple pp. 78–79 use Psalm 28. The two-verse choice draws on 2 and 11.
-  The longer chant starts with the divine sons in 1, omits the offspring
-  of rams, takes 2–5 and resumes at 10–11. The two Latin forms of v. 2
-  differ in the expressions for power and holy worship.
-- Preparation. Roman p. 58 uses Psalm 71:10–11. Simple pp. 79–80
-  adapt 10a with a royal address and take the opening of 7, then 8–9,
-  15 and the first part of 16 through the hilltops.
+  Simple p. 78 gives an Alleluia with two verses based on Psalm 28:2, 11
+  in the Clementine division. All repeat the opening threefold Alleluia
+  and answer after each complete verse. The alternative alleluiatic
+  psalm (pp. 78–79) gives seven numbered lines with an Alleluia after
+  each half-line. Line 1 begins with the call to the children of God
+  in 1a, omitting the title and the offspring of rams. The rest of line 1
+  and all of line 2 cover v. 2. Lines 3–5 use vv. 3–5 and lines 6–7
+  resume at vv. 10–11. Challoner combines vv. 10–11 in v. 10, so the
+  short chant's second verse corresponds to the end of his v. 10.
+  Both chants have *potentiam* and *in splendore sancto* in the material
+  from v. 2 (short verse 1, longer lines 1–2). The Clementine reads
+  *honorem* and *in atrio sancto ejus* there. Challoner has “honour”
+  and “in his holy court”.
+- Preparation. Roman p. 58 uses Psalm 71:10–11. The Simple Gradual
+  antiphon (p. 79) adapts 10a. The third-person plural future *offerent*
+  reports what the kings will offer. The added dative *regi Domino*
+  identifies the Lord as the king who receives the gifts. The five
+  accompanying psalm verses (pp. 79–80) draw on 7a through the abundance
+  of peace, 8–9, 15 and 16a through the hilltops.
 - Communion. Roman p. 59 and Simple pp. 80–81 give the star chant with
   gifts. Roman lists Psalm 71:1–3, 7–8, 10–12, 17ab, 17cd, 18, including
   both opening petitions. Simple uses Psalm 95, omitting v. 5, part of
@@ -82,11 +97,9 @@ Challoner and, for 28 and 71, the Clementine.
   The score controls over the Antiphonary's Psalm 96 suggestion. Likewise
   the Roman Entrance verses are a selection within the suggested 1–11.
 
-Challoner joins Psalm 28:10–11 in v. 10. His v. 1 includes a title
-which the chant omits. For Psalm 71:9 and 16 the desert inhabitants
-and grain in the Simple Gradual differ from Challoner’s Ethiopians
-and firmament. The Simple Gradual uses kneeling at Psalm 94:6 where
-Challoner has weeping.
+For Psalm 71:9 and 16 the desert inhabitants and grain in the Simple
+Gradual differ from Challoner’s Ethiopians and firmament. The Simple
+Gradual uses kneeling at Psalm 94:6 where Challoner has weeping.
 
 On the Missal path compare Baruch 5:5 only through the westward limit of
 gathering. Neither the elevated position nor the end of the verse is

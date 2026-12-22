@@ -72,10 +72,10 @@ reason = "The comparison concerns corrections to the liturgical book."
 [[sources]]
 id = "us-missal-comparison"
 binding_index = 7
-binding_sha256 = "709f4c825c589153cf5cf96bac2d01a6c82b94d2040f27a3540bb7bb3d884538"
+binding_sha256 = "f6eb9d3ead077c918bc450b78f9c775965a9e6e6856d5b04f1cd648fddc7dc76"
 source_id = "artifact.catholic-church.missale-romanum.2011-english-us-unidentified-digital-printing.third-party-pdf-1cf11339"
 source_fingerprint = "sha256:1fce17d66bc7279e1958104188ea6616e3d626645800f998f910611d4c70343e"
-locus = "U.S. Missal pp. 460, 463, Universal Norms 59–60, January 24, GIRM 48, 51, 53–54, 61–63, 66–71, 74, 87–88, 357, 365. Order 20, 52–59, prayers pp. 757, 773, blessings 9–14 and Prayers 1–26, Appendix II 1–6. Comparison printing only."
+locus = "U.S. Missal pp. 460, 463, Universal Norms 59–60, January 24, GIRM 48, 51, 53–54, 61–63, 66–71, 74, 87–88, 357, 365. Ordinary Time rubrics 5–6, Order 20, 52–59, Appendix to the Order of Mass, Reconciliation introduction p. 758 and Various Needs I–IV no. 1 on pp. 774, 780, 786, 792, blessings 9–14 and Prayers 1–26, Appendix II 1–6. Comparison printing only."
 relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Liturgical texts and rubrics in a comparison copy of uncertain printing."
@@ -374,7 +374,7 @@ source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0
 locus = "O’Sullivan, Psalm 33, explanation 5"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Coming to the Lord and looking to him explain the promise of light."
+reason = "Bellarmine reads the approach as conversion and illumination as the grace of justification. He quotes Christ’s promise of the light of life in John 8:12."
 passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-33-explanation-5"]
 
 [[sources]]
@@ -440,19 +440,31 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-
 [[sources]]
 id = "jerome-nineveh"
 binding_index = 25
-binding_sha256 = "88810edb255363e479d4c38e4f254f09c85eeb8295660b5e85191e8c84097230"
+binding_sha256 = "87e1af259dee33db240ad7cf7ecc563b012ae6812a27154252efb5b169dcccf9"
 source_id = "artifact.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.complete-normalized-3d0f2c40"
 source_fingerprint = "sha256:8f808238829be40ce930867e6933a922514f42b9e86d262e8f1e004a65ac4164"
 locus = "Commentarii in Ionam III, on vv. 4, 5 and 10"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Jerome examines the two numbers, fasting and the difference between sin and threatened punishment."
+reason = "Jerome compares the two numbers and explains fasting. He discusses the change of conduct and sentence before distinguishing threatened punishment from wrongdoing."
 passage_ids = ["passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.3-4", "passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.3-5", "passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.3-10"]
+
+[[sources]]
+id = "jerome-jonah-grief"
+binding_index = 25
+binding_sha256 = "87e1af259dee33db240ad7cf7ecc563b012ae6812a27154252efb5b169dcccf9"
+source_id = "artifact.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.complete-normalized-3d0f2c40"
+source_fingerprint = "sha256:8f808238829be40ce930867e6933a922514f42b9e86d262e8f1e004a65ac4164"
+locus = "Commentarii in Ionam IV.1–2, lines 34–35, on Jonah 4:1–2a and 4:2b–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Beyond the Sunday reading, Jerome explains Jonah’s sorrow as fear for Israel and expressly rejects grief over the salvation of the Gentiles. He then considers the prophet’s dilemma in preaching mercy and judgment."
+passage_ids = ["passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.4-1", "passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.4-2"]
 
 [[sources]]
 id = "augustine-city-xviii-44"
 binding_index = 26
-binding_sha256 = "d6629ace61c5e198b3ce9712c782518dc16898373e53902680f591e2770b60af"
+binding_sha256 = "922f478e81a01619d68bef6963bb91d26b9b69e417e5878b2cd708e965a9627f"
 source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf"
 source_fingerprint = "sha256:6bd16ca34656e4a17b7967a6b8ce070ebb4fdffa9b8c855088ab3e08e30bf996"
 locus = "City of God XVIII.44, lines 10952–84"
@@ -464,13 +476,13 @@ passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.18.44"]
 [[sources]]
 id = "augustine-city-xxi-24"
 binding_index = 26
-binding_sha256 = "d6629ace61c5e198b3ce9712c782518dc16898373e53902680f591e2770b60af"
+binding_sha256 = "922f478e81a01619d68bef6963bb91d26b9b69e417e5878b2cd708e965a9627f"
 source_id = "artifact.augustine.de-civitate-dei.dods-1871.pg45305-body-lf"
 source_fingerprint = "sha256:6bd16ca34656e4a17b7967a6b8ce070ebb4fdffa9b8c855088ab3e08e30bf996"
 locus = "City of God XXI.24, lines 18125–47"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "In the paragraph translated by Dods the conversion of Nineveh explains how the warning was fulfilled."
+reason = "In Dods’s translation Augustine contrasts Jonah’s anger when the city stood with God’s foreknowledge that repentance would overthrow its sins."
 passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.21.24-nineveh"]
 
 [[sources]]
@@ -887,3 +899,15 @@ disposition = "rejected"
 reason = "This remote comparison text lacks an indexable local transcription in its own edition. The 1862 print controls the checked text at no. 37. No second copy is needed."
 missing_criteria = ["indexable-controller"]
 scripture_extents = [{ token = "Luke", first_chapter = 4, first_verse = 22, last_chapter = 4, last_verse = 22 }]
+
+[[sources]]
+id = "jerome-jonah-json"
+binding_index = 62
+binding_sha256 = "20db2d72ce1934c590e05a0e1a0908c2dd621952cd17fa7a8902525eba32085c"
+source_id = "artifact.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.complete-latin-json-266a0fa0"
+source_fingerprint = "sha256:89c3d0be75edef54a442376908e1f3bde9f7f69307283ecd5110a965997db491"
+locus = "Commentarii in Ionam 3.4, 3.5, 3.10, 4.1 and 4.2 in the numbered Latin text"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "These are the same units as in no. 25. The delivery identifies the column ranges and confirms where Jerome divides the prophet’s prayer."
+passage_ids = ["passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.3-4", "passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.3-5", "passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.3-10", "passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.4-1", "passage.jerome.commentarii-in-ionam.2026-sophia-scriptura-pl25-latin.4-2"]
