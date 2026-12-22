@@ -29,9 +29,23 @@ The request covers local production on the assigned branch.
 The existing Epiphany Day studies remain distinct from the Vigil. The
 two Missals and the two languages have separate research records. The
 commentary additions at `20676c43ff` and `49010ba462` include Augustine
-on the king's judgment in Psalm 71. The source graph check covered 25,982
-bindings. The strict source reader and the Septuagint checks passed.
-Independent research reviews are in progress. The manuscripts and reader checks remain open.
+on the king's judgment in Psalm 71. The review at `4818d8d6ea` reconciled
+294 Scripture ranges and added four selections from Augustine on Moses
+and the Beatitudes. The registration results for the 22 guides cover
+1,277 bindings and 623 distinct admitted passages. The source graph
+check covered 26,039 bindings across the project. The strict source reader
+and the Septuagint checks passed. The chronology at `1135ae5a83` keeps
+the date of David's reign distinct from the undated campaigns named in
+Psalm 59.
+
+For Septuagesima, the seven-page excerpt `d362fdfe` of the Venice
+printing of Aquinas ends its Matthew selection on page 262 at
+*Multi sunt*. The description of the excerpt overstates its coverage.
+The continuation is on printed page 263 of the complete witness
+`adb333e0`, PDF page 281. The research distinguishes these witnesses.
+
+Independent research reviews are in progress. The manuscripts and
+reader checks remain open.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 
