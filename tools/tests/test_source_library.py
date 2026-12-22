@@ -3358,6 +3358,64 @@ class SourceLibraryTests(unittest.TestCase):
             "\n".join(missing.errors),
         )
 
+    def test_research_only_leaf_status_allows_bindings_without_main_tex_and_refuses_conflicts(self) -> None:
+        self.add_valid_vertical_fixture()
+        leaf = self.root / "src/gpt/theology/demo"
+        main_tex = leaf / "main.tex"
+        main_tex.unlink()
+        missing_main = SOURCE_LIBRARY.load_library(
+            self.root, check_binding_fingerprints=False
+        )
+        self.assertIn("document has no main.tex: theology/demo", "\n".join(missing_main.errors))
+
+        status = self.write(
+            "src/gpt/theology/demo/research/status.toml",
+            '''
+            schema = 1
+            record_type = "leaf-status"
+            document = "theology/demo"
+            stage = "research-only"
+            ''',
+        )
+        valid = SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=False)
+        self.assertEqual(valid.errors, [])
+        self.assertTrue(valid.bindings)
+        self.assertTrue(all(b.document == "theology/demo" for b in valid.bindings))
+
+        # Invalid stage and mismatched document fail closed.
+        status.write_text(
+            'schema = 1\nrecord_type = "leaf-status"\ndocument = "theology/other"\nstage = "draft"\n',
+            encoding="utf-8",
+        )
+        bad = SOURCE_LIBRARY.load_library(self.root, check_binding_fingerprints=False)
+        joined = "\n".join(bad.errors)
+        self.assertIn("document must be 'theology/demo' for this path", joined)
+        self.assertIn("stage must be one of: research-only", joined)
+
+        # Coexisting with main.tex or publication.toml fails closed.
+        status.write_text(
+            'schema = 1\nrecord_type = "leaf-status"\ndocument = "theology/demo"\nstage = "research-only"\n',
+            encoding="utf-8",
+        )
+        main_tex.write_text("% Authored.\n", encoding="utf-8")
+        conflict_main = SOURCE_LIBRARY.load_library(
+            self.root, check_binding_fingerprints=False
+        )
+        self.assertIn(
+            "research-only leaf status conflicts with authored publication files: theology/demo",
+            "\n".join(conflict_main.errors),
+        )
+        main_tex.unlink()
+        pub_toml = self.write("src/gpt/theology/demo/publication.toml", "schema = 1\n")
+        conflict_pub = SOURCE_LIBRARY.load_library(
+            self.root, check_binding_fingerprints=False
+        )
+        self.assertIn(
+            "research-only leaf status conflicts with authored publication files: theology/demo",
+            "\n".join(conflict_pub.errors),
+        )
+        pub_toml.unlink()
+
     def test_git_attributes_preserve_arbitrary_payload_bytes(self) -> None:
         paths = (
             "src/sources/works/x/y/editions/z/artifacts/a/source.txt",

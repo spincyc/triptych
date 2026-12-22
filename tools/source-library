@@ -304,6 +304,8 @@ ALLOWED_FIELDS_V2 = {
     },
 }
 BINDINGS_FILE_FIELDS = {"schema", "record_type", "document", "bindings"}
+LEAF_STATUS_FILE_FIELDS = {"schema", "record_type", "document", "stage"}
+LEAF_STATUS_STAGES = {"research-only"}
 BINDING_FIELDS = {
     "source_id",
     "loci",
@@ -1330,9 +1332,106 @@ def _discover_bindings_under_root(publication_root: Path) -> list[Path]:
     return found
 
 
+def _discover_leaf_statuses_under_root(publication_root: Path) -> list[Path]:
+    """Find all research/status.toml under a provider root, stopping at evaluations/."""
+    found: list[Path] = []
+    stack = [str(publication_root)]
+    while stack:
+        current = stack.pop()
+        try:
+            with os.scandir(current) as listing:
+                entries = list(listing)
+        except OSError:
+            continue
+        for entry in entries:
+            name = entry.name
+            if name == "evaluations":
+                continue
+            if name == "research":
+                if entry.is_dir(follow_symlinks=True):
+                    candidate = Path(entry.path) / "status.toml"
+                    if candidate.is_symlink() or candidate.exists():
+                        found.append(candidate)
+                    if not entry.is_symlink():
+                        stack.append(entry.path)
+            elif entry.is_dir(follow_symlinks=False):
+                stack.append(entry.path)
+            elif entry.is_symlink() and entry.is_dir(follow_symlinks=True):
+                candidate = Path(entry.path) / "research" / "status.toml"
+                if candidate.is_symlink() or candidate.exists():
+                    found.append(candidate)
+    found.sort()
+    return found
+
+
+def _load_leaf_statuses_under_root(
+    library: Library, publication_root: Path
+) -> set[str]:
+    """Validate research/status.toml records and return valid research-only leaves."""
+    research_only: set[str] = set()
+    for path in _discover_leaf_statuses_under_root(publication_root):
+        if _path_contains_symlink(path, publication_root):
+            library.error(path, "leaf status path must not contain symbolic links")
+            continue
+        if not path.is_file():
+            library.error(path, "leaf status must be a regular file")
+            continue
+        data = _read_toml(library, path)
+        if data is None:
+            continue
+        before_errors = len(library.errors)
+        _unknown_and_missing_fields(
+            library,
+            path,
+            data,
+            allowed=LEAF_STATUS_FILE_FIELDS,
+            required=LEAF_STATUS_FILE_FIELDS,
+        )
+        schema = data.get("schema")
+        if not _is_schema_version(schema, 1):
+            library.error(path, "schema must be integer 1")
+            continue
+        if data.get("record_type") != "leaf-status":
+            library.error(path, 'record_type must be "leaf-status"')
+        document = data.get("document")
+        if not _is_string(document):
+            library.error(path, "document must be a nonempty string")
+            continue
+        leaf = path.parent.parent
+        try:
+            expected_document = leaf.relative_to(publication_root).as_posix()
+        except ValueError:
+            library.error(path, "leaf status file is outside the publication root")
+            continue
+        if document != expected_document:
+            library.error(path, f"document must be {expected_document!r} for this path")
+        stage = data.get("stage")
+        if not isinstance(stage, str) or stage not in LEAF_STATUS_STAGES:
+            library.error(
+                path,
+                "stage must be one of: " + ", ".join(sorted(LEAF_STATUS_STAGES)),
+            )
+            continue
+        if (
+            (leaf / "main.tex").exists()
+            or (leaf / "main.tex").is_symlink()
+            or (leaf / "publication.toml").exists()
+            or (leaf / "publication.toml").is_symlink()
+        ):
+            library.error(
+                path,
+                f"research-only leaf status conflicts with authored publication files: {expected_document}",
+            )
+            continue
+        if len(library.errors) == before_errors:
+            research_only.add(expected_document)
+    return research_only
+
+
 def _load_bindings_under_root(
     library: Library, publication_root: Path, pattern: str
 ) -> None:
+    research_only = _load_leaf_statuses_under_root(library, publication_root)
     for path in _discover_bindings_under_root(publication_root):
         if _path_contains_symlink(path, publication_root):
             library.error(path, "binding manifest path must not contain symbolic links")
@@ -1368,7 +1467,7 @@ def _load_bindings_under_root(
             continue
         if document != expected_document:
             library.error(path, f"document must be {expected_document!r} for this path")
-        if not (leaf / "main.tex").is_file():
+        if not (leaf / "main.tex").is_file() and expected_document not in research_only:
             library.error(path, f"document has no main.tex: {expected_document}")
         tables = data.get("bindings")
         if not isinstance(tables, list) or not tables:
@@ -3527,7 +3626,7 @@ def _preflight_tree(
 
 
 LIBRARY_CACHE_DIR = ROOT / "build" / "source-library"
-LIBRARY_CACHE_VERSION = "7"
+LIBRARY_CACHE_VERSION = "8"
 # A sandbox library is a handful of manifests; the real one is over 22,000
 # files. Below this the load is already cheap and the entry would never be read
 # twice, so the suite's throwaway trees leave nothing behind.

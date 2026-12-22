@@ -1,6 +1,6 @@
 # Witness receipts · U.S. English · 21–22 December 2026
 
-The [bindings](pending-registration/source-bindings.toml) specify inspection by locus and role. Each digest below was checked against the complete registered payload. Dates are the registry retrieval dates. Local extracts retain the source URL or point to their registered provenance. The [shared owner](../../shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md) alone records the Missal collation. No redistribution permission is inferred from availability.
+The [bindings](source-bindings.toml) specify inspection by locus and role. Each digest below was checked against the complete registered payload. Dates are the registry retrieval dates. Local extracts retain the source URL or point to their registered provenance. The [shared owner](../../shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md) alone records the Missal collation. No redistribution permission is inferred from availability.
 
 On 22 December the comparison of Augustine's two examples used the
 registered Challoner texts of Daniel and 2 Machabees. The check of

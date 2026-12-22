@@ -338,6 +338,26 @@ Each publication that enters the source system keeps
 The binding file supplements rather than replaces `scope.md`, `source-audit.md`,
 passage matrices, edition manifests, or other human-readable records.
 
+A leaf whose research records and `research/source-bindings.toml` are committed
+before `main.tex` or `publication.toml` exist declares that state explicitly in
+`research/status.toml`:
+
+```toml
+schema = 1
+record_type = "leaf-status"
+document = "<provider-relative-leaf-id>"
+stage = "research-only"
+```
+
+`tools/source-library` validates `research/status.toml` and allows
+`research/source-bindings.toml` without `main.tex` only when that marker is
+present and valid, and refuses the marker once `main.tex` or `publication.toml`
+exists. `tools/source-inventory` materializes each valid `research-only` leaf as
+an explicit non-publication owner (`owner.research.<dotted-leaf-id>`,
+`kind = "research-only-leaf"`) covering its tree, and retires that owner cleanly
+on refresh once the leaf graduates to `main.tex`. Do not park bindings under ad
+hoc subdirectories to hide an unauthored leaf from the source graph.
+
 Generated reverse indexes, full-text search databases, reports, caches, and
 other reproducible derivatives belong under ignored `build/sources/`. They are
 not authoritative inputs. A retained normalized or diplomatic text needed by

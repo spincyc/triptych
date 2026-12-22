@@ -155,16 +155,19 @@ links them from the [review history](workflows/reviews/gpt-epiphany-to-lent-2027
 The remaining six unauthored families — U.S. Spanish 1962 Baptism of the
 Lord and Sexagesima, and all four First Sunday of Lent guides — remain
 committed as research-only records without landing-page links. Commit
-`60a629a870` preserves their research prose, chronologies, collations,
-evaluation ledgers and parked `research/pending-registration/` bindings and
-dispositions so `check-source-graph`, `check-document-schemas` and the
-public site checks pass cleanly on a fresh checkout while those six
-families await shared commentary integration and authoring. The 22-family
-source inventory at `2062278dcf` (`src/sources/inventories/publications-v1.toml`)
-retains their registrations and awaits those six manuscripts before
-`check-publication-inventories` can pass on a clean checkout. No
-substantive editorial revisions were applied during this checkpoint
-recovery; pending follow-up proposals remain unapplied.
+`60a629a870` originally parked their bindings and dispositions under
+`research/pending-registration/`; the subsequent `research-only` leaf-status
+contract (`research/status.toml`, `stage = "research-only"`) restores all six
+leaves' `research/source-bindings.toml` and `research/source-dispositions.toml`
+to their canonical `research/` locations, materializes them as explicit
+`research-only-leaf` owners in `src/sources/inventories/publications-v1.toml`,
+and refreshes `classification-review-v1.toml` and
+`source-family-migration-v1.toml` so `check-source-graph`,
+`check-publication-inventories`, `check-document-schemas` and the public site
+checks all pass cleanly on a fresh checkout while those six families await
+shared commentary integration and authoring. No substantive editorial
+revisions were applied during this checkpoint recovery; pending follow-up
+proposals remain unapplied.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 

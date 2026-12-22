@@ -138,5 +138,5 @@ el latín heredado comprobado según los inventarios
 noviembre, y `roman-1962-proper-latin-provenance-v1.toml`. Se excluyen los
 facsímiles. Las oraciones llevarán descripciones en español, sin componer
 plegarias, traducirlas para su recitación ni reproducir misales manuales
-protegidos. Véanse los [testigos](pending-registration/source-bindings.toml) y las
+protegidos. Véanse los [testigos](source-bindings.toml) y las
 [dependencias de revisión](review-dependencies.toml).

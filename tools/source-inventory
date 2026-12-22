@@ -435,7 +435,12 @@ def _surface_files(root: Path, provider: str) -> list[str]:
     )
 
 
-def _owner_for_file(relative: str, documents: list[str], provider: str) -> str | None:
+def _owner_for_file(
+    relative: str,
+    documents: list[str],
+    provider: str,
+    owners: list[dict[str, Any]] | tuple[dict[str, Any], ...] | None = None,
+) -> str | None:
     prefix = f"src/{provider}/"
     if not relative.startswith(prefix):
         return None
@@ -443,9 +448,14 @@ def _owner_for_file(relative: str, documents: list[str], provider: str) -> str |
     candidates = [document for document in documents if below.startswith(document + "/")]
     if candidates:
         return max(candidates, key=len)
-    for owner in _nonpublication_owners(provider):
-        if any(relative == root or relative.startswith(root + "/") for root in owner["roots"]):
-            return str(owner["id"])
+    pool = _nonpublication_owners(provider) if owners is None else owners
+    owner_matches: list[tuple[int, str]] = []
+    for owner in pool:
+        for root_value in owner["roots"]:
+            if relative == root_value or relative.startswith(root_value + "/"):
+                owner_matches.append((len(root_value), str(owner["id"])))
+    if owner_matches:
+        return max(owner_matches, key=lambda item: item[0])[1]
     return None
 
 
@@ -823,16 +833,95 @@ def _optional_owner_roots(provider: str) -> set[str]:
     }
 
 
+def _research_only_owner_id(leaf: str) -> str:
+    return "owner.research." + leaf.replace("/", ".")
+
+
+def _is_valid_research_only_owner(owner: dict[str, Any], provider: str) -> bool:
+    if set(owner) != {"id", "kind", "roots"}:
+        return False
+    if owner.get("kind") != "research-only-leaf":
+        return False
+    roots = owner.get("roots")
+    if not isinstance(roots, list) or len(roots) != 1 or not isinstance(roots[0], str):
+        return False
+    root_value = roots[0]
+    prefix = f"src/{provider}/"
+    if not _safe_repo_path(root_value) or not root_value.startswith(prefix):
+        return False
+    leaf = root_value[len(prefix) :]
+    return bool(leaf) and owner.get("id") == _research_only_owner_id(leaf)
+
+
+def _research_only_owners(root: Path, provider: str) -> list[dict[str, Any]]:
+    """Discover leaves explicitly marked stage = 'research-only' without main.tex."""
+    source_root = root / "src" / provider
+    if not source_root.is_dir():
+        return []
+    found: list[dict[str, Any]] = []
+    stack = [str(source_root)]
+    while stack:
+        current = stack.pop()
+        try:
+            with os.scandir(current) as listing:
+                entries = list(listing)
+        except OSError:
+            continue
+        for entry in entries:
+            name = entry.name
+            if name == "evaluations" or entry.is_symlink():
+                continue
+            if name == "research" and entry.is_dir(follow_symlinks=False):
+                status_path = Path(entry.path) / "status.toml"
+                if status_path.is_file() and not status_path.is_symlink():
+                    leaf = Path(entry.path).parent
+                    leaf_id = leaf.relative_to(source_root).as_posix()
+                    if (
+                        not (leaf / "main.tex").exists()
+                        and not (leaf / "main.tex").is_symlink()
+                        and not (leaf / "publication.toml").exists()
+                        and not (leaf / "publication.toml").is_symlink()
+                    ):
+                        try:
+                            with status_path.open("rb") as source:
+                                data = tomllib.load(source)
+                        except (OSError, tomllib.TOMLDecodeError):
+                            data = None
+                        if (
+                            isinstance(data, dict)
+                            and set(data) == {"schema", "record_type", "document", "stage"}
+                            and type(data.get("schema")) is int
+                            and data["schema"] == 1
+                            and data.get("record_type") == "leaf-status"
+                            and data.get("document") == leaf_id
+                            and data.get("stage") == "research-only"
+                        ):
+                            found.append(
+                                {
+                                    "id": _research_only_owner_id(leaf_id),
+                                    "kind": "research-only-leaf",
+                                    "roots": [f"src/{provider}/{leaf_id}"],
+                                }
+                            )
+                stack.append(entry.path)
+            elif entry.is_dir(follow_symlinks=False):
+                stack.append(entry.path)
+    return sorted(found, key=lambda owner: owner["id"])
+
+
 def _owner_within_rules(owner: dict[str, Any], expected: dict[str, Any] | None,
                         provider: str) -> bool:
-    """A prior owner row is valid if it is the rule's row less optional roots.
+    """A prior owner row is valid if it is the rule's row less optional roots,
+    or a valid research-only leaf owner (which may graduate to main.tex on refresh).
 
     `_active_owners` writes an owner without the optional roots that did not
     exist yet, so a refresh must accept that row when the tree has since grown
     one: the same id and kind, the rule's roots in the rule's order, and every
     omitted root optional.
     """
-    if expected is None or set(owner) != set(expected):
+    if expected is None:
+        return _is_valid_research_only_owner(owner, provider)
+    if set(owner) != set(expected):
         return False
     if owner.get("id") != expected["id"] or owner.get("kind") != expected["kind"]:
         return False
@@ -848,13 +937,15 @@ def _active_owners(root: Path, provider: str) -> list[dict[str, Any]]:
     # providers. A later edition-locale's shared records likewise appear only
     # when its first run registers them; its registry is required from the start.
     replacement_roots = _optional_owner_roots(provider)
-    return [
+    owners = [
         {"id": owner["id"], "kind": owner["kind"],
          "roots": [owner_root for owner_root in owner["roots"]
                    if owner_root not in replacement_roots or (root / owner_root).is_dir()]}
         for owner in _nonpublication_owners(provider)
         if any((root / owner_root).is_dir() for owner_root in owner["roots"])
     ]
+    owners.extend(_research_only_owners(root, provider))
+    return sorted(owners, key=lambda owner: owner["id"])
 
 
 def _bootstrap_data(root: Path, audited_on: str, provider: str) -> dict[str, Any]:
@@ -876,7 +967,7 @@ def _bootstrap_data(root: Path, audited_on: str, provider: str) -> dict[str, Any
     owners = _active_owners(root, provider)
     files = []
     for relative in _surface_files(root, provider):
-        owner = _owner_for_file(relative, document_ids, provider)
+        owner = _owner_for_file(relative, document_ids, provider, owners=owners)
         files.append(
             {
                 "path": relative,
@@ -1216,7 +1307,12 @@ def _validate(
         if not _string_list(owners, nonempty=True):
             errors.append(f"{label}.owners must be a nonempty string array")
         else:
-            expected_owner = _owner_for_file(relative, ownership_documents, provider)
+            expected_owner = _owner_for_file(
+                relative,
+                ownership_documents,
+                provider,
+                owners=normalized_owners,
+            )
             if owners != ([expected_owner] if expected_owner else []):
                 errors.append(f"{label}.owners do not match explicit ownership rules")
             unknown_owners = sorted(set(owners) - known_owners)

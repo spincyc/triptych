@@ -6,8 +6,8 @@ conserva el encargo y las tareas iniciales. El [inventario](../instance/manifest
 y el [cotejo particular](../propers/verified.md) resuelven los límites del
 día. Para las oraciones se aplica el [cotejo común](../../shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md).
 Las [adquisiciones](acquisitions.md) documentan los archivos íntegros.
-Los [vínculos](pending-registration/source-bindings.toml) especifican el uso y el lugar de
-cada consulta. Las [fichas de los pasajes](pending-registration/source-dispositions.toml)
+Los [vínculos](source-bindings.toml) especifican el uso y el lugar de
+cada consulta. Las [fichas de los pasajes](source-dispositions.toml)
 distinguen las unidades que se conservan de las pendientes de cotejo
 o autorización. El examen se limita a esos pasajes y su contexto.
 

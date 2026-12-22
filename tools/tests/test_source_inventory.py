@@ -1071,6 +1071,62 @@ class SourceInventoryTests(unittest.TestCase):
             document_row["record_owners"],
         )
 
+    def test_research_only_leaf_status_materializes_owner_and_graduates_on_refresh(self) -> None:
+        leaf = "liturgy/roman-rite/1962/propers/temporal/99-draft"
+        owner_id = f"owner.research.{leaf.replace('/', '.')}"
+        status = self.write(
+            f"src/gpt/{leaf}/research/status.toml",
+            f'schema = 1\nrecord_type = "leaf-status"\ndocument = "{leaf}"\nstage = "research-only"\n',
+        )
+        scope = self.write(f"src/gpt/{leaf}/research/scope.md", "# Draft scope\n")
+        bindings = self.write(
+            f"src/gpt/{leaf}/research/source-bindings.toml",
+            f'schema = 1\nrecord_type = "bindings"\ndocument = "{leaf}"\nbindings = []\n',
+        )
+
+        self.bootstrap()
+        review_boot = self.run_tool(
+            "bootstrap-classification-review",
+            self.review.as_posix(),
+            "--audited-on",
+            "2026-07-31",
+        )
+        self.assertEqual(review_boot.returncode, 0, review_boot.stderr)
+        checked = self.run_tool("check", self.inventory.as_posix())
+        self.assertEqual(checked.returncode, 0, checked.stderr)
+
+        inventory = tomllib.loads(
+            (self.root / self.inventory).read_text(encoding="utf-8")
+        )
+        self.assertNotIn(leaf, [row["id"] for row in inventory["documents"]])
+        owner_row = next(row for row in inventory["owners"] if row["id"] == owner_id)
+        self.assertEqual(owner_row["kind"], "research-only-leaf")
+        self.assertEqual(owner_row["roots"], [f"src/gpt/{leaf}"])
+        file_owners = {row["path"]: row["owners"] for row in inventory["files"]}
+        for path in (status, scope, bindings):
+            self.assertEqual(file_owners[path.relative_to(self.root).as_posix()], [owner_id])
+
+        # Graduate the leaf to a full publication and verify refresh retires the research-only owner.
+        status.unlink()
+        self.write(f"src/gpt/{leaf}/main.tex", "% Graduated draft.\n")
+        refreshed = self.run_tool(
+            "refresh",
+            self.inventory.as_posix(),
+            "--audited-on",
+            "2026-12-22",
+        )
+        self.assertEqual(refreshed.returncode, 0, refreshed.stderr)
+        checked_after = self.run_tool("check", self.inventory.as_posix())
+        self.assertEqual(checked_after.returncode, 0, checked_after.stderr)
+
+        after = tomllib.loads(
+            (self.root / self.inventory).read_text(encoding="utf-8")
+        )
+        self.assertNotIn(owner_id, [row["id"] for row in after["owners"]])
+        self.assertIn(leaf, [row["id"] for row in after["documents"]])
+        after_owners = {row["path"]: row["owners"] for row in after["files"]}
+        self.assertEqual(after_owners[scope.relative_to(self.root).as_posix()], [leaf])
+
 
 if __name__ == "__main__":
     unittest.main()

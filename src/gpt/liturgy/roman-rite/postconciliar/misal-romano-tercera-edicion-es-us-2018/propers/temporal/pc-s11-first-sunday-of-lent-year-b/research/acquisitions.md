@@ -1,6 +1,6 @@
 # Testigos cotejados el 21 y el 22 de diciembre de 2026
 
-Identificación abreviada por el nombre único del artefacto. Véanse la edición, el contexto y la huella de cada registro en [los vínculos](pending-registration/source-bindings.toml), en el mismo orden. La fecha indica la recuperación registrada de los bytes. Los enlaces remiten al original o al antecedente digital del derivado. Para datos elaborados o conservados localmente rige la ruta del registro. Los pasajes heredan los datos del artefacto. La huella y la extensión corresponden al archivo íntegro, el cotejo a los lugares indicados. Alcance de lectura, límites de cita y controles negativos en [el informe](scope.md).
+Identificación abreviada por el nombre único del artefacto. Véanse la edición, el contexto y la huella de cada registro en [los vínculos](source-bindings.toml), en el mismo orden. La fecha indica la recuperación registrada de los bytes. Los enlaces remiten al original o al antecedente digital del derivado. Para datos elaborados o conservados localmente rige la ruta del registro. Los pasajes heredan los datos del artefacto. La huella y la extensión corresponden al archivo íntegro, el cotejo a los lugares indicados. Alcance de lectura, límites de cita y controles negativos en [el informe](scope.md).
 
 | Artefacto | Fecha | Bytes | SHA-256 | Derechos | Lugares |
 | --- | --- | --- | --- | --- | --- |

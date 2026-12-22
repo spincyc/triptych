@@ -321,7 +321,7 @@ covers Ash Wednesday. No replacement Preface or extra prayer follows
 from the historical observation. His references to Gregory, Leo and
 earlier sacramentaries are not independently verified here.
 
-The [source dispositions](pending-registration/source-dispositions.toml) distinguish five
+The [source dispositions](source-dispositions.toml) distinguish five
 direct exegetical uses
 (Augustine, the two homilies of Chrysostom, Bernard and Thomas III)
 from Thomas II-II's narrower use of Paul and Schuster's liturgical
