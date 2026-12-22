@@ -43,8 +43,10 @@ resolve to their own formularies and dates. The chronology tables have
 730 rows. They distinguish the traditional attribution to David from
 proposed occasions and dates of composition. The revised dates for
 Absalom's revolt at `dbce63a5da` also affect the two existing Holy
-Family studies. Their regenerated appendices at `5953cf2e29` await
-independent web inspection.
+Family studies. Independent readers checked the English and Spanish
+appendices regenerated at `5953cf2e29`. The web inspection records at
+`2662c813e7` cover both studies. All six Holy Family web editions
+passed their checks.
 
 For Septuagesima, the seven-page excerpt `d362fdfe` of the Venice
 printing of Aquinas ends its Matthew selection on page 262 at
@@ -52,8 +54,11 @@ printing of Aquinas ends its Matthew selection on page 262 at
 The continuation is on printed page 263 of the complete witness
 `adb333e0`, PDF page 281. The research distinguishes these witnesses.
 
-Independent research reviews are in progress. The manuscripts and
-reader checks remain open.
+Research review and writing are in progress. The Spanish Baptism
+research at `1a7a3a9f87` traces Gregory’s comparisons in the Epiphany
+homily. It also distinguishes the reference to Matthew 11:10 in the
+Spanish edition of Jerome from his Latin, which leaves open the parallel
+in Luke 7:27. The commentary index and independent reviews remain open.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 
