@@ -1,0 +1,45 @@
+[document]
+type = "proper-study-v1"
+title = "Septuagesima Sunday"
+running-head = "Septuagesima Sunday"
+
+[document.main]
+pdftitle = "Septuagesima Sunday — The Wage and the Crown"
+pdfsubject = "The Mass of Septuagesima Sunday in the 1962 Roman Missal, 24 January 2027"
+subtitle = "The Wage and the Crown"
+source-line = "1962 Roman Missal · Expansive study"
+occasion-line = "24 January 2027 · Second-class Sunday"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "equal-wage" },
+  { component = "perseverance" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Septuagesima Sunday — The First and the Last"
+pdfsubject = "A concise comparison of two interpretations of the Mass of Septuagesima in the 1962 Roman Missal, 24 January 2027"
+subtitle = "The First and the Last"
+source-line = "1962 Roman Missal · Concise study"
+occasion-line = "24 January 2027 · Second-class Sunday"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Septuagesima Sunday — The Men Who Came at Dawn"
+pdfsubject = "A homily on the vineyard workers and Saint Paul's race in the 1962 Roman Missal, 24 January 2027"
+subtitle = "The Men Who Came at Dawn"
+source-line = "1962 Roman Missal · Homily"
+occasion-line = "24 January 2027 · Second-class Sunday"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
