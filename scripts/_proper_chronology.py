@@ -301,6 +301,7 @@ class Citation(NamedTuple):
     book: str
     system: str
     ranges: tuple[tuple[tuple[int, int | None, str], tuple[int, int | None, str]], ...]
+    different_division: bool = False
 
 
 class Element(NamedTuple):
@@ -725,9 +726,18 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
             if not isinstance(entry, dict):
                 continue
             refs.append(str(entry.get("ref") or ""))
-            loci.extend(_loci_of(entry, where))
+            queries = _loci_of(entry, where)
+            # Ecce advenit (1962, nos. 251 and 286) numbers the opening
+            # petition as verse 1. The corpus counts the inscription alone
+            # as 1 and includes both petitions in the envelope of verse 2.
+            different_division = (
+                slot == "introit" and queries == ["Ps.71.1"] and key in {
+                    "epiphania-domini", "commemoratione-baptismatis-domini-nostri-iesu-christi",
+                }
+            )
+            loci.extend(["Ps.71.2"] if different_division else queries)
             citations.append(Citation(refs[-1], str(entry.get("book") or ""), numbering,
-                                      _citation_ranges(entry.get("ranges") or [])))
+                                      _citation_ranges(entry.get("ranges") or []), different_division))
         seen: dict[str, None] = {}
         for locus in loci:
             seen.setdefault(locus, None)
@@ -1917,7 +1927,8 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             refs = element.refs if whole else _passage_refs(loci)
             if selected != ORIENTATION_V1:
                 citations = _element_citations(element) if whole else _envelope_citations(loci)
-                if not whole and element.key in book_scoped:
+                if not whole and (element.key in book_scoped or
+                                  any(c.different_division for c in element.citations)):
                     printed = _printed_partial_verses(element, loci)
                     if printed:
                         citations = printed
@@ -2086,7 +2097,7 @@ def _printed_partial_verses(element: Element, loci: tuple[str, ...]) -> tuple[Ci
         return ()
     printed = tuple(citation for citation in element.citations if _tokens().get(citation.book) == book)
     has_verse_part = any(edge[2] for citation in printed for span in citation.ranges for edge in span)
-    return printed if has_verse_part else ()
+    return printed if has_verse_part or any(c.different_division for c in printed) else ()
 
 
 def _envelope_citations(loci: tuple[str, ...]) -> tuple[Citation, ...]:
