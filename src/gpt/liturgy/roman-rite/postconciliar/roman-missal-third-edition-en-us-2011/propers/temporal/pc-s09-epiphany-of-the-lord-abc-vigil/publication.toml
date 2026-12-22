@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'The Epiphany of the Lord'
+source-line = 'Roman Missal, Third Edition --- United States, Years A, B and C'
+running-head = 'The Epiphany of the Lord at the Vigil Mass'
+
+[document.main]
+pdftitle = 'The Epiphany of the Lord at the Vigil Mass'
+pdfsubject = 'The inheritance of the Gentiles and the light of the holy city at the U.S. Vigil Mass on 2 January 2027'
+subtitle = 'At the Vigil Mass'
+occasion-line = 'Saturday evening, 2 January 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'one-body' },
+  { component = 'guiding-light' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'A Concise Study of the Epiphany of the Lord at the Vigil Mass'
+pdfsubject = 'The inheritance of the Magi and the light that guides them at the U.S. Vigil Mass on 2 January 2027'
+subtitle = 'The Magi and the household of God'
+occasion-line = 'At the Vigil Mass --- Saturday evening, 2 January 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Homily for the Epiphany of the Lord at the Vigil Mass'
+pdfsubject = 'The warning to the Magi and the light of justice in the prayer after Communion'
+subtitle = 'What the Magi could have told Herod'
+occasion-line = 'Homily at the Vigil Mass --- Saturday evening, 2 January 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
