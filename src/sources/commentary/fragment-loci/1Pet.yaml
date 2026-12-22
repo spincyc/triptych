@@ -5402,7 +5402,7 @@ fragments:
   extent:
     token: 1Pet
     first_chapter: 3
-    first_verse: 18
+    first_verse: 19
     last_chapter: 3
     last_verse: 21
   additional_extents:
@@ -5411,9 +5411,9 @@ fragments:
     first_verse: 26
     last_chapter: 17
     last_verse: 27
-  basis: Letter 164 to Evodius, §§14–16 in Cunningham’s translation. Augustine distinguishes belief in Christ’s descent
-    from the question of the prison. He compares the days of Noah and those of the Son of man as he explains what the
-    flood means for believers and unbelievers.
+  basis: Letter 164 to Evodius, §§14–16 in Cunningham’s translation. After affirming Christ’s descent, Augustine interprets
+    Peter’s spirits in prison, Noah’s unbelieving contemporaries and baptism through the figure of the ark. He compares
+    the days of Noah and the Son of man in Luke 17:26–27.
 - passage_id: passage.augustine.epistula-164.1886-cunningham-npnf.section-17-18
   work_id: work.augustine.epistula-164
   no_harvest_alias: The harvest aliases for Augustine of Hippo contain no group for Epistula 164 ad Evodium, Epistola
@@ -5494,23 +5494,24 @@ fragments:
   extent:
     token: 1Pet
     first_chapter: 3
-    first_verse: 19
-    last_chapter: 3
-    last_verse: 19
-  additional_extents:
-  - token: 1Pet
-    first_chapter: 3
     first_verse: 18
     last_chapter: 3
-    last_verse: 18
-  - token: 1Pet
-    first_chapter: 3
-    first_verse: 20
-    last_chapter: 3
     last_verse: 20
-  basis: Complete Latin lemma and exposition in PL 93, 58C–59C, scan pp. 25–26. Bede relates in quo to the preceding
-    offer to God and locates the preaching in Noah’s day. He compares the readings in carne and in carcere and rejects
-    the view he reports about preaching to the unbelieving dead.
+  additional_extents:
+  - token: Matt
+    first_chapter: 5
+    first_verse: 25
+    last_chapter: 5
+    last_verse: 25
+  - token: Ps
+    first_chapter: 141
+    first_verse: 8
+    last_chapter: 141
+    last_verse: 8
+  basis: Complete Latin lemma and exposition in PL 93, 58C–59C, scan pp. 25–26. Bede relates in quo to the preceding offer
+    to God and locates the preaching in Noah’s day. He compares the readings in carne and in carcere and rejects the view
+    he reports about preaching to the unbelieving dead. He identifies the judge’s prison in Matthew 5:25 with eternal
+    punishment and the prison of the just in Psalm 141:8 with their present trials.
   composition_date_unestablished: The Migne printing supplies no year of composition for this lemma.
 - passage_id: passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-lemma-078
   work_id: work.bede.super-epistolas-catholicas-expositio
@@ -5545,9 +5546,15 @@ fragments:
     first_verse: 20
     last_chapter: 3
     last_verse: 21
-  basis: Complete Latin lemma and exposition in PL 93, 59D–60A, scan p. 26. The ark built of planed wood figures the
-    gathering of the Church. Bede treats the eight saved through water in relation to baptism and the few who find the
-    narrow way.
+  additional_extents:
+  - token: Gen
+    first_chapter: 6
+    first_verse: 14
+    last_chapter: 6
+    last_verse: 14
+  basis: Complete Latin lemma and exposition in PL 93, 59D–60A, scan p. 26. Bede reads the eight saved through water in
+    the light of baptism and takes the building of the ark from planed wood in Genesis 6:14 as a figure of the gathering
+    of the Church.
   composition_date_unestablished: The Migne printing supplies no year of composition for this lemma.
 - passage_id: passage.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-lemma-080
   work_id: work.bede.super-epistolas-catholicas-expositio

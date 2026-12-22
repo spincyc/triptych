@@ -1006,8 +1006,8 @@ basis = "Segment segment.augustine.de-anima-et-eius-origine.ccel-web-2026-09-17.
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-6"
 manifest_sha256 = "ed3eae018d1b07504a5146903ecf63d241ec898e0dbf3f7c2b816fee340f2887"
 status = "partial"
-basis = "Edition title: 'NPNF1-06: St. Augustine: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels'. Segments for De consensu evangelistarum and Sermo 87; editions of De sermone Domini in monte and Sermo 98 cite this volume."
-unresolved = "The 'Homilies on the Gospels' are not enumerated beyond Sermons 87 and 98."
+basis = "Edition title: 'NPNF1-06: St. Augustine: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels'. Segments identify De consensu evangelistarum and Sermons 53 and 87. Editions of De sermone Domini in monte and Sermo 98 cite this volume."
+unresolved = "The 'Homilies on the Gospels' are not enumerated beyond Sermons 53, 87 and 98."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -1022,6 +1022,14 @@ title = "De consensu evangelistarum"
 work_id = "work.augustine.de-consensu-evangelistarum"
 whole = true
 basis = "Edition title ('Harmony of the Gospels'); segment segment.augustine.de-consensu-evangelistarum.ccel-web-2026-09-17.complete-work: 'Complete constituent text with its local apparatus'."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo LIII"
+work_id = "work.augustine.sermo-53"
+whole = true
+locator = "Sermon III of the New Testament lessons, numbered LIII in the Benedictine edition"
+basis = "Segment segment.augustine.sermo-53.ccel-web-2026-09-17.complete-sermon."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -67903,9 +67911,17 @@ basis = "Edition title: 'On the Holy Trinity'."
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-4"
 manifest_sha256 = "5395c6e8ea28c1f54671ebc13875148571507819c75367d012d7cc68b1c3b9de"
-status = "unresolved"
-basis = "Edition title: 'St. Augustin: The Writings Against the Manichaeans and Against the Donatists'."
-unresolved = "The writings are named as two groups only."
+status = "partial"
+basis = "The constituent title at CCEL lines 10505–10522 identifies the Reply to Faustus in the collected writings against the Manichaeans and Donatists."
+unresolved = "The reviewed segment covers Book XVI. The other books and writings in this volume are not enumerated here."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Contra Faustum Manichaeum"
+work_id = "work.augustine.contra-faustum"
+locator = "Book XVI, CCEL lines 16045–17303"
+basis = "Segment segment.augustine.contra-faustum.ccel-web-2026-12-03.book-16."
+extent_unresolved = "The review identifies one book in the work, without assigning it a continuous Scripture extent."
 
 [[containers]]
 id = "work.thomas-aquinas.opera-omnia-volume-15"
