@@ -529,7 +529,7 @@ without restamping its old acceptance.
 A driver archives a terminal run into its leaf with
 `tools/proper-study-run-archive <run-id> --cycles <cycles-record>`, which
 verifies every result and packet against the run's state before it writes.
-The default archive preserves those bytes exactly and refuses absolute
+The default archive preserves those bytes exactly and refuses private
 filesystem paths and recognized operation handles. If a retained result's
 top-level `notes` string or list of strings names files under the current
 checkout, opt in with
@@ -615,6 +615,14 @@ research 0 notes quoted. A bare top-level system directory name such as
 `/home/user`, `/tmp/x`, `/tmpfoo` and `/tmp.d` still refuse. This reading was
 added after run `dcd652c81ff32c02` reached ACCEPTED, for its build-artifacts 0
 hygiene validation.
+
+A timeout in the content preflight can quote the Makefile’s system
+interpreter `/usr/bin/python3` in a finding. The next packet repeats that
+finding. The archive retains both copies verbatim when the entire message
+matches the preflight timeout, the checkout is already shown as `<repo>`
+and the document is a relative identifier. A different executable, an
+absolute argument or extra text prevents that match. The same interpreter
+path outside this diagnostic still fails the privacy check.
 
 `--redact-user-home` is a fifth, independent opt-in (receipt schema 5). Where a
 retained result string quotes the bare current user home directory token (for

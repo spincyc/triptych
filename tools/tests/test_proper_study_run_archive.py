@@ -475,6 +475,37 @@ class PublicDerivativeTests(Fixture):
         self.write_json("state.json", self.state)
         self.assertIn("private absolute filesystem path", self.refusal(redact_repository_paths=True))
 
+    def test_standard_preflight_timeout_survives_in_result_and_next_packet(self) -> None:
+        finding = {"problem": (
+            "command exited 1: proper-study: Command '('/usr/bin/python3', "
+            "'<repo>/tools/check-content-preflight', '--root', '<repo>', '--provider', "
+            "'gpt', '--document', 'liturgy/roman-rite/1962/propers/temporal/12-baptism', "
+            "'--check', 'bindings-valid')' timed out after 240 seconds")}
+        path, _ = self.retained_result(findings=[finding])
+        packet = self.run_dir / "packets/scope-gate-0000.txt"
+        packet.write_text("PRIOR_FINDINGS: " + json.dumps([finding]) + "\n")
+        self.state["packet_hashes"][0]["hash"] = sha(packet.read_bytes())
+        self.write_json("state.json", self.state)
+        dest = self.archived()
+        self.assertEqual((dest / path.name).read_bytes(), path.read_bytes())
+        self.assertEqual((dest / "packets/scope-gate-0000.txt").read_bytes(), packet.read_bytes())
+
+    def test_preflight_timeout_does_not_exempt_paths_or_other_commands(self) -> None:
+        message = ("command exited 1: proper-study: Command '('/usr/bin/python3', "
+                   "'<repo>/tools/check-content-preflight', '--root', '<repo>', '--provider', "
+                   "'gpt', '--document', 'liturgy/mass', '--check', 'bindings-valid')' "
+                   "timed out after 240 seconds")
+        for text in ("/usr/bin/python3", message.replace("python3", "python3/extra"),
+                     message.replace("/usr/bin", "/home/user/bin"),
+                     message.replace("check-content-preflight", "other"),
+                     message.replace("liturgy/mass", "/tmp/mass"),
+                     message.replace("'<repo>'", "'/private/checkout'"),
+                     message + " at /tmp/report"):
+            with self.subTest(text=text):
+                self.build()
+                self.retained_result(findings=[{"problem": text}])
+                self.assertIn("private absolute filesystem path", self.refusal())
+
     def test_html_closing_tags_in_results_and_packets_are_not_filesystem_paths(self) -> None:
         path, _ = self.retained_result(
             summary="Eliminated <em>[</em>...<em>]</em> emphasis toggles and verified </span> and </a>.",

@@ -187,6 +187,14 @@ PLACEHOLDER_PATH = re.compile(r"<[A-Za-z_][A-Za-z0-9_-]*(?: [A-Za-z0-9_-]+)*>/[^
 # findings is markup, not a POSIX root path; any slash inside the tag (such as
 # </tmp/user>) still fails the path scan.
 HTML_CLOSING_TAG = re.compile(r"</[A-Za-z][A-Za-z0-9:-]*>")
+# The preflight gate can quote the Makefile's system Python command in
+# TimeoutExpired. Recognize the complete diagnostic so that neither a different
+# executable nor a machine path in an argument can borrow this exception.
+PREFLIGHT_TIMEOUT = re.compile(
+    r"command exited 1: proper-study: Command '\('/usr/bin/python3', "
+    r"'<repo>/tools/check-content-preflight', '--root', '<repo>', '--provider', "
+    r"'[a-z0-9-]+', '--document', '[a-z0-9-]+(?:/[a-z0-9-]+)*', "
+    r"'--check', '[a-z0-9-]+'\)' timed out after [0-9]+ seconds")
 # A bare top-level system directory name such as /home or /tmp, quoted in a
 # hygiene report ("no /home or /tmp string appears"), names no host detail;
 # any subpath (/tmp/x, /tmp/), a longer name (/tmpfoo) or a
@@ -577,7 +585,7 @@ def public_files(files: dict[str, bytes], root: Path) -> None:
                                        " ", HTML_CLOSING_TAG.sub(
                                            " ", PLACEHOLDER_PATH.sub(
                                                " ", HTTP_URL.sub(" ", value))))))))))
-               for value in strings):
+               for value in strings if not PREFLIGHT_TIMEOUT.fullmatch(value)):
             raise ArchiveError(f"private absolute filesystem path in {name}; "
                                "only result notes support --redact-repository-paths")
         if any(OPERATION_HANDLE.search(HTTP_URL.sub("", value)) for value in operation_strings):
@@ -1391,11 +1399,11 @@ def main(argv: list[str] | None = None) -> int:
             "hashes to its record, and a destination that already holds anything.\n"
             "Everything is read and verified before anything is written, and the\n"
             "archive is moved into place whole, so a refusal writes nothing.\n\n"
-            "Absolute filesystem paths are refused. --redact-repository-paths\n"
+            "Private absolute paths are refused. --redact-repository-paths\n"
             "opts into a declared derivative: only the current checkout prefix in\n"
             "result notes becomes repository-relative. A deterministic receipt\n"
             "preserves original/archived hashes and every changed JSON pointer.\n"
-            "Other fields and files stay exact; residual absolute paths refuse.\n\n"
+            "Other fields and files stay exact. Residual private paths refuse.\n\n"
             "Recognized operation handles are also refused. --redact-operation-handles\n"
             "separately replaces only aggregate session followed by decimal digits\n"
             "(case-insensitive, optional whitespace before digits) in top-level result\n"
