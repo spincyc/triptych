@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Fifth Sunday in Ordinary Time'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'Fifth Sunday in Ordinary Time, Year B'
+
+[document.main]
+pdftitle = 'Fifth Sunday in Ordinary Time, Year B'
+pdfsubject = 'Healing in Capernaum and the freedom of Saint Paul at the Sunday Mass of 7 February 2027'
+subtitle = 'Healing at the house of Simon and Andrew'
+occasion-line = '7 February 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'restored-service' },
+  { component = 'free-preaching' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Fifth Sunday in Ordinary Time, Year B. Concise study'
+pdfsubject = 'Why the sick woman can serve and why Saint Paul preaches without charge'
+subtitle = 'The woman who served her helpers'
+occasion-line = 'Concise study --- 7 February 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Fifth Sunday in Ordinary Time, Year B. The prayers of a sick friend'
+pdfsubject = 'A homily on the healing of Simon’s mother-in-law and Job’s prayer for his friends, 7 February 2027'
+subtitle = 'The prayers of a sick friend'
+occasion-line = 'Homily --- 7 February 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
