@@ -1,0 +1,45 @@
+[document]
+type = "proper-study-v1"
+title = "Domingo de Quincuagésima"
+running-head = "Domingo de Quincuagésima"
+
+[document.main]
+pdftitle = "Domingo de Quincuagésima — El ciego de Jericó y la caridad"
+pdfsubject = "La Misa del 7 de febrero de 2027 según el Misal Romano de 1962"
+subtitle = "Dominica in Quinquagesima · El ciego de Jericó y la caridad"
+source-line = "Missale Romanum (1962) · Estudio completo"
+occasion-line = "7 de febrero de 2027 · Domingo de II clase · Estación en San Pedro"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "sight-and-passion" },
+  { component = "charity-and-gifts" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Domingo de Quincuagésima — Los que llevaron al ciego ante Jesús"
+pdfsubject = "Síntesis de dos interpretaciones de la Misa del 7 de febrero de 2027 según el Misal Romano de 1962"
+subtitle = "Los que llevaron al ciego ante Jesús"
+source-line = "Misal Romano de 1962 · Síntesis"
+occasion-line = "7 de febrero de 2027 · Domingo de II clase · Estación en San Pedro"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Domingo de Quincuagésima — Homilía"
+pdfsubject = "La fe del ciego de Jericó y la caridad de quien lo ayuda. Misa del 7 de febrero de 2027 según el Misal Romano de 1962"
+subtitle = "Lo que el ciego quería pedirle a Jesús"
+source-line = "Misal Romano de 1962 · Homilía"
+occasion-line = "7 de febrero de 2027 · Domingo de II clase · Estación en San Pedro"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]

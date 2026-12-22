@@ -1,0 +1,138 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"
+provider = "gpt"
+run_id = "7b79ddab643b4c59"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "7b79ddab643b4c59"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "7b79ddab643b4c59"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "7b79ddab643b4c59"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "7b79ddab643b4c59"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:80–81, 85–95, 119–120"
+problem = "«Supongamos» presenta la visita como imaginaria, pero el oyente solo descubre al oír «mi hijo» que el predicador ha tomado la voz de un padre de familia. En boca del sacerdote, esa primera mención puede distraer justo cuando se descubre que el enfermo también se preocupa por quien le llevó la comida. «Ese padre» lo aclara más adelante."
+required_result = "Identificar al padre al comenzar el ejemplo y conservar la primera persona. La entrada podría decir «Supongamos que soy un padre de familia y voy a llevarle la comida a un enfermo de la parroquia». También se puede anticipar el disgusto allí mismo con «Imaginen que soy un padre de familia. Llevo meses sin hablar con mi hijo. Hoy voy a llevarle la comida a un amigo enfermo de la parroquia». En ese caso bastaría después con «Cuando empezamos a preparar la fiesta, le conté a mi amigo lo que había pasado»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-PREFACIO-001"
+severity = "advisory"
+location = "sections/20-commentary.tex:253–255"
+problem = "«El Padre es Padre, el Hijo es Hijo y el Espíritu Santo es Espíritu Santo» repite los nombres sin ayudar a entender la distinción de las personas que explica la frase siguiente. Es un caso aislado."
+required_result = "Unir las dos frases finales del párrafo. «El Padre, el Hijo y el Espíritu Santo son tres personas distintas. En las tres adoramos la misma majestad»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-CREDO-001"
+severity = "advisory"
+location = "sections/20-commentary.tex:201–204, sections/90-apparatus.tex:35–37 and research/source-bindings.toml:6–10"
+problem = "Las dos referencias al Credo son exactas. La lista de páginas del ejemplar vaticano en el registro de fuentes incluye las rúbricas y la indicación de la p. 55, pero omite la p. 220 del Ordinario. He comprobado directamente que el n.º 1029, en la página 301 del facsímil registrado, contiene las cláusulas comentadas."
+required_result = "Cuando vuelva a revisarse el registro de fuentes, incluir «Ordinario de la Misa, p. 220, n.º 1029 (PDF 301)» entre los lugares consultados del mismo ejemplar. Las citas impresas pueden conservarse."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/04-themes.tex:11-12"
+problem = "Al oír «pide a Dios dónde ponerse a salvo» cuesta distinguir si el salmista pide refugio o pregunta adónde ir. El resto del párrafo aclara la súplica."
+required_result = "Expresar directamente lo que pide el salmista. Una posibilidad es «En el Introito, un hombre en peligro de muerte le pide a Dios que sea su refugio»."
