@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Third Sunday in Ordinary Time'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'Third Sunday in Ordinary Time, Year B'
+
+[document.main]
+pdftitle = 'Third Sunday in Ordinary Time, Year B'
+pdfsubject = 'The reprieve of Nineveh and the call of the fishermen at the Sunday Mass of 24 January 2027'
+subtitle = 'Nineveh and the fishermen of Galilee'
+occasion-line = '24 January 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'mercy' },
+  { component = 'freedom' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Third Sunday in Ordinary Time, Year B. Concise study'
+pdfsubject = 'Repentance and discipleship at the United States Mass of 24 January 2027'
+subtitle = 'What the people of Nineveh and the fishermen gave up'
+occasion-line = 'Concise study --- 24 January 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Third Sunday in Ordinary Time, Year B. The men who stayed in the boat'
+pdfsubject = 'A parish homily on the call by the Sea of Galilee and the repentance of Nineveh for 24 January 2027'
+subtitle = 'The men who stayed in the boat'
+occasion-line = 'Homily --- 24 January 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
