@@ -604,10 +604,30 @@
     .publication-reader__content table tr > :first-child { min-width: 8rem; }
     .publication-reader__content table tr > :last-child { min-width: 16rem; }
 
-    /* The existing chronology dossier already reflows into two-cell rows.
-       Keep that source-specific adaptation instead of widening its grid. */
-    .page-shell.reading .publication-reader__content :is(h2[id="sec:date-location"], h2[id="scriptural-date-and-location"], h2[id="appendix-scriptural-date-and-location"], h2[id="historical-appendix"]) ~ table:not(:is(h2[id="sec:date-location"], h2[id="scriptural-date-and-location"], h2[id="appendix-scriptural-date-and-location"], h2[id="historical-appendix"]) ~ h2 ~ table) :is(th, td) {
-      min-width: 0;
+    /* Chronology rows already reflow into a grid. Long unspaced text must
+       wrap within its cell even when the reader enlarges the type. */
+    .page-shell.reading .publication-reader__content :is(h2[id="sec:date-location"], h2[id="scriptural-date-and-location"], h2[id="appendix-scriptural-date-and-location"], h2[id="historical-appendix"]) ~ table:not(:is(h2[id="sec:date-location"], h2[id="scriptural-date-and-location"], h2[id="appendix-scriptural-date-and-location"], h2[id="historical-appendix"]) ~ h2 ~ table) {
+      & :is(th, td) {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+
+      /* A long verse list needs about 11rem including padding. When half
+         the table is narrower, give Passage its own line above Context
+         and Date, keeping their columns aligned on continuation rows. */
+      @container (width < 22rem) {
+        &:not(:has(tr > :nth-child(4))) tr:has(> :nth-child(3)) {
+          & > :first-child { grid-column: 1 / -1; }
+          & > :first-child:empty { padding-block: 0; }
+          & > :first-child:not(:empty) { border-bottom: 1px solid var(--section-line, var(--line)); }
+          & > :nth-child(2) { border-left: 0; }
+          & > :nth-child(3) {
+            grid-column: 2;
+            border-top: 0;
+            border-left: 1px solid var(--section-line, var(--line));
+          }
+        }
+      }
     }
   }
 

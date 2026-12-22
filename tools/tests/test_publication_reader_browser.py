@@ -255,6 +255,40 @@ class PublicationReaderBrowserTest(unittest.TestCase):
         (self.evidence / "source-spanned-chronology.json").write_text(
             json.dumps(report, indent=2) + "\n")
 
+    def test_chronology_passages_stay_clear_of_their_context(self):
+        base = "web/gpt/liturgy/roman-rite/postconciliar/"
+        routes = (
+            (base + "roman-missal-third-edition-en-us-2011/propers/temporal/"
+             "pc-s29-third-sunday-in-ordinary-time-year-b.html", "118:1,20,40,48,65,103,167,174"),
+            (base + "misal-romano-tercera-edicion-es-us-2018/propers/temporal/"
+             "pc-s28-second-sunday-in-ordinary-time-year-b.html", "1:41,17b"),
+        )
+        for route, passage in routes:
+            self.visit(route)
+            for width, height in ((320, 852), (390, 844), (1440, 900)):
+                with self.subTest(route=route, width=width):
+                    self.browser.viewport(width, height)
+                    self.browser.wait(lambda: self.browser.js("return document.fonts.status === 'loaded'"))
+                    # The table itself can fit even when text paints across a cell divider.
+                    metrics = self.browser.js("""
+                        const table = document.querySelector('h2[id="sec:date-location"] ~ table');
+                        const citation = arguments[0];
+                        const cell = [...table.querySelectorAll('td:first-child')]
+                            .find(c => c.textContent.includes(citation));
+                        const range = document.createRange();
+                        range.selectNodeContents(cell);
+                        const right = Math.max(...Array.from(range.getClientRects(), r => r.right));
+                        const start = cell.firstChild.data.indexOf(citation);
+                        range.setStart(cell.firstChild, start);
+                        range.setEnd(cell.firstChild, start + citation.length);
+                        return {overflow: right - cell.getBoundingClientRect().right,
+                                lines: range.getClientRects().length,
+                                scroll: table.scrollWidth - table.clientWidth};""", passage)
+                    self.assertLessEqual(metrics["overflow"], 0)
+                    self.assertEqual(metrics["lines"], 1)
+                    self.assertLessEqual(metrics["scroll"], 1)
+            self.assert_console_clean()
+
     def test_single_column_chronology_rows_keep_the_reading_width(self):
         routes = tuple(
             f"web/{provider}/liturgy/roman-rite/1962/propers/temporal/{leaf}.html"
