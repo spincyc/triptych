@@ -56,6 +56,38 @@ class SharedTableTests(unittest.TestCase):
                        if c.subject == matthew]
             self.assertCountEqual(visible, answerable)
 
+    def test_context_introduced_in_v4_preserves_the_v3_appointment(self):
+        found = chronology.dossier(BASE + "46-sixth-after-pentecost", provider="gpt")
+        caption = corpus.OrientationContext(
+            (corpus.Span("vulgate", "Ps", 16, 5, 7),),
+            "The psalmist prays for steady steps", ("bible:douay-rheims:Ps.16.5",),
+            "The petitioner asks for guidance.", since_presentation=chronology.ORIENTATION_V4)
+        earlier = found._replace(orientation_contexts=())
+        current = found._replace(orientation_contexts=(caption,))
+        self.assertEqual(chronology.orientation_rows(current, chronology.ORIENTATION_V3),
+                         chronology.orientation_rows(earlier, chronology.ORIENTATION_V3))
+        rows = chronology.orientation_rows(current, chronology.ORIENTATION_V4)
+        self.assertIn(caption.label, [row.context_label for row in rows])
+
+    def test_superscription_context_keeps_the_date_and_requires_an_explicit_occasion(self):
+        found = chronology.dossier(BASE + "48-eighth-after-pentecost", provider="gpt")
+        caption = corpus.OrientationContext(
+            (corpus.Span("vulgate", "Ps", 17, 28, 32),),
+            "David sings of deliverance from Saul", ("bible:douay-rheims:Ps.17.1",),
+            "The title names Saul among David’s enemies.")
+
+        def setting(dossier):
+            rows = chronology.orientation_rows(dossier, chronology.ORIENTATION_V4)
+            return next(row for row in rows if row.group.relation == "superscription-setting"
+                        and row.passages[0].loci[0] == "Ps.17.28")
+
+        original = setting(found._replace(orientation_contexts=(caption,)))
+        self.assertFalse(original.context_label)
+        dated = setting(found._replace(orientation_contexts=(caption._replace(dated_occasion=True),)))
+        self.assertEqual(dated.context_label, caption.label)
+        self.assertIn(caption.sources[0], dated.context_sources)
+        self.assertEqual(chronology.orientation_date(original), chronology.orientation_date(dated))
+
     def test_attestation_keeps_its_passage_caption_and_witness_date(self):
         document = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
                     "propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b")

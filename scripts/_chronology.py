@@ -1490,6 +1490,7 @@ class OrientationContext(NamedTuple):
     basis: str
     whole_passage: bool = False
     dated_occasion: bool = False
+    since_presentation: str = "orientation-v3"
 
     def evidence(self) -> tuple:
         return self.scope, self.label, self.sources, self.basis
@@ -2027,7 +2028,11 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
         where = f"orientation context {index + 1}"
         if not isinstance(raw, dict):
             raise ChronologyError(f"{where}: expected a mapping")
-        _keys(raw, {"scope", "label", "sources", "basis", "whole_passage", "dated_occasion"}, where)
+        _keys(raw, {"scope", "label", "sources", "basis", "whole_passage", "dated_occasion",
+                    "since_presentation"}, where)
+        since = raw.get("since_presentation", "orientation-v3")
+        if since not in ("orientation-v3", "orientation-v4"):
+            raise ChronologyError(f"{where}: expected orientation-v3 or orientation-v4 for since_presentation")
         dated_occasion = raw.get("dated_occasion", False)
         if not isinstance(dated_occasion, bool):
             raise ChronologyError(f"{where}: dated_occasion must be a boolean")
@@ -2039,7 +2044,7 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
             _text(raw, "label", where, required=True),
             _sources(raw, where, required=True),
             _text(raw, "basis", where, required=True),
-            whole_passage, dated_occasion)
+            whole_passage, dated_occasion, since)
         if len(context.label) > 100 or re.search(r"[0-9]|[\\{}]", context.label):
             raise ChronologyError(f"{where}: label must be concise plain prose without dates")
         verses = set()

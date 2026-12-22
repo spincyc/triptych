@@ -1728,8 +1728,9 @@ def _gospel_pericope(key: str, presentation: str) -> bool:
     return False
 
 
-def _orientation_contexts_by_locus(found: Dossier) -> tuple[dict, dict]:
+def _orientation_contexts_by_locus(found: Dossier, presentation: str | None = None) -> tuple[dict, dict]:
     """Apply a narrow caption only when it describes the whole appointed book or psalm slice."""
+    presentation = presentation or found.presentation or ORIENTATION_PRESENTATION
     contexts = {}
     passage_keys = {}
     for element in found.elements:
@@ -1741,6 +1742,8 @@ def _orientation_contexts_by_locus(found: Dossier) -> tuple[dict, dict]:
             passages.setdefault(passage, []).append((locus, point))
         for members in passages.values():
             for item in found.orientation_contexts:
+                if presentation == ORIENTATION_V3 and item.since_presentation == ORIENTATION_V4:
+                    continue
                 covered = [locus for locus, point in members
                            if _chronology._scope_covers(item.scope, point.token, point.chapter, point.verse)]
                 # The loader orders nested contexts by size. Prefer a
@@ -1773,7 +1776,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
     # v4 computes v3's rows and then puts their corpus wording in reader form.
     shared = shared_table(selected)
     held: dict[str, tuple[AnnotationGroup, dict[str, set[str]]]] = {}
-    contexts, passage_keys = _orientation_contexts_by_locus(found) if shared else ({}, {})
+    contexts, passage_keys = _orientation_contexts_by_locus(found, selected) if shared else ({}, {})
     book_scoped = found.book_scoped_elements() if shared else set()
 
     def passage_signature(element: Element, locus: str) -> tuple:
@@ -1975,7 +1978,7 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             end = index == len(ordered) - 1 or row.passages != ordered[index + 1].passages
             row = row._replace(passage_start=start, passage_end=end)
             # A shared passage has the same context in each appointed form.
-            occasion = row.group.relation in {"historical-setting", "narrated-event"}
+            occasion = row.group.relation in {"historical-setting", "narrated-event", "superscription-setting"}
             textual = row.group.relation in {
                 "composition", "final-formation", "traditional-attribution", "textual-attestation"
             }

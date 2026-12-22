@@ -1519,8 +1519,15 @@ covering the appointment takes precedence, regardless of file order.
 For instance, the Holy Name Alleluia takes Psalm 144:21 alone. The Fourth
 Sunday of Advent takes both 18 and 21. Equal or crossing scopes remain
 ambiguous and the loader rejects them.
+Where a new caption would change a published v3 table, give the caption
+`since_presentation: orientation-v4`. The v3 table then retains its original
+wording. Both versions use the same Scripture addresses and dates.
+
 A description appears with the undated occasion or narrated event. Use
-`dated_occasion: true` to distinguish episodes within a dated narrative or historical setting.
+`dated_occasion: true` to distinguish episodes within a dated narrative,
+historical setting or superscription. When a psalm title names an episode
+within a reign, keep the date with the reign and mark any uncertainty
+about the year of the episode in the caption.
 For example, Luke’s account of the birth and his account of the shepherds’
 visit share the proposed years for the Nativity. Each has its own action
 and place in the passage description. The event retains its title, dates
