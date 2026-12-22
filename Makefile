@@ -963,17 +963,11 @@ verify-public-site: check-curriculum-source-rights | prepare-browser-data
 endif
 
 # Release bookkeeping; approval text is the operator's act, never invented.
-check-release-bindings: | prepare-browser-data
+check-release-bindings:
 	@$(PYTHON) $(RELEASE_BINDINGS_TOOL) status
 
-# ONLY="path [path ...]" re-records just those paths and carries every other
-# entry forward. Use it whenever anything else is uncommitted in the tree: an
-# unfiltered refresh signs the authorization for whatever a sibling happens to
-# have mid-flight, and the authorization means someone reviewed those bytes.
 refresh-release-bindings:
-	@$(PYTHON) $(RELEASE_BINDINGS_TOOL) refresh \
-		$(if $(ADOPT),--adopt-new-site-sources,) \
-		$(foreach path,$(ONLY),--only $(path))
+	@$(PYTHON) $(RELEASE_BINDINGS_TOOL) refresh
 
 approve-release:
 	@if [ -z '$(NOTE)' ]; then \

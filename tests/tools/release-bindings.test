@@ -65,62 +65,12 @@ for provider, leaf, status in (
         "authorization": "fixture" if status == "alpha" else None,
     }) + "\n", encoding="utf-8")
 
-# No PDF stands behind an alpha record since the pdf/ tree was retired.
 schema, counts = module.publication_status_counts(manifest)
 assert schema == "records", schema
 assert counts == {"alpha": 2, "hold": 1}, counts
 summary = module.publication_clearance_summary(schema, counts)
 assert "covers all 2 public-alpha publications" in summary, summary
 assert "records 1 publication(s) on hold" in summary, summary
-
-# Generated structure JSON participates in the same exact-byte comparison as
-# every other authorized site input. Exercise change, addition and removal
-# without writing an authorization or hard-coding a digest.
-relative = "src/web/data/structure/calendar/2026.json"
-structure = sandbox / relative
-structure.parent.mkdir(parents=True, exist_ok=True)
-structure.write_text('{"year": 2026}\n', encoding="utf-8")
-authorization = {"site_sources": {relative: module.sha256_file(structure)}}
-module.recognized_site_sources = lambda: {relative}
-assert module.site_source_divergences(authorization) == []
-
-structure.write_text('{"year": 2027}\n', encoding="utf-8")
-divergences = module.site_source_divergences(authorization)
-assert len(divergences) == 1 and divergences[0].kind == "stale", divergences
-
-added = "src/web/data/structure/ordinary/demo.json"
-added_path = sandbox / added
-added_path.parent.mkdir(parents=True, exist_ok=True)
-added_path.write_text("{}\n", encoding="utf-8")
-structure.write_text('{"year": 2026}\n', encoding="utf-8")
-module.recognized_site_sources = lambda: {relative, added}
-divergences = module.site_source_divergences(authorization)
-assert len(divergences) == 1 and divergences[0].kind == "unrecorded", divergences
-
-module.recognized_site_sources = lambda: set()
-divergences = module.site_source_divergences(authorization)
-assert len(divergences) == 1 and divergences[0].kind == "unrecognized", divergences
-
-# Scoped adoption changes only its own subtree. It neither adopts an
-# unrecorded sibling nor retires a recorded sibling the renderer stopped using.
-own = "src/web/data/structure/sources/own.json"
-sibling_new = "src/web/data/structure/sources/sibling-new.json"
-sibling_old = "src/web/data/structure/sources/sibling-old.json"
-for relative_path in (own, sibling_new):
-    path = sandbox / relative_path
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(relative_path + "\n", encoding="utf-8")
-authorization = {"site_sources": {
-    own: "stale-own", sibling_old: "keep-this-recorded-value"
-}}
-module.recognized_site_sources = lambda: {own, sibling_new}
-computed = module.compute_site_hashes(
-    authorization, adopt=True, only=[own]
-)
-assert computed == {
-    own: module.sha256_file(sandbox / own),
-    sibling_old: "keep-this-recorded-value",
-}, computed
 
 legacy = {
     "provider": "gpt",
@@ -151,16 +101,10 @@ assert "all 1 conspicuously labelled public-alpha" in summary, summary
 assert "records 1 publication(s) on hold" in summary, summary
 PY
 
-# `status` reports and exits together, whatever the tree happens to hold.  This
-# used to assert "exact: 0 stale binding(s)" outright, which made the smoke test
-# a statement about the checkout rather than about the tool: while `status`
-# compared nothing but the rights record it passed on a tree with nineteen
-# recorded site-source hashes that did not match their files.  A check whose
-# green depends on the data never failing cannot report that the data changed.
 status_exit=0
 run_tool status >"$sandbox/status.txt" || status_exit=$?
 summary_line="$(tail -1 "$sandbox/status.txt")"
-divergences="$(grep -c '^\(stale\|missing\|unrecorded\|unrecognized\) ' "$sandbox/status.txt" || true)"
+divergences="$(grep -c '^stale ' "$sandbox/status.txt" || true)"
 case "$summary_line" in
 "exact: 0 stale binding(s)")
 	if [ "$status_exit" -ne 0 ]; then
@@ -190,49 +134,26 @@ case "$summary_line" in
 	;;
 esac
 
-# An independent oracle, deliberately not sharing the tool's own comparison:
-# recount the divergences straight from the manifest and require `status` to
-# have found the same number.  The consistency check above would have passed the
-# defect this replaced, because a `status` that compares nothing reports nothing
-# and exits 0 in perfect self-agreement.  Only a second, separate derivation
-# catches a comparison that has stopped happening.
-#
-# The oracle counts the recognized set against the record in both directions as
-# well, because the same self-agreement hid the second half: a check that walks
-# the recorded entries alone reports exact while twelve recognized inputs sit
-# outside the authorization.  The recognized set can only come from the
-# renderer, so the oracle asks it for the set and then does its own arithmetic.
+# Independent oracle: verify the manifest omits retired site_sources and
+# matches the rights record hash.
 expected="$(python3 - <<'PY'
-import hashlib, importlib.machinery, importlib.util, json, pathlib, re
-
-loader = importlib.machinery.SourceFileLoader("oracle_public_alpha", "tools/public-alpha")
-spec = importlib.util.spec_from_loader(loader.name, loader)
-renderer = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(renderer)
-recognized = set(renderer.site_source_paths())
+import hashlib, json, pathlib, re
 
 manifest = json.loads(pathlib.Path("release/public-alpha.json").read_text(encoding="utf-8"))
 count = 0
 for authorization in manifest.get("authorizations", {}).values():
-    site_sources = authorization.get("site_sources", {})
-    for source, recorded in site_sources.items():
-        path = pathlib.Path(source)
-        if source not in recognized:
-            count += 1
-        elif not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != recorded:
-            count += 1
-    count += len(recognized - set(site_sources))
+    if "site_sources" in authorization:
+        count += 1
     record = pathlib.Path(authorization["rights_record"])
-    # The record binds the inventory by the digest its own prose defines:
-    # sha256sum lines `<sha256>  <path>`, sorted by path, hashed as UTF-8.
-    lines = "".join(f"{site_sources[path]}  {path}\n" for path in sorted(site_sources))
-    digest = hashlib.sha256(lines.encode("utf-8")).hexdigest()
-    rows = re.findall(
-        r"^\| `release/public-alpha\.json:site_sources` \| `([0-9a-f]{64})` \|$",
-        record.read_text(encoding="utf-8"),
+    text = record.read_text(encoding="utf-8")
+    section_match = re.search(
+        r"^## Exact approved reader-facing site sources\s*$[\s\S]*?(?=^## |\Z)",
+        text,
         re.MULTILINE,
     )
-    if rows != [digest]:
+    if section_match and re.search(
+        r"^\| `[^`]+` \| `[0-9a-f]{64}` \|$", section_match.group(0), re.MULTILINE
+    ):
         count += 1
     if hashlib.sha256(record.read_bytes()).hexdigest() != authorization["rights_record_sha256"]:
         count += 1
@@ -244,14 +165,12 @@ if [ "$expected" -ne "$divergences" ]; then
 	exit 1
 fi
 
-# The report is byte-stable for unchanged release records, stale or exact.
 run_tool status >"$sandbox/status-again.txt" || true
 if ! cmp -s "$sandbox/status.txt" "$sandbox/status-again.txt"; then
 	echo "status output is not byte-stable across runs" >&2
 	exit 1
 fi
 
-# Each writing verb states its own required arguments without doing any work.
 approve_usage="$(run_tool approve --help)"
 case "$approve_usage" in
 *--note*) ;;
@@ -268,15 +187,11 @@ reject() {
 	fi
 }
 
-# A verb is required, and only the five named verbs exist.
 reject
 reject bogus
 reject status --bogus
-# An approval without the operator's instruction note is refused at parse time,
-# before the manifest is opened, so nothing is recorded.
 reject approve
 reject approve --note ""
-# A new publication record needs its provider, id, and catalog named.
 reject add-publication
 reject add-publication --provider gpt
 reject add-publication --provider gpt --id nonesuch-leaf

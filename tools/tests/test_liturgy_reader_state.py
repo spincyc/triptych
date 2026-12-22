@@ -3506,9 +3506,20 @@ class PublicBoundaryTests(unittest.TestCase):
                     self.assertNotIn(sentinel, corpus, f"public data contains {sentinel}")
 
     def test_release_binding_contains_contract_modules_but_no_fixture(self) -> None:
-        release = json.loads((ROOT / "release/public-alpha.json").read_text(encoding="utf-8"))
-        authorization = release["authorizations"]["perpetual-public-repository-2026"]
-        sources = authorization["site_sources"]
+        import importlib.machinery, importlib.util
+
+        loader = importlib.machinery.SourceFileLoader(
+            "liturgy_state_public_alpha", str(ROOT / "tools/public-alpha")
+        )
+        spec = importlib.util.spec_from_loader(loader.name, loader)
+        public_alpha = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(public_alpha)
+        sources = {
+            path.relative_to(ROOT).as_posix()
+            for directory in public_alpha.WEB_BROWSER_DIRECTORIES
+            for path in (ROOT / public_alpha.WEB_BROWSER_ROOT_RELATIVE / directory).glob("*")
+            if path.is_file() and not path.is_symlink() and path.suffix in public_alpha.WEB_BROWSER_SUFFIXES
+        }
         self.assertIn("src/web/browser/liturgy/reader-state.js", sources)
         self.assertIn("src/web/browser/liturgy/reader-state-adapters.js", sources)
         self.assertFalse(any("liturgy-reader-state/v1" in path for path in sources))

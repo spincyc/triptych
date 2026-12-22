@@ -20,12 +20,12 @@ The standing authorization is recorded in `public-alpha.json` and
 authorization without storing PDF hashes. Source identities, reader routes,
 the native-print selection inventory, and `SHA256SUMS` are generated during
 artifact construction. The manifest records `stored_pdfs: false`. The
-historical snapshot hash table in the rights record remains
-audit history; ordinary publication changes do not rewrite it. The exact
-approved site sources are inventoried only in the `site_sources` object of
-`public-alpha.json`; the rights record binds that inventory by one digest,
-defined in its site-source section, which `tools/release-bindings refresh`
-writes and `status` verifies.
+historical snapshot hash table in the rights record remains audit history;
+ordinary publication changes do not rewrite it. Per-file `site_sources`
+SHA-256 mirroring in `public-alpha.json` is retired: `public-alpha.json`
+binds the standing rights record by `rights_record_sha256` (checked by
+`tools/release-bindings status`), while `tools/public-alpha verify` checks
+every rendered output directly against canonical repository sources.
 
 Each publication's own source and research records retain material source,
 rights, safety, edition, jurisdiction, currentness, and scope facts. Catalogs

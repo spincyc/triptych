@@ -1746,25 +1746,17 @@ release attachment, announcement, or promotion.
 
 ## Exact approved reader-facing site sources
 
-The exact approved reader-facing site sources are inventoried once, in the
-`site_sources` object of this authorization in `release/public-alpha.json`:
-every repository path with the SHA-256 of its exact approved bytes. That
-manifest object is the authoritative inventory, and this record does not repeat
-it. Supplements that describe these inputs as inventoried below refer to that
-inventory, which this section reproduced row for row until 4 November 2026 and
-binds by digest since.
+Per-file SHA-256 mirroring (`site_sources` in `release/public-alpha.json` and
+its digest row here) was retired once source-first builds verified every
+rendered artifact directly from canonical repository sources. Supplements that
+describe reader-facing site inputs as inventoried below refer to that
+historical inventory, which this section reproduced row for row until 4
+November 2026, bound by digest until December 2026, and retired thereafter.
 
-The digest below binds the exact approved set. It is the SHA-256 of the UTF-8
-text made of one line `<sha256>  <path>` (two spaces, newline-terminated: the
-`sha256sum` line format) for every `site_sources` entry, sorted by path in
-code-point order. `tools/release-bindings refresh` writes it from the manifest,
-and `tools/release-bindings status` fails while it differs from the manifest.
-To recompute it:
-`jq -r '.authorizations[].site_sources | to_entries | sort_by(.key)[] | "\(.value)  \(.key)"' release/public-alpha.json | sha256sum`.
-
-| Inventory | SHA-256 |
-| --- | --- |
-| `release/public-alpha.json:site_sources` | `3e1028f5aba3db07a445ab3721a781a9dc4aebb72f18d56d26887e666470b5f7` |
+Current artifact inputs are verified directly from canonical repository sources
+by site verification and published in the built artifact's `SHA256SUMS` and
+`PUBLICATION-MANIFEST.json`. `release/public-alpha.json` retains the standing
+policy authorization and binds this rights record by `rights_record_sha256`.
 
 ## Operational controls
 

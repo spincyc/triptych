@@ -142,10 +142,10 @@ class PublicAlphaBrowserProductsTest(unittest.TestCase):
         self.assertTrue((output / "browse/bibles.json").is_file())
         self.assertTrue((output / "browse/structure/sources/index.json").is_file())
         self.assertTrue((output / "sources/index.html").is_file())
-        recorded = self.manifest["authorizations"]["test-authorization"]["site_sources"]
-        self.assertTrue(self.bindings <= recorded.keys())
+        recognized = self.tool.site_source_paths(self.manifest)
+        self.assertTrue(self.bindings <= recognized)
         self.assertFalse(any(path.startswith((".scratch/", "build/", "src/web/data/"))
-                             for path in recorded))
+                             for path in recognized))
         artifact = json.loads((output / "PUBLICATION-MANIFEST.json").read_text())
         self.assertEqual(artifact["browser_data"], {
             "driver": "make/browser-data.mk", "identity": "a" * 64,

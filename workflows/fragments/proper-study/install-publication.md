@@ -34,19 +34,14 @@ canonical publication marker using the primary-provider rule in
 `release/public-alpha.json`. Do not create extra rows for companions or links
 to absent PDFs.
 
-Refresh the deterministic document catalog and source/release inventories with
-their owning tools. Serialize shared catalog and release-manifest writes with
-the coordinator when other productions are active. Follow the repository's
-scoped release-refresh rule; do not adopt unrelated concurrent changes.
 Once all three output declarations and release decisions exist, run
 `tools/tpt web-edition check --leaf {provider}/{proper}`. Then record and check
 the complete browser products with `tools/browser-products record` and
 `tools/browser-products check`, following `guidance/web-data.md`. This is the
 aggregate publication checkpoint, including source, Catena/paragraph and web
 reader families; source registration checked only its strict working projection.
-Do not adopt a partial descriptor or bypass a failed family. Complete the
-scoped release-binding refresh against the resulting current products before
-the terminal publication gates.
+Do not adopt a partial descriptor or bypass a failed family. Ordinary leaf
+publications do not rewrite `release/public-alpha.json` or its rights record.
 Record completed source and web reviews and publication facts in the production
 audit using actual engine results and receipts, never invented acceptance.
 

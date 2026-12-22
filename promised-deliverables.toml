@@ -1429,11 +1429,10 @@ state = "complete"
 
   [[deliverables.requirements]]
   id = "greek-source-records"
-  criterion = "Include the Greek 2 Maccabees verse table and its TEI source record in the release inventory and verify the assembled Pages artifact."
+  criterion = "Include the Greek 2 Maccabees verse table and its TEI source record in the source library and verify the assembled Pages artifact."
   status = "pass"
-  check = "contains"
-  path = "release/public-alpha.json"
-  needle = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/verse-text-tlg0527.tlg024.1st1k-grc1-4309b442/artifact.toml"
+  check = "path_exists"
+  path = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/verse-text-tlg0527.tlg024.1st1k-grc1-4309b442/artifact.toml"
   evidence = [
     "PROJECT-WORK.md",
     "release/public-alpha.json",
@@ -1445,9 +1444,8 @@ state = "complete"
   id = "greek-tei-source"
   criterion = "Retain the source record for the TEI edition from which the 2 Maccabees table was derived."
   status = "pass"
-  check = "contains"
-  path = "release/public-alpha.json"
-  needle = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/tei-tlg0527.tlg024.1st1k-grc1-cdfe0b30/artifact.toml"
+  check = "path_exists"
+  path = "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/tei-tlg0527.tlg024.1st1k-grc1-cdfe0b30/artifact.toml"
   evidence = [
     "release/public-alpha.json",
     "src/sources/works/swete/old-testament-in-greek/editions/first1kgreek-tei-ed91552c/artifacts/tei-tlg0527.tlg024.1st1k-grc1-cdfe0b30/artifact.toml",

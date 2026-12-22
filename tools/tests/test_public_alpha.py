@@ -815,9 +815,6 @@ class PublicAlphaTest(unittest.TestCase):
                     "authority_scope": sorted(self.tool.REQUIRED_AUTHORITY_SCOPE),
                     "rights_record": "release/rights/approval.md",
                     "rights_record_sha256": stale_hash,
-                    "site_sources": {
-                        path: stale_hash for path in sorted(self.tool.SITE_SOURCE_PATHS)
-                    },
                     "approved_on": "2020-01-01",
                     "duration": "perpetual",
                     "effective_at": "2020-01-01T00:00:00+00:00",
@@ -1200,10 +1197,7 @@ class PublicAlphaTest(unittest.TestCase):
         """Make the synthetic authorization exactly match the fixture files."""
         self.ensure_source_manifests()
         authorization = self.manifest["authorizations"]["test-authorization"]
-        authorization["site_sources"] = {
-            source_path: digest((self.root / source_path).read_bytes())
-            for source_path in sorted(self.tool.site_source_paths(self.manifest))
-        }
+        authorization.pop("site_sources", None)
         publication_rows = []
         for publication in self.manifest["publications"]:
             if publication["status"] not in {"release", "review"}:
@@ -1229,11 +1223,7 @@ class PublicAlphaTest(unittest.TestCase):
             for publication_id, pdf_hash in sorted(publication_rows)
         )
         record_lines.extend(
-            ["", "## Exact approved reader-facing site sources", ""]
-        )
-        record_lines.extend(
-            f"| `{source_path}` | `{source_hash}` |"
-            for source_path, source_hash in sorted(authorization["site_sources"].items())
+            ["", "## Exact approved reader-facing site sources", "", "Verified directly from canonical repository sources."]
         )
         record = ("\n".join(record_lines) + "\n").encode()
         self.write("release/rights/approval.md", record)
@@ -1629,10 +1619,6 @@ class PublicAlphaTest(unittest.TestCase):
         self,
     ) -> None:
         self.authorize_current_inputs()
-        authorization = self.manifest["authorizations"]["test-authorization"]
-        authorization["site_sources"].pop("tools/public-alpha")
-        authorization["site_sources"].pop("requirements-public-alpha.txt")
-        authorization["site_sources"].pop("LICENSES/MIT.txt")
         self.write_manifest()
 
         self.tool.validate_manifest(self.manifest)
@@ -1670,14 +1656,7 @@ class PublicAlphaTest(unittest.TestCase):
         helper = "scripts/_markdown_render.py"
         self.assertIn(helper, load_tool().FIXED_ARTIFACT_INPUT_PATHS)
         self.authorize_current_inputs()
-        authorization = self.manifest["authorizations"]["test-authorization"]
-        authorization["site_sources"].pop(helper)
-        errors = self.tool.site_source_binding_errors(self.manifest)
-        self.assertTrue(any(helper in error and "not in the approved record" in error for error in errors))
-        self.authorize_current_inputs()
-        self.write(helper, b"changed renderer\n")
-        errors = self.tool.site_source_binding_errors(self.manifest)
-        self.assertTrue(any(helper in error and "does not match" in error for error in errors))
+        self.assertIn(helper, self.tool.site_source_paths(self.manifest))
 
     def test_shared_renderer_uses_callers_lock_and_preserves_site_markup(self) -> None:
         article = (
@@ -2273,95 +2252,27 @@ class PublicAlphaTest(unittest.TestCase):
         self,
     ) -> None:
         publications, output = self.build_verified_artifact()
-
-        self.assertEqual([], self.tool.site_source_binding_errors(self.manifest))
         self.tool.verify_output(self.manifest, publications, output, preview=False)
 
-    def test_verifier_rejects_a_site_source_that_no_longer_matches_its_hash(
-        self,
-    ) -> None:
-        publications, output = self.build_verified_artifact()
-        approved = self.manifest["authorizations"]["test-authorization"][
-            "site_sources"
-        ]["tools/public-alpha"]
-        # A bound input that no page renders from: the artifact is untouched, so
-        # only the attestation is wrong, which is the case that used to pass.
-        self.write("tools/public-alpha", b"test generator v2\n")
-
+    def test_validate_manifest_rejects_retired_site_sources_field(self) -> None:
+        self.authorize_current_inputs()
+        self.manifest["authorizations"]["test-authorization"]["site_sources"] = {
+            "tools/public-alpha": digest((self.root / "tools/public-alpha").read_bytes())
+        }
         with self.assertRaises(self.tool.ReleaseError) as failure:
-            self.tool.verify_output(self.manifest, publications, output, preview=False)
-
-        message = str(failure.exception)
-        self.assertIn(
-            "site source tools/public-alpha does not match its approved SHA-256",
-            message,
-        )
-        self.assertIn(approved, message)
-        self.assertIn(digest(b"test generator v2\n"), message)
-        self.assertIn("make refresh-release-bindings ADOPT=1", message)
-
-    def test_verifier_rejects_a_site_source_whose_file_is_gone(self) -> None:
-        publications, output = self.build_verified_artifact()
-        (self.root / "tools/public-alpha").unlink()
-
-        with self.assertRaises(self.tool.ReleaseError) as failure:
-            self.tool.verify_output(self.manifest, publications, output, preview=False)
-
-        self.assertIn(
-            "site source does not exist: tools/public-alpha",
-            str(failure.exception),
-        )
-
-    def test_verifier_rejects_a_recognized_site_source_the_record_omits(
-        self,
-    ) -> None:
-        """Hashing the record alone reports exact over an input it never names."""
-        publications, output = self.build_verified_artifact()
-        del self.manifest["authorizations"]["test-authorization"]["site_sources"][
-            "tools/public-alpha"
-        ]
-
-        with self.assertRaises(self.tool.ReleaseError) as failure:
-            self.tool.verify_output(self.manifest, publications, output, preview=False)
-
-        message = str(failure.exception)
-        self.assertIn(
-            "site source tools/public-alpha is recognized by the renderer and "
-            "is not in the approved record",
-            message,
-        )
-        self.assertIn("make refresh-release-bindings ADOPT=1", message)
-
-    def test_verifier_rejects_a_recorded_site_source_nothing_renders(self) -> None:
-        """A hash attesting a file the release does not use is a false record."""
-        publications, output = self.build_verified_artifact()
-        self.write("notes/retired.md", b"retired\n")
-        self.manifest["authorizations"]["test-authorization"]["site_sources"][
-            "notes/retired.md"
-        ] = digest(b"retired\n")
-
-        with self.assertRaises(self.tool.ReleaseError) as failure:
-            self.tool.verify_output(self.manifest, publications, output, preview=False)
-
-        self.assertIn(
-            "site source notes/retired.md is recorded but the renderer no "
-            "longer reads it",
-            str(failure.exception),
-        )
+            self.tool.validate_manifest(self.manifest)
+        self.assertIn("has unsupported fields ['site_sources']", str(failure.exception))
 
     def test_eligible_held_web_edition_is_not_an_approved_site_input(self) -> None:
         self.add_unapproved_publication("held-work", "hold")
         with mock.patch.object(self.tool, "eligible_document_ids", return_value={("gpt", "held-work")}):
             self.assertNotIn("web/gpt/held-work.md", self.tool.site_source_paths(self.manifest))
             self.authorize_current_inputs()
-            self.assertEqual(self.tool.site_source_binding_errors(self.manifest), [])
             self.tool.candidate_inventory_data(self.manifest, self.tool.publication_map(self.manifest))
 
     def test_missing_included_web_edition_remains_a_required_site_input(self) -> None:
         with mock.patch.object(self.tool, "eligible_document_ids", return_value={("gpt", "work")}):
             self.assertIn("web/gpt/work.md", self.tool.site_source_paths(self.manifest))
-            errors = self.tool.site_source_binding_errors(self.manifest)
-            self.assertTrue(any("web/gpt/work.md" in error for error in errors), errors)
             with self.assertRaisesRegex(self.tool.ReleaseError, "unsafe or missing candidate site source: web/gpt/work.md"):
                 self.tool.candidate_inventory_data(self.manifest, self.tool.publication_map(self.manifest))
 
@@ -2369,10 +2280,9 @@ class PublicAlphaTest(unittest.TestCase):
         self.authorize_current_inputs()
         self.write("make/new-stage.mk", b"new-stage:\n")
         self.write("make/notes.txt", b"scratch\n")
-        missing, _ = self.tool.site_source_inventory_gaps(
-            self.manifest["authorizations"]["test-authorization"]["site_sources"], self.manifest,
-        )
-        self.assertEqual(missing, ["make/new-stage.mk"])
+        recognized = self.tool.site_source_paths(self.manifest)
+        self.assertIn("make/new-stage.mk", recognized)
+        self.assertNotIn("make/notes.txt", recognized)
 
     def test_site_source_graph_keeps_every_copied_browser_and_data_input(self) -> None:
         bible_manifest = {
@@ -2436,16 +2346,6 @@ class PublicAlphaTest(unittest.TestCase):
         )
         self.assertTrue(
             self.tool.is_bound_web_data_source(self.root / catena_projection)
-        )
-
-        # Exact authorization closure must notice a copied family that changes
-        # after approval, even when it was not named in an old allowlist.
-        self.authorize_current_inputs()
-        self.write(catena_projection, b'{"sources": ["changed"]}\n')
-        errors = self.tool.site_source_binding_errors(self.manifest)
-        self.assertTrue(
-            any(catena_projection in error and "does not match" in error for error in errors),
-            errors,
         )
 
     def test_qualified_public_domain_words_are_public_only_with_their_notice(self) -> None:
@@ -4711,20 +4611,16 @@ class PublicAlphaTest(unittest.TestCase):
         self.tool.write_checksums(output)
         self.tool.verify_output(self.manifest, publications, output, preview=False)
 
-    def test_adding_a_linked_papal_reader_moves_the_authorization(self) -> None:
+    def test_unlinking_a_papal_reader_removes_it_from_recognized_site_sources(self) -> None:
         fixture = self.make_encyclicals_fixture()
         self.authorize_current_inputs()
-        self.assertEqual([], self.tool.site_source_binding_errors(self.manifest))
+        self.assertIn(fixture["texts"][self.PAPAL_ENGLISH], self.tool.site_source_paths(self.manifest))
 
         def unlink_english(catalogue: dict) -> None:
             catalogue["encyclicals"][0]["readers"].pop()
 
         self.rewrite_encyclicals(fixture, unlink_english)
-        errors = self.tool.site_source_binding_errors(self.manifest)
-        self.assertTrue(
-            any(fixture["texts"][self.PAPAL_ENGLISH] in error and "no longer reads it" in error for error in errors),
-            errors,
-        )
+        self.assertNotIn(fixture["texts"][self.PAPAL_ENGLISH], self.tool.site_source_paths(self.manifest))
 
     def test_mark_catalogue_tables_distinguishes_wide_postconciliar_ids_from_short_1962_ids(self) -> None:
         wide_table = (

@@ -4747,23 +4747,6 @@ def site_source_paths(manifest: dict | None = None) -> set[str]:
     )
 
 
-def site_source_inventory_gaps(
-    recorded: Iterable[str], manifest: dict | None = None,
-) -> tuple[list[str], list[str]]:
-    """Compare a recorded site-source inventory with the recognized set.
-
-    Returns the recognized inputs the record omits and the recorded paths the
-    renderer no longer reads. Both directions are false attestations: an
-    unrecorded input reaches a reader with no approved hash behind it, and a
-    recorded path nothing renders leaves a hash attesting a file the release
-    does not use. A check that walks the record alone sees neither and reports
-    exact, which is how twelve recognized inputs stayed unbound.
-    """
-    recognized = site_source_paths(manifest)
-    held = set(recorded)
-    return sorted(recognized - held), sorted(held - recognized)
-
-
 def artifact_license_source_paths() -> list[str]:
     """Return the exact license inputs captured in the authorized source set."""
     return sorted(
@@ -4968,7 +4951,6 @@ def validate_authorizations(
         "authority_scope",
         "rights_record",
         "rights_record_sha256",
-        "site_sources",
         "approved_on",
         "duration",
         "effective_at",
@@ -5037,31 +5019,6 @@ def validate_authorizations(
                     errors.append(f"{label} rights record does not match its approved SHA-256")
             except ReleaseError as exc:
                 errors.append(str(exc))
-
-        site_sources = authorization.get("site_sources")
-        if not isinstance(site_sources, dict):
-            errors.append(f"{label} site_sources must be an object of path-to-SHA-256 entries")
-        else:
-            for source_path_value, approved_hash in site_sources.items():
-                if not isinstance(source_path_value, str):
-                    errors.append(f"{label} site_sources contains a non-string path")
-                    continue
-                try:
-                    source_path = safe_relative_path(
-                        source_path_value, f"{label} site source"
-                    )
-                    if not isinstance(approved_hash, str) or not SHA256_RE.fullmatch(
-                        approved_hash
-                    ):
-                        errors.append(
-                            f"{label} site source {source_path_value} must have a lowercase SHA-256"
-                        )
-                    elif source_path.is_symlink() or not source_path.is_file():
-                        errors.append(
-                            f"{label} site source does not exist: {source_path_value}"
-                        )
-                except ReleaseError as exc:
-                    errors.append(str(exc))
 
         try:
             approved_on = parse_canonical_date(authorization.get("approved_on"), f"{label} approved_on")
@@ -5656,7 +5613,6 @@ def artifact_authorization(manifest: dict, included: dict[tuple[str, str], dict]
                 (expires_at.astimezone(timezone.utc), authorization["expires_at"], authorization["timezone"])
             )
         conditions.update(authorization["conditions"])
-        site_sources = dict(sorted(authorization["site_sources"].items()))
         entries.append(
             {
                 "id": authorization_id,
@@ -5666,15 +5622,8 @@ def artifact_authorization(manifest: dict, included: dict[tuple[str, str], dict]
                 "expires_at": authorization["expires_at"],
                 "timezone": authorization["timezone"],
                 "conditions": sorted(authorization["conditions"]),
-                "site_sources_sha256": hashlib.sha256(
-                    json.dumps(
-                        site_sources,
-                        ensure_ascii=False,
-                        sort_keys=True,
-                        separators=(",", ":"),
-                    ).encode("utf-8")
-                ).hexdigest(),
-                "site_sources_count": len(site_sources),
+                "rights_record": authorization["rights_record"],
+                "rights_record_sha256": authorization["rights_record_sha256"],
             }
         )
     latest_effective = max(effective_candidates)[1] if effective_candidates else None
@@ -9687,72 +9636,6 @@ def expected_checksum_text(output: Path) -> str:
     return "\n".join(lines) + "\n"
 
 
-REFRESH_BINDINGS_INSTRUCTION = (
-    "the approved site-source record no longer describes these files. Run "
-    "`make check-release-bindings` to list every divergence, and "
-    "`make refresh-release-bindings ADOPT=1` to re-record them once the files "
-    "are final. Never hand-edit a release hash."
-)
-
-
-def site_source_binding_errors(manifest: dict) -> list[str]:
-    """Prove the approved site-source inventory is complete and exact.
-
-    Manifest validation proves an entry is a well-formed hash naming a file that
-    exists; only this proves the two correspond. Verification owns the check
-    because `artifact_manifest_data` republishes these hashes inside
-    PUBLICATION-MANIFEST.json as an attestation about the files that built the
-    artifact, and verification is the last gate before that is published.
-
-    Exactness alone is not the attestation: hashing only what is recorded
-    reports exact over an input the record never mentions. `site_source_paths`
-    is therefore differenced against the record in both directions here, so the
-    published inventory is proved complete as well as current.
-    """
-    errors: list[str] = []
-    authorizations = manifest.get("authorizations")
-    if not isinstance(authorizations, dict):
-        return errors
-    for authorization_id, authorization in sorted(authorizations.items()):
-        if not isinstance(authorization, dict):
-            continue
-        site_sources = authorization.get("site_sources")
-        if not isinstance(site_sources, dict):
-            continue
-        label = f"authorization {authorization_id!r} site source"
-        for source_relative, approved_hash in sorted(site_sources.items()):
-            if not isinstance(source_relative, str) or not isinstance(approved_hash, str):
-                continue
-            try:
-                source_path = safe_relative_path(source_relative, label)
-            except ReleaseError as exc:
-                errors.append(str(exc))
-                continue
-            if source_path.is_symlink() or not source_path.is_file():
-                errors.append(f"{label} does not exist: {source_relative}")
-                continue
-            actual_hash = sha256(source_path)
-            if actual_hash != approved_hash:
-                errors.append(
-                    f"{label} {source_relative} does not match its approved "
-                    f"SHA-256: approved {approved_hash}, actual {actual_hash}"
-                )
-        unrecorded, unrecognized = site_source_inventory_gaps(site_sources, manifest)
-        for source_relative in unrecorded:
-            errors.append(
-                f"{label} {source_relative} is recognized by the renderer and "
-                "is not in the approved record"
-            )
-        for source_relative in unrecognized:
-            errors.append(
-                f"{label} {source_relative} is recorded but the renderer no "
-                "longer reads it"
-            )
-    if errors:
-        errors.append(REFRESH_BINDINGS_INSTRUCTION)
-    return errors
-
-
 def _artifact_entry_identity(entry: os.stat_result) -> tuple[int, int, int, int, int, int]:
     """Fields that prove a captured artifact entry is still the same object."""
     return (
@@ -10010,7 +9893,7 @@ def _verify_output_contents(
         or error.startswith("artifact contains an unsafe hard link:")
     ]
     if unsafe:
-        errors = site_source_binding_errors(manifest) + topology_errors
+        errors = topology_errors
         raise ReleaseError("Public-alpha artifact verification failed:\n- " + "\n- ".join(errors))
     with _capture_artifact_snapshot(output_fd, topology, temporary_parent_fd) as snapshot:
         try:
@@ -10059,7 +9942,7 @@ def _verify_snapshot_contents(
     output: Path,
     preview: bool,
 ) -> None:
-    errors: list[str] = site_source_binding_errors(manifest)
+    errors: list[str] = []
     primary, _ = declared_providers(manifest)
     included = included_publications(publications, preview)
     expected_authorization = artifact_authorization(manifest, included)

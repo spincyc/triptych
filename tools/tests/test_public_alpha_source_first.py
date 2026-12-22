@@ -149,7 +149,7 @@ class PublicAlphaSourceFirstTest(unittest.TestCase):
         )
         self.assertNotIn("inputs", artifact["publications"][0]["source_identity"]["render"])
         self.assertNotIn("site_sources", artifact["authorization"]["authorizations"][0])
-        self.assertIn("site_sources_sha256", artifact["authorization"]["authorizations"][0])
+        self.assertIn("rights_record_sha256", artifact["authorization"]["authorizations"][0])
         self.assertNotIn("pdf_sha256", artifact["publications"][0])
         self.assertEqual(candidate["publications"][0]["source"], "src/gpt/work/main.tex")
 
@@ -226,7 +226,7 @@ class PublicAlphaSourceFirstTest(unittest.TestCase):
             with self.assertRaises(self.tool.ReleaseError) as failure:
                 self.tool.verify_output(self.manifest, publications, output, preview=False)
 
-        self.assertIn("src/gpt/work/main.tex does not match its approved SHA-256", str(failure.exception))
+        self.assertIn("artifact manifest does not exactly match the release policy", str(failure.exception))
 
     def test_manifest_mutation_changes_identity_and_rejects_prior_site_binding(self) -> None:
         with self.without_pdf_dependencies():
@@ -242,7 +242,7 @@ class PublicAlphaSourceFirstTest(unittest.TestCase):
             with self.assertRaises(self.tool.ReleaseError) as failure:
                 self.tool.verify_output(self.manifest, publications, output, preview=False)
 
-        self.assertIn("src/gpt/work/publication.toml does not match its approved SHA-256", str(failure.exception))
+        self.assertIn("artifact manifest does not exactly match the release policy", str(failure.exception))
 
     def test_missing_or_unknown_publication_declaration_is_rejected(self) -> None:
         path = self.root / "src/gpt/work/publication.toml"
@@ -408,7 +408,7 @@ class PublicAlphaSourceFirstTest(unittest.TestCase):
                 self.assertNotIn(held["url"], text, path.relative_to(output).as_posix())
                 self.assertNotIn(held["filename"], text, path.relative_to(output).as_posix())
 
-    def test_archive_index_mutation_invalidates_approved_site_binding(self) -> None:
+    def test_archive_index_mutation_invalidates_verified_site_artifact(self) -> None:
         index = self.write_print_archive("work")
         with self.without_pdf_dependencies():
             publications, output = self.build_verified()
@@ -417,7 +417,7 @@ class PublicAlphaSourceFirstTest(unittest.TestCase):
             with self.assertRaises(self.tool.ReleaseError) as failure:
                 self.tool.verify_output(self.manifest, publications, output, preview=False)
 
-        self.assertIn("release/print-archive.json does not match its approved SHA-256", str(failure.exception))
+        self.assertIn("artifact manifest does not exactly match the release policy", str(failure.exception))
 
     def test_archive_page_receipt_binds_historical_count_without_reading_pdf(self) -> None:
         index = self.write_print_archive("work")
@@ -443,10 +443,6 @@ class PublicAlphaSourceFirstTest(unittest.TestCase):
         self.assertEqual(artifact["publications"][0]["archived_pdf"]["snapshot"], index["snapshot"])
         receipt_path = "release/print-archive-pages.json"
         self.assertIn(receipt_path, self.tool.site_source_paths(self.manifest))
-        self.assertEqual(
-            self.manifest["authorizations"]["test-authorization"]["site_sources"][receipt_path],
-            fixtures.digest((self.root / receipt_path).read_bytes()),
-        )
         self.assertFalse((self.root / "pdf").exists())
         self.assertFalse(list(output.rglob("*.pdf")))
 
@@ -500,19 +496,17 @@ class PublicAlphaSourceFirstTest(unittest.TestCase):
         with self.assertRaisesRegex(self.tool.ReleaseError, "no controlling archive index"):
             self.tool.archived_prints()
 
-    def test_archive_page_receipt_change_independently_invalidates_site_binding(self) -> None:
+    def test_archive_page_receipt_change_independently_invalidates_verified_site(self) -> None:
         index = self.write_print_archive("work")
         receipt = self.write_archive_pages(index)
         with self.without_pdf_dependencies():
             publications, output = self.build_verified()
-            artifact = json.loads((output / "PUBLICATION-MANIFEST.json").read_text())
-            receipt["method"] = "A revised synthetic measurement description."
+            receipt["publications"][0]["pages"] = 24
             self.fixture.write_json("release/print-archive-pages.json", receipt)
-            self.assertEqual(self.tool.artifact_manifest_data(self.manifest, publications, False), artifact)
             with self.assertRaises(self.tool.ReleaseError) as failure:
                 self.tool.verify_output(self.manifest, publications, output, preview=False)
 
-        self.assertIn("release/print-archive-pages.json does not match its approved SHA-256", str(failure.exception))
+        self.assertIn("artifact manifest does not exactly match the release policy", str(failure.exception))
 
     def test_dedicated_scratch_output_builds_and_verifies_without_changing_sources(self) -> None:
         self.tool.OUTPUT_ROOT = self.root / ".scratch/site-artifacts"

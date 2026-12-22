@@ -1235,21 +1235,12 @@ licences and the reading-plan PDFs — so the ~40 browser CSS/JS files are check
 for presence but not for content against their hash-bound sources. The roadmap
 has been compensating by hand with post-deploy byte-parity checks.
 
-**The SHA-256 release bindings.** `release/public-alpha.json` carries 375
-`site_sources` path-to-hash pairs, among them **53 files under
-`src/web/browser/**`** plus `src/web/data/bibles.json` (54 under `src/web/` in
-total), `release/public-alpha/layout.html`,
-`release/public-alpha/assets/site.css`, and `tools/public-alpha` itself.
-(One recon lane reported 53 and another 54; both are right about different
-things, and the counts above are what the file contains at this SHA.)
-`site_source_binding_errors()` (`:2971`) differences the record against
-`site_source_paths()` (`:769`) **in both directions**, so an unrecorded input
-and a recorded-but-unread path are both errors. A new `shared/foo.css` is picked
-up automatically by `web_data_files()` and therefore fails `verify` until
-re-approved. The fix is `make refresh-release-bindings ADOPT=1` — never a
-hand-edited hash — and never `ADOPT=1` while another lane is working, because
-several agents share one working copy. `release/rights/public-alpha-2026-07-15.md`
-moves with it.
+**The SHA-256 release bindings (retired December 2026).** `release/public-alpha.json`
+formerly carried per-file `site_sources` path-to-hash pairs and required
+`make refresh-release-bindings` after edits under `src/web/browser/`. That
+per-file mirror is retired: `release/public-alpha.json` now holds only policy
+metadata and `rights_record_sha256`, while `tools/public-alpha verify` checks
+every rendered file directly from canonical repository sources.
 
 **Promised-deliverable paths that cannot be deleted.**
 `tools/check-promised-deliverables` fails if any `owner` path or any `pass`
@@ -2061,29 +2052,15 @@ This is the derive-once rule in `guidance/the-shape.md` applied to the one place
 the repository still restates a list six times. It is not a visual decision and
 it needs no design contract.
 
-### 17.4 Refreshing the release bindings without signing someone else's work
+### 17.4 Release records (per-file `site_sources` mirror retired)
 
-Fifty-three files under `src/web/browser/` are SHA-256-bound. The refresh is the
-likeliest way two parallel branches corrupt each other, because an unfiltered
-run signs whatever a sibling has mid-flight, and a signature means someone
-reviewed those bytes.
-
-The procedure: be the only agent in your own checkout; refresh immediately
-before the landing commit, never mid-flight; confirm `git status --short` shows
-only your paths; then
-
-    make refresh-release-bindings ONLY="src/web/browser/<surface>"
-
-`ONLY` alone cannot see a file you *added* or *deleted*, because the refresh
-iterates the recorded set. Adding or removing a browser `.html`, `.css` or `.js`
-needs `ADOPT=1 ONLY="…"` — and then an audit, because `ADOPT=1` will also adopt
-a sibling's new files and retire paths they deleted.
-
-Verify with `make check-release-bindings`, then `make public-preview` and
-`make verify-public-preview`, which is the only place link verification runs.
-Never use `ADOPT=1` without `ONLY`, and never run `approve-release`. On a merge
-conflict in either record, take either side and re-run the filtered refresh: the
-hash is a pure function of the tree, so the record is derived, not negotiated.
+Per-file `site_sources` mirroring in `release/public-alpha.json` was retired
+in December 2026. Editing files under `src/web/browser/` no longer requires
+running `make refresh-release-bindings` or touching `release/public-alpha.json`.
+Verify browser changes with `make public-preview` and
+`make verify-public-preview` (and `make check-release-bindings` only if the
+standing rights record itself was edited). Never run `approve-release` without
+explicit maintainer instruction.
 
 ### 17.5 What each branch must run, and what is already red
 

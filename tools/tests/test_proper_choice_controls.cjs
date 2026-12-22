@@ -369,26 +369,13 @@ test('existing print rules hide native controls and the Day controller stays wit
     new vm.Script(source(name), {filename: name});
 });
 
-test('both entrances load the single control owner before the thin shell and match expected asset hashes', () => {
-  const crypto = require('node:crypto');
-  // Scratch candidates may supply a nonauthoritative local inventory fixture;
-  // root owns regeneration of the actual publication bindings before landing.
-  const inventory = JSON.parse(fs.readFileSync(path.join(uiRoot, 'release/public-alpha.json'), 'utf8'));
-  function sourceHash(object, wanted) {
-    if (!object || typeof object !== 'object') return [];
-    return Object.entries(object).flatMap(([key, value]) =>
-      key === wanted ? [value] : sourceHash(value, wanted));
-  }
+test('both entrances load the single control owner before the thin shell', () => {
   const helperTag = '<script src="source-choice-controls.js"></script>';
   const shellTag = '<script src="reader-shell.js"></script>';
   for (const name of ['day.html', 'day-reader.html', 'index.html', 'propers-reader.html', 'reader-visual-reset-day.html', 'reader-visual-reset-propers.html']) {
     const page = source(name);
     assert.equal(page.split(helperTag).length - 1, 1);
     assert(page.indexOf(helperTag) < page.indexOf(shellTag));
-  }
-  for (const name of ['source-choice-controls.js', 'reader-shell.js', 'day.html', 'day-reader.html', 'index.html', 'propers-reader.html', 'reader-visual-reset-day.html', 'reader-visual-reset-propers.html']) {
-    const key = 'src/web/browser/liturgy/' + name;
-    assert.deepEqual(sourceHash(inventory, key), [crypto.createHash('sha256').update(source(name)).digest('hex')]);
   }
   for (const name of ['properChoiceRequest', 'properChoiceRemovals', 'renderProperChoice'])
     assert.equal(source('reader-shell.js').includes('function ' + name + '('), false);

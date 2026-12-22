@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Deterministic site-authorization and per-publication alpha bookkeeping.
 
-Publication PDF hashes are generated into the built artifact and checksums;
-ordinary publication work never rewrites the shared manifest or rights table.
-``refresh`` maintains only site-wide authorization inputs and their record.
-``add-publication`` creates one independently writable alpha record.
+Publication PDF hashes and per-file site source mirrors are not stored in the
+shared release manifest; ``tools/public-alpha verify`` checks every rendered
+artifact directly against canonical repository sources and publishes exact
+hashes in ``SHA256SUMS`` and ``PUBLICATION-MANIFEST.json``.
+``refresh`` keeps ``release/public-alpha.json`` bound to its rights record via
+``rights_record_sha256``. ``add-publication`` creates one independently
+writable alpha record.
 """
 
 from __future__ import annotations
@@ -12,14 +15,12 @@ from __future__ import annotations
 import argparse
 import datetime
 import hashlib
-import importlib.machinery
-import importlib.util
 import json
 import re
 import sys
 import zoneinfo
 from pathlib import Path
-from typing import NamedTuple
+
 # Shared CLI helpers live outside tools/ so that tmt's registry scan, which
 # requires every file in tools/ to be a registered tool, stays clean.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -39,12 +40,10 @@ EXAMPLES = {
             (
                 "exact: 0 stale binding(s)",
             ),
-            "exit 1, ending `stale: 19 stale binding(s)`: every recorded site "
-            "source is hashed and compared, and each divergence names the "
-            "recorded and the actual digest. The record is also differenced "
-            "against the renderer's recognized set both ways, so an input "
-            "nobody recorded prints `unrecorded` and an entry nothing renders "
-            "prints `unrecognized`. `refresh` is what re-records them",
+            "exit 1, ending `stale: N stale binding(s)` when the rights record "
+            "hash diverges, a retired site_sources mirror remains, or a "
+            "publication record is invalid. `refresh` updates "
+            "`rights_record_sha256` after an intentional rights-record edit",
         ),
         Example(
             "tools/release-bindings status --help",
@@ -64,20 +63,16 @@ EXAMPLES = {
             (
                 "exact: 0 stale binding(s)",
             ),
-            "read-only first: `status` names exactly what `refresh` would "
-            "rewrite, from the same comparison, without writing anything",
+            "read-only first: `status` reports whether `rights_record_sha256` "
+            "or retired site-source bookkeeping needs refreshing",
         ),
         Example(
             "tools/release-bindings refresh",
             (
-                "refreshed site tools/public-alpha",
-                "refreshed rights tables release/rights/public-alpha-2026-07-15.md",
-                "refreshed rights_record_sha256",
-                "... 1 more line",
+                "release bindings exact: 0 change(s)",
             ),
-            "WRITES release/. Captured on a settled tree, which is why it moved "
-            "so little; run against the nineteen divergences above it re-records "
-            "every one of them, sweeping in whatever else is mid-flight",
+            "WRITES release/ only when `rights_record_sha256` is stale or a "
+            "retired per-file `site_sources` mirror remains in the manifest",
         ),
     ),
     "migrate-publications": (
@@ -138,40 +133,34 @@ UNAVAILABLE = {
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "release" / "public-alpha.json"
-PUBLIC_ALPHA = Path(__file__).with_name("public-alpha")
 
 SNAPSHOT_HEADER = "## Exact approved snapshots"
 SITE_HEADER = "## Exact approved reader-facing site sources"
-# The one row the site-source section keeps. Its shape, a backticked name and a
-# backticked SHA-256, is the generated-row shape `scripts/_browser_data.py`
-# omits from the rights record's fingerprint, so a refresh that moves only
-# the digest leaves browser data current, exactly as the per-path rows did.
 SITE_DIGEST_NAME = "release/public-alpha.json:site_sources"
 SITE_DIGEST_ROW = re.compile(
     r"^\| `" + re.escape(SITE_DIGEST_NAME) + r"` \| `([0-9a-f]{64})` \|$",
     flags=re.MULTILINE,
 )
-# Fixed prose: only the digest in the row below it ever changes. Until
-# 2026-11-04 this section repeated every (path, SHA-256) pair of the manifest's
-# `site_sources`, some 24,000 rows rewritten on every refresh; the manifest is
-# now the only copy and the record binds it by `site_source_digest`.
+LEGACY_SITE_TABLE_ROW = re.compile(
+    r"^\| `[^`]+` \| `[0-9a-f]{64}` \|$",
+    flags=re.MULTILINE,
+)
 SITE_SECTION_PROSE = """\
-The exact approved reader-facing site sources are inventoried once, in the
-`site_sources` object of this authorization in `release/public-alpha.json`:
-every repository path with the SHA-256 of its exact approved bytes. That
-manifest object is the authoritative inventory, and this record does not repeat
-it. Supplements that describe these inputs as inventoried below refer to that
-inventory, which this section reproduced row for row until 4 November 2026 and
-binds by digest since.
+Per-file SHA-256 mirroring (`site_sources` in `release/public-alpha.json` and
+its digest row here) was retired once source-first builds verified every
+rendered artifact directly from canonical repository sources. Supplements that
+describe reader-facing site inputs as inventoried below refer to that
+historical inventory, which this section reproduced row for row until 4
+November 2026, bound by digest until December 2026, and retired thereafter.
 
-The digest below binds the exact approved set. It is the SHA-256 of the UTF-8
-text made of one line `<sha256>  <path>` (two spaces, newline-terminated: the
-`sha256sum` line format) for every `site_sources` entry, sorted by path in
-code-point order. `tools/release-bindings refresh` writes it from the manifest,
-and `tools/release-bindings status` fails while it differs from the manifest.
-To recompute it:
-`jq -r '.authorizations[].site_sources | to_entries | sort_by(.key)[] | "\\(.value)  \\(.key)"' release/public-alpha.json | sha256sum`.
+Current artifact inputs are verified directly from canonical repository sources
+by site verification and published in the built artifact's `SHA256SUMS` and
+`PUBLICATION-MANIFEST.json`. `release/public-alpha.json` retains the standing
+policy authorization and binds this rights record by `rights_record_sha256`.
 """
+SITE_SECTION_PATTERN = re.compile(
+    rf"^{re.escape(SITE_HEADER)}\s*$[\s\S]*?(?=^## |\Z)", flags=re.MULTILINE
+)
 PUBLICATION_RECORD_ROOT = "release/publications"
 
 
@@ -336,10 +325,6 @@ def publication_status_counts(manifest: dict) -> tuple[str, dict[str, int]]:
                 raise BindingError(
                     f"{path.relative_to(ROOT)} has invalid status {status!r}"
                 )
-            # An alpha record once also required its PDF installed under
-            # pdf/. That tree was retired on 2026-11-04: readers get the
-            # source-first edition and print on demand, so no file stands
-            # behind a record for this inventory to require.
             counts[status] += 1
     undeclared_records = set(local_records) - declared_records
     if undeclared_records:
@@ -357,270 +342,64 @@ def publication_clearance_summary(schema: str, counts: dict[str, int]) -> str:
     """The supplement sentence for the status vocabulary actually counted."""
     if schema == "records":
         return (
-            f"The approval covers all {counts['alpha']} public-alpha publications,\n"
-            f"records {counts['hold']} publication(s) on hold, and binds\n"
+            f"The approval covers all {counts['alpha']} public-alpha publications\n"
+            f"and records {counts['hold']} publication(s) on hold.\n"
         )
     if schema == "legacy":
         return (
             f"The approval binds all {counts['release']} exact installed release\n"
             f"PDF snapshots, all {counts['review']} conspicuously labelled public-alpha\n"
-            f"review snapshots, records {counts['hold']} publication(s) on hold, and binds\n"
+            f"review snapshots, and records {counts['hold']} publication(s) on hold.\n"
         )
     raise BindingError(f"unknown publication inventory schema: {schema!r}")
 
 
-def recognized_site_sources() -> set[str]:
-    """Ask the renderer which repository inputs can change the artifact."""
-    loader = importlib.machinery.SourceFileLoader("triptych_public_alpha", str(PUBLIC_ALPHA))
-    spec = importlib.util.spec_from_loader(loader.name, loader)
-    if spec is None or spec.loader is None:
-        raise BindingError(f"cannot load {PUBLIC_ALPHA.relative_to(ROOT)}")
-    module = importlib.util.module_from_spec(spec)
-    try:
-        spec.loader.exec_module(module)
-        module.ROOT = ROOT
-        return set(module.site_source_paths())
-    except Exception as exc:  # the renderer owns the input set; report it verbatim
-        raise BindingError(f"cannot read the recognized site-source set: {exc}")
+def site_section() -> str:
+    """The retired site-source section, header to trailing blank line."""
+    return f"{SITE_HEADER}\n\n{SITE_SECTION_PROSE}\n"
 
 
-def recorded_site_sources(authorization: dict) -> dict[str, str]:
-    site_sources = authorization.get("site_sources")
-    if not isinstance(site_sources, dict) or not site_sources:
-        raise BindingError("authorization site_sources must be a non-empty object")
-    return site_sources
+def site_section_has_legacy_hashes(text: str) -> bool:
+    """Return True if the rights record still carries a legacy site-source hash table."""
+    match = SITE_SECTION_PATTERN.search(text)
+    if match is None:
+        return False
+    section = match.group(0)
+    return bool(SITE_DIGEST_ROW.search(section) or LEGACY_SITE_TABLE_ROW.search(section))
 
 
-# A recorded path with no file behind it. A rename produces this, and it is a
-# divergence exactly as a changed byte is: the record names something the
-# release cannot supply.
-ABSENT = "<no such file>"
-# A recognized input the record never mentions, and so the one thing an
-# exactness-only check cannot see: there is no entry to hash.
-UNRECORDED = "<not in the record>"
-
-
-class Divergence(NamedTuple):
-    """One disagreement: kind is stale, missing, unrecorded, or unrecognized."""
-
-    kind: str
-    source: str
-    recorded: str
-    actual: str
-
-
-def site_source_divergences(authorization: dict, *, recognized: set[str] | None = None) -> list[Divergence]:
-    """Every way the site record fails to describe the renderer's inputs.
-
-    The one comparison in this tool. ``status`` reports it, ``refresh``
-    rewrites from it, and ``approve`` refuses on it; a second copy would drift
-    from this one, and the drift would be invisible because all of them would
-    still print a number.
-
-    Three kinds, not one. Hashing the recorded entries answers only whether
-    what is written down is current; the recognized set is differenced against
-    the record in both directions so that an input nobody recorded and an entry
-    nothing renders are divergences too. Only exactness was compared until
-    2026-07-31, and twelve recognized inputs — the icon, the social card, the
-    six installed reading tracks and the whole catena page — sat outside the
-    authorization under a green line the whole time.
-    """
-    recorded = recorded_site_sources(authorization)
-    if recognized is None:
-        recognized = recognized_site_sources()
-    divergences: list[Divergence] = []
-    for source in sorted(recorded):
-        path = ROOT / source
-        actual = sha256_file(path) if path.is_file() else ABSENT
-        if source not in recognized:
-            divergences.append(
-                Divergence("unrecognized", source, recorded[source], actual)
-            )
-        elif actual != recorded[source]:
-            kind = "missing" if actual == ABSENT else "stale"
-            divergences.append(Divergence(kind, source, recorded[source], actual))
-    for source in sorted(recognized - set(recorded)):
-        path = ROOT / source
-        actual = sha256_file(path) if path.is_file() else ABSENT
-        divergences.append(Divergence("unrecorded", source, UNRECORDED, actual))
-    return sorted(divergences, key=lambda divergence: divergence.source)
-
-
-def describe(divergence: Divergence) -> str:
-    """One line's right-hand side, naming what the record says and what is."""
-    if divergence.kind == "unrecorded":
-        return (
-            f"nothing recorded, actual {divergence.actual}; "
-            "`make refresh-release-bindings ADOPT=1` adopts it"
-        )
-    if divergence.kind == "unrecognized":
-        return (
-            f"recorded {divergence.recorded}, the renderer no longer reads it; "
-            "`make refresh-release-bindings ADOPT=1` retires it"
-        )
-    detail = "no such file" if divergence.actual == ABSENT else f"actual {divergence.actual}"
-    return f"recorded {divergence.recorded}, {detail}"
-
-
-def compute_site_hashes(
-    authorization: dict,
-    adopt: bool = False,
-    only: list[str] | None = None,
-    *,
-    recognized: set[str] | None = None,
-) -> dict[str, str]:
-    site_sources = recorded_site_sources(authorization)
-    # Refresh re-derives the recorded inputs only; adoption reconciles the
-    # record with the set the renderer currently recognizes.
-    if recognized is None:
-        recognized = recognized_site_sources() if adopt else set()
-
-    def in_scope(source: str) -> bool:
-        return only is None or any(
-            source == path_only or source.startswith(path_only.rstrip("/") + "/")
-            for path_only in only
-        )
-
-    if not adopt:
-        sources = set(site_sources)
-    elif only is None:
-        sources = recognized
-    else:
-        # Scoped adoption may add or retire only within the named paths. Every
-        # recorded sibling survives byte-for-byte, and an unrecorded sibling
-        # cannot be signed merely because it is visible to the renderer.
-        sources = {
-            source
-            for source in site_sources
-            if not in_scope(source) or source in recognized
-        }
-        sources.update(source for source in recognized if in_scope(source))
-    hashes: dict[str, str] = {}
-    for source in sorted(sources):
-        # Scope is checked before the filesystem. A sibling which was deleted,
-        # renamed, or stopped being recognized is still outside this operator's
-        # review and must keep its recorded value; refusing because its old file
-        # is gone would make a supposedly scoped refresh impossible.
-        if only is not None and not in_scope(source):
-            held = site_sources.get(source)
-            if held is not None:
-                hashes[source] = held
-                continue
-        path = ROOT / source
-        if not path.is_file():
-            raise BindingError(f"site source missing: {source}")
-        # `--only` re-records the named paths and carries every other entry
-        # forward at the value it already held.
-        #
-        # Without it this is all-or-nothing, and in a tree where more than one
-        # agent is at work that is not a preference but a fault: adopting your
-        # own changed page also adopts whatever half-finished file a sibling
-        # happens to have on disk. An authorization is a statement that someone
-        # reviewed those bytes, so signing for bytes you have not read is the
-        # one thing it must not be able to do by accident.
-        hashes[source] = sha256_file(path)
-    return hashes
-
-
-def site_source_digest(site_sources: dict[str, str]) -> str:
-    """One SHA-256 over the sorted ``(path, sha256)`` pairs the manifest binds.
-
-    Each pair is the ``sha256sum`` line ``<sha256>  <path>\\n``; the lines are
-    sorted by path in code-point order and hashed as UTF-8. The rights record
-    states the same definition in prose so that it can be checked without this
-    tool.
-    """
-    lines = "".join(
-        f"{sha256}  {path}\n" for path, sha256 in sorted(site_sources.items())
-    )
-    return hashlib.sha256(lines.encode("utf-8")).hexdigest()
-
-
-def site_section(digest: str) -> str:
-    """The whole generated site-source section, header to trailing blank line."""
-    return (
-        f"{SITE_HEADER}\n\n{SITE_SECTION_PROSE}\n"
-        "| Inventory | SHA-256 |\n"
-        "| --- | --- |\n"
-        f"| `{SITE_DIGEST_NAME}` | `{digest}` |\n\n"
-    )
-
-
-SITE_SECTION_PATTERN = re.compile(
-    rf"^{re.escape(SITE_HEADER)}\s*$[\s\S]*?(?=^## |\Z)", flags=re.MULTILINE
-)
-
-
-def rewrite_site_section(text: str, digest: str) -> str:
+def rewrite_legacy_site_section(text: str) -> str:
     matches = list(SITE_SECTION_PATTERN.finditer(text))
     if len(matches) != 1:
         raise BindingError(f"rights record must have exactly one section: {SITE_HEADER}")
-    replacement = site_section(digest)
+    replacement = site_section()
     return SITE_SECTION_PATTERN.sub(lambda _: replacement, text, count=1)
 
 
-def recorded_site_digest(text: str) -> str:
-    """The digest the rights record binds, refusing any other section shape.
-
-    The section must be byte-for-byte what `site_section` writes for its own
-    digest, so an edited sentence or a leftover per-path table is reported
-    rather than read past.
-    """
-    matches = list(SITE_SECTION_PATTERN.finditer(text))
-    if len(matches) != 1:
-        raise BindingError(f"rights record must have exactly one section: {SITE_HEADER}")
-    section = matches[0].group(0)
-    rows = SITE_DIGEST_ROW.findall(section)
-    if len(rows) != 1 or section != site_section(rows[0]):
-        raise BindingError(
-            "rights record site-source section is not in its generated digest form"
-        )
-    return rows[0]
-
-
 def refresh(manifest: dict, adopt: bool = False, only: list[str] | None = None) -> list[str]:
+    del adopt, only  # Deprecated no-ops retained for caller compatibility.
     changes: list[str] = []
     authorization = single_authorization(manifest)
     record_path = rights_record_path(authorization)
 
-    # Read the divergences before rewriting the record they are measured
-    # against; `status` reports this same list without writing anything. Only
-    # the stale kind names a rewritten hash: the set differences are reported
-    # below as adoptions and retirements, from the same comparison.
-    # Deriving the renderer's exact input set assembles every publication.
-    # Scope both the comparison and any adoption to that same observation.
-    recognized = recognized_site_sources()
-    diverged = {
-        divergence.source
-        for divergence in site_source_divergences(authorization, recognized=recognized)
-        if divergence.kind == "stale"
-    }
-    site_hashes = compute_site_hashes(authorization, adopt, only, recognized=recognized)
-    recorded = authorization["site_sources"]
-    for source in sorted(set(site_hashes) - set(recorded)):
-        changes.append(f"adopted site {source}")
-    for source in sorted(set(recorded) - set(site_hashes)):
-        changes.append(f"retired site {source}")
-    # Report what actually moved, not what diverged. Under `--only` a source
-    # can be stale and deliberately carried forward, and announcing it as
-    # refreshed would describe a write that did not happen.
-    for source in sorted(diverged & set(site_hashes) & set(recorded)):
-        if site_hashes[source] != recorded[source]:
-            changes.append(f"site {source}")
-    authorization["site_sources"] = dict(sorted(site_hashes.items()))
+    if "site_sources" in authorization:
+        authorization.pop("site_sources")
+        changes.append("retired legacy site_sources")
 
     text = record_path.read_text(encoding="utf-8")
-    new_text = rewrite_site_section(text, site_source_digest(site_hashes))
-    if new_text != text:
-        record_path.write_text(new_text, encoding="utf-8")
-        changes.append(f"rights tables {record_path.relative_to(ROOT)}")
+    if site_section_has_legacy_hashes(text):
+        new_text = rewrite_legacy_site_section(text)
+        if new_text != text:
+            record_path.write_text(new_text, encoding="utf-8")
+            changes.append(f"rights record {record_path.relative_to(ROOT)}")
 
     record_hash = sha256_file(record_path)
     if authorization.get("rights_record_sha256") != record_hash:
         authorization["rights_record_sha256"] = record_hash
         changes.append("rights_record_sha256")
 
-    save_manifest(manifest)
+    if changes:
+        save_manifest(manifest)
     return changes
 
 
@@ -630,25 +409,22 @@ def approve(manifest: dict, note: str, timezone_name: str) -> None:
         raise BindingError("approve requires a non-empty operator instruction note")
     authorization = single_authorization(manifest)
     record_path = rights_record_path(authorization)
-    # The supplement below says the approval binds every recognized
-    # artifact-affecting input at its current bytes. That is a claim about the
-    # record's completeness and currency, so it is computed here instead of
-    # asserted: an approval written over a record that omits a recognized input
-    # attests a coverage nobody established, and until this refusal existed the
-    # sentence was written while nothing had ever called
-    # `recognized_site_sources`.
-    divergences = site_source_divergences(authorization)
-    if divergences:
-        named = ", ".join(divergence.source for divergence in divergences[:5])
-        more = "" if len(divergences) <= 5 else f", and {len(divergences) - 5} more"
+    if "site_sources" in authorization:
         raise BindingError(
-            f"refusing to approve: {len(divergences)} site-source divergence(s) "
-            f"({named}{more}). An approval states that every recognized "
-            "artifact-affecting input is inventoried at its current bytes; run "
-            "`make check-release-bindings` for the full list and "
-            "`make refresh-release-bindings ADOPT=1` to settle the record first"
+            "refusing to approve: retired legacy site_sources remains in "
+            "release/public-alpha.json; run `make refresh-release-bindings` first"
         )
-    site_sources = recorded_site_sources(authorization)
+    text = record_path.read_text(encoding="utf-8")
+    if site_section_has_legacy_hashes(text):
+        raise BindingError(
+            "refusing to approve: retired site-source digest table remains in "
+            "the rights record; run `make refresh-release-bindings` first"
+        )
+    if authorization.get("rights_record_sha256") != sha256_file(record_path):
+        raise BindingError(
+            "refusing to approve: rights_record_sha256 does not match the "
+            "rights record; run `make refresh-release-bindings` first"
+        )
     zone = zoneinfo.ZoneInfo(timezone_name)
     now = datetime.datetime.now(tz=zone).replace(microsecond=0)
     publication_schema, counts = publication_status_counts(manifest)
@@ -661,12 +437,9 @@ def approve(manifest: dict, note: str, timezone_name: str) -> None:
         "represented authority in this record. The sole condition remains\n"
         "`no-project-initiated-promotion`.\n\n"
         + publication_clearance_summary(publication_schema, counts)
-        + f"all {len(site_sources)} exact recognized\n"
-        "artifact-affecting reader-site inputs inventoried in\n"
-        "`release/public-alpha.json`, whose site-source digest is\n"
-        f"`{site_source_digest(site_sources)}`, which were\n"
-        "compared against the renderer's recognized set and their current\n"
-        "bytes before this approval was recorded. It is an\n"
+        + "Artifact inputs are verified directly from canonical repository\n"
+        "sources during site build and verification and recorded in the built\n"
+        "artifact's `SHA256SUMS` and `PUBLICATION-MANIFEST.json`. It is an\n"
         "exact-byte distribution clearance only: it does not represent\n"
         "completion of any outstanding work-specific rights, source,\n"
         "collation, specialist, or ecclesiastical review, and no imprimatur,\n"
@@ -676,7 +449,6 @@ def approve(manifest: dict, note: str, timezone_name: str) -> None:
         "not authorize a push, deployment, tag, history rewrite, public\n"
         "release attachment, announcement, or promotion.\n\n"
     )
-    text = record_path.read_text(encoding="utf-8")
     if SNAPSHOT_HEADER not in text:
         raise BindingError(f"rights record lacks section: {SNAPSHOT_HEADER}")
     record_path.write_text(
@@ -686,8 +458,6 @@ def approve(manifest: dict, note: str, timezone_name: str) -> None:
     authorization["approved_on"] = now.date().isoformat()
     authorization["effective_at"] = now.isoformat()
     save_manifest(manifest)
-    # Approval re-derives the recorded inventory; widening it stays the
-    # separate, explicit adoption step.
     refresh(load_manifest())
 
 
@@ -762,37 +532,21 @@ def migrate_publications(manifest: dict) -> int:
 def report_status(manifest: dict) -> int:
     stale = 0
     authorization = single_authorization(manifest)
-    # Site sources are compared here, against their bytes and against the set
-    # the renderer recognizes, because nothing else does it. Publication PDF
-    # hashes are genuinely generated into the artifact and are not recorded
-    # here, but this comment used to say the same of the site sources and drop
-    # them from the report. It was wrong twice: the renderer's policy check
-    # proves an entry is a well-formed hash naming a file that exists, never
-    # that the two correspond, and `refresh` maintains these entries and the
-    # artifact publishes them, so they are live records rather than migration
-    # history. Between 2026-07-27 and 2026-07-31 the comparison existed only
-    # inside `refresh`, which meant the drift could be seen only by performing
-    # the write that a lane mid-flight must not do.
-    for divergence in site_source_divergences(authorization):
-        print(f"{divergence.kind} site source {divergence.source}: {describe(divergence)}")
-        stale += 1
     record_path = rights_record_path(authorization)
-    # The record binds the manifest's inventory by one digest instead of a copy
-    # of it, so this is the comparison that ties the two together: an inventory
-    # edited outside `refresh`, or a record edited by hand, diverges here.
-    manifest_digest = site_source_digest(recorded_site_sources(authorization))
-    try:
-        record_digest = recorded_site_digest(record_path.read_text(encoding="utf-8"))
-    except BindingError as exc:
-        print(f"stale site-source digest: {exc}")
+    publication_status_counts(manifest)
+    if "site_sources" in authorization:
+        print(
+            "stale legacy site_sources: retired per-file mirror must be removed "
+            "with `make refresh-release-bindings`"
+        )
         stale += 1
-    else:
-        if record_digest != manifest_digest:
-            print(
-                f"stale site-source digest: recorded {record_digest}, "
-                f"manifest {manifest_digest}"
-            )
-            stale += 1
+    text = record_path.read_text(encoding="utf-8")
+    if site_section_has_legacy_hashes(text):
+        print(
+            "stale site-source digest: retired per-file digest table must be "
+            "removed with `make refresh-release-bindings`"
+        )
+        stale += 1
     if authorization.get("rights_record_sha256") != sha256_file(record_path):
         print("stale rights_record_sha256")
         stale += 1
@@ -812,16 +566,13 @@ def main(argv: list[str]) -> int:
         "--adopt-new-site-sources",
         dest="adopt",
         action="store_true",
-        help="reconcile the recorded inputs with the renderer's recognized set",
+        help="deprecated no-op (per-file site_sources mirroring is retired)",
     )
     refresh_parser.add_argument(
         "--only",
         action="append",
         metavar="PATH",
-        help="re-record only this repository path (repeatable; a directory "
-        "covers what is under it). Every other entry keeps the value it "
-        "already held, so adopting your own work cannot sign for someone "
-        "else's unreviewed bytes",
+        help="deprecated no-op (per-file site_sources mirroring is retired)",
     )
     with_examples(
         subparsers.add_parser("status"),

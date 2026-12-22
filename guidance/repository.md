@@ -339,7 +339,9 @@ Repository commands in Actions run as Make targets. Setup and sparse jobs
 can load their fragment directly with `make -f`. Actions controls runner
 credentials, artifact transfers, job dependencies and deployment. Updating
 tracked release records remains explicit: review `make check-release-bindings`
-and refresh the affected bindings with `make refresh-release-bindings`. Commit
+and run `make refresh-release-bindings` after an intentional edit to
+`release/rights/public-alpha-2026-07-15.md` (ordinary content, browser, or tool
+edits do not rewrite `release/public-alpha.json`). Commit
 the reviewed inputs before `make refresh-corpus-index` so the Publications
 reader can resolve their history. Commit the generated index separately.
 No build grants publication approval.
@@ -886,9 +888,9 @@ including whatever a sibling staged a second earlier. Always name the paths:
 git commit -m "..." -- <path> [<path> ...]   # or: git commit --only <paths>
 ```
 
-Check `git status --short` before and `git show HEAD --stat` after. Rebind the
-release record the same way, `make refresh-release-bindings ONLY="<paths>"`,
-never `ADOPT=1` while others are working.
+Check `git status --short` before and `git show HEAD --stat` after. (Per-file
+`site_sources` mirroring in `release/public-alpha.json` has been retired;
+ordinary commits no longer rewrite the shared release manifest.)
 
 On 2026-08-01 a one-file guidance edit committed with a bare `git commit`
 carried another lane's staged deletions — 62 files, 49,029 lines of the
