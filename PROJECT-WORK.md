@@ -58,7 +58,19 @@ Research review and writing are in progress. The Spanish Baptism
 research at `1a7a3a9f87` traces Gregory’s comparisons in the Epiphany
 homily. It also distinguishes the reference to Matthew 11:10 in the
 Spanish edition of Jerome from his Latin, which leaves open the parallel
-in Luke 7:27. The commentary index and independent reviews remain open.
+in Luke 7:27. The additional Scripture addresses in Cyril on Luke 8,
+Chrysostom on 2 Corinthians 12 and the other commentary changes still
+need integration. The English Quinquagesima research at `cc9cb30081`
+distinguishes the Turin printing from the Leonine text supplied in
+1969 for Reginald of Piperno’s report.
+
+The [English Baptism study](src/gpt/liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord/publication.toml),
+comparison and homily at `b9f0c044af` have independent source reviews.
+The three revision checks found no uncommitted source inputs. The homily
+review confirmed Matthew 3:13–17 and 28:19 in Challoner and flagged the
+omission of those references from the English Matthew binding. Its
+coverage note and the web review remain open. At this checkpoint six
+studies, two comparisons and one homily have passed independent review.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 
