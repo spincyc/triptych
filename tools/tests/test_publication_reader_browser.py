@@ -27,11 +27,13 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[2]
 LEAF = "gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany"
 FULL = "web/" + LEAF + ".html"
+READERS = (FULL, "web/" + LEAF + "-synthesis.html", "web/" + LEAF + "-homily.html")
 SYNTHESIS = "print/" + LEAF + "-synthesis.html"
 HOMILY = "print/" + LEAF + "-homily.html"
+LANDINGS = ("print/" + LEAF + ".html", SYNTHESIS, HOMILY)
 OTHER = "web/gpt/liturgy/roman-rite/1962/propers/temporal/57-seventeenth-after-pentecost.html"
 CATALOGUE = "library/traditional-latin-mass.html"
-ROUTES = (FULL, SYNTHESIS, HOMILY, OTHER)
+ROUTES = (*READERS, *LANDINGS, OTHER)
 VIEWPORTS = ((1440, 900), (1024, 768), (768, 1024), (393, 852), (320, 852))
 
 
@@ -197,26 +199,35 @@ class PublicationReaderBrowserTest(unittest.TestCase):
                 self.browser.viewport(width, height)
                 self.browser.js("scrollTo({top:0,behavior:'instant'})")
                 metrics = self.browser.js("""const content=document.querySelector('[data-reader-content]');
-                    return {width:innerWidth,documentWidth:document.documentElement.scrollWidth,
+                    return {width:innerWidth,clientWidth:document.documentElement.clientWidth,
+                      documentWidth:document.documentElement.scrollWidth,
                       contentWidth:content.getBoundingClientRect().width,
                       tables:[...content.querySelectorAll('table')].map(t=>({width:t.getBoundingClientRect().width,
                         client:t.parentElement.clientWidth,scroll:t.parentElement.scrollWidth})),
                       textLength:content.innerText.length,headings:content.querySelectorAll('h2,h3,h4').length};""")
                 report.append({"route": route, **metrics})
-                self.browser.screenshot(Path(route).stem + f"-{width}")
+                name = Path(route).parts[0] + "-" + Path(route).stem
+                self.browser.screenshot(name + f"-{width}")
                 if metrics["tables"] and width in (1440, 393, 320):
                     self.browser.js("document.querySelector('[data-reader-content] table').scrollIntoView({block:'start',behavior:'instant'});scrollBy({top:-160,behavior:'instant'})")
-                    self.browser.screenshot(Path(route).stem + f"-table-{width}")
+                    self.browser.screenshot(name + f"-table-{width}")
                 with self.subTest(route=route, width=width):
-                    self.assertLessEqual(metrics["documentWidth"], width + 1)
-                    self.assertGreater(metrics["textLength"], 1000)
+                    # The layout viewport excludes the desktop scrollbar.
+                    self.assertLessEqual(metrics["documentWidth"], metrics["clientWidth"] + 1)
+                    if route in LANDINGS:
+                        self.assertEqual(metrics["headings"], 0)
+                        self.assertGreater(metrics["textLength"], 0)
+                    else:
+                        self.assertGreater(metrics["textLength"], 1000)
                     if width == 1440:
                         self.assertGreaterEqual(metrics["contentWidth"], 800)
                     if width <= 393:
-                        self.assertGreaterEqual(metrics["contentWidth"], width - 64)
+                        self.assertGreaterEqual(metrics["contentWidth"], metrics["clientWidth"] - 64)
             self.assert_console_clean()
         (self.evidence / "layout.json").write_text(json.dumps(report, indent=2))
-        desktop = [row["contentWidth"] for row in report if row["width"] == 1440]
+        # Only full readers reserve a sidebar for navigation.
+        desktop = [row["contentWidth"] for row in report
+                   if row["width"] == 1440 and row["route"] not in LANDINGS]
         self.assertLessEqual(max(desktop) - min(desktop), 80)
 
     def test_inventory_last_column_fits_at_the_right_scroll_limit(self):
@@ -436,10 +447,11 @@ class PublicationReaderBrowserTest(unittest.TestCase):
         self.assert_console_clean()
 
     def test_selector_keyboard_and_accessible_names(self):
-        for route in (FULL, SYNTHESIS, HOMILY):
+        for route in (*READERS, *LANDINGS):
             self.visit(route)
             result = self.browser.cdp("Accessibility.getFullAXTree")
-            (self.evidence / (Path(route).stem + "-accessibility.json")).write_text(json.dumps(result, indent=2))
+            evidence = Path(route).parts[0] + "-" + Path(route).stem + "-accessibility.json"
+            (self.evidence / evidence).write_text(json.dumps(result, indent=2))
             exposed = [node for node in result["nodes"] if not node.get("ignored")]
             unnamed = [node for node in exposed if
                        node.get("role", {}).get("value") in {"button", "combobox", "link"} and
@@ -448,9 +460,17 @@ class PublicationReaderBrowserTest(unittest.TestCase):
             roles = [node.get("role", {}).get("value") for node in exposed]
             self.assertEqual(roles.count("main"), 1)
             self.assertIn("heading", roles)
-            names = [node.get("name", {}).get("value") for node in exposed]
-            self.assertIn("Treatments", names)
-            self.assertIn("Document sections", names)
+            controls = {(node.get("role", {}).get("value"), node.get("name", {}).get("value"))
+                        for node in exposed}
+            self.assertIn(("navigation", "Treatments"), controls)
+            self.assertIn(("combobox", "Sunday / celebration"), controls)
+            if route in READERS:
+                self.assertIn(("navigation", "Document sections"), controls)
+                self.assertIn(("link", "Generate PDF"), controls)
+            else:
+                # Thin print landings have no document sections to navigate.
+                self.assertNotIn(("navigation", "Document sections"), controls)
+                self.assertIn(("button", "Generate PDF"), controls)
         self.visit(FULL)
         self.browser.js("document.querySelector('[data-reader-document-select]').focus()")
         outline = self.browser.js("return getComputedStyle(document.activeElement).outlineWidth")
@@ -508,7 +528,7 @@ class PublicationReaderBrowserTest(unittest.TestCase):
         # The Generate PDF action leads the reader toolbar (2026-11-16).
         address = self.browser.js("return document.querySelector('.publication-reader__actions > a.native-print-action').href")
         self.assertEqual(address, self.origin + "print/" + LEAF + ".html?print=1")
-        for route in ("print/" + LEAF + ".html", SYNTHESIS, HOMILY):
+        for route in LANDINGS:
             self.visit(route)
             downloads = (self.evidence / self._testMethodName / Path(route).stem / "downloads").resolve()
             shutil.rmtree(downloads, ignore_errors=True)
