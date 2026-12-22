@@ -69,8 +69,24 @@ comparison and homily at `b9f0c044af` have independent source reviews.
 The three revision checks found no uncommitted source inputs. The homily
 review confirmed Matthew 3:13–17 and 28:19 in Challoner and flagged the
 omission of those references from the English Matthew binding. Its
-coverage note and the web review remain open. At this checkpoint six
-studies, two comparisons and one homily have passed independent review.
+coverage note remains open.
+
+The English texts for [Septuagesima](src/gpt/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/publication.toml)
+at `e770cddb7a` and [Epiphany](src/gpt/liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord/publication.toml)
+at `dbcc13cac6` have also passed source review. The independent web readers
+checked the Baptism study’s 74 notes and 198 internal links and the
+Septuagesima study’s 102 table cells and 63 notes. The three readers for
+each Mass still need their catalog and release checks. A trial typesetting
+of the Septuagesima comparison places its chronology on pages 2 and 3
+and the commentary on page 6. This work covers source and web editions.
+
+At this checkpoint independent readers have approved 17 research records,
+15 studies, four comparisons and three homilies. The Spanish research for
+Sexagesima at `dba61e822b` distinguishes Cyril’s remarks on the sower
+from those on the storm. The evidence for the Spanish First Sunday of
+Lent at `888ff25f4a` includes the Latin and English texts of Aquinas on
+the desert, III, question 41, article 2, reply 2. The two new passage
+records and their references to Matthew 4:1 await integration.
 
 ## Reconciliation of the January catalogs on 21 December 2026
 
