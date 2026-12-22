@@ -6,7 +6,7 @@ The [context](context.md) and [composition audit](../propers/verified.md)
 control the branches and the exact extracts, including sung alternatives.
 Refer to the [annual Sunday owner](../../shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md)
 for the Mass prayers, antiphons, correction and collation limits.
-[Bindings](source-bindings.toml) give native loci and the evidence states.
+[Bindings](pending-registration/source-bindings.toml) give native loci and the evidence states.
 [Receipts](acquisitions.md) identify the other deliveries. Inspection covers
 the specified loci, even where a digest covers a whole volume.
 

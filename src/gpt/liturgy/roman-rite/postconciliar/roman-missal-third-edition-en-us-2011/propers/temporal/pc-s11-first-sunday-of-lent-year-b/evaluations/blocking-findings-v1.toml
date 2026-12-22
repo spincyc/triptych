@@ -1,0 +1,115 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b"
+provider = "gpt"
+run_id = "c1c4ca8efb29e029"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 5
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "c1c4ca8efb29e029"
+workflow = "proper-study"
+workflow_version = 22
+standing = 5
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/source-bindings.toml:254–258 (binding 32) and research/scope.md:183–187"
+problem = "The binding gives Gen 9:12–17 and the reception record extends Bede through 9:17. In the PL 91 Latin derivative, II.80 at line 209 begins with Arcum meum ponam in nubibus (9:13) and reaches 9:16. The next lemma at line 210 moves to the vineyard in 9:20. The registered 2-80 Scripture edge correctly gives 9:13–16."
+required_result = "Distinguish Bede’s actual 9:13–16 lemma from the appointed 9:8–15 and any wider covenant context. Correct both local records and update the corresponding binding digest in source-dispositions.toml."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/source-dispositions.toml:492–501 (augustine-psalm-40)"
+problem = "The reason assigns the explanation of Christ speaking his members’ confession to Augustine’s NPNF I.8 Psalm XLI §5 alone. Lines 13678–13687 distinguish the sinless Only-Begotten who was scourged from the sinner who confesses. The general head-and-body account comes in §1. Bellarmine’s explanation of Psalm 40 verse 4 makes the more specific application elsewhere distinguished in the research."
+required_result = "Describe the contrast and penitential response actually supplied by §5 in this disposition. Keep any wider account of Christ speaking for his members attached to a separately checked and registered locus that supplies it."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "research/scope.md:264–276"
+problem = "The research assigns Mark’s A.D. 60–70 to Catholic Encyclopedia 09674b and the proposed Semitic Matthew’s c. 50 to 10057a. Both estimates occur in the registered New Testament article 14530a, lines 29 and 31, which also dates Luke at line 33. The generated chronology already distinguishes the sources."
+required_result = "Attribute the two dates to 14530a in the research narrative and keep the other articles’ estimates and the Commission’s relative placements distinct. Preserve the qualification that c. 50 refers to the proposed original Matthew."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "research/interpretations.md:25–30"
+problem = "The argument presents Zacchaeus’s return of the proceeds as Ambrose’s example. De Noe 27.102 distinguishes the instruction to the plunderer to restore what he took from Zacchaeus’s promise (quadruplum promisit) of fourfold repayment and half his estate for the poor. The cited passage does not establish a completed repayment."
+required_result = "Recount Zacchaeus’s pledge accurately and retain the distinction between that pledge and Ambrose’s demand for restitution from the plunderer."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-005"
+severity = "blocking"
+location = "research/scope.md:271–273,281–287 and research/source-bindings.toml, source-dispositions.toml, acquisitions.md"
+problem = "The scope relies on the Achaia preface tradition for Luke while reporting encyclopedia checks by registered extracts. The seal includes the remote 09420a record through orientation.yaml, but the leaf has no binding or inspection record for the article supporting this claim. The available registered newadvent-09420a-9b79d2a9-article-text, Gospel of Saint Luke, I, line 28, explicitly reports the Prefatio vel Argumentum Lucæ tradition."
+required_result = "Check the existing 09420a article extract at the biography paragraph, retain the uncertainty about Achaia, and account for this use in the research audit with a pinpoint binding and matching non-commentary disposition. Distinguish examination of the extract from access to the older remote delivery."
+repair_target = "research"

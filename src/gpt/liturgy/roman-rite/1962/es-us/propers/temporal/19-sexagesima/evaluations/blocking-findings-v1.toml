@@ -1,0 +1,97 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"
+provider = "gpt"
+run_id = "1f3e839c95af137b"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 3
+disposition = "CHANGES_REQUIRED"
+standing = 3
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "CHANGES_REQUIRED"
+run_id = "1f3e839c95af137b"
+workflow = "proper-study"
+workflow_version = 22
+standing = 3
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-CYRIL-COMPARISONS"
+severity = "blocking"
+location = "research/source-dispositions.toml:465–474, 489–498 (cirilo-sembrador, cirilo-tempestad)"
+problem = "Both admissions rely on Luke-only records in fragment-loci/Luke.yaml at 50714 and 50804. Cyril’s Greek text in lines 100–101 identifies the speaker and fulfillment of Psalm 77:2 and explicitly explains Matthew’s hundred, sixty and thirty as three successes corresponding to three losses (Matthew 13:8, compare 13:23). In line 103 he explains Mark’s pillow and the command to the sea (Mark 4:38–39), comparing the rebuke in Matthew 8:26. In line 104 he interprets the melting mountains of Psalm 96:5 as proud evil powers. These comparisons are absent from both canonical records."
+required_result = "Reconcile the two Greek passages under Catena rules 5–6. Keep their Luke ranges and verify the separate Vulgate addresses and their basis in the canonical records, including the distinction between Matthew’s yields and Luke’s single yield. Coordinate corresponding translation records as needed. Keep admitted rows tied to the verified passages, with Scripture coordinates owned by the shared records."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-CHRYSOSTOM-SOLOMON"
+severity = "blocking"
+location = "research/source-dispositions.toml:525–546 (crisostomo-homilia-26, crisostomo-intercesion)"
+problem = "The shared Homily XXVI record in fragment-loci/2Cor.yaml at 3117 omits the comparison on which Chrysostom’s explanation of the thorn depends. In §2 he names Third Kings, quotes the absence of a satan in Solomon’s days, glosses it as an opponent who makes war or troubles him and uses that meaning for 2 Corinthians 12:7. The Vulgate parallel is 3 Kings 5:4, ‘non est satan’. The record’s only secondary addresses are 2 Corinthians 11:32–33 and John 16:33."
+required_result = "Verify and account for 3 Kings 5:4 in the canonical natural extent and basis of the Greek homily under Catena rules 5–6. Preserve the distinction between the paraphrase of Solomon and the application to Paul. Keep both local uses tied to that one verified passage."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-AQUINAS-COMPARISONS"
+severity = "blocking"
+location = "research/source-dispositions.toml:549–559 (tomas-segunda-corintios)"
+problem = "The deferred candidate covers all of lectio III but records only the printed lemma, 2 Corinthians 12:7–10. In Dessain II p. 129 Thomas explains why pride is the beginning of all sin (Ecclesiasticus 10:15). On pp. 129–130 he qualifies Romans 8:28 by distinguishing the sin itself from God’s ordering of it. On p. 131 he expressly tests the promise of answered prayer cited as John 15 against Paul’s apparently unanswered request. That comparison is central to the first interpretation."
+required_result = "Record the directly interpreted comparisons in the deferred candidate’s Vulgate scripture_extents and explain their bounds in the research. Check the promise against John 15:16 and the wording of John 16:23 before assigning its scope. Preserve the printed chapter attribution and distinguish incidental supporting quotations. Reconcile any newly inspected witnesses in the bindings and dispositions and retain the transcription and rights limits."
+repair_target = "research"

@@ -1,0 +1,114 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent"
+provider = "gpt"
+run_id = "15c090091793e348"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 4
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "15c090091793e348"
+workflow = "proper-study"
+workflow_version = 22
+standing = 4
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/interpretations.md:14,17 y research/scope.md:43,47"
+problem = "«Si sostienen los pies, ayudan a los que recorren la tierra anunciándolo» atribuye a Agustín un segundo servicio angélico. En el Sal 90, sermón II, 8, los ángeles llevan al Rey al cielo en señal de homenaje. Una vez glorificado, Cristo envía el Espíritu Santo, cuya caridad libra a los predicadores del temor para que sus pies no tropiecen en la Ley. El ejemplo es Pedro. Quien atribuye expresamente a los ángeles el socorro de los miembros en el combate es Schuster, II, pp. 54–55. La diferencia afecta a la pregunta central de la primera interpretación."
+required_result = "Distinguir las dos explicaciones en la matriz y en la interpretación. Para Agustín, «Los ángeles llevan al Rey en su ascensión y así le rinden homenaje. Cristo glorificado envía el Espíritu Santo. Con el amor que él les infunde, los apóstoles cumplen la Ley sin ceder al miedo». Para Schuster, «Los ángeles adoran al Redentor y ayudan a sus miembros en el combate». Mantener el desacuerdo de Crisóstomo, Mt XIII, 3, sobre el destinatario del salmo."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/source-bindings.toml:279,287,359 y research/source-dispositions.toml:389–411,516–525, en relación con research/interpretations.md:49,51,60"
+problem = "La selección de Tomás deja fuera respuestas expresamente cotejadas, algunas decisivas para la interpretación. III, q. 41, a. 1 ad 3 (ST3, línea 42) explica Heb 4, 15. El a. 3 ad 2 (línea 57) compara Mc 1, 13 con Mt 4, 2-3 y 11. II-II, q. 147, a. 1 ad 1 (ST2L, línea 26, ST2, línea 552) interpreta Is 58, 3-4 sobre la riña que vicia el ayuno. Los tres tienen pasajes latinos verificados y enlaces propios en Heb.yaml:18389, Mark.yaml:18678 e Is.yaml:110228, ausentes de las admisiones locales. El rechazo del artículo HTML solo registra 2 Co 6, 5-6. Tampoco se da destino a III, q. 41, a. 2 ad 2 (línea 49), usado para el Gradual."
+required_result = "Reconciliar los lugares de Tomás efectivamente examinados con las disposiciones. Incluir los tres pasajes verificados de los mismos testigos latinos con sus alcances canónicos y distinguir el comentario de otros textos de su uso en esta misa. Incluir Is 58, 3-4 en el alcance del artículo HTML sin cambiar su restricción. Dar cuenta expresa del a. 2 ad 2 según su explicación del desierto en Mt 4, 1 y de las respuestas doctrinales empleadas sin asignarles por defecto el pasaje del Gradual o de la Epístola."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "research/source-dispositions.toml:328–351 y research/scope.md:43,50–51"
+problem = "Las dos versiones españolas de consulta restringida pierden en sus alcances precisamente la comparación de la que depende la primera interpretación. Agustín II, 6–7 explica el hambre, el pan y la invitación a saltar de Mt 4, 1-7 al comentar el salmo. Su fila solo consigna el Sal 90. Crisóstomo, Mt XIII, juzga el sentido y destinatario de Sal 90, 11-12 y explica las respuestas de Jesús. Su fila solo consigna Mt 4, 1-11. Son exposiciones directas de los otros textos, como se comprueba también en los alcances de la homilía griega."
+required_result = "Conservar la exclusión por derechos y registrar los pasajes adicionales que cada versión efectivamente comenta. Delimitar en Agustín las dos tentaciones que explica y en la homilía española contrastar también Mc 1, 13, Dt 8, 3 y 6, 16, Sal 90, 11-12, Gn 3, 5 y Lc 4, 13 con el texto leído. Distinguir esas comparaciones de las citas de mero apoyo."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "research/scope.md:67, research/source-bindings.toml:367–370 y research/source-dispositions.toml:552–560"
+problem = "La disposición «schuster-londres-prefacio» cubre las pp. 101–103 como «not-commentary» por el uso de una sola frase de la p. 101. Consta la lectura por imagen del capítulo completo del martes. En las pp. 101–102 Schuster interpreta expresamente las alas del salmo, el aceite de Eliseo, la petición del Gradual, los vínculos de la unidad eclesial en Mt 18 y la pureza de quien habita con Dios. Esta exposición comprobada queda sin disposición aunque no se conserve en el estudio."
+required_result = "Acotar la ficha sobre el Prefacio a la observación de la p. 101 y dar una disposición propia al comentario bíblico del martes, con sus límites de transcripción y datación y los pasajes que explica en esa edición, entre ellos Sal 16, 8, 4 Reyes 4, 1-7, Sal 18, 13-14, Mt 18, 15-22 y Sal 14, 1-2. Mantener aparte la mera localización en Benziger y el uso dominical limitado a la cláusula común del Prefacio."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-005"
+severity = "advisory"
+location = "research/scope.md:15"
+problem = "«Donde Mt 4, 10 dice adorabis y explicita soli» puede hacer pensar que Mateo añade soli. La Clementina ya contiene et illi soli servies en ambos lugares, C05 línea 208 y C47 línea 76."
+required_result = "Precisar el cotejo con una fórmula como «En Dt 6, 13 se lee timebis y en Mt 4, 10, adorabis. Los dos textos dicen et illi soli servies»."

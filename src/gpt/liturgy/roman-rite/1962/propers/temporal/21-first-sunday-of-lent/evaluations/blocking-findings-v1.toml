@@ -1,0 +1,79 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent"
+provider = "gpt"
+run_id = "4b9bee7e2da3517f"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 1
+disposition = "CHANGES_REQUIRED"
+standing = 1
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "CHANGES_REQUIRED"
+run_id = "4b9bee7e2da3517f"
+workflow = "proper-study"
+workflow_version = 22
+standing = 1
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-PS90-RESCUES"
+severity = "blocking"
+location = "research/source-dispositions.toml:148"
+problem = "The admitted psalm-90.18-20 passage lacks both halves of the comparison used in research/interpretations.md:68–77. In NPNF I.8, Psalm XCI §19, lines 46104–46108, Augustine asks whether the God who delivered the three children deserted the Machabees. He explains each outcome and its purpose, bodily deliverance to confound unbelievers and spiritual deliverance to give believers an example. This direct comparison falls under guidance/catena.md:250–257. The canonical record in src/sources/commentary/fragment-loci/Ps.yaml:107562 includes the boat and the ointments but omits these two narratives."
+required_result = "Retain the single fragment and its existing references. Record the contrasted episodes in additional_extents and explain both in basis. Douay–Rheims, Gutenberg 1581, lines 97480–97501 and 108843–109006 support Dan 3:93–96 (exit, bodies intact, king’s acknowledgment) and 2Mach 7:1–41 (martyrdom of the seven and their mother, especially vv. 9, 16, 20, 23, 36, 40–41). Distinguish NPNF notes 4321–4322 from the author’s actual comparison. The note’s Daniel 3:29–30 uses shorter numbering and must not be copied directly as Vulgate. Keep the canonical record authoritative and renew the affected research seal."
+repair_target = "research"

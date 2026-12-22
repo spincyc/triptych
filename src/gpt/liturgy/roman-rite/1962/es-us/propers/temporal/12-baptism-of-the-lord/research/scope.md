@@ -89,7 +89,7 @@ y a las tres oraciones, sin extender la identidad a su calendario ni a
 cada canto por separado. Se descartaron dos resultados por el encabezado.
 El archivo español de Agustín con el número 071 trata el Sal 55 (62).
 La homilía XVIII (XVII) de Crisóstomo comienza en Jn 1, 35-37 (63).
-Las decisiones sobre cada testigo constan en [el registro de admisión](source-dispositions.toml).
+Las decisiones sobre cada testigo constan en [el registro de admisión](pending-registration/source-dispositions.toml).
 
 No se recibió un estudio previo como fuente. De las indicaciones intercambiadas
 con la investigación inglesa se comprobaron de nuevo las referencias de
@@ -293,7 +293,7 @@ de la traducción de III, q. 36. No se usó su texto. Para Schuster, la
 exposición de Isaías de Tomás, Belarmino y la sinopsis de Lápide no se
 identificó traducción española en las ediciones registradas de esas obras.
 
-La tabla sigue el orden de [source-bindings.toml](source-bindings.toml).
+La tabla sigue el orden de [source-bindings.toml](pending-registration/source-bindings.toml).
 Allí constan las identidades completas y los lugares examinados.
 La fecha corresponde a la adquisición registrada. Para derivados, el
 enlace lleva al original y el tamaño y la suma corresponden al derivado.
