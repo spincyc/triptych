@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'IV Domingo del Tiempo Ordinario'
+source-line = 'Misal Romano, tercera edición para los Estados Unidos. Leccionario, n.º 71'
+running-head = 'IV Domingo del Tiempo Ordinario, ciclo B'
+
+[document.main]
+pdftitle = 'IV Domingo del Tiempo Ordinario, ciclo B. La autoridad de Jesús en Cafarnaúm'
+pdfsubject = 'El profeta prometido por Moisés y la libertad de servir al Señor en la Misa del 31 de enero de 2027'
+subtitle = 'Dominica IV per annum'
+occasion-line = 'Ciclo B. 31 de enero de 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'prophet' },
+  { component = 'undivided' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'IV Domingo del Tiempo Ordinario, ciclo B. El mandato de Jesús y el consejo de san Pablo'
+pdfsubject = 'Síntesis de dos interpretaciones de la Misa del 31 de enero de 2027 en los Estados Unidos'
+subtitle = 'El mandato de Jesús y el consejo de san Pablo'
+occasion-line = 'Síntesis · Ciclo B · 31 de enero de 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'IV Domingo del Tiempo Ordinario, ciclo B. La libertad del hombre de Cafarnaúm'
+pdfsubject = 'Homilía sobre la autoridad de Jesús y la libertad de ofrecerle la vida, 31 de enero de 2027'
+subtitle = 'La libertad del hombre de Cafarnaúm'
+occasion-line = 'Homilía · Ciclo B · 31 de enero de 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
