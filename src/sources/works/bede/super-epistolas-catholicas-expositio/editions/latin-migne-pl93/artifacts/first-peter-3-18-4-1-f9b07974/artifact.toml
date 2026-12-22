@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.first-peter-3-18-4-1-f9b07974"
+edition_id = "edition.bede.super-epistolas-catholicas-expositio.latin-migne-pl93"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Page images of the nineteenth-century Migne printing, public domain in the United States by expiration. Mechanical scanning adds no new literary text. The exact file preserves the page markings and attribution; the project claims no rights in these images."
+rights_jurisdiction = "United States"
+source_url = "https://www.documentacatholicaomnia.eu/02m/0627-0735,_Beda_Venerabilis,_Super_Epistolas_Catholicas_Expositio,_MLT.pdf"
+provenance = "Nine complete Latin lemma paragraphs, from Quia et Christus semel to the end of Christo igitur passo in carne in PL 93, columns 57–61. Read from the printed images on scan pages 25–27."
+retrieved = "2026-12-21"
+sha256 = "f9b0797448e58644742c6cf327b77dc0da6a7f1991e4e800475f5c19bfd0d432"
+byte_size = 10055
+path = "src/sources/works/bede/super-epistolas-catholicas-expositio/editions/latin-migne-pl93/artifacts/first-peter-3-18-4-1-f9b07974/source.txt"
+derived_from = "artifact.bede.super-epistolas-catholicas-expositio.latin-migne-pl93.bede-epistles-47c3037a"
+transformation = "Transcribe each lemma and its exposition in a single line. Join divided words, omit running heads, marginal letters and the chapter heading, and normalize spacing, ligatures and Roman numeral capitalization. Resolve faint or broken letterforms in context."
+encoding = "utf-8"
+indexable = true

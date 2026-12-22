@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-04-sermons-39-46-text-96f3f16d"
+edition_id = "edition.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Payne Smith’s translation appeared in 1859. The parent HTML expressly dedicates all material on the page to the public domain, including Roger Pearse’s transcription and modernization. This mechanical conversion retains the notice."
+rights_jurisdiction = "United States"
+provenance = "The complete Sermons 39–46 HTML page was acquired on 5 September 2026. The file was checked again by hash and measured at 116,079 bytes before the conversion on 21 December 2026."
+retrieved = "2026-12-21"
+sha256 = "96f3f16d5ccd148a548678358d653ef5aaebcb9aa4a86b2f833cf63e8fe27240"
+byte_size = 107320
+path = "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-09-05-english-payne-smith-pearse-web-2026-09-05/artifacts/cyril-on-luke-04-sermons-39-46-text-96f3f16d/text.txt"
+derived_from = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-04-sermons-39-46-a4dd68bd"
+transformation = "Pandoc 3.11, --from html --to plain --wrap=none. The whole page was converted and two trailing spaces removed on line 250. Quotation entities are decoded and superscript note calls retained."
+indexable = true
+encoding = "utf-8"
+notes = "All 251 lines including the page’s own notice about omitted marginalia and Greek and Syriac material. Pearse’s English modernization of Payne Smith is distinct from the untouched Oxford printing."

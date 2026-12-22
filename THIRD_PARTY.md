@@ -294,6 +294,12 @@ CC BY 4.0 license. Reusers must retain attribution and notices and satisfy
 ShareAlike where required. The historical texts and scan images remain
 separately identified rights objects.
 
+For Ambrose’s *Expositio evangelii secundum Lucam* IV.46–47, Triptych uses
+the [Latin Wikisource contributors’ transcription](https://la.wikisource.org/wiki/Expositio_evangelii_secundum_Lucam/IV)
+at revision 137652. The [contributor history](https://la.wikisource.org/w/index.php?title=Expositio_evangelii_secundum_Lucam/IV&action=history)
+records the editors. Triptych omitted the HTML, introductory lemma and
+column marker. The selection retains the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).
+
 The complete Gutenberg deliveries of Dickens's *The Seven Poor Travellers*,
 Wilde's *The Importance of Being Earnest* and Tressell's *The Ragged Trousered
 Philanthropists* retain their supplied producer credits, wrappers and licenses.
@@ -376,6 +382,26 @@ Summer volume (William Blackwood and Sons, 1879) and a separate transcription
 checked against page 781. The Winter volume (1908) is described below. These
 historical English texts are public domain in the United States and fall outside
 Triptych’s CC BY 4.0 grant. Constituent passages point to the holding volume.
+
+The [Winter volume](https://archive.org/download/romanbreviaryref01cathuoft/romanbreviaryref01cathuoft.pdf)
+also supplies Gregory’s Homily XV as read at Matins on Sexagesima.
+Triptych checked lessons VII–IX against pp. 435–436, joined broken words
+and removed the liturgical cues. Bede’s two Latin paragraphs on Luke 4:22
+follow the [1862 printing of PL 92](https://archive.org/download/patrologiaecur92mign/patrologiaecur92mign.pdf),
+col. 375. The transcription preserves the printed ligatures. Both historical
+texts are public domain in the United States.
+
+For Cyril of Alexandria’s sermons 39–46 on Luke, Triptych converted
+[Roger Pearse’s transcription](https://www.tertullian.org/fathers/cyril_on_luke_04_sermons_39_46.htm)
+of R. Payne Smith’s 1859 English translation to plain text. The file retains
+Pearse’s modernization, his account of the omissions and his public-domain
+dedication.
+
+Triptych checked the Mount Melleray translation of Bernard’s sermons
+on Psalm 90, *Qui habitat*, against the [Dublin volume of 1921](https://archive.org/download/stbernardssermon0001prie_y4z3/stbernardssermon0001prie_y4z3.pdf),
+pp. 135, 155–156, 231, 247, 297 and 299. The seven excerpts correct the
+optical text against the printed pages and omit page furniture. The
+translation is public domain in the United States.
 
 ### Advent primer witnesses (18 November 2026)
 
@@ -499,16 +525,22 @@ with Internet Archive.
 **Saint Bede, *Super epistolas catholicas expositio*, PL 93.**
 The Latin paragraph on 1 John 4:16a was transcribed from
 [column 110D of Migne's edition](https://www.documentacatholicaomnia.eu/02m/0627-0735,_Beda_Venerabilis,_Super_Epistolas_Catholicas_Expositio,_MLT.pdf#page=51).
+The nine Latin paragraphs on 1 Peter 3:18–4:1 follow columns 57–61
+on [scan pages 25–27](https://www.documentacatholicaomnia.eu/02m/0627-0735,_Beda_Venerabilis,_Super_Epistolas_Catholicas_Expositio,_MLT.pdf#page=25).
+Triptych joined divided words and omitted running heads, column guides and
+the chapter heading. The English rendering of 1 John 4:16a from Historical
+Christian Faith is a separate machine translation.
 The nineteenth-century text is in the public domain in the United States
-and remains outside Triptych's CC BY 4.0 grant. The scan stays with
-Documenta Catholica Omnia. The corresponding English paragraph in
-Historical Christian Faith is a separate machine translation.
+and remains outside Triptych's CC BY 4.0 grant. Documenta Catholica Omnia supplies the scan.
 
 **Saint Robert Bellarmine, *Explanatio in Psalmos*, Paris, Vivès, 1874.**
 The Latin extracts from [volume I](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T22-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
-(pp. 110, 130, 133–135, 204, 260, 416–417 and 419) and [volume II](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T23-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
-(pp. 34–35, 56–58, 235–236 and 470) reproduce the historical commentary, checked
-against the page images. Augustin Crampon supplied the accompanying
+(pp. 28–29, 53, 55, 83, 92–94, 110, 130, 133–135, 140, 166, 176–177, 179,
+203–204, 260, 266–267, 278, 338, 416–417 and 419)
+and [volume II](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T23-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
+(pp. 7–8, 21–22, 34–35, 56–58, 122–126, 128–129, 145–146, 151, 168–169, 209, 227,
+234–236, 268, 283, 311–312, 342, 371–373, 409, 463 and 470) reproduce the
+historical commentary, checked against the page images. Augustin Crampon supplied the accompanying
 translation from the Hebrew and its notes. The nineteenth-century imprint
 is public domain in the United States. The scans remain with the host.
 The commentary retains its own status outside Triptych's CC BY 4.0 grant.

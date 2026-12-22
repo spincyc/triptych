@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22-checked-a622da4e"
+edition_id = "edition.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Bede’s Latin and the Paris 1862 printing are public domain in the United States by age and publication date. Only the two printed paragraphs on Luke 4:22 are retained. No web apparatus or modern translation is included."
+rights_jurisdiction = "United States"
+provenance = "Bede, In Lucae evangelium expositio II, PL 92, col. 375A–C, Paris 1862. On 2026-12-21 the complete unit was checked on the registered Toronto scan, PDF p. 192, from the first lemma of Luke 4:22 up to the lemma of Luke 4:23. The optical layer 2681d6ae is corrupt."
+retrieved = "2026-11-19"
+sha256 = "a622da4e37e4b4b7c88a16a1ce63a7797236511c340c6f8a67f3f27265bc1b9a"
+byte_size = 1856
+path = "src/sources/works/bede/in-lucae-evangelium-expositio/editions/1862-latin-migne-pl92/artifacts/ii-lk-4.22-checked-a622da4e/text.txt"
+derived_from = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-pdf-832f5281"
+transformation = "Compared the two printed paragraphs in col. 375 with the complete Corpus Corporum wikitext 116db0ca, lines 360 and 362. Follow the print, retaining æ and œ and the printed reference Luc. II in small capitals rendered as capitals. Join words divided at line ends and close punctuation. Omit column guides, running title, and type changes. One UTF-8 line per paragraph with final LF."
+indexable = true
+encoding = "utf-8"

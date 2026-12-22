@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.qui-habitat-selections-f280babc"
+edition_id = "edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Mount Melleray translation was published by Browne and Nolan in Dublin in 1921. Its public-domain status in the United States is documented in the parent facsimile record. These excerpts reproduce the printed English alone."
+rights_jurisdiction = "United States"
+provenance = "Collated with the hashed Internet Archive facsimile on 21 December 2026. Lines 1–7 correspond respectively to printed pp. 135, 155, 156, 231, 247, 297, 299 (PDF pp. 157, 177, 178, 253, 269, 319, 321). The opening on p. 297 prints show in the lemma and shew in the body."
+retrieved = "2026-12-21"
+sha256 = "f280babc04aac31aa28e33b19305295697c1b2adea4900acfd464f6d39820280"
+byte_size = 7054
+path = "src/sources/works/bernard-of-clairvaux/st-bernards-sermons-for-the-seasons-volume-1/editions/1921-dublin-browne-and-nolan/artifacts/qui-habitat-selections-f280babc/source.txt"
+derived_from = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-pdf-a943f64a"
+transformation = "Extracted selected sentences from the PDF text layer with pdftotext -layout. Checked against the corresponding page images rendered with pdftoppm. Joined line breaks and divided words, closed spaces at punctuation and quotation marks, corrected recognition errors and omitted headings, pagination and typographic emphasis. Each excerpt occupies one UTF-8 line."
+indexable = true
+encoding = "utf-8"
