@@ -88,8 +88,10 @@ No parish selections are known.
 
 - `sprinkling` (GIRM 51, Appendix II 1–6). Outside Easter Time either
   water blessing is available, with blessing and addition of salt where
-  appropriate. During sprinkling the options are Psalm 51 (50):9,
-  Ezekiel 36:25–26, a hymn from cf. 1 Peter 1:3–5 or another suitable chant.
+  appropriate. The priest moves through the church if appropriate. During
+  the sprinkling one of the listed chants (Psalm 51 (50):9, Ezekiel
+  36:25–26 or a hymn based on 1 Peter 1:3–5) or another suitable chant
+  is sung (Appendix II, no. 4, p. 1455).
 - `entrance-chant-choice` and `communion-chant-choice` (GIRM 48, 87).
   Singing permits the Missal antiphon or Roman Gradual antiphon with psalm,
   the seasonal Simple Gradual provision, an approved psalm and antiphon
@@ -117,8 +119,14 @@ No parish selections are known.
 - `preface-eucharistic-prayer` (Ordinary Time rubric 5, Order 52–59,
   GIRM 365). The Roman Canon and III take one of Sunday Prefaces I–VIII.
   II can use its own or a Sunday Preface. IV keeps its invariable Preface.
-  The special circumstances of Reconciliation I–II and Various Needs I–IV
-  (appendix, pp. 757 and 773ff.) have not been established.
+  In the Appendix to the Order of Mass the common rubric for Reconciliation
+  I–II (p. 758) permits either prayer when the Mass especially conveys
+  the mystery of reconciliation. Each has its own Preface and may also
+  take a Preface concerning penance and conversion. For Various Needs
+  I–IV, no. 1 of each form gives examples of suitable Masses (pp. 774,
+  780, 786 and 792 respectively). No special occasion for either group
+  has been established here. Pages 757, 765 and 773 direct the priests
+  in concelebration.
 - `concluding-blessing-choice`. The Order provides solemn blessings
   9–14 for Ordinary Time and general Prayers over the People 1–26.
 
@@ -135,11 +143,14 @@ gives these permitted Week IV chants in its own numbering (pp. 268–271).
 | Offertory | *Bonum est*, Psalm 91:2, p. 270. |
 | Communion | *Illumina*, Psalm 30:17–18 with 2, 3ab, 3cd, 4, 5, 6, 8ab, 15–16a, p. 271. The referral to p. 514 belongs to Year A. |
 
-The [Simple Gradual, 2007 reprint](https://media.churchmusicassociation.org/books/graduale_simplex.pdf#page=228),
-Introduction 19–21 and pp. 215–252, supplies seasonal settings that may be
-combined. After the first reading comes the responsorial psalm and after
-the second an alleluiatic psalm or Alleluia with verses. Psalm 33 is
-available at Communion.
+The [Simple Gradual, 2007 reprint](https://media.churchmusicassociation.org/books/graduale_simplex.pdf#page=11),
+Introduction 15 and 19–21, gives the rules for the seasonal chants.
+No. 20 (1) provides a responsorial psalm after the first reading and
+an alleluiatic psalm or Alleluia with verses after the second. No. 21
+allows parts from different sets for the same season to be combined
+and makes Psalm 33 available at Communion. For the eight Ordinary Time
+sets see [pp. 215–252](https://media.churchmusicassociation.org/books/graduale_simplex.pdf#page=228)
+(general index, p. 513).
 
 ## Source plan and limits
 

@@ -46,6 +46,26 @@ replacements, integral Eucharistic Prayer Prefaces, blessings and local
 chant choices supply no further distinctive Week IV proper. The Roman
 Gradual appointments themselves are covered below.
 
+On 22 December 2026 I checked the following page images in the U.S.
+comparison Missal and the Simple Gradual.
+
+- In the U.S. Missal the rubric on p. 758 (PDF 756) covers both
+  Reconciliation prayers. The second begins on p. 766 (PDF 764).
+  For Various Needs, no. 1 of each form names suitable occasions.
+  Examples include Masses for a synod in I (p. 774, PDF 772), the family
+  in II (p. 780, PDF 778), public officials in III (p. 786, PDF 784)
+  and the sick in IV (p. 792, PDF 790). Pages 757, 765 and 773 (PDF 755,
+  763 and 771) assign parts and gestures at concelebration. Appendix II,
+  no. 4, p. 1455 (PDF 1453), qualifies the priest’s movement through
+  the church and directs singing during the sprinkling.
+- In the Simple Gradual the rules come from the Introduction, nos. 15
+  and 19–21, pp. X–XII (PDF 11–13). The general index on p. 513
+  (PDF 526) lists Masses I–VIII under Ordinary Time. I checked the
+  boundaries on pp. 214–215 and 252–253 (PDF 227–228 and 265–266).
+  Mass I opens on p. 215 and the Communion directions on p. 252 precede
+  Christ the King. The range 215–252 locates the sets for the reader.
+  I did not collate the intervening pages.
+
 Cite historical texts in the editions registered. NPNF and the English
 Dominicans are public-domain witnesses in the U.S. The same applies to
 Bede's historical Latin and Bellarmine's historical commentary. Use the
