@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Fourth Sunday in Ordinary Time'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'Fourth Sunday in Ordinary Time, Year B'
+
+[document.main]
+pdftitle = 'Fourth Sunday in Ordinary Time, Year B'
+pdfsubject = 'The prophet promised by Moses and the teaching of Jesus at the Sunday Mass of 31 January 2027'
+subtitle = 'The voice in the synagogue at Capernaum'
+occasion-line = '31 January 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'prophet' },
+  { component = 'undivided' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'Fourth Sunday in Ordinary Time, Year B. Concise study'
+pdfsubject = 'The authority of Christ and the freedom to serve him at the United States Mass of 31 January 2027'
+subtitle = 'The spirit that obeyed and the man who went free'
+occasion-line = 'Concise study --- 31 January 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'Fourth Sunday in Ordinary Time, Year B. The command Saint Paul would not give'
+pdfsubject = 'A homily on the authority of Jesus at Capernaum and the freedom to choose virginity for the Lord, 31 January 2027'
+subtitle = 'The command Saint Paul would not give'
+occasion-line = 'Homily --- 31 January 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
