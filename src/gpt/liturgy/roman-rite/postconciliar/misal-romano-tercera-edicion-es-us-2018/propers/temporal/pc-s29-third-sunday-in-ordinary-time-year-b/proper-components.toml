@@ -1,0 +1,187 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+path = "sections/00-opening.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = []
+
+[[components]]
+key = "study-map"
+path = "sections/01-map.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/context.md"]
+
+[[components]]
+key = "texts"
+path = "sections/10-texts.tex"
+kind = "appointed-text"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/source-bindings.toml", "propers/verified.md", "research/renderings.toml"]
+
+[[components]]
+key = "treatment"
+path = "sections/20-treatment.tex"
+kind = "proper-treatment"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+
+[[components]]
+key = "mercy"
+path = "sections/30-mercy.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+
+[[components]]
+key = "freedom"
+path = "sections/40-freedom.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+
+[[components]]
+key = "comparison"
+path = "sections/50-comparison.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "chronology"
+path = "generated/scriptural-date-location.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "apparatus"
+path = "sections/90-apparatus.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = []
+depends_on = []
+references = ["research/context.md", "research/scope.md", "instance/manifest.md"]
+
+[[components]]
+key = "concise-inventory"
+path = "sections/synthesis-01-inventory.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+path = "sections/synthesis-02-overview.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-chronology"
+path = "generated/scriptural-date-location-page.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "concise-themes"
+path = "sections/synthesis-04-themes.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-commentary"
+path = "sections/synthesis-05-commentary.tex"
+kind = "integrated-commentary"
+modes = ["synthesis"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "concise-apparatus"
+path = "sections/synthesis-90-apparatus.tex"
+kind = "terminal-apparatus"
+modes = ["synthesis"]
+element_keys = []
+depends_on = []
+references = []
+
+[[components]]
+key = "spoken"
+path = "sections/homily-10-spoken.tex"
+kind = "homily"
+modes = ["homily"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "homily-notes"
+path = "sections/homily-90-notes.tex"
+kind = "terminal-apparatus"
+modes = ["homily"]
+element_keys = []
+depends_on = []
+references = []
+
+[[lanes]]
+key = "mercy"
+title = "La ciudad a la que Dios perdonó"
+authors = ["Jerome", "Augustine of Hippo", "Bede", "Robert Bellarmine"]
+carrying_authors = ["Jerome", "Augustine of Hippo"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["mercy"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+
+[[lanes]]
+key = "freedom"
+title = "Dejar las redes y volver a pescar"
+authors = ["Gregory the Great", "John Chrysostom", "Bede", "Augustine of Hippo"]
+carrying_authors = ["Gregory the Great", "John Chrysostom"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["freedom"]
+element_keys = ["entrance", "gradual-entrance", "gradual-entrance-general", "collect", "first-reading", "psalm", "gradual-response", "second-reading", "acclamation", "gradual-alleluia", "gospel", "gradual-offertory", "offerings", "sunday-i", "sunday-ii", "sunday-iii", "sunday-iv", "sunday-v", "sunday-vi", "sunday-vii", "sunday-viii", "communion-psalm", "communion-john", "gradual-communion", "gradual-communion-general", "after-communion"]
+senses = ["literal", "allegorical", "moral", "anagogical"]

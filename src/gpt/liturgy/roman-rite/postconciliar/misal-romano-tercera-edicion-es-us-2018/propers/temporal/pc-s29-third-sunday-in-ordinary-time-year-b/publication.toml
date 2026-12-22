@@ -1,0 +1,57 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'III Domingo del Tiempo Ordinario'
+source-line = 'Misal Romano, tercera edición para los Estados Unidos. Leccionario, n.º 68'
+running-head = 'III Domingo del Tiempo Ordinario, ciclo B'
+
+[document.main]
+pdftitle = 'III Domingo del Tiempo Ordinario, ciclo B. Nínive y los pescadores de Galilea'
+pdfsubject = 'La conversión de Nínive y la llamada de los primeros discípulos en la Misa del 24 de enero de 2027'
+subtitle = 'Dominica III per annum'
+occasion-line = 'Ciclo B. 24 de enero de 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'mercy' },
+  { component = 'freedom' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]
+
+[document.synthesis]
+pdftitle = 'III Domingo del Tiempo Ordinario, ciclo B. Síntesis de los propios'
+pdfsubject = 'El perdón de Nínive y la libertad de seguir a Cristo en la Misa del 24 de enero de 2027'
+subtitle = 'El perdón de Nínive y la llamada de los pescadores'
+occasion-line = 'Ciclo B. Síntesis del 24 de enero de 2027'
+opening = [
+  { component = 'concise-inventory' },
+  { component = 'concise-overview' },
+]
+body = [
+  { component = 'concise-themes' },
+  { component = 'concise-commentary' },
+  { component = 'concise-apparatus' },
+]
+
+[document.homily]
+pdftitle = 'III Domingo del Tiempo Ordinario, ciclo B. Homilía'
+pdfsubject = 'La llamada de los pescadores y lo que debemos al prójimo'
+subtitle = 'Los que se quedan trabajando'
+occasion-line = 'Ciclo B. Homilía del 24 de enero de 2027'
+homily = [{ component = 'spoken' }]
+apparatus = [{ component = 'homily-notes' }]
