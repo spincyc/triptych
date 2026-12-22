@@ -1,0 +1,45 @@
+[document]
+type = "proper-study-v1"
+title = "Domingo de Septuagésima"
+running-head = "Domingo de Septuagésima"
+
+[document.main]
+pdftitle = "Domingo de Septuagésima — El jornal de una hora"
+pdfsubject = "La Misa del Domingo de Septuagésima según el Misal Romano de 1962, 24 de enero de 2027"
+subtitle = "Dominica in Septuagesima · El jornal de una hora"
+source-line = "Missale Romanum (1962) · Estudio completo"
+occasion-line = "24 de enero de 2027 · Domingo de II clase"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "equal-wage" },
+  { component = "perseverance" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Domingo de Septuagésima — La carrera y el jornal"
+pdfsubject = "Dos interpretaciones de la Misa del Domingo de Septuagésima según el Misal Romano de 1962, 24 de enero de 2027"
+subtitle = "La carrera y el jornal"
+source-line = "Misal Romano de 1962 · Síntesis"
+occasion-line = "24 de enero de 2027 · Domingo de II clase"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Domingo de Septuagésima — La oración del último"
+pdfsubject = "Homilía para la Misa del Domingo de Septuagésima según el Misal Romano de 1962, 24 de enero de 2027"
+subtitle = "La oración del último"
+source-line = "Misal Romano de 1962 · Homilía"
+occasion-line = "24 de enero de 2027 · Domingo de II clase"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
