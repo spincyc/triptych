@@ -1,0 +1,30 @@
+# Year B composition · PC-S29-B
+
+Checked 21 December 2026. The [instance inventory](../instance/manifest.md) gives each textual unit in order. It incorporates only the [Week III Missal owner](../../shared/ordinary-time/weeks/03/propers/verified.md) for its Missal texts, including the eight numbered Sunday Prefaces. The [branch register](../research/context.md) gives the exact authorities, triggers and ritual positions, including the two independent Communion choices. All cited choices remain open. The linked owner's edition qualifications and rights limits apply.
+
+## The readings
+
+[USCCB, 24 January 2027, no. 68](https://bible.usccb.org/bible/readings/012427.cfm) controls the cuts in U.S. English. Checked from heading to Gospel and at the rights notice against the [1981 Latin order](https://archive.org/download/OLM1981/Ordo%20lectionum%20Missae%20%28editio%20typica%20altera%2C%201981%29.pdf#page=100), printed p. 46, no. 68, and national calendar p. 16. The adjacent A and C entries supply no Year B options. No Sequence, short form, alternate response or alternative reading appears under 68.
+
+- `first-reading`, required. Jonah 3:1–5, 10. The opening lacks the ordinal found in Challoner's Jonas and the omission after v. 5 includes even the explicit command to forsake evil. Verse 10 still identifies the change of conduct. Mark the break. The proclaimed verb about God's response has a different emphasis from Challoner's expression of mercy.
+- `psalm`, required subject to `psalm-sung-choice`. U.S. Psalm 25:4–5, 6–7, 8–9, response 4a. The three strophes correspond to the Ordo's Vulgate 24:4bc–5ab, 6–7bc, 8–9. Thus Hebrew 25:4 covers the two petitions (Challoner 24:4 omits neither but precedes them with a wish concerning evildoers). End v. 5 before the waiting clause. Resume v. 7 at the plea to be remembered. Verse 8 in Challoner speaks of law and the U.S. reading of instruction. Mark the short refrain separately, using its biblical basis for study. The complete study psalm includes material omitted in proclamation. Its first petition differs verbally from the national response.
+- `second-reading`, required. 1 Corinthians 7:29–31. Retain every comparison. Challoner's final as-if clause sounds absolute where the proclaimed text qualifies the extent of use. Neither enjoins desertion of one's spouse.
+- `acclamation`, conditional on the verse chosen under `acclamation-chant-choice`. Mark 1:15 in both lists. The cut designated 15b here begins with the kingdom's nearness and includes both commands, without the first declaration about time. GIRM 63c belongs under the one-reading provision. No omission is inferred from it in this two-reading Mass.
+- `gospel`, required. Mark 1:14–20 includes the arrest, the entire saying and both calls, through the second pair's departure. Challoner introduces the kingdom already in v. 14 and makes the first pair's immediacy explicit in v. 18. Keep this distinction from the U.S. text.
+
+## Sung and ritual paths
+
+The [register](../research/context.md) distinguishes the ritual substitution `sprinkling`, conditional `entrance-chant-choice` and `communion-chant-choice`, permitted `preparation-chant-choice`, conditional `psalm-sung-choice` and `acclamation-chant-choice`, required but coupled `preface-eucharistic-prayer` and required `concluding-blessing-choice`. The general classes are unselected. The numbered inventory admits the printed weekly and A/B chants as alternatives at their own places. No particular setting of the Simple Gradual, Appendix II, general sung lists or closing blessings belongs to this Sunday by number.
+
+The [Roman Gradual](https://archive.ccwatershed.org/media/pdfs/14/03/03/10-57-11_0.pdf#page=264), pp. 264–268, supplies the keys and printed citations in the register. These are the differences relevant to the study text.
+
+- `gradual-entrance` compresses Matthew's fishing scene into sight and call. The psalm verse sung is the heavens' declaration, Vulgate 18:2.
+- For `gradual-entrance-general` the score on p. 264 gives Psalm 96:7, 8 and 1. The letters in the inventory are editorial. **7b** begins with the command to the angels after the clause about idols. The chant names God (*Deum*) where the Clementine has a pronoun (*eum*). **8a** includes both clauses of rejoicing. Zion hears and is glad, and the daughters of Judah rejoice. The antiphon ends there, before the reason given in both the Clementine and Challoner about the Lord's judgments. Verse 1 follows without the inscription and calls the earth and islands to rejoice.
+- `gradual-response` addresses the Lord in the first half and refers to him in the third person in the second. `gradual-alleluia` repeats the weekly Entrance verse without the inscription.
+- `gradual-offertory` orders the right hand's deed and exaltation before the promise to live and recount God's works. The second mention of the deed at the end of Challoner 117:16 is absent.
+- `gradual-communion` adds a boat to the nets of Matthew 4:20. `gradual-communion-general` takes only the amazement of Luke 4:22 and makes God explicit. The optional starred verses belong only to their corresponding antiphons.
+- The Latin order, pp. 89, 97–98, 267 and 269, confirms reciprocal cross-references between 163 and 509 and separates end-of-year options. The U.S. position of 509 after 163 and wording of its permission rest here on Just's report. The national altar Lectionary was unavailable for direct comparison.
+
+## Rights
+
+Use rights-limited presentation in all three documents. At first Scripture and in the scope appendix distinguish public-domain Douay–Rheims, Challoner revision, Project Gutenberg 1581, as study English from the controlling U.S. Lectionary. The latter and the Missal and chant books remain restricted. Supply references, short identifiers and original analysis for omitted material, with a local explanation of each gap. No substitute English or reconstructed prayer. See [source receipts](../research/acquisitions.md) and [scope](../research/scope.md).

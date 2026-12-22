@@ -1,0 +1,859 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"
+numbering = "vulgate"
+
+[[sources]]
+id = "calendario-usccb"
+binding_index = 1
+binding_sha256 = "cc5a63ce80d940f0eab5777253c31b6989c83aa5cdf617df2805b453adaf0a29"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "pp. 5, 15–17, 27, 54"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Calendario estadounidense de 2027. Cómputo, rango, día, color y título."
+
+[[sources]]
+id = "titulo-espanol"
+binding_index = 2
+binding_sha256 = "27c7f9d218a788967a050cb35d11b4115b7197dd7cdd8cb4a31b4495278b1f10"
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.titulos-liturgicos-domingos-de-cuaresma-y-del-tiempo-ordinario"
+source_fingerprint = "sha256:a01d4778059079523484bb47b4bf59586bf61d4d24b610601d1313c6ae1a036d"
+locus = "Títulos litúrgicos, Domingos de Cuaresma y del Tiempo Ordinario, p. 54"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Título en español, Tiempo Ordinario, p. 54."
+
+[[sources]]
+id = "lecturas-71-es"
+binding_index = 3
+binding_sha256 = "3112750ef1df58cc33e42c807274f50714c700d5868fc72ef4a65757a4c369e6"
+source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2027-01-31.lectionary-71-web-text-1d098cd5"
+source_fingerprint = "sha256:661cd2f952065e31ef2033c2485f193503eb049332a05e6b2296bd25570ba169"
+locus = "n.º 71, líneas 13–72"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "31 de enero de 2027. Cotejo directo en español de la serie y del aviso sobre el salmo."
+
+[[sources]]
+id = "olm-1981"
+binding_index = 4
+binding_sha256 = "aa202f09c9da7eea643a4917614a65e55825ff03107dfeb11b50abb6d813c3d9"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "Praenotanda 103–107, 71 B, 163, 173–174"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "OLM de 1981, pp. XLIV–XLV, 47, 89 y 97–98. Series dominicales, cortes y cantos comunes."
+
+[[sources]]
+id = "misal-muestra"
+binding_index = 5
+binding_sha256 = "163b14da77e8f7da8c3881b7abcf89b8e5b179d8fae9ddfcbb76189d831114ce"
+source_id = "artifact.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing.publisher-sample-pdf-778fcaf4"
+source_fingerprint = "sha256:f11119c461ec6bb4eb17a80856c05822bbdb2eb739692db91e26c419e65892df"
+locus = "p. 5*, PDF 2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Muestra del editor. Solo el índice del libro de altar estadounidense."
+
+[[sources]]
+id = "misal-latino"
+binding_index = 6
+binding_sha256 = "272d015d804cff87e2cb8999ca5a0c389940a3e01285d80fed1918000e932a68"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "PDF 70–72, 268, 271, Ordo Missae 18–19 y 52–59, PDF 374–376, 379–383, 777–781"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Precedencia, propio de la semana IV, Credo, prefacios, conclusión y aspersión. Copia digital latina de control."
+
+[[sources]]
+id = "enmiendas"
+binding_index = 7
+binding_sha256 = "c4bab81d2d22e3c9df82c0e0525503b04b57c402f3ad04085ca783228cf11990"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 44, p. 371"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Enmiendas del Tiempo Ordinario, ajenas al propio IV."
+
+[[sources]]
+id = "igmr-ii"
+binding_index = 8
+binding_sha256 = "3980edf095ec0db309a39c951bd616232860ae0ce4560448d6bcc7934bd5a594"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-10-07-chapter-ii-4bc66e8c"
+source_fingerprint = "sha256:e0a8d09513aa04de4d27d179a8a0875fd45b82ac2aaa7a754b79b6de494cdbdd"
+locus = "IGMR, nn. 48, 51, 61, 62, 63, 68, 74, 87, 88"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "IGMR en español para los Estados Unidos. Cantos, recitación, aspersión y Credo."
+
+[[sources]]
+id = "igmr-iv"
+binding_index = 9
+binding_sha256 = "c6406c852b0a732be5cdded6bca2aaf746fe1cf828102cd50c09041d93fa3bc9"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-03-13-chapter-iv-c86bfa00"
+source_fingerprint = "sha256:e1cbfba7123faf1b903ba4f0f3cf8513500fc3ae2f84c1d975f3f6d9328240b3"
+locus = "IGMR, n. 185"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "IGMR estadounidense. Formas de conclusión."
+
+[[sources]]
+id = "igmr-vii"
+binding_index = 10
+binding_sha256 = "628699c1239253ac2f2b247581033911abec198230c73008f32ba98ad771a282"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.2019-spanish-us-usccb-web.wayback-2026-06-13-chapter-vii-fd465f07"
+source_fingerprint = "sha256:e58b47d8b1543ba16350b8bd94ce07316ccf7e8dfb436827d9fe73d207dd1cfb"
+locus = "IGMR, n. 365"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "IGMR estadounidense. Elección de plegaria y prefacio."
+
+[[sources]]
+id = "gradual-romano"
+binding_index = 11
+binding_sha256 = "04d4eb743ce1e47785b89d501203a2544424801a1d1721c8eed430a84146229b"
+source_id = "artifact.catholic-church.graduale-romanum.1979-solesmes.gr1974-36b3038c"
+source_fingerprint = "sha256:a40877c891a50ec355b3a4df23a72a02d5976669b5ea4914966fd6e8531c342c"
+locus = "Praenotanda 22–23, pp. 268–271"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imágenes de la semana IV, cinco cantos posibles, versos y fronteras con III y V."
+
+[[sources]]
+id = "gradual-simple"
+binding_index = 12
+binding_sha256 = "66badfc97b14caa7e8cba9b4a1fd533c31d4ce7ca1bf4a2a7a8946b4ca2fe49e"
+source_id = "artifact.catholic-church.graduale-simplex.2007-vatican-reprint.gs-5d424f69"
+source_fingerprint = "sha256:d028cff54ca87349003679640f2f8a22f9377581e1e3434cee55bd740916f864"
+locus = "15, 19–21, índice p. 513"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Esquemas estacionales y condiciones de canto."
+
+[[sources]]
+id = "torres-amat-scan-collation-6fcf70b4"
+binding_index = 13
+binding_sha256 = "60dbd127e8bb363a8b442b49246789f2b6273d34c11403c60630b3a10d99a5d5"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+locus = "Ps.105.47, Deut.18.15-20, Ps.94.1-2, Ps.94.6-9, 1Cor.7.32-35, Matt.4.16, Mark.1.21-28, Ps.30.17-18, Matt.5.3-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control del historial de cotejos y correcciones de Torres Amat. Sin fila que reemplace el texto de estos lugares."
+
+[[sources]]
+id = "torres-amat-scan-collation-f5fb50f1"
+binding_index = 14
+binding_sha256 = "8c311030d725c9e3c2e4a1c44188c1211746440005a5d4dd83e299b7b33d1dae"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+locus = "Ps.105.47, Deut.18.15-20, Ps.94.1-2, Ps.94.6-9, 1Cor.7.32-35, Matt.4.16, Mark.1.21-28, Ps.30.17-18, Matt.5.3-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control del historial de cotejos y correcciones de Torres Amat. Sin fila que reemplace el texto de estos lugares."
+
+[[sources]]
+id = "torres-amat-scan-corrections-26102476"
+binding_index = 15
+binding_sha256 = "8c311067ef7d230e8a13e3da9037f14739a9289d042812e0aa0b2778799bc418"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+locus = "Ps.105.47, Deut.18.15-20, Ps.94.1-2, Ps.94.6-9, 1Cor.7.32-35, Matt.4.16, Mark.1.21-28, Ps.30.17-18, Matt.5.3-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control del historial de cotejos y correcciones de Torres Amat. Sin fila que reemplace el texto de estos lugares."
+
+[[sources]]
+id = "torres-amat-scan-corrections-713b360d"
+binding_index = 16
+binding_sha256 = "d98349fe8f755ef7ad14fa7408fe8e8bad52fe229bbcbc4bdd0afaae1c65cc28"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+source_fingerprint = "sha256:79142ff1e415cd29c40db41431a314fa78167a7196522269a49bcec7ea69e928"
+locus = "Ps.105.47, Deut.18.15-20, Ps.94.1-2, Ps.94.6-9, 1Cor.7.32-35, Matt.4.16, Mark.1.21-28, Ps.30.17-18, Matt.5.3-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control del historial de cotejos y correcciones de Torres Amat. Sin fila que reemplace el texto de estos lugares."
+
+[[sources]]
+id = "torres-amat-usfm-05-deu-e7f803d2"
+binding_index = 17
+binding_sha256 = "750f72da5aa4e3d4879b212c4f226080cfe90102e5f43da0ff4349caac343ffe"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-05-deu-e7f803d2"
+source_fingerprint = "sha256:1edb041f292922e70089ffeae6c39f049d30587e91ceb2479c93d0188b957ede"
+locus = "Deut.18.1-22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Contexto bíblico de los capítulos y comparación de los versículos. En los salmos se respeta la numeración de la Vulgata."
+
+[[sources]]
+id = "torres-amat-verse-text-05-deuteronomio-a85ba49b"
+binding_index = 18
+binding_sha256 = "9b824dc3b736808db123c72bd809cd868576605fe4f3c5f8068cfb4f95d66dc8"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-05-deuteronomio-a85ba49b"
+source_fingerprint = "sha256:4a3df13af7429a47d53e799ce7d09de05f43e1854909400a843c84f5f77b2218"
+locus = "Deut.18.15-20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio por versículos, limitado a los cortes anotados en el cotejo."
+
+[[sources]]
+id = "torres-amat-usfm-21-psa-62452afc"
+binding_index = 19
+binding_sha256 = "6b025ef38b8711e3a3d3f10999768881f2b527932b6a7f925a0730c3fdc18b06"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-21-psa-62452afc"
+source_fingerprint = "sha256:2015fcb739e3977d4e48f5c8ccff62e292877659df22504168678bf9c4884523"
+locus = "Ps.30.1-25, Ps.91.1-16, Ps.94.1-11, Ps.104.1-45, Ps.105.1-48, Ps.112.1-9, Ps.137.1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Contexto bíblico de los capítulos y comparación de los versículos. En los salmos se respeta la numeración de la Vulgata."
+
+[[sources]]
+id = "torres-amat-verse-text-21-salmos-cf02dd5e"
+binding_index = 20
+binding_sha256 = "efcbbdeec97533aec32c9cc582c6803d4239c931a585f03608186ec8b6c7bdcd"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.3.1, Ps.30.1, Ps.30.17-18, Ps.94.1-2, Ps.94.6-9, Ps.105.47, Ps.137.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio de los pasajes indicados en el cotejo y comparación de los títulos de los salmos 3, 30, 94 y 137."
+
+[[sources]]
+id = "torres-amat-usfm-47-mat-4dde4885"
+binding_index = 21
+binding_sha256 = "e9b14e546059b4e6ac42803497dd6dc0f95696df98e6a22b6a28837d0575ef44"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-47-mat-4dde4885"
+source_fingerprint = "sha256:90c72d71f52dc4ea994355fb39b194464872f52002517c084893c91d4d8fe0b3"
+locus = "Matt.4.1-25, Matt.5.1-48"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Contexto bíblico de los capítulos y comparación de los versículos. En los salmos se respeta la numeración de la Vulgata."
+
+[[sources]]
+id = "torres-amat-verse-text-47-mateo-ffe80191"
+binding_index = 22
+binding_sha256 = "a5652a34810dbbdc8da9cde476be7bc8293974d2c76b766a29d3c652a2a267fc"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+locus = "Matt.4.16, Matt.5.3-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio por versículos, limitado a los cortes anotados en el cotejo."
+
+[[sources]]
+id = "torres-amat-usfm-48-mrk-38719079"
+binding_index = 23
+binding_sha256 = "47d4a5f5c36f271f2a72a12664acc2c3d2fef7c0b0d4b9e6b871b1037e7d52f7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-48-mrk-38719079"
+source_fingerprint = "sha256:0c9efd9bc6377053fa4e5a71cb9296941243732f0b797cf9f29f1f263541d671"
+locus = "Mark.1.1-45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Contexto bíblico de los capítulos y comparación de los versículos. En los salmos se respeta la numeración de la Vulgata."
+
+[[sources]]
+id = "torres-amat-verse-text-48-marcos-2985cc80"
+binding_index = 24
+binding_sha256 = "c0dde4107b39a1013d9c655c426665ba0bd4c9083dc1808350d043979719f2f7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-48-marcos-2985cc80"
+source_fingerprint = "sha256:9ffa69f2f18a74670cb12340352de5de493c3b742f4897d8d8e0128af0029a2f"
+locus = "Mark.1.21-28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio por versículos, limitado a los cortes anotados en el cotejo."
+
+[[sources]]
+id = "torres-amat-usfm-53-1co-ea8cb45e"
+binding_index = 25
+binding_sha256 = "ff68e18709ba5ceed156f28cfca8609babec65ae4d198a14f7698c3de41ed0c6"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.usfm-53-1co-ea8cb45e"
+source_fingerprint = "sha256:aac8a0d4ee64ad156f62976e3647ee812f56d0c015266adc60a2e2aead299851"
+locus = "1Cor.7.1-40"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Contexto bíblico de los capítulos y comparación de los versículos. En los salmos se respeta la numeración de la Vulgata."
+
+[[sources]]
+id = "torres-amat-verse-text-53-1-corintios-b8295cde"
+binding_index = 26
+binding_sha256 = "3bf931ef34bedc1b7ad49cacd210c135afa1a552b507d61b1f051cf9924f4af8"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+locus = "1Cor.7.32-35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Torres Amat. Texto de estudio por versículos, limitado a los cortes anotados en el cotejo."
+
+[[sources]]
+id = "torres-amat-ia-ai156-leaf-0232-800eee1e"
+binding_index = 27
+binding_sha256 = "17c28caf13dab9abf279c30db5e837d48608e965835bf31909809dd2b10f326f"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai156-leaf-0232-800eee1e"
+source_fingerprint = "sha256:956f44d8b90eedeaaaaa05266ea2a4f6ce10bf0e4159b40b6de8fb1a44200aaa"
+locus = "Ejemplar de Sevilla, AI156-0232, Deut.18.15-20"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen del impreso permite comprobar la grafía y los suplementos de la traducción de estudio."
+
+[[sources]]
+id = "torres-amat-ia-ai158-leaf-0024-909f38cc"
+binding_index = 28
+binding_sha256 = "04be2c2a4d5a7fce9fb1bbb957afae0ebf8d8b962fa1f3532fba81428627d494"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0024-909f38cc"
+source_fingerprint = "sha256:412e43336c99f2670f0746c5eeb448e56f189faeb6b50ada20e6dd1a3c324bab"
+locus = "Ejemplar de Sevilla, AI158-0024, Ps.30.17-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen del impreso permite comprobar la grafía y los suplementos de la traducción de estudio."
+
+[[sources]]
+id = "torres-amat-ia-ai158-leaf-0054-6365ea36"
+binding_index = 29
+binding_sha256 = "d888d4baaf74773c07afab324dcf375bb203d1367c719a78b5e54a026aab50c4"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0054-6365ea36"
+source_fingerprint = "sha256:04ab2deba7c8b6eb41e96d98b7db71261ee488a3f81822bb43941924ff54384e"
+locus = "Ejemplar de Sevilla, AI158-0054, Ps.94.1-2, Ps.94.6-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen del impreso permite comprobar la grafía y los suplementos de la traducción de estudio."
+
+[[sources]]
+id = "torres-amat-ia-ai158-leaf-0058-46f2d713"
+binding_index = 30
+binding_sha256 = "6a81a329d09b06e9318a3865a8329e7d871a2580a4bb368fdade22be9259ae6c"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0058-46f2d713"
+source_fingerprint = "sha256:29cab343966bcb799112568d8fc67aad0b730d97779efe4b3813b762b96619ca"
+locus = "Ejemplar de Sevilla, AI158-0058, Ps.105.47"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen del impreso permite comprobar la grafía y los suplementos de la traducción de estudio."
+
+[[sources]]
+id = "torres-amat-ia-ai159-leaf-0016-536248e7"
+binding_index = 31
+binding_sha256 = "c05a3643b5a5f79acae0b155bdb00cf960eaa4b500a45357215238fed52e740c"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0016-536248e7"
+source_fingerprint = "sha256:fa1aee71008ca5cfa59d9ec018353210e382693b6a215e538b268758fe55e71d"
+locus = "Ejemplar de Sevilla, AI159-0016, Matt.4.16, Matt.5.3-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen del impreso permite comprobar la grafía y los suplementos de la traducción de estudio."
+
+[[sources]]
+id = "torres-amat-ia-ai159-leaf-0050-58fd3dd6"
+binding_index = 32
+binding_sha256 = "b518de69986bf1bade5bf5b73e30cb79dfb9419315c4ca104229a4fc0f7a5872"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0050-58fd3dd6"
+source_fingerprint = "sha256:ff36e851d6da2c064833ff3e9573b6ee18dbae6745eea6ec53192637e80bf6d3"
+locus = "Ejemplar de Sevilla, AI159-0050, Mark.1.21-26"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen del impreso permite comprobar la grafía y los suplementos de la traducción de estudio."
+
+[[sources]]
+id = "torres-amat-ia-ai159-leaf-0051-d556c6f6"
+binding_index = 33
+binding_sha256 = "5bd5ae3a42237e5b8f6440dd962de7a184c7ebf4d4697dcb4fa88608fa17add2"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0051-d556c6f6"
+source_fingerprint = "sha256:342794ec9537b6a128e757a8792c153b9e872f565bda35007ccf463ff9705425"
+locus = "Ejemplar de Sevilla, AI159-0051, Mark.1.27-28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen del impreso permite comprobar la grafía y los suplementos de la traducción de estudio."
+
+[[sources]]
+id = "torres-amat-ia-ai159-leaf-0217-d0f4e5ba"
+binding_index = 34
+binding_sha256 = "b0cb3debb9b19b95628d43bdd9cc9b325ac651f946d8d9de64a1eec2a6ef80ad"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0217-d0f4e5ba"
+source_fingerprint = "sha256:065e5111353c59764ba676ae26d3498d0a231bb01bb234a82d9cfc1ac64ecae7"
+locus = "Ejemplar de Sevilla, AI159-0217, 1Cor.7.32-35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "La imagen del impreso permite comprobar la grafía y los suplementos de la traducción de estudio."
+
+[[sources]]
+id = "beda-mc-1-sinagoga-la"
+binding_index = 35
+binding_sha256 = "2fd601a8095be26658897e061ecbad8d48219f628c58d61449d5d0d2423c985d"
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
+locus = "Libro I, comentario a Mc 1, 21-27, desde la llegada a Cafarnaúm"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El final de la unidad sobre la llamada de los pescadores incluye la enseñanza del sábado. La unidad siguiente explica la confesión del espíritu y el asombro de los presentes."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-16-22", "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-23-28"]
+
+[[sources]]
+id = "beda-mc-1-casa-la"
+binding_index = 35
+binding_sha256 = "2fd601a8095be26658897e061ecbad8d48219f628c58d61449d5d0d2423c985d"
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.latin-text-b8197766"
+source_fingerprint = "sha256:9e285d13912af5525a8cb174038628032d14538d9d7b2c3d2cfafc67661ad02a"
+locus = "Libro I, comentario a Mc 1, 29-32. 34"
+relationship = "analogue"
+disposition = "admitted"
+reason = "El servicio de la mujer curada y el silencio impuesto a los demonios iluminan por comparación el relato de la sinagoga. Estos episodios siguen al Evangelio proclamado."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-29-31", "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-1-32-34"]
+
+[[sources]]
+id = "beda-mc-1-sinagoga-es"
+binding_index = 36
+binding_sha256 = "55c718af4c9d9f2bdbb9dc7f0836035d73933f8cd59da87646c641063d497cc8"
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.spanish-86d196df"
+source_fingerprint = "sha256:49a90458040da7e08a9d91f1c0c3dd91f71ee9fb185c67888cc20ef6c02f0950"
+locus = "Libro I, comentario a Mc 1, 21-27, desde la llegada a Cafarnaúm"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El final de la unidad sobre la llamada de los pescadores incluye la enseñanza del sábado. La unidad siguiente explica la confesión del espíritu y el asombro de los presentes."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.mark-1-16-22", "passage.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.mark-1-23-28"]
+
+[[sources]]
+id = "beda-mc-1-casa-es"
+binding_index = 36
+binding_sha256 = "55c718af4c9d9f2bdbb9dc7f0836035d73933f8cd59da87646c641063d497cc8"
+source_id = "artifact.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.spanish-86d196df"
+source_fingerprint = "sha256:49a90458040da7e08a9d91f1c0c3dd91f71ee9fb185c67888cc20ef6c02f0950"
+locus = "Libro I, comentario a Mc 1, 29-32. 34"
+relationship = "analogue"
+disposition = "admitted"
+reason = "El servicio de la mujer curada y el silencio impuesto a los demonios iluminan por comparación el relato de la sinagoga. Estos episodios siguen al Evangelio proclamado."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.mark-1-29-31", "passage.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.mark-1-32-34"]
+
+[[sources]]
+id = "agustin-juan-24"
+binding_index = 37
+binding_sha256 = "607b1954b268ce8ce87a34c72e6b8acd568ade0adb683118e60df92b8e8a231b"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+locus = "Tratado 24 sobre Juan, §§ 1-7, en especial § 7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Al explicar la aclamación de Jn 6, 14, Agustín reconoce al profeta prometido a Moisés y al Señor de los profetas. Se conserva la unidad sobre el signo de los panes."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-024"]
+
+[[sources]]
+id = "agustin-sal-91-la"
+binding_index = 38
+binding_sha256 = "46fc0503da556ac0bf7dfefd16c6436be6ebcf77dd9d0690f220e56c36aa4a2b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+locus = "Enarratio in Psalmum 91, § 3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La confesión atribuye el bien a Dios y reconoce la culpa propia."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.91.3"]
+
+[[sources]]
+id = "agustin-sal-94-la"
+binding_index = 38
+binding_sha256 = "46fc0503da556ac0bf7dfefd16c6436be6ebcf77dd9d0690f220e56c36aa4a2b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+locus = "Enarratio in Psalmum 94, §§ 10-15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La exhortación a postrarse da paso a la voz del Pastor y a la advertencia del desierto. El comentario sigue hasta el juramento final."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.94.10", "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.94.11-15"]
+
+[[sources]]
+id = "agustin-sal-104-la"
+binding_index = 39
+binding_sha256 = "30de96316ec8ee99551f288c1bc8deafd3ea907a353c96506229707e2bb1c64b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-11-latin-text"
+source_fingerprint = "sha256:c063ad0fa767d407db9e1e6b8d6fbbb55d21402170f50787e8fad39966618c9d"
+locus = "Enarratio in Psalmum 104, §§ 1-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Agustín relaciona alabanza, palabra y obras antes de preguntar cómo se sigue buscando a Dios después de encontrarlo."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.104.1-3"]
+
+[[sources]]
+id = "agustin-sal-105-la"
+binding_index = 39
+binding_sha256 = "30de96316ec8ee99551f288c1bc8deafd3ea907a353c96506229707e2bb1c64b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-11-latin-text"
+source_fingerprint = "sha256:c063ad0fa767d407db9e1e6b8d6fbbb55d21402170f50787e8fad39966618c9d"
+locus = "Enarratio in Psalmum 105, §§ 36-37"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Los dones de la misericordia y la reunión del rebaño desembocan en la alabanza. La polémica del § 37 queda en la fuente."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.105.36-37"]
+
+[[sources]]
+id = "agustin-sal-30-bac"
+binding_index = 40
+binding_sha256 = "0aaa4ed415041cb8f65904a07b827e14e55f6207ed761e37d260a5416a4a44ba"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-035-testo-ce4ce47c"
+source_fingerprint = "sha256:917217c3ffebf70967902f546a7a5299cf2ba73c5211b197984d7bedf6c1a6a0"
+locus = "Comentarios a los salmos, Sal 30 I, §§ 1-8 y 15-18"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "El cambio de voz en el v. 6 y la petición del v. 17 se comprobaron en la traducción de Miguel Fuertes Lanero. El permiso de uso personal de Augustinus.it excluye la redistribución de esta versión."
+missing_criteria = ["autorización de la BAC y la Federación Agustiniana Española para difundir la traducción"]
+scripture_extents = [{ token = "Ps", first_chapter = 30, first_verse = 1, last_chapter = 30, last_verse = 8 }, { token = "Ps", first_chapter = 30, first_verse = 15, last_chapter = 30, last_verse = 18 }]
+
+[[sources]]
+id = "agustin-sal-112-bac"
+binding_index = 41
+binding_sha256 = "50a399e8efc038f7960d1d6c0422e364cec3da6b046396ae98bf2aaffe9ea205"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-137-testo-44aec67d"
+source_fingerprint = "sha256:587467ce3898c6f1987da8c8bf2d37734101168c0082426c75a37c02bcfd04c4"
+locus = "Comentarios a los salmos, Sal 112, §§ 4-7"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "Balbino Martínez Pérez traduce la exposición sobre los humildes en el cielo y en la tierra, que se prolonga más allá del canto. El permiso de uso personal de Augustinus.it excluye la redistribución de esta versión."
+missing_criteria = ["autorización de la BAC y la Federación Agustiniana Española para difundir la traducción"]
+scripture_extents = [{ token = "Ps", first_chapter = 112, first_verse = 5, last_chapter = 112, last_verse = 9 }]
+
+[[sources]]
+id = "agustin-sal-137-bac"
+binding_index = 42
+binding_sha256 = "e2c83d3d444ab60fbf690173efc14bee94767352a5c8c68101b6ac0179a16cab"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-195-testo-6d403a86"
+source_fingerprint = "sha256:469c973cb4fc3674a4018da96872b937c9c811e16bc0cb708576d81527aad814"
+locus = "Comentarios a los salmos, Sal 137, § 4"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "Se consultó en la traducción de Balbino Martín Pérez el comentario sobre el templo y la adoración. El permiso de uso personal de Augustinus.it excluye la redistribución de esta versión."
+missing_criteria = ["autorización de la BAC y la Federación Agustiniana Española para difundir la traducción"]
+scripture_extents = [{ token = "Ps", first_chapter = 137, first_verse = 2, last_chapter = 137, last_verse = 2 }]
+
+[[sources]]
+id = "agustin-sermon-monte"
+binding_index = 43
+binding_sha256 = "224eb079f088db7ab1d41183feef05bb62fb5d932f36607720a5c44e1feb560e"
+source_id = "artifact.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-pl34-latin.complete-normalized-e1ea800c"
+source_fingerprint = "sha256:afe2df89793cb355f02d1cb72b57861b4d7f2ff06302e48c15251c8437171b84"
+locus = "De sermone Domini in monte I, 1-2, líneas 1-2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Las dos unidades conservan el contexto de los pobres de espíritu y de la herencia de los mansos. La transcripción electrónica tiene erratas y aquí se usa solo el argumento."
+passage_ids = ["passage.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-pl34-latin.1-1", "passage.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-pl34-latin.1-2"]
+
+[[sources]]
+id = "ambrosiaster-1-cor-7"
+binding_index = 44
+binding_sha256 = "b76ecb3844770db2d907bb0f9dcc4df34333089f3c53a1dfefe21363e5babcf0"
+source_id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.complete-normalized-ea7431cd"
+source_fingerprint = "sha256:655a330c0a6cc4a740f7332a8b7ad8d47ddf015921b80c277af791d5891d822b"
+locus = "Comentario a la primera Carta a los Corintios, 7, 30-36, líneas 136-142"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Los versículos circundantes permiten apreciar la condición interior del consejo. Las unidades reproducen la transcripción latina con sus defectos."
+passage_ids = ["passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-07-v-30", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-07-v-31", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-07-v-32", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-07-v-33", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-07-v-34", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-07-v-35", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-07-v-36"]
+
+[[sources]]
+id = "jeronimo-mateo"
+binding_index = 45
+binding_sha256 = "4979eaa4e9676d304c1e910472c159fbda3e8f8a1d53474dc62510d220ff81a7"
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sabbatismus-spanish.spanish-paragraphs-b68d2a40"
+source_fingerprint = "sha256:81cbcc1cff94e418ebbaf92c4a4dd72616627b3991efaf5683c2d450d68011f8"
+locus = "Libro I, 8-9, con el final de 7 como contexto, líneas 61-77"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La cautividad ilumina el anuncio de la luz. La explicación de la pobreza y la mansedumbre distingue humildad y privación. La última frase de la línea 69 no se cita por la inversión aparente del sentido."
+passage_ids = ["passage.jerome.commentariorum-in-evangelium-matthaei.2026-sabbatismus-spanish.liber-1-8", "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sabbatismus-spanish.liber-1-9"]
+
+[[sources]]
+id = "hilario-mateo-es"
+binding_index = 46
+binding_sha256 = "889126ad9c27df854fcdb70aa3e033aebcef9f44023888de1f0c5ad65ca62e77"
+source_id = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sabbatismus-spanish.spanish-paragraphs-343583be"
+source_fingerprint = "sha256:fd39a52eb109f1776c130c45c667a0a07d8b436d447614d69399242186904079"
+locus = "Comentario a Mateo, capítulos 3 y 4, líneas 36-42"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El final del capítulo 3 enlaza Cafarnaúm, la llamada y las curaciones. El comienzo del capítulo 4 trata de los pobres y de la tierra prometida a los mansos. La numeración canónica sitúa a estos en Mt 5, 4."
+passage_ids = ["passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sabbatismus-spanish.3", "passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sabbatismus-spanish.4"]
+
+[[sources]]
+id = "hilario-mateo-la"
+binding_index = 47
+binding_sha256 = "6f98b61c7048f2ccde45cd57bb09cf332317235c5b5bc582ec9c455c2bc91560"
+source_id = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin.complete-normalized-b134b4d2"
+source_fingerprint = "sha256:eaf63d5171e6e8b29cd4193a7c7910387ab2115378cca8d84e9d13c3957fcb1f"
+locus = "Comentario a Mateo, capítulos 3 y 4, líneas 3-4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El final del capítulo 3 enlaza Cafarnaúm, la llamada y las curaciones. El comienzo del capítulo 4 trata de los pobres y de la tierra prometida a los mansos. La numeración canónica sitúa a estos en Mt 5, 4."
+passage_ids = ["passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin.3", "passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin.4"]
+
+[[sources]]
+id = "belarmino-sal-30"
+binding_index = 48
+binding_sha256 = "d837ccafbb2a519ee1d11af70787fc973a2c9f52534c5507950a3666b7fc6711"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+locus = "Vivès I, p. 179b, Sal 30, explicación 20"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El rostro y la misericordia corresponden al v. 17 y al comienzo del v. 18. El número 20 pertenece a esta edición."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-30-explanation-20"]
+
+[[sources]]
+id = "belarmino-sal-91"
+binding_index = 49
+binding_sha256 = "557800a83be7a5cee30c44326bf80903eb8ab9840fc73c1e02f4bb73f23d7312"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Vivès II, Sal 91, p. 128, título"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El argumento inicial explica el descanso del sábado en relación con la alabanza por la creación."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-91-title-sabbath"]
+
+[[sources]]
+id = "belarmino-sal-94-6"
+binding_index = 49
+binding_sha256 = "557800a83be7a5cee30c44326bf80903eb8ab9840fc73c1e02f4bb73f23d7312"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Vivès II, Sal 94, p. 145b-146a, explicación 6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El contraste entre llanto y genuflexión empieza en la página anterior a la consignada en el primer cotejo."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-94-explanation-6-weeping"]
+
+[[sources]]
+id = "belarmino-sal-94-8"
+binding_index = 49
+binding_sha256 = "557800a83be7a5cee30c44326bf80903eb8ab9840fc73c1e02f4bb73f23d7312"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Vivès II, Sal 94, p. 146b, explicación 8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El hoy abarca la vida presente. Se distinguen los medios por los que Dios se da a oír."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-94-explanation-8-today"]
+
+[[sources]]
+id = "belarmino-sal-104"
+binding_index = 49
+binding_sha256 = "557800a83be7a5cee30c44326bf80903eb8ab9840fc73c1e02f4bb73f23d7312"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Vivès II, Sal 104, p. 209a, explicación 4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Belarmino distingue la búsqueda del favor divino del deseo de ver a Dios."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-104-explanation-4-face"]
+
+[[sources]]
+id = "belarmino-sal-105"
+binding_index = 49
+binding_sha256 = "557800a83be7a5cee30c44326bf80903eb8ab9840fc73c1e02f4bb73f23d7312"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Vivès II, Sal 105, p. 227b, explicación 46-48, primeras dos frases"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La petición del v. 47 se divide en dos lemas del impreso. Se comparan las dos ocasiones propuestas para la dispersión."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-105-explanation-46-47"]
+
+[[sources]]
+id = "belarmino-sal-112"
+binding_index = 49
+binding_sha256 = "557800a83be7a5cee30c44326bf80903eb8ab9840fc73c1e02f4bb73f23d7312"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Vivès II, Sal 112, p. 268a, explicación 5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El argumento gramatical vincula el cielo con la morada y la tierra con la mirada de Dios."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-112-explanation-5-heaven"]
+
+[[sources]]
+id = "belarmino-sal-137"
+binding_index = 49
+binding_sha256 = "557800a83be7a5cee30c44326bf80903eb8ab9840fc73c1e02f4bb73f23d7312"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Vivès II, Sal 137, p. 409b, explicación 2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "La presencia de los ángeles en el v. 1 influye en la interpretación del templo del v. 2."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-137-explanation-2-temple"]
+
+[[sources]]
+id = "tomas-iii-7-8"
+binding_index = 50
+binding_sha256 = "9831b832d50727c02a22c79da9dfc2eb27da5ac2637d70b067c5e2b969309c4d"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4002-text-189880a5"
+source_fingerprint = "sha256:44551843578f0eb695b4e06df01aaf7615e9db1fa51baa019c95161fbc9589fc"
+locus = "Suma de teología III, 7, 8, sed contra y cuerpo"
+relationship = "doctrinal-illumination"
+disposition = "rejected"
+reason = "El sed contra aduce la promesa de Dt 18, 15. El cuerpo del artículo define la profecía en Cristo viador sin explicar el pasaje de Moisés como unidad."
+missing_criteria = ["exégesis autónoma de la promesa deuteronómica en las divisiones consultadas"]
+scripture_extents = [{ token = "Deut", first_chapter = 18, first_verse = 15, last_chapter = 18, last_verse = 15 }]
+
+[[sources]]
+id = "tomas-iii-44-1-cuerpo"
+binding_index = 51
+binding_sha256 = "97a4912b67757320555a08d5c1bdf88a793c618a698a00508d08104de2b7be25"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-text-22082723"
+source_fingerprint = "sha256:90468a8a923c37ce9269639d216633e12f5fb3a7c60468cdffb545bf7b32405b"
+locus = "Suma de teología III, 44, 1, cuerpo"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "El artículo explica el signo de la expulsión a partir de Jn 12, 31. Se aplica a la escena de Mc por su doctrina sobre la liberación."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-44-1-corpus"]
+
+[[sources]]
+id = "tomas-iii-44-1-respuestas"
+binding_index = 51
+binding_sha256 = "97a4912b67757320555a08d5c1bdf88a793c618a698a00508d08104de2b7be25"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-text-22082723"
+source_fingerprint = "sha256:90468a8a923c37ce9269639d216633e12f5fb3a7c60468cdffb545bf7b32405b"
+locus = "Suma de teología III, 44, 1, objeción 3 y respuestas 2 y 3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Tomás compara la confesión con la prueba del desierto y explica el silencio de los demonios al atardecer. Los testimonios que refiere se atribuyen por su mediación."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-44-1-reply-2", "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-44-1-reply-3"]
+
+[[sources]]
+id = "tomas-ii-ii-152-4-cuerpo"
+binding_index = 52
+binding_sha256 = "cf871a3e6f842aa9ef1404fad3eaee91a968844ca4d58123eb411d210d6cd374"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
+source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
+locus = "Suma de teología II-II, 152, 4, cuerpo"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "El consejo de Pablo y las ocupaciones de casados y célibes fundamentan la comparación de los bienes."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.ii-ii-152-4-corpus"]
+
+[[sources]]
+id = "tomas-ii-ii-152-4-respuesta"
+binding_index = 52
+binding_sha256 = "cf871a3e6f842aa9ef1404fad3eaee91a968844ca4d58123eb411d210d6cd374"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
+source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
+locus = "Suma de teología II-II, 152, 4, respuesta 2"
+relationship = "doctrinal-illumination"
+disposition = "rejected"
+reason = "La respuesta compara la virtud personal. La alusión a los cuidados de la virgen aparece dentro de una cita de Agustín. No se atribuye aquí a Tomás una exposición independiente de esa frase de Pablo."
+missing_criteria = ["comentario propio del versículo fuera de la cita de Agustín"]
+scripture_extents = [{ token = "1Cor", first_chapter = 7, first_verse = 34, last_chapter = 7, last_verse = 34 }]
+
+[[sources]]
+id = "clementina-titulos-david"
+binding_index = 53
+binding_sha256 = "805c793c1a2617af8a96c8a26e1f646c0081c3e049162c132117b80aa733f7ef"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Sal 3, 1 y títulos de Sal 30 (31), 94 (95) y 137 (138), v. 1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino para distinguir la atribución de una ocasión expresa."
+
+[[sources]]
+id = "challoner-titulos-y-contexto"
+binding_index = 54
+binding_sha256 = "0efe4b3e723f28be58bcbf19768f1c6969580ee006d55fae8a82d7d7845f6379"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78"
+source_fingerprint = "sha256:192362da4273317daa469770d5b137a16215f015fc72fae410c0ece2bf70e03f"
+locus = "Ex 19, 1. Nm 14, 33-34. Dt 1, 3 y 18, 15-20. Sal 3, 1. 30, 1. 6. 94, título y vv. 1. 8-10. 105, 45-48. 137, 1. Mt 4, 13-16. 23-25 y 5, 1-4. 12. Mc 1, 21-28. Lc 23, 46. 1 Cor 7, 32-35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cotejo bíblico del lugar, el hablante y la ocasión de cada escena. La línea 63744 permite distinguir el título de Sal 94 (95) del cuerpo numerado."
+
+[[sources]]
+id = "challoner-salmos-numerados"
+binding_index = 55
+binding_sha256 = "32f82b41c28a1ac0cd023e164c5790b84ae678154c97bd47dc7c8e5e1d987ed0"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Sal 3, 1 y comienzos de Sal 30 (31), 94 (95) y 137 (138)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control de la división en versículos frente a la edición íntegra de Gutenberg."
+
+[[sources]]
+id = "corbett-david-reinado"
+binding_index = 56
+binding_sha256 = "6ed3d62486a612e1aa6ebde5e606c0c1828ff8b9c981ca54816d52a24e31f534"
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "«David, King», p. 642, comienzo del artículo y división del reinado entre Hebrón y Jerusalén. Firma en la p. 644"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Referencia biográfica para la época del rey. No fecha la composición de los salmos."
+
+[[sources]]
+id = "haydock-maon"
+binding_index = 57
+binding_sha256 = "0cbcc8e890006c69e44effd46c25e18064588b0fffff49485b5268ada227e376"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.first-kings-23-maon-chronology"
+source_fingerprint = "sha256:01ae8f3b053ee9cae460ddc982161204d7910f6a85ee474c1fe8502f1aff7301"
+locus = "1 Reyes 23, 1-28, pp. 370–371 (PDF 400–401), especialmente vv. 1. 24-25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Se usan la fecha editorial y el lugar de la persecución en el relato bíblico."
+
+[[sources]]
+id = "haydock-absalon-fechas"
+binding_index = 58
+binding_sha256 = "ff66ce071a22c107ad3b334c4184929c8627bab90b933ec94fe685ef699e7859"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-14-16-absalom-markers"
+source_fingerprint = "sha256:0194077f46e29339d3d22ed2c08b94cb66ed6f52d75e90a3776872268f4336c9"
+locus = "2 Reyes 14, 29. 15, 1. 16 y 16, 1, pp. 400–402 (PDF 430–432)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fechas editoriales sin firma. La de 1025 a. C. acompaña la llamada a Joab. Las siguientes corresponden a los preparativos y a la huida."
+
+[[sources]]
+id = "haydock-absalon-duracion"
+binding_index = 58
+binding_sha256 = "ff66ce071a22c107ad3b334c4184929c8627bab90b933ec94fe685ef699e7859"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-14-16-absalom-markers"
+source_fingerprint = "sha256:0194077f46e29339d3d22ed2c08b94cb66ed6f52d75e90a3776872268f4336c9"
+locus = "2 Reyes 15, 7, nota al pie de las dos columnas de la p. 400 (PDF 430)"
+relationship = "analogue"
+disposition = "deferred"
+reason = "La nota contrasta la lectura de cuarenta años con la variante de cuatro, sin fechar el versículo. Falta una transcripción autorizada que distinga las fuentes citadas de la voz del compilador."
+missing_criteria = ["edición con derechos de reproducción acreditados para el pasaje", "transcripción cotejada con atribuciones internas", "fecha de composición o constancia fundada de su incertidumbre"]
+scripture_extents = [{ token = "2Kings", first_chapter = 15, first_verse = 7, last_chapter = 15, last_verse = 7 }]
+
+[[sources]]
+id = "haydock-salmo-30-ocasiones"
+binding_index = 59
+binding_sha256 = "0a8366fb9c9220a379f4b59c3f517647539f4306b9ac8c5c61fb32d8f699facc"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-30-traditional-settings"
+source_fingerprint = "sha256:fa270f0fb10067aceee0c270e427a77180cd7a9926d880533114c6008c720960"
+locus = "Sal 30 (31), nota al título en el v. 1, p. 706 (PDF 742)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La nota transmite varias opiniones sobre la ocasión del salmo. El pasaje registrado identifica a los autores citados, pero carece de texto cotejado para su reproducción."
+missing_criteria = ["edición con derechos de reproducción acreditados para el pasaje", "transcripción cotejada con atribuciones internas", "fecha de composición o constancia fundada de su incertidumbre"]
+scripture_extents = [{ token = "Ps", first_chapter = 30, first_verse = 1, last_chapter = 30, last_verse = 1 }]
+
+[[sources]]
+id = "haydock-salmo-70-cautiverios"
+binding_index = 60
+binding_sha256 = "c1b1eba84f6e9cd930d6448b012e9635bdcd915cbf46d14ac4e7065919676212"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology"
+source_fingerprint = "sha256:990320f2c5e36d93cd853a817851aaae26d68f0b2434706f3e5162f92f2c709f"
+locus = "Sal 70 (71), nota al título en el v. 1, p. 740 (PDF 776)"
+relationship = "analogue"
+disposition = "deferred"
+reason = "La explicación de los cautivos permite comparar el cómputo atribuido a Usher con las fechas sin firma. Queda por deslindar el texto reproducible de las autoridades citadas."
+missing_criteria = ["edición con derechos de reproducción acreditados para el pasaje", "transcripción cotejada con atribuciones internas", "fecha de composición o constancia fundada de su incertidumbre"]
+scripture_extents = [{ token = "Ps", first_chapter = 70, first_verse = 1, last_chapter = 70, last_verse = 1 }]
+
+[[sources]]
+id = "usccb-directrices-de-publicacion"
+binding_index = 61
+binding_sha256 = "3c090285e8963ad0526a61369e21beb7c55ce7e63404302cee02000e3e63ff8f"
+source_id = "artifact.united-states-conference-of-catholic-bishops.guidelines-publication-liturgical-books.2025-first-printing.usccb-pdf-daab2999"
+source_fingerprint = "sha256:45b6a02a4c85ddf902267018db18a81dd9c1e325df0759ad1aa6a4c7d92a2bcf"
+locus = "Párrs. 7–13 y apéndice II, pp. 37–38 (PDF 7–8 y 41–42)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Documento sobre publicación, titularidad y uso de ediciones en otras lenguas. No se deduce de él permiso para reproducir textos."

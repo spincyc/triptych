@@ -1,10 +1,14 @@
 # Formularios para los Estados Unidos
 
 Las claves del ciclo B identifican las lecturas de los domingos de
-Adviento, la Sagrada Familia, el Bautismo del Señor y el II Domingo
-del Tiempo Ordinario. Las cuatro Misas de Navidad, Santa María, Madre de
-Dios y la Misa del día de la Epifanía conservan cada una la misma serie
-de lecturas para los tres ciclos. La vigilia de la Epifanía queda sin evaluar.
+Adviento, la Sagrada Familia, el Bautismo del Señor, el I Domingo de
+Cuaresma y los domingos II a V del Tiempo Ordinario. En cada una de las cuatro
+Misas de Navidad, en la solemnidad de Santa María, Madre de Dios, y en
+las dos Misas de la Epifanía, las lecturas se repiten en los tres ciclos.
+En la Epifanía, el n.º 20 sirve tanto para la vigilia como para el día.
+Cuando se celebra la elección de catecúmenos el I Domingo de Cuaresma,
+se mantiene la Misa dominical.
+
 El [registro de la edición](README.md) explica el alcance del cotejo.
 La columna «Full publication slug» identifica cada estudio en el registro
 común de las ediciones.
@@ -21,9 +25,14 @@ común de las ediciones.
 | `PC-S05-ABC-DAY` | `pc-s05-nativity-of-the-lord-abc-day` | 16 | [Natividad del Señor, Misa del día](../temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md) |
 | `PC-S06-B` | `pc-s06-holy-family-of-jesus-mary-and-joseph-year-b` | 17 | [Sagrada Familia de Jesús, María y José](../temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md) |
 | `PC-S07-ABC` | `pc-s07-mary-holy-mother-of-god-abc` | 18 | [Santa María, Madre de Dios](../temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md) |
+| `PC-S09-ABC-VIGIL` | `pc-s09-epiphany-of-the-lord-abc-vigil` | 20 | [Epifanía del Señor](../temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md), [Misa de la vigilia](../temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/vigil.md) |
 | `PC-S09-ABC-DAY` | `pc-s09-epiphany-of-the-lord-abc-day` | 20 | [Epifanía del Señor, Misa del día](../temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md) |
 | `PC-S10-B` | `pc-s10-baptism-of-the-lord-year-b` | 21 | [Bautismo del Señor](../temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md) |
+| `PC-S11-B` | `pc-s11-first-sunday-of-lent-year-b` | 23 | [I Domingo de Cuaresma](../temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md) |
 | `PC-S28-B` | `pc-s28-second-sunday-in-ordinary-time-year-b` | 65 | [II semana del Tiempo Ordinario](../temporal/shared/ordinary-time/weeks/02/propers/verified.md) |
+| `PC-S29-B` | `pc-s29-third-sunday-in-ordinary-time-year-b` | 68 | [III semana del Tiempo Ordinario](../temporal/shared/ordinary-time/weeks/03/propers/verified.md) |
+| `PC-S30-B` | `pc-s30-fourth-sunday-in-ordinary-time-year-b` | 71 | [IV semana del Tiempo Ordinario](../temporal/shared/ordinary-time/weeks/04/propers/verified.md) |
+| `PC-S31-B` | `pc-s31-fifth-sunday-in-ordinary-time-year-b` | 74 | [V semana del Tiempo Ordinario](../temporal/shared/ordinary-time/weeks/05/propers/verified.md) |
 
 En el n.º 17, la página en español de la USCCB da Col 3, 12-21.
 El calendario nacional incluye también Col 3, 12-17 para el Leccionario

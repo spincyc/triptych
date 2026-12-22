@@ -1,0 +1,167 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b"
+calendar = "postconciliar"
+formula = "PC-S11-B"
+shared_owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md"
+
+[[elements]]
+key = "entrance"
+name = "Antífona de entrada"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md"
+citations = [{ ref = "Cf. Psalm 90:15-16", citation = "Psalm 90:15-16", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gradual-entrance"
+name = "Entrada del Gradual Romano"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 90:15-16,1", citation = "Psalm 90:15-16,1", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simplex-entrance"
+name = "Entrada del Gradual Simple"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Isaiah 58:9a", citation = "Isaiah 58:9a", system = "vulgate", kind = "identified-basis" }, { ref = "Psalm 90:1-2,4-5,8-13", citation = "Psalm 90:1-2,4-5,8-13", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "collect"
+name = "Oración colecta"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración litúrgica sin cita bíblica asignada por el Misal."
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Genesis 9:8-15", citation = "Genesis 9:8-15", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "psalm"
+name = "Salmo responsorial y referencia de la respuesta"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 24:4bc-5ab,6-7bc,8-9", citation = "Psalm 24:4bc-5ab,6-7bc,8-9", system = "vulgate", kind = "appointed" }, { ref = "Cf. Psalm 24:10", citation = "Psalm 24:10", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gradual-response"
+name = "Gradual"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 90:11-12", citation = "Psalm 90:11-12", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simplex-response"
+name = "Primer salmo del Gradual Simple"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 90:4,10-16", citation = "Psalm 90:4,10-16", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simplex-response-alternative"
+name = "Otro primer salmo del Gradual Simple"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 121:1-9", citation = "Psalm 121:1-9", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "1 Peter 3:18-22", citation = "1 Peter 3:18-22", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "acclamation"
+name = "Aclamación antes del Evangelio"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Matthew 4:4b", citation = "Matthew 4:4b", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "gradual-tract"
+name = "Tracto del Gradual Romano"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 90:1-7,11-16", citation = "Psalm 90:1-7,11-16", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simplex-second-psalm"
+name = "Segundo salmo del Gradual Simple"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 40:5-10", citation = "Psalm 40:5-10", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simplex-acclamation"
+name = "Aclamación del Gradual Simple"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Luke 8:10a", citation = "Luke 8:10a", system = "vulgate", kind = "identified-basis" }, { ref = "Psalm 40:5-10", citation = "Psalm 40:5-10", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simplex-tract"
+name = "Tracto del Gradual Simple"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 40:5-8,13", citation = "Psalm 40:5-8,13", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "gospel"
+name = "Evangelio"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Mark 1:12-15", citation = "Mark 1:12-15", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "gradual-offertory"
+name = "Ofertorio del Gradual Romano"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 90:4-5a", citation = "Psalm 90:4-5a", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simplex-offertory"
+name = "Ofertorio del Gradual Simple"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Matthew 6:3", citation = "Matthew 6:3", system = "vulgate", kind = "identified-basis" }, { ref = "Psalm 50:3-5", citation = "Psalm 50:3-5", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "offerings"
+name = "Oración sobre las ofrendas"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración litúrgica sin cita bíblica asignada por el Misal."
+
+[[elements]]
+key = "preface"
+name = "Prefacio de las tentaciones del Señor"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración litúrgica sin cita bíblica asignada por el Misal."
+
+[[elements]]
+key = "communion-bread"
+name = "Antífona de la Comunión, el pan"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md"
+citations = [{ ref = "Matthew 4:4", citation = "Matthew 4:4", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "communion-wings"
+name = "Antífona de la Comunión, las alas"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md"
+citations = [{ ref = "Cf. Psalm 90:4", citation = "Psalm 90:4", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gradual-communion"
+name = "Comunión del Gradual Romano"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 90:4-5a,1-3,11-16", citation = "Psalm 90:4-5a,1-3,11-16", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "simplex-communion"
+name = "Comunión del Gradual Simple"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 5:2-9,12-13", citation = "Psalm 5:2-9,12-13", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "after-communion"
+name = "Oración después de la Comunión"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración litúrgica sin cita bíblica asignada por el Misal."
+
+[[elements]]
+key = "prayer-over-people"
+name = "Oración sobre el pueblo"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Oración litúrgica sin cita bíblica asignada por el Misal."
