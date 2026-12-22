@@ -357,6 +357,29 @@ class PostconciliarChronologyTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "different owner"):
             self.dossier()
 
+    def test_epiphany_vigil_supplement_only_enters_vigil_dependencies(self):
+        owner = self.leaf.parent / "shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md"
+        supplement = owner.with_name("vigil.md")
+        self.write(owner, "Shared fixture.\n")
+        self.write(supplement, "Vigil fixture.\n")
+        for form in ("day", "vigil"):
+            slug = f"pc-s09-epiphany-of-the-lord-abc-{form}"
+            formula = f"PC-S09-ABC-{form.upper()}"
+            document = DOCUMENT.replace(self.leaf.name, slug)
+            leaf = self.root / "src/gpt" / document
+            shutil.copytree(self.leaf, leaf)
+            for suffix in (inputs.INPUT, "proper-components.toml"):
+                path = leaf / suffix
+                path.write_text(path.read_text().replace(DOCUMENT, document)
+                                .replace("PC-S51-A", formula)
+                                .replace("ordinary-time/weeks/25", "formularies/pc-s09-epiphany-of-the-lord"))
+            self.write(self.registry / "formula-dispositions.md",
+                       f"| `{formula}` | `{slug}` | Adopted fixture. |\n")
+            found = chronology.dossier(document, root=self.root, provider="gpt")
+            paths = dict(found.appointment_dependencies)
+            self.assertIn(owner.relative_to(self.root).as_posix(), paths)
+            self.assertEqual(supplement.relative_to(self.root).as_posix() in paths, form == "vigil")
+
     def test_another_registered_formula_uses_only_its_own_explicit_inputs(self):
         # A synthetic fixture proves that identity handling is registry-based,
         # without claiming these fixture citations are that Sunday's appointments.

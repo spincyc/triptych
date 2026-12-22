@@ -227,6 +227,10 @@ def load(document: str, root: Path, provider: str, loci_of) -> Appointments:
         raise ValueError("appointment shared owner is not this formula's same-edition canonical owner")
     local_owner = f"{leaf_id}/propers/verified.md"
     dependencies = {source, registry_path, _file(root, owner_id), _file(root, local_owner)}
+    # A Vigil may share the Day owner's directory and have its own prayer audit.
+    supplement = Path(owner_id).with_name("vigil.md")
+    if formula.endswith("-VIGIL") and (root / supplement).is_file():
+        dependencies.add(_file(root, supplement.as_posix()))
     # Research establishes appointments before authoring creates presentation
     # components. A later manifest must agree, but neither its presence nor
     # unrelated layout bytes are inputs to a chronology answer.
