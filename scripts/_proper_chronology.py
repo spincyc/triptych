@@ -1976,7 +1976,9 @@ def orientation_rows(found: Dossier, presentation: str | None = None) -> tuple[O
             row = row._replace(passage_start=start, passage_end=end)
             # A shared passage has the same context in each appointed form.
             occasion = row.group.relation in {"historical-setting", "narrated-event"}
-            textual = row.group.relation in {"composition", "final-formation", "traditional-attribution"}
+            textual = row.group.relation in {
+                "composition", "final-formation", "traditional-attribution", "textual-attestation"
+            }
             # An event can span several episodes, each with its own caption.
             # Keep its claims, setting and date when adding the description.
             passage = row.passages[0]

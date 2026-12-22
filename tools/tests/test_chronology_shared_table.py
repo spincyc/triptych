@@ -56,6 +56,24 @@ class SharedTableTests(unittest.TestCase):
                        if c.subject == matthew]
             self.assertCountEqual(visible, answerable)
 
+    def test_attestation_keeps_its_passage_caption_and_witness_date(self):
+        document = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
+                    "propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b")
+        found = chronology.dossier(document, provider="gpt")
+        caption = corpus.OrientationContext(
+            (corpus.Span("vulgate", "Gen", 15, 1, 6),),
+            "God promises Abram descendants", ("bible:douay-rheims:Gen.15.5",),
+            "The Lord tells Abram to count the stars.")
+        found = found._replace(orientation_contexts=(caption,))
+        rows = chronology.orientation_rows(found, chronology.ORIENTATION_V4)
+        witness = next(row for row in rows if row.passages[0].loci[0] == "Gen.15.1")
+        self.assertEqual(witness.group.relation, "textual-attestation")
+        self.assertEqual(witness.context_label, caption.label)
+        self.assertEqual(witness.context_sources, caption.sources)
+        self.assertIn("1598", chronology.orientation_date(witness))
+        self.assertFalse(any(row.context_label for row in rows
+                             if row.passages[0].loci[0] == "Gen.21.1"))
+
     def test_different_undated_episodes_and_appointed_forms_keep_their_identity(self):
         other = chronology.dossier(BASE + "66-resumed-fifth-after-epiphany", provider="gpt")
         a = self.found.element("gospel")._replace(key="gospel-long")
