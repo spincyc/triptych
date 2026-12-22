@@ -1098,8 +1098,9 @@ bindings:
         # 2026-11-22 (Advent I, Year B), each from its inspected Douay title.
         # The January Sunday and Christmas propers also use the Davidic
         # headings of Psalms 19, 23, 66, 96 and 109.
-        attributed = (19, 22, 23, 24, 32, 33, 39, 62, 66, 70, 85, 94, 96, 97,
-                      107, 109, 118, 137, 140, 144)
+        # The Sundays leading into Lent appoint all of Psalms 42 and 90.
+        attributed = (19, 22, 23, 24, 32, 33, 39, 42, 62, 66, 70, 85, 90, 94,
+                      96, 97, 107, 109, 118, 137, 140, 144)
         # Ps.18.2-7 was added on 2026-12-06 (1962 Advent IV) from the Douay
         # and Clementine titles, bounded to verses 2-7 as its note records.
         self.assertEqual(
@@ -1117,7 +1118,11 @@ bindings:
             | {"Ps.9.5", "Ps.9.10", "Ps.12.4-5", "Ps.17.3", "Ps.26.1-3"}
             # Sunday within the Octave, Epiphany and the Baptism of the Lord.
             | {"Ps.28.1-5", "Ps.28.7-9", "Ps.71.2-4", "Ps.71.7", "Ps.71.9-10",
-               "Ps.71.12-13", "Ps.71.15-18", "Ps.92.1-2"},
+               "Ps.71.12-13", "Ps.71.15-18", "Ps.92.1-2"}
+            # Ordinary Time, Septuagesima and the First Sunday of Lent.
+            | {"Ps.5.2-9", "Ps.5.12-13", "Ps.9.11", "Ps.9.19-20", "Ps.16.5-7",
+               "Ps.17.2", "Ps.17.5-7", "Ps.30.2-6", "Ps.30.8", "Ps.30.17-18",
+               "Ps.40.5-10", "Ps.40.13", "Ps.50.3-5", "Ps.59.4", "Ps.59.6"},
         )
         # The source-authored F01 row is deliberately narrower than a whole
         # Psalm attribution. Pin its complete scope and author qualification;
@@ -1162,7 +1167,9 @@ bindings:
             self.assertIn(source, matching[0].binding_sources, locus)
             self.assertEqual(matching[0].claim.disposition, "disputed", locus)
         for locus in ("Ps.8.1", "Ps.8.3", "Ps.28.6", "Ps.71.5", "Ps.71.6",
-                      "Ps.26.6", "Ps.26.10", "Ps.26.14", "Ps.30.14", "Ps.30.17",
+                      "Ps.26.6", "Ps.26.10", "Ps.26.14", "Ps.30.14", "Ps.30.19",
+                      "Ps.5.10", "Ps.9.12", "Ps.16.8", "Ps.17.4", "Ps.30.7",
+                      "Ps.40.11", "Ps.50.6", "Ps.59.5",
                       "Ps.67.3", "Ps.67.5", "Ps.67.8", "Ps.67.35",
                       "Ps.71.14", "Ps.71.19", "Ps.92.3"):
             self.assertFalse([item for item in _chronology.chronology(locus).assertions
@@ -1193,9 +1200,17 @@ bindings:
         # The title's author is distinct from an occasion; the older event
         # evidence on these psalms must survive the new personal era.
         for locus, relation, event in (
+            ("Ps.17.2", "historical-setting", "israel.monarchy.saul-reign"),
+            ("Ps.17.5", "superscription-setting", "israel.monarchy.david-delivered-from-his-enemies"),
+            ("Ps.30.6", "utterance", "life-of-christ.crucifixion"),
             ("Ps.30.15", "historical-setting", "israel.monarchy.david-in-the-desert-of-maon"),
             ("Ps.30.16", "historical-setting", "israel.monarchy.david-flight-from-absalom"),
+            ("Ps.30.17", "historical-setting", "israel.monarchy.david-in-the-desert-of-maon"),
+            ("Ps.30.17", "historical-setting", "israel.monarchy.david-flight-from-absalom"),
             ("Ps.33.1", "superscription-setting", "israel.monarchy.david-at-geth"),
+            ("Ps.42.4", "composition", "composition.psalms-of-the-sons-of-korah"),
+            ("Ps.50.3", "superscription-setting", "israel.monarchy.david-repentance"),
+            ("Ps.59.4", "superscription-setting", "israel.monarchy.david-reign"),
             ("Ps.67.36", "prophetic-referent", "life-of-christ.nativity"),
             ("Ps.70.1", "historical-setting", "israel.monarchy.david-flight-from-absalom"),
             ("Ps.70.1", "superscription-setting", "israel.exile.first-captivity"),
@@ -1209,6 +1224,21 @@ bindings:
                           {(item.relation, item.subject) for item in answer.assertions})
             self.assertIn((relation, event),
                           {(item.relation, item.subject) for item in answer.assertions})
+
+    def test_davidic_titles_keep_their_own_edition_witnesses(self) -> None:
+        for chapter, verse in ((5, 2), (9, 11), (16, 5), (17, 2), (30, 17),
+                               (40, 5), (42, 4), (50, 3), (59, 6), (90, 1)):
+            with self.subTest(chapter=chapter, verse=verse):
+                answer = _chronology.chronology(f"Ps.{chapter}.{verse}")
+                attribution, = (item for item in answer.assertions
+                                if item.relation == "traditional-attribution")
+                self.assertEqual(attribution.subject, "israel.monarchy.david-traditional-era")
+                self.assertEqual(attribution.claim.disposition, "disputed")
+                for edition in ("douay-rheims", "clementine-vulgate"):
+                    path = (REPOSITORY_ROOT / "src/sources/bibles" / edition
+                            / f"chapters/Ps/{chapter}.json")
+                    self.assertIn("David", json.loads(path.read_text())["verses"]["1"])
+                    self.assertIn(f"bible:{edition}:Ps.{chapter}.1", attribution.binding_sources)
 
     def test_psalm_32_title_supplies_attribution_without_an_occasion(self) -> None:
         for edition, title in (("douay-rheims", "A psalm for David."),
@@ -2966,10 +2996,9 @@ class TrackedHardCaseTests(unittest.TestCase):
         self.assertIn("life-of-christ.crucifixion", referents)
 
     def test_one_verse_carries_three_relation_types_at_once(self) -> None:
-        # Psalm 17:2 answers four questions at once: the setting its title
-        # states, the occasion tradition assigns it, the words David spoke, and
-        # the later event tradition reads it as prophesying. Four answers, none
-        # overwriting another.
+        # Psalm 17:2 carries David's attribution alongside the setting its
+        # title states, the occasion tradition assigns it, the words David
+        # spoke and the later event tradition reads it as prophesying.
         #
         # This case was Psalm 21:2 until 2026-08-27, when Ps 21's
         # `historical-setting` was withdrawn as an authorship-only inference
@@ -4903,7 +4932,7 @@ class HaydockEpochArgumentTests(unittest.TestCase):
     Exodus 5, sums to 4009 and not 4004, and the claim carrying it carried the
     universal that excluded it.
 
-    Ten `preferred` answers rest on that argument, so its stated evidence has to
+    Eleven `preferred` answers rest on that argument, so its stated evidence has to
     be checked against the corpus rather than read. These tests derive the pairs
     from the data and require every note that makes the argument to name ALL of
     them: a list that calls itself exhaustive cannot be allowed to go stale when
@@ -4965,6 +4994,31 @@ class HaydockEpochArgumentTests(unittest.TestCase):
                 if claim.reporting_exception == cls.LIFT and claim.basis:
                     bases[f"{event.id}#{index}"] = claim.basis
         return bases
+
+    def test_absalom_markers_follow_the_superscripts_on_printed_page_400(self) -> None:
+        # The running title names chapter 15 over both columns. Footnote a
+        # still belongs to chapter 14. Neither letter occurs at 15:7.
+        for locus, event, year, label in (
+            ("2Kings.14.29", "absalom-summons-joab", 2979, "A. M. 2979, A. C. 1025"),
+            ("2Kings.15.1", "absalom-preparations", 2980, "A. M. 2980, A. C. 1024"),
+            ("2Kings.15.7", "absalom-revolt", None, "And after forty years"),
+        ):
+            with self.subTest(locus=locus):
+                answer = _chronology.chronology(locus, profile=PROFILE)
+                matches = [a for a in answer.assertions
+                           if a.subject.startswith("israel.monarchy.absalom-")]
+                self.assertEqual([a.subject for a in matches], ["israel.monarchy." + event])
+                claim = matches[0].claim
+                self.assertEqual(claim.date.label, label)
+                self.assertTrue(any(source.endswith(".second-kings-14-16-absalom-markers")
+                                    for source in claim.sources))
+                if year is None:
+                    self.assertEqual(claim.date.precision, "relative")
+                    self.assertIsNone(claim.date.begin)
+                    self.assertEqual(claim.basis_class, "scripture")
+                else:
+                    self.assertEqual((claim.date.begin.year, claim.date.begin.era), (year, "am"))
+                    self.assertEqual(claim.reporting_exception, self.LIFT)
 
     def test_the_corpus_records_one_pair_off_the_epoch_and_says_which(self) -> None:
         """The data, first: the outlier is real, it is where the notes say it
@@ -5097,8 +5151,8 @@ class HaydockEpochArgumentTests(unittest.TestCase):
             "changed; each has to be read before this is updated")
 
     def test_the_answers_resting_on_the_lift_are_the_ones_declared(self) -> None:
-        """Ten preferred answers rest on this argument. If that number moves,
-        the argument has been extended to claims nobody re-read."""
+        """The marker at 2 Kings 14:29 supplies a separate preferred claim.
+        The old alternate at 15:7 drops out, leaving fifteen claims in all."""
         resting = [
             f"{event.id}#{index}"
             for event in _chronology.load().events.values()
@@ -5111,7 +5165,7 @@ class HaydockEpochArgumentTests(unittest.TestCase):
             if _chronology.load().events[identifier.split("#")[0]]
             .claims[int(identifier.split("#")[1])].disposition == "preferred"
         ]
-        self.assertEqual(len(preferred), 10, sorted(preferred))
+        self.assertEqual(len(preferred), 11, sorted(preferred))
 
 
 # --- PCC-30: a quotation has to be IN the thing it is quoted from -----------
@@ -5296,7 +5350,7 @@ class QuotedBasisTests(unittest.TestCase):
     # facsimile PDF which this repository does not retain, so what stands for
     # the page is the passage record a person wrote after reading it. The
     # marker is quoted in that record's `context`, so the span is reopenable
-    # HERE and not in the edition. Ten `preferred` answers rest on these.
+    # HERE and not in the edition.
     HAYDOCK = (
         "A Haydock marginal year marker, quoted from the passage record's "
         "`context` because the edition's own delivery is the remote facsimile "
@@ -5321,8 +5375,8 @@ class QuotedBasisTests(unittest.TestCase):
         "event:israel.monarchy.david-at-geth#0": (1, HAYDOCK),
         "event:israel.monarchy.david-in-the-desert-of-maon#0": (1, HAYDOCK),
         "event:israel.monarchy.nabal-in-the-wilderness-of-maon#0": (1, HAYDOCK),
-        "event:israel.monarchy.absalom-preparations#0": (2, HAYDOCK),
-        "event:israel.monarchy.absalom-revolt#1": (1, HAYDOCK),
+        "event:israel.monarchy.absalom-summons-joab#0": (1, HAYDOCK),
+        "event:israel.monarchy.absalom-preparations#0": (1, HAYDOCK),
         "event:israel.monarchy.absalom-defeat#0": (1, HAYDOCK),
         "event:israel.monarchy.david-in-the-cave#0": (1, (
             "Not a marker but a SENTENCE OF THE PASSAGE RECORD ITSELF, quoted "

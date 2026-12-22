@@ -492,6 +492,19 @@ contexts:
     basis: >-
       The destination of the invitation becomes explicit in the next verse.
       The tribes go up there to praise the Lord. No single pilgrimage is dated.
+  - scope: {book: Ps, chapter: 121, first: 2, last: 9}
+    since_presentation: orientation-v4
+    label: The tribes go up to Jerusalem and the pilgrim prays for the city’s peace
+    sources:
+      - bible:douay-rheims:Ps.121.2
+      - bible:douay-rheims:Ps.121.4
+      - bible:douay-rheims:Ps.121.6
+      - bible:douay-rheims:Ps.121.8
+      - bible:douay-rheims:Ps.121.9
+    basis: >-
+      The speaker recalls standing in Jerusalem and names the tribes who
+      ascend to praise the Lord. He seeks peace for the sake of his brethren,
+      his neighbours and the Lord’s house. The psalm gives no year for the visit.
   - scope: {book: Is, chapter: 30, first: 30, last: 30}
     label: The Lord makes his voice heard against Assyria
     sources:
@@ -1095,6 +1108,18 @@ contexts:
     label: The psalmist lives to proclaim what the Lord has done
     sources: [bible:douay-rheims:Ps.117.16, bible:douay-rheims:Ps.117.17]
     basis: The speaker credits the right hand of the Lord with his deliverance.
+  - scope: {book: Matt, chapter: 4, first: 4, last: 4}
+    whole_passage: true
+    since_presentation: orientation-v4
+    label: In the desert Jesus answers the tempter with God’s word about bread
+    sources: [bible:douay-rheims:Matt.4.1, bible:douay-rheims:Matt.4.3, bible:douay-rheims:Matt.4.4, bible:douay-rheims:Deut.8.3]
+    basis: The challenge to turn stones into bread precedes the journey to the holy city. Jesus answers with the words of Deuteronomy.
+  - scope: {book: Luke, chapter: 8, first: 10, last: 10}
+    whole_passage: true
+    since_presentation: orientation-v4
+    label: Jesus tells his disciples that knowledge of God’s kingdom is given to them
+    sources: [bible:douay-rheims:Luke.8.9, bible:douay-rheims:Luke.8.10]
+    basis: The disciples ask about the parable. Before explaining it Jesus speaks of the gift of understanding its mysteries.
   - scope: {book: Matt, chapter: 20, first: 1, last: 16}
     whole_passage: true
     since_presentation: orientation-v4
@@ -1177,9 +1202,9 @@ contexts:
     basis: The petitioner asks for deliverance from an unjust man and for guidance to God’s dwelling.
   - scope: {book: Ps, chapter: 42, first: 5, last: 5}
     since_presentation: orientation-v4
-    label: The singer promises praise on the harp and asks his soul why it is sad
-    sources: [bible:douay-rheims:Ps.42.5]
-    basis: The promise to praise God gives way to a question addressed to the singer’s soul.
+    label: The singer asks his soul why it is sad and urges it to hope in God
+    sources: [bible:clementine-vulgate:Ps.42.5, bible:douay-rheims:Ps.42.5, bible:douay-rheims:Ps.42.6]
+    basis: The question and the call to hope form a single verse in the Clementine. Challoner divides them between two verses and places the preceding words about the harp at the start of the first.
   - scope: {book: Ps, chapter: 28, first: 9, last: 9}
     whole_passage: true
     since_presentation: orientation-v4
@@ -1307,7 +1332,7 @@ contexts:
     sources: [bible:douay-rheims:1Cor.1.2, bible:douay-rheims:1Cor.16.8, bible:douay-rheims:1Cor.13.1, bible:douay-rheims:1Cor.13.2, bible:douay-rheims:1Cor.13.3, bible:douay-rheims:1Cor.13.7, bible:douay-rheims:1Cor.13.13]
     basis: The greeting names the church in Corinth. Paul’s plan to stay in Ephesus until Pentecost suggests his location. Paul weighs speech, knowledge and sacrifice without charity. He describes what charity endures and places it above faith and hope.
   - scope: [{book: Ps, chapter: 90, first: 1, last: 7}, {book: Ps, chapter: 90, first: 11, last: 16}]
-    label: The Lord promises to guard those who seek shelter in him
+    label: The Lord guards those who seek shelter in him
     sources: [bible:douay-rheims:Ps.90.1, bible:douay-rheims:Ps.90.2, bible:douay-rheims:Ps.90.4, bible:douay-rheims:Ps.90.5, bible:douay-rheims:Ps.90.7, bible:douay-rheims:Ps.90.11, bible:douay-rheims:Ps.90.12, bible:douay-rheims:Ps.90.14, bible:douay-rheims:Ps.90.15, bible:douay-rheims:Ps.90.16]
     basis: Images of a refuge, wings and a shield lead to the charge given to the angels and the Lord’s promise to answer in distress.
   - scope: [{book: Ps, chapter: 90, first: 1, last: 1}, {book: Ps, chapter: 90, first: 15, last: 16}]
@@ -2106,20 +2131,22 @@ calendar_estimates:
     profile: catholic-traditional-v1
     date:
       precision: interval
-      from: {year: 1025, era: bc}
-      to: {year: 1024, era: bc}
-      label: "c. 1025–1024 B.C."
+      from: {year: 1024, era: bc}
+      to: {year: 1023, era: bc}
+      label: "c. 1024–1023 B.C."
     qualification: "Absalom's rebellion; Haydock edition reporting Ussher"
     inputs: [israel.monarchy.david-flight-from-absalom, israel.monarchy.absalom-revolt]
     sources:
-      - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-15-absalom-conspiracy-chronology
+      - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-14-16-absalom-markers
       - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology
     basis: >-
-      The inspected Haydock page prints A.C. 1025 at the beginning of 2 Kings
-      15 and A.C. 1024 within that chapter. These adjacent markers give an
-      approximate frame for the rebellion and flight, without choosing a
-      marker the superscription does not choose. This late regnal crisis is
-      kept separate from David's earlier flight from Saul.
+      The Haydock edition gives A.C. 1024 at 2 Kings 15:1 as Absalom
+      prepares his revolt. It assigns no separate year to the move to
+      Hebron at verse 7. At verse 16 David leaves on foot under A.M. 2981.
+      At 16:1 the edition pairs that year with A.C. 1023. The interval
+      frames the revolt and flight. The earlier marker at 14:29 concerns
+      Joab. The attribution of the unsigned dates to Ussher follows the
+      corpus comparison with the note on Psalm 70.
   - subject: israel.monarchy.david-in-the-desert-of-maon
     relation: historical-setting
     profile: catholic-traditional-v1
@@ -2141,20 +2168,22 @@ calendar_estimates:
     profile: catholic-traditional-v1
     date:
       precision: interval
-      from: {year: 1025, era: bc}
-      to: {year: 1024, era: bc}
-      label: "c. 1025–1024 B.C."
+      from: {year: 1024, era: bc}
+      to: {year: 1023, era: bc}
+      label: "c. 1024–1023 B.C."
     qualification: "proposed association; Absalom's rebellion; Haydock edition reporting Ussher"
     inputs: [israel.monarchy.david-flight-from-absalom, israel.monarchy.absalom-revolt]
     sources:
-      - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-15-absalom-conspiracy-chronology
+      - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-14-16-absalom-markers
       - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology
     basis: >-
-      The inspected Haydock page prints A.C. 1025 at the beginning of 2 Kings
-      15 and A.C. 1024 within that chapter. These adjacent markers give an
-      approximate frame for the rebellion and flight, without choosing a
-      marker the superscription does not choose. This late regnal crisis is
-      kept separate from David's earlier flight from Saul.
+      The Haydock edition gives A.C. 1024 at 2 Kings 15:1 as Absalom
+      prepares his revolt. It assigns no separate year to the move to
+      Hebron at verse 7. At verse 16 David leaves on foot under A.M. 2981.
+      At 16:1 the edition pairs that year with A.C. 1023. The interval
+      frames the revolt and flight. The earlier marker at 14:29 concerns
+      Joab. The attribution of the unsigned dates to Ussher follows the
+      corpus comparison with the note on Psalm 70.
   - subject: israel.monarchy.saul-reign
     relation: historical-setting
     profile: catholic-traditional-v1

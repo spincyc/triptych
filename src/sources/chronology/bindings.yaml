@@ -214,8 +214,9 @@ bindings:
       the former captives"; its separately qualified captivity and Davidic
       settings remain distinct and are not adjudicated by this attribution.
       The tracked Clementine Vulgate explicitly heads Ps.94.1 "Laus cantici
-      ipsi David"; the tracked Douay-Rheims omits this heading, while Heb.4.7
-      receives the psalm's warning "in David". The Clementine heading supplies
+      ipsi David". The numbered Douay-Rheims extract begins at the invitation
+      to praise. The full Gutenberg text places the Davidic heading before
+      verse 1. Heb.4.7 receives the psalm's warning "in David". The Clementine heading supplies
       this binding, with Hebrews corroborating reception rather than
       independently proving individual authorship. These are traditional
       attributions, not editorial findings that David wrote each whole psalm.
@@ -246,8 +247,9 @@ bindings:
       the figure, and his regnal reference era neither dates the writing nor
       supplies an occasion. The tracked Douay-Rheims heads Ps.137.1 "For David
       himself", and the tracked Clementine Vulgate "Ipsi David". The tracked
-      Clementine Vulgate heads Ps.140.1 "Psalmus David"; the tracked
-      Douay-Rheims prints no heading there, so the Clementine heading supplies
+      Clementine Vulgate heads Ps.140.1 "Psalmus David". The numbered
+      Douay-Rheims extract starts with the prayer. The full Gutenberg text
+      places its heading before verse 1. The Clementine heading supplies
       this binding, as it does for Ps.94 above. Neither title names an occasion,
       and Drum's "Psalms", read in full for the psalter gap row, dates neither
       psalm, so each keeps that row's answer for its writing. Of the other
@@ -567,6 +569,129 @@ bindings:
       David at the rebuilding or for dating the writing of the canticle.
     sources:
       - bible:douay-rheims:Ps.95.1
+
+  # Septuagesima to Lent in the 1962 Missal, and the postconciliar Sundays
+  # of Ordinary Time and Lent. Psalms 9, 17 and 30 keep their earlier verse
+  # bindings. The regnal years identify the figure named in the headings
+  # and leave the dates of composition to their own witnesses.
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 5, first: 2, last: 9}
+      - {book: Ps, chapter: 5, first: 12, last: 13}
+    note: >-
+      The Douay title reads "A psalm for David" and the Clementine
+      "Psalmus David". Neither identifies the occasion of the prayer.
+    sources:
+      - bible:douay-rheims:Ps.5.1
+      - bible:clementine-vulgate:Ps.5.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 9, first: 11, last: 11}
+      - {book: Ps, chapter: 9, first: 19, last: 20}
+    note: >-
+      The Douay title "A psalm for David" and the Clementine "Psalmus
+      David" name David. The reference to the hidden things of the Son
+      supplies no historical occasion.
+    sources:
+      - bible:douay-rheims:Ps.9.1
+      - bible:clementine-vulgate:Ps.9.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 16, first: 5, last: 7}]
+    note: >-
+      The Douay calls this "The prayer of David" and the Clementine
+      "Oratio David". Neither heading says when he prayed for protection.
+    sources:
+      - bible:douay-rheims:Ps.16.1
+      - bible:clementine-vulgate:Ps.16.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 17, first: 2, last: 2}
+      - {book: Ps, chapter: 17, first: 5, last: 7}
+    note: >-
+      The Douay names "David, the servant of the Lord" and the Clementine
+      "Puero Domini David". His reign identifies the speaker. The title
+      places his song at his deliverance from Saul and all his enemies.
+      The persecution under Saul retains its own earlier setting.
+    sources:
+      - bible:douay-rheims:Ps.17.1
+      - bible:clementine-vulgate:Ps.17.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 30, first: 2, last: 6}
+      - {book: Ps, chapter: 30, first: 8, last: 8}
+      - {book: Ps, chapter: 30, first: 17, last: 18}
+    note: >-
+      The Douay heading "a psalm for David, in an ecstasy" and the
+      Clementine "Psalmus David, pro extasi" leave open both proposed
+      settings, the desert of Maon and David's flight from Absalom.
+    sources:
+      - bible:douay-rheims:Ps.30.1
+      - bible:clementine-vulgate:Ps.30.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 40, first: 5, last: 10}
+      - {book: Ps, chapter: 40, first: 13, last: 13}
+    note: >-
+      The Douay heading "a psalm for David himself" and the Clementine
+      "Psalmus ipsi David" identify David without specifying the occasion.
+    sources:
+      - bible:douay-rheims:Ps.40.1
+      - bible:clementine-vulgate:Ps.40.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 42}]
+    note: >-
+      The Douay prints "A psalm for David" and the Clementine "Psalmus
+      David". These headings supply the attribution. The composition
+      estimate for the group of psalms associated with the sons of Korah
+      stands separately and leaves the authorship of this prayer open.
+    sources:
+      - bible:douay-rheims:Ps.42.1
+      - bible:clementine-vulgate:Ps.42.1
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 50, first: 3, last: 5}]
+    note: >-
+      The Douay title "a psalm of David" and the Clementine "Psalmus
+      David" name the penitent. The next verse gives the occasion,
+      Nathan's visit after David's sin with Bethsabee. That encounter
+      retains its own setting.
+    sources:
+      - bible:douay-rheims:Ps.50.1
+      - bible:clementine-vulgate:Ps.50.1
+      - bible:douay-rheims:Ps.50.2
+      - bible:clementine-vulgate:Ps.50.2
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope:
+      - {book: Ps, chapter: 59, first: 4, last: 4}
+      - {book: Ps, chapter: 59, first: 6, last: 6}
+    note: >-
+      The Douay heading reads "to David himself" and the Clementine
+      "ipsi David". The next verse recalls the campaigns in Mesopotamia
+      and Sobal and Joab's return. The regnal years identify David.
+      The year of the campaigns remains uncertain.
+    sources:
+      - bible:douay-rheims:Ps.59.1
+      - bible:clementine-vulgate:Ps.59.1
+      - bible:douay-rheims:Ps.59.2
+      - bible:clementine-vulgate:Ps.59.2
+  - relation: traditional-attribution
+    event: israel.monarchy.david-traditional-era
+    scope: [{book: Ps, chapter: 90}]
+    note: >-
+      The Douay title "The praise of a canticle for David" and the
+      Clementine "Laus cantici David" name David. Neither title gives
+      an occasion for the canticle.
+    sources:
+      - bible:douay-rheims:Ps.90.1
+      - bible:clementine-vulgate:Ps.90.1
 
   # === bind-passion ====================================================
   # --- The Passion, harmonised ------------------------------------------------
@@ -1159,8 +1284,8 @@ bindings:
       bracketed numbers being the Vulgate ones; its list of thirteen historical
       titles does not include Vulgate 142, whose Absalom clause the Septuagint
       and Vulgate carry and the Massoretic title does not. A title asserts an
-      occasion and never a year: the year belongs to the event, where the two
-      different Haydock markers standing inside 2 Kings 15 alone are kept.
+      occasion and never a year. The chronological apparatus of 2 Kings
+      provides the separate calendar estimate for the event.
     sources:
       - bible:douay-rheims:Ps.3.1
       - bible:douay-rheims:Ps.142.1
@@ -1766,11 +1891,17 @@ bindings:
       binding is a superscription-setting, not this.
     sources: [bible:douay-rheims:2Kings.12.13]
   - relation: narrated-event
+    event: israel.monarchy.absalom-summons-joab
+    scope:
+      - {book: 2Kings, chapter: 14, first: 29, last: 29}
+    sources:
+      - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-14-16-absalom-markers
+  - relation: narrated-event
     event: israel.monarchy.absalom-preparations
     scope:
       - {book: 2Kings, chapter: 15, first: 1, last: 6}
     sources:
-      - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-15-absalom-conspiracy-chronology
+      - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-14-16-absalom-markers
   - relation: narrated-event
     event: israel.monarchy.absalom-revolt
     scope:
@@ -1780,7 +1911,7 @@ bindings:
       disputes; the binding asserts only that these verses narrate the move to
       Hebron.
     sources:
-      - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-15-absalom-conspiracy-chronology
+      - passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.second-kings-14-16-absalom-markers
   - relation: narrated-event
     event: israel.monarchy.david-flight-from-absalom
     scope:

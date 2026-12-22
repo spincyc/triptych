@@ -153,7 +153,8 @@ class PageTests(unittest.TestCase):
         maon = wiring.orientation_date(rows["israel.monarchy.david-in-the-desert-of-maon"], compact=True)
         absalom = wiring.orientation_date(rows["israel.monarchy.david-flight-from-absalom"], compact=True)
         self.assertIn("1059", maon)
-        self.assertIn("1025–1024", absalom)
+        self.assertIn("1024–1023", absalom)
+        self.assertNotIn("1025", absalom)
         self.assertIn("Haydock", maon)
         self.assertIn("Ussher", maon)
 

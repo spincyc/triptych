@@ -842,8 +842,9 @@ date. Display the subject and its qualification with the date. In particular,
 David's regnal years orient a Davidic psalm without dating a pre-accession
 episode to his reign. An anonymous, Sabbath, Korahite or other heading never
 acquires a Davidic date merely because the containing book is the Psalter.
-Edition-specific titles must identify their witness: the Clementine title at
-Psalm 94 is not printed in the tracked Douay heading.
+Identify the witness and the extent of the extract. At Psalm 94 the Clementine
+includes the title in verse 1. The Douay text in Gutenberg 1581 prints the
+title on its own line before verse 1, outside the numbered verse extract.
 
 An anonymous heading does not itself settle received attribution. Psalm 118
 has no Davidic heading in the tracked Douay, but the inspected Haydock note
