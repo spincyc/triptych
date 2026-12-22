@@ -754,11 +754,13 @@ esac
             "    return SimpleNamespace(owner=f'temporal/shared/formularies/{code}/propers/verified.md')\n"
         )
         targets = []
-        for code in ("s01", "s02"):
-            doc = f"{edition}/temporal/pc-{code}-feast-abc-day"
+        for code, form in (("s01", "day"), ("s01", "vigil"), ("s02", "vigil")):
+            doc = f"{edition}/temporal/pc-{code}-feast-abc-{form}"
             owner = self.root / f"src/gpt/{edition}/temporal/shared/formularies/{code}/propers"
-            owner.mkdir(parents=True)
+            owner.mkdir(parents=True, exist_ok=True)
             (owner / "verified.md").write_text("Owner\n")
+            if code == "s01":
+                (owner / "vigil.md").write_text("Vigil supplement\n")
             leaf = self.root / "src/gpt" / doc
             leaf.mkdir()
             (leaf / "proper-components.toml").write_text("schema = 2\n")
@@ -777,6 +779,10 @@ esac
             line = next(row for row in result.stdout.splitlines() if row.startswith(target + ":"))
             self.assertEqual([path for path in line.split() if path.endswith("/verified.md")],
                              [f"src/gpt/{edition}/temporal/shared/formularies/{code}/propers/verified.md"])
+            supplements = [path for path in line.split() if path.endswith("/vigil.md")]
+            self.assertEqual(supplements, [
+                f"src/gpt/{edition}/temporal/shared/formularies/s01/propers/vigil.md"
+            ] if code == "s01" and "-vigil" in target else [])
             self.assertNotIn("findings.toml", line)
 
     def test_aggregate_bible_and_track_share_the_selected_render(self):

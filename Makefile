@@ -1751,9 +1751,14 @@ $(if $(filter undefined,$(origin FORMULARY_EDGES)),\
 $(or $(patsubst $(1):%,$(SOURCE_ROOT)/$(dir $(patsubst %/,%,$(dir $(1))))%,\
 	$(filter $(1):%,$(FORMULARY_EDGES))),$(error Cannot resolve formulary owner for $(1)))
 endef
+# A Vigil may share the Day formulary's owner and carry a separate audit.
+define formulary_inputs
+$(call formulary_owner,$(1)) $(if $(filter %-vigil,$(1)),\
+	$(wildcard $(dir $(call formulary_owner,$(1)))vigil.md))
+endef
 define REGISTER_FORMULARY
 $(filter $(BUILD_ROOT)/$(1).pdf $(BUILD_ROOT)/$(1)-synthesis.pdf $(BUILD_ROOT)/$(1)-homily.pdf,$(BUILD_PDFS)): \
-	$$$$(call formulary_owner,$(1))
+	$$$$(call formulary_inputs,$(1))
 endef
 $(foreach leaf,$(POSTCONCILIAR_LEAVES),$(eval $(call REGISTER_FORMULARY,$(leaf))))
 endif
