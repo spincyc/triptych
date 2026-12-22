@@ -1,0 +1,122 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"
+provider = "gpt"
+run_id = "d55ee2f627395ff2"
+workflow = "proper-study"
+workflow_version = 22
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "d55ee2f627395ff2"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "d55ee2f627395ff2"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "d55ee2f627395ff2"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "d55ee2f627395ff2"
+workflow = "proper-study"
+workflow_version = 22
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:39–40, also sections/90-apparatus.tex:38–39 and sections/concise/10-commentary.tex:6–7"
+problem = "“Gregory the Great preached … at Saint Peter's in Rome” can suggest that the people heard his own voice. The heading of Homilies on the Gospels I.II confirms the church and Sunday. In the preface to Secundinus, Gregory distinguishes the first twenty homilies, dictated for a notary to read to the people, from those he delivered in person. In II.XXI §1 he calls the earlier practice speaking by dictation and explains that he could not read the words himself (Latin Wikisource, gregory-whole.txt, lines 6, 21–25, 252). The attribution of the preaching and its teaching to Gregory stands."
+required_result = "Name the homily and its occasion as in sections/30-sight-and-passion.tex:6–7. In the speech, “In his homily for Quinquagesima Sunday at Saint Peter’s in Rome, Saint Gregory the Great considers what a shock it would be for the disciples to see our Lord die.” In the studies, “The people at St. Peter’s heard Gregory’s homily on this Gospel on Quinquagesima.” If the speech changes, update the count and estimate in its note and audit."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-AQUINAS-INCIPIT"
+severity = "advisory"
+location = "research/scope.md:61"
+problem = "The statement that the mirror lies beyond the report could suggest that Reginald never mentions it. The final paragraph of c1r [87658], line 379, cites the opening words of 1 Corinthians 13:12 to outline Paul’s second point. The exposition itself ends at 13:11."
+required_result = "Clarify that the report anticipates the mirror in 13:12 but ends before explaining it. Keep Chrysostom as the source for the interpretation of the mirror."
