@@ -1,0 +1,42 @@
+[document]
+type = "proper-study-v1"
+title = "Epifanía del Señor"
+running-head = "Epifanía del Señor"
+
+[document.main]
+pdftitle = "Epifanía del Señor — La adoración de los Magos"
+pdfsubject = "Estudio de la Misa de la Epifanía del Señor según el Misal Romano de 1962, 6 de enero de 2027"
+subtitle = "In Epiphania Domini"
+source-line = "Missale Romanum (1962) · Estudio completo"
+occasion-line = "Miércoles 6 de enero de 2027 · Fiesta de primera clase · Estación en San Pedro"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "sight" },
+  { component = "gifts" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
+
+[document.synthesis]
+pdftitle = "Epifanía del Señor — La fe y la ofrenda de los Magos"
+pdfsubject = "Síntesis de la Misa de la Epifanía del Señor según el Misal Romano de 1962, 6 de enero de 2027"
+subtitle = "La fe y la ofrenda de los Magos"
+source-line = "Misal Romano de 1962 · Síntesis"
+occasion-line = "Miércoles 6 de enero de 2027 · Fiesta de primera clase · Estación en San Pedro"
+opening = [{ component = "concise-inventory" }, { component = "concise-overview" }]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Epifanía del Señor — Homilía"
+pdfsubject = "La adoración de los Magos y la justicia del Rey que libra al pobre"
+subtitle = "Los dones de quienes necesitan al Rey"
+source-line = "Misal Romano de 1962 · Homilía"
+occasion-line = "Miércoles 6 de enero de 2027 · Fiesta de primera clase · Estación en San Pedro"
+homily = [{ component = "homily-body" }]
+apparatus = [{ component = "homily-apparatus" }]
