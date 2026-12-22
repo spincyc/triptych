@@ -8,7 +8,9 @@ This tool derives nothing. Every view is read from verified indexed sources
 or asked of the browser's own models and renderers, run under node in one process set
 up as a page's realm (`scripts/lectern/bridge.js`), so what a reader sees here
 and what the site renders cannot disagree about anything but layout.
-Before opening, the reader checks the committed corpus index. Existing producers
+Before opening, the reader ensures the local untracked corpus index
+(`build/corpus-index` or `TRIPTYCH_CORPUS_INDEX_ROOT`) is current, lazily
+building or incrementally refreshing it when absent or stale. Existing producers
 derive requested records on demand; no complete browser-product build is needed.
 
 TWO VERBS.
@@ -60,10 +62,11 @@ The installer fetches the exact locked Pandoc for Linux x86-64; run it once
 into an empty destination if your installed Pandoc differs from the lock.
 Lectern automatically uses .scratch/lectern-venv and the local converter when
 present, without activation or PATH exports. Disposable selected-record projections
-are kept in .scratch/reader-data; the canonical corpus and tracked index are inputs.
-An absent local environment uses the current Python. A broken local environment
-is refused. Reading stays offline and never installs tools. After source edits,
-run tools/corpus-index refresh --readers to update the lookup metadata.
+are kept in .scratch/reader-data; the local lookup index lives outside Git under
+build/corpus-index (or TRIPTYCH_CORPUS_INDEX_ROOT) and is built or refreshed
+lazily on startup. An absent local environment uses the current Python. A broken
+local environment is refused. Reading stays offline and never installs tools.
+You can also run tools/corpus-index refresh --readers explicitly at any time.
 Publication revision stamps require unshallow history; partial clones retain it.
 """
 

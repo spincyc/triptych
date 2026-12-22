@@ -17,15 +17,15 @@ Apply these rules in order:
 - `src/` contains tracked authoring sources, semantic publication manifests,
   evidence and research records, reusable fragments, and provider-neutral
   typed source data.
-- `src/index/` is the narrow derived-metadata exception: shared, reproducible
-  addresses, identities, hashes and the small discovery records readers need.
-  Titles, short search incipits and source qualifications remain discovery
-  metadata; complete reading bodies and converted editions are excluded.
-  It is never edited as an authority. Canonical TSV, TOML, YAML and TeX retain
+- `build/corpus-index/` (overridable via `TRIPTYCH_CORPUS_INDEX_ROOT`) holds
+  the local untracked thin discovery index (formerly tracked under `src/index/`
+  until December 2026): reproducible addresses, identities, hashes, and minimal
+  discovery records for terminal reading. Complete reading bodies and converted
+  editions are excluded, and canonical TSV, TOML, YAML, and TeX retain
   ownership.
-  [Web data](web-data.md#tracked-discovery-and-ordinary-indexed-reading) owns
-  freshness, maintenance and the boundary between indexed reading and full
-  publication checks.
+  [Web data](web-data.md#local-discovery-index-and-ordinary-indexed-reading) owns
+  freshness, lazy local refresh, and the boundary between indexed reading and
+  full publication checks.
 - Web readers are generated from those sources when the site is built
   (the `browser-data-web-editions` Make target); no reader text is tracked.
   `guidance/web-editions.md` owns them.
@@ -106,9 +106,8 @@ cleanup, repository replacement, and publishing an external archive each need
 their own authorization; this source migration grants none of them.
 
 External source records remain under `src/sources/`, not a generated provider
-branch. Generated indexes and reports are reproducible outputs, not source
-identity records. The thin discovery metadata permitted under `src/index/`
-does not change that distinction.
+branch. Generated indexes and reports are reproducible outputs outside Git, not
+source identity records.
 
 Frozen papal installation/review input snapshots use the separate delivery
 index `release/papal-documents/input-delivery.json`. Exact original bytes are
@@ -341,9 +340,9 @@ credentials, artifact transfers, job dependencies and deployment. Updating
 tracked release records remains explicit: review `make check-release-bindings`
 and run `make refresh-release-bindings` after an intentional edit to
 `release/rights/public-alpha-2026-07-15.md` (ordinary content, browser, or tool
-edits do not rewrite `release/public-alpha.json`). Commit
-the reviewed inputs before `make refresh-corpus-index` so the Publications
-reader can resolve their history. Commit the generated index separately.
+edits do not rewrite `release/public-alpha.json`). Corpus and reader discovery
+indexes live outside Git under `build/corpus-index/` and are refreshed lazily
+by `tools/lectern` or explicitly via `make refresh-corpus-index`.
 No build grants publication approval.
 
 Each Pages worker with a full checkout checks mirrored catalog pages before
@@ -353,16 +352,15 @@ The verifier opens the assembled site, checks its contents and confirms its
 GitHub Pages authorization. Cache retention, artifact size checks, print
 bundle identification and upload follow successful verification.
 
-A dedicated worker checks the full corpus index. The deployment source
-worker runs `make -j4 pages-canonical-checks`. Generated checks run with
-the protected writer on the build worker and share its verified browser
-products. Two print workers check
-chronology and the source graph before sharing their native source partitions.
-The writer and verifier independently retrieve every partition from the
-same Actions run. The final print receipt check waits for the verified build,
-all print workers and both source jobs. Locally, `make public-site`
-runs all source gates before building. The standalone `make verify-pages`
-derives its expected inputs from the checkout.
+The deployment source worker runs `make -j4 pages-canonical-checks`. Generated
+checks run with the protected writer on the build worker and share its verified
+browser products. Two print workers check chronology and the source graph
+before sharing their native source partitions. The writer and verifier
+independently retrieve every partition from the same Actions run. The final
+print receipt check waits for the verified build, all print workers and the
+source checks job. Locally, `make public-site` runs all source gates before
+building. The standalone `make verify-pages` derives its expected inputs from
+the checkout.
 
 `make` and `make all` select the source-only site path. `make pdf` remains an
 explicit developer opt-in for a corpus PDF build; it is not a normal check or

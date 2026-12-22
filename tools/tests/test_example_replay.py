@@ -638,7 +638,7 @@ class GateTests(unittest.TestCase):
         verification = "\n".join(make_reached("pages-verify-site", makefile).values())
         self.assertIn(f"{coordinator_path} --verify-site", verification)
         coordinator = (ROOT / coordinator_path).read_text(encoding="utf-8")
-        distributed = {"pages-canonical-checks", "check-corpus-index",
+        distributed = {"pages-canonical-checks",
                        "check-proper-chronology-current", "check-source-graph"}
 
         # The coordinator prebuilds the protected writer's prerequisites and

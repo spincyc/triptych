@@ -275,10 +275,11 @@ class ContributionFilterTests(unittest.TestCase):
         stated = self.mass(stated=True, en=(1, 0))
         self.assertEqual(self.propers.contributed_bodies({"masses": [stated]}), 1)
 
-    def test_the_tracked_reader_discovery_offers_only_contributing_missals(self) -> None:
+    def test_the_reader_discovery_offers_only_contributing_missals(self) -> None:
+        tokens = self.propers.book_tokens()
         for calendar in READER:
             with self.subTest(calendar=calendar):
-                structure = json.loads((ROOT / "src/index/propers" / f"{calendar}.json").read_text(encoding="utf-8"))
+                structure = self.propers.calendar_structure(CALENDARS, calendar, tokens)
                 self.assertGreater(self.propers.contributed_bodies(structure), 0)
 
 

@@ -169,8 +169,9 @@ if ! diff -r "$root" "$sandbox/again/structure/sources" >/dev/null; then
 	exit 1
 fi
 
-# The tracked metadata and working projection are what the records produce now.
-run_tool index --check --strict >/dev/null
+# The local discovery index and working projection match what the records produce now.
+run_tool index --out "$sandbox/index/index.json" >/dev/null
+run_tool index --check --strict --out "$sandbox/index/index.json" >/dev/null
 run_tool structure --check --out "$sandbox/data" >/dev/null
 
 # `list` narrows, and narrowing narrows.

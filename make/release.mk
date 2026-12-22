@@ -12,7 +12,7 @@ refresh-corpus-index:
 # implicit write. The index is derived from committed publication inputs.
 ifneq ($(filter refresh-release-bindings,$(MAKECMDGOALS)),)
 check-release-bindings check-public-alpha prepare-public-alpha public-site-artifact public-preview \
-	refresh-corpus-index check-corpus-index verify-public-preview verify-public-site verify-pages: | refresh-release-bindings
+	verify-public-preview verify-public-site verify-pages: | refresh-release-bindings
 endif
 ifneq ($(filter refresh-corpus-index,$(MAKECMDGOALS)),)
 check-corpus-index: | refresh-corpus-index

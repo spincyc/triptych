@@ -141,6 +141,9 @@ PREPARE: dict[str, tuple[object, ...]] = {
         ),
     ),
     "render-sanctuary-dictionary": (("mkdir", "build/example-empty-objects"),),
+    "source-reader": (
+        "tools/source-reader index --out .scratch/example-sources/index/index.json",
+    ),
     # bootstrap and refresh write a ledger, and may not be dated before the
     # inventory and classification review it pins. Against the real records
     # that date lapsed at every re-audit, so the examples run with --root on

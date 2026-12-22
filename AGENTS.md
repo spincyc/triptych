@@ -186,12 +186,13 @@ conversion.
   `make/browser-data.mk` (`make browser-data` / `make browser-data-<family>`).
   In a workspace set `TRIPTYCH_BROWSER_DATA_ROOT=.scratch/browser-data`. The
   existing `src/sources/bibles/` chapter fragments remain in place.
-- `src/index/` is tracked metadata derived from most of `src/`, `release/`,
-  `guidance/` and `library/` and from the reader code under `scripts/` and
-  `tools/`. Commit the changed inputs first, then commit the output of
-  `tools/corpus-index refresh --readers`: Publications metadata is generated
-  from committed history. `make check-corpus-index` names any stale path, and
-  it is a Pages deployment gate. `guidance/web-data.md` owns the contract.
+- Corpus and reader discovery indexes (formerly tracked under `src/index/`)
+  are generated outside Git under `build/corpus-index/` (overridable via
+  `TRIPTYCH_CORPUS_INDEX_ROOT`). `tools/lectern` builds and incrementally
+  refreshes the local index lazily on startup, and `tools/corpus-index
+  refresh --readers` / `make check-corpus-index` remain available for explicit
+  local checks; `check-corpus-index` is not a Pages deployment gate.
+  `guidance/web-data.md` owns the contract.
 - Shared theological or typesetting text has one authoritative source and is imported by its consumers; do not create drifting copies.
 - Never treat generated print output, `build/`, or `.scratch/` as an authoritative input.
 

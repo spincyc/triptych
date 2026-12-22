@@ -186,14 +186,16 @@ jobs:
           path: build/public-alpha/site
           include-hidden-files: true
 
-  corpus-check:
-    name: canonical-check (check-corpus-index)
+  # This worker checks only canonical files. The site builder runs generated
+  # checks against its own prepared products, so each family has one producer.
+  source-checks:
+    name: Deployment source checks
     runs-on: ubuntu-latest
-    env:
-      PYTHONDONTWRITEBYTECODE: "1"
-    timeout-minutes: 45
+    timeout-minutes: 90
     permissions:
       contents: read
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - &source-checkout
         name: Check out repository
@@ -222,26 +224,6 @@ jobs:
       - &source-dependencies
         name: Install source preparation dependencies
         run: make -f make/pages.mk pages-dependencies
-      - *mirror-check
-
-      - name: Run canonical source check
-        run: make check-corpus-index
-
-  # This worker checks only canonical files. The site builder runs generated
-  # checks against its own prepared products, so each family has one producer.
-  source-checks:
-    name: Deployment source checks
-    runs-on: ubuntu-latest
-    timeout-minutes: 90
-    permissions:
-      contents: read
-    env:
-      PYTHONDONTWRITEBYTECODE: "1"
-    steps:
-      - *source-checkout
-      - *source-history
-      - *source-python
-      - *source-dependencies
       - *mirror-check
       - name: Check source revision
         run: make -f make/pages.mk pages-check-revision
@@ -339,7 +321,7 @@ jobs:
   # from the exact site it verified and uploaded. A partial retry can reuse
   # successful sibling shards from the same run and source revision.
   print-verify:
-    needs: [build, print-compile, corpus-check, source-checks]
+    needs: [build, print-compile, source-checks]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

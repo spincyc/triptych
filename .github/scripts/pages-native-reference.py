@@ -21,7 +21,6 @@ from types import SimpleNamespace
 
 
 SHARDS = 8
-CORPUS_GATE = ("canonical-check (check-corpus-index)", "Run canonical source check")
 DEPLOYMENT_GATE = ("Deployment source checks", "Run deployment source checks")
 
 
@@ -391,10 +390,8 @@ if __name__ == "__main__":
     try:
         if sys.argv[1:] == ["--verify-site"]:
             verify_site()
-        elif sys.argv[1:] == ["--corpus-gate"]:
-            wait_for_source_gates(os.environ, (CORPUS_GATE,))
         elif sys.argv[1:] == ["--deployment-gates"]:
-            wait_for_source_gates(os.environ, (CORPUS_GATE, DEPLOYMENT_GATE))
+            wait_for_source_gates(os.environ, (DEPLOYMENT_GATE,))
         elif len(sys.argv) == 3 and sys.argv[1] == "--build-site":
             build_site(sys.argv[2])
         elif sys.argv[1:] == ["--digest"]:
@@ -402,6 +399,6 @@ if __name__ == "__main__":
         elif not sys.argv[1:]:
             prepare(os.environ)
         else:
-            raise ValueError("expected --verify-site, --corpus-gate, --deployment-gates, --digest or no argument")
+            raise ValueError("expected --verify-site, --deployment-gates, --digest or no argument")
     except (KeyError, OSError, ValueError, zipfile.BadZipFile, subprocess.SubprocessError) as error:
         sys.exit(f"native print reference: {error}")

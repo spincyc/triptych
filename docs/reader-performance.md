@@ -1,7 +1,8 @@
 # Reader setup and performance
 
-Lectern opens the selected reading from canonical sources through the shared
-thin index under `src/index/`. It does not need a complete browser-product
+Lectern opens the selected reading from canonical sources through the local
+untracked thin index under `build/corpus-index/` (overridable via
+`TRIPTYCH_CORPUS_INDEX_ROOT`). It does not need a complete browser-product
 cache before its first use. The website still publishes complete, verified
 browser products. These are separate operations with different costs.
 
@@ -74,15 +75,12 @@ and recreated by opening the same readings. `TRIPTYCH_BROWSER_DATA_ROOT`
 selects the complete browser-product cache for publication; changing it does
 not change Lectern's ordinary reading cache.
 
-## Index maintenance and full checks
+## Local index maintenance and full checks
 
-Derived index metadata accompanies the canonical changes it describes.
-It is maintained explicitly, never repaired during startup. Regeneration uses
-the canonical producers and their existing rights and admission filters;
-checking independently replays those derivations. Do not hand-edit a row to
-make a reader accept changed sources.
-
-Use the complete maintenance commands:
+Derived index metadata lives outside Git under `build/corpus-index/` (or
+`TRIPTYCH_CORPUS_INDEX_ROOT`). `tools/lectern` builds and incrementally
+refreshes it lazily on startup; you can also invoke the maintenance commands
+explicitly:
 
 ```sh
 tools/corpus-index refresh --readers
@@ -93,24 +91,21 @@ tools/corpus-index check --readers
 discovery through its existing producer, then updates the generic address
 layer. Unchanged path and manifest identities are reused. `check --readers`
 independently replays every discovery projection and hashes and parses the
-complete address scope. The compact `src/index/readers.json` binds surface
-input and output aggregates; it does not duplicate the per-file inventory.
+complete address scope. `<index-root>/readers.json` binds surface input and
+output aggregates; it does not duplicate the per-file inventory.
 
 Without `--readers`, `refresh` updates only the generic layer and refuses stale
 surface proofs. It cannot bless old discovery metadata after a canonical
 change. Sources also exposes the narrower owner commands `tools/source-reader
-index` and `tools/source-reader index --check`; an isolated owner refresh still
-needs complete index maintenance before reading.
+index` and `tools/source-reader index --check`.
 
 Publication discovery requires committed source and producer inputs so
-revision dates remain reproducible. Commit those changes on the assigned
-branch first, refresh and check the index, then review and commit the derived
-metadata. Its recorded generation commit must remain an ancestor of the
-current checkout, with no intervening commit changing the publication runtime
-inputs; metadata-only commits remain valid. The catalogue and selected-edition
+revision dates remain reproducible. On an uncommitted working tree, Lectern's
+lazy refresh keeps the other reader surfaces available and omits publication
+discovery until runtime inputs are committed. The catalogue and selected-edition
 reader check that history binding without reading historical source bodies.
 
-The [web-data contract](../guidance/web-data.md#tracked-discovery-and-ordinary-indexed-reading)
+The [web-data contract](../guidance/web-data.md#local-discovery-index-and-ordinary-indexed-reading)
 owns the precise freshness and publication boundary. Full source checks,
 rights checks and publication checks retain their normal scope. In a
 workspace, the complete site path remains:

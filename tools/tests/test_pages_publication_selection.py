@@ -29,7 +29,6 @@ SOURCE_COMMANDS = {
     ("tools/tpt", "snapshot-store", "check"),
     ("scripts/_papal_input_receipt.py", "check"),
     ("tools/tpt", "document-library", "check"),
-    ("tools/tpt", "corpus-index", "check", "--readers"),
     ("tools/tpt", "source-library", "validate"),
     ("tools/tpt", "calendar-days", "check"),
     ("tools/tpt", "check-calendar-masses"),
@@ -43,7 +42,6 @@ SOURCE_COMMANDS = {
     ("-m", "unittest", "tools.tests.test_site_languages", "-v"),
 }
 CANONICAL_GATE_COMMANDS = {
-    "check-corpus-index": ("tools/tpt", "corpus-index", "check", "--readers"),
     "check-proper-chronology-current": ("-m", "unittest", "tools.tests.test_generated_proper_chronology_freshness", "-v"),
     "check-source-graph": ("tools/tpt", "source-library", "validate"),
 }
@@ -187,16 +185,16 @@ if " ".join(args) == fail_spec or (args[:3] == ["scripts/_browser_data.py", "bui
 if os.environ.get("DEPLOYMENT_TEST_OVERLAP"):
     key = tuple(args[:4]) if args[:3] == ["scripts/_browser_data.py", "build", "--family"] else tuple(args)
     peers = {
-        ("scripts/_browser_data.py", "build", "--family", "bibles"): ("products", "corpus"),
-        ("tools/tpt", "corpus-index", "check", "--readers"): ("corpus", "site"),
+        ("scripts/_browser_data.py", "build", "--family", "bibles"): ("products", "sources"),
+        ("tools/tpt", "source-library", "validate"): ("sources", "site"),
         ("tools/tpt", "public-alpha", "build", "--prepared-products"): ("site", None),
         ("tools/tpt", "calendar-days", "check"): ("days", "rubrics"),
         ("tools/tpt", "calendar-rubrics", "check"): ("rubrics", "days"),
     }
     if key in peers:
         started, expected = peers[key]
-        if started == "corpus" and os.environ.get("PYTHON_CPU_COUNT") != "1":
-            raise SystemExit("corpus workers could occupy the other Make slots")
+        if started == "sources" and os.environ.get("PYTHON_CPU_COUNT") != "1":
+            raise SystemExit("source workers could occupy the other Make slots")
         (root / started).touch()
         deadline = time.monotonic() + 10
         while expected and not (root / expected).exists():
@@ -238,15 +236,12 @@ elif args[:3] == ["tools/tpt", "native-print-compile", "prepare"] and "--export-
     export = Path(args[args.index("--export-reference") + 1])
     export.mkdir(parents=True, exist_ok=True)
     (export / "index.json").write_text(os.environ["PRINT_SHARD"])
-elif args in ([".github/scripts/pages-native-reference.py", "--corpus-gate"],
-              [".github/scripts/pages-native-reference.py", "--deployment-gates"]):
+elif args == [".github/scripts/pages-native-reference.py", "--deployment-gates"]:
     if "DEPLOYMENT_TEST_GATE_RESULTS" in os.environ:
         import runpy
         helper = runpy.run_path(os.environ["DEPLOYMENT_TEST_COORDINATOR"])
         jobs = json.loads(os.environ["DEPLOYMENT_TEST_GATE_RESULTS"])
-        gates = [helper["CORPUS_GATE"]]
-        if args[-1] == "--deployment-gates":
-            gates.append(helper["DEPLOYMENT_GATE"])
+        gates = [helper["DEPLOYMENT_GATE"]]
         assert all(helper["source_gate_passed"](jobs, "1", os.environ["GITHUB_SHA"], 1, gate) for gate in gates)
 elif (args == [".github/scripts/pages-native-reference.py", "--verify-site"] or
       args[:2] == [".github/scripts/pages-native-reference.py", "--build-site"]):
@@ -436,17 +431,12 @@ else:
             result = self.run_partition(env, shard, shards)
             if result.returncode:
                 return result
-        corpus = self.pages()["jobs"]["corpus-check"]
-        step = next(step for step in corpus["steps"] if step["name"] == "Run canonical source check")
-        result = self.shell(step["run"], env=env)
-        outcome = "success" if result.returncode == 0 else "failure"
         def job_result(name, steps):
             successful = all(item["conclusion"] == "success" for item in steps)
             return {"name": name, "status": "completed", "conclusion": "success" if successful else "failure",
                     "run_id": 1, "run_attempt": 1, "head_sha": env["GITHUB_SHA"], "steps": steps}
         source = self.pages()["jobs"]["source-checks"]
         env["DEPLOYMENT_TEST_GATE_RESULTS"] = json.dumps([
-            job_result(corpus["name"], [{"name": step["name"], "status": "completed", "conclusion": outcome}]),
             job_result(source["name"], self.run_source_checks(env, source))])
         for i, step in enumerate(self.pages()["jobs"]["build"]["steps"]):
             if "run" in step:
@@ -604,6 +594,7 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
                        check=True, capture_output=True)
         for name, error in (
             ("src/web/data/unexpected.json", "Generated browser data must live in build/browser-data, not Git"),
+            ("src/index/unexpected.json", "Derived corpus/reader indexes must live under build/corpus-index"),
             ("release/papal-documents/inputs/unexpected.json", "Historical papal input snapshots must be preserved outside Git"),
             ("build/browser-data/unexpected.json", "Generated browser data must remain untracked under build/"),
         ):
@@ -714,8 +705,6 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
                 result = self.shell(f"make -j4 {target}", env=environment)
                 self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
                 self.assertEqual(set(self.commands()) & SOURCE_COMMANDS, expected)
-                self.assertEqual(self.commands().count((".github/scripts/pages-native-reference.py", "--corpus-gate")),
-                                 int(environment is env and "pages-site" in target.split()))
                 for command in expected:
                     self.assertEqual(self.commands().count(command), 1)
 
@@ -727,8 +716,8 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         for command in (*SOURCE_COMMANDS, VERIFY_OUTPUT, VERIFY_TARGET):
             self.assertEqual(commands[command], 1, command)
 
-    def test_corpus_gate_failure_blocks_readback_after_all_partition_uploads(self):
-        command = CANONICAL_GATE_COMMANDS["check-corpus-index"]
+    def test_deployment_gate_failure_blocks_readback_after_all_partition_uploads(self):
+        command = ("tools/tpt", "document-library", "check")
         self.log.unlink(missing_ok=True)
         result = self.run_pages_commands(env={**self.env, "DEPLOYMENT_TEST_FAIL": " ".join(command)})
         self.assertNotEqual(result.returncode, 0)
@@ -769,32 +758,18 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("forbidden deployment executable: docker", result.stderr)
 
-    def test_local_aggregate_corpus_workers_follow_capacity_and_jobserver(self):
-        marker = self.root / "corpus-workers"
-        cases = (
-            ("make -j4 check-deployment-sources", "12", 3),
-            ("make -j4 check-deployment-sources", "8", 2),
-            ("make -j4 check-deployment-sources", "2", 1),
-            ("make -j4 PYTHON_CPU_COUNT=8 check-deployment-sources", "12", 2),
-            ("make -j1 check-deployment-sources", "12", 3),
-            ("make -j check-deployment-sources", "12", 1),
-            ("make PDF_JOBS=2 check-deployment-sources", "4", 2),
-            ("make check-corpus-index", "12", None),
-        )
-        for command, capacity, expected in cases:
-            with self.subTest(command=command, capacity=capacity):
-                marker.unlink(missing_ok=True)
-                result = self.shell(command, env={**self.env, "PYTHON_CPU_COUNT": capacity})
-                self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-                self.assertEqual(int(marker.read_text()) if marker.exists() else None, expected)
+    def test_deployment_gates_do_not_invoke_corpus_index(self):
+        result = self.shell("make -j4 check-deployment-sources")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertFalse(any(command[:2] == ("tools/tpt", "corpus-index") for command in self.commands()))
 
     def test_four_slots_overlap_products_sources_site_and_calendar_checks(self):
-        # Product preparation must overlap the cold corpus check, the site
+        # Product preparation must overlap canonical source checks, the site
         # must start before that check finishes, and independent calendar
         # checks must be able to meet after product verification.
         result = self.shell("make -j4 pages-site", env={**self.env, "DEPLOYMENT_TEST_OVERLAP": "1", "PYTHON_CPU_COUNT": "4"})
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-        for marker in ("products", "corpus", "site", "days", "rubrics"):
+        for marker in ("products", "sources", "site", "days", "rubrics"):
             self.assertTrue((self.root / marker).exists(), marker)
 
     def test_gate_membership_is_derived_and_runs_in_an_independent_checkout(self):
@@ -1026,7 +1001,6 @@ class PagesPublicationSelectionTests(DeploymentFixture, unittest.TestCase):
     def test_mirror_check_precedes_each_workers_expensive_preparation(self):
         jobs = self.pages()["jobs"]
         for worker, preparation in (("build", "Restore native TeX runtime candidates"),
-                                    ("corpus-check", "Run canonical source check"),
                                     ("source-checks", "Run deployment source checks"),
                                     ("print-compile", "Prepare and validate the source partition")):
             with self.subTest(worker=worker):
@@ -1074,20 +1048,17 @@ exit "$KEY_RESULT"
         self.assertEqual(workflow["concurrency"], {
             "group": "${{ github.ref == 'refs/heads/main' && 'pages' || format('pages-verify-{0}', github.ref) }}",
             "cancel-in-progress": False})
-        self.assertEqual(set(jobs), {"build", "corpus-check", "source-checks", "print-compile", "print-verify", "deploy"})
+        self.assertEqual(set(jobs), {"build", "source-checks", "print-compile", "print-verify", "deploy"})
         self.assertEqual(workflow["permissions"], {"contents": "read"})
         self.assertNotIn("needs", jobs["build"])
         self.assertNotIn("needs", jobs["print-compile"])
-        self.assertNotIn("needs", jobs["corpus-check"])
         self.assertNotIn("needs", jobs["source-checks"])
         self.assertEqual(jobs["source-checks"]["permissions"], {"contents": "read"})
-        self.assertEqual(jobs["corpus-check"]["permissions"], {"contents": "read"})
-        self.assertEqual(jobs["corpus-check"]["name"], "canonical-check (check-corpus-index)")
         self.assertEqual(jobs["build"]["permissions"], {"contents": "read", "pages": "read", "actions": "read"})
         self.assertEqual(jobs["print-compile"]["permissions"], {"contents": "read"})
         deploy = jobs["deploy"]
         self.assertEqual(deploy["needs"], ["print-verify"])
-        self.assertEqual(sorted(jobs["print-verify"]["needs"]), ["build", "corpus-check", "print-compile", "source-checks"])
+        self.assertEqual(sorted(jobs["print-verify"]["needs"]), ["build", "print-compile", "source-checks"])
         self.assertEqual(jobs["print-verify"]["permissions"], {"contents": "read"})
         steps = {step["name"]: step for step in jobs["build"]["steps"]}
         artifact = self.commands_for_step(steps[ARTIFACT_STEP])
@@ -1124,7 +1095,7 @@ exit "$KEY_RESULT"
         self.assertNotIn("environment", jobs["build"])
         self.assertNotIn("environment", jobs["print-compile"])
         # Every action outside the build job is pinned to a full commit.
-        for name in ("corpus-check", "print-compile", "print-verify", "deploy"):
+        for name in ("source-checks", "print-compile", "print-verify", "deploy"):
             for step in jobs[name]["steps"]:
                 if "uses" in step:
                     self.assertRegex(step["uses"], r"@[0-9a-f]{40}$")

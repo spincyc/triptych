@@ -488,6 +488,7 @@ check-document-schemas: check-tracked-file-sizes | browser-data-encyclicals brow
 	@test -z "$$(git ls-files -- ':(icase)*.pdf')" || { printf '%s\n' 'Generated PDFs must remain untracked; keep their canonical sources and shared styles in Git.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- ':(icase)*.zip' ':(icase)*.zip.part-*')" || { printf '%s\n' 'Tracked binary archives must be preserved outside Git and replaced by exact manifests.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- src/web/data)" || { printf '%s\n' 'Generated browser data must live in build/browser-data, not Git.' >&2; exit 1; }
+	@test -z "$$(git ls-files -- src/index)" || { printf '%s\n' 'Derived corpus/reader indexes must live under build/corpus-index (or TRIPTYCH_CORPUS_INDEX_ROOT), not Git.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- release/papal-documents/inputs)" || { printf '%s\n' 'Historical papal input snapshots must be preserved outside Git and replaced by exact delivery and extraction records.' >&2; exit 1; }
 	@test -z "$$(git ls-files -- build/browser-data)" || { printf '%s\n' 'Generated browser data must remain untracked under build/.' >&2; exit 1; }
 
@@ -523,17 +524,17 @@ check-publication-inventories: check-source-graph
 
 # The two-build product descriptor covers the complete input, policy and output
 # closure. Publication verifies it once before consumers.
-DEPLOYMENT_SOURCE_MEMBERS := check-document-catalogue check-curriculum-source-rights check-corpus-index \
+DEPLOYMENT_SOURCE_MEMBERS := check-document-catalogue check-curriculum-source-rights \
 	check-proper-chronology-current check-source-graph check-document-schemas \
 	deployment-calendar-masses check-generated-documents-current \
 	check-artifact-delivery check-snapshot-delivery check-papal-inputs \
 	deployment-calendar-days deployment-propers deployment-calendar-rubrics deployment-calendar-ics deployment-reading-plan-ics check-mass-ordinary \
 	check-site-languages
 
-# Print partitions and the corpus runner own their canonical checks. The
-# writer checks rights and all consumers of its generated snapshot. Additional
-# source checks default to the independent runner.
-PAGES_CANONICAL_SOURCE_GATES := check-corpus-index check-proper-chronology-current check-source-graph
+# Print partitions own their canonical checks. The writer checks rights and all
+# consumers of its generated snapshot. Additional source checks default to the
+# independent runner.
+PAGES_CANONICAL_SOURCE_GATES := check-proper-chronology-current check-source-graph
 PAGES_GENERATED_SOURCE_GATES := check-document-schemas deployment-calendar-days deployment-propers \
 	deployment-calendar-rubrics check-mass-ordinary
 # Load extensions after defaults, before partitioning the gate set. A fragment
@@ -574,11 +575,9 @@ pages-site: pages-site-members
 ifeq ($(and $(strip $(PAGES_NATIVE_REFERENCE_DIR)),$(filter pages-site pages-site-members,$(MAKECMDGOALS))),)
 pages-site-members: public-site-artifact deployment-source-gates
 else
-# Chronology and source graph gate their two print references. The dedicated
-# corpus-index job gates completion after all local prerequisites finish.
+# Chronology and source graph gate their two print references.
 PAGES_LOCAL_SOURCE_GATES := $(filter-out $(PAGES_CANONICAL_SOURCE_GATES),$(DEPLOYMENT_SOURCE_MEMBERS))
 pages-site-members: public-site-artifact $(PAGES_LOCAL_SOURCE_GATES)
-	@$(PYTHON) .github/scripts/pages-native-reference.py --corpus-gate
 $(PAGES_LOCAL_SOURCE_GATES): private export PYTHON_CPU_COUNT := 1
 endif
 

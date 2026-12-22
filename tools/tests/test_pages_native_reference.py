@@ -17,43 +17,42 @@ pages = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(pages)
 
 
-class CorpusGateTests(unittest.TestCase):
+class DeploymentGateTests(unittest.TestCase):
     revision = "a" * 40
     env = {"GITHUB_SHA": revision, "GITHUB_RUN_ID": "42", "GITHUB_REPOSITORY": "o/r", "GITHUB_RUN_ATTEMPT": "2"}
 
     def jobs(self):
-        return [{"name": f"canonical-check ({gate})", "run_id": 42, "head_sha": self.revision, "run_attempt": 2,
+        return [{"name": pages.DEPLOYMENT_GATE[0], "run_id": 42, "head_sha": self.revision, "run_attempt": 2,
                  "status": "completed", "conclusion": "success",
-                 "steps": [{"name": "Run canonical source check", "status": "completed", "conclusion": "success"}]}
-                for gate in ("check-corpus-index", "check-proper-chronology-current", "check-source-graph")]
+                 "steps": [{"name": pages.DEPLOYMENT_GATE[1], "status": "completed", "conclusion": "success"}]}]
 
     def test_exact_latest_same_source_job_results_and_executed_steps(self):
-        first, *rest = self.jobs()
-        passed = lambda jobs: pages.source_gate_passed(jobs, "42", self.revision, 2, pages.CORPUS_GATE)
-        self.assertTrue(passed([dict(first, run_attempt=1), *rest]))  # partial rerun retained a success
-        self.assertFalse(passed(rest))
-        self.assertFalse(passed([dict(first, status="in_progress", conclusion=None), *rest]))
+        first, = self.jobs()
+        passed = lambda jobs: pages.source_gate_passed(jobs, "42", self.revision, 2, pages.DEPLOYMENT_GATE)
+        self.assertTrue(passed([dict(first, run_attempt=1)]))  # partial rerun retained a success
+        self.assertFalse(passed([]))
+        self.assertFalse(passed([dict(first, status="in_progress", conclusion=None)]))
         for change in ({"run_id": 13}, {"head_sha": "b" * 40}, {"run_attempt": 3},
                        {"conclusion": "cancelled"},
                        {"conclusion": "skipped"}, {"conclusion": "failure"}, {"steps": []},
-                       {"steps": [{"name": "Run canonical source check", "conclusion": "skipped"}]}):
+                       {"steps": [{"name": pages.DEPLOYMENT_GATE[1], "conclusion": "skipped"}]}):
             with self.subTest(change=change), self.assertRaises(ValueError):
-                passed([dict(first, **change), *rest])
+                passed([dict(first, **change)])
         with self.assertRaises(ValueError):
-            passed([first, first, *rest])
+            passed([first, first])
 
     def test_other_runner_must_complete_its_own_canonical_step_on_this_run_and_source(self):
         gate = pages.DEPLOYMENT_GATE
         source = dict(self.jobs()[0], name=gate[0], run_attempt=1,
                       steps=[{"name": gate[1], "status": "completed", "conclusion": "success"}])
         check = lambda jobs: pages.source_gate_passed(jobs, "42", self.revision, 2, gate)
-        self.assertFalse(check(self.jobs()))
+        self.assertFalse(check([]))
         self.assertTrue(check([source]))  # latest successful job retained on a partial retry
         self.assertFalse(check([dict(source, conclusion="failure")]))
         self.assertFalse(check([dict(source, run_attempt=2, status="queued", conclusion=None)]))
         for change in ({"run_id": 43}, {"head_sha": "b" * 40}, {"run_attempt": 3},
                        {"steps": []}, {"steps": source["steps"] * 2},
-                       {"steps": [{"name": pages.CORPUS_GATE[1], "status": "completed", "conclusion": "success"}]},
+                       {"steps": [{"name": "Other step", "status": "completed", "conclusion": "success"}]},
                        {"steps": [{"name": gate[1], "status": "in_progress", "conclusion": "success"}]},
                        {"steps": [{"name": gate[1], "conclusion": "skipped"}]}):
             with self.subTest(change=change), self.assertRaises(ValueError):
@@ -61,50 +60,50 @@ class CorpusGateTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             check([source, source])
 
-    def test_failed_other_runner_is_reported_while_corpus_is_still_missing(self):
+    def test_failed_other_runner_is_reported_immediately(self):
         job_name, step_name = pages.DEPLOYMENT_GATE
         failure = dict(self.jobs()[0], name=job_name, conclusion="failure",
                        steps=[{"name": step_name, "conclusion": "failure"}])
         with patch.object(pages.subprocess, "check_output", return_value=self.revision), \
              patch.object(pages, "latest_jobs", return_value=[failure]), \
              patch.object(pages.time, "sleep") as sleep, self.assertRaisesRegex(ValueError, job_name):
-            pages.wait_for_source_gates(self.env, (pages.CORPUS_GATE, pages.DEPLOYMENT_GATE))
+            pages.wait_for_source_gates(self.env, (pages.DEPLOYMENT_GATE,))
         sleep.assert_not_called()
 
     def test_retry_selects_latest_execution_even_across_api_pages(self):
-        first, second, third = self.jobs()
+        first, = self.jobs()
         stale = dict(first, run_attempt=1)
         running = dict(first, status="queued", conclusion=None)
-        retained = dict(second, run_attempt=1)
-        result = json.dumps([{"jobs": [stale, retained]}, {"jobs": [third, running]}])
+        other = dict(first, name="Other job", run_attempt=1)
+        result = json.dumps([{"jobs": [stale, other]}, {"jobs": [running]}])
         with patch.object(pages.subprocess, "check_output", return_value=result) as query:
             selected = pages.latest_jobs("run", prior_attempts=True)
         query.assert_called_once_with(["gh", "api", "--paginate", "--slurp",
                                        "run/jobs?filter=all&per_page=100"], timeout=30)
-        self.assertCountEqual(selected, [running, retained, third])
-        self.assertFalse(pages.source_gate_passed(selected, "42", self.revision, 2, pages.CORPUS_GATE))
+        self.assertCountEqual(selected, [running, other])
+        self.assertFalse(pages.source_gate_passed(selected, "42", self.revision, 2, pages.DEPLOYMENT_GATE))
 
     def test_poll_retries_interruptions_and_requires_all_successes(self):
         failed = subprocess.CalledProcessError(1, ["gh", "api"])
-        running = self.jobs()[1:]
+        running = []
         with patch.object(pages.subprocess, "check_output", return_value=self.revision), \
                 patch.object(pages.time, "sleep"), \
                 patch.object(pages, "latest_jobs", side_effect=[failed, running, self.jobs()]) as query:
-            pages.wait_for_source_gates(self.env, (pages.CORPUS_GATE,))
+            pages.wait_for_source_gates(self.env, (pages.DEPLOYMENT_GATE,))
             self.assertEqual(query.call_count, 3)
             query.assert_called_with("repos/o/r/actions/runs/42", prior_attempts=True)
         with patch.object(pages.subprocess, "check_output", return_value=self.revision), \
                 patch.object(pages.time, "sleep"), patch.object(pages, "latest_jobs", side_effect=failed) as query, \
                 self.assertRaises(subprocess.CalledProcessError):
-            pages.wait_for_source_gates(self.env, (pages.CORPUS_GATE,))
+            pages.wait_for_source_gates(self.env, (pages.DEPLOYMENT_GATE,))
         self.assertEqual(query.call_count, 3)
         with patch.object(pages.subprocess, "check_output", return_value=self.revision), \
                 patch.object(pages.time, "sleep"), patch.object(pages.time, "monotonic", side_effect=[0, 1, 10000]), \
                 patch.object(pages, "latest_jobs", return_value=running), self.assertRaisesRegex(ValueError, "timed out"):
-            pages.wait_for_source_gates(self.env, (pages.CORPUS_GATE,))
+            pages.wait_for_source_gates(self.env, (pages.DEPLOYMENT_GATE,))
         with patch.object(pages.subprocess, "check_output", return_value="wrong"), \
                 patch.object(pages, "latest_jobs") as query, self.assertRaisesRegex(ValueError, "checkout"):
-            pages.wait_for_source_gates(self.env, (pages.CORPUS_GATE,))
+            pages.wait_for_source_gates(self.env, (pages.DEPLOYMENT_GATE,))
         query.assert_not_called()
 
 

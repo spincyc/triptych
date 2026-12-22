@@ -52,8 +52,12 @@ class CommentaryReaderTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         # Currency is independently exercised by test_corpus_index. This suite
-        # checks selected canonical byte reads while other code may be edited.
-        cls.index = CorpusIndex(ROOT, _bind=False)
+        # checks selected canonical byte reads against a local untracked index.
+        from _corpus_index import ensure_current, index_root
+        if (index_root(ROOT) / "corpus/index.json").is_file():
+            cls.index = CorpusIndex(ROOT, _bind=False)
+        else:
+            cls.index = ensure_current(ROOT, readers=True, allow_dirty_documents=True)
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         try:
             import _product_data as fixtures

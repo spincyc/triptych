@@ -34,6 +34,9 @@ import tomllib
 from _session_derivations import _ACTIVE, _DERIVATIONS, session_derivations, session_derived
 
 INDEX = 'src/index/corpus'
+LOGICAL_INDEX_PREFIX = 'src/index/'
+INDEX_ENV = 'TRIPTYCH_CORPUS_INDEX_ROOT'
+DEFAULT_INDEX_ROOT = 'build/corpus-index'
 SCHEMA = 'triptych-corpus-index/v1'
 ROOT_LIMIT = 512 * 1024
 SHARD_LIMIT = 4 * 1024 * 1024
@@ -150,8 +153,41 @@ def _relative(value):
     return value
 
 
+def index_root(root, override=None) -> Path:
+    """Return the local untracked storage directory for corpus and reader indexes."""
+    root = Path(root).absolute()
+    if override is not None:
+        candidate = Path(override)
+    else:
+        env_value = os.environ.get(INDEX_ENV, '').strip()
+        candidate = Path(env_value) if env_value else Path(DEFAULT_INDEX_ROOT)
+    if not candidate.is_absolute():
+        candidate = root / candidate
+    candidate = Path(os.path.normpath(str(candidate)))
+    if candidate == root:
+        raise CorpusIndexError('corpus index root must not be the repository root')
+    if candidate.is_relative_to(root):
+        current = root
+        for part in candidate.relative_to(root).parts:
+            current = current / part
+            if current.is_symlink():
+                raise CorpusIndexError(f'unsafe corpus index root symlink: {current}')
+    elif candidate.is_symlink():
+        raise CorpusIndexError(f'unsafe corpus index root symlink: {candidate}')
+    return candidate
+
+
+def index_file_path(root, relative: str, *, override=None) -> Path:
+    """Map logical ``src/index/...`` paths into the local untracked index root."""
+    relative = _relative(os.fspath(relative))
+    root = Path(root).absolute()
+    if relative.startswith(LOGICAL_INDEX_PREFIX):
+        return index_root(root, override) / relative[len(LOGICAL_INDEX_PREFIX):]
+    return root / relative
+
+
 def _covered(path):
-    if path == INDEX or path.startswith(INDEX + '/'):
+    if path == 'src/index' or path.startswith(LOGICAL_INDEX_PREFIX):
         return False
     if path.startswith('tools/tests/') or path.endswith('.pyc') or '/__pycache__/' in path:
         return False
@@ -187,8 +223,17 @@ def _id_shard(identifier):
 
 def _safe_read(root, relative, limit=None):
     """O_NOFOLLOW at every component, including final regular-file check."""
-    parts = _relative(relative).split('/')
-    directory = os.open(root, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
+    relative = _relative(relative)
+    if relative.startswith(LOGICAL_INDEX_PREFIX):
+        base = index_root(root)
+        parts = relative[len(LOGICAL_INDEX_PREFIX):].split('/')
+    else:
+        base = Path(root)
+        parts = relative.split('/')
+    try:
+        directory = os.open(base, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
+    except OSError as error:
+        raise CorpusIndexError(f'missing or unsafe corpus input {relative}: {error.strerror}') from error
     try:
         for part in parts[:-1]:
             child = os.open(part, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW, dir_fd=directory)
@@ -525,15 +570,45 @@ def _binding(entries):
     return digest.hexdigest()
 
 
+def _local_reader_files(root: Path) -> list[str]:
+    """List local reader index files under index_root(root) as logical src/index/... keys."""
+    local_root = index_root(root)
+    if not local_root.is_dir():
+        return []
+    found: list[str] = []
+    stack = [local_root]
+    while stack:
+        current = stack.pop()
+        try:
+            with os.scandir(current) as listing:
+                for entry in listing:
+                    name = entry.name
+                    if current == local_root and (name == 'corpus' or name.startswith('.')):
+                        continue
+                    if entry.is_symlink():
+                        rel = Path(entry.path).relative_to(local_root).as_posix()
+                        raise CorpusIndexError(f'unsafe corpus index symlink: {LOGICAL_INDEX_PREFIX}{rel}')
+                    if entry.is_dir(follow_symlinks=False):
+                        stack.append(Path(entry.path))
+                    elif entry.is_file(follow_symlinks=False):
+                        rel = Path(entry.path).relative_to(local_root).as_posix()
+                        found.append(_relative(LOGICAL_INDEX_PREFIX + rel))
+        except OSError as error:
+            raise CorpusIndexError(f'cannot read local corpus index directory: {error}') from error
+    found.sort()
+    return found
+
+
 def _current_state(root, *, derive=False, prior=None):
     entries, dirty = _git_state(root)
+    dirty.update(_local_reader_files(Path(root)))
     changed = {}
     oid_length = len(next(iter(entries.values()))[1]) if entries else 40
     for path in sorted(dirty):
         try:
             data, mode = _safe_read(root, path)
         except CorpusIndexError:
-            if path in entries and not os.path.lexists(root / path):
+            if path in entries and not os.path.lexists(index_file_path(root, path)):
                 entries.pop(path)
                 continue
             raise
@@ -1051,7 +1126,7 @@ def _prior_records(prior):
 def _generate(root, *, full=False, validate_readers=True, expected_reader_inputs=None):
     from _reader_index import ReaderBindings, validate_bindings
     prior = None
-    if not full and (root / INDEX / 'index.json').exists():
+    if not full and (index_root(root) / 'corpus' / 'index.json').exists():
         prior = CorpusIndex(root, _bind=False)
     entries, changed = _current_state(root, derive=True, prior=prior)
     paths = sorted(entries)
@@ -1154,8 +1229,9 @@ def _refresh_unlocked(root, *, full=False, check=False, expected_identity=None, 
     output, report = _generate(root, full=full or check, expected_reader_inputs=expected_reader_inputs)
     if expected_identity is not None and _sha(output['index.json']) != expected_identity:
         raise CorpusIndexError('canonical corpus changed during reader verification; check again')
-    destination = root / INDEX
-    existing = {path.relative_to(destination).as_posix() for path in destination.rglob('*') if path.is_file()}
+    destination = index_root(root) / 'corpus'
+    existing = ({path.relative_to(destination).as_posix() for path in destination.rglob('*') if path.is_file()}
+                if destination.is_dir() else set())
     if check:
         if existing != set(output):
             raise CorpusIndexError('corpus index membership differs; run tools/corpus-index refresh')
@@ -1187,13 +1263,35 @@ def _maintenance_lock(root):
         os.close(descriptor)
 
 
-def refresh(root, *, full=False, check=False, readers=False, jobs=1):
+def refresh(root, *, full=False, check=False, readers=False, jobs=1, allow_dirty_documents=False):
     root = Path(root).absolute()
     with _maintenance_lock(root):
         if readers:
             from _reader_index import maintain
-            return maintain(root, full=full, check=check, jobs=jobs)
+            return maintain(root, full=full, check=check, jobs=jobs,
+                            allow_dirty_documents=allow_dirty_documents)
         return _refresh_unlocked(root, full=full, check=check)
+
+
+def ensure_current(root, *, readers=True, allow_dirty_documents=False) -> CorpusIndex:
+    """Return a checked local CorpusIndex, lazily refreshing it if missing or stale."""
+    root = Path(root).absolute()
+    try:
+        index = CorpusIndex(root)
+        if not readers or index.manifest.get('readers'):
+            return index
+    except CorpusIndexError as error:
+        message = str(error)
+        refreshable = (
+            'missing or unsafe corpus input src/index/corpus/index.json' in message
+            or message.startswith('stale corpus index')
+            or message.startswith('stale reader ')
+            or message.startswith('invalid corpus index')
+        )
+        if not refreshable:
+            raise
+    refresh(root, readers=readers, allow_dirty_documents=allow_dirty_documents)
+    return CorpusIndex(root)
 
 
 def main(argv=None, *, examples=()):

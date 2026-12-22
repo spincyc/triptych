@@ -6,19 +6,22 @@ names, and puts them together in the browser. Canonical TSV, TOML, YAML and TeX
 remain tracked sources; the generated browser products formerly under
 `src/web/data/` are reproducible outputs outside Git.
 
-The thin metadata under `src/index/` is a deliberate exception to that output
-storage rule. It supplies discovery and addresses without copying complete
-reading bodies. Ordinary terminal reading uses it as described below.
-The complete site uses all thirteen [Make families](#generated-browser-data-and-the-makefile-dag).
+The thin corpus and reader metadata (formerly tracked under `src/index/`) is
+generated outside Git under `build/corpus-index/` (or
+`TRIPTYCH_CORPUS_INDEX_ROOT`). It supplies discovery and addresses without
+copying complete reading bodies. Ordinary terminal reading uses it lazily as
+described below. The complete site uses all thirteen
+[Make families](#generated-browser-data-and-the-makefile-dag).
 
 Print pages and native TeX source bundles are a separate bounded projection of
 admitted outputs, described [below](#native-print-pages-and-source-bundles).
 They do not precompute a PDF or replace canonical sources.
 
-## Tracked discovery and ordinary indexed reading
+## Local discovery index and ordinary indexed reading
 
-On 2026-11-12 the maintainer authorized one shared, Git-tracked thin index for
-fast discovery and selected reading. `src/index/` may contain stable IDs,
+The thin discovery index (formerly tracked under `src/index/` until December
+2026) lives outside Git under `build/corpus-index/` (overridable via
+`TRIPTYCH_CORPUS_INDEX_ROOT`) and is never committed. It may contain stable IDs,
 canonical paths, hashes, sizes, dependency addresses and the minimal metadata
 needed to browse: titles, short search incipits, authors, dates, counts, offered
 choices and their qualifications, including their source and provenance notes.
@@ -26,21 +29,24 @@ The document catalogue retains derived revision dates under the
 [editorial timestamp rule](editorial.md#revision-timestamp). Complete passage
 bodies, converted editions and browser reading-body payloads do not enter this
 index. TSV, TOML, YAML, TeX and source-owned fragments remain authoritative;
-an index is regenerated from their existing owners.
+the local index is regenerated from their existing owners.
 
 `scripts/_corpus_index.py` owns the address and integrity layer under
-`src/index/corpus/`. Its small root names bounded hash-checked shards. Path
-rows bind exact bytes and Git file identity; source-record rows map an ID to
-its kind, canonical path and declared dependencies. Surface discovery records
-live beside that layer and use the existing producers' publication filters.
-An index entry grants no new rights, evidence state, editorial approval or
-release authorization. The source library's reserved evidence-state word
-`indexed` remains forbidden; “indexed reading” names this access method only.
+`<index-root>/corpus/` (addressed logically as `src/index/corpus/`). Its small
+root names bounded hash-checked shards. Path rows bind exact bytes and Git file
+identity; source-record rows map an ID to its kind, canonical path and declared
+dependencies. Surface discovery records live beside that layer and use the
+existing producers' publication filters. An index entry grants no new rights,
+evidence state, editorial approval or release authorization. The source
+library's reserved evidence-state word `indexed` remains forbidden; “indexed
+reading” names this access method only.
 
 Ordinary Lectern `open` and `snapshot` use this contract:
 
 1. Check index membership against the current Git index and dirty working-tree
-   paths. Clean startup does not read historical blobs, parse every source
+   paths, lazily building or incrementally refreshing the local index under
+   `build/corpus-index/` (or `TRIPTYCH_CORPUS_INDEX_ROOT`) when absent or
+   stale. Clean warm startup does not read historical blobs, parse every source
    manifest or SHA-256 the corpus. Git metadata is a discovery check, not proof
    of the bytes that will be read.
 2. Load only the discovery shards and selected dependencies the view needs.
@@ -82,17 +88,19 @@ checks independently rederive the metadata and hash canonical inputs; explicit
 CI and publication checks retain their full scopes. Startup acceptance is not
 a report that the entire corpus passed those audits.
 
-Index maintenance is explicit. Review regenerated metadata together with its
-canonical change; never hand-edit a derived row or silently refresh it during
-reading. `tools/corpus-index refresh --readers` updates changed surface
-discovery through its owning producers, then updates addresses and hashes.
-`tools/corpus-index check --readers` independently replays every discovery
-projection and checks the complete address layer. `src/index/readers.json`
-binds each surface's input and output aggregates without copying another
-per-file inventory. A low-level refresh without `--readers` refuses stale
-surface proofs; it cannot bless an old discovery projection after its inputs
-change. Publication revision metadata additionally requires committed source
-and producer inputs and usable complete history. Setup and measurement commands are in
+Index maintenance is local and untracked (`build/corpus-index/` or
+`TRIPTYCH_CORPUS_INDEX_ROOT`); never commit `src/index/` or hand-edit a derived
+row. `tools/lectern` calls `ensure_current()` to lazily build or incrementally
+refresh the local index on startup (omitting `documents` if runtime inputs are
+uncommitted). `tools/corpus-index refresh --readers` and
+`tools/corpus-index check --readers` remain available for explicit local
+refreshes and full replay verification, and `check-corpus-index` is not a Pages
+deployment gate. `<index-root>/readers.json` binds each surface's input and
+output aggregates without copying another per-file inventory. A low-level
+refresh without `--readers` refuses stale surface proofs; it cannot bless an
+old discovery projection after its inputs change. Publication revision metadata
+additionally requires committed source and producer inputs and usable complete
+history. Setup and measurement commands are in
 [Reader setup and performance](../docs/reader-performance.md).
 
 ## Generated browser data and the Makefile DAG

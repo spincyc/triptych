@@ -53,7 +53,7 @@ class CorpusIndexTests(unittest.TestCase):
         self.assertEqual(index.records('corpus'), ('corpus.stable',))
         self.assertEqual(index.record('work.permanent-identity')['title'], 'Never duplicate this prose')
         self.assertEqual(index.read(self.payload), b'Original whole source\n')
-        for file in (self.root / corpus.INDEX).rglob('*'):
+        for file in (corpus.index_root(self.root) / 'corpus').rglob('*'):
             if file.is_file():
                 self.assertNotIn(b'Never duplicate', file.read_bytes())
                 self.assertNotIn(b'Original whole source', file.read_bytes())
@@ -107,15 +107,16 @@ class CorpusIndexTests(unittest.TestCase):
                     operation()
 
     def test_deterministic_refresh_and_independent_full_check(self):
-        before = {p.relative_to(self.root / corpus.INDEX): p.read_bytes()
-                  for p in (self.root / corpus.INDEX).rglob('*') if p.is_file()}
+        index_dir = corpus.index_root(self.root) / 'corpus'
+        before = {p.relative_to(index_dir): p.read_bytes()
+                  for p in index_dir.rglob('*') if p.is_file()}
         report = corpus.refresh(self.root)
         self.assertEqual(report['parsed'], 0)
         self.assertEqual(report['hashed'], 0)
         self.assertEqual(report['reused'], 4)
         corpus.refresh(self.root, check=True)
-        self.assertEqual(before, {p.relative_to(self.root / corpus.INDEX): p.read_bytes()
-                                 for p in (self.root / corpus.INDEX).rglob('*') if p.is_file()})
+        self.assertEqual(before, {p.relative_to(index_dir): p.read_bytes()
+                                 for p in index_dir.rglob('*') if p.is_file()})
         self.put(self.work, (self.root / self.work).read_text().replace('Never duplicate', 'Changed'))
         report = corpus.refresh(self.root)
         self.assertEqual(report['parsed'], 1)
@@ -253,7 +254,7 @@ class CorpusIndexTests(unittest.TestCase):
 
     def test_corrupt_shard_and_duplicate_id_fail(self):
         index = corpus.CorpusIndex(self.root)
-        shard = self.root / corpus.INDEX / corpus._path_shard(self.payload)
+        shard = corpus.index_root(self.root) / 'corpus' / corpus._path_shard(self.payload)
         shard.write_bytes(shard.read_bytes() + b'[]\n')
         with self.assertRaisesRegex(corpus.CorpusIndexError, 'corrupt'):
             index.read(self.payload)
@@ -319,7 +320,9 @@ class CorpusIndexTests(unittest.TestCase):
     def test_reader_refresh_rejects_output_changed_by_a_later_producer(self):
         def racing(surface, root, index, *, check=False):
             if surface == 'documents':
-                self.put('src/index/commentary/fixture.json', '{"tampered":true}')
+                target = corpus.index_file_path(self.root, 'src/index/commentary/fixture.json')
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text('{"tampered":true}', encoding='utf-8')
             return self._surface(surface, root, index, check=check)
         with (patch.object(readers, 'build_surface', side_effect=racing),
               self.assertRaisesRegex(corpus.CorpusIndexError, 'stale reader derivation')):
@@ -422,7 +425,7 @@ def reader_index_files(loaded, works):
                 corpus.refresh(self.root)
             corpus.refresh(self.root, readers=True)
             corpus.CorpusIndex(self.root).read('src/index/sources/fixture.json')
-            self.put('src/index/sources/fixture.json', '{}')
+            corpus.index_file_path(self.root, 'src/index/sources/fixture.json').write_text('{}', encoding='utf-8')
             with self.assertRaisesRegex(corpus.CorpusIndexError, 'stale reader derivation'):
                 corpus.refresh(self.root)
 
@@ -430,7 +433,7 @@ def reader_index_files(loaded, works):
         with patch.object(readers, 'build_surface', side_effect=self._surface):
             corpus.refresh(self.root, readers=True)
         for surface in readers.ORDER:
-            for file in (self.root / readers.OUTPUTS[surface][0]).rglob('*.json'):
+            for file in corpus.index_file_path(self.root, readers.OUTPUTS[surface][0]).rglob('*.json'):
                 file.unlink()
         with self.assertRaisesRegex(corpus.CorpusIndexError, 'stale reader derivation'):
             corpus.refresh(self.root)
@@ -631,6 +634,25 @@ def reader_index_files(loaded, works):
             self.put('.scratch/fail-load', '1')
             with self.assertRaisesRegex(corpus.CorpusIndexError, 'sources reader check failed: missing tracked artifact payload'):
                 corpus.refresh(self.root, readers=True, check=True, jobs=2)
+
+    def test_local_index_lives_outside_git_honors_env_override_and_refreshes_lazily(self):
+        self.assertFalse((self.root / 'src/index').exists())
+        self.assertTrue((self.root / 'build/corpus-index/corpus/index.json').is_file())
+        custom = self.root / '.scratch/custom-index'
+        with (patch.dict(os.environ, {corpus.INDEX_ENV: str(custom)}),
+              patch.object(readers, 'build_surface', side_effect=self._surface) as builder):
+            index = corpus.ensure_current(self.root, readers=True)
+            self.assertTrue((custom / 'corpus/index.json').is_file())
+            self.assertEqual(builder.call_count, len(readers.ORDER))
+            self.assertEqual(json.loads(index.read('src/index/commentary/fixture.json'))['surface'], 'commentary')
+            builder.reset_mock()
+            # Warm ensure_current reuses the current local index without rebuilding.
+            corpus.ensure_current(self.root, readers=True)
+            builder.assert_not_called()
+            # Editing a source causes lazy ensure_current to refresh incrementally.
+            self.put(self.payload, 'Lazily refreshed source\n')
+            refreshed = corpus.ensure_current(self.root, readers=True)
+            self.assertEqual(refreshed.read(self.payload), b'Lazily refreshed source\n')
 
 
 if __name__ == '__main__':

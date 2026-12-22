@@ -7,15 +7,15 @@ from .repo import ROOT, Refused
 
 
 def check_index():
-    """Return the checked committed lookup index; refuse a stale or missing one.
+    """Return a current local lookup index, refreshing lazily if absent or stale.
 
-    Selected records load when requested. Nothing here repairs the index or
-    builds products.
+    Selected records load when requested. Does not trigger a full browser-data
+    or site build.
     """
-    from _corpus_index import CorpusIndex, CorpusIndexError
+    from _corpus_index import CorpusIndexError, ensure_current
 
     try:
-        return CorpusIndex(ROOT)
+        return ensure_current(ROOT, readers=True, allow_dirty_documents=True)
     except (CorpusIndexError, OSError) as error:
         raise Refused(f"indexed reading data is unavailable: {error}") from error
 

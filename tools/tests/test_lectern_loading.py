@@ -177,22 +177,22 @@ class PreparationTests(unittest.IsolatedAsyncioTestCase):
     async def test_one_check_off_the_event_loop_opens_the_reading_session(self):
         checked, threads = object(), []
 
-        def index(root):
+        def ensure(root, *, readers=True, allow_dirty_documents=False):
             threads.append(threading.current_thread())
             return checked
 
-        with (patch("_corpus_index.CorpusIndex", side_effect=index) as constructed,
+        with (patch("_corpus_index.ensure_current", side_effect=ensure) as ensured,
               patch("lectern.bridge.BRIDGE_PROCESS.adopt") as adopt):
             await preparation.prepare_products()
-        self.assertEqual(constructed.call_count, 1)
-        self.assertEqual(constructed.call_args.args, (ROOT,))
+        self.assertEqual(ensured.call_count, 1)
+        self.assertEqual(ensured.call_args.args, (ROOT,))
         self.assertIsNot(threads[0], threading.main_thread())
         adopt.assert_called_once_with(checked)
 
     async def test_refusal_keeps_its_wording_and_opens_nothing(self):
         from _corpus_index import CorpusIndexError
 
-        with (patch("_corpus_index.CorpusIndex", side_effect=CorpusIndexError("stale corpus index")),
+        with (patch("_corpus_index.ensure_current", side_effect=CorpusIndexError("stale corpus index")),
               patch("lectern.bridge.BRIDGE_PROCESS.adopt") as adopt,
               self.assertRaisesRegex(Refused, "indexed reading data is unavailable: stale corpus index")):
             await preparation.prepare_products()

@@ -226,20 +226,22 @@ def _build_surface(surface, root, index, *, check=False):
         return {owner.INDEX_PATH: owner._json(owner.build_index(root), indent=1)}
     if surface == 'documents':
         import _reader_publication_products as owner
+        from _corpus_index import _safe_read
         anchor = None
         if check:
-            anchor = json.loads((root / owner.READERS).read_bytes())['generation_commit']
+            anchor = json.loads(_safe_read(root, owner.READERS)[0])['generation_commit']
         return owner.build_reader_indexes(root, generation_commit=anchor)
     raise ValueError(f'unknown reader index surface: {surface}')
 
 
 def _write(root, path, data):
-    from _corpus_index import _relative, CorpusIndexError
+    from _corpus_index import _relative, CorpusIndexError, index_file_path, index_root
     path = _relative(path)
-    target = root / path
+    base = index_root(root)
+    target = index_file_path(root, path)
     # Authoring must not follow an index-directory or output symlink either.
     for parent in (target, *target.parents):
-        if parent == root:
+        if parent == base:
             break
         if parent.is_symlink():
             raise CorpusIndexError(f'unsafe reader index output: {path}')
@@ -359,7 +361,7 @@ def _check_all(root, jobs):
 
 def _refresh_surface(surface, root, index, inputs):
     """Expose only the new reader rows to subsequent producers in this pass."""
-    from _corpus_index import _sha
+    from _corpus_index import _sha, index_file_path
     files, existing = _surface_files(surface, root, index, check=False)
     changed = ReaderBindings()
     for path in sorted(files):
@@ -369,14 +371,14 @@ def _refresh_surface(surface, root, index, inputs):
         changed.add(path, digest, len(data))
         index._reader_updates[path] = (path, digest, len(data))
     for path in existing - set(files):
-        (root / path).unlink()
+        index_file_path(root, path).unlink(missing_ok=True)
         index._reader_updates[path] = None
     return changed.bindings(inputs)[surface]
 
 
-def maintain(root, *, full=False, check=False, jobs=1):
+def maintain(root, *, full=False, check=False, jobs=1, allow_dirty_documents=False):
     """Replay every read-only check, or refresh changed surfaces in dependency order."""
-    from _corpus_index import CorpusIndex, _generate, _refresh_unlocked, _json
+    from _corpus_index import CorpusIndex, _generate, _refresh_unlocked, _json, index_file_path
     if check:
         return _check_all(root, jobs)
     snapshot, _ = _generate(root, full=full, validate_readers=False)
@@ -387,17 +389,34 @@ def maintain(root, *, full=False, check=False, jobs=1):
     selected = [surface for surface in ORDER if full or prior.get(surface) != expected.get(surface)
                 or surface not in expected]
     updates = {}
+    refreshed = []
     for surface in selected:
         # Only changed addresses cross stages. No parsed publication, calendar
         # or shard cache should survive its producer.
         index = CorpusIndex(root, _bind=False, _snapshot=snapshot)
         index._reader_updates = updates
-        expected[surface] = _refresh_surface(surface, root, index, inputs)
-        del index
+        try:
+            expected[surface] = _refresh_surface(surface, root, index, inputs)
+            refreshed.append(surface)
+        except ValueError as error:
+            if (allow_dirty_documents and surface == 'documents'
+                    and 'requires committed runtime inputs' in str(error)):
+                # On an uncommitted working tree, keep Lectern's other surfaces
+                # available while leaving publication discovery absent until
+                # runtime inputs are committed.
+                for path in list(index.paths('src/index/')):
+                    if surface_for(path) == 'documents':
+                        index_file_path(root, path).unlink(missing_ok=True)
+                        updates[path] = None
+                expected.pop('documents', None)
+            else:
+                raise
+        finally:
+            del index
     # Commit to the producer bytes. A final, independent scan must match both
     # the original canonical inputs and these exact reader outputs. No need to
     # rederive the entire corpus between two reader updates.
     del snapshot, updates
     _write(root, PROOF, _json({'schema': SCHEMA, 'surfaces': expected}))
     report = _refresh_unlocked(root, full=full, expected_reader_inputs=inputs)
-    return {**report, 'reader_surfaces': selected, 'reader_reused': [name for name in ORDER if name not in selected]}
+    return {**report, 'reader_surfaces': refreshed, 'reader_reused': [name for name in ORDER if name not in selected]}

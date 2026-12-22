@@ -2,15 +2,16 @@
 
 `tools/lectern` reads the site's corpus in a terminal, using the same
 source-owned derivations, publication filters and browser models. It loads
-selected records through the shared thin index under `src/index/` instead of
-building the complete set of browser products before opening a reading.
+selected records through the local untracked thin index under
+`build/corpus-index/` (or `TRIPTYCH_CORPUS_INDEX_ROOT`) instead of building
+the complete set of browser products before opening a reading.
 
 Both `open` and `snapshot` check index membership against Git and dirty paths,
-then read the discovery metadata and canonical dependencies the selected view
-needs. Actual input bytes are SHA-256 verified before use. Missing or stale
-index data fails with maintenance instructions; startup never repairs it,
-adopts changed hashes or starts a full site build. The complete contract is in
-[Web data](../../guidance/web-data.md#tracked-discovery-and-ordinary-indexed-reading).
+lazily building or incrementally refreshing the local index when absent or
+stale, then read the discovery metadata and canonical dependencies the selected
+view needs. Actual input bytes are SHA-256 verified before use. Startup never
+starts a full site or browser-data build. The complete contract is in
+[Web data](../../guidance/web-data.md#local-discovery-index-and-ordinary-indexed-reading).
 
 Interactive startup paints a loading screen while the index check and initial
 chained loads finish. The screen reports preparation errors; `q` or `ctrl+c`

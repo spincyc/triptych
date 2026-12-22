@@ -821,14 +821,13 @@ stamp, so a homily that reads none of a changed chronology page keeps its
 date. Author time, unlike committer time, survives cherry-pick and rebase, so
 integrating a commit does not move the editions it revised.
 
-The derived document discovery index may retain this value so opening and
-sorting the catalogue does not replay every edition's history. This is the
-sole tracked timestamp exception, authorized on 2026-11-12: it is reproducible
-metadata under `src/index/`, bound to the canonical sources and history that
-produced it, and checked by explicit index maintenance. It does not become a
-second timestamp authority or permit a tracked declaration in
-`generation-metadata.tex`. Selected-edition rendering still obtains its value
-from `_edition_revision.py`. [Web data](web-data.md#tracked-discovery-and-ordinary-indexed-reading)
+The local derived document discovery index (under untracked
+`build/corpus-index/`, formerly tracked under `src/index/`) may retain this
+value so opening and sorting the catalogue does not replay every edition's
+history. It is reproducible local metadata bound to the canonical sources and
+history that produced it. It does not become a second timestamp authority or
+permit a tracked declaration in `generation-metadata.tex`. Selected-edition
+rendering still obtains its value from `_edition_revision.py`. [Web data](web-data.md#local-discovery-index-and-ordinary-indexed-reading)
 owns the index contract.
 
 A commit that changes closure files without revising any edition's text must

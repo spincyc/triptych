@@ -880,7 +880,7 @@ def spine(works: list[dict], counted: dict) -> dict:
 
 
 CATALOGUE_SCHEMA = "triptych-source-catalogue/v2"
-DISCOVERY = Path("src/index/sources/index.json")
+DISCOVERY = Path("build/corpus-index/sources/index.json")
 
 
 def compact_spine(built: dict) -> dict:
@@ -1027,12 +1027,17 @@ def reader_index_files(library, works) -> dict[str, str]:
 
 
 def run_index(arguments: argparse.Namespace) -> dict:
-    """Explicitly regenerate or replay the tracked, prose-free discovery view."""
+    """Explicitly regenerate or replay the local, prose-free discovery view."""
     library = load(arguments)
     works = corpus(library)
     counted = tally(works)
     files = reader_index_files(library, works)
-    target = Path(getattr(arguments, "out", None) or ROOT / DISCOVERY)
+    override = getattr(arguments, "out", None)
+    if override:
+        target = Path(override)
+    else:
+        import _corpus_index
+        target = _corpus_index.index_root(ROOT) / "sources" / INDEX_NAME
     if not target.is_absolute():
         target = ROOT / target
     files[target.name] = files.pop(INDEX_NAME)
@@ -1807,17 +1812,17 @@ EXAMPLES = {
     ),
     "index": (
         Example(
-            "tools/source-reader index --check",
+            "tools/source-reader index --check --out .scratch/example-sources/index/index.json",
             (
                 "11557 works, 15997 editions, 16609 artifacts, 113743 passages; 105591 readable here.",
-                "  <repo>/src/index/sources/index.json is current (826 files)",
+                "  <repo>/.scratch/example-sources/index/index.json is current (826 files)",
             ),
-            "check the tracked discovery index without writing",
+            "check a local discovery index without writing",
         ),
         Example(
-            "tools/source-reader index --check --strict --json",
+            "tools/source-reader index --check --strict --json --out .scratch/example-sources/index/index.json",
             (
-                "{\"artifacts\":16609,\"current\":\"<repo>/src/index/sources/index.json\",\"editions\":15997,\"files\":826,\"passages\":113743,\"readable\":105591,\"status\":\"ok\",\"v\":1,\"works\":11557}",
+                "{\"artifacts\":16609,\"current\":\"<repo>/.scratch/example-sources/index/index.json\",\"editions\":15997,\"files\":826,\"passages\":113743,\"readable\":105591,\"status\":\"ok\",\"v\":1,\"works\":11557}",
             ),
             "require a valid source library and report the check in JSON",
         ),
@@ -1848,7 +1853,7 @@ def main(argv: list[str] | None = None) -> int:
         "--json", action="store_true", help="emit one compact key-sorted JSON object (cli-v1)"
     )
     shared.add_argument("--out", default=argparse.SUPPRESS,
-                        help="`structure`: unsealed output root; `index`: discovery manifest path (default: src/index/sources/index.json)")
+                        help="`structure`: unsealed output root; `index`: discovery manifest path (default: build/corpus-index/sources/index.json)")
     shared.add_argument(
         "--check",
         action="store_true",

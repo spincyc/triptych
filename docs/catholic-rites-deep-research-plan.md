@@ -424,9 +424,8 @@ PYTHONDONTWRITEBYTECODE=1 python3 tools/act-history publish-repo \
 #    unlinked comparison_ids on dual-text transitions, unmirrored staged relationships,
 #    taxonomy subregion completeness, permission register drift/duplicates, reviewer != transcriber.
 
-# 5. Browser-data stages, corpus index & release bindings
+# 5. Browser-data stages & release bindings (local corpus index is outside Git)
 make browser-data-act-history browser-data-sources
-./tools/corpus-index refresh --readers && ./tools/corpus-index refresh
 ./tools/release-bindings status
 
 # 6. Focused pytest suites & GitHub Pages deployment gates
@@ -440,7 +439,6 @@ pytest tools/tests/test_eucharistic_stages.py \
        tools/tests/test_parallel_mass_repo.py \
        tools/tests/test_missal_coverage_reconciliation.py \
        tools/tests/test_browser_url_contract.py
-make check-corpus-index
 make check-deployment-sources
 make public-site
 ./tools/tpt public-alpha verify --deployment-target github-pages
