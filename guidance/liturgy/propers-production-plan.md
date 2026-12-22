@@ -713,6 +713,37 @@ GPT or Claude and never crossing 1962 and postconciliar paths.
 - Authorized 2026-12-21: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord`.
 - Authorized 2026-12-21: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord`.
 
+The maintainer's request of 21 December 2026 opens these twenty-two GPT
+studies for local preparation in English and U.S. Spanish, each with a
+concise comparison and a homily. The U.S. Vigil on the evening of 2 January
+belongs to the Epiphany of 3 January. The Mass during the Day retains its
+own study. The 1962 Epiphany and Baptism fall on 6 and 13 January.
+The four Sundays from 24 January through 14 February follow each Missal's
+own calendar, with Year B in the U.S. postconciliar editions.
+
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/10-epiphany-of-the-lord`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/10-epiphany-of-the-lord`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/12-baptism-of-the-lord`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/12-baptism-of-the-lord`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/18-septuagesima`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/19-sexagesima`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/20-quinquagesima`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/21-first-sunday-of-lent`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s11-first-sunday-of-lent-year-b`.
+- Authorized 2026-12-21: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s11-first-sunday-of-lent-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

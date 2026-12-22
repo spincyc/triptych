@@ -7,6 +7,28 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-21.
 
+## From the Epiphany Vigil to the First Sunday of Lent in 2027
+
+<!-- promised-deliverable: gpt-epiphany-to-lent-2027 -->
+
+The [production plan](guidance/liturgy/propers-production-plan.md) opens
+eleven formularies in English and U.S. Spanish for GPT. Each language
+has its own study, concise comparison and homily, for 66 documents in all.
+The request covers local production on the assigned branch.
+
+| Date in 2027 | 1962 Missal | U.S. postconciliar Missal |
+| --- | --- | --- |
+| 2 January, evening | — | Epiphany Vigil for 3 January |
+| 6 January | Epiphany | — |
+| 13 January | Baptism of the Lord | — |
+| 24 January | Septuagesima | Third Sunday in Ordinary Time, Year B |
+| 31 January | Sexagesima | Fourth Sunday in Ordinary Time, Year B |
+| 7 February | Quinquagesima | Fifth Sunday in Ordinary Time, Year B |
+| 14 February | First Sunday of Lent | First Sunday of Lent, Year B |
+
+Source verification and the separate production runs are in progress.
+The existing Epiphany Day studies remain distinct from the Vigil.
+
 ## The Nativity and its octave day in both Missals
 
 <!-- promised-deliverable: gpt-nativity-propers-2026-12-16 -->
