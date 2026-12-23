@@ -7,7 +7,10 @@ commemoration of St Anastasia) and *Ad tertiam Missam in die Nativitatis
 Domini*, each with Gloria and Credo, the Preface of the Nativity and the
 Christmas *Communicantes* (research/context.md, occurrence section). Read and
 recorded on 16 December 2026 in the research stage (iteration 0) of proper-study
-run `75d50e27fccfbbb3`. The study is in the ordinary `complete` appointed-text
+run `75d50e27fccfbbb3`. The three
+formularies (PDF pp. 98-103) were compared again with the 1962 page images on 23
+December 2026 in the research stage (iteration 0) of run `8288dbd2c64f7207`,
+which found no difference; the Preface and *Communicantes* pages were not. The study is in the ordinary `complete` appointed-text
 mode, not reference-only.
 
 ## Provenance
@@ -126,7 +129,7 @@ basis, with the Pustet 1862 as the earlier witness for the thirty-three proper
 elements. The rows of `src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml`
 for `nativitate-domini-octave` cover only the nine principal orations, the
 three St Anastasia prayers and the day Alleluia; this record supplies the basis
-for the twenty-one scriptural chants and lessons, the Preface and the
+for the twenty scriptural chants and lessons, the Preface and the
 *Communicantes*, which have no ledger row (research/scope.md, section 11).
 
 ## Appointed text, as printed in 1962

@@ -1,12 +1,14 @@
 # Research scope: the Nativity of the Lord (1962)
 
-Research record for `liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord`,
-written on 16 December 2026 in the research stage (iteration 0) of proper-study run
-`75d50e27fccfbbb3` by a Claude Code harness subagent (model `claude-opus-5-5`, provider
-`claude`). The readings are in research/interpretations.md, the verified text in
-propers/verified.md, the machine pulls in propers/retrieved.txt, the library bindings in
-research/source-bindings.toml and the chronology in research/chronology.toml. Binding numbers
-below count the `[[bindings]]` tables of research/source-bindings.toml from 1.
+Research record for `liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord`, written on
+16 December 2026 in the research stage (iteration 0) of proper-study run `75d50e27fccfbbb3` (model
+`claude-opus-5-5`), and checked, corrected and extended on 23 December 2026 in the research stage
+(iteration 0) of run `8288dbd2c64f7207` (model `claude-opus-5-6`), both by Claude Code harness
+subagents of provider `claude`. "This run" below is the second. The readings are in
+research/interpretations.md, the verified text in propers/verified.md, the machine pulls in
+propers/retrieved.txt, the library bindings in research/source-bindings.toml and the chronology in
+research/chronology.toml. Binding numbers below count the `[[bindings]]` tables of
+research/source-bindings.toml from 1.
 
 The day has three Masses, and the leaf has thirty-five elements: twelve in the night Mass
 (elements 1-12, with the Preface and the *Communicantes*, which serve all three Masses), thirteen
@@ -42,6 +44,12 @@ each principal prayer) was not re-derived from the rubric pages in this stage; t
 was inspected in the YAML and the printed rubrics on p. 17 (*quivis sacerdos tres Missas
 celebrare potest*) and after the night Secret were read on the page image.
 
+This run compared the three formularies on PDF pp. 98-103 with propers/verified.md again and found
+no difference; it did not read the Preface and *Communicantes* pages again. Two dated Ordos for 25 December 2026, of the Institute of Christ the King in France
+and of the Fraternity of St Peter in France (bindings 137-138), agree on I class and white; the
+first also gives the three Masses, the Gloria, Creed, Nativity Preface and *Communicantes*, and St
+Anastasia at the dawn Mass. They are provincial evidence and do not govern the general calendar.
+
 ## 2. Text control, rights and English
 
 - **1962 page images.** Every word, accent, citation, cue and rubric in propers/verified.md was
@@ -59,26 +67,30 @@ celebrare potest*) and after the night Secret were read on the page image.
   reference to the Last Gospel (p. 795). The Douay-Rheims (Challoner) verse texts (bindings 21-27)
   carry the appointed verses where the chant follows the Vulgate.
 - **Rights of the sources read for reception.** Every reception source is bound by its registered
-  ID (bindings 29-63): NPNF texts from CCEL, Migne Latin (PL 24-25 Jerome, PL 35 and 37 Augustine,
-  PL 76 Gregory, PL 94 Bede, PL 170 Rupert, PL 172 Honorius, PL 213 Sicard), Hilary in CSEL 22 and
-  Ambrose in CSEL 32 as registered, the 1612 Durandus, the Dominican English Aquinas, the 1868
-  Guéranger, the 1924 Schuster, the 1908 *Catholic Encyclopedia* and the 1888 Breviary. Jerome on
-  Titus is read in the registered Sabbatismus Latin text. Their records' rights statements were not
-  re-examined in this stage; the study quotes them briefly. Nothing held only as restricted was
-  opened.
+  ID (bindings 29-71, 74, 76-78 and 83-136): NPNF texts from CCEL, Migne Latin (PL 24-25 Jerome,
+  PL 35 and 37 Augustine, PL 76 Gregory, PL 94 Bede, PL 170 Rupert, PL 172 Honorius, PL 213
+  Sicard), Hilary in CSEL 22 and Ambrose in CSEL 32 as registered, the 1612 Durandus, the
+  Dominican English Aquinas, the 1868 Guéranger, the 1924 Schuster, the 1908 *Catholic
+  Encyclopedia* and the 1888 Breviary. Jerome on Titus is read in the registered Sabbatismus Latin
+  text. This run added Bellarmine in O'Sullivan's abridged English of 1866, Cassiodorus in the
+  registered Monumenta text, Bede in PL 92, Bernard in PL 183 and the Dublin English of 1921,
+  Aquinas on Titus in the Marietti Latin of 1929, Cyril on Luke in Payne Smith's English, and
+  Chrysostom, Cyril and the attributed *Expositiones* in Greek. Their records' rights statements
+  were not re-examined in this stage; the study quotes them briefly. Nothing held only as
+  restricted was opened.
 
 ## 3. Search method
 
-`tools/commentary-work-index discover --numbering vulgate --max-results 1000 --plain`, uncapped,
-from 17:35 to 17:40 UTC on 16 December 2026, for every appointed passage as the chronology wiring
-encodes it, one locus at a time: Ps 2:7, Ps 2:1, Tit 2:11-15, Ps 109:3, Ps 109:1, Lk 2:1-14, Ps
-95:11, Ps 95:13, Isa 9:2, Isa 9:6, Ps 92:1, Tit 3:4-7, Ps 117:26-27, Ps 117:23, Lk 2:15-20, Ps
-92:1-2, Zach 9:9, Ps 97:1, Heb 1:1-12, Ps 97:2-4, Jn 1:1-14, Ps 88:12, Ps 88:15; and, because the
-wiring omits it, Lk 1:33 (the dawn Introit's last clause) and Isa 9:7 (its neighbour). Every
-listed work was eligible; none was excluded; two to four per passage await author review.
-`tools/commentary-work-index formulary --calendar roman-1962 --mass nativitate-domini-octave`:
-"40 loci compared on their elements; 0 listed, 0 structural". The liturgical commentators were
-therefore found by direct reading of their Christmas chapters (section 6).
+This run repeated the sweep, uncapped, on 23 December 2026 from 14:42:37 to 14:45:43 UTC:
+`tools/commentary-work-index discover --numbering vulgate --max-results 100000 --plain` over
+twenty-two passages in one call: Ps 2:7, Ps 2:1, Tit 2:11-15, Ps 109:3, Ps 109:1, Ps 95:11, Ps 95:13,
+Lk 2:1-14, Isa 9:2, Isa 9:6, Lk 1:33, Ps 92:1-2, Tit 3:4-7, Ps 117:26-27, Ps 117:23, Lk 2:15-20, Zach
+9:9, Ps 97:1-4, Heb 1:1-12, Jn 1:1-14, Ps 88:12 and Ps 88:15. Lk 1:33 was added because the wiring
+omits it. No work was excluded; one to four per passage await author review. `formulary --calendar
+roman-1962 --mass nativitate-domini-octave` gave "40 loci compared on their elements; 0 listed, 0
+structural". The liturgical commentators were therefore found by direct reading of their Christmas
+chapters (section 6). The first sweep, on 16 December 2026 with `--max-results 1000`, covered the same
+passages one at a time and Isa 9:7.
 
 The biblical contexts were read in the Clementine and the Douay: Ps 2 whole, Ps 88:1-19, Ps 92
 whole, Ps 95 whole, Ps 97 whole, Ps 109 whole, Ps 117 whole, Isa 9:1-7, Zach 9:9-10, Lk 1:26-38,
@@ -88,25 +100,29 @@ the Clementine only for the joins that the Fathers below make.
 
 ### 3.1 Holdings and what was done with them
 
+"Psalms, common" stands for what no psalm row repeats: Aquinas, *Super Ps.*, Peter Lombard and Hugh
+of Saint-Cher are held only restricted; Theodoret is held and censured (section 5); Jerome's
+*Commentarioli* and *Tractatus*, Lyra, Albert and Denis are not registered. None was read.
+
 | Passage | Read | Not read, with the reason |
 | --- | --- | --- |
-| Ps 2:7, 2:1 (night Introit and Alleluia) | Augustine, *En. in Ps.* 2.1-6 (NPNF 1/8); Hilary, *Tract. in Ps.* 2.23-30 (CSEL 22) | Cassiodorus, Bellarmine, the *Expositiones* under Athanasius's name: held, not read within the bound. Aquinas, *Super Ps.*: held only restricted. Peter Lombard, Hugh of Saint-Cher: held only restricted. Theodoret: held; censured (section 5); not read. Jerome's *Commentarioli* and *Tractatus*, Lyra, Albert, Denis: not registered. |
-| Ps 109:3, 109:1 (night Gradual and Communion) | Augustine, *En. in Ps.* 109.16-17 (PL 37, wikisource part 11) | Cassiodorus, Bellarmine, Prosper: held, not read. The rest as for Ps 2. |
-| Ps 95:11, 13 (night Offertory) | Augustine, *En. in Ps.* 95.14 (PL 37, part 10) | As for Ps 2. |
-| Ps 92:1-2 (dawn Introit verse, Alleluia, Offertory) | Augustine, *En. in Ps.* 92.2-3 (PL 37, part 10) | Hilary on Ps 92: held, not read. As for Ps 2. |
-| Ps 117:23, 26-27 (dawn Gradual) | Augustine, *En. in Ps.* 117.17-21 (NPNF 1/8, "Psalm CXVIII") | Chrysostom's *Expositiones in Psalmos*, Prosper: held, not read. As for Ps 2. |
-| Ps 97:1-4 (day Introit verse, Gradual, Communion) | Augustine, *En. in Ps.* 97.1-4 (PL 37, part 10) | As for Ps 2. |
-| Ps 88:12, 15 (day Offertory) | Augustine, *En. in Ps.* 88 s. 1.12-15 (PL 37, part 9) | As for Ps 2. |
-| Isa 9:2, 9:6 (dawn and day Introits) | Jerome, *In Is.* III on 9:1-2 and on 9:6-7 (PL 24, verified passages) | Cyril of Alexandria and Eusebius on Isaiah: held, not read within the bound. Aquinas, *Super Is.*: held only restricted. Theodoret, Basil, Lyra, Albert, Denis: not held. |
-| Lk 1:33 (dawn Introit's last clause) | — | Bernard, *Super Missus est*, Ambrose and Bede on Lk 1, the *Catena aurea*, Cyril on Luke: held, not read. The clause is borrowed words; no claim rests on an exposition of it. Lead (section 10). |
-| Zach 9:9 (dawn Communion) | Jerome, *In Zach.* II on 9:9-10 (PL 25) | Cyril on the Minor Prophets: held, not read. Theodoret: held; censured. Didymus: censured and not held. |
-| Tit 2:11-15 (night Epistle) | Jerome, *In Tit.* on 2:11-15; Chrysostom, *Hom. 5 in Tit.* (NPNF 1/13) | Aquinas, *Super Tit.*: held, not read. Theophylact: held, not read. Theodoret: censured. Peter Lombard, Rabanus, Lyra, Denis: not held. |
-| Tit 3:4-7 (dawn Epistle) | Jerome, *In Tit.* on 3:4-7; Chrysostom, *Hom. 5 in Tit.* | As for Tit 2. |
-| Heb 1:1-12 (day Epistle) | Chrysostom, *Hom. 1-2 in Heb.* (NPNF 1/14) | Aquinas, *Super Heb.*: held (mostly restricted), not read. Theophylact: held, not read. Theodoret: censured. |
-| Lk 2:1-14 (night Gospel) | Gregory, *Hom. in Ev.* 8.1-2 (PL 76 checked passages; the wikisource whole text for 8.2) | Ambrose, *Exp. in Lc.* II.36-49 (on 2:1-14): held, not read in this stage; Ambrose was read on 2:15-20. Bede, *In Lc.*; Cyril on Luke; the *Catena aurea*; Augustine, *De consensu* and *Quaestiones evangeliorum*: held, not read. Origen, *Hom. in Lc.*: censured; not read. |
-| Lk 2:15-20 (dawn Gospel) | Ambrose, *Exp. in Lc.* II.50ff. (the registered passage 2.50) (CSEL 32); Bede, *Hom.* I.6, *In aurora Nativitatis Domini* (PL 94) | As for Lk 2:1-14. |
-| Jn 1:1-14 (day Gospel) | Augustine, *Tract. in Io.* 2.15-16 (PL 35) | Augustine, *Tract.* 1 and 2.1-14; Chrysostom, *Hom. in Io.*; Cyril on John; Aquinas, *Lectura* and *Catena*: held, not read within the bound. Origen on John: censured; not read. |
-| The day as a whole | Leo, *Sermones* 21.1-3, 22.2, 26.2 (NPNF 2/12, checked passages); Gregory Nazianzen, *Or.* 38.13 (NPNF 2/7); Aquinas, *ST* III q. 83 a. 2 ad 2 | Leo's other Christmas sermons (23-25, 27-30): not read. |
+| Ps 2:7, 2:1 (night Introit and Alleluia) | Augustine, *En. in Ps.* 2.1-6; Hilary, *Tract. in Ps.* 2.23-30; Bellarmine on 2:7; the attributed *Expositiones* | Psalms, common. Cassiodorus on Ps 2 is not held in a text read here. |
+| Ps 109:3, 109:1 (night Gradual and Communion) | Augustine, *En. in Ps.* 109.12-17; Chrysostom, *Exp. in Ps.* 109.5-6; Bellarmine; Prosper; the attributed *Expositiones* | Psalms, common. Cassiodorus on Ps 109: as for Ps 2. |
+| Ps 95:11, 13 (night Offertory) | Augustine, *En. in Ps.* 95.12, 95.14; Bellarmine; Cassiodorus; the attributed *Expositiones* | Psalms, common. |
+| Ps 92:1-2 (dawn Introit verse, Alleluia, Offertory) | Augustine, *En. in Ps.* 92.2-3; Bellarmine; the attributed *Expositiones* | Psalms, common. Hilary: only his *instructio* is held, and no commentary of his on Ps 92. |
+| Ps 117:23, 26-27 (dawn Gradual) | Augustine, *En. in Ps.* 117.17-21; Chrysostom, *Exp. in Ps.* 117.5-6; Bellarmine; Prosper; the attributed *Expositiones* | Psalms, common. |
+| Ps 97:1-4 (day Introit verse, Gradual, Communion) | Augustine, *En. in Ps.* 97.1-4; Bellarmine; Cassiodorus; the attributed *Expositiones* | Psalms, common. |
+| Ps 88:12, 15 (day Offertory) | Augustine, *En. in Ps.* 88 s. 1.12-15; Bellarmine; Cassiodorus; the attributed *Expositiones* on 88:12 | Psalms, common. |
+| Isa 9:2, 9:6 (dawn and day Introits) | Jerome, *In Is.* III on 9:1-2 and 9:6-7; Cyril of Alexandria, *In Is.* I.5 on 9:1-7 | Eusebius: held, standing to check. Lapide: held, not read. Aquinas, *Super Is.*: restricted. Theodoret, Basil, Lyra, Albert, Denis: not held. |
+| Lk 1:33 (dawn Introit's last clause) | Bernard, *Super Missus est* 4.2; Bede, *In Lc.* on 1:32-33 | Cyril on Luke has no sermon on the verse in the text read. The *Catena aurea* and Lapide: held, not read. Ambrose II.8 was read and is not on this clause; his other sections on Lk 1 were not searched for it. |
+| Zach 9:9 (dawn Communion) | Jerome, *In Zach.* II on 9:9-10; Cyril of Alexandria on 9:9-10 | Lapide: held, not read. Theodoret: held; censured. Didymus: censured and not held. |
+| Tit 2:11-15 (night Epistle) | Jerome, *In Tit.*; Chrysostom, *Hom. 5 in Tit.*; Aquinas, *Super Tit.* 2 l. 3 | Theophylact, Lapide: held, not read. Theodoret: censured. Peter Lombard's *Collectanea*, Rabanus, Lyra, Denis: not held. |
+| Tit 3:4-7 (dawn Epistle) | Jerome, *In Tit.*; Chrysostom, *Hom. 5 in Tit.*; Aquinas, *Super Tit.* 3 l. 1; Bernard, first Christmas sermon | As for Tit 2. |
+| Heb 1:1-12 (day Epistle) | Chrysostom, *Hom. 1-3 in Heb.* | Aquinas, *Super Heb.*: mostly restricted, not read. Theophylact, Lapide: held, not read. Theodoret: censured. |
+| Lk 2:1-14 (night Gospel) | Gregory, *Hom. in Ev.* 8.1-2; Ambrose, *Exp. in Lc.* II.36, 40-42; Bede, *In Lc.* on 2:7 and 2:13-14; Cyril, *Serm. 1-2 on Luke* | The rest of Ambrose II.36-49; the *Catena aurea*; Augustine, *De consensu* and *Quaestiones evangeliorum*; Lapide: held, not read. Origen: censured; not read. |
+| Lk 2:15-20 (dawn Gospel) | Ambrose II.50ff.; Bede, *Hom.* I.6, and *In Lc.* on 2:15-19 | As for Lk 2:1-14. |
+| Jn 1:1-14 (day Gospel) | Augustine, *Tract. in Io.* 1.16-18, 2.4, 2.13-16; Chrysostom, *Hom. 5* and *11 in Io.*; Cyril, *In Io.* I on 1:3-5 and 1:12-15 | The rest of Augustine, *Tract.* 1; Aquinas, *Lectura* and *Catena*; Theophylact, Lapide: held, not read. Origen: censured; not read. |
+| The day as a whole | Leo, *Sermones* 21.1-3, 22.2, 26.2; Gregory Nazianzen, *Or.* 38.13; Augustine, *Sermones* 185.1 and 191.1; Aquinas, *ST* III q. 83 a. 2 ad 2 | Leo's other Christmas sermons (23-25, 27-30): not read. Augustine's other Christmas sermons in PL 38 (184-196) are held only as raw OCR: not read. |
 
 ## 4. Passage-by-passage reception matrix
 
@@ -121,7 +137,7 @@ English is this stage's paraphrase of the Latin.
 | same | Hilary, *Tract. in Ps.* 2.23-30 | D | *Hodie* is a difficulty, for the Only-begotten is before time (2.23). He reviews the voice at the baptism (2.29) and concludes: *id, quod nunc in psalmo est: filius meus es tu, ego hodie genui te, non ad uirginis partum neque ad lauacri generationem, sed ad primogenitum ex mortuis pertinere apostolica auctoritas est* (2.30, citing Acts 13:33). |
 | same, as quoted in Heb 1:5 | Chrysostom, *Hom. 2 in Heb.* | D | "the [word] 'To-day' seems to me to be spoken here with reference to the flesh." |
 | same | Aquinas, *ST* III q. 83 a. 2 ad 2 | J | The first Mass, at night, is of "His eternal birth, which is hidden in our regard", and its Introit is *Dominus dixit ad me*. |
-| same | Durandus VI.13; Sicard V; Rupert III.20 | L | All three cite Augustine: *hodie, id est aeternaliter*. Durandus and Sicard report that *quidam* take the whole office of the temporal birth: *hodie, hac die; ante luciferum, stellam matutinam*. |
+| same | Durandus VI.13; Sicard V; Rupert III.20 | L | All three cite Augustine, and Durandus glosses *hodie, id est aeternaliter*. Durandus and Sicard report that *quidam* take the whole office of the temporal birth: *hodie … hac die*, and *ante luciferum* of the morning star, *stellam … matutinam*. |
 | same | Schuster, *Sacramentary* I, p. 365 | L | The Introit "may be applied to the several generations of the Word": the eternal, the virginal and the resurrection. |
 | `night-introit` verse: Ps 2:1 | Augustine, *En. in Ps.* 2.1 | D | The raging nations and the peoples' vain plans are the Lord's persecutors (Acts 4:25-27). |
 | same | Durandus VI.13 | L | The verse *Quare fremuerunt* is *de temporali* generation. |
@@ -147,7 +163,7 @@ English is this stage's paraphrase of the Latin.
 | `communicantes` (all three Masses) | 1962 rubric after no. 115 | C | *noctem* in the night Mass only, *diem* thereafter; *qua (quo) beatae Mariae intemerata virginitas huic mundo edidit Salvatorem*. |
 | `dawn-introit`: Isa 9:2 adapted | Jerome, *In Is.* III on 9:1-2 | D | Matthew cites the verse after the Hebrew; the light is not small, *ut aliorum prophetarum, sed magnam, ut ejus qui in Evangelio loquitur: Ego sum lux mundi*. |
 | `dawn-introit`, `day-introit`: Isa 9:6 | Jerome, *In Is.* III on 9:6-7 | D | The six names one by one; the Seventy, awed by the names (*nominum majestate perterritos*), did not dare to call a child God and put for the six *magni consilii angelum*; the government on his shoulder is the cross he bore, or his arm's strength; *pacis non erit finis*. |
-| `dawn-introit`: Lk 1:33 clause | — | — | Not read (section 3.1). |
+| `dawn-introit`: Lk 1:33 clause | Bernard, *Super Missus est* 4.2; Bede, *In Lc.* on 1:32-33 | D | Section 4.1. |
 | `dawn-introit` verse, `dawn-alleluia`, `dawn-offertory`: Ps 92:1-2 | Augustine, *En. in Ps.* 92.2-3 | D | *Dominus noster cum venisset in carne*, he pleased some and displeased others: to those he pleased *decorem induit*, against those he displeased *fortitudinem induit*. *Praecinctus est*: all strength is in humility, as when, girded with a towel, he washed the disciples' feet (92.2-3). The world is made firm because he put on both. |
 | same | Rupert III.21; Sicard V; Durandus VI.13 | L | *decorem* is his humanity, the crown with which his mother crowned him (Cant 3:11); the Offertory *Deus firmavit orbem* praises who and how great he is; *parata sedes* (Rupert) is the Church in which he was born. |
 | `dawn-collect` | Honorius III.105 | L | *In oratione Ecclesia precatur, ut quae nova luce perfunditur, sicut fide ita opere splendere mereatur.* |
@@ -156,7 +172,7 @@ English is this stage's paraphrase of the Latin.
 | same | Chrysostom, *Hom. 5 in Tit.* | D | Regeneration: "God has not repaired us, but has made us anew." |
 | `dawn-gradual`: Ps 117:26, 27, 23 | Augustine, *En. in Ps.* 117.17-21 | D | *Benedictus qui venit*: "Cursed, therefore, is he that cometh in his own name" (117.20). *Deus Dominus, et illuxit nobis*: "That Lord, who came in the Lord's Name … that 'Mediator between God and man, Jesus Christ,' is God, He is equal with the Father, He hath showed us light, that we might understand what we believed" (117.21). *A Domino factum est istud*: the rejected stone made head of the corner, marvellous "in the eyes of the inner man" (117.17). |
 | same | Honorius III.105 | L | *Graduale in persona pastorum cantatur, a quibus Christus inventus sic adoratur.* |
-| `dawn-gospel`: Lk 2:15-20 | Ambrose, *Exp. in Lc.* II.50ff. (the registered passage 2.50) | D | *uidete ecclesiae surgentis exordium: Christus nascitur et pastores uigilare coeperunt*; *pastores sunt sacerdotes*; *festinant inquit uerbum uidere. etenim cum caro domini uidetur, uerbum uidetur, quod est filius*; Mary *conferebat in corde suo*. |
+| `dawn-gospel`: Lk 2:15-20 | Ambrose, *Exp. in Lc.* II.50ff. (the registered passage 2.50) | D | *uidete ecclesiae surgentis exordium: Christus nascitur et pastores uigilare coeperunt*; *pastores sunt sacerdotes*; *festinant inquit uerbum uidere. etenim cum caro domini uidetur, uerbum uidetur, quod est filius*; Mary *argumenta fidei conferebat in corde*. |
 | same | Bede, *Hom.* I.6 | D, J | The angels appear with light, a privilege *hodierno tempori servatum*; the Word born of the Father could not be seen in that birth, *sed ut videri posset, Verbum caro factum est*. Bede's title places the homily at the dawn Mass. |
 | same | Rupert III.21; Sicard V; Durandus VI.13 | L | The second office *totum dictis pastorum consonat dicentium: Transeamus usque Bethleem*; the shepherds are pastors of souls. |
 | `dawn-secret` | — | — | Not expounded by any witness read; read in reading 3, marked editorial. |
@@ -165,7 +181,7 @@ English is this stage's paraphrase of the Latin.
 | same | Schuster, p. 372 | L | St Matthew refers the prophecy to the entry on Palm Sunday, "but the Church finds striking analogies of humility, meekness and benignity" between that entry and "his first coming into the world". |
 | `dawn-postcommunion` | — | — | Not expounded. Read in reading 3, marked editorial. |
 | `day-introit`: Isa 9:6 (LXX title) | Jerome on 9:6 (above) | D | *magni consilii angelum*. |
-| same | Honorius III.106 | L | The third Mass, at the third hour, the time of grace, *quando magni consilii angelus venit et diem aeternitatis attulit*. |
+| same | Honorius III.106 | L | The third Mass, at the third hour, the time of grace, *quando magnus consilii angelus … venit et diem aeternitatis attulit*. |
 | same | Guéranger, vol. II p. 226 | L | "the Angel of the great Counsel; that is, he is the One Sent from heaven to fulfil the sublime Counsel … of the Most Holy Trinity". |
 | `day-introit` verse, `day-gradual`, `day-communion`: Ps 97:1-4 | Augustine, *En. in Ps.* 97.1-4 | D | *Cantate Domino canticum novum*: *Novus homo novit, vetus non novit*; the whole world sings it, in peace (97.1). *Notum fecit Dominus salutare suum*: the salutare is our Lord Jesus Christ, whom Simeon held (Lk 2:30), made known not to a part but to all (97.2). *Viderunt omnes fines terrae*: therefore *Jubilate* (97.4). |
 | same | Honorius III.106 | L | *Graduale ex persona prophetarum cantatur*: God made his salvation, that is his Son, known to the Jews and revealed his justice, the same Son, to the nations. |
@@ -185,18 +201,59 @@ English is this stage's paraphrase of the Latin.
 | same | Gregory Nazianzen, *Or.* 38.13 | C, J | "He assumes the poverty of my flesh, that I may assume the richness of His Godhead." |
 | The day: the Church's choice of readers | *Breviarium Romanum*, Christmas Matins (Pustet 1888) | C | Lessons iv-vi from Leo, *Sermo* 21; vii from Gregory, *Hom.* 8 on Lk 2:1-14; viii from Ambrose, *In Lc.* II on Lk 2:15-20; ix from Augustine, *Tract. in Io.* 1. |
 
+### 4.1 Witnesses added by this run
+
+Greek is paraphrased; the English registered beside it is a machine aid and is not quoted.
+
+| Element and passage | Witness, locus | Role | What the witness says (checked) |
+| --- | --- | --- | --- |
+| `night-introit`: Ps 2:7 | Bellarmine | D | "Three generations are here alluded to": eternity, "on the day of your birth", the resurrection. |
+| same | *Expositiones* attributed to Athanasius | D | "You are" of the birth before the ages, "today" of the birth in time (bracketed in the print). |
+| `night-gradual`, `night-communion`: Ps 109:3 | Chrysostom, *Exp. in Ps.* 109.5-6 | D, J | The rule is in the Son by nature, and he cites Isa 9:6 (the day Introit). The womb and the morning star are not said of the birth in the flesh; the first shows a true birth, the second that it was before the star existed. The splendour of the saints is theirs now and on the last day. |
+| same | Bellarmine | D | The last day; the consubstantial Son begotten before all creatures. |
+| same | Augustine, *En. in Ps.* 109.12-15 | D | *Tecum principium* and *in splendore sanctorum* are of the end, when the just shine like the sun and the Father is seen with the Son. |
+| same | Prosper; the attributed *Expositiones* | D | Prosper: the Father's substance before time, or the virgin's womb before daybreak. *Expositiones*: the splendours are the angels who sang on the night of the birth. |
+| `night-gradual` verse: Ps 109:1 | Bellarmine | D | Equality with the Father, and the enthronement after the humiliation. |
+| `night-epistle`: Tit 2:11-15 | Aquinas, *Super Tit.* 2 l. 3 | D, J | Grace and teaching appeared in Christ's nativity, with *Populus qui ambulabat in tenebris* (Isa 9:2, the dawn Introit) and Ps 97:3 (the day Gradual); *primus adventus fuit humilitatis*. |
+| `night-gospel`: Lk 2:1-14 | Ambrose II.36, 40-42 | D, J | The census is of souls (36). *At uero de caelesti generatione si quaeris, lege euangelium sancti Iohannis* (40): he joins the night Gospel to the day's. *Ille in praesaepibus, ut tu in altaribus* (41). Seen in swaddling clothes, not seen in heaven (42). |
+| same | Bede, *In Lc.* on 2:7, 2:13-14 | D | The bread of angels laid in a manger; peace to men and glory to God, *Quia vero Deus et homo nascitur*. |
+| same | Cyril, *Serm. 1-2 on Luke* | D, J | Firstborn and Only-begotten, with Heb 1:6 (the day Epistle); our brother, that we may be sons; the manger and the bread from heaven; Christ our peace. |
+| `night-offertory`: Ps 95:11, 13 | Bellarmine | D | He comes to redeem in mercy, and again to judge in justice. |
+| same | Cassiodorus | D | Both clauses are of the judgment (section 7.10). |
+| same | Augustine 95.12; the attributed *Expositiones* | D | The heavens are the preachers and the earth the hearers (Augustine); the heavens are the powers who sang the *Gloria* (*Expositiones*). |
+| `dawn-introit`: Isa 9:2 | Cyril of Alexandria | D | Christ's light, for the whole world, for those sick with ignorance of God; the yoke taken away (9:4) is the yoke of sin. |
+| `dawn-introit`, `day-introit`: Isa 9:6 | Cyril of Alexandria | D | Born for us, not for himself; the shoulder is strength, though the cross is a sense to be respected; the Angel of great counsel makes known the Father's counsel. |
+| `dawn-introit`: Lk 1:33 | Bernard, *Super Missus est* 4.2 | D | *Quaerenda est ergo domus aeterna Jacob*; he reigns *nunc quidem per gratiam et in aeternum per gloriam*. |
+| same | Bede, *In Lc.* on 1:32-33 | D, J | The house of Jacob is the whole Church; joined to Isa 9:7. |
+| `dawn-alleluia`, `dawn-offertory`: Ps 92:1-2 | Bellarmine; the attributed *Expositiones* | D | The reign began with creation or with the redemption, but he who reigns is from everlasting (Bellarmine); of the first coming (*Expositiones*). |
+| `dawn-epistle`: Tit 3:4-7 | Aquinas, *Super Tit.* 3 l. 1 | D | *Humanitas* is the human nature or the virtue; regeneration gives a share in the divine nature and renewal puts off the old; baptism has its power from Christ's humanity and passion. |
+| same | Bernard, first Christmas sermon | J | God's goodness and kindness "became especially manifest in His incarnation". |
+| `dawn-gradual`: Ps 117:23, 26-27 | Chrysostom, *Exp. in Ps.* 117.5-6 | D, J | The corner joins two peoples. *Benedictus qui venit* is the cry of those who see him on the clouds. On *illuxit nobis* he quotes Tit 2:11-13 (the night Epistle) and speaks of the virgin's womb. |
+| same | Bellarmine; Prosper; the attributed *Expositiones* | D | The palms, the passion and the resurrection (Bellarmine); the Mediator shone on us (Prosper); the day of the resurrection (*Expositiones*). |
+| `dawn-gospel`: Lk 2:15-20 | Bede, *In Lc.* on 2:15-19 | D, J | *Non dixerunt, Videamus puerum*, but the Word that was made, joined to Jn 1:1 and 1:14; Christ found in the Scriptures as in a manger; simple men as heralds; Mary compares. |
+| `dawn-communion`: Zach 9:9 | Cyril of Alexandria | D | The king will be shown with flesh; our nature crowned with adoption; the riding on the colt as the call of the nations. |
+| `day-introit` verse, `day-gradual`, `day-communion`: Ps 97:1-4 | Bellarmine; Cassiodorus; the attributed *Expositiones* | D | The Saviour he sent (Bellarmine); the *salutare* whom Simeon held, seen with the mind (Cassiodorus); the first coming (*Expositiones*). |
+| `day-epistle`: Heb 1:6-13 | Chrysostom, *Hom. 3 in Heb.* | D | The throne shows that the Son is no slave and no creature; he made the heavens, and when they are changed he remains. |
+| `day-gospel`: Jn 1:3-5 | Augustine, *Tract.* 1.16-18; Chrysostom, *Hom. 5 in Io.*; Cyril, *In Io.* I | D | Section 7.8. |
+| `day-gospel`: Jn 1:12-14 | Augustine, *Tract.* 2.13; Chrysostom, *Hom. 11 in Io.*; Cyril, *In Io.* I | D, J | *Unicus natus est, et noluit manere unus*, with Ps 2:7-8 (the night Introit); God's true Son became a son of man to make men sons of God; sons by grace, while Ps 109:3 is said properly of the Son. |
+| `day-offertory`: Ps 88:12, 15 | Bellarmine; Cassiodorus; the attributed *Expositiones* | D | Mercy goes before the throne (Bellarmine); the throne seen prepared at the judgment (Cassiodorus). |
+| The day | Augustine, *Sermo* 191.1 | C | *qui de Patre natus, non a Patre factus erat, factus est in matre quam fecerat*. |
+
 ## 5. Witness register (standing)
 
 Standing is from `src/sources/inventories/author-standing-v1.toml`. Only a Father, Doctor or
 saint with a row there carries a reading; ecclesiastical writers, the Blessed and the Servant of
 God support. The same file was searched for censures against every author below and every lead
-in section 10: Origen, Amalarius and Theodoret have recorded censures. Rupert's row records an old
-suspicion of impanation in its notes and expressly no censure.
+in section 10: Origen, Amalarius, Theodoret and Didymus have recorded censures. Rupert's row records
+an old suspicion of impanation in its notes and expressly no censure. The *Expositiones in Psalmos*
+are printed under Athanasius's name; the attribution is the printing's, so the work supports only.
 
 | Author | Standing | Use |
 | --- | --- | --- |
-| Augustine, Hilary, Jerome, Ambrose, Gregory the Great, Leo, Chrysostom, Bede, Gregory Nazianzen | Father | Carry |
-| Thomas Aquinas | Doctor | Carries for the threefold birth of the three Masses (*ST* III q. 83 a. 2 ad 2) |
+| Augustine, Hilary, Jerome, Ambrose, Gregory the Great, Leo, Chrysostom, Bede, Gregory Nazianzen, Cyril of Alexandria | Father | Carry |
+| Thomas Aquinas, Bernard, Robert Bellarmine | Doctor | Carry |
+| Cassiodorus, Prosper of Aquitaine | Ecclesiastical writer | Support |
+| *Expositiones in Psalmos* attributed to Athanasius | Attributed work | Supports |
 | Ildefonso Schuster | Blessed | Supports |
 | Prosper Guéranger | Servant of God | Supports |
 | Durandus, Honorius, Rupert, Sicard | Ecclesiastical writer | Support |
@@ -245,16 +302,22 @@ Section 8.1 sets them out; reading 1 depends on it.
 Augustine gives two readings in one paragraph (*En.* 109.16-17): the Father's *secretum* before
 the stars, and the virgin's womb before the morning star, *noctu*. Honorius keeps both. The night
 Gradual and Communion sing the verse at the night Mass, where the second reading would fit the
-hour; the medieval commentators nevertheless call the Gradual *de aeterno*.
+hour; the medieval commentators nevertheless call the Gradual *de aeterno*. Prosper keeps both senses.
+Chrysostom denies the second: those who refer the words to the birth in the flesh twist them. Cyril
+says the verse is proper to the Son, and Bellarmine reads the eternal generation only. *In splendoribus
+sanctorum* is likewise read in different ways: of the saints at the end (Augustine), of the saints now
+and at the end (Chrysostom), of the angels on the night of the birth (the attributed *Expositiones*).
 
 ### 7.3 *Magni consilii Angelus* (Isa 9:6)
 
 The day Introit's title is not the Vulgate's (*Admirabilis, Consiliarius, Deus, Fortis, Pater
 futuri saeculi, Princeps pacis*). It is the Septuagint's title, which Jerome gives in Latin as
 *magni consilii angelum* (and *nuntius* in his rendering of the LXX lemma), explaining that the
-Seventy, "awed by the majesty of the names", put it in place of the six. The dawn Introit keeps four
+Seventy, awed by the majesty of the names, put it in place of the six. The dawn Introit keeps four
 of the Hebrew names in a different order (*Admirabilis, Deus, Princeps pacis, Pater futuri
-saeculi*). The two Introits therefore sing the same verse in both its textual traditions. A study
+saeculi*). Cyril reads the Septuagint title as Scripture and gives it a positive sense: he is so named
+because he makes the Father's counsel known. *Super humerum* also has two readings: the cross, or the
+strength of the arm (Jerome gives both; Cyril prefers strength and respects the other). The two Introits therefore sing the same verse in both its textual traditions. A study
 must not call the day Introit "the Vulgate" or quote Isaiah's Vulgate as its source.
 
 ### 7.4 The dawn Introit is composite
@@ -285,6 +348,36 @@ words.
 Jerome's lemma reads *Illuxit enim gratia Dei*; the Vulgate and the Missal read *Apparuit*.
 Reading 2 does not rest on the verb.
 
+### 7.8 The pointing of Jn 1:3-4
+
+The Missal prints *factum est nihil, quod factum est: in ipso vita erat*, and so joins *quod factum
+est* to what goes before. Chrysostom requires that pointing and rejects the other as the heretics'
+(*Hom. 5 in Io.*). Augustine (*Tract.* 1.16-17) and Cyril (*In Io.* I) join it to what follows: what was
+made was life in him. All hold the Word to be life and light. Reading 2 keeps the Missal's pointing.
+
+### 7.9 *Sacrosancta commercia*, and where the new birth is given
+
+No witness read expounds the night Secret. Nazianzen, Augustine, Chrysostom and Leo state the exchange
+of the Incarnation itself. *Lavacrum regenerationis* (Tit 3:5) is baptism for Chrysostom, Jerome and
+Aquinas; Leo (26.2) joins the font to the feast, for the faithful born in the font are born with Christ
+in his nativity, and Aquinas derives the font's power from Christ's humanity. Reading 3 depends on this.
+
+### 7.10 *Quoniam venit* without *iudicare terram*
+
+Ps 95:13 reads *quia venit, quoniam venit judicare terram*. Augustine divides the two clauses between
+two comings; Bellarmine keeps both comings; the attributed *Expositiones* read the first coming.
+Cassiodorus refers both to the judgment, and says that if the prophet had ended at the first clause one
+could perhaps have understood the coming already past. The night Offertory ends at *quoniam venit*. That
+the chant so stops where he says the psalm does not is the editor's observation; no source read gives a
+reason for the omission. Reading 4 depends on it.
+
+### 7.11 Zach 9:9 at the entry and at the birth
+
+Jerome says the evangelists record the fulfilment at the entry into Jerusalem, and joins the peace of
+9:10 to Christ's coming and nativity. Cyril reads the king as shown in the flesh and then tells the
+entry. The Missal sings the verse at the dawn Mass. A study must not say that the evangelists refer it
+to Bethlehem.
+
 ## 8. Material disagreements
 
 ### 8.1 Of which birth does Ps 2:7 speak?
@@ -295,10 +388,12 @@ Reading 2 does not rest on the verb.
 | The birth in the flesh | Chrysostom, *Hom. 2 in Heb.*; Augustine as a possibility; Durandus's and Sicard's *quidam* | "To-day" is said of the assumed flesh, in which he "speaks out all boldly". | The Introit and the Gospel say the same thing; *hodie* is this night. |
 | The resurrection | Hilary 2.30 (Acts 13:33) | Apostolic authority applies the verse to the firstborn from the dead, not to the virgin birth or the font. | The Introit looks past the crib to Easter; Schuster joins it. |
 | The baptism | Reviewed by Hilary 2.29 | The voice at the Jordan in some codices of Lk 3:22. | Hilary does not adopt it. |
-| All of these | Schuster, p. 365 | The Introit "may be applied to the several generations of the Word". | Support only. |
+| The eternal, the bodily and the resurrection together | Bellarmine on 2:7; Schuster, p. 365 | Three generations are alluded to (Bellarmine); the Introit "may be applied to the several generations of the Word" (Schuster, support). | The Mass need not choose. |
+| Divided within the verse | The *Expositiones* attributed to Athanasius | "You are" is eternal, "today" is in time. | Support only. |
 
 No witness read denies the eternal generation; the disagreement is about what the verse's
 *hodie* names. Reading 1 takes Augustine's sense as its own and names Chrysostom's and Hilary's.
+On Ps 109:3 Chrysostom reads the eternal birth, though he reads Ps 2:7 of the flesh (section 7.2).
 
 ### 8.2 Which Mass is of which birth?
 
@@ -323,59 +418,56 @@ and its explanations. No reading rests on the origin.
 
 ## 9. Chronology: the generated record inspected
 
-research/chronology.toml was generated by the tool before this stage and keys its thirty-three
-elements by form (`night-`, `dawn-`, `day-`). It has no rows for the Preface and
-*Communicantes*, which are not in the propers wiring. It was read whole on 16 December 2026.
+research/chronology.toml was regenerated by the tool in this run, with the orientation-v4 annotations
+and table, and read whole on 23 December 2026. It keys its thirty-three elements by form (`night-`,
+`dawn-`, `day-`). It has no rows for the Preface and *Communicantes*, which are not in the propers
+wiring.
 
-- **Joined chants keep both loci.** `night-introit` (Ps 2:7, 2:1), `night-gradual` (Ps 109:3,
-  109:1), `night-offertory` (Ps 95:11, 95:13), `dawn-introit` (Isa 9:2, 9:6, Ps 92:1),
-  `dawn-gradual` (Ps 117:26, 27, 23), `day-introit` (Isa 9:6, Ps 97:1), `day-gradual` (Ps 97:3, 4,
-  2) and `day-offertory` (Ps 88:12, 15) each list every locus. No psalm title is appointed in any
-  element (the Missal omits the titles of Ps 92, 97 and 109:1), so none needs a row.
-- **`dawn-introit` lacks Lk 1:33.** The clause *cuius regni non erit finis* is Lk 1:33 (section
-  7.4), and the wiring (`src/sources/calendars/roman-1962/propers.yaml`,
-  `nativitate-domini-octave`) does not encode it, so the chronology has no row for it. Repairing
-  the wiring is reserved to the driver (section 11).
-- **`night-offertory`.** The Davidic traditional attribution reaches Ps 95:13 only, while the
-  superscription setting (the temple raised under Zorobabel, 537 B.C.) reaches both 95:11 and
-  95:13. The asymmetry comes from the corpus's verse scopes and is reported, not repaired.
-- **Isaiah.** Isa 9:2 and 9:6 are attribution-only (the traditional era of Isaias, 740-701 B.C.);
-  no row gives them the Nativity as prophetic referent, though Ps 95, Ps 97 and the Gospels carry
-  it. This is a gap in the corpus, not an error in this record.
+- **Every appointed verse has its row, except Lk 1:33.** The joined chants keep all their loci:
+  `night-introit` (Ps 2:7, 2:1), `night-gradual` (Ps 109:3, 109:1), `night-offertory` (Ps 95:11,
+  95:13), `dawn-introit` (Isa 9:2, 9:6, Ps 92:1), `dawn-gradual` (Ps 117:26, 27, 23), `day-introit`
+  (Isa 9:6, Ps 97:1), `day-gradual` (Ps 97:3, 4, 2) and `day-offertory` (Ps 88:12, 15). No psalm title
+  is appointed in any element, so none needs a row.
+- **`dawn-introit` lacks Lk 1:33** (section 7.4), because `src/sources/calendars/roman-1962/propers.yaml`
+  (`nativitate-domini-octave`) does not encode it. Repairing the wiring is reserved to the driver
+  (section 11).
+- **Referents.** Ps 2:1 carries the Crucifixion (Acts 4:25-27) in disputed rows, which agrees with
+  Augustine, *En.* 2.1; Ps 109:1 the Ascension, which agrees with Bellarmine; Ps 95 and Ps 97 the
+  Nativity. A referent row states what the corpus records, not that every witness agrees: Bellarmine
+  and Cassiodorus also refer Ps 95:13 to the judgment.
+- **Ps 95:11 and 95:13** now stand in one row group. The asymmetry that the first run reported is gone.
+- **Isaiah and Zechariah.** Isa 9:2 and 9:6 are dated by the prophet's traditional era (740-701 B.C.)
+  and Zach 9:9 by 522-485 B.C.; no row gives them the Nativity as referent. This is a gap in the
+  corpus, not an error in this record.
+- **Ps 88** has the fall of Jerusalem as its setting; **Ps 117** is anonymous.
 - **`day-alleluia`** has no row, correctly: its verse is not Scripture.
 - **`day-gradual`** is encoded as Ps 97:2-4, correctly, though Mame cites *Ps. 97, 3 et 2*.
 - **`night-epistle`** is encoded as Tit 2:11-15 whole, though the lesson stops in 2:15; harmless
   for dating.
-- **Ps 2:1** carries the Crucifixion as prophetic referent (Acts 4:25-27), in disputed rows; this
-  agrees with Augustine, *En.* 2.1.
 
 ## 10. Negative results and unresolved leads
 
 Every negative here is bounded by the witnesses named.
 
-- **The day Alleluia verse.** No Father read expounds *Dies sanctificatus*. Among the commentators,
-  the whole held texts of Durandus (tomus secundus), Honorius (PL 172), Rupert (PL 170), Sicard
-  (PL 213) and the checked Guéranger handbook text were searched on 16 December 2026 for
-  *sanctificatus* and its English: none comments on the verse. Schuster comments on it (section
-  4). Its source was not searched beyond propers/verified.md's observation.
-- **The Secrets, the Postcommunions and the day Collect.** No Father or commentator read expounds
-  any of them; Schuster paraphrases some.
-- **Lk 1:33.** Lead: Bernard, *Super Missus est*; Ambrose and Bede on Lk 1; Cyril on Luke; the
-  *Catena aurea* (bindings 64-80 name the held works that are leads). Not read.
-- **Psalm commentators besides Augustine and Hilary.** Leads: Cassiodorus, Bellarmine, the
-  *Expositiones* under Athanasius's name, Prosper on Ps 109 and 117. Held and not read; none is
-  needed for a reading, and none was searched for a negative.
-- **Cyril of Alexandria** on Isaiah, the Minor Prophets, Luke and John: held, not read. Lead,
-  especially for Isa 9:6.
-- **Aquinas** on Titus, the *Lectura* on John, the *Catena aurea* on Luke and John: held, not read.
-- **Chrysostom** on John: held, not read.
-- **Origen** on Luke and John and **Theodoret** on the Psalms, Isaiah, Zechariah and Paul: held;
-  censured; not read.
-- **Not registered:** Lyra, Albert, Denis, Bonaventure on Luke and John, Walafrid's *Glossa*,
+- **The day Alleluia verse.** Among the Fathers and Doctors read at the loci of section 3.1, none
+  expounds *Dies sanctificatus*. The whole held texts of Durandus (tomus secundus), Honorius (PL 172),
+  Rupert (PL 170), Sicard (PL 213) and the checked Guéranger handbook text were searched on 16
+  December 2026 for *sanctificatus* and its English: none comments on the verse. Schuster does
+  (section 4). Its source was not searched beyond propers/verified.md's observation.
+- **The Secrets, the Postcommunions, the Preface and the day Collect.** None of the witnesses listed in
+  sections 4, 4.1 and 6 expounds any of them at the loci read; Schuster paraphrases some. No wider
+  search was made.
+- **Leads, held and not read:** Cornelius a Lapide on Isaiah, Zechariah, Luke, John, Titus and Hebrews;
+  Theophylact on Paul and John; Eusebius on Isaiah (standing to check); Aquinas, *Lectura* on John and
+  the *Catena aurea* on Luke and John (bindings 72, 73, 75); Augustine, *De consensu* 2.14-17 and
+  *Quaestiones evangeliorum*. None is needed for a reading.
+- **Held, censured, not read:** Origen on Luke and John; Theodoret on the Psalms, Isaiah, Zechariah and
+  Paul; Amalarius (bindings 79-80).
+- **Not registered:** Lyra, Albert, Denis, Bonaventure and Theophylact on Luke, Walafrid's *Glossa*,
   Jerome's *Commentarioli* and *Tractatus* on the Psalms, Peter Lombard's *Collectanea*, Rabanus on
-  Titus, Basil on Isaiah, Alcuin on John.
-- **Restricted only:** Aquinas, *Super Ps.* and *Super Is.*; Peter Lombard on the Psalms; Hugh of
-  Saint-Cher.
+  Titus, Basil on Isaiah, Alcuin and Rupert on John, Rupert's *De Trinitate*, Didymus.
+- **Restricted only:** Aquinas, *Super Ps.* and *Super Is.*, and most of *Super Heb.*; Peter Lombard on
+  the Psalms; Hugh of Saint-Cher.
 
 ## 11. Shared-record defects
 
@@ -385,7 +477,7 @@ These are for the owners of shared records; none was edited.
   `project-created`, though Lasance prints the English (printed pp. 142-143).
 - `src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml`: rows for
   `nativitate-domini-octave` cover only the nine principal orations, the three St Anastasia
-  prayers and the day Alleluia; the twenty-one chants and lessons, the Preface and the
+  prayers and the day Alleluia; the twenty chants and lessons, the Preface and the
   *Communicantes* have no row. propers/verified.md supplies the basis.
 - The Douay-Rheims verse text (binding 21) reads Ps 92:2 "My throne is prepared"; the 1962 and the
   Vulgate read *sedes tua*, and Lasance "Thy throne". The study does not print the Douay at Ps 92:2.
@@ -400,27 +492,40 @@ These are for the owners of shared records; none was edited.
 - The 1962 text is settled on page images; so are Mame, Pustet and Lasance. Every quoted Latin
   phrase of a Father in this record and in research/interpretations.md was checked against the
   registered text bound in research/source-bindings.toml.
-- The Fathers were read only at the loci named. No claim is made about what they say elsewhere.
+- The Fathers and Doctors were read only at the loci named. No claim is made about what they say elsewhere.
 - The OCR of Durandus, Honorius, Rupert, Sicard and Bede is uncorrected; the sentences quoted were
   read in context and are clear, but spellings were normalised.
 - The Guéranger text is the registered checked handbook extract, not the whole volume.
-- Leo, Gregory Nazianzen and Aquinas are read in English.
-- No dated Ordo for 25 December 2026 was registered or cited.
+- Leo, Gregory Nazianzen, Cyril on Luke, Bellarmine and Aquinas's *Summa* are read in English;
+  Bellarmine's is an abridgement.
+- Chrysostom on the Psalms and John, Cyril on Isaiah, Zechariah and John, and the attributed
+  *Expositiones* were read in OCR Greek with a machine English beside it. They are paraphrased, and the
+  Greek was checked at the consequential words.
+- The two dated Ordos (section 1) are provincial.
 
 ## 13. Source registration
 
-Every source read in this stage was already registered; nothing was fetched that the library does
+**This run.** Every source read was already registered. Only the 1962 facsimile was fetched again, and
+it matched its registered hash. Research proposed no new passage record. The dispositions of
+bindings 31, 32, 34, 36, 52, 64-71, 74 and 76-78, whose contents changed, and of the new bindings
+83-138 were left to source registration (section 13.2).
+
+**The first run.** Every source read was already registered; nothing was fetched that the library does
 not hold. The four page-image artifacts (1962, Mame 1922, Pustet 1862, Lasance 1945) were fetched
 again for rendering, and each matched its registered hash. The receipts of those fetches, the
 discover output, the renders and the extract files are in the research stage's own scratch, and
-the result of this stage names their location for source registration. No new passage record is
-proposed. Source registration may wish to register:
+the result of this stage names their location for source registration. Source registration may wish
+to register:
 
 - a passage for the Pustet 1862 page images of these Masses (printed pp. 16-20, PDF pp. 102-106);
 - passages for Mame 1922 pp. 19-25 (PDF 133-139) and for the Lasance pages, especially the dawn
   Secret (pp. 142-143).
 
 ### 13.1 Source registration (proper-study source-registration stage, iteration 0, 16 December 2026)
+
+This is the first run's record, kept as history. Its counts are of the 82 bindings that then stood.
+Twelve of the Augustine passages it lists, and its Psalm II segment, have since been retired for the
+shared library's own records of the same text (section 13.2).
 
 Recorded in `research/source-dispositions.toml`, one or more rows for each of the 82 bindings.
 
@@ -484,6 +589,56 @@ that the study uses.
 **Not repaired.** The shared-record defects of section 11 belong to other stages and are reported,
 not repaired.
 
+### 13.2 Source registration (proper-study source-registration stage, iteration 0, 23 December 2026)
+
+`research/source-dispositions.toml` was rewritten for the 138 bindings: 156 rows, of which 99 are
+admitted, 10 deferred, 5 leads and 42 not commentary. Most of the witnesses that this run added were
+already admitted in the shared library, and their rows name those passages.
+
+**Duplicates retired.** The shared library had meanwhile registered twelve of the first run's
+Augustine passages from the same lines of the same artifacts, with dates and linked English. The two
+copies were compared and agree, except for one stray semicolon in 92.2. The first run's copies, their
+Catena edges and their Psalm II segment were removed, and the dispositions now name the library's
+records: Psalm II sections 1 and 6, Psalm CXVIII section 17, and the Latin of 92.2-3, 95.14, 97.1-4
+and 109.16-17. The first run's records of 88 s. I 12 and 15 and of Gregory 8.2 have no duplicate and
+stand.
+
+**New passage records.** Each was cut from the exact lines of a tracked artifact whose hash was
+recomputed, read whole, and admitted with a Catena edge. None was collated with a page image.
+
+- Augustine, *Enarrationes in Psalmos*:
+  - Latin 109.13, 109.14 and 109.15 (Ps 109:3), with the text date of 412 carried from the edges of
+    the same exposition
+  - Coxe's English Psalm CX sections 8 and 9, linked to 109.13 and 109.15 as partial English
+- Cassiodorus, *Expositio Psalmorum*:
+  - Ps 88, sectiones 16 and 19 (Ps 88:12 and 88:15)
+  - Ps 95, sectio 18 (Ps 95:13)
+  - Ps 97, sectiones 6-10 (Ps 97:1-4)
+- Gregory, *Hom. in Ev.* 8.1, its last two sentences (Lk 2:8-9). This closes the first run's deferral.
+- Chrysostom, *Hom. 5 in Io.*, in NPNF I.14, with a homily segment (Jn 1:3-5), linked as English to the
+  Greek. Its text date of about 390 is carried from the edge of the Greek.
+
+One edge was added for a passage already registered: Bernard's first Christmas sermon in the Dublin
+English, at Tit 3:4.
+
+**Bindings corrected.** Binding 98 now names Ps 97:1-4, the verses for which Cassiodorus is read. The
+line range in binding 32 now covers all six sections it names (lines 282-287).
+
+**Deferred.** The dispositions file names the missing criteria for each:
+
+- Bede, *Hom.* I.6, and Durandus, Honorius, Rupert, Sicard and Schuster, as in section 13.1.
+- Guéranger on the Angel of the great Counsel. The first run placed the sentence outside the
+  registered passages. It lies inside the passage for the third Mass, but that passage carries no
+  transcribed text and has no edge.
+- The context sections of Augustine on Ps 2 (sections 2-4), Ps 88 (s. I, sections 13-14) and Ps 117
+  (sections 18-19).
+
+**Seen in shared records, not repaired.**
+
+- Gregory, *Hom. in Ev.* 6.1-6 of the Latin Wikisource text is hung twice, under two passage records.
+- Coxe's Psalm CXVIII sections 20 and 21 are registered under a collective 1888 edition, and section 17
+  of the same translation under Wilkins.
+
 ## 14. Binding notes
 
 - Bindings 1-6: the 1962 artifact (verified) and five locator passages, each verified against the
@@ -499,5 +654,9 @@ not repaired.
   the six commentators (reception). Bindings 62-63: the *Catholic Encyclopedia* and the Breviary
   (context). Physical line numbers are given in each binding's context where the work's locus
   pattern does not admit them.
-- Bindings 64-80: leads, catalog only.
-- `tools/source-library validate` passed on 16 December 2026 with these bindings.
+- Bindings 64-71, 74 and 76-78: leads of the first run that this run read, now bound to exact texts.
+- Bindings 72, 73, 75, 79 and 80: leads, catalog only.
+- Bindings 81-82: Clementine Mt 21:5 and Acts 13:33.
+- Bindings 83-136: exegesis and sermons added by this run; 137-138 the dated Ordos (context).
+- Binding 52's pin was renewed, because its passage record had changed; the text quoted stands.
+- `tools/source-library validate` passed on 23 December 2026 with these 138 bindings.
