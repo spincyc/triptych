@@ -63,6 +63,7 @@ from _calendars import (
     validate_proper_source_paths,
 )
 from _recensions import catalog_problems
+from _source_records import RecordData
 from _tooling import (
     Example,
     examples_live_on_the_verbs,
@@ -1392,7 +1393,7 @@ def _publication_sources(production_root: bool):
     if production_root:
         records, _ = source_records()
         if records is not None and _VALIDATED_SOURCES:
-            return reading_records({key: record.data for key, record in records.items()})
+            return reading_records(RecordData(records))
     return nullcontext()
 
 
@@ -4106,7 +4107,8 @@ def overlay_problems(paths: list[Path]) -> tuple[list[str], list[dict]]:
             if live.get("source") == "scripture":
                 records, trouble = source_records()
                 body_problems = study_tool.scripture_body_translation_problems(
-                    entry, path.parent.name, path.parent.parent, records=records or {},
+                    entry, path.parent.name, path.parent.parent,
+                    records=RecordData(records or {}),
                 )
                 problems.extend(f"{where}: {error}" for error in body_problems)
                 if trouble:

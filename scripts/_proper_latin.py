@@ -27,13 +27,11 @@ import copy
 import json
 import os
 import sys
-import tempfile
 import tomllib
 
 import _calendars
 import _qualified_public_domain
 from _session_derivations import session_derived
-from _tooling import code_fingerprint, prune_cache, tree_fingerprint
 
 
 SCHEMA = "triptych-proper-latin-provenance/v1"
@@ -787,94 +785,13 @@ def sidecar_path(inventory_root: Path, calendar: str) -> Path:
 
 
 _SOURCE_LIBRARY_CACHE: dict[
-    Path, tuple[dict[str, dict[str, object]], tuple[str, ...]]
+    Path, tuple[Mapping[str, dict[str, object]], tuple[str, ...]]
 ] = {}
-
-
-SOURCE_LIBRARY_CACHE_DIR = TRUSTED_REPOSITORY / "build" / "source-library-cache"
-# A sandbox fixture is a handful of files; the real library is ~19,000. Below
-# this the load is already cheap and an entry would never be read twice, so the
-# suite's thousands of throwaway trees leave nothing behind.
-SOURCE_LIBRARY_CACHE_FLOOR = 1000
-
-
-def _source_library_cache_entry(root: Path) -> Path | None:
-    """Where this tree's parsed record projection is kept, or None.
-
-    The key must cover every tree the projection is derived from, and that is
-    all three roots `load_library` reads --- `src/sources` for the records and
-    `src/gpt`/`src/claude`/`src/gemini` for the publication bindings --- not the sources
-    alone. Keyed on the sources only, a binding added under a publication root
-    left this serving the registry from before it, and a ledger row naming the
-    new artifact was reported as "not registered": a stale answer that looked
-    exactly like a real finding. It is the failure mode a cache has, and the
-    reason a key is written as the inputs rather than as the interesting input.
-    """
-    if os.environ.get("TRIPTYCH_SOURCE_LIBRARY_CACHE") == "0":
-        return None
-    sources = root / "src" / "sources"
-    if not sources.is_dir():
-        return None
-    roots = [sources, root / "src" / "gpt", root / "src" / "claude", root / "src" / "gemini"]
-    fingerprint, counted = tree_fingerprint([r for r in roots if r.is_dir()])
-    if counted < SOURCE_LIBRARY_CACHE_FLOOR:
-        return None
-    code = code_fingerprint(__file__, TRUSTED_REPOSITORY / "tools/source-library")
-    return SOURCE_LIBRARY_CACHE_DIR / f"{fingerprint}-{code}.jsonl"
-
-
-def _read_source_library_cache(entry: Path) -> tuple[dict, tuple[str, ...]]:
-    """Decode one record at a time. Only admit a complete, matching stream."""
-    records = {}
-    with entry.open("rb") as stream:
-        header = stream.readline()
-        metadata = json.loads(header)
-        if (not isinstance(metadata, dict) or type(metadata.get("count")) is not int
-                or metadata["count"] < 0 or not isinstance(metadata.get("problems"), list)
-                or not all(isinstance(error, str) for error in metadata["problems"])):
-            raise ValueError("invalid source projection header")
-        digest = sha256(header)
-        for _ in range(metadata["count"]):
-            line = stream.readline()
-            digest.update(line)
-            key, record = json.loads(line)
-            if not isinstance(key, str) or key in records or not isinstance(record, dict):
-                raise ValueError("invalid source projection row")
-            records[key] = record
-        if stream.readline() != json.dumps(digest.hexdigest()).encode() + b"\n" or stream.read(1):
-            raise ValueError("incomplete or corrupt source projection")
-    return records, tuple(metadata["problems"])
-
-
-def _write_source_library_cache(entry: Path, records: dict, problems: tuple[str, ...]) -> None:
-    """Prove JSON fidelity for each row without a second library in memory."""
-    entry.parent.mkdir(parents=True, exist_ok=True)
-    aside = tempfile.NamedTemporaryFile(dir=entry.parent, delete=False)
-    try:
-        with aside:
-            digest = sha256()
-
-            def write(value):
-                line = json.dumps(value, separators=(",", ":")).encode() + b"\n"
-                # TOML dates and other lossy values must never be cached.
-                if json.loads(line) != value:
-                    raise ValueError("source projection does not round-trip")
-                digest.update(line)
-                aside.write(line)
-
-            write({"count": len(records), "problems": list(problems)})
-            for key, record in records.items():
-                write([key, record])
-            aside.write(json.dumps(digest.hexdigest()).encode() + b"\n")
-        os.replace(aside.name, entry)
-    finally:
-        Path(aside.name).unlink(missing_ok=True)
-    prune_cache(entry.parent, keep=2, pattern="*.jsonl")
 
 
 def _source_library_records(
     calendar_root: Path,
-) -> tuple[dict[str, dict[str, object]], list[str]]:
+) -> tuple[Mapping[str, dict[str, object]], list[str]]:
     """Load the registered source graph for a publication path.
 
     `mass-propers` is itself a publication path, so this loader cannot rely on
@@ -891,20 +808,6 @@ def _source_library_records(
     if cached is not None:
         records, problems = cached
         return records, list(problems)
-
-    # The in-process cache above answers a second call in one process. It never
-    # answers the first, and the first is what the suite pays: `tests/tools`
-    # starts hundreds of cold tools, and each of them loaded and validated the
-    # whole 19,000-file library from scratch to answer one question. So the
-    # projection is also kept on disk, keyed by the tree's own fingerprint.
-    entry = _source_library_cache_entry(root)
-    if entry is not None:
-        try:
-            records, problems = _read_source_library_cache(entry)
-            _SOURCE_LIBRARY_CACHE[root] = (records, problems)
-            return records, list(problems)
-        except (OSError, ValueError, KeyError, TypeError, RecursionError):
-            pass
 
     try:
         # ``calendar_root`` is a data location selected by ``mass-propers
@@ -932,24 +835,10 @@ def _source_library_records(
             f"source library prevents Latin publication: {problem}"
             for problem in library.errors
         )
-        records = {
-            record_id: {
-                **dict(record.data),
-                "record_type": record.record_type,
-                "id": record.record_id,
-            }
-            for record_id, record in library.records.items()
-        }
-        del library
+        records = module.plain_records(library)
     except Exception as error:  # the source tool is a sibling script, not an API
         records = {}
         problems = (f"cannot validate Latin provenance source records: {error}",)
-    if entry is not None:
-        try:
-            _write_source_library_cache(entry, records, problems)
-        except (OSError, TypeError, ValueError, RecursionError):
-            pass
-
     _SOURCE_LIBRARY_CACHE[root] = (records, problems)
     return records, list(problems)
 

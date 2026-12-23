@@ -62,7 +62,7 @@ class TargetOverrideTests(unittest.TestCase):
         self.path = self.root / self.sidecar.relative_to(ROOT)
         self.path.parent.mkdir(parents=True)
         self.data = copy.deepcopy(self.template)
-        self.sources = dict(self.registered)
+        self.sources = self.registered.copy()
         self.doc = copy.deepcopy(self.document)
         review = self.root / self.data["review"]["path"]
         review.parent.mkdir(parents=True)

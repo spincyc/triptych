@@ -2945,8 +2945,7 @@ def scripture_body_translation_problems(
             records, trouble = _source_library_records(root)
             if trouble:
                 raise ValueError("; ".join(trouble))
-        sources = {key: value.data if hasattr(value, "data") else value
-                   for key, value in records.items()}
+        sources = records
         pins = packet.get("source_record_sha256")
         payloads = packet.get("source_payload_sha256")
         if not isinstance(pins, dict) or not pins or not isinstance(payloads, dict) or not payloads:

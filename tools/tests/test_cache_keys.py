@@ -7,8 +7,8 @@ files. The failure mode is not that a cache is slow or missing. It is that the
 key covers less than the derivation reads, so an edit the derivation would have
 noticed leaves the cache answering from before it.
 
-That happened here. `_source_library_records` keys on `src/sources`, but the
-library it projects also reads `src/gpt` and `src/claude` for publication
+That happened here. The source-library cache keyed on `src/sources`, but the
+library also reads `src/gpt` and `src/claude` for publication
 bindings. A binding added under a publication root left the cache serving the
 registry from before it, and a ledger row naming the new artifact came back
 "is not registered" --- a stale answer wearing the costume of a real finding,
@@ -23,7 +23,9 @@ a question.
 
 from __future__ import annotations
 
-from datetime import date
+from importlib.machinery import SourceFileLoader
+from importlib.util import module_from_spec, spec_from_loader
+import copy
 import json
 import sys
 import tempfile
@@ -34,12 +36,18 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import _proper_latin  # noqa: E402
+from _source_records import Descriptor, RowIndex, StoredRecords  # noqa: E402
 from _tooling import cached_json, prune_cache, tree_fingerprint  # noqa: E402
 
 # The roots `source-library.load_library` reads, and therefore the roots every
 # derivation over it must be keyed by.
 LIBRARY_ROOTS = ("src/sources", "src/gpt", "src/claude", "src/gemini")
+
+
+LOADER = SourceFileLoader("cache_keys_source_library", str(ROOT / "tools/source-library"))
+SOURCE_LIBRARY = module_from_spec(spec_from_loader(LOADER.name, LOADER))
+sys.modules[LOADER.name] = SOURCE_LIBRARY
+LOADER.exec_module(SOURCE_LIBRARY)
 
 
 def sandbox_repository(where: Path) -> Path:
@@ -85,7 +93,7 @@ class TreeFingerprintTests(unittest.TestCase):
 
 
 class SourceLibraryRecordsKeyTests(unittest.TestCase):
-    """`_proper_latin`'s projection is keyed by everything the library reads."""
+    """The library's cache is keyed by everything the library reads."""
 
     def setUp(self) -> None:
         self.tmp = tempfile.TemporaryDirectory()
@@ -93,13 +101,12 @@ class SourceLibraryRecordsKeyTests(unittest.TestCase):
         self.repo = sandbox_repository(Path(self.tmp.name))
         # The floor exists so a throwaway sandbox is never cached; this test is
         # about the key, so it is lowered for the length of the test only.
-        original = _proper_latin.SOURCE_LIBRARY_CACHE_FLOOR
-        _proper_latin.SOURCE_LIBRARY_CACHE_FLOOR = 0
-        self.addCleanup(
-            setattr, _proper_latin, "SOURCE_LIBRARY_CACHE_FLOOR", original)
+        lowered = patch.object(SOURCE_LIBRARY, "LIBRARY_CACHE_FLOOR", 0)
+        lowered.start()
+        self.addCleanup(lowered.stop)
 
     def key(self) -> Path | None:
-        return _proper_latin._source_library_cache_entry(self.repo)
+        return SOURCE_LIBRARY._library_cache_entry(self.repo, False)
 
     def test_every_root_the_library_reads_is_in_the_key(self) -> None:
         """The regression this file exists for: `src/gpt` was not in it."""
@@ -118,58 +125,72 @@ class SourceLibraryRecordsKeyTests(unittest.TestCase):
         self.assertEqual(self.key(), self.key())
 
     def test_the_floor_keeps_a_small_tree_out_of_the_cache(self) -> None:
-        _proper_latin.SOURCE_LIBRARY_CACHE_FLOOR = 10_000
-        self.assertIsNone(self.key())
+        with patch.object(SOURCE_LIBRARY, "LIBRARY_CACHE_FLOOR", 10_000):
+            self.assertIsNone(self.key())
 
 
-class SourceLibraryStreamTests(unittest.TestCase):
+class Lines(StoredRecords):
+    def decode(self, line):
+        return json.loads(line)
+
+
+class StoredRecordsTests(unittest.TestCase):
     def setUp(self):
         directory = tempfile.TemporaryDirectory()
         self.addCleanup(directory.cleanup)
-        self.entry = Path(directory.name) / "source.jsonl"
-        self.records = {
-            f"passage.{i}": {"text": f"Édition {i}\n" + "a" * 2048, "metadata": [i, None, False]}
-            for i in range(32)
-        }
-        self.problems = ("one problem", "another")
+        self.entry = Path(directory.name) / "records"
+        self.plain = {f"passage.{i}": {"text": f"Édition {i} aaaa", "metadata": [i, None]}
+                      for i in range(32)}
+        rows, body = RowIndex(), b""
+        for key, record in self.plain.items():
+            line = json.dumps([key, record]).encode() + b"\n"
+            rows.add(key, line)
+            body += line
+        self.index, self.size = rows.as_json(), len(body)
+        self.entry.write_bytes(body)
 
-    def test_writing_and_reloading_decode_one_record_at_a_time(self):
-        decode = json.loads
-        sizes = []
+    def records(self):
+        return Lines(self.entry, Descriptor(self.entry), self.index, 0, self.size)
 
-        def bounded_decode(body):
-            sizes.append(len(body))
-            return decode(body)
+    def test_only_the_records_asked_for_are_decoded(self):
+        records = self.records()
+        with patch.object(json, "loads", side_effect=json.loads) as decode:
+            self.assertEqual(len(records), 32)
+            self.assertEqual(list(records), list(self.plain))
+            self.assertIn("passage.3", records)
+            self.assertNotIn("passage.99", records)
+            self.assertIsNone(records.get("passage.99"))
+            self.assertEqual(decode.call_count, 0)
+            self.assertIs(records["passage.3"], records["passage.3"])
+            self.assertEqual(decode.call_count, 1)
+        self.assertEqual(records, self.plain)
 
-        with patch.object(_proper_latin.json, "loads", side_effect=bounded_decode):
-            _proper_latin._write_source_library_cache(self.entry, self.records, self.problems)
-            self.assertEqual(_proper_latin._read_source_library_cache(self.entry),
-                             (self.records, self.problems))
-        self.assertLess(max(sizes), 4096)
-        self.assertGreater(self.entry.stat().st_size, 65536)
+    def test_a_damaged_record_is_refused_and_its_cache_is_not_offered_again(self):
+        self.entry.write_bytes(self.entry.read_bytes().replace(b"aaaa", b"aaab", 1))
+        records = self.records()
+        self.assertEqual(records["passage.7"], self.plain["passage.7"])
+        with self.assertRaisesRegex(ValueError, "passage.0 was damaged"):
+            records.get("passage.0")
+        self.assertFalse(self.entry.exists())
 
-    def test_truncated_modified_and_extra_records_cannot_be_used(self):
-        _proper_latin._write_source_library_cache(self.entry, self.records, self.problems)
-        valid = self.entry.read_bytes()
-        for damaged in (valid[:100], valid.rsplit(b"\n", 2)[0] + b"\n", valid + b"[]\n",
-                        valid.replace(b"passage.1", b"passage.0", 1),
-                        valid.replace(b"aaaa", b"aaab", 1)):
-            with self.subTest(length=len(damaged)):
-                self.entry.write_bytes(damaged)
-                with self.assertRaises(ValueError):
-                    _proper_latin._read_source_library_cache(self.entry)
+    def test_an_index_that_does_not_fit_its_file_is_refused(self):
+        keys, lengths, digests = (self.index[one] for one in ("keys", "lengths", "digests"))
+        for damaged in ({"keys": keys[:-1]}, {"lengths": lengths[:-1]}, {"digests": digests[:-2]},
+                        {"keys": keys[:-1] + keys[:1]}, {"lengths": [1] + lengths[1:]}):
+            with self.subTest(damaged=list(damaged)), self.assertRaises(ValueError):
+                Lines(self.entry, Descriptor(self.entry), self.index | damaged, 0, self.size)
 
-    def test_lossy_or_unrepresentable_record_cannot_replace_valid_cache(self):
-        _proper_latin._write_source_library_cache(self.entry, self.records, self.problems)
-        for value in (date(2026, 12, 16), ("tuple",), {1: "integer key"}):
-            with self.subTest(value=value):
-                with self.assertRaises((ValueError, TypeError)):
-                    _proper_latin._write_source_library_cache(
-                        self.entry, self.records | {"last": {"value": value}}, self.problems,
-                    )
-                self.assertEqual(_proper_latin._read_source_library_cache(self.entry),
-                                 (self.records, self.problems))
-                self.assertEqual(list(self.entry.parent.iterdir()), [self.entry])
+    def test_a_copy_is_independent_and_an_open_reader_survives_pruning(self):
+        records = self.records()
+        self.entry.unlink()
+        for changed in (records.copy(), copy.copy(records), copy.deepcopy(records)):
+            changed["passage.1"]["text"] = "changed"
+            changed["passage.new"] = {"text": "new"}
+            del changed["passage.2"]
+            self.assertEqual(len(changed), 32)
+            self.assertNotIn("passage.2", changed)
+            self.assertEqual(changed["passage.new"], {"text": "new"})
+        self.assertEqual(records, self.plain)
 
 
 class CacheWritePathTests(unittest.TestCase):

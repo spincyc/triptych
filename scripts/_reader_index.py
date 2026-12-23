@@ -64,8 +64,7 @@ OUTPUTS = {
     'documents': ('src/index/documents',),
 }
 COLD_CACHE_FLAGS = ('TRIPTYCH_LIBRARY_CACHE', 'TRIPTYCH_CORPUS_CACHE',
-                    'TRIPTYCH_YAML_CACHE', 'TRIPTYCH_CONTAINMENT_CACHE',
-                    'TRIPTYCH_SOURCE_LIBRARY_CACHE')
+                    'TRIPTYCH_YAML_CACHE', 'TRIPTYCH_CONTAINMENT_CACHE')
 _SOURCE_REPLAY = ContextVar('reader_source_replay', default=None)
 
 

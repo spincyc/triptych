@@ -318,7 +318,7 @@ class CummiskeyExactPrayerReusePhase2Tests(unittest.TestCase):
             ("artifact_page_ranges", [[517, 517]], "exact IA leaf range"),
             ("states", ["inspected"], "not inspected and dated verified"),
         ):
-            records = dict(self.records)
+            records = self.records.copy()
             records[original["passage_id"]] = dict(records[original["passage_id"]], **{field: value})
             with self.subTest(proof_field=field), mock.patch.object(
                 self.propers, "_source_library_records", return_value=(records, self.trouble)
@@ -327,7 +327,7 @@ class CummiskeyExactPrayerReusePhase2Tests(unittest.TestCase):
                     self.propers.validate_translation_publication_binding(
                         original, CALENDARS, LEDGER, self.witnesses
                     )
-        records = dict(self.records)
+        records = self.records.copy()
         records[original["publication_passage_id"]] = dict(
             records[original["publication_passage_id"]], physical_line_ranges=[[2, 2]]
         )

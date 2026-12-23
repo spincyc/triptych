@@ -395,7 +395,7 @@ class LasanceCommonsEasterPhase3Tests(unittest.TestCase):
             (original["passage_id"], "states", ["inspected"]),
             (original["publication_passage_id"], "physical_line_ranges", [[2, 2]]),
         ):
-            records = dict(self.records)
+            records = self.records.copy()
             records[passage] = dict(records[passage], **{field: value})
             with self.subTest(field=field), mock.patch.object(
                 self.propers, "_source_library_records", return_value=(records, self.trouble)
