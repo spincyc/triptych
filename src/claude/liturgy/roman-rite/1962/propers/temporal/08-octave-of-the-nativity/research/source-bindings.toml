@@ -23,13 +23,18 @@ document = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
 # binding 1's loci now name the Calendarium and Rubricae generales pages behind the occurrence;
 # binding 60 (Durandus) names the lines that give his Mass; binding 64 (Cornelius) is narrowed to
 # Hebrews, his Titus on 2:13 having been read; bindings 69-77 are new and need disposition rows.
+#
+# Checked and amended on 2026-12-23 by the research stage (iteration 0) of run 6ecfa939b7ba9a13, a
+# fresh Claude Code harness subagent (model claude-opus-5-6; research/scope.md 17): bindings 1, 45, 49,
+# 53, 56, 72 and 75 amended; 63-65, leads until now, name what was read; 78-95 are new. The amended and
+# new bindings need disposition rows from the source-registration stage.
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
-loci = ["In octava Nativitatis Domini, printed pp. 33-34 = artifact PDF pp. 114-115, marginal nos. 226-235", "Praefatio de Nativitate Domini, no. 1073 = artifact PDF p. 365", "Canon, Communicantes In Nativitate Domini et per octavam, printed p. 304 = artifact PDF p. 385, no. 1093", "Ad primam Missam, printed p. 17 = PDF p. 98, no. 110; Ad tertiam Missam, printed pp. 20-22 = PDF pp. 101-103, nos. 131, 133-137, 139", "Calendarium, Ianuarius, 1 OCTAVA NATIVITATIS DOMINI, I classis = artifact PDF p. 47 (read on the page image)", "Rubricae generales, printed p. XV = artifact PDF p. 13, nn. 67 and 72 a (read on the page image)", "Rubricae generales and Rubricae generales Missalis romani cited for the occurrence in research/context.md: RG 91 tabella, printed p. XVII = PDF p. 15; printed pp. XVIII-XIX = PDF pp. 16-17 (RG 119 a); RGMR 425-509, printed pp. XXXI-XXXV = PDF pp. 29-33 (located on the text layer in iteration 1; PDF p. 15 was read on the image in the resolve-context stage)"]
+loci = ["In octava Nativitatis Domini, printed pp. 33-34 = artifact PDF pp. 114-115, marginal nos. 226-235", "Praefatio de Nativitate Domini, no. 1073 = artifact PDF p. 365", "Canon, Communicantes In Nativitate Domini et per octavam, printed p. 304 = artifact PDF p. 385, no. 1093", "Ad primam Missam, printed p. 17 = PDF p. 98, no. 110; Ad tertiam Missam, printed pp. 20-22 = PDF pp. 101-103, nos. 131, 133-137, 139", "Calendarium, Ianuarius, 1 OCTAVA NATIVITATIS DOMINI, I classis = artifact PDF p. 47 (read on the page image)", "Rubricae generales, printed p. XV = artifact PDF p. 13, nn. 67 and 72 a (read on the page image)", "Rubricae generales and Rubricae generales Missalis romani cited for the occurrence in research/context.md, read on page images in the resolve-context stage: RG 91 tabella, printed p. XVII = PDF p. 15; printed pp. XVIII-XIX = PDF pp. 16-17 (RG 111 a, 119 a); RGMR 384-386, first Friday votive Masses, printed p. XXVIII = PDF p. 26; RGMR 425-509, printed pp. XXXI-XXXV = PDF pp. 29-33, with RGMR 444-453, 457 and 461 on PDF pp. 30-31", "Canon, Hanc igitur, printed p. 305 = artifact PDF p. 386: no proper form for this day (read on the page image)"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
-verified_on = "2026-12-16"
+verified_on = "2026-12-23"
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
 context = "The 1962 formulary, all twelve elements, read on page images and 400-dpi crops (propers/verified.md); the third and first Masses of Christmas read on page images at 130 dpi for the shared chants and Epistle; the January Calendarium and RG 67 and 72 a read on page images in iteration 1 for the occurrence and season (research/scope.md 1)."
 
@@ -367,7 +372,7 @@ context = "Augustine on Ps 88:12 and 15: the heavens as preachers; justice and j
 
 [[bindings]]
 source_id = "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.monumenta-ps97-apparatus-latin-text"
-loci = ["97.1-9"]
+loci = ["97.1-10"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:c0fd120279c1507cf6a44882875d71cddc4e2a2f76f55f339f39646e096b694d"
@@ -399,7 +404,7 @@ context = "The registered English of the Titus homilies, compared as an aid only
 
 [[bindings]]
 source_id = "artifact.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.complete-latin-e027ff1b"
-loci = ["2.12"]
+loci = ["2.12", "2.15"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:8a60090e31c2590fcd2ef4a3d9bef6b6c4a06bf80a8b5e51f55160b2a73dc396"
@@ -431,7 +436,7 @@ context = "The registered English of the Hebrews homilies, compared as an aid on
 
 [[bindings]]
 source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
-loci = ["III.37.1.corpus", "III.37.1.reply-1", "III.37.1.reply-2", "III.37.1.reply-3", "III.37.2.corpus", "III.37.2.reply-1", "III.37.2.reply-2", "III.37.2.reply-3"]
+loci = ["III.37.1.corpus", "III.37.1.reply-1", "III.37.1.reply-2", "III.37.1.reply-3", "III.37.2.corpus", "III.37.2.reply-1", "III.37.2.reply-2", "III.37.2.reply-3", "III.37.3.reply-2"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
@@ -455,7 +460,7 @@ context = "The Catena on Lk 2:21 (uncorrected OCR, printed pp. 76-79); extracts 
 
 [[bindings]]
 source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
-loci = ["First and second sermons for the Circumcision, printed pp. 423-433 (OCR lines 17374-17840)", "Translator's note, p. 419 (OCR lines 17250-17275)"]
+loci = ["First and second sermons for the Circumcision, printed pp. 423-433 (OCR lines 17374-17840)", "Third sermon, on the eighth day, headed for the Octave of the Feast of Circumcision, printed pp. 435-446 (OCR lines 17841-18320)", "Translator's note, p. 419 (OCR lines 17250-17275)"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
@@ -507,22 +512,26 @@ states = ["cataloged"]
 context = "The 1909 English of Bernard's sermon on the Circumcision (p. 135ff.): its place in the tracked text was located, the sermon not read; a catalog-only lead, the 1921 Dublin English having been read instead."
 
 [[bindings]]
-source_id = "work.bede.in-lucae-evangelium-expositio"
-role = "lead"
-states = ["cataloged"]
-context = "Bede's In Lucam on 2:21: held, not read (research/scope.md 3.1)."
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:819459ff6af2a00a9fb3ff559d49ead93c4109f380fc09351e56992883e0a2d4"
+context = "Bede, In Lucae evangelium expositio I on 2:21 (PL 92), read whole: circumcision a seal of faith and a prophecy; the sinless one circumcised to teach our renewal; Moses preaches and Joshua performs it; the faithful share the Saviour's name. Carries readings 1 and 2."
 
 [[bindings]]
-source_id = "work.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas"
-role = "lead"
-states = ["cataloged"]
-context = "Cornelius on Hebrews 1:1-2: held, not read; Aquinas's lecture was read for the Alleluia instead. His Titus on 2:13 was read in iteration 1 and is bound separately (binding 77)."
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-1"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56e7768e9ad4c410225bccbd536723afb5632739464906f183372a118e950d97"
+context = "Cornelius a Lapide on Heb 1:1: three antitheses of the prophets and the Son. Ecclesiastical writer; read for context, carries nothing."
 
 [[bindings]]
-source_id = "work.leo-the-great.sermones"
-role = "lead"
-states = ["cataloged"]
-context = "Leo's Christmas sermons, a lead for the orations: registered, no tracked text found; not read."
+source_id = "artifact.leo-the-great.sermones.2026-sabbatismus-spanish.spanish-paragraphs-b065e794"
+loci = ["22.2", "22.4", "24.1"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:01222f03b99561ddf79c752441b0ef44165b4fc9ce430d452039e9958f93fdb9"
+context = "Leo on the Nativity, in the registered Spanish (lines 82, 84 and 94); the sermon numbers were confirmed against the publisher's current bilingual file. He expounds the mystery, not an appointed text: illumination for the Collect and Preface (22.2) and the Alleluia (24.1), marked Editorial; 22.4 names the circumcision (research/scope.md 4)."
 
 [[bindings]]
 source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n32-915528d0"
@@ -580,7 +589,7 @@ source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.osulliv
 loci = ["Printed p. 272 = PDF p. 282: Psalm 88, explanations 11-15", "Printed p. 306 = PDF p. 316: Psalm 97, explanation 1", "Printed p. 307 = PDF p. 317: Psalm 97, explanations 2-4"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
-verified_on = "2026-12-16"
+verified_on = "2026-12-23"
 source_fingerprint = "sha256:6221c39e003611f5ca8e53a39ee29224a806934ad8bbe85d5bf3d122911a1ac6"
 context = "The 1866 Duffy printing of O'Sullivan's Bellarmine, re-fetched on 2026-12-16 and matched to its registered SHA-256 and length; every Bellarmine sentence used in research/scope.md and research/interpretations.md was read on these page images."
 
@@ -605,7 +614,7 @@ source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-m
 loci = ["Super Tit. c. 2 lect. 3 (Tit 2:11-15), printed pp. 272-274 = PDF pp. 280-282 (read on the page images)", "Super Hebr. c. 1 lect. 1 (Heb 1:1-2), printed p. 290 = PDF p. 298 (read on the page image); the lecture begins on printed p. 288 (PDF p. 296, located)"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
-verified_on = "2026-12-16"
+verified_on = "2026-12-23"
 source_fingerprint = "sha256:d795d36957d011232524577d719301eb649c1376ce4529255025f8346a46b729"
 context = "Aquinas in the public-domain Marietti 1929 vol. II, re-fetched on 2026-12-16 and matched to its registered SHA-256 and length. On Tit 2:11-13: grace appeared in the nativity in two ways; the coming of glory after the first coming of humility; Magni Dei against Arius, one person; on 2:14, mundaret as sanctificaret. On Heb 1:1-2: God speaks more perfectly now by the incarnation of the Son; the old speech a promise, the new its showing. Carries readings 2 and 3 (research/scope.md 4, 8.4)."
 
@@ -624,3 +633,135 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:02bbe8b9776b2a77f5126c3cf0e9955a3d2f610848aff2d9844af30ec76edf24"
 context = "Cornelius a Lapide on Tit 2:11-13, read for the paragraph on 2:13 only (Erasmus; the Son's coming to judge; the single Greek article): he reads both names of the Son against Erasmus, from the Son's coming to judge and the single article. Support only (ecclesiastical writer); his list of further Fathers was not checked (research/scope.md 8.4)."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg048.1st1k-grc1-aa37d126"
+loci = ["Isa.9.6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4e47668b3c8e6354dcb1803b529df3ca5623b80147cfcddf257a7fd55957072b"
+context = "Swete's Greek of Isa 9:6, the source of the Introit's title; agrees with the 1905 page (research/scope.md 7.1)."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.cambridge-vol-3-1905.toronto-pdf-149fac27"
+loci = ["Isa.9.6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-23"
+source_fingerprint = "sha256:2c4c17451fb9491f19c2283da2222766eb3a91ec0f257b0c5c84c4262662bb39"
+context = "Isa 9:6 and its apparatus on printed pp. 116-117 of the 1905 Swete (PDF pp. 140-141), read on the page images, re-fetched and matched to its registered SHA-256: one title for the six names in the text printed; the apparatus records copies that add the names (research/scope.md 7.1)."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-web-2026-10-06.aquinas-isaiah-html-0ecdbd2b"
+loci = ["Super Is. c. 9 lect. 1, on 9:6-7 (paragraph [84968])"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b0014250644ae2ea1994e763e6b0bf76484ecb81402f0c4e302549e5edb01fb7"
+context = "Aquinas on Isa 9:6-7, read in the restricted HTML, re-fetched and matched to its registered SHA-256; brief quotation only. The rule on the shoulder is the cross; the Seventy put magni consilii Angelus for the names of divine eminence. Carries reading 2 (research/scope.md 4, 8.2, 8.3)."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-nativitate"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5a411b150063408c3f077dc75e50daccb5d7b7a4c557680c7861bbc06e7d162c"
+context = "Lasance's English of the Preface of the Nativity, printed p. 798; the same words were read on the page image (propers/verified.md, English)."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-en"
+loci = ["praefatio-de-nativitate (row 2), printed p. 798"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2d885558f4839ec03bb1cb2c25e440b4eb60564badf28151b0f75eadc7116f07"
+context = "The tracked text of Lasance's Preface English, which the passage names by its page region."
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-communicantes-heads-en-20261026-57552729"
+loci = ["communicantes-nativitate (row 1), printed pp. 799-800"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cd0b73df595ddb8530fb4376365b3076bbb96342ddf4fb9435fdbc31c4474b40"
+context = "Lasance's English of the proper head of the Communicantes; the same words were read on the page images (propers/verified.md, English)."
+
+[[bindings]]
+source_id = "passage.icrsp-france.ordo.2026-12-16-web.2027-01-01"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ed402aefc457a47e50efa1625383795855750115bcad97b1dc952a709c8d2d3d"
+context = "One institute's Ordo for 1 January 2027: agrees on title, class, colour, Gloria, Creed, Preface and Communicantes. Corroboration only; the Missal and its rubrics decide (research/scope.md 1)."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-6"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8ad0d6634c4048dd5e10874a830f3c033e588a719ded5eaa2b2dc06b32134a47"
+context = "Cornelius a Lapide on Isa 9:6, natus and datus. Ecclesiastical writer; read for context, carries nothing."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9f111f29f1674eb8f6bef7a07ec69023a4bec067b47e31269521c261171b7d5e"
+context = "Bernard, Hom. super Missus est III.14 (PL 183:78), read whole: what we are to do with the child born and given to us (Isa 9:6). A homily on Luke 1, not on this feast. Carries reading 2, moral sense."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-10-24"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9246fdaa95e5e775c5de647b4f227a30a070524068edaa0f45164623a49ef6fd"
+context = "Cyril's Greek on Lk 2:21-24 (PG 72, OCR-damaged), compared with Payne Smith's English at the sentences used."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-050"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:735a597f997bc3ced95b4553198a3a902e1f1c512d9b511d2e4655f81214d36d"
+context = "Ambrosiaster, Question 50, on why Christ was circumcised: the sign of the promised son ceases at his birth. Ecclesiastical writer; support only."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.9-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1658b578e6170f8401dd8c29ab1754ef8bac24beda3679430a90dc2359de343e"
+context = "Eusebius on Isa 9:4-7 in the registered English. Ecclesiastical writer; read for context, carries nothing."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-claude.4-7"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c070698ef72e218f3af26152b4bd3485ca317ea414e3912626a54f1ea64b8a26"
+context = "Eusebius sets the Seventy's title in Isa 9:6 beside Aquila and Symmachus. Ecclesiastical writer; support for the textual point of research/scope.md 7.1 only."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-88-c"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56ecfe4964ce9eb9698f24e7d20fe9e2d35bf7928b0f201ad789220d3402b9f7"
+context = "Eusebius on Ps 88:15 in the registered English: Aquila and Symmachus on the word rendered praeparatio. Read at 88:15 only; carries nothing."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-21"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a51bddac81805f2d01dc2740d7826502ce08688ce2fc9e62cd64905c9d9b45ca"
+context = "Cornelius a Lapide on Lk 2:21, read whole. Ecclesiastical writer; read for context, carries nothing; his citations were not checked."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.26"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5ddfeadb857995b3baba2c15eda52dd2a5b7efd5d5ac53d46423fdcd40eed3c5"
+context = "Athanasius to Marcellinus 26: the psalms in which the Saviour's benefits are seen. The numeral for Ps 97 is damaged in this OCR; context only."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-claude.26"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:abe482a356bb0cadfca8116144b7c1f5753edad8f2715327c5dcf10156aa2627"
+context = "The registered English of the same section, which restores Ps 97 in brackets; context only."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-081-4"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:301f69bf76277ca5e595f862eb52facde8cfcfa60e5ea37172b5fbd29da8a4b2"
+context = "Codex Zacynthius, scholium 081-4: part of Cyril's Homily 3 on Luke, with one variant from PG 72 (research/scope.md 12)."

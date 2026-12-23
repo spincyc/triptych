@@ -3,13 +3,15 @@
 Proposed readings for the expansive study, written on 16 December 2026 in the research stage
 (iteration 0) of proper-study run `1a232bf78b476838`, and revised the same day in iteration 1 by a
 fresh Claude Code harness subagent (model `claude-opus-5-5`) in answer to the research review
-(research/scope.md 16). Every locus cited here is in research/scope.md (sections 4-10) with its
+(research/scope.md 16). Checked again at its witnesses and added to on 23 December 2026 in run
+`6ecfa939b7ba9a13` (model `claude-opus-5-6`; research/scope.md 17). Every locus cited here is in research/scope.md (sections 4-10) with its
 state.
 
 The Mass is a compilation, and the book shows it. Its Introit, Gradual, Offertory and Communion
 are those of the third Mass of Christmas; its Epistle is that of the first Mass; its Alleluia
 verse, Heb 1:1-2, is the opening of the third Mass's Epistle (research/scope.md 6, from the page
-images). Its own texts are the three orations and the one-verse Gospel. Schuster gives the history
+images). What is left to it is the orations (the Secret is also Septuagesima's) and the one-verse
+Gospel. Schuster gives the history
 as he understood it: the Roman day was first simply the octave of the Lord, a Marian commemoration
 came with the station at St Mary's, and the Circumcision was added under Gallican influence; and he
 judges the Alleluia verse "probably out of its proper place". Those are his judgments, not the
@@ -33,7 +35,8 @@ supplies context only, no reading rests on it, and no row below cites him for an
 claim. Quotations in Latin and Greek are from the registered witnesses named in scope section 4.
 Cyril on Luke is quoted in Payne Smith's English; Bernard in the 1921 Dublin English; Guéranger
 and Schuster in their English translations; Bellarmine in O'Sullivan's abridged English of 1866, read
-on the printed pages; other English is a paraphrase of the Latin or Greek.
+on the printed pages. Leo (Father) is a support only: he preaches the Nativity and expounds none of
+the appointed passages, and he is paraphrased from the registered Spanish. Other English is a paraphrase of the Latin or Greek.
 
 ## The question each reading answers
 
@@ -75,7 +78,10 @@ acceptábilem*); the Secret and the Postcommunion ask for that cleansing now.
   vulnus agebat, quod nunc baptismus agere revelatae gratiae tempore consuevit* (col. 54). Our full
   circumcision comes at the judgment, in the eighth age of the resurrection (col. 56); meanwhile
   *curemus interim primitivae circumcisionis et renovationis, quae quotidiano virtutum exercitio
-  fit, subire remedia* (cols. 56-57), of heart, ears and senses (col. 57).
+  fit, subire remedia* (cols. 56-57), of heart, ears and senses (col. 57). *In Lc.* I on 2:21 (PL 92):
+  *circumcisione quam suscepit, non sua quae nulla erant admissa purgavit, sed nostrae in se naturae
+  vetustatem docuit innovandam*; and *Moyses circumcisionem praedicat, sed Josue perficit*, because
+  the law was given by Moses, grace and truth came by Jesus Christ (Jn 1:17).
 - **Cyril of Alexandria** (Father). *Commentary on Luke*, Sermon III, on Lk 2:21-24 (Payne Smith's
   English). Circumcision in the flesh is in its own nature nothing, but it was a type: on the eighth
   day Christ rose and gave the spiritual circumcision of baptism (Col 2:11-12); he was circumcised
@@ -87,21 +93,28 @@ acceptábilem*); the Secret and the Postcommunion ask for that cleansing now.
   which He was born and for which He died. None of these things was for His own sake, but 'all for
   the sake of the elect'" (p. 432). At his circumcision he "began the work of our salvation, by
   pouring out the first instalment of His immaculate Blood" (p. 431). The eighth day "held out a
-  hope of the heavenly kingdom" (p. 431). Our circumcision is to be of the whole man.
+  hope of the heavenly kingdom" (p. 431). Our circumcision is to be of the whole man. Third sermon, on
+  the eighth day (pp. 435-446): what in him is superfluous and needs cutting away? "The Head receives
+  for the members the medicine which It does not need for Itself"; "the remedy for the corruption of
+  the whole mystical body is applied to the Head" (pp. 437-438). On this day "He Who 'did no sin' put His
+  own Hands in manacles in order to deliver the guilty" (p. 439).
 - **Thomas Aquinas** (Doctor). *ST* III q. 37 a. 1 gives seven reasons, the sixth in Bede's words,
   *ut qui in similitudinem carnis peccati advenerat, remedium quo caro peccati consueverat mundari,
   non respueret*, and the seventh from Gal 4:4-5, *ut, legis onus in se sustinens, alios a legis onere
   liberaret*. *Ad 1*: what the rite signified, the stripping of the old generation, was fulfilled
   *non … in Christi nativitate, sed in eius passione*. *Ad 3*: as he took death without sin, so he
   took circumcision without original sin, *ut in nobis spiritualem circumcisionem efficeret; ut
-  scilicet, suscipiendo figuram, impleret veritatem*.
+  scilicet, suscipiendo figuram, impleret veritatem*. Q. 37 a. 3 *ad 2*: he was made man and circumcised
+  not for himself, *sed ut nos per gratiam faceret deos, et ut spiritualiter circumcidamur*.
 
 Supporting: John Chrysostom, *Hom. in Tit.* 5 on 2:14 (*ἵνα λυτρώσηται … καὶ καθαρίσῃ ἑαυτῷ λαὸν
 περιούσιον*); Aquinas, *Super Tit.* c. 2 lect. 3 on 2:14, where the fruit of the passion is
 liberation and sanctification: *Ut mundaret sibi populum, id est, ut sanctificaret populum, sic sc.
 ut essemus populus ejus, id est, ei consecratus*; Athanasius in the *Catena aurea* (a fragment that the Oxford translator says is not
 among his works): circumcision signified the stripping off of the old birth and ceased when baptism,
-which it signified, came; Durandus, *Rationale* VI.15 (the Lord did not need it; it was the remedy of
+which it signified, came; Ambrosiaster, *Quaest.* 50: circumcision was the sign of the son promised to
+Abraham, so that *quo nato cessare oportuit signum promissionis*, and what remains is the circumcision
+of the heart; Durandus, *Rationale* VI.15 (the Lord did not need it; it was the remedy of
 its time as baptism is now; carnal circumcision figures the spiritual, of grace now and of glory to
 come); Guéranger, who reads the Postcommunion as a prayer that we "offer to God the homage of that
 spiritual circumcision, of which the Apostle so often speaks"; Schuster, for whom the Child "by
@@ -115,15 +128,18 @@ shedding the first drops of his precious blood … inaugurates his sacrifice of 
   Bede uses it of the same child. The child circumcised is the child given to us.
 - **Collect and Communicantes.** *beátæ Maríæ virginitáte fecúnda*; *intemeráta virgínitas huic
   mundo édidit Salvatórem*. Ambrose's *immaculati partus novitate* and *immaculatae
-  fecunditatis* say why the child has no stain to cleanse. **Editorial:** Ambrose says this of the
-  birth and of the Church; he is not expounding the Collect.
+  fecunditatis* say why the child has no stain to cleanse. Leo says of the same birth that he came to
+  take away our contagion and not to suffer it, and that the virginity which others cannot keep in
+  bearing they may imitate in being reborn (*Serm.* 22.2). **Editorial:** Ambrose says this of the
+  birth and of the Church, and Leo of the birth; neither is expounding the Collect.
 - **Epistle.** *qui dedit semetípsum pro nobis: ut nos redímeret … et mundáret sibi pópulum*: the
   purpose for which he submits. **Editorial:** the join of Tit 2:14 to the circumcision is the
   editor's; Chrysostom and Aquinas expound Tit 2:14 of Christ's self-giving in the passion, not of
   the circumcision.
 - **Secret.** *et cæléstibus nos munda mystériis*: the cleansing asked through the mysteries.
 - **Postcommunion.** *purget a crímine … cæléstis remédii fáciat esse consórtes*. Bede's
-  *remedium*, which the Child did not refuse, is the word the prayer uses of what we are to share.
+  *remedium*, which the Child did not refuse, is the word the prayer uses of what we are to share; and
+  Bernard's Head takes the medicine that the members need.
   **Editorial:** the verbal link is the editor's; Guéranger makes the Postcommunion a prayer for
   spiritual circumcision.
 
@@ -148,9 +164,12 @@ cleansing he gives. The 1921 Dublin translator's note on the later dispute is a 
   2:21; Gen 17:12; Lev 12:3); he is born of Mary, *factus sub lege* (Ambrose, from Gal 4:4).
 - **Allegorical.** The rite was a figure of baptism and of Christ's own resurrection on the eighth
   day (Cyril); its truth is fulfilled in the passion (Aquinas *ad 1*); the first blood is the first
-  instalment (Bernard).
+  instalment (Bernard). Joshua, who circumcised the people Moses had left uncircumcised, bears the
+  name of Jesus and figures his grace (Bede, *In Lc.*; Cyril has the same type).
 - **Moral.** Bede's daily circumcision of heart, ears and senses *quotidiano virtutum exercitio*;
-  Tit 2:12, denying impiety and worldly desires.
+  Bernard's eighth day of the soul, discretion, which cuts away both too much and too little, after
+  justice, prudence, fortitude, temperance, patience, humility and devotion (p. 446); Tit 2:12,
+  denying impiety and worldly desires.
 - **Anagogical.** *Octava autem aetas ipsa est dies resurrectionis*: the full circumcision is at
   the resurrection, when corruption is cut away (Bede col. 56; Ambrose II.56, *futura purgatio
   resurrectionis*).
@@ -162,8 +181,8 @@ Postcommunion's *purget* name the same cleansing as the Gospel's rite is the edi
 Guéranger. Bede's homily was read in the tracked OCR and on the page images for the sentences quoted
 (scope 3.1). Cyril was read in Payne Smith's English only; no Greek or Syriac of his Luke was read.
 Bernard was read in English only; no Latin of these sermons is held. The Fathers' sweep for Lk 2:21
-is bounded in scope 10: the held Latin of Bede's *In Lucam* and the Greek of Chrysostom were not
-read for this verse.
+is bounded in scope 10: no homily of Chrysostom on the verse was found held. Bernard's third sermon
+applies the eighth day to the soul's progress; that is his moral sense, not a claim about the rite.
 
 ### Comparison
 
@@ -187,7 +206,8 @@ nations, and the messenger is not an angel but the Son.
   reor non esse ausos de puero dicere, quod aperte Deus appellandus sit … sed pro his sex nominibus
   posuisse, quod in Hebraico non habetur, magni consilii Angelum*. He reads the title too: *Magni
   consilii Angelus est, qui nuntiavit nobis abjiciendum pro tempore Israel, et gentes esse
-  salvandas*. The shoulder is either the cross he carried or the strength of the arm (Isa 52:10;
+  salvandas*. His lemma of the Greek has *nuntius*; his comment has *Angelus*, the Introit's word. The
+  shoulder is either the cross he carried or the strength of the arm (Isa 52:10;
   53:1).
 - **Cyril of Alexandria** (Father). *In Is.* on 9:6 (PG 70, in the registered Greek): *Κέκληται δὲ καὶ μεγάλης βουλῆς
   Ἄγγελος, δῆλον δὲ ὅτι τοῦ Θεοῦ καὶ Πατρός*, and he proves it from Jn 3:33-34 (he whom God has sent
@@ -206,7 +226,16 @@ nations, and the messenger is not an angel but the Son.
   from sins does not fail to save from the corruptions that sin brought and from death itself (Ps
   102:3), which is the full circumcision of the resurrection (reading 3). The giving of the name on
   the day of circumcision follows Abraham, renamed when he received circumcision (Gen 17:5; col.
-  55).
+  55). *In Lc.* I on 2:21: the faithful share the name in both their circumcisions, *ut sicut a
+  Christo Christiani, ita etiam a Salvatore salvati nuncupentur, nunc quidem spe salvi facti per
+  fidem, tunc autem re ipsa per visionem gloriae*.
+- **Thomas Aquinas** (Doctor) on the Introit's verse. *Super Is.* c. 9 lect. 1 (restricted text;
+  quoted briefly): the names join the divine and the human in him, wisdom, power and goodness; the
+  Jews expound them of Ezechias, but they mean divine eminence, *Propter quod Septuaginta
+  subticuerunt, et posuerunt loco illorum, magni consilii Angelus*. The rule on his shoulder is the
+  cross, *per quam in principatum exaltatus est*. He is given to us as brother, teacher, shepherd,
+  food and price. On Tit 2:13 he finds the name of the Gospel in the Epistle's *Salvatóris*: *Quia ad
+  hoc venit, et hoc importat nomen ejus* (Matt 1:21; Marietti p. 273).
 - **Thomas Aquinas** (Doctor) on the Alleluia. *Super Hebr.* c. 1 lect. 1: God's one eternal Word
   is expressed in creation, in the revelations given to angels and saints, and *per carnis
   assumptionem*, the only expression ordered at once to being, to knowledge and to express
@@ -228,7 +257,10 @@ nations, and the messenger is not an angel but the Son.
   called, but not given. For Jesus has been His name from everlasting"; Isaiah's names (Wonderful,
   Counsellor, God the Mighty, Father of the world to come, Prince of peace) are the name Jesus "in a
   state of solution", each needed for him to be Saviour. First sermon: the "Angel of the great
-  counsel" imposes the name of salvation.
+  counsel" imposes the name of salvation. *Hom. super Missus est* III.14 (PL 183:78, Latin), on the
+  Introit's *natus* and *datus*: *Jam de nobis nato et dato faciamus ad quod natus est et datus.
+  Utamur nostro in nostram utilitatem, de Salvatore salutem operemur*. That homily expounds Lk 1 and
+  not this feast.
 - **Thomas Aquinas** (Doctor). *ST* III q. 37 a. 2: names given by God signify a gift of grace;
   *quia … homini Christo hoc munus gratiae collatum erat ut per ipsum omnes salvarentur, ideo
   convenienter vocatum est nomen eius Iesus*. *Ad 1*: in Isaiah's *admirabilis* and the rest
@@ -264,7 +296,10 @@ salvation").
 - **Alleluia.** God spoke in the prophets; last, in the Son (Chrysostom: the prophets did not see,
   the Son saw; angels and prophets are fellow-servants). Aquinas: more perfectly now, because by
   the incarnation of the Son and not by revelations in men's minds; the Son is Lord of the
-  prophets. Durandus names this Alleluia for the day in his usage (support).
+  prophets. Leo preaches the Nativity in like words: God provided in various ways, but in the last
+  times mercy, truth and life came down in Christ (*Serm.* 24.1, support). **Editorial:** the chapter
+  goes on to say that the Son has "inherited a more excellent name" than the angels (Heb 1:4), which
+  the Mass does not sing. Durandus names this Alleluia for the day in his usage (support).
 - **Gradual and Communion.** *salutáre suum … ante conspéctum géntium*; *Vidérunt omnes fines
   terræ*: the salutare is Christ himself (Augustine, Cassiodorus) or his coming in the flesh (the
   Athanasian *Expositiones*), seen to the ends of the earth (Augustine), where no place lacks a share
@@ -274,12 +309,16 @@ salvation").
 - **Offertory.** *Tui sunt cæli, et tua est terra*: Augustine reads the heavens as the preachers
   who rain truth and the earth as what receives it. **Editorial:** its place here, as the claim of the
   one named over all the earth, is the editor's.
+- **Epistle.** *Salvatóris nostri Iesu Christi*: the name and its meaning together (Aquinas on Tit
+  2:13).
 - **Preface.** *per incarnáti Verbi mystérium*: the Word that speaks is seen.
 
 ### Difficulty and disagreement
 
 *Magni consílii Angelus* is not in the Hebrew or the Vulgate. Jerome says the Seventy put it in
-place of six names, out of awe at calling a child God (scope 7.1). The study must not present it as
+place of six names, out of awe at calling a child God; Aquinas says the same. That is the Greek in the
+form Jerome knew, which Swete prints from the Vatican codex (*Μεγάλης βουλῆς ἄγγελος*); other Greek
+copies add the names after it (scope 7.1). The study must not present it as
 Isaiah's Hebrew. In what sense is the Son an "angel"? Cyril: as the one sent who speaks the
 Father's words; Chrysostom on Heb 1: angels are fellow-servants, the Son is Master (its application
 to the Introit's title is the editor's). Angel names the office of bringing the message, not the
@@ -287,8 +326,8 @@ nature (scope 8.2). Bede's *non angelum, non archangelum, sed Filium* (col. 53) 
 this question: he says it of Gal 4:4, on the redemption, and the study does not use it here. What is the counsel? Jerome: that Israel is cast off for a time and the Gentiles saved;
 Cyril: God the Father's own counsel, which the Son makes known; Aquinas: the admirable counsel by
 which we are led to the inheritance. They are compatible, and the study may give all three. The
-shoulder has two readings, the cross and strength, and both Jerome and Cyril give both (scope
-8.3). Bernard's reply to the question why Isaiah omits the name Jesus is made from the Vulgate's six
+shoulder has two readings, the cross and strength; Jerome and Cyril give both, Cyril preferring
+strength, and Aquinas expounds the cross (scope 8.3). Bernard's reply to the question why Isaiah omits the name Jesus is made from the Vulgate's six
 names, not from the Introit's title. Who are "all the ends of the earth" that have seen (scope 8.6)?
 Augustine: the whole, *a termino usque ad terminum*, which none may cut or scatter, because *Totum
 emit, qui tantum pretium dedit*; the *Expositiones*: every place has a share in Christ's kingdom;
@@ -304,16 +343,21 @@ the study should give both answers and not read Augustine's *totum* as a claim a
   salutare of God (Augustine).
 - **Moral.** Why he was named Saviour needs *sollicita ac vigili … intentione*, that we too may be
   saved by sharing the name (Bede): the name asks watchful attention of those who would share it.
+  The child is given to be used: we are to become little with him, meek and humble of heart, and to
+  work out salvation from the Saviour (Bernard, *Super Missus est* III.14).
   To have seen his salvation is actual faith that moves the will to love, not a faith that never
-  thinks of the Saviour (Bellarmine); the new man sings the new song (Cassiodorus, support).
+  thinks of the Saviour (Bellarmine); to see is to see with the mind, by faith (Cassiodorus,
+  support); the new man sings the new song (Cassiodorus, support).
 - **Anagogical.** *Videbimus per speciem, si nunc videamus per fidem* (Augustine on Ps 97); the
-  inheritance of the world to come (Aquinas); the Saviour who saves from sins saves at last from
+  inheritance of the world to come (Aquinas); those now saved in hope by faith will be saved in fact
+  by the vision of glory (Bede, *In Lc.*); the Saviour who saves from sins saves at last from
   corruption and from death (Bede, col. 56).
 
 ### Limits
 
-Jerome is the Father read on the Septuagint's title; Cyril's Greek witnesses it; the registered
-Brenton English gives the Septuagint at its Isa 9:5. No Greek Isaiah text is bound (scope 7.1). No
+Jerome is the Father read on the Septuagint's title; Cyril's Greek witnesses it, and Swete's Greek
+text of Isa 9:6 and the Brenton English (its 9:5) are bound (scope 7.1). Aquinas on Isaiah was read
+only in the restricted Corpus Thomisticum text; no page image was read. No
 held Father was found to comment on the Introit's antiphon as an antiphon. Chrysostom's sentence on
 angels as fellow-servants is said of Heb 1:1-2, not of Isa 9:6; its use against reading *Angelus*
 as a nature is the editor's application (**Editorial**). Cyril's *In Is.* was read in the
@@ -390,15 +434,19 @@ us, in a second coming, in order to give us our reward".
   Salvatóris nostri Iesu Christi*: the two appearings (Chrysostom); the first coming in humility, the
   second in glory, when his divinity will be known to all (Aquinas).
 - **Gradual.** *revelávit iustítiam suam*: Augustine and Cassiodorus make Christ the *iustitia*
-  revealed.
+  revealed. *iubiláte Deo, omnis terra*: Cassiodorus refers this verse to the judgment, *ad iudicium
+  Domini competenter ista referuntur*, and *omnis terra* to the whole Church, *quae in adventu Domini
+  spem suam integra devotione reposuit* (support). So for him the Gradual's respond holds both
+  comings: the salvation seen, and the joy of those who wait for the judge.
 - **Offertory.** *iustítia et iudícium præparátio sedis tuæ*: hidden now, manifest at the end
   (Augustine); or mercy and justice making the throne ready now, mercy going before the judgment
   (Bellarmine). The two are given side by side (scope 8.5). The Missal stops before *misericórdia et véritas præcédent fáciem tuam*, the half-verse
   on which Augustine's comfort rests (scope 7.3). **Editorial:** the study may say what the verse
   goes on to say; it must not say why the Missal stops.
 - **Preface.** *ut, dum visibíliter Deum cognóscimus, per hunc in invisibílium amórem
-  rapiámur*: from the visible appearing to the love of what is not yet seen. **Editorial:** no
-  author read expounds the Preface.
+  rapiámur*: from the visible appearing to the love of what is not yet seen. Leo says of the birth that
+  he who is invisible in his own became visible in ours (*Serm.* 22.2, support). **Editorial:** no
+  author read expounds the Preface, and Leo is not doing so.
 - **Collect.** *salútis ætérnæ … prǽmia*: the reward that Chrysostom's second appearing gives.
   **Editorial.**
 - **Postcommunion.** *cæléstis remédii fáciat esse consórtes*: the share in what is heavenly, asked
@@ -462,7 +510,7 @@ the eighth day; reading 2 about the name and the counsel.
 ## Editorial synthesis, stated once
 
 The book joins the octave of the Nativity to the Circumcision by its Gospel, to the Virgin by its
-three orations and by the *Communicantes* of the Nativity, and to Christmas by four chants and an
+Collect and Postcommunion and by the *Communicantes* of the Nativity, and to Christmas by four chants and an
 Epistle taken from the first and third Masses. The readings above do not claim that anyone composed
 the Mass to mean what they find in it. Read with the Fathers who expound its passages, it holds
 together around one Child: the *Puer* of the Introit, whom Ambrose and Bede find in the Gospel; given

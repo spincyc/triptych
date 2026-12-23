@@ -5,8 +5,10 @@ formulary *In octava Nativitatis Domini*, I classis, white, with Gloria and
 Credo, the Preface of the Nativity and the *Communicantes* of the Nativity. No
 feast occurs and no commemoration is made (research/context.md, occurrence
 section). Read and recorded on 16 December 2026 in the research stage
-(iteration 0) of proper-study run `1a232bf78b476838`. The study is in the
-ordinary appointed-text mode, not reference-only.
+(iteration 0) of proper-study run `1a232bf78b476838`; the Septuagint note and
+the English of the Preface and *Communicantes* were corrected and added on 23
+December 2026 in run `6ecfa939b7ba9a13`. The study is in the ordinary
+appointed-text mode, not reference-only.
 
 ## Provenance
 
@@ -283,10 +285,17 @@ counsel"
 Jerome, *Commentarii in Isaiam* III on 9:6, gives the Septuagint's Latin as
 *cujus principatus factus est super humerum ejus: et vocatur nomen ejus magni
 consilii nuntius* and says that the Seventy put *magni consilii Angelum*, which
-is not in the Hebrew, in place of the six names (research/scope.md 7). The
-registered Swete edition does not hold Isaiah, so no Greek transcription of the
-verse is bound here; Cyril of Alexandria's Greek commentary witnesses the title
-(*μεγάλης βουλῆς Ἄγγελος*).
+is not in the Hebrew, in place of the six names (research/scope.md 7). Swete's
+Greek (*The Old Testament in Greek* III, 3rd ed., 1905, printed p. 116 = PDF p.
+140, read on the page image; Isa 9:6 there) reads *οὗ ἡ ἀρχὴ ἐγενήθη ἐπὶ τοῦ ὤμου
+αὐτοῦ, καὶ καλεῖται τὸ ὄνομα αὐτοῦ Μεγάλης βουλῆς ἄγγελος*, with one title for
+the six names; his apparatus records other Greek copies that add the names after
+it
+(`artifact.swete.old-testament-in-greek.cambridge-vol-3-1905.toronto-pdf-149fac27`;
+verse text
+`artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg048.1st1k-grc1-aa37d126`).
+Cyril of Alexandria's Greek commentary witnesses the title too (*μεγάλης βουλῆς
+Ἄγγελος*).
 
 The Epistle otherwise agrees with Tit 2:11-15a in words; only its pointing
 differs (*magni Dei et Salvatóris* without the Clementine's comma). The
@@ -339,6 +348,29 @@ sentiámus, per quem*, a misprint of *ipsam* and *quam* that the English beside 
 - **Postcommunion** (p. 169): "MAY this communion, O Lord, cleanse us from sin
   and, by the intercession of the Blessed Virgin Mary, Mother of God, make us
   partakers of the heavenly remedy. Through the same."
+- **Preface of the Nativity** (p. 798 = PDF p. 797, read on the page image on 23
+  December 2026; the same words in
+  `passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-nativitate`):
+  "IT IS truly meet and just, right and available to salvation, that we should
+  always and in all places give thanks to Thee, O holy Lord, Father almighty,
+  eternal God, because by the mystery of the Word made flesh, from Thy brightness
+  a new light hath risen to shine on the eyes of our souls, in order that, God
+  becoming visible to us, we may be borne upward to the love of things invisible.
+  And therefore with the angels and archangels, with the dominions and powers,
+  with all the hosts of the heavenly army, we sing of Thy glory without end
+  saying:" The Latin beside it is *cum Thronis et Dominatiónibus*, "with thrones
+  and dominations"; "dominions and powers" is Lasance's variation.
+- **Communicantes, the proper head** (pp. 799-800 = PDF pp. 798-799, read on
+  the page images on 23 December 2026; the same words in
+  `artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-communicantes-heads-en-20261026-57552729`):
+  "Having communion in
+  and celebrating the most sacred day … on which the stainless virginity of
+  blessed Mary brought forth the Saviour of the world; venerating the memory in
+  the first place of the same glorious Mary, ever a virgin, mother of the same
+  Jesus Christ, our God and Lord," The page prints "(at the Christmas midnight
+  Mass only, night)" after "day", which 1 January does not use. Lasance goes on
+  "likewise of Thy blessed apostles"; the 1962 Canon names Saint Joseph first
+  (printed p. 305), which this older English does not have.
 
 The translations ledger takes the Collect's English from the Saturday Mass of
 Our Lady at p. 1403 (PDF 1422), read here: the same words, pointed "Our Lord
@@ -432,9 +464,10 @@ formulary. Nothing is composed.
   is the English printed for this formulary. The ledger's Septuagesima English
   renders the same Latin and is Lasance's too; whichever the study prints, it
   names its page.
-- **Preface and Communicantes.** Ordinary texts; Lasance prints them at its
-  p. 798, which this stage did not read. The study gives them in Latin with a
-  description, or in a registered English once one is read at its locus.
+- **Preface and Communicantes.** Ordinary texts; Lasance's English of the
+  Preface (p. 798) and of the *Communicantes* head (pp. 799-800), as above,
+  attributed and unaltered. Where the study's sense depends on *Thronis et
+  Dominatiónibus* or on *édidit* it explains the Latin.
 
 Lasance's Collect adds "evermore" and "in our behalf"; *ut ipsam pro nobis
 intercédere sentiámus* is "that we may feel her interceding for us". Lasance's
