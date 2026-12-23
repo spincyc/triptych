@@ -1,0 +1,1236 @@
+# Reusable-source dispositions for this leaf's research bindings
+# (proper-study-source-dispositions-v1). Each binding in
+# research/source-bindings.toml has one or more rows, pinned to the binding's
+# digest and, except for catalog-only leads, to its source's reviewed
+# fingerprint. Written on 2026-12-16 by the source-registration stage
+# (iteration 0) of proper-study run d970b2ffa223b599.
+#
+# Admitted rows name verified passages that already carry a canonical
+# Scripture edge in src/sources/commentary/fragment-loci/, except the Cyril
+# Sermon III passage on Luke 2:22-24, which this stage registered and mapped.
+# Deferred rows are the durable admission queue: the native locus read, the
+# candidate canonical extent in Vulgate numbering and the checks still missing.
+
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+numbering = "vulgate"
+
+[[sources]]
+id = "clementine-ecclus-3"
+binding_index = 1
+binding_sha256 = "4f51e8d7effaff3ccee00bd5bf643e03a322673262bf9728d8a9e0400892c796"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-26-ecclesiasticus-47e0c32c"
+source_fingerprint = "sha256:4684fa2aecac39a227241c498dc62c7533a1d2a760a7e2040f6ce6383ffa848e"
+locus = "Ecclesiasticus 3:1-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text of the first reading, principal set, used for textual control; Scripture, not commentary on it."
+
+[[sources]]
+id = "douay-ecclus-3"
+binding_index = 2
+binding_sha256 = "430fd067af9d14e140339570aea35ad31c65a8283885e6c9ac574ebc4e5c267a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-26-ecclesiasticus-c9d262f0"
+source_fingerprint = "sha256:3452d146cbe0f6865d02307cba892923e69b6ebdb18489b2dffee07628210ffb"
+locus = "Ecclesiasticus 3:1-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Douay-Rheims study translation of the first reading, principal set; Scripture, not commentary."
+
+[[sources]]
+id = "clementine-gen-15-21"
+binding_index = 3
+binding_sha256 = "792a65727ab0b086afa61cf33ce0ac14517e304022b571d9f7500ed481b6287e"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-01-genesis-aef47948"
+source_fingerprint = "sha256:5df2123b7aac068d93661dfff80cc9cd65231a5056a1e8688ade8551d006da79"
+locus = "Genesis 15:1-21; 21:1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text of the Year B first reading, used for textual control; Scripture, not commentary."
+
+[[sources]]
+id = "douay-gen-15-21"
+binding_index = 4
+binding_sha256 = "a69d5ee2e3c33b60165d069169d2365a933fdeb3c907640b6c04c1ed54332d5e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-01-genesis-4f9a0975"
+source_fingerprint = "sha256:aba8e34331af3fc19e272bdef11140f842ca4e75fb2d097f1c8211b637d4fe94"
+locus = "Genesis 15:1-21; 21:1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Douay-Rheims study translation of the Year B first reading; Scripture, not commentary."
+
+[[sources]]
+id = "clementine-pss-127-104"
+binding_index = 5
+binding_sha256 = "92a050801555ec62ddae1cac250ab3663b39b479225b13ccd97934a7d736146d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Psalms 127:1-6; 104:1-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text of both responsorial psalms, used for textual control; Scripture, not commentary."
+
+[[sources]]
+id = "douay-pss-126-127-104"
+binding_index = 6
+binding_sha256 = "ed31ff863f2abdb60ef36d49d3124b5457b6443c31ea605feaeb299b0452d02b"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Psalms 126:1-5; 127:1-6; 104:1-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Douay-Rheims study translation of both responsorial psalms, with Psalm 126 for context; Scripture, not commentary."
+
+[[sources]]
+id = "clementine-col-3"
+binding_index = 7
+binding_sha256 = "e38e770e677bb2a81df4250a8706420076faeaf35d92ec5653939eaf5427e592"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-58-colossians-f1d99c90"
+source_fingerprint = "sha256:06c3c5e04fba34cae98e1467242b5e3fc63bbef88a55a37845bf7527b33da821"
+locus = "Colossians 3:1-4:1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text of the second reading, principal set, and its Alleluia verse; Scripture, not commentary."
+
+[[sources]]
+id = "douay-col-3"
+binding_index = 8
+binding_sha256 = "8f7fa6d448f8dff6178f3cdb29a74571d321272d3eefa90508d31b62ac163286"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-58-colossians-d17592ce"
+source_fingerprint = "sha256:5cf6c513d39ffc83a9faab86e624dd181f93dfa845f96437b40365ff711ed0ca"
+locus = "Colossians 3:1-4:1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Douay-Rheims study translation of the second reading, principal set; Scripture, not commentary."
+
+[[sources]]
+id = "clementine-heb-1-11"
+binding_index = 9
+binding_sha256 = "2c675475125fb1de4397d6f2577fbe788dedc3e331b218b20c22d0a1bf49cede"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+locus = "Hebrews 1:1-4; 11:8-22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text of the Year B second reading and Alleluia verse; Scripture, not commentary."
+
+[[sources]]
+id = "douay-heb-1-11"
+binding_index = 10
+binding_sha256 = "80924e3acdc88aef1f48e60f43b122a2bf152347417eb012f68427c0eab95524"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+locus = "Hebrews 1:1-4; 11:8-22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Douay-Rheims study translation of the Year B second reading and Alleluia verse; Scripture, not commentary."
+
+[[sources]]
+id = "clementine-luke-2"
+binding_index = 11
+binding_sha256 = "78e039d917cd1699430e4e37f75bf31fa1eac128c9276dfdf2004ebe10ed4063"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke 2:8-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text of the Gospel and the Entrance antiphon; Scripture, not commentary."
+
+[[sources]]
+id = "douay-luke-2"
+binding_index = 12
+binding_sha256 = "6dc47d30627f310244bef57699c26709d0fb529764a8529c23fa9edcd293714e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke 2:8-52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Douay-Rheims study translation of the Gospel and the Entrance antiphon; Scripture, not commentary."
+
+[[sources]]
+id = "clementine-bar-3"
+binding_index = 13
+binding_sha256 = "1f88109418114c750cee41b32ddd4e1837120519424ff90691a90a8d61d15791"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-30-baruch-97262d58"
+source_fingerprint = "sha256:6a36235533263a567ac2fd0246f3ecb787151ea1055ecf5305291da9f135f71c"
+locus = "Baruch 3:9-38"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text of the Communion antiphon and its context; Scripture, not commentary."
+
+[[sources]]
+id = "douay-bar-3"
+binding_index = 14
+binding_sha256 = "914ca02853e4f356848f8344417be7e320d181d72e24c5175551334d18f943a2"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-30-baruch-a4b30a6f"
+source_fingerprint = "sha256:2a323e59a8601e5f1b4b53c3f3eaff859d4a4da95208242932541c7518e5b223"
+locus = "Baruch 3:9-38"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Douay-Rheims study translation of the Communion antiphon and its context; Scripture, not commentary."
+
+[[sources]]
+id = "nova-vulgata-luke-2"
+binding_index = 15
+binding_sha256 = "685ca4dbb97a35f01ffc48be3422cc02497bda92de476b02ab865fc0744f6945"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-lucam-e87c89af"
+source_fingerprint = "sha256:858c73da6f5bf5955bd4d37b71ee5f833d56bec82a5542eca489c4e6fe65fd96"
+locus = "Luke 2:16, 22, 33, 39-40"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Nova Vulgata state read by context resolution for the Gospel and the Entrance antiphon; textual control, not commentary."
+
+[[sources]]
+id = "nova-vulgata-pss-127-104"
+binding_index = 16
+binding_sha256 = "f131a61758d70b59a142a558f1ed0321c8829e80bd8b26ed50770c78f3d149a4"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-psalmorum-e508ed1c"
+source_fingerprint = "sha256:d7b77bb9bb036a5e365322b04439dbc2bd2d4f737ac7ed0a2e892a0533a3f8e9"
+locus = "Psalms 127:1-3; 104:1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Nova Vulgata state read by context resolution for both psalms; textual control, not commentary."
+
+[[sources]]
+id = "nova-vulgata-bar-3"
+binding_index = 17
+binding_sha256 = "dd1c331e72145845bb8b3f74b6b608a082eaa063ffcc09fd215d640fc960cca5"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-baruch-b09e9ca6"
+source_fingerprint = "sha256:f3bb183613f069c5cbdc759843f3e4abf360cae91ebdcb11fbcb61ad70bfeef3"
+locus = "Baruch 3:36-38"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Nova Vulgata state read by context resolution for the Communion antiphon; textual control, not commentary."
+
+[[sources]]
+id = "nova-vulgata-gen-15-21"
+binding_index = 18
+binding_sha256 = "b67df27b4210c3d2917dda4e489a8944e6c623d7d06af39cc8b25193452b63d4"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-genesis-c7a864d1"
+source_fingerprint = "sha256:7dcb430a782bf9f0eabffc447ba4b8e41943c8f381422e02251c57e66b774868"
+locus = "Genesis 15:1-4; 21:1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Nova Vulgata state read by context resolution for the Year B first reading; textual control, not commentary."
+
+[[sources]]
+id = "missale-romanum-2002"
+binding_index = 19
+binding_sha256 = "8a8e13c2c05c3c168afaa636992c9543c483597f5893654b8203c04f9a2151a2"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Missale Romanum, editio typica tertia (2002), the Holy Family formulary and Nativity Prefaces"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Latin typical edition read for the formulary's identity and orations; an official liturgical book, not Scripture commentary."
+
+[[sources]]
+id = "ordo-lectionum-1981"
+binding_index = 20
+binding_sha256 = "e3e6823287eab0b5fb710a2e5a25c3e71b133dd5dfe5dde05ef0cd311fa3fc2f"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "Ordo lectionum Missae (1981), no. 17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Latin Lectionary order read for the appointed readings and their bounds; an official liturgical book, not commentary."
+
+[[sources]]
+id = "usccb-calendar-2027"
+binding_index = 21
+binding_sha256 = "156f6abb13d9a1be14e98d7bc6516c4eba7410b33325399b46c23bd184407086"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "Liturgical Calendar for the Dioceses of the United States, 2027, printed p. 13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The official calendar read for the occurrence on 27 December 2026 and its readings; not commentary."
+
+[[sources]]
+id = "usccb-calendar-2026"
+binding_index = 22
+binding_sha256 = "da67df3e7d0665109614762c603050102c83b5d926d751298d7b8bc12461eee8"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+locus = "Liturgical Calendar for the Dioceses of the United States, 2026, printed p. 47"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The official calendar read for the same entry; not commentary."
+
+[[sources]]
+id = "usccb-readings-2026-12-14-state"
+binding_index = 23
+binding_sha256 = "42eb17711ecbafb19c182d7a3949f99688acbe5e7f8ff52930c94a91f35ceadd"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-14-page-for-2026-12-27.lectionary-17-02d10071"
+source_fingerprint = "sha256:561a7b1d0285ce9595f31caa916e983abda2ae30ebb14dbf33a17ce6399b0ab7"
+locus = "Daily Readings, 27 December 2026, state of 14 December 2026"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The normalized reader text of 14 December, reproduced exactly at source registration from the bytes of 16 December and read for the celebration, Lectionary number and citations; a currentness control, not commentary."
+
+[[sources]]
+id = "girm-us-chapter-ii"
+binding_index = 24
+binding_sha256 = "bfd5f4b67baaf6371fda15e4c48cbaeaad05bf6d397ffd128b35ca3da70efb85"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79"
+source_fingerprint = "sha256:eb396fc25dcbf8037b0c03a666f014687759ad37558268f963a4e9b567a50d11"
+locus = "General Instruction of the Roman Missal, United States edition, chapter II"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The General Instruction read for the parts of Mass; an official liturgical text, not commentary."
+
+[[sources]]
+id = "girm-us-chapter-vii"
+binding_index = 25
+binding_sha256 = "6bf08711d9917397665f12dd2aa1844b575b3c4a81605ac2b0a906e542328534"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-wayback-2026-06-13-e973bb8f"
+source_fingerprint = "sha256:d11e83592cd09bff2a5201e07275bfc8c7c6f983c6d0ed7525ac9d15659a9ab6"
+locus = "General Instruction of the Roman Missal, United States edition, chapter VII"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The General Instruction read for the choice of Mass and its parts; an official liturgical text, not commentary."
+
+[[sources]]
+id = "girm-us-chapter-viii"
+binding_index = 26
+binding_sha256 = "b6ab11b4d4005befd51b1b1a48a0bcff440f7a6646213989f7bcce9beb03aee6"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-wayback-2026-06-18-dbdf98d9"
+source_fingerprint = "sha256:6a1dbfe7a21b7cc79cf19d3847735f71b56961fbcdb866daf707244a835b8a0b"
+locus = "General Instruction of the Roman Missal, United States edition, chapter VIII"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The General Instruction read for the choice of readings and orations; an official liturgical text, not commentary."
+
+[[sources]]
+id = "ambrose-in-luc-2-53"
+binding_index = 27
+binding_sha256 = "37320a985e49b3c530c4ec111cc9af2d53922911aaf87be7d98f332135e32a35"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-53"
+source_fingerprint = "sha256:233008fa98a0b4a186c2aee52fec3355a7a0f38b0968efcc33f8fdd92420df62"
+locus = "Expositio evangelii secundum Lucam II.53"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:15-18, the Entrance antiphon's verse: the shepherds hasten, for no one seeks Christ sluggishly, and Mary gathers faith from them."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-53"]
+
+[[sources]]
+id = "ambrose-in-luc-2-55-csel"
+binding_index = 28
+binding_sha256 = "1b4e40453858d51578de8b816509e1ef8f61b4c2bc57ea8a6fd68abc9974b85a"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"
+source_fingerprint = "sha256:181e31a9ba7873dd519d014b2df2952e4229f67c6238beb7c3021c0553e15808"
+locus = "Expositio evangelii secundum Lucam II.55 (CSEL 32)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:21-24: made under the law to gain those under the law; the law a type; every male opening the womb fulfilled in him alone."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"]
+
+[[sources]]
+id = "ambrose-in-luc-2-56"
+binding_index = 29
+binding_sha256 = "01b182dce0401701be210cfc4f5232b94774a8fa536df7595af90e13a64f62b7"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-56"
+source_fingerprint = "sha256:f86f4876c8a268351608969a04b6782b46044638beb36f66e9c03052488cebc8"
+locus = "Expositio evangelii secundum Lucam II.56"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Migne text of the second paragraph of CSEL II.55, read to collate the quoted Latin: the law promised the Virgin's birth."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-56"]
+
+[[sources]]
+id = "ambrose-in-luc-2-57"
+binding_index = 30
+binding_sha256 = "0aee1fd4921e295b0a3e7e83cbc857292156509afcc50291ee0b0b70c6475d2b"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-57"
+source_fingerprint = "sha256:3cbfee86780fc782f4516349c3b0902ba3f38374956d8f3a59543f138a514b6f"
+locus = "Expositio evangelii secundum Lucam II.57"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:23: he alone opened the womb; collation of the third paragraph of CSEL II.55."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-57"]
+
+[[sources]]
+id = "ambrose-in-luc-2-58"
+binding_index = 31
+binding_sha256 = "e19f31ad7d26ce37bc2a59909bc8f1135806b8cc648436d1ab8402c2c1912ba8"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-58"
+source_fingerprint = "sha256:b9a5a03010f72399d1ecc360b9759ba11f085f8ec6d8aa1487e151ba6614bd4a"
+locus = "Expositio evangelii secundum Lucam II.58"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:25: every age and both sexes bear witness; Simeon awaits the promise."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-58"]
+
+[[sources]]
+id = "ambrose-in-luc-2-59"
+binding_index = 32
+binding_sha256 = "22850e660c4acaa7f83907f9fc453508222782bf1baad1690a93467adf3ac595"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-59"
+source_fingerprint = "sha256:8963b8cfccfb287fd72da19e6d4dbecfaabe9610469094d6556400da820d3b84"
+locus = "Expositio evangelii secundum Lucam II.59"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:28-29: let him who wishes release take the Word of God in his hands."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-59"]
+
+[[sources]]
+id = "ambrose-in-luc-2-60"
+binding_index = 33
+binding_sha256 = "411b144c7413b9d07f44cb2414049cc3b3a249bc6408b2751972bc8d163b6afa"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-60"
+source_fingerprint = "sha256:d076a275798ae15f340dd5e9ca04dda22f6222f2bfa010374427289baff5926f"
+locus = "Expositio evangelii secundum Lucam II.60"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:34: the Lord comes as judge to discern the merits of the just and the unjust (material disagreement on the fall and rising)."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-60"]
+
+[[sources]]
+id = "ambrose-in-luc-2-61"
+binding_index = 34
+binding_sha256 = "6d1dcc703f50457a5585e5f418d250839c6ab621004df1ed1ecdc398de3a8ebb"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-61"
+source_fingerprint = "sha256:140932f96c1078248cc822a15c22a825b73c1e9d057a0c5554e147587ae9b4bd"
+locus = "Expositio evangelii secundum Lucam II.61"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:35: neither letter nor history teaches that Mary died by the sword; the sword is the living word of God."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-61"]
+
+[[sources]]
+id = "ambrose-in-luc-2-62"
+binding_index = 35
+binding_sha256 = "8a22ccaf9272d2227962080aef981e4dc0f0e43fdb6d93b7aafd0a80c66ccb5c"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-62"
+source_fingerprint = "sha256:4081dc303baeaa7655c6c580e861efd779aa09775a6ac2de6bc3cc2a4f219dfe"
+locus = "Expositio evangelii secundum Lucam II.62"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:36-38: virgin, married woman and widow all prophesy."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-62"]
+
+[[sources]]
+id = "ambrose-in-luc-2-63"
+binding_index = 36
+binding_sha256 = "f3f057b3c0ec03ea392b9e941c1a5781f32a0173eee93944dd7ce16ca2b8efb6"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-63"
+source_fingerprint = "sha256:e025da90207cab6cf4ff4396410e6191795ce1ebc6322742c342c4d315a26b4b"
+locus = "Expositio evangelii secundum Lucam II.63"
+relationship = "analogue"
+disposition = "admitted"
+reason = "On Luke 2:42-46, outside the appointed Gospel; used only as support for the child filled with wisdom and grace."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-63"]
+
+[[sources]]
+id = "ambrose-de-interpellatione-4-16"
+binding_index = 37
+binding_sha256 = "22f2fd7954603985c029f7f6db502806ab290feb8c3b238951fc8bc5e0163a86"
+source_id = "passage.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.4.16"
+source_fingerprint = "sha256:98d8e4b8f30ef921fefcb95d8ae2540979a9bf1591366e8e7f69f9f0e08ba2c5"
+locus = "De interpellatione Iob et David IV.16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Names Mary, whose soul God's sword passes through and divides; support for Ambrose's reading of Luke 2:35."
+passage_ids = ["passage.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.4.16"]
+
+[[sources]]
+id = "ambrose-de-abraham-1-20"
+binding_index = 38
+binding_sha256 = "8c725c62c162b6dec752ad7a98c7130ed9f4616155a801a8366e56d5129a4dd7"
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.1.20"
+source_fingerprint = "sha256:d0abd12559a8775fc30a02276ef0c5731be8f4272ccaf4a90c433a38e584fb19"
+locus = "De Abraham I.20"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Genesis 15:4-5: the heir is Isaac and through him Christ; the stars a posterity."
+passage_ids = ["passage.ambrose.de-abraham.1845-migne-pl-14.1.20"]
+
+[[sources]]
+id = "ambrose-de-abraham-1-21"
+binding_index = 39
+binding_sha256 = "2dd9dc3899cc10ff0fd249b7c90e460970a22641de55d8403ac411434acc204a"
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.1.21"
+source_fingerprint = "sha256:c9b14dd60f485ac5af046a105da79078eeda8660f34fcc3506efa277c1b866ba"
+locus = "De Abraham I.21"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Genesis 15:6: Abraham believed that Christ would be his heir by taking a body, and sought no reason."
+passage_ids = ["passage.ambrose.de-abraham.1845-migne-pl-14.1.21"]
+
+[[sources]]
+id = "ambrose-de-abraham-2-48"
+binding_index = 40
+binding_sha256 = "28363edf710037cef879740b86017c8181b357a4c12e32e0a9e0f55e8e03cf97"
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.2.48"
+source_fingerprint = "sha256:1fb5832ba716fb324b1241f93333a5639a815c6119903c80d3527391cc240330"
+locus = "De Abraham II.48"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Genesis 15:2-6: Abraham desired the Church's free offspring and believed in the resurrection given to it."
+passage_ids = ["passage.ambrose.de-abraham.1845-migne-pl-14.2.48"]
+
+[[sources]]
+id = "bede-in-luc-1-luke-2-16-17"
+binding_index = 41
+binding_sha256 = "3153c733ace93c57e5c5dac4ab7922b81ecf920147a8d0262e3af427be47f3b9"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+locus = "In Lucae evangelium expositio I, on Luke 2:16-17 (wikitext line 185)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by research in scratch from bytes that matched the registered remote wikitext: the shepherds hasten, for Christ's presence is not to be sought sluggishly. Not admitted: the registered witness is remote and not indexable, and no passage record holds the comment. A fragment needs a passage on the library's tracked PL 92 text layer, collated with its page images."
+missing_criteria = ["tracked-text-controller", "page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 16, last_chapter = 2, last_verse = 17 }]
+
+[[sources]]
+id = "bede-in-luc-1-luke-2-22-40"
+binding_index = 41
+binding_sha256 = "3153c733ace93c57e5c5dac4ab7922b81ecf920147a8d0262e3af427be47f3b9"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-corpus-corporum-web-2026-07-25.wikisource-in-lucam-116db0ca"
+source_fingerprint = "sha256:a8214a57556d9412ed34e019cedb24cfaeaa8a7160276453c7b23875c0214805"
+locus = "In Lucae evangelium expositio I, on Luke 2:22-40 (wikitext lines 197-229; PL 92, cols. 341-348)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by research in scratch: neither Son nor mother needed the victims; the sign is faith in the cross; no history teaches that Mary died by the sword, which is grief at the passion; the distinction of words at 2:40. Not admitted for the same reasons; the comment runs lemma by lemma, so each block needs its own natural boundary."
+missing_criteria = ["tracked-text-controller", "page-image-collation", "verified-transcription", "natural-excerpt-boundary", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 22, last_chapter = 2, last_verse = 40 }]
+
+[[sources]]
+id = "bede-hom-1-6"
+binding_index = 42
+binding_sha256 = "74dff277637e6c17bacaf04c9779865160384ec31ef6af78f8175de51d878527"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+locus = "Homiliae evangelii I.6, In aurora Nativitatis (PL 94, OCR lines 2049-2175)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "On Luke 2:15-20, the shepherds' haste: let us hasten by progress in good works. Not admitted: the only held text is uncorrected OCR, a locating layer, and no passage record exists."
+missing_criteria = ["page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 15, last_chapter = 2, last_verse = 20 }]
+
+[[sources]]
+id = "bede-hom-1-15"
+binding_index = 42
+binding_sha256 = "74dff277637e6c17bacaf04c9779865160384ec31ef6af78f8175de51d878527"
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+locus = "Homiliae evangelii I.15, In Purificatione (PL 94, OCR lines 5247 and 5258-5571)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "On Luke 2:22-35: those who owed the law nothing submitted to it; Mary, above the law by privilege, was subject to it for an example of humility (quoting Ecclesiasticus 3:20, a supporting quotation that does not extend the extent); the sword the affect of the passion. Not admitted: uncorrected OCR with a misplaced column fragment at line 5247, and no passage record."
+missing_criteria = ["page-image-collation", "verified-transcription", "natural-excerpt-boundary", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 22, last_chapter = 2, last_verse = 35 }]
+
+[[sources]]
+id = "cyril-in-luc-sermon-3-luke-2-21"
+binding_index = 43
+binding_sha256 = "01fed16d7de8db5381db0e13343788940926bbd5afa3fbe8289480b5e8a27fcf"
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-3-luke-2-21"
+source_fingerprint = "sha256:f132503aa19db9c020a24126e02b219c995b0c023e6100d03f63aa7494d413fe"
+locus = "Commentary on Luke, Sermon III, on Luke 2:21"
+relationship = "analogue"
+disposition = "admitted"
+reason = "On Luke 2:21, the verse before the appointed Gospel: the Lawgiver is subject with us to his own law."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-3-luke-2-21"]
+
+[[sources]]
+id = "cyril-in-luc-sermon-3-luke-2-22-24"
+binding_index = 44
+binding_sha256 = "2e6ddf84f6070ad0d14a5a44a1d380055e6998583e4ebb74d4a11e0d0ae3a065"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+locus = "Commentary on Luke, Sermon III, on Luke 2:22-24 (lines 159-161 from note 25)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bound at the artifact by research and admitted at source registration as a new verified passage with its canonical edge: the Son coeternal with the Father submits to the measure of human nature and offers the firstborn's turtles or doves; truth and types meet."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-3-luke-2-22-24"]
+
+[[sources]]
+id = "cyril-in-luc-sermon-3-luke-2-22-23-mai"
+binding_index = 44
+binding_sha256 = "2e6ddf84f6070ad0d14a5a44a1d380055e6998583e4ebb74d4a11e0d0ae3a065"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+locus = "Commentary on Luke, Sermon III, line 159, the two sentences before note 25"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Word presented in human nature and numbered by the shadow of the law among the firstborn, which research cites for Reading 1. Payne Smith's note 25 places the resumption of Aubert's text after these sentences, so they stand with the paragraphs he received from Mai's manuscript E and not from Aubert (note 23); the admitted passage beside this row stops short of them. Their attribution to Cyril rests on Payne Smith's reception and has not been checked against the Greek."
+missing_criteria = ["source-attribution", "original-language-text", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 22, last_chapter = 2, last_verse = 23 }]
+
+[[sources]]
+id = "cyril-in-luc-sermon-4"
+binding_index = 45
+binding_sha256 = "4399f97164c1836bd111fa0aabc9eb42dd2b69974ebf0b558b2853f4c6d07ec6"
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-4"
+source_fingerprint = "sha256:1c17f9353d2030a08638015ee1a31c67369380c96250c8f381d60855b98a2e63"
+locus = "Commentary on Luke, Sermon IV"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:25-35: unbelievers fall on the stone and believers rise; the sign is the cross; the sword the pain of seeing him crucified."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-4"]
+
+[[sources]]
+id = "cyril-in-luc-sermon-5-opening"
+binding_index = 46
+binding_sha256 = "6ee733f1951ea3d1971685457778335b112d713e510ed1451d6e6fc69cbe5600"
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-5-opening"
+source_fingerprint = "sha256:9fe767626e4375c6aa570532910c4851b02bef7532912e6e0df80ed1c734aa54"
+locus = "Commentary on Luke, Sermon V, opening"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:40 and 2:52: growth belongs to the human nature; the Word shows his wisdom by degrees."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-5-opening"]
+
+[[sources]]
+id = "zacynthius-scholium-083-1"
+binding_index = 47
+binding_sha256 = "18c95fab3b768de6783d418c852ac26efd1a31500dfbd7de2aa3516781bcc534"
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-083-1"
+source_fingerprint = "sha256:5e92b5967d0e7956ea360a56335ef2f08a3f0a5b0c57368d9769035dcd1d390f"
+locus = "Codex Zacynthius, scholium 083-1 (Titus of Bostra)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:22: he was clean not by cleansing; the offering for one who needed none. Support only."
+passage_ids = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-083-1"]
+
+[[sources]]
+id = "zacynthius-scholium-083-2"
+binding_index = 48
+binding_sha256 = "012f00d7be1d8882ed68482309663e0f4aca3c6e4b5705733dd67008fb6a4f38"
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-083-2"
+source_fingerprint = "sha256:8810258ac7b0091cc3017fd5eca9d368709f73fe9194f1cc4304052435c6b0d6"
+locus = "Codex Zacynthius, scholium 083-2 (Cyril)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:22: a virgin needs no purification."
+passage_ids = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-083-2"]
+
+[[sources]]
+id = "zacynthius-scholium-086-1"
+binding_index = 49
+binding_sha256 = "8eb629e68c0b911f2645d1a82fcb17c3b498107541f53cd91178254c2d04801d"
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-086-1"
+source_fingerprint = "sha256:7064b5b001e1a0efd273268b785214426cf397e41a186fe9032aeca9d8b5386d"
+locus = "Codex Zacynthius, scholium 086-1 (Basil, Epistle 260)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:34: the same persons fall and rise, the worse falling and the better rising (material disagreement)."
+passage_ids = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-086-1"]
+
+[[sources]]
+id = "zacynthius-scholium-086-2"
+binding_index = 50
+binding_sha256 = "ea473be291b40ec5014b6b8ee9e9e0fc9f5be1f3221bf222b94f91be0549c984"
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-086-2"
+source_fingerprint = "sha256:d9234562a363937bce3ccc090321363350b998044d1f91cc14b275f0eb76cda8"
+locus = "Codex Zacynthius, scholium 086-2 (Cyril)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:34: the stone of stumbling; unbelievers fall."
+passage_ids = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-086-2"]
+
+[[sources]]
+id = "zacynthius-scholium-086-3"
+binding_index = 51
+binding_sha256 = "8f75ab0f0bf9f6d373f90a5f593b0b331c2c0475ab7c08b3d301fe9074639d50"
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-086-3"
+source_fingerprint = "sha256:d06d91b56340d6ca5988281cb126c807b457c4c9b81fda90596e6457714e28fe"
+locus = "Codex Zacynthius, scholium 086-3 (Cyril)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:34: the sign contradicted is the cross."
+passage_ids = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-086-3"]
+
+[[sources]]
+id = "zacynthius-scholium-087-1"
+binding_index = 52
+binding_sha256 = "869662194ea1680eca488b97fe79bf64f877f0f06591e7bc2ebdd8a54f6b4ae7"
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-087-1"
+source_fingerprint = "sha256:9d5a3f6021662fca75f864f8741581d0ece3ffc19264bbcdad238f9feeb87b62"
+locus = "Codex Zacynthius, scholium 087-1 (Basil, Epistle 260)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:35: the sword is the testing word; at the passion a doubt would pass through Mary's soul."
+passage_ids = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-087-1"]
+
+[[sources]]
+id = "zacynthius-scholium-087-2"
+binding_index = 53
+binding_sha256 = "b7cca74afbee9631639a4d8517de0820f76d305ae3b6e664a3b76881e1edd281"
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-087-2"
+source_fingerprint = "sha256:0507c0a22bb1f4234b5285c45f8c941f384ba6ab8bdd1fefba5f51242b6c99e4"
+locus = "Codex Zacynthius, scholium 087-2 (Cyril)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:35: the sword is the temptation, or the passion itself."
+passage_ids = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-087-2"]
+
+[[sources]]
+id = "zacynthius-scholium-088-1"
+binding_index = 54
+binding_sha256 = "ffb66e4d4d85699ce3c533754113640129fedf6404e894e95571df59aaafe051"
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-088-1"
+source_fingerprint = "sha256:33a706a76bcc5f4ecf578d7019485cfb6dd1b1fddfd5e65503924237909c4c6c"
+locus = "Codex Zacynthius, scholium 088-1 (Basil, Epistle 260)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Luke 2:35: after the passion a swift healing would confirm her faith."
+passage_ids = ["passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-088-1"]
+
+[[sources]]
+id = "augustine-de-consensu-2-2-7"
+binding_index = 55
+binding_sha256 = "70af91f52f6ca57efae3b628c399ad2690b42c8b4b1e6ac72ac177143bd8ac9a"
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-2-7"
+source_fingerprint = "sha256:84fff64f5bfeec355f1a4a47350534e25aa02e94b72d761bc4b3e526feff88a9"
+locus = "De consensu evangelistarum II.2-7, read at II.2-3"
+relationship = "analogue"
+disposition = "admitted"
+reason = "Augustine expounds the two genealogies; at II.2-3 he notes that Luke calls Mary and Joseph parents and Joseph father, which this study uses for Luke 2:33."
+passage_ids = ["passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-2-7"]
+
+[[sources]]
+id = "augustine-civ-16-23"
+binding_index = 56
+binding_sha256 = "daa2fdf6b1b3690cd5938a866ab65d7b71b3b303760974c0a745b8a635bdde80"
+source_id = "passage.augustine.de-civitate-dei.dods-1871.16.23"
+source_fingerprint = "sha256:c74f01b9397a7d799f61fb889e2655776901d9995bb800f25f5c5c79aff6c568"
+locus = "De civitate Dei XVI.23"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Genesis 15:1-6: the stars and the posterity; faith reckoned before circumcision."
+passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.16.23"]
+
+[[sources]]
+id = "augustine-civ-16-31"
+binding_index = 57
+binding_sha256 = "41eda7cdb25eecaa1944ef9bba4f968bb38f19ae258e7402c3dafb4b98ba1e45"
+source_id = "passage.augustine.de-civitate-dei.dods-1871.16.31"
+source_fingerprint = "sha256:0a882938aaa0a1378667a74b603b8387de71ead7a9a88dfa8ef1b2925aa49294"
+locus = "De civitate Dei XVI.31"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Genesis 21:1-6: Isaac named for laughter, Sarah's laughter of joy."
+passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.16.31"]
+
+[[sources]]
+id = "augustine-civ-16-32"
+binding_index = 58
+binding_sha256 = "eecceb2e1a9e41f4ed122761f8974002ccfebaebad3b6ac3c28652b9b0705576"
+source_id = "passage.augustine.de-civitate-dei.dods-1871.16.32"
+source_fingerprint = "sha256:891823996fdafa59b212207834b235a18828121f63c5b0406621347b3b53e869"
+locus = "De civitate Dei XVI.32"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On the sacrifice of Isaac and Hebrews 11:17-19: Abraham believed his son would rise; the ram caught by the horns is Christ."
+passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.16.32"]
+
+[[sources]]
+id = "augustine-civ-18-33-baruch"
+binding_index = 59
+binding_sha256 = "5677d3af97eb5b19b3802f3e4825c0e8e42ff870b8644a39f83a9ce90e999aff"
+source_id = "passage.augustine.de-civitate-dei.dods-1871.18.33-baruch"
+source_fingerprint = "sha256:5851db53c73fc833660bc927e97346de915bd1c4d7c31ef78d964af760d661de"
+locus = "De civitate Dei XVIII.33"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Baruch 3:36-38 cited among the prophecies of Christ; the Communion antiphon's verse."
+passage_ids = ["passage.augustine.de-civitate-dei.dods-1871.18.33-baruch"]
+
+[[sources]]
+id = "augustine-en-ps-127-1"
+binding_index = 60
+binding_sha256 = "23ba2eb8a804157dbb79870647e33dbf55603efb8871f5805ff8d80e44c2a980"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.1"
+source_fingerprint = "sha256:fecb4844f21cb553fac81532107029d0c0edc2c4031377a71d603f82c48882a5"
+locus = "Enarrationes in Psalmos 127.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Blessedness understood in the Body of Christ. Psalm 128, ecclesial sense (material disagreement)."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.1"]
+
+[[sources]]
+id = "augustine-en-ps-127-2"
+binding_index = 61
+binding_sha256 = "04f4879e4c520d3197fa6fbaca79edbcc9f1b8ff7f975d8e1c66b6fe8d8fd64e"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.2"
+source_fingerprint = "sha256:2ff3679fc04a2e86331da236e1ac6d092eae22c4d09e27ae3bd6b6ff5b58bdff"
+locus = "Enarrationes in Psalmos 127.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The many who fear the Lord are one in Christ. Psalm 128, ecclesial sense (material disagreement)."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.2"]
+
+[[sources]]
+id = "augustine-en-ps-127-3"
+binding_index = 62
+binding_sha256 = "28d9d28133ab1dab1a52552d6dbb092ad1db3cf9166cb6d7d19e64c9d6b33914"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.3"
+source_fingerprint = "sha256:ddbc3b72989c87d362d74f32fa1ce8f4cad82ee598c42d413b4132b4bee0b941"
+locus = "Enarrationes in Psalmos 127.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Eating the labours of thy fruits: hope and attainment. Psalm 128, ecclesial sense (material disagreement)."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.3"]
+
+[[sources]]
+id = "augustine-en-ps-127-4"
+binding_index = 63
+binding_sha256 = "4da9c40d135b22be1f46aa58deacf7a6a479e53112d02d22dd0cc54a0c6a61af"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.4"
+source_fingerprint = "sha256:a51345b5f99109f4b6adf02dc5adc9dc5833f5e0db4d7396d17bd22a9e78a529"
+locus = "Enarrationes in Psalmos 127.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Thy wife is the Church; the sides of the house are those who cling to Christ. Psalm 128, ecclesial sense (material disagreement)."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.4"]
+
+[[sources]]
+id = "augustine-en-ps-127-5"
+binding_index = 64
+binding_sha256 = "6910de2de7c60c0f3a11d3cf4da9c543fb2ae2c346401d0f165a38ba84686d10"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.5"
+source_fingerprint = "sha256:90cf90276f0ab6311eec7022a4f9595b5f4ee348e09449ee8f999de34fdee317"
+locus = "Enarrationes in Psalmos 127.5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The wife and the children are the same; Mary among the sides of his house because she heard the word and kept it. Psalm 128, ecclesial sense (material disagreement)."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-127.5"]
+
+[[sources]]
+id = "augustine-en-ps-104-1"
+binding_index = 65
+binding_sha256 = "accde3c7ca87d1e9de8b6235c865738ff6851f649ee5bf24b652b040d93dcd3d"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.1"
+source_fingerprint = "sha256:0a2bf4e650f4f0e5b5538e80b0dc2afcbd3d6c8ef620e945f77227e7819c64fd"
+locus = "Enarrationes in Psalmos 104.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Confession as praise; his works among the Gentiles. Psalm 105, Year B response and strophes."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.1"]
+
+[[sources]]
+id = "augustine-en-ps-104-2"
+binding_index = 66
+binding_sha256 = "8a05745c53b5fafd7125032d29722c16964725b76072e1fec63c190dc92ef662"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.2"
+source_fingerprint = "sha256:7c256a57788344f479360c75e6b91dfd57dac08ee5228effa85eabd88d883f9c"
+locus = "Enarrationes in Psalmos 104.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Sing by word and play by deed. Psalm 105, Year B response and strophes."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.2"]
+
+[[sources]]
+id = "augustine-en-ps-104-3"
+binding_index = 67
+binding_sha256 = "f98006a54758e18e5083252466f949a24550a0e8e42cfc471fd75643bb43c4f9"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.3"
+source_fingerprint = "sha256:494796f1e7e5cdf4f2e24ed015ee6af579d750c5fed1733d06c60884e9aa7914"
+locus = "Enarrationes in Psalmos 104.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Seek his face evermore: faith has found him, hope still seeks. Psalm 105, Year B response and strophes."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.3"]
+
+[[sources]]
+id = "augustine-en-ps-104-4"
+binding_index = 68
+binding_sha256 = "491a8090ae0299dd6bc03d07b036b4758dfb5961347f385fdc385e81a61264d5"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.4"
+source_fingerprint = "sha256:1c69504abb492895f75e8417e043674fafaf7a0a89da766f6d561e4bb0fa92cd"
+locus = "Enarrationes in Psalmos 104.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The God of Abraham, Isaac and Jacob. Psalm 105, Year B response and strophes."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.4"]
+
+[[sources]]
+id = "augustine-en-ps-104-5"
+binding_index = 69
+binding_sha256 = "99ca6ba0d21de6d216f3b41a12a67acaa10cef554784bf8faf20927683ce46ae"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.5"
+source_fingerprint = "sha256:be293331879d58e7592993c339cd395c000066e7a3a866fb4fb2c9e296357597"
+locus = "Enarrationes in Psalmos 104.5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The seed of Abraham; the Church in all the world. Psalm 105, Year B response and strophes."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.5"]
+
+[[sources]]
+id = "augustine-en-ps-104-6"
+binding_index = 70
+binding_sha256 = "d9c72b7482459ac063f932358c2d6ed72929c48c9299fe23afcdd0847f4254c7"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.6"
+source_fingerprint = "sha256:0b5cc6d5ea2cba15a6b58ca4efc206768763a2a26da222b4d4044bee6f8b76bd"
+locus = "Enarrationes in Psalmos 104.6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "How a covenant over Canaan can be everlasting. Psalm 105, Year B response and strophes."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-104.6"]
+
+[[sources]]
+id = "hilary-tract-ps-127"
+binding_index = 71
+binding_sha256 = "66484a85b27dabe1afdd7ecff212581d83e69ec97d6e8da7e64c41f3bc8861ac"
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-127"
+source_fingerprint = "sha256:b1f547613dbbaacc76f6c4ffac739f3ffa612d856715260ae83e75e221025664"
+locus = "Tractatus super Psalmos 127"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 127 (128): the fear of the Lord is never alone in Scripture; domestic blessings cannot be the whole blessedness, as Abraham and Jacob show."
+passage_ids = ["passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-127"]
+
+[[sources]]
+id = "chrysostom-expositio-ps-127-3"
+binding_index = 72
+binding_sha256 = "8549fe0a46a101a20c3f8fb89b0d43816798c8c5d9f5766025b61900792fa4cc"
+source_id = "passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-claude.127-3"
+source_fingerprint = "sha256:9a0f8cd0ae1b3bd11d1a8b504d799dfd28e0eb24eb9592d99e688900a0ccc528"
+locus = "Expositio in Psalmos 127.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Psalm 127 (128):2-5: the household's goods are additions for those still led by sense; the reward of fearing God is the fear itself."
+passage_ids = ["passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-claude.127-3"]
+
+[[sources]]
+id = "chrysostom-hom-col-8"
+binding_index = 73
+binding_sha256 = "bba74b518f701def58400465f0d8425002a7327ef2fa7e0a50098dd05362ce51"
+source_id = "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.homily-08"
+source_fingerprint = "sha256:acdf7b8bb1e999935abd777b89bbbc847af61e99a13c80b7056e0f8c777fa587"
+locus = "Homiliae in epistulam ad Colossenses 8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Colossians 3:5-15: put on as God's elect; forgive as Christ forgave; charity the bond; the peace of God as umpire."
+passage_ids = ["passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.homily-08"]
+
+[[sources]]
+id = "chrysostom-hom-col-9"
+binding_index = 74
+binding_sha256 = "1185f66d6b8454e18a14714430c595dd9e5918714a8b475f1e3c64052d8ce190"
+source_id = "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.homily-09"
+source_fingerprint = "sha256:1dce3eb94ee683291386161c1a54f188b76c7fd1494298ab7ae4bddfd026268e"
+locus = "Homiliae in epistulam ad Colossenses 9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Colossians 3:16-17: psalms for the household; do all in the Lord's name, giving thanks."
+passage_ids = ["passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.homily-09"]
+
+[[sources]]
+id = "chrysostom-hom-col-10"
+binding_index = 75
+binding_sha256 = "579fcf748888882a4e84d6157ba7ea3fbc760cc4a0d7bc6cca4e3932bf9c5143"
+source_id = "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.homily-10"
+source_fingerprint = "sha256:852467544520617c0e23374ead2b5c16d6625ba4ab3828c734a0cd9f24b431b3"
+locus = "Homiliae in epistulam ad Colossenses 10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Colossians 3:18-4:4: the reciprocal duties of wives and husbands, children and fathers."
+passage_ids = ["passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.homily-10"]
+
+[[sources]]
+id = "aquinas-super-col-3-l4-english"
+binding_index = 76
+binding_sha256 = "6c22d8444323af610da725adcffddc5b3c688c166552f2ca7fb844ca140809df"
+source_id = "passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-thompson-english.3.4"
+source_fingerprint = "sha256:c4b2e09f8310c424fa3a32c0a99e267efc2a4fde7b2e15fb5d6be48c9f87f331"
+locus = "Super Colossenses cap. 3 l. 4 (Thompson English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Colossians 3:18-21: charity perfects the law of nature; lest children be discouraged."
+passage_ids = ["passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-thompson-english.3.4"]
+
+[[sources]]
+id = "aquinas-super-col-3-l4-latin"
+binding_index = 77
+binding_sha256 = "13cf6fb6e71fa14b2caf5429524e2bac3182a2030adafee2d3847b5df8b51eb2"
+source_id = "passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-marietti-1929-latin.3.4"
+source_fingerprint = "sha256:87578300254539c8b813d903b18e295046ecf6b692af4144a4b64130259926ab"
+locus = "Super Colossenses cap. 3 l. 4 (Marietti Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin read to check the English at 3:21: ut non pusillo animo fiant."
+passage_ids = ["passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-marietti-1929-latin.3.4"]
+
+[[sources]]
+id = "chrysostom-hom-heb-23"
+binding_index = 78
+binding_sha256 = "87d2a55f3496f6f6178d7b0f793b8315b4cf68a6aa4d2f4cb24f1103d4bac16d"
+source_id = "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-23"
+source_fingerprint = "sha256:a4d104f01da62c86d2d1e80126ca3a74cbea6cbec4b9f4e9d742e8d0ab386fbd"
+locus = "Homiliae in epistulam ad Hebraeos 23"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Hebrews 11:7-12: by faith Sarah herself; her laughter of unbelief and her fear of faith."
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-23"]
+
+[[sources]]
+id = "chrysostom-hom-heb-25"
+binding_index = 79
+binding_sha256 = "33718c26e8d18a57b3b109139938b425b633b068f0ed4f5bb4f021dc7d26e29b"
+source_id = "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-25"
+source_fingerprint = "sha256:f2a3c48f670732b3685ccca98cd528f90b5de2a9c477857253af1951e2dfdee1"
+locus = "Homiliae in epistulam ad Hebraeos 25"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Hebrews 11:17-19: Abraham did not measure God's power by reasoning; in a figure, by the ram slain in Isaac's stead."
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-25"]
+
+[[sources]]
+id = "aquinas-super-heb-11-l4"
+binding_index = 80
+binding_sha256 = "eed934fef7cadcbf1c7cae266153ee9095c18e800044531aef1c8d70aaa9d637"
+source_id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che11-html-66e8bbc4"
+source_fingerprint = "sha256:6dbb3726e364676f6665ed18b924d573f3e376931030be1a8bbcff247a625008"
+locus = "Super Hebraeos cap. 11 l. 4 [87969] (Corpus Thomisticum)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Read by research in scratch from bytes that matched the registered restricted record: Abraham believed God could raise the dead; in parabola, that is, a figure of Christ to come, the ram the humanity on the cross, Isaac the divinity. The lecture runs from Hebrews 11:13 to 11:19; the next begins at 11:20. Not admitted: the only held witness is restricted with no redistribution basis, and no passage record exists."
+missing_criteria = ["publishable-controller", "passage-record"]
+scripture_extents = [{ token = "Heb", first_chapter = 11, first_verse = 13, last_chapter = 11, last_verse = 19 }]
+
+[[sources]]
+id = "chrysostom-hom-gen-36"
+binding_index = 81
+binding_sha256 = "7fa76933082a2cdbaa96cd2ff550e6f0ea732de321449a3cea6d23b9ab4a669a"
+source_id = "passage.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-english-from-greek.homily-36"
+source_fingerprint = "sha256:fd8edc6aebb892d350bd6191d62e86b5c0d1d346b8f2d5f1d9d877165974c4ce"
+locus = "Homiliae in Genesim 36"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Genesis 15:1-6: faith takes courage in the power of him who promised."
+passage_ids = ["passage.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-english-from-greek.homily-36"]
+
+[[sources]]
+id = "chrysostom-hom-gen-45"
+binding_index = 82
+binding_sha256 = "a8de0f14d6cfa0b073ef1ab6452174cd0ac244f5dfcfd82dd164d976bb6c7d8c"
+source_id = "passage.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-english-from-greek.homily-45"
+source_fingerprint = "sha256:f1b2cf4b1c81eda02540e057a88e0c7d6db473d0da549405ca4b65fa6b70cf43"
+locus = "Homiliae in Genesim 45"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Genesis 20 and 21:1-5: what nature forbade, grace accomplished in Sarah."
+passage_ids = ["passage.john-chrysostom.homiliae-in-genesim.migne-reading-room-pg53-54-english-from-greek.homily-45"]
+
+[[sources]]
+id = "lapide-ecclus-3-3"
+binding_index = 83
+binding_sha256 = "c24b9440227c92fefcbd5e8817cbf3be21941f31e153ecba5f007882bc0c4091"
+source_id = "passage.cornelius-a-lapide.commentarius-in-ecclesiasticum.lapide-org-claude.chapter-3-verse-3"
+source_fingerprint = "sha256:9473a42949e968fb35def81180177b73dcd05101b954adf0ba2dc02642a111f1"
+locus = "Commentarius in Ecclesiasticum 3:3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "God transferred his honour to parents as his vicars. Support for the first reading."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-ecclesiasticum.lapide-org-claude.chapter-3-verse-3"]
+
+[[sources]]
+id = "lapide-ecclus-3-4-5"
+binding_index = 84
+binding_sha256 = "29f7e5b42062d2e3755f49a75ad1c9cc290e69dbae3d1b0fc1e183c2fc08621a"
+source_id = "passage.cornelius-a-lapide.commentarius-in-ecclesiasticum.lapide-org-claude.chapter-3-verse-4-5"
+source_fingerprint = "sha256:be0335db07f3494154fec250ba6dbfd8c32ae996cebb73b2a470281238fba496"
+locus = "Commentarius in Ecclesiasticum 3:4-5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Keeps Qui diligit Deum and reports the Syriac on the honouring of a father; textual witness for Sirach 3 (material disagreement 1)."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-ecclesiasticum.lapide-org-claude.chapter-3-verse-4-5"]
+
+[[sources]]
+id = "lapide-ecclus-3-16"
+binding_index = 85
+binding_sha256 = "38da3a53d16b9814e71f45ce9fce609a8bcfc394b5ab008807603c657516c656"
+source_id = "passage.cornelius-a-lapide.commentarius-in-ecclesiasticum.lapide-org-claude.chapter-3-verse-16"
+source_fingerprint = "sha256:1fc516a4f7b82215c1a016a42b5385884f682ee4f4a66358317ccb3a4935cf84"
+locus = "Commentarius in Ecclesiasticum 3:16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The mother's sin patiently borne; support and textual witness for Sirach 3."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-ecclesiasticum.lapide-org-claude.chapter-3-verse-16"]
+
+[[sources]]
+id = "lapide-bar-3-38"
+binding_index = 86
+binding_sha256 = "459fba86dd84b26dcf0fbe648a133e1e732f61662953863f50664e8a86305940"
+source_id = "passage.cornelius-a-lapide.commentarius-in-prophetiam-baruch.lapide-org-claude.chapter-3-verse-38"
+source_fingerprint = "sha256:cbedbe8df744ebabb36ec22cda2c1144fc77732b288c7afd96e6f0b3d7ecd9d4"
+locus = "Commentarius in prophetiam Baruch 3:38"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "God seen in the flesh, against the reading of Sinai. Support only."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-prophetiam-baruch.lapide-org-claude.chapter-3-verse-38"]
+
+[[sources]]
+id = "challoner-note-bar-3-38"
+binding_index = 87
+binding_sha256 = "c5ae5f4668a2897c55b22bab02d5453236b9f4d74d7e4f4bc892b8457f1ccbb0"
+source_id = "passage.richard-challoner.old-testament-annotations.gutenberg-1581.bar-3-38"
+source_fingerprint = "sha256:c72ffb8b9e056c7eb531cd407a8594abcf318959d585a54b3548827bc1c67351"
+locus = "Douay-Rheims annotation on Baruch 3:38"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "By the mystery of the incarnation; prophets speak of things to come as past. Support only."
+passage_ids = ["passage.richard-challoner.old-testament-annotations.gutenberg-1581.bar-3-38"]
+
+[[sources]]
+id = "challoner-note-luke-2-34"
+binding_index = 88
+binding_sha256 = "a90673750e4522e6cfc1eb1a38fb23d46d3f52b04a781a3d006d7c40c3b78a89"
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.luke-2-34"
+source_fingerprint = "sha256:c777c39635022e5ab209fe191c71c4498c295086d6ef0697e8a70cef0dc70dbd"
+locus = "Douay-Rheims annotation on Luke 2:34"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ruin to the wilfully blind, resurrection to those who believe. Support only."
+passage_ids = ["passage.richard-challoner.new-testament-annotations.gutenberg-1581.luke-2-34"]
+
+[[sources]]
+id = "gueranger-ly-purification-gospel"
+binding_index = 89
+binding_sha256 = "550c1e59c18637c30650cc9af0a5bb15385c56de9f1146fcce3e85c37f2b4531"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-djvu-text-9996de6d"
+source_fingerprint = "sha256:e36ea495e4314c86beee45f0cec38a335f90d8508a424bfa57d0527d7c5a4b7f"
+locus = "The Liturgical Year, vol. 3 (Duffy, 1868), 2 February, The Purification, Mass, after the Gospel, printed p. 547 (OCR lines 38936-38957)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Read by research and again at source registration: after the Purification Gospel, Luke 2:22-32, Gueranger writes of admiration at the fidelity of the Child and his Mother to the Law and of the desire to be presented to our Creator. Not admitted: the held text is an uncorrected optical layer and no passage record exists."
+missing_criteria = ["page-image-collation", "verified-transcription", "passage-record"]
+scripture_extents = [{ token = "Luke", first_chapter = 2, first_verse = 22, last_chapter = 2, last_verse = 32 }]
+
+[[sources]]
+id = "missal-1922-holy-family-orations"
+binding_index = 90
+binding_sha256 = "8c71a1f0e2dca9b4404948750181fbb3af445c892a5905736ae3c829f5bd679e"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.holy-family-orations"
+locus = "Missale Romanum (Tours: Mame, 1922), printed pp. 500-502, the 1921 Holy Family orations"
+relationship = "lead"
+disposition = "lead"
+reason = "Located by research and not read: whether the present Prayer over the Offerings and Prayer after Communion revise the 1921 Secret and Postcommunion is left for the shared owner. Not commentary on Scripture in any case."
+
+[[sources]]
+id = "origen-hom-luc-13"
+binding_index = 91
+binding_sha256 = "51337762b3f76615cfd24ff8a65a030a43b90bcc57228471ce19f1726cc46bc2"
+source_id = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.13"
+locus = "Homiliae in Lucam 13"
+relationship = "lead"
+disposition = "lead"
+reason = "Listed by discover for Luke 2:16 and not read; Origen carries recorded censures and could supply only structural or contextual evidence. No claim rests on it."
+
+[[sources]]
+id = "ambrosiaster-quaestio-77"
+binding_index = 92
+binding_sha256 = "dad6737132545d082eb1aaff79688fd1145cfa6b37ceee15cdb3606bf3b3561c"
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-077"
+locus = "Quaestiones Veteris et Novi Testamenti 77"
+relationship = "lead"
+disposition = "lead"
+reason = "Listed by discover for Luke 2:34-35 and not read; what it says of the sword is unknown here."
+
+[[sources]]
+id = "theodoret-in-baruch-3-36-38"
+binding_index = 93
+binding_sha256 = "203eed9adaff84065e0c744e6649551d87c1308dc41f66f7b9c85bf51d1a482c"
+source_id = "passage.theodoret-of-cyrus.commentarius-in-ieremiam-baruch-et-lamentationes.2026-sophia-scriptura-pg81-greek.103-36"
+locus = "Commentarius in Ieremiam, Baruch et Lamentationes, on Baruch 3:36-38 (PG 81; passage locus 103.36)"
+relationship = "lead"
+disposition = "lead"
+reason = "Listed by discover for the Communion antiphon's verse and not read; Theodoret carries a recorded censure, and Lapide names him among readers of the verse as of the incarnation, which this study does not test."
+
+[[sources]]
+id = "bellarmine-ps-104-7-8"
+binding_index = 94
+binding_sha256 = "23ace0c5a71cfd5810534fa8c3a70fda541dd6a57357d7105b4a8379af2805f9"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-104-explanation-7-8"
+locus = "Explanatio in Psalmos, Psalm 104, explanation 7-8"
+relationship = "lead"
+disposition = "lead"
+reason = "Listed by the fragment loci for the response's verses and not read; no reading depends on it."
+
+[[sources]]
+id = "ambrose-hexameron-5-62"
+binding_index = 95
+binding_sha256 = "493ae670c15c12aa243dfcacd45bd067e7bf402e88f5916d6368d415d8d85d35"
+source_id = "passage.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1.5.62"
+locus = "Hexameron V.62"
+relationship = "lead"
+disposition = "lead"
+reason = "Listed by discover for Luke 2:22-24, the turtle-dove, and not read."
+
+[[sources]]
+id = "schuster-sacramentary-vol-3"
+binding_index = 96
+binding_sha256 = "d54c0c4bad688ac7bd62eedee23b0a425e738ce536c4b617b1a1d9d628e855dc"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.ia-volume-3-ocr-4d8c8988"
+locus = "The Sacramentary, vol. 3 (1927), literal-search hits"
+relationship = "lead"
+disposition = "lead"
+reason = "A literal search for the Purification, the Holy Family and the Gospel's incipits returned hits that were not read; whether Schuster comments on these verses is unknown here."
+
+[[sources]]
+id = "durandus-rationale-t2"
+binding_index = 97
+binding_sha256 = "0fd94727f8c54f963c4e5283292df2cc1a6310f37c4f865c5e455569778020bb"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+locus = "Rationale divinorum officiorum (Lyon, 1612), t. II, literal-search hits"
+relationship = "lead"
+disposition = "lead"
+reason = "The same literal search returned hits that were not read; their bearing is unknown here."
+
+[[sources]]
+id = "rupert-de-divinis-officiis"
+binding_index = 98
+binding_sha256 = "1e2df8bed7818bf9d875f9eab40e369b6327fd318dad09d5b4d41140ed315dc6"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+locus = "De divinis officiis (PL 170), literal-search hits"
+relationship = "lead"
+disposition = "lead"
+reason = "The same literal search returned hits that were not read; their bearing is unknown here."
+
+[[sources]]
+id = "nova-vulgata-ecclus-3"
+binding_index = 99
+binding_sha256 = "fd3baa30a41b689ffe8c13968e394625df20d91301da27881bc40f1661078491"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-ecclesiasticus-8b4dc581"
+source_fingerprint = "sha256:a3250f4b08103ccdb06d7fd386da14bbafdb7e4e78971bf340132b1b0341e949"
+locus = "Ecclesiasticus 3:1-23"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Nova Vulgata state of Sirach registered at this stage; textual control for the first reading (verified.md finding 1), not commentary."
+
+[[sources]]
+id = "nova-vulgata-col-3"
+binding_index = 100
+binding_sha256 = "5d09e9b921618995e420904784cb946a184f9037ee5f8f3e23b4743b8547b34e"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-colossenses-377d2812"
+source_fingerprint = "sha256:e497c9f83eded875aa5b359bc70173bcae592724a9e28036e7eaa696b1c84597"
+locus = "Colossians 3:12-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Nova Vulgata state of Colossians registered at this stage; textual control for the second reading and Alleluia verse, not commentary."
+
+[[sources]]
+id = "nova-vulgata-heb-1-11"
+binding_index = 101
+binding_sha256 = "697c7bb6f3ab2e5966e1ea473be33dc60a99167d5dee07ac4d6ec234c5a5f001"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-hebraeos-35c3de46"
+source_fingerprint = "sha256:058436900e4c92e37cc3fcad68ed5b0eab76f5d2afea3f3c3986d2dd77cebddf"
+locus = "Hebrews 1:1-3; 11:8-19"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Nova Vulgata state of Hebrews registered at this stage; textual control for the Year B second reading and Alleluia verse, not commentary."
+
+[[sources]]
+id = "usccb-readings-2026-12-16-state"
+binding_index = 102
+binding_sha256 = "9f99e51e9a984094ccca0d84123b2d311c835ded4b5a70607c4b33e9718d20cf"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-16-page-for-2026-12-27.lectionary-17-html-e1be67ee"
+source_fingerprint = "sha256:b66eb6516cf4c5550a1d6bbe252d7456e2a7c3e33095c6cc3e8db62052e8dd63"
+locus = "Daily Readings, 27 December 2026, state of 16 December 2026"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The raw page registered at this stage and read for the celebration, Lectionary number and every citation and alternative; a currentness control, not commentary."

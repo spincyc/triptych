@@ -1,0 +1,197 @@
+# Appointment-query input for tools/tpt proper-chronology. It carries citations
+# and ownership only. It authors no date and is not a chronology source.
+# Citations are those of instance/manifest.md and propers/verified.md; Missal
+# elements are owned by the Holy Family shared owner, Lectionary elements by
+# this leaf. Written on 2026-12-16 by the research stage (iteration 0) of
+# proper-study run d970b2ffa223b599.
+#
+# - Entrance antiphon: the Missal prints Lc 2, 16 without Cf. The antiphon is
+#   that verse without its opening Et, and it supplies the subject pastores,
+#   which the Gospel names only in v. 15 (owner finding 1). The antiphon sings
+#   a word from v. 15, so v. 15 is kept as its identified basis beside the
+#   appointed v. 16.
+# - First reading, principal set: the Lectionary's Sirach 3:2-6, 12-14 is in
+#   the Greek numbering. The Ordo prints Sir 3, 3-7. 14-17a (gr. 2-6. 12-14),
+#   and the Clementine and Douay-Rheims number the same verses 3:3-7, 14-17a.
+#   The query is given in that Vulgate numbering; 17a is the Ordo's own
+#   partial-verse limit. The Clementine Latin differs from the Greek in
+#   content at several of these verses (research/scope.md section 7).
+# - Psalms: the United States witnesses print Psalms 128 and 105 (Hebrew
+#   numbering); the Ordo prints Ps 127 and 104. Psalm 128's response is cf. v. 1
+#   in every witness (the Lectionary's plural against the Nova Vulgata's
+#   singular), so it is an adaptation. Psalm 105's response joins v. 7a to
+#   v. 8a; v. 7 is sung only in the response, so both loci stand. The Vulgate
+#   title Alleluja of Ps 104:1, which the Ordo's 1b excludes, lies inside the
+#   whole-verse query for 105:1.
+# - Second reading, shorter form: Colossians 3:12-17, printed in the United
+#   States witnesses only (research/context.md row 5b).
+# - Alleluia verses: Colossians 3:15a and 16a are joined; Hebrews 1:1-2 is
+#   abridged, ending at in Filio. Both are dated with their own loci, though
+#   Colossians 3:15-16 is also inside the principal second reading.
+# - Communion antiphon: the Missal prints Bar 3, 38 without Cf.; Deus noster
+#   replaces Post haec and is the subject named at Baruch 3:36 (owner
+#   finding 2), which is kept as the antiphon's identified basis.
+# - Orations, Prefaces and the Communicantes: composed texts, not Scripture.
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+calendar = "postconciliar"
+formula = "PC-S06-B"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Entrance Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+citations = [
+  { ref = "Luke 2:16", citation = "Luke 2:16", system = "vulgate", kind = "appointed" },
+  { ref = "Luke 2:15", citation = "Luke 2:15", system = "vulgate", kind = "identified-basis" },
+]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. It asks that those to whom God has set out the shining examples of the Holy Family follow it in the virtues of the home and the bonds of charity and come to the joys of his house; no verse supplies that wording, and its early sources are not established (owner, Outstanding)."
+
+[[elements]]
+key = "first-reading-sirach"
+name = "First Reading (principal set)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Sirach 3:3-7, 14-17a", citation = "Sirach 3:3-7, 14-17a", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "first-reading-genesis"
+name = "First Reading (Year B set)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Genesis 15:1-6; 21:1-3", citation = "Genesis 15:1-6; 21:1-3", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm-128"
+name = "Responsorial Psalm (principal set)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Psalm 128:1-2, 3, 4-5", citation = "Psalm 128:1-2, 3, 4-5", system = "hebrew", kind = "appointed" },
+  { ref = "Cf. Psalm 128:1", citation = "Psalm 128:1", system = "hebrew", kind = "adaptation" },
+]
+
+[[elements]]
+key = "responsorial-psalm-105"
+name = "Responsorial Psalm (Year B set)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Psalm 105:1-2, 3-4, 5-6, 8-9", citation = "Psalm 105:1-2, 3-4, 5-6, 8-9", system = "hebrew", kind = "appointed" },
+  { ref = "Psalm 105:7a, 8a", citation = "Psalm 105:7a, 8a", system = "hebrew", kind = "response" },
+]
+
+[[elements]]
+key = "second-reading-colossians"
+name = "Second Reading (principal set, longer form)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Colossians 3:12-21", citation = "Colossians 3:12-21", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading-colossians-short"
+name = "Second Reading (principal set, shorter form)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Colossians 3:12-17", citation = "Colossians 3:12-17", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading-hebrews"
+name = "Second Reading (Year B set)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Hebrews 11:8, 11-12, 17-19", citation = "Hebrews 11:8, 11-12, 17-19", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation-colossians"
+name = "Alleluia Verse (principal set)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Colossians 3:15a, 16a", citation = "Colossians 3:15a, 16a", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation-hebrews"
+name = "Alleluia Verse (Year B set)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Hebrews 1:1-2", citation = "Hebrews 1:1-2", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-long"
+name = "Gospel (longer form)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 2:22-40", citation = "Luke 2:22-40", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-short"
+name = "Gospel (shorter form)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 2:22, 39-40", citation = "Luke 2:22, 39-40", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Prayer over the Offerings"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. It offers a sacrifice of appeasement and asks, through the intercession of the Virgin Mother of God and blessed Joseph, that God establish our families in his grace and peace; it recurs without that intercession in the Mass Pro familia (owner finding 3) and is not the wording of a verse."
+
+[[elements]]
+key = "preface-nativity-i"
+name = "Preface I of the Nativity"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Preface with no scriptural locator. Its new light of God shining through the mystery of the Word made flesh, so that knowing God made visible we are drawn to love of things unseen, is a doctrinal summary, not the wording of any one verse."
+
+[[elements]]
+key = "preface-nativity-ii"
+name = "Preface II of the Nativity"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Preface with no scriptural locator. Its invisible God made visible in our nature, begotten before all ages and beginning in time, to raise what was cast down and restore all things, is a doctrinal summary, not the wording of any one verse."
+
+[[elements]]
+key = "preface-nativity-iii"
+name = "Preface III of the Nativity"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Preface with no scriptural locator. Its exchange by which our frailty is taken up by the Word and we are made sharers in eternity is a doctrinal summary, not the wording of any one verse."
+
+[[elements]]
+key = "communicantes"
+name = "Proper Communicantes for the Nativity and its Octave"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed embolism of Eucharistic Prayer I with no scriptural locator. It celebrates the day on which the inviolate virginity of blessed Mary brought forth the Saviour and venerates her memory first; no verse supplies the wording."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+citations = [
+  { ref = "Baruch 3:38", citation = "Baruch 3:38", system = "vulgate", kind = "appointed" },
+  { ref = "Baruch 3:36", citation = "Baruch 3:36", system = "vulgate", kind = "identified-basis" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. It asks that those refreshed by the heavenly sacraments imitate the examples of the Holy Family and after the hardships of this age gain its company for ever; it recurs, altered, in the Mass Pro familia (owner finding 3) and is not drawn from any one verse."
