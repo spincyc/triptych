@@ -6,7 +6,7 @@
 # which names were tried, because that is the only way to tell a work that is
 # genuinely unreachable from one that was looked for under the wrong name."
 #
-# The promoted index names 84 works on Genesis 1-50 across 1,298 attributions.
+# The promoted index names 84 works on Genesis 1-50 across 1,297 attributions.
 # It names them as three model runs happened to name them, so the 84 are not 84
 # works: `Bede` and `Bede the Venerable` head the same commentary, Cajetan heads
 # five spellings of one, and Pererius four. Grouping them is the first act of
@@ -27,7 +27,7 @@ schema: triptych-genesis-work-aliases/v1
 updated: '2026-08-01'
 index_names_total: 84
 distinct_works: 66
-attributions_total: 1298
+attributions_total: 1297
 source_index: src/sources/commentary/passage-commentary-index.yaml
 
 groups:
@@ -506,7 +506,6 @@ groups:
   death: 856
   index_names:
     - {author: Rabanus Maurus, title: Commentaria in Genesim}
-    - {author: Hrabanus Maurus, title: Commentary on Genesis in Four Books}
   author_aliases: [Rabanus Maurus, Hrabanus Maurus, Rhabanus Maurus, Rabanus Maurus Magnentius, Raban Maur]
   title_aliases:
     - Commentaria in Genesim
@@ -556,12 +555,15 @@ groups:
   death: 908
   index_names:
     - {author: Remigius of Auxerre, title: Commentarius in Genesim}
+    # Added to the index at Genesis 38 after the 2026-08-01 search, which did not query this name.
+    - {author: Remigius of Auxerre, title: Commentary on Genesis}
   author_aliases: [Remigius of Auxerre, Remigius Autissiodorensis, Rémi d'Auxerre]
   title_aliases:
     - Commentarius in Genesim
     - Commentarium in Genesim
     - Expositio super Genesim
     - In Genesim
+    - Commentary on Genesis
   migne: PL 131
   editor_short_forms: [Pitra]
 
