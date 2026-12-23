@@ -19,9 +19,14 @@ of the 1920 typical edition - its Communicantes prints no clause naming St \
 Joseph, its Prefaces are the eleven this book knew, and its spelling, its j \
 and its ae and oe ligatures are its own. Where the book sets a block across \
 the full measure in English and prints no facing Latin at all, that silence \
-is the witness's own and the element says so. Separately identified historical \
-English supplies the five proper Communicantes and the Easter/Pentecost Hanc \
-igitur, under the witness and limits stated beside each element.
+is the witness's own and the element says so. At most of those places the \
+1922 Tours Missal supplies the Latin, with the Missal's own rubrics and \
+headings; the lay book's directions beside them are not translations of them. \
+Separately identified historical English and the same 1922 Missal supply the \
+five proper Communicantes and the Easter/Pentecost Hanc igitur. The Latin of \
+the two later Prefaces, of the Sacred Heart and of Christ the King, is from the \
+Schott missal of 1929. Each stands under the witness and limits stated beside \
+the element.
 """
 
 derived_from = """
@@ -37,8 +42,9 @@ images, and they carry a row only where the page prints facing Latin. Nothing \
 about an element's order, kind, speaker, page or wording is restated in this \
 file: it names the artifacts and the order they stand in, and the artifacts \
 carry the words and the hashes. The six proper Canon forms have English \
-from separate historical witnesses, explicitly joined below without replacing \
-the 1861 source artifacts or asserting a target-edition collation.
+and Latin from separate historical witnesses, explicitly joined below without \
+replacing the 1861 source artifacts. The Latin that the 1861 book lacks is \
+joined the same way, chiefly from the 1922 Tours Missal.
 """
 
 slots_derived_from = """
@@ -151,7 +157,7 @@ id = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxt
 lang = "la"
 label = "Missale Romanum, editio quarta juxta typicam (Tours: Alfred Mame, 1922)"
 rights = "public-domain"
-caution = "A printing of the edition after the 1920 typical edition, in its own spelling and pointing. It supplies the Latin where the 1861 lay missal prints only English, and where its facing column is shortened, misprinted or without the crosses. No word-by-word collation with the 1920 typical edition is asserted. The reader is never a book to celebrate from."
+caution = "A printing of the edition after the 1920 typical edition, in its own spelling and pointing. It supplies the Latin where the 1861 lay missal prints only English, with the Missal's own rubrics and headings, and where its facing column is shortened, misprinted or without the crosses. No word-by-word collation with the 1920 typical edition is asserted. The reader is never a book to celebrate from."
 artifacts = [
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordo-gospel-preparation-la-checked-03c65abd",
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-la-20261026-34961eae",
@@ -162,7 +168,17 @@ artifacts = [
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-canon-crosses-latin-20261223",
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-eight-exact-latin-20261112",
   "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114",
+  "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission-50b82c2e",
+  "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223",
 ]
+
+[[witnesses]]
+id = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
+lang = "la"
+label = "Das vollständige römische Meßbuch, by Anselm Schott and Pius Bihlmeyer (Freiburg: Herder), second revised printing of 1929, Latin of two Prefaces"
+rights = "public-domain"
+caution = "A hand missal in Latin and German, never a book to celebrate from. It supplies only the Latin of the Prefaces of the Sacred Heart and of Christ the King, which are later than the 1920 Missal. Its spelling and pointing are its own."
+artifacts = ["artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.ordinary-two-prefaces-latin-20261112"]
 
 [[witnesses]]
 id = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
@@ -198,13 +214,25 @@ what = "Nothing in this repository yet establishes which text the day appoints h
 key = "preface-not-in-witness"
 label = "An exact source for this Preface is not joined in this language"
 kind = "witness-gap"
-what = "The 1861 Cummiskey witness has no Sacred Heart, Christ the King, St Joseph or Dead Preface. Four separate complete historical English bodies are joined from the Lasance witness, and the Latin of the St Joseph and Dead Prefaces from the 1922 Tours Missal; this remaining gap applies to the Latin of the Sacred Heart and Christ the King Prefaces. Historical St Joseph alternatives remain unselected and its English has a closed formulary scope. No other Preface is substituted for a missing language."
+what = "The 1861 Cummiskey witness has no Sacred Heart, Christ the King, St Joseph or Dead Preface. All four are joined from other books: the English from Lasance, the Latin of St Joseph and the Dead from the 1922 Tours Missal, and the Latin of the Sacred Heart and Christ the King from the Schott missal of 1929. No element has this gap now. Historical St Joseph alternatives remain unselected and its text has a closed formulary scope. No other Preface is substituted for a missing language."
 
 [[absences]]
 key = "proper-canon-form-not-held"
 label = "An exact source for this Canon form is not joined in this language"
 kind = "witness-gap"
-what = "The accepted pre-1955 Bonn witness prints these proper Communicantes and Hanc igitur forms in its Canon at printed pp.336–337 (artifact pp.440–441). The historical English is now joined separately from the Lefebvre and Lasance witnesses, but no Latin side is joined for these forms; the 1861 Cummiskey Canon carries only common forms (canon-missae-en seq8 and10). This remaining absence applies only to the missing language. No common form is shown in a proper form's place."
+what = "The accepted pre-1955 Bonn witness prints these proper Communicantes and Hanc igitur forms in its Canon at printed pp. 336-337 (artifact pp. 440-441). The 1861 Cummiskey Canon carries only the common forms (canon-missae-en seq 8 and 10). The English is joined from the Lefebvre and Lasance witnesses and the Latin from the 1922 Tours Missal. No element has this gap now. No common form is shown in a proper form's place."
+
+[[absences]]
+key = "lay-apparatus-no-missal-counterpart"
+label = "The 1861 lay missal's own apparatus; the Missal prints no Latin here"
+kind = "not-applicable"
+what = "Seven 1861 English blocks are the lay book's own apparatus, read on 2026-12-23 against the page images of the 1922 Tours Missal. Four are titles (the Nicene Creed, Oblation of the Host, Oblation of the Chalice, The Preface): the Missal prints no title at these places, only rubrics, which are transcribed in ordinary-1920-latin-20261223 and are not shown as if they were titles. Two send the reader to other pages for the Paschal Secret and Postcommunion; the Missal states that rule once, before the Collect (printed p. 373). One tells the assistants to say Per evangelica dicta with the priest; the Missal gives the words to the priest alone. No Latin is inferred for them."
+
+[[absences]]
+key = "et-famulos-not-in-the-missal"
+label = "The Missal does not print this added prayer in its Order of Mass"
+kind = "witness-gap"
+what = "The 1861 book adds the prayer Et famulos after the last Postcommunion, with its own rubric and title. Neither the 1922 Tours Missal nor the registered Bonn printing was found to print it, by a search of both text layers on 2026-12-23. The one Latin form found in a registered source is of 1879, for Chile, and has other clauses (Acta Sanctae Sedis XII, pp. 377-378); it is not the text this English translates, so it is not joined."
 
 # ---------------------------------------------------------------- appointments
 #
@@ -641,6 +669,102 @@ relation = "antecedent"
 collation = "uncollated"
 note = "LASANCE HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. The checked English on printed pages 762 of the registered 1945 revision in a later printing; exact source words and source actors, not an approved 1962 English translation. No full English-to-target clause collation or exact-target relationship is asserted. The original 1861source body and all 1962 Latin/frame/conditions remain unchanged."
 
+[[sections.additional_texts]]
+element = "ordinarium-missae-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "praeparatio-ordinarium-missae-heading"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-praeparatio-ordinarium-missae-heading; Bonn printed p. 271, PDF p. 375."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "The Missal's own words from the 1922 Tours printing; the 1861 English renders them. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "psalmus-xlii-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "praeparatio-psalmus-xlii-heading"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-praeparatio-psalmus-xlii-heading; Bonn printed p. 271, PDF p. 375."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "The Missal's own words from the 1922 Tours printing; the 1861 English renders them. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-ascensus-ad-altare"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "praeparatio-rubrica-ascensus-ad-altare"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-praeparatio-rubrica-ascensus-ad-altare; Bonn printed p. 272, PDF p. 376."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. Bonn misprints 'ei' for 'et'."
+
+[[sections.additional_texts]]
+element = "rubrica-inclinatus-ante-altare"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "praeparatio-rubrica-inclinatus-ante-altare"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-praeparatio-rubrica-inclinatus-ante-altare; Bonn printed p. 272, PDF p. 376."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-conversus-ad-populum"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "praeparatio-rubrica-conversus-ad-populum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-praeparatio-rubrica-conversus-ad-populum; Bonn printed p. 274, PDF p. 378."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-sacerdos-ad-pedes-altaris"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praeparatio-rubrica-sacerdos-ad-pedes-altaris"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praeparatio-rubrica-sacerdos-ad-pedes-altaris; Bonn printed p. 271, PDF p. 375."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "rubrica-benedictio-incensi-et-introitus"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praeparatio-rubrica-benedictio-incensi-et-introitus"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praeparatio-rubrica-benedictio-incensi-et-introitus; Bonn printed pp. 272-273, PDF pp. 376-377."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made. The blessing of the incense is printed inside the rubric."
+
 
 
 
@@ -666,6 +790,14 @@ note = "ANTECEDENT, NOT THE TARGET EDITION. This English is the anonymous transl
 relation = "antecedent"
 collation = "uncollated"
 note = "ANTECEDENT, NOT THE TARGET EDITION. This Latin is the facing column printed by the 1861 Cummiskey lay hand missal, not the text of the 1920 typical edition. UNCOLLATED: no element-by-element collation against the target edition is asserted."
+
+[sections.absent_latin_by_element]
+rubrica-cum-sacerdote = "lay-apparatus-no-missal-counterpart"
+credo-heading = "lay-apparatus-no-missal-counterpart"
+oblatio-hostiae-heading = "lay-apparatus-no-missal-counterpart"
+oblatio-calicis-heading = "lay-apparatus-no-missal-counterpart"
+rubrica-secreta-concede = "lay-apparatus-no-missal-counterpart"
+praefatio-heading = "lay-apparatus-no-missal-counterpart"
 
 [[sections.turn_partitions]]
 element = "laus-tibi-christe"
@@ -1073,6 +1205,263 @@ basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philade
 element = "nota-incarnationis"
 basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en-turn-divided nota-incarnationis. NOT A RUBRIC OF THE MISSAL. This row is the 1861 book's footnote to an asterisk in its own Credo ('At these words the assistants kneel down'). The Credo here carries the Missal's own direction to kneel in its place."
 
+[[sections.additional_texts]]
+element = "rubrica-post-evangelium"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "oblatio-rubrica-post-evangelium"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-post-evangelium; Bonn printed p. 274, PDF p. 378."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-inclinatus-ante-altare"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "oblatio-rubrica-inclinatus-ante-altare"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-inclinatus-ante-altare; Bonn printed p. 276, PDF p. 380."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-benedictio-panis-et-vini"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "oblatio-rubrica-benedictio-panis-et-vini"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-benedictio-panis-et-vini; Bonn printed p. 276, PDF p. 380."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-benedictio-incensi"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "oblatio-rubrica-benedictio-incensi"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-benedictio-incensi; Bonn printed p. 276, PDF p. 380."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-incensatio-altaris"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "oblatio-rubrica-incensatio-altaris"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-incensatio-altaris; Bonn printed p. 276, PDF p. 380."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-thuribulum-diacono"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "oblatio-rubrica-thuribulum-diacono"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-thuribulum-diacono; Bonn printed p. 276, PDF p. 380."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-lavabo"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "oblatio-rubrica-lavabo"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-lavabo; Bonn printed p. 276, PDF p. 380."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-inclinatus-ante-medium-altaris"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "oblatio-rubrica-inclinatus-ante-medium-altaris"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-inclinatus-ante-medium-altaris; Bonn printed p. 277, PDF p. 381."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-conversus-ad-populum"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "oblatio-rubrica-conversus-ad-populum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-oblatio-rubrica-conversus-ad-populum; Bonn printed p. 277, PDF p. 381."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "accendat-in-nobis"
+latin_turns = [{ key = "priest-prayer", seq = [5], speaker = "priest" }]
+turns_basis = "The 1922 rubric at printed p. 277, PDF p. 391, gives these words to the priest as he hands the censer to the deacon."
+
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-la-20261026-34961eae"
+element = "accendat-in-nobis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-proper-canon-20261026; Bonn printed p. 276, PDF p. 380."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. The words were transcribed from the 1922 page image when they were registered. On 2026-12-23 they were read again on that image and compared with the Bonn printing: they agree under the declared spellings. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "rubrica-post-collectam"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-post-collectam"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-post-collectam; Bonn printed pp. 64, 78 and 410-411, PDF pp. 168, 182 and 514-515."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the 1922 Missal's rules for this second prayer, from the Proper of the Season. The English is the 1861 lay missal's own direction, and its days are not quite the same."
+note = "THE MISSAL'S RULES, NOT THE SOURCE OF THE ENGLISH. The 1922 Missal prints them in the Proper of the Season: from 3 February to Tuesday after Quinquagesima, from Ash Wednesday to the Saturday before Passion Sunday, and from Trinity Sunday to the Saturday before Advent. The 1861 book counts from Candlemas to Passion Sunday and from the third Sunday after Pentecost to Advent. The last row is the title over the prayer. Each rule is cut at the full stop before the rule for the name at N. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "a-cunctis"
+latin_turns = [{ key = "priest-prayer", seq = [7], speaker = "priest" }]
+turns_basis = "1922 printed p. 110*, PDF p. 988: the second prayer, said by the priest."
+
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-a-cunctis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-a-cunctis; Bonn printed pp. [110]-[111], PDF pp. 1076-1077."
+reading_note = "The 1922 Missal's own Latin at this place. It names St Joseph; the 1861 English does not."
+note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. No independent review has been made. The Latin names St Joseph (cum beáto Joseph); the 1861 English, made from an older text, does not. Its short ending is kept as printed."
+
+[[sections.additional_texts]]
+element = "rubrica-collecta-concede"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-collecta-concede"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the 1922 Missal's rule for this second prayer in Eastertide, printed after Low Sunday. The English is the 1861 lay missal's own direction, and its days are not quite the same."
+note = "THE MISSAL'S RULES, NOT THE SOURCE OF THE ENGLISH. The 1922 Missal counts from the Monday after Low Sunday to the Friday after the octave of the Ascension; the 1861 book from Low Sunday to the Ascension. The rule serves the Secret and Postcommunion too. UNCOLLATED: the registered Bonn printing (printed p. 366, PDF p. 470) is a later state with another rule, so no agreement is claimed. Read twice on the 1922 page image on 2026-12-23. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "rubrica-munda-cor-meum"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-munda-cor-meum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-munda-cor-meum; Bonn printed p. 274, PDF p. 378."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubrics before this prayer, for solemn Mass and for a priest without a deacon (1922 Mame). The English is the 1861 lay missal's own title."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "rubrica-vinum-et-aqua"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-vinum-et-aqua"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-vinum-et-aqua; Bonn printed p. 275, PDF p. 379."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made. Bonn misprints 'infundii' for 'infundit'. In Masses of the Dead the same prayer is said, but the water is not blessed (1922 printed p. 277)."
+
+[[sections.additional_texts]]
+element = "rubrica-incensatio-oblatorum"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-incensatio-oblatorum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-incensatio-oblatorum; Bonn printed p. 276, PDF p. 380."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "rubrica-secreta"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-rubrica-secreta"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-rubrica-secreta; Bonn printed p. 411, PDF p. 515."
+counterpart = "rubric-at-place"
+reading_note = "Latin: only the Missal's title over this second prayer (1922 Mame). Its rules for the days stand with the second Collect. The English is the 1861 lay missal's own direction."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made. The Missal's rubric for the Secrets of every Mass (printed p. 278) is held in the same artifact and is not joined here, because this part stands only on some days."
+
+[[sections.additional_texts]]
+element = "secreta-ii"
+latin_turns = [{ key = "priest-prayer", seq = [19], speaker = "priest" }]
+turns_basis = "1922 printed p. 110*, PDF p. 988: the second Secret, said by the priest."
+
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "oblatio-secreta-ii"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-oblatio-secreta-ii; Bonn printed p. [111], PDF p. 1077."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. No independent review has been made. Its short ending is kept as printed; the 1861 English prints none."
+
 
 
 [[sections]]
@@ -1203,7 +1592,7 @@ after = "praefatio-de-apostolis"
 kind = "prayer"
 speaker = "priest"
 name = "Preface of the Sacred Heart"
-absent_latin = "preface-not-in-witness"
+latin_turns = [{ key = "priest-1", seq = [2], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "preface", options = ["sacro-corde"], basis = "This complete historical Preface body stands only where the source-owned appointment selects its named Preface. No appointment is inferred from the translation." }]
 [sections.inserted.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
@@ -1214,13 +1603,24 @@ relation = "antecedent"
 collation = "uncollated"
 note = "HISTORICAL HUMAN ENGLISH. Exact source body at Lasance ordinary printed pages 812–818, independently image-checked and source-fidelity reviewed. The complete body includes its own opening and conclusion, ending before the separately printed Sanctus; no Cummiskey opening or conclusion is spliced into it. The frame’s subsequent Sanctus retains its separate existing source identity. Source spelling, capitals and punctuation remain; no approved target-English or whole-execution claim is made."
 
+[sections.inserted.latin]
+witness = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
+artifact = "artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.ordinary-two-prefaces-latin-20261112"
+element = "praefatio-sacro-corde"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.ordinary-latin-sacro-corde-20261112; Bonn printed p. 327, PDF p. 431."
+reading_note = "Latin from the Schott missal of 1929: this Preface is later than the 1920 Missal and its 1922 printing."
+note = "The complete Preface as one priest turn, before the separately printed Sanctus. The transcription was checked on the 1929 page images when it was registered. On 2026-12-23 its words were compared with the Bonn printing, a later state that has this Preface: they agree under the declared spellings. Bonn spells numquam and pœniténtibus."
+
 [[sections.inserted]]
 key = "praefatio-christo-rege"
 after = "praefatio-de-apostolis"
 kind = "prayer"
 speaker = "priest"
 name = "Preface of Christ the King"
-absent_latin = "preface-not-in-witness"
+latin_turns = [{ key = "priest-1", seq = [1], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "preface", options = ["christo-rege"], basis = "This complete historical Preface body stands only where the source-owned appointment selects its named Preface. No appointment is inferred from the translation." }]
 [sections.inserted.english]
 witness = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946"
@@ -1230,6 +1630,17 @@ column = "english"
 relation = "antecedent"
 collation = "uncollated"
 note = "LASANCE 1946 HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH. Read on the page image of the Lasance/Walsh 1945 revision, 1946 printing (printed p. 813-814, artifact PDF p. 823-824), 2026-12-23. The complete Preface to the colon before the separately printed Sanctus. The other printing sets a semicolon in 'for us; at all times'; this one has the comma. Not an approved liturgical translation."
+
+[sections.inserted.latin]
+witness = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
+artifact = "artifact.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.ordinary-two-prefaces-latin-20261112"
+element = "praefatio-christo-rege"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929.ordinary-latin-christo-rege-20261112; Bonn printed pp. 327-328, PDF pp. 431-432."
+reading_note = "Latin from the Schott missal of 1929: this Preface is later than the 1920 Missal and its 1922 printing."
+note = "The complete Preface as one priest turn, before the separately printed Sanctus. The transcription was checked on the 1929 page images when it was registered. On 2026-12-23 its words were compared with the Bonn printing, a later state that has this Preface: they agree under the declared spellings."
 
 [[sections.inserted]]
 key = "praefatio-sancto-ioseph"
@@ -1710,6 +2121,149 @@ basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philade
 element = "rubrica-nota-nominis"
 basis = "Source row artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-en seq 26, printed p. xxxii (IA leaf 42). NOT A RUBRIC OF THE MISSAL. This row is the 1861 book's footnote to a double dagger in its own Preface of the Blessed Virgin. The Missal prints no such note."
 
+[[sections.additional_texts]]
+element = "praefatio-communis-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-communis-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-communis-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-de-ss-trinitate-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-de-ss-trinitate-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-de-ss-trinitate-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-de-nativitate-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-de-nativitate-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-de-nativitate-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-de-epiphania-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-de-epiphania-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-de-epiphania-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-de-quadragesima-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-de-quadragesima-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-de-quadragesima-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-de-sancta-cruce-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-de-sancta-cruce-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-de-sancta-cruce-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-paschalis-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-paschalis-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-paschalis-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-de-ascensione-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-de-ascensione-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-de-ascensione-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-de-spiritu-sancto-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-de-spiritu-sancto-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-de-spiritu-sancto-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-de-beata-maria-virgine-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-de-beata-maria-virgine-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-de-beata-maria-virgine-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "praefatio-de-apostolis-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "praefatio-praefatio-de-apostolis-heading"
+column = "latin"
+relation = "antecedent"
+collation = "uncollated"
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own title for this Preface and its rubric for the days (1922 Mame). The English is the 1861 lay missal's own heading, not a translation of this Latin."
+note = "THE MISSAL'S TITLE AND RUBRIC, NOT THE SOURCE OF THE ENGLISH (passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-praefatio-praefatio-de-apostolis-heading). UNCOLLATED: the registered Bonn printing is a later state with another title and rubric here, so no agreement is claimed. Read twice on the 1922 page images on 2026-12-23. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
 
 
 
@@ -1763,7 +2317,7 @@ before = "communicantes"
 kind = "prayer"
 speaker = "priest"
 name = "Communicantes — the proper form of the Nativity"
-absent_latin = "proper-canon-form-not-held"
+latin_turns = [{ key = "priest-1", seq = [46], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "communicantes", options = ["nativitate"], basis = "Stands where the day appoints this proper Communicantes, in place of the common form." }]
 
 [sections.inserted.english]
@@ -1775,13 +2329,24 @@ relation = "antecedent"
 collation = "uncollated"
 note = "HISTORICAL HUMAN ENGLISH, NOT APPROVED TARGET ENGLISH. Complete prayer from the early Saint-Andre/Lohmann witness, printed pp.59–61: the proper head's explicit p.59 referral supplies that same witness's common continuation through its actual Amen. No Joseph clause or other witness's words are inserted. The accepted Bonn witness context was read, but no full target-edition collation or exact-target wording is asserted. The source's Nativity night alternative and Easter day-only bounds remain explicit."
 
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "canon-communicantes-nativitate"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-canon-communicantes-nativitate; Bonn printed pp. 336-337, PDF pp. 440-441."
+reading_note = "The 1922 Missal's own Latin for this prayer. It prints the words for the night and for the day together."
+note = "The complete prayer as one priest turn. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The Missal prints the words for the night and for the day together; neither is chosen here. The red 'Jungit manus.' before the ending is not carried. No independent review has been made."
+
 [[sections.inserted]]
 key = "communicantes-epiphania"
 before = "communicantes"
 kind = "prayer"
 speaker = "priest"
 name = "Communicantes — the proper form of the Epiphany"
-absent_latin = "proper-canon-form-not-held"
+latin_turns = [{ key = "priest-1", seq = [47], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "communicantes", options = ["epiphania"], basis = "Stands where the day appoints this proper Communicantes, in place of the common form." }]
 
 [sections.inserted.english]
@@ -1793,13 +2358,24 @@ relation = "antecedent"
 collation = "uncollated"
 note = "HISTORICAL HUMAN ENGLISH, NOT APPROVED TARGET ENGLISH. Complete prayer from the early Saint-Andre/Lohmann witness, printed pp.59–61: the proper head's explicit p.59 referral supplies that same witness's common continuation through its actual Amen. No Joseph clause or other witness's words are inserted. The accepted Bonn witness context was read, but no full target-edition collation or exact-target wording is asserted. The source's Nativity night alternative and Easter day-only bounds remain explicit."
 
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "canon-communicantes-epiphania"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-canon-communicantes-epiphania; Bonn printed pp. 336-337, PDF pp. 440-441."
+reading_note = "The 1922 Missal's own Latin for this prayer."
+note = "The complete prayer as one priest turn. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The red 'Jungit manus.' before the ending is not carried. No independent review has been made."
+
 [[sections.inserted]]
 key = "communicantes-pascha"
 before = "communicantes"
 kind = "prayer"
 speaker = "priest"
 name = "Communicantes — the proper form of Easter"
-absent_latin = "proper-canon-form-not-held"
+latin_turns = [{ key = "priest-1", seq = [48], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "communicantes", options = ["pascha"], basis = "Stands where the day appoints this proper Communicantes, in place of the common form." }]
 
 [sections.inserted.english]
@@ -1812,13 +2388,24 @@ collation = "uncollated"
 applicability = { kind = "formulary", calendar = "roman-pre-1955", formularies = ["easter-sunday", "easter-monday", "easter-tuesday", "easter-wednesday", "easter-thursday", "easter-friday", "easter-saturday"], basis = "The historical Lefebvre English at printed pp.60–61 supplies the Easter day form only. The accepted Bonn witness at printed p.336 distinguishes day and night. This English is scoped to the named Paschal day formularies, excluding Holy Saturday; civil clock time supplies no applicability." }
 note = "HISTORICAL HUMAN ENGLISH, NOT APPROVED TARGET ENGLISH. Complete prayer from the early Saint-Andre/Lohmann witness, printed pp.59–61: the proper head's explicit p.59 referral supplies that same witness's common continuation through its actual Amen. No Joseph clause or other witness's words are inserted. The accepted Bonn witness context was read, but no full target-edition collation or exact-target wording is asserted. The source's Nativity night alternative and Easter day-only bounds remain explicit."
 
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "canon-communicantes-pascha"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-canon-communicantes-pascha; Bonn printed pp. 336-337, PDF pp. 440-441."
+reading_note = "The 1922 Missal's own Latin for this prayer. It prints the words for the night and for the day together."
+note = "The complete prayer as one priest turn. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The Missal prints the words for the night and for the day together; neither is chosen here. The red 'Jungit manus.' before the ending is not carried. No independent review has been made."
+
 [[sections.inserted]]
 key = "communicantes-ascensione"
 before = "communicantes"
 kind = "prayer"
 speaker = "priest"
 name = "Communicantes — the proper form of the Ascension"
-absent_latin = "proper-canon-form-not-held"
+latin_turns = [{ key = "priest-1", seq = [49, 50], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "communicantes", options = ["ascensione"], basis = "Stands where the day appoints this proper Communicantes, in place of the common form." }]
 
 [sections.inserted.english]
@@ -1830,13 +2417,24 @@ relation = "antecedent"
 collation = "uncollated"
 note = "HISTORICAL HUMAN ENGLISH, NOT APPROVED TARGET ENGLISH. Complete prayer from the early Saint-Andre/Lohmann witness, printed pp.59–61: the proper head's explicit p.59 referral supplies that same witness's common continuation through its actual Amen. No Joseph clause or other witness's words are inserted. The accepted Bonn witness context was read, but no full target-edition collation or exact-target wording is asserted. The source's Nativity night alternative and Easter day-only bounds remain explicit."
 
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+elements = ["canon-communicantes-ascensione", "canon-communicantes-continuatio"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-canon-communicantes-ascensione; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-canon-communicantes-continuatio; Bonn printed pp. 336-337, PDF pp. 440-441."
+reading_note = "The 1922 Missal's own Latin for this prayer."
+note = "The complete prayer as one priest turn. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The two rows are one printed prayer. The red 'Jungit manus.' before the ending is not carried. No independent review has been made."
+
 [[sections.inserted]]
 key = "communicantes-pentecoste"
 before = "communicantes"
 kind = "prayer"
 speaker = "priest"
 name = "Communicantes — the proper form of Pentecost"
-absent_latin = "proper-canon-form-not-held"
+latin_turns = [{ key = "priest-1", seq = [51, 50], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "communicantes", options = ["pentecoste"], basis = "Stands where the day appoints this proper Communicantes, in place of the common form." }]
 
 [sections.inserted.english]
@@ -1847,6 +2445,17 @@ column = "english"
 relation = "antecedent"
 collation = "uncollated"
 note = "HISTORICAL HUMAN ENGLISH, NOT APPROVED TARGET ENGLISH. Complete prayer from the early Saint-Andre/Lohmann witness, printed pp.59–61: the proper head's explicit p.59 referral supplies that same witness's common continuation through its actual Amen. No Joseph clause or other witness's words are inserted. The accepted Bonn witness context was read, but no full target-edition collation or exact-target wording is asserted. The source's Nativity night alternative and Easter day-only bounds remain explicit."
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+elements = ["canon-communicantes-pentecoste", "canon-communicantes-continuatio"]
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-canon-communicantes-pentecoste; passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-canon-communicantes-continuatio; Bonn printed pp. 336-337, PDF pp. 440-441."
+reading_note = "The 1922 Missal's own Latin for this prayer."
+note = "The complete prayer as one priest turn. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The first row is the Pentecost page's. Its ending on that page (printed p. 335) misprints 'pretectiónis', so the ending is taken from the same book's Ascension page, where the same words are printed without the fault. The red 'Jungit manus.' before the ending is not carried. No independent review has been made."
 
 [[sections.inserted]]
 key = "communicantes-diei"
@@ -1864,7 +2473,7 @@ before = "hanc-igitur"
 kind = "prayer"
 speaker = "priest"
 name = "Hanc igitur — the proper form of Easter and Pentecost"
-absent_latin = "proper-canon-form-not-held"
+latin_turns = [{ key = "priest-1", seq = [52], speaker = "priest" }]
 conditions = [{ kind = "appointed", variable = "hanc_igitur", options = ["pascha-pentecoste"], basis = "Stands where the day appoints the proper Hanc igitur, in place of the common form." }]
 
 [sections.inserted.english]
@@ -1875,6 +2484,17 @@ column = "english"
 relation = "antecedent"
 collation = "uncollated"
 note = "HISTORICAL HUMAN ENGLISH, NOT APPROVED TARGET ENGLISH. The complete Lasance proper Hanc igitur at printed pp.811–812 is joined from its separately checked source artifact. The accepted Bonn witness prints the corresponding proper form at p.337; no full target-edition collation, target rubric or recitation authority is asserted. No Joseph clause, expanded ending or source-foreign words are supplied."
+
+[sections.inserted.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "canon-hanc-igitur-pascha-pentecoste"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-canon-hanc-igitur-pascha-pentecoste; Bonn printed p. 337, PDF p. 441."
+reading_note = "The 1922 Missal's own Latin for this prayer."
+note = "The complete prayer as one priest turn. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The Easter printing; the Pentecost printing (printed p. 335) has the same words and two more commas. The red 'Jungit manus.' before the ending is not carried. No independent review has been made."
 
 [[sections.inserted]]
 key = "hanc-igitur-diei"
@@ -2096,6 +2716,129 @@ relation = "antecedent"
 collation = "uncollated"
 note = "LASANCE 1946 HISTORICAL ENGLISH. Read on the page image of the Lasance/Walsh 1945 revision, 1946 printing (printed p. 778, artifact PDF p. 788), 2026-12-23. The 1861 book shortens the ending to 'Thro''. The prayer is complete and does not name Saint Joseph, whom the Canon of this calendar does not name. Not an approved liturgical translation."
 
+[[sections.additional_texts]]
+element = "canon-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "canon-canon-heading"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-canon-canon-heading; Bonn printed p. 335, PDF p. 439."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "The Missal's own words from the 1922 Tours printing; the 1861 English renders them. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "commemoratio-vivorum-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "canon-commemoratio-vivorum-heading"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-canon-commemoratio-vivorum-heading; Bonn printed p. 335, PDF p. 439."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "The Missal's own words from the 1922 Tours printing; the 1861 English renders them. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-oratio-silens"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "canon-rubrica-oratio-silens"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-canon-rubrica-oratio-silens; Bonn printed p. 335, PDF p. 439."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-manus-expansae"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "canon-rubrica-manus-expansae"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-canon-rubrica-manus-expansae; Bonn printed p. 337, PDF p. 441."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-elevatio-hostiae"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "canon-rubrica-elevatio-hostiae"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-canon-rubrica-elevatio-hostiae; Bonn printed p. 338, PDF p. 442."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-elevatio-calicis"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "canon-rubrica-elevatio-calicis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-canon-rubrica-elevatio-calicis; Bonn printed p. 338, PDF p. 442."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "commemoratio-defunctorum-heading"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "canon-commemoratio-defunctorum-heading"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-canon-commemoratio-defunctorum-heading; Bonn printed p. 339, PDF p. 443."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "The Missal's own words from the 1922 Tours printing; the 1861 English renders them. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-mentio-defunctorum"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "canon-rubrica-mentio-defunctorum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-canon-rubrica-mentio-defunctorum; Bonn printed p. 339, PDF p. 443."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-percussio-pectoris"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "canon-rubrica-percussio-pectoris"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-canon-rubrica-percussio-pectoris; Bonn printed p. 340, PDF p. 444."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
 
 
 
@@ -2249,6 +2992,131 @@ relation = "own"
 reading_note = "Triptych study translation of the Missal's Latin rubric. It has no liturgical approval."
 note = "PROJECT STUDY ENGLISH of the Missal's rubric. The 1861 lay book's version carries an asterisk of its own page layout."
 
+[[sections.additional_texts]]
+element = "rubrica-commixtio"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "communio-rubrica-commixtio"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-commixtio; Bonn printed p. 343, PDF p. 447."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "The Missal's own words from the 1922 Tours printing; the 1861 English renders them. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. The formula inside the rubric is carried with it, as in the 1861 English, whose first words join the earlier breaking of the Host to it."
+
+[[sections.additional_texts]]
+element = "rubrica-agnus-dei"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "communio-rubrica-agnus-dei"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-agnus-dei; Bonn printed p. 343, PDF p. 447."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-panem-coelestem"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "communio-rubrica-panem-coelestem"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-panem-coelestem; Bonn printed p. 344, PDF p. 448."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-domine-non-sum-dignus"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "communio-rubrica-domine-non-sum-dignus"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-domine-non-sum-dignus; Bonn printed p. 344, PDF p. 448."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-sumptio-corporis"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "communio-rubrica-sumptio-corporis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-sumptio-corporis; Bonn printed p. 345, PDF p. 449."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-sumptio-calicis"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "communio-rubrica-sumptio-calicis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-sumptio-calicis; Bonn printed p. 345, PDF p. 449."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-sumptio-sanguinis"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "communio-rubrica-sumptio-sanguinis"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-sumptio-sanguinis; Bonn printed p. 345, PDF p. 449."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-ablutio-prima"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "communio-rubrica-ablutio-prima"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-communio-rubrica-ablutio-prima; Bonn printed p. 345, PDF p. 449."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-oratio-omittenda"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission-50b82c2e"
+element = "communio-rubrica-oratio-omittenda"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.requiem-peace-omission; Bonn printed p. 344, PDF p. 448."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal says that in Masses of the Dead the peace is not given and the prayer before this rubric is not said. The English is the 1861 lay missal's own direction, which stands before that prayer."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
 
 
 
@@ -2274,6 +3142,12 @@ note = "ANTECEDENT, NOT THE TARGET EDITION. This English is the anonymous transl
 relation = "antecedent"
 collation = "uncollated"
 note = "ANTECEDENT, NOT THE TARGET EDITION. This Latin is the facing column printed by the 1861 Cummiskey lay hand missal, not the text of the 1920 typical edition. UNCOLLATED: no element-by-element collation against the target edition is asserted."
+
+[sections.absent_latin_by_element]
+rubrica-postcommunio-paschalis = "lay-apparatus-no-missal-counterpart"
+rubrica-oratio-addita = "et-famulos-not-in-the-missal"
+oratio-et-famulos-heading = "et-famulos-not-in-the-missal"
+et-famulos = "et-famulos-not-in-the-missal"
 
 [[sections.turn_partitions]]
 element = "deo-gratias"
@@ -2394,6 +3268,91 @@ collation = "collated"
 collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-final-blessing-latin-20261112; Bonn printed pp. 347-348, PDF pp. 451-452."
 reading_note = "The 1922 Missal's own Latin at this place."
 note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 its words were compared by machine with the typeset text of the Bonn printing and agree under the declared spellings."
+
+[[sections.additional_texts]]
+element = "rubrica-ablutio-secunda"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "conclusio-rubrica-ablutio-secunda"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-conclusio-rubrica-ablutio-secunda; Bonn printed p. 345, PDF p. 449."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-in-missis-defunctorum"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "conclusio-rubrica-in-missis-defunctorum"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-conclusio-rubrica-in-missis-defunctorum; Bonn printed p. 345, PDF p. 449."
+reading_note = "The 1922 Missal's own Latin at this place."
+note = "The Missal's own words from the 1922 Tours printing; the 1861 English renders them. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true."
+
+[[sections.additional_texts]]
+element = "rubrica-benedictio"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114"
+element = "conclusio-rubrica-benedictio"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-headings-rubrics-latin-20261114-conclusio-rubrica-benedictio; Bonn printed p. 347, PDF p. 451."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. The transcription was checked on the 1922 page image when it was registered. On 2026-12-23 it was read again on that image and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. Only the rubric before the blessing is carried. The one inside the blessing is misprinted 'emel' in the 1922 book and is not repaired."
+
+[[sections.additional_texts]]
+element = "rubrica-postcommunio-secunda"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "conclusio-rubrica-postcommunio-secunda"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-conclusio-rubrica-postcommunio-secunda; Bonn printed p. 411, PDF p. 515."
+counterpart = "rubric-at-place"
+reading_note = "Latin: only the Missal's title over this second prayer (1922 Mame). Its rules for the days stand with the second Collect. The English is the 1861 lay missal's own direction."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made."
+
+[[sections.additional_texts]]
+element = "postcommunio-mundet"
+latin_turns = [{ key = "priest-prayer", seq = [54], speaker = "priest" }]
+turns_basis = "1922 printed p. 110*, PDF p. 988: the second Postcommunion, said by the priest."
+
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "conclusio-postcommunio-mundet"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-conclusio-postcommunio-mundet; Bonn printed p. [111], PDF p. 1077."
+reading_note = "The 1922 Missal's own Latin at this place. It names St Joseph; the 1861 English does not."
+note = "This Latin is the 1922 Tours printing's. The 1861 book prints this block only in English, and that gap in it remains true. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. No independent review has been made. The Latin names St Joseph (cum beáto Joseph); the 1861 English, made from an older text, does not. Its short ending is kept as printed; the 1861 English prints none."
+
+[[sections.additional_texts]]
+element = "rubrica-inclinatus-ante-altare"
+[sections.additional_texts.latin]
+witness = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+artifact = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223"
+element = "conclusio-rubrica-inclinatus-ante-altare"
+column = "latin"
+relation = "antecedent"
+collation = "collated"
+collation_finding = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ordinary-1920-latin-20261223-conclusio-rubrica-inclinatus-ante-altare; Bonn printed p. 347, PDF p. 451."
+counterpart = "rubric-at-place"
+reading_note = "Latin: the Missal's own rubric at this place (1922 Mame). The English beside it is the 1861 lay missal's paraphrase, not a translation of this Latin."
+note = "THE MISSAL'S RUBRIC AT THIS PLACE, NOT THE SOURCE OF THE ENGLISH. Read twice on the 1922 page images on 2026-12-23 and compared with the Bonn printing: the words agree under the declared spellings. The 1861 book prints no Latin here, and that gap in it remains true. No independent review has been made. The full stop after 'Dómino' is the 1922 printing's; Bonn has a comma."
 
 [[slots]]
 key = "introitus"
@@ -2736,7 +3695,7 @@ text = "Only in lesser Masses (semidouble and simple), from Candlemas to Passion
 
 [[undated.rules]]
 predicate = "concede-season"
-text = "Between Low Sunday and the Ascension, when the rank of the day allows it."
+text = "In Eastertide after Low Sunday, when the rank of the day allows it. The books differ on the exact days."
 
 [[undated.rules]]
 elements = ["oblatio/credo-heading", "oblatio/credo-in-unum-deum", "oblatio/et-in-unum-dominum", "oblatio/et-in-spiritum-sanctum"]
@@ -2769,6 +3728,7 @@ basis = "The 1861 book's own rubric over these words: \"In Masses for the Dead.\
 
 # Each option in the words of the 1861 book's heading over that Preface, or of
 # its dated span; an option with neither says only that the Mass appoints it.
+# Where the 1922 Missal's rubric names more days, the statement follows it.
 [undated.choices.preface]
 open = "communis"
 folded = "Prefaces for certain days"
@@ -2776,15 +3736,15 @@ folded = "Prefaces for certain days"
 [undated.choices.preface.when]
 communis = "On days with no Preface of their own."
 trinitate = "On Trinity Sunday, and on other Sundays with no Preface of their own."
-nativitate = "From Christmas to the Epiphany, on Corpus Christi, and on the Transfiguration."
+nativitate = "From Christmas to the eve of the Epiphany, and on the Holy Name of Jesus, Candlemas, Corpus Christi and the Transfiguration."
 epiphania = "On the Epiphany and through its octave."
 quadragesima = "In Lent, until Passion Sunday."
-sancta-cruce = "On Passion Sunday, Palm Sunday and Holy Thursday, and on feasts of the Holy Cross."
+sancta-cruce = "From Passion Sunday to Holy Thursday, and in Masses of the Holy Cross, the Passion and the Precious Blood."
 paschalis = "From Holy Saturday to the Ascension."
 ascensione = "From the Ascension to the eve of Pentecost."
 spiritu-sancto = "From the eve of Pentecost to Trinity Sunday, and in votive Masses of the Holy Ghost."
-beata-maria-virgine = "On feasts of the Blessed Virgin Mary, except Candlemas."
-apostolis = "On feasts of the Apostles."
+beata-maria-virgine = "In Masses of the Blessed Virgin Mary, except Candlemas."
+apostolis = "On feasts of the Apostles and Evangelists."
 sacro-corde = "In Masses that appoint the Preface of the Sacred Heart."
 christo-rege = "In Masses that appoint the Preface of Christ the King."
 sancto-ioseph = "In Masses that appoint the Preface of St Joseph. The English held here is for his feast on 19 March, so it appears only in Mass by date."
@@ -2797,7 +3757,7 @@ folded = "Communicantes for certain days"
 [undated.choices.communicantes.when]
 nativitate = "From Christmas to 1 January."
 epiphania = "On the Epiphany and through its octave."
-pascha = "From Holy Saturday to the Saturday after Easter. The English held here is for the days from Easter Sunday, so it appears only in Mass by date."
+pascha = "From Holy Saturday to the Saturday after Easter. The English is for the days from Easter Sunday, so it appears only in Mass by date."
 ascensione = "On the Ascension and through its octave."
 pentecoste = "From the vigil of Pentecost to the Saturday after it."
 common = "On all other days."

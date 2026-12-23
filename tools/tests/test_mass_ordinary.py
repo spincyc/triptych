@@ -716,8 +716,15 @@ class OrdinaryStructure(unittest.TestCase):
                    if lang == "la" and not (calendar.startswith("roman-") and key in {
                        "praefatio/praefatio-de-nativitate", "praefatio/praefatio-de-sancta-cruce",
                        "praefatio/praefatio-de-quadragesima", "praefatio/praefatio-defunctis"})}
-        # The 1922 Missal's own Latin for the pre-1955 frame; it has no Spanish.
+        # Latin of the pre-1955 frame from the 1922 Missal, and of the two later
+        # Prefaces from Schott 1929; it has no Spanish.
         mame_1922 = {("roman-pre-1955", key, "la") for key in (
+            "oblatio/a-cunctis", "oblatio/accendat-in-nobis", "oblatio/secreta-ii",
+            "praefatio/praefatio-sacro-corde", "praefatio/praefatio-christo-rege",
+            "canon/communicantes-nativitate", "canon/communicantes-epiphania",
+            "canon/communicantes-pascha", "canon/communicantes-ascensione",
+            "canon/communicantes-pentecoste", "canon/hanc-igitur-pascha-pentecoste",
+            "conclusio/postcommunio-mundet",
             "oblatio/munda-cor-meum", "oblatio/dominus-sit-in-corde-meo",
             "oblatio/per-evangelica-dicta", "praefatio/praefatio-sancto-ioseph",
             "praefatio/praefatio-defunctis", "conclusio/benedicat-vos-omnipotens-deus")}
@@ -895,10 +902,14 @@ class OrdinaryStructure(unittest.TestCase):
             # 2026-10-19 (C2 G5): the recension's own appointment stand-ins.
             {
                 "appointment-not-established": 9,
-                "no-facing-latin": 70,
+                # 2026-12-23: the 1922 Missal and Schott 1929 supply the Latin
+                # of 68 parts. The rest have none in the Missal.
+                "no-facing-latin": 0,
                 "spanish-study-unavailable": 84,
-                "preface-not-in-witness": 2,
-                "proper-canon-form-not-held": 6,
+                "preface-not-in-witness": 0,
+                "proper-canon-form-not-held": 0,
+                "lay-apparatus-no-missal-counterpart": 7,
+                "et-famulos-not-in-the-missal": 3,
             },
         )
 
@@ -918,7 +929,11 @@ class OrdinaryStructure(unittest.TestCase):
             self.assertNotIn("target_wording", row)
             self.assertNotIn("Joseph", row["text"])
             self.assertTrue(row["text"].endswith("Through the same Christ our Lord. Amen."))
-            self.assertEqual(pre["canon/" + key]["absent"]["latin"], "proper-canon-form-not-held")
+            latin = next(one for one in pre["canon/" + key]["translations"] if one["lang"] == "la")
+            self.assertIn(".1922-tours-mame-", latin["source_id"])
+            self.assertTrue(latin["text"].endswith("Per eúmdem Christum Dóminum nostrum. Amen."), key)
+            self.assertNotIn("Joseph", latin["text"])
+            self.assertNotIn("applicability", latin)
         easter = next(one for one in pre["canon/communicantes-pascha"]["translations"] if one["lang"] == "en")
         self.assertEqual(easter["applicability"]["calendar"], "roman-pre-1955")
         self.assertNotIn("holy-saturday", easter["applicability"]["formularies"])
@@ -954,8 +969,8 @@ class OrdinaryStructure(unittest.TestCase):
         # 2026-11-12 Roman Ordinary Latin admission (workflows/reviews/
         # missal-reader-resume-2026-11-12/ordinary-latin/admission.json):
         # the 1962 frame joins each complete historical Latin body. The pre-1955
-        # frame joins the two that its 1922 control prints, and keeps its typed
-        # Latin gap for the Prefaces introduced later.
+        # frame joins the two that its 1922 control prints and, for the two
+        # Prefaces introduced later, the same Schott 1929 bodies.
         mame = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
         herder = "edition.anselm-schott.das-vollstandige-romische-messbuch.herder-second-revised-1929"
         latin_1962 = {"praefatio-sacro-corde": herder, "praefatio-christo-rege": herder,
@@ -975,13 +990,11 @@ class OrdinaryStructure(unittest.TestCase):
                     self.assertEqual([one["source_id"] for one in latin], [latin_1962[key]], key)
                     self.assertEqual((latin[0]["rights"], latin[0]["relation"]),
                                      ("public-domain", "antecedent"), key)
-                elif latin_1962[key] == mame:
+                else:
                     self.assertIsNone(by_key["praefatio/" + key]["absent"]["latin"], key)
                     self.assertEqual([(one["source_id"], one["rights"], one["relation"], one["collation"])
-                                      for one in latin], [(mame, "public-domain", "antecedent", "collated")], key)
-                else:
-                    self.assertEqual(latin, [], key)
-                    self.assertEqual(by_key["praefatio/" + key]["absent"]["latin"], "preface-not-in-witness")
+                                      for one in latin],
+                                     [(latin_1962[key], "public-domain", "antecedent", "collated")], key)
             joseph = next(one for one in by_key["praefatio/praefatio-sancto-ioseph"]["translations"] if one["lang"] == "en")
             self.assertEqual(joseph["applicability"]["calendar"], calendar)
             self.assertEqual(joseph["applicability"]["formularies"], ["s-ioseph-sponsi-beatae-mariae-virginis"])

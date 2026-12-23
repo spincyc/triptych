@@ -8,6 +8,7 @@ states that relation at the element; a heading whose 1861 English states a
 superseded discipline may take an unpartitioned English replacement.
 """
 import copy
+import csv
 import hashlib
 import importlib.machinery
 import importlib.util
@@ -224,6 +225,8 @@ class InstalledOrdinary(unittest.TestCase):
             sources, sources / "inventories/roman-1962-ordo-missae-v1.toml", library)
         cls.modern = cls.tool.calendar_structure(
             sources, sources / "inventories/postconciliar-ordo-missae-v1.toml", library)
+        cls.older = cls.tool.calendar_structure(
+            sources, sources / "inventories/roman-pre-1955-ordo-missae-v1.toml", library)
 
     @staticmethod
     def element(structure, key):
@@ -259,12 +262,63 @@ class InstalledOrdinary(unittest.TestCase):
     def test_lay_apparatus_and_requiem_rubric_keep_their_respective_sources(self):
         absences = {row["key"]: row for row in self.roman["absences"]}
         self.assertEqual(absences["lay-apparatus-no-missal-counterpart"]["kind"], "not-applicable")
-        self.assertEqual(absences["lay-apparatus-no-missal-counterpart"]["count"], 13)
+        self.assertEqual(absences["lay-apparatus-no-missal-counterpart"]["count"], 6)
         element = self.element(self.roman, "communio/rubrica-oratio-omittenda")
         self.assertIsNone(element["absent"]["latin"])
         self.assertIn("præcedens Oratio", self.side(element, "la")["text"])
         self.assertIn("following", self.side(element, "en")["text"])
         self.assertIn("preceding prayer", self.side(element, "la")["reading_note"])
+
+    def test_1920_order_takes_its_missing_latin_from_the_1922_missal(self):
+        """Every join is a whole source row, and what the Missal lacks stays typed."""
+        source = ROOT / (
+            "src/sources/works/catholic-church/missale-romanum/editions/"
+            "1922-tours-mame-editio-quarta-iuxta-typicam/artifacts/ordinary-1920-latin-20261223/text.tsv")
+        with source.open(encoding="utf-8", newline="") as stream:
+            rows = list(csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE))
+        held = {}
+        for row in rows:
+            held.setdefault(row["element_key"], []).append(row["latin"])
+        self.assertEqual((len(rows), len(held)), (55, 36))
+        ending = held.pop("canon-communicantes-continuatio")
+        for key in ("canon-communicantes-ascensione", "canon-communicantes-pentecoste"):
+            held[key] = held[key] + ending
+        # The Missal's rubrics at the four places where the lay book has a title
+        # of its own, and its rubric for the Secrets of every Mass, wait unjoined.
+        waiting = {"oblatio-rubrica-" + one for one in (
+            "credo", "oblatio-hostiae", "oblatio-calicis", "praefatio", "orationes-secretae")}
+        self.assertLessEqual(waiting, set(held))
+        for key, texts in held.items():
+            if key in waiting:
+                continue
+            element = self.element(self.older, key.replace("-", "/", 1))
+            latin = self.side(element, "la")
+            with self.subTest(key=key):
+                self.assertEqual(latin["text"], "\n".join(texts))
+                self.assertEqual("counterpart" in latin, element["kind"] in ("rubric", "heading"))
+        without = {element["key"]: element["absent"]["latin"]
+                   for section in self.older["sections"] for element in section["elements"]
+                   if (element["absent"] or {}).get("latin")}
+        lay, added = "lay-apparatus-no-missal-counterpart", "et-famulos-not-in-the-missal"
+        day = "appointment-not-established"
+        self.assertEqual(without, {
+            "oblatio/rubrica-cum-sacerdote": lay, "oblatio/credo-heading": lay,
+            "oblatio/oblatio-hostiae-heading": lay, "oblatio/oblatio-calicis-heading": lay,
+            "oblatio/rubrica-secreta-concede": lay, "oblatio/praefatio-heading": lay,
+            "conclusio/rubrica-postcommunio-paschalis": lay,
+            "conclusio/rubrica-oratio-addita": added, "conclusio/oratio-et-famulos-heading": added,
+            "conclusio/et-famulos": added,
+            "praefatio/praefatio-diei": day, "canon/communicantes-diei": day, "canon/hanc-igitur-diei": day})
+
+    def test_1920_preface_titles_do_not_claim_the_later_bonn_rubrics(self):
+        headings = [element for section in self.older["sections"] if section["key"] == "praefatio"
+                    for element in section["elements"] if element["kind"] == "heading"]
+        self.assertEqual(len(headings), 11)
+        for element in headings:
+            latin = self.side(element, "la")
+            with self.subTest(key=element["key"]):
+                self.assertEqual((latin["collation"], latin["counterpart"]), ("uncollated", "rubric-at-place"))
+                self.assertTrue(latin["text"].split("\n")[1].startswith("Sequens Præfatio dicitur"))
 
     def test_postconciliar_paschal_dismissal_is_carried_without_the_2008_option(self):
         element = self.element(self.modern, "ritus-conclusionis/dimissio-appointed")
