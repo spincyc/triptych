@@ -1,0 +1,1903 @@
+# The Order of Mass of the 1712 Ambrosian Missal, read without a calendar.
+#
+# An ordinary-only edition: `calendar` is the registry key of the book, not a
+# calendar, and no Proper is seated here (guidance/web-data.md).
+schema = "triptych-ordo-missae/v1"
+calendar = "ambrosianum-1712"
+title = "The Order of Mass"
+extent = "Order of Mass, common parts"
+
+advisory = """
+For study, not for use at the altar. This is the Order of Mass of the 1712 \
+Ambrosian Missal, in Latin. The prayers, readings and chants that change by day \
+are not included.
+"""
+
+derived_from = """
+The order, words, headings and red rubrics are those of the book's own \
+`Ordinarium Missae`, printed pp. 141-159 (archive leaves n178-n196 of \
+10869665bsb). The feast forms of the Communicantes and Hanc igitur and the other \
+endings of the Preface stand where the book prints them. The section names in \
+English, and the English place names before some openings, are this project's; \
+every other heading is the book's. Nothing is taken from any other Ambrosian \
+book, and none of the Masses of 1733 bound into the scanned copy is used.
+"""
+
+[[not_included]]
+kind = "changes-by-day"
+label = "The chants of the day: the Ingressa, the Psalmellus, the Halleluiah or Cantus, the antiphon after the Gospel, the Offertory, the Confractorium and the Transitorium"
+
+[[not_included]]
+kind = "changes-by-day"
+label = "The prayers of the day: over the people, over the sindon, over the offerings and after Communion"
+
+[[not_included]]
+kind = "changes-by-day"
+label = "The readings of the day: the Lesson, the Epistle and the Gospel"
+
+[[not_included]]
+kind = "changes-by-day"
+label = "The proper Preface, which the book joins to the common Preface printed here"
+
+[[not_included]]
+kind = "not-prepared"
+label = "The musical notes the book prints over the sung parts"
+
+[[witnesses]]
+id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+lang = "la"
+label = "Missale Ambrosianum (Milan: de Sirturis, 1712), printed pp. 141-159"
+rights = "public-domain"
+caution = "Spelling follows a reading edition: u and v, i and j are regularized, contractions are written out and accents are left out. Words, capitals and stops are the book's. Two AI readers transcribed it separately from the page images and agreed in every word; no person has checked it yet."
+artifacts = [
+  "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188",
+]
+
+[[absences]]
+key = "no-english-of-this-edition"
+kind = "no-exemplar"
+label = "No English translation made from this edition is held"
+what = "The 1712 book was issued in Latin. The English Ambrosian Mass printed by E. G. C. F. Atchley in 1909 does not name the Milan edition it translates, so it is not joined to this text."
+
+[[absences]]
+key = "spanish-study-unavailable"
+kind = "no-exemplar"
+label = "No Spanish study translation has been made for this edition"
+what = "The project's Spanish study of the Ordinary is bound to other editions."
+
+[spanish_absences]
+spanish-study-unavailable = [
+  "initium/titulus",
+  "initium/in-nomine-patris",
+  "initium/introibo",
+  "initium/confiteor",
+  "initium/confessio-ministrorum",
+  "initium/adiutorium",
+  "initium/rogo-te",
+  "initium/oramus-te",
+  "initium/incensum-ad-ingressam",
+  "initium/ingressa",
+  "initium/gloria",
+  "initium/super-populum",
+  "lectiones/lectio",
+  "lectiones/epistola",
+  "lectiones/munda-cor-meum",
+  "lectiones/evangelium",
+  "lectiones/post-evangelium",
+  "offertorium/titulus",
+  "offertorium/suscipe-panem",
+  "offertorium/de-latere-christi",
+  "offertorium/suscipe-calicem",
+  "offertorium/omnipotens-sempiterne",
+  "offertorium/suscipe-sancta-trinitas",
+  "offertorium/suscipe-sancta-trinitas-de-sanctis",
+  "offertorium/pro-emundatione-mea",
+  "offertorium/benedictio-oblatorum",
+  "offertorium/incensum-ad-oblata",
+  "offertorium/offertorium-diei",
+  "offertorium/titulus-symboli",
+  "offertorium/credo",
+  "offertorium/super-oblata",
+  "praefatio/titulus",
+  "praefatio/rubricae",
+  "praefatio/dialogus",
+  "praefatio/vere-quia-dignum",
+  "praefatio/sanctus",
+  "praefatio/aliae-terminationes",
+  "canon/titulus",
+  "canon/te-igitur",
+  "canon/commemoratio-pro-vivis",
+  "canon/memento-vivorum",
+  "canon/propria-infra-canonem",
+  "canon/titulus-nativitatis",
+  "canon/communicantes-nativitatis",
+  "canon/titulus-epiphaniae",
+  "canon/communicantes-epiphaniae",
+  "canon/titulus-paschae",
+  "canon/communicantes-paschae",
+  "canon/titulus-hanc-igitur-paschae",
+  "canon/hanc-igitur-paschae",
+  "canon/titulus-ascensionis",
+  "canon/communicantes-ascensionis",
+  "canon/titulus-pentecostes",
+  "canon/communicantes-pentecostes",
+  "canon/titulus-hanc-igitur-pentecostes",
+  "canon/hanc-igitur-pentecostes",
+  "canon/commune-infra-canonem",
+  "canon/communicantes",
+  "canon/commune-infra-actionem",
+  "canon/hanc-igitur",
+  "canon/quam-oblationem",
+  "canon/qui-pridie",
+  "canon/simili-modo",
+  "canon/unde-et-memores",
+  "canon/supra-quae",
+  "canon/supplices",
+  "canon/commemoratio-pro-defunctis",
+  "canon/memento-defunctorum",
+  "canon/nobis-quoque",
+  "canon/et-est-tibi",
+  "fractio/corpus-tuum-frangitur",
+  "fractio/commixtio",
+  "fractio/confractorium",
+  "fractio/pater-noster",
+  "fractio/libera-nos",
+  "fractio/pax-et-communicatio",
+  "fractio/agnus-dei-pro-defunctis",
+  "fractio/oratio-pacis",
+  "fractio/pax-tecum",
+  "fractio/domine-sancte-pater",
+  "fractio/fili-dei-vivi",
+  "fractio/domine-non-sum-dignus",
+  "fractio/panem-coelestem",
+  "fractio/calicem-salutaris",
+  "fractio/quod-ore-sumpsimus",
+  "fractio/confirma-hoc-deus",
+  "fractio/transitorium",
+  "conclusio/procedamus",
+  "conclusio/requiem-aeternam",
+  "conclusio/placeat",
+  "conclusio/benedictio",
+  "conclusio/in-principio",
+]
+
+[[sections]]
+key = "initium"
+name = "The Beginning of Mass"
+absent_english = "no-english-of-this-edition"
+
+[[sections.elements]]
+key = "titulus"
+kind = "heading"
+missal_number = "p. 141"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-titulus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "in-nomine-patris"
+kind = "dialogue"
+name = "In nomine Patris"
+latin_incipit = "In nomine Patris"
+latin_turns = [
+  { key = "rubric-1", seq = [20], action = true },
+  { key = "text-1", seq = [30], speaker = "priest" },
+  { key = "rubric-2", seq = [40], action = true },
+  { key = "text-2", seq = [50], speaker = "server" },
+]
+missal_number = "p. 141"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-in-nomine-patris"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "introibo"
+kind = "dialogue"
+name = "Introibo ad Altare Dei"
+latin_incipit = "Introibo ad Altare Dei"
+latin_turns = [
+  { key = "rubric-1", seq = [60], action = true },
+  { key = "text-1", seq = [70], speaker = "priest" },
+  { key = "rubric-2", seq = [80], action = true },
+  { key = "text-2", seq = [90], speaker = "server" },
+  { key = "rubric-3", seq = [100], action = true },
+  { key = "text-3", seq = [110], speaker = "priest" },
+  { key = "rubric-4", seq = [120], action = true },
+  { key = "text-4", seq = [130], speaker = "server" },
+]
+missal_number = "p. 141"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-introibo"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "confiteor"
+kind = "dialogue"
+name = "Confiteor Deo omnipotenti"
+latin_incipit = "Confiteor Deo omnipotenti"
+latin_turns = [
+  { key = "rubric-1", seq = [140], action = true },
+  { key = "text-1", seq = [150], speaker = "priest" },
+  { key = "rubric-2", seq = [160], action = true },
+  { key = "text-2", seq = [170], speaker = "priest" },
+  { key = "rubric-3", seq = [180], action = true },
+  { key = "text-3", seq = [190], speaker = "server" },
+  { key = "rubric-4", seq = [200], action = true },
+  { key = "text-4", seq = [210], speaker = "priest" },
+]
+missal_number = "p. 141"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-confiteor"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "confessio-ministrorum"
+kind = "dialogue"
+name = "The ministers’ confession — Misereatur vestri omnipotens Deus"
+latin_incipit = "Misereatur vestri omnipotens Deus"
+latin_turns = [
+  { key = "rubric-1", seq = [220], action = true },
+  { key = "rubric-2", seq = [230], action = true },
+  { key = "text-1", seq = [240], speaker = "priest" },
+  { key = "rubric-3", seq = [250], action = true },
+  { key = "text-2", seq = [260], speaker = "priest" },
+  { key = "rubric-4", seq = [270], action = true },
+  { key = "text-3", seq = [280], speaker = "server" },
+  { key = "rubric-5", seq = [290], action = true },
+  { key = "text-4", seq = [300], speaker = "priest" },
+  { key = "rubric-6", seq = [310], action = true },
+  { key = "text-5", seq = [320], speaker = "server" },
+]
+missal_number = "p. 141"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-confessio-ministrorum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "adiutorium"
+kind = "dialogue"
+name = "Adiutorium nostrum in nomine Domini"
+latin_incipit = "Adiutorium nostrum in nomine Domini"
+turns_basis = "Milan 1712, printed p. 141: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [330], action = true },
+  { key = "versicle-1", seq = [340], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-1", seq = [350], dialogue_role = "response" },
+  { key = "rubric-2", seq = [360], action = true },
+  { key = "versicle-2", seq = [370], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-2", seq = [380], dialogue_role = "response" },
+]
+missal_number = "p. 141"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-adiutorium"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "rogo-te"
+kind = "prayer"
+name = "Rogo te, altissime Deus Sabaoth"
+speaker = "priest"
+latin_incipit = "Rogo te, altissime Deus Sabaoth"
+latin_turns = [
+  { key = "rubric-1", seq = [390], action = true },
+  { key = "text-1", seq = [400], speaker = "priest" },
+]
+missal_number = "p. 141"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-rogo-te"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "oramus-te"
+kind = "prayer"
+name = "Oramus te, Domine"
+speaker = "priest"
+latin_incipit = "Oramus te, Domine"
+latin_turns = [
+  { key = "rubric-1", seq = [410], action = true },
+  { key = "text-1", seq = [420], speaker = "priest" },
+  { key = "rubric-2", seq = [430], action = true },
+  { key = "text-2", seq = [440], speaker = "priest" },
+]
+missal_number = "p. 141"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-oramus-te"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "incensum-ad-ingressam"
+kind = "prayer"
+name = "Incense at the beginning — Ab illo benedicaris"
+speaker = "priest"
+latin_incipit = "Ab illo benedicaris"
+latin_turns = [
+  { key = "rubric-1", seq = [450], action = true },
+  { key = "text-1", seq = [460], speaker = "priest" },
+  { key = "rubric-2", seq = [470], action = true },
+  { key = "rubric-3", seq = [480], action = true },
+]
+missal_number = "pp. 141-142"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-incensum-ad-ingressam"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "ingressa"
+kind = "dialogue"
+name = "After the Ingressa — Dominus vobiscum"
+latin_incipit = "Dominus vobiscum"
+turns_basis = "Milan 1712, printed p. 142: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [490], action = true },
+  { key = "versicle-1", seq = [500], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-1", seq = [510], dialogue_role = "response" },
+]
+missal_number = "p. 142"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-ingressa"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "gloria"
+kind = "prayer"
+name = "Gloria in excelsis Deo"
+speaker = "priest"
+latin_incipit = "Gloria in excelsis Deo"
+latin_turns = [
+  { key = "rubric-1", seq = [520], action = true },
+  { key = "text-1", seq = [540], speaker = "priest" },
+  { key = "text-2", seq = [550], speaker = "priest" },
+  { key = "text-3", seq = [560], speaker = "priest" },
+]
+missal_number = "p. 142"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-gloria"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "super-populum"
+kind = "dialogue"
+name = "Prayer over the people — Dominus vobiscum"
+latin_incipit = "Dominus vobiscum"
+turns_basis = "Milan 1712, printed p. 142: the book prints its own versicle and response signs here, and its red rubrics name who speaks. The answer after `cui semper respondetur` has no sign; the rubric itself says it is answered."
+latin_turns = [
+  { key = "rubric-1", seq = [570], action = true },
+  { key = "versicle-1", seq = [580], speaker = "priest", dialogue_role = "versicle" },
+  { key = "rubric-2", seq = [590], action = true },
+  { key = "response-1", seq = [600], dialogue_role = "response" },
+  { key = "rubric-3", seq = [610], action = true },
+  { key = "rubric-4", seq = [620], action = true },
+  { key = "versicle-2", seq = [630], speaker = "priest", dialogue_role = "versicle" },
+]
+missal_number = "p. 142"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "initium-super-populum"
+column = "latin"
+relation = "own"
+
+[[sections]]
+key = "lectiones"
+name = "The Readings"
+absent_english = "no-english-of-this-edition"
+
+[[sections.elements]]
+key = "lectio"
+kind = "dialogue"
+name = "Lesson — Iube Domine benedicere"
+latin_incipit = "Iube Domine benedicere"
+latin_turns = [
+  { key = "rubric-1", seq = [640], action = true },
+  { key = "text-1", seq = [650], speaker = "priest" },
+  { key = "rubric-2", seq = [660], action = true },
+  { key = "text-2", seq = [670], speaker = "priest" },
+  { key = "rubric-3", seq = [680], action = true },
+  { key = "text-3", seq = [690], speaker = "priest" },
+]
+missal_number = "p. 142"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "lectiones-lectio"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "epistola"
+kind = "dialogue"
+name = "Epistle — Apostolica doctrina repleat nos"
+latin_incipit = "Apostolica doctrina repleat nos"
+latin_turns = [
+  { key = "rubric-1", seq = [700], action = true },
+  { key = "text-1", seq = [710], speaker = "priest" },
+  { key = "rubric-2", seq = [720], action = true },
+]
+missal_number = "p. 142"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "lectiones-epistola"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "munda-cor-meum"
+kind = "prayer"
+name = "Munda cor meum"
+speaker = "priest"
+latin_incipit = "Munda cor meum"
+latin_turns = [
+  { key = "rubric-1", seq = [730], action = true },
+  { key = "text-1", seq = [740], speaker = "priest" },
+]
+missal_number = "p. 142"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "lectiones-munda-cor-meum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "evangelium"
+kind = "dialogue"
+name = "Gospel — Dominus vobiscum"
+latin_incipit = "Dominus vobiscum"
+turns_basis = "Milan 1712, printed pp. 142-143: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [750], action = true },
+  { key = "versicle-1", seq = [760], speaker = "priest", dialogue_role = "versicle" },
+  { key = "rubric-2", seq = [770], action = true },
+  { key = "text-1", seq = [780], speaker = "server" },
+  { key = "rubric-3", seq = [790], action = true },
+  { key = "text-2", seq = [800], speaker = "priest" },
+  { key = "rubric-4", seq = [810], action = true },
+  { key = "text-3", seq = [820], speaker = "priest" },
+  { key = "rubric-5", seq = [830], action = true },
+  { key = "text-4", seq = [840], speaker = "server" },
+  { key = "rubric-6", seq = [850], action = true },
+  { key = "text-5", seq = [860], speaker = "priest" },
+  { key = "rubric-7", seq = [870], action = true },
+]
+missal_number = "pp. 142-143"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "lectiones-evangelium"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "post-evangelium"
+kind = "dialogue"
+name = "After the Gospel — Dominus vobiscum"
+latin_incipit = "Dominus vobiscum"
+turns_basis = "Milan 1712, printed p. 143: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [880], action = true },
+  { key = "versicle-1", seq = [890], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-1", seq = [900], dialogue_role = "response" },
+  { key = "text-1", seq = [910], speaker = "priest" },
+  { key = "rubric-2", seq = [920], action = true },
+  { key = "text-2", seq = [930], speaker = "deacon-or-priest" },
+  { key = "response-2", seq = [940], dialogue_role = "response" },
+  { key = "rubric-3", seq = [960], action = true },
+  { key = "versicle-2", seq = [970], speaker = "priest", dialogue_role = "versicle" },
+  { key = "rubric-4", seq = [980], action = true },
+]
+missal_number = "p. 143"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "lectiones-post-evangelium"
+column = "latin"
+relation = "own"
+
+[[sections]]
+key = "offertorium"
+name = "The Offertory"
+absent_english = "no-english-of-this-edition"
+
+[[sections.elements]]
+key = "titulus"
+kind = "heading"
+missal_number = "p. 143"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-titulus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "suscipe-panem"
+kind = "prayer"
+name = "Suscipe clementissime Pater hunc Panem"
+speaker = "priest"
+latin_incipit = "Suscipe clementissime Pater hunc Panem"
+latin_turns = [
+  { key = "rubric-1", seq = [1000], action = true },
+  { key = "text-1", seq = [1010], speaker = "priest" },
+]
+missal_number = "p. 143"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-suscipe-panem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "de-latere-christi"
+kind = "prayer"
+name = "De latere Christi exivit Sanguis"
+speaker = "priest"
+latin_incipit = "De latere Christi exivit Sanguis"
+latin_turns = [
+  { key = "rubric-1", seq = [1020], action = true },
+  { key = "text-1", seq = [1030], speaker = "priest" },
+  { key = "rubric-2", seq = [1040], action = true },
+  { key = "text-2", seq = [1050], speaker = "priest" },
+]
+missal_number = "p. 143"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-de-latere-christi"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "suscipe-calicem"
+kind = "prayer"
+name = "Suscipe clementissime Pater hunc Calicem"
+speaker = "priest"
+latin_incipit = "Suscipe clementissime Pater hunc Calicem"
+latin_turns = [
+  { key = "rubric-1", seq = [1060], action = true },
+  { key = "text-1", seq = [1070], speaker = "priest" },
+]
+missal_number = "p. 143"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-suscipe-calicem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "omnipotens-sempiterne"
+kind = "prayer"
+name = "Omnipotens, sempiterne Deus"
+speaker = "priest"
+latin_incipit = "Omnipotens, sempiterne Deus"
+latin_turns = [
+  { key = "rubric-1", seq = [1080], action = true },
+  { key = "text-1", seq = [1090], speaker = "priest" },
+]
+missal_number = "p. 143"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-omnipotens-sempiterne"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "suscipe-sancta-trinitas"
+kind = "prayer"
+name = "Et suscipe Sancta Trinitas hanc oblationem: quam tibi offerimus"
+speaker = "priest"
+latin_incipit = "Et suscipe Sancta Trinitas hanc oblationem: quam tibi offerimus"
+latin_turns = [
+  { key = "rubric-1", seq = [1100], action = true },
+  { key = "text-1", seq = [1110], speaker = "priest" },
+  { key = "rubric-2", seq = [1120], action = true },
+  { key = "text-2", seq = [1130], speaker = "priest" },
+]
+missal_number = "pp. 143-144"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-suscipe-sancta-trinitas"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "suscipe-sancta-trinitas-de-sanctis"
+kind = "prayer"
+name = "Suscipe Sancta Trinitas hanc oblationem"
+speaker = "priest"
+latin_incipit = "Suscipe Sancta Trinitas hanc oblationem"
+latin_turns = [
+  { key = "rubric-1", seq = [1140], action = true },
+  { key = "text-1", seq = [1150], speaker = "priest" },
+  { key = "rubric-2", seq = [1160], action = true },
+  { key = "text-2", seq = [1170], speaker = "priest" },
+]
+missal_number = "p. 144"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-suscipe-sancta-trinitas-de-sanctis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "pro-emundatione-mea"
+kind = "prayer"
+name = "Et suscipe Sancta Trinitas hanc oblationem pro emundatione mea"
+speaker = "priest"
+latin_incipit = "Et suscipe Sancta Trinitas hanc oblationem pro emundatione mea"
+latin_turns = [
+  { key = "rubric-1", seq = [1180], action = true },
+  { key = "text-1", seq = [1190], speaker = "priest" },
+]
+missal_number = "p. 144"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-pro-emundatione-mea"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "benedictio-oblatorum"
+kind = "prayer"
+name = "Benedictio Dei Omnipotentis"
+speaker = "priest"
+latin_incipit = "Benedictio Dei Omnipotentis"
+latin_turns = [
+  { key = "rubric-1", seq = [1200], action = true },
+  { key = "text-1", seq = [1210], speaker = "priest" },
+]
+missal_number = "p. 144"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-benedictio-oblatorum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "incensum-ad-oblata"
+kind = "prayer"
+name = "Incense at the offerings — Per intercessionem Beati Michaelis"
+speaker = "priest"
+latin_incipit = "Per intercessionem Beati Michaelis"
+latin_turns = [
+  { key = "rubric-1", seq = [1220], action = true },
+  { key = "text-1", seq = [1230], speaker = "priest" },
+  { key = "rubric-2", seq = [1240], action = true },
+  { key = "text-2", seq = [1250], speaker = "priest" },
+  { key = "rubric-3", seq = [1260], action = true },
+  { key = "text-3", seq = [1270], speaker = "priest" },
+  { key = "rubric-4", seq = [1280], action = true },
+  { key = "text-4", seq = [1290], speaker = "priest" },
+]
+missal_number = "p. 144"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-incensum-ad-oblata"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "offertorium-diei"
+kind = "dialogue"
+name = "After the Offertory of the day — Dominus vobiscum"
+latin_incipit = "Dominus vobiscum"
+turns_basis = "Milan 1712, printed p. 144: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [1300], action = true },
+  { key = "versicle-1", seq = [1310], speaker = "priest", dialogue_role = "versicle" },
+]
+missal_number = "p. 144"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-offertorium-diei"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "titulus-symboli"
+kind = "heading"
+missal_number = "p. 144"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-titulus-symboli"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "credo"
+kind = "prayer"
+name = "Credo in unum Deum"
+speaker = "priest"
+latin_incipit = "Credo in unum Deum"
+latin_turns = [
+  { key = "rubric-1", seq = [1330], action = true },
+  { key = "text-1", seq = [1340], speaker = "priest" },
+  { key = "rubric-2", seq = [1350], action = true },
+  { key = "text-2", seq = [1360], speaker = "priest" },
+]
+missal_number = "pp. 144-145"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-credo"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "super-oblata"
+kind = "dialogue"
+name = "Prayer over the offerings — Dominus vobiscum"
+latin_incipit = "Dominus vobiscum"
+turns_basis = "Milan 1712, printed p. 145: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "versicle-1", seq = [1370], speaker = "priest", dialogue_role = "versicle" },
+  { key = "rubric-1", seq = [1380], action = true },
+]
+missal_number = "p. 145"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "offertorium-super-oblata"
+column = "latin"
+relation = "own"
+
+[[sections]]
+key = "praefatio"
+name = "The Preface"
+absent_english = "no-english-of-this-edition"
+
+[[sections.elements]]
+key = "titulus"
+kind = "heading"
+missal_number = "p. 145"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "praefatio-titulus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "rubricae"
+kind = "rubric"
+missal_number = "p. 145"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "praefatio-rubricae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "dialogus"
+kind = "dialogue"
+name = "Preface dialogue — Dominus vobiscum"
+latin_incipit = "Dominus vobiscum"
+turns_basis = "Milan 1712, printed p. 145: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "versicle-1", seq = [1410], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-1", seq = [1420], dialogue_role = "response" },
+  { key = "versicle-2", seq = [1430], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-2", seq = [1440], dialogue_role = "response" },
+  { key = "versicle-3", seq = [1450], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-3", seq = [1460], dialogue_role = "response" },
+]
+missal_number = "p. 145"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "praefatio-dialogus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "vere-quia-dignum"
+kind = "prayer"
+name = "Vere, quia dignum, et iustum est"
+speaker = "priest"
+latin_incipit = "Vere, quia dignum, et iustum est"
+turns_basis = "Milan 1712, printed p. 146: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "versicle-1", seq = [1470], speaker = "priest", dialogue_role = "versicle" },
+]
+missal_number = "p. 146"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "praefatio-vere-quia-dignum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "sanctus"
+kind = "prayer"
+name = "Sanctus, Sanctus, Sanctus"
+speaker = "priest"
+latin_incipit = "Sanctus, Sanctus, Sanctus"
+missal_number = "p. 146"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "praefatio-sanctus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "aliae-terminationes"
+kind = "prayer"
+name = "Other endings of the Preface — Per eundem Christum"
+speaker = "priest"
+latin_incipit = "Per eundem Christum"
+latin_turns = [
+  { key = "rubric-1", seq = [1490], action = true },
+  { key = "text-1", seq = [1500], speaker = "priest" },
+  { key = "rubric-2", seq = [1510], action = true },
+  { key = "text-2", seq = [1520], speaker = "priest" },
+  { key = "rubric-3", seq = [1530], action = true },
+  { key = "text-3", seq = [1540], speaker = "priest" },
+  { key = "rubric-4", seq = [1550], action = true },
+  { key = "text-4", seq = [1560], speaker = "priest" },
+  { key = "rubric-5", seq = [1570], action = true },
+  { key = "text-5", seq = [1580], speaker = "priest" },
+  { key = "rubric-6", seq = [1590], action = true },
+  { key = "text-6", seq = [1600], speaker = "priest" },
+]
+missal_number = "pp. 146-147"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "praefatio-aliae-terminationes"
+column = "latin"
+relation = "own"
+
+[[sections]]
+key = "canon"
+name = "The Canon"
+absent_english = "no-english-of-this-edition"
+
+[[sections.elements]]
+key = "titulus"
+kind = "heading"
+missal_number = "p. 149"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-titulus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "te-igitur"
+kind = "prayer"
+name = "Te igitur"
+speaker = "priest"
+latin_incipit = "Te igitur"
+latin_turns = [
+  { key = "rubric-1", seq = [1620], action = true },
+  { key = "text-1", seq = [1630], speaker = "priest" },
+  { key = "rubric-2", seq = [1640], action = true },
+  { key = "text-2", seq = [1650], speaker = "priest" },
+  { key = "rubric-3", seq = [1660], action = true },
+  { key = "text-3", seq = [1670], speaker = "priest" },
+  { key = "rubric-4", seq = [1680], action = true },
+  { key = "text-4", seq = [1690], speaker = "priest" },
+]
+missal_number = "p. 149"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-te-igitur"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "commemoratio-pro-vivis"
+kind = "heading"
+missal_number = "p. 149"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-commemoratio-pro-vivis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "memento-vivorum"
+kind = "prayer"
+name = "Memento Domine famulorum"
+speaker = "priest"
+latin_incipit = "Memento Domine famulorum"
+latin_turns = [
+  { key = "text-1", seq = [1710], speaker = "priest" },
+  { key = "rubric-1", seq = [1720], action = true },
+  { key = "text-2", seq = [1730], speaker = "priest" },
+]
+missal_number = "p. 149"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-memento-vivorum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "propria-infra-canonem"
+kind = "heading"
+missal_number = "p. 149"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-propria-infra-canonem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "titulus-nativitatis"
+kind = "heading"
+missal_number = "p. 149"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-titulus-nativitatis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "communicantes-nativitatis"
+kind = "prayer"
+name = "Christmas — Communicantes"
+speaker = "priest"
+latin_incipit = "Communicantes"
+latin_turns = [
+  { key = "text-1", seq = [1760], speaker = "priest" },
+  { key = "rubric-1", seq = [1770], action = true },
+  { key = "text-2", seq = [1780], speaker = "priest" },
+  { key = "rubric-2", seq = [1790], action = true },
+  { key = "text-3", seq = [1800], speaker = "priest" },
+  { key = "rubric-3", seq = [1810], action = true },
+]
+missal_number = "p. 149"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-communicantes-nativitatis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "titulus-epiphaniae"
+kind = "heading"
+missal_number = "p. 149"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-titulus-epiphaniae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "communicantes-epiphaniae"
+kind = "prayer"
+name = "Epiphany — Communicantes"
+speaker = "priest"
+latin_incipit = "Communicantes"
+latin_turns = [
+  { key = "text-1", seq = [1830], speaker = "priest" },
+  { key = "rubric-1", seq = [1840], action = true },
+]
+missal_number = "p. 149"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-communicantes-epiphaniae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "titulus-paschae"
+kind = "heading"
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-titulus-paschae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "communicantes-paschae"
+kind = "prayer"
+name = "Easter — Communicantes"
+speaker = "priest"
+latin_incipit = "Communicantes"
+latin_turns = [
+  { key = "text-1", seq = [1860], speaker = "priest" },
+  { key = "rubric-1", seq = [1870], action = true },
+]
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-communicantes-paschae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "titulus-hanc-igitur-paschae"
+kind = "heading"
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-titulus-hanc-igitur-paschae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "hanc-igitur-paschae"
+kind = "prayer"
+name = "Easter — Hanc igitur"
+speaker = "priest"
+latin_incipit = "Hanc igitur"
+latin_turns = [
+  { key = "text-1", seq = [1890], speaker = "priest" },
+  { key = "rubric-1", seq = [1900], action = true },
+]
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-hanc-igitur-paschae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "titulus-ascensionis"
+kind = "heading"
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-titulus-ascensionis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "communicantes-ascensionis"
+kind = "prayer"
+name = "Ascension — Communicantes"
+speaker = "priest"
+latin_incipit = "Communicantes"
+latin_turns = [
+  { key = "text-1", seq = [1920], speaker = "priest" },
+  { key = "rubric-1", seq = [1930], action = true },
+]
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-communicantes-ascensionis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "titulus-pentecostes"
+kind = "heading"
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-titulus-pentecostes"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "communicantes-pentecostes"
+kind = "prayer"
+name = "Pentecost — Communicantes"
+speaker = "priest"
+latin_incipit = "Communicantes"
+latin_turns = [
+  { key = "text-1", seq = [1950], speaker = "priest" },
+  { key = "rubric-1", seq = [1960], action = true },
+]
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-communicantes-pentecostes"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "titulus-hanc-igitur-pentecostes"
+kind = "heading"
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-titulus-hanc-igitur-pentecostes"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "hanc-igitur-pentecostes"
+kind = "prayer"
+name = "Pentecost — Hanc igitur"
+speaker = "priest"
+latin_incipit = "Hanc igitur"
+latin_turns = [
+  { key = "text-1", seq = [1980], speaker = "priest" },
+  { key = "rubric-1", seq = [1990], action = true },
+]
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-hanc-igitur-pentecostes"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "commune-infra-canonem"
+kind = "heading"
+missal_number = "p. 150"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-commune-infra-canonem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "communicantes"
+kind = "prayer"
+name = "Common form — Communicantes"
+speaker = "priest"
+latin_incipit = "Communicantes"
+latin_turns = [
+  { key = "text-1", seq = [2010], speaker = "priest" },
+  { key = "rubric-1", seq = [2020], action = true },
+  { key = "text-2", seq = [2030], speaker = "priest" },
+]
+missal_number = "pp. 150-151"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-communicantes"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "commune-infra-actionem"
+kind = "heading"
+missal_number = "p. 151"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-commune-infra-actionem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "hanc-igitur"
+kind = "prayer"
+name = "Common form — Hanc igitur"
+speaker = "priest"
+latin_incipit = "Hanc igitur"
+latin_turns = [
+  { key = "rubric-1", seq = [2050], action = true },
+  { key = "text-1", seq = [2060], speaker = "priest" },
+  { key = "rubric-2", seq = [2070], action = true },
+  { key = "text-2", seq = [2080], speaker = "priest" },
+]
+missal_number = "p. 151"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-hanc-igitur"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "quam-oblationem"
+kind = "prayer"
+name = "Quam oblationem"
+speaker = "priest"
+latin_incipit = "Quam oblationem"
+latin_turns = [
+  { key = "text-1", seq = [2090], speaker = "priest" },
+  { key = "rubric-1", seq = [2100], action = true },
+  { key = "text-2", seq = [2110], speaker = "priest" },
+  { key = "rubric-2", seq = [2120], action = true },
+  { key = "text-3", seq = [2130], speaker = "priest" },
+]
+missal_number = "p. 151"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-quam-oblationem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "qui-pridie"
+kind = "prayer"
+name = "Qui pridie"
+speaker = "priest"
+latin_incipit = "Qui pridie"
+latin_turns = [
+  { key = "rubric-1", seq = [2140], action = true },
+  { key = "text-1", seq = [2150], speaker = "priest" },
+  { key = "rubric-2", seq = [2160], action = true },
+  { key = "text-2", seq = [2170], speaker = "priest" },
+  { key = "rubric-3", seq = [2180], action = true },
+  { key = "text-3", seq = [2190], speaker = "priest" },
+  { key = "rubric-4", seq = [2200], action = true },
+  { key = "text-4", seq = [2210], speaker = "priest" },
+  { key = "rubric-5", seq = [2220], action = true },
+]
+missal_number = "p. 151"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-qui-pridie"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "simili-modo"
+kind = "prayer"
+name = "Simili modo"
+speaker = "priest"
+latin_incipit = "Simili modo"
+latin_turns = [
+  { key = "rubric-1", seq = [2230], action = true },
+  { key = "text-1", seq = [2240], speaker = "priest" },
+  { key = "rubric-2", seq = [2250], action = true },
+  { key = "text-2", seq = [2260], speaker = "priest" },
+  { key = "rubric-3", seq = [2270], action = true },
+  { key = "text-3", seq = [2280], speaker = "priest" },
+  { key = "rubric-4", seq = [2290], action = true },
+  { key = "text-4", seq = [2300], speaker = "priest" },
+  { key = "rubric-5", seq = [2310], action = true },
+  { key = "text-5", seq = [2320], speaker = "priest" },
+  { key = "rubric-6", seq = [2330], action = true },
+]
+missal_number = "pp. 151-152"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-simili-modo"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "unde-et-memores"
+kind = "prayer"
+name = "Unde et memores"
+speaker = "priest"
+latin_incipit = "Unde et memores"
+latin_turns = [
+  { key = "rubric-1", seq = [2340], action = true },
+  { key = "text-1", seq = [2350], speaker = "priest" },
+  { key = "rubric-2", seq = [2360], action = true },
+  { key = "text-2", seq = [2370], speaker = "priest" },
+  { key = "rubric-3", seq = [2380], action = true },
+  { key = "text-3", seq = [2390], speaker = "priest" },
+  { key = "rubric-4", seq = [2400], action = true },
+  { key = "text-4", seq = [2410], speaker = "priest" },
+]
+missal_number = "p. 152"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-unde-et-memores"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "supra-quae"
+kind = "prayer"
+name = "Supra quae propitio"
+speaker = "priest"
+latin_incipit = "Supra quae propitio"
+latin_turns = [
+  { key = "rubric-1", seq = [2420], action = true },
+  { key = "text-1", seq = [2430], speaker = "priest" },
+]
+missal_number = "p. 152"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-supra-quae"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "supplices"
+kind = "prayer"
+name = "Supplices te rogamus"
+speaker = "priest"
+latin_incipit = "Supplices te rogamus"
+latin_turns = [
+  { key = "rubric-1", seq = [2440], action = true },
+  { key = "text-1", seq = [2450], speaker = "priest" },
+  { key = "rubric-2", seq = [2460], action = true },
+  { key = "text-2", seq = [2470], speaker = "priest" },
+  { key = "rubric-3", seq = [2480], action = true },
+  { key = "text-3", seq = [2490], speaker = "priest" },
+  { key = "rubric-4", seq = [2500], action = true },
+  { key = "text-4", seq = [2510], speaker = "priest" },
+  { key = "rubric-5", seq = [2520], action = true },
+  { key = "text-5", seq = [2530], speaker = "priest" },
+]
+missal_number = "p. 152"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-supplices"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "commemoratio-pro-defunctis"
+kind = "heading"
+missal_number = "p. 152"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-commemoratio-pro-defunctis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "memento-defunctorum"
+kind = "prayer"
+name = "Memento etiam Domine"
+speaker = "priest"
+latin_incipit = "Memento etiam Domine"
+latin_turns = [
+  { key = "text-1", seq = [2550], speaker = "priest" },
+  { key = "rubric-1", seq = [2560], action = true },
+  { key = "text-2", seq = [2570], speaker = "priest" },
+  { key = "rubric-2", seq = [2580], action = true },
+  { key = "text-3", seq = [2590], speaker = "priest" },
+]
+missal_number = "pp. 152-153"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-memento-defunctorum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "nobis-quoque"
+kind = "prayer"
+name = "Nobis quoque, minimis"
+speaker = "priest"
+latin_incipit = "Nobis quoque, minimis"
+latin_turns = [
+  { key = "rubric-1", seq = [2600], action = true },
+  { key = "text-1", seq = [2610], speaker = "priest" },
+  { key = "rubric-2", seq = [2620], action = true },
+  { key = "text-2", seq = [2630], speaker = "priest" },
+  { key = "rubric-3", seq = [2640], action = true },
+  { key = "text-3", seq = [2650], speaker = "priest" },
+  { key = "rubric-4", seq = [2660], action = true },
+  { key = "text-4", seq = [2670], speaker = "priest" },
+]
+missal_number = "p. 153"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-nobis-quoque"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "et-est-tibi"
+kind = "prayer"
+name = "Et est tibi Deo Patri omnipotenti"
+speaker = "priest"
+latin_incipit = "Et est tibi Deo Patri omnipotenti"
+turns_basis = "Milan 1712, printed p. 153: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [2680], action = true },
+  { key = "text-1", seq = [2690], speaker = "priest" },
+  { key = "rubric-2", seq = [2700], action = true },
+  { key = "text-2", seq = [2710], speaker = "priest" },
+  { key = "rubric-3", seq = [2720], action = true },
+  { key = "text-3", seq = [2730], speaker = "priest" },
+  { key = "rubric-4", seq = [2740], action = true },
+  { key = "text-4", seq = [2750], speaker = "priest" },
+  { key = "response-1", seq = [2760], dialogue_role = "response" },
+]
+missal_number = "p. 153"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "canon-et-est-tibi"
+column = "latin"
+relation = "own"
+
+[[sections]]
+key = "fractio"
+name = "The Fraction and Communion"
+absent_english = "no-english-of-this-edition"
+
+[[sections.elements]]
+key = "corpus-tuum-frangitur"
+kind = "prayer"
+name = "Corpus tuum frangitur, Christe"
+speaker = "priest"
+latin_incipit = "Corpus tuum frangitur, Christe"
+latin_turns = [
+  { key = "rubric-1", seq = [2780], action = true },
+  { key = "text-1", seq = [2790], speaker = "priest" },
+  { key = "rubric-2", seq = [2800], action = true },
+  { key = "text-2", seq = [2810], speaker = "priest" },
+]
+missal_number = "p. 153"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-corpus-tuum-frangitur"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "commixtio"
+kind = "prayer"
+name = "Commixtio consecrati Corporis"
+speaker = "priest"
+latin_incipit = "Commixtio consecrati Corporis"
+latin_turns = [
+  { key = "rubric-1", seq = [2820], action = true },
+  { key = "text-1", seq = [2830], speaker = "priest" },
+]
+missal_number = "p. 154"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-commixtio"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "confractorium"
+kind = "rubric"
+missal_number = "p. 154"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-confractorium"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "pater-noster"
+kind = "dialogue"
+name = "Pater noster, qui es in coelis"
+latin_incipit = "Pater noster, qui es in coelis"
+turns_basis = "Milan 1712, printed p. 154: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [2850], action = true },
+  { key = "rubric-2", seq = [2860], action = true },
+  { key = "text-1", seq = [2870], speaker = "priest" },
+  { key = "text-2", seq = [2880], speaker = "priest" },
+  { key = "rubric-3", seq = [2890], action = true },
+  { key = "text-3", seq = [2900], speaker = "priest" },
+  { key = "response-1", seq = [2910], dialogue_role = "response" },
+  { key = "rubric-4", seq = [2920], action = true },
+  { key = "text-4", seq = [2930], speaker = "priest" },
+]
+missal_number = "p. 154"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-pater-noster"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "libera-nos"
+kind = "dialogue"
+name = "Libera nos, quaesumus, Domine"
+latin_incipit = "Libera nos, quaesumus, Domine"
+turns_basis = "Milan 1712, printed pp. 154-155: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [2940], action = true },
+  { key = "text-1", seq = [2950], speaker = "priest" },
+  { key = "response-1", seq = [2960], dialogue_role = "response" },
+]
+missal_number = "pp. 154-155"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-libera-nos"
+column = "latin"
+relation = "own"
+reading_note = "The first letter of Libera is hidden in the scan and is supplied in brackets."
+
+[[sections.elements]]
+key = "pax-et-communicatio"
+kind = "dialogue"
+name = "Pax, et communicatio Domini nostri"
+latin_incipit = "Pax, et communicatio Domini nostri"
+turns_basis = "Milan 1712, printed p. 155: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [2970], action = true },
+  { key = "text-1", seq = [2980], speaker = "priest" },
+  { key = "response-1", seq = [2990], dialogue_role = "response" },
+  { key = "rubric-2", seq = [3000], action = true },
+  { key = "text-2", seq = [3010], speaker = "deacon-or-priest" },
+  { key = "response-2", seq = [3020], dialogue_role = "response" },
+]
+missal_number = "p. 155"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-pax-et-communicatio"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "agnus-dei-pro-defunctis"
+kind = "prayer"
+name = "Masses for the dead — Agnus Dei"
+speaker = "priest"
+latin_incipit = "Agnus Dei"
+latin_turns = [
+  { key = "rubric-1", seq = [3030], action = true },
+  { key = "text-1", seq = [3040], speaker = "priest" },
+  { key = "text-2", seq = [3050], speaker = "priest" },
+  { key = "text-3", seq = [3060], speaker = "priest" },
+  { key = "rubric-2", seq = [3070], action = true },
+  { key = "rubric-3", seq = [3080], action = true },
+]
+missal_number = "p. 156"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-agnus-dei-pro-defunctis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "oratio-pacis"
+kind = "prayer"
+name = "Domine, Iesu Christe, qui dixisti"
+speaker = "priest"
+latin_incipit = "Domine, Iesu Christe, qui dixisti"
+latin_turns = [
+  { key = "rubric-1", seq = [3090], action = true },
+  { key = "text-1", seq = [3100], speaker = "priest" },
+]
+missal_number = "p. 156"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-oratio-pacis"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "pax-tecum"
+kind = "dialogue"
+name = "Pax tecum"
+latin_incipit = "Pax tecum"
+turns_basis = "Milan 1712, printed p. 156: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [3110], action = true },
+  { key = "text-1", seq = [3120], speaker = "priest" },
+  { key = "response-1", seq = [3130], dialogue_role = "response" },
+]
+missal_number = "p. 156"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-pax-tecum"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "domine-sancte-pater"
+kind = "prayer"
+name = "Domine Sancte, Pater omnipotens"
+speaker = "priest"
+latin_incipit = "Domine Sancte, Pater omnipotens"
+latin_turns = [
+  { key = "rubric-1", seq = [3140], action = true },
+  { key = "text-1", seq = [3150], speaker = "priest" },
+]
+missal_number = "p. 156"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-domine-sancte-pater"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "fili-dei-vivi"
+kind = "prayer"
+name = "Domine, Iesu Christe, Fili Dei vivi"
+speaker = "priest"
+latin_incipit = "Domine, Iesu Christe, Fili Dei vivi"
+latin_turns = [
+  { key = "rubric-1", seq = [3160], action = true },
+  { key = "text-1", seq = [3170], speaker = "priest" },
+]
+missal_number = "p. 156"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-fili-dei-vivi"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "domine-non-sum-dignus"
+kind = "prayer"
+name = "Domine, non sum dignus"
+speaker = "priest"
+latin_incipit = "Domine, non sum dignus"
+latin_turns = [
+  { key = "rubric-1", seq = [3180], action = true },
+  { key = "text-1", seq = [3190], speaker = "priest" },
+]
+missal_number = "p. 157"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-domine-non-sum-dignus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "panem-coelestem"
+kind = "prayer"
+name = "Communion of the Host — Quid retribuam Domino"
+speaker = "priest"
+latin_incipit = "Quid retribuam Domino"
+latin_turns = [
+  { key = "rubric-1", seq = [3200], action = true },
+  { key = "text-1", seq = [3210], speaker = "priest" },
+  { key = "rubric-2", seq = [3220], action = true },
+  { key = "text-2", seq = [3230], speaker = "priest" },
+]
+missal_number = "p. 157"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-panem-coelestem"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "calicem-salutaris"
+kind = "prayer"
+name = "Communion of the chalice — Quid retribuam Domino"
+speaker = "priest"
+latin_incipit = "Quid retribuam Domino"
+latin_turns = [
+  { key = "rubric-1", seq = [3240], action = true },
+  { key = "text-1", seq = [3250], speaker = "priest" },
+  { key = "rubric-2", seq = [3260], action = true },
+  { key = "text-2", seq = [3270], speaker = "priest" },
+  { key = "rubric-3", seq = [3280], action = true },
+]
+missal_number = "p. 157"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-calicem-salutaris"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "quod-ore-sumpsimus"
+kind = "prayer"
+name = "Quod ore sumpsimus, Domine"
+speaker = "priest"
+latin_incipit = "Quod ore sumpsimus, Domine"
+latin_turns = [
+  { key = "rubric-1", seq = [3290], action = true },
+  { key = "text-1", seq = [3300], speaker = "priest" },
+  { key = "rubric-2", seq = [3310], action = true },
+]
+missal_number = "p. 157"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-quod-ore-sumpsimus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "confirma-hoc-deus"
+kind = "prayer"
+name = "Confirma hoc Deus"
+speaker = "priest"
+latin_incipit = "Confirma hoc Deus"
+latin_turns = [
+  { key = "rubric-1", seq = [3320], action = true },
+  { key = "text-1", seq = [3330], speaker = "priest" },
+  { key = "rubric-2", seq = [3340], action = true },
+]
+missal_number = "p. 157"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-confirma-hoc-deus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "transitorium"
+kind = "rubric"
+missal_number = "p. 157"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "fractio-transitorium"
+column = "latin"
+relation = "own"
+
+[[sections]]
+key = "conclusio"
+name = "The Conclusion"
+absent_english = "no-english-of-this-edition"
+
+[[sections.elements]]
+key = "procedamus"
+kind = "dialogue"
+name = "Dismissal — Dominus vobiscum"
+latin_incipit = "Dominus vobiscum"
+turns_basis = "Milan 1712, printed p. 157: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [3360], action = true },
+  { key = "versicle-1", seq = [3370], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-1", seq = [3380], dialogue_role = "response" },
+  { key = "text-1", seq = [3390], speaker = "priest" },
+  { key = "versicle-2", seq = [3400], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-2", seq = [3410], dialogue_role = "response" },
+  { key = "rubric-2", seq = [3420], action = true },
+  { key = "versicle-3", seq = [3430], speaker = "deacon-or-priest", dialogue_role = "versicle" },
+  { key = "response-3", seq = [3440], dialogue_role = "response" },
+  { key = "versicle-4", seq = [3450], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-4", seq = [3460], dialogue_role = "response" },
+]
+missal_number = "p. 157"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "conclusio-procedamus"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "requiem-aeternam"
+kind = "dialogue"
+name = "Masses for the dead — Requiem aeternam dona eis Domine"
+latin_incipit = "Requiem aeternam dona eis Domine"
+turns_basis = "Milan 1712, printed p. 158: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [3470], action = true },
+  { key = "versicle-1", seq = [3480], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-1", seq = [3490], dialogue_role = "response" },
+  { key = "versicle-2", seq = [3500], speaker = "priest", dialogue_role = "versicle" },
+  { key = "response-2", seq = [3510], dialogue_role = "response" },
+  { key = "rubric-2", seq = [3520], action = true },
+]
+missal_number = "p. 158"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "conclusio-requiem-aeternam"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "placeat"
+kind = "prayer"
+name = "Placeat tibi, Deus"
+speaker = "priest"
+latin_incipit = "Placeat tibi, Deus"
+latin_turns = [
+  { key = "rubric-1", seq = [3530], action = true },
+  { key = "text-1", seq = [3540], speaker = "priest" },
+]
+missal_number = "p. 158"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "conclusio-placeat"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "benedictio"
+kind = "dialogue"
+name = "Benedicat vos omnipotens Deus"
+latin_incipit = "Benedicat vos omnipotens Deus"
+turns_basis = "Milan 1712, printed p. 158: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [3550], action = true },
+  { key = "text-1", seq = [3560], speaker = "priest" },
+  { key = "response-1", seq = [3570], dialogue_role = "response" },
+]
+missal_number = "p. 158"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "conclusio-benedictio"
+column = "latin"
+relation = "own"
+
+[[sections.elements]]
+key = "in-principio"
+kind = "dialogue"
+name = "Last Gospel — In principio erat Verbum"
+latin_incipit = "In principio erat Verbum"
+turns_basis = "Milan 1712, printed pp. 158-159: the book prints its own versicle and response signs here, and its red rubrics name who speaks."
+latin_turns = [
+  { key = "rubric-1", seq = [3580], action = true },
+  { key = "text-1", seq = [3590], speaker = "priest" },
+  { key = "text-2", seq = [3600], speaker = "priest" },
+  { key = "rubric-2", seq = [3610], action = true },
+  { key = "text-3", seq = [3620], speaker = "priest" },
+  { key = "response-1", seq = [3630], dialogue_role = "response" },
+]
+missal_number = "pp. 158-159"
+[sections.elements.latin]
+witness = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+element = "conclusio-in-principio"
+column = "latin"
+relation = "own"

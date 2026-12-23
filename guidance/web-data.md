@@ -988,6 +988,21 @@ index: the 1861 English Kyrie has three acclamations and a gloss, while its
 Latin derivative carries only the three acclamations. `mass-ordinary` enforces
 this additive contract; no source-library record schema changes.
 
+**An edition can be read without a calendar.** Each book in the designator
+registry declares what the reader offers of it (`capability`) or why it offers
+nothing (`not_offered`), never both. `dated` and `formulary` need a `calendar`;
+`ordinary-only` has none, and the book's registry `key` names its inventory and
+its file. An ordinary-only inventory must state its `extent` and what is
+`not_included`, with at least one `changes-by-day` row, and may not seat a
+Proper. The builder refuses the reverse too: an edition with a calendar cannot
+carry those fields. `structure/ordinary/index.json` keeps listing only editions
+with a calendar, since the Day and Propers entrances open everything it names.
+`structure/ordinary/editions.json` lists every registry book by rite with its
+capability or its reason; `liturgy/order-of-mass.html` reads the ordinary-only
+ones and `liturgy/editions.html` shows the whole list. Reasons travel as codes,
+and `editions.js` holds their plain words. To add such an edition, add its
+artifact, its inventory and the one registry line; no script changes.
+
 **Languages are declared, and one of them holds nothing.** Each file carries a
 `languages` block naming every language the layer speaks of, the side of
 `absent` that records why each is missing, and how many of the file's elements

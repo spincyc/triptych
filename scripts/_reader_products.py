@@ -146,6 +146,7 @@ def build_reader_indexes(root: Path, index=None) -> dict[str, bytes]:
             "structure/calendar/index.json": days.index_document(indexes, 2020, 2120),
             "structure/rubrics/index.json": rubrics.index_document(built_rubrics),
             "structure/ordinary/index.json": ordinary.index_file(built_ordinary),
+            "structure/ordinary/editions.json": ordinary.editions_file(built_ordinary),
         }
         for one in built_ordinary:
             rites = ordinary.proper_rites_structure(one)
@@ -174,7 +175,8 @@ def resolve(relative: str, root: Path, index) -> bytes | None:
     relative, root = _route(relative), Path(root)
     if relative == "bibles.json" or relative in {
             "structure/propers/index.json", "structure/calendar/index.json",
-            "structure/rubrics/index.json", "structure/ordinary/index.json"}:
+            "structure/rubrics/index.json", "structure/ordinary/index.json",
+            "structure/ordinary/editions.json"}:
         return _json(json.loads(index.read(MANIFESTS))[relative])
     if re.fullmatch(rf"structure/ordinary/{_SLUG}-rites\.json", relative):
         manifests = json.loads(index.read(MANIFESTS))

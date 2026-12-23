@@ -1,0 +1,89 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712.ordinarium-reader-rows-1c284188"
+edition_id = "edition.archdiocese-of-milan.missale-ambrosianum.milan-de-sirturis-1712"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Public domain in the United States: the Missal was published at Milan in 1712, before the 1931 line this library records for 2026. The Masses of 1733 bound in at the end of the scanned copy (leaves n596-n614) are not used. A plain transcription adds no claim."
+rights_jurisdiction = "United States"
+source_url = "https://archive.org/details/10869665bsb"
+provenance = """
+The book's own `Ordinarium Missae`, printed pp. 141-159, read from the page \
+images on archive leaves n178-n196 of item 10869665bsb. Leaf n185 (p. 148) is an \
+engraving without text. Read twice on 2026-12-23 by one AI agent. The first \
+reading kept the printed letter forms, one row per printed line, from half-page \
+images. The second was typed in the reading letter forms from fresh, larger, \
+single-column images. A script put the first into the reading forms and compared \
+the two word by word, with their stops, signs and rubrics: they agreed in every \
+word and differed in two stops and one response sign. Those and some thirty other places where a \
+speck, a flourished letter or weak ink could mislead were then enlarged, and \
+six stops were settled on the image, four of them against both readings. The \
+provider's machine text was used only to look for missed or misread words; no \
+word was taken from it. The second reading was not blind, because one reader \
+made both, and the images are the provider's re-encoded copies. Later the \
+same day a second AI agent transcribed all eighteen text pages blind, from the page \
+images alone, without sight of this text. A script compared the two, about 6,000 \
+words, stops and signs: no word differed. They differed in the stop after `inclinatus \
+dicit` (p. 156), which both had marked as uncertain; in whether a stop follows three \
+V and R signs; and in signs that the repeated-under-notes rows leave out by rule. \
+Nothing was changed. No person has checked the text.
+"""
+retrieved = "2026-12-23"
+sha256 = "1c2841884f8ad7be217592557540a9d2bd9ddae4f2f7f03d7b5cc2fa9d433633"
+byte_size = 49070
+path = "src/sources/works/archdiocese-of-milan/missale-ambrosianum/editions/milan-de-sirturis-1712/artifacts/ordinarium-reader-rows-1c284188/ordinarium-reader-rows.tsv"
+indexable = true
+encoding = "utf-8"
+notes = """
+HOW THE TEXT IS SET. One row per run of text of one kind, in the book's order. Words, capitals and \
+stops are the book's. The letter forms are regularized: long s is s; ae and oe \
+stand for the ligatures and the e with a tail; u and v follow the sound; j is i; \
+& is et; contractions marked by a bar, by q; or by the us-sign are written out; \
+accents are left out; words divided at a line end are joined; a display initial \
+and its following capital, and headings set in capitals, are given in ordinary \
+case. Words cut short with a full stop (`Kyrie eleis.`, `Kyr. el.`, `Nativit.`, \
+`Oct.`, `Pasch.`, `Sacer.`) stay as printed. The printed signs of the cross are \
+kept where they stand (35), and so are the star, the hand and the paragraph \
+sign that join a passage to its other endings. `mark` records a printed versicle \
+(V) or response (R) sign, which is then not repeated in the text; inside a \
+running rubric it stays as `V.`. `spoken_words` lists the words a rubric prints \
+in black. Running heads, page numbers, catchwords, quire signatures, ornaments \
+and musical notes are left out. The N that stands for a name is printed red in \
+the book and is not marked here. Rows keyed `repeated-under-notes` hold words the \
+book prints a second time only to carry the notes. Saints' names set in two \
+narrow columns are read down the first and then down the second. \
+`printed_page` and `ia_leaf` name the page a row begins on.
+
+One letter is supplied. In `Libera nos` (p. 154, foot) the red first letter is \
+covered in the scan except for a trace of its edge; it stands in square brackets.
+
+Stops that weak ink leaves open: after `inclinatus dicit` (p. 156, before the \
+Agnus Dei) only a lower point is certain, so a full stop is given where a colon \
+may be meant; after `Deinde` (p. 158, before Placeat) there is a dark speck and \
+no red stop, so none is given.
+
+`munera haec` and `Rege Duce` (p. 149) have no comma in the book, and `De hinc` \
+(p. 152) is printed as two words. They are not corrected.
+
+SHA-256 of the page images as they were served:
+  n178.jpg 98ea00f2f6d73b38739cfb18444f9083c9515a489cdf91a99d455d933a0843b0
+  n179.jpg 61e92d6c29729d9641dbd0e59533c497141c3749f29dd2bcd111a4c0a60095eb
+  n180.jpg 9a7e13f2434f9bf21e165454ae7071d18a31f445be16d4e811ac1715ddef3aee
+  n181.jpg 451a1ed7762ebc23746cde57da924f7a89cdd244c60b80d993e129262f2bf08a
+  n182.jpg b8bd5aee3491206b28f12476fedf5c92d4231c374f23c41868d56c35730baa71
+  n183.jpg a83b35562ad36d08e778954284399793bf2d419d0877aabcdab41a3d9dd40aab
+  n184.jpg 2fca6afc7a736fd10840ea5d65997fde28e0aeedbf2f4ef3c04449a6bfc93e0f
+  n186.jpg 6dd205d0b15c42dac62e09be90bcdf63a26fefe8c791911b5603d96ab9013dd7
+  n187.jpg 78bafbfb15cf3d600ae0910975dac605d185a8369bb2964bb8b43747173073ba
+  n188.jpg 983dea0b2e30dab90edbecd6e2466e1bfa50baff7a344932d0365024306fbdad
+  n189.jpg f7d490c6eaa56c69a1d5ccc482f7054a7618e48b924b1d83f6ce52e7110560fe
+  n190.jpg c5043d55e25cdb1139b2960e6be6944ce2be88426d7c98d2f68756f5330d6ad7
+  n191.jpg 76f4de1b81e32f97e9def139861ccf5c66dcee81c9a9f12bef020262539a6770
+  n192.jpg 02e0e41950eb43e14ba37ae83b08741e0618373e01acf6140bed2eb631f84f0b
+  n193.jpg 45f532eb70a2951296977ec124d1d72e42b303dffbda3558b8d16b3cceb1df1f
+  n194.jpg 1e91fd93e64ca4b5f48de21b633319fbf3e56b29d4d7e97f31d8c25e83ac1a4e
+  n195.jpg 28cef8f0bd69b2c49d8b7de41773afc85c94451fb873ced7f174f7fcd08a0dae
+  n196.jpg 74f727ab43e46de0c03f3a55258a72b088656e64869bb8fd04b443acb9f41e0e
+"""

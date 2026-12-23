@@ -1590,7 +1590,7 @@
     const language = chosenLanguage(file);
     body.appendChild(T.el('p', 'entry-meta', [
       file.edition_short || file.edition,
-      'the frame the appointed propers are set into',
+      file.capability === 'ordinary-only' ? null : 'the frame the appointed propers are set into',
       language ? 'read in ' + T.languageName(language.lang) : null
     ].filter(Boolean).join(' · ')));
 

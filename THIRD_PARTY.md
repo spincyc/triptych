@@ -1441,6 +1441,16 @@ positions are photographed openings, not a count of printed pages. The
 retained derivatives do not constitute a complete missal or a checked
 transcription and are excluded from Triptych's CC BY 4.0 licence.
 
+The Order of Mass page prints two historical texts in Latin. The Canon of the
+Roman *Missale Romanum* (Rome: Typographia Vaticana, 1604), pp. 251–254, is
+divided into reading rows from the transcription already held here. The
+*Ordinarium Missae* of the *Missale Ambrosianum* (Milan: Beniamin and the
+brothers de Sirturis, 1712), pp. 141–159, was read from the page images of the
+Bayerische Staatsbibliothek copy, Res/2 Liturg. 182, on the
+[Internet Archive](https://archive.org/details/10869665bsb). Both books are in
+the public domain in the United States. Their words and rubrics, regularized
+only in spelling, are excluded from Triptych's CC BY 4.0 licence.
+
 The 1889 Tournai Desclée missal has a separately registered, hash-identified
 complete Internet Archive PDF of 134,269,422 bytes, retained remotely for its
 size. Its decree-bearing page 14 is available as a mechanically rendered PNG,

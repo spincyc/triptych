@@ -1,0 +1,28 @@
+/* The Order of Mass page, over the shared reader styles. */
+.order-of-mass .order-missing {
+  margin: 0.9rem 0 0;
+  padding: 0.7rem 0.9rem 0.75rem;
+  border-inline-start: 3px solid var(--instrument-accent);
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-ink);
+  font: 0.86rem/1.5 var(--instrument-sans);
+  text-align: start;
+}
+.order-of-mass .order-missing h2 { margin: 0 0 0.3rem; font: 600 0.95rem/1.3 var(--instrument-sans); }
+.order-of-mass .order-missing p { margin: 0.35rem 0 0; }
+.order-of-mass .order-missing ul { margin: 0.15rem 0 0; padding-inline-start: 1.15rem; }
+.order-of-mass .order-links { display: grid; gap: 0.2rem; margin-top: 1rem; }
+.order-of-mass .order-links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--instrument-accent);
+  font: 600 0.88rem/1.3 var(--instrument-sans);
+}
+/* A name in two languages stays together; the page number keeps the far side. */
+.order-of-mass .proper-name > .proper-name-latin { margin-inline-end: auto; }
+.order-of-mass .ordinary-turn[data-continues] > .ordinary-turn-cue { visibility: hidden; }
+@media print {
+  .order-of-mass .ordinary-preamble { break-inside: avoid; }
+  .order-of-mass .order-missing { background: none; break-inside: avoid; }
+}

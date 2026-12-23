@@ -74,6 +74,7 @@ RECOGNISED_HASH_KEYS = {
     "rubrics", "why",
   ],
   "liturgy/liturgy.js": ["bible", "mass", "missal", "orations", "type"],
+  "liturgy/order-of-mass.js": ["lang", "location", "missal", "rubrics"],
   "scripture/plan.js": ["period", "reading", "tier"],
   "scripture/track.js": ["bible", "period", "reading", "tier"],
   "sources/sources.js": [

@@ -14,6 +14,13 @@ lie. (Sibling tool ids are deliberately not written out here: tmt reads a bare
 one as an undeclared dependency, and this tool invokes none of them.) The Ordinary is not a formulary. It is the frame the formularies are poured
 into, and it gets its own source and its own file.
 
+An edition with no calendar here
+--------------------------------
+The designator registry may offer a book as `ordinary-only`. Its inventory is
+named by its registry key, seats no Proper, and must state its `extent` and
+what is `not_included`. It is written beside the others and listed in
+`editions.json`, never in `index.json`, which the dated entrances open.
+
 Two objects, and only one of them holds words
 ---------------------------------------------
 The book's own words live in an artifact under the edition that prints them ---
@@ -226,6 +233,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _browser_data import ProductError, assert_working_output, committed_data_root, working_data_root  # noqa: E402
 
 import _calendars  # noqa: E402
+import _missal_designators  # noqa: E402
 import _gzip_packs  # noqa: E402
 import _missal_coverage  # noqa: E402
 import _qualified_public_domain  # noqa: E402
@@ -394,6 +402,7 @@ DEFAULT_DATA = working_data_root(ROOT)
 CALENDARS = ROOT / "src" / "sources" / "calendars"
 SCHEMA = "triptych-ordo-missae/v1"
 OUT_SCHEMA = "triptych-ordinary-structure/v1"
+EDITIONS_SCHEMA = "triptych-missal-editions/v1"
 PROPERS_OUT_SCHEMA = "triptych-propers-structure/v1"
 INVENTORY_SUFFIX = "-ordo-missae-v1.toml"
 
@@ -432,6 +441,15 @@ RESTRICTED_WITNESS_FIELDS = {
 
 REQUIRED_TOP = ("schema", "calendar", "title", "advisory", "derived_from", "sections")
 ELEMENT_KINDS = ("heading", "rubric", "prayer", "form", "dialogue")
+# An ordinary-only edition (`capability` in the designator registry) has no
+# calendar and no Propers, so it seats and appoints nothing, and it must say
+# what a reader will not find in it.
+ORDINARY_ONLY_REQUIRED = ("extent", "not_included")
+CALENDAR_ONLY_FIELDS = (
+    "slots", "slots_derived_from", "appointments", "proper_rites", "lesson_frames",
+    "special_mass_frames",
+)
+NOT_INCLUDED_KINDS = ("changes-by-day", "not-prepared")
 SLOT_SIDES = ("before", "after")
 
 # The languages an Ordinary is held in, and for each the side of `absent` that
@@ -3986,6 +4004,50 @@ def attach_spanish_study(source: dict, sections: list[dict], witnesses: dict,
         raise SourceError(f"{name}: no Spanish text or absence for {next(iter(pending))}")
 
 
+def is_ordinary_only(calendar: str) -> bool:
+    """Whether the designator registry offers this book without a calendar."""
+    identity = _calendars.designated_identity(CALENDARS, calendar) or {}
+    return identity.get("capability") == _missal_designators.ORDINARY_ONLY
+
+
+def ordinary_only_table(source: dict, name: str) -> dict:
+    """What an ordinary-only edition states about its own limits.
+
+    Empty for an edition with a calendar, whose inventory may not carry these
+    fields: there the day's Propers fill the frame and the reader says so.
+    """
+    if not is_ordinary_only(source["calendar"]):
+        for field in ORDINARY_ONLY_REQUIRED:
+            if field in source:
+                raise SourceError(f"{name}: {field} belongs only to an ordinary-only edition")
+        return {}
+    for field in CALENDAR_ONLY_FIELDS:
+        if field in source:
+            raise SourceError(f"{name}: an ordinary-only edition has no Propers to seat; remove {field}")
+    extent = source.get("extent")
+    if not isinstance(extent, str) or not extent.strip() or len(extent) > 60:
+        raise SourceError(f"{name}: an ordinary-only edition needs a short extent label")
+    rows = source.get("not_included")
+    if not isinstance(rows, list) or not rows:
+        raise SourceError(f"{name}: an ordinary-only edition must state what is not_included")
+    for row in rows:
+        if (not isinstance(row, dict) or set(row) != {"kind", "label"}
+                or row["kind"] not in NOT_INCLUDED_KINDS
+                or not isinstance(row["label"], str) or not row["label"].strip()):
+            raise SourceError(
+                f"{name}: each not_included row needs a label and one kind of "
+                f"{', '.join(NOT_INCLUDED_KINDS)}"
+            )
+    if not any(row["kind"] == "changes-by-day" for row in rows):
+        raise SourceError(f"{name}: not_included must say which parts change by day")
+    return {
+        "capability": _missal_designators.ORDINARY_ONLY,
+        "rite": _calendars.designated_identity(CALENDARS, source["calendar"])["rite"],
+        "extent": extent,
+        "not_included": [dict(row) for row in rows],
+    }
+
+
 def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> dict:
     name = path.name
     source = read_toml(path)
@@ -4007,6 +4069,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
                 f"{name}: {field} belongs to the calendar's mass index and must not be restated here"
             )
 
+    ordinary_only = ordinary_only_table(source, name)
     restricted = restricted_witness_table(source, library, name)
     witnesses = witness_table(source, library, name)
     overlap = set(restricted) & set(witnesses)
@@ -4244,6 +4307,7 @@ def calendar_structure(sources: Path, path: Path, library: dict[str, dict]) -> d
         "calendar": calendar,
         "edition": _calendars.index_header(CALENDARS, calendar, "edition"),
         "edition_short": _calendars.index_header(CALENDARS, calendar, "edition_short"),
+        **ordinary_only,
         "title": source["title"],
         "advisory": source["advisory"],
         "derived_from": source["derived_from"],
@@ -4321,6 +4385,8 @@ def proper_rites_structure(one: dict) -> dict | None:
 
 
 def index_file(built: list[dict]) -> dict:
+    """The editions a date or a Mass can open; ordinary-only ones are in `editions_file`."""
+    built = [one for one in built if one.get("capability") != _missal_designators.ORDINARY_ONLY]
     return {
         "schema": OUT_SCHEMA,
         "path": "structure/ordinary/{calendar}.json",
@@ -4344,15 +4410,75 @@ def index_file(built: list[dict]) -> dict:
     }
 
 
+def editions_file(built: list[dict]) -> dict:
+    """Every book the registry names, by rite: what can be read, or why nothing can.
+
+    Reasons are codes, which the page puts into words; the registry owns the facts.
+    """
+    document = _missal_designators.load(ROOT) or {}
+    ordinaries = {one["calendar"]: one for one in built}
+
+    def edition(row: dict) -> dict:
+        key = _missal_designators.reader_key(row)
+        out = {
+            "id": key or row["key"],
+            "edition": row["designator"],
+            "edition_short": _missal_designators.short_form(row["designator"]),
+            "rite": row["rite"],
+            "year": row["year"],
+            "language": row["language"],
+            "held": bool(row.get("witnesses")),
+        }
+        if key is None:
+            return out | {"not_offered": row["not_offered"]}
+        out["capability"] = row["capability"]
+        ordinary = ordinaries.get(key)
+        if ordinary is not None:
+            out["languages"] = [one["lang"] for one in ordinary["languages"] if one["held"]]
+            if "extent" in ordinary:
+                out |= {
+                    "extent": ordinary["extent"], "title": ordinary["title"],
+                    "file": f"structure/ordinary/{key}.json",
+                }
+        return out
+
+    rows = [edition(row) for row in document.get("missals") or []]
+    return {
+        "schema": EDITIONS_SCHEMA,
+        "rites": [
+            {
+                "key": rite["key"],
+                "name": rite["name"],
+                "editions": sorted(
+                    (row for row in rows if row["rite"] == rite["key"]),
+                    key=lambda row: (row["year"], row["id"]),
+                ),
+            }
+            for rite in document.get("rites") or []
+        ],
+        "leads": [
+            {field: row[field] for field in ("key", "subject", "status")}
+            for row in document.get("leads") or []
+        ],
+        "not_listed": [
+            {field: row[field] for field in ("subject", "reason")}
+            for row in document.get("not_listed") or []
+        ],
+    }
+
+
 def relative_paths(built: list[dict], whole: bool) -> dict[str, dict]:
     """The files a build would write.
 
-    The index names every calendar, so it is written only when every calendar
-    was built. A `--calendar` run that rewrote it would silently drop the
+    The index and the editions list name every book, so they are written only
+    when every inventory was built. A `--calendar` run that rewrote it would silently drop the
     calendars it did not look at, and a page discovering the set from one fetch
     would then be told they do not exist.
     """
-    files = {"structure/ordinary/index.json": index_file(built)} if whole else {}
+    files = {
+        "structure/ordinary/index.json": index_file(built),
+        "structure/ordinary/editions.json": editions_file(built),
+    } if whole else {}
     for one in built:
         files["structure/ordinary/" + one["calendar"] + ".json"] = one
         rites = proper_rites_structure(one)
@@ -4854,6 +4980,7 @@ def run_check(arguments: argparse.Namespace) -> dict:
     seating = [
         check_calendar_seating(one, read_propers_structure(out, one["calendar"]))
         for one in built
+        if one.get("capability") != _missal_designators.ORDINARY_ONLY
     ]
     return {
         "calendars": [

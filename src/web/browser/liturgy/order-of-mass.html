@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Read the Order of Mass of a missal edition by itself, with no date or Mass chosen, from Triptych's source-identified liturgical data.">
+<title>Order of Mass</title>
+<link rel="stylesheet" href="../shared/browser-core.css">
+<link rel="stylesheet" href="liturgy.css">
+<link rel="stylesheet" href="day.css">
+<link rel="stylesheet" href="reader-shell.css">
+<link rel="stylesheet" href="propers-reader.css">
+<link rel="stylesheet" href="reader-instrument.css">
+<link rel="stylesheet" href="reader-share-print.css">
+<link rel="stylesheet" href="reader-text-size.css">
+<link rel="stylesheet" href="reader-settings.css">
+<link rel="stylesheet" href="order-of-mass.css">
+</head>
+<body class="propers-reader-candidate order-of-mass">
+<a class="skip-link" href="#reader-document">Skip to the Order of Mass</a>
+
+<div class="propers-reader-candidate-frame">
+<div class="reader-shell reader-instrument" data-reader-shell data-entrance="order" data-reader-mode="missal">
+  <div class="reader-masthead">
+    <a class="reader-brand" href="../index.html" aria-label="Triptych home">
+      <span class="reader-brand-mark" aria-hidden="true"></span>
+      <span>Triptych</span>
+    </a>
+    <div class="reader-place" aria-hidden="true">
+      <span>Order of Mass</span>
+      <span class="reader-locus" data-reader-locus hidden>
+        <span data-reader-locus-major></span><span class="reader-locus-separator">·</span><span data-reader-locus-unit></span>
+      </span>
+    </div>
+  </div>
+  <header class="reader-identity" aria-labelledby="order-title">
+    <p class="reader-context">Order of Mass</p>
+    <h1 id="order-title" class="celebration-title">Loading…</h1>
+    <p id="order-edition" class="entry-title"></p>
+    <p id="order-extent" class="entry-meta"></p>
+    <section id="order-missing" class="order-missing" aria-labelledby="order-missing-title" hidden>
+      <h2 id="order-missing-title">Not included here</h2>
+      <div id="order-missing-body"></div>
+    </section>
+  </header>
+
+  <main id="reader-document" class="reader-document" tabindex="-1" aria-busy="true">
+    <p class="placeholder">Loading the available editions…</p>
+  </main>
+
+  <nav class="reader-actions" aria-label="Reader actions">
+    <button type="button" data-reader-action="edition" aria-controls="edition-surface"
+            aria-expanded="false">
+      <span class="action-mark" aria-hidden="true"><svg class="reader-icon" viewBox="0 0 24 24" focusable="false"><path d="M12 6.5C9.5 4.5 6 4 3 5v14c3-1 6.5-.5 9 1.5 2.5-2 6-2.5 9-1.5V5c-3-1-6.5-.5-9 1.5ZM12 6.5v14"/></svg></span>
+      <span class="action-label">Edition</span>
+    </button>
+    <button type="button" data-reader-action="contents" aria-controls="contents-surface"
+            aria-expanded="false">
+      <span class="action-mark" aria-hidden="true"><svg class="reader-icon" viewBox="0 0 24 24" focusable="false"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg></span>
+      <span class="action-label">Contents</span>
+    </button>
+    <button type="button" data-reader-action="settings" aria-controls="settings-surface"
+            aria-expanded="false">
+      <span class="action-mark" aria-hidden="true"><svg class="reader-icon" viewBox="0 0 24 24" focusable="false"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></span>
+      <span class="action-label">Settings</span>
+    </button>
+    <button type="button" id="order-print">
+      <span class="action-mark" aria-hidden="true"><svg class="reader-icon" viewBox="0 0 24 24" focusable="false"><path d="M7 8.5V4h10v4.5M7 16H4V8.5h16V16h-3M7 13.5h10V20H7z"/></svg></span>
+      <span class="action-label">Print</span>
+    </button>
+  </nav>
+
+  <dialog id="edition-surface" class="reader-surface" data-reader-surface="edition"
+          aria-labelledby="edition-surface-title">
+    <header class="surface-head">
+      <div>
+        <p class="surface-kicker">Order of Mass</p>
+        <h2 id="edition-surface-title">Edition</h2>
+      </div>
+      <button type="button" class="surface-close" data-reader-close aria-label="Close Edition">×</button>
+    </header>
+    <div class="surface-body">
+      <div class="surface-field">
+        <label for="order-select">Missal edition</label>
+        <select id="order-select"></select>
+      </div>
+      <p class="surface-note">These editions have an Order of Mass here, but no calendar and no Masses for each day.</p>
+      <nav class="order-links" aria-label="Other ways to read">
+        <a href="day.html">Mass by date</a>
+        <a href="index.html">Propers of the Mass</a>
+        <a href="editions.html">Rites and editions</a>
+      </nav>
+    </div>
+  </dialog>
+
+  <dialog id="contents-surface" class="reader-surface contents-surface" data-reader-surface="contents"
+          aria-labelledby="contents-surface-title">
+    <header class="surface-head">
+      <div>
+        <p class="surface-kicker">Order of Mass</p>
+        <h2 id="contents-surface-title">Contents</h2>
+      </div>
+      <button type="button" class="surface-close" data-reader-close aria-label="Close Contents">×</button>
+    </header>
+    <nav class="surface-body semantic-contents" data-reader-contents aria-label="Order of Mass contents"></nav>
+  </dialog>
+
+  <dialog id="settings-surface" class="reader-surface settings-surface" data-reader-surface="settings"
+          data-reader-settings aria-labelledby="settings-surface-title">
+    <header class="surface-head">
+      <div>
+        <p class="surface-kicker">Your reader</p>
+        <h2 id="settings-surface-title">Settings</h2>
+      </div>
+      <button type="button" class="surface-close" data-reader-close aria-label="Close Settings">×</button>
+    </header>
+    <div class="surface-body settings-body">
+      <section class="settings-section" aria-labelledby="order-settings-text">
+      <h3 id="order-settings-text">Text</h3>
+      <fieldset class="settings-row settings-choice"><legend>Language</legend>
+        <div class="settings-segments" id="order-languages"></div>
+      </fieldset>
+      <p id="order-language-note" class="surface-note" hidden></p>
+      <div class="settings-row settings-check">
+        <label><input type="checkbox" id="order-rubrics" checked><span>Show rubrics</span></label>
+      </div>
+      </section>
+      <section class="settings-section" aria-labelledby="order-settings-page">
+      <h3 id="order-settings-page">Page</h3>
+      <div data-settings-slot="text-size"></div>
+      <fieldset class="settings-row settings-choice"><legend>Typeface</legend>
+        <div class="settings-segments">
+          <label><input type="radio" name="typeface" value="serif" checked><span>Serif</span></label>
+          <label><input type="radio" name="typeface" value="sans"><span>Sans</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="settings-row settings-choice"><legend>Line spacing</legend>
+        <div class="settings-segments">
+          <label><input type="radio" name="spacing" value="compact"><span>Compact</span></label>
+          <label><input type="radio" name="spacing" value="normal" checked><span>Normal</span></label>
+          <label><input type="radio" name="spacing" value="open"><span>Open</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="settings-row settings-choice" data-settings-row="width"><legend>Text width</legend>
+        <div class="settings-segments">
+          <label><input type="radio" name="width" value="narrow"><span>Narrow</span></label>
+          <label><input type="radio" name="width" value="normal" checked><span>Normal</span></label>
+          <label><input type="radio" name="width" value="wide"><span>Wide</span></label>
+        </div>
+      </fieldset>
+      <fieldset id="order-layout" class="settings-row settings-choice"><legend>Two languages</legend>
+        <div class="settings-segments">
+          <label><input type="radio" name="languages" value="auto" checked><span>Automatic</span></label>
+          <label><input type="radio" name="languages" value="side"><span>Side by side</span></label>
+          <label><input type="radio" name="languages" value="stacked"><span>Stacked</span></label>
+        </div>
+      </fieldset>
+      </section>
+    </div>
+  </dialog>
+</div>
+</div>
+<script src="../shared/browser-core.js"></script>
+<script src="ordinary-seating.js"></script>
+<script src="reader-optional-runtime.js"></script>
+<script src="reader-state.js"></script>
+<script src="reader-preferences.js"></script>
+<script src="oration-conclusions.js"></script>
+<script src="source-local-actor-sequences.js"></script>
+<script src="reader-state-adapters.js"></script>
+<script src="reader-shell.js"></script>
+<script src="reader-settings.js"></script>
+<script src="reader-text-size.js"></script>
+<script src="order-of-mass.js"></script>
+</body>
+</html>
