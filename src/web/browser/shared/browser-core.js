@@ -61,7 +61,7 @@
  * The data lives once and both pages reach it at `../browse`, which is why the
  * default data root is a sibling directory rather than the page's own.
  *
- *   ?data=<root>   where the data lives (default: ../browse)
+ *   ?data=<root>   where the data lives, on this site (default: ../browse)
  *   ?data=fixture  the sample corpus in ../fixture, for demonstration
  *
  * No frameworks, no build step, no external requests of any kind. All output is
@@ -118,10 +118,28 @@ window.Triptych = (function () {
     return DEFAULT_DATA_ROOT;
   }
 
+  /**
+   * Is this root on the site that served the page?
+   *
+   * `?data=` arrives in a link anyone can write, and the corpus it names is
+   * printed under this site's name with its source links live. Another
+   * origin is a deployment's decision, made in `configuredDataRoot`.
+   */
+  function servedHere(root) {
+    try {
+      const page = new URL(window.location.href || 'http://localhost/');
+      const probe = new URL(root + '/bibles.json', page);
+      return probe.protocol === page.protocol && probe.host === page.host;
+    } catch (_) {
+      return false;
+    }
+  }
+
   function resolveDataRoot(raw) {
-    if (!raw) return String(configuredDataRoot()).replace(/\/+$/, '') || '.';
     if (raw === 'fixture') return FIXTURE_DATA_ROOT;
-    return String(raw).replace(/\/+$/, '') || '.';
+    const requested = raw && (String(raw).replace(/\/+$/, '') || '.');
+    if (requested && servedHere(requested)) return requested;
+    return String(configuredDataRoot()).replace(/\/+$/, '') || '.';
   }
 
   const DATA_ROOT = resolveDataRoot(PARAMS.get('data'));
@@ -316,6 +334,23 @@ window.Triptych = (function () {
     inlineNotice = text;
   }
 
+  // The built-in fallback stands in for a corpus that was never served. Over
+  // HTTP a failed request is a dropped connection, and must stay retryable.
+  const OPENED_FROM_DISK = window.location.protocol === 'file:';
+  const RETRY_DELAY = 400;
+
+  async function fetchWithRetry(url) {
+    try {
+      return await fetch(url, fetchOptions(url));
+    } catch (error) {
+      if (OPENED_FROM_DISK) throw error;
+      if (typeof setTimeout === 'function') {
+        await new Promise(function (resolve) { setTimeout(resolve, RETRY_DELAY); });
+      }
+      return fetch(url, fetchOptions(url));
+    }
+  }
+
   function enterInlineMode() {
     if (inlineMode) return;
     inlineMode = true;
@@ -344,9 +379,9 @@ window.Triptych = (function () {
     const url = dataPath(path);
     let response;
     try {
-      response = await fetch(url, fetchOptions(url));
+      response = await fetchWithRetry(url);
     } catch (error) {
-      if (!bootstrapping) {
+      if (!bootstrapping || !OPENED_FROM_DISK) {
         throw new Error(url + ' could not be reached: ' + (error.message || error));
       }
       enterInlineMode();
@@ -393,7 +428,7 @@ window.Triptych = (function () {
       }));
       return response.status !== 404;
     } catch (error) {
-      if (bootstrapping) {
+      if (bootstrapping && OPENED_FROM_DISK) {
         enterInlineMode();
         return hasInline(path);
       }
@@ -424,7 +459,7 @@ window.Triptych = (function () {
     if (biblePackModePromise) return biblePackModePromise;
     const url = dataPath('bibles.json');
     biblePackModePromise = Promise.resolve().then(function () {
-      return fetch(url, fetchOptions(url));
+      return fetchWithRetry(url);
     }).then(function (response) {
       if (!response || !response.ok) return recordBiblePackMode(null);
       return response.text().then(function (text) {

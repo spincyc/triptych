@@ -1279,7 +1279,9 @@ static-hosting limits:
     offered editions per book into `browse/<edition>/books/<Book>.json.gz` and
     advertises `"chapter_pack_mode": "book-gzip"` in the served `browse/bibles.json`.
 - **Data-origin seam:** `browser-core.js` resolves `window.TRIPTYCH_DATA_BASE_URL`
-  or `<meta name="triptych-data-base">` (overridden by `?data=`) and sets
+  or `<meta name="triptych-data-base">` (overridden by `?data=`, which accepts
+  only a root on the page's own origin: a link must not print another site's
+  corpus under this one's name) and sets
   `credentials: 'omit'` on cross-origin fetches; `native-tex.js` resolves
   `window.TRIPTYCH_DATA_ORIGIN` or `<meta name="triptych-data-origin">` so bulk
   read-only data can move to external object storage (e.g., Cloudflare R2) by
