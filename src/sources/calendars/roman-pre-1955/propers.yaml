@@ -555,8 +555,10 @@ recension_coverage:
         for the Vigil of an Apostle, are stated here because no inherited
         body answers them. They were read on the page images of the same two printings.
         Other unstated wording is supplied by the 1962 typical edition.
-        Five Holy Week rites carry the Scripture readings appointed in the Bonn
-        printing. Their remaining Missal text and ceremonial keep a partial status.
+        The Mass of Palm Sunday is stated whole, read on the page images of both
+        printings. Four other Holy Week rites carry the Scripture readings
+        appointed in the Bonn printing. Their remaining Missal text and
+        ceremonial keep a partial status.
     commons:
       state: partial
       basis: >-
@@ -1767,12 +1769,20 @@ sections:
       name: Dominica in Palmis
       registry: 1962-T-palm-sunday
       season: holy-week
+      ordinary_appointments:
+        preface: {option: sancta-cruce, locus: "Bonn PDF 289, printed p. 185, and Tours Mame 1922, PDF p. 298, printed p. 184: 'Praefatio de Cruce', after the Secret."}
       ordinary_frame:
-        applicability: unavailable
+        applicability: full
         basis: >-
-          The blessing and procession precede the Mass. The Epistle and Passion
-          have been identified at Mass in the Bonn printing, PDF 282–289.
-          The full Ordinary and procession have no verified seating here.
+          Bonn PDF 282–289, printed pp. 178–185, and Tours Mame 1922, PDF
+          pp. 290–298, printed pp. 176–184. After the procession «Deinde
+          celebratur Missa»: a whole Mass from its Introit to its
+          Postcommunion, with the Creed and the Preface of the Cross.
+      notes: >-
+        Palms are held during the singing of the Passion and Gospel. The Mass
+        has one Collect only, even if a commemoration was made at Lauds. In
+        private Masses the last Gospel is Cum appropinquasset Jesus (Matthew
+        21:1-9), the Gospel of the blessing of palms.
       departure: replaced
       act: maxima-redemptionis-1955
       basis: >-
@@ -1781,7 +1791,7 @@ sections:
         recorded under `palmis.benedictio.*` and `palmis.distributio.*`, while
         eleven of those units are absent from the 1962 witness
         [roman-holy-week-acts-v1.toml].
-        The Mass readings after the procession appear here in their printed
+        The Mass after the procession stands here whole, in its printed
         order. The preceding service has its own Benedictio Palmarum entry.
       preceding_service:
         mass: blessing-of-palms
@@ -1818,6 +1828,37 @@ sections:
           this is `reslotted` and not `absent` — the case the vocabulary was
           extended to name.
       propers:
+      - name: Introit
+        incipit: Domine, ne longe facias
+        source: mixed
+        consultation_page: 282
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 21, verse: 20}
+            end: {chapter: 21, verse: 20}
+          - begin: {chapter: 21, verse: 22}
+            end: {chapter: 21, verse: 22}
+          ref: Psalm 21:20, 22
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 21, verse: 2}
+            end: {chapter: 21, verse: 2}
+          ref: Psalm 21:2
+        text: |
+          Domine, ne longe facias auxilium tuum a me, ad defensionem meam aspice:
+          libera me de ore leonis, et a cornibus unicornium humilitatem meam. Deus,
+          Deus meus, respice in me: quare me dereliquisti? longe a salute mea verba
+          delictorum meorum. Domine, ne longe.
+      - name: Collect
+        incipit: Omnipotens sempiterne Deus
+        source: composed
+        consultation_page: 282
+        text: |
+          Omnipotens sempiterne Deus, qui humano generi, ad imitandum humilitatis
+          exemplum, Salvatorem nostrum carnem sumere et crucem subire fecisti: concede
+          propitius; ut et patientiae ipsius habere documenta et resurrectionis
+          consortia mereamur. Per eundem Dominum nostrum.
       - name: Epistle
         source: scripture
         verses:
@@ -1829,6 +1870,59 @@ sections:
         notes: >-
           Bonn conformed missal, PDF 282–283. At Mass after the procession. The lesson from
           Exodus and the entry into Jerusalem belong to the preceding Blessing of Palms.
+      - name: Gradual
+        incipit: Tenuisti manum dexteram meam
+        source: mixed
+        consultation_page: 283
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 72, verse: 24}
+            end: {chapter: 72, verse: 24}
+          ref: Psalm 72:24
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 72, verse: 1}
+            end: {chapter: 72, verse: 3}
+          ref: Psalm 72:1-3
+        text: |
+          Tenuisti manum dexteram meam: et in voluntate tua deduxisti me: et cum
+          gloria assumpsisti me. ℣. Quam bonus Israel Deus rectis corde! mei autem
+          paene moti sunt pedes: paene effusi sunt gressus mei: quia zelavi in
+          peccatoribus, pacem peccatorum videns.
+      - name: Tract
+        incipit: Deus, Deus meus, respice in me
+        source: mixed
+        consultation_page: 283
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 21, verse: 2}
+            end: {chapter: 21, verse: 9}
+          - begin: {chapter: 21, verse: 18}
+            end: {chapter: 21, verse: 19}
+          - begin: {chapter: 21, verse: 22}
+            end: {chapter: 21, verse: 22}
+          - begin: {chapter: 21, verse: 24}
+            end: {chapter: 21, verse: 24}
+          - begin: {chapter: 21, verse: 32}
+            end: {chapter: 21, verse: 32}
+          ref: Psalm 21:2-9, 18-19, 22, 24, 32
+        text: |
+          Deus, Deus meus, respice in me: quare me dereliquisti? ℣. Longe a salute mea
+          verba delictorum meorum. ℣. Deus meus, clamabo per diem, nec exaudies: in
+          nocte, et non ad insipientiam mihi. ℣. Tu autem in sancto habitas, laus
+          Israel. ℣. In te speraverunt patres nostri: speraverunt, et liberasti eos.
+          ℣. Ad te clamaverunt, et salvi facti sunt: in te speraverunt, et non sunt
+          confusi. ℣. Ego autem sum vermis, et non homo: opprobrium hominum et
+          abjectio plebis. ℣. Omnes, qui videbant me, aspernabantur me: locuti sunt
+          labiis et moverunt caput. ℣. Speravit in Domino, eripiat eum: salvum faciat
+          eum, quoniam vult eum. ℣. Ipsi vero consideraverunt et conspexerunt me:
+          diviserunt sibi vestimenta mea, et super vestem meam miserunt sortem. ℣.
+          Libera me de ore leonis: et a cornibus unicornium humilitatem meam. ℣. Qui
+          timetis Dominum, laudate eum: universum semen Jacob, magnificate eum. ℣.
+          Annuntiabitur Domino generatio ventura: et annuntiabunt caeli justitiam
+          ejus. ℣. Populo, qui nascetur, quem fecit Dominus.
       - name: Passion according to Matthew
         source: scripture
         verses:
@@ -1841,12 +1935,48 @@ sections:
           Bonn conformed missal, PDF 283–289. The Passion begins before the anointing at
           Bethany and continues through the sealing of the tomb. The book marks its final
           portion for the Gospel tone.
-      text_status:
-        state: partial
-        scope: missal-formulary
-        reasons:
-        - kind: witness-gap
-          source_id: artifact.catholic-church.missale-romanum.vatican-typica-1920.missale-romanum-1920-text-aa646196
+      - name: Offertory
+        incipit: Improperium exspectavit cor meum
+        source: mixed
+        consultation_page: 289
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 68, verse: 21}
+            end: {chapter: 68, verse: 22}
+          ref: Psalm 68:21-22
+        text: |
+          Improperium exspectavit cor meum et miseriam: et sustinui, qui simul mecum
+          contristaretur, et non fuit: consolantem me quaesivi, et non inveni: et
+          dederunt in escam meam fel, et in siti mea potaverunt me aceto.
+      - name: Secret
+        incipit: Concede, quaesumus, Domine
+        source: composed
+        consultation_page: 289
+        text: |
+          Concede, quaesumus, Domine: ut oculis tuae majestatis munus oblatum, et
+          gratiam nobis devotionis obtineat, et effectum beatae perennitatis acquirat.
+          Per Dominum nostrum.
+      - name: Communion
+        incipit: Pater, si non potest
+        source: mixed
+        consultation_page: 289
+        verses:
+        - book: Matthew
+          ranges:
+          - begin: {chapter: 26, verse: 42}
+            end: {chapter: 26, verse: 42}
+          ref: Matthew 26:42
+        text: |
+          Pater, si non potest hic calix transire, nisi bibam illum: fiat voluntas
+          tua.
+      - name: Postcommunion
+        incipit: Per hujus, Domine, operationem mysterii
+        source: composed
+        consultation_page: 289
+        text: |
+          Per hujus, Domine, operationem mysterii: et vitia nostra purgentur, et justa
+          desideria compleantur. Per Dominum nostrum.
 
     - key: blessing-of-palms
       name: Benedictio Palmarum

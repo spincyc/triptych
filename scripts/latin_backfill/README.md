@@ -132,3 +132,12 @@ And the rights position they rest on is
 `src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml`:
 17 U.S.C. 103(b) plus a public-domain witness, never an assertion about the
 1962 book.
+
+## Latin that the pre-1955 calendar states itself
+
+    python3 scripts/latin_backfill/pre1955_rites.py BATCH.json
+
+Where the 1962 book has another rite, `roman-pre-1955` states the older Latin in
+its own `propers.yaml`. This script writes the records for those texts: the 1922
+transcription, the page passages of both printings, the provenance rows and any
+English. It refuses a text whose words differ between the calendar and 1922.

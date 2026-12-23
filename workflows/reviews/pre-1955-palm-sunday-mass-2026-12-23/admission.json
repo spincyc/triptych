@@ -1,0 +1,141 @@
+{
+  "schema": "triptych-latin-admission-receipt/v1",
+  "recorded_on": "2026-12-23",
+  "calendar": "roman-pre-1955",
+  "provenance_ledger": "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml",
+  "latin_reading": {
+    "collating_agent": "One agent read every text in full on the page images of both printings. No second reading is recorded here.",
+    "independent_agent": null
+  },
+  "suppression_of_1962_english_removed": [
+    [
+      "palm-sunday",
+      "Collect",
+      1
+    ],
+    [
+      "palm-sunday",
+      "Communion",
+      1
+    ],
+    [
+      "palm-sunday",
+      "Gradual",
+      1
+    ],
+    [
+      "palm-sunday",
+      "Introit",
+      1
+    ],
+    [
+      "palm-sunday",
+      "Offertory",
+      1
+    ],
+    [
+      "palm-sunday",
+      "Postcommunion",
+      1
+    ],
+    [
+      "palm-sunday",
+      "Secret",
+      1
+    ]
+  ],
+  "texts": [
+    {
+      "mass": "palm-sunday",
+      "proper": "Introit",
+      "bonn": "printed p. 178, PDF p. 282",
+      "tours": "printed p. 176, PDF p. 290",
+      "text_sha256": "b8231bee6adf77c46be03449a939002029b34e8e5cc0c242bebfdebfe1f7ccfc",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Domine, ne longe.», Tours «Domine.»"
+      ]
+    },
+    {
+      "mass": "palm-sunday",
+      "proper": "Collect",
+      "bonn": "printed p. 178, PDF p. 282",
+      "tours": "printed p. 176, PDF p. 290",
+      "text_sha256": "9e8943a9899d8dcc4e84273adf60da891e31e313ffde5f781514394954d36b1b",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «generi,», Tours «generi»",
+        "Bonn «sumere», Tours «sumere,»",
+        "Bonn «documenta», Tours «documenta,»",
+        "Bonn «eundem Dominum nostrum.», Tours «eumdem Dominum.»"
+      ]
+    },
+    {
+      "mass": "palm-sunday",
+      "proper": "Gradual",
+      "bonn": "printed p. 179, PDF p. 283",
+      "tours": "printed p. 176, PDF p. 290",
+      "text_sha256": "fcee7565f8aa46d83414262b9ebfa6ff6938af9802b655bb5b849a1514a67466",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «paene», Tours «pene»",
+        "Bonn «paene», Tours «pene»"
+      ]
+    },
+    {
+      "mass": "palm-sunday",
+      "proper": "Tract",
+      "bonn": "printed p. 179, PDF p. 283",
+      "tours": "printed pp. 176-177, PDF pp. 290-291",
+      "text_sha256": "c68e3857ddb6643d6c72d6b38eeb63ed5cf21fa4decbb2164220b58b70ed5fdf",
+      "corrected_misprint": "Bonn misprints «misérunt mortem»; Tours has «misérunt sortem», which is used.",
+      "differences": [
+        "Bonn «hominum», Tours «hominum,»",
+        "Bonn «Omnes,», Tours «Omnes»",
+        "Bonn «labiis», Tours «labiis,»",
+        "Bonn «consideraverunt», Tours «consideraverunt,»"
+      ]
+    },
+    {
+      "mass": "palm-sunday",
+      "proper": "Offertory",
+      "bonn": "printed p. 185, PDF p. 289",
+      "tours": "printed pp. 183-184, PDF pp. 297-298",
+      "text_sha256": "1c6f1d7d4c99af46e98db82e361362fb6a669f53ec0291944fc50430afa1dfc2",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «meum», Tours «meum,»",
+        "Bonn «sustinui,», Tours «sustinui»"
+      ]
+    },
+    {
+      "mass": "palm-sunday",
+      "proper": "Secret",
+      "bonn": "printed p. 185, PDF p. 289",
+      "tours": "printed p. 184, PDF p. 298",
+      "text_sha256": "a50c1bed1657084c4fbc046d8ac70e602923eb406b209cb91aabf766af348056",
+      "corrected_misprint": null,
+      "differences": [
+        "Bonn «Dominum nostrum.», Tours «Dominum.»"
+      ]
+    },
+    {
+      "mass": "palm-sunday",
+      "proper": "Communion",
+      "bonn": "printed p. 185, PDF p. 289",
+      "tours": "printed p. 184, PDF p. 298",
+      "text_sha256": "3ac7a35acc181612cc77956e52ec5135a88f1d595ed9b991780b12fd055d4b46",
+      "corrected_misprint": null,
+      "differences": []
+    },
+    {
+      "mass": "palm-sunday",
+      "proper": "Postcommunion",
+      "bonn": "printed p. 185, PDF p. 289",
+      "tours": "printed p. 184, PDF p. 298",
+      "text_sha256": "44574aa22dd51e34882d9a6de00a8f0aa2db037fb831996b24a37c04b5178924",
+      "corrected_misprint": null,
+      "differences": []
+    }
+  ]
+}

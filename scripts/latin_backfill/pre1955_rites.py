@@ -1,0 +1,303 @@
+#!/usr/bin/env python3
+"""Land the records of Latin that the pre-1955 calendar states itself.
+
+    python3 scripts/latin_backfill/pre1955_rites.py BATCH.json
+
+Write the Latin in `roman-pre-1955/propers.yaml` first, in Bonn's pointing.  BATCH
+is one JSON object:
+
+    slug     "pre-1955-..."      names the records
+    title    "..."               what the batch holds, for a reader
+    texts    [{mass, proper, occurrence, tours, tours_page, bonn_page, corrected}]
+    english  [{mass, proper, occurrence, english, pdf, printed, notes}]
+
+`occurrence` counts bodies in `texts`, and every appointment of the name in
+`english`, as the two ledgers do.  `tours` is the 1922 wording on one line, without
+accents.  A page is [[printed, printed], [PDF, PDF]].  `corrected` is null, or the
+sentence that says which Bonn misprint yields to 1922.
+
+The words of the calendar and of 1922 must be the same, apart from the spellings in
+`SAME`, the length of the Introit's closing cue, and `Per Dominum` for `Per Dominum
+nostrum`.  Any other word stops the run before anything is written.  A row that
+suppressed the 1962 English of a place now filled is dropped, so that English answers
+the place again; put a text whose Latin differs under another name.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import tomllib
+from difflib import SequenceMatcher
+from hashlib import sha256
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from chant_english import EDITION as LASANCE, FIELDS, FOLDER, SCAN, SCAN_SHA, STATES, STEM as LASANCE_STEM, slug, span  # noqa: E402
+from chant_landing import DATE, ROOT, _proper_latin, q, write  # noqa: E402
+
+CALENDAR = ROOT / "src/sources/calendars/roman-pre-1955/propers.yaml"
+LEDGER = ROOT / "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml"
+ENGLISH = ROOT / "src/sources/inventories/roman-pre-1955-proper-translations-v1.toml"
+MISSAL = ROOT / "src/sources/works/catholic-church/missale-romanum/editions"
+TOURS = "catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+TOURS_DIR = MISSAL / "1922-tours-mame-editio-quarta-iuxta-typicam"
+TOURS_SHA = "9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005"
+BONN = "catholic-church.missale-romanum.2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
+BONN_DIR = MISSAL / "2004-bonn-palmarum-reimpressio-editio-28-iuxta-typicam-1920"
+BONN_SHA = "b676ce5c9598b434ac6b356dd48a49c7e864deb49a45480db1f2a5068738ca1d"
+SAME = (("eumdem", "eundem"), ("eamdem", "eandem"), ("solemn", "sollemn"), ("quatuor", "quattuor"))
+SAME_WORDS = {"pene": "paene", "alleluja": "alleluia"}
+READ = "One agent read every text in full on the page images of both printings. No second reading is recorded here."
+
+
+def words(text: str) -> list[str]:
+    found = re.findall(r"\w+", text.replace("℣.", " ").replace("℟.", " ").replace("V.", " ").replace("R.", " ").lower())
+    for old, new in SAME:
+        found = [w.replace(old, new) for w in found]
+    return [SAME_WORDS.get(w, w) for w in found]
+
+
+def differences(bonn: str, tours: str) -> list[str]:
+    """Each place where spelling, pointing or conclusion differ, with a word of context."""
+    a, b = bonn.replace("℣.", "V.").split(), tours.split()
+    found = []
+    for tag, i, j, k, m in SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if tag != "equal":
+            if i == j or k == m:
+                i, k = max(i - 1, 0), max(k - 1, 0)
+            found.append(f"Bonn «{' '.join(a[i:j])}», Tours «{' '.join(b[k:m])}»")
+    return found
+
+
+def place(page) -> str:
+    many = lambda pair, mark: f"{mark}{'p' if pair[0] != pair[1] else ''}. {span(pair)}"  # noqa: E731
+    return f"printed {many(page[0], 'p')}, PDF {many(page[1], 'p')}"
+
+
+def bodies() -> dict:
+    document = yaml.load(CALENDAR.read_text(encoding="utf-8"), Loader=yaml.CSafeLoader)
+    found = {}
+    for section in document["sections"].values():
+        for mass in section["masses"]:
+            seen, held = {}, {}
+            for proper in mass.get("propers") or []:
+                name = proper["name"]
+                seen[name] = seen.get(name, 0) + 1
+                if isinstance(proper.get("text"), str):
+                    held[name] = held.get(name, 0) + 1
+                    found[mass["key"], name, held[name]] = (proper["text"], seen[name])
+    return found
+
+
+def ranges(pages: list) -> list:
+    out = []
+    for first, last in sorted(map(list, pages)):
+        if out and first <= out[-1][1] + 1:
+            out[-1][1] = max(out[-1][1], last)
+        else:
+            out.append([first, last])
+    return out
+
+
+def main(path: str) -> None:
+    batch = json.loads(Path(path).read_text(encoding="utf-8"))
+    name, title, texts, held = batch["slug"], batch["title"], batch["texts"], bodies()
+    ledger, english = LEDGER.read_text(encoding="utf-8"), ENGLISH.read_text(encoding="utf-8")
+    known = {(r["mass"], r["proper"], r["occurrence"]) for r in tomllib.loads(ledger)["entries"]}
+    for row in texts:
+        key = row["mass"], row["proper"], row.get("occurrence", 1)
+        if key not in held or key in known:
+            raise SystemExit(f"{key}: no such text in the calendar, or already recorded")
+        row["latin"], row["appointment"] = held[key]
+        ours, theirs = words(row["latin"]), words(row["tours"])
+        if ours[-1:] == ["nostrum"] and theirs[-1:] == ["dominum"]:
+            theirs.append("nostrum")  # Bonn prints one word more of the usual ending
+        if row["proper"] == "Introit" and len(ours) - len(theirs) < 5 and ours[:len(theirs)] == theirs:
+            theirs = ours  # the cue that repeats the Introit is shorter in 1922
+        if ours != theirs:
+            raise SystemExit(f"{key}: the words differ: {[(ours[i:j], theirs[k:m]) for t, i, j, k, m in SequenceMatcher(None, ours, theirs, autojunk=False).get_opcodes() if t != 'equal']}")
+        row["differences"] = differences(row["latin"], row["tours"])
+
+    # The 1922 wording, a tracked transcription.
+    data = ("source_key\ttext\n" + "".join(
+        f"{r['mass']}/{slug(r['proper'])}{'-' + str(r['occurrence']) if r.get('occurrence', 1) > 1 else ''}\t{r['tours']}\n" for r in texts)).encode()
+    digest = sha256(data).hexdigest()
+    latin = f"{name}-latin-{digest[:8]}"
+    folder = TOURS_DIR / "artifacts" / latin
+    folder.mkdir(parents=True)
+    (folder / "text.tsv").write_bytes(data)
+    count = len(texts)
+    write(folder / "artifact.toml", ("schema", 2), ("record_type", "artifact"), ("id", f"artifact.{TOURS}.{latin}"),
+          ("edition_id", f"edition.{TOURS}"), ("artifact_type", "normalized-text"),
+          ("media_type", "text/tab-separated-values; charset=utf-8"), ("storage", "tracked"),
+          ("rights_status", "public-domain"), ("rights_jurisdiction", "United States"),
+          ("rights_basis", "Faithful transcriptions of complete Latin prayers and chants printed in this 1922 book, which is in the public domain in the United States by its publication before 1931. The basis covers these historical words only."),
+          ("derived_from", f"artifact.{TOURS}.ia-scan-pdf-9873693a"),
+          ("transformation", "Join line wraps and division hyphens. Remove stress accents and expand ligatures and short forms of Dominum. Keep the spelling, pointing and conclusions of 1922. Leave out headings and rubrics. V. stands for the versicle sign."),
+          ("retrieved", DATE), ("notes", READ), ("sha256", digest), ("byte_size", len(data)),
+          ("path", str((folder / "text.tsv").relative_to(ROOT))), ("encoding", "utf-8"), ("indexable", True))
+    passage = (("schema", 2), ("record_type", "passage"))
+    locus = f"{title}: {count} prayers and chants"
+    write(TOURS_DIR / "passages" / f"{name}-latin.toml", *passage, ("id", f"passage.{TOURS}.{name}-latin"),
+          ("edition_id", f"edition.{TOURS}"), ("artifact_id", f"artifact.{TOURS}.{latin}"), ("artifact_sha256", digest),
+          ("locus", f"{locus}, one to a line."), ("physical_line_ranges", [[2, count + 1]]), ("states", STATES),
+          ("verified_on", DATE), ("context", f"Each line names its Mass and place. {READ}"))
+    write(TOURS_DIR / "passages" / f"{name}-page-images.toml", *passage, ("id", f"passage.{TOURS}.{name}-page-images"),
+          ("edition_id", f"edition.{TOURS}"), ("artifact_id", f"artifact.{TOURS}.ia-scan-pdf-9873693a"), ("artifact_sha256", TOURS_SHA),
+          ("locus", f"{locus}."), ("artifact_page_ranges", ranges([r["tours_page"][1] for r in texts])), ("states", STATES),
+          ("verified_on", DATE), ("context", f"{READ} The reading covers those texts, not the whole pages."))
+    write(BONN_DIR / "passages" / f"{name}-page-images.toml", ("schema", 1), ("record_type", "passage"), ("id", f"passage.{BONN}.{name}-page-images"),
+          ("edition_id", f"edition.{BONN}"), ("artifact_id", f"artifact.{BONN}.ia-reimpressio-pdf-b676ce5c"), ("artifact_sha256", BONN_SHA),
+          ("locus", f"{locus} on PDF pages {', '.join(map(span, ranges([r['bonn_page'][1] for r in texts])))}."), ("states", STATES),
+          ("verified_on", DATE), ("context", f"{READ} The reading covers those texts, not the whole pages."))
+
+    # The calendar's wording, a project projection.
+    body, at = "", 1
+    for row in texts:
+        row["lines"] = [at, at + row["latin"].count("\n") - 1]
+        at = row["lines"][1] + 2
+        body += ("\n" if body else "") + row["latin"]
+    data = body.encode()
+    shown = sha256(data).hexdigest()
+    work, date = f"{name}-latin-projection", f"editorial-projection-{DATE}"
+    stem = f"triptych.{work}.{date}"
+    top = ROOT / f"src/sources/works/triptych/{work}"
+    folder = top / f"editions/{DATE}-editorial-projection"
+    file = folder / f"artifacts/prayers-{shown[:8]}/prayers.txt"
+    file.parent.mkdir(parents=True)
+    file.write_bytes(data)
+    write(top / "work.toml", ("schema", 1), ("record_type", "work"), ("id", f"work.triptych.{work}"),
+          ("title", f"Latin of the pre-1955 Roman Missal: {title}"), ("responsible", "Triptych contributors"),
+          ("work_type", "editorial-source-projection"), ("languages", ["la"]), ("composed", DATE),
+          ("composed_basis", "Collation of the Bonn conformed printing with the 1922 Tours Mame printing of the Roman Missal, 1920 typical edition."),
+          ("relations", ["work.catholic-church.missale-romanum"]),
+          ("description", "Latin that the pre-1955 calendar states itself, because the 1962 rite of the day is another rite and none is inherited."))
+    write(folder / "edition.toml", ("schema", 1), ("record_type", "edition"), ("id", f"edition.{stem}"), ("work_id", f"work.triptych.{work}"),
+          ("title", f"{title}: {count} Latin prayers and chants"), ("language", "la"), ("publication", "Triptych"),
+          ("date", DATE), ("editors", ["Triptych contributors"]))
+    write(file.parent / "artifact.toml", ("schema", 1), ("record_type", "artifact"), ("id", f"artifact.{stem}.prayers-{shown[:8]}"),
+          ("edition_id", f"edition.{stem}"), ("artifact_type", "editorial-projection"), ("media_type", "text/plain; charset=utf-8"),
+          ("storage", "tracked"), ("rights_status", "project-created"), ("rights_jurisdiction", "United States"),
+          ("rights_basis", "Triptych licenses this editorial transcription and normalization under CC BY 4.0. The words of every text are printed in the public-domain Tours Mame 1922 missal in the same rite."),
+          ("provenance", f"{READ} No text was taken from an uncorrected machine reading."), ("retrieved", DATE), ("sha256", shown),
+          ("byte_size", len(data)), ("path", str(file.relative_to(ROOT))),
+          ("projected_from", [f"artifact.{BONN}.ia-reimpressio-pdf-b676ce5c", f"artifact.{TOURS}.ia-scan-pdf-9873693a"]),
+          ("transformation", "Join line wraps, remove stress accents, expand ligatures and correct the misprints that the provenance ledger names. Keep Bonn’s pointing, spelling and printed conclusion. No abbreviated conclusion is expanded."),
+          ("indexable", True), ("encoding", "utf-8"))
+    write(folder / "passages/all-prayers.toml", ("schema", 1), ("record_type", "passage"), ("id", f"passage.{stem}.all-prayers"),
+          ("edition_id", f"edition.{stem}"), ("artifact_id", f"artifact.{stem}.prayers-{shown[:8]}"), ("artifact_sha256", shown),
+          ("locus", f"{title}: physical lines 1-{at - 2}, texts divided by a blank line."), ("physical_line_ranges", [[1, at - 2]]),
+          ("states", STATES), ("verified_on", DATE), ("context", f"Each provenance row of the pre-1955 calendar names the lines of its text. {READ}"))
+
+    rows = []
+    for number, row in enumerate(texts, 2):
+        tours, bonn = f"Tours Mame 1922, {place(row['tours_page'])}", place(row["bonn_page"])
+        evidence = "Read in full on the page image of both printings by one agent. The words agree." + (
+            f" Differences of spelling, pointing or conclusion: {'; '.join(row['differences'])}." if row["differences"] else
+            " Spelling and pointing agree.") + (f" {row['corrected']}" if row.get("corrected") else "")
+        rows.append("[[entries]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in (
+            ("mass", row["mass"]), ("form", ""), ("proper", row["proper"]), ("course", ""), ("cycle", ""), ("occurrence", row.get("occurrence", 1)),
+            ("text_sha256", _proper_latin.text_sha256(row["latin"])), ("provenance_status", "collated"), ("source_id", f"passage.{stem}.all-prayers"),
+            ("source_date", f"{DATE} project editorial projection; antecedent Tours Mame 1922"),
+            ("locator", f"editorial-projection artifact physical lines {span(row['lines'])}; antecedent {tours}"),
+            ("relationship", "editorial-projection-exact-to-target"), ("verification_source_id", f"passage.{BONN}.{name}-page-images"),
+            ("verification_locator", bonn),
+            ("transformations", ["join printed line wraps", "remove stress accents", "expand printed ae/oe ligatures to ae", "write alleluia with the calendar’s i", "keep Bonn’s other spelling, pointing and conclusion"]),
+            ("provenance_evidence", evidence), ("provenance_authority", "Triptych editorial projection verified by page-image collation of the Bonn and Tours printings"),
+            ("provenance_confidence", "high"), ("publication_status", "permitted"), ("publication_basis", "public-domain"),
+            ("surfaces", ["web", "download", "print", "cli", "corpus-data", "public-git"]),
+            ("publication_source_ids", [f"artifact.{TOURS}.{latin}", f"artifact.{stem}.prayers-{shown[:8]}"]),
+            ("publication_locator", f"{tours}; tracked transcription line {number}; artifact rights_status public-domain"),
+            ("publication_evidence", "The 1922 Tours missal prints this text in the same rite. That book is in the public domain in the United States, and its transcription is tracked. The Bonn printing supplies pointing and conclusion only."))))
+    ledger = ledger.rstrip("\n") + "\n\n" + "\n".join(rows)
+    tomllib.loads(ledger)
+
+    filled = {(r["mass"], r["proper"], r["appointment"]) for r in texts}
+    freed = []
+
+    def keep(block: re.Match) -> str:
+        row = tomllib.loads(block[0])["inherited_inapplicable"][0]
+        key = row["mass"], row["proper"], row["occurrence"]
+        if key not in filled:
+            return block[0]
+        freed.append(key)
+        return ""
+
+    english = re.sub(r"\[\[inherited_inapplicable\]\]\n(?:(?!\[\[|#).*\n)*", keep, english)
+    added = land_english(name, title, batch.get("english") or [], filled) if batch.get("english") else []
+    if added:
+        first = english.index("[[untranslated]]\n") if "[[untranslated]]\n" in english else len(english)
+        english = english[:first] + "".join(added) + english[first:]
+    tomllib.loads(english)
+    LEDGER.write_text(ledger, encoding="utf-8")
+    ENGLISH.write_text(english, encoding="utf-8")
+    receipt = ROOT / f"workflows/reviews/{name}-{DATE}/admission.json"
+    receipt.parent.mkdir(parents=True)
+    receipt.write_text(json.dumps({
+        "schema": "triptych-latin-admission-receipt/v1", "recorded_on": DATE, "calendar": "roman-pre-1955",
+        "provenance_ledger": str(LEDGER.relative_to(ROOT)), "latin_reading": {"collating_agent": READ, "independent_agent": None},
+        "suppression_of_1962_english_removed": [list(k) for k in sorted(freed)],
+        "texts": [{"mass": r["mass"], "proper": r["proper"], "bonn": place(r["bonn_page"]), "tours": place(r["tours_page"]),
+                   "text_sha256": _proper_latin.text_sha256(r["latin"]), "corrected_misprint": r.get("corrected"),
+                   "differences": r["differences"]} for r in texts]}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{name}: {count} Latin texts, {len(added)} English texts, {len(freed)} suppressions of 1962 English removed")
+
+
+def land_english(name: str, title: str, rows: list, filled: set) -> list[str]:
+    """One Lasance 1946 transcription, its passages, and the ledger entries that quote it."""
+    label = f"{name}-en"
+    lines = ["\t".join(FIELDS)] + ["\t".join(map(str, (
+        r["mass"], "main", r["proper"], "all", r.get("occurrence", 1), span(r["printed"]), span(r["pdf"]), r["english"]))) for r in rows]
+    data = ("\n".join(lines) + "\n").encode()
+    digest, artifact, folder = sha256(data).hexdigest(), f"artifact.{LASANCE_STEM}.{label}", FOLDER / "artifacts" / label
+    folder.mkdir(parents=True)
+    (folder / "text.tsv").write_bytes(data)
+    write(folder / "artifact.toml", ("schema", 2), ("record_type", "artifact"), ("id", artifact), ("edition_id", LASANCE),
+          ("artifact_type", "normalized-text"), ("media_type", "text/tab-separated-values; charset=utf-8"), ("storage", "tracked"),
+          ("rights_status", "public-domain"), ("rights_jurisdiction", "United States"),
+          ("rights_basis", "Only ordinary integer-numbered pages of the 1946 printing of the Lasance/Walsh 1945 revised edition, without its lettered inserts, under the registered United States nonrenewal finding for A 110108 and A 192159 in src/sources/inventories/lasance-new-roman-missal-rights-v1.toml. Faithful transcription adds no authorship."),
+          ("derived_from", SCAN),
+          ("transformation", "Join printed line wraps and line-end hyphenation; set ornamental initials and small capitals as ordinary letters; render the barred versicle sign as V.; omit printed scripture citations. Words, capitals and pointing are as printed."),
+          ("provenance", f"{len(rows)} English texts of the rites before 1955 ({title}), each read in full on the page images of the identified 1946 facsimile by one agent on {DATE}. No second reading is recorded here."),
+          ("retrieved", DATE), ("sha256", digest), ("byte_size", len(data)),
+          ("path", str((folder / "text.tsv").relative_to(ROOT))), ("encoding", "utf-8"), ("indexable", True))
+    entries, pages = [], set()
+    for number, row in enumerate(rows, 2):
+        occurrence = row.get("occurrence", 1)
+        if (row["mass"], row["proper"], occurrence) not in filled:
+            raise SystemExit(f"{row['mass']}/{row['proper']}: English without Latin in this batch")
+        leaf = [p - 1 for p in row["pdf"]]
+        locus = f"Printed p. {span(row['printed'])}; artifact PDF p. {span(row['pdf'])} (IA leaf {span(leaf)})."
+        page = f"{label}-pdf-{span(row['pdf'])}-verify"
+        one = f"{label}-{row['mass']}--main--{slug(row['proper'])}--{occurrence}-publish"
+        common = (("schema", 2), ("record_type", "passage"))
+        if page not in pages:
+            pages.add(page)
+            write(FOLDER / "passages" / f"{page}.toml", *common, ("id", f"passage.{LASANCE_STEM}.{page}"), ("edition_id", LASANCE),
+                  ("artifact_id", SCAN), ("artifact_sha256", SCAN_SHA), ("locus", locus), ("artifact_page_ranges", [row["pdf"]]),
+                  ("states", STATES), ("verified_on", DATE),
+                  ("context", "The texts taken from this place were read in full on the page image; the ledger entries that name this passage say which."))
+        write(FOLDER / "passages" / f"{one}.toml", *common, ("id", f"passage.{LASANCE_STEM}.{one}"), ("edition_id", LASANCE),
+              ("artifact_id", artifact), ("artifact_sha256", digest), ("locus", locus), ("physical_line_ranges", [[number, number]]),
+              ("states", STATES), ("verified_on", DATE), ("context", f"Single TSV body row for {row['mass']} {row['proper']}."),
+              ("notes", "Historical public-domain English witness, not an approved liturgical translation."))
+        note = " ".join(["The facing Latin has the words of the 1922 Tours missal.", *row.get("notes", ())])
+        entries.append("[[entries]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in (
+            ("mass", row["mass"]), ("form_id", "main"), ("proper", row["proper"]), ("cycle", "all"), ("occurrence", occurrence),
+            ("witness", "lasance-1945-printing-1946"), ("printed_page", span(row["printed"])), ("ia_leaf", leaf[0]), ("ia_leaf_range", leaf),
+            ("artifact_id", SCAN), ("passage_id", f"passage.{LASANCE_STEM}.{page}"),
+            ("collated", f"English and facing Latin read in full on the page image (printed p. {span(row['printed'])}, PDF p. {span(row['pdf'])}) on {DATE}."),
+            ("collation_result", "confirmed"), ("publication_artifact_id", artifact), ("publication_artifact_sha256", digest),
+            ("publication_passage_id", f"passage.{LASANCE_STEM}.{one}"), ("witness_note", note)))
+            + "\n[[entries.translations]]\n" + "".join(f"{k} = {q(v)}\n" for k, v in (
+                ("lang", "en"), ("rights", "public-domain"), ("source_id", LASANCE), ("text", row["english"]))) + "\n")
+    return entries
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        raise SystemExit(__doc__)
+    main(sys.argv[1])
