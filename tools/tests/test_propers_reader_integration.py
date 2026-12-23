@@ -65,6 +65,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
             "reader-study-view.css", "propers-study.js",
             "reader-proper-payload.js", "propers-read-payload.js",
             "reader-text-size.js", "reader-text-size.css",
+            "reader-preferences.js", "reader-settings.js", "reader-settings.css",
         ):
             self.assertIn(asset, html)
 

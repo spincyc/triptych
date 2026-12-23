@@ -13,6 +13,7 @@ const C = require(path.join(moduleRoot, 'reader-state.js'));
 const A = require(path.join(moduleRoot, 'reader-state-adapters.js'));
 const S = require(path.join(moduleRoot, 'ordinary-seating.js'));
 const Share = require(path.join(moduleRoot, 'reader-share-print.js'));
+const Preferences = require(path.join(moduleRoot, 'reader-preferences.js'));
 const source = (name) => fs.readFileSync(path.join(uiModuleRoot, name), 'utf8');
 const daySource = source('day-reader.js');
 const propersSource = source('propers-reader.js');
@@ -285,7 +286,7 @@ function navContext(entrance, state, initialHash) {
   const history = {state: {}, replaceState(value) { this.state = value; },
     pushState(value, _, url) { this.state = value; pushes.push(url); }};
   Object.assign(env.context, {Shell: env.Shell, Contract: C, runtime: {normalized: {state}, mode: 'read'},
-    history, location, readerShell: {captureSemanticLocation: () => ({kind: 'event', id: gospel})},
+    Preferences: null, history, location, readerShell: {captureSemanticLocation: () => ({kind: 'event', id: gospel})},
     renderCandidate: () => {}, dayReaderDebug: {}, place: {unseen: () => false}});
   const text = entrance === 'day' ? daySource : propersSource;
   (entrance === 'day' ? ['hashWith', 'navigate'] : ['eventLocation', 'internalHash', 'navigate'])
@@ -349,8 +350,8 @@ test('canonical Day and Propers selection maps survive share and presentation UR
     assert.equal(new URL(url).hash, hash);
     assert.deepEqual(JSON.parse(new URLSearchParams(new URL(url).hash.slice(1)).get('proper-choices')), state.properChoices);
     assert.equal(C.serializeLegacy(normalized), hash);
-    for (const changed of [Share.textDisplayUrl({href: url}, 'latin-and-selected'),
-      Share.scriptureCompanionUrl({href: url}, 'clementine-vulgate')]) {
+    for (const changed of [Preferences.addressWith({href: url}, {'text-display': 'latin-and-selected'}),
+      Preferences.addressWith({href: url}, {'scripture-companion': 'clementine-vulgate'})]) {
       assert.deepEqual(JSON.parse(new URLSearchParams(new URL(changed).hash.slice(1)).get('proper-choices')), state.properChoices);
     }
   }

@@ -54,7 +54,7 @@ than surviving as arbitrary extension data.
 
 The v1 top-level field vocabulary is closed in code. Unknown fields fail; v1
 has no implicit extension data. `apparatus`, when present, is an object whose
-only fields are optional Boolean `why` and `rubrics` selections. Every
+only fields are optional Boolean `why`, `rubrics` and `sourceNotes` selections. Every
 conditional field is validated by property presence, so `false`, an empty
 string, an array, or a wrong object cannot bypass validation. `null` is not a
 generic absence spelling. Its documented state-level meanings are: a Propers
@@ -268,8 +268,8 @@ The v1 inventory is:
 
 | Route | Hash keys | Query keys |
 | --- | --- | --- |
-| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, and manifest-declared Ordinary variant keys | `data` |
-| Propers | `missal`, `type`, `mass`, `bible`, `orations`, `form`, `cycle`, `alternative`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `ordinary-lang`, `compare`, `peer-orations`, `peer-cycle`, `peer-alternative`, `peer-witness`, `peer-bible`, `proper-choices` | `data`, `missals` |
+| Day | `date`, `missal`, `bible`, `orations`, `why`, `ordinary`, `ordinary-lang`, `rubrics`, `mass`, `form`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `compare`, `peer-missal`, `territory`, `proper-choices`, `oration-mass`, `oration-territory`, `source-notes`, and manifest-declared Ordinary variant keys | `data` |
+| Propers | `missal`, `type`, `mass`, `bible`, `orations`, `form`, `cycle`, `alternative`, `translation-witness`, `mode`, `location`, `text-display`, `scripture-companion`, `ordinary-lang`, `compare`, `peer-orations`, `peer-cycle`, `peer-alternative`, `peer-witness`, `peer-bible`, `proper-choices`, `rubrics`, `source-notes` | `data`, `missals` |
 
 The contract preserves current spelling and canonical route order. Unknown
 legacy pairs remain in a compatibility envelope and round-trip with both key
@@ -307,6 +307,55 @@ storage or geolocation dependency and never infers territory. Both canonical
 pages apply the contract now: invalid explicit semantic values refuse, route
 aliases canonicalize without dropping the query string, and history state
 retains the semantic location needed to restore navigation.
+
+`rubrics=0` hides the Ordinary's rubrics and `source-notes=1` shows the source
+notes beside the prayers, on both entrances. Each is a disclosure over text
+already in the document: neither changes the selection, the events or Contents.
+Day always spells `rubrics`; elsewhere an absent key means the default (rubrics
+shown, notes hidden) and stays absent.
+
+## Remembered setup
+
+A reader's setup is remembered in this browser by `reader-preferences.js` under
+`triptych:liturgy:preferences:v1`. The record holds the ten setup keys in URL
+spelling: `missal`, `bible`, `orations`, `mode` (`read` or `missal` only),
+`ordinary-lang`, `text-display`, `scripture-companion`, `rubrics`, `why` and
+`source-notes`. It also holds `translation-language` and `translation-bible`,
+the translation to return to from an all-Latin page; no URL carries those two.
+The former record `triptych:liturgy:propers` is still read when the new one is
+absent. Dates, Masses, forms, choices, territory, locations, witnesses,
+Ordinary variants and every Compare key are never remembered.
+
+- **Reading it.** `withRemembered` fills only keys the URL leaves unstated,
+  before normalization, and only values that the selected entrance and mode can
+  use. A remembered `mode` yields to an explicit `mode`, `ordinary` or
+  `compare`; remembered Latin accompaniment yields to an explicit `orations`,
+  and a remembered companion to an explicit `bible`. The committed URL then
+  spells the complete selection, as before.
+- **Writing it.** A choice is saved when the reader makes it, from any control,
+  and only for the keys that differ from what the page shows. Opening, sharing
+  or stepping from a link saves nothing. Changing one thing on someone else's
+  link saves that one thing.
+- **Without storage.** Reads give an empty setup and writes report failure; the
+  reader and its URLs work unchanged.
+
+`reader-settings.js` holds the one Settings sheet. Its page choices (typeface,
+line spacing, text width, layout of two languages, keeping the screen on) are a
+separate record, `triptych:liturgy:display:v1`, and text size is
+`triptych:liturgy:text-size:v1`. These never enter a URL, the reader state, or
+print.
+
+The Language control is a view over separate keys, not a new one. *English*
+(or another translation in use) sets `orations`, `bible` and any
+`ordinary-lang` to that language. *Latin* sets them to Latin with the Clementine
+Vulgate. *Both* is the translation with `text-display=latin-and-selected` and
+`scripture-companion=clementine-vulgate`. A selection that matches none of the
+three, including the first-visit default, is shown as mixed.
+
+Every link between the entrances, and "Copy a link to today with my settings",
+is built by `linkTo` in `reader-preferences.js`. It carries the setup keys and
+the identity its caller names. Compare crosses as the last reading mode. The
+link to today names no date, Mass, form or location.
 
 ## Adding a fixture
 
@@ -352,9 +401,9 @@ The optional v1 `textDisplay` field and additive `text-display` hash key accept
 `selected` and `latin-and-selected`. Absence preserves the existing selected
 language presentation and legacy canonical URL. An explicitly requested value
 round-trips in both entrances; invalid or duplicated values fail closed. It is
-not a remembered preference or a fifth mode. Comparison holds it fixed.
+a remembered preference, not a fifth mode. Comparison holds it fixed.
 
-“Show Latin alongside translated prayers” pairs held composed and Missal bodies
+“Latin beside translated prayers” pairs held composed and Missal bodies
 within their existing Proper, selected cycle, or Ordinary element. A selected
 Latin component appears once. Each side keeps its witness, rights, relationship,
 checked internal structure and precise absence. The normalized primary selection
@@ -370,11 +419,11 @@ The optional v1 `scriptureCompanion: {id, numbering}` descriptor and additive
 `scripture-companion=<Bible ID>` hash key name one held Latin Bible alongside
 the primary selected Bible. Absence preserves the existing state, canonical URL,
 requests and liturgical DOM. Explicit empty, unknown, non-Latin or duplicate URL selections
-fail closed. This is separate from prayer `textDisplay`, is not remembered, and
+fail closed. This is separate from prayer `textDisplay`, is remembered, and
 stays fixed across every Compare axis. The primary Bible selection, event,
 source hooks, coverage, semantic location and Contents order remain unchanged.
 
-“Show Latin alongside the selected Bible” explicitly selects
+“Latin Vulgate beside Scripture” explicitly selects
 `scripture-companion=clementine-vulgate`, the current publishable Latin edition.
 Each citation pairs that edition with the selected Bible, identifying language,
 edition witness, numbering, psalter and public rights state. A primary selection

@@ -1375,10 +1375,13 @@ async function assertions(cdp, base) {
       ids: ['first', 'second', 'third'] }
   ]) {
     await check('Browse reselects a source Mass form with native input and Back: ' + caseRow.name, async () => {
+      // The wide toolbar replaces the dock: its Mass button opens Browse.
+      const wide = caseRow.width >= 1152;
+      const browse = wide ? '.ws-locus-chip' : '[data-reader-action="browse"]';
       await viewport(cdp, caseRow.width, caseRow.height);
       await candidate(cdp, base, caseRow.route);
       assert.equal((await snapshot(cdp)).outcome, 'unresolved');
-      await nativeClick(cdp, '[data-reader-action="browse"]');
+      await nativeClick(cdp, browse);
       assert.deepEqual(await evaluate(cdp, `({
         hidden: document.querySelector('#reader-mass-form-field').hidden,
         options: document.querySelector('#reader-mass-form').options.length
@@ -1390,11 +1393,11 @@ async function assertions(cdp, base) {
       const first = await snapshot(cdp);
       assert.equal(first.outcome, 'ready');
       assert.equal(first.semantic.resolved.form, caseRow.first);
-      await nativeClick(cdp, '[data-reader-action="contents"]');
-      await nativeClick(cdp, '[data-reader-contents] [data-reader-location][data-ordinal="04"]');
+      await nativeClick(cdp, wide ? '[aria-controls="workspace-contents-wing"]' : '[data-reader-action="contents"]');
+      await nativeClick(cdp, wide ? '.ws-outline-btn:nth-of-type(4)' : '[data-reader-contents] [data-reader-location][data-ordinal="04"]');
       const oldLocation = await evaluate(cdp, `new URLSearchParams(location.hash.slice(1)).get('location')`);
       assert.ok(oldLocation);
-      await nativeClick(cdp, '[data-reader-action="browse"]');
+      await nativeClick(cdp, browse);
       const chooser = await evaluate(cdp, `({
         hidden: document.querySelector('#reader-mass-form-field').hidden,
         selected: document.querySelector('#reader-mass-form').value,
@@ -1441,7 +1444,7 @@ async function assertions(cdp, base) {
         caseRow.name + ' Back restores first form');
       assert.equal(await evaluate(cdp, `new URLSearchParams(location.hash.slice(1)).get('location')`), oldLocation);
       assert.deepEqual((await snapshot(cdp)).semantic, first.semantic);
-      await nativeClick(cdp, '[data-reader-action="browse"]');
+      await nativeClick(cdp, browse);
       assert.equal(await evaluate(cdp, `document.querySelector('#reader-mass-form').value`), caseRow.first);
       await escape(cdp);
       await candidate(cdp, base, caseRow.route + '&form=not-held-by-this-mass');

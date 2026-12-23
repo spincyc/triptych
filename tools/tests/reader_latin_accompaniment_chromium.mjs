@@ -170,7 +170,7 @@ try {
     const lesson=await evaluate(cdp,`(()=>{const n=[...document.querySelectorAll('#reader-document .proper')].find(n=>n.querySelector(':scope > .proper-name')?.textContent.startsWith('Lesson'));return [...n.querySelectorAll('.text-side')].map(s=>({text:s.textContent,bodies:s.querySelectorAll('.composed').length}))})()`);
     assert.equal(lesson[0].bodies,1);assert.equal(lesson[1].bodies,0);assert.match(lesson[1].text,/English translation unavailable/);
     assert.equal(await evaluate(cdp,`document.documentElement.scrollWidth>document.documentElement.clientWidth+1`),false);
-    assert.equal(await evaluate(cdp,`document.querySelector('.reader-actions').getBoundingClientRect().right < document.getElementById('reader-document').getBoundingClientRect().left`),true);
+    assert.deepEqual(await evaluate(cdp,`[getComputedStyle(document.querySelector('.reader-actions')).display,getComputedStyle(document.querySelector('.reader-workspace-bar')).position]`),['none','sticky'],'one toolbar at 72rem and above');
   }
   assertions.push('both Read entrances retain event and Contents order while showing wide held pairs and precise English gaps');
 
@@ -184,20 +184,21 @@ try {
   await visit(proper+'&mode=read'+paired);
   await evaluate(cdp,`(()=>{const node=document.querySelector('[data-semantic-event-id="proper/roman-1962/pentecost/005"]');node.scrollIntoView();})()`);
   await evaluate(cdp,`new Promise(resolve=>setTimeout(resolve,500))`);
-  await click('[data-reader-action="mode"]'); await click('[data-reader-action="details"]');
+  await click('[data-reader-action="mode"]');await click('#mode-surface [data-reader-settings-open]');
   await waitFor(cdp,`document.querySelector('[data-reader-text-display]')&&!document.querySelector('[data-reader-text-display]').disabled`,'presentation control');
   assert.equal(await evaluate(cdp,`document.querySelector('[data-reader-text-display]').checked`),true);
   const locationBefore = await evaluate(cdp,`TriptychReaderTextSize.captureLocation(window,document.getElementById('reader-document')).id`);
   assert.ok(locationBefore);
+  await evaluate(cdp,`document.querySelector('.settings-customize').open=true;document.querySelector('[data-reader-text-display]').focus()`);
   await click('[data-reader-text-display]');
   await waitFor(cdp,`window.propersReaderDebug?.ready&&propersReaderDebug.state?.textDisplay==='selected'`,'presentation switch');await settled();
   assert.equal(await evaluate(cdp,`document.querySelectorAll('#reader-document .text-pair').length`),0);
-  assert.equal(await evaluate(cdp,`document.activeElement.dataset.readerAction`),'mode');
+  assert.deepEqual(await evaluate(cdp,`[document.querySelector('[data-reader-settings]').open,document.activeElement.hasAttribute('data-reader-text-display')]`),[true,true],'the sheet stays open on the control used');
   assert.equal(await evaluate(cdp,`new URLSearchParams(location.hash.slice(1)).get('location')`),locationBefore);
-  await click('[data-reader-action="mode"]'); await click('[data-reader-action="details"]');
+  await click('[data-reader-action="mode"]');await click('#mode-surface [data-reader-settings-open]');
   await click('[data-reader-text-display]');await waitFor(cdp,`propersReaderDebug.ready&&propersReaderDebug.state?.textDisplay==='latin-and-selected'`,'paired again');await settled();
   await key(cdp,'Escape');
-  assertions.push('shared guarded control changes canonical display state while preserving focus and semantic place without storage');
+  assertions.push('the Settings control changes canonical display state while keeping the sheet, focus and semantic place without storage');
 
   for(const [path,identity]of[[DAY,day],[PROPERS,proper]]){
     await visit(identity+'&mode=missal&ordinary-lang=en',path);const prior=await inventory();

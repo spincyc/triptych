@@ -30,8 +30,8 @@
 
   const PROPERS_INDEX = 'structure/propers/index.json';
   const ORDINARY_INDEX = 'structure/ordinary/index.json';
-  const PREFERENCES_KEY = 'triptych:liturgy:preferences:v1';
-  const LEGACY_PROPERS_PREFERENCES_KEY = 'triptych:liturgy:propers';
+  // Absent on the retained prototype pages alone.
+  const Preferences = window.TriptychReaderPreferences || null;
   const PUBLIC_KEYS = Object.freeze({
     cycle: 'cycle', alternative: 'alternative', translationWitness: 'translation-witness'
   });
@@ -101,7 +101,6 @@
     pendingLocation: null,
     pendingLocationSet: false,
     pendingFocus: null,
-    pendingPreferences: false,
     preferredType: null,
     draftStructure: null,
     draftGroups: []
@@ -307,35 +306,16 @@
     return values.length ? values[0] : null;
   }
 
-  function safePreferences() {
-    try {
-      const storage = window.localStorage;
-      const raw = storage.getItem(PREFERENCES_KEY) ||
-        storage.getItem(LEGACY_PROPERS_PREFERENCES_KEY);
-      if (!raw) return {};
-      const held = JSON.parse(raw);
-      if (!held || typeof held !== 'object' || Array.isArray(held)) return {};
-      const remembered = {};
-      ['missal', 'bible', 'orations'].forEach(function (key) {
-        if (typeof held[key] === 'string' && held[key]) remembered[key] = held[key];
-      });
-      return remembered;
-    } catch (_error) {
-      // Storage is optional, including when merely accessing it is denied.
-      return {};
-    }
-  }
+  function safePreferences() { return Preferences ? Preferences.selection(window) : {}; }
 
-  function savePreferences(state) {
-    try {
-      window.localStorage.setItem(PREFERENCES_KEY, JSON.stringify({
-        missal: state.edition.id,
-        bible: state.bible.id,
-        orations: state.languages.orations
-      }));
-    } catch (_error) {
-      // The canonical URL contains the complete selection without storage.
-    }
+  /** Fill what the address leaves unsaid from this browser's saved setup. */
+  function withSavedSetup(parsed, ordinary) {
+    if (!Preferences) return parsed;
+    return Contract.withRemembered(parsed, Preferences.read(window), {
+      companions: runtime.bibles.filter(row => row.language === 'la').map(row => row.id),
+      // Named only once the Ordinary that decides them has loaded.
+      ordinaryLanguages: ordinary ? T.orationLanguagesOf(ordinary).map(row => row.lang) : []
+    });
   }
 
   function choosePreference(parsed, remembered, defaults, key, valid, errors) {
@@ -379,6 +359,7 @@
       errors
     );
     if (errors.length || !missal || !bible) return { ok: false, errors: errors };
+    parsed = withSavedSetup(parsed);
 
     const requestedMode = Object.hasOwn(parsed.recognized, 'mode') ? parsed.recognized.mode : 'read';
     const wantsOrdinary = requestedMode === 'missal' || parsed.present.includes('ordinary-lang') ||
@@ -424,6 +405,7 @@
           message: 'the requested edition has no matching production Ordinary structure' }] };
       }
     }
+    if (ordinary && requestedMode === 'missal') parsed = withSavedSetup(parsed, ordinary);
     const languages = T.orationLanguagesOf(structure);
     if (bibleRow(bible).language === 'es' && languages.some(row => row.lang === 'es')) defaults.orations = 'es';
     const orations = choosePreference(
@@ -706,7 +688,7 @@
   function navigate(updates, removals) {
     removals = Shell.properChoiceRemovals(runtime.normalized && runtime.normalized.state, updates, removals);
     const navigation = arguments.length > 2 && arguments[2] || {};
-    runtime.pendingPreferences = navigation.rememberPreferences === true;
+    if (Preferences) Preferences.rememberChange(window, updates, runtime.normalized && runtime.normalized.state);
     const currentLocation = readerShell.captureSemanticLocation();
     const currentState = history.state && typeof history.state === 'object' ? history.state : {};
     // An address whose Mass never appeared is not a place to come back to.
@@ -1295,9 +1277,10 @@
     ]));
     detailsBody.appendChild(selection);
 
-    detailsBody.appendChild(detailsLinkSection('Related reader', [
+    const related = detailsLinkSection('Related reader', [
       { label: 'Open the Day reader', href: 'day.html' }
-    ]));
+    ]);
+    detailsBody.appendChild(Preferences ? Preferences.carrySetup(related, window, state) : related);
     detailsBody.appendChild(detailsLinkSection('Elsewhere in Triptych', [
       { label: 'The Story of Salvation', href: '../scripture/' },
       { label: 'Catena Commentary', href: '../catena/' },
@@ -1364,8 +1347,6 @@
 
   async function renderCandidate() {
     const serial = ++runtime.serial;
-    const pendingPreferences = runtime.pendingPreferences;
-    runtime.pendingPreferences = false;
     const pendingLocation = runtime.pendingLocation;
     const pendingLocationSet = runtime.pendingLocationSet;
     const pendingFocus = runtime.pendingFocus;
@@ -1447,6 +1428,7 @@
           return;
         }
         normalized = browseState(prepared, context);
+        normalized = Contract.withDisclosures(normalized, prepared.parsed);
       } else {
         normalized = normalizedState(prepared, context, internalErrors);
       }
@@ -1597,7 +1579,6 @@
         populateBrowseSurface();
         refreshDetailsAfterOutcome();
         settle(location);
-        if (pendingPreferences) savePreferences(normalized.state);
         return;
       }
       runtime.outcome = 'ready';
@@ -1627,7 +1608,6 @@
         return;
       }
       focusCommittedResult(pendingFocus, location);
-      if (pendingPreferences) savePreferences(normalized.state);
     } catch (error) {
       if (serial !== runtime.serial) return;
       renderFailure([{
@@ -1723,7 +1703,7 @@
     readerShell.close({ restoreFocus: false });
     navigate(updates, removals, {
       location: formChanged ? { kind: 'top', id: null } : null,
-      focus: formChanged ? 'form-result' : 'title', rememberPreferences: true
+      focus: formChanged ? 'form-result' : 'title'
     });
   });
 

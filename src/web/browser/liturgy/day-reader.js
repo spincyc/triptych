@@ -96,43 +96,19 @@
     pendingModeFocus: false,
     pendingFocus: null,
     modeStartedAt: null,
-    pendingPreferences: false,
     compareView: null,
     dedicationAttestation: null
   };
 
-  const PREFERENCES_KEY = 'triptych:liturgy:preferences:v1';
-  const LEGACY_PROPERS_PREFERENCES_KEY = 'triptych:liturgy:propers';
+  // Absent on the retained prototype pages alone.
+  const Preferences = window.TriptychReaderPreferences || null;
 
-  function rememberedPreferences() {
-    try {
-      const storage = window.localStorage;
-      const raw = storage.getItem(PREFERENCES_KEY) ||
-        storage.getItem(LEGACY_PROPERS_PREFERENCES_KEY);
-      if (!raw) return {};
-      const value = JSON.parse(raw);
-      if (!value || typeof value !== 'object' || Array.isArray(value)) return {};
-      const remembered = {};
-      ['missal', 'bible', 'orations'].forEach(function (key) {
-        if (typeof value[key] === 'string' && value[key]) remembered[key] = value[key];
-      });
-      return remembered;
-    } catch (_error) {
-      // Storage is optional, including when merely accessing it is denied.
-      return {};
-    }
-  }
+  function rememberedPreferences() { return Preferences ? Preferences.selection(window) : {}; }
 
-  function savePreferences(state) {
-    try {
-      window.localStorage.setItem(PREFERENCES_KEY, JSON.stringify({
-        missal: state.edition.id,
-        bible: state.bible.id,
-        orations: state.languages.orations
-      }));
-    } catch (_error) {
-      // The canonical URL contains the complete selection without storage.
-    }
+  /** The address, with this browser's saved setup where it says nothing. */
+  function parseAddress(keys) {
+    const parsed = Contract.parseLegacy('day', window.location.hash, { variantKeys: keys });
+    return Preferences ? Contract.withRemembered(parsed, Preferences.read(window)) : parsed;
   }
 
   window.dayReaderDebug = {
@@ -725,7 +701,7 @@
     if (resolvedMass && resolvedMass.kind && state.edition && state.edition.id) {
       const pParams = new URLSearchParams({
         missal: state.edition.id, type: resolvedMass.kind, mass: resolvedMass.key,
-        bible: state.bible.id, orations: state.languages.orations, mode: 'read'
+        bible: state.bible.id, orations: state.languages.orations
       });
       if (runtime.result.resolved && runtime.result.resolved.form && runtime.result.resolved.form !== 'main') {
         pParams.set('form', runtime.result.resolved.form);
@@ -733,7 +709,8 @@
       propersLinks.push({ label: 'Open this formulary in Propers', href: 'index.html#' + pParams.toString() });
     }
     propersLinks.push({ label: 'Browse the Propers', href: 'index.html' });
-    detailsBody.appendChild(detailsLinkSection('Related reader', propersLinks));
+    const related = detailsLinkSection('Related reader', propersLinks);
+    detailsBody.appendChild(Preferences ? Preferences.carrySetup(related, window, state) : related);
     detailsBody.appendChild(detailsLinkSection('Elsewhere in Triptych', [
       { label: 'The Story of Salvation', href: '../scripture/' },
       { label: 'Catena Commentary', href: '../catena/' },
@@ -2389,11 +2366,9 @@
   async function renderCandidate() {
     const serial = ++runtime.serial;
     const pendingNavigation = takePendingNavigation();
-    const pendingPreferences = runtime.pendingPreferences;
-    runtime.pendingPreferences = false;
     const modeStartedAt = runtime.modeStartedAt;
     runtime.modeStartedAt = null;
-    const initialParsed = Contract.parseLegacy('day', window.location.hash, { variantKeys: [] });
+    const initialParsed = parseAddress([]);
     const requestedMode = requestedModeOf(initialParsed);
     window.dayReaderReady = false;
     window.dayReaderDebug.ready = false;
@@ -2430,8 +2405,7 @@
       const manifests = await loadManifests();
       if (serial !== runtime.serial) return;
       const keys = variantKeys(manifests.ordinaryIndex);
-      const parsed = place.withoutFragments(
-        Contract.parseLegacy('day', window.location.hash, { variantKeys: keys }));
+      const parsed = place.withoutFragments(parseAddress(keys));
       const remembered = rememberedPreferences();
       const preliminary = preflightSelection(parsed, manifests, remembered);
       if (!preliminary.ok) {
@@ -2520,9 +2494,9 @@
         await DayCompare.present({ state: normalized.state, assembled: assembled,
           runtime: runtime, load: load, readerShell: readerShell,
           isCurrent: function () { return serial === runtime.serial; },
-          pendingNavigation: pendingNavigation, pendingPreferences: pendingPreferences,
+          pendingNavigation: pendingNavigation,
           modeStartedAt: modeStartedAt, longDate: longDate,
-          renderFailure: renderFailure, savePreferences: savePreferences,
+          renderFailure: renderFailure,
           populateDateSurface: populateDateSurface,
           restorePendingNavigation: restorePendingNavigation,
           commitOutcomePresentation: commitOutcomePresentation,
@@ -2598,7 +2572,6 @@
           populateDateSurface();
           window.dayReaderDebug.semantic = semanticProjection(unresolved[0].result);
           restorePendingNavigation(pendingNavigation);
-          if (pendingPreferences) savePreferences(normalized.state);
           if (modeStartedAt !== null) {
             window.dayReaderDebug.lastModeSwitchMs = performance.now() - modeStartedAt;
           }
@@ -2633,7 +2606,6 @@
         })
         : semanticProjection(rendered[0].result);
       restorePendingNavigation(pendingNavigation);
-      if (pendingPreferences) savePreferences(normalized.state);
       if (modeStartedAt !== null) {
         window.dayReaderDebug.lastModeSwitchMs = performance.now() - modeStartedAt;
       }
@@ -2699,7 +2671,7 @@
     if (!Object.prototype.hasOwnProperty.call(updates, 'oration-mass') &&
         scopeChanged) removals = (removals || []).concat(['oration-mass', 'oration-territory']);
     const navigation = arguments.length > 2 && arguments[2] || {};
-    runtime.pendingPreferences = navigation.rememberPreferences === true;
+    if (Preferences) Preferences.rememberChange(window, updates, state);
     const currentLocation = readerShell.captureSemanticLocation();
     // An address whose Mass never appeared is not a place to come back to.
     const unseen = place.unseen() === true;
@@ -2889,9 +2861,9 @@
     if (changedEdition) removals.push.apply(removals,
       variantKeys(runtime.manifests && runtime.manifests.ordinaryIndex));
     readerShell.close({ restoreFocus: false });
-    navigate(updates, removals, Object.assign({ rememberPreferences: true }, changedForm ? {
+    navigate(updates, removals, changedForm ? {
       location: { kind: 'top', id: null }, focus: { kind: 'day-choice-result' }
-    } : {}));
+    } : {});
   });
 
   document.getElementById('previous-date').addEventListener('click', function () { stepDate(-1); });

@@ -210,7 +210,10 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
         self.assertEqual(re.findall(r'\bdata-reader-action="([^"]+)"', modes[0]),
                          ["details"])
         self.assertEqual(re.findall(r'class="action-label">([^<]+)</span>', modes[0]),
-                         ["Details"])
+                         ["Settings", "Details"])
+        # Settings opens its own dialog; it is not a shell action.
+        self.assertEqual(modes[0].count("data-reader-settings-open"), 1)
+        self.assertEqual(len(re.findall(r"<dialog\b[^>]*\bdata-reader-settings\b", source)), 1)
         self.assertEqual(modes[0].count('data-mode="study"'), 1)
         self.assertEqual(re.findall(r'\bdata-reader-action="([^"]+)"', source),
                          [first_action.lower(), "contents", "mode", "study", "details"])

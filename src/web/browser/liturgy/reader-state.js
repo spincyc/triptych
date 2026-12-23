@@ -67,12 +67,14 @@
   const DAY_KEYS = Object.freeze([
     'date', 'missal', 'bible', 'orations', 'why', 'ordinary',
     'ordinary-lang', 'rubrics', 'mass', 'form', 'translation-witness', 'mode', 'location', 'text-display', 'scripture-companion',
-    'compare', 'peer-missal', 'territory', 'proper-choices', 'oration-mass', 'oration-territory'
+    'compare', 'peer-missal', 'territory', 'proper-choices', 'oration-mass', 'oration-territory',
+    'source-notes'
   ]);
   const PROPERS_KEYS = Object.freeze([
     'missal', 'type', 'mass', 'bible', 'orations',
     'form', 'cycle', 'alternative', 'translation-witness', 'mode', 'location', 'text-display', 'scripture-companion',
-    'ordinary-lang', 'compare', 'peer-orations', 'peer-cycle', 'peer-alternative', 'peer-witness', 'peer-bible', 'proper-choices'
+    'ordinary-lang', 'compare', 'peer-orations', 'peer-cycle', 'peer-alternative', 'peer-witness', 'peer-bible', 'proper-choices',
+    'rubrics', 'source-notes'
   ]);
   const URL_INVENTORY = Object.freeze({
     day: Object.freeze({
@@ -806,7 +808,7 @@
         errors.push(issue('apparatus-object', 'apparatus', 'apparatus must be an object'));
       } else {
         Object.keys(value.apparatus).forEach(function (key) {
-          if (key !== 'why' && key !== 'rubrics') {
+          if (['why', 'rubrics', 'sourceNotes'].indexOf(key) < 0) {
             errors.push(issue(
               'apparatus-field', 'apparatus.' + key,
               'unknown v1 apparatus field'
@@ -1147,9 +1149,60 @@
     }
   }
 
+  /**
+   * Fill the presentation keys an address leaves unsaid from this browser's
+   * saved settings. The result is a new parse: the values it fills are listed
+   * in `remembered`, so normalization reports their true source and falls back
+   * to the declared default when the selected edition cannot honour one.
+   *
+   * An address that states a language states it whole. `orations` without
+   * `text-display`, or `bible` without `scripture-companion`, therefore keeps
+   * meaning that text alone; a saved companion never enters someone's link.
+   * Values equal to the declared default are not filled, so a canonical
+   * address grows only by what the reader has actually changed.
+   */
+  function withRemembered(parsed, remembered, held) {
+    const saved = object(remembered) ? remembered : {};
+    const opts = held || {};
+    const filled = Object.assign({}, parsed, {
+      recognized: Object.assign({}, parsed.recognized),
+      present: parsed.present.slice(),
+      remembered: (parsed.remembered || []).slice()
+    });
+    function fill(key, value) {
+      if (has(filled.recognized, key)) return;
+      filled.recognized[key] = value;
+      filled.remembered.push(key);
+    }
+    if (saved.mode === 'missal' && !has(parsed.recognized, 'mode') &&
+        !has(parsed.recognized, 'ordinary') && !has(parsed.recognized, 'compare')) {
+      fill('mode', 'missal');
+      // Mode decides which resources load, and that decision reads `present`.
+      if (filled.present.indexOf('mode') < 0) filled.present.push('mode');
+    }
+    const ordinaryShown = filled.recognized.mode === 'missal' || filled.recognized.ordinary === '1';
+    if (ordinaryShown && nonempty(saved['ordinary-lang']) && (!opts.ordinaryLanguages ||
+        opts.ordinaryLanguages.indexOf(saved['ordinary-lang']) >= 0)) {
+      fill('ordinary-lang', saved['ordinary-lang']);
+    }
+    if (saved['text-display'] === 'latin-and-selected' && !has(parsed.recognized, 'orations')) {
+      fill('text-display', 'latin-and-selected');
+    }
+    if (nonempty(saved['scripture-companion']) && !has(parsed.recognized, 'bible') &&
+        (!opts.companions || opts.companions.indexOf(saved['scripture-companion']) >= 0)) {
+      fill('scripture-companion', saved['scripture-companion']);
+    }
+    if (saved.rubrics === '0') fill('rubrics', '0');
+    if (saved['source-notes'] === '1') fill('source-notes', '1');
+    if (parsed.entrance === 'day' && saved.why === '1') fill('why', '1');
+    return filled;
+  }
+
   function sourceValue(parsed, remembered, defaults, key) {
     if (has(parsed.recognized, key)) {
-      return { value: parsed.recognized[key], source: 'url', explicit: true };
+      return valuesOf(parsed.remembered).indexOf(key) >= 0
+        ? { value: parsed.recognized[key], source: 'remembered', explicit: false }
+        : { value: parsed.recognized[key], source: 'url', explicit: true };
     }
     if (has(remembered, key)) {
       return { value: remembered[key], source: 'remembered', explicit: false };
@@ -1277,6 +1330,8 @@
     }, false);
     const location = validOrDefault('location', nonempty, false);
     if (location !== null) state.semanticLocation = { eventId: location };
+    function binary(value) { return value === '0' || value === '1'; }
+    const sourceNotes = validOrDefault('source-notes', binary, false);
 
     if (parsed.entrance === 'day') {
       state.civilDate = validOrDefault('date', strictDate, true);
@@ -1287,10 +1342,9 @@
       const ordinary = validOrDefault('ordinary', function (value) {
         return value === '0' || value === '1';
       }, false);
-      const rubrics = validOrDefault('rubrics', function (value) {
-        return value === '0' || value === '1';
-      }, false);
+      const rubrics = validOrDefault('rubrics', binary, false);
       state.apparatus = { why: why === '1', rubrics: rubrics !== '0' };
+      if (sourceNotes !== null) state.apparatus.sourceNotes = sourceNotes === '1';
       const legacyMode = ordinary === '1' ? 'missal' : 'read';
       if (mode !== null && (mode === 'read' || mode === 'missal') &&
           has(parsed.recognized, 'ordinary') && mode !== legacyMode) {
@@ -1379,6 +1433,11 @@
         return valuesOf(missalContext.ordinaryLanguages).indexOf(lang) >= 0;
       }, state.options.ordinary);
       if (ordinaryLanguage !== null) state.languages.ordinary = ordinaryLanguage;
+      // Propers spells these only once chosen, so its older addresses hold.
+      const rubrics = validOrDefault('rubrics', binary, false);
+      if (rubrics !== null || sourceNotes !== null) state.apparatus = {};
+      if (rubrics !== null) state.apparatus.rubrics = rubrics === '1';
+      if (sourceNotes !== null) state.apparatus.sourceNotes = sourceNotes === '1';
       const groups = missalContext.variantGroups || {};
       for (const key of parsed.variantKeys || []) {
         if (!has(parsed.recognized, key)) continue;
@@ -1607,6 +1666,27 @@
     return { ok: errors.length === 0, state: state, legacy: legacy, errors: errors };
   }
 
+  /**
+   * The Propers entry without a formulary has no legacy normalization of its
+   * own. Its address still carries the reader's two disclosure choices, so the
+   * formulary chosen next opens with them.
+   */
+  function withDisclosures(normalized, parsed) {
+    if (!normalized || !normalized.ok) return normalized;
+    const errors = [];
+    const apparatus = Object.assign({}, normalized.state.apparatus);
+    [['rubrics', 'rubrics'], ['source-notes', 'sourceNotes']].forEach(function (pair) {
+      if (!has(parsed.recognized, pair[0])) return;
+      const value = parsed.recognized[pair[0]];
+      if (value === '0' || value === '1') apparatus[pair[1]] = value === '1';
+      else errors.push(issue('invalid-explicit-value', pair[0],
+        'explicit ' + pair[0] + ' must be 0 or 1', 'url'));
+    });
+    if (errors.length) return { ok: false, errors: errors };
+    if (Object.keys(apparatus).length) normalized.state.apparatus = apparatus;
+    return normalized;
+  }
+
   function encodePair(key, value) {
     return encodeURIComponent(key) + '=' + encodeURIComponent(value);
   }
@@ -1666,6 +1746,9 @@
         } else pairs.push(['peer-orations', state.comparison.sides[1].languages.orations]);
       }
       if (state.languages.ordinary) pairs.push(['ordinary-lang', state.languages.ordinary]);
+      if (state.apparatus && has(state.apparatus, 'rubrics')) {
+        pairs.push(['rubrics', state.apparatus.rubrics ? '1' : '0']);
+      }
       if (state.semanticLocation) pairs.push(['location', state.semanticLocation.eventId]);
       if (state.form) pairs.push(['form', state.form]);
       if (has(state, 'cycle') && state.cycle !== null) pairs.push(['cycle', state.cycle]);
@@ -1686,6 +1769,9 @@
       pairs.push(['proper-choices', JSON.stringify(ordered)]);
     }
     if (has(state, 'scriptureCompanion')) pairs.push(['scripture-companion', state.scriptureCompanion.id]);
+    if (state.apparatus && has(state.apparatus, 'sourceNotes')) {
+      pairs.push(['source-notes', state.apparatus.sourceNotes ? '1' : '0']);
+    }
     for (const row of normalized.legacy.unknown || []) pairs.push([row.key, row.value]);
     return '#' + pairs.filter(function (one) {
       return one[1] !== null && one[1] !== undefined;
@@ -2044,6 +2130,8 @@
     validateReaderState: validateReaderState,
     parseLegacy: parseLegacy,
     safeRemembered: safeRemembered,
+    withRemembered: withRemembered,
+    withDisclosures: withDisclosures,
     defaultBibleId: defaultBibleId,
     normalizeLegacy: normalizeLegacy,
     serializeLegacy: serializeLegacy,

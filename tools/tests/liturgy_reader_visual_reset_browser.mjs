@@ -1057,6 +1057,7 @@ async function runAssertions(cdp, base) {
       const node = document.activeElement;
       return { close: node.matches('#mode-surface [data-reader-close]'),
         id: node.id, action: node.dataset.readerAction || null,
+        settings: node.hasAttribute('data-reader-settings-open'),
         mode: node.dataset.mode || null, inside: document.querySelector('#mode-surface').contains(node),
         visible: node.matches(':focus-visible'), outline: getComputedStyle(node).outlineStyle };
     })()`);
@@ -1072,7 +1073,8 @@ async function runAssertions(cdp, base) {
     assert.equal(value.inside, true);
     assert.equal(value.visible, true);
     assert.equal(value.outline, 'solid');
-    for (const [property, expected] of [['id', 'reader-text-size'], ['action', 'details'], ['close', true]]) {
+    for (const [property, expected] of [['id', 'mode-share'], ['id', 'mode-print'], ['settings', true],
+      ['action', 'details'], ['close', true]]) {
       for (const type of ['keyDown', 'keyUp']) {
         await cdp.send('Input.dispatchKeyEvent', {
           type, key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9, nativeVirtualKeyCode: 9
@@ -1338,7 +1340,10 @@ async function runAssertions(cdp, base) {
         assert.equal(value.focus, 'Close Details');
         assert.ok(value.overflow <= 1);
         await escape(cdp);
-        assert.equal(await evaluate(cdp, 'document.activeElement.dataset.readerAction'), 'mode');
+        // The dock holds Mode on a small screen; the toolbar holds it on a wide one.
+        assert.deepEqual(await evaluate(cdp, `[document.activeElement.dataset.readerAction || null,
+          document.activeElement.dataset.workspaceMode || null]`),
+        width >= 1152 ? [null, state.includes('mode=') ? new URLSearchParams(state.slice(1)).get('mode') : 'read'] : ['mode', null]);
       }
     }
   });

@@ -17,7 +17,7 @@ const Adapters = require(modulePath('reader-state-adapters.js'));
 const Comparison = require(modulePath('reader-comparison.js'));
 const PropersCompare = require(modulePath('propers-compare.js'));
 const View = require(modulePath('reader-compare-view.js'));
-const Actions = require(modulePath('reader-share-print.js'));
+const Preferences = require(modulePath('reader-preferences.js'));
 const read = path => readProductJSON(ROOT, path);
 const bibles = read('src/web/data/bibles.json').bibles;
 const structure = read('src/web/data/structure/propers/roman-1962.json');
@@ -312,13 +312,12 @@ test('translation witness Compare retains its explicit source peers while the co
 
 test('shared URL helper preserves prayer/Compare peers and semantic place while adding or removing only companion',()=>{
   const location={href:'https://example.test/liturgy/index.html'+hash+'&text-display=latin-and-selected'};
-  const paired=Actions.scriptureCompanionUrl(location,latin.id,{kind:'event',id:'compare/proper/gospel'});
+  const paired=Preferences.addressWith(location,{'scripture-companion':latin.id},[],{kind:'event',id:'compare/proper/gospel'});
   const params=new URLSearchParams(new URL(paired).hash.slice(1));
   assert.equal(params.get('scripture-companion'),latin.id); assert.equal(params.get('peer-bible'),'king-james-version');
   assert.equal(params.get('text-display'),'latin-and-selected'); assert.equal(params.get('location'),'compare/proper/gospel');
   assert.doesNotMatch(location.href,/scripture-companion/);
-  assert.equal(new URLSearchParams(new URL(Actions.scriptureCompanionUrl({href:paired},null)).hash.slice(1)).has('scripture-companion'),false);
-  assert.throws(()=>Actions.scriptureCompanionUrl(location,'douay-rheims'),/Invalid/);
+  assert.equal(new URLSearchParams(new URL(Preferences.addressWith({href:paired},{'scripture-companion':null})).hash.slice(1)).has('scripture-companion'),false);
 });
 
 test('default shared loader and prior editions stay byte-identical, with Spanish verse labels for Torres Amat',{skip:!process.env.TRIPTYCH_SCRIPTURE_BASELINE_ROOT},async()=>{

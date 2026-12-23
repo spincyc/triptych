@@ -225,12 +225,13 @@ try {
     date:'2026-11-29', locality:'invented', form:'day', mode:'missal'
   }))`);
   row = await visit(cdp, base, DAY);
-  assert.equal(row.outcome, 'ready');
+  assert.equal(row.outcome, 'unresolved', 'this Missal leaves its own options open');
   assert.deepEqual([row.state.civilDate, row.state.edition.id, row.state.bible.id,
     row.state.languages.orations, row.state.requestedMode],
-  ['2026-08-08', 'postconciliar', 'clementine-vulgate', 'en', 'read']);
+  // The saved mode returns; the date, locality and form in the record never do.
+  ['2026-08-08', 'postconciliar', 'clementine-vulgate', 'en', 'missal']);
   assert.equal(row.state.calendar.id, 'postconciliar');
-  assert.equal(await evaluate(cdp, 'Object.keys(dayReaderDebug.loads).some(k => k.startsWith("structure/ordinary/") && !k.endsWith("/index.json"))'), false);
+  assert.equal(await evaluate(cdp, 'location.hash.includes("form=")'), false);
   checks += 1;
 
   row = await visit(cdp, base, PROPERS);
@@ -242,9 +243,9 @@ try {
   row = await visit(cdp, base, DAY, explicitDay);
   assert.deepEqual([row.state.edition.id, row.state.bible.id, row.state.languages.orations],
     ['roman-1962', 'douay-rheims', 'la']);
-  row = await visit(cdp, base, PROPERS, explicitPropers);
-  assert.deepEqual([row.state.edition.id, row.state.bible.id, row.state.languages.orations],
-    ['roman-1962', 'douay-rheims', 'la']);
+  row = await visit(cdp, base, PROPERS, explicitPropers + '&mode=read');
+  assert.deepEqual([row.state.edition.id, row.state.bible.id, row.state.languages.orations, row.state.requestedMode],
+    ['roman-1962', 'douay-rheims', 'la', 'read']);
   assert.equal(JSON.parse(await evaluate(cdp,
     `localStorage.getItem(${JSON.stringify(PREFERENCES_KEY)})`)).missal, 'postconciliar');
   checks += 1;

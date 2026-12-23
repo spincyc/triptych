@@ -7,13 +7,13 @@ import test from 'node:test';
 const require = createRequire(import.meta.url);
 const preference = require('../../src/web/browser/liturgy/reader-text-size.js');
 
-test('only supported exact enlargement preferences are accepted', () => {
-  for (const size of [100, 125, 150, 175, 200]) {
+test('only supported exact sizes are accepted', () => {
+  for (const size of [85, 90, 100, 125, 150, 175, 200]) {
     assert.equal(preference.validSize(size), size);
     assert.equal(preference.validSize(String(size)), size);
   }
   for (const invalid of [null, undefined, '', ' 150 ', '200%', '150.0', '1e2',
-    0, 99, 101, 201, NaN, Infinity, {}, [150]]) {
+    0, 80, 99, 101, 201, NaN, Infinity, {}, [150]]) {
     assert.equal(preference.validSize(invalid), null);
   }
 });

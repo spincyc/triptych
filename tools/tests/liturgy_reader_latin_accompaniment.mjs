@@ -16,7 +16,7 @@ const modulePath = (name) => resolve(CANDIDATE, 'src/web/browser/liturgy', name)
 const State = require(modulePath('reader-state.js'));
 const Adapters = require(modulePath('reader-state-adapters.js'));
 const Compare = require(modulePath('reader-comparison.js'));
-const Actions = require(modulePath('reader-share-print.js'));
+const Preferences = require(modulePath('reader-preferences.js'));
 const read = (name) => readProductJSON(ROOT, name);
 
 class Element {
@@ -191,11 +191,11 @@ test('Ordinary missing languages and coequal witnesses do not borrow or choose b
 
 test('text-free sharing preserves explicit display and semantic location without altering comparison peers', () => {
   const location={href:'https://example.test/liturgy/index.html'+identity+'&mode=compare&compare=oration-language&peer-orations=la'};
-  const url=Actions.textDisplayUrl(location,'latin-and-selected',{kind:'event',id:'compare/proper/collect'});
+  const url=Preferences.addressWith(location,{'text-display':'latin-and-selected'},[],{kind:'event',id:'compare/proper/collect'});
   const params=new URL(url).hash;
   assert.match(params,/text-display=latin-and-selected/); assert.match(params,/peer-orations=la/);
   assert.match(params,/location=compare%2Fproper%2Fcollect/); assert.doesNotMatch(location.href,/text-display/);
-  assert.throws(()=>Actions.textDisplayUrl(location,'bad'),/Invalid/);
+  assert.doesNotMatch(new URL(Preferences.addressWith({href:url},{'text-display':null})).hash,/text-display/);
 });
 
 test('primary semantic identity selection order and coverage stay unchanged by accompaniment', () => {

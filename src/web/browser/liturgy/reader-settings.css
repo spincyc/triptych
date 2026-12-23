@@ -1,0 +1,249 @@
+/* The Settings sheet, and the page choices it makes. */
+.reader-instrument .settings-surface { overflow-y: auto; }
+@media (min-height: 30.001rem) {
+  .reader-instrument .settings-surface > .surface-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--instrument-panel);
+  }
+}
+.reader-instrument .settings-surface.settings-surface > .settings-body {
+  max-height: none;
+  overflow: visible;
+  padding-block: 0 1.5rem;
+}
+.reader-instrument .surface-secondary-actions > button + button { margin-top: 0.5rem; }
+.reader-instrument .settings-section {
+  display: grid;
+  gap: 0.6rem;
+  padding-block: 1.05rem 1.15rem;
+  border-bottom: 1px solid var(--instrument-line);
+}
+.reader-instrument .settings-section:last-child { border-bottom: 0; }
+.reader-instrument .settings-section > h3 {
+  margin: 0;
+  color: var(--instrument-accent);
+  font: 600 1.12rem/1.2 var(--instrument-display);
+}
+.reader-instrument .settings-section .surface-note { margin: 0; }
+
+.reader-instrument .settings-row {
+  display: grid;
+  grid-template-columns: minmax(0, 7.25rem) minmax(0, 1fr);
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.reader-instrument .settings-row[hidden] { display: none; }
+.reader-instrument .settings-row > label,
+.reader-instrument .settings-row > legend,
+.reader-instrument .settings-name {
+  padding: 0;
+  color: var(--instrument-ink);
+  font: 500 0.84rem/1.35 var(--instrument-sans);
+}
+/* A legend is laid out by its fieldset, not by the grid. */
+.reader-instrument .settings-choice > legend { float: left; }
+.reader-instrument .settings-choice > .settings-segments { grid-column: 2; }
+.reader-instrument .settings-value {
+  margin: 0;
+  color: var(--instrument-ink);
+  font: 0.94rem/1.35 var(--instrument-serif);
+}
+.reader-instrument .settings-row select {
+  width: 100%;
+  min-height: 2.25rem;
+  padding: 0.35rem 0.55rem;
+  border: 1px solid var(--instrument-control-line);
+  border-radius: 0.25rem;
+  background: var(--instrument-paper);
+  color: var(--instrument-ink);
+  font: 0.84rem/1.3 var(--instrument-sans);
+}
+
+.reader-instrument .settings-segments {
+  display: flex;
+  border: 1px solid var(--instrument-control-line);
+  border-radius: 0.25rem;
+  background: var(--instrument-paper);
+}
+.reader-instrument .settings-segments label {
+  position: relative;
+  flex: 1 1 auto;
+  cursor: pointer;
+}
+.reader-instrument .settings-segments label + label { border-left: 1px solid var(--instrument-line); }
+.reader-instrument .settings-segments input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+.reader-instrument .settings-segments span {
+  display: grid;
+  place-items: center;
+  min-height: 2.15rem;
+  padding: 0.3rem 0.45rem;
+  color: var(--instrument-soft);
+  font: 500 0.8rem/1.2 var(--instrument-sans);
+  text-align: center;
+  overflow-wrap: normal;
+}
+.reader-instrument .settings-segments label:hover span { color: var(--instrument-ink); }
+.reader-instrument .settings-segments input:checked + span {
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+  font-weight: 600;
+  box-shadow: inset 0 -2px 0 var(--instrument-accent);
+}
+.reader-instrument .settings-segments input:focus-visible { outline: none; }
+.reader-instrument .settings-segments input:focus-visible + span {
+  outline: 2px solid var(--instrument-focus);
+  outline-offset: 2px;
+}
+.reader-instrument .settings-choice:disabled { opacity: 0.55; }
+.reader-instrument .settings-choice:disabled label { cursor: default; }
+
+.reader-instrument .settings-check { grid-template-columns: minmax(0, 1fr); }
+.reader-instrument .settings-check > label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2rem;
+  cursor: pointer;
+}
+.reader-instrument .settings-check input {
+  flex: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin: 0;
+  accent-color: var(--instrument-accent);
+}
+.reader-instrument .settings-check > .surface-note { padding-left: 1.65rem; }
+
+.reader-instrument .settings-customize { min-width: 0; }
+.reader-instrument .settings-customize[hidden] { display: none; }
+.reader-instrument .settings-customize > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: fit-content;
+  min-height: 2rem;
+  color: var(--instrument-accent);
+  font: 600 0.82rem/1.3 var(--instrument-sans);
+  cursor: pointer;
+}
+.reader-instrument .settings-customize > summary::before { content: "▸"; font-size: 0.8em; }
+.reader-instrument .settings-customize[open] > summary::before { content: "▾"; }
+.reader-instrument .settings-customize > summary::-webkit-details-marker { display: none; }
+.reader-instrument .settings-customize > .settings-row { margin-top: 0.6rem; }
+
+.reader-instrument .settings-actions { display: grid; gap: 0.45rem; }
+.reader-instrument .settings-action {
+  width: 100%;
+  min-height: 2.35rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--instrument-control-line);
+  border-radius: 0.25rem;
+  background: var(--instrument-paper);
+  color: var(--instrument-ink);
+  font: 500 0.84rem/1.25 var(--instrument-sans);
+  text-align: left;
+  cursor: pointer;
+}
+.reader-instrument .settings-action[hidden] { display: none; }
+.reader-instrument .settings-action:hover {
+  border-color: var(--instrument-accent);
+  background: var(--instrument-accent-soft);
+  color: var(--instrument-accent);
+}
+.reader-instrument .settings-status {
+  margin: 0;
+  color: var(--instrument-ink);
+  font: 0.8rem/1.45 var(--instrument-sans);
+}
+.reader-instrument .settings-status:empty { display: none; }
+
+@media (pointer: coarse) {
+  .reader-instrument .settings-row select,
+  .reader-instrument .settings-segments span,
+  .reader-instrument .settings-check > label,
+  .reader-instrument .settings-customize > summary,
+  .reader-instrument .settings-action { min-height: 44px; }
+  .reader-instrument .settings-row select { font-size: 1rem; }
+}
+/* A small screen or large text: each name goes above its control. */
+.reader-instrument .settings-body { container-type: inline-size; }
+@container (max-width: 20rem) {
+  .reader-instrument .settings-row { grid-template-columns: minmax(0, 1fr); }
+  .reader-instrument .settings-choice > legend { float: none; margin-bottom: 0.25rem; }
+  .reader-instrument .settings-choice > .settings-segments { grid-column: 1; }
+}
+@container (max-width: 14rem) {
+  .reader-instrument .settings-segments { flex-wrap: wrap; }
+  .reader-instrument .settings-segments span { padding-inline: 0.3rem; }
+}
+@media (forced-colors: active) {
+  .reader-instrument .settings-segments input:checked + span { outline: 2px solid Highlight; outline-offset: -2px; }
+}
+
+/* --- Page choices. Each default has no attribute and no rule. ----------- */
+@media screen {
+  /* The reading's own faces only. Labels and controls are sans already. */
+  html[data-reader-typeface="sans"] .reader-instrument .reader-document {
+    --instrument-serif: var(--instrument-sans);
+  }
+  html[data-reader-typeface="sans"] .reader-instrument .reader-document :is(.passage, .composed) {
+    font-size: 1.09rem;
+  }
+
+  html[data-reader-spacing="compact"] .reader-instrument .reader-document :is(.passage, .composed) { line-height: 1.4; }
+  html[data-reader-spacing="open"] .reader-instrument .reader-document :is(.passage, .composed) { line-height: 1.95; }
+  html[data-reader-spacing="compact"] .reader-instrument .reader-document .proper { margin-bottom: clamp(1.5rem, 3vw, 2.1rem); }
+
+  html[data-reader-languages="stacked"] .reader-instrument .text-pair { grid-template-columns: minmax(0, 1fr); }
+  html[data-reader-languages="stacked"] .reader-instrument .text-pair > .text-side + .text-side {
+    padding-left: 0;
+    border-left: 0;
+  }
+  html[data-reader-languages="side"] .reader-instrument:not([data-reader-mode="compare"]) .text-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(0.75rem, 3vw, 2.25rem);
+    align-items: start;
+  }
+  html[data-reader-languages="side"] .reader-instrument:not([data-reader-mode="compare"]) .text-pair > .text-side + .text-side {
+    padding-left: clamp(0.6rem, 2vw, 1.25rem);
+    border-left: 1px solid color-mix(in srgb, var(--instrument-line) 65%, transparent);
+  }
+}
+@media screen and (min-width: 52.001rem) {
+  html[data-reader-width] .reader-instrument:not([data-reader-mode="compare"]) :is(.reader-identity, .reader-document) {
+    width: min(calc(100% - 2.5rem), var(--settings-measure));
+    max-width: none;
+  }
+  html[data-reader-width="narrow"] .reader-instrument { --settings-measure: 38rem; }
+  html[data-reader-width="wide"] .reader-instrument { --settings-measure: 60rem; }
+  html[data-reader-width="narrow"] .reader-instrument:has(.text-pair) { --settings-measure: 56rem; }
+  html[data-reader-width="wide"] .reader-instrument:has(.text-pair) { --settings-measure: 86rem; }
+  html[data-reader-width="wide"] .reader-instrument .reader-document
+    :is(.proper, .proper-choice, .ordinary-frame > .ordinary-element, .ordinary-frame > .annotated, .scripture-single) {
+    max-width: none;
+  }
+  html[data-reader-width="wide"] .reader-instrument .reader-document .ordinary-frame > .ordinary-element:not(:has(> .text-pair)) {
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+  }
+}
+/* A narrow screen already gives the text its whole width. */
+@media (max-width: 52rem) {
+  .reader-instrument .settings-row[data-settings-row="width"] { display: none; }
+}
+@media print {
+  .reader-instrument :is(.settings-surface, .settings-row) { display: none !important; }
+}

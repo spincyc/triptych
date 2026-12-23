@@ -309,23 +309,30 @@ class ReaderKeepsThePageTest(unittest.TestCase):
         self.assertEqual(seen["top"]["date"], "Monday 7 December 2026")
 
     def test_a_display_option_leaves_its_sheet_open(self):
-        seen = play([*opening(DAY + "#" + ADVENT, "before"), scroll(400), pause(),
-                     act(click("[data-reader-action=mode]") + "; true"), pause(),
-                     act("document.getElementById('mode-text-display').focus(); true"),
-                     *doing(click("#mode-text-display"), "after")])
-        self.assertEqual((seen["after"]["open"], seen["after"]["focus"]), ("mode-surface", "mode-text-display"))
-        self.assertAlmostEqual(seen["after"]["y"], 400, delta=2)
+        events = "[...document.querySelectorAll('#reader-document [data-semantic-event-id]')]"
+        read = (f"(window.held = window.held || {events}.find(n => n.getBoundingClientRect().bottom > 120)?.dataset.semanticEventId,"
+                f" [window.held, Math.round({events}.find(n => n.dataset.semanticEventId === window.held)?.getBoundingClientRect().top)])")
+        seen = play([*opening(DAY + "#" + ADVENT, "before"), scroll(400), pause(), act(read, "place"),
+                     act(click("[data-reader-settings-open]") + "; true"), pause(),
+                     act("document.getElementById('settings-view-missal').focus(); true"),
+                     *doing(click("#settings-view-missal"), "after"), pause(), act(read, "kept")])
+        self.assertEqual((seen["after"]["open"], seen["after"]["focus"]), ("settings-surface", "settings-view-missal"))
+        self.assertIn("mode=missal", seen["after"]["hash"])
+        self.assertTrue(seen["place"][0])
+        self.assertAlmostEqual(seen["kept"][1], seen["place"][1], delta=40, msg="the same part of the Mass stays at hand")
 
     def test_why_this_mass_opens_once_and_only_when_asked_for(self):
-        shown = "[document.querySelector('.day-reasoning')?.open, document.activeElement.closest('.day-reasoning') !== null]"
+        shown = ("[document.querySelector('.day-reasoning')?.open, (box => Boolean(box && box.top >= 0 && box.top < innerHeight))"
+                 "(document.querySelector('.day-reasoning')?.getBoundingClientRect())]")
         def mode(name):
             return click("[data-reader-action=mode]") + "; " + click(f"[data-mode={name}]")
         seen = play([*opening(DAY + "#" + ADVENT, "before"), scroll(500), pause(),
-                     act(click("[data-reader-action=mode]") + "; true"), pause(),
-                     *doing(click("#mode-why"), "asked"), pause(), act(STATE, "asked"), act(shown, "opened"),
+                     act(click("[data-reader-settings-open]") + "; true"), pause(),
+                     *doing(click("#settings-why"), "asked"), pause(), act(STATE, "asked"),
+                     act(click("[data-settings-close]") + "; true"), pause(), act(shown, "opened"), scroll(500), pause(),
                      *doing(mode("study"), "study"), *doing(mode("read"), "read"), pause(), act(shown, "returned")])
-        self.assertIsNone(seen["asked"]["open"], "the sheet makes way for the explanation")
-        self.assertEqual(seen["opened"], [True, True])
+        self.assertEqual(seen["asked"]["open"], "settings-surface", "one setting leaves the others at hand")
+        self.assertEqual(seen["opened"], [True, True], "closing Settings leaves the reader at the explanation")
         self.assertLess(seen["asked"]["y"], 500)
         self.assertEqual(seen["returned"][1], False, "a change of view is not a new request for it")
 

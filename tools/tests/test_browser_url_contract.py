@@ -153,6 +153,10 @@ READER_DAY_ADDITIONS = ["text-display", "scripture-companion", "compare", "peer-
 # them and the guide's Day row must name them.
 READER_DAY_ORATION_KEYS = ["oration-mass", "oration-territory"]
 READER_PROPERS_ADDITIONS = ["text-display", "scripture-companion", "ordinary-lang", "compare", "peer-orations", "peer-cycle", "peer-alternative", "peer-witness", "peer-bible", "proper-choices"]
+# 2026-12-23: the one Settings sheet makes rubrics and source notes work and
+# travel on both entrances.
+READER_DAY_DISCLOSURE_KEYS = ["source-notes"]
+READER_PROPERS_DISCLOSURE_KEYS = ["rubrics", "source-notes"]
 READER_PROPERS_VARIANT_KEYS = ["penitential-act", "creed", "eucharistic-prayer"]
 
 
@@ -1475,10 +1479,12 @@ class FrozenInventoryTest(unittest.TestCase):
     rows = self.rows()
     self.assertEqual(sorted(rows), ["Day", "Propers"])
     self.assertEqual(rows["Day"][0],
-                     FROZEN_DAY_KEYS + READER_DAY_ADDITIONS + READER_DAY_ORATION_KEYS)
+                     FROZEN_DAY_KEYS + READER_DAY_ADDITIONS + READER_DAY_ORATION_KEYS +
+                     READER_DAY_DISCLOSURE_KEYS)
     self.assertIn("manifest-declared Ordinary variant keys", self.guidance)
     self.assertEqual(rows["Day"][1], ["data"])
-    self.assertEqual(rows["Propers"][0], FROZEN_PROPERS_KEYS + READER_PROPERS_ADDITIONS)
+    self.assertEqual(rows["Propers"][0], FROZEN_PROPERS_KEYS + READER_PROPERS_ADDITIONS +
+                     READER_PROPERS_DISCLOSURE_KEYS)
     self.assertEqual(rows["Propers"][1], ["data", "missals"])
 
   @needs_node
@@ -1486,11 +1492,11 @@ class FrozenInventoryTest(unittest.TestCase):
     inventory = probe(probe="urlInventory")
     self.assertEqual(inventory["day"]["hash"],
                      FROZEN_DAY_KEYS + READER_DAY_ADDITIONS + READER_DAY_ORATION_KEYS +
-                     FROZEN_DAY_VARIANT_KEYS)
+                     READER_DAY_DISCLOSURE_KEYS + FROZEN_DAY_VARIANT_KEYS)
     self.assertEqual(inventory["day"]["query"], ["data"])
     self.assertEqual(inventory["propers"]["hash"],
                      FROZEN_PROPERS_KEYS + READER_PROPERS_ADDITIONS +
-                     READER_PROPERS_VARIANT_KEYS)
+                     READER_PROPERS_DISCLOSURE_KEYS + READER_PROPERS_VARIANT_KEYS)
     self.assertEqual(inventory["propers"]["query"], ["data", "missals"])
 
   def test_the_deployed_day_page_reads_the_frozen_day_keys(self):
