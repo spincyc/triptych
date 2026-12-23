@@ -886,6 +886,13 @@ def load_connections(path: Path, relationships: Mapping[str, Mapping[str, object
         missing = [one for one in words if one not in relationships]
         if missing:
             raise MassPartsError(f"{path.name}: {row['id']}: its note names no relationship {missing[0]!r}")
+    for row in data.get("families", []):
+        for field in ("id", "title", "one_sentence", "certainty", "what_would_change_our_mind", "base"):
+            if not str(row.get(field) or "").strip():
+                raise MassPartsError(f"{path.name}: {row.get('id')}: {field} is required")
+        for book in row["books"]:
+            if len(book["cells"]) != len(row["places"]) or not set(book["cells"]) <= {0, 1, None}:
+                raise MassPartsError(f"{path.name}: {row['id']}: {book['label']} {book['when']}: one mark for each place is needed")
     for row in data["parallels"]:
         keys = [one["key"] for one in row["witnesses"]]
         for line in row["rows"]:
@@ -960,7 +967,7 @@ def links(data: Mapping[str, object], connections: Mapping[str, object], tables:
         texts.append({**{key: row[key] for key in ("id", "title", "relationship_ids") }, "note": row.get("note", ""),
                       "books": [{**one, "source": {k: sources.get(one.get("source_id"), {}).get(k, "") for k in ("title", "url")}}
                                 for one in row["witnesses"]], "rows": made})
-    return {"schema": SCHEMA, "form": mass.FORM_ID, "chains": connections["chains"], "texts": texts,
+    return {"schema": SCHEMA, "form": mass.FORM_ID, "chains": connections["chains"], "texts": texts, "families": connections.get("families", []),
             "links": cards, "parts": parts}
 
 

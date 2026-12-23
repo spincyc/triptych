@@ -28,7 +28,7 @@ window.MassPages = (function () {
     time: { link: 'history-changes-link', keys: ['use', 'part', 'at', 'from', 'to', 'events'] },
     books: { link: 'history-books-link', keys: ['use', 'books', 'prayer', 'spell', 'rubrics'] },
     churches: { link: 'history-churches-link', keys: ['q'] },
-    connections: { link: 'history-connections-link', keys: ['story', 'chain', 'step', 'text', 'part'] }
+    connections: { link: 'history-connections-link', keys: ['story', 'family', 'chain', 'step', 'text', 'part'] }
   };
   const SVG = 'http://www.w3.org/2000/svg';
 
@@ -103,6 +103,8 @@ window.MassPages = (function () {
     moved: [['path', { d: 'M1 8h12M9 3.6 13.8 8 9 12.4', class: 'line', 'stroke-width': 2.6 }]],
     unchanged: [['path', { d: 'M4 8h8', class: 'line', 'stroke-width': 1.8 }]],
     base: [['circle', { cx: 8, cy: 8, r: 2.2, class: 'fill' }]],
+    same: [['circle', { cx: 8, cy: 8, r: 5.5, class: 'fill' }]],
+    other: [['circle', { cx: 8, cy: 8, r: 4.8, class: 'line', 'stroke-width': 1.8 }]],
     church: [['path', { d: 'M4 4h8v8H4z', class: 'line', 'stroke-width': 1.5 }]]
   };
   function mark(state) {
@@ -160,7 +162,7 @@ window.MassPages = (function () {
       spell: hash.get('spell') === '1' ? '1' : '', rubrics: hash.get('rubrics') === '1' ? '1' : '' };
   }
   function readShared(hash) {
-    return { story: hash.get('story') || '', chain: hash.get('chain') || '', step: hash.get('step') || '', text: hash.get('text') || '', part: hash.get('part') || '' };
+    return { story: hash.get('story') || '', family: hash.get('family') || '', chain: hash.get('chain') || '', step: hash.get('step') || '', text: hash.get('text') || '', part: hash.get('part') || '' };
   }
 
   /* ---------------------------------------------------------------- years */
@@ -1053,10 +1055,12 @@ window.MassPages = (function () {
     async function draw(state) {
       const chain = links.chains.find(function (one) { return one.id === state.chain; });
       const story = links.stories.find(function (one) { return one.id === state.story; });
+      const family = links.families.find(function (one) { return one.id === state.family; });
       const text = links.texts.find(function (one) { return one.id === state.text; });
       const place = placed.find(function (one) { return one.key === state.part; });
-      const lost = (state.story && !story) || (state.chain && !chain) || (state.text && !text) || (state.part && !place) ? 'everything the rites share' : '';
+      const lost = (state.story && !story) || (state.family && !family) || (state.chain && !chain) || (state.text && !text) || (state.part && !place) ? 'everything the rites share' : '';
       if (story) return thread(story);
+      if (family) return relatives(family);
       if (chain) return walk(state, chain);
       if (text) return words(text);
       if (place) return byPart(place);
@@ -1075,6 +1079,9 @@ window.MassPages = (function () {
         })),
         E('h2', {}, 'Read the same prayer in several books'), E('ul', { class: 'mass-lines' }, links.texts.map(function (one) {
           return E('li', {}, E('a', { href: address('connections', { text: one.id }) }, one.title), ' ', E('small', {}, one.books.map(function (book) { return book.label; }).join(', ')));
+        })),
+        links.families.length ? E('h2', {}, 'See which old books belong together') : null, E('ul', { class: 'mass-lines' }, links.families.map(function (one) {
+          return E('li', {}, E('a', { href: address('connections', { family: one.id }) }, one.title), ' ', E('small', {}, one.books.length + ' books, ' + one.places.length + ' words'));
         })),
         E('h2', {}, 'By part of the Mass'), E('ul', { class: 'mass-lines' }, placed.map(function (one) {
           return E('li', {}, E('a', { href: address('connections', { part: one.key }) }, one.use.title + ': ' + partName(one)), ' ', E('small', {}, count(links.parts[one.key].length, 'connection')));
@@ -1101,6 +1108,32 @@ window.MassPages = (function () {
             E('p', { class: 'mass-quiet' }, one.reported ? 'Reported by others; not established. ' : null,
               E('a', { href: address('time', { use: one.use === index.default_use ? '' : one.use, at: one.at }) }, 'See this change: ' + one.title))));
       })), E('p', { class: 'mass-limit' }, E('b', {}, 'How sure this is. '), sentence(upper(story.certainty)))]);
+    }
+
+    // One line for each book, one column for each word. A full mark agrees with the base; an open one differs.
+    function relatives(family) {
+      const same = function (book) { return book.cells.filter(function (cell) { return cell === 1; }).length; };
+      const read = function (book) { return book.cells.filter(function (cell) { return cell !== null; }).length; };
+      const said = function (place, cell) { return cell === null ? 'cannot be read here' : (cell ? place.rome : place.other) || 'nothing at this place'; };
+      heading(family.title, family.one_sentence);
+      put([back(), E('div', { class: 'mass-scroll', tabindex: '0', role: 'region', 'aria-label': 'The words of each book' }, E('table', { class: 'mass-family' },
+        E('caption', {}, mark('same'), 'As in ' + family.base + '. ', mark('other'), 'Another wording. A blank: the place cannot be read in this copy.'),
+        E('thead', {}, E('tr', {}, E('th', { scope: 'col' }, 'Book'), family.places.map(function (place, n) {
+          return E('th', { scope: 'col' }, E('abbr', { title: place.where + ': ' + place.english }, String(n + 1)));
+        }), E('th', { scope: 'col' }, 'As ' + family.base))),
+        E('tbody', {}, family.books.map(function (book) {
+          return E('tr', { class: family.base.indexOf(book.label) === 0 ? 'is-base' : '' }, E('th', { scope: 'row' }, book.label, E('small', {}, book.when)), book.cells.map(function (cell, n) {
+            const words = said(family.places[n], cell);
+            return E('td', { title: words }, cell === null ? null : mark(cell ? 'same' : 'other'), E('span', { class: 'visually-hidden' }, words));
+          }), E('td', { class: 'mass-count' }, same(book) + ' of ' + read(book)));
+        })))),
+      E('h2', {}, 'The words'), E('ol', { class: 'mass-places' }, family.places.map(function (place) {
+        return E('li', {}, E('span', { class: 'mass-quiet' }, place.where + ': '), place.english + '. ', E('br'),
+          mark('same'), place.rome ? E('i', { lang: 'la' }, place.rome) : 'nothing', ' ', mark('other'), place.other ? E('i', { lang: 'la' }, place.other) : 'nothing');
+      })),
+      family.note ? E('p', {}, family.note) : null,
+      E('p', { class: 'mass-limit' }, E('b', {}, 'How sure this is. '), sentence(family.certainty)),
+      E('p', { class: 'mass-limit' }, E('b', {}, 'What would change this account. '), sentence(family.what_would_change_our_mind))]);
     }
 
     function walk(state, chain) {

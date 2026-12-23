@@ -1900,5 +1900,441 @@
       ],
       "note": "An empty place means that the prayer was not found at the offertory of that book. Three dots mark words left out here. The first three books form one group, the last three another. None of these prayers is in the Roman Missal of 1570. Whether one church took them from another is not known."
     }
+  ],
+  "families": [
+    {
+      "id": "family-canon-words",
+      "title": "Eleven small words that tell the old Latin books apart",
+      "one_sentence": "The Canon is almost the same in every old Latin Missal, but small words differ; two orders with a Mass of their own changed several of them to Rome’s wording, the Dominicans by 1603 and the Cistercians by 1657, and both went on praying for the king.",
+      "certainty": "Each word was read in the text of each book as registered here, spelling set aside. The table shows which books agree. It does not show who copied whom, and no source read here gives the reason for the changes.",
+      "what_would_change_our_mind": "A misreading in one of the texts, or older books of the same Church that already have the later wording.",
+      "note": "Rome’s own books were not always alike: that of 1570 still had “tibi reddunt”, and the one printed at Milan in 1474 lacked three of the later readings. Almost every other book says “our Lord God” where Rome’s say “our Lord”. The Cistercian chapters of 1601 and 1605 had asked for Roman forms, yet the Missal of 1606 still has six of the other readings; that of 1657 has only one, the prayer for the king.",
+      "base": "Rome 1604",
+      "places": [
+        {
+          "where": "Te igitur",
+          "rome": "ac petimus",
+          "other": "et petimus",
+          "english": "“and we ask”: two Latin words for “and”"
+        },
+        {
+          "where": "Te igitur",
+          "rome": "",
+          "other": "et rege nostro N.",
+          "english": "“and for our king N.”, after the pope and the bishop"
+        },
+        {
+          "where": "Memento of the living",
+          "rome": "pro quibus tibi offerimus, vel",
+          "other": "",
+          "english": "“for whom we offer to you, or”"
+        },
+        {
+          "where": "Memento of the living",
+          "rome": "tibique reddunt",
+          "other": "tibi reddunt",
+          "english": "“and to you they give”, or “to you they give”"
+        },
+        {
+          "where": "Communicantes",
+          "rome": "semper virginis",
+          "other": "semperque virginis",
+          "english": "“ever a virgin”, or “and ever a virgin”"
+        },
+        {
+          "where": "Over the bread",
+          "rome": "deditque",
+          "other": "dedit",
+          "english": "“and gave”, or “gave”"
+        },
+        {
+          "where": "Over the cup",
+          "rome": "postquam",
+          "other": "posteaquam",
+          "english": "“after”: two forms of one word"
+        },
+        {
+          "where": "Unde et memores",
+          "rome": "servi tui",
+          "other": "tui servi",
+          "english": "“your servants”: the order of two words"
+        },
+        {
+          "where": "Unde et memores",
+          "rome": "eiusdem Christi",
+          "other": "Christi",
+          "english": "“of the same Christ”, or “of Christ”"
+        },
+        {
+          "where": "Unde et memores",
+          "rome": "Domini nostri",
+          "other": "Domini Dei nostri",
+          "english": "“our Lord”, or “our Lord God”"
+        },
+        {
+          "where": "Nobis quoque",
+          "rome": "et omnibus Sanctis",
+          "other": "et cum omnibus Sanctis",
+          "english": "“and all your saints”, or “and with all your saints”"
+        }
+      ],
+      "books": [
+        {
+          "label": "Gregorian Mass book (Wilson’s edition)",
+          "when": "9th century",
+          "cells": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "text": "gregorian-wilson-1915-canon-missae"
+        },
+        {
+          "label": "Gilbertine order, England",
+          "when": "about 1200",
+          "use": "gilbertine",
+          "cells": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            null,
+            0,
+            0,
+            0
+          ],
+          "text": "gilbertine-woolley-1921-canon-missae"
+        },
+        {
+          "label": "Mainz, first printed Canon",
+          "when": "about 1458",
+          "use": "mainz",
+          "cells": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "text": "mainz-1458-canon-missae"
+        },
+        {
+          "label": "Rome, printed at Milan",
+          "when": "1474",
+          "use": "roman",
+          "cells": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "text": "roman-1474-ordo-missae"
+        },
+        {
+          "label": "Paris",
+          "when": "1481",
+          "use": "paris",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "text": "paris-1481-canon-missae"
+        },
+        {
+          "label": "Kraków",
+          "when": "1484",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "text": "krakow-1484-ordo-missae"
+        },
+        {
+          "label": "Dominican",
+          "when": "1484",
+          "use": "dominican",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "text": "dominican-1484-ordo-missae"
+        },
+        {
+          "label": "Liège",
+          "when": "1499",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "text": "liege-1499-canon-missae"
+        },
+        {
+          "label": "Tarazona",
+          "when": "1500",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "text": "tarazona-1500-canon-missae"
+        },
+        {
+          "label": "Bremen",
+          "when": "1511",
+          "cells": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "text": "bremen-1511-canon-missae"
+        },
+        {
+          "label": "Kraków",
+          "when": "1532",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "text": "krakow-1532-ordo-missae"
+        },
+        {
+          "label": "Dominican",
+          "when": "1550",
+          "use": "dominican",
+          "cells": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "text": "dominican-1550-canon"
+        },
+        {
+          "label": "Dominican",
+          "when": "1553",
+          "use": "dominican",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "text": "dominican-1553-canon"
+        },
+        {
+          "label": "Rome",
+          "when": "1570",
+          "use": "roman",
+          "cells": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "text": "roman-1570-canon-missae"
+        },
+        {
+          "label": "Dominican",
+          "when": "1603",
+          "use": "dominican",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "text": "dominican-1603-canon"
+        },
+        {
+          "label": "Rome",
+          "when": "1604",
+          "use": "roman",
+          "cells": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "text": "roman-1604-canon-missae"
+        },
+        {
+          "label": "Cistercian",
+          "when": "1606",
+          "use": "cistercian",
+          "cells": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "text": "cistercian-1606-canon"
+        },
+        {
+          "label": "Rome",
+          "when": "1635",
+          "use": "roman",
+          "cells": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "text": "roman-1635-canon-missae"
+        },
+        {
+          "label": "Cistercian",
+          "when": "1657",
+          "use": "cistercian",
+          "cells": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "text": "cistercian-1657-canon"
+        }
+      ]
+    }
   ]
 }
