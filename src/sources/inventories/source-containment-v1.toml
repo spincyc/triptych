@@ -1006,8 +1006,8 @@ basis = "Segment segment.augustine.de-anima-et-eius-origine.ccel-web-2026-09-17.
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-6"
 manifest_sha256 = "ed3eae018d1b07504a5146903ecf63d241ec898e0dbf3f7c2b816fee340f2887"
 status = "partial"
-basis = "Edition title: 'NPNF1-06: St. Augustine: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels'. Segments identify De consensu evangelistarum and Sermons 53 and 87. Editions of De sermone Domini in monte and Sermo 98 cite this volume."
-unresolved = "The 'Homilies on the Gospels' are not enumerated beyond Sermons 53, 87 and 98."
+basis = "Edition title: 'NPNF1-06: St. Augustine: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels'. Segments identify De consensu evangelistarum and Sermons 51, 53 and 87. Editions of De sermone Domini in monte and Sermo 98 cite this volume."
+unresolved = "The 'Homilies on the Gospels' are not enumerated beyond Sermons 51, 53, 87 and 98."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -1022,6 +1022,14 @@ title = "De consensu evangelistarum"
 work_id = "work.augustine.de-consensu-evangelistarum"
 whole = true
 basis = "Edition title ('Harmony of the Gospels'); segment segment.augustine.de-consensu-evangelistarum.ccel-web-2026-09-17.complete-work: 'Complete constituent text with its local apparatus'."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo LI"
+work_id = "work.augustine.sermo-51"
+whole = true
+locator = "Sermon I of the New Testament lessons, numbered LI in the Benedictine edition"
+basis = "Segment segment.augustine.sermo-51.ccel-web-2026-09-17.complete-sermon."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
@@ -25429,6 +25437,14 @@ work_id = "work.bernard-of-clairvaux.homiliae-super-missus-est"
 whole = true
 locator = "Complete work, PL 183 cols. 55–88, one-based PDF pp. 34–50. The preface and first lemma start at col. 55 and Excusatio ends at col. 88."
 basis = "All four homilies, their 51 numbered sections and the authorial framing were inspected in the registered 1854 Paris facsimile. https://archive.org/details/patrologiaecursu0183mign/page/n33/mode/1up https://archive.org/details/patrologiaecursu0183mign/page/n49/mode/1up"
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones in vigilia Nativitatis Domini"
+work_id = "work.bernard-of-clairvaux.sermones-in-vigilia-nativitatis-domini"
+locator = "sermones I-VI under the head IN VIGILIA NATIVITATIS DOMINI, from col. 87 (PDF p. 50) to about col. 114; sermo III from col. 94 (PDF p. 53)"
+extent_unresolved = "The opening of sermo I (col. 87) and of sermo III (col. 94) were read on the images; the end of the series, before In Nativitate Domini sermo I, is placed only by the optical text's running heads."
+basis = "Work description of work.bernard-of-clairvaux.sermones-in-vigilia-nativitatis-domini; passage bernard-in-vigilia-nativitatis-3.1 in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the images of PDF pages 53-54 on 2026-12-16; passages 2.8, 3.2-3.7 and 3.10, read on PDF pages 53-56 on 2026-12-23."
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-107"
@@ -66170,7 +66186,7 @@ id = "work.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1"
 manifest_sha256 = "3919a077c8f03dd713bb9f313a2b2143285c112bbaa059fc4c2743086cff9e6e"
 status = "partial"
 basis = "Work description, which transcribes the volume's contents (artifact PDF pages 19-22, read in the text layer and checked on the images for the Advent and Virgin Mother entries); Advent and Missus est passages verified on the page images on 2026-11-18."
-unresolved = "The six Christmas Eve sermons, five Christmas Day sermons, Holy Innocents, the rest of the Circumcision sermons, the Octave sermon and the Hymn to the Name of Jesus still lack links to the works they contain. Volumes two and three remain unregistered."
+unresolved = "The five Christmas Day sermons, Holy Innocents, the rest of the Circumcision sermons, the Octave sermon and the Hymn to the Name of Jesus still lack links to the works they contain. Volumes two and three remain unregistered."
 
 [[containers.constituents]]
 author = "Bernard of Clairvaux"
@@ -66203,6 +66219,14 @@ work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
 scripture = ["Luke 2:21"]
 locator = "Second Sermon for the Feast of the Circumcision, one paragraph on pp. 431–432 (PDF 453–454), from Very properly, therefore through angelic or human."
 basis = "The heading on p. 430 gives Luke 2:21. The paragraph preserved in passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.christmas-handbooks-bernard-circumcision-2-name-jesus agrees with In Circumcisione Domini II.3 in the bilingual Sabbatismus edition, OEBPS/ch132.xhtml. The English edition does not number the paragraph."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones in vigilia Nativitatis Domini"
+work_id = "work.bernard-of-clairvaux.sermones-in-vigilia-nativitatis-domini"
+locator = "Sermons for Christmas Eve I-VI, from printed p. 309; the third on printed pp. 328-342 (artifact PDF page = printed page + 22)"
+extent_unresolved = "Of the six, the end of the second (printed pp. 326-327) and the third except sections 8-9 (pp. 328-337 and 341-342) were read on the images and compared with the Latin; that each of the six is translated whole has not been established."
+basis = "Work description (contents: six Sermons for Christmas Eve from p. 309); passage bernard-in-vigilia-nativitatis-3.1 read on PDF pages 350-351 on 2026-12-16; passages 2.8, 3.2-3.7 and 3.10 read on PDF pages 348-359 and 363-364 on 2026-12-23."
 
 [[containers]]
 id = "work.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas"
@@ -66415,6 +66439,14 @@ basis = "edition.augustine.sermo-46.1845-migne-pl38."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
+title = "Sermo LI"
+work_id = "work.augustine.sermo-51"
+whole = true
+locator = "read at cols. 338-339"
+basis = "edition.augustine.sermo-51.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
 title = "Sermo CLXXI"
 work_id = "work.augustine.sermo-171"
 whole = true
@@ -66473,6 +66505,14 @@ work_id = "work.augustine.sermo-46"
 whole = true
 locator = "read at col. 284"
 basis = "edition.augustine.sermo-46.1845-migne-pl38."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo LI"
+work_id = "work.augustine.sermo-51"
+whole = true
+locator = "read at cols. 338-339"
+basis = "edition.augustine.sermo-51.1845-migne-pl38."
 
 [[containers.constituents]]
 author = "Augustine of Hippo"

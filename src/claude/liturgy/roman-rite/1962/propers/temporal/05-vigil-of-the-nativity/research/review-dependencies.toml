@@ -1,0 +1,47 @@
+# Records outside this leaf that the research relies on and that
+# research/source-bindings.toml does not already seal. Declared on 2026-12-16 in the
+# research stage (iteration 0) of run e37e95465b120408 and confirmed on 2026-12-23 in the
+# research stage (iteration 0) of run 4467138fb64e25c0. All are in the roman-1962 family
+# or the provider-neutral source library.
+#
+# - The rights records and Latin and English ledgers behind propers/verified.md.
+# - The expected-target rows for this formulary.
+# - Author standing (research/scope.md 5), and the joins behind commentary-work-index
+#   (research/scope.md 3 and 11).
+# - The calendar and rubric inputs for the occurrence and for the appointed loci.
+# - The tracked Clementine and Douay chapter files read for the comparisons in
+#   propers/verified.md (the bindings seal the corresponding verse-text artifacts).
+#
+# The chronology engine seals the corpus files it reads, so they are not listed.
+paths = [
+  "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
+  "src/sources/inventories/lasance-new-roman-missal-rights-v1.toml",
+  "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml",
+  "src/sources/inventories/roman-1962-proper-translations-v1.toml",
+  "src/sources/inventories/missal-expected-targets-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/calendars/roman-1962/propers.yaml",
+  "src/sources/calendars/roman-1962/rubrics.yaml",
+  "src/sources/bibles/clementine-vulgate/chapters/Ex/16.json",
+  "src/sources/bibles/clementine-vulgate/chapters/Ps/23.json",
+  "src/sources/bibles/clementine-vulgate/chapters/Ps/79.json",
+  "src/sources/bibles/clementine-vulgate/chapters/Ps/97.json",
+  "src/sources/bibles/clementine-vulgate/chapters/Rom/1.json",
+  "src/sources/bibles/clementine-vulgate/chapters/Matt/1.json",
+  "src/sources/bibles/clementine-vulgate/chapters/Is/35.json",
+  "src/sources/bibles/clementine-vulgate/chapters/Is/40.json",
+  "src/sources/bibles/clementine-vulgate/chapters/Is/52.json",
+  "src/sources/bibles/clementine-vulgate/chapters/Luke/3.json",
+  "src/sources/bibles/douay-rheims/chapters/Ex/16.json",
+  "src/sources/bibles/douay-rheims/chapters/Ps/23.json",
+  "src/sources/bibles/douay-rheims/chapters/Ps/79.json",
+  "src/sources/bibles/douay-rheims/chapters/Ps/97.json",
+  "src/sources/bibles/douay-rheims/chapters/Rom/1.json",
+  "src/sources/bibles/douay-rheims/chapters/Matt/1.json",
+  "src/sources/bibles/douay-rheims/chapters/Is/35.json",
+  "src/sources/bibles/douay-rheims/chapters/Is/40.json",
+  "src/sources/bibles/douay-rheims/chapters/Is/52.json",
+  "src/sources/bibles/douay-rheims/chapters/Luke/3.json",
+]

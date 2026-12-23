@@ -1,0 +1,112 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity"
+provider = "claude"
+run_id = "e37e95465b120408"
+workflow = "proper-study"
+workflow_version = 22
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 2
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "e37e95465b120408"
+workflow = "proper-study"
+workflow_version = 22
+standing = 2
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-CHRON-001"
+severity = "blocking"
+location = "research/chronology.toml, element gospel (claims subject life-of-christ.nativity); research/chronology-annotations.tex line 88 ('Gospel: Matt. 1:18--21 & Narrated event: The Nativity of Our Lord'); research/scope.md section 9 ('Gospel: Matt.1.18-21, dated.'); shared corpus src/sources/chronology/bindings.yaml lines 658-673 (narrated-event life-of-christ.nativity, scope Matt 1:18-25 and Luke 2:1-20)"
+problem = "The study's chronology table prints the Vigil Gospel, Matt 1:18-21, as narrating 'The Nativity of Our Lord' ('Proposals span c. B.C. 7-3'). Those verses do not narrate the birth: they narrate Joseph's discovery, his resolve to put Mary away, and the angel's appearance to him in sleep, and they speak of the birth only as future ('Pariet autem filium', 'she shall bring forth a son'). The corpus binding reaches these verses only because its scope is the whole pericope Matt 1:18-25, and its own note grounds it on verse 25 ('he knew her not till she brought forth'). guidance/scripture-chronology.md section 5 defines narrated-event as when the event the passage narrates happened, and the corpus already distinguishes pre-birth events by relative date (life-of-christ.annunciation, 'Gabriel visits Mary at Nazareth', events.yaml line 511; binding at bindings.yaml line 17). On Christmas Eve, where the point of the Mass is that the birth is tomorrow ('Crastina die', 'Hodie scietis ... et mane'), the row tells the reader the opposite. Section 9 records the row as 'dated' without inspecting its subject."
+required_result = "The generated Gospel row no longer names the Nativity as the event Matt 1:18-21 narrates. It names what those verses narrate (the angel's message to Joseph before the birth), dated relative to the Nativity as the corpus dates the Annunciation, or it carries no event row if no inspected source supports one; the Nativity binding's reach is bounded so that it no longer lands on verses that narrate no birth, with the binding note recording the inspection and its sources. The record, annotations and table are regenerated and scope.md section 9 records the corrected row. The corpus binding is shared, so the change also moves the generated records of other identities whose readings fall in Matt 1:18-25; whether this run may make that shared edit is the driver's call. If it may not, the research must record that constraint in scope.md, and this finding stays open until the row is corrected."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-CHRON-002"
+severity = "blocking"
+location = "research/chronology-annotations.tex lines 58-67 (Introit: Ps. 23:1 and Offertory: Ps. 23:7, each 'Historical setting & Occasion date unresolved' and 'Composition: Psalms ... Before c. 165'); research/chronology.toml, elements introit and offertory; research/scope.md section 9; shared corpus src/sources/chronology/bindings.yaml (no traditional-attribution binding for Ps 23)"
+problem = "Psalm 23 (Vg.; Heb. 24), which gives the Introit verse (23:1) and the Offertory (23:7), carries a Davidic title in both tracked witnesses the research read: Clementine 23:1 'Prima sabbati. Psalmus David.' and Douay 23:1 'On the first day of the week, a psalm for David.' (src/sources/bibles/.../Ps/23.json, both sealed). Augustine's Enarratio, which the research cites, opens 'Psalmus ipsi David'. guidance/scripture-chronology.md section 8 requires that 'an attribution's era must not disappear with the unproved occasion' and that a traditional-attribution assertion be used when an inspected title names the figure and an inspected source dates his era. The corpus does this for the other Davidic-titled psalms appointed so far (traditional-attribution to israel.monarchy.david-traditional-era for Ps 2, 8, 9, 12, 17, 18, 22, 24, 26, 28, 30, 32, 33, 39, 62, 67, 70, 71, 85, 92, 94, 95, 97, 107, 118, 137, 140, 144; for example bindings.yaml lines 130-145, Ps 22 and 62 on their Douay titles 'A psalm for David'). Psalm 23 has no such binding, so both of this Mass's Psalm 23 rows print only an unresolved occasion and the Psalter's latest composition bound, and the reader loses the attribution the title gives. Section 9 notes the title ('Prima sabbati. Psalmus David.') yet accepts the rows without the attribution."
+required_result = "Psalm 23's Davidic title is carried by a traditional-attribution binding to the shared Davidic reference era, sourced to the inspected title (bible:douay-rheims:Ps.23.1, with the Clementine as read), and its note states that the attribution dates neither the composition nor an occasion, as the existing Davidic rows do. The Introit (Ps 23:1) and Offertory (Ps 23:7) rows then lead with that attribution. The record, annotations and table are regenerated and scope.md section 9 records the inspection. As with RES-CHRON-001, the binding is shared and may move other identities' generated records; the authority for that edit is the driver's call, and if it is withheld the research must record that and the finding stays open."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-CHRON-003"
+severity = "advisory"
+location = "research/chronology-annotations.tex line 76 (Gradual: Ps. 79:3, 'Historical setting: Israel asks the enthroned Shepherd to come to its rescue'); shared corpus src/sources/chronology/orientation.yaml lines 391-394; research/scope.md section 9"
+problem = "The Ps 79:3 description is accurate for the whole verse, but its recorded basis says 'The Gradual selects only the petition for the Lord to rouse his strength and come'. That was written for another Mass. The Vigil's Gradual sings only v. 3a ('coram Ephraim, Beniamin, et Manasse') and stops before 'Excita potentiam tuam, et veni, ut salvos facias nos', as scope.md section 7.2 itself records. Section 9 does not reconcile the basis with this Mass's selection."
+required_result = "Scope.md section 9 records that the Ps 79:3 description covers the verse rather than the sung half-verse. The shared basis is either reworded so that it is not specific to one Mass, or the research records why the description stands for the Vigil's selection."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-SRC-001"
+severity = "advisory"
+location = "research/context.md, 'Dated official witnesses' (FSSP France Ordo du mois and ICRSP France Ordo, read live 2026-12-16 with byte counts and SHA-256); research/source-bindings.toml and research/source-dispositions.toml (neither names them)"
+problem = "Two dated Ordos were read and are used as corroboration ('both witnesses agree on the formulary, its class and its colour'; the ICRSP entry agrees on the omitted Gloria and Creed and the Common Preface). The context says neither is retained or registered, and neither appears in the bindings or dispositions. The source-registration fragment requires every source actually read to be registered or given a disposition. The occurrence does not depend on them, because computation and the printed rubrics settle it, so this is not blocking."
+required_result = "Either register the two read states (the 2026-12-16 FSSP page, a later state than the library's 2026-12-14 edition, and the ICRSP 24 December page) and bind them as occurrence context, or record each in source-dispositions.toml with its hash and the reason it is not retained. Context.md's agreement sentence must then rest on whichever of these the research chose."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-QUOTE-001"
+severity = "advisory"
+location = "research/interpretations.md line 186 (Jerome, In Matt. I: '*Jesus Hebræo sermone Salvator dicitur*'); research/interpretations.md line 241 (allegorical sense: 'Mary betrothed and virgin is a type of the Church (Ambrose)'); research/scope.md section 4, Ambrose Exp. in Luc. II.1-7 row (line 115)"
+problem = "Two small precision faults in the record of what witnesses say. (1) Jerome's registered PL 26 passage reads 'Jesus Hebraico sermone Salvator dicitur', not 'Hebræo'. (2) The Ambrose claim that interpretations uses for the allegorical sense is in his text ('bene desponsata, sed uirgo, quia est ecclesiae typus'), but the reception-matrix row for Ambrose does not record it. The matrix row should show every claim a reading takes from that witness."
+required_result = "The Jerome quotation matches the registered passage word for word, and the Ambrose matrix row in scope.md records the 'ecclesiae typus' claim with its locus, so that the reading's allegorical sense can be traced to the matrix."
